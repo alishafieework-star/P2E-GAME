@@ -67,7 +67,9 @@ CatalogResponse handleGameCatalog(
     );
   }
   final raw = devGameReviews.mergeDetails(segments[2], file.readAsStringSync());
-  final etag = '"${sha256.convert(utf8.encode(raw))}"';
+  final media = request.mediaBase.replaceAll(RegExp(r'/+$'), '');
+  final body = raw.replaceAll('{{media}}', media);
+  final etag = '"${sha256.convert(utf8.encode(body))}"';
   final headers = {
     ...json,
     'etag': etag,
@@ -77,12 +79,7 @@ CatalogResponse handleGameCatalog(
   if (request.header('if-none-match') == etag) {
     return CatalogResponse(HttpStatus.notModified, '', headers);
   }
-  final media = request.mediaBase.replaceAll(RegExp(r'/+$'), '');
-  return CatalogResponse(
-    HttpStatus.ok,
-    raw.replaceAll('{{media}}', media),
-    headers,
-  );
+  return CatalogResponse(HttpStatus.ok, body, headers);
 }
 
 /// FAKE_MEDIA_BASE (when set) wins so tunnels can serve media; otherwise the

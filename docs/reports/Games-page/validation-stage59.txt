@@ -1,0 +1,34 @@
+Runner started
+success: Studio media failure preserves layout and action (Brightness.dark TextDirection.rtl)
+
+success: Studio media failure preserves layout and action (Brightness.dark TextDirection.ltr)
+
+success: Studio media failure preserves layout and action (Brightness.light TextDirection.rtl)
+
+success: Studio media failure preserves layout and action (Brightness.light TextDirection.ltr)
+
+success: Games widget previews at dark rtl
+
+success: Games widget previews at dark ltr
+
+success: Games widget previews at light rtl
+
+success: Games widget previews at light ltr
+
+success: Downloads checks device version null on first open (en)
+
+success: Downloads checks device version 1 on first open (en)
+
+success: Downloads checks device version 2 on first open (en)
+
+success: Downloads checks device version null on first open (fa)
+
+success: Update all confirms packages in order and stops on cancellation
+
+success: Games header and search results open registered screens
+
+success: Games opens the ad sheet and preserves the chart filter on Back
+
+success: Games opens a Reel with the rail above the full-width overlay
+
+Runner completed; failures=0

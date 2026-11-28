@@ -1,0 +1,52 @@
+Runner started
+success: Games wrapped filters keep non-dismissible chips intrinsic
+
+success: Studio media failure preserves layout and action (Brightness.dark TextDirection.rtl)
+
+success: Studio media failure preserves layout and action (Brightness.dark TextDirection.ltr)
+
+success: Studio media failure preserves layout and action (Brightness.light TextDirection.rtl)
+
+success: Studio media failure preserves layout and action (Brightness.light TextDirection.ltr)
+
+success: Games widget previews at dark rtl
+
+success: Games widget previews at dark ltr
+
+success: Games widget previews at light rtl
+
+success: Games widget previews at light ltr
+
+success: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+
+success: Downloads Wi-Fi preference confirms server state and preserves it on failure (fa)
+
+success: Downloads checks device version null on first open (en)
+
+success: Downloads checks device version 1 on first open (en)
+
+success: Downloads checks device version 2 on first open (en)
+
+success: Downloads checks device version null on first open (fa)
+
+success: Update all confirms packages in order and stops on cancellation
+
+success: Games header and search results open registered screens
+
+success: Games opens the ad sheet and preserves the chart filter on Back
+
+success: Games opens a Reel with the rail above the full-width overlay
+
+success: reference catalog metadata and ordered ranks agree in both locales
+
+success: placement actions preserve optional server badge copy and legacy fallback
+
+success: development catalog resolves real game, studio and Reel fixtures
+
+success: placement actions, variants and search survive independent composition
+
+success: loads locale and preserves supported module ordering and intents
+
+success: writes only the addressed bookmark and leaves it intact on logout
+
+Runner completed; failures=0

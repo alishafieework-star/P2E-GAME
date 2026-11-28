@@ -29,8 +29,9 @@ final class PlatformAndroidGameInstaller
         total <= 0 ||
         available == null ||
         available < 0 ||
-        available > total)
+        available > total) {
       return null;
+    }
     return (totalBytes: total, availableBytes: available);
   }
 

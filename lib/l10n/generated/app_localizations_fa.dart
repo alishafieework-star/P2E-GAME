@@ -3599,6 +3599,13 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
+  String get gamesDownloadsAutoUpdateWifi => 'به‌روزرسانی خودکار با وای‌فای';
+
+  @override
+  String get gamesDownloadsAutoUpdateDescription =>
+      'به‌روزرسانی‌ها فقط با وای‌فای دانلود می‌شن و از اینترنت همراهت استفاده نمی‌کنن.';
+
+  @override
   String accountFlowInviteSummary(String count) {
     return 'دریافت $count سکه';
   }

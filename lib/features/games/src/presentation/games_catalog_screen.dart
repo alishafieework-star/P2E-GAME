@@ -7,6 +7,7 @@ import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/formatting/quantities.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
+import 'package:mygame_p2e/shared/tour/tour_layout_scope.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
 import 'package:mygame_p2e/shared/widgets/player_avatar.dart';
@@ -23,6 +24,7 @@ import 'games_destinations.dart' show GamesBookmarksScreen;
 import 'games_navigation.dart';
 import 'widgets/ad_explanation_content.dart';
 import 'widgets/game_action_row.dart';
+import 'widgets/games_item_parts.dart';
 import 'widgets/game_compact_card.dart';
 import 'widgets/game_expand_card.dart';
 import 'widgets/games_filter_options.dart';
@@ -108,6 +110,9 @@ class GamesCatalogContent extends ConsumerWidget {
                 Expanded(
                   child: catalog != null
                       ? CustomScrollView(
+                          scrollCacheExtent: TourLayoutScope.cacheExtentOf(
+                            context,
+                          ),
                           key: PageStorageKey(
                             home
                                 ? 'games.page'
@@ -507,7 +512,13 @@ class _GamesSectionState extends State<_GamesSection> {
               layout: paged ? AppShelfLayout.paged : AppShelfLayout.scroll,
               pageIndex: page,
               onPageChanged: (index) => setState(() => _page = index),
-              children: cards,
+              children: [
+                KeyedSubtree(
+                  key: ValueKey('$id.tour-card'),
+                  child: cards.first,
+                ),
+                ...cards.skip(1),
+              ],
             ),
       footer: paged && cards.length > 1
           ? AppPageIndicator(
@@ -615,7 +626,17 @@ List<Widget> catalogSponsoredCards(
       image: artwork(ad.image),
       title: ad.title,
       detail: ad.detail,
-      adLabel: catalog.adLabel,
+      detailContent: switch (catalog.games[ad.gameId]) {
+        final item? => GamesRatingMetadata(
+          category: ad.detail,
+          rating: formatRating(
+            item.game.rating,
+            languageCode: Localizations.localeOf(context).languageCode,
+          ),
+        ),
+        null => null,
+      },
+      adLabel: ad.badgeLabel ?? catalog.adLabel,
       adIcon: gamesCatalogIcon(ad.badgeIcon),
       onPressed: gamesAction(context, catalog, ad.action),
     ),
@@ -695,7 +716,15 @@ Widget catalogGameRow(
   final size = bytes == null || bytes <= 0
       ? null
       : formatBytes(bytes, languageCode: language);
-  final sizeLabel = size == null ? null : '${size.amount} ${size.unit}';
+  const bytesPerMegabyte = 1024 * 1024;
+  final sizeLabel =
+      presentation == GameActionRowPresentation.chart &&
+          bytes != null &&
+          bytes >= bytesPerMegabyte
+      ? '${formatCount((bytes / bytesPerMegabyte).round(), languageCode: language)} MB'
+      : size == null
+      ? null
+      : '${size.amount} ${size.unit}';
   return GameActionRow(
     key: ValueKey(game.id),
     elementId: gamesSlot(prefix, 'game', game.id),
@@ -703,6 +732,15 @@ Widget catalogGameRow(
     image: artwork(game.icon ?? game.cover),
     title: game.name,
     detail: game.creator,
+    metadata:
+        presentation == GameActionRowPresentation.chart &&
+            item.chartCategory != null
+        ? GamesRatingMetadata(
+            category: item.chartCategory!,
+            rating: formatRating(game.rating, languageCode: language),
+            accessLabel: item.instant ? strings.gamesFilterInstant : sizeLabel,
+          )
+        : null,
     rank: rank == null ? null : formatCount(rank, languageCode: language),
     actionLabel:
         presentation == GameActionRowPresentation.searchResult ||

@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import '../../components/buttons/app_button.dart';
 import '../../components/chips/app_filter_chip.dart';
 import '../../tokens/generated/mission_motion.g.dart';
-import '../../tokens/specs/button_spec.dart';
 import 'app_sheet.dart';
 
 /// One selectable filter option. [id] is the server option id.

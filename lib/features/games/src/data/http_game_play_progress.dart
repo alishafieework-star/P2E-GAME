@@ -25,8 +25,9 @@ final class HttpGamePlayProgress implements GamePlayProgressRepository {
       timeout: const Duration(seconds: 8),
     );
     if (response.status == 204) return null;
-    if (response.status != 200)
+    if (response.status != 200) {
       throw BusinessFailure('games_play_progress_unavailable');
+    }
     return decodeGamePlayProgress(response.body, gameId: gameId);
   }
 }

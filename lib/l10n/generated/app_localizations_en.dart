@@ -3653,6 +3653,13 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get gamesDownloadsAutoUpdateWifi => 'Auto-update on Wi-Fi';
+
+  @override
+  String get gamesDownloadsAutoUpdateDescription =>
+      'Updates download only on Wi-Fi, so they never use your mobile data.';
+
+  @override
   String accountFlowInviteSummary(String count) {
     return 'Get $count coins';
   }

@@ -1,0 +1,23 @@
+Games tour repair / current source / Flutter 3.47.7, Dart 3.13.5
+
+PASS: tool/check_architecture.dart (product, DS and Viewer runtime trees)
+PASS: generate_games_components.cjs --check
+PASS: generate_games_tour_motion.cjs --check
+PASS: focused dart format --output=none --set-exit-if-changed
+PASS: git diff --check
+
+BLOCKED: root Flutter analyze --no-pub; exit 69, test tooling dependency could not be fetched from pub.dev
+BLOCKED: root Flutter test --no-pub tour motion/message; exit 69 before any suite executed
+BLOCKED: Design System Flutter analyze --no-pub; same tooling dependency failure
+BLOCKED: Design System Flutter test --no-pub chips; same tooling dependency failure
+BLOCKED: Viewer Flutter analyze --no-pub; same tooling dependency failure
+BLOCKED: Viewer Flutter test --no-pub games gallery; same tooling dependency failure
+BLOCKED: direct Dart analysis; analyzer instrumentation directory access denied
+BLOCKED: direct frontend compile; existing Pub-cache dependency source access denied
+OPEN: agent-file synchronization --check reports existing generated-copy drift
+OPEN: non-writing repository-wide format check lists the same 14 pre-existing/unrelated differences (826 files inspected); focused repair files pass and unrelated files were not rewritten
+OPEN: original Figma tooltip arrow / marker stroke SVG downloads
+OPEN: new APK installation, Android video, mid-frame visual review and frame timing
+
+DEVICE OBSERVATION: emulator-5554 online; sys.boot_completed=1. Left running.
+NO CLAIM: tests passed, APK installed, smoothness measured, 43 Tour visuals accepted, or full Figma parity.

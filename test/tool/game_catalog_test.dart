@@ -28,12 +28,24 @@ void main() {
         method: 'GET',
         path: '/v1/games/clash_of_clans',
         headers: {'If-None-Match': etag!},
-        mediaBase: 'http://127.0.0.1:8788',
+        mediaBase: 'http://10.0.2.2:8788',
       ),
       fixtures: fixtures,
     );
     expect(cached.status, 304);
     expect(cached.body, isEmpty);
+    final moved = handleGameCatalog(
+      CatalogRequest(
+        method: 'GET',
+        path: '/v1/games/clash_of_clans',
+        headers: {'If-None-Match': etag},
+        mediaBase: 'http://127.0.0.1:8788',
+      ),
+      fixtures: fixtures,
+    );
+    expect(moved.status, 200);
+    expect(moved.headers['etag'], isNot(etag));
+    expect(moved.body, contains('http://127.0.0.1:8788/home/'));
     final missing = handleGameCatalog(
       const CatalogRequest(
         method: 'GET',

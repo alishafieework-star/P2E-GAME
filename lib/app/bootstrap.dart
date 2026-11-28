@@ -106,6 +106,9 @@ void bootstrap({
 Future<void> startDevFakeStack(AppConfig config) => _startDevFakeStack(config);
 
 Future<void> _startDevFakeStack(AppConfig config) async {
+  // D-219: external emulator origins are served by the host process.
+  bool embedded(String origin) =>
+      const {'127.0.0.1', 'localhost', '::1'}.contains(Uri.parse(origin).host);
   Future<ByteData?> loadAsset(String key) async {
     for (final candidate in [key, 'packages/mygame_p2e/$key']) {
       try {
@@ -116,15 +119,17 @@ Future<void> _startDevFakeStack(AppConfig config) async {
   }
 
   try {
-    final api = await bindDevApiServer(
-      loadAsset: loadAsset,
-      mediaBase: config.fakeMediaBase,
-    );
-    AppLogger().log(
-      LogLevel.info,
-      'Dev fake API listening',
-      fields: {'port': api.port},
-    );
+    if (embedded(config.fakeApiBase)) {
+      final api = await bindDevApiServer(
+        loadAsset: loadAsset,
+        mediaBase: config.fakeMediaBase,
+      );
+      AppLogger().log(
+        LogLevel.info,
+        'Dev fake API listening',
+        fields: {'port': api.port},
+      );
+    }
   } catch (error) {
     AppLogger().log(
       LogLevel.warning,
@@ -133,12 +138,14 @@ Future<void> _startDevFakeStack(AppConfig config) async {
     );
   }
   try {
-    final media = await bindDevMediaServer(loadAsset: loadAsset);
-    AppLogger().log(
-      LogLevel.info,
-      'Dev fake media listening',
-      fields: {'port': media.port},
-    );
+    if (embedded(config.fakeMediaBase)) {
+      final media = await bindDevMediaServer(loadAsset: loadAsset);
+      AppLogger().log(
+        LogLevel.info,
+        'Dev fake media listening',
+        fields: {'port': media.port},
+      );
+    }
   } catch (error) {
     AppLogger().log(
       LogLevel.warning,

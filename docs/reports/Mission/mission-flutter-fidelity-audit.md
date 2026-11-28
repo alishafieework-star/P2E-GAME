@@ -1,0 +1,26 @@
+# ممیزی Mission در Figma و Flutter
+
+**نتیجه در 2026-11-28** — همه ۱۳۰ فریم در Metadata زنده Figma پیدا و در رجیستری با کد Flutter تطبیق داده شدند. ۳۷ اتصال رسم‌شده بررسی شدند. ۳۸ PNG مرجع در دسترس است و برای پنج فریم، تصاویر هم‌اندازه و Diff ساختیم. هیچ‌کدام از پنج مورد به تطابق بصری نرسیدند. کل ممیزی تصویری هنوز باز است. دسترسی به Figma فقط‌خواندنی بود. [رجیستری فریم‌ها و مسیرها](mission-flutter-audit-ledger.json) · [مرجع ورودی](mission-wireframe-navigation-audit-v2.md)
+
+## یافته‌ها
+
+- **زیاد — ۱۸ Tour و ۸۲ مرحله در شاخه Mission سیم‌کشی نشده‌اند.** Router برای Home و بعضی صفحات Games از زیرساخت Tour استفاده می‌کند و Campaign هم اتصال خودش را دارد. در میزبان‌های Mission این ۱۸ Tour ثبت نشده‌اند. Anchor مربوط به Quest در Home به‌تنهایی Tour مرحله‌به‌مرحله Mission را فعال نمی‌کند. برای هر مرحله Node ID، عنوان، میزبان و در موارد موجود PNG ثبت شده است. Trigger، هدف دقیق Highlight، Skip، Replay و ذخیره پیشرفت همچنان نیازمند قرارداد یا تأیید شماست. [Router و اتصال‌های فعلی](../../../lib/app/router/app_router.dart) · [Anchor موجود](../../../lib/features/missions/src/presentation/quest_home_section.dart)
+- **زیاد — Hub در نمونه اجرایی بخش Sponsored quest و کنترل اعلان قاب مرجع را ندارد.** در Figma بخش Sponsored quest قبل از دسته‌هاست. در Flutter دسته‌ها بلافاصله بعد از Carousel دیده می‌شوند. تعداد نشانگر Carousel هم سه در برابر یک است. ماژول و تعداد اسلاید از سرور می‌آیند و برای تعیین سهم Flutter و داده، اجرای بعدی به payload همسان نیاز دارد. [Hub و Diff](evidence/comparison/23115-58748.png)
+- **زیاد — فیلتر Games باز و با Android Back بسته می‌شود، اما ظاهر و گزینه‌هایش فرق دارند.** Figma عنوان Game Missions Filter و Chipهای گروهی دارد. نمونه Flutter عنوان Filter، گروه‌های عمودی، گزینه‌های متفاوت و دکمه Apply دارد. در تصویر Flutter میزبان زیر Sheet از سمت شروع بریده شده است. این یافته با خود تصویر ثبت شده و علت حرکت میزبان نیازمند trace یا بررسی جداگانه است. [Games Filter و Diff](evidence/comparison/23115-59444.png)
+- **زیاد — History با رفتار مصوب فعلی باز می‌شود.** آیکن History صفحه مشترک تراکنش‌ها و فیلتر پرداخت را باز کرد. Mission History و فیلتر دسته‌ها، وضعیت‌ها و تاریخ در Figma متفاوت‌اند. مشخص کردن مقصد نهایی به تصمیم شما نیاز دارد. وضعیت مشابهی برای Reward Claimed و Claim Failed وجود دارد. طبق D-195، موفقیت با تأیید پایین صفحه و Confetti و شکست با Try Again و Close نمایش داده می‌شود. [History Filter و Diff](evidence/comparison/23115-60146.png) · [تصمیم‌های D-195 و D-196](../../agents/registers/decisions.md#mission)
+- **متوسط — Surveys و Platform از نظر اجزای اصلی همسان نیستند.** در Surveys کارت In progress بلندتر است و CTA تیره و نشان Active دیده می‌شود؛ CTA مرجع آبی است. در Platform نشان‌های تکمیل مسیر Quest در اجرای فعلی با قاب‌های خالی نمایش داده شده‌اند و موقعیت نشان‌ها و CTA با Figma فرق دارد. [Surveys و Diff](evidence/comparison/23115-59027.png) · [Platform و Diff](evidence/comparison/23115-60260.png)
+- **زیاد — QA بعد از جزئیات اولیه و Claim All خارج از دامنه فعال فعلی‌اند.** ورود به QA و View Test در Emulator تأیید شد. Joined، Past Tests، گزارش باگ، Known Issues، Report Sent، My Reports و Report Details در رجیستری با تصمیم D-194 ثبت شده‌اند. فریم‌های Keyboard هم با وضعیت میزبان خود ثبت شده‌اند. هیچ گذار شرطی QA از ترتیب فلش‌ها به‌تنهایی نتیجه‌گیری نشده است. [تصمیم‌های جاری](../../agents/registers/decisions.md)
+
+## اجرای Flutter و شواهد
+
+از نسخه از قبل نصب‌شده Android در Emulator استفاده شد. نتایج Runtime از لمس و Android Back گرفته شدند. مسیرهای مشاهده‌شده شامل ورود به Mission، پنج دسته، View Test، All games، Quest از Games، باز و بسته‌شدن Filter و History مشترک است. بقیه موارد بر اساس شواهد کد، تصمیم ثبت‌شده یا فقدان میزبان در ستون جداگانه مشخص‌اند. هیچ عملیات Reward یا ثبت گزارش در نمونه نصب‌شده اجرا نشد.
+
+در هر تصویر مقایسه، از چپ به راست Figma، Flutter، قدر مطلق اختلاف RGB و Overlay پنجاه‌درصد قرار دارد. Flutter با viewport منطقی `402 × 874` و DPR برابر با `2` ضبط و برای مقایسه به `402 × 874` تبدیل شد. تنظیم نمایش Emulator در پایان ضبط به مقدار اولیه برگشت. Diff شامل اختلاف داده‌های نمونه، رندر فونت و Chrome بومی Android است و فقط برای پیدا کردن نقاط اختلاف استفاده شده است. تطابق پیکسلی با داده و Insets یکسان هنوز تأیید نشده است. [تصاویر Flutter](evidence/flutter) · [خروجی Diff](evidence/comparison/results.json)
+
+استفاده از `flutter drive --profile` و اجرای تست‌های ویجت در این محیط هنگام آماده‌سازی Flutter CLI به علت دسترسی نداشتن به `pub.dev` برای بسته `test` متوقف شد. نتیجه تست‌های `Reduced Motion`، Light، فارسی/RTL و `2.0×` باز می‌ماند. هیچ Golden تمام‌صفحه تولید نشد و کد محصول، Backend و Decision Register تغییر نکرده‌اند.
+
+## موارد باز
+
+- **۹۲ PNG مرجع در این اجرا ذخیره نشد.** بخشی با سقف فراخوانی حساب Education و بخشی به‌دلیل رد انتقال تصویر بزرگ توسط بررسی خودکار با سقف ۶۴٬۰۰۰ بایت متوقف شد. دریافت URL موقت تصویر هم از Shell به Figma متصل نشد. علت هر مورد در رجیستری آمده است. برای تکمیل مقایسه، خروجی PNG فریم‌های باقی‌مانده با نام Node ID لازم است.
+- برای QA پس از جزئیات، Claim All، History، نتیجه Claim و رفتار Tour، طراحی جدید و رفتار موجود به‌صورت جدا مستند شده‌اند. تأیید یا تغییر قرارداد این موارد به انتخاب مالک پروژه نیاز دارد.
+- برای پذیرش ظاهری، PNGهای باقی‌مانده و داده مرجع متناظر لازم است. برای پذیرش عملکرد، اجرای Profile و trace زمان Build/Raster و شروع حرکت طبق قرارداد D-198 لازم است. نتایج Emulator به iOS یا گوشی واقعی تعمیم داده نمی‌شوند.

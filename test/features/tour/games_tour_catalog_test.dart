@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
@@ -25,9 +26,9 @@ import '../../../tool/fake_backend/games_page.dart';
 void main() {
   for (final (page, locale, brightness, scale) in [
     for (final page in GamesTourPage.values)
-      (page, const Locale('en'), Brightness.dark, 1.0),
-    (GamesTourPage.downloads, const Locale('fa'), Brightness.light, 2.0),
-    (GamesTourPage.missions, const Locale('fa'), Brightness.light, 2.0),
+      for (final locale in [const Locale('en'), const Locale('fa')])
+        for (final brightness in Brightness.values)
+          for (final scale in [1.0, 2.0]) (page, locale, brightness, scale),
   ]) {
     testWidgets(
       'Tour reaches every populated ${page.name} section in $locale ${brightness.name} $scale×',
@@ -35,6 +36,20 @@ void main() {
         tester.view.devicePixelRatio = 1;
         tester.view.physicalSize = const Size(402, 874);
         addTearDown(tester.view.reset);
+        final messenger =
+            TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+        for (final sensor in [
+          'accelerometer',
+          'gyroscope',
+          'user_accel',
+          'magnetometer',
+        ]) {
+          final channel = MethodChannel(
+            'dev.fluttercommunity.plus/sensors/$sensor',
+          );
+          messenger.setMockMethodCallHandler(channel, (_) async => null);
+          addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
+        }
         SharedPreferences.setMockInitialValues({});
         final gameId = page == GamesTourPage.missions
             ? 'clash_royal'
@@ -189,7 +204,7 @@ void main() {
         );
         if (page == GamesTourPage.missions) {
           await tester.pump(const Duration(milliseconds: 200));
-          expect(find.byType(TourSpotlight), findsNothing);
+          expect(find.byType(GamesTourSpotlight), findsNothing);
         }
         if (installer != null) {
           await tester.pump(const Duration(milliseconds: 400));
@@ -202,7 +217,7 @@ void main() {
             ),
             findsOneWidget,
           );
-          expect(find.byType(TourSpotlight), findsNothing);
+          expect(find.byType(GamesTourSpotlight), findsNothing);
           installer.inventoryReady.complete();
         }
         for (var frame = 0; frame < 12; frame++) {
@@ -211,9 +226,7 @@ void main() {
         await tester.pumpAndSettle();
         final strings = lookupAppLocalizations(locale);
         final plan = gamesTourStops(page, strings);
-        final stops = page == GamesTourPage.downloads
-            ? plan.where((stop) => stop.$1 != 'games.downloads.auto-update')
-            : plan;
+        final stops = plan;
         final next = find.byWidgetPredicate(
           (widget) =>
               widget is AppButton && widget.elementId == 'tour.games.next',
@@ -238,8 +251,8 @@ void main() {
                 ? id.startsWith(target.substring(0, target.length - 1))
                 : id == target;
           });
-          final light = tester.widget<TourSpotlight>(
-            find.byType(TourSpotlight),
+          final light = tester.widget<GamesTourSpotlight>(
+            find.byType(GamesTourSpotlight),
           );
           final hole = light.hole!.shift(
             tester.getTopLeft(find.byType(GamesTour)),
@@ -252,6 +265,16 @@ void main() {
             isTrue,
             reason: 'Spotlight does not overlap $target',
           );
+          if (page == GamesTourPage.games && (index == 4 || index == 12)) {
+            final card = tester.getRect(candidate.first);
+            expect(
+              hole.width,
+              lessThanOrEqualTo(
+                card.width + 2 * GamesComponentMetrics.tourFocusPadding,
+              ),
+            );
+            if (index == 4) expect(hole.width, lessThan(201));
+          }
           await tester.ensureVisible(next);
           await tester.tap(next);
           // Scanning a long lazy list can require multiple end-of-frame passes.

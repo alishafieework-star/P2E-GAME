@@ -36,6 +36,67 @@ class _Transport implements JsonHttpTransport {
 void main() {
   final origin = Uri.parse('http://127.0.0.1:8787');
   test(
+    'reference catalog metadata and ordered ranks agree in both locales',
+    () async {
+      for (final language in ['en', 'fa']) {
+        final transport = _Transport()
+          ..response = await buildGamesCatalog(
+            Directory('tool/fake_backend/fixtures/games'),
+            'http://10.0.2.2:8788',
+            language,
+          );
+        final catalog = await HttpGamesCatalogRepository(
+          transport,
+          origin,
+        ).load(language);
+        final popular = catalog.charts.singleWhere(
+          (chart) => chart.id == 'popular',
+        );
+        expect(popular.items[4], 'clash_of_clans');
+        expect(popular.items[6], 'hokm');
+        for (final (index, id) in popular.items.indexed) {
+          expect(popular.ranks[id], index + 1);
+        }
+        expect(catalog.games['backgammon']!.game.rating, 5.0);
+        expect(catalog.games['clash_royal']!.game.name, 'Clash Royale');
+        expect(catalog.games['sifu']!.game.rating, 4.4);
+        expect(catalog.games['sifu']!.installSizeBytes, 1240 * 1024 * 1024);
+        expect(
+          catalog.games['brawl_stars']!.installSizeBytes,
+          296 * 1024 * 1024,
+        );
+        expect(catalog.search.suggestions.first.gameId, 'clash_of_clans');
+        expect(catalog.search.suggestions.last.gameId, 'hokm');
+        expect(catalog.games['chess']!.game.cover.host, '10.0.2.2');
+        expect(catalog.adLabel, language == 'en' ? 'AD' : 'تبلیغ');
+        expect(
+          catalog.search.sponsored!.ads.first.badgeLabel,
+          language == 'en' ? 'Sponsored' : 'تبلیغ حمایت‌شده',
+        );
+      }
+    },
+  );
+  test(
+    'placement actions preserve optional server badge copy and legacy fallback',
+    () async {
+      final raw = jsonDecode(
+        await buildGamesCatalog(
+          Directory('tool/fake_backend/fixtures/games'),
+          'http://10.0.2.2:8788',
+          'en',
+        ),
+      ) as Map<String, dynamic>;
+      final search = raw['search'] as Map<String, dynamic>;
+      final ads = (search['sponsored'] as Map<String, dynamic>)['ads'] as List;
+      (ads.first as Map<String, dynamic>)['badgeLabel'] = 'Partner';
+      (ads.last as Map<String, dynamic>).remove('badgeLabel');
+      final decoded = decodeGamesCatalog(raw);
+      expect(decoded.search.sponsored!.ads.first.badgeLabel, 'Partner');
+      expect(decoded.search.sponsored!.ads.last.badgeLabel, isNull);
+      expect(decoded.adLabel, 'AD');
+    },
+  );
+  test(
     'development catalog resolves real game, studio and Reel fixtures',
     () async {
       final transport = _Transport()
@@ -55,7 +116,9 @@ void main() {
         '/games/media_2.jpg',
       );
       expect(catalog.games['clash_of_clans']?.game.icon, isNotNull);
-      expect(catalog.games['sifu']?.installSizeBytes, 52428800);
+      expect(catalog.games['sifu']?.installSizeBytes, 1240 * 1024 * 1024);
+      expect(catalog.games['chess']?.game.rating, 4.9);
+      expect(catalog.games['clash_royal']?.game.name, 'Clash Royale');
       expect(catalog.studios['supercell']?.features.length, 3);
       expect(
         catalog.studios['supercell']?.sections.map(
@@ -120,11 +183,11 @@ void main() {
       expect(destination(firstAd.action!), '/games/game/chess');
       expect(destination(secondAd.action!), '/games/game/backgammon');
       expect(catalog.search.suggestions.map((item) => item.gameId), [
-        'backgammon',
+        'clash_of_clans',
         'chess',
-        'clash_royal',
         'eight_ball_pool',
-        'sifu',
+        'brawl_stars',
+        'hokm',
       ]);
       final popular = catalog.charts.first;
       expect(popular.items, [
@@ -132,11 +195,11 @@ void main() {
         'chess',
         'clash_royal',
         'eight_ball_pool',
+        'clash_of_clans',
         'sifu',
-        'dome_keeper',
+        'hokm',
         'brawl_stars',
-        'nine_kings',
-        'hay_day',
+        'dome_keeper',
       ]);
       expect(popular.preview, popular.items.take(5));
       expect(

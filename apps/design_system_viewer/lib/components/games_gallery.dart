@@ -51,6 +51,37 @@ class GamesGallery extends StatelessWidget {
         padding: const EdgeInsetsDirectional.all(12),
         children: [
           Text(text('Games components', 'کامپوننت‌های Games')),
+          heading(
+            text(
+              'Wi-Fi update switch (provisional)',
+              'کلید به‌روزرسانی وای‌فای (موقت)',
+            ),
+          ),
+          for (final state in AppSwitchState.values)
+            for (final enabled in [true, false])
+              AppSwitch(
+                elementId:
+                    'gallery.games.switch:${state.name}_${enabled ? 'enabled' : 'disabled'}',
+                label: text(
+                  'Auto-update on Wi-Fi',
+                  'به‌روزرسانی خودکار با وای‌فای',
+                ),
+                state: state,
+                onChanged: enabled ? (_) {} : null,
+              ),
+          DownloadPreferenceRow(
+            elementId: 'gallery.games.download-preference',
+            label: text(
+              'Auto-update on Wi-Fi',
+              'به‌روزرسانی خودکار با وای‌فای',
+            ),
+            description: text(
+              'Updates download only on Wi-Fi, so they never use your mobile data.',
+              'به‌روزرسانی‌ها فقط با وای‌فای دانلود می‌شن.',
+            ),
+            value: true,
+            onChanged: (_) {},
+          ),
           heading(text('Sponsored game', 'بازی تبلیغاتی')),
           frame(
             SponsoredGameCard(
@@ -187,6 +218,23 @@ class GamesGallery extends StatelessWidget {
             ),
           ),
           heading(text('Search', 'جست‌وجو')),
+          AppFilterBar(
+            elementId: 'gallery.games.recents.source',
+            chips: [
+              AppFilterChip(
+                elementId: 'gallery.games.recents.source.query',
+                label: text('Chess', 'شطرنج'),
+                presentation: AppFilterChipPresentation.gamesRecent,
+                onSelected: (_) {},
+              ),
+              AppFilterChip(
+                elementId: 'gallery.games.recents.source.disabled',
+                label: text('Clash Royale', 'کلش رویال'),
+                presentation: AppFilterChipPresentation.gamesRecent,
+                enabled: false,
+              ),
+            ],
+          ),
           AppFilterBar(
             elementId: 'gallery.games.recents',
             chips: [

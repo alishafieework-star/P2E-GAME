@@ -21,8 +21,9 @@ final class DevGameReviews {
       final author = previous?['author'] as Map<String, Object?>?;
       if (previous?['rating'] == rating &&
           previous?['text'] == body &&
-          author?['name'] == username)
+          author?['name'] == username) {
         return true;
+      }
       final id = previous?['id'] ?? 'dev_review_${++_nextId}';
       game.remove(account);
       game[account] = {

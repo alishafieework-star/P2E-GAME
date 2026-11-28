@@ -3235,6 +3235,10 @@
   "@accountFlowTopUpAmount": {"description":"Top-up confirmation label.","placeholders":{"amount":{"type":"String"}}},
   "accountFlowInstalledSummary": "{count} installed",
   "@accountFlowInstalledSummary": {"description":"Profile account row summary.","placeholders":{"count":{"type":"String"}}},
+  "gamesDownloadsAutoUpdateWifi": "Auto-update on Wi-Fi",
+  "@gamesDownloadsAutoUpdateWifi": {"description":"Downloads account preference label; background execution is outside the development mock scope."},
+  "gamesDownloadsAutoUpdateDescription": "Updates download only on Wi-Fi, so they never use your mobile data.",
+  "@gamesDownloadsAutoUpdateDescription": {"description":"Figma helper text below the Downloads Wi-Fi update preference."},
   "accountFlowInviteSummary": "Get {count} coins",
   "@accountFlowInviteSummary": {"description":"Profile account row summary.","placeholders":{"count":{"type":"String"}}}
 }

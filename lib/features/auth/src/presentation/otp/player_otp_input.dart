@@ -1,7 +1,8 @@
 import 'package:flutter/services.dart';
 import 'package:mygame_p2e/shared/formatting/digits.dart';
 
-import '../../../../../app/platform/agent_debug_log.dart';
+import 'package:mygame_p2e/core/diagnostics/agent_debug_log.dart';
+
 import '../../domain/player_sms_code.dart';
 
 /// Case-independent OTP entry, including paste and native autofill edits.

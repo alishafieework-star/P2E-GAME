@@ -45,8 +45,7 @@ final class _ReelWebViewPlatform extends InAppWebViewPlatform {
 }
 
 final class _ReelWebViewWidget extends PlatformInAppWebViewWidget {
-  _ReelWebViewWidget(PlatformInAppWebViewWidgetCreationParams params)
-    : super.implementation(params);
+  _ReelWebViewWidget(super.params) : super.implementation();
 
   @override
   Widget build(BuildContext context) => const SizedBox.expand();
@@ -503,6 +502,26 @@ void main() {
     expect(discoverHeader.actionChevron, isFalse);
     expect(discoverHeader.onAction, isNotNull);
     expect(find.text('AD'), findsWidgets);
+    final sponsoredShelf = find.byWidgetPredicate(
+      (widget) =>
+          widget is AppShelf &&
+          widget.elementId == 'games.search.sponsored.shelf',
+    );
+    final topHeader = find.widgetWithText(AppSectionHeader, 'Top searches');
+    // Saved 402 px Figma Search: shelf ends at 386, header starts at 418.
+    expect(
+      tester.getRect(topHeader).top - tester.getRect(sponsoredShelf).bottom,
+      32,
+    );
+    final firstSuggestion = find.byType(SearchSuggestionRow).first;
+    expect(
+      tester
+          .getRect(
+            find.descendant(of: firstSuggestion, matching: find.byType(Image)),
+          )
+          .left,
+      52,
+    );
     final categories = find.byType(SearchCategoryTile);
     final firstCategory = tester.getRect(categories.at(0));
     final secondCategory = tester.getRect(categories.at(1));
@@ -583,7 +602,7 @@ void main() {
       );
       final router = container.read(appRouterProvider);
       expect(find.byType(GameActionRow), findsNWidgets(7));
-      expect(tester.getRect(find.byType(GameActionRow).first).left, 0);
+      expect(tester.getRect(find.byType(GameActionRow).first).left, 28);
       expect(
         tester
             .widget<AppFilterChip>(

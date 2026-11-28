@@ -192,7 +192,7 @@
           "chess",
           "clash_royal",
           "eight_ball_pool",
-          "sifu"
+          "clash_of_clans"
         ],
         "action": {
           "kind": "charts",
@@ -204,11 +204,7 @@
           "chess": 2,
           "clash_royal": 3,
           "eight_ball_pool": 4,
-          "sifu": 5,
-          "dome_keeper": 6,
-          "brawl_stars": 7,
-          "nine_kings": 8,
-          "hay_day": 9
+          "clash_of_clans": 5
         }
       },
       {
@@ -281,29 +277,29 @@
           "chess",
           "clash_royal",
           "eight_ball_pool",
+          "clash_of_clans",
           "sifu",
-          "dome_keeper",
+          "hokm",
           "brawl_stars",
-          "nine_kings",
-          "hay_day"
+          "dome_keeper"
         ],
         "ranks": {
           "backgammon": 1,
           "chess": 2,
           "clash_royal": 3,
           "eight_ball_pool": 4,
-          "sifu": 5,
-          "dome_keeper": 6,
-          "brawl_stars": 7,
-          "nine_kings": 8,
-          "hay_day": 9
+          "clash_of_clans": 5,
+          "sifu": 6,
+          "hokm": 7,
+          "brawl_stars": 8,
+          "dome_keeper": 9
         },
         "preview": [
           "backgammon",
           "chess",
           "clash_royal",
           "eight_ball_pool",
-          "sifu"
+          "clash_of_clans"
         ]
       },
       {
@@ -461,26 +457,28 @@
               "kind": "game",
               "id": "chess",
               "label": "Play"
-            }
+            },
+            "badgeLabel": "Sponsored"
           },
           {
             "id": "search_pool",
             "gameId": "eight_ball_pool",
             "image": "{{media}}/home/poker.jpg",
             "title": "8 Ball Pool",
-            "detail": "Miniclip",
+            "detail": "Miniclip.com",
             "action": {
               "kind": "game",
               "id": "eight_ball_pool",
               "label": "Play"
-            }
+            },
+            "badgeLabel": "Sponsored"
           }
         ]
       },
       "suggestions": [
         {
-          "id": "suggestion_backgammon",
-          "gameId": "backgammon",
+          "id": "suggestion_clash_of_clans",
+          "gameId": "clash_of_clans",
           "rank": 1
         },
         {
@@ -489,18 +487,18 @@
           "rank": 2
         },
         {
-          "id": "suggestion_clash_royal",
-          "gameId": "clash_royal",
+          "id": "suggestion_eight_ball_pool",
+          "gameId": "eight_ball_pool",
           "rank": 3
         },
         {
-          "id": "suggestion_eight_ball_pool",
-          "gameId": "eight_ball_pool",
+          "id": "suggestion_brawl_stars",
+          "gameId": "brawl_stars",
           "rank": 4
         },
         {
-          "id": "suggestion_sifu",
-          "gameId": "sifu",
+          "id": "suggestion_hokm",
+          "gameId": "hokm",
           "rank": 5
         }
       ],
@@ -819,7 +817,7 @@
           "chess",
           "clash_royal",
           "eight_ball_pool",
-          "sifu"
+          "clash_of_clans"
         ],
         "action": {
           "kind": "charts",
@@ -831,11 +829,7 @@
           "chess": 2,
           "clash_royal": 3,
           "eight_ball_pool": 4,
-          "sifu": 5,
-          "dome_keeper": 6,
-          "brawl_stars": 7,
-          "nine_kings": 8,
-          "hay_day": 9
+          "clash_of_clans": 5
         }
       },
       {
@@ -908,29 +902,29 @@
           "chess",
           "clash_royal",
           "eight_ball_pool",
+          "clash_of_clans",
           "sifu",
-          "dome_keeper",
+          "hokm",
           "brawl_stars",
-          "nine_kings",
-          "hay_day"
+          "dome_keeper"
         ],
         "ranks": {
           "backgammon": 1,
           "chess": 2,
           "clash_royal": 3,
           "eight_ball_pool": 4,
-          "sifu": 5,
-          "dome_keeper": 6,
-          "brawl_stars": 7,
-          "nine_kings": 8,
-          "hay_day": 9
+          "clash_of_clans": 5,
+          "sifu": 6,
+          "hokm": 7,
+          "brawl_stars": 8,
+          "dome_keeper": 9
         },
         "preview": [
           "backgammon",
           "chess",
           "clash_royal",
           "eight_ball_pool",
-          "sifu"
+          "clash_of_clans"
         ]
       },
       {
@@ -1088,26 +1082,28 @@
               "kind": "game",
               "id": "chess",
               "label": "بازی"
-            }
+            },
+            "badgeLabel": "تبلیغ حمایت‌شده"
           },
           {
             "id": "search_pool",
             "gameId": "eight_ball_pool",
             "image": "{{media}}/home/poker.jpg",
             "title": "8 Ball Pool",
-            "detail": "Miniclip",
+            "detail": "Miniclip.com",
             "action": {
               "kind": "game",
               "id": "eight_ball_pool",
               "label": "بازی"
-            }
+            },
+            "badgeLabel": "تبلیغ حمایت‌شده"
           }
         ]
       },
       "suggestions": [
         {
-          "id": "suggestion_backgammon",
-          "gameId": "backgammon",
+          "id": "suggestion_clash_of_clans",
+          "gameId": "clash_of_clans",
           "rank": 1
         },
         {
@@ -1116,18 +1112,18 @@
           "rank": 2
         },
         {
-          "id": "suggestion_clash_royal",
-          "gameId": "clash_royal",
+          "id": "suggestion_eight_ball_pool",
+          "gameId": "eight_ball_pool",
           "rank": 3
         },
         {
-          "id": "suggestion_eight_ball_pool",
-          "gameId": "eight_ball_pool",
+          "id": "suggestion_brawl_stars",
+          "gameId": "brawl_stars",
           "rank": 4
         },
         {
-          "id": "suggestion_sifu",
-          "gameId": "sifu",
+          "id": "suggestion_hokm",
+          "gameId": "hokm",
           "rank": 5
         }
       ],
@@ -1273,5 +1269,36 @@
     "poker",
     "railway_canyon",
     "sifu"
-  ]
+  ],
+  "catalogGameMetadata": {
+    "backgammon": {
+      "rating": 5
+    },
+    "chess": {
+      "rating": 4.9
+    },
+    "clash_royal": {
+      "name": "Clash Royale",
+      "rating": 4.7,
+      "installSizeBytes": 432013312
+    },
+    "eight_ball_pool": {
+      "rating": 4.6
+    },
+    "clash_of_clans": {
+      "rating": 4.5,
+      "installSizeBytes": 600834048
+    },
+    "sifu": {
+      "rating": 4.4,
+      "installSizeBytes": 1300234240
+    },
+    "hokm": {
+      "rating": 4.3
+    },
+    "brawl_stars": {
+      "rating": 4.1,
+      "installSizeBytes": 310378496
+    }
+  }
 }

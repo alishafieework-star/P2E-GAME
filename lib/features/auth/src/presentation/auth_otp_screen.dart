@@ -6,7 +6,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import '../../../../app/platform/agent_debug_log.dart';
+import 'package:mygame_p2e/core/diagnostics/agent_debug_log.dart';
+
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/platform/one_time_code.dart';

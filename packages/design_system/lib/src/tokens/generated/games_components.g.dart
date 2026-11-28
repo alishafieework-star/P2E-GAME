@@ -6,6 +6,86 @@ import '../../theme/bundled_typography.dart';
 import '../../theme/themed_role.dart';
 
 abstract final class GamesComponentMetrics {
+  // Figma node 23115:80785.
+  static const double tourTipPadding = 12;
+  // Figma node 23115:80785.
+  static const double tourTipRadius = 16;
+  // Figma node 23115:80786.
+  static const double tourBodyGap = 4;
+  // Figma node 23115:80785.
+  static const double tourFooterGap = 14;
+  // Figma node 23115:80785.
+  static const double tourFocusTipGap = 17.5;
+  // Figma node 23115:80792.
+  static const double tourDotGap = 6;
+  // Figma node 23115:80793.
+  static const double tourDotCompact = 10;
+  // Figma node 23115:85084.
+  static const double tourDotRegular = 16;
+  // Figma node 23115:80805.
+  static const double tourDotActive = 20;
+  // Figma node 23115:80792.
+  static const double tourDotHeight = 4;
+  // Figma node 23115:80806.
+  static const double tourActionHeight = 34;
+  // Figma node 23115:85076.
+  static const double tourFocusPadding = 8.5;
+  // Figma node 23115:85076.
+  static const double tourFocusOuterRadius = 28.5;
+  // Figma node 23115:85076.
+  static const double tourFocusGreyRadius = 25.5;
+  // Figma node 23115:85076.
+  static const double tourFocusGreyInset = 3;
+  // Figma node 23115:85076.
+  static const double tourFocusGreyStroke = 1.5;
+  // Figma node 23115:85076.
+  static const double tourFocusBlueStroke = 1;
+  // Figma node 23115:78162.
+  static const double tourCardOuterRadius = 24.5;
+  // Figma node 23115:78162.
+  static const double tourCardGreyRadius = 21.5;
+  // Figma node 23115:71541.
+  static const double switchWidth = 48;
+  // Figma node 23115:71541.
+  static const double switchHeight = 28;
+  // Figma node 23115:71541.
+  static const double switchRadius = 14;
+  // Figma node 23115:71541.
+  static const double switchInset = 2;
+  // Figma node 23115:71541.
+  static const double switchKnob = 24;
+  // Figma node 23115:71541.
+  static const double switchKnobRadius = 12;
+  // Figma node 23115:71541.
+  static const double switchCheck = 14;
+  // Figma node 23115:71541.
+  static const double switchTarget = 48;
+  // Figma node 23115:71541.
+  static const double switchDisabledOpacity = 0.4;
+  // Figma node 23115:71541.
+  static const double switchShadowOpacity = 0.24;
+  // Figma node 23115:71541.
+  static const double switchShadowY = 1;
+  // Figma node 23115:71541.
+  static const double switchShadowBlur = 3;
+  // Figma node 23115:71541.
+  static const double downloadPreferenceVerticalInset = 9;
+  // Figma node 23115:71541.
+  static const double downloadPreferencePadding = 12;
+  // Figma node 23115:71541.
+  static const double downloadPreferenceGap = 16;
+  // Figma node 23115:71541.
+  static const double downloadPreferenceIcon = 42;
+  // Figma node 23115:71541.
+  static const double downloadPreferenceIconRadius = 10;
+  // Figma node 23115:71541.
+  static const double downloadPreferenceDivider = 1.5;
+  // Figma node 23115:71540.
+  static const double downloadPreferenceDescriptionGap = 8;
+  // Figma node 23115:71540.
+  static const double downloadPreferenceTop = 8;
+  // Figma node 23115:71540.
+  static const double downloadPreferenceBottom = 16;
   // Figma node 19346:23884.
   static const double reelTileWidth = 140;
   // Figma node 19346:23884.
@@ -30,18 +110,32 @@ abstract final class GamesComponentMetrics {
   static const double chartRuleStart = 114;
   // Figma node 19346:23812.
   static const double chartRuleHeight = 1;
-  // Figma node 19341:23901.
-  static const double chartChipRadius = 8;
-  // Figma node 19341:23901.
+  // Figma node 23115:71639.
+  static const double chartChipRadius = 18;
+  // Figma node 23115:71639.
   static const double chartChipInset = 12;
-  // Figma node 19341:23901.
-  static const double chartChipVertical = 6;
+  // Figma node 23115:71639.
+  static const double chartChipEndInset = 14;
+  // Figma node 23115:71639.
+  static const double chartChipVertical = 9;
+  // Figma node 23115:71639.
+  static const double chartChipIconVertical = 8;
+  // Figma node 23115:71639.
+  static const double chartChipIcon = 20;
+  // Figma node 23115:70291.
+  static const double recentChipLabelInset = 2;
   // Figma node 19191:21926.
   static const double searchBarHeight = 64;
   // Figma node 19269:24507.
   static const double searchBackTarget = 48;
   // Figma node 19265:24546.
   static const double searchBackGap = 8;
+  // Figma node 23115:70273.
+  static const double searchRecentTopInset = 8;
+  // Figma node 23115:70273.
+  static const double searchRecentChipsGap = 6;
+  // Figma node 23115:70273.
+  static const double searchRecentBottomInset = 2;
   // Figma node 19295:23442.
   static const double studioPreviewIcon = 52;
   // Figma node 19228:25264.
@@ -116,6 +210,10 @@ abstract final class GamesComponentMetrics {
   static const double suggestionIcon = 42;
   // Figma node 19191:22421.
   static const double suggestionDivider = 1.5;
+  // Figma node 23115:70273.
+  static const double suggestionRankWidth = 12;
+  // Figma node 23115:70273.
+  static const double suggestionGap = 12;
   // Figma node 19397:24417.
   static const double newsImage = 64;
   // Figma node 19397:24417.
@@ -243,26 +341,70 @@ abstract final class GamesComponentMetrics {
 }
 
 abstract final class GamesComponentText {
-  // Figma node 19341:23902.
+  // Figma node 23115:80788.
+  static final tourTitle = BundledTypography.resolve(
+    const TextStyle(
+      fontFamily: 'Outfit',
+      package: 'p2e_design_system',
+      fontSize: 18,
+      height: 24 / 18,
+      fontWeight: FontWeight.w600,
+      letterSpacing: -0.72,
+    ),
+  );
+  // Figma node 23115:80790.
+  static final tourBody = BundledTypography.resolve(
+    const TextStyle(
+      fontFamily: 'Outfit',
+      package: 'p2e_design_system',
+      fontSize: 14,
+      height: 18 / 14,
+      fontWeight: FontWeight.w500,
+      letterSpacing: -0.56,
+    ),
+  );
+  // Figma node 23115:70291.
+  static final recentChipLabel = BundledTypography.resolve(
+    const TextStyle(
+      fontFamily: 'Outfit',
+      package: 'p2e_design_system',
+      fontSize: 14,
+      height: 18 / 14,
+      fontWeight: FontWeight.w500,
+      letterSpacing: -0.56,
+    ),
+  );
+  // Figma node 23115:71541.
+  static final downloadPreferenceTitle = BundledTypography.resolve(
+    const TextStyle(
+      fontFamily: 'Outfit',
+      package: 'p2e_design_system',
+      fontSize: 16,
+      height: 20 / 16,
+      fontWeight: FontWeight.w600,
+      letterSpacing: -0.64,
+    ),
+  );
+  // Figma node 23115:71639.
   static final chartChipSelected = BundledTypography.resolve(
     const TextStyle(
       fontFamily: 'Outfit',
       package: 'p2e_design_system',
-      fontSize: 13,
-      height: 18 / 13,
-      fontWeight: FontWeight.w600,
-      letterSpacing: 0,
+      fontSize: 14,
+      height: 18 / 14,
+      fontWeight: FontWeight.w500,
+      letterSpacing: -0.56,
     ),
   );
-  // Figma node 19341:23904.
+  // Figma node 23115:71640.
   static final chartChipUnselected = BundledTypography.resolve(
     const TextStyle(
       fontFamily: 'Outfit',
       package: 'p2e_design_system',
-      fontSize: 13,
-      height: 18 / 13,
+      fontSize: 14,
+      height: 18 / 14,
       fontWeight: FontWeight.w500,
-      letterSpacing: 0,
+      letterSpacing: -0.56,
     ),
   );
   // Figma node 19347:23858.
@@ -576,6 +718,21 @@ abstract final class GamesComponentText {
 }
 
 abstract final class GamesComponentPaints {
+  // Figma node 23115:71639.
+  static const chartSelectedLabel = ThemedPaint(
+    dark: RawPaint(Color(0xFFDFF2FE), fallbackRole: 'On Surface/Emphasis'),
+    light: RolePaint('On Surface/Emphasis'),
+  );
+  // Figma node 23115:71541.
+  static const switchOn = ThemedPaint(
+    dark: RawPaint(Color(0xFF00A6F4), fallbackRole: 'Action/Accent'),
+    light: RolePaint('Action/Accent'),
+  );
+  // Figma node 23115:71639.
+  static const chartSelected = ThemedPaint(
+    dark: RawPaint(Color(0xFF024A71), fallbackRole: 'Action/Accent'),
+    light: RolePaint('Surface Container/Highest'),
+  );
   // Figma node 19228:25272.
   static const searchCategoryCyan = ThemedPaint(
     dark: RawPaint(Color(0xFFC0F0FF), fallbackRole: 'Countainer/Teal'),

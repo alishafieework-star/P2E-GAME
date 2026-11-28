@@ -5,6 +5,7 @@ import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/app/platform/dev_games_server.dart';
+import 'package:mygame_p2e/app/platform/dev_fake_stack.dart';
 import 'package:mygame_p2e/features/auth/auth_data.dart';
 
 import '../../../tool/fake_backend/games_page.dart';
@@ -91,6 +92,30 @@ class _Request extends Stream<Uint8List> implements HttpRequest {
 }
 
 void main() {
+  test('embedded details ETag follows the delivered media origin', () async {
+    Future<ByteData?> asset(String key) async => ByteData.sublistView(
+      Uint8List.fromList(
+        utf8.encode('{"id":"chess","image":"{{media}}/home/chess.jpg"}'),
+      ),
+    );
+    final first = _Request(Uri.parse('/v1/games/chess'), [], null);
+    await serveDevGameDetails(first, asset, 'chess', 'http://127.0.0.1:8788');
+    final tag = first.response.headers.value('etag')!;
+    final same = _Request(Uri.parse('/v1/games/chess'), [], null);
+    same.headers.set('if-none-match', tag);
+    await serveDevGameDetails(same, asset, 'chess', 'http://127.0.0.1:8788/');
+    expect(same.response.statusCode, 304);
+    final moved = _Request(Uri.parse('/v1/games/chess'), [], null);
+    moved.headers.set('if-none-match', tag);
+    await serveDevGameDetails(moved, asset, 'chess', 'http://10.0.2.2:8788');
+    expect(moved.response.statusCode, 200);
+    expect(moved.response.headers.value('etag'), isNot(tag));
+    expect(
+      moved.response.data.toString(),
+      contains('http://10.0.2.2:8788/home/chess.jpg'),
+    );
+  });
+
   test('embedded development server loads catalog assets and serves Reel byte ranges', () async {
     final catalog = _Request(Uri.parse('/v1/games/catalog'), [], null);
     expect(isDevGamesPageRequest(catalog.uri), true);
@@ -146,10 +171,11 @@ void main() {
         Cookie? cookie,
         String group, {
         String? id,
+        bool enabled = true,
       }) async {
         final request = _Request(Uri.parse('/v1/games/account/$group'), [
           ?cookie,
-        ], id == null ? null : {'id': id, 'enabled': true});
+        ], id == null ? null : {'id': id, 'enabled': enabled});
         await serveGamesPage(
           request,
           Directory('tool/fake_backend/fixtures/games'),
@@ -178,6 +204,29 @@ void main() {
       expect((await send(bob, 'bookmarks')).ids, []);
       expect((await send(bob, 'saved-reels')).ids, []);
       expect((await send(bob, 'perks')).ids, []);
+      expect((await send(null, 'download-preferences')).status, 401);
+      expect((await send(alice, 'download-preferences')).ids, []);
+      expect(
+        (await send(alice, 'download-preferences', id: 'auto_update_wifi')).ids,
+        ['auto_update_wifi'],
+      );
+      expect((await send(alice, 'download-preferences')).ids, [
+        'auto_update_wifi',
+      ]);
+      expect((await send(bob, 'download-preferences')).ids, []);
+      expect(
+        (await send(
+          alice,
+          'download-preferences',
+          id: 'auto_update_wifi',
+          enabled: false,
+        )).ids,
+        [],
+      );
+      expect(
+        (await send(alice, 'download-preferences', id: 'unknown')).status,
+        400,
+      );
       DevOtpApi.revokeSession(alice.value);
       expect((await send(alice, 'bookmarks')).status, 401);
       expect((await send(login('+989120001231'), 'bookmarks')).ids, ['chess']);

@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:mygame_p2e/app/platform/agent_debug_log.dart';
+import 'package:mygame_p2e/core/diagnostics/agent_debug_log.dart';
 import 'package:mygame_p2e/core/diagnostics/app_logger.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:p2e_design_system/design_system.dart';

@@ -1,0 +1,84 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/6fc0bc17-ecb4-4e80-be16-8bf0e02d7d16";
+const imgFill = `${assetPathPrefix}/d6155.svg`;
+const imgOutline = `${assetPathPrefix}/00ed7.svg`;
+const imgOutline1 = `${assetPathPrefix}/568ac.svg`;
+
+export default function ChartChips() {
+  return (
+    <div className="content-stretch flex gap-[8px] items-start relative size-full" data-node-id="23115:71638" data-name="Chart Chips">
+      <div className="bg-[var(--sky\/900,#024a71)] content-stretch flex gap-[6px] h-[36px] items-center justify-center overflow-clip pl-[12px] pr-[14px] relative rounded-[18px] shrink-0" data-node-id="23115:71639" data-name="Chip · Popular">
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:71639;19858:37006" data-name="Icon">
+          <div className="relative shrink-0 size-[20px]" data-node-id="I23115:71639;19858:37007" data-name="Fill">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+          </div>
+        </div>
+        <div className="content-stretch flex items-center justify-center px-[2px] relative shrink-0" data-node-id="I23115:71639;19858:37008" data-name="Text Label">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--sky\/100,#dff2fe)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:71639;19858:37009">
+            <p className="leading-[18px]" dir="auto">
+              Popular
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[var(--surface-container\/high,#262626)] content-stretch flex gap-[6px] h-[36px] items-center justify-center overflow-clip pl-[12px] pr-[14px] relative rounded-[18px] shrink-0" data-node-id="23115:71640" data-name="Chip · Trending">
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:71640;19862:42703" data-name="Icon">
+          <div className="relative shrink-0 size-[20px]" data-node-id="I23115:71640;19862:42704" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline} />
+          </div>
+        </div>
+        <div className="content-stretch flex items-center justify-center px-[2px] relative shrink-0" data-node-id="I23115:71640;19862:42705" data-name="Text Label">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:71640;19862:42706">
+            <p className="leading-[18px]" dir="auto">
+              Trending
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[var(--surface-container\/high,#262626)] content-stretch flex gap-[6px] h-[36px] items-center justify-center overflow-clip pl-[12px] pr-[14px] relative rounded-[18px] shrink-0" data-node-id="23115:71641" data-name="Chip · New">
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:71641;19862:42703" data-name="Icon">
+          <div className="relative shrink-0 size-[20px]" data-node-id="I23115:71641;19862:42704" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline1} />
+          </div>
+        </div>
+        <div className="content-stretch flex items-center justify-center px-[2px] relative shrink-0" data-node-id="I23115:71641;19862:42705" data-name="Text Label">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:71641;19862:42706">
+            <p className="leading-[18px]" dir="auto">
+              New
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: English/Variant/Label-Small: Font(family: "Outfit", style: Medium, size: 14, weight: 500, lineHeight: 18, letterSpacing: -4).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## State=Selected
+**Node ID:** 23115:50735
+
+Filter / tab chip with an optional leading icon and badge. The selected look comes from its fill.
+
+## Chip
+**Node ID:** 23115:50734
+
+Filter / category chip only (not for tabs or settings). Selected = tinted fill.
+
+## State=Default
+**Node ID:** 23115:50740
+
+Filter / tab chip with an optional leading icon and badge. The selected look comes from its fill.
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

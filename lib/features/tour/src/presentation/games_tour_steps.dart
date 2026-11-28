@@ -38,7 +38,7 @@ List<GamesTourStop> gamesTourStops(
       strings.gamesTour1Step4Body,
     ),
     (
-      'games.instant',
+      'games.instant.tour-card',
       strings.gamesTour1Step5Title,
       strings.gamesTour1Step5Body,
     ),
@@ -74,7 +74,7 @@ List<GamesTourStop> gamesTourStops(
     ),
     ('games.top', strings.gamesTour1Step12Title, strings.gamesTour1Step12Body),
     (
-      'games.studios',
+      'games.studios.tour-card',
       strings.gamesTour1Step13Title,
       strings.gamesTour1Step13Body,
     ),

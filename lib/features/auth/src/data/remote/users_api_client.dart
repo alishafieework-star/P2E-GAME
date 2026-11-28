@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:math';
 
-import 'package:mygame_p2e/app/platform/agent_debug_log.dart';
+import 'package:mygame_p2e/core/diagnostics/agent_debug_log.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 
@@ -146,9 +146,9 @@ final class UsersApiClient {
     // #endregion
     try {
       if (identifierExists == false) {
-        return _registrationCode(wire, cancellation);
+        return await _registrationCode(wire, cancellation);
       }
-      return _loginCode(wire, cancellation);
+      return await _loginCode(wire, cancellation);
     } on AuthDataException catch (error) {
       // #region agent log
       agentDebugLog(

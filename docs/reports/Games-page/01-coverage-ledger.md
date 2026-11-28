@@ -25,7 +25,9 @@ Read-only metadata for the collection contains 36 page and state frames and 43 T
 
 ### Individual Tour frames
 
-Open the route and use the fixture in the Tour route inventory below. Links follow the step number in the frame name. In the Games group, steps 12 and 13 occur before steps 10 and 11 in layer order. Stage 31 captured 42 implemented Flutter stops. Downloads step 5 is the remaining unrunnable target.
+Open the route and use the fixture in the Tour route inventory below. Links follow the step number in the frame name. In the Games group, steps 12 and 13 occur before steps 10 and 11 in layer order. Stage 62 makes all 43 Flutter stops runnable, including Downloads step 5. Its test-renderer captures are in `captures/tours-stage62`; live Android and per-frame Figma visual acceptance remain open.
+
+Stage 64 corrects Games steps 5 and 13 to the first server-selected shelf card (`games.instant.tour-card`, `games.studios.tour-card`) and Studio step 4 to the game-list content without its header, using fresh source evidence. Seven-tour transitions and message appearance are implemented under D-220. The expanded test matrix and Android visual replay remain blocked by dependency/tooling access; no previous frame acceptance status is upgraded by this repair. [Current repair evidence](implementation/tour-motion-20261128/README.md).
 
 | Tour | Figma step frames in playback order |
 |---|---|
@@ -44,14 +46,14 @@ Each Tour row links its Figma group. The sequence below comes from the current [
 | Tour | Flutter route and data | Ordered spotlight targets |
 |---|---|---|
 | [Games (13)](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket?node-id=23115-76408) | `/games`. Use the full development catalog and its named modules. | 1. Bookmark action · 2. Install section header · 3. Search action · 4. Hero banner · 5. Play instantly · 6. Discover games · 7. Recommended · 8. Install games · 9. Competitive · 10. Reels · 11. Featured studios · 12. Top charts · 13. Studios |
-| [Downloads (5)](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket?node-id=23115-82090) | `/games/downloads`. Use storage data and an inventory with a transfer, an available update and an installed game. | 1. Storage · 2. Downloading · 3. Updates · 4. Installed · 5. Auto-update. Step 5 has a planned target and is skipped in the populated test because the control is absent. |
+| [Downloads (5)](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket?node-id=23115-82090) | `/games/downloads`. Use storage data and an inventory with a transfer, an available update and an installed game. Load the account's `download-preferences`. | 1. Storage · 2. Downloading · 3. Updates · 4. Installed · 5. Auto-update. All five run in Stage 62; background automatic downloads are outside D-219. |
 | [About (4)](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket?node-id=23115-82421) | `/games/game/clash_of_clans/about`. Use full Clash of Clans detail copy and information. | 1. Introduction · 2. Features · 3. What's new · 4. Information |
 | [Reviews (6)](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket?node-id=23115-83182) | `/games/game/clash_of_clans/reviews`. Use the Clash of Clans ratings summary, AI summary and at least one review. | 1. Rating summary · 2. AI summary · 3. Write a review · 4. Sort · 5. Filters · 6. Review row |
 | [Studio (8)](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket?node-id=23115-84071) | `/games/studio/supercell`. Use the populated Supercell catalog with the follower perk and other studios. | 1. Studio hero · 2. Live events · 3. Follower perk · 4. Games · 5. News · 6. Coming soon · 7. Most popular · 8. Other studios |
 | [Campaign (4)](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket?node-id=23115-86736) | `/campaign/crown`. Use the unjoined Crown campaign with its details and at least one step. | 1. Campaign hero · 2. Details · 3. Steps · 4. Join |
 | [Missions (3)](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket?node-id=23115-87277) | `/games/game/clash_royal/missions`. Use the Clash Royal fixture with play progress and at least one available quest. | 1. Play Level · 2. Filters · 3. Quest row |
 
-The existing test asserts that the spotlight overlaps each populated target and that its text appears. It covers all seven tours in English Dark and also Downloads and Missions in Persian Light at 2×. This runtime evidence leaves all 43 planned Figma comparisons open, including the unavailable Auto-update target.
+The existing test asserts that the spotlight overlaps each populated target and that its text appears. It covers all seven tours in English Dark and also Downloads and Missions in Persian Light at 2×. Stage 62 captures 43 English Dark stops and eight additional Persian Light stops. All 43 Figma comparisons remain open; runnable targets alone are not visual acceptance.
 
 ## Downloads route and states
 

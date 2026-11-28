@@ -111,8 +111,9 @@ class _ReviewComposerState extends ConsumerState<_ReviewComposer> {
         !_current ||
         request == null ||
         _rating == 0 ||
-        _text.text.runes.length > _limit)
+        _text.text.runes.length > _limit) {
       return;
+    }
     final route = ModalRoute.of(context);
     setState(() {
       _busy = true;

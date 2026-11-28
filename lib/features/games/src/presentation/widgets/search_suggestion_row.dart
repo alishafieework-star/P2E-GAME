@@ -50,13 +50,19 @@ class SearchSuggestionRow extends StatelessWidget {
             ),
             child: Row(
               children: [
-                Text(
-                  rank,
-                  style: GamesComponentText.rowTitle.copyWith(
-                    color: GameDetailsRoles.emphasis.resolve(context),
+                ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    minWidth: GamesComponentMetrics.suggestionRankWidth,
+                  ),
+                  child: Text(
+                    rank,
+                    textAlign: TextAlign.center,
+                    style: GamesComponentText.rowTitle.copyWith(
+                      color: GameDetailsRoles.emphasis.resolve(context),
+                    ),
                   ),
                 ),
-                const SizedBox(width: GameDetailsTokens.cardGap),
+                const SizedBox(width: GamesComponentMetrics.suggestionGap),
                 if (image case final ImageProvider artwork)
                   GamesItemImage(
                     image: artwork,
@@ -69,7 +75,7 @@ class SearchSuggestionRow extends StatelessWidget {
                       child: Center(child: icon),
                     ),
                   ),
-                const SizedBox(width: GameDetailsTokens.cardGap),
+                const SizedBox(width: GamesComponentMetrics.suggestionGap),
                 Expanded(child: GamesItemText(title: title)),
                 const SizedBox(width: GameDetailsTokens.cardGap),
                 const SizedBox.square(

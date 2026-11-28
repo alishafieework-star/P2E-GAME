@@ -36,8 +36,9 @@ class GamesReelScreen extends ConsumerWidget {
               module.items.contains(id),
         )
         .firstOrNull;
-    if (catalog == null || module == null)
+    if (catalog == null || module == null) {
       return _ReelPage(id: id, active: true);
+    }
 
     final ids = module.items
         .where((id) {

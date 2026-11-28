@@ -26,8 +26,9 @@ final class HttpGameLeaderboard implements GameLeaderboardRepository {
       headers: {'Accept-Language': language},
       timeout: const Duration(seconds: 8),
     );
-    if (response.status != 200)
+    if (response.status != 200) {
       throw BusinessFailure('games_leaderboard_unavailable');
+    }
     return decodeGameLeaderboard(response.body, expectedFilter: filter);
   }
 }
@@ -38,8 +39,9 @@ GameLeaderboard decodeGameLeaderboard(
 }) {
   final root = _object(jsonDecode(body));
   final selected = _text(root['selectedFilter']);
-  if (selected != expectedFilter)
+  if (selected != expectedFilter) {
     throw const FormatException('Unexpected leaderboard filter');
+  }
   final filters = _list(root['filters'])
       .map((value) {
         final item = _object(value);
@@ -74,8 +76,9 @@ List<GameLeaderboardPlayer> _players(Object? value) =>
 GameLeaderboardPlayer _player(Object? value) {
   final player = _object(value);
   final rank = _count(player['rank']);
-  if (rank == 0)
+  if (rank == 0) {
     throw const FormatException('Leaderboard rank must be positive');
+  }
   return (
     id: _text(player['id']),
     name: _text(player['name']),

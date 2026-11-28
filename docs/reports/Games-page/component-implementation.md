@@ -15,7 +15,7 @@ The component stage implements the 16 Games families and the three scoped extens
 | Family | Typed presentation and caller contract |
 |---|---|
 | `game.studio-card` | The existing moreBy remains the default. iconRow takes icon children, labeledRow takes icon-and-name children, singleGame takes one preview, and sponsored takes one preview plus a badge with no footer action. The caller supplies the preview content. |
-| `games.game-action-row` | chart, bookmark, studioCatalog, and searchResult share the identity shell. Rank, rank decoration, action captions, and AD badge belong to the variants that show them. Bookmark is a separate action from the game CTA. |
+| `games.game-action-row` | chart, bookmark, studioCatalog, and searchResult share the identity shell. Rank, rank decoration, action captions, and AD badge belong to the variants that show them. Bookmark is a separate action from the game CTA. The optional metadata slot receives prepared content. Chart metadata uses catalog category, localized rating with the shared star SVG, and Instant or formatted package size. Older payloads without category continue to show the creator. |
 | `games.sponsored-game-card` | Artwork, title, details, AD label and row callback. A click carries ad context in the caller. |
 | `games.search-suggestion-row` / `games.search-category-tile` / `games.studio-search-result-row` | Display values and select callbacks. Search suggestion shows its rank and glyph. Category shows its count. Studio results show identity and optional verification. |
 | `games.page-intro` | Typed bookmarks/topCharts presentations, title and description. |

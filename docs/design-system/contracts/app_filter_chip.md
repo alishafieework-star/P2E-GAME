@@ -18,7 +18,7 @@
 | `onDismiss`, `dismissLabel` | `VoidCallback?`, `String?` | optional remove action with a required accessible label | Recent searches |
 | `dismissEnabled` | `bool` | default `true` | disables only the remove action |
 | `dismissPlacement` | `AppFilterChipDismissPlacement` | `adjacent` (default), `inline` | Games Search chip `19191:22241` |
-| `presentation` | `AppFilterChipPresentation` | `standard` (default), `gamesChart` | Games chart chips `19341:23901` and `19341:23903` |
+| `presentation` | `AppFilterChipPresentation` | `standard` (default), `gamesChart`, `gamesRecent` | Games chart group `23115:71638`; Recent Search `23115:70291` |
 | `enabled` | `bool` | default `true` | enabled / disabled appearance |
 | `size` | `AppFilterChipSize` | `small`, `medium` (default `medium`) | height & padding scale |
 
@@ -60,9 +60,10 @@ Brightness is not a parameter. The chip resolves its colors from `SkinTheme.of(c
 - **Directional layout:** All insets and alignments use `EdgeInsetsDirectional` and `AlignmentDirectional`. Icons and counts respect RTL mirroring.
 - **Text scaling:** Supports content text scaling up to 2.0x (D-044) without clipping.
 - Inline remove is sourced from Games copy `fIJ70UuEUkL93YMFsNeket` at `19191:22241`. The two actions share a pill background and have separate press and focus targets. Identity reports `dismissPlacement: inline` for this usage.
-- Games chart chips use the detached 8 px radius and the source chart colors. The filter bar can wrap Search recents in the given order while preserving separate select and dismiss targets.
-- The enabled, selected `gamesChart` chip in Dark uses `On Surface/Emphasis` for the fill and `Alpha/Black` for the label, as seen in the [Games chart preview](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket/MY-P2E------Copy-?node-id=19191-21541) and [full Top Charts](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket/MY-P2E------Copy-?node-id=19347-23610) supplied by the owner. The chart-specific Light color pairing awaits source verification.
-- The enabled and unselected `gamesChart` chip in Dark uses `Surface Container/Base`. Both supplied captures sample at `#171717` inside Trending and New. The captured corner silhouette is rounder than the detached 8 px source measurement. Confirm the radius on the live revision.
+- Games chart chips follow the EN Dark collection at [Popular chip](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket?node-id=23115-71639). The visual is 36 px tall at 1× with 18 px radius, 12 px start and 14 px end inset. The label line is 18 px and vertical padding is 9 px. The accessible target remains 48 px.
+- Selected Dark uses source Sky/900 (`#024A71`) and Sky/100 (`#DFF2FE`) text. The generated source paint falls back to Action/Accent in other skins. Both selected and unselected use Outfit Medium 14/18, tracking -0.56, and a 2 px inset on each side of the label. Unselected Dark uses Surface Container/High (`#262626`) and On Surface/Base text, with no stroke. Original icon slots are 20 px with a 6 px gap; vertical inset is 8 px when an icon is supplied, retaining a 36 px visual. This supersedes the older supplied screenshots' chart colors, text, icon dimensions and radius. Fresh context: `implementation/source-20261128/chart-filters.context.txt`, selected `23115:71639`, unselected `23115:71640`.
+- Light chart colors retain their provisional pairing pending a source twin. Chart icon slots are supported. Per-filter artwork still needs its exact source export. The filter bar can wrap Search recents while preserving separate select and dismiss targets.
+- `gamesRecent` follows the read-only Search context captured on 2026-11-28 (`implementation/source-20261128/search.context.txt`, node `23115:70291`). Its valid combination is medium, unselected, with no leading icon, count or dismiss action. It uses Surface Container/High, On Surface/Base, no stroke, radius 18, start/end padding 12/14 plus a 2 px label inset on each side, and vertical padding 9. Outfit Medium 14/18, tracking -0.56 is generated from that source. Visual height is 36 at 1×; the target stays at least 48 and content grows at 2×. Light/disabled/focus states remain provisional; the Search screen selects this variant only for the source-backed Compact Dark layout.
 
 ## Inspector spec
 
@@ -76,6 +77,37 @@ Brightness is not a parameter. The chip resolves its colors from `SkinTheme.of(c
     "selected": "1:4364",
     "unselected": "1:4366"
   },
-  "variants": ["size", "selected", "enabled", "hasIcon", "hasCount"]
+  "variants": ["size", "presentation", "selected", "enabled", "hasIcon", "hasCount"],
+  "gamesRecent": {
+    "fileKey": "fIJ70UuEUkL93YMFsNeket",
+    "node": "23115:70291",
+    "height": 36,
+    "radius": 18,
+    "insetStart": 12,
+    "insetEnd": 14,
+    "labelInset": 2,
+    "lineHeight": 18,
+    "verticalPadding": 9
+  },
+  "gamesChart": {
+    "fileKey": "fIJ70UuEUkL93YMFsNeket",
+    "group": "23115:71638",
+    "selected": "23115:71639",
+    "unselected": "23115:71640",
+    "height": 36,
+    "radius": 18,
+    "insetStart": 12,
+    "insetEnd": 14,
+    "labelInset": 2,
+    "labelFontSize": 14,
+    "labelWeight": 500,
+    "labelTracking": -0.56,
+    "iconSize": 20,
+    "iconGap": 6,
+    "iconVerticalPadding": 8,
+    "darkSelectedLabel": "Sky/100",
+    "darkSelected": "Sky/900",
+    "darkUnselected": "Surface Container/High"
+  }
 }
 ```

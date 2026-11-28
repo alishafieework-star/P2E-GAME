@@ -1,6 +1,6 @@
 import 'dart:async';
-import 'dart:convert';
-import 'dart:io';
+
+import 'package:mygame_p2e/core/diagnostics/agent_debug_log.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -146,14 +146,12 @@ class _SplashOverlayState extends ConsumerState<SplashOverlay>
     Map<String, Object?> data, {
     String runId = 'pre-fix',
   }) {
-    // #region agent log
-    try {
-      File(r'd:\projects\My-Game\.cursor\debug-e2ebb3.log').writeAsStringSync(
-        '${jsonEncode({'sessionId': 'e2ebb3', 'runId': runId, 'hypothesisId': hypothesisId, 'location': 'splash_overlay.dart', 'message': message, 'data': data, 'timestamp': DateTime.now().millisecondsSinceEpoch})}\n',
-        mode: FileMode.append,
-      );
-    } catch (_) {}
-    // #endregion
+    agentDebugLog(
+      location: 'splash_overlay.dart',
+      message: message,
+      hypothesisId: hypothesisId,
+      data: {'runId': runId, ...data},
+    );
   }
 
   @override

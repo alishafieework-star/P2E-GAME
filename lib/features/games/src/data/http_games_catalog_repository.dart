@@ -230,6 +230,7 @@ GamesModule _module(Map<String, dynamic> item) => (
         image: Uri.parse(ad['image'] as String),
         title: ad['title'] as String,
         detail: ad['detail'] as String,
+        badgeLabel: ad['badgeLabel'] as String?,
         badgeIcon: ad['badgeIcon'] as String?,
         action: ad['action'] == null ? null : _action(ad['action']),
       ),

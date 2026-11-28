@@ -15,6 +15,7 @@ class SponsoredGameCard extends StatelessWidget {
     required this.adLabel,
     this.onPressed,
     this.adIcon,
+    this.detailContent,
     this.runtimeLocator,
   });
 
@@ -24,6 +25,7 @@ class SponsoredGameCard extends StatelessWidget {
   final String title, detail, adLabel;
   final VoidCallback? onPressed;
   final AppIcon? adIcon;
+  final Widget? detailContent;
 
   @override
   Widget build(BuildContext context) {
@@ -72,7 +74,11 @@ class SponsoredGameCard extends StatelessWidget {
                           const SizedBox(
                             height: GamesComponentMetrics.sponsoredGroupGap,
                           ),
-                          GamesItemText(title: title, detail: detail),
+                          GamesItemText(
+                            title: title,
+                            detail: detail,
+                            detailContent: detailContent,
+                          ),
                         ],
                       ),
                     ),

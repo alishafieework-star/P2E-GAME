@@ -13,6 +13,7 @@ import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/features/games/games.dart';
 import 'package:mygame_p2e/features/games/games_data.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../../tool/fake_backend/games_page.dart';
@@ -207,6 +208,132 @@ void main() {
     );
   });
 
+  for (final language in ['en', 'fa']) {
+    testWidgets(
+      'Downloads Wi-Fi preference confirms server state and preserves it on failure ($language)',
+      (tester) async {
+        tester.view.devicePixelRatio = 1;
+        tester.view.physicalSize = const Size(402, 874);
+        addTearDown(tester.view.reset);
+        final raw = await tester.runAsync(
+          () => buildGamesCatalog(
+            Directory('tool/fake_backend/fixtures/games'),
+            'https://assets.example.test',
+            language,
+          ),
+        );
+        final installer = _InventoryInstaller()..version.complete(null);
+        final accountValues = <String, bool>{};
+        var account = 'alice';
+        var pending = Completer<void>();
+        final writes = <bool>[];
+        final container = ProviderContainer(
+          overrides: [
+            gamesCatalogRepositoryProvider.overrideWithValue(
+              _Catalog(
+                decodeGamesCatalog(jsonDecode(raw!) as Map<String, dynamic>),
+              ),
+            ),
+            androidGameInstallerProvider.overrideWithValue(installer),
+            gamesAccountRequestProvider.overrideWithValue((
+              group, {
+              id,
+              enabled,
+            }) async {
+              expect(group, 'download-preferences');
+              final requestedAccount = account;
+              if (id != null) {
+                expect(id, 'auto_update_wifi');
+                writes.add(enabled!);
+                await pending.future;
+                accountValues[requestedAccount] = enabled;
+              }
+              return {
+                if (accountValues[requestedAccount] == true) 'auto_update_wifi',
+              };
+            }),
+          ],
+        );
+        addTearDown(container.dispose);
+        container
+            .read(sessionControllerProvider.notifier)
+            .update(SessionStatus.signedIn);
+        final router = GoRouter(
+          routes: [
+            GoRoute(
+              path: '/',
+              builder: (_, _) => const UiIdentityScope(
+                routeName: 'games.downloads',
+                child: GamesDownloadsScreen(),
+              ),
+            ),
+          ],
+        );
+        addTearDown(router.dispose);
+        await tester.pumpWidget(
+          UncontrolledProviderScope(
+            container: container,
+            child: MaterialApp.router(
+              routerConfig: router,
+              locale: Locale(language),
+              theme: AppThemeFactory.build(
+                brightness: Brightness.dark,
+                skin: productSkin,
+              ),
+              localizationsDelegates: AppLocalizations.localizationsDelegates,
+              supportedLocales: AppLocalizations.supportedLocales,
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+        final control = find.byType(AppSwitch);
+        await tester.ensureVisible(control);
+        expect(tester.widget<AppSwitch>(control).state, AppSwitchState.off);
+        await tester.tap(control);
+        await tester.pumpAndSettle();
+        expect(writes, [true]);
+        expect(tester.widget<AppSwitch>(control).state, AppSwitchState.off);
+        expect(tester.widget<AppSwitch>(control).onChanged, isNull);
+        pending.complete();
+        await tester.pumpAndSettle();
+        expect(tester.widget<AppSwitch>(control).state, AppSwitchState.on);
+        pending = Completer<void>();
+        await tester.tap(control);
+        await tester.pumpAndSettle();
+        pending.completeError(const NetworkFailure());
+        await tester.pumpAndSettle();
+        expect(writes, [true, false]);
+        expect(tester.widget<AppSwitch>(control).state, AppSwitchState.on);
+        expect(accountValues['alice'], true);
+        expect(find.byType(AppSheet), findsOneWidget);
+        Navigator.of(tester.element(find.byType(AppSheet))).pop();
+        await tester.pumpAndSettle();
+        account = 'bob';
+        container.read(gamesAccountEpochProvider.notifier).advance();
+        await tester.pump();
+        await tester.pump();
+        await tester.pumpAndSettle();
+        expect(tester.widget<AppSwitch>(control).state, AppSwitchState.off);
+        pending = Completer<void>();
+        await tester.tap(control);
+        await tester.pumpAndSettle();
+        expect(tester.widget<AppSwitch>(control).onChanged, isNull);
+        account = 'charlie';
+        container.read(gamesAccountEpochProvider.notifier).advance();
+        await tester.pump();
+        await tester.pump();
+        await tester.pumpAndSettle();
+        expect(tester.widget<AppSwitch>(control).state, AppSwitchState.off);
+        expect(tester.widget<AppSwitch>(control).onChanged, isNotNull);
+        pending.complete();
+        await tester.pumpAndSettle();
+        expect(accountValues['bob'], true);
+        expect(tester.widget<AppSwitch>(control).state, AppSwitchState.off);
+        expect(tester.takeException(), isNull);
+      },
+    );
+  }
+
   for (final (version, language, batch) in [
     (null, 'en', false),
     (1, 'en', false),
@@ -384,6 +511,38 @@ void main() {
           findsOneWidget,
         );
         if (version == null) {
+          // Returning from an external installer must refresh device facts.
+          installer.updatedVersions['com.example.p2esample'] = 2;
+          tester.binding.handleAppLifecycleStateChanged(
+            AppLifecycleState.paused,
+          );
+          tester.binding.handleAppLifecycleStateChanged(
+            AppLifecycleState.resumed,
+          );
+          await tester.pumpAndSettle();
+          expect(find.text('Sifu'), findsOneWidget);
+          expect(find.text(strings.accountReferenceNoInstalled), findsNothing);
+          expect(
+            find.text(
+              strings.gamesDownloadCounts(
+                zero,
+                zero,
+                language == 'fa' ? '۱' : '1',
+              ),
+            ),
+            findsOneWidget,
+          );
+
+          // An external uninstall must remove the stale installed entry too.
+          installer.updatedVersions.clear();
+          tester.binding.handleAppLifecycleStateChanged(
+            AppLifecycleState.paused,
+          );
+          tester.binding.handleAppLifecycleStateChanged(
+            AppLifecycleState.resumed,
+          );
+          await tester.pumpAndSettle();
+          expect(find.text('Sifu'), findsNothing);
           expect(
             find.text(strings.accountReferenceNoInstalled),
             findsOneWidget,

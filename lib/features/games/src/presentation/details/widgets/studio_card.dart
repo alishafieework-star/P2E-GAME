@@ -128,6 +128,7 @@ class StudioCard extends StatelessWidget {
                     fit: dark ? BoxFit.cover : BoxFit.fill,
                     filterQuality: FilterQuality.low,
                     excludeFromSemantics: true,
+                    errorBuilder: (_, _, _) => const SizedBox.expand(),
                   ),
                   ColoredBox(
                     color: GameDetailsPaints.studioScrim.resolve(context),
@@ -182,6 +183,11 @@ class StudioCard extends StatelessWidget {
                           fit: BoxFit.contain,
                           filterQuality: FilterQuality.low,
                           excludeFromSemantics: true,
+                          errorBuilder: (_, _, _) => const SizedBox.square(
+                            dimension:
+                                GameDetailsTokens.studioLogo -
+                                GameDetailsTokens.studioLogoPadding * 2,
+                          ),
                         ),
                       ),
                     ),

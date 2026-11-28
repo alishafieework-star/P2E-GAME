@@ -20,7 +20,8 @@ final class HttpGameReviews {
       body: {'rating': rating, 'text': text},
       timeout: const Duration(seconds: 8),
     );
-    if (response.status != 204)
+    if (response.status != 204) {
       throw BusinessFailure('games_review_submit_failed');
+    }
   }
 }

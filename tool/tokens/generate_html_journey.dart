@@ -41,7 +41,6 @@ Future<void> main(List<String> args) async {
 // GENERATED – do not edit
 // Source: $source. Origin: HTML prototype, NOT Figma (D-135).
 import 'package:flutter/animation.dart';
-import 'package:flutter/painting.dart';
 
 final class JourneyAvatarTheme {
   const JourneyAvatarTheme(this.container, this.onContainer);

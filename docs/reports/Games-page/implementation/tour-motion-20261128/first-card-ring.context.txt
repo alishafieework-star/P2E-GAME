@@ -1,0 +1,28 @@
+export default function TourFocusRing() {
+  return (
+    <div className="border border-[var(--palette\/primary,#00a6f4)] border-solid content-stretch flex flex-col items-start p-[3px] relative rounded-[24.5px] size-full" data-node-id="23115:78162" data-name="Tour Focus Ring">
+      <div className="border-[1.5px] border-[var(--outline\/base,#404040)] border-solid content-stretch flex flex-[1_0_0] flex-col items-start min-h-px p-[5.5px] relative rounded-[21.5px] w-full" data-node-id="I23115:78162;20047:303" data-name="Grey Ring">
+        <div className="flex-[1_0_0] min-h-px relative rounded-[16px] w-full" data-node-id="I23115:78162;20047:304" data-name="Target" />
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Tour Focus Ring
+**Node ID:** 23115:50713
+
+Tour highlight around the focused element. Grey ring (Outline/Base, 1.5 px) sits 4 px from the target; blue ring (Palette/Primary, 1 px) sits 2 px outside the grey ring. Instance size = target + 17 (8.5 per side). Radii are nested: Target = element radius r, Grey Ring = r + 5.5, outer ring = r + 8.5. The dim overlay hole matches the grey ring's outer edge.
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

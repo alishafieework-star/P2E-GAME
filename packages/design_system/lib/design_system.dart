@@ -54,6 +54,7 @@ export 'src/components/sheets/app_sheet.dart';
 export 'src/components/fields/app_text_field.dart';
 export 'src/components/fields/app_otp_field.dart';
 export 'src/components/fields/app_checkbox.dart';
+export 'src/components/fields/app_switch.dart';
 export 'src/components/fields/app_radio.dart';
 export 'src/components/fields/field_surface.dart';
 export 'src/components/fields/field_identity.dart';
@@ -67,6 +68,7 @@ export 'src/interaction/press_action.dart';
 export 'src/tokens/button_motion.dart';
 export 'src/tokens/generated/html_journey_tokens.g.dart';
 export 'src/tokens/generated/mission_motion.g.dart';
+export 'src/tokens/generated/games_tour_motion.g.dart';
 export 'src/tokens/generated/button_tokens.g.dart';
 export 'src/tokens/specs/button_spec.dart';
 

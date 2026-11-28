@@ -49,6 +49,7 @@ typedef CatalogGameAd = ({
   Uri image,
   String title,
   String detail,
+  String? badgeLabel,
   String? badgeIcon,
   GamesAction? action,
 });

@@ -6,6 +6,100 @@ void main() {
   Color role(Brightness brightness, String name) =>
       productSkin.valuesFor(brightness).color(name);
 
+  for (final brightness in Brightness.values) {
+    for (final rtl in [false, true]) {
+      for (final scale in [1.0, 2.0]) {
+        testWidgets(
+          'Games recent chip source geometry $brightness rtl=$rtl scale=$scale',
+          (tester) async {
+            var taps = 0;
+            final label = rtl ? 'شطرنج' : 'Chess';
+            await tester.pumpWidget(
+              _host(
+                brightness,
+                MediaQuery(
+                  data: MediaQueryData(textScaler: TextScaler.linear(scale)),
+                  child: Directionality(
+                    textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
+                    child: Center(
+                      child: IntrinsicWidth(
+                        child: AppFilterChip(
+                          elementId: 'chip.test-recent',
+                          label: label,
+                          presentation: AppFilterChipPresentation.gamesRecent,
+                          onSelected: (_) => taps++,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            );
+            final chip = find.byType(AppFilterChip);
+            final pill = find.descendant(
+              of: chip,
+              matching: find.byType(DecoratedBox),
+            );
+            final decoration =
+                tester.widget<DecoratedBox>(pill).decoration as BoxDecoration;
+            expect(
+              decoration.color,
+              role(brightness, 'Surface Container/High'),
+            );
+            expect(decoration.border, isNull);
+            expect(
+              decoration.borderRadius,
+              const BorderRadiusDirectional.all(Radius.circular(18)),
+            );
+            final text = tester.widget<Text>(find.text(label));
+            expect(text.style!.fontSize, 14);
+            expect(text.style!.height, 18 / 14);
+            expect(text.style!.letterSpacing, -0.56);
+            expect(text.style!.fontWeight, FontWeight.w500);
+            expect(text.style!.color, role(brightness, 'On Surface/Base'));
+            expect(
+              tester.getSize(pill).width -
+                  tester.getSize(find.text(label)).width,
+              closeTo(30, 0.01),
+            );
+            expect(tester.getSize(pill).height, greaterThanOrEqualTo(36));
+            if (scale == 1 && !rtl) expect(tester.getSize(pill).height, 36);
+            expect(tester.getSize(chip).height, greaterThanOrEqualTo(48));
+            final identity = tester.widget<ElementIdentity>(
+              find.descendant(of: chip, matching: find.byType(ElementIdentity)),
+            );
+            expect(identity.variantId, '23115:70291');
+            expect(identity.variants['presentation'], 'gamesRecent');
+            await tester.tap(find.text(label));
+            expect(taps, 1);
+            expect(tester.takeException(), isNull);
+          },
+        );
+      }
+    }
+  }
+
+  test('Games recent chip rejects combinations absent from Figma', () {
+    expect(
+      () => AppFilterChip(
+        elementId: 'chip.invalid',
+        label: 'Chess',
+        presentation: AppFilterChipPresentation.gamesRecent,
+        selected: true,
+      ),
+      throwsAssertionError,
+    );
+    expect(
+      () => AppFilterChip(
+        elementId: 'chip.invalid',
+        label: 'Chess',
+        presentation: AppFilterChipPresentation.gamesRecent,
+        size: AppFilterChipSize.small,
+      ),
+      throwsAssertionError,
+    );
+  });
+
   testWidgets(
     'AppFilterChip displays label and count, and triggers onSelected',
     (tester) async {
@@ -89,12 +183,11 @@ void main() {
       final dark = brightness == Brightness.dark;
       final fill = role(
         brightness,
-        dark ? 'On Surface/Emphasis' : 'Surface Container/Highest',
+        dark ? 'Action/Accent' : 'Surface Container/Highest',
       );
-      final ink = role(
-        brightness,
-        dark ? 'Alpha/Black' : 'On Surface/Emphasis',
-      );
+      final ink = dark
+          ? const Color(0xFFDFF2FE)
+          : role(brightness, 'On Surface/Emphasis');
       final chip = find.byType(AppFilterChip);
       final decorations = tester.widgetList<DecoratedBox>(
         find.descendant(of: chip, matching: find.byType(DecoratedBox)),
@@ -105,12 +198,67 @@ void main() {
           isA<BoxDecoration>().having(
             (decoration) => decoration.color,
             'color',
-            fill,
+            dark
+                ? GamesComponentPaints.chartSelected.resolve(
+                    tester.element(chip),
+                  )
+                : fill,
           ),
         ),
       );
       expect(tester.widget<Text>(find.text('Popular')).style!.color, ink);
     });
+
+    for (final withIcon in [false, true]) {
+      testWidgets(
+        'Games chart chip source typography and icon slot $brightness icon=$withIcon',
+        (tester) async {
+          await tester.pumpWidget(
+            _host(
+              brightness,
+              Center(
+                child: IntrinsicWidth(
+                  child: AppFilterChip(
+                    elementId: 'chip.test-chart-geometry',
+                    label: 'Popular',
+                    selected: true,
+                    presentation: AppFilterChipPresentation.gamesChart,
+                    // Only a test slot probe; this is not the missing Popular artwork.
+                    leadingIcon: withIcon
+                        ? const AssetAppIcon(AppIconId.check, decorative: true)
+                        : null,
+                    onSelected: (_) {},
+                  ),
+                ),
+              ),
+            ),
+          );
+          final chip = find.byType(AppFilterChip);
+          final pill = find.descendant(
+            of: chip,
+            matching: find.byType(DecoratedBox),
+          );
+          final label = find.text('Popular');
+          final style = tester.widget<Text>(label).style!;
+          expect(style.fontSize, 14);
+          expect(style.fontWeight, FontWeight.w500);
+          expect(style.letterSpacing, -0.56);
+          expect(tester.getSize(pill).height, 36);
+          expect(
+            tester.getSize(pill).width - tester.getSize(label).width,
+            closeTo(withIcon ? 56 : 30, 0.01),
+          );
+          if (withIcon) {
+            expect(
+              tester.getSize(find.byType(AssetAppIcon)),
+              const Size(20, 20),
+            );
+          }
+          expect(tester.getSize(chip).height, greaterThanOrEqualTo(48));
+          expect(tester.takeException(), isNull);
+        },
+      );
+    }
 
     testWidgets('Unselected Games chart chip resolves its $brightness fill', (
       tester,
@@ -127,7 +275,12 @@ void main() {
         ),
       );
 
-      final fill = role(brightness, 'Surface Container/Base');
+      final fill = role(
+        brightness,
+        brightness == Brightness.dark
+            ? 'Surface Container/High'
+            : 'Surface Container/Base',
+      );
       final expected = brightness == Brightness.dark
           ? fill
           : fill.withValues(alpha: 0);

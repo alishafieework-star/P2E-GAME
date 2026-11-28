@@ -83,8 +83,9 @@ class GameLeaderboardPreview extends ConsumerWidget {
                     .toList();
                 final player = board.position?.player;
                 if (player != null &&
-                    !featured.any((row) => row.id == player.id))
+                    !featured.any((row) => row.id == player.id)) {
                   featured.add(player);
+                }
                 return featured.isEmpty
                     ? Text(strings.missionEmpty, style: statusStyle)
                     : _RankingRows(
@@ -314,8 +315,12 @@ class _PositionSheetState extends ConsumerState<_PositionSheet> {
             onRetry: () => ref.invalidate(provider),
           ),
           data: (board) => switch (board.position) {
-            final position? =>
-              _positionContent(context, strings, position, statusStyle),
+            final position? => _positionContent(
+              context,
+              strings,
+              position,
+              statusStyle,
+            ),
             null => Text(strings.missionEmpty, style: statusStyle),
           },
         ),

@@ -25,6 +25,7 @@ import 'games_navigation.dart';
 import 'widgets/follower_perk.dart';
 import 'widgets/coming_soon_card.dart';
 import 'widgets/download_game_row.dart';
+import 'widgets/download_preference_row.dart';
 import 'widgets/game_action_row.dart';
 import 'widgets/games_back_bar.dart';
 import 'widgets/games_component_identity.dart';
@@ -197,10 +198,16 @@ final gamesDownloadsTourReadyProvider = Provider.autoDispose
     .family<bool, String>((ref, language) {
       final inventory = ref.watch(_downloadInventoryProvider(language));
       final storage = ref.watch(_downloadsStorageProvider);
+      final preferences = ref.watch(
+        gamesAccountIdsProvider('download-preferences'),
+      );
       return inventory.hasValue &&
           !inventory.isLoading &&
           !inventory.hasError &&
-          !storage.isLoading;
+          !storage.isLoading &&
+          preferences.hasValue &&
+          !preferences.isLoading &&
+          !preferences.hasError;
     });
 
 class GamesDownloadsScreen extends ConsumerStatefulWidget {
@@ -211,8 +218,53 @@ class GamesDownloadsScreen extends ConsumerStatefulWidget {
       _GamesDownloadsScreenState();
 }
 
-class _GamesDownloadsScreenState extends ConsumerState<GamesDownloadsScreen> {
+class _GamesDownloadsScreenState extends ConsumerState<GamesDownloadsScreen>
+    with WidgetsBindingObserver {
   bool _updating = false;
+  bool _savingPreference = false;
+  int _preferenceOperation = 0;
+
+  Future<void> _setAutoUpdate(bool enabled) async {
+    if (_savingPreference) return;
+    final operation = ++_preferenceOperation;
+    final epoch = ref.read(gamesAccountEpochProvider);
+    setState(() => _savingPreference = true);
+    try {
+      await ref.read(gamesAccountMutationProvider)(
+        'download-preferences',
+        'auto_update_wifi',
+        enabled,
+      );
+    } catch (_) {
+      if (mounted && ref.read(gamesAccountEpochProvider) == epoch) {
+        showGamesError(context);
+      }
+    } finally {
+      if (mounted && operation == _preferenceOperation) {
+        setState(() => _savingPreference = false);
+      }
+    }
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed || !mounted) return;
+    final language = Localizations.localeOf(context).languageCode;
+    ref.invalidate(_downloadInventoryProvider(language));
+    ref.invalidate(_downloadsStorageProvider);
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
 
   Future<void> _updateGames(
     BuildContext context,
@@ -232,15 +284,17 @@ class _GamesDownloadsScreenState extends ConsumerState<GamesDownloadsScreen> {
         final gameId = entry.key;
         final package = entry.value;
         final view = ref.read(androidInstallsProvider)[gameId];
-        if (view?.updateAvailable != true || view?.isTransferring == true)
+        if (view?.updateAvailable != true || view?.isTransferring == true) {
           continue;
+        }
         final snapshot = await ref.read(
           gameDetailsProvider(gameId, language).future,
         );
-        if (!current()) return;
+        if (!context.mounted || !current()) return;
         final latest = ref.read(androidInstallsProvider)[gameId];
-        if (latest?.updateAvailable != true || latest?.isTransferring == true)
+        if (latest?.updateAvailable != true || latest?.isTransferring == true) {
           continue;
+        }
         final release = snapshot.details.androidRelease;
         if (snapshot.offline ||
             snapshot.details.id != gameId ||
@@ -259,7 +313,7 @@ class _GamesDownloadsScreenState extends ConsumerState<GamesDownloadsScreen> {
               permissionBody: strings.gameInstallPermissionBody,
               launchIfCurrent: false,
             );
-        if (!current()) return;
+        if (!context.mounted || !current()) return;
         final result = ref.read(androidInstallsProvider)[gameId];
         if (result?.phase == AndroidInstallPhase.failed) {
           showGamesError(context);
@@ -268,7 +322,7 @@ class _GamesDownloadsScreenState extends ConsumerState<GamesDownloadsScreen> {
         if (result?.updateAvailable != false) return;
       }
     } catch (_) {
-      if (current()) showGamesError(context);
+      if (context.mounted && current()) showGamesError(context);
     } finally {
       if (mounted) setState(() => _updating = false);
     }
@@ -301,17 +355,25 @@ class _GamesDownloadsScreenState extends ConsumerState<GamesDownloadsScreen> {
 
   @override
   Widget build(BuildContext context) {
+    ref.listen(gamesAccountEpochProvider, (_, _) {
+      _preferenceOperation++;
+      setState(() => _savingPreference = false);
+    });
     final strings = AppLocalizations.of(context);
     final installs = ref.watch(androidInstallsProvider);
     final language = Localizations.localeOf(context).languageCode;
     final inventory = _downloadInventoryProvider(language);
     final inventoryState = ref.watch(inventory);
+    final preferences = ref.watch(
+      gamesAccountIdsProvider('download-preferences'),
+    );
     final storage = ref.watch(_downloadsStorageProvider).value;
     final statusStyle = GamesComponentText.introBody.copyWith(
       color: GameDetailsRoles.body.resolve(context),
     );
     return GamesCatalogContent(
-      header: const _GamesDownloadsBar(),
+      surfaceRole: GameDetailsRoles.page,
+      header: const _GamesWalletHeader.downloads(),
       builder: (context, catalog) {
         final entries = installs.entries
             .where((item) => catalog.games.containsKey(item.key))
@@ -338,8 +400,7 @@ class _GamesDownloadsScreenState extends ConsumerState<GamesDownloadsScreen> {
             .toList();
         final updatePackages = {
           for (final item in updates)
-            if (catalog.games[item.key]?.androidPackage case final package?)
-              item.key: package,
+            item.key: ?catalog.games[item.key]?.androidPackage,
         };
         final ready = !inventoryState.isLoading && !inventoryState.hasError;
         final percentage = NumberFormat.percentPattern(language);
@@ -478,6 +539,29 @@ class _GamesDownloadsScreenState extends ConsumerState<GamesDownloadsScreen> {
                     ),
                   ),
             ],
+          DownloadPreferenceRow(
+            elementId: 'games.downloads.auto-update',
+            label: strings.gamesDownloadsAutoUpdateWifi,
+            description: strings.gamesDownloadsAutoUpdateDescription,
+            value:
+                !preferences.isReloading &&
+                (preferences.value?.contains('auto_update_wifi') ?? false),
+            onChanged:
+                _savingPreference ||
+                    preferences.isLoading ||
+                    preferences.hasError
+                ? null
+                : _setAutoUpdate,
+          ),
+          if (preferences.hasError)
+            SectionError(
+              elementId: 'games.downloads.preferences-error',
+              message: strings.homeSectionError,
+              retryLabel: strings.homeRetry,
+              onRetry: () => ref.invalidate(
+                gamesAccountIdsProvider('download-preferences'),
+              ),
+            ),
         ];
       },
     );
@@ -558,8 +642,20 @@ class _DownloadStorageCard extends StatelessWidget {
   }
 }
 
-class _GamesDownloadsBar extends ConsumerWidget {
-  const _GamesDownloadsBar();
+class _GamesWalletHeader extends ConsumerWidget {
+  const _GamesWalletHeader.downloads()
+    : scope = 'games.downloads',
+      component = 'games.downloads-header',
+      sourceNode = '23115:71515',
+      sourceName = 'Downloads app bar';
+
+  const _GamesWalletHeader.charts()
+    : scope = 'games.charts',
+      component = 'games.charts-header',
+      sourceNode = '23115:71627',
+      sourceName = 'Top Charts viewport';
+
+  final String scope, component, sourceNode, sourceName;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -573,16 +669,16 @@ class _GamesDownloadsBar extends ConsumerWidget {
     )!;
     return gamesComponentIdentity(
       context,
-      elementId: 'games.downloads.header',
-      componentId: 'games.downloads-header',
-      sourceNode: '23115:71515',
-      sourceName: 'Downloads app bar',
+      elementId: '$scope.header',
+      componentId: component,
+      sourceNode: sourceNode,
+      sourceName: sourceName,
       child: Stack(
         children: [
           Padding(
             padding: EdgeInsetsDirectional.only(end: spec.actionExtent),
             child: AppBarContent(
-              elementId: 'games.downloads.app-bar',
+              elementId: '$scope.app-bar',
               configuration: HomeAppBar(
                 avatar: AppBarAvatar(text: strings.homeValueUnknown),
                 wallet: gamesWallet(context, balance),
@@ -650,7 +746,7 @@ class _GamesChartsScreenState extends State<GamesChartsScreen> {
   @override
   Widget build(BuildContext context) => GamesCatalogContent(
     surfaceRole: GameDetailsRoles.page,
-    header: gamesBackBar(context, elementId: 'games.charts.app-bar'),
+    header: const _GamesWalletHeader.charts(),
     builder: (context, catalog) {
       if (catalog.charts.isEmpty) return [];
       final selected = catalog.charts
@@ -835,22 +931,40 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
             : const <Widget>[];
         return [
           if (discover && recents.isNotEmpty) ...[
-            AppSectionHeader(
-              elementId: 'games.search.recents',
-              title: strings.gamesSearchRecents,
-              actionLabel: strings.gamesSearchClear,
-              actionChevron: !compactDark,
-              onAction: _historyPending
-                  ? null
-                  : () => _updateHistory('', false),
+            Padding(
+              padding: compactDark
+                  ? const EdgeInsetsDirectional.only(
+                      start: CollectionTokens.sectionPadding,
+                      end: CollectionTokens.sectionPadding,
+                      top: GamesComponentMetrics.searchRecentTopInset,
+                    )
+                  : EdgeInsetsDirectional.zero,
+              child: AppSectionHeader(
+                elementId: 'games.search.recents',
+                title: strings.gamesSearchRecents,
+                actionLabel: strings.gamesSearchClear,
+                actionChevron: !compactDark,
+                onAction: _historyPending
+                    ? null
+                    : () => _updateHistory('', false),
+              ),
             ),
+            if (compactDark)
+              const SizedBox(
+                height: GamesComponentMetrics.searchRecentChipsGap,
+              ),
             gamesFilterOptions(
               id: 'games.search.recent',
               labels: recents,
+              presentation: compactDark
+                  ? AppFilterChipPresentation.gamesRecent
+                  : AppFilterChipPresentation.standard,
               wrap: true,
               selected: -1,
               dismissLabel: material.deleteButtonTooltip,
-              onDismiss: (index) => _updateHistory(recents[index], false),
+              onDismiss: compactDark
+                  ? null
+                  : (index) => _updateHistory(recents[index], false),
               dismissEnabled: !_historyPending,
               onSelect: (index) {
                 final recent = recents[index];
@@ -858,6 +972,10 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
                 setState(() => _query = recent.toLowerCase());
               },
             ),
+            if (compactDark)
+              const SizedBox(
+                height: GamesComponentMetrics.searchRecentBottomInset,
+              ),
           ],
           if (discover && history.hasError)
             _retry(
@@ -867,7 +985,7 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
           if (sponsored != null && sponsoredCards.isNotEmpty)
             CollectionSection(
               elementId: sponsoredId,
-              compact: true,
+              compact: !compactDark,
               header: AppSectionHeader(
                 elementId: '$sponsoredId.header',
                 title: sponsored.title,
@@ -884,7 +1002,7 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
           if (discover && catalog.search.suggestions.isNotEmpty) ...[
             CollectionSection(
               elementId: 'games.search.top',
-              compact: true,
+              compact: !compactDark,
               header: AppSectionHeader(
                 elementId: 'games.search.top.header',
                 title: strings.gamesSearchTop,
@@ -924,7 +1042,7 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
           if (discover && catalog.search.categories.isNotEmpty)
             CollectionSection(
               elementId: 'games.search.categories',
-              compact: true,
+              compact: !compactDark,
               header: AppSectionHeader(
                 elementId: 'games.search.categories.header',
                 title: strings.gamesSearchCategories,
@@ -1240,10 +1358,14 @@ Widget? _studioTourSection(
   final title = section.title;
   if (title == null || title.isEmpty) return content;
   return CollectionSection(
-    key: ValueKey('tour.studio.${section.kind.name}'),
+    key: section.kind == StudioSectionKind.games
+        ? null
+        : ValueKey('tour.studio.${section.kind.name}'),
     elementId: id,
     header: AppSectionHeader(elementId: '$id.header', title: title),
-    content: content,
+    content: section.kind == StudioSectionKind.games
+        ? KeyedSubtree(key: const ValueKey('tour.studio.games'), child: content)
+        : content,
   );
 }
 

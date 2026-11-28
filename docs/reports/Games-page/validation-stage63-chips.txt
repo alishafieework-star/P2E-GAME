@@ -1,0 +1,56 @@
+Runner started
+success: Games header uses reference wallet and account state
+
+success: Games recent chip source geometry Brightness.dark rtl=false scale=1.0
+
+success: Games recent chip source geometry Brightness.dark rtl=false scale=2.0
+
+success: Games recent chip source geometry Brightness.dark rtl=true scale=1.0
+
+success: Games recent chip source geometry Brightness.dark rtl=true scale=2.0
+
+success: Games recent chip source geometry Brightness.light rtl=false scale=1.0
+
+success: Games recent chip source geometry Brightness.light rtl=false scale=2.0
+
+success: Games recent chip source geometry Brightness.light rtl=true scale=1.0
+
+success: Games recent chip source geometry Brightness.light rtl=true scale=2.0
+
+success: Games recent chip rejects combinations absent from Figma
+
+success: AppFilterChip displays label and count, and triggers onSelected
+
+success: AppFilterChip uses correct token colors in Brightness.dark
+
+success: Selected Games chart chip resolves its Brightness.dark roles
+
+success: Games chart chip source typography and icon slot Brightness.dark icon=false
+
+success: Games chart chip source typography and icon slot Brightness.dark icon=true
+
+success: Unselected Games chart chip resolves its Brightness.dark fill
+
+success: AppFilterChip uses correct token colors in Brightness.light
+
+success: Selected Games chart chip resolves its Brightness.light roles
+
+success: Games chart chip source typography and icon slot Brightness.light icon=false
+
+success: Games chart chip source typography and icon slot Brightness.light icon=true
+
+success: Unselected Games chart chip resolves its Brightness.light fill
+
+success: AppFilterChip disabled state suppresses taps and dims appearance
+
+success: AppFilterChip exposes ElementIdentity metadata
+
+success: AppFilterBar arranges chips in row with gap and padding
+
+success: AppFilterBar scrolls horizontally in RTL
+
+success: dismiss removes the chip without changing selection
+
+success: inline dismiss shares its pill and keeps independent actions
+
+Runner completed

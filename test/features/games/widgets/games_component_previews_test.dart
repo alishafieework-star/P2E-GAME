@@ -1,10 +1,14 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/games/src/presentation/details/widgets/studio_card.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/coming_soon_card.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/download_game_row.dart';
+import 'package:mygame_p2e/features/games/src/presentation/widgets/download_preference_row.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/follower_perk.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/game_action_row.dart';
+import 'package:mygame_p2e/features/games/src/presentation/widgets/games_item_parts.dart';
+import 'package:mygame_p2e/features/games/src/presentation/widgets/games_filter_options.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/games_page_intro.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/reel_action_rail.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/reel_game_overlay.dart';
@@ -21,6 +25,22 @@ import 'package:p2e_design_system/design_system.dart';
 const _artwork = AssetImage('assets/images/auth/entry_illustration.png');
 const _icon = AssetAppIcon(AppIconId.star);
 const _secondaryAction = ReelRailAction(semanticLabel: 'Action', icon: _icon);
+
+class _FailedArtwork extends ImageProvider<_FailedArtwork> {
+  const _FailedArtwork();
+
+  @override
+  Future<_FailedArtwork> obtainKey(ImageConfiguration configuration) =>
+      SynchronousFuture(this);
+
+  @override
+  ImageStreamCompleter loadImage(
+    _FailedArtwork key,
+    ImageDecoderCallback decode,
+  ) => OneFrameImageStreamCompleter(
+    Future<ImageInfo>.error(StateError('Media connection unavailable')),
+  );
+}
 
 Widget _host(
   Widget child, {
@@ -54,6 +74,14 @@ Widget _host(
 );
 
 Iterable<Widget> _samples() sync* {
+  yield DownloadPreferenceRow(
+    elementId: 'test.downloads.auto-update',
+    label: 'Auto-update on Wi-Fi',
+    description:
+        'Updates download only on Wi-Fi, so they never use your mobile data.',
+    value: false,
+    onChanged: (_) {},
+  );
   yield DownloadGameRow(
     elementId: 'test.downloads.active',
     state: DownloadGameRowState.downloading,
@@ -74,6 +102,7 @@ Iterable<Widget> _samples() sync* {
     image: _artwork,
     title: 'Game name',
     detail: 'Creator and rating',
+    detailContent: GamesRatingMetadata(category: 'Chess.com', rating: '4.9'),
     adLabel: 'AD',
   );
   for (final presentation in GameActionRowPresentation.values) {
@@ -86,6 +115,13 @@ Iterable<Widget> _samples() sync* {
       image: _artwork,
       title: 'Game name',
       detail: 'Game details',
+      metadata: presentation == GameActionRowPresentation.chart
+          ? const GamesRatingMetadata(
+              category: 'Board',
+              rating: '4.9',
+              accessLabel: 'Instant',
+            )
+          : null,
       actionLabel: search || playIcon ? null : 'Play',
       bookmarkLabel: book ? 'Bookmark' : null,
       adLabel: search ? 'AD' : null,
@@ -223,6 +259,79 @@ Iterable<Widget> _samples() sync* {
 }
 
 void main() {
+  testWidgets('Games wrapped filters keep non-dismissible chips intrinsic', (
+    tester,
+  ) async {
+    for (final brightness in Brightness.values) {
+      for (final direction in TextDirection.values) {
+        for (final scale in [1.0, 2.0]) {
+          var selected = -1;
+          await tester.pumpWidget(
+            _host(
+              gamesFilterOptions(
+                id: 'test.recent',
+                labels: const ['Chess', 'Clash Royale'],
+                selected: -1,
+                onSelect: (index) => selected = index,
+                wrap: true,
+              ),
+              brightness: brightness,
+              direction: direction,
+              scale: scale,
+              width: 402,
+            ),
+          );
+          await tester.pumpAndSettle();
+          final chess = find.widgetWithText(AppFilterChip, 'Chess');
+          final clash = find.widgetWithText(AppFilterChip, 'Clash Royale');
+          if (scale == 1) {
+            expect(tester.getRect(chess).top, tester.getRect(clash).top);
+            expect(tester.getSize(chess).width, lessThan(200));
+          }
+          await tester.tap(chess);
+          expect(selected, 0);
+          expect(tester.takeException(), isNull);
+        }
+      }
+    }
+  });
+
+  for (final brightness in Brightness.values) {
+    for (final direction in TextDirection.values) {
+      testWidgets(
+        'Studio media failure preserves layout and action ($brightness $direction)',
+        (tester) async {
+          var actions = 0;
+          await tester.pumpWidget(
+            _host(
+              StudioCard(
+                elementId: 'test.failed-studio',
+                cover: const _FailedArtwork(),
+                logo: const _FailedArtwork(),
+                games: const [],
+                name: 'Supercell',
+                tagline: 'Mobile Game Development Company',
+                actionLabel: 'See All Supercell Games',
+                onAction: () => actions++,
+              ),
+              brightness: brightness,
+              direction: direction,
+              scale: 2,
+              width: 320,
+            ),
+          );
+          final before = tester.getSize(find.byType(StudioCard));
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull);
+          expect(find.byType(ErrorWidget), findsNothing);
+          expect(tester.getSize(find.byType(StudioCard)), before);
+          await tester.tap(find.text('See All Supercell Games'));
+          expect(actions, 1);
+        },
+      );
+    }
+  }
+
   for (final brightness in Brightness.values) {
     for (final direction in TextDirection.values) {
       testWidgets(

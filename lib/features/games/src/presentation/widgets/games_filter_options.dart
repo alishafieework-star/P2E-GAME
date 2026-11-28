@@ -15,10 +15,8 @@ Widget gamesFilterOptions({
   AppFilterChipPresentation presentation = AppFilterChipPresentation.standard,
   AppIcon? leadingIcon,
   bool wrap = false,
-}) => AppFilterBar(
-  elementId: '$id.filters',
-  wrap: wrap,
-  chips: [
+}) {
+  final chips = [
     for (final (index, label) in labels.indexed)
       AppFilterChip(
         key: ValueKey(itemIds?[index] ?? label),
@@ -35,5 +33,12 @@ Widget gamesFilterOptions({
             ? AppFilterChipDismissPlacement.adjacent
             : AppFilterChipDismissPlacement.inline,
       ),
-  ],
-);
+  ];
+  return AppFilterBar(
+    elementId: '$id.filters',
+    wrap: wrap,
+    chips: wrap && onDismiss == null
+        ? [for (final chip in chips) IntrinsicWidth(child: chip)]
+        : chips,
+  );
+}

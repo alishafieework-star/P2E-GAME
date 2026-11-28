@@ -20,6 +20,7 @@ class GameActionRow extends StatelessWidget {
     required this.image,
     required this.title,
     required this.detail,
+    this.metadata,
     this.rank,
     this.rankMark,
     this.actionLabel,
@@ -58,6 +59,7 @@ class GameActionRow extends StatelessWidget {
        );
 
   final String elementId, title, detail;
+  final Widget? metadata;
   final GameActionRowPresentation presentation;
   final ImageProvider image;
   final String? rank, actionLabel, actionCaption, adLabel, bookmarkLabel;
@@ -134,7 +136,11 @@ class GameActionRow extends StatelessWidget {
           ),
           SizedBox(width: gap),
           Expanded(
-            child: GamesItemText(title: title, detail: detail),
+            child: GamesItemText(
+              title: title,
+              detail: detail,
+              detailContent: metadata,
+            ),
           ),
           SizedBox(width: gap),
           if (adLabel case final String label)

@@ -57,7 +57,7 @@ Future<HttpServer> bindDevApiServer({
         segments[0] == 'v1' &&
         segments[1] == 'games' &&
         _gameId.hasMatch(segments[2])) {
-      await _serveGame(request, loadAsset, segments[2], mediaBase);
+      await serveDevGameDetails(request, loadAsset, segments[2], mediaBase);
       return;
     }
     final body = await utf8.decoder.bind(request).join();
@@ -146,7 +146,8 @@ Future<void> _servePackage(
   await response.close();
 }
 
-Future<void> _serveGame(
+/// In-process details handler, shared by the server and transport-free tests.
+Future<void> serveDevGameDetails(
   HttpRequest request,
   DevAssetLoader loadAsset,
   String id,
@@ -179,15 +180,16 @@ Future<void> _serveGame(
     id,
     utf8.decode(Uint8List.sublistView(data)),
   );
-  final etag = '"${_fnv1a64(utf8.encode(raw)).toRadixString(16)}"';
+  final media = mediaBase.replaceAll(RegExp(r'/+$'), '');
+  final body = raw.replaceAll('{{media}}', media);
+  final etag = '"${_fnv1a64(utf8.encode(body)).toRadixString(16)}"';
   headers['etag'] = etag;
   if (request.headers.value(HttpHeaders.ifNoneMatchHeader) == etag) {
     finish(HttpStatus.notModified);
     await response.close();
     return;
   }
-  final media = mediaBase.replaceAll(RegExp(r'/+$'), '');
-  finish(HttpStatus.ok, raw.replaceAll('{{media}}', media));
+  finish(HttpStatus.ok, body);
   await response.close();
 }
 

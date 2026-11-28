@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:mygame_p2e/app/platform/agent_debug_log.dart';
+import 'package:mygame_p2e/core/diagnostics/agent_debug_log.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
@@ -192,7 +192,10 @@ class AuthEntryController extends _$AuthEntryController {
         location: 'auth_entry_controller.dart:submit',
         message: 'phone account branch',
         hypothesisId: 'H3',
-        data: {'account': account.toString(), 'otpPath': account != PhoneAccountStatus.registeredWithPassword},
+        data: {
+          'account': account.toString(),
+          'otpPath': account != PhoneAccountStatus.registeredWithPassword,
+        },
       );
       // #endregion
       if (account == PhoneAccountStatus.registeredWithPassword) {

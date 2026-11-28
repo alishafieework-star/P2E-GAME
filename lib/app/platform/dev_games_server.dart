@@ -136,6 +136,7 @@ Future<void> serveDevGamesPage(
         'saved-reels',
         'perks',
         'search-history',
+        'download-preferences',
       }.contains(segments.last)) {
     final account = _gamesAccount(request);
     if (account == null) {
@@ -388,6 +389,8 @@ Future<String> buildDevGamesCatalog(
   final composition = payload[language] as Map<String, dynamic>;
   final chartCategories =
       composition['chartCategories'] as Map<String, dynamic>? ?? const {};
+  final catalogGameMetadata =
+      payload['catalogGameMetadata'] as Map<String, dynamic>? ?? const {};
   final otherStudioCards =
       (composition['otherStudioCards'] as List? ?? const []).cast<Map>();
   final games = <Map<String, Object?>>[];
@@ -396,6 +399,7 @@ Future<String> buildDevGamesCatalog(
     final id = game['id'];
     final studio = game['studio'];
     if (id is! String || studio is! Map || studio['id'] is! String) continue;
+    final metadata = catalogGameMetadata[id] as Map? ?? const {};
     final studioId = studio['id'] as String;
     final instant = const {
       'backgammon',
@@ -443,13 +447,15 @@ Future<String> buildDevGamesCatalog(
     (entry['games'] as List<String>).add(id);
     games.add({
       'id': id,
-      'name': game['name'],
+      'name': metadata['name'] ?? game['name'],
       'creator': studio['name'],
       'cover': icon['url'],
       'icon': icon['url'],
       if (banner != null) 'banner': banner['url'],
       if (id == 'monopoly') 'banner': '$media/home/monopoly_banner.jpg',
-      if (!instant) 'installSizeBytes': game['installSizeBytes'],
+      if (!instant)
+        'installSizeBytes':
+            metadata['installSizeBytes'] ?? game['installSizeBytes'],
       if (game['androidRelease'] case final Map release
           when release['packageName'] is String &&
               release['versionCode'] is int)
@@ -461,7 +467,7 @@ Future<String> buildDevGamesCatalog(
         },
       if (chartCategories[id] case final String category)
         'chartCategory': category,
-      'rating': (game['rating'] as Map?)?['average'] ?? 0,
+      'rating': metadata['rating'] ?? (game['rating'] as Map?)?['average'] ?? 0,
       'rewardPoints': 0,
       'registeredMark': studio['registeredMark'] ?? false,
       'access': game['access'],
@@ -619,6 +625,7 @@ Future<bool> _validMutation(
   String group,
   String id,
 ) async {
+  if (group == 'download-preferences') return id == 'auto_update_wifi';
   if (group == 'search-history') {
     return id.isNotEmpty && id.length <= 120 && id.trim() == id;
   }

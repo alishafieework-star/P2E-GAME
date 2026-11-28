@@ -13,7 +13,7 @@ enum AppFilterChipSize { small, medium }
 
 enum AppFilterChipDismissPlacement { adjacent, inline }
 
-enum AppFilterChipPresentation { standard, gamesChart }
+enum AppFilterChipPresentation { standard, gamesChart, gamesRecent }
 
 /// Roles for [AppFilterChip] per brightness.
 abstract final class _FilterChipRoles {
@@ -119,6 +119,15 @@ class AppFilterChip extends StatelessWidget {
   }) : assert(
          onDismiss == null || (dismissLabel != null && dismissLabel.length > 0),
          'A dismissible chip needs a dismiss label',
+       ),
+       assert(
+         presentation != AppFilterChipPresentation.gamesRecent ||
+             (!selected &&
+                 size == AppFilterChipSize.medium &&
+                 leadingIcon == null &&
+                 count == null &&
+                 onDismiss == null),
+         'Games Recent Search 23115:70291 only has a medium unselected label without icon, count or dismiss.',
        );
 
   /// Identity contract v1.1 identifier.
@@ -164,6 +173,8 @@ class AppFilterChip extends StatelessWidget {
     final isInteractive = enabled && onSelected != null;
     final isSmall = size == AppFilterChipSize.small;
     final chart = presentation == AppFilterChipPresentation.gamesChart;
+    final recent = presentation == AppFilterChipPresentation.gamesRecent;
+    final sourcePill = chart || recent;
     final inlineDismiss =
         onDismiss != null &&
         dismissPlacement == AppFilterChipDismissPlacement.inline;
@@ -174,28 +185,34 @@ class AppFilterChip extends StatelessWidget {
     final Color foregroundColor;
     final BorderSide borderSide;
 
-    if (chart) {
+    if (recent) {
+      backgroundColor = const ThemedRole(
+        dark: 'Surface Container/High',
+        light: 'Surface Container/High',
+      ).resolve(context);
+      foregroundColor = _FilterChipRoles.unselectedForeground.resolve(context);
+      borderSide = BorderSide.none;
+    } else if (chart) {
       final inactiveFill = _FilterChipRoles.unselectedBackground.resolve(
         context,
       );
       backgroundColor = enabled && selected
-          ? const ThemedRole(
-              dark: 'On Surface/Emphasis',
-              light: 'Surface Container/Highest',
-            ).resolve(context)
+          ? GamesComponentPaints.chartSelected.resolve(context)
           : enabled && Theme.of(context).brightness == Brightness.dark
-          ? inactiveFill
+          ? const ThemedRole(
+              dark: 'Surface Container/High',
+              light: 'Surface Container/Base',
+            ).resolve(context)
           : inactiveFill.withValues(alpha: 0);
       foregroundColor = enabled && selected
-          ? const ThemedRole(
-              dark: 'Alpha/Black',
-              light: 'On Surface/Emphasis',
-            ).resolve(context)
+          ? GamesComponentPaints.chartSelectedLabel.resolve(context)
           : const ThemedRole(
               dark: 'On Surface/Base',
               light: 'On Surface/Base',
             ).resolve(context);
-      borderSide = enabled && selected
+      borderSide =
+          enabled &&
+              (selected || Theme.of(context).brightness == Brightness.dark)
           ? BorderSide.none
           : BorderSide(
               color: _FilterChipRoles.unselectedBorder.resolve(context),
@@ -223,7 +240,11 @@ class AppFilterChip extends StatelessWidget {
     }
 
     final TextStyle textStyle;
-    if (chart) {
+    if (recent) {
+      textStyle = GamesComponentText.recentChipLabel.copyWith(
+        color: foregroundColor,
+      );
+    } else if (chart) {
       textStyle =
           (selected
                   ? GamesComponentText.chartChipSelected
@@ -243,16 +264,22 @@ class AppFilterChip extends StatelessWidget {
               .copyWith(color: foregroundColor);
     }
 
-    final hPadding = chart
+    final hPadding = sourcePill
         ? GamesComponentMetrics.chartChipInset
         : (isSmall ? 10.0 : 14.0);
-    final vPadding = chart
+    final vPadding = chart && leadingIcon != null
+        ? GamesComponentMetrics.chartChipIconVertical
+        : sourcePill
         ? GamesComponentMetrics.chartChipVertical
         : (isSmall ? 4.0 : 7.0);
     final internalGap = isSmall ? 4.0 : 6.0;
-    final iconSize = isSmall ? 14.0 : 16.0;
+    final iconSize = chart
+        ? GamesComponentMetrics.chartChipIcon
+        : isSmall
+        ? 14.0
+        : 16.0;
 
-    Widget chipContent = Row(
+    final chipContent = Row(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
@@ -266,12 +293,19 @@ class AppFilterChip extends StatelessWidget {
           SizedBox(width: internalGap),
         ],
         Flexible(
-          child: Text(
-            label,
-            style: textStyle,
-            textAlign: TextAlign.start,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
+          child: Padding(
+            padding: EdgeInsetsDirectional.symmetric(
+              horizontal: sourcePill
+                  ? GamesComponentMetrics.recentChipLabelInset
+                  : 0,
+            ),
+            child: Text(
+              label,
+              style: textStyle,
+              textAlign: TextAlign.start,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+            ),
           ),
         ),
         if (count != null) ...[
@@ -294,7 +328,9 @@ class AppFilterChip extends StatelessWidget {
     final decoration = BoxDecoration(
       color: backgroundColor,
       borderRadius: BorderRadiusDirectional.all(
-        Radius.circular(chart ? GamesComponentMetrics.chartChipRadius : 100),
+        Radius.circular(
+          sourcePill ? GamesComponentMetrics.chartChipRadius : 100,
+        ),
       ),
       border: borderSide != BorderSide.none
           ? Border.fromBorderSide(borderSide)
@@ -303,9 +339,11 @@ class AppFilterChip extends StatelessWidget {
     final visualPill = DecoratedBox(
       decoration: decoration,
       child: Padding(
-        padding: EdgeInsetsDirectional.symmetric(
-          horizontal: hPadding,
-          vertical: vPadding,
+        padding: EdgeInsetsDirectional.fromSTEB(
+          hPadding,
+          vPadding,
+          sourcePill ? GamesComponentMetrics.chartChipEndInset : hPadding,
+          vPadding,
         ),
         child: chipContent,
       ),
@@ -397,8 +435,10 @@ class AppFilterChip extends StatelessWidget {
           );
     const inlineInset =
         (target - GamesComponentMetrics.searchRecentChipHeight) / 2;
-    final source = chart
-        ? (selected ? '19341:23901' : '19341:23903')
+    final source = recent
+        ? '23115:70291'
+        : chart
+        ? (selected ? '23115:71639' : '23115:71640')
         : inlineDismiss
         ? '19191:22241'
         : (selected ? '1:4364' : '1:4366');
@@ -410,7 +450,7 @@ class AppFilterChip extends StatelessWidget {
       ),
       componentId: 'chip.filter-chip',
       structureRef: 'chip.filter-chip',
-      fileKey: inlineDismiss || chart
+      fileKey: inlineDismiss || sourcePill
           ? 'fIJ70UuEUkL93YMFsNeket'
           : '7BurKbCwclcabEGJ7cLcKz',
       variantId: source,
@@ -425,7 +465,7 @@ class AppFilterChip extends StatelessWidget {
         'hasCount': (count != null).toString(),
         if (onDismiss != null) 'hasDismiss': 'true',
         if (inlineDismiss) 'dismissPlacement': dismissPlacement.name,
-        if (chart) 'presentation': presentation.name,
+        if (sourcePill) 'presentation': presentation.name,
       },
       declared: {'label': label, 'count': count},
       resolved: {'source': source, 'selected': selected},

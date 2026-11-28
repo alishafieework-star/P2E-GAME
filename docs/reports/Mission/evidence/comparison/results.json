@@ -1,0 +1,27 @@
+[
+  {
+    "node": "23115-58748",
+    "capture": "hub-402",
+    "fractionDifferent": 0.3821624144722611
+  },
+  {
+    "node": "23115-59027",
+    "capture": "surveys-402",
+    "fractionDifferent": 0.4060532577387661
+  },
+  {
+    "node": "23115-60260",
+    "capture": "platform-402",
+    "fractionDifferent": 0.4056491000375696
+  },
+  {
+    "node": "23115-59444",
+    "capture": "games-filter-402",
+    "fractionDifferent": 0.6991074376401745
+  },
+  {
+    "node": "23115-60146",
+    "capture": "shared-history-filter-402",
+    "fractionDifferent": 0.5900446281179913
+  }
+]

@@ -26,8 +26,9 @@ final gamePlayProgressProvider = FutureProvider.autoDispose
       ref.watch(gamesAccountEpochProvider);
       final repository = ref.watch(gamePlayProgressRepositoryProvider);
       if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn ||
-          repository == null)
+          repository == null) {
         return null;
+      }
       return repository.load(gameId: query.gameId, language: query.language);
     }, retry: retryTransient);
 

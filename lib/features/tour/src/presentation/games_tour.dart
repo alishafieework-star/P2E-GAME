@@ -3,20 +3,26 @@ import 'dart:math' as math;
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
+import 'package:mygame_p2e/shared/tour/tour_layout_scope.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'games_tour_steps.dart';
-import 'home_tour.dart' show TourSpotlight;
+import 'widgets/games_tour_spotlight.dart';
+import 'widgets/games_tour_message.dart';
+
+export 'widgets/games_tour_spotlight.dart' show GamesTourSpotlight;
 
 final gamesTourAccountProvider = FutureProvider<String?>((ref) async {
-  if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn)
+  if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
     return null;
+  }
   return (await ref.watch(profileProvider.future)).username;
 });
 
@@ -36,17 +42,80 @@ class GamesTour extends ConsumerStatefulWidget {
   ConsumerState<GamesTour> createState() => _GamesTourState();
 }
 
-class _GamesTourState extends ConsumerState<GamesTour> {
+class _GamesTourState extends ConsumerState<GamesTour>
+    with TickerProviderStateMixin {
   final _content = GlobalKey();
   final _overlay = GlobalKey();
+  final _hole = ValueNotifier<Rect?>(null);
+  late final AnimationController _movement;
+  late final AnimationController _message;
   String? _account;
   int _revision = 0;
+  int _operation = 0;
   int _step = -1;
-  Rect? _hole;
+  Rect? _messageHole;
   bool _moving = false;
   bool _checked = false;
   bool _ready = false;
   bool _shown = false;
+  bool _waitingForLayout = false;
+  bool _resumePending = false;
+  ScrollPosition? _activeScroll;
+  GamesTourFocusShape _focusFrom = GamesTourFocusShape.section;
+  GamesTourFocusShape _focusTo = GamesTourFocusShape.section;
+
+  @override
+  void initState() {
+    super.initState();
+    _movement = AnimationController(
+      vsync: this,
+      duration: GamesTourMotion.move,
+    );
+    _message = AnimationController(
+      vsync: this,
+      duration: GamesTourMotion.messageIn,
+      reverseDuration: GamesTourMotion.messageOut,
+    );
+  }
+
+  @override
+  void didUpdateWidget(covariant GamesTour oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.page != widget.page) {
+      _cancel();
+      _revision++;
+      _step = -1;
+      _hole.value = null;
+      _messageHole = null;
+      _message.value = 0;
+      _checked = _ready = _shown = _waitingForLayout = _resumePending = false;
+    }
+    if (oldWidget.contentReady != widget.contentReady) {
+      _waitingForLayout = false;
+    }
+  }
+
+  @override
+  void dispose() {
+    _cancel();
+    _movement.dispose();
+    _message.dispose();
+    _hole.dispose();
+    super.dispose();
+  }
+
+  void _cancel() {
+    _operation++;
+    _movement.stop();
+    _message.stop();
+    final scrolling = _activeScroll;
+    _activeScroll = null;
+    if (scrolling is ScrollPositionWithSingleContext &&
+        scrolling.context.notificationContext?.mounted == true) {
+      scrolling.goIdle();
+    }
+    _moving = false;
+  }
 
   String _preference(String account) =>
       'pref.gamesTour.${sha256.convert(utf8.encode(account))}.${widget.page.name}';
@@ -71,9 +140,11 @@ class _GamesTourState extends ConsumerState<GamesTour> {
 
   Future<void> _finish() async {
     final account = _account;
+    _cancel();
     setState(() {
       _step = -1;
-      _hole = null;
+      _hole.value = null;
+      _messageHole = null;
       _ready = false;
     });
     if (account == null) return;
@@ -83,7 +154,7 @@ class _GamesTourState extends ConsumerState<GamesTour> {
         true,
       );
     } on Exception {
-      // The tour stays dismissed in this route even if preferences are unavailable.
+      // Dismissal remains effective in this route when storage is unavailable.
     }
   }
 
@@ -108,105 +179,185 @@ class _GamesTourState extends ConsumerState<GamesTour> {
     return match;
   }
 
-  ScrollableState? _verticalScroll() {
-    ScrollableState? match;
-    void walk(Element node) {
-      if (match != null) return;
-      if (node is StatefulElement && node.state is ScrollableState) {
-        final state = node.state as ScrollableState;
-        if (axisDirectionToAxis(state.axisDirection) == Axis.vertical &&
-            state.position.hasContentDimensions) {
-          match = state;
-          return;
-        }
-      }
-      node.visitChildren(walk);
-    }
-
-    _content.currentContext?.visitChildElements(walk);
-    return match;
+  RenderBox? get _root {
+    final root = _overlay.currentContext?.findRenderObject();
+    return root is RenderBox && root.attached && root.hasSize ? root : null;
   }
 
-  Future<void> _advance() async {
+  Rect? _measure(Element target) {
+    final box = target.mounted ? target.findRenderObject() : null;
+    final root = _root;
+    if (box is! RenderBox || !box.attached || !box.hasSize || root == null) {
+      return null;
+    }
+    return root.globalToLocal(box.localToGlobal(Offset.zero)) & box.size;
+  }
+
+  Rect _safeHole(Rect raw) {
+    final bounds = (Offset.zero & _root!.size).deflate(
+      HtmlJourneyTokens.trHoleEdge,
+    );
+    return raw
+        .inflate(GamesComponentMetrics.tourFocusPadding)
+        .intersect(bounds);
+  }
+
+  Future<void> _advance({bool restoreCurrent = false}) async {
     if (_moving || !_onPage || !_ready || !widget.contentReady) return;
+    final operation = ++_operation;
     final revision = _revision;
+    bool valid() =>
+        mounted &&
+        operation == _operation &&
+        revision == _revision &&
+        _onPage &&
+        widget.contentReady;
     final stops = gamesTourStops(widget.page, AppLocalizations.of(context));
     final reduced = MediaQuery.disableAnimationsOf(context);
-    _moving = true;
-    bool valid() =>
-        mounted && revision == _revision && _onPage && widget.contentReady;
+    setState(() => _moving = true);
+    void Function()? tick;
     try {
-      for (var index = _step + 1; index < stops.length && valid(); index++) {
-        final id = stops[index].$1;
-        var target = _target(id);
-        final position = _verticalScroll()?.position;
-        if (target == null && position != null && _canSearchScroll) {
-          final previous = position.pixels;
-          position.jumpTo(position.minScrollExtent);
-          await WidgetsBinding.instance.endOfFrame;
-          while (valid() && position.hasContentDimensions) {
-            target = _target(id);
-            if (target != null || position.pixels >= position.maxScrollExtent)
-              break;
-            final next = math.min(
-              position.maxScrollExtent,
-              position.pixels + position.viewportDimension / 2,
-            );
-            if (next <= position.pixels) break;
-            position.jumpTo(next);
-            await WidgetsBinding.instance.endOfFrame;
-          }
-          if (!valid()) return;
-          if (target == null) {
-            position.jumpTo(
-              previous
-                  .clamp(position.minScrollExtent, position.maxScrollExtent)
-                  .toDouble(),
-            );
-            await WidgetsBinding.instance.endOfFrame;
-          }
-        }
-        if (target == null || !target.mounted || !valid()) continue;
-        await Scrollable.ensureVisible(
+      // TourLayoutScope lays out finite sections before this frame. Targets can
+      // be found offscreen without exploratory jumpTo calls or moving shelves.
+      await WidgetsBinding.instance.endOfFrame;
+      if (!valid()) return;
+      for (
+        var index = restoreCurrent ? _step : _step + 1;
+        index < stops.length && valid();
+        index++
+      ) {
+        final target = _target(stops[index].$1);
+        if (target == null) continue;
+        final raw = _measure(target);
+        if (raw == null || raw.isEmpty) continue;
+        final position = Scrollable.maybeOf(
           target,
-          alignment: 0.15,
-          duration: reduced ? Duration.zero : HtmlJourneyTokens.tourIntro,
-          alignmentPolicy: ScrollPositionAlignmentPolicy.explicit,
-        );
+          axis: Axis.vertical,
+        )?.position;
+        final startOffset = position?.pixels ?? 0;
+        final viewportHeight =
+            position?.viewportDimension ?? _root!.size.height;
+        final readableTop = viewportHeight * GamesTourMotion.targetAlignment;
+        final readableBottom = _root!.size.height - HtmlJourneyTokens.trMargin;
+        final needsScroll =
+            position != null &&
+            (raw.top < readableTop || raw.bottom > readableBottom);
+        final destination = needsScroll && position != null
+            ? (startOffset + raw.top - readableTop)
+                  .clamp(position.minScrollExtent, position.maxScrollExtent)
+                  .toDouble()
+            : startOffset;
+        final startHole = _hole.value;
+        final shape = widget.page == GamesTourPage.games && index == 4
+            ? GamesTourFocusShape.compactCard
+            : GamesTourFocusShape.section;
+        setState(() {
+          _focusFrom = startHole == null ? shape : _focusTo;
+          _focusTo = shape;
+        });
+        if (_step < 0) {
+          setState(() {
+            _step = index;
+            _messageHole = _safeHole(raw);
+            _hole.value = _messageHole;
+            _shown = true;
+          });
+        }
+        if (!reduced) {
+          // Fade the outgoing message in parallel, not before the movement.
+          _message.reverse();
+          _activeScroll = position;
+          void stopMovement() {
+            final scrolling = _activeScroll;
+            if (operation == _operation &&
+                scrolling is ScrollPositionWithSingleContext &&
+                scrolling.context.notificationContext?.mounted == true) {
+              scrolling.goIdle();
+            }
+            _movement.stop(canceled: true);
+          }
+
+          tick = () {
+            if (!valid() || !target.mounted || _root == null) {
+              stopMovement();
+              return;
+            }
+            final live = _measure(target);
+            if (live == null) {
+              stopMovement();
+              return;
+            }
+            // Project the live anchor to the final scroll position. Sticky
+            // layout/image changes are incorporated without rebuilding content.
+            final projected = live.shift(
+              Offset(0, (position?.pixels ?? startOffset) - destination),
+            );
+            final endHole = _safeHole(projected);
+            final progress = GamesTourMotion.curve.transform(_movement.value);
+            _hole.value = startHole == null
+                ? endHole
+                : Rect.lerp(startHole, endHole, progress);
+          };
+          _movement.addListener(tick);
+          // Both native scroll and spotlight share the same start, duration and
+          // curve. Native scroll activity avoids jump/start/end per frame.
+          final scroll = position != null && destination != startOffset
+              ? position.animateTo(
+                  destination,
+                  duration: GamesTourMotion.move,
+                  curve: GamesTourMotion.curve,
+                )
+              : Future<void>.value();
+          await Future.wait<void>([
+            _movement.forward(from: 0).orCancel,
+            scroll,
+          ]);
+          _movement.removeListener(tick);
+          tick = null;
+          _activeScroll = null;
+        } else if (position != null && destination != startOffset) {
+          position.jumpTo(destination);
+          await WidgetsBinding.instance.endOfFrame;
+        }
         if (!valid()) return;
-        final current = _target(id);
-        if (current == null || !current.mounted) continue;
-        final box = current.findRenderObject();
-        final root = _overlay.currentContext?.findRenderObject();
-        if (box is! RenderBox ||
-            !box.attached ||
-            !box.hasSize ||
-            root is! RenderBox ||
-            !root.hasSize)
-          continue;
-        final raw =
-            root.globalToLocal(box.localToGlobal(Offset.zero)) & box.size;
-        final bounds = Offset.zero & root.size;
-        final hole = raw.inflate(HtmlJourneyTokens.trPadCard).intersect(bounds);
+        final live = _measure(target);
+        if (live == null) continue;
+        final hole = _safeHole(live);
         if (hole.isEmpty) continue;
         setState(() {
           _step = index;
-          _hole = hole;
+          _hole.value = hole;
+          _messageHole = hole;
           _shown = true;
         });
+        if (reduced) {
+          _movement.value = 1;
+          _message.value = 1;
+        } else {
+          await _message.forward(from: 0).orCancel;
+        }
         return;
       }
-      if (valid() && _shown) await _finish();
+      if (valid()) {
+        if (_shown) {
+          await _finish();
+        } else {
+          // Campaign/readiness can precede its first scroll layout. Do not
+          // consume the account's first-visit tour or spin a frame loop.
+          _waitingForLayout = true;
+        }
+      }
+    } on TickerCanceled {
+      // Route/account/Skip invalidates the operation; never commit its result.
+      if (valid() && _step >= 0) _resumePending = true;
     } finally {
-      if (mounted && revision == _revision) _moving = false;
+      if (tick != null && mounted) _movement.removeListener(tick);
+      if (operation == _operation) _activeScroll = null;
+      if (mounted && operation == _operation) {
+        setState(() => _moving = false);
+      }
     }
   }
-
-  bool get _canSearchScroll =>
-      widget.page == GamesTourPage.games ||
-      widget.page == GamesTourPage.studio ||
-      widget.page == GamesTourPage.downloads ||
-      widget.page == GamesTourPage.campaign;
 
   @override
   Widget build(BuildContext context) {
@@ -222,65 +373,95 @@ class _GamesTourState extends ConsumerState<GamesTour> {
         : null;
     final account = username == null || username.isEmpty ? null : username;
     if (account != _account) {
+      _cancel();
       _account = account;
       _revision++;
       _step = -1;
-      _hole = null;
-      _checked = _ready = _moving = _shown = false;
+      _hole.value = null;
+      _messageHole = null;
+      _message.value = 0;
+      _checked = _ready = _shown = _waitingForLayout = _resumePending = false;
     }
     final router = GoRouter.maybeOf(context);
-    final page = Stack(
-      key: _overlay,
-      fit: StackFit.expand,
-      children: [
-        KeyedSubtree(key: _content, child: widget.child),
-        if (_step >= 0 && _hole != null && _onPage && widget.contentReady)
-          UiIdentityScope(
-            routeName: 'tour.${widget.page.name}',
-            child: _TourOverlay(
-              page: widget.page,
-              step: _step,
-              hole: _hole!,
-              onSkip: _finish,
-              onNext: _advance,
-            ),
-          ),
-      ],
-    );
     void schedule() {
-      if (account == null || !_onPage) return;
+      if (!mounted || account == null || !_onPage) return;
       if (!_checked) {
         _checked = true;
         _check(account, _revision);
-      } else if (_ready &&
-          widget.contentReady &&
-          _step < 0 &&
-          !_moving &&
-          !_shown) {
-        _advance();
+      } else if (_ready && widget.contentReady && !_moving) {
+        if (_resumePending) {
+          _resumePending = false;
+          _advance(restoreCurrent: true);
+        } else if (_step < 0 && !_shown && !_waitingForLayout) {
+          _advance();
+        } else if (_step >= 0) {
+          final stops = gamesTourStops(
+            widget.page,
+            AppLocalizations.of(context),
+          );
+          final target = _target(stops[_step].$1);
+          final raw = target == null ? null : _measure(target);
+          if (raw != null) {
+            _hole.value = _safeHole(raw);
+            if (_messageHole != _hole.value) {
+              setState(() => _messageHole = _hole.value);
+            }
+            if (_message.value < 1) _message.value = 1;
+          }
+        }
       }
     }
 
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) schedule();
-    });
+    Widget surface() {
+      final onPage = _onPage;
+      if ((!onPage || !widget.contentReady) && _moving) {
+        _cancel();
+        _resumePending = _step >= 0;
+        _message.value = 0;
+      }
+      WidgetsBinding.instance.addPostFrameCallback((_) => schedule());
+      return TourLayoutScope(
+        active: _ready && widget.contentReady && onPage,
+        child: Stack(
+          key: _overlay,
+          fit: StackFit.expand,
+          children: [
+            KeyedSubtree(key: _content, child: widget.child),
+            if (_step >= 0 &&
+                _messageHole != null &&
+                onPage &&
+                widget.contentReady)
+              UiIdentityScope(
+                routeName: 'tour.${widget.page.name}',
+                child: _TourOverlay(
+                  page: widget.page,
+                  step: _step,
+                  hole: _hole,
+                  messageHole: _messageHole!,
+                  opacity: _message,
+                  movement: _movement,
+                  focusFrom: _focusFrom,
+                  focusTo: _focusTo,
+                  onSkip: _finish,
+                  onNext: _moving ? null : _advance,
+                ),
+              ),
+          ],
+        ),
+      );
+    }
+
     return NotificationListener<ScrollMetricsNotification>(
       onNotification: (_) {
-        WidgetsBinding.instance.addPostFrameCallback((_) {
-          if (mounted) schedule();
-        });
+        _waitingForLayout = false;
+        WidgetsBinding.instance.addPostFrameCallback((_) => schedule());
         return false;
       },
       child: router == null
-          ? page
+          ? surface()
           : ListenableBuilder(
               listenable: router.routeInformationProvider,
-              builder: (_, _) {
-                WidgetsBinding.instance.addPostFrameCallback((_) {
-                  if (mounted) schedule();
-                });
-                return page;
-              },
+              builder: (_, _) => surface(),
             ),
     );
   }
@@ -291,124 +472,86 @@ class _TourOverlay extends StatelessWidget {
     required this.page,
     required this.step,
     required this.hole,
+    required this.messageHole,
+    required this.opacity,
+    required this.movement,
+    required this.focusFrom,
+    required this.focusTo,
     required this.onSkip,
     required this.onNext,
   });
 
   final GamesTourPage page;
   final int step;
-  final Rect hole;
-  final VoidCallback onSkip, onNext;
+  final ValueListenable<Rect?> hole;
+  final Rect messageHole;
+  final Animation<double> opacity;
+  final Animation<double> movement;
+  final GamesTourFocusShape focusFrom, focusTo;
+  final VoidCallback onSkip;
+  final VoidCallback? onNext;
 
   @override
   Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
     final stops = gamesTourStops(page, strings);
     final (_, title, body) = stops[step];
-    final last = step == stops.length - 1;
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    return Stack(
-      fit: StackFit.expand,
-      children: [
-        const ModalBarrier(dismissible: false),
-        IgnorePointer(
-          child: TourSpotlight(
-            hole: hole,
-            pulse: 0,
-            flat: false,
-            radius: HtmlJourneyTokens.trRadius,
-          ),
-        ),
-        CustomSingleChildLayout(
-          delegate: _TourPlacement(
-            hole,
-            wide: page == GamesTourPage.games || page == GamesTourPage.studio,
-          ),
-          child: Material(
-            color: roles.surfaceContainerBase,
-            borderRadius: BorderRadiusDirectional.circular(
-              HtmlJourneyTokens.trTipRadius,
-            ),
-            child: SingleChildScrollView(
-              primary: false,
-              padding: const EdgeInsetsDirectional.all(
-                HtmlJourneyTokens.trTipPad,
-              ),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Semantics(
-                    header: true,
-                    liveRegion: true,
-                    child: Text(title, style: GameDetailsText.titleSmall),
-                  ),
-                  const SizedBox(height: HtmlJourneyTokens.trBodyGap),
-                  Text(
-                    body,
-                    style: GameDetailsText.body.copyWith(
-                      color: roles.onSurfaceBase,
-                    ),
-                  ),
-                  const SizedBox(height: HtmlJourneyTokens.trFootGap),
-                  OverflowBar(
-                    alignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      ExcludeSemantics(
-                        child: Wrap(
-                          spacing: HtmlJourneyTokens.trBtnGap,
-                          runSpacing: HtmlJourneyTokens.trBtnGap,
-                          children: [
-                            for (var i = 0; i < stops.length; i++)
-                              SizedBox(
-                                width: i == step
-                                    ? MissionMetrics.cardRadius
-                                    : MissionMetrics.choicePadding,
-                                height: MissionMetrics.rewardPadding,
-                                child: DecoratedBox(
-                                  decoration: BoxDecoration(
-                                    borderRadius:
-                                        BorderRadiusDirectional.circular(
-                                          MissionMetrics.rewardPadding,
-                                        ),
-                                    color: i <= step
-                                        ? HtmlJourneyTokens.splashGradientMid
-                                        : roles.surfaceContainerHighest,
-                                  ),
-                                ),
-                              ),
-                          ],
-                        ),
-                      ),
-                      Wrap(
-                        spacing: HtmlJourneyTokens.trBtnGap,
-                        children: [
-                          AppButton(
-                            elementId: 'tour.games.skip',
-                            label: strings.onboardingSkip,
-                            size: AppButtonSize.small,
-                            type: AppButtonType.tonal,
-                            onPressed: onSkip,
-                          ),
-                          AppButton(
-                            elementId: 'tour.games.next',
-                            label: last
-                                ? strings.tourGotIt
-                                : strings.onboardingNext,
-                            size: AppButtonSize.small,
-                            tone: AppButtonTone.accent,
-                            onPressed: onNext,
-                          ),
-                        ],
-                      ),
-                    ],
-                  ),
-                ],
+    return Semantics(
+      onDismiss: onSkip,
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          const ModalBarrier(dismissible: false),
+          IgnorePointer(
+            child: RepaintBoundary(
+              child: AnimatedBuilder(
+                animation: Listenable.merge([hole, movement]),
+                builder: (_, _) => GamesTourSpotlight(
+                  hole: hole.value,
+                  shape: focusTo,
+                  fromShape: focusFrom,
+                  progress: GamesTourMotion.curve.transform(movement.value),
+                ),
               ),
             ),
           ),
-        ),
-      ],
+          CustomSingleChildLayout(
+            delegate: _TourPlacement(
+              messageHole,
+              wide: page == GamesTourPage.games || page == GamesTourPage.studio,
+            ),
+            child: AnimatedBuilder(
+              animation: opacity,
+              child: GamesTourMessage(
+                title: title,
+                body: body,
+                step: step,
+                count: stops.length,
+                progressSize: page == GamesTourPage.games
+                    ? GamesTourProgressSize.compact
+                    : GamesTourProgressSize.regular,
+                skipLabel: strings.onboardingSkip,
+                nextLabel: step == stops.length - 1
+                    ? strings.tourGotIt
+                    : strings.onboardingNext,
+                onSkip: onSkip,
+                onNext: onNext,
+              ),
+              builder: (_, message) => IgnorePointer(
+                ignoring: opacity.value == 0,
+                child: ExcludeSemantics(
+                  excluding: opacity.value == 0,
+                  child: FadeTransition(
+                    key: const ValueKey('tour.games.message-fade'),
+                    opacity: opacity,
+                    child: message,
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -432,7 +575,7 @@ class _TourPlacement extends SingleChildLayoutDelegate {
   @override
   Offset getPositionForChild(Size size, Size childSize) {
     const margin = HtmlJourneyTokens.trMargin;
-    const gap = HtmlJourneyTokens.tourTooltipGap;
+    const gap = GamesComponentMetrics.tourFocusTipGap;
     final below = hole.bottom + gap;
     final above = hole.top - gap - childSize.height;
     final maxY = math.max(margin, size.height - childSize.height - margin);

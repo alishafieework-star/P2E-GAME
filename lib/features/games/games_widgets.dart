@@ -9,6 +9,7 @@ export 'src/presentation/widgets/ad_explanation_content.dart';
 export 'src/presentation/widgets/coming_soon_card.dart';
 export 'src/presentation/widgets/follower_perk.dart';
 export 'src/presentation/widgets/game_action_row.dart';
+export 'src/presentation/widgets/download_preference_row.dart';
 export 'src/presentation/widgets/games_page_intro.dart';
 export 'src/presentation/widgets/reel_action_rail.dart';
 export 'src/presentation/widgets/reel_chrome.dart' show ReelHeader;

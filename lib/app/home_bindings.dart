@@ -106,8 +106,9 @@ List<Override> _sampleHome(AppConfig config, JsonStore store) {
       (_) => const FakeProfileRepository(),
     ),
     gamesTourAccountProvider.overrideWith((ref) async {
-      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn)
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
         return null;
+      }
       ref.watch(gamesAccountEpochProvider);
       final account = HttpGamesAccount(
         ref.watch(jsonHttpTransportProvider),

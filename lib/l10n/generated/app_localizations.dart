@@ -6636,6 +6636,18 @@ abstract class AppLocalizations {
   /// **'{count} installed'**
   String accountFlowInstalledSummary(String count);
 
+  /// Downloads account preference label; background execution is outside the development mock scope.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto-update on Wi-Fi'**
+  String get gamesDownloadsAutoUpdateWifi;
+
+  /// Figma helper text below the Downloads Wi-Fi update preference.
+  ///
+  /// In en, this message translates to:
+  /// **'Updates download only on Wi-Fi, so they never use your mobile data.'**
+  String get gamesDownloadsAutoUpdateDescription;
+
   /// Profile account row summary.
   ///
   /// In en, this message translates to:

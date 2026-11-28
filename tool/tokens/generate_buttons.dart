@@ -78,6 +78,7 @@ String letterSpacing(Map<String, dynamic> metric, dynamic fontSize) =>
 
 Future<String> format(String source) async {
   final process = await Process.start(Platform.resolvedExecutable, [
+    '--suppress-analytics',
     'format',
     '--output=show',
     '--summary=none',

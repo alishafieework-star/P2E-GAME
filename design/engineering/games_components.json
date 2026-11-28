@@ -1,6 +1,46 @@
 {
   "fileKey": "fIJ70UuEUkL93YMFsNeket",
   "metrics": {
+    "tourTipPadding": {"node": "23115:80785", "value": 12},
+    "tourTipRadius": {"node": "23115:80785", "value": 16},
+    "tourBodyGap": {"node": "23115:80786", "value": 4},
+    "tourFooterGap": {"node": "23115:80785", "value": 14},
+    "tourFocusTipGap": {"node": "23115:80785", "value": 17.5},
+    "tourDotGap": {"node": "23115:80792", "value": 6},
+    "tourDotCompact": {"node": "23115:80793", "value": 10},
+    "tourDotRegular": {"node": "23115:85084", "value": 16},
+    "tourDotActive": {"node": "23115:80805", "value": 20},
+    "tourDotHeight": {"node": "23115:80792", "value": 4},
+    "tourActionHeight": {"node": "23115:80806", "value": 34},
+    "tourFocusPadding": {"node": "23115:85076", "value": 8.5},
+    "tourFocusOuterRadius": {"node": "23115:85076", "value": 28.5},
+    "tourFocusGreyRadius": {"node": "23115:85076", "value": 25.5},
+    "tourFocusGreyInset": {"node": "23115:85076", "value": 3},
+    "tourFocusGreyStroke": {"node": "23115:85076", "value": 1.5},
+    "tourFocusBlueStroke": {"node": "23115:85076", "value": 1},
+    "tourCardOuterRadius": {"node": "23115:78162", "value": 24.5},
+    "tourCardGreyRadius": {"node": "23115:78162", "value": 21.5},
+    "switchWidth": {"node": "23115:71541", "value": 48},
+    "switchHeight": {"node": "23115:71541", "value": 28},
+    "switchRadius": {"node": "23115:71541", "value": 14},
+    "switchInset": {"node": "23115:71541", "value": 2},
+    "switchKnob": {"node": "23115:71541", "value": 24},
+    "switchKnobRadius": {"node": "23115:71541", "value": 12},
+    "switchCheck": {"node": "23115:71541", "value": 14},
+    "switchTarget": {"node": "23115:71541", "value": 48},
+    "switchDisabledOpacity": {"node": "23115:71541", "value": 0.4},
+    "switchShadowOpacity": {"node": "23115:71541", "value": 0.24},
+    "switchShadowY": {"node": "23115:71541", "value": 1},
+    "switchShadowBlur": {"node": "23115:71541", "value": 3},
+    "downloadPreferenceVerticalInset": {"node": "23115:71541", "value": 9},
+    "downloadPreferencePadding": {"node": "23115:71541", "value": 12},
+    "downloadPreferenceGap": {"node": "23115:71541", "value": 16},
+    "downloadPreferenceIcon": {"node": "23115:71541", "value": 42},
+    "downloadPreferenceIconRadius": {"node": "23115:71541", "value": 10},
+    "downloadPreferenceDivider": {"node": "23115:71541", "value": 1.5},
+    "downloadPreferenceDescriptionGap": {"node": "23115:71540", "value": 8},
+    "downloadPreferenceTop": {"node": "23115:71540", "value": 8},
+    "downloadPreferenceBottom": {"node": "23115:71540", "value": 16},
     "reelTileWidth": {
       "node": "19346:23884",
       "value": 140
@@ -31,12 +71,19 @@
     "chartListVertical": {"node": "19346:23803", "value": 4},
     "chartRuleStart": {"node": "19346:23812", "value": 114},
     "chartRuleHeight": {"node": "19346:23812", "value": 1},
-    "chartChipRadius": {"node": "19341:23901", "value": 8},
-    "chartChipInset": {"node": "19341:23901", "value": 12},
-    "chartChipVertical": {"node": "19341:23901", "value": 6},
+    "chartChipRadius": {"node": "23115:71639", "value": 18},
+    "chartChipInset": {"node": "23115:71639", "value": 12},
+    "chartChipEndInset": {"node": "23115:71639", "value": 14},
+    "chartChipVertical": {"node": "23115:71639", "value": 9},
+    "chartChipIconVertical": {"node": "23115:71639", "value": 8},
+    "chartChipIcon": {"node": "23115:71639", "value": 20},
+    "recentChipLabelInset": {"node": "23115:70291", "value": 2},
     "searchBarHeight": {"node": "19191:21926", "value": 64},
     "searchBackTarget": {"node": "19269:24507", "value": 48},
     "searchBackGap": {"node": "19265:24546", "value": 8},
+    "searchRecentTopInset": {"node": "23115:70273", "value": 8},
+    "searchRecentChipsGap": {"node": "23115:70273", "value": 6},
+    "searchRecentBottomInset": {"node": "23115:70273", "value": 2},
     "studioPreviewIcon": {"node": "19295:23442", "value": 52},
     "categoryIconRadius": {"node": "19228:25264", "value": 10},
     "bookmarkGameIcon": {
@@ -140,6 +187,8 @@
       "node": "19191:22421",
       "value": 1.5
     },
+    "suggestionRankWidth": {"node": "23115:70273", "value": 12},
+    "suggestionGap": {"node": "23115:70273", "value": 12},
     "newsImage": {
       "node": "19397:24417",
       "value": 64
@@ -390,8 +439,12 @@
     }
   },
   "text": {
-    "chartChipSelected": {"node": "19341:23902", "size": 13, "lineHeight": 18, "weight": 600, "tracking": 0},
-    "chartChipUnselected": {"node": "19341:23904", "size": 13, "lineHeight": 18, "weight": 500, "tracking": 0},
+    "tourTitle": {"node": "23115:80788", "size": 18, "lineHeight": 24, "weight": 600, "tracking": -0.72},
+    "tourBody": {"node": "23115:80790", "size": 14, "lineHeight": 18, "weight": 500, "tracking": -0.56},
+    "recentChipLabel": {"node": "23115:70291", "size": 14, "lineHeight": 18, "weight": 500, "tracking": -0.56},
+    "downloadPreferenceTitle": {"node": "23115:71541", "size": 16, "lineHeight": 20, "weight": 600, "tracking": -0.64},
+    "chartChipSelected": {"node": "23115:71639", "size": 14, "lineHeight": 18, "weight": 500, "tracking": -0.56},
+    "chartChipUnselected": {"node": "23115:71640", "size": 14, "lineHeight": 18, "weight": 500, "tracking": -0.56},
     "reelHeaderTitle": {
       "node": "19347:23858", "size": 16, "lineHeight": 20, "weight": 600, "tracking": 0
     },
@@ -582,6 +635,11 @@
     }
   },
   "paint": {
+    "chartSelectedLabel": {"node": "23115:71639", "hex": "DFF2FE", "fallbackRole": "On Surface/Emphasis", "lightRole": "On Surface/Emphasis"},
+    "switchOn": {"node": "23115:71541", "hex": "00a6f4", "fallbackRole": "Action/Accent", "lightRole": "Action/Accent"},
+    "chartSelected": {
+      "node": "23115:71639", "hex": "024a71", "fallbackRole": "Action/Accent", "lightRole": "Surface Container/Highest"
+    },
     "searchCategoryCyan": {
       "node": "19228:25272", "hex": "c0f0ff", "fallbackRole": "Countainer/Teal", "lightRole": "Countainer/Teal"
     },

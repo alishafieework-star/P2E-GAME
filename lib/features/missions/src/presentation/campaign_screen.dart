@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tour/tour_layout_scope.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/widgets/mission_reward_feedback.dart';
@@ -77,8 +78,9 @@ class _CampaignScreenState extends ConsumerState<CampaignScreen> {
         );
       }
       await _load();
-      if (mounted && widget.id == id && epoch == repository.accountEpoch)
+      if (mounted && widget.id == id && epoch == repository.accountEpoch) {
         setState(() => _busy = false);
+      }
       return;
     }
     setState(() => _busy = false);
@@ -124,6 +126,7 @@ class _CampaignScreenState extends ConsumerState<CampaignScreen> {
               Failure() => MissionLoadFailure(onRetry: _load),
               Success(:final value) => Expanded(
                 child: ListView(
+                  scrollCacheExtent: TourLayoutScope.cacheExtentOf(context),
                   key: PageStorageKey('missions.campaign.${value.id}'),
                   padding: const EdgeInsetsDirectional.fromSTEB(
                     MissionMetrics.pageInset,

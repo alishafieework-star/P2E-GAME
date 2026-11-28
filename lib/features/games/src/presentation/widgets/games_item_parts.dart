@@ -33,26 +33,27 @@ class ChartRankMark extends StatelessWidget {
           : picture;
     }
 
-    return SizedBox(
-      height: HtmlJourneyTokens.obRankLeafH,
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        textDirection: TextDirection.ltr,
-        children: [
-          leaf(mirror: false),
-          ConstrainedBox(
-            constraints: const BoxConstraints(
-              minWidth: HtmlJourneyTokens.obRankMinWidth,
-            ),
-            child: Text(
-              rank,
-              textAlign: TextAlign.center,
-              style: GameDetailsText.labelSmall.copyWith(color: color),
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      // PHYSICAL: the laurel wraps the number in the same order in RTL.
+      textDirection: TextDirection.ltr,
+      children: [
+        leaf(mirror: false),
+        Padding(
+          padding: const EdgeInsetsDirectional.only(
+            bottom: GamesComponentMetrics.introGap,
+          ),
+          child: Text(
+            rank,
+            textAlign: TextAlign.center,
+            style: GamesComponentText.rowTitle.copyWith(
+              color: color,
+              fontWeight: FontWeight.w500,
             ),
           ),
-          leaf(mirror: true),
-        ],
-      ),
+        ),
+        leaf(mirror: true),
+      ],
     );
   }
 }
@@ -63,6 +64,7 @@ class GamesItemText extends StatelessWidget {
     super.key,
     required this.title,
     this.detail,
+    this.detailContent,
     this.mark,
     this.markText,
     this.titleStyle,
@@ -71,6 +73,7 @@ class GamesItemText extends StatelessWidget {
 
   final String title;
   final String? detail;
+  final Widget? detailContent;
   final AppIcon? mark;
   final String? markText;
   final TextStyle? titleStyle, detailStyle;
@@ -104,7 +107,9 @@ class GamesItemText extends StatelessWidget {
           ],
         ],
       ),
-      if (detail case final String text)
+      if (detailContent != null)
+        detailContent!
+      else if (detail case final String text)
         Text(
           text,
           style: (detailStyle ?? GamesComponentText.rowBody).copyWith(
@@ -113,6 +118,43 @@ class GamesItemText extends StatelessWidget {
         ),
     ],
   );
+}
+
+class GamesRatingMetadata extends StatelessWidget {
+  const GamesRatingMetadata({
+    super.key,
+    required this.category,
+    required this.rating,
+    this.accessLabel,
+  });
+
+  final String category, rating;
+  final String? accessLabel;
+
+  @override
+  Widget build(BuildContext context) {
+    final color = GameDetailsRoles.body.resolve(context);
+    return Text.rich(
+      TextSpan(
+        children: [
+          TextSpan(text: '$category · $rating '),
+          WidgetSpan(
+            alignment: PlaceholderAlignment.middle,
+            child: AssetAppIcon(
+              AppIconId.star,
+              style: AppIconStyle.fill,
+              size: GameDetailsTokens.star,
+              color: color,
+              decorative: true,
+            ),
+          ),
+          if (accessLabel case final String access)
+            TextSpan(text: ' · $access'),
+        ],
+      ),
+      style: GamesComponentText.rowBody.copyWith(color: color),
+    );
+  }
 }
 
 class GamesItemImage extends StatelessWidget {
