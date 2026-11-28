@@ -1,21 +1,172 @@
 {
+  "gameAboutPageTitle": "دربارهٔ این بازی",
+  "gameAboutYes": "دارد",
+  "gameAboutNo": "ندارد",
+  "gameAboutFeatures": "ویژگی‌ها",
+  "gameAboutRelease": "تازه‌ها",
+  "gameAboutInformation": "اطلاعات",
+  "gameAboutDeveloper": "سازنده",
+  "gameAboutSize": "حجم",
+  "gameAboutPurchases": "خرید درون‌برنامه‌ای",
+  "gamesTour1Step1Title": "نشان‌شده‌ها",
+  "gamesTour1Step1Body": "بازی‌های نشان‌شده‌تان را باز کنید و مستقیم به بازی بروید.",
+  "gamesTour1Step2Title": "دانلودها",
+  "gamesTour1Step2Body": "صف دانلودها، به‌روزرسانی‌ها و بازی‌های نصب‌شده را ببینید.",
+  "gamesTour1Step3Title": "جست‌وجو",
+  "gamesTour1Step3Body": "بازی‌ها را با نام، استودیو یا دسته پیدا کنید.",
+  "gamesTour1Step4Title": "بازی هفته",
+  "gamesTour1Step4Body": "بازی منتخب هفته را همین‌جا باز کنید.",
+  "gamesTour1Step5Title": "بازی فوری",
+  "gamesTour1Step5Body": "این بازی‌ها بدون دانلود باز می‌شوند.",
+  "gamesTour1Step6Title": "بازی‌های تبلیغاتی",
+  "gamesTour1Step6Body": "در «چرا این تبلیغ؟» دلیل نمایش این بازی‌ها را ببینید.",
+  "gamesTour1Step7Title": "پیشنهاد برای شما",
+  "gamesTour1Step7Body": "پیشنهادها بر اساس بازی‌های شما هستند. نشان، امتیاز هر بازی را می‌گوید.",
+  "gamesTour1Step8Title": "بازی‌های نصبی",
+  "gamesTour1Step8Body": "این بازی‌ها را یک‌بار دانلود می‌کنید و معمولاً امتیاز بیشتری دارند.",
+  "gamesTour1Step9Title": "بازی‌های رقابتی",
+  "gamesTour1Step9Body": "با هر برد می‌توانید در جدول همان بازی بالاتر بروید.",
+  "gamesTour1Step10Title": "ریلز بازی",
+  "gamesTour1Step10Body": "برای دیدن ویدیوهای کوتاه بازیکنان و استودیوها روی آن‌ها بزنید.",
+  "gamesTour1Step11Title": "استودیوهای ویژه",
+  "gamesTour1Step11Body": "استودیو را دنبال کنید تا از بازی‌ها و رویدادهای جدیدش باخبر شوید.",
+  "gamesTour1Step12Title": "جدول برترین‌ها",
+  "gamesTour1Step12Body": "بین بازی‌های محبوب، پرطرفدار و تازه جابه‌جا شوید.",
+  "gamesTour1Step13Title": "همهٔ استودیوها",
+  "gamesTour1Step13Body": "در صفحهٔ استودیو بازی‌ها، اخبار و رویدادهایش را ببینید.",
+  "gamesTour2Step1Title": "فضای ذخیره‌سازی",
+  "gamesTour2Step1Body": "فضای خالی برای دانلود بازی‌ها روی این گوشی را ببینید.",
+  "gamesTour2Step2Title": "در حال دانلود",
+  "gamesTour2Step2Body": "دانلود جاری و صف دانلودها را ببینید.",
+  "gamesTour2Step3Title": "به‌روزرسانی‌ها",
+  "gamesTour2Step3Body": "بازی‌هایی را ببینید که نسخهٔ جدید دارند.",
+  "gamesTour2Step4Title": "نصب‌شده",
+  "gamesTour2Step4Body": "بازی‌های نصب‌شده را از اینجا باز کنید.",
+  "gamesTour2Step5Title": "به‌روزرسانی خودکار",
+  "gamesTour2Step5Body": "بازی‌ها را با وای‌فای به‌روز نگه دارید.",
+  "gamesTour3Step1Title": "دربارهٔ این بازی",
+  "gamesTour3Step1Body": "دربارهٔ بازی، زمان به‌روزرسانی و دستگاه‌های سازگار بخوانید.",
+  "gamesTour3Step2Title": "ویژگی‌ها",
+  "gamesTour3Step2Body": "کارهایی که در بازی می‌توانید انجام دهید.",
+  "gamesTour3Step3Title": "تازه‌ها",
+  "gamesTour3Step3Body": "تغییرات آخرین نسخه را بخوانید.",
+  "gamesTour3Step4Title": "اطلاعات",
+  "gamesTour3Step4Body": "سازنده، حجم، پلتفرم‌ها و خرید درون‌برنامه‌ای را ببینید.",
+  "gamesTour4Step1Title": "امتیاز",
+  "gamesTour4Step1Body": "میانگین و توزیع امتیازها را ببینید.",
+  "gamesTour4Step2Title": "خلاصه",
+  "gamesTour4Step2Body": "خلاصهٔ نظرهای بازیکنان به کمک هوش مصنوعی.",
+  "gamesTour4Step3Title": "امتیاز بدهید",
+  "gamesTour4Step3Body": "روی ستاره‌ها بزنید و نقدتان را بنویسید.",
+  "gamesTour4Step4Title": "مرتب‌سازی",
+  "gamesTour4Step4Body": "نقدها ابتدا بر اساس ارتباط نمایش داده می‌شوند.",
+  "gamesTour4Step5Title": "فیلتر ستاره‌ها",
+  "gamesTour4Step5Body": "فقط نقدهای دارای یک امتیاز مشخص را ببینید.",
+  "gamesTour4Step6Title": "نقدها",
+  "gamesTour4Step6Body": "نوشته‌های بازیکنان را بخوانید.",
+  "gamesTour5Step1Title": "استودیو",
+  "gamesTour5Step1Body": "بازی‌ها و امتیاز استودیو را ببینید و برای دریافت خبرها دنبالش کنید.",
+  "gamesTour5Step2Title": "رویدادهای زنده",
+  "gamesTour5Step2Body": "رویدادهای جاری بازی‌های این استودیو.",
+  "gamesTour5Step3Title": "پاداش دنبال‌کننده",
+  "gamesTour5Step3Body": "با دنبال کردن استودیو این پاداش باز می‌شود.",
+  "gamesTour5Step4Title": "بازی‌ها",
+  "gamesTour5Step4Body": "بازی‌های استودیو را باز یا نصب کنید.",
+  "gamesTour5Step5Title": "خبرها",
+  "gamesTour5Step5Body": "خبرها و رویدادهای استودیو.",
+  "gamesTour5Step6Title": "به‌زودی",
+  "gamesTour5Step6Body": "پیش‌ثبت‌نام کنید تا هنگام انتشار امتیاز بگیرید.",
+  "gamesTour5Step7Title": "محبوب‌ترین‌ها",
+  "gamesTour5Step7Body": "پربازی‌ترین عنوان‌های این استودیو.",
+  "gamesTour5Step8Title": "استودیوهای دیگر",
+  "gamesTour5Step8Body": "استودیوهای دیگری که ممکن است دوست داشته باشید.",
+  "gamesTour6Step1Title": "کمپین",
+  "gamesTour6Step1Body": "دربارهٔ کمپین و مجموع پاداشش بخوانید.",
+  "gamesTour6Step2Title": "جزئیات",
+  "gamesTour6Step2Body": "زمان باقی‌مانده، تعداد شرکت‌کننده‌ها و بازی را ببینید.",
+  "gamesTour6Step3Title": "مراحل",
+  "gamesTour6Step3Body": "پاداش هر مرحله و پیشرفتتان را هنگام بازی ببینید.",
+  "gamesTour6Step4Title": "پیوستن",
+  "gamesTour6Step4Body": "با پیوستن به کمپین، ثبت پیشرفت شروع می‌شود.",
+  "gamesTour7Step1Title": "سطح بازی",
+  "gamesTour7Step1Body": "سطح فعلی و زمان باقی‌مانده تا سطح بعدی را ببینید.",
+  "gamesTour7Step2Title": "فعال یا تاریخچه",
+  "gamesTour7Step2Body": "مأموریت‌های فعال یا تمام‌شده را ببینید.",
+  "gamesTour7Step3Title": "مأموریت",
+  "gamesTour7Step3Body": "مراحل و امتیاز مأموریت را ببینید و از همان‌جا ادامه دهید.",
+  "gameWriteReview": "نوشتن نقد",
+  "gameReviewRate": "به {game} امتیاز بدهید",
+  "gameReviewRateThisGame": "به این بازی امتیاز بدهید",
+  "gameReviewPrompt": "نقد شما عمومی است و با نام کاربری‌تان نمایش داده می‌شود.",
+  "gameReviewTextHint": "چه چیزی را دوست داشتید یا نداشتید؟",
+  "gameReviewTextOptional": "(اختیاری)",
+  "gameReviewCount": "{count} / {limit}",
+  "gameReviewText": "نقد شما",
+  "gameReviewSubmit": "ارسال نقد",
+  "gameReviewSubmitting": "در حال ارسال نقد",
+  "gameReviewFailure": "نقد ارسال نشد. دوباره امتحان کنید.",
+  "gameReviewMostRelevant": "مرتبط‌ترین",
+  "gameReviewNoMatches": "نقدی با این امتیاز پیدا نشد.",
+  "gameReviewTooLong": "حداکثر {limit} نویسه وارد کنید.",
+  "gameProgressHeading": "پیشرفت شما در این بازی",
+  "gameProgressOffline": "اینترنت قطع است. برای دیدن پیشرفت بازی دوباره وصل شوید.",
+  "gameProgressLoading": "در حال بارگذاری پیشرفت بازی…",
+  "gamePlayLevel": "سطح بازی",
+  "gameProgressAchievements": "دستاوردها",
+  "gameProgressMinutesPlayed": "دقیقه بازی‌شده",
+  "gameProgressMinutes": "{minutes} دقیقه",
+  "gameProgressHours": "{hours} ساعت",
+  "gameProgressCurrent": "{minutes} دقیقه · اکنون",
+  "gameProgressNextLevel": "{minutes} دقیقه تا {level}",
+  "gameProgressCardNext": "{minutes} دقیقه · سطح بعدی {level}",
+  "gameProgressEarned": "{percent}٪ به‌دست‌آمده",
+  "gameLeaderboard": "جدول رتبه‌بندی",
+  "gameLeaderboardLoading": "در حال بارگذاری جدول رتبه‌بندی…",
+  "gameLeaderboardUnavailableOffline": "برای دیدن جدول رتبه‌بندی به اینترنت وصل شوید.",
+  "gameLeaderboardPosition": "جایگاه شما",
+  "gameLeaderboardRank": "رتبه",
+  "gameLeaderboardPoints": "امتیاز",
+  "gameLeaderboardNextRank": "تا رتبهٔ بعدی",
+  "gameLeaderboardSearchPlayers": "جست‌وجوی بازیکنان",
+  "gamesViewAll": "مشاهده همه",
+  "gamesEmptyBookmarksFilter": "در این دسته بازی ذخیره‌شده‌ای نیست.",
+  "gamesEmptyCatalog": "فعلاً بازی‌ای برای نمایش وجود ندارد.",
+  "gamesSearchRecents": "جست‌وجوهای اخیر",
+  "gamesSearchHint": "جست‌وجوی بازی یا استودیو",
+  "gamesSearchClear": "پاک کردن",
+  "gamesSearchTop": "جست‌وجوهای برتر",
+  "gamesSearchStudios": "استودیوها",
+  "gamesSearchResultCount": "{displayCount} نتیجه",
+  "gamesSearchCategories": "دسته‌ها",
+  "gamesFilterAll": "همه",
+  "gamesFilterInstant": "فوری",
+  "gamesFilterInstall": "نصبی",
+  "gamesNoSearchResults": "نتیجه‌ای پیدا نشد",
+  "gamesFollow": "دنبال کردن",
+  "gamesFollowing": "دنبال می‌کنید",
+  "gamesNotify": "اعلان‌ها",
+  "gamesReelLike": "پسندیدن",
+  "gamesReelComment": "نظر",
+  "gamesReelSave": "ذخیرهٔ ریل",
+  "gamesReelShare": "اشتراک‌گذاری",
+  "gamesBookmarksDescription": "بازی‌هایی که برای بعد ذخیره کردید",
   "@@locale": "fa",
   "appTitle": "مای‌گیم P2E",
   "startupPlaceholder": "جای‌نگهدار موقت راه‌اندازی",
   "entryPlaceholder": "جای‌نگهدار موقت ورود — صفحه‌های ورود و ثبت‌نام هنوز ساخته نشده‌اند.",
   "readyPlaceholder": "جای‌نگهدار موقت آماده — صفحه‌های محصول هنوز ساخته نشده‌اند.",
-  "authTitle": "بازی کنید. امتیاز بگیرید. برنده شوید.",
-  "authSubtitle": "ایمیل یا شماره موبایل خود را وارد کنید و بازی را شروع کنید.",
+  "authTitle": "بازی کن. امتیاز بگیر. برنده شو.",
+  "authSubtitle": "ایمیل یا شمارهٔ موبایلت رو وارد کن و بازی رو شروع کن.",
   "authPoints": "امتیاز",
   "authWelcome": "هدیه خوش‌آمدگویی",
   "authIdentifier": "ایمیل یا شماره موبایل",
-  "authHint": "ایمیل یا شماره موبایل را وارد کنید",
-  "authRemember": "مرا برای دفعه بعد به خاطر بسپار.",
+  "authHint": "ایمیل یا شمارهٔ موبایلت رو وارد کن",
+  "authRemember": "من رو برای دفعهٔ بعد به خاطر بسپار",
   "authContinue": "ادامه",
   "authContinuePhone": "ادامه با شماره موبایل",
   "authContinueEmail": "ادامه با ایمیل",
-  "authPhoneHelper": "یک کد یک‌بارمصرف برایتان پیامک می‌کنیم",
-  "authEmailHelper": "اگر قبلاً ثبت‌نام کرده‌اید، در مرحله بعد رمز عبور را وارد می‌کنید.",
+  "authPhoneHelper": "یه کد یک‌بارمصرف برات پیامک می‌کنیم.",
+  "authEmailHelper": "اگه قبلاً ثبت‌نام کردی، مرحلهٔ بعد رمز عبورت رو وارد کن.",
   "authDivider": "یا ادامه با",
   "authPlayStation": "Playstation",
   "authXbox": "Xbox",
@@ -26,13 +177,13 @@
   "authPrivacy": "سیاست حریم خصوصی",
   "authLegalEnd": " را می‌پذیرید.",
   "authLoading": "در حال ورود",
-  "authOffline": "اتصال اینترنت برقرار نیست. دوباره تلاش کنید.",
-  "authServer": "سرویس در دسترس نیست. دوباره تلاش کنید.",
+  "authOffline": "اینترنت وصل نیست. دوباره امتحان کن.",
+  "authServer": "سرویس در دسترس نیست. دوباره امتحان کن.",
   "authNotConfigured": "ارتباط با سرور هنوز پیکربندی نشده است.",
   "authSocialUnavailable": "ورود با این سرویس هنوز در دسترس نیست.",
   "authBlocked": "این شماره موبایل قابل استفاده نیست.",
-  "authRateLimited": "تعداد تلاش‌ها بیش از حد مجاز است. بعداً دوباره تلاش کنید.",
-  "authUnknown": "خطایی رخ داده است. دوباره تلاش کنید.",
+  "authRateLimited": "تعداد تلاش‌ها از حد مجاز گذشته. بعداً دوباره امتحان کن.",
+  "authUnknown": "خطایی پیش اومد. دوباره امتحان کن.",
   "authUrlMissing": "این پیوند هنوز پیکربندی نشده است.",
   "authUrlFailed": "باز کردن پیوند ممکن نشد.",
   "authOtpPlaceholder": "کد یک‌بارمصرف — صفحه در مرحله بعد",
@@ -40,40 +191,40 @@
   "authCreatePasswordPlaceholder": "ساخت رمز عبور — صفحه در مرحله بعد",
   "authForgotPlaceholder": "بازیابی رمز عبور — صفحه در مرحله بعد",
   "authBack": "بازگشت",
-  "authOtpTitle": "صندوق پیام را بررسی کنید",
+  "authOtpTitle": "پیام‌هات رو بررسی کن",
   "authOtpSubtitleLead": "کد ارسال‌شده به ",
-  "authOtpSubtitleEnd": " را وارد کنید.",
+  "authOtpSubtitleEnd": " رو وارد کن.",
   "authOtpLabel": "کد یک‌بارمصرف",
-  "authOtpResendPrompt": "کد را نگرفتید؟",
+  "authOtpResendPrompt": "کد رو نگرفتی؟",
   "authOtpResend": "ارسال دوباره",
   "authOtpWrongPhone": "شماره اشتباه است؟",
   "authOtpChange": "تغییر شماره",
   "authOtpVerify": "تأیید شماره موبایل",
-  "authOtpInvalid": "این کد درست نیست. دوباره تلاش کنید.",
+  "authOtpInvalid": "کد درست نیست. دوباره امتحان کن.",
   "authOtpPrefix": "این حرف با این کد یکی نیست.",
   "authOtpHelp": "راهنما",
   "authOtpLoading": "در حال بررسی",
-  "authPasswordTitle": "رمز عبور را وارد کنید",
-  "authPasswordSubtitle": "برای برگشت به بازی، رمز عبور را وارد کنید.",
+  "authPasswordTitle": "رمز عبورت رو وارد کن",
+  "authPasswordSubtitle": "برای برگشتن به بازی، رمز عبورت رو وارد کن.",
   "authPasswordLoggingIn": "ورود به‌عنوان",
   "authPasswordChange": "تغییر",
   "authPasswordLabel": "رمز عبور",
-  "authPasswordHint": "رمز عبور را وارد کنید",
+  "authPasswordHint": "رمز عبورت رو وارد کن",
   "authPasswordShow": "نمایش رمز عبور",
   "authPasswordHide": "پنهان کردن رمز عبور",
-  "authPasswordRemember": "مرا به خاطر بسپار",
-  "authPasswordForgot": "رمز عبور را فراموش کرده‌اید؟",
+  "authPasswordRemember": "من رو به خاطر بسپار",
+  "authPasswordForgot": "رمز عبورت یادت رفته؟",
   "authPasswordLogin": "ورود",
-  "authPasswordInvalid": "این رمز عبور درست نیست. دوباره تلاش کنید.",
+  "authPasswordInvalid": "رمز عبور درست نیست. دوباره امتحان کن.",
   "authResetWrongEmail": "ایمیل اشتباه است؟",
   "authResetAction": "بازنشانی رمز عبور",
   "authResetLoading": "در حال بازنشانی",
-  "authCreateTitle": "رمز تازه بسازید",
-  "authCreateSubtitle": "رمزی بگذارید که اینجا استفاده نکرده باشید.",
+  "authCreateTitle": "یه رمز جدید بساز",
+  "authCreateSubtitle": "رمزی انتخاب کن که قبلاً اینجا استفاده نکردی.",
   "authCreatePasswordLabel": "رمز تازه",
-  "authCreatePasswordHint": "رمز تازه را وارد کنید",
+  "authCreatePasswordHint": "رمز جدیدت رو وارد کن",
   "authCreateConfirmLabel": "تکرار رمز",
-  "authCreateConfirmHint": "رمز را دوباره وارد کنید",
+  "authCreateConfirmHint": "رمزت رو دوباره وارد کن",
   "authCreateSubmit": "ساخت رمز",
   "authPasswordStrength": "قدرت رمز",
   "authPasswordWeak": "ضعیف",
@@ -89,7 +240,7 @@
   "homeSectionMultiplayer": "بازی‌های چندنفره",
   "homeSectionCompetition": "بازی‌های رقابتی",
   "homeSectionQuests": "مأموریت و کوئست",
-  "homeViewMore": "مشاهده بیشتر",
+  "homeViewMore": "بیشتر ببین",
   "homeViewAllMissions": "همه مأموریت‌ها",
   "homePlayNow": "بازی کن",
   "homeFreeToPlay": "رایگان",
@@ -100,7 +251,7 @@
   "homePageLabel": "صفحه {page} از {count}",
   "homeQuestContinue": "ادامه",
   "homeQuestStart": "شروع کوئست",
-  "homeQuestCompleted": "{done} از {total} تکمیل شده",
+  "homeQuestCompleted": "{done} از {total} انجام شده",
   "homeQuestNotStarted": "هنوز شروع نشده!",
   "homeQuestProgress": "{done} از {total} مرحله تکمیل شده",
   "homeCountdownDay": "روز",
@@ -108,7 +259,7 @@
   "homeCountdownMinute": "دقیقه",
   "homeCountdownSecond": "ثانیه",
   "homeCountdownLabel": "زمان باقی‌مانده: {days} روز، {hours} ساعت، {minutes} دقیقه، {seconds} ثانیه",
-  "homeSectionError": "این بخش بارگذاری نشد.",
+  "homeSectionError": "این بخش باز نشد.",
   "homeRetry": "تلاش دوباره",
   "homeValueUnknown": "—",
   "homeProfile": "نمایه",
@@ -119,18 +270,217 @@
   "navHome": "خانه",
   "navMission": "مأموریت",
   "navGames": "بازی‌ها",
-  "navLeaderboard": "رتبه‌بندی",
+  "navLeaderboard": "اجتماعی",
   "navShop": "فروشگاه",
+  "shopTitle": "فروشگاه",
+  "shopViewAll": "مشاهده همه",
+  "shopCoinPacks": "بسته‌های سکه",
+  "shopMciPackages": "بسته‌های همراه اول",
+  "shopPhysicalPrizes": "جوایز فیزیکی",
+  "shopPackValue": "ارزش بسته",
+  "shopPackPrice": "قیمت بسته",
+  "shopBonus": "+ {count} پاداش",
+  "shopBonusLabel": "پاداش",
+  "shopCoinCount": "{count} سکه",
+  "shopToken": "+{count} T",
+  "shopGigabytes": "{count} گیگابایت",
+  "shopDataTitle": "{amount} {kind}",
+  "shopInternet": "اینترنت",
+  "shopSms": "پیامک",
+  "shopDuration": "{days} روز اعتبار",
+  "shopBuyPack": "خرید بسته",
+  "shopInternetPackages": "بسته‌های اینترنت",
+  "shopUnlimited": "نامحدود",
+  "shopRedeemPack": "دریافت بسته",
+  "shopProgressPercent": "{count} ٪",
+  "shopReceiptDuration": "مدت",
+  "shopReceiptDays": "{days} روز",
+  "shopReceiptPackAdded": "{pack} به ({line}) اضافه شد.",
+  "shopReceiptPackLine": "+۹۸ ۹۱۲ ۸۲۷۹۵۰۳",
+  "shopViewPack": "مشاهده بسته",
+  "shopOr": "یا",
+  "shopCashUnit": "ریال",
+  "shopPromoDiscountKicker": "۲۰٪ تخفیف",
+  "shopPromoDiscountTitle": "اولین خرید سکه",
+  "shopPromoDiscountBody": "کد WELCOME20",
+  "shopPromoDiscountAction": "خرید با تخفیف",
+  "shopPromoPrizeKicker": "به دست بیاور. مال تو باشد.",
+  "shopPromoPrizeTitle": "جوایز واقعی",
+  "shopPromoPrizeBody": "برای بازیکن‌های واقعی",
+  "shopPromoPrizeAction": "مشاهده جوایز",
+  "shopPrizeIphone": "iPhone 18 Pro",
+  "shopPrizeIphoneDetail": "۲۵۶ گیگابایت",
+  "shopPrizePs5": "PS5 Pro",
+  "shopPrizePs5Detail": "۱ ترابایت",
+  "shopLoading": "فروشگاه در حال بارگذاری است",
+  "shopEmpty": "فروشگاه خالی است",
+  "shopError": "فروشگاه بارگذاری نشد.",
+  "shopOffline": "آفلاین هستید. دوباره تلاش کنید.",
+  "shopRetry": "تلاش دوباره",
+  "shopCoinPacksBody": "هر بسته در یک جا. هر کدام امتیاز جایزه دارد.",
+  "shopPayNoteTitle": "پرداخت با کارت بانکی یا قبض همراه.",
+  "shopPayNoteBody": "سکه‌ها فوراً به حساب شما می‌نشینند.",
+  "shopHistory": "تاریخچه",
+  "shopFilter": "فیلتر",
+  "shopAllTransactions": "همه تراکنش‌ها",
+  "shopAllTime": "همه زمان‌ها",
+  "shopFilterTitle": "فیلتر تاریخچه تراکنش",
+  "shopFilterCategories": "دسته‌ها",
+  "shopFilterPrizes": "جوایز فیزیکی",
+  "shopFilterPaymentWith": "پرداخت با",
+  "shopFilterAll": "همه",
+  "shopFilterCash": "نقد",
+  "shopFilterIrr": "(ریال)",
+  "shopFilterCoins": "سکه",
+  "shopFilterPoints": "امتیاز",
+  "shopFilterAllMethods": "همه روش‌ها",
+  "shopFilterDate": "تاریخ پرداخت",
+  "shopFilterToday": "امروز",
+  "shopFilterYesterday": "دیروز",
+  "shopFilterLastWeek": "هفته گذشته",
+  "shopFilterLastMonth": "ماه گذشته",
+  "shopFilterLastYear": "سال گذشته",
+  "shopFilterClear": "پاک کردن فیلتر",
+  "shopFilterAllPackages": "همه بسته‌ها",
+  "shopFilterInternet": "بسته‌های اینترنت",
+  "shopFilterMessages": "بسته‌های پیام",
+  "shopFilterCalls": "بسته‌های تماس",
+  "shopFilterCombo": "بسته‌های ترکیبی",
+  "shopReceiptBuy": "خرید",
+  "shopReceiptProcessing": "در حال پردازش سفارش",
+  "shopReceiptPrinting": "در حال چاپ رسید",
+  "shopReceiptComplete": "سفارش تکمیل شد",
+  "shopReceiptOrderFailed": "سفارش ناموفق بود",
+  "shopReceiptConfirmed": "پرداخت تأیید شد",
+  "shopReceiptFailed": "پرداخت ناموفق بود",
+  "shopReceiptFailedBody": "ممکن است مشکلی پیش آمده باشد.",
+  "shopReceiptCoinsAdded": "+{count} سکه به حساب شما اضافه شد",
+  "shopReceiptBonusPoints": "+{count} امتیاز جایزه",
+  "shopReceiptPackReady": "بسته شما آماده استفاده است.",
+  "shopReceiptSave": "ذخیره رسید",
+  "shopReceiptClose": "بستن",
+  "shopReceiptTitle": "عنوان",
+  "shopReceiptSubtotal": "جمع جزء",
+  "shopReceiptTax": "مالیات ۱۰٪",
+  "shopReceiptTotal": "مجموع پرداخت",
+  "shopReceiptOrder": "سفارش",
+  "shopReceiptMethod": "روش پرداخت",
+  "shopReceiptDate": "تاریخ",
+  "shopReceiptStatus": "وضعیت",
+  "shopReceiptPackPrice": "قیمت بسته",
+  "shopReceiptCoin": "سکه",
+  "shopReceiptInternet": "اینترنت",
+  "shopReceiptCalls": "تماس",
+  "shopReceiptBank": "کارت بانکی",
+  "shopReceiptCard": "۶۰۳۷ •••• ۵۰۴۶",
+  "shopReceiptOrderId": "MG-۶۳۵۳۰۶",
+  "shopReceiptToken": "ت",
+  "shopReceiptBrand": "مای‌گیم",
+  "shopReceiptBonus": "+{count} جایزه",
+  "shopRecent": "تراکنش‌های اخیر",
+  "shopDismiss": "حذف {label}",
+  "shopHistoryCoins": "خرید {count} سکه",
+  "shopHistoryInternet": "خرید {amount} اینترنت",
+  "shopHistoryCalls": "خرید {count} تماس",
+  "shopWhen5gb": "۱۶ دسامبر ۰۸:۴۹",
+  "shopWhen2800": "۱۴ دسامبر ۲۲:۰۵",
+  "shopWhen1300": "۱۴ دسامبر ۱۵:۲۰",
+  "shopWhen220": "۱۰ نوامبر ۱۲:۳۲",
+  "shopWhenCalls": "۴ نوامبر ۱۴:۲۶",
+  "shopWhen100": "۲۸ اکتبر ۱۸:۲۶",
+  "shopWhen1gb": "۲۴ اکتبر ۲۲:۴۸",
+  "shopWhen1gbFailed": "۲۴ اکتبر ۲۲:۳۶",
+  "shopWhen1300Oct": "۵ اکتبر ۰۴:۱۱",
+  "shopSuccess": "موفق",
+  "shopFailed": "ناموفق",
+  "shopBuyCoin": "خرید {count} سکه",
+  "shopLeaderboardTokens": "توکن لیدربورد",
+  "shopTokenCount": "+{count} توکن",
+  "shopTotalPrice": "قیمت نهایی",
+  "shopDiscountCode": "کد تخفیف",
+  "shopDiscountHint": "متن نمونه فیلد",
+  "shopApply": "اعمال",
+  "shopPaymentMethod": "روش پرداخت",
+  "shopPayPoints": "امتیازهای مای‌گیم",
+  "shopPayWallet": "کیف پول مای‌گیم",
+  "shopPayBank": "کارت بانکی",
+  "shopPayBill": "قبض همراه",
+  "shopPopular": "پرطرفدار",
+  "shopMci": "همراه اول",
+  "shopBalance": "موجودی: {amount}",
+  "shopBankDetail": "هر کارت شتاب · درگاه شاپرک",
+  "shopBillDetail": "صورتحساب برای {number}.",
+  "shopBillNumber": "۰۹۱۲ ۸۲۷ ۹۵۰۳",
+  "shopBillTitle": "پیام‌هایتان را بررسی کنید",
+  "shopBillLead": "کد ارسال‌شده به ",
+  "shopBillPhone": "+۹۸ ۹۱۲ ۸۲۷ ۹۵۰۳",
+  "shopBillStop": ".",
+  "shopBillContinue": "ادامه با قبض همراه من",
+  "shopReceiptCheckoutDate": "۱۳ نوامبر ۲۰۲۶ • ۱۴:۲۶",
+  "shopLimitLeft": "باقی‌مانده این ماه",
+  "shopLimitAmount": "{spent} / {total} {unit}",
+  "shopContinueWallet": "ادامه با کیف پول بازی",
+  "shopCancel": "انصراف",
+  "shopMciLine": "به خط همراه اول متصل ({line}) ارسال می‌شود.",
+  "shopMciLineValue": "+۹۸ ۹۱۲ *** ۹۵۰۳",
+  "shopMciLineLead": "به خط همراه اول متصل ",
+  "shopMciLinePhone": "({line})",
+  "shopMciLineEnd": " ارسال می‌شود.",
+  "shopCategoryCalls": "تماس",
+  "shopCategoryMessage": "پیام",
+  "shopCategoryCombo": "ترکیبی",
+  "shopCategoryPacks": "بسته‌ها",
+  "shopRewardsDaysUnit": "روز مانده",
+  "shopYourPoints": "امتیازهای شما",
+  "shopEarnMore": "امتیاز بیشتر",
+  "shopCallsPacks": "بسته‌های تماس",
+  "shopMessagePacks": "بسته‌های پیام",
+  "shopInternetPacks": "بسته‌های اینترنت",
+  "shopComboPacks": "بسته‌های ترکیبی",
+  "shopReadyToBuy": "بسته‌های آماده خرید",
+  "shopRewardsTitle": "گذر پاداش",
+  "shopRewardsBody": "هر امتیازی که در بازی می‌گیری تو را در گذر جلو می‌برد. امتیازها خرج نمی‌شوند.",
+  "shopRewardsSeason": "فصل ۳",
+  "shopRewardsDays": "{days} روز مانده",
+  "shopRewardsNext": "تا پاداش بعد",
+  "shopRewardsUnlock": "پاداش ویژه را با مای‌گیم پلاس باز کن",
+  "shopPointsLine": "{points} {unit}",
   "navBadge": "{label}، {count} مورد جدید",
   "shellComingSoon": "{name} — صفحه در مرحله بعد",
   "shellGameDetails": "جزئیات بازی",
   "shellQuestDetails": "جزئیات کوئست",
   "shellBack": "بازگشت",
   "gameDownload": "دانلود و نصب",
+  "gameInstallDownloading": "در حال دانلود",
+  "gameInstallQueued": "در صف دانلود",
+  "gameInstallPaused": "دانلود متوقف شده",
+  "gamePauseDownload": "توقف دانلود",
+  "gameResumeDownload": "ادامهٔ دانلود",
+  "gameCancelDownload": "لغو دانلود",
+  "gameInstallInstalling": "در حال نصب",
+  "gameInstallOpen": "اجرا",
+  "gameInstallUpdate": "به‌روزرسانی",
+  "gameInstallCancelled": "نصب لغو شد",
+  "gameInstallPermission": "از اعلان اجازه نصب را بدهید و دوباره تلاش کنید",
+  "gameInstallPermissionTitle": "اجازه نصب بازی‌ها",
+  "gameInstallPermissionBody": "یک بار لمس کنید تا مای‌گیم بتواند بازی‌ها را نصب و به‌روزرسانی کند.",
+  "gameInstallNetwork": "دانلود ناموفق بود",
+  "gameInstallRejected": "این بسته نصب نمی‌شود",
   "gameBookmark": "نشان کردن",
   "gameBookmarked": "نشان شده",
   "gameReviews": "نظرها",
   "gameDownloads": "دانلودها",
+  "gamesDownloadsLoading": "در حال بررسی بازی‌های نصب‌شده…",
+  "gamesDownloadsUpdates": "به‌روزرسانی‌ها",
+  "gamesDownloadsStorage": "فضای ذخیره‌سازی",
+  "gamesDownloadsStorageUsed": "{used} از {total} استفاده شده",
+  "gamesDownloadsStorageFree": "{available} فضای خالی در حافظهٔ دانلود بازی‌ها.",
+  "gamesDownloadsUpdateAll": "به‌روزرسانی همه",
+  "gamesDownloadCounts": "{downloading} در حال دانلود · {updates} به‌روزرسانی · {installed} نصب‌شده",
+  "gamesDownloadGroupCount": "{title} · {count}",
+  "gamesDownloadUpdateReady": "به‌روزرسانی آماده است",
+  "gamesDownloadUpdateSize": "به‌روزرسانی آماده است · {amount} {unit}",
+  "gamesDownloadUpToDate": "به‌روز",
   "gameAboutLead": "درباره",
   "gameReadMore": "ادامه مطلب",
   "gameReadLess": "کمتر",
@@ -152,6 +502,12 @@
   "gameStudioTitle": "استودیو",
   "gameOffline": "اطلاعات ذخیره‌شده نشان داده می‌شود.",
   "gameLoadError": "این بازی بارگذاری نشد.",
+  "gameStageRetry": "تلاش دوباره",
+  "gameStageExit": "خروج از بازی",
+  "gameStagePause": "توقف موقت بازی",
+  "gameStageResume": "ادامهٔ بازی",
+  "gameStageHideControls": "پنهان کردن کنترل‌های بازی",
+  "gameStageShowControls": "نمایش کنترل‌های بازی",
   "gameNotFound": "این بازی در دسترس نیست.",
   "gameLoading": "در حال بارگذاری بازی",
   "onboardingSkip": "رد کردن",
@@ -192,18 +548,18 @@
   "onboardingQuestStepWin": "بدون اشتباه ببر",
   "onboardingYou": "تو",
   "authUsernameTitle": "یک نام کاربری انتخاب کن",
-  "authUsernameBody": "نامی که بقیه می‌بینند.",
-  "authUsernameLabel": "نام مستعار",
-  "authUsernameHint": "نام مستعار خود را اینجا بنویس",
-  "authUsernameRule": "۳ تا ۱۶ حرف یا عدد · بعداً می‌توانی تغییرش بدهی",
-  "authUsernameInvalid": "فقط حرف، عدد و _ (بدون فاصله).",
-  "authUsernameShort": "خیلی کوتاه است. ۳ تا ۱۶ نویسه بنویس.",
+  "authUsernameBody": "نامی که بقیه می‌بینن.",
+  "authUsernameLabel": "نام کاربری",
+  "authUsernameHint": "نام کاربری‌ات رو بنویس",
+  "authUsernameRule": "۵ تا ۲۰ حرف یا رقم لاتین، با شروع از یک حرف لاتین",
+  "authUsernameInvalid": "با یه حرف لاتین شروع کن و فقط از حروف و رقم‌های لاتین استفاده کن.",
+  "authUsernameShort": "کوتاهه. ۵ تا ۲۰ حرف یا رقم لاتین بنویس.",
   "authUsernameIdeas": "ایده می‌خواهی؟",
   "authUsernameChecking": "در حال بررسی",
   "authUsernameAvailable": "آزاد است",
   "authUsernameTaken": "آزاد نیست",
   "authAvatarTitle": "آواتار خود را انتخاب کن",
-  "authAvatarBody": "یکی را که به تو می‌آید بردار.",
+  "authAvatarBody": "یکی رو که بهت میاد انتخاب کن.",
   "authSmsTitle": "کد به‌صورت خودکار وارد شود؟",
   "authSmsBody": "اجازه بده P2E کد یک‌بارمصرفی را که برایت پیامک می‌کنیم بخواند تا لازم نباشد خودت تایپش کنی.",
   "authSmsItemCode": "فقط کد یک‌بارمصرف استفاده می‌شود",
@@ -214,12 +570,12 @@
   "authAvatarAll": "همه آواتارها",
   "authAvatarChoose": "یک آواتار انتخاب کن",
   "authAvatarTheme": "تغییر تم",
-  "authAvatarSheetBody": "یک شخصیت انتخاب کن، سپس تمش را در صفحه اصلی بگذار.",
+  "authAvatarSheetBody": "یه شخصیت انتخاب کن، بعد تمش رو توی صفحهٔ اصلی تنظیم کن.",
   "authAvatarDone": "تمام",
   "authAvatarMore": "آواتارهای بیشتر",
   "authAvatarInitial": "حرف اول",
   "authNotifyTitle": "هشدار مأموریت و جایزه می‌خواهی؟",
-  "authNotifyBody": "وقتی مأموریتی تمام شود، مأموریت روزانه جدید بیاید یا پرداخت تأیید شود خبر می‌دهیم.",
+  "authNotifyBody": "وقتی مأموریتی تموم بشه، مأموریت روزانهٔ تازه‌ای بیاد یا پرداختت تأیید بشه، بهت خبر می‌دیم.",
   "authNotifyAllow": "اجازه اعلان",
   "authNotifyLater": "الان نه",
   "authNotifyMission": "مأموریت تمام شد · امتیازت را بردار",
@@ -242,7 +598,7 @@
   "authHelpBody": "کد را نگرفتی یا قفل شدی؟ پشتیبانی هر روز از ۹ تا ۲۱ در گفتگوی داخل برنامه جواب می‌دهد.",
   "authHelpClose": "بستن",
   "authContinueAs": "ادامه به عنوان",
-  "authNotYou": "شما نیستید؟",
+  "authNotYou": "تو نیستی؟",
   "legalTerms": "شرایط و قوانین",
   "legalPrivacy": "سیاست حریم خصوصی",
   "legalUpdated": "آخرین به‌روزرسانی ۱۲ اکتبر ۲۰۲۶",
@@ -313,5 +669,1045 @@
   "tourNavTitle": "بقیه چیزها اینجاست",
   "tourNavBody": "مأموریت‌ها، همه بازی‌ها، دوستان و فروشگاه. نشان قرمز یعنی خبر تازه‌ای منتظر توست.",
   "tourGotIt": "فهمیدم",
-  "gameStatsLabel": "امتیاز {rating}، {reviews} نظر، {downloads} دانلود، {size}"
+  "tourProgress": "مرحلهٔ {step} از {count}",
+  "gameStatsLabel": "امتیاز {rating}، {reviews} نظر، {downloads} دانلود، {size}",
+  "shopReceiptExportError": "ذخیره رسید انجام نشد. دوباره تلاش کنید.",
+  "shopRequestFailed": "انجام درخواست ممکن نشد. دوباره تلاش کنید.",
+  "shopDiscountInvalid": "کد تخفیف نامعتبر است یا منقضی شده است.",
+  "shopDiscountApplied": "تخفیف اعمال شد.",
+  "shopPackBonusUnit": "پاداش",
+  "shopAdditionSign": "+",
+  "shopPromoCodeLabel": "با کد:",
+  "shopPromoCode": "WELCOME20",
+  "shopDurationUnit": "روز مدت",
+  "shopPrizesBody": "امتیاز جمع کن یا مستقیم خرید کن",
+  "shopVouchers": "کارت‌های هدیه و کدهای تخفیف",
+  "shopPrizeModel": "مدل",
+  "shopPrizeDelivery": "ارسال",
+  "shopPrizeRequirements": "نیازمندی‌ها",
+  "shopPrizeIdentity": "احراز هویت",
+  "shopPrizeBalance": "موجودی شما",
+  "shopPrizePrice": "قیمت",
+  "shopPrizeHow": "نحوهٔ دریافت",
+  "shopPrizeBuyCash": "خرید با ریال",
+  "shopPrizeInsufficient": "امتیاز کافی نیست",
+  "shopPrizeSubtitle": "{details} · {delivery}",
+  "shopPrizeModelValue": "{title} · {details}",
+  "shopPhysicalTitleIdentity": "تأیید هویت",
+  "@shopPhysicalTitleIdentity": {
+    "description": "Physical prize redemption and inventory journey: TitleIdentity"
+  },
+  "shopPhysicalBodyIdentity": "پیش از دریافت جایزه، یک بار هویت خود را تأیید کنید. تا زمان تأیید، امتیازی کسر نمی‌شود.",
+  "@shopPhysicalBodyIdentity": {
+    "description": "Physical prize redemption and inventory journey: BodyIdentity"
+  },
+  "shopPhysicalNameField": "نام کامل مطابق کارت ملی",
+  "@shopPhysicalNameField": {
+    "description": "Physical prize redemption and inventory journey: NameField"
+  },
+  "shopPhysicalNationalIdField": "کد ملی",
+  "@shopPhysicalNationalIdField": {
+    "description": "Physical prize redemption and inventory journey: NationalIdField"
+  },
+  "shopPhysicalBirthField": "تاریخ تولد",
+  "@shopPhysicalBirthField": {
+    "description": "Physical prize redemption and inventory journey: BirthField"
+  },
+  "shopPhysicalPhotoField": "تصویر کارت ملی",
+  "@shopPhysicalPhotoField": {
+    "description": "Physical prize redemption and inventory journey: PhotoField"
+  },
+  "shopPhysicalPhoneField": "شماره موبایل",
+  "@shopPhysicalPhoneField": {
+    "description": "Physical prize redemption and inventory journey: PhoneField"
+  },
+  "shopPhysicalIdentityPrivacy": "این اطلاعات فقط برای تأیید هویت دریافت‌کنندهٔ جایزه استفاده می‌شوند",
+  "@shopPhysicalIdentityPrivacy": {
+    "description": "Physical prize redemption and inventory journey: IdentityPrivacy"
+  },
+  "shopPhysicalSubmitIdentity": "ارسال برای تأیید",
+  "@shopPhysicalSubmitIdentity": {
+    "description": "Physical prize redemption and inventory journey: SubmitIdentity"
+  },
+  "shopPhysicalTitleReviewing": "در حال بررسی اطلاعات شما",
+  "@shopPhysicalTitleReviewing": {
+    "description": "Physical prize redemption and inventory journey: TitleReviewing"
+  },
+  "shopPhysicalBodyReviewing": "نتیجه را به شما اطلاع می‌دهیم. پس از تأیید می‌توانید جایزه را دریافت کنید.",
+  "@shopPhysicalBodyReviewing": {
+    "description": "Physical prize redemption and inventory journey: BodyReviewing"
+  },
+  "shopPhysicalSent": "ارسال‌شده",
+  "@shopPhysicalSent": {
+    "description": "Physical prize redemption and inventory journey: Sent"
+  },
+  "shopPhysicalStatus": "وضعیت",
+  "@shopPhysicalStatus": {
+    "description": "Physical prize redemption and inventory journey: Status"
+  },
+  "shopPhysicalInReview": "در حال بررسی",
+  "@shopPhysicalInReview": {
+    "description": "Physical prize redemption and inventory journey: InReview"
+  },
+  "shopPhysicalPointsTaken": "امتیاز کسرشده",
+  "@shopPhysicalPointsTaken": {
+    "description": "Physical prize redemption and inventory journey: PointsTaken"
+  },
+  "shopPhysicalNone": "هیچ",
+  "@shopPhysicalNone": {
+    "description": "Physical prize redemption and inventory journey: None"
+  },
+  "shopPhysicalNeedHelp": "به کمک نیاز دارید؟",
+  "@shopPhysicalNeedHelp": {
+    "description": "Physical prize redemption and inventory journey: NeedHelp"
+  },
+  "shopPhysicalSupportEmail": "ایمیل پشتیبانی",
+  "@shopPhysicalSupportEmail": {
+    "description": "Physical prize redemption and inventory journey: SupportEmail"
+  },
+  "shopPhysicalSupportPhone": "تلفن پشتیبانی",
+  "@shopPhysicalSupportPhone": {
+    "description": "Physical prize redemption and inventory journey: SupportPhone"
+  },
+  "shopPhysicalBackShop": "بازگشت به فروشگاه",
+  "@shopPhysicalBackShop": {
+    "description": "Physical prize redemption and inventory journey: BackShop"
+  },
+  "shopPhysicalTitleVerified": "هویت شما تأیید شد",
+  "@shopPhysicalTitleVerified": {
+    "description": "Physical prize redemption and inventory journey: TitleVerified"
+  },
+  "shopPhysicalBodyVerified": "اکنون می‌توانید جوایز فیزیکی دریافت کنید. دوباره این اطلاعات را درخواست نمی‌کنیم.",
+  "@shopPhysicalBodyVerified": {
+    "description": "Physical prize redemption and inventory journey: BodyVerified"
+  },
+  "shopPhysicalName": "نام",
+  "@shopPhysicalName": {
+    "description": "Physical prize redemption and inventory journey: Name"
+  },
+  "shopPhysicalNationalId": "کد ملی",
+  "@shopPhysicalNationalId": {
+    "description": "Physical prize redemption and inventory journey: NationalId"
+  },
+  "shopPhysicalVerified": "تأییدشده",
+  "@shopPhysicalVerified": {
+    "description": "Physical prize redemption and inventory journey: Verified"
+  },
+  "shopPhysicalNotNow": "فعلاً نه",
+  "@shopPhysicalNotNow": {
+    "description": "Physical prize redemption and inventory journey: NotNow"
+  },
+  "shopPhysicalContinueRedeem": "ادامهٔ دریافت جایزه",
+  "@shopPhysicalContinueRedeem": {
+    "description": "Physical prize redemption and inventory journey: ContinueRedeem"
+  },
+  "shopPhysicalTitleRejected": "هویت شما تأیید نشد",
+  "@shopPhysicalTitleRejected": {
+    "description": "Physical prize redemption and inventory journey: TitleRejected"
+  },
+  "shopPhysicalBodyRejected": "امتیازی کسر نشد. مشکل زیر را برطرف کنید و دوباره اطلاعات را بفرستید.",
+  "@shopPhysicalBodyRejected": {
+    "description": "Physical prize redemption and inventory journey: BodyRejected"
+  },
+  "shopPhysicalPhotoRejected": "تصویر کارت ملی خوانا نبود",
+  "@shopPhysicalPhotoRejected": {
+    "description": "Physical prize redemption and inventory journey: PhotoRejected"
+  },
+  "shopPhysicalContactSupport": "تماس با پشتیبانی",
+  "@shopPhysicalContactSupport": {
+    "description": "Physical prize redemption and inventory journey: ContactSupport"
+  },
+  "shopPhysicalTryAgain": "تلاش دوباره",
+  "@shopPhysicalTryAgain": {
+    "description": "Physical prize redemption and inventory journey: TryAgain"
+  },
+  "shopPhysicalTitleAddress": "مرحلهٔ ۱ از ۲ · آدرس",
+  "@shopPhysicalTitleAddress": {
+    "description": "Physical prize redemption and inventory journey: TitleAddress"
+  },
+  "shopPhysicalBodyAddress": "به کجا ارسال کنیم؟",
+  "@shopPhysicalBodyAddress": {
+    "description": "Physical prize redemption and inventory journey: BodyAddress"
+  },
+  "shopPhysicalProvince": "استان",
+  "@shopPhysicalProvince": {
+    "description": "Physical prize redemption and inventory journey: Province"
+  },
+  "shopPhysicalCity": "شهر",
+  "@shopPhysicalCity": {
+    "description": "Physical prize redemption and inventory journey: City"
+  },
+  "shopPhysicalAddress": "آدرس منزل",
+  "@shopPhysicalAddress": {
+    "description": "Physical prize redemption and inventory journey: Address"
+  },
+  "shopPhysicalPostal": "کد پستی",
+  "@shopPhysicalPostal": {
+    "description": "Physical prize redemption and inventory journey: Postal"
+  },
+  "shopPhysicalReceiver": "شماره تماس گیرنده",
+  "@shopPhysicalReceiver": {
+    "description": "Physical prize redemption and inventory journey: Receiver"
+  },
+  "shopPhysicalContinue": "ادامه",
+  "@shopPhysicalContinue": {
+    "description": "Physical prize redemption and inventory journey: Continue"
+  },
+  "shopPhysicalTitleReview": "مرحلهٔ ۲ از ۲ · بررسی",
+  "@shopPhysicalTitleReview": {
+    "description": "Physical prize redemption and inventory journey: TitleReview"
+  },
+  "shopPhysicalBodyReview": "پیش از تأیید بررسی کنید",
+  "@shopPhysicalBodyReview": {
+    "description": "Physical prize redemption and inventory journey: BodyReview"
+  },
+  "shopPhysicalPrize": "جایزه",
+  "@shopPhysicalPrize": {
+    "description": "Physical prize redemption and inventory journey: Prize"
+  },
+  "shopPhysicalItem": "محصول",
+  "@shopPhysicalItem": {
+    "description": "Physical prize redemption and inventory journey: Item"
+  },
+  "shopPhysicalCost": "هزینه",
+  "@shopPhysicalCost": {
+    "description": "Physical prize redemption and inventory journey: Cost"
+  },
+  "shopPhysicalBalanceAfter": "موجودی پس از خرید",
+  "@shopPhysicalBalanceAfter": {
+    "description": "Physical prize redemption and inventory journey: BalanceAfter"
+  },
+  "shopPhysicalIdentity": "هویت",
+  "@shopPhysicalIdentity": {
+    "description": "Physical prize redemption and inventory journey: Identity"
+  },
+  "shopPhysicalDeliveryAddress": "آدرس ارسال",
+  "@shopPhysicalDeliveryAddress": {
+    "description": "Physical prize redemption and inventory journey: DeliveryAddress"
+  },
+  "shopPhysicalPhone": "تلفن",
+  "@shopPhysicalPhone": {
+    "description": "Physical prize redemption and inventory journey: Phone"
+  },
+  "shopPhysicalConfirmWarning": "با تأیید شما امتیاز کسر می‌شود. تغییر آدرس فقط از طریق پشتیبانی امکان‌پذیر است.",
+  "@shopPhysicalConfirmWarning": {
+    "description": "Physical prize redemption and inventory journey: ConfirmWarning"
+  },
+  "shopPhysicalConfirm": "تأیید و دریافت",
+  "@shopPhysicalConfirm": {
+    "description": "Physical prize redemption and inventory journey: Confirm"
+  },
+  "shopPhysicalTitleReceived": "درخواست جایزه ثبت شد",
+  "@shopPhysicalTitleReceived": {
+    "description": "Physical prize redemption and inventory journey: TitleReceived"
+  },
+  "shopPhysicalBodyReceived": "جایزهٔ {prize} در حال آماده‌سازی است. ارسال را از دارایی‌ها پیگیری کنید.",
+  "@shopPhysicalBodyReceived": {
+    "description": "Physical prize request result, with the backend product name.",
+    "placeholders": {
+      "prize": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalReference": "کد پیگیری",
+  "@shopPhysicalReference": {
+    "description": "Physical prize redemption and inventory journey: Reference"
+  },
+  "shopPhysicalSendTo": "مقصد",
+  "@shopPhysicalSendTo": {
+    "description": "Physical prize redemption and inventory journey: SendTo"
+  },
+  "shopPhysicalInventory": "دارایی‌ها",
+  "@shopPhysicalInventory": {
+    "description": "Physical prize redemption and inventory journey: Inventory"
+  },
+  "shopPhysicalViewInventory": "مشاهده در دارایی‌ها",
+  "@shopPhysicalViewInventory": {
+    "description": "Physical prize redemption and inventory journey: ViewInventory"
+  },
+  "shopPhysicalActive": "فعال",
+  "@shopPhysicalActive": {
+    "description": "Physical prize redemption and inventory journey: Active"
+  },
+  "shopPhysicalUsed": "استفاده‌شده و منقضی",
+  "@shopPhysicalUsed": {
+    "description": "Physical prize redemption and inventory journey: Used"
+  },
+  "shopPhysicalInventoryNote": "پس از استفاده یا پایان اعتبار، موارد به بخش «استفاده‌شده و منقضی» منتقل می‌شوند.",
+  "@shopPhysicalInventoryNote": {
+    "description": "Physical prize redemption and inventory journey: InventoryNote"
+  },
+  "shopPhysicalDeliveryStatus": "وضعیت ارسال",
+  "@shopPhysicalDeliveryStatus": {
+    "description": "Physical prize redemption and inventory journey: DeliveryStatus"
+  },
+  "shopPhysicalReceivedDate": "درخواست ثبت شد",
+  "@shopPhysicalReceivedDate": {
+    "description": "Physical prize redemption and inventory journey: ReceivedDate"
+  },
+  "shopPhysicalPreparedDate": "آماده‌سازی جایزه",
+  "@shopPhysicalPreparedDate": {
+    "description": "Physical prize redemption and inventory journey: PreparedDate"
+  },
+  "shopPhysicalPostedDate": "تحویل به پست",
+  "@shopPhysicalPostedDate": {
+    "description": "Physical prize redemption and inventory journey: PostedDate"
+  },
+  "shopPhysicalNotDelivered": "هنوز تحویل نشده",
+  "@shopPhysicalNotDelivered": {
+    "description": "Physical prize redemption and inventory journey: NotDelivered"
+  },
+  "shopPhysicalReport": "گزارش مشکل",
+  "@shopPhysicalReport": {
+    "description": "Physical prize redemption and inventory journey: Report"
+  },
+  "shopPhysicalYourCode": "کد شما",
+  "@shopPhysicalYourCode": {
+    "description": "Physical prize redemption and inventory journey: YourCode"
+  },
+  "shopPhysicalCopy": "کپی",
+  "@shopPhysicalCopy": {
+    "description": "Physical prize redemption and inventory journey: Copy"
+  },
+  "shopPhysicalCopied": "کپی شد",
+  "@shopPhysicalCopied": {
+    "description": "Physical prize redemption and inventory journey: Copied"
+  },
+  "shopPhysicalValue": "ارزش",
+  "@shopPhysicalValue": {
+    "description": "Physical prize redemption and inventory journey: Value"
+  },
+  "shopPhysicalUseAt": "قابل استفاده در",
+  "@shopPhysicalUseAt": {
+    "description": "Physical prize redemption and inventory journey: UseAt"
+  },
+  "shopPhysicalRedeemed": "دریافت‌شده",
+  "@shopPhysicalRedeemed": {
+    "description": "Physical prize redemption and inventory journey: Redeemed"
+  },
+  "shopPhysicalHowTo": "راهنمای استفاده",
+  "@shopPhysicalHowTo": {
+    "description": "Physical prize redemption and inventory journey: HowTo"
+  },
+  "shopPhysicalHowAction": "راهنمای استفاده",
+  "@shopPhysicalHowAction": {
+    "description": "Physical prize redemption and inventory journey: HowAction"
+  },
+  "shopPhysicalPartnerStore": "باز کردن فروشگاه همکار",
+  "@shopPhysicalPartnerStore": {
+    "description": "Physical prize redemption and inventory journey: PartnerStore"
+  },
+  "shopPhysicalVoucherProblem": "برای این اعتبار مشکلی دارید؟ با پشتیبانی تماس بگیرید",
+  "@shopPhysicalVoucherProblem": {
+    "description": "Physical prize redemption and inventory journey: VoucherProblem"
+  },
+  "shopPhysicalPartnerStep": "سایت یا برنامهٔ فروشگاه همکار را باز کنید و سبد خرید را پر کنید.",
+  "@shopPhysicalPartnerStep": {
+    "description": "Physical prize redemption and inventory journey: PartnerStep"
+  },
+  "shopPhysicalCheckoutStep": "هنگام پرداخت کد را وارد کنید یا QR را نشان دهید.",
+  "@shopPhysicalCheckoutStep": {
+    "description": "Physical prize redemption and inventory journey: CheckoutStep"
+  },
+  "shopPhysicalVoucherTaken": "مبلغ اعتبار از مجموع خرید کم می‌شود.",
+  "@shopPhysicalVoucherTaken": {
+    "description": "Physical prize redemption and inventory journey: VoucherTaken"
+  },
+  "shopPhysicalVoucherChoice": "هنگام پرداخت «اعتبار یا کد هدیه» را انتخاب کنید.",
+  "@shopPhysicalVoucherChoice": {
+    "description": "Physical prize redemption and inventory journey: VoucherChoice"
+  },
+  "shopPhysicalVoucherCode": "کد را وارد کنید یا QR را از دارایی‌ها نشان دهید.",
+  "@shopPhysicalVoucherCode": {
+    "description": "Physical prize redemption and inventory journey: VoucherCode"
+  },
+  "shopPhysicalStepByStep": "گام به گام",
+  "@shopPhysicalStepByStep": {
+    "description": "Physical prize redemption and inventory journey: StepByStep"
+  },
+  "shopPhysicalGoodToKnow": "نکات مهم",
+  "@shopPhysicalGoodToKnow": {
+    "description": "Physical prize redemption and inventory journey: GoodToKnow"
+  },
+  "shopPhysicalOneUse": "فقط یک بار و پیش از تاریخ درج‌شده روی اعتبار قابل استفاده است.",
+  "@shopPhysicalOneUse": {
+    "description": "Physical prize redemption and inventory journey: OneUse"
+  },
+  "shopPhysicalNoExchange": "قابل تعویض یا تبدیل دوباره به امتیاز نیست.",
+  "@shopPhysicalNoExchange": {
+    "description": "Physical prize redemption and inventory journey: NoExchange"
+  },
+  "shopPhysicalDiscount": "تخفیف",
+  "@shopPhysicalDiscount": {
+    "description": "Physical prize redemption and inventory journey: Discount"
+  },
+  "shopPhysicalWorksOn": "قابل استفاده برای",
+  "@shopPhysicalWorksOn": {
+    "description": "Physical prize redemption and inventory journey: WorksOn"
+  },
+  "shopPhysicalAnyCoin": "هر بستهٔ سکه، یک بار",
+  "@shopPhysicalAnyCoin": {
+    "description": "Physical prize redemption and inventory journey: AnyCoin"
+  },
+  "shopPhysicalValidUntil": "معتبر تا",
+  "@shopPhysicalValidUntil": {
+    "description": "Physical prize redemption and inventory journey: ValidUntil"
+  },
+  "shopPhysicalCopyCode": "کد را کپی کنید.",
+  "@shopPhysicalCopyCode": {
+    "description": "Physical prize redemption and inventory journey: CopyCode"
+  },
+  "shopPhysicalCoinStep": "در فروشگاه روی قیمت بستهٔ سکه بزنید.",
+  "@shopPhysicalCoinStep": {
+    "description": "Physical prize redemption and inventory journey: CoinStep"
+  },
+  "shopPhysicalPasteStep": "کد را در «کد تخفیف» قرار دهید و اعمال را بزنید.",
+  "@shopPhysicalPasteStep": {
+    "description": "Physical prize redemption and inventory journey: PasteStep"
+  },
+  "shopPhysicalGoCoins": "کپی کد و رفتن به سکه‌ها",
+  "@shopPhysicalGoCoins": {
+    "description": "Physical prize redemption and inventory journey: GoCoins"
+  },
+  "shopPhysicalTitleSupport": "تماس با پشتیبانی",
+  "@shopPhysicalTitleSupport": {
+    "description": "Physical prize redemption and inventory journey: TitleSupport"
+  },
+  "shopPhysicalBodySupport": "مشکل را توضیح دهید. در برنامه و با پیامک پاسخ می‌دهیم.",
+  "@shopPhysicalBodySupport": {
+    "description": "Physical prize redemption and inventory journey: BodySupport"
+  },
+  "shopPhysicalSection": "بخش",
+  "@shopPhysicalSection": {
+    "description": "Physical prize redemption and inventory journey: Section"
+  },
+  "shopPhysicalRelated": "سفارش مرتبط",
+  "shopPhysicalRelatedLabel": "مرتبط",
+  "@shopPhysicalRelated": {
+    "description": "Physical prize redemption and inventory journey: Related"
+  },
+  "shopPhysicalTopic": "موضوع",
+  "@shopPhysicalTopic": {
+    "description": "Physical prize redemption and inventory journey: Topic"
+  },
+  "shopPhysicalDescription": "توضیح مشکل",
+  "@shopPhysicalDescription": {
+    "description": "Physical prize redemption and inventory journey: Description"
+  },
+  "shopPhysicalContactNumber": "شماره تماس",
+  "@shopPhysicalContactNumber": {
+    "description": "Physical prize redemption and inventory journey: ContactNumber"
+  },
+  "shopPhysicalSupportContext": "بخش و سفارش بر اساس محل ورود به پشتیبانی پر شده‌اند.",
+  "@shopPhysicalSupportContext": {
+    "description": "Physical prize redemption and inventory journey: SupportContext"
+  },
+  "shopPhysicalSendTicket": "ارسال تیکت",
+  "@shopPhysicalSendTicket": {
+    "description": "Physical prize redemption and inventory journey: SendTicket"
+  },
+  "shopPhysicalTitleTicketSent": "تیکت ارسال شد",
+  "@shopPhysicalTitleTicketSent": {
+    "description": "Physical prize redemption and inventory journey: TitleTicketSent"
+  },
+  "shopPhysicalBodyTicketSent": "می‌توانید تیکت را در مرکز پشتیبانی پیگیری کنید. با دریافت پاسخ پیامک هم ارسال می‌کنیم.",
+  "@shopPhysicalBodyTicketSent": {
+    "description": "Physical prize redemption and inventory journey: BodyTicketSent"
+  },
+  "shopPhysicalTicket": "تیکت",
+  "@shopPhysicalTicket": {
+    "description": "Physical prize redemption and inventory journey: Ticket"
+  },
+  "shopPhysicalViewTicket": "مشاهدهٔ تیکت",
+  "@shopPhysicalViewTicket": {
+    "description": "Physical prize redemption and inventory journey: ViewTicket"
+  },
+  "shopPhysicalOpened": "زمان ثبت",
+  "@shopPhysicalOpened": {
+    "description": "Physical prize redemption and inventory journey: Opened"
+  },
+  "shopPhysicalToday": "امروز",
+  "@shopPhysicalToday": {
+    "description": "Physical prize redemption and inventory journey: Today"
+  },
+  "shopPhysicalReply": "پاسخ",
+  "@shopPhysicalReply": {
+    "description": "Physical prize redemption and inventory journey: Reply"
+  },
+  "shopPhysicalSendReply": "ارسال پاسخ",
+  "@shopPhysicalSendReply": {
+    "description": "Physical prize redemption and inventory journey: SendReply"
+  },
+  "shopPhysicalSolved": "مشکلم حل شد",
+  "@shopPhysicalSolved": {
+    "description": "Physical prize redemption and inventory journey: Solved"
+  },
+  "shopPhysicalPhotoMock": "استفاده از تصویر آزمایشی",
+  "@shopPhysicalPhotoMock": {
+    "description": "Physical prize redemption and inventory journey: PhotoMock"
+  },
+  "shopPhysicalCashConfirm": "برای این خرید امتیازی کسر نمی‌شود. پیش از تأیید آدرس ارسال را بررسی کنید.",
+  "@shopPhysicalCashConfirm": {
+    "description": "Cash physical redemption confirmation notice."
+  },
+  "shopPhysicalNotEnough": "امتیاز کافی نیست",
+  "@shopPhysicalNotEnough": {
+    "description": "Physical prize insufficient-points sheet: NotEnough"
+  },
+  "shopPhysicalYourBalance": "موجودی شما",
+  "@shopPhysicalYourBalance": {
+    "description": "Physical prize insufficient-points sheet: YourBalance"
+  },
+  "shopPhysicalPrizePrice": "قیمت جایزه",
+  "@shopPhysicalPrizePrice": {
+    "description": "Physical prize insufficient-points sheet: PrizePrice"
+  },
+  "shopPhysicalYouNeed": "امتیاز مورد نیاز",
+  "@shopPhysicalYouNeed": {
+    "description": "Physical prize insufficient-points sheet: YouNeed"
+  },
+  "shopPhysicalEarnPoints": "کسب امتیاز",
+  "@shopPhysicalEarnPoints": {
+    "description": "Physical prize insufficient-points sheet: EarnPoints"
+  },
+  "shopPhysicalTracking": "در راه · کد رهگیری {code}",
+  "@shopPhysicalTracking": {
+    "description": "Delivery tracking subtitle with backend tracking number",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalAddressLabel": "آدرس",
+  "@shopPhysicalAddressLabel": {
+    "description": "Address value label in physical delivery summary"
+  },
+  "shopPhysicalImageTypes": "تصاویر JPEG و PNG",
+  "@shopPhysicalImageTypes": {
+    "description": "Native file selection filter for an identity photo"
+  },
+  "shopPhysicalInventorySummary": "{active} فعال · {expiring} مورد نزدیک انقضا",
+  "@shopPhysicalInventorySummary": {
+    "description": "Backend-owned inventory status counts",
+    "placeholders": {
+      "active": {
+        "type": "String"
+      },
+      "expiring": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalExpiryNotice": "پیش از {date}، ساعت {time} استفاده کنید. پس از آن به استفاده‌شده و منقضی منتقل می‌شود.",
+  "@shopPhysicalExpiryNotice": {
+    "description": "Owned discount expiration warning with backend date/time",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalVoucherStatus": "فعال · تا {date}",
+  "@shopPhysicalVoucherStatus": {
+    "description": "Owned voucher status subtitle with server expiration date",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalDiscountStatus": "نزدیک انقضا · {days} روز باقی‌مانده",
+  "@shopPhysicalDiscountStatus": {
+    "description": "Owned discount status subtitle with server remaining days",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalDiscountStatusOne": "نزدیک انقضا · ۱ روز باقی‌مانده",
+  "@shopPhysicalDiscountStatusOne": {
+    "description": "Singular remaining day in owned discount status"
+  },
+  "missionCouldNotLoad": "مأموریت‌ها بارگذاری نشد",
+  "@missionCouldNotLoad": {
+    "description": "Mission page load failure"
+  },
+  "missionEmpty": "چیزی برای نمایش نیست",
+  "@missionEmpty": {
+    "description": "Mission page has no modules"
+  },
+  "missionReadyTitle": "آماده دریافت",
+  "@missionReadyTitle": {
+    "description": "Section title for rewards the player can claim"
+  },
+  "missionWaitingTitle": "در انتظار تأیید",
+  "@missionWaitingTitle": {
+    "description": "Section title for partner confirmation"
+  },
+  "missionClaimReward": "دریافت جایزه",
+  "@missionClaimReward": {
+    "description": "Action that asks the server to grant one reward"
+  },
+  "missionPending": "در انتظار تأیید",
+  "@missionPending": {
+    "description": "Disabled state while a partner has not confirmed"
+  },
+  "missionCouldNotClaim": "جایزه دریافت نشد",
+  "@missionCouldNotClaim": {
+    "description": "Claim failure dialog title"
+  },
+  "missionRewardKept": "چیزی اضافه نشد. جایزه‌ات هنوز منتظر است.",
+  "@missionRewardKept": {
+    "description": "Claim failure dialog body"
+  },
+  "missionClaimed": "جایزه دریافت شد",
+  "@missionClaimed": {
+    "description": "Disabled label after the server confirms a claim"
+  },
+  "missionRewardAdded": "{amount} اضافه شد",
+  "@missionRewardAdded": {
+    "description": "Bottom confirmation after a newly confirmed reward",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "missionClose": "بستن",
+  "@missionClose": {
+    "description": "Closes a Mission sheet or error dialog"
+  },
+  "missionGotIt": "متوجه شدم",
+  "@missionGotIt": {
+    "description": "Closes the waiting-for-confirmation sheet"
+  },
+  "missionViewQuests": "دیدن مأموریت‌ها",
+  "@missionViewQuests": {
+    "description": "Returns from a completed quest to the Games missions list"
+  },
+  "missionJoin": "پیوستن",
+  "@missionJoin": {
+    "description": "Asks the server to join the open campaign"
+  },
+  "missionContinue": "ادامه",
+  "@missionContinue": {
+    "description": "Launches the game for a joined campaign"
+  },
+  "missionJoined": "وارد شدی",
+  "@missionJoined": {
+    "description": "Bottom confirmation after a newly confirmed campaign join"
+  },
+  "missionCouldNotJoin": "پیوستن انجام نشد",
+  "@missionCouldNotJoin": {
+    "description": "Join failure dialog title"
+  },
+  "missionHelp": "راهنما",
+  "@missionHelp": {
+    "description": "Disabled campaign help control"
+  },
+  "missionForYou": "برای تو",
+  "@missionForYou": {
+    "description": "Games tab for the server's recommended list"
+  },
+  "missionAllGames": "همه بازی‌ها",
+  "@missionAllGames": {
+    "description": "Games tab for the full server list"
+  },
+  "missionOpenApp": "باز کردن برنامه",
+  "@missionOpenApp": {
+    "description": "Opens an installed partner app"
+  },
+  "missionSignUp": "ثبت‌نام",
+  "@missionSignUp": {
+    "description": "Opens a web partner sign-up"
+  },
+  "missionDownload": "دانلود",
+  "@missionDownload": {
+    "description": "Starts a partner app download"
+  },
+  "missionCancelDownload": "لغو",
+  "@missionCancelDownload": {
+    "description": "Cancels the current partner download"
+  },
+  "missionUpdate": "به‌روزرسانی",
+  "@missionUpdate": {
+    "description": "Starts the required partner update"
+  },
+  "missionSupport": "پشتیبانی",
+  "@missionSupport": {
+    "description": "Disabled support control on an app"
+  },
+  "missionPrevious": "قبلی",
+  "@missionPrevious": {
+    "description": "Returns to the previous survey question"
+  },
+  "missionNext": "بعدی",
+  "@missionNext": {
+    "description": "Submits the selected survey answer"
+  },
+  "missionLeave": "ترک",
+  "@missionLeave": {
+    "description": "Asks before leaving a survey question"
+  },
+  "missionKeepAnswering": "ادامه پاسخ",
+  "@missionKeepAnswering": {
+    "description": "Closes the leave prompt and stays on the question"
+  },
+  "missionStart": "شروع",
+  "@missionStart": {
+    "description": "Starts the selected survey"
+  },
+  "missionDone": "تمام",
+  "@missionDone": {
+    "description": "Disabled control on a survey result"
+  },
+  "missionMoreSurveys": "نظرسنجی‌های بیشتر",
+  "@missionMoreSurveys": {
+    "description": "Disabled control on a survey result"
+  },
+  "missionWaitlist": "فهرست انتظار",
+  "@missionWaitlist": {
+    "description": "Disabled control on a QA detail"
+  },
+  "missionQuestionProgress": "سؤال {current} از {total}",
+  "@missionQuestionProgress": {
+    "description": "The server's question position",
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "missionCopyCode": "کپی کد",
+  "@missionCopyCode": {
+    "description": "Copies the server invite code"
+  },
+  "missionShare": "اشتراک",
+  "@missionShare": {
+    "description": "Disabled invite share control"
+  },
+  "missionLaunchFailed": "بازکردن برنامه ممکن نشد. دوباره تلاش کنید.",
+  "@missionLaunchFailed": {
+    "description": "App or game launch failed; no reward was granted."
+  },
+  "missionQaTitle": "آزمایش کیفیت",
+  "missionViewTest": "مشاهدهٔ تست",
+  "missionAppsTitle": "اپلیکیشن‌ها",
+  "missionSurveysTitle": "نظرسنجی‌ها",
+  "missionPlatformTitle": "پلتفرم",
+  "missionSurveyThanks": "از پاسخ‌های شما سپاسگزاریم",
+  "missionSurveyReviewNote": "پاداش شما پس از بررسی کوتاه کیفیت اضافه می‌شود",
+  "missionSurveyNotMatch": "این بار مناسب نبود",
+  "missionSurveyNotMatchNote": "برای زمانی که گذاشتید پاداش کوچکی می‌گیرید",
+  "missionCampaignSteps": "مراحل کمپین",
+  "missionJoinCampaign": "پیوستن به کمپین",
+  "missionJoiningCampaign": "در حال پیوستن به کمپین",
+  "missionContinueCampaign": "ادامهٔ کمپین",
+  "missionJoinTest": "پیوستن به تست",
+  "@missionQaTitle": {
+    "description": "Fixed Mission interface copy: missionQaTitle"
+  },
+  "@missionViewTest": {
+    "description": "Fixed Mission interface copy: missionViewTest"
+  },
+  "@missionAppsTitle": {
+    "description": "Fixed Mission interface copy: missionAppsTitle"
+  },
+  "@missionSurveysTitle": {
+    "description": "Fixed Mission interface copy: missionSurveysTitle"
+  },
+  "@missionPlatformTitle": {
+    "description": "Fixed Mission interface copy: missionPlatformTitle"
+  },
+  "@missionSurveyThanks": {
+    "description": "Fixed Mission interface copy: missionSurveyThanks"
+  },
+  "@missionSurveyReviewNote": {
+    "description": "Fixed Mission interface copy: missionSurveyReviewNote"
+  },
+  "@missionSurveyNotMatch": {
+    "description": "Fixed Mission interface copy: missionSurveyNotMatch"
+  },
+  "@missionSurveyNotMatchNote": {
+    "description": "Fixed Mission interface copy: missionSurveyNotMatchNote"
+  },
+  "@missionCampaignSteps": {
+    "description": "Fixed Mission interface copy: missionCampaignSteps"
+  },
+  "@missionJoinCampaign": {
+    "description": "Fixed Mission interface copy: missionJoinCampaign"
+  },
+  "@missionContinueCampaign": {
+    "description": "Fixed Mission interface copy: missionContinueCampaign"
+  },
+  "@missionJoinTest": {
+    "description": "Fixed Mission interface copy: missionJoinTest"
+  },
+  "missionOutOf": "از",
+  "@missionOutOf": {
+    "description": "Connects completed and total Mission category counts"
+  },
+  "missionTokenUnit": "T",
+  "@missionTokenUnit": {
+    "description": "Platform Token short unit"
+  },
+  "missionReward": "پاداش",
+  "@missionReward": {
+    "description": "Reward row label on a Mission result receipt"
+  },
+  "profileRequestFailed": "این درخواست انجام نشد. دوباره تلاش کنید.",
+  "@profileRequestFailed": {
+    "description": "Profile HTML interface: profileRequestFailed"
+  },
+  "profilePlaytime": "زمان بازی",
+  "@profilePlaytime": {
+    "description": "Profile HTML interface: profilePlaytime"
+  },
+  "profileContinue": "ادامه",
+  "@profileContinue": {
+    "description": "Profile HTML interface: profileContinue"
+  },
+  "profilePlay": "بازی",
+  "@profilePlay": {
+    "description": "Profile HTML interface: profilePlay"
+  },
+  "profileWritePost": "نوشتن پست",
+  "@profileWritePost": {
+    "description": "Profile HTML interface: profileWritePost"
+  },
+  "profileSkip": "رد شدن",
+  "@profileSkip": {
+    "description": "Profile HTML interface: profileSkip"
+  },
+  "profileLearnMore": "بیشتر بدانید",
+  "@profileLearnMore": {
+    "description": "Profile HTML interface: profileLearnMore"
+  },
+  "profileStars": "{count} ستاره",
+  "@profileStars": {
+    "description": "Profile HTML interface: profileStars",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "missionStartSurvey": "شروع نظرسنجی",
+  "@missionStartSurvey": {
+    "description": "Survey intro primary action"
+  },
+  "missionWaitingForReview": "در انتظار بررسی",
+  "missionJoinWaitlist": "عضویت در فهرست انتظار",
+  "missionQuestCompleted": "کوئست تکمیل شد",
+  "missionFinalReward": "پاداش نهایی",
+  "missionStepsTitle": "مراحل",
+  "missionQuestProgress": "{done} از {total} تکمیل شد",
+  "missionPlayGame": "اجرای {game}",
+  "missionAllStepsComplete": "{quest} · هر {count} مرحله تکمیل شد",
+  "missionOpenWebApp": "باز کردن اپ وب",
+  "accountMenuPoints": "امتیاز",
+  "accountMenuCoins": "سکه",
+  "accountMenuLevel": "سطح",
+  "accountMenuManage": "مدیریت حساب مای‌گیم",
+  "accountMenuPlus": "دریافت مای‌گیم پلاس",
+  "accountMenuProfile": "پروفایل شما",
+  "accountMenuWallet": "کیف پول",
+  "accountMenuGames": "بازی‌های من",
+  "accountMenuInvite": "دعوت از دوستان",
+  "accountMenuHistory": "سوابق خرید",
+  "accountMenuLanguage": "زبان",
+  "accountMenuCurrentLanguage": "فارسی",
+  "accountMenuSettings": "تنظیمات",
+  "accountMenuHelp": "راهنما و پشتیبانی",
+  "accountMenuSignOut": "خروج از حساب",
+  "accountMenuSwitch": "تعویض حساب",
+  "accountMenuTerms": "شرایط استفاده",
+  "accountMenuPrivacy": "حریم خصوصی",
+  "accountDetailEdit": "ویرایش پروفایل",
+  "accountDetailDisplay": "نام نمایشی",
+  "accountDetailUsername": "نام کاربری",
+  "accountDetailBio": "درباره من",
+  "accountDetailBioHint": "چند کلمه دربارهٔ سبک بازی‌ات…",
+  "accountDetailAvatarHint": "برای تغییر رنگ بزن",
+  "accountDetailPlusTitle": "بازی من پلاس",
+  "accountDetailEnglishRegion": "انگلیسی (آمریکا)",
+  "accountDetailPersianNative": "فارسی",
+  "accountDetailArabicNative": "العربية",
+  "accountDetailLimitsNote": "محدودیت زمان بازی و هزینه‌کرد",
+  "accountDetailSupportHours": "هر روز، ۹:۰۰ تا ۲۱:۰۰",
+  "accountDetailTourNote": "راهنمای کیف پول، بازی‌ها و مأموریت‌ها",
+  "accountDetailLogout": "خروج",
+  "accountDetailDaysAgo": "{days} روز پیش",
+  "accountDetailWeeksAgo": "{weeks, plural, one{هفتهٔ پیش} other{{weeks} هفته پیش}}",
+  "accountDetailBoughtCoins": "خرید {count} سکه",
+  "accountDetailSeasonReward": "جایزهٔ فصل",
+  "accountDetailRewardsPass": "گذرگاه جایزه",
+  "accountDetailActivityBank": "درگاه بانکی (IPG)",
+  "accountDetailActivityStore": "فروشگاه",
+  "accountDetailActivityMobile": "قبض موبایل (DCB)",
+  "accountDetailActivityUnknown": "فعالیت کیف پول",
+  "accountDetailToday": "امروز",
+  "accountDetailActivityTopUp": "افزایش موجودی",
+  "accountDetailCoinsUnit": "سکه",
+  "accountDetailCopyShort": "کپی کد",
+  "accountDetailSave": "ذخیرهٔ تغییرات",
+  "accountDetailFavorites": "بازی‌های موردعلاقه",
+  "accountDetailLeaderboard": "نمایش من در رتبه‌بندی",
+  "accountDetailOnline": "نمایش وضعیت آنلاین من به دوستان",
+  "accountDetailPlusSubtitle": "بیشتر بازی کن، بیشتر ببر.",
+  "accountDetailPlusBenefits": "مزایای مای‌گیم پلاس",
+  "accountDetailSubscribe": "دریافت مای‌گیم پلاس",
+  "accountDetailWalletBalance": "موجودی قابل استفاده",
+  "accountDetailActivity": "فعالیت اخیر",
+  "accountDetailAddFunds": "افزایش موجودی",
+  "accountDetailInstalled": "نصب‌شده",
+  "accountDetailSaved": "نشان‌شده",
+  "accountDetailInviteCode": "کد دعوت",
+  "accountDetailCopy": "کپی کد دعوت",
+  "accountDetailCopied": "کد دعوت کپی شد",
+  "accountDetailInviteDescription": "وقتی دوستت اولین بازی‌اش را انجام دهد، هر دو ۵۰۰ سکه می‌گیرید.",
+  "accountDetailJoined": "عضو شدند",
+  "accountDetailPlayed": "بازی کردند",
+  "accountDetailEarned": "پاداش",
+  "accountDetailAppearance": "ظاهر",
+  "accountDetailTheme": "پوسته",
+  "accountDetailSystem": "سیستم",
+  "accountDetailLight": "روشن",
+  "accountDetailDark": "تیره",
+  "accountDetailSoon": "به‌زودی",
+  "accountDetailNotifications": "اعلان‌ها",
+  "accountDetailMissionAlerts": "اعلان مأموریت‌ها",
+  "accountDetailNewQuests": "کوئست‌های جدید",
+  "accountDetailFriendMessages": "پیام دوستان",
+  "accountDetailOffers": "پیشنهادهای ویژه",
+  "accountDetailAccount": "حساب کاربری",
+  "accountDetailSecurity": "رمز عبور و امنیت",
+  "accountDetailLinked": "حساب‌های متصل",
+  "accountDetailLimits": "بازی مسئولانه",
+  "accountDetailLegal": "شرایط و حریم خصوصی",
+  "accountDetailSupport": "پشتیبانی",
+  "accountDetailTour": "اجرای دوبارهٔ راهنمای خانه",
+  "accountDetailDelete": "حذف حساب",
+  "accountDetailNeedHelp": "کمک می‌خواهید؟",
+  "accountDetailHelpBody": "کد به دستت نمی‌رسد یا حسابت قفل شده؟ تیم پشتیبانی هر روز از ۹ تا ۲۱ در گفت‌وگوی درون برنامه پاسخ می‌دهد.",
+  "accountDetailContact": "تماس با پشتیبانی",
+  "accountDetailAddAccount": "افزودن حساب دیگر",
+  "accountDetailExitTitle": "از حساب خارج می‌شوید؟",
+  "accountDetailExitBody": "با حساب خود و رمز عبور یا کد یک‌بارمصرف می‌توانید دوباره وارد شوید.",
+  "accountDetailStay": "ماندن",
+  "accountDetailExit": "خروج",
+  "accountDetailRetry": "تلاش دوباره",
+  "accountDetailError": "اطلاعات حساب در دسترس نیست.",
+  "accountDetailEmpty": "هنوز موردی برای نمایش نیست.",
+  "accountDetailTrial": "۷ روز اول رایگان",
+  "accountDetailMonthly": "ماهانه",
+  "accountDetailYearly": "سالانه",
+  "accountDetailTrialAction": "شروع ۷ روز رایگان",
+  "accountDetailCancelAny": "هر وقت خواستی از تنظیمات لغو کن.",
+  "accountDetailPaymentMethods": "روش‌های پرداخت",
+  "accountDetailCard": "کارت بانکی",
+  "accountDetailMobileBill": "قبض موبایل",
+  "accountDetailAddCard": "افزودن کارت",
+  "accountDetailHistory": "سوابق",
+  "accountDetailActive": "فعال",
+  "accountDetailShare": "اشتراک لینک",
+  "accountDetailInvited": "دعوت‌شده",
+  "accountDetailMilestones": "پاداش‌های پله‌ای",
+  "accountDetailInvites": "دعوت‌شده‌ها",
+  "accountDetailAmbassador": "برنامهٔ سفیران",
+  "accountDetailAmbassadorBody": "با ۱۰ دعوت موفق سفیر شو",
+  "accountDetailHow": "چطور کار می‌کند؟",
+  "accountDetailHowOne": "کد یا لینک را برای دوستت بفرست",
+  "accountDetailHowTwo": "دوستت با کد تو ثبت‌نام می‌کند",
+  "accountDetailHowThree": "پس از اولین بازی، هر دو ۵۰۰ سکه می‌گیرید",
+  "accountDetailEnglish": "انگلیسی",
+  "accountDetailPersian": "فارسی",
+  "accountDetailArabic": "عربی",
+  "accountDetailBrand": "بازی من · سرویسی از همراه اول",
+  "accountDetailUsernameNote": "هر ۳۰ روز یک بار قابل تغییر است",
+  "accountReferenceOpen": "باز کردن",
+  "accountReferenceNoInstalled": "هنوز بازی‌ای نصب نکرده‌اید",
+  "accountReferenceNoBookmarks": "با دکمهٔ نشان در صفحهٔ بازی، آن را اینجا نگه دارید.",
+  "accountReferenceGameSize": "{size} مگابایت",
+  "accountReferenceMilestone": "عضویت {count} دوست",
+  "accountReferenceWalletIntro": "موجودی بازی من برای خرید سکه و اشتراک.",
+  "accountReferenceTopUp": "افزایش موجودی",
+  "accountReferenceCardProvider": "درگاه شاپرک · IPG",
+  "accountReferenceBillProvider": "همراه اول · DCB",
+  "accountReferenceDefault": "پیش‌فرض",
+  "accountReferenceCoinPurchase": "بستهٔ سکه",
+  "accountFlowAchievements": "دستاوردها",
+  "accountFlowTopUpTitle": "افزایش موجودی کیف پول",
+  "accountFlowOtherDevices": "خروج از سایر دستگاه‌ها",
+  "accountFlowChangePassword": "تغییر رمز عبور",
+  "accountFlowTakeBreak": "وقفه در بازی",
+  "accountFlowSupportChat": "گفت‌وگوی پشتیبانی",
+  "accountFlowAddAccountTitle": "افزودن حساب دیگر",
+  "accountFlowDiscoverable": "دوستانم با نام کاربری بتوانند من را پیدا کنند",
+  "accountFlowSelectionUnknown": "ترجیحی ثبت نشده",
+  "accountFlowYes": "مجاز",
+  "accountFlowNo": "غیرمجاز",
+  "accountFlowMemberSince": "عضو از {date}",
+  "accountFlowRecentlyPlayed": "بازی‌های اخیر",
+  "accountFlowAchievementProgress": "پیشرفت دستاوردها",
+  "accountFlowAchievementCount": "{earned} از {total} به‌دست آمده",
+  "accountFlowEarned": "به‌دست آمده",
+  "accountFlowLocked": "قفل‌شده",
+  "accountFlowAmount": "مبلغ",
+  "accountFlowPaymentMethod": "روش پرداخت",
+  "accountFlowBankCard": "کارت بانکی",
+  "accountFlowMobileBill": "قبض موبایل",
+  "accountFlowDevices": "دستگاه‌های فعال",
+  "accountFlowThisDevice": "این دستگاه",
+  "accountFlowSignInAlerts": "هشدارهای ورود",
+  "accountFlowTwoStep": "تأیید دومرحله‌ای",
+  "accountFlowCurrentPassword": "رمز فعلی",
+  "accountFlowNewPassword": "رمز جدید",
+  "accountFlowConfirmPassword": "تکرار رمز جدید",
+  "accountFlowShowPassword": "نمایش رمز",
+  "accountFlowHidePassword": "پنهان کردن رمز",
+  "accountFlowPasswordMismatch": "رمزها باید یکسان باشند و رمز جدید دست‌کم ۸ نویسه داشته باشد.",
+  "accountFlowOtherDevicesBody": "از دستگاه‌های دیگر خارج می‌شوید و نشست این دستگاه فعال می‌ماند. ادامه می‌دهید؟",
+  "accountFlowConnected": "متصل",
+  "accountFlowNotConnected": "متصل نیست",
+  "accountFlowConnect": "اتصال",
+  "accountFlowDisconnect": "قطع اتصال",
+  "accountFlowLinkedIntro": "حساب‌ها را متصل کنید تا پیشرفت بازی همگام شود و به سرویس‌های متصل دسترسی داشته باشید.",
+  "accountFlowLimitsIntro": "برای زمان بازی و هزینه‌تان محدودیت بگذارید.",
+  "accountFlowDailyTime": "محدودیت روزانهٔ زمان بازی",
+  "accountFlowSpending": "محدودیت ماهانهٔ هزینه (ریال)",
+  "accountFlowNone": "بدون محدودیت",
+  "accountFlowHours": "{count} ساعت",
+  "accountFlowDays": "{count} روز",
+  "accountFlowBreakReminders": "یادآوری استراحت · هر ۴۵ دقیقه",
+  "accountFlowNightMode": "حالت شب · توقف اعلان‌ها از ۲۳:۰۰ تا ۰۷:۰۰",
+  "accountFlowBreakBody": "مدت وقفه در بازی برای این حساب را انتخاب کنید.",
+  "accountFlowDeleteBody": "این حساب و داده‌هایش حذف شوند؟ این کار دائمی است.",
+  "accountFlowSupportIntro": "چطور می‌توانیم کمک کنیم؟ هر روز از ۹:۰۰ تا ۲۱:۰۰ پاسخ می‌دهیم.",
+  "accountFlowMessage": "پیام",
+  "accountFlowSend": "ارسال",
+  "accountFlowUnavailable": "این عملیات فعلاً در دسترس نیست.",
+  "accountFlowEmpty": "فعلاً موردی برای نمایش نیست.",
+  "accountFlowDone": "ذخیره شد",
+  "accountFlowContinue": "ادامه",
+  "accountFlowConfirm": "تأیید",
+  "accountFlowPasswordChanged": "رمز به‌روز شد",
+  "accountFlowEditProfile": "ویرایش پروفایل",
+  "accountFlowEmailOrPhone": "شمارهٔ موبایل",
+  "accountFlowVerificationCode": "کد تأیید",
+  "accountFlowGetCode": "ارسال کد تأیید",
+  "accountFlowSignIn": "ورود",
+  "accountFlowWalletBalance": "موجودی {amount}",
+  "accountFlowTopUpAmount": "افزایش موجودی به مبلغ {amount}",
+  "accountFlowInstalledSummary": "{count} نصب‌شده",
+  "accountFlowInviteSummary": "دریافت {count} سکه"
 }

@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/core/storage/memory_json_store.dart';
@@ -12,6 +14,40 @@ void main() {
       throwsFormatException,
     );
     expect(() => parseGameDetails('[]'), throwsFormatException);
+  });
+
+  test('event actions preserve campaign identifiers and external URLs', () {
+    GameEvent parseEvent(Map<String, String> action) {
+      final json = jsonDecode(_body) as Map<String, Object?>;
+      json['events'] = [
+        {
+          'id': 'season',
+          'title': 'Season',
+          'description': 'Season event',
+          'banner': json['icon'],
+          'rewardPoints': 100,
+          'action': action,
+        },
+      ];
+      return parseGameDetails(jsonEncode(json)).events.single;
+    }
+
+    final campaign = parseEvent({
+      'type': 'campaign',
+      'campaignId': 'campaign-1',
+    });
+    expect(campaign.campaignId, 'campaign-1');
+    expect(campaign.url, isNull);
+    final external = parseEvent({
+      'type': 'external',
+      'url': 'https://example.test/event',
+    });
+    expect(external.url, Uri.parse('https://example.test/event'));
+    expect(external.campaignId, isNull);
+    expect(
+      () => parseEvent({'type': 'campaign', 'campaignId': ''}),
+      throwsFormatException,
+    );
   });
 
   test('cache serves fresh data, then 304, then offline', () async {

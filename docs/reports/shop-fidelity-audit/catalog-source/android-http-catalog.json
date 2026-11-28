@@ -1,0 +1,199 @@
+{
+  "navigationBadgeCount": 2,
+  "coins": [
+    {
+      "sku": "coin-100",
+      "coins": 100,
+      "bonus": 0,
+      "token": 10,
+      "points": 100,
+      "cash": 10000,
+      "imageUrl": "http://127.0.0.1:8788/shop/coin_100.png"
+    },
+    {
+      "sku": "coin-220",
+      "coins": 220,
+      "bonus": 20,
+      "token": 25,
+      "points": 200,
+      "cash": 20000,
+      "imageUrl": "http://127.0.0.1:8788/shop/coin_220.png"
+    },
+    {
+      "sku": "coin-600",
+      "coins": 600,
+      "bonus": 100,
+      "token": 100,
+      "points": 550,
+      "cash": 55000,
+      "imageUrl": "http://127.0.0.1:8788/shop/coin_600.png"
+    },
+    {
+      "sku": "coin-1300",
+      "coins": 1300,
+      "bonus": 300,
+      "token": 160,
+      "points": 1000,
+      "cash": 100000,
+      "imageUrl": "http://127.0.0.1:8788/shop/coin_1300.png"
+    },
+    {
+      "sku": "coin-2800",
+      "coins": 2800,
+      "bonus": 800,
+      "token": 350,
+      "points": 2000,
+      "cash": 250000,
+      "imageUrl": "http://127.0.0.1:8788/shop/coin_2800.png"
+    },
+    {
+      "sku": "coin-6000",
+      "coins": 6000,
+      "bonus": 2000,
+      "token": 750,
+      "points": 5500,
+      "cash": 500000,
+      "imageUrl": "http://127.0.0.1:8788/shop/coin_6000.png"
+    }
+  ],
+  "packs": [
+    {
+      "sku": "data-internet-1",
+      "kind": "internet",
+      "amount": 1,
+      "days": 30,
+      "previousPoints": 6500,
+      "points": 2000,
+      "claimable": true,
+      "progress": null
+    },
+    {
+      "sku": "data-internet-3",
+      "kind": "internet",
+      "amount": 3,
+      "days": 30,
+      "previousPoints": 6500,
+      "points": 5000,
+      "claimable": true,
+      "progress": null
+    },
+    {
+      "sku": "data-internet-5",
+      "kind": "internet",
+      "amount": 5,
+      "days": 30,
+      "previousPoints": 6500,
+      "points": 8000,
+      "claimable": false,
+      "progress": 0.84
+    },
+    {
+      "sku": "data-sms-1500",
+      "kind": "sms",
+      "amount": 1500,
+      "days": 30,
+      "previousPoints": 6500,
+      "points": 1500,
+      "claimable": true,
+      "progress": null
+    },
+    {
+      "sku": "data-sms-2500",
+      "kind": "sms",
+      "amount": 2500,
+      "days": 60,
+      "previousPoints": 6500,
+      "points": 7500,
+      "claimable": false,
+      "progress": 0.36
+    }
+  ],
+  "prizes": [
+    {
+      "id": "iphone",
+      "points": 40500,
+      "cash": 230000000,
+      "imageUrl": "http://127.0.0.1:8788/shop/prize_iphone.png"
+    },
+    {
+      "id": "ps5",
+      "points": 40500,
+      "cash": 230000000,
+      "imageUrl": "http://127.0.0.1:8788/shop/prize_ps5.png"
+    }
+  ],
+  "banners": [
+    {
+      "id": "first-coin-discount",
+      "imageUrl": "http://127.0.0.1:8788/shop/promo_discount.png",
+      "accessibilityLabel": "20% Discount. First Coin Purchase. With code WELCOME20. Buy with discount.",
+      "placement": "discount",
+      "destination": "coins"
+    },
+    {
+      "id": "physical-prizes",
+      "imageUrl": "http://127.0.0.1:8788/shop/promo_prizes.png",
+      "accessibilityLabel": "Earn It. Own It. Real prizes for real players. View Prizes.",
+      "placement": "prizes",
+      "destination": null
+    },
+    {
+      "id": "first-coin-discount-2",
+      "imageUrl": "http://127.0.0.1:8788/shop/promo_discount.png",
+      "accessibilityLabel": "20% Discount. First Coin Purchase. With code WELCOME20. Buy with discount.",
+      "placement": "discount",
+      "destination": "coins"
+    },
+    {
+      "id": "first-coin-discount-3",
+      "imageUrl": "http://127.0.0.1:8788/shop/promo_discount.png",
+      "accessibilityLabel": "20% Discount. First Coin Purchase. With code WELCOME20. Buy with discount.",
+      "placement": "discount",
+      "destination": "coins"
+    }
+  ],
+  "internet": [
+    {
+      "gigabytes": 1,
+      "technology": "h",
+      "days": 7,
+      "points": 2000,
+      "progress": null
+    },
+    {
+      "gigabytes": 3,
+      "technology": "hPlus",
+      "days": 15,
+      "points": 5000,
+      "progress": null
+    },
+    {
+      "gigabytes": 5,
+      "technology": "fourG",
+      "days": 30,
+      "points": 8000,
+      "progress": 0.84
+    },
+    {
+      "gigabytes": 7,
+      "technology": "fourGPlus",
+      "days": 30,
+      "points": 10750,
+      "progress": 0.73
+    },
+    {
+      "gigabytes": 24,
+      "technology": "fiveG",
+      "days": 60,
+      "points": 15000,
+      "progress": 0.48
+    },
+    {
+      "gigabytes": null,
+      "technology": "unlimited",
+      "days": 90,
+      "points": 24000,
+      "progress": 0.24
+    }
+  ]
+}

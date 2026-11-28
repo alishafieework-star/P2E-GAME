@@ -41,7 +41,9 @@ class GameAboutCard extends StatelessWidget {
         child: Text(
           description,
           maxLines: maxLines,
-          overflow: maxLines == null ? null : TextOverflow.ellipsis,
+          overflow: maxLines == null
+              ? TextOverflow.visible
+              : TextOverflow.ellipsis,
           textAlign: TextAlign.start,
           style: GameDetailsText.body.copyWith(
             color: GameDetailsRoles.body.resolve(context),

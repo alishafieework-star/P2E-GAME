@@ -6,8 +6,8 @@ import '../../tokens/generated/collection_tokens.g.dart';
 enum AppShelfLayout { scroll, paged }
 
 /// Source gaps: [regular] 12 (compact and expand sliders), [relaxed] 16 (quest
-/// slider). E-107.
-enum AppShelfSpacing { regular, relaxed }
+/// slider). [tight] 10 is the Shop scroll instance (D-178). E-107.
+enum AppShelfSpacing { regular, relaxed, tight }
 
 /// Provisional horizontal shelf. Children keep their own identity.
 /// Source: detached Games Slider frames (D-101, D-102, R-101).
@@ -26,7 +26,10 @@ class AppShelf extends StatefulWidget {
     this.pageIndex = 0,
     this.onPageChanged,
     this.runtimeLocator,
-  });
+  }) : assert(
+         layout != AppShelfLayout.paged || spacing != AppShelfSpacing.tight,
+         'Figma has no paged+tight shelf; tight is the Shop scroll instance.',
+       );
 
   final String elementId;
   final List<Widget> children;
@@ -42,7 +45,9 @@ class AppShelf extends StatefulWidget {
 
 class _AppShelfState extends State<AppShelf> {
   final _scroll = ScrollController();
-  late int _page = widget.pageIndex;
+  late int _page = widget.children.isEmpty
+      ? 0
+      : widget.pageIndex.clamp(0, widget.children.length - 1);
   double _pageExtent = 0;
 
   bool get _paged => widget.layout == AppShelfLayout.paged;
@@ -50,8 +55,23 @@ class _AppShelfState extends State<AppShelf> {
   @override
   void didUpdateWidget(AppShelf oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (!_paged || widget.pageIndex == _page) return;
-    _page = widget.pageIndex;
+    if (!_paged) return;
+    final next = widget.children.isEmpty
+        ? 0
+        : widget.pageIndex.clamp(0, widget.children.length - 1);
+    final countChanged = oldWidget.children.length != widget.children.length;
+    if (next == _page && !countChanged) return;
+    _page = next;
+    if (countChanged) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && _scroll.hasClients) {
+          _scroll.jumpTo(
+            (_page * _pageExtent).clamp(0, _scroll.position.maxScrollExtent),
+          );
+        }
+      });
+      return;
+    }
     if (!_scroll.hasClients || _pageExtent == 0) return;
     final target = _page * _pageExtent;
     if (MediaQuery.disableAnimationsOf(context)) {
@@ -72,7 +92,12 @@ class _AppShelfState extends State<AppShelf> {
   }
 
   bool _onScroll(ScrollUpdateNotification notification) {
-    if (!_paged || _pageExtent == 0 || notification.depth != 0) return false;
+    if (!_paged ||
+        widget.children.isEmpty ||
+        _pageExtent == 0 ||
+        notification.depth != 0) {
+      return false;
+    }
     final page = (notification.metrics.pixels / _pageExtent).round().clamp(
       0,
       widget.children.length - 1,
@@ -90,19 +115,29 @@ class _AppShelfState extends State<AppShelf> {
     if (extent == _pageExtent) return;
     _pageExtent = extent;
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted && _scroll.hasClients) _scroll.jumpTo(_page * _pageExtent);
+      if (mounted && _scroll.hasClients) {
+        _scroll.jumpTo(
+          (_page * _pageExtent).clamp(0, _scroll.position.maxScrollExtent),
+        );
+      }
     });
   }
 
   @override
   Widget build(BuildContext context) {
-    final gap = widget.spacing == AppShelfSpacing.regular
-        ? CollectionTokens.shelfGapRegular
-        : CollectionTokens.shelfGapRelaxed;
+    final gap = switch (widget.spacing) {
+      AppShelfSpacing.regular => CollectionTokens.shelfGapRegular,
+      AppShelfSpacing.relaxed => CollectionTokens.shelfGapRelaxed,
+      AppShelfSpacing.tight => CollectionTokens.shelfGapTight,
+    };
     final source = switch ((widget.layout, widget.spacing)) {
+      (AppShelfLayout.scroll, AppShelfSpacing.tight) => '106:25207',
       (AppShelfLayout.scroll, _) => '18457:13119',
       (AppShelfLayout.paged, AppShelfSpacing.regular) => '18457:13147',
       (AppShelfLayout.paged, AppShelfSpacing.relaxed) => '18457:13162',
+      (AppShelfLayout.paged, AppShelfSpacing.tight) => throw StateError(
+        'No paged+tight source',
+      ),
     };
     final children = widget.children;
     return ElementIdentity(
@@ -113,10 +148,14 @@ class _AppShelfState extends State<AppShelf> {
       ),
       componentId: 'collection.shelf',
       structureRef: 'collection.shelf',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: widget.spacing == AppShelfSpacing.tight
+          ? 'zfeAauxjuQsZW3ymibOIFi'
+          : '7PGTHT5CQzbTsWZQnPIQce',
       variantId: source,
       componentSetId: null,
-      rawSetName: 'Games Slider',
+      rawSetName: widget.spacing == AppShelfSpacing.tight
+          ? 'Packs Slider'
+          : 'Games Slider',
       rawVariantName: widget.layout.name,
       variants: {'layout': widget.layout.name, 'spacing': widget.spacing.name},
       resolved: {'gap': gap, 'inset': CollectionTokens.sectionPadding},

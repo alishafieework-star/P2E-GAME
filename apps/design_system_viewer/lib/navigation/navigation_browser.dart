@@ -287,7 +287,7 @@ class _NavigationBrowserState extends State<NavigationBrowser> {
                     for (final w in [252, 280, 320, 360, 402, 600, 900])
                       w.toDouble().toString(): w.toString(),
                   }, (v) => width = double.parse(v)),
-                  choice('scale', l.textScale, scale.toString(), {
+                  choice('scale', l.textScale, viewerScaleChoice(scale), {
                     '1.0': '1.0',
                     '1.3': '1.3',
                   }, (v) => scale = double.parse(v)),

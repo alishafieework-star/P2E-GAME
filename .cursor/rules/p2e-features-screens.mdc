@@ -7,6 +7,30 @@ alwaysApply: false
 
 # Features and screens
 
+- D-193–D-198: Mission stays in `lib/features/missions`. Active scope, deferrals, claim feedback, routes and the temporary `/v1/missions/*` contract are in `docs/reports/figma-mission/implementation/manifest.md`. Root appearance is Expand `19007:31414` (E-133). New Light is deferred (E-134, R-113). History reuses `/shop/history`. Deferred controls stay disabled. Production does not call the temporary missions endpoints. Mission motion durations are generated from the engineering source required by D-198 and are not written as feature literals.
+
+- D-191 / D-192: Inventory Active status text stays readable green, matching its source glyph (E-132).
+  Coin amount/Bonus rows retain the full text and source font sizes; long backend inputs may wrap and grow the card
+  (E-131). Do not shrink or clip that row to force a fixed height. This does not authorize price overflow.
+
+- D-188 / D-189: the supplied physical-prize redemption and owned-inventory journey uses the read-only copy frames in
+  `docs/reports/shop-fidelity-audit/physical-flow-20261118/source`. Its route orchestration owns localization, API results and
+  navigation; display widgets receive prepared data/callbacks. Development identity decisions and order/ticket outcomes
+  come from the account-scoped mock API. Confirmation is idempotent. Shared cookie transport carries server-issued tokens.
+  No production KYC/payment service or actual cash charge is implied. D-175's missing Back Light twin remains deferred.
+
+- D-186 / D-187: the revised Shop source is `6j6P4U7CuCpb2veyJfXKoW` (scoped evidence in
+  `docs/reports/shop-fidelity-audit/revision-20261118`). Server-selected inline coin cards have a180px source width and
+  compact Coin Packs/prize grids have two columns. Physical Prizes and selected-product details are real destinations
+  with D-183 transitions. Product copy/media and module order come from the catalog. Voucher destinations and prize
+  payment destinations were originally unspecified (E-130 / R-111); D-188 now supplies the physical journey only. Image media pages manually; actual
+  video playback is deferred by the owner. These requirements do not claim completion of other server-driven pages.
+
+- D-184 / D-185: follow `docs/agents/rules/server-driven-product.md`. Configurable page composition, module order,
+  dynamic content, actions and supported presentation-variant selection belong to the backend. Historical sample counts
+  and values below describe development fixtures, not fixed runtime UI requirements. This does not replace approved
+  component geometry or interaction contracts.
+
 - Use the `p2e-build-screen` skill for any screen built from a Figma frame.
 - Screens compose Design System components, `lib/shared/widgets`, and that feature's own `presentation/**/widgets/`.
   A widget with one product owner stays in the feature (D-067). Do not put it in the Design System.
@@ -20,9 +44,30 @@ alwaysApply: false
 - Product widgets used by several features (`CurrencyChip`, `RewardPill`, …) live in `lib/shared/widgets`; the game card stays in
   the `games` feature public API. The Design System stays product-agnostic. Auth Entry controls listed in D-067 stay in
   `lib/features/auth/src/presentation/entry/widgets/`, including their hero image and brand SVGs.
+- D-162: `LeaderboardPodiumPlayer`, `LeaderboardRankRow` and `LeaderboardPointsTag` live in
+  `lib/shared/widgets/leaderboard_board.dart`. The onboarding climb keeps its animation and sample cast. Callers pass
+  display-ready rank, name and points text.
+- D-163: Shop pack, prize, payment, receipt, history, rewards and Plus pieces live in
+  `lib/features/shop`. They take display-ready text and are not Design System exports. The shared layer stays empty
+  for them until a second feature needs one.
+- D-164: Those shop frames follow the measured wireframe geometry and gradients. The shop filter chip is not a restyle of
+  `chip.filter-chip`. Artwork that is not in the icon registry is passed in by the caller.
+- D-165: The Shop tab is the shop page (`106:25002` viewport, `106:25172` full scroll). It composes the shop cards.
+  Actions that open a later shop frame accept a press and do not navigate yet. Missing glyphs and rasters stay caller-supplied.
+- D-166: Coin Packs View All, MCI Packages View All, the shop header's trailing action and a coin pack open their frames with the shared page slide (D-073). Those frames cover the Navigator. Buy Coins is one page whose four frames are the selected payment method. MCI category pages and checkout stay closed.
+- D-167: History Filter opens one `AppSheet`. MCI Packages adds the package choices, locks payment to Points and hides Payment Method. Coin Packs and Physical Prizes keep Payment With and Payment Method. The sample history rows stay until a history API exists.
+- D-168: A History row opens one receipt machine for real goods and coin purchases. Success and failure are data on that machine. The print motion is the HTML receipt printer. Save Receipt does not export a file yet.
+- D-169: Buy Coins Continue opens that same receipt machine. Mobile bill opens the existing OTP field first. A wrong code shakes; a matching sample code turns the cells green and then prints the receipt. Checkout has no payment API yet, so the sample result succeeds.
+- D-170: The History sample has nine rows. Status is the existing large `AppBadge`. The DCB sample code is `P46883`. The calls price is `1,500` (E-126). Do not invent icon ids for the missing glyphs.
+- D-171: MCI Packages Ready To Buy shows the three claimable packs, with struck price 5,325. Home keeps 6,500. The rewards line grows, then its stripe scrolls. Reduced motion holds the finished line still. The Home Daily Streak card is separate.
+- D-172: The four MCI categories and Ready View All open Internet Packages with the shared slide. Any pack card opens one confirm sheet. Redeem plays the existing receipt machine for that pack. Earn More and Plus stay closed.
+- D-173: Points-only data Buy Pack opens Redeem then checkout; coin packs stay on Buy Coins. History Filter applies to the sample rows. Receipt, Redeem, DCB and filter identities use the Figma phase nodes. Checkout goes through `/v1/shop/*` on the existing 8787 fake. Production still rejects the fake.
+- D-176 supersedes D-172's unrelated-category redirects: only Internet and Ready View All open the supplied Internet page. Calls, Message, Combo and prize destinations without frames are disabled pending the designer. Shop promotional paging is manual, never autoplay; original media comes from the development catalog/media origin. OTP letter case is normalized to uppercase in fake and real entry without changing the backend wire contract.
+- D-177 permits three development discount slides with repeated original artwork. Runtime slide count/order and dots come from the server payload (one or five are valid); never hard-code three in the presentation.
 - Tablet (Medium/Expanded): only the safe rules from the architecture (max content width, `AdaptiveGrid` column count).
   Do not invent tablet layouts; they arrive with the tablet design.
-- All user-visible strings come from ARB files. Mixed-direction content (nicknames, numbers) uses bidi isolation.
+- Fixed interface copy comes from ARB; dynamic product copy comes from the backend (D-184).
+  Mixed-direction content (nicknames, numbers) uses bidi isolation.
 
 D-044: every product screen must be tested at compact width, scales1.0 and2.0, both locales and both brightness modes. Content must scroll, never clip. Only fixed-chrome text has the shared1.3 cap.
 
@@ -51,6 +96,8 @@ D-138: Onboarding lives in `lib/features/onboarding`. It does not import auth. F
 D-139: registration is verify, username, create password, avatar, notifications, then All Set. Sign-in ends on Welcome Back. `signedIn` starts only from Start Playing or Let's Play.
 
 D-140: username, avatar, notifications, All Set, Welcome Back, Continue as and the auth Help sheet stay in the auth feature and compose existing components. `PlayerAvatar` is shared. `AppSheet` is the provisional sheet. Notification permission goes through the shared port.
+
+D-161: Username Continue and the available badge require `CheckUserName` Success with `available: true`. Suggestions come only from that response when taken. Local validation is length and character shape matching Users. `SaveUserName` stays on Complete (D-152).
 
 D-141: Terms and Privacy open the in-app legal reader. They do not open the browser.
 

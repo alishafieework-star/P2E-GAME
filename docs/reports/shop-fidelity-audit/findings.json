@@ -1,0 +1,200 @@
+[
+  {
+    "id": "G01",
+    "severity": "high",
+    "evidence": "`widgets/shop_identity.dart:90`; `design/engineering/shop_components.json:116`. `shopText` defaults to `On Surface/Base` and uses `On Surface/Muted` for muted copy.",
+    "correction": "Restore the actual per-slot typography and colors. Many Figma primary labels are white, while Dart renders gray; supporting text is often too dark. The generic 14/18 body, 12/16 caption and tracking -0.4/-0.3 also replace distinct source styles. For example, Figma 14px labels use -4% (-0.56px), not -0.4px. Fix the shared resolution/contracts before adjusting page offsets around the wrong text metrics."
+  },
+  {
+    "id": "G02",
+    "severity": "low",
+    "evidence": "`widgets/shop_identity.dart:5`, `widgets/shop_history_filter.dart:132`, `widgets/shop_bill_verification.dart:139`.",
+    "correction": "Shop identities still point to `7BurKbCwclcabEGJ7cLcKz`, not the supplied copy. Coin Packs filter reports the All Transactions frame instead of `106:25637`; filled-neutral OTP reports the empty node; success is associated with the filled-neutral source despite lacking its own Figma design. Correct traceability and keep unsourced success explicitly provisional. The different file key alone does **not** prove all numeric tokens are stale."
+  },
+  {
+    "id": "H01",
+    "severity": "high",
+    "evidence": "`shop_browse_page.dart:65`; live `106:25346`.",
+    "correction": "Match the Shop header instance. The back action currently occupies the Home avatar slot, producing a lavender circular avatar treatment. The trailing History action displays Help artwork. Figma uses the dark rounded back control and clock/history glyph. Reuse App Bar with the correct instance treatment rather than inheriting Home appearance."
+  },
+  {
+    "id": "H02",
+    "severity": "medium",
+    "evidence": "`widgets/shop_history_filters.dart:64`; live `106:25353`, `106:25358`.",
+    "correction": "Replace the mismatched dismissible-chip treatment. Figma uses a 36px rounded rectangle with the close glyph **inside at the start**, 135px/91px sample widths and radius 12. Dart uses the stadium `AppFilterChip` and separate trailing close targets. Both chips' anatomy and spacing differ."
+  },
+  {
+    "id": "H03",
+    "severity": "high",
+    "evidence": "`widgets/shop_transaction_card.dart:37`; live `106:25374` and its children.",
+    "correction": "Restore the transaction layout contract: source icon plate 52 × 52, not 40 × 40; source title area starts at local x72, not x60; the right status block is 120px wide after a fixed dashed divider at local x230. Dart sizes that block intrinsically, moves the divider and paints a solid line. The two 14px edge notches around the source divider are missing. The outer 370 × 68/radius-16 geometry can remain."
+  },
+  {
+    "id": "H04",
+    "severity": "high",
+    "evidence": "`shop_history_screen.dart:177`, `widgets/shop_pack_card.dart:220`, Shop card callers. Live `106:25208`, `106:25374`–`106:25390`.",
+    "correction": "Supply the real artwork. Internet rows are blank, coin rows use one generic poker-chip glyph rather than their pack imagery, and the product card has no supplied coin image. Money/points/token glyphs also lose their source colored discs or use the wrong artwork. Reuse registry glyphs where they match and export the missing Figma artwork read-only; do not substitute Material icons."
+  },
+  {
+    "id": "H05",
+    "severity": "high",
+    "evidence": "`widgets/shop_transaction_card.dart:70`; all seven linked transaction instances.",
+    "correction": "Preserve text runs and units. Figma titles are 16px with different weights/colors for Buy, quantity and product; dates are 14px with separate day/month/time styling. Dart collapses them into single 14px and 12px strings. The price currently omits the visible `pts`/`IRR` unit, and its icon is a generic unplated glyph."
+  },
+  {
+    "id": "H06",
+    "severity": "high",
+    "evidence": "`widgets/shop_transaction_card.dart:100`; live status text `I106:25374;19004:19512` and corresponding failure.",
+    "correction": "Give the reused status badge the source green success/red failure treatment and source icon/background. The current generic filled/outlined `AppBadge` renders white success and white-outline failure. D-170's choice to reuse AppBadge is implemented, but its default appearance does not match these instances."
+  },
+  {
+    "id": "H07",
+    "severity": "medium",
+    "evidence": "`shop_history_screen.dart:40,111`; live `106:25348`, `106:25364`, `106:25373`.",
+    "correction": "Reconcile section geometry: title source x24 versus Dart x16; row gap source 10 versus Dart 8; section-label insets and title/filter-row height differ. Current first-row y272 differs from source y262 at the matched insets. Recalculate after fixing text and chip anatomy, rather than compensating with arbitrary padding."
+  },
+  {
+    "id": "F01",
+    "severity": "medium",
+    "evidence": "DS `components/sheets/app_sheet.dart:27,91,116`; live `106:25403`, `106:25879`, `106:28410`.",
+    "correction": "The generic sheet supplies a 55% dark scrim and 20px horizontal content padding. Source modal overlays are black at 80%; controls generally span x16–386, with separate header padding/32px handle strip. This changes sheet height, title position and chip wrapping in all three filters and OTP. Introduce the measured Shop composition through an appropriate sheet contract; do not globally restyle every existing sheet."
+  },
+  {
+    "id": "F02",
+    "severity": "medium",
+    "evidence": "`widgets/shop_history_filter.dart:217,283`; `widgets/shop_history_filters.dart:46`.",
+    "correction": "Filter, Clear Filter and the History Filter trigger lack their funnel artwork. Section labels use the generic medium body instead of source semibold. Cash and Coins share `_TenderMark`, although the source symbols differ. Preserve the existing three filter layouts but correct their slot styling/artwork."
+  },
+  {
+    "id": "F03",
+    "severity": "medium",
+    "evidence": "`shop_history_screen.dart:128`.",
+    "correction": "Filter selections are partly cosmetic: Wallet, Bank and Bill all mean the same cash-only predicate; no method is stored on each entry. Today/yesterday are always empty, year is identical to all, and week/month use fixed enum values. This is the known D-173 sample approximation. Frontend data/query binding is needed before those states can be accepted as complete; this audit does not request a real backend."
+  },
+  {
+    "id": "P01",
+    "severity": "high",
+    "evidence": "`shop_buy_coins_screen.dart:120`; `widgets/shop_receipt.dart:83`; live `106:27648`, `106:27654`.",
+    "correction": "Split the product title/header from the summary card. Figma has an 80px header with a 48px product plate, followed by a separate 370 × 160 summary. Dart puts the title and a generic poker-chip inside the summary surface. Token reward and total-price rows also need the original discs, mixed styles and divider/notch positions. All four payment frames inherit this error."
+  },
+  {
+    "id": "P02",
+    "severity": "high",
+    "evidence": "`widgets/shop_payment_method_row.dart:54,164`; `widgets/shop_marks.dart:165`; live `106:27736`–`106:27794`.",
+    "correction": "Match payment tiles: 48px filled icon plates with 24px glyphs, source radio geometry and correct unselected surfaces. Dart has missing Wallet/Bank icons, oversized/unplated other glyphs and outlines around unselected rows. The selected border omits the purple stop: source is purple → blue at 0.4968884289264679 → teal; Dart uses blue → teal. The mobile-limit strip also loses the source middle blue stop, typography and separated lower panel."
+  },
+  {
+    "id": "P03",
+    "severity": "high",
+    "evidence": "`shop_buy_coins_screen.dart:251`; `widgets/shop_marks.dart:33,87`; live `106:27825`, `106:27826` and corresponding frames.",
+    "correction": "Use the actual source CTA components/widths: Cancel 92 × 46 and Continue 266 × 46, gap 12, radius 12. Current equal Expanded children produce two 179px slots; Continue has a blue/teal gradient, smaller medium-weight gray text and wraps to two lines. Figma Continue is a solid blue, single-line AppButton. The label remains “Continue with Game Wallet” across all four source frames; that repeated label is not an audit error."
+  },
+  {
+    "id": "P04",
+    "severity": "medium",
+    "evidence": "`widgets/shop_discount_field.dart:52,87`; `shop_buy_coins_screen.dart:156`; live `106:27705`.",
+    "correction": "Match the existing field contract rather than the ad hoc raw TextField treatment: discount icon, outlined surface, type style and separate Apply dimensions/state differ. Apply is always wired to an empty callback, so the apparent action has no effect or feedback. Reuse/configure the existing Text Field and Button components without importing their defaults unchanged."
+  },
+  {
+    "id": "P05",
+    "severity": "medium",
+    "evidence": "`shop_buy_coins_screen.dart:272`; `shop_pack_checkout.dart:46`.",
+    "correction": "Add a defined frontend pending/error state around checkout. There is no busy lock while awaiting the fake response, so Continue can submit repeatedly. Network/server failure is immediately converted into an ordinary payment-failed receipt with a fallback order id. Distinguish response failure from transport failure and prevent duplicate submissions. This is frontend state handling, not backend implementation."
+  },
+  {
+    "id": "O01",
+    "severity": "medium",
+    "evidence": "`widgets/shop_bill_verification.dart:139,171`; live `106:28406`, `106:28618`, `106:28830`.",
+    "correction": "The existing OTP field is reused, but its instance styling does not match the Shop cells: source neutral cells have filled gray backgrounds and their source borders/focus appearance; current cells are mostly hollow on the sheet. Primary text is too dim (G01), and generic sheet geometry alters spacing (F01). Error currently adds red borders and a supporting error line absent from the Figma error frame, moving the whole sheet upward. D-069 deliberately authorized status feedback; this intentional discrepancy needs reconciling, not silent removal of approved feedback."
+  },
+  {
+    "id": "O02",
+    "severity": "medium",
+    "evidence": "`widgets/shop_bill_verification.dart:187`.",
+    "correction": "A neutral fully entered code state is not retained: `onCompleted` calls `_submit` immediately. The sixth character becomes error or success without waiting for Continue, whereas `106:28618` depicts entered code with the normal action. Decide the submission trigger explicitly and ensure the intended filled state can be exercised."
+  },
+  {
+    "id": "O03",
+    "severity": "medium",
+    "evidence": "`widgets/shop_bill_verification.dart:111,127`; DS `components/fields/app_otp_field.dart:305`.",
+    "correction": "Error shake runs only on a transition from non-error to error. Retrying the same wrong full code leaves feedback already in error, so it does not shake again; replacing a full code without shortening it has the same limitation. Success dismisses after 150ms while the status color transition is 250ms, so the green transition cannot fully finish before dismissal. Preserve the requested green success and implement a repeatable rejection event/explicit success hold."
+  },
+  {
+    "id": "R01",
+    "severity": "high",
+    "evidence": "`widgets/shop_receipt_machine.dart:127,350`; live receipt frame groups.",
+    "correction": "Share the printer renderer, but support the distinct presentations. History goods use a 640px sheet with a 530px receipt body and no result header; History coins use a 680px sheet with a 570px body and no result header. Checkout is a full page without App Bar, with a 140px result header and 570px body. Current code always opens AppSheet, always reserves/shows `_header`, and always uses `receiptBody = 530`. It adds a header to History, leaves a large blank area while printing and constrains the checkout result inside a sheet."
+  },
+  {
+    "id": "R02",
+    "severity": "high",
+    "evidence": "`widgets/shop_receipt_machine.dart:227,664`; HTML `Payment Machine.html:59,380`.",
+    "correction": "Reimplement the feed geometry and keyframes. HTML translates the whole paper from `-paperHeight` to zero through a fixed exit window; the lower receipt/reference/tear emerges first. Dart reveals a stationary paper from the top with `Align(heightFactor: _feed)`. It also uses pure floor steps rather than the source hold-and-feed interpolation. This is the main reason the printer does not resemble the HTML motion."
+  },
+  {
+    "id": "R03",
+    "severity": "high",
+    "evidence": "`widgets/shop_receipt_machine.dart:443,664`; live `106:29363`; token `receiptBody`.",
+    "correction": "Restore printer/body geometry and surfaces: source chassis width 370, height 164, screen inner radius 10 and a solid internal divider. Generic sheet padding reduces the current width to 362, screen layout/vertical metrics differ, and the divider is dashed. Match the fixed slot/window exit mask and body dimensions per presentation instead of painting a dark overlay over an expanding paper."
+  },
+  {
+    "id": "R04",
+    "severity": "high",
+    "evidence": "`widgets/shop_receipt_machine.dart:710,736,826,930`; live `106:26454`, `106:27198`, `106:29346`; HTML `:62`–`:83`.",
+    "correction": "Restore the printed slip: real blue My Game logo instead of “MY GAME”, bundled JetBrains Mono instead of Outfit, paper texture, source 12px body/10px metadata hierarchy, mixed value/unit emphasis, exact dashed rules and section gaps. The paper currently has a flat bottom because `_Tear` paints white triangles inside the white paper; the source has a separate full-width cut edge. D-168/R-110 record the old placeholders, not visual equivalence."
+  },
+  {
+    "id": "R05",
+    "severity": "medium",
+    "evidence": "`widgets/shop_receipt_machine.dart:577`; HTML `:50,55,357`.",
+    "correction": "Replace default CircularProgressIndicator behavior with the source 700ms rigid spinner, and port the status swap: 180ms opacity/4px shift and text replacement after 120ms. Current phase text changes immediately. The generated 700ms value is not used by the spinner."
+  },
+  {
+    "id": "R06",
+    "severity": "medium",
+    "evidence": "`widgets/shop_receipt_machine.dart:379,422`; live `106:29352`–`106:29361`, `106:29498`; HTML `:89,90`.",
+    "correction": "Use the actual success/failure seal artwork and header typography. Current seal is a round disc plus generic check/close rather than the source verified/failure shape. Header is 20/26 instead of 22/28, and its opacity follows a 500ms controller instead of the HTML 300ms fade alongside the 500ms seal pop. History should not acquire this header at all (R01)."
+  },
+  {
+    "id": "R07",
+    "severity": "medium",
+    "evidence": "`widgets/shop_receipt_machine.dart:213,233,270`; HTML `:358`–`:387`.",
+    "correction": "Port the complete burst behavior: 160 particles, eight colors, source size/distribution, sway and rotateX projection, and lifetime until particles leave the frame. Dart uses 80 particles, six paints, different widths, no sway/rotateX and a fixed 1800ms cutoff. It starts after awaiting the 500ms seal pop plus 150ms; HTML starts 150ms after pop begins. Thus Dart is 500ms late and visibly sparser."
+  },
+  {
+    "id": "R08",
+    "severity": "medium",
+    "evidence": "`widgets/shop_receipt_machine.dart:889`.",
+    "correction": "Save Receipt is an empty method. The visual enabled state is implemented, but saving/exporting is not. This is an explicitly deferred D-168 behavior, not a regression or a backend task. Keep it in the completion backlog rather than treating an enabled no-op button as a completed frontend action."
+  },
+  {
+    "id": "M01",
+    "severity": "high",
+    "evidence": "`missions/.../widgets/quest_progress.dart:114`; `Mission Card.html:49,50,132,134`.",
+    "correction": "Completed track segments are static ColoredBoxes. Add the 620ms fill curve `(0.65,0,0.35,1)`, source segment sequencing (HTML delays 150ms and 900ms) and 14px stripe travel every 900ms. Keep Figma's line dimensions, colors, markers and static endpoint; do not copy the HTML card layout."
+  },
+  {
+    "id": "M02",
+    "severity": "high",
+    "evidence": "`quest_progress.dart:_Marker`; HTML `:52,53,96,101`.",
+    "correction": "Completed marker glyphs are static. Add the 420ms spring pop and 600ms expanding/fading ring, synchronized after each segment. Preserve the real Figma SVGs and their existing geometry rather than the hand-authored HTML icon paths."
+  },
+  {
+    "id": "M03",
+    "severity": "high",
+    "evidence": "`missions/.../widgets/countdown.dart:15,71`; HTML `:63`–`:72,145`–`:155`.",
+    "correction": "Countdown digits are ordinary Text, replaced once per second by the caller. Implement a per-changed-digit split-flap: old top 240ms to -90 degrees, new bottom 300ms from +90 degrees after that, correct perspective/shading/backface behavior. Unchanged digits must stay still. Preserve Figma's 28 × 32 cells, unit labels, spacing and source appearance."
+  },
+  {
+    "id": "M04",
+    "severity": "medium",
+    "evidence": "`quest_card.dart`, `quest_home_section.dart`; HTML `:76,113`.",
+    "correction": "The HTML entrance is a 550ms opacity/rise from 12px, delayed 100ms plus 70ms per card. Current Mission composition has no equivalent entrance. Add it only as an explicitly scoped motion behavior, retain the Figma resting layout, and keep reduced-motion final states. Replay is a prototype aid and should not ship."
+  },
+  {
+    "id": "M05",
+    "severity": "medium",
+    "evidence": "`quest_progress.dart:75`; `shared/widgets/game_info_row.dart:132`; live `18457:13283`, `18457:13303`.",
+    "correction": "Correct the remaining static component gaps before adding motion. The second +500 reward is about 17px too far toward the start: the width-based centering box is clamped by the track, so the badge does not center above marker two. The Continue button lacks the source dark `Surface/Base` capsule (77 × 36); the generic tonal button blends into the card. Badge/total typography and widths also differ slightly. Reuse QuestCard/GameInfoRow/RewardBadge/Countdown; a second HTML-looking card would create duplicate implementations."
+  }
+]

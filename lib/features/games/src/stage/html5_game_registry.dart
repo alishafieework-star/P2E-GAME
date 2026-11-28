@@ -10,20 +10,20 @@ abstract final class Html5GameRegistry {
   /// preventing fallback to external browser launching.
   static bool fallbackAllGames = true;
 
+  /// Local sample stage. Cleartext hosts are blocked on Android (D-154).
+  static final Uri samplePage = Uri(
+    scheme: 'asset',
+    path: 'tool/fake_backend/fixtures/games/sample_html5.html',
+  );
+
   static final Map<String, Uri> _entries = {
-    'clash_of_clans': Uri.parse('http://hamrahgameland.ir/Games/10/'),
-    'sample': Uri.parse('http://hamrahgameland.ir/Games/10/'),
-    'sifu': Uri.parse('http://hamrahgameland.ir/Games/10/'),
-    'sample_html5': Uri(
-      scheme: 'asset',
-      path: 'tool/fake_backend/fixtures/games/sample_html5.html',
-    ),
+    'clash_of_clans': samplePage,
+    'sample': samplePage,
+    'sample_html5': samplePage,
   };
 
   /// The active test game URL.
-  static final Uri defaultGameUrl = Uri.parse(
-    'http://hamrahgameland.ir/Games/10/',
-  );
+  static final Uri defaultGameUrl = samplePage;
 
   /// Registers or overrides an HTML5 game target URL.
   static void register(String gameId, Uri url) {

@@ -1,0 +1,79 @@
+[
+  {
+    "url": "http://127.0.0.1:8788/shop/coin_100.png",
+    "status": 200,
+    "bytes": 548573,
+    "sha256": "c95aaada5eb10c9209da3e04f9977fa8f5065a8ca30dd2f9a4806af8abb704da",
+    "matchesOriginal": true
+  },
+  {
+    "url": "http://127.0.0.1:8788/shop/coin_220.png",
+    "status": 200,
+    "bytes": 671951,
+    "sha256": "255638bb69229660bea30ef8e4ce5a4ff1dd0248e0d818be54915eb2617b5797",
+    "matchesOriginal": true
+  },
+  {
+    "url": "http://127.0.0.1:8788/shop/coin_600.png",
+    "status": 200,
+    "bytes": 594758,
+    "sha256": "e2735662f97ce84e8b5e44e1cef6d38cabcb6f58a618b35f6b1dfc09c6b52ebc",
+    "matchesOriginal": true
+  },
+  {
+    "url": "http://127.0.0.1:8788/shop/coin_1300.png",
+    "status": 200,
+    "bytes": 687685,
+    "sha256": "47941565b0621a328788834b6e5484e4765baadd45fa9d96f9601a858d63ef31",
+    "matchesOriginal": true
+  },
+  {
+    "url": "http://127.0.0.1:8788/shop/coin_2800.png",
+    "status": 200,
+    "bytes": 1106286,
+    "sha256": "66159261755e85bb9da2794ca66698d1e9f8ae76986a997a59532538050c213c",
+    "matchesOriginal": true
+  },
+  {
+    "url": "http://127.0.0.1:8788/shop/coin_6000.png",
+    "status": 200,
+    "bytes": 1315641,
+    "sha256": "e89c578ef9683b56f52e331931042011f3e04e2cf31a567749e1b64cf4ba903b",
+    "matchesOriginal": true
+  },
+  {
+    "url": "http://127.0.0.1:8788/shop/prize_iphone.png",
+    "status": 200,
+    "bytes": 527701,
+    "sha256": "dcbd5d91d355aec1e24be233618f2d1c6c8f625d2191b145e6860607d23bf47b",
+    "matchesOriginal": true
+  },
+  {
+    "url": "http://127.0.0.1:8788/shop/prize_iphone_detail.png",
+    "status": 200,
+    "bytes": 439620,
+    "sha256": "4cba25677c73af2c08af0f93e10a8437bdd0af3e0187f9c0da913f2fffa52180",
+    "matchesOriginal": true
+  },
+  {
+    "url": "http://127.0.0.1:8788/shop/prize_ps5.png",
+    "status": 200,
+    "bytes": 117847,
+    "sha256": "13b957d3ff54a87fbf19232c762df36411051ccfbe354251bf38eccffda8a8b6",
+    "matchesOriginal": true
+  },
+  {
+    "url": "http://127.0.0.1:8788/shop/promo_discount.png",
+    "status": 200,
+    "bytes": 616878,
+    "sha256": "dab5a61997aaa5ea8604875840801125398dc4bc9e229bc3bf7c4ff57fed1b27",
+    "matchesOriginal": true
+  },
+  {
+    "url": "http://127.0.0.1:8788/shop/promo_prizes.png",
+    "status": 200,
+    "bytes": 3507302,
+    "sha256": "3d43c4d98dff000f55cb6d6d20e14a7684ebbd5f0ba2122dfb14dec9caa03fea",
+    "matchesOriginal": true
+  }
+]

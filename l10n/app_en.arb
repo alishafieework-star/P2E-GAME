@@ -1,4 +1,312 @@
 {
+  "gameAboutPageTitle": "About this game",
+  "@gameAboutPageTitle": {"description": "Standalone About page title."},
+  "gameAboutYes": "Yes",
+  "@gameAboutYes": {"description": "The game supports in-app purchases."},
+  "gameAboutNo": "No",
+  "@gameAboutNo": {"description": "The game does not support in-app purchases."},
+  "gameAboutFeatures": "Features",
+  "@gameAboutFeatures": {"description": "Heading of the capabilities listed in About This Game."},
+  "gameAboutRelease": "What’s new",
+  "@gameAboutRelease": {"description": "Heading of release notes in About This Game."},
+  "gameAboutInformation": "Information",
+  "@gameAboutInformation": {"description": "Heading of the app facts in About This Game."},
+  "gameAboutDeveloper": "Developer",
+  "@gameAboutDeveloper": {"description": "Label for the game developer."},
+  "gameAboutSize": "Size",
+  "@gameAboutSize": {"description": "Label for the install size."},
+  "gameAboutPurchases": "In-app purchases",
+  "@gameAboutPurchases": {"description": "Label for whether the game offers purchases."},
+  "gamesTour1Step1Title": "Bookmarks",
+  "@gamesTour1Step1Title": {"description": "Games tour 1, step 1, title."},
+  "gamesTour1Step1Body": "Opens your bookmarked games. Tap one to go straight to it.",
+  "@gamesTour1Step1Body": {"description": "Games tour 1, step 1, body."},
+  "gamesTour1Step2Title": "Downloads",
+  "@gamesTour1Step2Title": {"description": "Games tour 1, step 2, title."},
+  "gamesTour1Step2Body": "Your download queue, game updates and everything you installed.",
+  "@gamesTour1Step2Body": {"description": "Games tour 1, step 2, body."},
+  "gamesTour1Step3Title": "Search",
+  "@gamesTour1Step3Title": {"description": "Games tour 1, step 3, title."},
+  "gamesTour1Step3Body": "Find any game by name, studio or category.",
+  "@gamesTour1Step3Body": {"description": "Games tour 1, step 3, body."},
+  "gamesTour1Step4Title": "Game of the week",
+  "@gamesTour1Step4Title": {"description": "Games tour 1, step 4, title."},
+  "gamesTour1Step4Body": "Our pick for this week. Play it straight from here.",
+  "@gamesTour1Step4Body": {"description": "Games tour 1, step 4, body."},
+  "gamesTour1Step5Title": "Play instantly",
+  "@gamesTour1Step5Title": {"description": "Games tour 1, step 5, title."},
+  "gamesTour1Step5Body": "No download needed. These games open right away.",
+  "@gamesTour1Step5Body": {"description": "Games tour 1, step 5, body."},
+  "gamesTour1Step6Title": "Sponsored games",
+  "@gamesTour1Step6Title": {"description": "Games tour 1, step 6, title."},
+  "gamesTour1Step6Body": "Studios pay to show these games here. “Why this ad?” tells you why you see them.",
+  "@gamesTour1Step6Body": {"description": "Games tour 1, step 6, body."},
+  "gamesTour1Step7Title": "Picked for you",
+  "@gamesTour1Step7Title": {"description": "Games tour 1, step 7, title."},
+  "gamesTour1Step7Body": "Chosen from the games you play. The badge shows the points each one pays out.",
+  "@gamesTour1Step7Body": {"description": "Games tour 1, step 7, body."},
+  "gamesTour1Step8Title": "Install games",
+  "@gamesTour1Step8Title": {"description": "Games tour 1, step 8, title."},
+  "gamesTour1Step8Body": "Bigger games you download once. They usually pay the most points.",
+  "@gamesTour1Step8Body": {"description": "Games tour 1, step 8, body."},
+  "gamesTour1Step9Title": "Competitive games",
+  "@gamesTour1Step9Title": {"description": "Games tour 1, step 9, title."},
+  "gamesTour1Step9Body": "Ranked games. Every win moves you up that game’s leaderboard.",
+  "@gamesTour1Step9Body": {"description": "Games tour 1, step 9, body."},
+  "gamesTour1Step10Title": "Game reels",
+  "@gamesTour1Step10Title": {"description": "Games tour 1, step 10, title."},
+  "gamesTour1Step10Body": "Short clips from players and studios. Tap one to watch.",
+  "@gamesTour1Step10Body": {"description": "Games tour 1, step 10, body."},
+  "gamesTour1Step11Title": "Featured studios",
+  "@gamesTour1Step11Title": {"description": "Games tour 1, step 11, title."},
+  "gamesTour1Step11Body": "Sponsored studio picks. Follow a studio to hear about its new games and events first.",
+  "@gamesTour1Step11Body": {"description": "Games tour 1, step 11, body."},
+  "gamesTour1Step12Title": "Top charts",
+  "@gamesTour1Step12Title": {"description": "Games tour 1, step 12, title."},
+  "gamesTour1Step12Body": "Switch between popular, trending and new games.",
+  "@gamesTour1Step12Body": {"description": "Games tour 1, step 12, body."},
+  "gamesTour1Step13Title": "All studios",
+  "@gamesTour1Step13Title": {"description": "Games tour 1, step 13, title."},
+  "gamesTour1Step13Body": "Every studio on My Game. View Studio shows its games, news and live events.",
+  "@gamesTour1Step13Body": {"description": "Games tour 1, step 13, body."},
+  "gamesTour2Step1Title": "Storage",
+  "@gamesTour2Step1Title": {"description": "Games tour 2, step 1, title."},
+  "gamesTour2Step1Body": "See how much space is available for game downloads on this phone.",
+  "@gamesTour2Step1Body": {"description": "Games tour 2, step 1, body."},
+  "gamesTour2Step2Title": "Downloading",
+  "@gamesTour2Step2Title": {"description": "Games tour 2, step 2, title."},
+  "gamesTour2Step2Body": "The game being downloaded and the queue after it. Pause or cancel any of them.",
+  "@gamesTour2Step2Body": {"description": "Games tour 2, step 2, body."},
+  "gamesTour2Step3Title": "Updates",
+  "@gamesTour2Step3Title": {"description": "Games tour 2, step 3, title."},
+  "gamesTour2Step3Body": "Installed games with a new version. Update one, or all at once.",
+  "@gamesTour2Step3Body": {"description": "Games tour 2, step 3, body."},
+  "gamesTour2Step4Title": "Installed",
+  "@gamesTour2Step4Title": {"description": "Games tour 2, step 4, title."},
+  "gamesTour2Step4Body": "Everything you installed. Open a game straight from here.",
+  "@gamesTour2Step4Body": {"description": "Games tour 2, step 4, body."},
+  "gamesTour2Step5Title": "Auto-update",
+  "@gamesTour2Step5Title": {"description": "Games tour 2, step 5, title."},
+  "gamesTour2Step5Body": "Keep games up to date on Wi-Fi without using mobile data.",
+  "@gamesTour2Step5Body": {"description": "Games tour 2, step 5, body."},
+  "gamesTour3Step1Title": "About this game",
+  "@gamesTour3Step1Title": {"description": "Games tour 3, step 1, title."},
+  "gamesTour3Step1Body": "What the game is, when it was updated and where it runs.",
+  "@gamesTour3Step1Body": {"description": "Games tour 3, step 1, body."},
+  "gamesTour3Step2Title": "Features",
+  "@gamesTour3Step2Title": {"description": "Games tour 3, step 2, title."},
+  "gamesTour3Step2Body": "What you can do in the game.",
+  "@gamesTour3Step2Body": {"description": "Games tour 3, step 2, body."},
+  "gamesTour3Step3Title": "What’s new",
+  "@gamesTour3Step3Title": {"description": "Games tour 3, step 3, title."},
+  "gamesTour3Step3Body": "The latest version and what changed.",
+  "@gamesTour3Step3Body": {"description": "Games tour 3, step 3, body."},
+  "gamesTour3Step4Title": "Information",
+  "@gamesTour3Step4Title": {"description": "Games tour 3, step 4, title."},
+  "gamesTour3Step4Body": "Developer, size, platforms and in-app purchases.",
+  "@gamesTour3Step4Body": {"description": "Games tour 3, step 4, body."},
+  "gamesTour4Step1Title": "Rating",
+  "@gamesTour4Step1Title": {"description": "Games tour 4, step 1, title."},
+  "gamesTour4Step1Body": "The average rating and how the stars split.",
+  "@gamesTour4Step1Body": {"description": "Games tour 4, step 1, body."},
+  "gamesTour4Step2Title": "Summary",
+  "@gamesTour4Step2Title": {"description": "Games tour 4, step 2, title."},
+  "gamesTour4Step2Body": "What players say most, summed up by AI.",
+  "@gamesTour4Step2Body": {"description": "Games tour 4, step 2, body."},
+  "gamesTour4Step3Title": "Rate it",
+  "@gamesTour4Step3Title": {"description": "Games tour 4, step 3, title."},
+  "gamesTour4Step3Body": "Tap the stars, then Write a review.",
+  "@gamesTour4Step3Body": {"description": "Games tour 4, step 3, body."},
+  "gamesTour4Step4Title": "Sort",
+  "@gamesTour4Step4Title": {"description": "Games tour 4, step 4, title."},
+  "gamesTour4Step4Body": "Most relevant first, or switch the order.",
+  "@gamesTour4Step4Body": {"description": "Games tour 4, step 4, body."},
+  "gamesTour4Step5Title": "Filter by stars",
+  "@gamesTour4Step5Title": {"description": "Games tour 4, step 5, title."},
+  "gamesTour4Step5Body": "Show only reviews with a certain rating.",
+  "@gamesTour4Step5Body": {"description": "Games tour 4, step 5, body."},
+  "gamesTour4Step6Title": "Reviews",
+  "@gamesTour4Step6Title": {"description": "Games tour 4, step 6, title."},
+  "gamesTour4Step6Body": "What players wrote. Like a review or report it.",
+  "@gamesTour4Step6Body": {"description": "Games tour 4, step 6, body."},
+  "gamesTour5Step1Title": "The studio",
+  "@gamesTour5Step1Title": {"description": "Games tour 5, step 1, title."},
+  "gamesTour5Step1Body": "Its games, followers and rating. Follow to get its news; the bell turns its alerts on.",
+  "@gamesTour5Step1Body": {"description": "Games tour 5, step 1, body."},
+  "gamesTour5Step2Title": "Live events",
+  "@gamesTour5Step2Title": {"description": "Games tour 5, step 2, title."},
+  "gamesTour5Step2Body": "Events running now in this studio’s games.",
+  "@gamesTour5Step2Body": {"description": "Games tour 5, step 2, body."},
+  "gamesTour5Step3Title": "Follower perk",
+  "@gamesTour5Step3Title": {"description": "Games tour 5, step 3, title."},
+  "gamesTour5Step3Body": "Following this studio unlocks this bonus.",
+  "@gamesTour5Step3Body": {"description": "Games tour 5, step 3, body."},
+  "gamesTour5Step4Title": "Games",
+  "@gamesTour5Step4Title": {"description": "Games tour 5, step 4, title."},
+  "gamesTour5Step4Body": "Every game from this studio. Open one or install it.",
+  "@gamesTour5Step4Body": {"description": "Games tour 5, step 4, body."},
+  "gamesTour5Step5Title": "News",
+  "@gamesTour5Step5Title": {"description": "Games tour 5, step 5, title."},
+  "gamesTour5Step5Body": "Updates and events from the studio.",
+  "@gamesTour5Step5Body": {"description": "Games tour 5, step 5, body."},
+  "gamesTour5Step6Title": "Coming soon",
+  "@gamesTour5Step6Title": {"description": "Games tour 5, step 6, title."},
+  "gamesTour5Step6Body": "Pre-register now to get points when it launches.",
+  "@gamesTour5Step6Body": {"description": "Games tour 5, step 6, body."},
+  "gamesTour5Step7Title": "Most popular",
+  "@gamesTour5Step7Title": {"description": "Games tour 5, step 7, title."},
+  "gamesTour5Step7Body": "This studio’s most played games.",
+  "@gamesTour5Step7Body": {"description": "Games tour 5, step 7, body."},
+  "gamesTour5Step8Title": "Other studios",
+  "@gamesTour5Step8Title": {"description": "Games tour 5, step 8, title."},
+  "gamesTour5Step8Body": "More studios you might like.",
+  "@gamesTour5Step8Body": {"description": "Games tour 5, step 8, body."},
+  "gamesTour6Step1Title": "The campaign",
+  "@gamesTour6Step1Title": {"description": "Games tour 6, step 1, title."},
+  "gamesTour6Step1Body": "What it is and the total reward.",
+  "@gamesTour6Step1Body": {"description": "Games tour 6, step 1, body."},
+  "gamesTour6Step2Title": "Details",
+  "@gamesTour6Step2Title": {"description": "Games tour 6, step 2, title."},
+  "gamesTour6Step2Body": "Time left, how many joined and the game.",
+  "@gamesTour6Step2Body": {"description": "Games tour 6, step 2, body."},
+  "gamesTour6Step3Title": "Steps",
+  "@gamesTour6Step3Title": {"description": "Games tour 6, step 3, title."},
+  "gamesTour6Step3Body": "Each step and what it pays. Your progress fills in as you play.",
+  "@gamesTour6Step3Body": {"description": "Games tour 6, step 3, body."},
+  "gamesTour6Step4Title": "Join",
+  "@gamesTour6Step4Title": {"description": "Games tour 6, step 4, title."},
+  "gamesTour6Step4Body": "Join Campaign starts counting your progress.",
+  "@gamesTour6Step4Body": {"description": "Games tour 6, step 4, body."},
+  "gamesTour7Step1Title": "Play level",
+  "@gamesTour7Step1Title": {"description": "Games tour 7, step 1, title."},
+  "gamesTour7Step1Body": "Your play level in this game and how long until the next one.",
+  "@gamesTour7Step1Body": {"description": "Games tour 7, step 1, body."},
+  "gamesTour7Step2Title": "Active or history",
+  "@gamesTour7Step2Title": {"description": "Games tour 7, step 2, title."},
+  "gamesTour7Step2Body": "Missions you can do now, or the ones you finished.",
+  "@gamesTour7Step2Body": {"description": "Games tour 7, step 2, body."},
+  "gamesTour7Step3Title": "A mission",
+  "@gamesTour7Step3Title": {"description": "Games tour 7, step 3, title."},
+  "gamesTour7Step3Body": "Its steps and the points it pays. Continue picks up where you left off.",
+  "@gamesTour7Step3Body": {"description": "Games tour 7, step 3, body."},
+  "gameWriteReview": "Write a review",
+  "@gameWriteReview": {"description": "Action that opens the game review composer."},
+  "gameReviewRate": "Rate {game}",
+  "gameReviewRateThisGame": "Rate this game",
+  "@gameReviewRateThisGame": {"description": "Label above the inline star selector on the reviews page."},
+  "@gameReviewRate": {"description": "Review composer heading.", "placeholders": {"game": {"type": "String"}}},
+  "gameReviewPrompt": "Your review is public and shows your username.",
+  "@gameReviewPrompt": {"description": "Review composer subtitle."},
+  "gameReviewText": "Your review",
+  "@gameReviewText": {"description": "Multiline game review field label."},
+  "gameReviewTextHint": "What did you like or dislike?",
+  "@gameReviewTextHint": {"description": "Placeholder for optional review text."},
+  "gameReviewTextOptional": "(Optional)",
+  "@gameReviewTextOptional": {"description": "Indicates that written feedback is optional."},
+  "gameReviewCount": "{count} / {limit}",
+  "@gameReviewCount": {"description": "Number of characters typed followed by the allowed limit.", "placeholders": {"count": {"type": "String"}, "limit": {"type": "String"}}},
+  "gameReviewSubmit": "Post review",
+  "@gameReviewSubmit": {"description": "Publishes the current review."},
+  "gameReviewSubmitting": "Posting review",
+  "@gameReviewSubmitting": {"description": "Accessible status while the review request is pending."},
+  "gameReviewFailure": "Your review couldn't be submitted. Try again.",
+  "@gameReviewFailure": {"description": "Review submission failed and the text is still editable."},
+  "gameReviewMostRelevant": "Most relevant",
+  "@gameReviewMostRelevant": {"description": "Label for the server's default review ordering."},
+  "gameReviewNoMatches": "No reviews match this rating.",
+  "@gameReviewNoMatches": {"description": "Review list empty state for the selected rating filter."},
+  "gameReviewTooLong": "Use {limit} characters or fewer.",
+  "@gameReviewTooLong": {"description": "Review exceeds the current submission limit.", "placeholders": {"limit": {"type": "String"}}},
+  "gameProgressHeading": "Your progress in this game",
+  "gameProgressOffline": "You are offline. Reconnect to view your game progress.",
+  "@gameProgressOffline": {"description": "Shown when play progress cannot be read without a connection."},
+  "gameProgressLoading": "Loading game progress…",
+  "@gameProgressLoading": {"description": "Status while fetching play level and achievement progress."},
+  "@gameProgressHeading": {"description": "Heading above play level and achievements in an installed game."},
+  "gamePlayLevel": "Play level",
+  "@gamePlayLevel": {"description": "Play level card and sheet title."},
+  "gameProgressAchievements": "Achievements",
+  "@gameProgressAchievements": {"description": "Game achievement progress card title."},
+  "gameProgressMinutesPlayed": "minutes played",
+  "@gameProgressMinutesPlayed": {"description": "Caption under the total play time in minutes."},
+  "gameProgressMinutes": "{minutes} min",
+  "@gameProgressMinutes": {"description": "Localized abbreviated duration with a preformatted number.", "placeholders": {"minutes": {"type": "String"}}},
+  "gameProgressHours": "{hours, plural, one{1 hour} other{{hours} hours}}",
+  "@gameProgressHours": {"description": "Whole-hour play level milestone threshold.", "placeholders": {"hours": {"type": "int", "format": "decimalPattern"}}},
+  "gameProgressCurrent": "{minutes} min · now",
+  "@gameProgressCurrent": {"description": "Time played at the current milestone.", "placeholders": {"minutes": {"type": "String"}}},
+  "gameProgressNextLevel": "{minutes} min until {level}",
+  "@gameProgressNextLevel": {"description": "Remaining minutes to the next play level.", "placeholders": {"minutes": {"type": "String"}, "level": {"type": "String"}}},
+  "gameProgressCardNext": "{minutes} min · next: {level}",
+  "@gameProgressCardNext": {"description": "Total play time and the next level on the progress card.", "placeholders": {"minutes": {"type": "String"}, "level": {"type": "String"}}},
+  "gameProgressEarned": "{percent}% earned",
+  "@gameProgressEarned": {"description": "Percentage of game achievements earned.", "placeholders": {"percent": {"type": "String"}}},
+  "gameLeaderboard": "Leaderboard",
+  "@gameLeaderboard": {"description": "Heading of the game leaderboard."},
+  "gameLeaderboardLoading": "Loading leaderboard…",
+  "@gameLeaderboardLoading": {"description": "Status while fetching rankings."},
+  "gameLeaderboardUnavailableOffline": "Connect to the internet to load the leaderboard.",
+  "@gameLeaderboardUnavailableOffline": {"description": "Error when rankings cannot be fetched because the network is unavailable."},
+  "gameLeaderboardPosition": "Your position",
+  "@gameLeaderboardPosition": {"description": "Opens the player's position sheet."},
+  "gameLeaderboardRank": "Rank",
+  "@gameLeaderboardRank": {"description": "Rank statistic in the player's position sheet."},
+  "gameLeaderboardPoints": "Points",
+  "@gameLeaderboardPoints": {"description": "Points statistic in the player's position sheet."},
+  "gameLeaderboardNextRank": "to next rank",
+  "@gameLeaderboardNextRank": {"description": "Points needed to reach the next rank."},
+  "gameLeaderboardSearchPlayers": "Search players",
+  "@gameLeaderboardSearchPlayers": {"description": "Search field in the player's position sheet."},
+  "gamesViewAll": "View All",
+  "@gamesViewAll": {"description": "Label for the disabled Reel section header action when the catalog omits it."},
+  "gamesEmptyBookmarksFilter": "No saved games match this filter.",
+  "@gamesEmptyBookmarksFilter": {"description": "Empty result for the selected category on Games Bookmarks."},
+  "gamesEmptyCatalog": "No games are available right now.",
+  "@gamesEmptyCatalog": {"description":"Empty Games tab when the server supplies no modules."},
+  "gamesSearchRecents": "Recent searches",
+  "@gamesSearchRecents": {"description": "Title of the account search history."},
+  "gamesSearchHint": "Search games or studios",
+  "@gamesSearchHint": {"description": "Placeholder in the Games catalog search field."},
+  "gamesSearchClear": "Clear",
+  "@gamesSearchClear": {"description": "Clears search history or the selected search category."},
+  "gamesSearchTop": "Top searches",
+  "@gamesSearchTop": {"description": "Title for ranked Games search suggestions."},
+  "gamesSearchStudios": "Studios",
+  "@gamesSearchStudios": {"description": "Heading above the studio matches in Games search."},
+  "gamesSearchResultCount": "{count, plural, one{{displayCount} result} other{{displayCount} results}}",
+  "@gamesSearchResultCount": {
+    "description": "Heading above the matching games in Games search.",
+    "placeholders": {
+      "count": {"type": "int"},
+      "displayCount": {"type": "String"}
+    }
+  },
+  "gamesSearchCategories": "Categories",
+  "@gamesSearchCategories": {"description": "Title for the Games search categories."},
+  "gamesFilterAll": "All",
+  "@gamesFilterAll": {"description": "Bookmark filter for all games."},
+  "gamesFilterInstant": "Instant",
+  "@gamesFilterInstant": {"description": "Bookmark filter for instant games."},
+  "gamesFilterInstall": "Install",
+  "@gamesFilterInstall": {"description": "Bookmark filter for downloadable games."},
+  "gamesNoSearchResults": "No results found",
+  "@gamesNoSearchResults": {"description": "Empty Games search results."},
+  "gamesFollow": "Follow",
+  "@gamesFollow": {"description": "Follow a game studio."},
+  "gamesFollowing": "Following",
+  "@gamesFollowing": {"description": "Status of a followed game studio."},
+  "gamesNotify": "Notifications",
+  "@gamesNotify": {"description": "Accessibility label for the Studio notification control."},
+  "gamesReelLike": "Like",
+  "@gamesReelLike": {"description": "Accessibility label for liking a Reel."},
+  "gamesReelComment": "Comment",
+  "@gamesReelComment": {"description": "Accessibility label for Reel comments."},
+  "gamesReelSave": "Save reel",
+  "@gamesReelSave": {"description": "Accessibility label for saving a Reel."},
+  "gamesReelShare": "Share",
+  "@gamesReelShare": {"description": "Accessibility label for sharing a Reel."},
+  "gamesBookmarksDescription": "Games you saved for later",
+  "@gamesBookmarksDescription": {"description": "Supporting copy on the Games Bookmarks page."},
   "@@locale": "en",
   "appTitle": "MyGame P2E",
   "startupPlaceholder": "Temporary startup placeholder",
@@ -236,181 +544,1292 @@
     "description": "Placeholder only; Home screen is outside the Auth Entry task."
   },
   "homeSectionRecommended": "Recommended for You",
-  "@homeSectionRecommended": {"description": "Home section title (Figma 18457:13110)."},
+  "@homeSectionRecommended": {
+    "description": "Home section title (Figma 18457:13110)."
+  },
   "homeSectionMultiplayer": "Multiplayer Games",
-  "@homeSectionMultiplayer": {"description": "Home section title (Figma 18457:13138)."},
+  "@homeSectionMultiplayer": {
+    "description": "Home section title (Figma 18457:13138)."
+  },
   "homeSectionCompetition": "Competition Games",
-  "@homeSectionCompetition": {"description": "Home section title (Figma 18457:13124; Light differs, E-101)."},
+  "@homeSectionCompetition": {
+    "description": "Home section title (Figma 18457:13124; Light differs, E-101)."
+  },
   "homeSectionQuests": "Mission and Quest",
-  "@homeSectionQuests": {"description": "Home section title (Figma 18457:13153)."},
+  "@homeSectionQuests": {
+    "description": "Home section title (Figma 18457:13153)."
+  },
   "homeViewMore": "View More",
-  "@homeViewMore": {"description": "Section action that opens the Games tab."},
+  "@homeViewMore": {
+    "description": "Section action that opens the Games tab."
+  },
   "homeViewAllMissions": "View All Missions",
-  "@homeViewAllMissions": {"description": "Section action that opens the Mission tab."},
+  "@homeViewAllMissions": {
+    "description": "Section action that opens the Mission tab."
+  },
   "homePlayNow": "Play Now",
-  "@homePlayNow": {"description": "Primary game action on Home cards."},
+  "@homePlayNow": {
+    "description": "Primary game action on Home cards."
+  },
   "homeFreeToPlay": "Free to Play",
-  "@homeFreeToPlay": {"description": "Price caption under a game action."},
+  "@homeFreeToPlay": {
+    "description": "Price caption under a game action."
+  },
   "homeInAppPurchases": "In-app Purchases",
-  "@homeInAppPurchases": {"description": "Price caption under a game action."},
+  "@homeInAppPurchases": {
+    "description": "Price caption under a game action."
+  },
   "homePointsUnit": "pts",
-  "@homePointsUnit": {"description": "Short points unit after an amount."},
+  "@homePointsUnit": {
+    "description": "Short points unit after an amount."
+  },
   "homeRating": "Rated {rating} out of 5",
   "@homeRating": {
     "description": "Accessible rating of a game.",
-    "placeholders": {"rating": {"type": "String"}}
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    }
   },
   "homeGameCard": "{name}, {creator}",
   "@homeGameCard": {
     "description": "Accessible name of a game card.",
-    "placeholders": {"name": {"type": "String"}, "creator": {"type": "String"}}
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "creator": {
+        "type": "String"
+      }
+    }
   },
   "homePageLabel": "Page {page} of {count}",
   "@homePageLabel": {
     "description": "Accessible paged-shelf position.",
-    "placeholders": {"page": {"type": "String"}, "count": {"type": "String"}}
+    "placeholders": {
+      "page": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    }
   },
   "homeQuestContinue": "Continue",
-  "@homeQuestContinue": {"description": "Action on a started quest."},
+  "@homeQuestContinue": {
+    "description": "Action on a started quest."
+  },
   "homeQuestStart": "Start Quest",
-  "@homeQuestStart": {"description": "Action on a quest that has not started."},
+  "@homeQuestStart": {
+    "description": "Action on a quest that has not started."
+  },
   "homeQuestCompleted": "Completed {done} of {total}",
   "@homeQuestCompleted": {
     "description": "Quest status. Numbers use the number style; word order may change.",
-    "placeholders": {"done": {"type": "String"}, "total": {"type": "String"}}
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
   },
   "homeQuestNotStarted": "Not Started Yet!",
-  "@homeQuestNotStarted": {"description": "Quest status before the first step."},
+  "@homeQuestNotStarted": {
+    "description": "Quest status before the first step."
+  },
   "homeQuestProgress": "{done} of {total} steps completed",
   "@homeQuestProgress": {
     "description": "Accessible quest progress.",
-    "placeholders": {"done": {"type": "String"}, "total": {"type": "String"}}
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
   },
   "homeCountdownDay": "Day",
-  "@homeCountdownDay": {"description": "Countdown unit label."},
+  "@homeCountdownDay": {
+    "description": "Countdown unit label."
+  },
   "homeCountdownHour": "Hour",
-  "@homeCountdownHour": {"description": "Countdown unit label."},
+  "@homeCountdownHour": {
+    "description": "Countdown unit label."
+  },
   "homeCountdownMinute": "Minute",
-  "@homeCountdownMinute": {"description": "Countdown unit label."},
+  "@homeCountdownMinute": {
+    "description": "Countdown unit label."
+  },
   "homeCountdownSecond": "Second",
-  "@homeCountdownSecond": {"description": "Countdown unit label."},
+  "@homeCountdownSecond": {
+    "description": "Countdown unit label."
+  },
   "homeCountdownLabel": "Time left: {days, plural, =1{1 day} other{{days} days}}, {hours, plural, =1{1 hour} other{{hours} hours}}, {minutes, plural, =1{1 minute} other{{minutes} minutes}}, {seconds, plural, =1{1 second} other{{seconds} seconds}}",
   "@homeCountdownLabel": {
     "description": "Accessible quest countdown.",
     "placeholders": {
-      "days": {"type": "int", "format": "decimalPattern"},
-      "hours": {"type": "int", "format": "decimalPattern"},
-      "minutes": {"type": "int", "format": "decimalPattern"},
-      "seconds": {"type": "int", "format": "decimalPattern"}
+      "days": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "hours": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "minutes": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "seconds": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
     }
   },
   "homeSectionError": "This section couldn't load.",
-  "@homeSectionError": {"description": "Provisional section error (R-009)."},
+  "@homeSectionError": {
+    "description": "Provisional section error (R-009)."
+  },
   "homeRetry": "Try again",
-  "@homeRetry": {"description": "Retry action of a failed section."},
+  "@homeRetry": {
+    "description": "Retry action of a failed section."
+  },
   "homeValueUnknown": "—",
-  "@homeValueUnknown": {"description": "Shown while a wallet or profile value is unknown."},
+  "@homeValueUnknown": {
+    "description": "Shown while a wallet or profile value is unknown."
+  },
   "homeProfile": "Profile",
-  "@homeProfile": {"description": "App Bar avatar action."},
+  "@homeProfile": {
+    "description": "App Bar avatar action."
+  },
   "homeHelp": "Help",
-  "@homeHelp": {"description": "App Bar help action."},
+  "@homeHelp": {
+    "description": "App Bar help action."
+  },
   "homeAddCoins": "Add coins",
-  "@homeAddCoins": {"description": "App Bar add-coins action."},
+  "@homeAddCoins": {
+    "description": "App Bar add-coins action."
+  },
   "homePointsLabel": "{points} points",
   "@homePointsLabel": {
     "description": "Accessible wallet points.",
-    "placeholders": {"points": {"type": "String"}}
+    "placeholders": {
+      "points": {
+        "type": "String"
+      }
+    }
   },
   "homeCoinsLabel": "{coins} coins",
   "@homeCoinsLabel": {
     "description": "Accessible wallet coins.",
-    "placeholders": {"coins": {"type": "String"}}
+    "placeholders": {
+      "coins": {
+        "type": "String"
+      }
+    }
   },
   "navHome": "Home",
-  "@navHome": {"description": "Navigator tab."},
+  "@navHome": {
+    "description": "Navigator tab."
+  },
   "navMission": "Mission",
-  "@navMission": {"description": "Navigator tab."},
+  "@navMission": {
+    "description": "Navigator tab."
+  },
   "navGames": "Games",
-  "@navGames": {"description": "Navigator tab."},
-  "navLeaderboard": "Leaderboard",
-  "@navLeaderboard": {"description": "Navigator tab."},
-  "navShop": "Shop",
-  "@navShop": {"description": "Navigator tab."},
+  "@navGames": {
+    "description": "Navigator tab."
+  },
+  "navLeaderboard": "Social",
+  "@navLeaderboard": {
+    "description": "Navigator tab."
+  },
+  "navShop": "Store",
+  "@navShop": {
+    "description": "Navigator tab."
+  },
+  "shopTitle": "Store",
+  "@shopTitle": {
+    "description": "Shop page title on frame 106:25172."
+  },
+  "shopViewAll": "View All",
+  "@shopViewAll": {
+    "description": "Section action on the shop page. The destination frame is not open yet."
+  },
+  "shopCoinPacks": "Coin Packs",
+  "@shopCoinPacks": {
+    "description": "Shop section title."
+  },
+  "shopMciPackages": "MCI Packages",
+  "@shopMciPackages": {
+    "description": "Shop section title."
+  },
+  "shopPhysicalPrizes": "Physical prizes",
+  "@shopPhysicalPrizes": {
+    "description": "Shop section title."
+  },
+  "shopPackValue": "Pack Value",
+  "@shopPackValue": {
+    "description": "Caption above a pack amount."
+  },
+  "shopPackPrice": "Pack Price",
+  "@shopPackPrice": {
+    "description": "Caption above a pack price."
+  },
+  "shopBonus": "+ {count} Bonus",
+  "@shopBonus": {
+    "description": "Bonus line on a coin pack. Count is already localized.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopBonusLabel": "Bonus",
+  "@shopBonusLabel": {
+    "description": "Receipt label for the bonus line."
+  },
+  "shopCoinCount": "{count} Coins",
+  "@shopCoinCount": {
+    "description": "Coin amount on a pack. Count is already localized.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopToken": "+{count} T",
+  "@shopToken": {
+    "description": "Token badge on a coin pack. Count is already localized.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopGigabytes": "{count} GB",
+  "@shopGigabytes": {
+    "description": "Data size. Count is already localized.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopDataTitle": "{amount} {kind}",
+  "@shopDataTitle": {
+    "description": "MCI pack title, such as 1 GB Internet.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "shopInternet": "Internet",
+  "@shopInternet": {
+    "description": "Kind of an MCI data pack."
+  },
+  "shopSms": "SMS",
+  "@shopSms": {
+    "description": "Kind of an MCI message pack."
+  },
+  "shopDuration": "{days} days duration",
+  "@shopDuration": {
+    "description": "How long an MCI pack lasts. Days is already localized.",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "shopBuyPack": "Buy Pack",
+  "@shopBuyPack": {
+    "description": "MCI pack action. The checkout frame is not open yet."
+  },
+  "shopInternetPackages": "Internet Packages",
+  "@shopInternetPackages": {
+    "description": "Title of the only MCI category frame, 106:29922."
+  },
+  "shopUnlimited": "Unlimited",
+  "@shopUnlimited": {
+    "description": "Internet pack with no gigabyte amount."
+  },
+  "shopRedeemPack": "Redeem Pack",
+  "@shopRedeemPack": {
+    "description": "Confirms an Internet pack from the redeem sheet."
+  },
+  "shopProgressPercent": "{count} %",
+  "@shopProgressPercent": {
+    "description": "Percent shown on an in-progress Internet pack.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopReceiptDuration": "Duration",
+  "@shopReceiptDuration": {
+    "description": "Duration label on an Internet receipt and its confirm sheet."
+  },
+  "shopReceiptDays": "{days} Days",
+  "@shopReceiptDays": {
+    "description": "Duration value for the selected Internet pack. Days is already localized.",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "shopReceiptPackAdded": "{pack} added to ({line}).",
+  "@shopReceiptPackAdded": {
+    "description": "Seal detail after a successful Internet pack redeem.",
+    "placeholders": {
+      "pack": {
+        "type": "String"
+      },
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "shopReceiptPackLine": "+98 912 8279503",
+  "@shopReceiptPackLine": {
+    "description": "MCI line printed on the Internet pack receipt, frame 106:30321."
+  },
+  "shopViewPack": "View Pack",
+  "@shopViewPack": {
+    "description": "Physical prize action. The detail frame is not open yet."
+  },
+  "shopOr": "or",
+  "@shopOr": {
+    "description": "Between a points price and a cash price."
+  },
+  "shopCashUnit": "IRR",
+  "@shopCashUnit": {
+    "description": "Cash unit on a shop price."
+  },
+  "shopPromoDiscountKicker": "20% Discount",
+  "@shopPromoDiscountKicker": {
+    "description": "First shop banner kicker. The artwork file is not in the repo yet."
+  },
+  "shopPromoDiscountTitle": "First Coin Purchase",
+  "@shopPromoDiscountTitle": {
+    "description": "First shop banner title."
+  },
+  "shopPromoDiscountBody": "Code WELCOME20",
+  "@shopPromoDiscountBody": {
+    "description": "First shop banner code."
+  },
+  "shopPromoDiscountAction": "Buy with discount",
+  "@shopPromoDiscountAction": {
+    "description": "First shop banner action."
+  },
+  "shopPromoPrizeKicker": "Earn It. Own It.",
+  "@shopPromoPrizeKicker": {
+    "description": "Prize banner kicker. The artwork file is not in the repo yet."
+  },
+  "shopPromoPrizeTitle": "Real prizes",
+  "@shopPromoPrizeTitle": {
+    "description": "Prize banner title."
+  },
+  "shopPromoPrizeBody": "for real players",
+  "@shopPromoPrizeBody": {
+    "description": "Prize banner supporting line."
+  },
+  "shopPromoPrizeAction": "View Prizes",
+  "@shopPromoPrizeAction": {
+    "description": "Prize banner action."
+  },
+  "shopPrizeIphone": "iPhone 18 Pro",
+  "@shopPrizeIphone": {
+    "description": "Physical prize name from the shop frame."
+  },
+  "shopPrizeIphoneDetail": "256 GB",
+  "@shopPrizeIphoneDetail": {
+    "description": "iPhone prize specification."
+  },
+  "shopPrizePs5": "PS5 Pro",
+  "@shopPrizePs5": {
+    "description": "Physical prize name from the shop frame."
+  },
+  "shopPrizePs5Detail": "1 TB",
+  "@shopPrizePs5Detail": {
+    "description": "Console prize specification."
+  },
+  "shopLoading": "Loading the shop",
+  "@shopLoading": {
+    "description": "Provisional shop loading state. Figma shows only the ready page."
+  },
+  "shopEmpty": "The shop is empty",
+  "@shopEmpty": {
+    "description": "Provisional shop empty state."
+  },
+  "shopError": "The shop couldn't load.",
+  "@shopError": {
+    "description": "Provisional shop error state."
+  },
+  "shopOffline": "You are offline. Please try again.",
+  "@shopOffline": {
+    "description": "Provisional shop offline state."
+  },
+  "shopRetry": "Try again",
+  "@shopRetry": {
+    "description": "Retry action for a failed shop page."
+  },
+  "shopCoinPacksBody": "Every pack in one place. Each one comes with bonus points.",
+  "@shopCoinPacksBody": {
+    "description": "Subtitle on the Coin Packs page."
+  },
+  "shopPayNoteTitle": "Pay by bank card (IPG) or mobile bill (DCB).",
+  "@shopPayNoteTitle": {
+    "description": "First line under the coin-pack grid."
+  },
+  "shopPayNoteBody": "Coins land in your account instantly.",
+  "@shopPayNoteBody": {
+    "description": "Second line under the coin-pack grid."
+  },
+  "shopHistory": "History",
+  "@shopHistory": {
+    "description": "History page title and the header action that opens it."
+  },
+  "shopFilter": "Filter",
+  "@shopFilter": {
+    "description": "History filter button and the action that applies the filter sheet."
+  },
+  "shopAllTransactions": "All Transactions",
+  "@shopAllTransactions": {
+    "description": "History filter chip and the second section title."
+  },
+  "shopAllTime": "All Time",
+  "@shopAllTime": {
+    "description": "History time filter chip."
+  },
+  "shopFilterTitle": "Transaction History Filter",
+  "@shopFilterTitle": {
+    "description": "Title of the history filter sheet."
+  },
+  "shopFilterCategories": "Categories",
+  "@shopFilterCategories": {
+    "description": "Category group in the history filter sheet."
+  },
+  "shopFilterPrizes": "Physical Prizes",
+  "@shopFilterPrizes": {
+    "description": "Physical prize category in the history filter."
+  },
+  "shopFilterPaymentWith": "Payment With",
+  "@shopFilterPaymentWith": {
+    "description": "Currency group in the history filter sheet."
+  },
+  "shopFilterAll": "All",
+  "@shopFilterAll": {
+    "description": "All currencies in the history filter."
+  },
+  "shopFilterCash": "Cash",
+  "@shopFilterCash": {
+    "description": "Cash currency in the history filter."
+  },
+  "shopFilterIrr": "(IRR)",
+  "@shopFilterIrr": {
+    "description": "Muted cash unit beside Cash in the history filter."
+  },
+  "shopFilterCoins": "Coins",
+  "@shopFilterCoins": {
+    "description": "Coin currency in the history filter."
+  },
+  "shopFilterPoints": "Points",
+  "@shopFilterPoints": {
+    "description": "Points currency in the history filter. MCI Packages leaves only this choice."
+  },
+  "shopFilterAllMethods": "All Methods",
+  "@shopFilterAllMethods": {
+    "description": "All payment methods in the history filter. Hidden for MCI Packages."
+  },
+  "shopFilterDate": "Payment Date",
+  "@shopFilterDate": {
+    "description": "Date group in the history filter sheet."
+  },
+  "shopFilterToday": "Today",
+  "@shopFilterToday": {
+    "description": "History filter date."
+  },
+  "shopFilterYesterday": "Yesterday",
+  "@shopFilterYesterday": {
+    "description": "History filter date."
+  },
+  "shopFilterLastWeek": "Last Week",
+  "@shopFilterLastWeek": {
+    "description": "History filter date."
+  },
+  "shopFilterLastMonth": "Last Month",
+  "@shopFilterLastMonth": {
+    "description": "History filter date."
+  },
+  "shopFilterLastYear": "Last Year",
+  "@shopFilterLastYear": {
+    "description": "History filter date."
+  },
+  "shopFilterClear": "Clear Filter",
+  "@shopFilterClear": {
+    "description": "Resets the history filter draft. The funnel glyph is missing (R-109)."
+  },
+  "shopFilterAllPackages": "All Packages",
+  "@shopFilterAllPackages": {
+    "description": "MCI package group shown only when MCI Packages is selected."
+  },
+  "shopFilterInternet": "Internet Packages",
+  "@shopFilterInternet": {
+    "description": "MCI internet packages in the history filter."
+  },
+  "shopFilterMessages": "Message Packages",
+  "@shopFilterMessages": {
+    "description": "MCI message packages in the history filter."
+  },
+  "shopFilterCalls": "Call Packages",
+  "@shopFilterCalls": {
+    "description": "MCI call packages in the history filter."
+  },
+  "shopFilterCombo": "Combo Packages",
+  "@shopFilterCombo": {
+    "description": "MCI combo packages in the history filter."
+  },
+  "shopReceiptBuy": "Buy",
+  "@shopReceiptBuy": {
+    "description": "Machine label above the product name."
+  },
+  "shopReceiptProcessing": "Processing your order",
+  "@shopReceiptProcessing": {
+    "description": "Receipt machine status while the order is checked."
+  },
+  "shopReceiptPrinting": "Printing your receipt",
+  "@shopReceiptPrinting": {
+    "description": "Receipt machine status while the slip feeds out."
+  },
+  "shopReceiptComplete": "Order complete",
+  "@shopReceiptComplete": {
+    "description": "Receipt machine status after a successful print."
+  },
+  "shopReceiptOrderFailed": "Order failed",
+  "@shopReceiptOrderFailed": {
+    "description": "Receipt machine status after a failed print."
+  },
+  "shopReceiptConfirmed": "Payment confirmed",
+  "@shopReceiptConfirmed": {
+    "description": "Seal headline after a successful receipt."
+  },
+  "shopReceiptFailed": "Payment failed",
+  "@shopReceiptFailed": {
+    "description": "Seal headline after a failed receipt."
+  },
+  "shopReceiptFailedBody": "Something might have run into a problem.",
+  "@shopReceiptFailedBody": {
+    "description": "Seal detail after a failed receipt."
+  },
+  "shopReceiptCoinsAdded": "+{count} coins added to your account",
+  "@shopReceiptCoinsAdded": {
+    "description": "Seal detail after a coin purchase. Count is already localized.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopReceiptBonusPoints": "+{count} bonus points",
+  "@shopReceiptBonusPoints": {
+    "description": "Extra seal detail when the coin pack includes a bonus. Count is already localized.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopReceiptPackReady": "Your pack is ready to use.",
+  "@shopReceiptPackReady": {
+    "description": "Seal detail after a real-goods purchase."
+  },
+  "shopReceiptSave": "Save Receipt",
+  "@shopReceiptSave": {
+    "description": "Receipt action. File export is not wired yet."
+  },
+  "shopReceiptClose": "Close",
+  "@shopReceiptClose": {
+    "description": "Closes the receipt sheet."
+  },
+  "shopReceiptTitle": "Title",
+  "@shopReceiptTitle": {
+    "description": "Printed slip row label."
+  },
+  "shopReceiptSubtotal": "Subtotal",
+  "@shopReceiptSubtotal": {
+    "description": "Printed slip row label."
+  },
+  "shopReceiptTax": "Tax 10%",
+  "@shopReceiptTax": {
+    "description": "Printed slip row label. Points receipts show a zero tax."
+  },
+  "shopReceiptTotal": "TOTAL PAID",
+  "@shopReceiptTotal": {
+    "description": "Printed slip total label."
+  },
+  "shopReceiptOrder": "Order",
+  "@shopReceiptOrder": {
+    "description": "Printed slip row label."
+  },
+  "shopReceiptMethod": "Payment Method",
+  "@shopReceiptMethod": {
+    "description": "Printed slip row label."
+  },
+  "shopReceiptDate": "Date",
+  "@shopReceiptDate": {
+    "description": "Printed slip row label."
+  },
+  "shopReceiptStatus": "Status",
+  "@shopReceiptStatus": {
+    "description": "Printed slip row label."
+  },
+  "shopReceiptPackPrice": "Pack Price",
+  "@shopReceiptPackPrice": {
+    "description": "Machine price label for a real-goods pack."
+  },
+  "shopReceiptCoin": "Coin",
+  "@shopReceiptCoin": {
+    "description": "Machine product kind for a coin purchase."
+  },
+  "shopReceiptInternet": "Internet",
+  "@shopReceiptInternet": {
+    "description": "Machine product kind for an internet pack."
+  },
+  "shopReceiptCalls": "Calls",
+  "@shopReceiptCalls": {
+    "description": "Machine product kind for a call pack."
+  },
+  "shopReceiptBank": "Bank Card",
+  "@shopReceiptBank": {
+    "description": "Cash tender printed on the slip."
+  },
+  "shopReceiptCard": "6037 •••• 5046",
+  "@shopReceiptCard": {
+    "description": "Sample card mask printed on a cash receipt."
+  },
+  "shopReceiptOrderId": "MG-635306",
+  "@shopReceiptOrderId": {
+    "description": "Sample order id shared by the wireframe receipts."
+  },
+  "shopReceiptToken": "T",
+  "@shopReceiptToken": {
+    "description": "Reward unit on the receipt machine."
+  },
+  "shopReceiptBrand": "MY GAME",
+  "@shopReceiptBrand": {
+    "description": "Wordmark on the slip until the bird logo is a feature asset (R-110)."
+  },
+  "shopReceiptBonus": "+{count} Bonus",
+  "@shopReceiptBonus": {
+    "description": "Bonus line on a coin slip. Count is already localized.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopRecent": "Recent Transactions",
+  "@shopRecent": {
+    "description": "First history section title."
+  },
+  "shopDismiss": "Remove {label}",
+  "@shopDismiss": {
+    "description": "Spoken name for dismissing a history filter chip.",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "shopHistoryCoins": "Buy {count} Coins",
+  "@shopHistoryCoins": {
+    "description": "History row for a coin purchase. Count is already localized.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopHistoryInternet": "Buy {amount} Internet",
+  "@shopHistoryInternet": {
+    "description": "History row for an internet pack. Amount is already localized.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "shopHistoryCalls": "Buy {count} Calls",
+  "@shopHistoryCalls": {
+    "description": "History row for a call pack. Count is already localized.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopWhen5gb": "16 Dec 08:49",
+  "@shopWhen5gb": {
+    "description": "Sample timestamp for the 5 GB history row."
+  },
+  "shopWhen2800": "14 Dec 22:05",
+  "@shopWhen2800": {
+    "description": "Sample timestamp for the 2,800 coin history row."
+  },
+  "shopWhen1300": "14 Dec 15:20",
+  "@shopWhen1300": {
+    "description": "Sample timestamp for the 1,300 coin history row."
+  },
+  "shopWhen220": "10 Nov 12:32",
+  "@shopWhen220": {
+    "description": "Sample timestamp for the 220 coin history row."
+  },
+  "shopWhenCalls": "4 Nov 14:26",
+  "@shopWhenCalls": {
+    "description": "Sample timestamp for the calls history row."
+  },
+  "shopWhen100": "28 Oct 18:26",
+  "@shopWhen100": {
+    "description": "Sample timestamp for the 100 coin history row."
+  },
+  "shopWhen1gb": "24 Oct 22:48",
+  "@shopWhen1gb": {
+    "description": "Sample timestamp for the successful 1 GB history row."
+  },
+  "shopWhen1gbFailed": "24 Oct 22:36",
+  "@shopWhen1gbFailed": {
+    "description": "Sample timestamp for the failed 1 GB history row, frame 106:25391."
+  },
+  "shopWhen1300Oct": "5 Oct 04:11",
+  "@shopWhen1300Oct": {
+    "description": "Sample timestamp for the successful 1,300 coin history row, frame 106:25392."
+  },
+  "shopSuccess": "Success",
+  "@shopSuccess": {
+    "description": "Successful history status."
+  },
+  "shopFailed": "Failed",
+  "@shopFailed": {
+    "description": "Failed history status."
+  },
+  "shopBuyCoin": "Buy {count} Coin",
+  "@shopBuyCoin": {
+    "description": "Payment page title. Count is already localized. The wireframe uses the singular Coin.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopLeaderboardTokens": "Leaderboard Tokens",
+  "@shopLeaderboardTokens": {
+    "description": "Receipt line for bonus tokens."
+  },
+  "shopTokenCount": "+{count} Tokens",
+  "@shopTokenCount": {
+    "description": "Token amount on a receipt. Count is already localized.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shopTotalPrice": "Total Price",
+  "@shopTotalPrice": {
+    "description": "Receipt total label."
+  },
+  "shopDiscountCode": "Discount Code",
+  "@shopDiscountCode": {
+    "description": "Discount field label on the payment page."
+  },
+  "shopDiscountHint": "Text Field Place Holder",
+  "@shopDiscountHint": {
+    "description": "Discount field placeholder from the wireframe."
+  },
+  "shopApply": "Apply",
+  "@shopApply": {
+    "description": "Discount apply action. No shop API applies it yet."
+  },
+  "shopPaymentMethod": "Payment Method",
+  "@shopPaymentMethod": {
+    "description": "Heading above the four payment rows."
+  },
+  "shopPayPoints": "My Game Points",
+  "@shopPayPoints": {
+    "description": "Points payment method."
+  },
+  "shopPayWallet": "My Game Wallet",
+  "@shopPayWallet": {
+    "description": "Wallet payment method."
+  },
+  "shopPayBank": "Bank Card (IPG)",
+  "@shopPayBank": {
+    "description": "Bank card payment method."
+  },
+  "shopPayBill": "Mobile Bill (DCB)",
+  "@shopPayBill": {
+    "description": "Mobile bill payment method."
+  },
+  "shopPopular": "Popular",
+  "@shopPopular": {
+    "description": "Badge on the bank card method."
+  },
+  "shopMci": "MCI",
+  "@shopMci": {
+    "description": "Badge on the mobile bill method."
+  },
+  "shopBalance": "Balance: {amount}",
+  "@shopBalance": {
+    "description": "Payment method balance line. Amount is already localized and includes its unit.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "shopBankDetail": "Any Shetab card · Shaparak gateway",
+  "@shopBankDetail": {
+    "description": "Bank card method subtitle."
+  },
+  "shopBillDetail": "Billed to {number}.",
+  "@shopBillDetail": {
+    "description": "Mobile bill method subtitle.",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "shopBillNumber": "0912 827 9503",
+  "@shopBillNumber": {
+    "description": "Sample mobile bill number from the wireframe."
+  },
+  "shopBillTitle": "Check Your Messages",
+  "@shopBillTitle": {
+    "description": "DCB verification sheet title."
+  },
+  "shopBillLead": "Enter the code we sent to ",
+  "@shopBillLead": {
+    "description": "DCB verification lead, before the emphasized phone number."
+  },
+  "shopBillPhone": "+98 912 827 9503",
+  "@shopBillPhone": {
+    "description": "Emphasized destination on the DCB verification sheet."
+  },
+  "shopBillStop": ".",
+  "@shopBillStop": {
+    "description": "Sentence stop after the DCB phone number."
+  },
+  "shopBillContinue": "Continue to My Mobile Bill",
+  "@shopBillContinue": {
+    "description": "Submits the DCB code."
+  },
+  "shopReceiptCheckoutDate": "13 Nov 2026 • 14:26",
+  "@shopReceiptCheckoutDate": {
+    "description": "Sample date printed on a checkout receipt until a payment API exists."
+  },
+  "shopLimitLeft": "Left this month",
+  "@shopLimitLeft": {
+    "description": "Mobile bill remaining-limit label."
+  },
+  "shopLimitAmount": "{spent} / {total} {unit}",
+  "@shopLimitAmount": {
+    "description": "Mobile bill limit. Spent, total and unit are already localized.",
+    "placeholders": {
+      "spent": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "shopContinueWallet": "Continue with Game Wallet",
+  "@shopContinueWallet": {
+    "description": "Payment continue label. The wireframe keeps this label on every selected method."
+  },
+  "shopCancel": "Cancel",
+  "@shopCancel": {
+    "description": "Leaves the payment page."
+  },
+  "shopMciLine": "Sent to your linked MCI line ({line}).",
+  "@shopMciLine": {
+    "description": "MCI Packages subtitle.",
+    "placeholders": {
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "shopMciLineValue": "+98 912 *** 9503",
+  "shopMciLineLead": "Sent to your linked MCI line ",
+  "@shopMciLineLead": {
+    "description": "MCI header copy before the emphasized linked phone."
+  },
+  "shopMciLinePhone": "({line})",
+  "@shopMciLinePhone": {
+    "description": "Parenthesized linked MCI phone.",
+    "placeholders": {
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "shopMciLineEnd": ".",
+  "@shopMciLineEnd": {
+    "description": "MCI header copy following the linked phone."
+  },
+  "shopCategoryCalls": "Calls",
+  "@shopCategoryCalls": {
+    "description": "Calls category headline, above Packs."
+  },
+  "shopCategoryMessage": "Message",
+  "@shopCategoryMessage": {
+    "description": "Message category headline, above Packs."
+  },
+  "shopCategoryCombo": "Combo",
+  "@shopCategoryCombo": {
+    "description": "Combo category headline, above Packs."
+  },
+  "shopCategoryPacks": "Packs",
+  "@shopCategoryPacks": {
+    "description": "Second line on MCI category tiles."
+  },
+  "shopRewardsDaysUnit": "Days left",
+  "@shopRewardsDaysUnit": {
+    "description": "Remaining-days unit following the pass countdown number."
+  },
+  "@shopMciLineValue": {
+    "description": "Masked MCI line from the wireframe."
+  },
+  "shopYourPoints": "Your Points",
+  "@shopYourPoints": {
+    "description": "Points inventory label on MCI Packages."
+  },
+  "shopEarnMore": "Earn More",
+  "@shopEarnMore": {
+    "description": "Points inventory action. Its destination is a later frame."
+  },
+  "shopCallsPacks": "Calls Packs",
+  "@shopCallsPacks": {
+    "description": "MCI calls category."
+  },
+  "shopMessagePacks": "Message Packs",
+  "@shopMessagePacks": {
+    "description": "MCI message category."
+  },
+  "shopInternetPacks": "Internet Packs",
+  "@shopInternetPacks": {
+    "description": "MCI internet category."
+  },
+  "shopComboPacks": "Combo Packs",
+  "@shopComboPacks": {
+    "description": "MCI combo category."
+  },
+  "shopReadyToBuy": "Ready To Buy Packages",
+  "@shopReadyToBuy": {
+    "description": "MCI section of packs that can be bought now."
+  },
+  "shopRewardsTitle": "Rewards Pass",
+  "@shopRewardsTitle": {
+    "description": "Rewards pass title on MCI Packages."
+  },
+  "shopRewardsBody": "Every point you earn in games moves you along the pass. Points are never spent.",
+  "@shopRewardsBody": {
+    "description": "Rewards pass explanation."
+  },
+  "shopRewardsSeason": "Season 3",
+  "@shopRewardsSeason": {
+    "description": "Rewards pass season from the wireframe."
+  },
+  "shopRewardsDays": "{days} Days left",
+  "@shopRewardsDays": {
+    "description": "Rewards pass time remaining. Days is already localized.",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "shopRewardsNext": "To Next Reward",
+  "@shopRewardsNext": {
+    "description": "Rewards pass next-reward label."
+  },
+  "shopRewardsUnlock": "Unlock premium rewards with My Game Plus",
+  "@shopRewardsUnlock": {
+    "description": "Rewards pass action. My Game Plus is a later frame."
+  },
+  "shopPointsLine": "{points} {unit}",
+  "@shopPointsLine": {
+    "description": "A points amount with its unit. Both parts are already localized.",
+    "placeholders": {
+      "points": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
   "navBadge": "{label}, {count} new",
   "@navBadge": {
     "description": "Accessible Navigator badge.",
-    "placeholders": {"label": {"type": "String"}, "count": {"type": "String"}}
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    }
   },
   "shellComingSoon": "{name} — screen coming next",
   "@shellComingSoon": {
     "description": "Honest placeholder for a destination that has not landed.",
-    "placeholders": {"name": {"type": "String"}}
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
   },
   "shellGameDetails": "Game details",
-  "@shellGameDetails": {"description": "Placeholder destination name."},
+  "@shellGameDetails": {
+    "description": "Placeholder destination name."
+  },
   "shellQuestDetails": "Quest details",
-  "@shellQuestDetails": {"description": "Placeholder destination name."},
+  "@shellQuestDetails": {
+    "description": "Placeholder destination name."
+  },
   "shellBack": "Back",
-  "@shellBack": {"description": "Leaves a placeholder destination."},
+  "@shellBack": {
+    "description": "Leaves a placeholder destination."
+  },
   "gameDownload": "Download and Install",
-  "@gameDownload": {"description": "Primary action on a downloadable game."},
+  "@gameDownload": {
+    "description": "Primary action on a downloadable game."
+  },
+  "gameInstallDownloading": "Downloading",
+  "@gameInstallDownloading": {
+    "description": "Android package download is in progress (D-160)."
+  },
+  "gameInstallQueued": "Queued",
+  "@gameInstallQueued": {"description": "An Android game is waiting in the download queue."},
+  "gameInstallPaused": "Download paused",
+  "@gameInstallPaused": {"description": "The player has paused an Android game download."},
+  "gamePauseDownload": "Pause download",
+  "@gamePauseDownload": {"description": "Accessible label for the queue pause button."},
+  "gameResumeDownload": "Resume download",
+  "@gameResumeDownload": {"description": "Accessible label for the queue resume button."},
+  "gameCancelDownload": "Cancel download",
+  "@gameCancelDownload": {"description": "Accessible label for the queue cancel button."},
+  "gameInstallInstalling": "Installing",
+  "@gameInstallInstalling": {
+    "description": "The system installer is confirming an Android package."
+  },
+  "gameInstallOpen": "Open",
+  "@gameInstallOpen": {
+    "description": "Launches an Android game that is already installed."
+  },
+  "gameInstallUpdate": "Update",
+  "@gameInstallUpdate": {
+    "description": "Replaces an older Android build that has the same signature."
+  },
+  "gameInstallCancelled": "Install cancelled",
+  "@gameInstallCancelled": {
+    "description": "The player dismissed the system install dialog."
+  },
+  "gameInstallPermission": "Allow installs from the notification, then try again",
+  "@gameInstallPermission": {
+    "description": "The app is not yet allowed to install packages."
+  },
+  "gameInstallPermissionTitle": "Allow game installs",
+  "@gameInstallPermissionTitle": {
+    "description": "Notification title for the one-time Android install permission."
+  },
+  "gameInstallPermissionBody": "Tap once to let MyGame install and update games.",
+  "@gameInstallPermissionBody": {
+    "description": "Notification body for the one-time Android install permission."
+  },
+  "gameInstallNetwork": "Download failed",
+  "@gameInstallNetwork": {
+    "description": "The package download did not finish."
+  },
+  "gameInstallRejected": "This package cannot be installed",
+  "@gameInstallRejected": {
+    "description": "Hash, signature, version, ABI, or free space blocked the install."
+  },
   "gameBookmark": "Bookmark",
-  "@gameBookmark": {"description": "Save this game on the device."},
+  "@gameBookmark": {
+    "description": "Save this game on the device."
+  },
   "gameBookmarked": "Bookmarked",
-  "@gameBookmarked": {"description": "This game is saved on the device."},
+  "@gameBookmarked": {
+    "description": "This game is saved on the device."
+  },
   "gameReviews": "Reviews",
-  "@gameReviews": {"description": "Caption under the review count."},
+  "@gameReviews": {
+    "description": "Caption under the review count."
+  },
   "gameDownloads": "Downloads",
-  "@gameDownloads": {"description": "Caption under the download count, and the unavailable downloads action."},
+  "gamesDownloadsLoading": "Checking installed games…",
+  "@gamesDownloadsLoading": {"description": "Status while checking the device for installed games."},
+  "gamesDownloadsUpdates": "Updates",
+  "gamesDownloadsStorage": "Storage",
+  "@gamesDownloadsStorage": {"description": "Heading for the storage volume used for game downloads."},
+  "gamesDownloadsStorageUsed": "{used} of {total} used",
+  "@gamesDownloadsStorageUsed": {"description": "Used space on the storage volume, including other files and apps.", "placeholders": {"used": {"type": "String"}, "total": {"type": "String"}}},
+  "gamesDownloadsStorageFree": "{available} free on the storage used for game downloads.",
+  "@gamesDownloadsStorageFree": {"description": "Available space on the storage volume where game downloads are saved.", "placeholders": {"available": {"type": "String"}}},
+  "gamesDownloadsUpdateAll": "Update all",
+  "@gamesDownloadsUpdateAll": {"description": "Starts the available game updates in sequence."},
+  "gamesDownloadCounts": "{downloading} downloading · {updates} updates · {installed} installed",
+  "@gamesDownloadCounts": {"description": "Download overview. Installed includes games with an update available.", "placeholders": {"downloading": {"type": "String"}, "updates": {"type": "String"}, "installed": {"type": "String"}}},
+  "gamesDownloadGroupCount": "{title} · {count}",
+  "@gamesDownloadGroupCount": {"description": "Download group title followed by its game count.", "placeholders": {"title": {"type": "String"}, "count": {"type": "String"}}},
+  "gamesDownloadUpdateReady": "Update ready",
+  "gamesDownloadUpdateSize": "Update ready · {amount} {unit}",
+  "@gamesDownloadUpdateSize": {"description": "Status and download size of an available update.", "placeholders": {"amount": {"type": "String"}, "unit": {"type": "String"}}},
+  "@gamesDownloadUpdateReady": {"description": "Status of an installed game with an update available."},
+  "gamesDownloadUpToDate": "Up to date",
+  "@gamesDownloadUpToDate": {"description": "Status of a game with its latest version installed."},
+  "@gamesDownloadsUpdates": {"description": "Heading for installed games with updates available."},
+  "@gameDownloads": {
+    "description": "Caption under the download count, and the unavailable downloads action."
+  },
   "gameAboutLead": "About",
-  "@gameAboutLead": {"description": "Muted prefix of the about section title."},
+  "@gameAboutLead": {
+    "description": "Muted prefix of the about section title."
+  },
   "gameReadMore": "Read More",
-  "@gameReadMore": {"description": "Expands the about copy."},
+  "@gameReadMore": {
+    "description": "Expands the about copy."
+  },
   "gameReadLess": "Show less",
-  "@gameReadLess": {"description": "Collapses the about copy."},
+  "@gameReadLess": {
+    "description": "Collapses the about copy."
+  },
   "gameUpdatedOn": "Updated On",
-  "@gameUpdatedOn": {"description": "Label for the game's last update date."},
+  "@gameUpdatedOn": {
+    "description": "Label for the game's last update date."
+  },
   "gameAvailableOn": "Available On",
-  "@gameAvailableOn": {"description": "Label for the platforms a game supports."},
+  "@gameAvailableOn": {
+    "description": "Label for the platforms a game supports."
+  },
   "gamePlatformAndroid": "Android",
-  "@gamePlatformAndroid": {"description": "Platform name."},
+  "@gamePlatformAndroid": {
+    "description": "Platform name."
+  },
   "gamePlatformIos": "iOS",
-  "@gamePlatformIos": {"description": "Platform name."},
+  "@gamePlatformIos": {
+    "description": "Platform name."
+  },
   "gameEvents": "Events & Offers",
-  "@gameEvents": {"description": "Section title for events and this game's quests."},
+  "@gameEvents": {
+    "description": "Section title for events and this game's quests."
+  },
   "gameRatings": "Ratings & Reviews",
-  "@gameRatings": {"description": "Section title for ratings and reviews."},
+  "@gameRatings": {
+    "description": "Section title for ratings and reviews."
+  },
   "gameSeeAll": "See All",
-  "@gameSeeAll": {"description": "Opens the reviews placeholder."},
+  "@gameSeeAll": {
+    "description": "Opens the reviews placeholder."
+  },
   "gameSeeMoreComments": "See More Comments",
-  "@gameSeeMoreComments": {"description": "Opens the reviews placeholder from the end of the list."},
+  "@gameSeeMoreComments": {
+    "description": "Opens the reviews placeholder from the end of the list."
+  },
   "gameSummarizedByAi": "Summarized by AI",
-  "@gameSummarizedByAi": {"description": "Label of the review summary. The actions stay unavailable."},
+  "@gameSummarizedByAi": {
+    "description": "Label of the review summary. The actions stay unavailable."
+  },
   "gameLike": "Like",
-  "@gameLike": {"description": "Unavailable like action on the AI summary."},
+  "@gameLike": {
+    "description": "Unavailable like action on the AI summary."
+  },
   "gameDislike": "Dislike",
-  "@gameDislike": {"description": "Unavailable dislike action on the AI summary."},
+  "@gameDislike": {
+    "description": "Unavailable dislike action on the AI summary."
+  },
   "gameMore": "More",
-  "@gameMore": {"description": "Unavailable more action on a review."},
+  "@gameMore": {
+    "description": "Unavailable more action on a review."
+  },
   "gameMoreLikeLead": "More Like",
-  "@gameMoreLikeLead": {"description": "Muted prefix of the similar-games title."},
+  "@gameMoreLikeLead": {
+    "description": "Muted prefix of the similar-games title."
+  },
   "gameMoreByLead": "More by",
-  "@gameMoreByLead": {"description": "Muted prefix of the studio title."},
+  "@gameMoreByLead": {
+    "description": "Muted prefix of the studio title."
+  },
   "gameSeeAllStudio": "See All {studio} Games",
   "@gameSeeAllStudio": {
     "description": "Opens the studio placeholder.",
-    "placeholders": {"studio": {"type": "String"}}
+    "placeholders": {
+      "studio": {
+        "type": "String"
+      }
+    }
   },
   "gameStudioTitle": "Studio",
-  "@gameStudioTitle": {"description": "Placeholder name for a studio page."},
+  "@gameStudioTitle": {
+    "description": "Placeholder name for a studio page."
+  },
   "gameOffline": "Showing saved information.",
-  "@gameOffline": {"description": "Shown when game details came from the device cache."},
+  "@gameOffline": {
+    "description": "Shown when game details came from the device cache."
+  },
   "gameLoadError": "This game couldn't load.",
-  "@gameLoadError": {"description": "Page error when game details fail and nothing is cached."},
+  "gameStageRetry": "Retry",
+  "@gameStageRetry": {
+    "description": "Button to reload the game after the game stage fails to load."
+  },
+  "gameStageExit": "Exit game",
+  "@gameStageExit": {
+    "description": "Accessible label for the exit control in the game stage."
+  },
+  "gameStagePause": "Pause game",
+  "@gameStagePause": {
+    "description": "Accessible label for pausing the game."
+  },
+  "gameStageResume": "Resume game",
+  "@gameStageResume": {
+    "description": "Accessible label for resuming a paused game."
+  },
+  "gameStageHideControls": "Hide game controls",
+  "@gameStageHideControls": {
+    "description": "Accessible label for hiding the in-game controls."
+  },
+  "gameStageShowControls": "Show game controls",
+  "@gameStageShowControls": {
+    "description": "Accessible label for revealing the hidden in-game controls."
+  },
+  "@gameLoadError": {
+    "description": "Page error when game details fail and nothing is cached."
+  },
   "gameNotFound": "This game is not available.",
-  "@gameNotFound": {"description": "Shown when the server has no such game."},
+  "@gameNotFound": {
+    "description": "Shown when the server has no such game."
+  },
   "gameLoading": "Loading game",
-  "@gameLoading": {"description": "Accessible name of the game details progress indicator."},
+  "@gameLoading": {
+    "description": "Accessible name of the game details progress indicator."
+  },
   "onboardingSkip": "Skip",
   "onboardingNext": "Next",
   "onboardingStart": "Get Started",
@@ -452,9 +1871,9 @@
   "authUsernameBody": "Pick a name others will see.",
   "authUsernameLabel": "Nickname",
   "authUsernameHint": "Enter your nickname here",
-  "authUsernameRule": "3–16 letters or numbers · You can change it later",
-  "authUsernameInvalid": "Use only letters, numbers and _ (no spaces).",
-  "authUsernameShort": "Too short. Use 3–16 characters.",
+  "authUsernameRule": "5–20 letters or numbers · You can change it later",
+  "authUsernameInvalid": "Start with a letter. Use only letters and numbers (no spaces).",
+  "authUsernameShort": "Too short. Use 5–20 characters.",
   "authUsernameIdeas": "Need ideas?",
   "authUsernameChecking": "Checking",
   "authUsernameAvailable": "Available",
@@ -570,14 +1989,1252 @@
   "tourNavTitle": "Everything else lives here",
   "tourNavBody": "Missions, all games, friends and the shop. A red badge means something new is waiting for you.",
   "tourGotIt": "Got it",
+  "tourProgress": "Step {step} of {count}",
+  "@tourProgress": {
+    "description": "Screen reader announcement for the current Home tour step.",
+    "placeholders": {
+      "step": { "type": "String" },
+      "count": { "type": "String" }
+    }
+  },
   "gameStatsLabel": "Rated {rating}, {reviews} reviews, {downloads} downloads, {size}",
   "@gameStatsLabel": {
     "description": "Accessible summary of rating, reviews, downloads and install size.",
     "placeholders": {
-      "rating": {"type": "String"},
-      "reviews": {"type": "String"},
-      "downloads": {"type": "String"},
-      "size": {"type": "String"}
+      "rating": {
+        "type": "String"
+      },
+      "reviews": {
+        "type": "String"
+      },
+      "downloads": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
     }
-  }
+  },
+  "shopReceiptExportError": "Could not export your receipt. Please try again.",
+  "@shopReceiptExportError": {
+    "description": "Receipt PNG export failure; retry leaves the rendered paper unchanged."
+  },
+  "shopRequestFailed": "Could not complete the request. Please try again.",
+  "@shopRequestFailed": {
+    "description": "Retryable transport failure; no payment result is inferred."
+  },
+  "shopDiscountInvalid": "This discount code is invalid or expired.",
+  "@shopDiscountInvalid": {
+    "description": "Shop discount quote feedback."
+  },
+  "shopDiscountApplied": "Discount applied.",
+  "@shopDiscountApplied": {
+    "description": "Shop discount quote feedback."
+  },
+  "shopPackBonusUnit": "Bonus",
+  "shopAdditionSign": "+",
+  "@shopPackBonusUnit": {
+    "description": "Bonus unit separated from the number on the source Coin Pack card."
+  },
+  "@shopAdditionSign": {
+    "description": "Standalone addition sign between pack value and bonus on Coin Pack cards."
+  },
+  "shopPromoCodeLabel": "With code:",
+  "shopPromoCode": "WELCOME20",
+  "@shopPromoCodeLabel": {
+    "description": "Label preceding the original Shop discount code."
+  },
+  "@shopPromoCode": {
+    "description": "Promotion code supplied in the Figma example."
+  },
+  "shopDurationUnit": "days duration",
+  "@shopDurationUnit": {
+    "description": "Unit after the numeric duration on an MCI pack card."
+  },
+  "shopPrizesBody": "Save your points or buy outright",
+  "shopVouchers": "Vouchers & discount codes",
+  "shopPrizeModel": "Model",
+  "shopPrizeDelivery": "Delivery",
+  "shopPrizeRequirements": "You need",
+  "shopPrizeIdentity": "Identity",
+  "shopPrizeBalance": "Your balance",
+  "shopPrizePrice": "Price",
+  "shopPrizeHow": "How it works",
+  "shopPrizeBuyCash": "Buy with IRR",
+  "shopPrizeInsufficient": "Not Enough Points",
+  "shopPrizeSubtitle": "{details} · {delivery}",
+  "@shopPrizeSubtitle": {
+    "placeholders": {
+      "details": {
+        "type": "String"
+      },
+      "delivery": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPrizeModelValue": "{title} · {details}",
+  "@shopPrizeModelValue": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalTitleIdentity": "Verify your identity",
+  "@shopPhysicalTitleIdentity": {
+    "description": "Physical prize redemption and inventory journey: TitleIdentity"
+  },
+  "shopPhysicalBodyIdentity": "Do this once, before you redeem a prize. No points are taken until you are verified.",
+  "@shopPhysicalBodyIdentity": {
+    "description": "Physical prize redemption and inventory journey: BodyIdentity"
+  },
+  "shopPhysicalNameField": "Full name, as on your national ID card",
+  "@shopPhysicalNameField": {
+    "description": "Physical prize redemption and inventory journey: NameField"
+  },
+  "shopPhysicalNationalIdField": "National ID number",
+  "@shopPhysicalNationalIdField": {
+    "description": "Physical prize redemption and inventory journey: NationalIdField"
+  },
+  "shopPhysicalBirthField": "Birth date",
+  "@shopPhysicalBirthField": {
+    "description": "Physical prize redemption and inventory journey: BirthField"
+  },
+  "shopPhysicalPhotoField": "Photo of your national ID card",
+  "@shopPhysicalPhotoField": {
+    "description": "Physical prize redemption and inventory journey: PhotoField"
+  },
+  "shopPhysicalPhoneField": "Mobile number",
+  "@shopPhysicalPhoneField": {
+    "description": "Physical prize redemption and inventory journey: PhoneField"
+  },
+  "shopPhysicalIdentityPrivacy": "We use these details only to check who receives the prize",
+  "@shopPhysicalIdentityPrivacy": {
+    "description": "Physical prize redemption and inventory journey: IdentityPrivacy"
+  },
+  "shopPhysicalSubmitIdentity": "Submit for Verification",
+  "@shopPhysicalSubmitIdentity": {
+    "description": "Physical prize redemption and inventory journey: SubmitIdentity"
+  },
+  "shopPhysicalTitleReviewing": "We’re checking your details",
+  "@shopPhysicalTitleReviewing": {
+    "description": "Physical prize redemption and inventory journey: TitleReviewing"
+  },
+  "shopPhysicalBodyReviewing": "We’ll notify you when it’s done. You can redeem your prize as soon as you are verified.",
+  "@shopPhysicalBodyReviewing": {
+    "description": "Physical prize redemption and inventory journey: BodyReviewing"
+  },
+  "shopPhysicalSent": "Sent",
+  "@shopPhysicalSent": {
+    "description": "Physical prize redemption and inventory journey: Sent"
+  },
+  "shopPhysicalStatus": "Status",
+  "@shopPhysicalStatus": {
+    "description": "Physical prize redemption and inventory journey: Status"
+  },
+  "shopPhysicalInReview": "In review",
+  "@shopPhysicalInReview": {
+    "description": "Physical prize redemption and inventory journey: InReview"
+  },
+  "shopPhysicalPointsTaken": "Points taken",
+  "@shopPhysicalPointsTaken": {
+    "description": "Physical prize redemption and inventory journey: PointsTaken"
+  },
+  "shopPhysicalNone": "None",
+  "@shopPhysicalNone": {
+    "description": "Physical prize redemption and inventory journey: None"
+  },
+  "shopPhysicalNeedHelp": "Need help?",
+  "@shopPhysicalNeedHelp": {
+    "description": "Physical prize redemption and inventory journey: NeedHelp"
+  },
+  "shopPhysicalSupportEmail": "Support email",
+  "@shopPhysicalSupportEmail": {
+    "description": "Physical prize redemption and inventory journey: SupportEmail"
+  },
+  "shopPhysicalSupportPhone": "Support phone",
+  "@shopPhysicalSupportPhone": {
+    "description": "Physical prize redemption and inventory journey: SupportPhone"
+  },
+  "shopPhysicalBackShop": "Back to Shop",
+  "@shopPhysicalBackShop": {
+    "description": "Physical prize redemption and inventory journey: BackShop"
+  },
+  "shopPhysicalTitleVerified": "You’re verified",
+  "@shopPhysicalTitleVerified": {
+    "description": "Physical prize redemption and inventory journey: TitleVerified"
+  },
+  "shopPhysicalBodyVerified": "You can now redeem physical prizes. We won’t ask for this again.",
+  "@shopPhysicalBodyVerified": {
+    "description": "Physical prize redemption and inventory journey: BodyVerified"
+  },
+  "shopPhysicalName": "Name",
+  "@shopPhysicalName": {
+    "description": "Physical prize redemption and inventory journey: Name"
+  },
+  "shopPhysicalNationalId": "National ID",
+  "@shopPhysicalNationalId": {
+    "description": "Physical prize redemption and inventory journey: NationalId"
+  },
+  "shopPhysicalVerified": "Verified",
+  "@shopPhysicalVerified": {
+    "description": "Physical prize redemption and inventory journey: Verified"
+  },
+  "shopPhysicalNotNow": "Not Now",
+  "@shopPhysicalNotNow": {
+    "description": "Physical prize redemption and inventory journey: NotNow"
+  },
+  "shopPhysicalContinueRedeem": "Continue to Redeem",
+  "@shopPhysicalContinueRedeem": {
+    "description": "Physical prize redemption and inventory journey: ContinueRedeem"
+  },
+  "shopPhysicalTitleRejected": "We couldn’t verify you",
+  "@shopPhysicalTitleRejected": {
+    "description": "Physical prize redemption and inventory journey: TitleRejected"
+  },
+  "shopPhysicalBodyRejected": "No points were taken. Fix the problem below and send your details again.",
+  "@shopPhysicalBodyRejected": {
+    "description": "Physical prize redemption and inventory journey: BodyRejected"
+  },
+  "shopPhysicalPhotoRejected": "The photo of your ID card was not readable",
+  "@shopPhysicalPhotoRejected": {
+    "description": "Physical prize redemption and inventory journey: PhotoRejected"
+  },
+  "shopPhysicalContactSupport": "Contact Support",
+  "@shopPhysicalContactSupport": {
+    "description": "Physical prize redemption and inventory journey: ContactSupport"
+  },
+  "shopPhysicalTryAgain": "Try Again",
+  "@shopPhysicalTryAgain": {
+    "description": "Physical prize redemption and inventory journey: TryAgain"
+  },
+  "shopPhysicalTitleAddress": "Step 1 of 2 · Address",
+  "@shopPhysicalTitleAddress": {
+    "description": "Physical prize redemption and inventory journey: TitleAddress"
+  },
+  "shopPhysicalBodyAddress": "Where should we send it?",
+  "@shopPhysicalBodyAddress": {
+    "description": "Physical prize redemption and inventory journey: BodyAddress"
+  },
+  "shopPhysicalProvince": "Province",
+  "@shopPhysicalProvince": {
+    "description": "Physical prize redemption and inventory journey: Province"
+  },
+  "shopPhysicalCity": "City",
+  "@shopPhysicalCity": {
+    "description": "Physical prize redemption and inventory journey: City"
+  },
+  "shopPhysicalAddress": "Home address",
+  "@shopPhysicalAddress": {
+    "description": "Physical prize redemption and inventory journey: Address"
+  },
+  "shopPhysicalPostal": "Postal code",
+  "@shopPhysicalPostal": {
+    "description": "Physical prize redemption and inventory journey: Postal"
+  },
+  "shopPhysicalReceiver": "Receiver phone number",
+  "@shopPhysicalReceiver": {
+    "description": "Physical prize redemption and inventory journey: Receiver"
+  },
+  "shopPhysicalContinue": "Continue",
+  "@shopPhysicalContinue": {
+    "description": "Physical prize redemption and inventory journey: Continue"
+  },
+  "shopPhysicalTitleReview": "Step 2 of 2 · Review",
+  "@shopPhysicalTitleReview": {
+    "description": "Physical prize redemption and inventory journey: TitleReview"
+  },
+  "shopPhysicalBodyReview": "Check before you confirm",
+  "@shopPhysicalBodyReview": {
+    "description": "Physical prize redemption and inventory journey: BodyReview"
+  },
+  "shopPhysicalPrize": "Prize",
+  "@shopPhysicalPrize": {
+    "description": "Physical prize redemption and inventory journey: Prize"
+  },
+  "shopPhysicalItem": "Item",
+  "@shopPhysicalItem": {
+    "description": "Physical prize redemption and inventory journey: Item"
+  },
+  "shopPhysicalCost": "Cost",
+  "@shopPhysicalCost": {
+    "description": "Physical prize redemption and inventory journey: Cost"
+  },
+  "shopPhysicalBalanceAfter": "Balance after",
+  "@shopPhysicalBalanceAfter": {
+    "description": "Physical prize redemption and inventory journey: BalanceAfter"
+  },
+  "shopPhysicalIdentity": "Identity",
+  "@shopPhysicalIdentity": {
+    "description": "Physical prize redemption and inventory journey: Identity"
+  },
+  "shopPhysicalDeliveryAddress": "Delivery address",
+  "@shopPhysicalDeliveryAddress": {
+    "description": "Physical prize redemption and inventory journey: DeliveryAddress"
+  },
+  "shopPhysicalPhone": "Phone",
+  "@shopPhysicalPhone": {
+    "description": "Physical prize redemption and inventory journey: Phone"
+  },
+  "shopPhysicalConfirmWarning": "Points are taken when you confirm. The address can be changed only through support.",
+  "@shopPhysicalConfirmWarning": {
+    "description": "Physical prize redemption and inventory journey: ConfirmWarning"
+  },
+  "shopPhysicalConfirm": "Confirm and Redeem",
+  "@shopPhysicalConfirm": {
+    "description": "Physical prize redemption and inventory journey: Confirm"
+  },
+  "shopPhysicalTitleReceived": "Prize request received",
+  "@shopPhysicalTitleReceived": {
+    "description": "Physical prize redemption and inventory journey: TitleReceived"
+  },
+  "shopPhysicalBodyReceived": "Your {prize} is being prepared. Follow the delivery in your Inventory.",
+  "@shopPhysicalBodyReceived": {
+    "description": "Physical prize request result, with the backend product name.",
+    "placeholders": {
+      "prize": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalReference": "Reference",
+  "@shopPhysicalReference": {
+    "description": "Physical prize redemption and inventory journey: Reference"
+  },
+  "shopPhysicalSendTo": "Send to",
+  "@shopPhysicalSendTo": {
+    "description": "Physical prize redemption and inventory journey: SendTo"
+  },
+  "shopPhysicalInventory": "Inventory",
+  "@shopPhysicalInventory": {
+    "description": "Physical prize redemption and inventory journey: Inventory"
+  },
+  "shopPhysicalViewInventory": "View in Inventory",
+  "@shopPhysicalViewInventory": {
+    "description": "Physical prize redemption and inventory journey: ViewInventory"
+  },
+  "shopPhysicalActive": "Active",
+  "@shopPhysicalActive": {
+    "description": "Physical prize redemption and inventory journey: Active"
+  },
+  "shopPhysicalUsed": "Used & expired",
+  "@shopPhysicalUsed": {
+    "description": "Physical prize redemption and inventory journey: Used"
+  },
+  "shopPhysicalInventoryNote": "Items move to “Used & expired” after you use them or when their date passes.",
+  "@shopPhysicalInventoryNote": {
+    "description": "Physical prize redemption and inventory journey: InventoryNote"
+  },
+  "shopPhysicalDeliveryStatus": "Delivery status",
+  "@shopPhysicalDeliveryStatus": {
+    "description": "Physical prize redemption and inventory journey: DeliveryStatus"
+  },
+  "shopPhysicalReceivedDate": "Request received",
+  "@shopPhysicalReceivedDate": {
+    "description": "Physical prize redemption and inventory journey: ReceivedDate"
+  },
+  "shopPhysicalPreparedDate": "Preparing your prize",
+  "@shopPhysicalPreparedDate": {
+    "description": "Physical prize redemption and inventory journey: PreparedDate"
+  },
+  "shopPhysicalPostedDate": "Sent by post",
+  "@shopPhysicalPostedDate": {
+    "description": "Physical prize redemption and inventory journey: PostedDate"
+  },
+  "shopPhysicalNotDelivered": "Delivered · not yet",
+  "@shopPhysicalNotDelivered": {
+    "description": "Physical prize redemption and inventory journey: NotDelivered"
+  },
+  "shopPhysicalReport": "Report a Problem",
+  "@shopPhysicalReport": {
+    "description": "Physical prize redemption and inventory journey: Report"
+  },
+  "shopPhysicalYourCode": "Your code",
+  "@shopPhysicalYourCode": {
+    "description": "Physical prize redemption and inventory journey: YourCode"
+  },
+  "shopPhysicalCopy": "Copy",
+  "@shopPhysicalCopy": {
+    "description": "Physical prize redemption and inventory journey: Copy"
+  },
+  "shopPhysicalCopied": "Copied",
+  "@shopPhysicalCopied": {
+    "description": "Physical prize redemption and inventory journey: Copied"
+  },
+  "shopPhysicalValue": "Value",
+  "@shopPhysicalValue": {
+    "description": "Physical prize redemption and inventory journey: Value"
+  },
+  "shopPhysicalUseAt": "Use at",
+  "@shopPhysicalUseAt": {
+    "description": "Physical prize redemption and inventory journey: UseAt"
+  },
+  "shopPhysicalRedeemed": "Redeemed",
+  "@shopPhysicalRedeemed": {
+    "description": "Physical prize redemption and inventory journey: Redeemed"
+  },
+  "shopPhysicalHowTo": "How to use",
+  "@shopPhysicalHowTo": {
+    "description": "Physical prize redemption and inventory journey: HowTo"
+  },
+  "shopPhysicalHowAction": "How to Use",
+  "@shopPhysicalHowAction": {
+    "description": "Physical prize redemption and inventory journey: HowAction"
+  },
+  "shopPhysicalPartnerStore": "Open Partner Store",
+  "@shopPhysicalPartnerStore": {
+    "description": "Physical prize redemption and inventory journey: PartnerStore"
+  },
+  "shopPhysicalVoucherProblem": "Problem with this voucher? Contact support",
+  "@shopPhysicalVoucherProblem": {
+    "description": "Physical prize redemption and inventory journey: VoucherProblem"
+  },
+  "shopPhysicalPartnerStep": "Open the partner store site or app and fill your basket.",
+  "@shopPhysicalPartnerStep": {
+    "description": "Physical prize redemption and inventory journey: PartnerStep"
+  },
+  "shopPhysicalCheckoutStep": "At checkout, type the code or show the QR.",
+  "@shopPhysicalCheckoutStep": {
+    "description": "Physical prize redemption and inventory journey: CheckoutStep"
+  },
+  "shopPhysicalVoucherTaken": "The voucher value is taken off your total.",
+  "@shopPhysicalVoucherTaken": {
+    "description": "Physical prize redemption and inventory journey: VoucherTaken"
+  },
+  "shopPhysicalVoucherChoice": "At checkout, choose “Voucher or gift code”.",
+  "@shopPhysicalVoucherChoice": {
+    "description": "Physical prize redemption and inventory journey: VoucherChoice"
+  },
+  "shopPhysicalVoucherCode": "Type your code, or show the QR from your Inventory.",
+  "@shopPhysicalVoucherCode": {
+    "description": "Physical prize redemption and inventory journey: VoucherCode"
+  },
+  "shopPhysicalStepByStep": "Step by step",
+  "@shopPhysicalStepByStep": {
+    "description": "Physical prize redemption and inventory journey: StepByStep"
+  },
+  "shopPhysicalGoodToKnow": "Good to know",
+  "@shopPhysicalGoodToKnow": {
+    "description": "Physical prize redemption and inventory journey: GoodToKnow"
+  },
+  "shopPhysicalOneUse": "One use only, before the date shown on the voucher.",
+  "@shopPhysicalOneUse": {
+    "description": "Physical prize redemption and inventory journey: OneUse"
+  },
+  "shopPhysicalNoExchange": "It can’t be exchanged or turned back into Points.",
+  "@shopPhysicalNoExchange": {
+    "description": "Physical prize redemption and inventory journey: NoExchange"
+  },
+  "shopPhysicalDiscount": "Discount",
+  "@shopPhysicalDiscount": {
+    "description": "Physical prize redemption and inventory journey: Discount"
+  },
+  "shopPhysicalWorksOn": "Works on",
+  "@shopPhysicalWorksOn": {
+    "description": "Physical prize redemption and inventory journey: WorksOn"
+  },
+  "shopPhysicalAnyCoin": "Any Coin pack, once",
+  "@shopPhysicalAnyCoin": {
+    "description": "Physical prize redemption and inventory journey: AnyCoin"
+  },
+  "shopPhysicalValidUntil": "Valid until",
+  "@shopPhysicalValidUntil": {
+    "description": "Physical prize redemption and inventory journey: ValidUntil"
+  },
+  "shopPhysicalCopyCode": "Copy the code.",
+  "@shopPhysicalCopyCode": {
+    "description": "Physical prize redemption and inventory journey: CopyCode"
+  },
+  "shopPhysicalCoinStep": "On the Store, tap the price of a Coin pack.",
+  "@shopPhysicalCoinStep": {
+    "description": "Physical prize redemption and inventory journey: CoinStep"
+  },
+  "shopPhysicalPasteStep": "Paste the code in “Discount code” and tap Apply.",
+  "@shopPhysicalPasteStep": {
+    "description": "Physical prize redemption and inventory journey: PasteStep"
+  },
+  "shopPhysicalGoCoins": "Copy Code and Go to Coins",
+  "@shopPhysicalGoCoins": {
+    "description": "Physical prize redemption and inventory journey: GoCoins"
+  },
+  "shopPhysicalTitleSupport": "Contact support",
+  "@shopPhysicalTitleSupport": {
+    "description": "Physical prize redemption and inventory journey: TitleSupport"
+  },
+  "shopPhysicalBodySupport": "Tell us what went wrong. We will reply in the app and by SMS.",
+  "@shopPhysicalBodySupport": {
+    "description": "Physical prize redemption and inventory journey: BodySupport"
+  },
+  "shopPhysicalSection": "Section",
+  "@shopPhysicalSection": {
+    "description": "Physical prize redemption and inventory journey: Section"
+  },
+  "shopPhysicalRelated": "Related order",
+  "shopPhysicalRelatedLabel": "Related",
+  "@shopPhysicalRelatedLabel": {
+    "description": "Related item label in the ticket-sent summary"
+  },
+  "@shopPhysicalRelated": {
+    "description": "Physical prize redemption and inventory journey: Related"
+  },
+  "shopPhysicalTopic": "Topic",
+  "@shopPhysicalTopic": {
+    "description": "Physical prize redemption and inventory journey: Topic"
+  },
+  "shopPhysicalDescription": "Describe the problem",
+  "@shopPhysicalDescription": {
+    "description": "Physical prize redemption and inventory journey: Description"
+  },
+  "shopPhysicalContactNumber": "Contact number",
+  "@shopPhysicalContactNumber": {
+    "description": "Physical prize redemption and inventory journey: ContactNumber"
+  },
+  "shopPhysicalSupportContext": "Section and order are filled in from where you opened support.",
+  "@shopPhysicalSupportContext": {
+    "description": "Physical prize redemption and inventory journey: SupportContext"
+  },
+  "shopPhysicalSendTicket": "Send Ticket",
+  "@shopPhysicalSendTicket": {
+    "description": "Physical prize redemption and inventory journey: SendTicket"
+  },
+  "shopPhysicalTitleTicketSent": "Ticket sent",
+  "@shopPhysicalTitleTicketSent": {
+    "description": "Physical prize redemption and inventory journey: TitleTicketSent"
+  },
+  "shopPhysicalBodyTicketSent": "You can follow it in the Ticket center. We will also send you an SMS when there is an answer.",
+  "@shopPhysicalBodyTicketSent": {
+    "description": "Physical prize redemption and inventory journey: BodyTicketSent"
+  },
+  "shopPhysicalTicket": "Ticket",
+  "@shopPhysicalTicket": {
+    "description": "Physical prize redemption and inventory journey: Ticket"
+  },
+  "shopPhysicalViewTicket": "View My Ticket",
+  "@shopPhysicalViewTicket": {
+    "description": "Physical prize redemption and inventory journey: ViewTicket"
+  },
+  "shopPhysicalOpened": "Opened",
+  "@shopPhysicalOpened": {
+    "description": "Physical prize redemption and inventory journey: Opened"
+  },
+  "shopPhysicalToday": "Today",
+  "@shopPhysicalToday": {
+    "description": "Physical prize redemption and inventory journey: Today"
+  },
+  "shopPhysicalReply": "Reply",
+  "@shopPhysicalReply": {
+    "description": "Physical prize redemption and inventory journey: Reply"
+  },
+  "shopPhysicalSendReply": "Send Reply",
+  "@shopPhysicalSendReply": {
+    "description": "Physical prize redemption and inventory journey: SendReply"
+  },
+  "shopPhysicalSolved": "My Problem Is Solved",
+  "@shopPhysicalSolved": {
+    "description": "Physical prize redemption and inventory journey: Solved"
+  },
+  "shopPhysicalPhotoMock": "Use development sample photo",
+  "@shopPhysicalPhotoMock": {
+    "description": "Physical prize redemption and inventory journey: PhotoMock"
+  },
+  "shopPhysicalCashConfirm": "No points are taken for this purchase. Check the delivery address before you confirm.",
+  "@shopPhysicalCashConfirm": {
+    "description": "Cash physical redemption confirmation notice."
+  },
+  "shopPhysicalNotEnough": "Not enough points",
+  "@shopPhysicalNotEnough": {
+    "description": "Physical prize insufficient-points sheet: NotEnough"
+  },
+  "shopPhysicalYourBalance": "Your balance",
+  "@shopPhysicalYourBalance": {
+    "description": "Physical prize insufficient-points sheet: YourBalance"
+  },
+  "shopPhysicalPrizePrice": "Prize price",
+  "@shopPhysicalPrizePrice": {
+    "description": "Physical prize insufficient-points sheet: PrizePrice"
+  },
+  "shopPhysicalYouNeed": "You need",
+  "@shopPhysicalYouNeed": {
+    "description": "Physical prize insufficient-points sheet: YouNeed"
+  },
+  "shopPhysicalEarnPoints": "Earn Points",
+  "@shopPhysicalEarnPoints": {
+    "description": "Physical prize insufficient-points sheet: EarnPoints"
+  },
+  "shopPhysicalTracking": "On the way · tracking {code}",
+  "@shopPhysicalTracking": {
+    "description": "Delivery tracking subtitle with backend tracking number",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalAddressLabel": "Address",
+  "@shopPhysicalAddressLabel": {
+    "description": "Address value label in physical delivery summary"
+  },
+  "shopPhysicalImageTypes": "JPEG and PNG images",
+  "@shopPhysicalImageTypes": {
+    "description": "Native file selection filter for an identity photo"
+  },
+  "shopPhysicalInventorySummary": "{active} active · {expiring} expiring soon",
+  "@shopPhysicalInventorySummary": {
+    "description": "Backend-owned inventory status counts",
+    "placeholders": {
+      "active": {
+        "type": "String"
+      },
+      "expiring": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalExpiryNotice": "Use it before {date}, {time}. After that it moves to Used & expired.",
+  "@shopPhysicalExpiryNotice": {
+    "description": "Owned discount expiration warning with backend date/time",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalVoucherStatus": "Active · until {date}",
+  "@shopPhysicalVoucherStatus": {
+    "description": "Owned voucher status subtitle with server expiration date",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalDiscountStatus": "Expiring soon · {days} days left",
+  "@shopPhysicalDiscountStatus": {
+    "description": "Owned discount status subtitle with server remaining days",
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "shopPhysicalDiscountStatusOne": "Expiring soon · 1 day left",
+  "@shopPhysicalDiscountStatusOne": {
+    "description": "Singular remaining day in owned discount status"
+  },
+  "missionCouldNotLoad": "Couldn't load missions",
+  "@missionCouldNotLoad": {
+    "description": "Mission page load failure"
+  },
+  "missionEmpty": "Nothing to show",
+  "@missionEmpty": {
+    "description": "Mission page has no modules"
+  },
+  "missionReadyTitle": "Ready to Claim",
+  "@missionReadyTitle": {
+    "description": "Section title for rewards the player can claim"
+  },
+  "missionWaitingTitle": "Waiting for Confirmation",
+  "@missionWaitingTitle": {
+    "description": "Section title for partner confirmation"
+  },
+  "missionClaimReward": "Claim Reward",
+  "@missionClaimReward": {
+    "description": "Action that asks the server to grant one reward"
+  },
+  "missionPending": "Pending for Confirmation",
+  "@missionPending": {
+    "description": "Disabled state while a partner has not confirmed"
+  },
+  "missionCouldNotClaim": "Couldn't claim reward",
+  "@missionCouldNotClaim": {
+    "description": "Claim failure dialog title"
+  },
+  "missionRewardKept": "Nothing was added. Your reward is still waiting.",
+  "@missionRewardKept": {
+    "description": "Claim failure dialog body"
+  },
+  "missionClaimed": "Reward claimed",
+  "@missionClaimed": {
+    "description": "Disabled label after the server confirms a claim"
+  },
+  "missionRewardAdded": "{amount} pts added to your account",
+  "@missionRewardAdded": {
+    "description": "Bottom confirmation after a newly confirmed reward",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "missionClose": "Close",
+  "@missionClose": {
+    "description": "Closes a Mission sheet or error dialog"
+  },
+  "missionGotIt": "Got it",
+  "@missionGotIt": {
+    "description": "Closes the waiting-for-confirmation sheet"
+  },
+  "missionViewQuests": "View Quests",
+  "@missionViewQuests": {
+    "description": "Returns from a completed quest to the Games missions list"
+  },
+  "missionJoin": "Join",
+  "@missionJoin": {
+    "description": "Asks the server to join the open campaign"
+  },
+  "missionContinue": "Continue",
+  "@missionContinue": {
+    "description": "Launches the game for a joined campaign"
+  },
+  "missionJoined": "You joined the campaign",
+  "@missionJoined": {
+    "description": "Bottom confirmation after a newly confirmed campaign join"
+  },
+  "missionCouldNotJoin": "Couldn't join",
+  "@missionCouldNotJoin": {
+    "description": "Join failure dialog title"
+  },
+  "missionHelp": "Help",
+  "@missionHelp": {
+    "description": "Disabled campaign help control"
+  },
+  "missionForYou": "For you",
+  "@missionForYou": {
+    "description": "Games tab for the server's recommended list"
+  },
+  "missionAllGames": "All games",
+  "@missionAllGames": {
+    "description": "Games tab for the full server list"
+  },
+  "missionOpenApp": "Open app",
+  "@missionOpenApp": {
+    "description": "Opens an installed partner app"
+  },
+  "missionSignUp": "Sign up",
+  "@missionSignUp": {
+    "description": "Opens a web partner sign-up"
+  },
+  "missionDownload": "Download",
+  "@missionDownload": {
+    "description": "Starts a partner app download"
+  },
+  "missionCancelDownload": "Cancel",
+  "@missionCancelDownload": {
+    "description": "Cancels the current partner download"
+  },
+  "missionUpdate": "Update",
+  "@missionUpdate": {
+    "description": "Starts the required partner update"
+  },
+  "missionSupport": "Support",
+  "@missionSupport": {
+    "description": "Disabled support control on an app"
+  },
+  "missionPrevious": "Previous",
+  "@missionPrevious": {
+    "description": "Returns to the previous survey question"
+  },
+  "missionNext": "Next",
+  "@missionNext": {
+    "description": "Submits the selected survey answer"
+  },
+  "missionLeave": "Leave",
+  "@missionLeave": {
+    "description": "Asks before leaving a survey question"
+  },
+  "missionKeepAnswering": "Keep answering",
+  "@missionKeepAnswering": {
+    "description": "Closes the leave prompt and stays on the question"
+  },
+  "missionStart": "Start",
+  "@missionStart": {
+    "description": "Starts the selected survey"
+  },
+  "missionDone": "Done",
+  "@missionDone": {
+    "description": "Disabled control on a survey result"
+  },
+  "missionMoreSurveys": "More surveys",
+  "@missionMoreSurveys": {
+    "description": "Disabled control on a survey result"
+  },
+  "missionWaitlist": "Waitlist",
+  "@missionWaitlist": {
+    "description": "Disabled control on a QA detail"
+  },
+  "missionQuestionProgress": "Question {current} of {total}",
+  "@missionQuestionProgress": {
+    "description": "The server's question position",
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "missionCopyCode": "Copy code",
+  "@missionCopyCode": {
+    "description": "Copies the server invite code"
+  },
+  "missionShare": "Share",
+  "@missionShare": {
+    "description": "Disabled invite share control"
+  },
+  "missionLaunchFailed": "Could not open this app. Try again.",
+  "@missionLaunchFailed": {
+    "description": "App or game launch failed; no reward was granted."
+  },
+  "missionQaTitle": "QA Testing",
+  "missionViewTest": "View Test",
+  "missionAppsTitle": "Apps",
+  "missionSurveysTitle": "Surveys",
+  "missionPlatformTitle": "Platform",
+  "missionSurveyThanks": "Thanks for your answers",
+  "missionSurveyReviewNote": "Your reward is added after a quick quality check",
+  "missionSurveyNotMatch": "Not a match this time",
+  "missionSurveyNotMatchNote": "You still get a small reward for your time",
+  "missionCampaignSteps": "Campaign steps",
+  "missionJoinCampaign": "Join Campaign",
+  "missionJoiningCampaign": "Joining campaign",
+  "@missionJoiningCampaign": {"description": "Accessible status while the campaign join request is pending."},
+  "missionContinueCampaign": "Continue campaign",
+  "missionJoinTest": "Join Test",
+  "@missionQaTitle": {
+    "description": "Fixed Mission interface copy: missionQaTitle"
+  },
+  "@missionViewTest": {
+    "description": "Fixed Mission interface copy: missionViewTest"
+  },
+  "@missionAppsTitle": {
+    "description": "Fixed Mission interface copy: missionAppsTitle"
+  },
+  "@missionSurveysTitle": {
+    "description": "Fixed Mission interface copy: missionSurveysTitle"
+  },
+  "@missionPlatformTitle": {
+    "description": "Fixed Mission interface copy: missionPlatformTitle"
+  },
+  "@missionSurveyThanks": {
+    "description": "Fixed Mission interface copy: missionSurveyThanks"
+  },
+  "@missionSurveyReviewNote": {
+    "description": "Fixed Mission interface copy: missionSurveyReviewNote"
+  },
+  "@missionSurveyNotMatch": {
+    "description": "Fixed Mission interface copy: missionSurveyNotMatch"
+  },
+  "@missionSurveyNotMatchNote": {
+    "description": "Fixed Mission interface copy: missionSurveyNotMatchNote"
+  },
+  "@missionCampaignSteps": {
+    "description": "Fixed Mission interface copy: missionCampaignSteps"
+  },
+  "@missionJoinCampaign": {
+    "description": "Fixed Mission interface copy: missionJoinCampaign"
+  },
+  "@missionContinueCampaign": {
+    "description": "Fixed Mission interface copy: missionContinueCampaign"
+  },
+  "@missionJoinTest": {
+    "description": "Fixed Mission interface copy: missionJoinTest"
+  },
+  "missionOutOf": "out of",
+  "@missionOutOf": {
+    "description": "Connects completed and total Mission category counts"
+  },
+  "missionTokenUnit": "T",
+  "@missionTokenUnit": {
+    "description": "Platform Token short unit"
+  },
+  "missionReward": "Reward",
+  "@missionReward": {
+    "description": "Reward row label on a Mission result receipt"
+  },
+  "profileRequestFailed": "Couldn’t complete this request. Try again.",
+  "@profileRequestFailed": {
+    "description": "Profile HTML interface: profileRequestFailed"
+  },
+  "profilePlaytime": "Playtime",
+  "@profilePlaytime": {
+    "description": "Profile HTML interface: profilePlaytime"
+  },
+  "profileContinue": "Continue",
+  "@profileContinue": {
+    "description": "Profile HTML interface: profileContinue"
+  },
+  "profilePlay": "Play",
+  "@profilePlay": {
+    "description": "Profile HTML interface: profilePlay"
+  },
+  "profileWritePost": "Write a post",
+  "@profileWritePost": {
+    "description": "Profile HTML interface: profileWritePost"
+  },
+  "profileSkip": "Skip",
+  "@profileSkip": {
+    "description": "Profile HTML interface: profileSkip"
+  },
+  "profileLearnMore": "Learn more",
+  "@profileLearnMore": {
+    "description": "Profile HTML interface: profileLearnMore"
+  },
+  "profileStars": "{count} stars",
+  "@profileStars": {
+    "description": "Profile HTML interface: profileStars",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "missionStartSurvey": "Start Survey",
+  "@missionStartSurvey": {
+    "description": "Survey intro primary action"
+  },
+  "missionWaitingForReview": "Waiting for Review",
+  "@missionWaitingForReview": {
+    "description": "Disabled survey review confirmation status."
+  },
+  "missionJoinWaitlist": "Join the Waitlist",
+  "@missionJoinWaitlist": {
+    "description": "Disabled full QA listing waitlist action, pending downstream scope."
+  },
+  "missionQuestCompleted": "Quest completed",
+  "missionFinalReward": "Final reward",
+  "missionStepsTitle": "Steps",
+  "missionQuestProgress": "Completed {done} of {total}",
+  "missionPlayGame": "Play {game}",
+  "missionAllStepsComplete": "{quest} · all {count} steps are done",
+  "@missionQuestCompleted": {
+    "description": "Mission Quest state interface copy."
+  },
+  "@missionFinalReward": {
+    "description": "Mission Quest state interface copy."
+  },
+  "@missionStepsTitle": {
+    "description": "Mission Quest state interface copy."
+  },
+  "@missionQuestProgress": {
+    "description": "Completed quest steps, with display-ready localized counts.",
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "@missionPlayGame": {
+    "description": "Open the named game from its active quest.",
+    "placeholders": {
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "@missionAllStepsComplete": {
+    "description": "Completed Quest subtitle with the server quest name and display count.",
+    "placeholders": {
+      "quest": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "missionOpenWebApp": "Open web app",
+  "@missionOpenWebApp": {
+    "description": "Launches the selected partner web app inside the app."
+  },
+  "accountMenuPoints": "Points",
+  "accountMenuCoins": "Coins",
+  "accountMenuLevel": "Level",
+  "accountMenuManage": "Manage your My Game account",
+  "accountMenuPlus": "Get My Game Plus",
+  "accountMenuProfile": "Your profile",
+  "accountMenuWallet": "Wallet",
+  "accountMenuGames": "My games",
+  "accountMenuInvite": "Invite friends",
+  "accountMenuHistory": "Purchase history",
+  "accountMenuLanguage": "Language",
+  "accountMenuCurrentLanguage": "English",
+  "accountMenuSettings": "Settings",
+  "accountMenuHelp": "Help & support",
+  "accountMenuSignOut": "Sign out",
+  "accountMenuSwitch": "Switch account",
+  "accountMenuTerms": "Terms of Use",
+  "accountMenuPrivacy": "Privacy",
+  "accountDetailEdit": "Edit profile",
+  "accountDetailDisplay": "Display name",
+  "accountDetailUsername": "Username",
+  "accountDetailBio": "Bio",
+  "accountDetailBioHint": "A few words about how you play…",
+  "@accountDetailBioHint": {"description": "Placeholder in the profile biography field."},
+  "accountDetailAvatarHint": "Tap to change the colour",
+  "@accountDetailAvatarHint": {"description": "Label for the control that cycles avatar colours."},
+  "accountDetailPlusTitle": "My Game Plus",
+  "@accountDetailPlusTitle": {"description": "Title of the My Game Plus account destination."},
+  "accountDetailEnglishRegion": "English (US)",
+  "@accountDetailEnglishRegion": {"description": "Secondary label for the US English language option."},
+  "accountDetailPersianNative": "فارسی",
+  "@accountDetailPersianNative": {"description": "Endonym for Persian in the language settings."},
+  "accountDetailArabicNative": "العربية",
+  "@accountDetailArabicNative": {"description": "Endonym for Arabic in the language settings."},
+  "accountDetailLimitsNote": "Play time and spending limits",
+  "@accountDetailLimitsNote": {"description": "Explanation under Responsible play in Settings."},
+  "accountDetailSupportHours": "Every day, 9:00–21:00",
+  "@accountDetailSupportHours": {"description": "Support hours displayed in the Settings account list."},
+  "accountDetailTourNote": "Wallet, games and missions walkthrough",
+  "@accountDetailTourNote": {"description": "Explanation under Replay the home tour."},
+  "accountDetailLogout": "Log out",
+  "@accountDetailLogout": {"description": "Label of the logout control in Settings."},
+  "accountDetailDaysAgo": "{days, plural, one{1 day ago} other{{days} days ago}}",
+  "@accountDetailDaysAgo": {"description": "Age in days of a wallet activity.", "placeholders": {"days": {"type": "int", "format": "decimalPattern"}}},
+  "accountDetailWeeksAgo": "{weeks, plural, one{Last week} other{{weeks} weeks ago}}",
+  "@accountDetailWeeksAgo": {"description": "Age in weeks of a wallet activity.", "placeholders": {"weeks": {"type": "int", "format": "decimalPattern"}}},
+  "accountDetailBoughtCoins": "Bought {count} coins",
+  "@accountDetailBoughtCoins": {"description": "Wallet coin purchase with a localized quantity.", "placeholders": {"count": {"type": "String"}}},
+  "accountDetailSeasonReward": "Season reward",
+  "accountDetailRewardsPass": "Rewards Pass",
+  "accountDetailActivityBank": "Bank card (IPG)",
+  "accountDetailActivityStore": "Store",
+  "accountDetailActivityMobile": "Mobile bill (DCB)",
+  "accountDetailActivityUnknown": "Wallet activity",
+  "accountDetailToday": "Today",
+  "accountDetailActivityTopUp": "Top-up",
+  "@accountDetailActivityTopUp": {"description": "Title of a completed wallet top-up in the activity list."},
+  "@accountDetailToday": {"description": "Wallet activity date when it occurred on the current day."},
+  "accountDetailCoinsUnit": "coins",
+  "@accountDetailCoinsUnit": {"description": "Lowercase unit label on the wallet balance pill."},
+  "accountDetailCopyShort": "Copy code",
+  "@accountDetailCopyShort": {"description": "Short label on the invite card button that copies the invite code."},
+  "accountDetailSave": "Save changes",
+  "accountDetailFavorites": "Favourite games",
+  "accountDetailLeaderboard": "Show me on leaderboards",
+  "accountDetailOnline": "Friends can see when I’m online",
+  "accountDetailPlusSubtitle": "Play more, win more.",
+  "accountDetailPlusBenefits": "My Game Plus benefits",
+  "accountDetailSubscribe": "Get My Game Plus",
+  "accountDetailWalletBalance": "Available balance",
+  "accountDetailActivity": "Recent activity",
+  "accountDetailAddFunds": "Add funds",
+  "accountDetailInstalled": "Installed",
+  "accountDetailSaved": "Bookmarks",
+  "accountDetailInviteCode": "Your invite code",
+  "accountDetailCopy": "Copy invite code",
+  "accountDetailCopied": "Invite code copied",
+  "accountDetailInviteDescription": "When a friend plays their first game, you both get 500 coins.",
+  "accountDetailJoined": "Joined",
+  "accountDetailPlayed": "Played",
+  "accountDetailEarned": "Coins earned",
+  "accountDetailAppearance": "Appearance",
+  "accountDetailTheme": "Theme",
+  "accountDetailSystem": "System",
+  "accountDetailLight": "Light",
+  "accountDetailDark": "Dark",
+  "accountDetailSoon": "Coming soon",
+  "accountDetailNotifications": "Notifications",
+  "accountDetailMissionAlerts": "Mission alerts",
+  "accountDetailNewQuests": "New quests",
+  "accountDetailFriendMessages": "Friend messages",
+  "accountDetailOffers": "Special offers",
+  "accountDetailAccount": "Account",
+  "accountDetailSecurity": "Password & security",
+  "accountDetailLinked": "Linked accounts",
+  "accountDetailLimits": "Responsible play",
+  "accountDetailLegal": "Terms & privacy",
+  "accountDetailSupport": "Support",
+  "accountDetailTour": "Replay the home tour",
+  "accountDetailDelete": "Delete account",
+  "accountDetailNeedHelp": "Need help?",
+  "accountDetailHelpBody": "Code not arriving, or locked out? Our support team answers in the in-app chat every day, 9:00–21:00.",
+  "accountDetailContact": "Contact Support",
+  "accountDetailAddAccount": "Add another account",
+  "accountDetailExitTitle": "Log out?",
+  "accountDetailExitBody": "You can sign in again with your account and a password or one-time code.",
+  "accountDetailStay": "Stay",
+  "accountDetailExit": "Exit",
+  "accountDetailRetry": "Try again",
+  "accountDetailError": "Account information is unavailable.",
+  "accountDetailEmpty": "Nothing to show yet.",
+  "accountDetailTrial": "First 7 days free",
+  "accountDetailMonthly": "Monthly",
+  "accountDetailYearly": "Yearly",
+  "accountDetailTrialAction": "Start 7-day free trial",
+  "accountDetailCancelAny": "Cancel anytime in Settings.",
+  "accountDetailPaymentMethods": "Payment methods",
+  "accountDetailCard": "Bank card",
+  "accountDetailMobileBill": "Mobile bill",
+  "accountDetailAddCard": "Add a card",
+  "accountDetailHistory": "History",
+  "accountDetailActive": "Active",
+  "accountDetailShare": "Share link",
+  "accountDetailInvited": "Invited",
+  "accountDetailMilestones": "Milestones",
+  "accountDetailInvites": "Your invites",
+  "accountDetailAmbassador": "Ambassador program",
+  "accountDetailAmbassadorBody": "Become an Ambassador at 10 successful invites",
+  "accountDetailHow": "How it works",
+  "accountDetailHowOne": "Send your code or link to a friend",
+  "accountDetailHowTwo": "Your friend signs up with your code",
+  "accountDetailHowThree": "After their first game, you both get 500 coins",
+  "accountDetailEnglish": "English",
+  "accountDetailPersian": "Persian",
+  "accountDetailArabic": "Arabic",
+  "accountDetailBrand": "My Game · a service of Hamrah-e Aval (MCI)",
+  "accountDetailUsernameNote": "Can be changed once every 30 days",
+  "accountReferenceOpen": "Open",
+  "accountReferenceNoInstalled": "No installed games yet",
+  "accountReferenceNoBookmarks": "Use the bookmark button on any game page to keep it here.",
+  "accountReferenceGameSize": "{size} MB",
+  "@accountReferenceGameSize": {"placeholders":{"size":{"type":"String"}}},
+  "accountReferenceMilestone": "{count} friends join",
+  "@accountReferenceMilestone": {"placeholders":{"count":{"type":"String"}}},
+  "accountReferenceWalletIntro": "Your My Game balance for coins and Plus.",
+  "accountReferenceTopUp": "Top up",
+  "accountReferenceCardProvider": "Shaparak gateway · IPG",
+  "accountReferenceBillProvider": "Hamrah-e Aval · DCB",
+  "accountReferenceDefault": "Default",
+  "accountReferenceCoinPurchase": "Coin pack",
+  "accountFlowAchievements": "Achievements",
+  "@accountFlowAchievements": {"description":"Account flow Achievements label."},
+  "accountFlowTopUpTitle": "Top up wallet",
+  "@accountFlowTopUpTitle": {"description":"Account flow TopUpTitle label."},
+  "accountFlowOtherDevices": "Sign out other devices",
+  "@accountFlowOtherDevices": {"description":"Account flow OtherDevices label."},
+  "accountFlowChangePassword": "Change password",
+  "@accountFlowChangePassword": {"description":"Account flow ChangePassword label."},
+  "accountFlowTakeBreak": "Take a break",
+  "@accountFlowTakeBreak": {"description":"Account flow TakeBreak label."},
+  "accountFlowSupportChat": "Support chat",
+  "@accountFlowSupportChat": {"description":"Account flow SupportChat label."},
+  "accountFlowAddAccountTitle": "Add another account",
+  "@accountFlowAddAccountTitle": {"description":"Account flow AddAccountTitle label."},
+  "accountFlowDiscoverable": "Let friends find me by username",
+  "@accountFlowDiscoverable": {"description":"Account flow Discoverable label."},
+  "accountFlowSelectionUnknown": "No preference saved",
+  "@accountFlowSelectionUnknown": {"description":"Account flow SelectionUnknown label."},
+  "accountFlowYes": "Allow",
+  "@accountFlowYes": {"description":"Account flow Yes label."},
+  "accountFlowNo": "Don't allow",
+  "@accountFlowNo": {"description":"Account flow No label."},
+  "accountFlowMemberSince": "Member since {date}",
+  "@accountFlowMemberSince": {"description":"Account flow MemberSince label.","placeholders":{"date":{"type":"String"}}},
+  "accountFlowRecentlyPlayed": "Recently played",
+  "@accountFlowRecentlyPlayed": {"description":"Account flow RecentlyPlayed label."},
+  "accountFlowAchievementProgress": "Achievement progress",
+  "@accountFlowAchievementProgress": {"description":"Account flow AchievementProgress label."},
+  "accountFlowAchievementCount": "{earned} of {total} earned",
+  "@accountFlowAchievementCount": {"description":"Account flow AchievementCount label.","placeholders":{"earned":{"type":"String"},"total":{"type":"String"}}},
+  "accountFlowEarned": "Earned",
+  "@accountFlowEarned": {"description":"Account flow Earned label."},
+  "accountFlowLocked": "Locked",
+  "@accountFlowLocked": {"description":"Account flow Locked label."},
+  "accountFlowAmount": "Amount",
+  "@accountFlowAmount": {"description":"Account flow Amount label."},
+  "accountFlowPaymentMethod": "Payment method",
+  "@accountFlowPaymentMethod": {"description":"Account flow PaymentMethod label."},
+  "accountFlowBankCard": "Bank card (IPG)",
+  "@accountFlowBankCard": {"description":"Account flow BankCard label."},
+  "accountFlowMobileBill": "Mobile bill (DCB)",
+  "@accountFlowMobileBill": {"description":"Account flow MobileBill label."},
+  "accountFlowDevices": "Active devices",
+  "@accountFlowDevices": {"description":"Account flow Devices label."},
+  "accountFlowThisDevice": "This device",
+  "@accountFlowThisDevice": {"description":"Account flow ThisDevice label."},
+  "accountFlowSignInAlerts": "Sign-in alerts",
+  "@accountFlowSignInAlerts": {"description":"Account flow SignInAlerts label."},
+  "accountFlowTwoStep": "Two-step verification",
+  "@accountFlowTwoStep": {"description":"Account flow TwoStep label."},
+  "accountFlowCurrentPassword": "Current password",
+  "@accountFlowCurrentPassword": {"description":"Account flow CurrentPassword label."},
+  "accountFlowNewPassword": "New password",
+  "@accountFlowNewPassword": {"description":"Account flow NewPassword label."},
+  "accountFlowConfirmPassword": "Confirm new password",
+  "@accountFlowConfirmPassword": {"description":"Account flow ConfirmPassword label."},
+  "accountFlowShowPassword": "Show password",
+  "@accountFlowShowPassword": {"description":"Account flow ShowPassword label."},
+  "accountFlowHidePassword": "Hide password",
+  "@accountFlowHidePassword": {"description":"Account flow HidePassword label."},
+  "accountFlowPasswordMismatch": "Passwords must match and the new password must have at least 8 characters.",
+  "@accountFlowPasswordMismatch": {"description":"Account flow PasswordMismatch label."},
+  "accountFlowOtherDevicesBody": "Sign out of other devices and keep this device signed in?",
+  "@accountFlowOtherDevicesBody": {"description":"Account flow OtherDevicesBody label."},
+  "accountFlowConnected": "Connected",
+  "@accountFlowConnected": {"description":"Account flow Connected label."},
+  "accountFlowNotConnected": "Not connected",
+  "@accountFlowNotConnected": {"description":"Account flow NotConnected label."},
+  "accountFlowConnect": "Connect",
+  "@accountFlowConnect": {"description":"Account flow Connect label."},
+  "accountFlowDisconnect": "Disconnect",
+  "@accountFlowDisconnect": {"description":"Account flow Disconnect label."},
+  "accountFlowLinkedIntro": "Link accounts to sync game progress and access connected services.",
+  "@accountFlowLinkedIntro": {"description":"Account flow LinkedIntro label."},
+  "accountFlowLimitsIntro": "Set your own limits for play time and spending.",
+  "@accountFlowLimitsIntro": {"description":"Account flow LimitsIntro label."},
+  "accountFlowDailyTime": "Daily play time limit",
+  "@accountFlowDailyTime": {"description":"Account flow DailyTime label."},
+  "accountFlowSpending": "Monthly spending limit (IRR)",
+  "@accountFlowSpending": {"description":"Account flow Spending label."},
+  "accountFlowNone": "None",
+  "@accountFlowNone": {"description":"Account flow None label."},
+  "accountFlowHours": "{count} h",
+  "@accountFlowHours": {"description":"Account flow Hours label.","placeholders":{"count":{"type":"String"}}},
+  "accountFlowDays": "{count} days",
+  "@accountFlowDays": {"description":"Account flow Days label.","placeholders":{"count":{"type":"String"}}},
+  "accountFlowBreakReminders": "Break reminders · Every 45 minutes",
+  "@accountFlowBreakReminders": {"description":"Account flow BreakReminders label."},
+  "accountFlowNightMode": "Night mode · No notifications 23:00–07:00",
+  "@accountFlowNightMode": {"description":"Account flow NightMode label."},
+  "accountFlowBreakBody": "Choose how long to pause play on this account.",
+  "@accountFlowBreakBody": {"description":"Account flow BreakBody label."},
+  "accountFlowDeleteBody": "Delete this account and its data? This action is permanent.",
+  "@accountFlowDeleteBody": {"description":"Account flow DeleteBody label."},
+  "accountFlowSupportIntro": "How can we help? Our team answers every day, 9:00–21:00.",
+  "@accountFlowSupportIntro": {"description":"Account flow SupportIntro label."},
+  "accountFlowMessage": "Message",
+  "@accountFlowMessage": {"description":"Account flow Message label."},
+  "accountFlowSend": "Send",
+  "@accountFlowSend": {"description":"Account flow Send label."},
+  "accountFlowUnavailable": "This action is currently unavailable.",
+  "@accountFlowUnavailable": {"description":"Account flow Unavailable label."},
+  "accountFlowEmpty": "There is nothing to show yet.",
+  "@accountFlowEmpty": {"description":"Account flow Empty label."},
+  "accountFlowDone": "Saved",
+  "@accountFlowDone": {"description":"Account flow Done label."},
+  "accountFlowContinue": "Continue",
+  "@accountFlowContinue": {"description":"Account flow Continue label."},
+  "accountFlowConfirm": "Confirm",
+  "@accountFlowConfirm": {"description":"Account flow Confirm label."},
+  "accountFlowPasswordChanged": "Password updated",
+  "@accountFlowPasswordChanged": {"description":"Account flow PasswordChanged label."},
+  "accountFlowEditProfile": "Edit profile",
+  "@accountFlowEditProfile": {"description":"Account flow EditProfile label."},
+  "accountFlowEmailOrPhone": "Phone number",
+  "@accountFlowEmailOrPhone": {"description":"Account flow EmailOrPhone label."},
+  "accountFlowVerificationCode": "Verification code",
+  "@accountFlowVerificationCode": {"description":"Account flow VerificationCode label."},
+  "accountFlowGetCode": "Send verification code",
+  "@accountFlowGetCode": {"description":"Account flow GetCode label."},
+  "accountFlowSignIn": "Sign in",
+  "@accountFlowSignIn": {"description":"Account flow SignIn label."},
+  "accountFlowWalletBalance": "Balance: {amount}",
+  "@accountFlowWalletBalance": {"description":"Top-up sheet balance.","placeholders":{"amount":{"type":"String"}}},
+  "accountFlowTopUpAmount": "Top up {amount}",
+  "@accountFlowTopUpAmount": {"description":"Top-up confirmation label.","placeholders":{"amount":{"type":"String"}}},
+  "accountFlowInstalledSummary": "{count} installed",
+  "@accountFlowInstalledSummary": {"description":"Profile account row summary.","placeholders":{"count":{"type":"String"}}},
+  "accountFlowInviteSummary": "Get {count} coins",
+  "@accountFlowInviteSummary": {"description":"Profile account row summary.","placeholders":{"count":{"type":"String"}}}
 }

@@ -1,0 +1,368 @@
+<frame id="19200:25334" name="Shop Page (Expand)" x="13216" y="-1426" width="402" height="2081.5">
+  <frame id="19200:25335" name="Phone Components" x="0" y="0" width="402" height="54">
+    <instance id="19200:25336" name="iPhone - Status Bar" x="0" y="0" width="402" height="54" />
+  </frame>
+  <frame id="19200:25337" name="Header" x="0" y="54" width="402" height="64">
+    <instance id="19200:25338" name="App Bar Container" x="0" y="0" width="402" height="64" />
+  </frame>
+  <frame id="19200:25339" name="Body" x="0" y="118" width="402" height="1883.5">
+    <frame id="19200:25340" name="Hero Carousel Slider" x="0" y="0" width="402" height="279.5">
+      <frame id="19200:25341" name="Header" x="16" y="16" width="370" height="32">
+        <frame id="19200:25342" name="Page Title" x="0" y="1" width="72" height="30">
+          <text id="19200:25343" name="Store" x="8" y="0" width="56" height="30" />
+        </frame>
+      </frame>
+      <frame id="19200:25344" name="Games Slider" x="16" y="62" width="370" height="180">
+        <frame id="19200:25345" name="Game Compact Card" x="0" y="0" width="370" height="180" />
+      </frame>
+      <frame id="19200:25358" name="Pagination" x="16" y="256" width="370" height="7.5">
+        <ellipse id="19200:25359" name="Active Indicator" x="171.25" y="0" width="7.5" height="7.5" />
+        <ellipse id="19200:25360" name="Indicator" x="183.75" y="1.25" width="5" height="5" />
+        <ellipse id="19200:25361" name="Indicator" x="193.75" y="1.25" width="5" height="5" />
+      </frame>
+    </frame>
+    <frame id="19200:25362" name="Coin Packs Slider" x="0" y="279.5" width="402" height="358">
+      <frame id="19200:25363" name="Section Header" x="16" y="16" width="370" height="36">
+        <frame id="19200:25364" name="Section Title" x="0" y="6" width="106" height="24">
+          <text id="19200:25365" name="Coin Packs" x="12" y="0" width="82" height="24" />
+        </frame>
+        <frame id="19200:25366" name="Text Button" x="299" y="0" width="71" height="36">
+          <frame id="19200:25367" name="Text Label" x="12" y="9" width="47" height="18">
+            <text id="19200:25368" name="View All" x="0" y="0" width="47" height="18" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="19200:25369" name="Packs Slider" x="16" y="64" width="370" height="278">
+        <instance id="19200:25370" name="Pack Card" x="0" y="0" width="180" height="278" />
+        <instance id="19200:25371" name="Pack Card" x="190" y="0" width="180" height="278" />
+        <instance id="19200:25372" name="Pack Card" x="380" y="0" width="180" height="278" />
+        <instance id="19200:25373" name="Pack Card" x="570" y="0" width="180" height="278" />
+        <instance id="19200:25374" name="Pack Card" x="760" y="0" width="180" height="278" />
+        <instance id="19200:25375" name="Pack Card" x="950" y="0" width="180" height="278" />
+      </frame>
+    </frame>
+    <frame id="19200:25376" name="Coin Packs Slider" x="0" y="637.5" width="402" height="336">
+      <frame id="19200:25377" name="Section Header" x="16" y="16" width="370" height="36">
+        <frame id="19200:25378" name="Section Title" x="0" y="6" width="131" height="24">
+          <text id="19200:25379" name="MCI Packages" x="12" y="0" width="107" height="24" />
+        </frame>
+        <frame id="19200:25380" name="Text Button" x="299" y="0" width="71" height="36">
+          <frame id="19200:25381" name="Text Label" x="12" y="9" width="47" height="18">
+            <text id="19200:25382" name="View All" x="0" y="0" width="47" height="18" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="19200:25383" name="Packs Slider" x="16" y="64" width="370" height="256">
+        <instance id="19200:25384" name="Pack Card" x="0" y="0" width="180" height="256" />
+        <instance id="19200:25385" name="Pack Card" x="190" y="0" width="180" height="256" />
+        <instance id="19200:25386" name="Pack Card" x="380" y="0" width="180" height="256" />
+        <instance id="19200:25387" name="Pack Card" x="570" y="0" width="180" height="256" />
+        <instance id="19200:25388" name="Pack Card" x="760" y="0" width="180" height="256" />
+      </frame>
+    </frame>
+    <frame id="19200:25389" name="Hero Carousel Slider" x="0" y="973.5" width="402" height="212">
+      <frame id="19200:25390" name="Games Slider" x="16" y="16" width="370" height="180">
+        <frame id="19200:25391" name="Game Compact Card" x="0" y="0" width="370" height="180" />
+      </frame>
+    </frame>
+    <frame id="19200:25400" name="Coin Packs Slider" x="0" y="1185.5" width="402" height="370">
+      <frame id="19200:25401" name="Section Header" x="16" y="16" width="370" height="36">
+        <frame id="19200:25402" name="Section Title" x="0" y="6" width="133" height="24">
+          <text id="19200:25403" name="Physical prizes" x="12" y="0" width="109" height="24" />
+        </frame>
+        <frame id="19200:25404" name="Text Button" x="299" y="0" width="71" height="36">
+          <frame id="19200:25405" name="Text Label" x="12" y="9" width="47" height="18">
+            <text id="19200:25406" name="View All" x="0" y="0" width="47" height="18" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="19200:25407" name="Packs Slider" x="16" y="64" width="370" height="290">
+        <frame id="19200:25408" name="Pack Card" x="0" y="0" width="180" height="290">
+          <frame id="19200:25409" name="Pack Image" x="0" y="0" width="180" height="92">
+            <frame id="19200:25410" name="Image Frame" x="6" y="6" width="168" height="80">
+              <rounded-rectangle id="19200:25411" name="Image" x="44" y="0" width="80" height="80" />
+            </frame>
+          </frame>
+          <frame id="19200:25412" name="Pack Information" x="0" y="100" width="180" height="138">
+            <frame id="19200:25413" name="Pack Header" x="10" y="0" width="160" height="34">
+              <frame id="19200:25414" name="Pack Title" x="4" y="0" width="78" height="18">
+                <frame id="19200:25415" name="Text Label" x="0" y="0" width="78" height="18">
+                  <text id="19200:25416" name="iPhone 18 Pro" x="0" y="0" width="78" height="18" />
+                </frame>
+              </frame>
+              <frame id="19200:25417" name="Pack Details" x="4" y="18" width="40" height="16">
+                <frame id="19200:25418" name="Text Label" x="0" y="1" width="40" height="14">
+                  <text id="19200:25419" name="256 GB" x="0" y="0" width="40" height="14" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="19200:25420" name="Divider" x="10" y="46" width="160" height="0">
+              <vector id="19200:25421" name="Vector Line" x="2" y="3.2597067987472566e-22" width="156" height="0" />
+              <ellipse id="19200:25422" name="Vector" x="163" y="-7" width="14" height="14" />
+              <ellipse id="19200:25423" name="Vector" x="-17" y="-7" width="14" height="14" />
+            </frame>
+            <frame id="19200:25424" name="Pack Price" x="10" y="58" width="160" height="80">
+              <frame id="19200:25425" name="Text Label" x="4" y="0" width="152" height="14">
+                <text id="19200:25426" name="Pack Price" x="0" y="1" width="43" height="12" />
+              </frame>
+              <frame id="19200:25427" name="Point Price" x="4" y="14" width="152" height="24">
+                <frame id="19200:25428" name="Icon" x="0" y="4" width="16" height="16">
+                  <instance id="19200:25429" name="Fill" x="2" y="2" width="12" height="12" />
+                </frame>
+                <frame id="19200:25430" name="Points Amount" x="20" y="0" width="113" height="24">
+                  <frame id="19200:25431" name="Total" x="0" y="3" width="35" height="18">
+                    <text id="19200:25432" name="5,325" x="0" y="0" width="35" height="18" />
+                  </frame>
+                  <frame id="19200:25433" name="Divider" x="37" y="3" width="6" height="18">
+                    <text id="19200:25434" name="/" x="0" y="0" width="6" height="18" />
+                  </frame>
+                  <frame id="19200:25435" name="Total" x="45" y="3" width="68" height="18">
+                    <text id="19200:25436" name="40,500" x="0" y="0" width="48" height="18" />
+                    <text id="19200:25437" name="pts" x="50" y="0" width="18" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="19200:25438" name="Text Label" x="4" y="38" width="14" height="18">
+                <text id="19200:25439" name="or" x="0" y="0" width="14" height="18" />
+              </frame>
+              <frame id="19200:25440" name="Cash Price" x="4" y="56" width="152" height="24">
+                <frame id="19200:25441" name="Icon" x="0" y="4" width="16" height="16">
+                  <instance id="19200:25442" name="Fill" x="2" y="2" width="12" height="12" />
+                </frame>
+                <frame id="19200:25443" name="Text Label" x="20" y="3" width="109" height="18">
+                  <text id="19200:25444" name="230,000,000" x="0" y="0" width="87" height="18" />
+                  <text id="19200:25445" name="IRR" x="89" y="0" width="20" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="19200:25446" name="CTA Section" x="0" y="246" width="180" height="44">
+            <instance id="19200:25447" name="Small Fill Button - Dark Mode" x="6" y="6" width="168" height="32" />
+            <frame id="19200:25448" name="Progrees Bar" x="6" y="32" width="168" height="32" hidden="true">
+              <rounded-rectangle id="19200:25449" name="Progress" x="0" y="0" width="58" height="32" />
+              <frame id="19200:25450" name="Text Label" x="125.5" y="5" width="39" height="22">
+                <text id="19200:25451" name="36 %" x="6" y="2" width="27" height="18" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="19200:25452" name="Pack Card" x="190" y="0" width="180" height="290">
+          <frame id="19200:25453" name="Pack Image" x="0" y="0" width="180" height="92">
+            <frame id="19200:25454" name="Image Frame" x="6" y="6" width="168" height="80">
+              <rounded-rectangle id="19200:25455" name="Image" x="-418.5" y="0" width="80" height="80" hidden="true" />
+              <rounded-rectangle id="19200:25456" name="Image" x="60" y="0" width="48" height="80" />
+            </frame>
+          </frame>
+          <frame id="19200:25457" name="Pack Information" x="0" y="100" width="180" height="138">
+            <frame id="19200:25458" name="Pack Header" x="10" y="0" width="160" height="34">
+              <frame id="19200:25459" name="Pack Title" x="4" y="0" width="46" height="18">
+                <frame id="19200:25460" name="Text Label" x="0" y="0" width="46" height="18">
+                  <text id="19200:25461" name="PS5 Pro" x="0" y="0" width="46" height="18" />
+                </frame>
+              </frame>
+              <frame id="19200:25462" name="Pack Details" x="4" y="18" width="94" height="16">
+                <frame id="19200:25463" name="Text Label" x="0" y="1" width="22" height="14">
+                  <text id="19200:25464" name="1 TB" x="0" y="0" width="22" height="14" />
+                </frame>
+                <frame id="19200:25465" name="Text Label" x="26" y="1" width="68" height="14" />
+              </frame>
+            </frame>
+            <frame id="19200:25466" name="Divider" x="10" y="46" width="160" height="0">
+              <vector id="19200:25467" name="Vector Line" x="2" y="3.2597067987472566e-22" width="156" height="0" />
+              <ellipse id="19200:25468" name="Vector" x="163" y="-7" width="14" height="14" />
+              <ellipse id="19200:25469" name="Vector" x="-17" y="-7" width="14" height="14" />
+            </frame>
+            <frame id="19200:25470" name="Pack Price" x="10" y="58" width="160" height="80">
+              <frame id="19200:25471" name="Text Label" x="4" y="0" width="152" height="14">
+                <text id="19200:25472" name="Pack Price" x="0" y="1" width="43" height="12" />
+              </frame>
+              <frame id="19200:25473" name="Point Price" x="4" y="14" width="152" height="24">
+                <frame id="19200:25474" name="Icon" x="0" y="4" width="16" height="16">
+                  <instance id="19200:25475" name="Fill" x="2" y="2" width="12" height="12" />
+                </frame>
+                <frame id="19200:25476" name="Points Amount" x="20" y="0" width="113" height="24">
+                  <frame id="19200:25477" name="Total" x="0" y="3" width="35" height="18">
+                    <text id="19200:25478" name="5,325" x="0" y="0" width="35" height="18" />
+                  </frame>
+                  <frame id="19200:25479" name="Divider" x="37" y="3" width="6" height="18">
+                    <text id="19200:25480" name="/" x="0" y="0" width="6" height="18" />
+                  </frame>
+                  <frame id="19200:25481" name="Total" x="45" y="3" width="68" height="18">
+                    <text id="19200:25482" name="40,500" x="0" y="0" width="48" height="18" />
+                    <text id="19200:25483" name="pts" x="50" y="0" width="18" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="19200:25484" name="Text Label" x="4" y="38" width="14" height="18">
+                <text id="19200:25485" name="or" x="0" y="0" width="14" height="18" />
+              </frame>
+              <frame id="19200:25486" name="Cash Price" x="4" y="56" width="152" height="24">
+                <frame id="19200:25487" name="Icon" x="0" y="4" width="16" height="16">
+                  <instance id="19200:25488" name="Fill" x="2" y="2" width="12" height="12" />
+                </frame>
+                <frame id="19200:25489" name="Text Label" x="20" y="3" width="109" height="18">
+                  <text id="19200:25490" name="230,000,000" x="0" y="0" width="87" height="18" />
+                  <text id="19200:25491" name="IRR" x="89" y="0" width="20" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="19200:25492" name="CTA Section" x="0" y="246" width="180" height="44">
+            <instance id="19200:25493" name="Small Fill Button - Dark Mode" x="6" y="6" width="168" height="32" />
+            <frame id="19200:25494" name="Progrees Bar" x="6" y="32" width="168" height="32" hidden="true">
+              <rounded-rectangle id="19200:25495" name="Progress" x="0" y="0" width="58" height="32" />
+              <frame id="19200:25496" name="Text Label" x="125.5" y="5" width="39" height="22">
+                <text id="19200:25497" name="36 %" x="6" y="2" width="27" height="18" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="19200:27579" name="Coin Packs Slider" x="0" y="1555.5" width="402" height="328">
+      <frame id="19200:27580" name="Section Header" x="16" y="16" width="370" height="36">
+        <frame id="19200:27581" name="Section Title" x="0" y="6" width="220" height="24">
+          <text id="19200:27582" name="Vouchers &amp; discount codes" x="12" y="0" width="196" height="24" />
+        </frame>
+        <frame id="19200:27583" name="Text Button" x="299" y="0" width="71" height="36">
+          <frame id="19200:27584" name="Text Label" x="12" y="9" width="47" height="18">
+            <text id="19200:27585" name="View All" x="0" y="0" width="47" height="18" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="19200:27586" name="Packs Slider" x="16" y="64" width="370" height="248">
+        <frame id="19200:27587" name="Pack Card" x="0" y="0" width="180" height="248">
+          <frame id="19200:27588" name="Pack Image" x="0" y="0" width="180" height="92">
+            <frame id="19200:27589" name="Image Frame" x="6" y="6" width="168" height="80">
+              <frame id="19200:27687" name="Icon" x="68" y="24" width="32" height="32">
+                <instance id="19200:27688" name="Outline" x="0" y="0" width="32" height="32" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="19200:27591" name="Pack Information" x="0" y="100" width="180" height="96">
+            <frame id="19200:27592" name="Pack Header" x="10" y="0" width="160" height="34">
+              <frame id="19200:27593" name="Pack Title" x="4" y="0" width="78" height="18">
+                <frame id="19200:27594" name="Text Label" x="0" y="0" width="78" height="18">
+                  <text id="19200:27595" name="iPhone 18 Pro" x="0" y="0" width="78" height="18" />
+                </frame>
+              </frame>
+              <frame id="19200:27596" name="Pack Details" x="4" y="18" width="40" height="16">
+                <frame id="19200:27597" name="Text Label" x="0" y="1" width="40" height="14">
+                  <text id="19200:27598" name="256 GB" x="0" y="0" width="40" height="14" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="19200:27599" name="Divider" x="10" y="46" width="160" height="0">
+              <vector id="19200:27600" name="Vector Line" x="2" y="3.2597067987472566e-22" width="156" height="0" />
+              <ellipse id="19200:27601" name="Vector" x="163" y="-7" width="14" height="14" />
+              <ellipse id="19200:27602" name="Vector" x="-17" y="-7" width="14" height="14" />
+            </frame>
+            <frame id="19200:27603" name="Pack Price" x="10" y="58" width="160" height="38">
+              <frame id="19200:27604" name="Text Label" x="4" y="0" width="152" height="14">
+                <text id="19200:27605" name="Pack Price" x="0" y="1" width="43" height="12" />
+              </frame>
+              <frame id="19200:27606" name="Point Price" x="4" y="14" width="152" height="24">
+                <frame id="19200:27607" name="Icon" x="0" y="4" width="16" height="16">
+                  <instance id="19200:27608" name="Fill" x="2" y="2" width="12" height="12" />
+                </frame>
+                <frame id="19200:27609" name="Points Amount" x="20" y="0" width="113" height="24">
+                  <frame id="19200:27610" name="Total" x="0" y="3" width="35" height="18">
+                    <text id="19200:27611" name="5,325" x="0" y="0" width="35" height="18" />
+                  </frame>
+                  <frame id="19200:27612" name="Divider" x="37" y="3" width="6" height="18">
+                    <text id="19200:27613" name="/" x="0" y="0" width="6" height="18" />
+                  </frame>
+                  <frame id="19200:27614" name="Total" x="45" y="3" width="68" height="18">
+                    <text id="19200:27615" name="40,500" x="0" y="0" width="48" height="18" />
+                    <text id="19200:27616" name="pts" x="50" y="0" width="18" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="19200:27625" name="CTA Section" x="0" y="204" width="180" height="44">
+            <instance id="19200:27626" name="Small Fill Button - Dark Mode" x="6" y="6" width="168" height="32" />
+            <frame id="19200:27627" name="Progrees Bar" x="6" y="32" width="168" height="32" hidden="true">
+              <rounded-rectangle id="19200:27628" name="Progress" x="0" y="0" width="58" height="32" />
+              <frame id="19200:27629" name="Text Label" x="125.5" y="5" width="39" height="22">
+                <text id="19200:27630" name="36 %" x="6" y="2" width="27" height="18" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="19200:27631" name="Pack Card" x="190" y="0" width="180" height="248">
+          <frame id="19200:27632" name="Pack Image" x="0" y="0" width="180" height="92">
+            <frame id="19200:27633" name="Image Frame" x="6" y="6" width="168" height="80">
+              <rounded-rectangle id="19200:27634" name="Image" x="-418.5" y="0" width="80" height="80" hidden="true" />
+              <frame id="19200:27691" name="Icon" x="68" y="24" width="32" height="32">
+                <instance id="19200:27692" name="Outline" x="0" y="0" width="32" height="32" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="19200:27636" name="Pack Information" x="0" y="100" width="180" height="96">
+            <frame id="19200:27637" name="Pack Header" x="10" y="0" width="160" height="34">
+              <frame id="19200:27638" name="Pack Title" x="4" y="0" width="46" height="18">
+                <frame id="19200:27639" name="Text Label" x="0" y="0" width="46" height="18">
+                  <text id="19200:27640" name="PS5 Pro" x="0" y="0" width="46" height="18" />
+                </frame>
+              </frame>
+              <frame id="19200:27641" name="Pack Details" x="4" y="18" width="94" height="16">
+                <frame id="19200:27642" name="Text Label" x="0" y="1" width="22" height="14">
+                  <text id="19200:27643" name="1 TB" x="0" y="0" width="22" height="14" />
+                </frame>
+                <frame id="19200:27644" name="Text Label" x="26" y="1" width="68" height="14" />
+              </frame>
+            </frame>
+            <frame id="19200:27645" name="Divider" x="10" y="46" width="160" height="0">
+              <vector id="19200:27646" name="Vector Line" x="2" y="3.2597067987472566e-22" width="156" height="0" />
+              <ellipse id="19200:27647" name="Vector" x="163" y="-7" width="14" height="14" />
+              <ellipse id="19200:27648" name="Vector" x="-17" y="-7" width="14" height="14" />
+            </frame>
+            <frame id="19200:27649" name="Pack Price" x="10" y="58" width="160" height="38">
+              <frame id="19200:27650" name="Text Label" x="4" y="0" width="152" height="14">
+                <text id="19200:27651" name="Pack Price" x="0" y="1" width="43" height="12" />
+              </frame>
+              <frame id="19200:27652" name="Point Price" x="4" y="14" width="152" height="24">
+                <frame id="19200:27653" name="Icon" x="0" y="4" width="16" height="16">
+                  <instance id="19200:27654" name="Fill" x="2" y="2" width="12" height="12" />
+                </frame>
+                <frame id="19200:27655" name="Points Amount" x="20" y="0" width="113" height="24">
+                  <frame id="19200:27656" name="Total" x="0" y="3" width="35" height="18">
+                    <text id="19200:27657" name="5,325" x="0" y="0" width="35" height="18" />
+                  </frame>
+                  <frame id="19200:27658" name="Divider" x="37" y="3" width="6" height="18">
+                    <text id="19200:27659" name="/" x="0" y="0" width="6" height="18" />
+                  </frame>
+                  <frame id="19200:27660" name="Total" x="45" y="3" width="68" height="18">
+                    <text id="19200:27661" name="40,500" x="0" y="0" width="48" height="18" />
+                    <text id="19200:27662" name="pts" x="50" y="0" width="18" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="19200:27671" name="CTA Section" x="0" y="204" width="180" height="44">
+            <instance id="19200:27672" name="Small Fill Button - Dark Mode" x="6" y="6" width="168" height="32" />
+            <frame id="19200:27673" name="Progrees Bar" x="6" y="32" width="168" height="32" hidden="true">
+              <rounded-rectangle id="19200:27674" name="Progress" x="0" y="0" width="58" height="32" />
+              <frame id="19200:27675" name="Text Label" x="125.5" y="5" width="39" height="22">
+                <text id="19200:27676" name="36 %" x="6" y="2" width="27" height="18" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="19200:25498" name="Footer" x="0" y="2001.5" width="402" height="80">
+    <instance id="19200:25499" name="Navigator Bar Container - Dark" x="0" y="0" width="402" height="68" />
+    <frame id="19200:25500" name="Home Slider" x="0" y="68" width="402" height="12">
+      <vector id="19200:25501" name="Home Bar" x="150" y="6" width="102" height="0" />
+    </frame>
+    <frame id="19200:25502" name="Keyboard" x="0" y="-251" width="402" height="331" hidden="true">
+      <instance id="19200:25503" name="ios Keyboard Basic" x="0" y="0" width="402" height="331" />
+    </frame>
+  </frame>
+</frame>
+
+IMPORTANT: The design was too large to fit into context with get_design_context. Instead you have received a sparse metadata response, you MUST call get_design_context on the IDs of the sublayers to get the full code. Split up the calls to ensure the sublayers do not also exceed the context limit.

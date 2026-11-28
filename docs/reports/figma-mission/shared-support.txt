@@ -1,0 +1,103 @@
+8708: /* ===================== Support tickets (P12–P18, P23, M44) — shared by Shop, Missions, Games ===================== */
+8709: const TSEC = () => ({shop:T('فروشگاه (سکه، جایزه، سفارش)', 'Shop (coins, rewards, orders)', ''), missions:T('مأموریت‌ها', 'Missions', ''), qa:T('مأموریت‌ها · تست کیفیت', 'Missions · QA testing', ''), games:T('بازی‌ها', 'Games', ''), wallet:T('کیف پول', 'Wallet', ''), account:T('حساب', 'Account', '')});
+8710: const TTOP = () => ({shop:[T('بسته فعال نشد', 'Package not activated', ''), T('بسته به خط اشتباه رفت', 'Package sent to the wrong line', ''), T('موجودی امتیاز اشتباه است', 'Points balance looks wrong', ''), T('بعد از پرداخت سکه اضافه نشد', 'Coins not added after payment', ''), T('دوبار کسر شد', 'Charged twice', ''), T('دیگر', 'Other', '')],
+8711:   missions:[T('پیشرفت ثبت نمی‌شود', 'Mission progress not counted', ''), T('جایزه دریافت نشد', 'Couldn’t claim a reward', ''), T('اپ همکار تأیید نکرد', 'Partner app didn’t confirm', ''), T('دیگر', 'Other', '')],
+8712:   qa:[T('سازنده باگ واقعی را رد کرد', 'Developer rejected a real bug', ''), T('جایزهٔ تست پرداخت نشد', 'Test reward not paid', ''), T('دیگر', 'Other', '')], games:[T('بازی باز نمی‌شود', 'Game will not load', ''), T('دیگر', 'Other', '')], wallet:[T('شارژ کیف پول', 'Wallet top up', ''), T('دیگر', 'Other', '')], account:[T('ورود به حساب', 'Signing in', ''), T('دیگر', 'Other', '')]});
+8713: const TIX = () => WS().tix || (WS().tix = [
+8714:   {id:'T-20418', sec:'shop', t:T('بسته فعال نشد', 'Package not activated', ''), ord:T('سفارش R-5512 0348 · اینترنت ۳ گیگ', 'Order R-5512 0348 · 3 GB Internet', ''), st:'ans', last:T('پشتیبانی: همراه اول قطعی کوتاهی داشت…', 'Support: MCI had a short outage…', ''), at:'17 Oct · 20:02',
+8715:     msgs:[['me', T('پیامک همراه اول نیامد و حجم اینترنتم تغییری نکرد.', 'I did not get an SMS from MCI and my data balance did not change.', ''), '19:10'], ['sup', T('سلام! همراه اول روی خطت قطعی کوتاهی داشت و بسته فعال نشد. ۵٬۰۰۰ امتیازت برگشت و الان می‌توانی دوباره دریافتش کنی.', 'Hi! MCI had a short outage on your line, so the package could not be activated. Your 5,000 pts are back in your balance and you can redeem it again now.', ''), '20:02']]},
+8716:   {id:'T-20455', sec:'games', t:T('بازی باز نمی‌شود', 'Game will not load', ''), ord:'Railway Canyon · Android', st:'open', last:T('تو: در ۹۰٪ گیر می‌کند…', 'You: It freezes at 90%…', ''), at:'17 Oct · 11:02', msgs:[['me', T('در ۹۰٪ لود گیر می‌کند.', 'It freezes at 90% while loading.', ''), '11:02']]},
+8717:   {id:'T-20431', sec:'missions', t:T('پیشرفت مأموریت ثبت نشد', 'Mission progress not counted', ''), ord:T('۳ بار Railway Canyon بازی کن', 'Play Railway Canyon 3 times', ''), st:'ans', last:T('پشتیبانی: درست شد، ۱۵۰ امتیازت اضافه شد.', 'Support: Fixed, your 150 pts are in.', ''), at:'16 Oct · 18:40', msgs:[['me', T('سه بار بازی کردم ولی ثبت نشد.', 'I played three times but it didn’t count.', ''), '18:10'], ['sup', T('درست شد، ۱۵۰ امتیازت اضافه شد.', 'Fixed, your 150 pts are in.', ''), '18:40']]},
+8718:   {id:'T-20377', sec:'shop', t:T('بعد از پرداخت سکه اضافه نشد', 'Coins not added after payment', ''), ord:T('سفارش 7843 2291 0041 · ۶۰۰ سکه', 'Order 7843 2291 0041 · 600 Coins', ''), st:'open', last:T('تو: با کارت پرداخت کردم ولی…', 'You: I paid with my card but…', ''), at:'15 Oct · 12:20', msgs:[['me', T('با کارت پرداخت کردم ولی سکه نیامد.', 'I paid with my card but the coins never came.', ''), '12:20']]},
+8719:   {id:'T-20102', sec:'shop', t:T('دوبار کسر شد', 'Charged twice', ''), ord:T('سفارش 7843 2290 0977 · ۲۲۰ سکه', 'Order 7843 2290 0977 · 220 Coins', ''), st:'closed', rate:5, last:T('پشتیبانی: مبلغ اضافه برگشت داده شد.', 'Support: The extra charge was refunded.', ''), at:'2 Oct · 09:45', msgs:[['me', T('دوبار از کارتم کسر شد.', 'My card was charged twice.', ''), '09:00'], ['sup', T('مبلغ اضافه برگشت داده شد.', 'The extra charge was refunded.', ''), '09:45']]}]);
+8720: const TST = {open:['warn', () => T('باز', 'Open', '')], ans:['pri', () => T('پاسخ داده شد', 'Answered', '')], closed:['', () => T('بسته', 'Closed', '')]};
+8721: ACTX.wTicket = a => { closeOverlay(); WS().tnew = {sec:a.dataset.sec || 'shop', ref:a.dataset.ref || '', topic:a.dataset.topic === 'dispute' ? TTOP().qa[0] : '', desc:''}; go('wTixNew'); };
+8722: screens.wTixNew = () => { const N = WS().tnew || (WS().tnew = {sec:'shop', ref:'', topic:'', desc:''}), disp = N.sec === 'qa';
+8723:   return { html: wPage(wBar(disp ? T('اعتراض به تصمیم باگ', 'Dispute a bug decision', '') : T('تماس با پشتیبانی', 'Contact support', '')),
+8724:     `<p class="w-sub" style="margin:0">${disp ? T('پشتیبانی «بازی من» تصمیم سازنده را بررسی می‌کند. همین‌جا و با پیامک پاسخ می‌دهیم.', 'MyGame support will review the developer’s decision. We reply here and by SMS.', '') : T('بگو چه مشکلی پیش آمد. در اپ و با پیامک پاسخ می‌دهیم.', 'Tell us what went wrong. We will reply in the app and by SMS.', '')}</p>
+8725:      <div class="w-fg"><label>${T('بخش', 'Section', '')}</label><button type="button" class="w-sel" data-act="tSec"><span>${TSEC()[N.sec]}</span>${ms('expand_more')}</button><span class="w-help">${T('از جایی که پشتیبانی را باز کردی پر شد. موضوع‌ها با بخش عوض می‌شوند.', 'Filled in from where you opened support. Topics change with the section.', '')}</span></div>
+8726:      ${N.ref ? `<div class="w-fg"><label>${disp ? T('گزارش باگ مرتبط', 'Related bug report', '') : T('مورد مرتبط', 'Related order', '')}</label><div class="w-card" style="padding:12px"><div class="w-it">${wIc(disp ? 'bug_report' : 'receipt_long')}<div class="w-tx"><b>${esc(N.ref)}</b><small>${disp ? T('Grabby Crab بتا · باگ نیست · ۱ نوامبر بسته شد', 'Grabby Crab beta · Not a bug · closed 1 Nov', '') : wDate(Date.now(), 1)}</small></div></div></div></div>` : ''}
+8727:      <div class="w-fg"><label>${T('موضوع', 'Topic', '')}</label><button type="button" class="w-sel" data-act="tTopic"><span${N.topic ? '' : ' style="color:var(--on-mut)"'}>${N.topic || T('یک موضوع انتخاب کن', 'Choose a topic', '')}</span>${ms('expand_more')}</button></div>
+8728:      <div class="w-fg"><label>${T('مشکل را توضیح بده', 'Describe the problem', '')}</label><textarea class="w-in" id="tDesc" placeholder="${T('مثلاً پیامک همراه اول نیامد و حجم اینترنتم تغییری نکرد.', 'For example: I did not get an SMS from MCI and my data balance did not change.', '')}">${esc(N.desc || '')}</textarea></div>
+8729:      ${disp ? `<div class="w-card"><span class="w-cap">${T('خودکار پیوست می‌شود', 'Attached automatically', '')}</span>${wUL([T('گزارش باگ + ۱ اسکرین‌شات', 'Bug report + 1 screenshot', ''), T('گفت‌وگو با سازنده (۲ پیام)', 'Developer thread (2 messages)', ''), 'Galaxy A36 · Android 15'])}</div>` : ''}
+8730:      <div class="w-fg"><label>${T('شمارهٔ تماس', 'Contact number', '')}</label><div class="w-sel" style="cursor:default"><span class="en" dir="ltr">0912 ••• 4567</span>${ms('lock', 'fill')}</div><span class="w-help">${T('خط همراه اول متصل به حسابت. با پیامک پاسخ می‌دهیم.', 'Your linked MCI line. We use it to reply by SMS.', '')}</span></div>`,
+8731:     wB(T('ارسال تیکت', 'Send ticket', ''), 'pri m blk', `id="tSend" data-act="tSend" ${N.topic ? '' : 'disabled'}`)),
+8732:     mount(el){ $('#tDesc', el).addEventListener('input', e => { N.desc = e.target.value; }); } }; };
+8733: ACTX.tSec = () => wSheet(`${wSH(T('بخش', 'Section', ''), '')}${Object.entries(TSEC()).map(([k, l]) => `<button type="button" class="w-opt${WS().tnew.sec === k ? ' on' : ''}" data-act="tSecPick" data-k="${k}"><i></i>${l}</button>`).join('')}`);
+8734: ACTX.tSecPick = a => { WS().tnew.sec = a.dataset.k; WS().tnew.topic = ''; closeOverlay(); render(false); };
+8735: ACTX.tTopic = () => { const N = WS().tnew; wSheet(`${wSH(`${T('یک موضوع انتخاب کن', 'Choose a topic', '')} · ${TSEC()[N.sec].split(' (')[0]}`, '')}${TTOP()[N.sec].map(l => `<button type="button" class="w-opt${N.topic === l ? ' on' : ''}" data-act="tTopicPick" data-v="${esc(l)}"><i></i>${l}</button>`).join('')}`); };
+8736: ACTX.tTopicPick = a => { WS().tnew.topic = a.dataset.v; closeOverlay(); render(false); };
+8737: ACTX.tSend = async a => { const N = WS().tnew; await busy(a, 700); const id = N.sec === 'qa' ? 'T-5120' : 'T-' + (20460 + TIX().length);
+8738:   TIX().unshift({id, sec:N.sec, t:N.topic, ord:N.ref, st:'open', last:`${T('تو', 'You', '')}: ${esc((N.desc || N.topic).slice(0, 34))}…`, at:wDate(Date.now()), msgs:[['me', esc(N.desc || N.topic), wDate(Date.now())]]});
+8739:   if (N.sec === 'qa') { const r = QA().reports.find(x => x.id === N.ref); if (r) r.st = 'disp'; }
+8740:   WS().tlast = id; WS().tnew = null; go('wTixSent'); };
+8741: screens.wTixSent = () => { const t = TIX().find(x => x.id === WS().tlast) || TIX()[0];
+8742:   return { html: wPage(wBar(''), `${wSeal('ok')}<div class="w-hero" style="margin-top:-8px"><h1>${T('تیکت ارسال شد', 'Ticket sent', '')}</h1><p>${T('در مرکز تیکت‌ها دنبالش کن. وقتی پاسخ آمد پیامک هم می‌فرستیم.', 'You can follow it in the Ticket center. We will also send you an SMS when there is an answer.', '')}</p></div>
+8743:     ${wRcpt([[T('تیکت', 'Ticket', ''), `<span class="en">#${t.id}</span>`], [T('بخش', 'Section', ''), TSEC()[t.sec].split(' (')[0]], [T('موضوع', 'Topic', ''), t.t], t.ord ? [T('مرتبط', 'Related', ''), esc(t.ord)] : null, [T('وضعیت', 'Status', ''), wSt('warn', T('باز', 'Open', ''))]])}`,
+8744:     `${wB(T('مشاهدهٔ تیکت', 'View my ticket', ''), 'pri m blk', `data-act="wTixOpen" data-id="${t.id}"`)}${wB(T('برگشت', 'Back', ''), 'ton m blk', 'data-act="tBack2"')}`) }; };
+8745: ACTX.tBack2 = () => { const t = TIX().find(x => x.id === WS().tlast) || {}; go({shop:'shop', wallet:'shop', games:'games', account:'home'}[t.sec] || 'mission', {clear:true, mode:'tab'}); };
+8746: screens.wTix = () => { const sec = WS().tsec || 'all', st = WS().tst || 'all', L = TIX().filter(t => (sec === 'all' || t.sec === sec || (sec === 'missions' && t.sec === 'qa')) && (st === 'all' || t.st === st));
+8747:   return { html: wPage(wBar(T('مرکز تیکت‌ها', 'Ticket center', '')), `<p class="w-sub" style="margin:0">${sec === 'all' ? T('همهٔ تیکت‌های پشتیبانی، با برچسب بخشی که از آن آمده‌اند.', 'All your support tickets, labelled by the section they came from.', '') : T('فقط تیکت‌های همین بخش. فیلتر را بردار تا همه را ببینی.', 'Showing this section’s tickets. Clear the filter to see tickets from every section.', '')}</p>
+8748:     ${wChips([['all', T('همه', 'All', '')], ['shop', T('فروشگاه', 'Shop', '')], ['missions', T('مأموریت‌ها', 'Missions', '')], ['games', T('بازی‌ها', 'Games', '')], ['wallet', T('کیف پول', 'Wallet', '')], ['account', T('حساب', 'Account', '')]], sec, 'tSecF')}
+8749:     ${wChips([['all', T('همهٔ وضعیت‌ها', 'All statuses', '')], ['open', T('باز', 'Open', '')], ['ans', T('پاسخ داده شد', 'Answered', '')], ['closed', T('بسته', 'Closed', '')]], st, 'tStF')}
+8750:     ${L.map(t => wRow({act:'wTixOpen', attrs:`data-id="${t.id}"`, ic:t.sec === 'shop' ? 'storefront' : t.sec === 'games' ? 'stadia_controller' : t.sec === 'qa' ? 'bug_report' : 'flag', t:t.t, s:`<span class="en">#${t.id}</span> · ${t.last}`, r:`${wSt(TST[t.st][0], TST[t.st][1]())}<span class="w-meta">${t.at}</span>`})).join('') || wEmpty('support_agent', T('تیکتی نیست', 'No tickets', ''), T('اگر مشکلی داری، تیکت تازه بساز.', 'If something went wrong, open a new ticket.', ''))}`,
+8751:     wB(ms('add') + T('تیکت تازه', 'New ticket', ''), 'pri m blk', `data-act="wTicket" data-sec="${sec === 'all' ? 'shop' : sec}"`)) }; };
+8752: ACTX.tSecF = a => { WS().tsec = a.dataset.v; render(false); };
+8753: ACTX.tStF = a => { WS().tst = a.dataset.v; render(false); };
+8754: ACTX.wTixOpen = a => { closeOverlay(); WS().topen = a.dataset.id; if (!TIX().find(t => t.id === a.dataset.id)) TIX().unshift({id:a.dataset.id, sec:'qa', t:TTOP().qa[0], ord:'QA-8812', st:'open', last:'', at:'1 Nov', msgs:[['me', T('Galaxy A36 در فهرست پشتیبانی است و قیمت‌ها روی دکمهٔ خرید می‌افتند.', 'Galaxy A36 is on the supported list and the prices overlap the Buy button.', ''), '1 Nov']]}); go('wTixD'); };
+8755: screens.wTixD = () => { const t = TIX().find(x => x.id === WS().topen) || TIX()[0], closed = t.st === 'closed';
+8756:   return { html: wPage(wBar(`<span class="en">#${t.id}</span>`, wSt(TST[t.st][0], TST[t.st][1]())),
+8757:     `<div class="w-tx"><b style="font-size:20px;line-height:26px">${t.t}</b><small>${TSEC()[t.sec].split(' (')[0]}</small></div>
+8758:      ${t.ord ? `<div class="w-card" style="padding:12px"><div class="w-it">${wIc('receipt_long')}<div class="w-tx"><b>${esc(t.ord)}</b><small>${t.at}</small></div></div></div>` : ''}
+8759:      <div class="w-chat"><span class="w-day">${T('امروز', 'Today', '')}</span>${t.msgs.map(m => `<div class="w-msg${m[0] === 'me' ? ' me' : ''}">${m[0] === 'me' ? '' : `<b>${T('پشتیبانی «بازی من»', 'MyGame Support', '')}</b>`}${m[1]}<small>${m[2]}${m[0] === 'me' ? ' · ' + T('ارسال شد', 'Sent', '') : ''}</small></div>`).join('')}
+8760:      ${closed ? `<span class="w-day">${T('این تیکت را بستی', 'You closed this ticket', '')} · ${T('امتیاز', 'rated', '')} <span class="fn">${t.rate || 4}</span>/<span class="fn">5</span></span>` : ''}</div>
+8761:      ${closed ? wEmpty('task_alt', T('این تیکت بسته شده', 'This ticket is closed', ''), T('هنوز کمک لازم داری؟', 'Still need help?', ''), wB(T('تیکت تازه', 'Open a new ticket', ''), 'pri m blk', `data-act="wTicket" data-sec="${t.sec}"`)) : ''}`,
+8762:     closed ? '' : `<div class="w-comp"><button type="button" class="w-x" data-act="wAttach" aria-label="attach">${ms('attach_file')}</button><textarea class="w-in" id="tMsg" rows="1" placeholder="${T('پاسخ بنویس…', 'Write a reply…', '')}"></textarea><button type="button" class="w-x pri" data-act="tMsg" aria-label="send">${ms('send', 'fill')}</button></div>${t.st === 'ans' ? wB(ms('task_alt') + T('مشکلم حل شد', 'My problem is solved', ''), 'ton m blk', 'data-act="tClose"') : ''}`) }; };
+8763: ACTX.tMsg = () => { const v = ($('#tMsg') || {}).value, t = TIX().find(x => x.id === WS().topen); if (!v || !t) return; t.msgs.push(['me', esc(v), wDate(Date.now())]); t.st = 'open'; render(false); };
+8764: ACTX.tClose = () => { let r = 0; const sc = wSheet(`${wSH(T('مشکلت حل شد؟', 'Was your problem solved?', ''), T('به کمک ما امتیاز بده. بستن تیکت این گفت‌وگو را تمام می‌کند.', 'Rate our help. Closing the ticket ends this conversation.', ''))}
+8765:   <div class="w-stars">${[1, 2, 3, 4, 5].map(i => `<button type="button" data-r="${i}" aria-label="${i}">${ms('star', 'fill')}</button>`).join('')}</div>
+8766:   <textarea class="w-in" placeholder="${T('نظرت (اختیاری)', 'Add a comment (optional)', '')}"></textarea>
+8767:   <div class="w-acts">${wB(T('هنوز نه', 'Not yet', ''), 'ton m', 'data-close')}${wB(T('بستن تیکت', 'Close ticket', ''), 'pri m', 'data-act="tClosed"')}</div>`);
+8768:   sc.addEventListener('click', e => { const s = e.target.closest('[data-r]'); if (!s) return; r = +s.dataset.r; WS().trate = r; $$('[data-r]', sc).forEach(b => b.classList.toggle('on', +b.dataset.r <= r)); }); };
+8769: ACTX.tClosed = () => { const t = TIX().find(x => x.id === WS().topen); if (t) { t.st = 'closed'; t.rate = WS().trate || 4; } closeOverlay(); render(false); };
+8770: 
+8771: })();
+8772: 
+8773: /* ---------- English only for now; Theme + Language live in Settings, shown but not functional yet ---------- */
+8774: { const SOON = () => toast(tr('به‌زودی', 'Coming soon', 'قريبًا'), 'schedule');
+8775:   setTheme = () => SOON(); switchLang = () => SOON();
+8776:   const _set = screens.settings;
+8777:   screens.settings = (...a) => { const o = _set(...a); if (o && o.html){
+8778:       const soonT = tr('به‌زودی', 'Coming soon', 'قريبًا');
+8779:       o.html = o.html.replace(/<span class="glabel">(Appearance|Language|ظاهر|زبان|المظهر|اللغة)<\/span>/g, (m0, l) => `<span class="glabel">${l} <em class="soon">${soonT}</em></span>`); }
+8780:     const m0 = o.mount; o.mount = el => { m0 && m0(el);
+8781:       const grp = [...el.querySelectorAll('.sgrp')].filter(g => /Appearance|Language|ظاهر|زبان|المظهر|اللغة/.test((g.querySelector('.glabel') || {}).textContent || ''));
+8782:       grp.forEach(g => { g.classList.add('is-soon'); g.setAttribute('aria-disabled', 'true'); g.addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); SOON(); }, true); }); };
+8783:     return o; }; }
+8784: /* coin "+" in the top bar: on the Store it opens Coin Packs instead of doing nothing */
+8785: document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.hm-add[data-go="shop"]'); if (b && S.screen === 'shop'){ e.stopPropagation(); e.preventDefault(); go('packs'); } }, true);
+8786: /* no pointless scrolling: if a page only overflows because of its bottom padding, trim the padding so it simply fits */
+8787: { const snug = () => { const scr = document.getElementById('screen'); if (!scr) return;
+8788:     scr.querySelectorAll('.hm-scroll, .pgsc').forEach(sc => { if (!sc.offsetParent) return;
+8789:       const cs = getComputedStyle(sc), pb = parseFloat(cs.paddingBottom) || 0, over = sc.scrollHeight - sc.clientHeight; if (over <= 0 || over > pb + 24) return;
+8790:       const r = sc.getBoundingClientRect(); let bottom = 0; sc.querySelectorAll(':scope > *').forEach(c => { if (c.offsetParent) bottom = Math.max(bottom, c.getBoundingClientRect().bottom); });
+8791:       const need = Math.ceil(bottom - r.top + sc.scrollTop - sc.clientHeight); /* how far real content passes the bottom edge */
+8792:       if (need <= 0) sc.style.paddingBottom = Math.max(0, pb - over) + 'px';
+8793:       else if (need <= 24){ sc.style.paddingBottom = '0px'; sc.style.overflowY = 'hidden'; } }); };
+8794:   const kick = () => { [450, 1100, 2000].forEach(t => setTimeout(snug, t)); };
+8795:   new MutationObserver(kick).observe(document.getElementById('phone'), {childList:true, subtree:true, attributes:false}); }
+8796: /* side buttons live next to the phone (outside its clipped screen) and follow its scale */
+8797: { const fitEl = document.getElementById('fit'), ph = document.getElementById('phone');
+8798:   if (fitEl && ph && !fitEl.querySelector('.ph-deco')){ const d = document.createElement('div'); d.className = 'ph-deco'; d.setAttribute('aria-hidden', 'true');
+8799:     d.innerHTML = '<i class="l act"></i><i class="l vup"></i><i class="l vdn"></i><i class="r pwr"></i><i class="r cam"></i>'; fitEl.insertBefore(d, ph);
+8800:     const sync = () => { d.style.transform = ph.style.transform || ''; }; sync(); new MutationObserver(sync).observe(ph, {attributes:true, attributeFilter:['style']}); } }
+8801: 
+8802: /* ---------- test console ---------- */
+8803: function panel(){ $('#pTaken').innerHTML = [...DB.taken].map(t => `<button data-nick="${esc(t)}" title="Fill this nickname"><code>${esc(t)}</code></button>`).join(''); $('#pNow').innerHTML = `Flow <b>${S.flow || '—'}</b> · Screen <b>${S.screen}</b>`; $('#jump').value = S.screen; }
+8804: /* Fill types into the field on the current screen; it never navigates */
+8805: let lastInput = null, typing = 0;
+8806: document.addEventListener('focusin', e => { const t = e.target; if (t.tagName === 'INPUT' && t.closest('#screen') && !['checkbox','file','hidden'].includes(t.type)) lastInput = t; });
+8807: function note(t){ const n = $('#pMsg'); n.textContent = t; clearTimeout(note.t); note.t = setTimeout(() => n.textContent = '', 3500); }
+8808: function typeInto(inputs, value){
+8809:   inputs = inputs.filter(i => i && i.isConnected && !i.disabled);
+8810:   if (!inputs.length) return false;

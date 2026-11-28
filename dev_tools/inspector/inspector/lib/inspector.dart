@@ -2,6 +2,7 @@
 library;
 
 export 'src/core/inspection.dart';
+export 'src/core/shop_frame_sources.dart';
 export 'src/core/selection.dart';
 export 'src/host/inspector_host.dart';
 export 'src/host/summary.dart';

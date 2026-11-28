@@ -396,13 +396,15 @@ class ReviewTile extends StatelessWidget {
               ),
             ],
           ),
-          const SizedBox(height: GameDetailsTokens.cardGap),
-          Text(
-            text,
-            style: GameDetailsText.body.copyWith(
-              color: GameDetailsRoles.body.resolve(context),
+          if (text.isNotEmpty)
+            const SizedBox(height: GameDetailsTokens.cardGap),
+          if (text.isNotEmpty)
+            Text(
+              text,
+              style: GameDetailsText.body.copyWith(
+                color: GameDetailsRoles.body.resolve(context),
+              ),
             ),
-          ),
         ],
       ),
     );

@@ -80,13 +80,74 @@ Future<void> mount(
 Finder key(String value) => find.byKey(ValueKey('test.bar.$value'));
 
 void main() {
+  testWidgets('Games bar exposes wallet actions and a bookmark count', (
+    tester,
+  ) async {
+    var bookmarks = 0;
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: AppThemeFactory.build(
+          brightness: Brightness.dark,
+          skin: productSkin,
+        ),
+        home: UiIdentityScope(
+          routeName: 'test.games-bar',
+          child: Scaffold(
+            body: Align(
+              alignment: AlignmentDirectional.topStart,
+              child: SizedBox(
+                width: 402,
+                child: AppBarContent(
+                  elementId: 'test.games-bar',
+                  configuration: GamesAppBar(
+                    avatar: const AppBarAvatar(text: 'A'),
+                    wallet: const AppBarWallet(
+                      points: '100',
+                      unit: 'pts',
+                      coins: '10',
+                      pointsSemanticLabel: '100 points',
+                      coinsSemanticLabel: '10 coins',
+                    ),
+                    profile: const AppBarAction(
+                      label: 'Profile',
+                      onPressed: null,
+                    ),
+                    addCoins: const AppBarAction(
+                      label: 'Add coins',
+                      onPressed: null,
+                    ),
+                    bookmark: AppBarAction(
+                      label: 'Bookmarks, 4 saved',
+                      onPressed: () => bookmarks++,
+                    ),
+                    search: const AppBarAction(
+                      label: 'Search',
+                      onPressed: null,
+                    ),
+                    searchArtwork: null,
+                    bookmarkCount: '4',
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    expect(find.text('4'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('test.games-bar.bookmark.hit')));
+    expect(bookmarks, 1);
+    expect(tester.takeException(), isNull);
+  });
+
   test('five complete sources, three categories, exact original artwork', () {
     expect(AppBarSpec.all.length, 5);
     expect(AppBarSpec.lookup(AppBarCategory.back, Brightness.light), isNull);
-    expect(
-      AppBarSpec.all.map((s) => s.category).toSet(),
-      AppBarCategory.values.toSet(),
-    );
+    expect(AppBarSpec.all.map((s) => s.category).toSet(), {
+      AppBarCategory.home,
+      AppBarCategory.downloadableGame,
+      AppBarCategory.back,
+    });
     final masterRoles = {
       'crown': '18422:11366',
       'currency': '18422:12234',

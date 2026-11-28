@@ -266,6 +266,7 @@ class AppOtpField extends StatefulWidget {
     this.feedbackTone = AppOtpFeedbackTone.source,
     this.onChanged,
     this.onCompleted,
+    this.rejectionEpoch = 0,
     this.onSnapshot,
   }) : assert(length > 0);
   final String elementId, label;
@@ -274,6 +275,7 @@ class AppOtpField extends StatefulWidget {
   final TextEditingController? controller;
   final FocusNode? focusNode;
   final FieldFeedback feedback;
+  final int rejectionEpoch;
   final String? supportingText;
   final List<TextInputFormatter> inputFormatters;
   final TextInputType keyboardType;
@@ -306,7 +308,8 @@ class _AppOtpFieldState extends State<AppOtpField>
     final entered =
         widget.feedbackTone == AppOtpFeedbackTone.status &&
         widget.feedback.validation == FieldValidation.error &&
-        previous.feedback.validation != FieldValidation.error;
+        (previous.feedback.validation != FieldValidation.error ||
+            previous.rejectionEpoch != widget.rejectionEpoch);
     if (!entered) return;
     if (MediaQuery.disableAnimationsOf(context)) {
       shake.value = 0;

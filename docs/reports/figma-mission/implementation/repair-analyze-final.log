@@ -1,0 +1,9 @@
+Analyzing My-Game...                                            
+
+   info - Use an initializing formal to assign a parameter to a field. Try using an initialing formal ('this._cookies') to initialize the field - lib\app\platform\json_http_transport.dart:25:8 - prefer_initializing_formals
+warning - Returning a 'Future' without 'await' inside a try block. Try adding an 'await' - lib\features\auth\src\data\remote\users_api_client.dart:149:9 - unawaited_return_in_try_block
+warning - Returning a 'Future' without 'await' inside a try block. Try adding an 'await' - lib\features\auth\src\data\remote\users_api_client.dart:151:7 - unawaited_return_in_try_block
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\features\games\src\presentation\details\game_details_screen.dart:751:41 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\features\games\src\presentation\details\game_details_screen.dart:765:7 - use_build_context_synchronously
+
+5 issues found. (ran in 187.7s)

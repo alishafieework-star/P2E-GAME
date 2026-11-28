@@ -8,11 +8,146 @@ import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
 import 'package:mygame_p2e/shared/platform/one_time_code.dart';
 import 'package:mygame_p2e/features/auth/auth_data.dart';
+import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/auth_harness.dart';
+import '../../support/persian_auth_home_capture.dart';
 
 void main() {
+  testWidgets('Persian OTP accepts mixed-script paste and localizes the form', (
+    tester,
+  ) async {
+    addTearDown(tester.view.reset);
+    await _showOtp(
+      tester,
+      destination: '09123456789',
+      locale: 'fa',
+      prefix: 'P-',
+      codeLength: 5,
+    );
+    expect(find.text('پیام‌هات رو بررسی کن'), findsOneWidget);
+    expect(find.text('۰۱:۳۴'), findsOneWidget);
+    final editor = find.byKey(const ValueKey('auth.otp.code.editor'));
+    await tester.enterText(editor, 'p-۵00۶۹');
+    await tester.pump();
+
+    expect(tester.widget<TextField>(editor).controller!.text, 'P50069');
+    final verify = tester.widget<AppButton>(
+      find.byKey(const ValueKey('auth.otp.verify')),
+    );
+    expect(verify.label, 'تأیید شماره موبایل');
+    expect(verify.onPressed, isNotNull);
+    expect(tester.takeException(), isNull);
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pumpAndSettle();
+  });
+
+  for (final locale in ['en', 'fa']) {
+    testWidgets('local registration from OTP reaches Home in $locale', (
+      tester,
+    ) async {
+      addTearDown(tester.view.reset);
+      final strings = lookupAppLocalizations(Locale(locale));
+      DevOtpApi.debugReset();
+      await _showOtp(
+        tester,
+        destination: '09123456789',
+        locale: locale,
+        useLocalSetup: true,
+      );
+      final container = ProviderScope.containerOf(
+        tester.element(find.byType(AuthOtpScreen)),
+      );
+      final router = container.read(appRouterProvider);
+      Future<void> press(String key) async {
+        final button = find.byKey(ValueKey(key));
+        await tester.ensureVisible(button);
+        await tester.tap(button);
+        await tester.pump();
+      }
+
+      await tester.enterText(
+        find.byKey(const ValueKey('auth.otp.code.editor')),
+        locale == 'fa' ? 'P۱۲۳۴۵' : 'P12345',
+      );
+      await tester.pump();
+      await press('auth.otp.verify');
+      await tester.pump(const Duration(seconds: 1));
+      await tester.pumpAndSettle();
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(router.state.uri.path, '/entry/username');
+      await tester.enterText(
+        find.byKey(
+          const ValueKey('auth.username.field.editor'),
+          skipOffstage: false,
+        ),
+        locale == 'fa' ? 'Nova513' : 'Nova512',
+      );
+      await tester.pump();
+      await tester.pump(HtmlJourneyTokens.unCheckMs);
+      await tester.pumpAndSettle();
+      expect(find.text(strings.authUsernameAvailable), findsOneWidget);
+      await press('auth.username.page.next');
+      await tester.pumpAndSettle();
+      expect(router.state.uri.path, '/entry/create-password');
+      for (final field in ['password', 'confirm']) {
+        await tester.enterText(
+          find.byKey(
+            ValueKey('auth.create.$field.editor'),
+            skipOffstage: false,
+          ),
+          'NovaPassword12!',
+        );
+        await tester.pump();
+      }
+      await press('auth.create.submit');
+      await tester.pumpAndSettle();
+      expect(router.state.uri.path, '/entry/avatar');
+      await press('auth.avatar.more');
+      await tester.pumpAndSettle();
+      expect(find.text(strings.authAvatarAll), findsOneWidget);
+      Navigator.of(tester.element(find.byType(AppSheet))).pop();
+      await tester.pumpAndSettle();
+      await press('auth.avatar.page.next');
+      await tester.pumpAndSettle();
+      expect(router.state.uri.path, '/entry/notifications');
+      await tester.tap(find.text(strings.authNotifyLater));
+      await tester.pumpAndSettle();
+      expect(router.state.uri.path, '/entry/all-set');
+      final play = find.text(strings.authStartPlaying);
+      await tester.ensureVisible(play);
+      await tester.tap(play);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 600));
+      expect(router.state.uri.path, '/home');
+      expect(tester.takeException(), isNull);
+      await tester.pumpWidget(const SizedBox.shrink());
+      await tester.pump();
+    });
+
+    testWidgets('six-cell OTP accepts mixed digits in $locale', (tester) async {
+      addTearDown(tester.view.reset);
+      final repository = _RecordingOtpRepository();
+      await _showOtp(
+        tester,
+        destination: '09123456789',
+        locale: locale,
+        repository: repository,
+      );
+      final editor = find.byKey(const ValueKey('auth.otp.code.editor'));
+      await tester.enterText(editor, 'p۱2٣۴5');
+      await tester.pump();
+      expect(tester.widget<TextField>(editor).controller!.text, 'P12345');
+      await capturePersianAuthHome(tester, 'otp-$locale-dark-402-1x');
+      await tester.tap(find.byKey(const ValueKey('auth.otp.verify')));
+      await tester.pump();
+      expect(repository.codes, ['P12345']);
+      await tester.pumpWidget(const SizedBox.shrink());
+      await tester.pumpAndSettle();
+    });
+  }
+
   testWidgets('empty OTP shows the countdown and a disabled verify button', (
     tester,
   ) async {
@@ -30,45 +165,49 @@ void main() {
     expect(find.text('Resend code'), findsNothing);
   });
 
-  testWidgets('six characters enable verify; P12345 signs in', (tester) async {
-    addTearDown(tester.view.reset);
-    await _showOtp(tester, destination: '09123456789', contract: true);
-    await tester.enterText(
-      find.byKey(const ValueKey('auth.otp.code.editor')),
-      'P00000',
-    );
-    await tester.pump();
-    expect(
-      tester
-          .widget<AppButton>(find.byKey(const ValueKey('auth.otp.verify')))
-          .onPressed,
-      isNotNull,
-    );
-    await tester.tap(find.byKey(const ValueKey('auth.otp.verify')));
-    await tester.pump();
-    expect(
-      find.text('That code is not correct. Please try again.'),
-      findsOneWidget,
-    );
-    expect(find.text('P'), findsOneWidget);
-    await tester.enterText(
-      find.byKey(const ValueKey('auth.otp.code.editor')),
-      'P12345',
-    );
-    await tester.pump();
-    await tester.tap(find.byKey(const ValueKey('auth.otp.verify')));
-    await tester.pump();
-    expect(find.text('Check Your Inbox'), findsOneWidget);
-    expect(find.byKey(const ValueKey('home.page')), findsNothing);
-    expect(find.text('P'), findsNothing);
-    await tester.pump(const Duration(milliseconds: 899));
-    expect(find.text('Check Your Inbox'), findsOneWidget);
-    await tester.pump(const Duration(milliseconds: 1));
-    for (var i = 0; i < 8; i++) {
-      await tester.pump(const Duration(milliseconds: 50));
-    }
-    expect(find.byKey(const ValueKey('home.page')), findsOneWidget);
-  });
+  testWidgets(
+    'six characters enable verify; lowercase continues registration',
+    (tester) async {
+      addTearDown(tester.view.reset);
+      await _showOtp(tester, destination: '09123456789', contract: true);
+      await tester.enterText(
+        find.byKey(const ValueKey('auth.otp.code.editor')),
+        'P00000',
+      );
+      await tester.pump();
+      expect(
+        tester
+            .widget<AppButton>(find.byKey(const ValueKey('auth.otp.verify')))
+            .onPressed,
+        isNotNull,
+      );
+      await tester.tap(find.byKey(const ValueKey('auth.otp.verify')));
+      await tester.pump();
+      expect(
+        find.text('That code is not correct. Please try again.'),
+        findsOneWidget,
+      );
+      expect(find.text('P'), findsOneWidget);
+      await tester.enterText(
+        find.byKey(const ValueKey('auth.otp.code.editor')),
+        'p12345',
+      );
+      await tester.pump();
+      await tester.tap(find.byKey(const ValueKey('auth.otp.verify')));
+      await tester.pump();
+      expect(find.text('Check Your Inbox'), findsOneWidget);
+      expect(find.byKey(const ValueKey('home.page')), findsNothing);
+      expect(find.text('P'), findsNothing);
+      await tester.pump(const Duration(milliseconds: 899));
+      expect(find.text('Check Your Inbox'), findsOneWidget);
+      await tester.pump(const Duration(milliseconds: 1));
+      for (var i = 0; i < 8; i++) {
+        await tester.pump(const Duration(milliseconds: 50));
+      }
+      expect(find.text('Choose a Username'), findsOneWidget);
+      expect(find.byKey(const ValueKey('home.page')), findsNothing);
+    },
+  );
 
   testWidgets('an SMS code fills the field and continues', (tester) async {
     addTearDown(tester.view.reset);
@@ -83,7 +222,7 @@ void main() {
       tester.element(find.byType(AuthOtpScreen)),
     );
     container.read(otpCodeListenerProvider.notifier).arm();
-    sms.add('MyGame code: P12345 sGxh8WblRwI');
+    sms.add('MyGame code: p12345 sGxh8WblRwI');
     await tester.pump();
     expect(find.text('P'), findsNothing);
     expect(find.byKey(const ValueKey('home.page')), findsNothing);
@@ -91,7 +230,8 @@ void main() {
     for (var i = 0; i < 8; i++) {
       await tester.pump(const Duration(milliseconds: 50));
     }
-    expect(find.byKey(const ValueKey('home.page')), findsOneWidget);
+    expect(find.text('Choose a Username'), findsOneWidget);
+    expect(find.byKey(const ValueKey('home.page')), findsNothing);
   });
 
   testWidgets('a player code uses one letter and five digits', (tester) async {
@@ -169,7 +309,7 @@ void main() {
       tester.element(find.byType(AuthOtpScreen)),
     );
     container.read(otpCodeListenerProvider.notifier).arm();
-    sms.add('کد شما\nP-50069\nلغو ۱۱');
+    sms.add('کد شما\np-50069\nلغو ۱۱');
     await tester.pump();
     expect(find.text('Check Your Inbox'), findsOneWidget);
     expect(find.text('9'), findsOneWidget);
@@ -180,6 +320,8 @@ void main() {
           .onPressed,
       isNotNull,
     );
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump(const Duration(milliseconds: 1));
   });
 
   testWidgets('the countdown reaches resend and asks for a new code', (
@@ -192,6 +334,8 @@ void main() {
     await tester.tap(find.text('Resend code'));
     await tester.pump();
     expect(find.text('01:34'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump(const Duration(milliseconds: 1));
   });
 }
 
@@ -256,19 +400,30 @@ final class _ScriptedSms implements OneTimeCodePort {
 Future<void> _showOtp(
   WidgetTester tester, {
   required String destination,
+  String locale = 'en',
   bool contract = false,
   _ScriptedSms? sms,
   String prefix = '',
   int codeLength = 6,
   OtpSmsFormat? format,
+  ImmediateRepositories? repository,
+  bool useLocalSetup = false,
 }) async {
   tester.view.devicePixelRatio = 1;
   tester.view.physicalSize = const Size(402, 874);
   await pumpAuth(
     tester,
-    repositories: contract ? _OtpRepositories() : ImmediateRepositories(),
+    locale: locale,
+    repositories:
+        repository ?? (contract ? _OtpRepositories() : ImmediateRepositories()),
     smsPort: sms,
     smsFormat: format ?? (sms == null ? null : const DevOtpSmsFormat()),
+    extraOverrides: [
+      if (useLocalSetup)
+        accountSetupRepositoryProvider.overrideWithValue(
+          const AccountSetupRepositoryImpl(LocalAccountSetupSource()),
+        ),
+    ],
   );
   final container = ProviderScope.containerOf(
     tester.element(find.byType(AuthEntryScreen)),
@@ -287,9 +442,24 @@ Future<void> _showOtp(
           ),
           destination,
           false,
+          registration: true,
         ),
       );
   container.read(appRouterProvider).go('/entry/otp');
   await tester.pump();
   await tester.pump(const Duration(milliseconds: 50));
+}
+
+final class _RecordingOtpRepository extends ImmediateRepositories {
+  final codes = <String>[];
+
+  @override
+  Future<Result<void>> verifyOtp(
+    OtpChallenge challenge,
+    String code, {
+    AuthCancellation? cancellation,
+  }) {
+    codes.add(code);
+    return super.verifyOtp(challenge, code, cancellation: cancellation);
+  }
 }

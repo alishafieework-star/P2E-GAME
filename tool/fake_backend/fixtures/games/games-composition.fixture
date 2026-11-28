@@ -1,0 +1,1277 @@
+{
+  "en": {
+    "chrome": {
+      "bookmark": {
+        "kind": "bookmarks",
+        "id": "saved",
+        "label": "Bookmarks"
+      },
+      "bookmarkPreview": {
+        "kind": "bookmarksSheet",
+        "id": "saved",
+        "label": "Bookmarked games"
+      },
+      "search": {
+        "kind": "search",
+        "id": "discover",
+        "label": "Search"
+      },
+      "profile": {
+        "kind": "account",
+        "id": "profile",
+        "label": "Profile"
+      },
+      "addCoins": {
+        "kind": "wallet",
+        "id": "coins",
+        "label": "Add coins"
+      }
+    },
+    "modules": [
+      {
+        "id": "hero",
+        "kind": "hero",
+        "title": "Featured",
+        "items": [
+          "clash_of_clans"
+        ]
+      },
+      {
+        "id": "instant",
+        "kind": "compact",
+        "title": "Play instantly",
+        "items": [
+          "backgammon",
+          "chess",
+          "clash_royal",
+          "eight_ball_pool"
+        ],
+        "action": {
+          "kind": "disabled",
+          "id": "instant",
+          "label": "View All"
+        }
+      },
+      {
+        "id": "discover",
+        "kind": "sponsored",
+        "title": "Discover games",
+        "items": [
+          "chess",
+          "eight_ball_pool"
+        ],
+        "action": {
+          "kind": "whyAd",
+          "id": "discover",
+          "label": "Why this ad?"
+        },
+        "ads": [
+          {
+            "id": "discover_chess",
+            "gameId": "chess",
+            "image": "{{media}}/home/chess.jpg",
+            "title": "Chess",
+            "detail": "Chess.com",
+            "action": {
+              "kind": "game",
+              "id": "chess",
+              "label": "Play"
+            }
+          },
+          {
+            "id": "discover_pool",
+            "gameId": "eight_ball_pool",
+            "image": "{{media}}/home/poker.jpg",
+            "title": "8 Ball Pool",
+            "detail": "Miniclip",
+            "action": {
+              "kind": "game",
+              "id": "eight_ball_pool",
+              "label": "Play"
+            }
+          }
+        ]
+      },
+      {
+        "id": "recommended",
+        "kind": "compact",
+        "title": "Recommended",
+        "items": [
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu",
+          "dome_keeper"
+        ],
+        "action": {
+          "kind": "disabled",
+          "id": "recommended",
+          "label": "View All"
+        }
+      },
+      {
+        "id": "install",
+        "kind": "paged",
+        "title": "Install games",
+        "items": [
+          "sifu",
+          "dome_keeper",
+          "clash_of_clans"
+        ],
+        "action": {
+          "kind": "downloads",
+          "id": "manage",
+          "label": "View All"
+        }
+      },
+      {
+        "id": "competitive",
+        "kind": "compact",
+        "title": "Competitive",
+        "items": [
+          "backgammon",
+          "chess",
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu"
+        ],
+        "action": {
+          "kind": "disabled",
+          "id": "competitive",
+          "label": "View All"
+        }
+      },
+      {
+        "id": "reels",
+        "kind": "reels",
+        "title": "Game reels",
+        "items": [
+          "sifu_combo",
+          "clash_showcase",
+          "dome_preview"
+        ],
+        "action": {
+          "kind": "disabled",
+          "id": "reels",
+          "label": "View All"
+        }
+      },
+      {
+        "id": "featuredStudios",
+        "kind": "sponsoredStudios",
+        "title": "Featured studios",
+        "items": [
+          "miniclip"
+        ],
+        "action": {
+          "kind": "whyAd",
+          "id": "featuredStudios",
+          "label": "Why this ad?"
+        },
+        "studioCards": [
+          {
+            "id": "featured_miniclip",
+            "studioId": "miniclip",
+            "variant": "sponsored",
+            "games": [
+              "eight_ball_pool"
+            ],
+            "action": {
+              "kind": "studio",
+              "id": "miniclip",
+              "label": "View studio"
+            }
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "kind": "charts",
+        "title": "Top charts",
+        "items": [
+          "backgammon",
+          "chess",
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu"
+        ],
+        "action": {
+          "kind": "charts",
+          "id": "popular",
+          "label": "View All"
+        },
+        "ranks": {
+          "backgammon": 1,
+          "chess": 2,
+          "clash_royal": 3,
+          "eight_ball_pool": 4,
+          "sifu": 5,
+          "dome_keeper": 6,
+          "brawl_stars": 7,
+          "nine_kings": 8,
+          "hay_day": 9
+        }
+      },
+      {
+        "id": "studios",
+        "kind": "studios",
+        "title": "Studios",
+        "items": [
+          "supercell",
+          "miniclip",
+          "kepler"
+        ],
+        "action": {
+          "kind": "disabled",
+          "id": "studios",
+          "label": "View All"
+        },
+        "studioCards": [
+          {
+            "id": "slider_supercell",
+            "studioId": "supercell",
+            "variant": "iconRow",
+            "games": [
+              "clash_royal",
+              "clash_of_clans",
+              "brawl_stars",
+              "boom_beach",
+              "hay_day"
+            ],
+            "action": {
+              "kind": "studio",
+              "id": "supercell",
+              "label": "View studio"
+            }
+          },
+          {
+            "id": "slider_miniclip",
+            "studioId": "miniclip",
+            "variant": "singleGame",
+            "games": [
+              "eight_ball_pool"
+            ],
+            "action": {
+              "kind": "studio",
+              "id": "miniclip",
+              "label": "View studio"
+            }
+          },
+          {
+            "id": "slider_kepler",
+            "studioId": "kepler",
+            "variant": "singleGame",
+            "games": [
+              "sifu"
+            ],
+            "action": {
+              "kind": "studio",
+              "id": "kepler",
+              "label": "View studio"
+            }
+          }
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "id": "popular",
+        "title": "Popular",
+        "items": [
+          "backgammon",
+          "chess",
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu",
+          "dome_keeper",
+          "brawl_stars",
+          "nine_kings",
+          "hay_day"
+        ],
+        "ranks": {
+          "backgammon": 1,
+          "chess": 2,
+          "clash_royal": 3,
+          "eight_ball_pool": 4,
+          "sifu": 5,
+          "dome_keeper": 6,
+          "brawl_stars": 7,
+          "nine_kings": 8,
+          "hay_day": 9
+        },
+        "preview": [
+          "backgammon",
+          "chess",
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu"
+        ]
+      },
+      {
+        "id": "trending",
+        "title": "Trending",
+        "items": [
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu",
+          "dome_keeper",
+          "brawl_stars",
+          "nine_kings",
+          "hay_day"
+        ],
+        "ranks": {
+          "clash_royal": 1,
+          "eight_ball_pool": 2,
+          "sifu": 3,
+          "dome_keeper": 4,
+          "brawl_stars": 5,
+          "nine_kings": 6,
+          "hay_day": 7
+        },
+        "preview": [
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu"
+        ]
+      },
+      {
+        "id": "new",
+        "title": "New",
+        "items": [
+          "sifu",
+          "dome_keeper",
+          "brawl_stars",
+          "nine_kings",
+          "hay_day"
+        ],
+        "ranks": {
+          "sifu": 1,
+          "dome_keeper": 2,
+          "brawl_stars": 3,
+          "nine_kings": 4,
+          "hay_day": 5
+        },
+        "preview": [
+          "sifu",
+          "dome_keeper",
+          "brawl_stars"
+        ]
+      }
+    ],
+    "chartsDescription": "Updated every day",
+    "adLabel": "AD",
+    "adExplanations": {
+      "discover": {
+        "title": "Why am I seeing this ad?",
+        "label": "AD",
+        "confirm": "Got it",
+        "reasons": [
+          "This placement is sponsored."
+        ]
+      },
+      "featuredStudios": {
+        "title": "Why am I seeing this ad?",
+        "label": "AD",
+        "confirm": "Got it",
+        "reasons": [
+          "This placement introduces a sponsoring studio."
+        ]
+      },
+      "searchDiscover": {
+        "title": "Why am I seeing this ad?",
+        "label": "AD",
+        "confirm": "Got it",
+        "reasons": [
+          "This placement is sponsored."
+        ]
+      }
+    },
+    "otherStudioCards": [
+      {
+        "id": "other_supercell",
+        "studioId": "supercell",
+        "variant": "labeledRow",
+        "games": [
+          "clash_of_clans",
+          "clash_royal"
+        ],
+        "action": {
+          "kind": "studio",
+          "id": "supercell",
+          "label": "View studio"
+        }
+      },
+      {
+        "id": "other_miniclip",
+        "studioId": "miniclip",
+        "variant": "singleGame",
+        "games": [
+          "eight_ball_pool"
+        ],
+        "action": {
+          "kind": "studio",
+          "id": "miniclip",
+          "label": "View studio"
+        }
+      },
+      {
+        "id": "other_chess_com",
+        "studioId": "chess_com",
+        "variant": "singleGame",
+        "games": [
+          "chess"
+        ],
+        "action": {
+          "kind": "studio",
+          "id": "chess_com",
+          "label": "View studio"
+        }
+      },
+      {
+        "id": "other_kepler",
+        "studioId": "kepler",
+        "variant": "singleGame",
+        "games": [
+          "sifu"
+        ],
+        "action": {
+          "kind": "studio",
+          "id": "kepler",
+          "label": "View studio"
+        }
+      }
+    ],
+    "search": {
+      "sponsored": {
+        "id": "searchDiscover",
+        "kind": "sponsored",
+        "title": "Discover games",
+        "action": {
+          "kind": "whyAd",
+          "id": "searchDiscover",
+          "label": "Why this ad?"
+        },
+        "ads": [
+          {
+            "id": "search_chess",
+            "gameId": "chess",
+            "image": "{{media}}/home/chess.jpg",
+            "title": "Chess",
+            "detail": "Chess.com",
+            "action": {
+              "kind": "game",
+              "id": "chess",
+              "label": "Play"
+            }
+          },
+          {
+            "id": "search_pool",
+            "gameId": "eight_ball_pool",
+            "image": "{{media}}/home/poker.jpg",
+            "title": "8 Ball Pool",
+            "detail": "Miniclip",
+            "action": {
+              "kind": "game",
+              "id": "eight_ball_pool",
+              "label": "Play"
+            }
+          }
+        ]
+      },
+      "suggestions": [
+        {
+          "id": "suggestion_backgammon",
+          "gameId": "backgammon",
+          "rank": 1
+        },
+        {
+          "id": "suggestion_chess",
+          "gameId": "chess",
+          "rank": 2
+        },
+        {
+          "id": "suggestion_clash_royal",
+          "gameId": "clash_royal",
+          "rank": 3
+        },
+        {
+          "id": "suggestion_eight_ball_pool",
+          "gameId": "eight_ball_pool",
+          "rank": 4
+        },
+        {
+          "id": "suggestion_sifu",
+          "gameId": "sifu",
+          "rank": 5
+        }
+      ],
+      "categories": [
+        {
+          "id": "puzzle",
+          "title": "Puzzle",
+          "items": [
+            "letter_burp",
+            "oh_snack",
+            "grabby_crab"
+          ],
+          "icon": "extension",
+          "palette": "purple"
+        },
+        {
+          "id": "board",
+          "title": "Board",
+          "items": [
+            "chess",
+            "backgammon",
+            "monopoly"
+          ],
+          "icon": "chessKnight",
+          "palette": "cyan"
+        },
+        {
+          "id": "action",
+          "title": "Action",
+          "items": [
+            "sifu",
+            "dome_keeper",
+            "brawl_stars"
+          ],
+          "icon": "sportsEsports",
+          "palette": "emerald"
+        },
+        {
+          "id": "card",
+          "title": "Card",
+          "items": [
+            "hokm",
+            "poker",
+            "clash_royal"
+          ],
+          "icon": "pokerChip",
+          "palette": "pink"
+        },
+        {
+          "id": "strategy",
+          "title": "Strategy",
+          "items": [
+            "clash_of_clans",
+            "dome_keeper",
+            "nine_kings"
+          ],
+          "icon": "chessRook",
+          "palette": "purple"
+        },
+        {
+          "id": "sports",
+          "title": "Sports",
+          "items": [
+            "eight_ball_pool"
+          ],
+          "icon": "sports",
+          "palette": "cyan"
+        }
+      ],
+      "sponsoredResults": [
+        "chess"
+      ]
+    },
+    "reels": [
+      {
+        "id": "sifu_combo",
+        "gameId": "sifu",
+        "title": "SIFU",
+        "caption": "Reel playback sample",
+        "poster": "{{media}}/home/sifu.jpg",
+        "views": 2400,
+        "likes": 2400,
+        "comments": 186,
+        "description": "12-hit combo without a scratch — the trick is the parry right after the second kick.",
+        "gameAction": {
+          "kind": "game",
+          "id": "sifu",
+          "label": "Install · +520 pts"
+        }
+      },
+      {
+        "id": "clash_showcase",
+        "gameId": "clash_of_clans",
+        "title": "Clash of Clans",
+        "caption": "Game reel sample",
+        "poster": "{{media}}/home/hero_background.jpg",
+        "views": 12800
+      },
+      {
+        "id": "dome_preview",
+        "gameId": "dome_keeper",
+        "title": "Dome Keeper",
+        "caption": "Reel preview sample",
+        "poster": "{{media}}/home/dome_keeper.jpg",
+        "views": 8400
+      }
+    ],
+    "chartCategories": {
+      "eight_ball_pool": "Sports",
+      "nine_kings": "Strategy",
+      "dome_keeper": "Action",
+      "clash_of_clans": "Strategy",
+      "clash_royal": "Card",
+      "poker": "Card",
+      "hokm": "Card",
+      "brawl_stars": "Action",
+      "sifu": "Action",
+      "monopoly": "Board",
+      "backgammon": "Board",
+      "chess": "Board",
+      "grabby_crab": "Puzzle",
+      "oh_snack": "Puzzle",
+      "letter_burp": "Puzzle"
+    }
+  },
+  "fa": {
+    "chrome": {
+      "bookmark": {
+        "kind": "bookmarks",
+        "id": "saved",
+        "label": "نشان‌شده‌ها"
+      },
+      "bookmarkPreview": {
+        "kind": "bookmarksSheet",
+        "id": "saved",
+        "label": "بازی‌های نشان‌شده"
+      },
+      "search": {
+        "kind": "search",
+        "id": "discover",
+        "label": "جست‌وجو"
+      },
+      "profile": {
+        "kind": "account",
+        "id": "profile",
+        "label": "حساب کاربری"
+      },
+      "addCoins": {
+        "kind": "wallet",
+        "id": "coins",
+        "label": "افزودن سکه"
+      }
+    },
+    "modules": [
+      {
+        "id": "hero",
+        "kind": "hero",
+        "title": "ویژه",
+        "items": [
+          "clash_of_clans"
+        ]
+      },
+      {
+        "id": "instant",
+        "kind": "compact",
+        "title": "بازی فوری",
+        "items": [
+          "backgammon",
+          "chess",
+          "clash_royal",
+          "eight_ball_pool"
+        ],
+        "action": {
+          "kind": "disabled",
+          "id": "instant",
+          "label": "مشاهده همه"
+        }
+      },
+      {
+        "id": "discover",
+        "kind": "sponsored",
+        "title": "کشف بازی‌ها",
+        "items": [
+          "chess",
+          "eight_ball_pool"
+        ],
+        "action": {
+          "kind": "whyAd",
+          "id": "discover",
+          "label": "چرا این تبلیغ؟"
+        },
+        "ads": [
+          {
+            "id": "discover_chess",
+            "gameId": "chess",
+            "image": "{{media}}/home/chess.jpg",
+            "title": "Chess",
+            "detail": "Chess.com",
+            "action": {
+              "kind": "game",
+              "id": "chess",
+              "label": "بازی"
+            }
+          },
+          {
+            "id": "discover_pool",
+            "gameId": "eight_ball_pool",
+            "image": "{{media}}/home/poker.jpg",
+            "title": "8 Ball Pool",
+            "detail": "Miniclip",
+            "action": {
+              "kind": "game",
+              "id": "eight_ball_pool",
+              "label": "بازی"
+            }
+          }
+        ]
+      },
+      {
+        "id": "recommended",
+        "kind": "compact",
+        "title": "پیشنهادها",
+        "items": [
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu",
+          "dome_keeper"
+        ],
+        "action": {
+          "kind": "disabled",
+          "id": "recommended",
+          "label": "مشاهده همه"
+        }
+      },
+      {
+        "id": "install",
+        "kind": "paged",
+        "title": "بازی‌های نصبی",
+        "items": [
+          "sifu",
+          "dome_keeper",
+          "clash_of_clans"
+        ],
+        "action": {
+          "kind": "downloads",
+          "id": "manage",
+          "label": "مشاهده همه"
+        }
+      },
+      {
+        "id": "competitive",
+        "kind": "compact",
+        "title": "رقابتی",
+        "items": [
+          "backgammon",
+          "chess",
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu"
+        ],
+        "action": {
+          "kind": "disabled",
+          "id": "competitive",
+          "label": "مشاهده همه"
+        }
+      },
+      {
+        "id": "reels",
+        "kind": "reels",
+        "title": "ریل‌های بازی",
+        "items": [
+          "sifu_combo",
+          "clash_showcase",
+          "dome_preview"
+        ],
+        "action": {
+          "kind": "disabled",
+          "id": "reels",
+          "label": "مشاهده همه"
+        }
+      },
+      {
+        "id": "featuredStudios",
+        "kind": "sponsoredStudios",
+        "title": "استودیوهای ویژه",
+        "items": [
+          "miniclip"
+        ],
+        "action": {
+          "kind": "whyAd",
+          "id": "featuredStudios",
+          "label": "چرا این تبلیغ؟"
+        },
+        "studioCards": [
+          {
+            "id": "featured_miniclip",
+            "studioId": "miniclip",
+            "variant": "sponsored",
+            "games": [
+              "eight_ball_pool"
+            ],
+            "action": {
+              "kind": "studio",
+              "id": "miniclip",
+              "label": "نمایش استودیو"
+            }
+          }
+        ]
+      },
+      {
+        "id": "top",
+        "kind": "charts",
+        "title": "برترین‌ها",
+        "items": [
+          "backgammon",
+          "chess",
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu"
+        ],
+        "action": {
+          "kind": "charts",
+          "id": "popular",
+          "label": "مشاهده همه"
+        },
+        "ranks": {
+          "backgammon": 1,
+          "chess": 2,
+          "clash_royal": 3,
+          "eight_ball_pool": 4,
+          "sifu": 5,
+          "dome_keeper": 6,
+          "brawl_stars": 7,
+          "nine_kings": 8,
+          "hay_day": 9
+        }
+      },
+      {
+        "id": "studios",
+        "kind": "studios",
+        "title": "استودیوها",
+        "items": [
+          "supercell",
+          "miniclip",
+          "kepler"
+        ],
+        "action": {
+          "kind": "disabled",
+          "id": "studios",
+          "label": "مشاهده همه"
+        },
+        "studioCards": [
+          {
+            "id": "slider_supercell",
+            "studioId": "supercell",
+            "variant": "iconRow",
+            "games": [
+              "clash_royal",
+              "clash_of_clans",
+              "brawl_stars",
+              "boom_beach",
+              "hay_day"
+            ],
+            "action": {
+              "kind": "studio",
+              "id": "supercell",
+              "label": "نمایش استودیو"
+            }
+          },
+          {
+            "id": "slider_miniclip",
+            "studioId": "miniclip",
+            "variant": "singleGame",
+            "games": [
+              "eight_ball_pool"
+            ],
+            "action": {
+              "kind": "studio",
+              "id": "miniclip",
+              "label": "نمایش استودیو"
+            }
+          },
+          {
+            "id": "slider_kepler",
+            "studioId": "kepler",
+            "variant": "singleGame",
+            "games": [
+              "sifu"
+            ],
+            "action": {
+              "kind": "studio",
+              "id": "kepler",
+              "label": "نمایش استودیو"
+            }
+          }
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "id": "popular",
+        "title": "محبوب",
+        "items": [
+          "backgammon",
+          "chess",
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu",
+          "dome_keeper",
+          "brawl_stars",
+          "nine_kings",
+          "hay_day"
+        ],
+        "ranks": {
+          "backgammon": 1,
+          "chess": 2,
+          "clash_royal": 3,
+          "eight_ball_pool": 4,
+          "sifu": 5,
+          "dome_keeper": 6,
+          "brawl_stars": 7,
+          "nine_kings": 8,
+          "hay_day": 9
+        },
+        "preview": [
+          "backgammon",
+          "chess",
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu"
+        ]
+      },
+      {
+        "id": "trending",
+        "title": "پرطرفدار",
+        "items": [
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu",
+          "dome_keeper",
+          "brawl_stars",
+          "nine_kings",
+          "hay_day"
+        ],
+        "ranks": {
+          "clash_royal": 1,
+          "eight_ball_pool": 2,
+          "sifu": 3,
+          "dome_keeper": 4,
+          "brawl_stars": 5,
+          "nine_kings": 6,
+          "hay_day": 7
+        },
+        "preview": [
+          "clash_royal",
+          "eight_ball_pool",
+          "sifu"
+        ]
+      },
+      {
+        "id": "new",
+        "title": "جدید",
+        "items": [
+          "sifu",
+          "dome_keeper",
+          "brawl_stars",
+          "nine_kings",
+          "hay_day"
+        ],
+        "ranks": {
+          "sifu": 1,
+          "dome_keeper": 2,
+          "brawl_stars": 3,
+          "nine_kings": 4,
+          "hay_day": 5
+        },
+        "preview": [
+          "sifu",
+          "dome_keeper",
+          "brawl_stars"
+        ]
+      }
+    ],
+    "chartsDescription": "هر روز به‌روزرسانی می‌شود",
+    "adLabel": "تبلیغ",
+    "adExplanations": {
+      "discover": {
+        "title": "چرا این تبلیغ را می‌بینم؟",
+        "label": "تبلیغ",
+        "confirm": "متوجه شدم",
+        "reasons": [
+          "این جایگاه تبلیغاتی است."
+        ]
+      },
+      "featuredStudios": {
+        "title": "چرا این تبلیغ را می‌بینم؟",
+        "label": "تبلیغ",
+        "confirm": "متوجه شدم",
+        "reasons": [
+          "این بخش برای معرفی استودیوی حامی نمایش داده می‌شود."
+        ]
+      },
+      "searchDiscover": {
+        "title": "چرا این تبلیغ را می‌بینم؟",
+        "label": "تبلیغ",
+        "confirm": "متوجه شدم",
+        "reasons": [
+          "این جایگاه تبلیغاتی است."
+        ]
+      }
+    },
+    "otherStudioCards": [
+      {
+        "id": "other_supercell",
+        "studioId": "supercell",
+        "variant": "labeledRow",
+        "games": [
+          "clash_of_clans",
+          "clash_royal"
+        ],
+        "action": {
+          "kind": "studio",
+          "id": "supercell",
+          "label": "نمایش استودیو"
+        }
+      },
+      {
+        "id": "other_miniclip",
+        "studioId": "miniclip",
+        "variant": "singleGame",
+        "games": [
+          "eight_ball_pool"
+        ],
+        "action": {
+          "kind": "studio",
+          "id": "miniclip",
+          "label": "نمایش استودیو"
+        }
+      },
+      {
+        "id": "other_chess_com",
+        "studioId": "chess_com",
+        "variant": "singleGame",
+        "games": [
+          "chess"
+        ],
+        "action": {
+          "kind": "studio",
+          "id": "chess_com",
+          "label": "نمایش استودیو"
+        }
+      },
+      {
+        "id": "other_kepler",
+        "studioId": "kepler",
+        "variant": "singleGame",
+        "games": [
+          "sifu"
+        ],
+        "action": {
+          "kind": "studio",
+          "id": "kepler",
+          "label": "نمایش استودیو"
+        }
+      }
+    ],
+    "search": {
+      "sponsored": {
+        "id": "searchDiscover",
+        "kind": "sponsored",
+        "title": "کشف بازی‌ها",
+        "action": {
+          "kind": "whyAd",
+          "id": "searchDiscover",
+          "label": "چرا این تبلیغ؟"
+        },
+        "ads": [
+          {
+            "id": "search_chess",
+            "gameId": "chess",
+            "image": "{{media}}/home/chess.jpg",
+            "title": "Chess",
+            "detail": "Chess.com",
+            "action": {
+              "kind": "game",
+              "id": "chess",
+              "label": "بازی"
+            }
+          },
+          {
+            "id": "search_pool",
+            "gameId": "eight_ball_pool",
+            "image": "{{media}}/home/poker.jpg",
+            "title": "8 Ball Pool",
+            "detail": "Miniclip",
+            "action": {
+              "kind": "game",
+              "id": "eight_ball_pool",
+              "label": "بازی"
+            }
+          }
+        ]
+      },
+      "suggestions": [
+        {
+          "id": "suggestion_backgammon",
+          "gameId": "backgammon",
+          "rank": 1
+        },
+        {
+          "id": "suggestion_chess",
+          "gameId": "chess",
+          "rank": 2
+        },
+        {
+          "id": "suggestion_clash_royal",
+          "gameId": "clash_royal",
+          "rank": 3
+        },
+        {
+          "id": "suggestion_eight_ball_pool",
+          "gameId": "eight_ball_pool",
+          "rank": 4
+        },
+        {
+          "id": "suggestion_sifu",
+          "gameId": "sifu",
+          "rank": 5
+        }
+      ],
+      "categories": [
+        {
+          "id": "puzzle",
+          "title": "معمایی",
+          "items": [
+            "letter_burp",
+            "oh_snack",
+            "grabby_crab"
+          ],
+          "icon": "extension",
+          "palette": "purple"
+        },
+        {
+          "id": "board",
+          "title": "رومیزی",
+          "items": [
+            "chess",
+            "backgammon",
+            "monopoly"
+          ],
+          "icon": "chessKnight",
+          "palette": "cyan"
+        },
+        {
+          "id": "action",
+          "title": "اکشن",
+          "items": [
+            "sifu",
+            "dome_keeper",
+            "brawl_stars"
+          ],
+          "icon": "sportsEsports",
+          "palette": "emerald"
+        },
+        {
+          "id": "card",
+          "title": "کارتی",
+          "items": [
+            "hokm",
+            "poker",
+            "clash_royal"
+          ],
+          "icon": "pokerChip",
+          "palette": "pink"
+        },
+        {
+          "id": "strategy",
+          "title": "استراتژی",
+          "items": [
+            "clash_of_clans",
+            "dome_keeper",
+            "nine_kings"
+          ],
+          "icon": "chessRook",
+          "palette": "purple"
+        },
+        {
+          "id": "sports",
+          "title": "ورزشی",
+          "items": [
+            "eight_ball_pool"
+          ],
+          "icon": "sports",
+          "palette": "cyan"
+        }
+      ],
+      "sponsoredResults": [
+        "chess"
+      ]
+    },
+    "reels": [
+      {
+        "id": "sifu_combo",
+        "gameId": "sifu",
+        "title": "SIFU",
+        "caption": "نمونهٔ پخش ریل",
+        "poster": "{{media}}/home/sifu.jpg",
+        "views": 2400,
+        "likes": 2400,
+        "comments": 186,
+        "description": "ترکیب ۱۲ ضربه‌ای بدون آسیب. ضربهٔ دوم که تمام شد، دفاع کنید.",
+        "gameAction": {
+          "kind": "game",
+          "id": "sifu",
+          "label": "نصب · +۵۲۰ امتیاز"
+        }
+      },
+      {
+        "id": "clash_showcase",
+        "gameId": "clash_of_clans",
+        "title": "Clash of Clans",
+        "caption": "نمونهٔ ویدیوی بازی",
+        "poster": "{{media}}/home/hero_background.jpg",
+        "views": 12800
+      },
+      {
+        "id": "dome_preview",
+        "gameId": "dome_keeper",
+        "title": "Dome Keeper",
+        "caption": "پیش‌نمایش ریل",
+        "poster": "{{media}}/home/dome_keeper.jpg",
+        "views": 8400
+      }
+    ],
+    "chartCategories": {
+      "eight_ball_pool": "ورزشی",
+      "nine_kings": "استراتژی",
+      "dome_keeper": "اکشن",
+      "clash_of_clans": "استراتژی",
+      "clash_royal": "کارتی",
+      "poker": "کارتی",
+      "hokm": "کارتی",
+      "brawl_stars": "اکشن",
+      "sifu": "اکشن",
+      "monopoly": "رومیزی",
+      "backgammon": "رومیزی",
+      "chess": "رومیزی",
+      "grabby_crab": "معمایی",
+      "oh_snack": "معمایی",
+      "letter_burp": "معمایی"
+    }
+  },
+  "gameIds": [
+    "backgammon",
+    "boom_beach",
+    "brawl_stars",
+    "chess",
+    "clash_of_clans",
+    "clash_royal",
+    "dome_keeper",
+    "eight_ball_pool",
+    "grabby_crab",
+    "hay_day",
+    "hokm",
+    "letter_burp",
+    "minimal_sample",
+    "monopoly",
+    "nine_kings",
+    "oh_snack",
+    "poker",
+    "railway_canyon",
+    "sifu"
+  ]
+}

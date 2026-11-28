@@ -25,7 +25,7 @@ import 'widgets/journey_layout.dart';
 
 export 'avatar_screen.dart' show AvatarScreen;
 export 'journey_support.dart' show showAuthHelp;
-export 'username_screen.dart' show UsernameScreen;
+export 'username_screen.dart' show UsernameScreen, UsernameIdeas;
 
 Future<bool> _allowHome(WidgetRef ref) =>
     ref.read(playerSessionCheckProvider).allowsHome();
@@ -181,7 +181,7 @@ class AllSetScreen extends ConsumerWidget {
           children: [
             TextSpan(text: '${strings.authAllSetBody} '),
             TextSpan(
-              text: '@$username',
+              text: _isolated('@$username'),
               style: TextStyle(
                 fontWeight: FontWeight.w600,
                 color: roles.onSurfaceEmphasis,
@@ -610,7 +610,7 @@ class _Reward extends StatelessWidget {
                           delay: HtmlJourneyTokens.countUpDelay,
                         ),
                         const SizedBox(width: 4),
-                        Text(points, style: unit),
+                        Flexible(child: Text(points, style: unit)),
                       ],
                     ),
                     const SizedBox(height: 4),

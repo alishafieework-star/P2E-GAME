@@ -135,7 +135,7 @@ class AuthCreatePasswordController extends _$AuthCreatePasswordController {
       toast: null,
       scrubSerial: state.scrubSerial + 1,
     );
-    if (phone != null) {
+    if (phone != null && !registration) {
       final result = await ref
           .read(phoneSignInRepositoryProvider)
           .createPhonePassword(phone, secret, cancellation: token);
@@ -399,6 +399,8 @@ class _AuthCreatePasswordScreenState
                       showPasswordLabel: strings.authPasswordShow,
                       hidePasswordLabel: strings.authPasswordHide,
                       options: FieldInputOptions(
+                        // PHYSICAL: keep the password editor LTR in Persian.
+                        textDirection: TextDirection.ltr,
                         controller: password,
                         focusNode: passwordFocus,
                         hint: strings.authCreatePasswordHint,
@@ -418,6 +420,8 @@ class _AuthCreatePasswordScreenState
                       showPasswordLabel: strings.authPasswordShow,
                       hidePasswordLabel: strings.authPasswordHide,
                       options: FieldInputOptions(
+                        // PHYSICAL: keep the confirmation editor LTR in Persian.
+                        textDirection: TextDirection.ltr,
                         controller: confirm,
                         focusNode: confirmFocus,
                         hint: strings.authCreateConfirmHint,

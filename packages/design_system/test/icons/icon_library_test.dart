@@ -14,7 +14,21 @@ void main() {
       File('../../docs/snapshots/2026-10-20_development-icons/icons.json')
           .readAsStringSync(),
     ) as Map;
-    expect(AppIconRegistry.all.length, (snapshot['concepts'] as List).length);
+    final sourceSnapshots = [
+      'docs/snapshots/2026-10-20_development-icons',
+      for (final source in jsonDecode(
+        File('../../design/icons/supplements.json').readAsStringSync(),
+      ) as List)
+        source['snapshot'] as String,
+    ];
+    final allSnapshots = [
+      snapshot,
+      for (final source in sourceSnapshots.skip(1))
+        jsonDecode(File('../../$source/icons.json').readAsStringSync()) as Map,
+    ];
+    final concepts = allSnapshots.expand((s) => s['concepts'] as List).toList();
+    final versions = allSnapshots.expand((s) => s['versions'] as List).toList();
+    expect(AppIconRegistry.all.length, concepts.length);
     expect(
       AppIconRegistry.all.map((i) => i.key).toSet().length,
       AppIconId.values.length,
@@ -27,19 +41,19 @@ void main() {
         final a = icon.artwork(style);
         expect(ids.add(a.nodeId), isTrue);
         expect(File(a.assetPath).existsSync(), isTrue);
-        final source = (snapshot['versions'] as List).singleWhere(
-          (v) => v['nodeId'] == a.nodeId,
-        );
+        final source = versions.singleWhere((v) => v['nodeId'] == a.nodeId);
         expect(a.data, source);
         expect(
           File(a.assetPath).readAsBytesSync(),
-          File(
-            '../../docs/snapshots/2026-10-20_development-icons/${source['file']}',
-          ).readAsBytesSync(),
+          utf8.encode(
+            File(
+              '../../${source['sourceSnapshot'] ?? sourceSnapshots.first}/${source['file']}',
+            ).readAsStringSync().replaceAll('\r\n', '\n'),
+          ),
         );
       }
     }
-    expect(ids.length, (snapshot['versions'] as List).length);
+    expect(ids.length, versions.length);
     expect(
       () => AppIconRegistry.byKey('icon.unknown'),
       throwsA(isA<MissingIconArtwork>()),

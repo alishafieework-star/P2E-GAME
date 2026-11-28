@@ -89,8 +89,22 @@
     }
   ],
   "about": {
-    "description": "ALL FOR THE CROWN!\n\nBuild a formidable team, attack enemy towers, and use strategy skills to defend your own in multiplayer PvP card battles. Unlock 100+ unique cards, build an unrivalled battle deck, and defend your King’s Tower using strategy, wit, and Skeletons.\n\nClash Royale is free to download and play, however, some game items can also be purchased for real money (including random items). If you don't want to purchase game items for real money, please disable in-app purchases in your device's settings.",
+    "description": "Build and defend your village in Clash of Clans. Train troops, upgrade defenses, and plan attacks against other players. Join a clan to play alongside friends and take part in Clan Wars.\n\nThe game is free to download and play and offers optional in-app purchases.",
     "updatedOn": "2026-11-14",
+    "features": [
+      "Play online with friends and other players",
+      "Join weekly and seasonal leaderboards",
+      "Earn My Game points in daily quests",
+      "Play the full game on Android"
+    ],
+    "release": {
+      "version": "17.234.6",
+      "changes": [
+        "New season event with special rewards",
+        "Faster loading and better battery life",
+        "Fixes for issues reported by players"
+      ]
+    },
     "platforms": [
       "android"
     ]
@@ -108,8 +122,8 @@
       },
       "rewardPoints": 1500,
       "action": {
-        "type": "external",
-        "url": "https://example.com/events/electro-wizard"
+        "type": "campaign",
+        "campaignId": "campaign-1"
       }
     },
     {

@@ -106,76 +106,49 @@ class InspectionSession extends ChangeNotifier {
     tree = nodes;
   }
 
-  bool _insideExactClips(InspectionNode n, Offset point) {
-    RenderObject? r = n.element.findRenderObject();
-    final global = n.root.localToGlobal(point);
-    if (r is RenderBox &&
-        r.hasSize &&
-        !(Offset.zero & r.size).contains(r.globalToLocal(global))) {
+  /// Selects the deepest identity actually painted at [globalPoint].
+  ///
+  /// [globalPoint] is in global coordinates. An identity qualifies only when
+  /// its paint bounds contain the point and a hit test from the app root
+  /// reaches that render object. A sheet, an offstage route, or a child
+  /// scrolled out of view cannot win over the widget under the pointer.
+  /// A fully transparent layer is not painted, so the hit continues through it.
+  void pick(Offset globalPoint) {
+    scan();
+    rawType = null;
+    final rootElement = rootKey.currentContext;
+    final root = rootElement?.findRenderObject();
+    if (rootElement is! Element ||
+        root is! RenderBox ||
+        !root.attached ||
+        !root.hasSize) {
+      candidates = [];
+      notice = 'No independent identity or owner at this point. Raw type: unavailable';
+      notifyListeners();
+      return;
+    }
+    final result = BoxHitTestResult();
+    root.hitTest(result, position: root.globalToLocal(globalPoint));
+    // Children are added before their parents, so the first entry is deepest.
+    final hits = <RenderObject>[
+      for (final entry in result.path)
+        if (entry.target is RenderObject) entry.target as RenderObject,
+    ];
+    final leaf = _visibleLeaf(hits.isEmpty ? null : hits.first, globalPoint);
+    if (leaf != null) rawType = _rawLabel(rootElement, leaf);
+    bool reached(RenderBox box) {
+      RenderObject? current = leaf;
+      while (current != null) {
+        if (identical(current, box)) return true;
+        current = current.parent;
+      }
       return false;
     }
-    while (r != null && r != n.root) {
-      if (r is RenderClipOval && r.hasSize && r.clipBehavior != Clip.none) {
-        final local = r.globalToLocal(global);
-        final clip = r.clipper?.getClip(r.size) ?? Offset.zero & r.size;
-        final half = clip.size / 2;
-        if (half.width == 0 || half.height == 0) return false;
-        final x = (local.dx - clip.center.dx) / half.width;
-        final y = (local.dy - clip.center.dy) / half.height;
-        if (x * x + y * y > 1) return false;
-      } else if (r is RenderClipRRect &&
-          r.hasSize &&
-          r.clipBehavior != Clip.none) {
-        final clip =
-            r.clipper?.getClip(r.size) ??
-            r.borderRadius
-                .resolve(r.textDirection)
-                .toRRect(Offset.zero & r.size);
-        if (!clip.contains(r.globalToLocal(global))) return false;
-      } else if (r is RenderClipPath &&
-          r.hasSize &&
-          r.clipBehavior != Clip.none) {
-        final clip = r.clipper?.getClip(r.size);
-        if (clip != null && !clip.contains(r.globalToLocal(global))) {
-          return false;
-        }
-      }
-      r = r.parent;
-    }
-    return true;
-  }
 
-  void pick(Offset point) {
-    scan();
-    candidates =
-        tree
-            .where(
-              (n) =>
-                  n.visible &&
-                  n.clipBounds.contains(point) &&
-                  _insideExactClips(n, point),
-            )
-            .toList()
-          ..sort((a, b) => b.depth.compareTo(a.depth));
-    rawType = null;
-    final root = rootKey.currentContext;
-    var deepest = -1;
-    void raw(Element e, int depth) {
-      final r = e is RenderObjectElement ? e.renderObject : null;
-      if (r is RenderBox && r.hasSize && r.attached && tree.isNotEmpty) {
-        final rect = MatrixUtils.transformRect(
-          r.getTransformTo(tree.first.root),
-          Offset.zero & r.size,
-        );
-        if (rect.contains(point) && depth > deepest) {
-          rawType = '${e.widget.runtimeType} / ${r.runtimeType}';
-          deepest = depth;
-        }
-      }
-      e.visitChildren((c) => raw(c, depth + 1));
-    }
-
-    if (root != null) raw(root as Element, 0);
+    candidates = [
+      for (final node in tree)
+        if (_paintedHit(node, globalPoint, reached)) node,
+    ]..sort((a, b) => b.depth.compareTo(a.depth));
     if (candidates.isEmpty) {
       notice =
           'No independent identity or owner at this point. Raw type: ${rawType ?? 'unavailable'}';
@@ -186,6 +159,102 @@ class InspectionSession extends ChangeNotifier {
           'Nearest identity owner; raw widget/render: ${rawType ?? 'unavailable'}';
       notifyListeners();
     }
+  }
+
+  bool _paintedHit(
+    InspectionNode node,
+    Offset globalPoint,
+    bool Function(RenderBox box) reached,
+  ) {
+    if (!node.element.mounted) return false;
+    final box = node.element.findRenderObject();
+    if (box is! RenderBox || !box.attached || !box.hasSize) return false;
+    if (_hiddenPaint(box)) return false;
+    if (!box.paintBounds.contains(box.globalToLocal(globalPoint))) return false;
+    return reached(box);
+  }
+
+  /// The painted object under the pointer. Fully transparent and offstage
+  /// targets are skipped so the identity behind them can be reached.
+  RenderObject? _visibleLeaf(RenderObject? leaf, Offset globalPoint) {
+    final seen = <RenderObject>{};
+    while (leaf != null && _hiddenPaint(leaf)) {
+      if (!seen.add(leaf)) return null;
+      final parent = leaf.parent;
+      if (parent == null) return null;
+      leaf = _hitBehind(parent, leaf, globalPoint) ?? parent;
+    }
+    return leaf;
+  }
+
+  RenderObject? _hitBehind(
+    RenderObject parent,
+    RenderObject hidden,
+    Offset globalPoint,
+  ) {
+    final children = <RenderObject>[];
+    parent.visitChildren(children.add);
+    final direct = _directChild(parent, hidden);
+    final frontFirst = children.reversed;
+    var passed = false;
+    for (final child in frontFirst) {
+      if (!passed) {
+        if (identical(child, direct)) passed = true;
+        continue;
+      }
+      final found = _hitFirst(child, globalPoint);
+      if (found != null) return found;
+    }
+    return null;
+  }
+
+  RenderObject _directChild(RenderObject parent, RenderObject node) {
+    var current = node;
+    while (current.parent != null && !identical(current.parent, parent)) {
+      current = current.parent!;
+    }
+    return current;
+  }
+
+  RenderObject? _hitFirst(RenderObject object, Offset globalPoint) {
+    if (object is! RenderBox || !object.attached || !object.hasSize) {
+      return null;
+    }
+    final result = BoxHitTestResult();
+    final hit = object.hitTest(
+      result,
+      position: object.globalToLocal(globalPoint),
+    );
+    if (!hit || result.path.isEmpty) return null;
+    final target = result.path.first.target;
+    return target is RenderObject ? target : null;
+  }
+
+  bool _hiddenPaint(RenderObject start) {
+    RenderObject? current = start;
+    while (current != null) {
+      if (current is RenderOffstage && current.offstage) return true;
+      if (current is RenderOpacity && current.opacity == 0) return true;
+      if (current is RenderAnimatedOpacity && current.opacity.value == 0) {
+        return true;
+      }
+      current = current.parent;
+    }
+    return false;
+  }
+
+  String _rawLabel(Element root, RenderObject target) {
+    String? label;
+    void visit(Element element) {
+      if (element is RenderObjectElement &&
+          identical(element.renderObject, target)) {
+        label = '${element.widget.runtimeType} / ${target.runtimeType}';
+      }
+      element.visitChildren(visit);
+    }
+
+    visit(root);
+    return label ?? target.runtimeType.toString();
   }
 
   void choose(InspectionNode node) {
@@ -248,4 +317,17 @@ class InspectionSession extends ChangeNotifier {
     snapshot = null;
     super.dispose();
   }
+}
+
+/// [target]'s paint bounds in [overlay] local coordinates.
+///
+/// Scroll, scale and insets are included because both boxes convert through
+/// the global transform. Ancestor paint clips are not applied.
+Rect? overlayPaintRect(RenderBox overlay, RenderBox target) {
+  if (!overlay.attached || !target.attached || !target.hasSize) return null;
+  final paint = target.paintBounds;
+  if (paint.isEmpty) return null;
+  final start = overlay.globalToLocal(target.localToGlobal(paint.topLeft));
+  final end = overlay.globalToLocal(target.localToGlobal(paint.bottomRight));
+  return Rect.fromPoints(start, end);
 }

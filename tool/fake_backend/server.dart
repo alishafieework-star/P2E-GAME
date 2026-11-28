@@ -3,8 +3,13 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:mygame_p2e/features/auth/auth_data.dart';
+import 'package:mygame_p2e/features/missions/missions_data.dart';
+import 'package:mygame_p2e/features/shop/shop_data.dart';
+import 'package:mygame_p2e/app/platform/dev_games_server.dart'
+    show isDevGamesPageRequest;
 
 import 'game_catalog.dart';
+import 'games_page.dart';
 
 /// Development OTP process plus game-details fixtures. Not packaged.
 Future<void> main() async {
@@ -17,6 +22,39 @@ Future<void> main() async {
       int.tryParse(Platform.environment['FAKE_MEDIA_PORT'] ?? '') ?? 8788;
   stdout.writeln('dev-api listening on ${server.port}');
   await for (final request in server) {
+    final segments = request.uri.pathSegments;
+    if (isDevGamesPageRequest(request.uri)) {
+      await serveGamesPage(
+        request,
+        fixtures,
+        mediaBaseForHost(
+          request.headers.value(HttpHeaders.hostHeader),
+          port: mediaPort,
+        ),
+      );
+      continue;
+    }
+    if (segments.length == 4 &&
+        segments[0] == 'v1' &&
+        segments[1] == 'games' &&
+        segments[3] == 'package.apk') {
+      final apk = File('${fixtures.path}/${segments[2]}.apk');
+      stdout.writeln(
+        'dev-api ${request.method} ${request.uri.path} ${apk.existsSync() ? 200 : 404}',
+      );
+      if (!apk.existsSync() || request.method != 'GET') {
+        request.response.statusCode = apk.existsSync() ? 405 : 404;
+        await request.response.close();
+        continue;
+      }
+      request.response.headers.contentType = ContentType(
+        'application',
+        'vnd.android.package-archive',
+      );
+      await request.response.addStream(apk.openRead());
+      await request.response.close();
+      continue;
+    }
     if (request.uri.path.startsWith('/v1/games')) {
       final response = handleGameCatalog(
         CatalogRequest(
@@ -44,6 +82,80 @@ Future<void> main() async {
       continue;
     }
     final body = await utf8.decoder.bind(request).join();
+    if (request.uri.path.startsWith('/v1/missions')) {
+      final account = request.cookies
+          .where(
+            (cookie) =>
+                cookie.name == 'AuthToken' &&
+                DevOtpApi.isValidSessionToken(cookie.value),
+          )
+          .firstOrNull
+          ?.value;
+      final response = await DevMissionsApi.handle(
+        MissionsApiRequest(
+          method: request.method,
+          path: request.uri.path,
+          query: request.uri.queryParameters,
+          headers: {
+            for (final name in const [
+              'x-mission-fixture',
+              'x-mission-read',
+              'x-mission-claim',
+              'x-mission-outcome',
+            ])
+              if (request.headers.value(name) != null)
+                name: request.headers.value(name)!,
+          },
+          body: body,
+          mediaBase: mediaBaseForHost(
+            request.headers.value(HttpHeaders.hostHeader),
+            port: mediaPort,
+          ),
+          accountKey: account,
+        ),
+      );
+      if (response.revokeSession && account != null) {
+        DevOtpApi.revokeSession(account);
+      }
+      stdout.writeln(
+        'dev-api ${request.method} ${request.uri.path} ${response.status}',
+      );
+      request.response.statusCode = response.status;
+      request.response.headers.contentType = ContentType.json;
+      request.response.write(response.body);
+      await request.response.close();
+      continue;
+    }
+    if (request.uri.path.startsWith('/v1/shop')) {
+      final response = DevShopApi.handle(
+        ShopApiRequest(
+          method: request.method,
+          path: request.uri.path,
+          query: request.uri.queryParameters,
+          accountKey: request.cookies
+              .where(
+                (c) =>
+                    c.name == 'AuthToken' &&
+                    DevOtpApi.isValidSessionToken(c.value),
+              )
+              .firstOrNull
+              ?.value,
+          mediaBase: mediaBaseForHost(
+            request.headers.value(HttpHeaders.hostHeader),
+            port: mediaPort,
+          ),
+          body: body,
+        ),
+      );
+      stdout.writeln(
+        'dev-api ${request.method} ${request.uri.path} ${response.status}',
+      );
+      request.response.statusCode = response.status;
+      request.response.headers.contentType = ContentType.json;
+      request.response.write(response.body);
+      await request.response.close();
+      continue;
+    }
     final response = DevOtpApi.handle(
       OtpApiRequest(method: request.method, path: request.uri.path, body: body),
     );
@@ -51,6 +163,7 @@ Future<void> main() async {
       'dev-otp ${request.method} ${request.uri.path} ${response.status}',
     );
     request.response.statusCode = response.status;
+    response.headers.forEach(request.response.headers.set);
     request.response.headers.contentType = ContentType.json;
     request.response.write(response.body);
     await request.response.close();

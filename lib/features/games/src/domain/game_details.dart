@@ -49,6 +49,27 @@ final class GameInstall {
   final Uri url;
 }
 
+/// One native Android APK the temporary catalog can install (D-160).
+final class AndroidRelease {
+  const AndroidRelease({
+    required this.packageName,
+    required this.versionCode,
+    required this.versionName,
+    required this.minSdk,
+    required this.targetSdk,
+    required this.supportedAbis,
+    required this.fileSize,
+    required this.sha256,
+    required this.signingCertDigest,
+    required this.downloadUrl,
+  });
+
+  final String packageName, versionName, sha256, signingCertDigest;
+  final int versionCode, minSdk, targetSdk, fileSize;
+  final List<String> supportedAbis;
+  final Uri downloadUrl;
+}
+
 final class GameMedia {
   const GameMedia.image({required GameImage this.image, this.alt = ''})
     : kind = GameMediaKind.image,
@@ -73,12 +94,18 @@ final class GameAbout {
     required this.description,
     required this.updatedOn,
     required this.platforms,
+    this.features = const [],
+    this.release,
   });
 
   final String description;
   final DateTime updatedOn;
   final List<GamePlatform> platforms;
+  final List<String> features;
+  final GameReleaseNotes? release;
 }
+
+typedef GameReleaseNotes = ({String version, List<String> changes});
 
 final class GameEvent {
   const GameEvent({
@@ -88,12 +115,14 @@ final class GameEvent {
     required this.banner,
     required this.rewardPoints,
     this.url,
+    this.campaignId,
   });
 
   final String id, title, description;
   final GameImage banner;
   final int rewardPoints;
   final Uri? url;
+  final String? campaignId;
 }
 
 final class GameReviewAuthor {
@@ -169,6 +198,7 @@ final class GameDetails {
     required this.reviews,
     required this.similar,
     required this.moreByStudio,
+    this.androidRelease,
   });
 
   final String id, name;
@@ -184,6 +214,9 @@ final class GameDetails {
   final List<GameEvent> events;
   final GameReviews reviews;
   final List<RelatedGame> similar, moreByStudio;
+
+  /// Present only for an Android APK the app can install (D-160).
+  final AndroidRelease? androidRelease;
 }
 
 /// A details read. [offline] means the body came from the device cache.

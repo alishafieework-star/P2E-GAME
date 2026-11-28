@@ -1,0 +1,1010 @@
+[
+  {
+    "vectorId": "19173:19442",
+    "start": {
+      "x": 13664,
+      "y": -5995
+    },
+    "end": {
+      "x": 14014,
+      "y": -8520
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19007:31414",
+        "name": "Mission Page (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:17699",
+        "name": "Mission Page - Mission Details Modal",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19161:17659",
+        "name": "Mission Page - Games",
+        "distance": 46
+      },
+      {
+        "nodeId": "19161:16951",
+        "name": "Mission Page - Games (Expand)",
+        "distance": 468
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19443",
+    "start": {
+      "x": 13664,
+      "y": -5995
+    },
+    "end": {
+      "x": 14654,
+      "y": -12804
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19007:31414",
+        "name": "Mission Page (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:17699",
+        "name": "Mission Page - Mission Details Modal",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19163:17991",
+        "name": "Mission Page - Apps",
+        "distance": 46
+      },
+      {
+        "nodeId": "19163:17101",
+        "name": "Mission Page - Apps (Expand)",
+        "distance": 468
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19444",
+    "start": {
+      "x": 13664,
+      "y": -5640
+    },
+    "end": {
+      "x": 14014,
+      "y": -10293
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19007:31414",
+        "name": "Mission Page (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:17699",
+        "name": "Mission Page - Mission Details Modal",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19163:18849",
+        "name": "Mission Page - QA Testing",
+        "distance": 46
+      },
+      {
+        "nodeId": "19163:18308",
+        "name": "Mission Page - QA Testing (Expand)",
+        "distance": 468
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19445",
+    "start": {
+      "x": 13664,
+      "y": -5640
+    },
+    "end": {
+      "x": 14014,
+      "y": -15223
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19007:31414",
+        "name": "Mission Page (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:17699",
+        "name": "Mission Page - Mission Details Modal",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19164:18274",
+        "name": "Mission Page - Surveys",
+        "distance": 46
+      },
+      {
+        "nodeId": "19164:17385",
+        "name": "Mission Page - Surveys (Expand)",
+        "distance": 468
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19446",
+    "start": {
+      "x": 13664,
+      "y": -5819
+    },
+    "end": {
+      "x": 14014,
+      "y": -5054
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19007:31414",
+        "name": "Mission Page (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:17699",
+        "name": "Mission Page - Mission Details Modal",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19164:19561",
+        "name": "Mission Page - Platform",
+        "distance": 46
+      },
+      {
+        "nodeId": "19007:31414",
+        "name": "Mission Page (Expand)",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19447",
+    "start": {
+      "x": 13664,
+      "y": -5318
+    },
+    "end": {
+      "x": 14014,
+      "y": -6063
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19007:31414",
+        "name": "Mission Page (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19164:19561",
+        "name": "Mission Page - Platform",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19167:17699",
+        "name": "Mission Page - Mission Details Modal",
+        "distance": 46
+      },
+      {
+        "nodeId": "19007:31414",
+        "name": "Mission Page (Expand)",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19448",
+    "start": {
+      "x": 13664,
+      "y": -5470
+    },
+    "end": {
+      "x": 16546,
+      "y": -6063
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19007:31414",
+        "name": "Mission Page (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19164:19561",
+        "name": "Mission Page - Platform",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19167:19953",
+        "name": "Mission Page - Claim All Result",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:19609",
+        "name": "Mission Page - Claim Failed",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19449",
+    "start": {
+      "x": 13664,
+      "y": -6414
+    },
+    "end": {
+      "x": 17390,
+      "y": -6063
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19007:31414",
+        "name": "Mission Page (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:17699",
+        "name": "Mission Page - Mission Details Modal",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19167:20320",
+        "name": "Mission Page - History",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:19953",
+        "name": "Mission Page - Claim All Result",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19450",
+    "start": {
+      "x": 14930,
+      "y": -6063
+    },
+    "end": {
+      "x": 15280,
+      "y": -6063
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19167:18446",
+        "name": "Mission Page - Waiting for Confirmation Modal",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:19255",
+        "name": "Mission Page - Reward Claimed",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19167:19255",
+        "name": "Mission Page - Reward Claimed",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:18446",
+        "name": "Mission Page - Waiting for Confirmation Modal",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19451",
+    "start": {
+      "x": 17884,
+      "y": -6063
+    },
+    "end": {
+      "x": 18234,
+      "y": -6063
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19167:20320",
+        "name": "Mission Page - History",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:21072",
+        "name": "Mission Page - History - Filter Modal",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19167:21072",
+        "name": "Mission Page - History - Filter Modal",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:20320",
+        "name": "Mission Page - History",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19452",
+    "start": {
+      "x": 14930,
+      "y": -8520
+    },
+    "end": {
+      "x": 15280,
+      "y": -8520
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19161:16951",
+        "name": "Mission Page - Games (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:21612",
+        "name": "Mission Page - Games - All Games",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19167:21612",
+        "name": "Mission Page - Games - All Games",
+        "distance": 46
+      },
+      {
+        "nodeId": "19161:16951",
+        "name": "Mission Page - Games (Expand)",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19453",
+    "start": {
+      "x": 14930,
+      "y": -8805
+    },
+    "end": {
+      "x": 16124,
+      "y": -8520
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19161:16951",
+        "name": "Mission Page - Games (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19163:18308",
+        "name": "Mission Page - QA Testing (Expand)",
+        "distance": 291.15674472695974
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19167:21934",
+        "name": "Mission Page - Games - Filter Modal",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:21612",
+        "name": "Mission Page - Games - All Games",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19454",
+    "start": {
+      "x": 14930,
+      "y": -8100
+    },
+    "end": {
+      "x": 16968,
+      "y": -8520
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19161:16951",
+        "name": "Mission Page - Games (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:21612",
+        "name": "Mission Page - Games - All Games",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19167:22711",
+        "name": "Mission Page - Quest",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:21934",
+        "name": "Mission Page - Games - Filter Modal",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19455",
+    "start": {
+      "x": 17462,
+      "y": -8520
+    },
+    "end": {
+      "x": 17812,
+      "y": -8520
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19167:22711",
+        "name": "Mission Page - Quest",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:23152",
+        "name": "Mission Page - Quest Completed",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19167:23152",
+        "name": "Mission Page - Quest Completed",
+        "distance": 46
+      },
+      {
+        "nodeId": "19167:22711",
+        "name": "Mission Page - Quest",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19456",
+    "start": {
+      "x": 15570,
+      "y": -12804
+    },
+    "end": {
+      "x": 15920,
+      "y": -12804
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19163:17101",
+        "name": "Mission Page - Apps (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:18368",
+        "name": "Mission Page - App Details",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19170:18368",
+        "name": "Mission Page - App Details",
+        "distance": 46
+      },
+      {
+        "nodeId": "19163:17101",
+        "name": "Mission Page - Apps (Expand)",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19457",
+    "start": {
+      "x": 15570,
+      "y": -12300
+    },
+    "end": {
+      "x": 17186,
+      "y": -12804
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19163:17101",
+        "name": "Mission Page - Apps (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:18368",
+        "name": "Mission Page - App Details",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19170:19719",
+        "name": "Mission Page - Apps - Not Confirmed Modal",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:19042",
+        "name": "Mission Page - App Details - Downloading",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19458",
+    "start": {
+      "x": 14930,
+      "y": -10293
+    },
+    "end": {
+      "x": 15280,
+      "y": -10293
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19163:18308",
+        "name": "Mission Page - QA Testing (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:20467",
+        "name": "Mission Page - QA Test Details",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19170:20467",
+        "name": "Mission Page - QA Test Details",
+        "distance": 46
+      },
+      {
+        "nodeId": "19163:18308",
+        "name": "Mission Page - QA Testing (Expand)",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19459",
+    "start": {
+      "x": 16196,
+      "y": -10293
+    },
+    "end": {
+      "x": 16546,
+      "y": -10293
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19170:21253",
+        "name": "Mission Page - QA Test Details - Full",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:21664",
+        "name": "Mission Page - QA Test - Joined",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19170:21664",
+        "name": "Mission Page - QA Test - Joined",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:21253",
+        "name": "Mission Page - QA Test Details - Full",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19460",
+    "start": {
+      "x": 17040,
+      "y": -10293
+    },
+    "end": {
+      "x": 17390,
+      "y": -10293
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19170:21664",
+        "name": "Mission Page - QA Test - Joined",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:22226",
+        "name": "Mission Page - QA - Report a Bug",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19170:22226",
+        "name": "Mission Page - QA - Report a Bug",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:21664",
+        "name": "Mission Page - QA Test - Joined",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19461",
+    "start": {
+      "x": 17884,
+      "y": -10293
+    },
+    "end": {
+      "x": 18234,
+      "y": -10293
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19170:22226",
+        "name": "Mission Page - QA - Report a Bug",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:22855",
+        "name": "Mission Page - QA - Report Sent",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19170:22855",
+        "name": "Mission Page - QA - Report Sent",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:22226",
+        "name": "Mission Page - QA - Report a Bug",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19462",
+    "start": {
+      "x": 18728,
+      "y": -10293
+    },
+    "end": {
+      "x": 19078,
+      "y": -10293
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19170:22855",
+        "name": "Mission Page - QA - Report Sent",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:23783",
+        "name": "Mission Page - QA - My Reports",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19170:23783",
+        "name": "Mission Page - QA - My Reports",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:22855",
+        "name": "Mission Page - QA - Report Sent",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19463",
+    "start": {
+      "x": 19572,
+      "y": -10293
+    },
+    "end": {
+      "x": 19922,
+      "y": -10293
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19170:23783",
+        "name": "Mission Page - QA - My Reports",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:23207",
+        "name": "Mission Page - QA - Report Details",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19170:23207",
+        "name": "Mission Page - QA - Report Details",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:23783",
+        "name": "Mission Page - QA - My Reports",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19464",
+    "start": {
+      "x": 17884,
+      "y": -9900
+    },
+    "end": {
+      "x": 20766,
+      "y": -10293
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19170:22226",
+        "name": "Mission Page - QA - Report a Bug",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:22855",
+        "name": "Mission Page - QA - Report Sent",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19170:24559",
+        "name": "Mission Page - QA - Known Issues",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:23207",
+        "name": "Mission Page - QA - Report Details",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19465",
+    "start": {
+      "x": 14930,
+      "y": -9250
+    },
+    "end": {
+      "x": 21610,
+      "y": -10293
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19163:18308",
+        "name": "Mission Page - QA Testing (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19161:16951",
+        "name": "Mission Page - Games (Expand)",
+        "distance": 296.5889411289638
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19170:25051",
+        "name": "Mission Page - QA - Past Tests",
+        "distance": 46
+      },
+      {
+        "nodeId": "19170:24559",
+        "name": "Mission Page - QA - Known Issues",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19466",
+    "start": {
+      "x": 14930,
+      "y": -15223
+    },
+    "end": {
+      "x": 15280,
+      "y": -15223
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19164:17385",
+        "name": "Mission Page - Surveys (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19171:19075",
+        "name": "Mission Page - Survey Intro",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19171:19075",
+        "name": "Mission Page - Survey Intro",
+        "distance": 46
+      },
+      {
+        "nodeId": "19164:17385",
+        "name": "Mission Page - Surveys (Expand)",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19467",
+    "start": {
+      "x": 15774,
+      "y": -15223
+    },
+    "end": {
+      "x": 16124,
+      "y": -15223
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19171:19075",
+        "name": "Mission Page - Survey Intro",
+        "distance": 46
+      },
+      {
+        "nodeId": "19171:19506",
+        "name": "Mission Page - Survey Question",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19171:19506",
+        "name": "Mission Page - Survey Question",
+        "distance": 46
+      },
+      {
+        "nodeId": "19171:19075",
+        "name": "Mission Page - Survey Intro",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19468",
+    "start": {
+      "x": 17040,
+      "y": -15223
+    },
+    "end": {
+      "x": 17390,
+      "y": -15223
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19171:19754",
+        "name": "Mission Page - Survey - Leave Modal",
+        "distance": 46
+      },
+      {
+        "nodeId": "19171:20262",
+        "name": "Mission Page - Survey Completed",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19171:20262",
+        "name": "Mission Page - Survey Completed",
+        "distance": 46
+      },
+      {
+        "nodeId": "19171:19754",
+        "name": "Mission Page - Survey - Leave Modal",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  },
+  {
+    "vectorId": "19173:19469",
+    "start": {
+      "x": 14930,
+      "y": -5054
+    },
+    "end": {
+      "x": 15280,
+      "y": -5054
+    },
+    "sourceCandidates": [
+      {
+        "nodeId": "19164:18593",
+        "name": "Mission Page - Platform (Expand)",
+        "distance": 46
+      },
+      {
+        "nodeId": "19171:20958",
+        "name": "Mission Page - Platform - Invite Friends Modal",
+        "distance": 396
+      }
+    ],
+    "destinationCandidates": [
+      {
+        "nodeId": "19171:20958",
+        "name": "Mission Page - Platform - Invite Friends Modal",
+        "distance": 46
+      },
+      {
+        "nodeId": "19164:18593",
+        "name": "Mission Page - Platform (Expand)",
+        "distance": 396
+      }
+    ],
+    "status": "direction_verified_from_caps_endpoint_frame_association_inferred_not_prototype_link"
+  }
+]

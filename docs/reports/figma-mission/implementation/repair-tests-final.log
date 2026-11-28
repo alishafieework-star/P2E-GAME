@@ -1,0 +1,144 @@
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 103.0.0 (111.0.0 available)
+  analysis_server_plugin 0.3.18 (0.3.26 available)
+  analyzer 13.3.0 (14.7.0 available)
+  analyzer_plugin 0.14.12 (0.14.20 available)
+  build 4.0.7 (5.0.0 available)
+  build_config 1.3.3 (1.4.0 available)
+  build_runner 2.15.1 (2.17.1 available)
+  built_collection 5.1.2 (6.0.0 available)
+  code_assets 1.2.1 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  cupertino_ui 1.1.4 (1.1.7 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  flutter_svg 2.3.0 (2.5.0 available)
+  go_router 18.1.1 (18.1.4 available)
+  hooks 2.0.2 (2.2.0 available)
+  jni 1.1.0 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  js 0.6.7 (0.7.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.8.0 (1.11.1 available)
+  meta 1.18.3 (1.19.0 available)
+  objective_c 9.5.0 (9.6.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  permission_handler 12.0.3 (13.0.2 available)
+  permission_handler_android 13.0.1 (14.1.1 available)
+  permission_handler_apple 9.6.4 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  petitparser 7.0.2 (7.1.0 available)
+  pubspec_parse 1.6.0 (1.7.0 available)
+  record_use 0.6.0 (1.1.1 available)
+  riverpod 3.4.3 (3.5.0 available)
+  riverpod_analyzer_utils 1.0.0-dev.12 (1.0.0 available)
+  riverpod_annotation 4.0.7 (4.0.8 available)
+  riverpod_generator 4.0.9 (4.0.10 available)
+  riverpod_lint 3.1.9 (3.2.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences_android 2.5.4 (2.5.5 available)
+  shared_preferences_foundation 2.5.7 (2.6.2 available)
+  source_gen 4.2.4 (4.3.1 available)
+  test_api 0.7.12 (0.7.15 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_graphics 1.2.4 (1.3.1 available)
+  vector_graphics_codec 1.1.13 (1.2.0 available)
+  vector_graphics_compiler 1.3.2 (1.3.6 available)
+  vector_math 2.4.0 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.15.0 (6.4.0 available)
+  xml 7.0.1 (7.1.0 available)
+Got dependencies!
+56 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/apps_screen_test.dart
+00:00 +0: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/apps_screen_test.dart: app header, launch, download and claim stay separate
+00:03 +1: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/campaign_screen_test.dart: Join becomes a full-width Continue that launches the game
+00:04 +2: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/countdown_test.dart: one digit box per character with dot separators
+00:04 +3: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/countdown_test.dart: one digit box per character with dot separators
+00:04 +4: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/countdown_test.dart: digit rows keep fixed ascending order in RTL
+00:04 +5: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/countdown_test.dart: empty units are rejected
+00:05 +6: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:10 +7: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:10 +8: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:10 +9: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:10 +10: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:10 +11: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:10 +12: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:11 +13: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:11 +14: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:11 +15: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:11 +16: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:12 +17: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:12 +18: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:13 +19: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:14 +20: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:15 +21: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:15 +22: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:15 +23: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:16 +24: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:16 +25: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:16 +26: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:16 +27: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:16 +28: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:16 +29: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:16 +30: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:16 +31: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:16 +32: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:17 +33: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:20 +34: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:20 +35: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:20 +36: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:20 +37: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:20 +38: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:20 +39: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:20 +40: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:20 +41: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:20 +42: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +43: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +44: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +45: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +46: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +47: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +48: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +49: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +50: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +51: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +52: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +53: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:27 +54: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/quest_screen_test.dart: an active quest launches the game and does not claim
+00:27 +55: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/quest_screen_test.dart: an active quest launches the game and does not claim
+00:28 +56: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/quest_screen_test.dart: an active quest launches the game and does not claim
+00:29 +57: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/quest_screen_test.dart: an active quest launches the game and does not claim
+00:29 +58: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/quest_screen_test.dart: an active quest launches the game and does not claim
+00:30 +59: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/quest_screen_test.dart: an active quest launches the game and does not claim
+00:31 +60: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/study_screen_test.dart: each QA card opens its own detail
+00:32 +61: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/study_screen_test.dart: each QA card opens its own detail
+00:33 +62: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/study_screen_test.dart: each QA card opens its own detail
+00:33 +63: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/study_screen_test.dart: each QA card opens its own detail
+00:33 +64: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/study_screen_test.dart: each QA card opens its own detail
+00:34 +65: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/study_screen_test.dart: each QA card opens its own detail
+00:34 +66: D:/My_Script/Hamrah-Aval/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:35 +67: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:36 +68: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:36 +69: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:36 +70: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:37 +71: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:38 +72: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:38 +73: D:/My_Script/Hamrah-Aval/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=false scale=2.0
+00:38 +74: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=2.0
+00:39 +75: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=2.0
+00:39 +76: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=2.0
+00:41 +77: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=false scale=1.0
+00:44 +78: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=false scale=2.0
+00:46 +79: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:50 +80: D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:52 +81: All tests passed!

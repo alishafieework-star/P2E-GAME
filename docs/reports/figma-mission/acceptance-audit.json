@@ -1,0 +1,174 @@
+{
+  "status": "not_complete_source_analysis_consolidated_external_gates",
+  "scope": "Mission reachable flows from approved plan, newer Figma appearance priority, HTML interaction evidence",
+  "requirements": [
+    {
+      "id": "R01",
+      "requirement": "Read approved plan and reread previous reports on phase changes",
+      "status": "satisfied_for_phases_run",
+      "evidence": [
+        "00-progress.md",
+        "01-static-flow-findings.md",
+        "02-navigation-ledger.md",
+        "03-shared-navigation-and-motion.md",
+        "04-control-review-and-access-gates.md"
+      ]
+    },
+    {
+      "id": "R02",
+      "requirement": "Read-only application and Figma; findings in specified report directory",
+      "status": "satisfied_for_work_performed",
+      "evidence": [
+        "unchanged HTML SHA256",
+        "report-only mutations; Figma calls read-only"
+      ]
+    },
+    {
+      "id": "R03",
+      "requirement": "Inspect six initial Mission branches",
+      "status": "source_checked_runtime_pending",
+      "evidence": [
+        "mission-state-reconciliation.md",
+        "modern-control-review.md"
+      ]
+    },
+    {
+      "id": "R04",
+      "requirement": "Discover nested pages, overlays, tab/filter and state branches",
+      "status": "all_62_source_states_accounted_runtime_and_modern_entry_gaps",
+      "evidence": [
+        "mission-state-reconciliation.json",
+        "open-questions.md"
+      ]
+    },
+    {
+      "id": "R05",
+      "requirement": "Find related frames throughout the Figma file, not only adjacent frames",
+      "status": "bounded_modern_and_wireframe_search_performed",
+      "evidence": [
+        "figma-live/frame-inventory.json",
+        "figma-live/wireframe-mission-inventory.json",
+        "figma-live/modern-destination-search.json"
+      ]
+    },
+    {
+      "id": "R06",
+      "requirement": "Distinguish Frame, Component, Instance and Variant; deduplicate actual Figma frames",
+      "status": "logical_twins_states_and_annotations_distinguished_internal_conflict_logged",
+      "evidence": [
+        "figma-live/compact-expanded-text-comparison.json",
+        "08-state-coverage-and-source-conflicts.md"
+      ]
+    },
+    {
+      "id": "R07",
+      "requirement": "Match HTML to newer Figma using semantic, structural and visual evidence",
+      "status": "source_semantic_and_visual_reconciliation_available_uncertainties_explicit",
+      "evidence": [
+        "modern-control-review.md",
+        "figma-html-mapping.json",
+        "mission-state-reconciliation.md"
+      ]
+    },
+    {
+      "id": "R08",
+      "requirement": "Determine HTML-only/Figma-only or hybrid cases without guessing",
+      "status": "current_vs_older_only_and_missing_current_variants_reported_not_auto_approved",
+      "evidence": [
+        "mission-state-reconciliation.json",
+        "open-questions.md"
+      ]
+    },
+    {
+      "id": "R09",
+      "requirement": "Build Navigation Graph with triggers, conditions, Back, boundaries and motion",
+      "status": "source_graphs_available_with_provenance_unconfirmed_links_not_approved",
+      "evidence": [
+        "flow-map.md",
+        "navigation.json",
+        "wireframe-navigation-evidence.json"
+      ]
+    },
+    {
+      "id": "R10",
+      "requirement": "Verify all relevant rendered controls and conditional branches interactively",
+      "status": "blocked_browser_local_file_policy",
+      "evidence": [
+        "source occurrence dispositions do not substitute for runtime coverage"
+      ]
+    },
+    {
+      "id": "R11",
+      "requirement": "Output A complete screen inventory with exact verified Figma links",
+      "status": "inventory_delivered_exact_source_links_but_not_all_runtime_routes_certain",
+      "evidence": [
+        "screen-inventory.json",
+        "frame-links.md",
+        "mission-state-reconciliation.md"
+      ]
+    },
+    {
+      "id": "R12",
+      "requirement": "Output B complete Navigation table with evidence",
+      "status": "HTML_and_Figma_caption_navigation_tables_delivered_runtime_pending",
+      "evidence": [
+        "navigation.csv",
+        "wireframe-navigation-evidence.json"
+      ]
+    },
+    {
+      "id": "R13",
+      "requirement": "Output C visual graph",
+      "status": "source_specific_graphs_and_readable_overview_delivered",
+      "evidence": [
+        "flow-map.md",
+        "navigation.mmd",
+        "wireframe-navigation.mmd"
+      ]
+    },
+    {
+      "id": "R14",
+      "requirement": "Output D discrepancies and ambiguity report",
+      "status": "current_old_HTML_discrepancies_delivered",
+      "evidence": [
+        "modern-control-review.md",
+        "discrepancies.md",
+        "open-questions.md"
+      ]
+    },
+    {
+      "id": "R15",
+      "requirement": "No unconfirmed relationship presented as fact",
+      "status": "explicit_static_and_unverified_labels",
+      "evidence": [
+        "all runtimeVerified=false; all Figma matches unverified"
+      ]
+    },
+    {
+      "id": "R16",
+      "requirement": "Final independent page, state, overlay and Figma frame counts; per-branch readiness",
+      "status": "source_counts_reported_final_route_certainty_and_readiness_not_proven",
+      "evidence": [
+        "discovery-status.md",
+        "open-questions.md"
+      ]
+    }
+  ],
+  "completionAllowed": false,
+  "nextRequiredChanges": [
+    "Browser-permitted interactive source of the supplied HTML",
+    "Targeted source or owner/designer resolution of current flow conflicts and missing destinations in open-questions.md"
+  ],
+  "currentEvidence": {
+    "modernFrames": 42,
+    "nonTwinModernFramesVisuallyReviewed": 36,
+    "sourceScreenshots": 37,
+    "numberedMissionStatesReconciled": 62,
+    "HTMLTransitionGroups": 183,
+    "olderDesignCaptionTransitionGroups": 190,
+    "sourceIntegrity": "source-evidence-verification.json",
+    "HTMLRuntimeVerified": false,
+    "openQuestions": "open-questions.md",
+    "summary": "discovery-status.md"
+  }
+}

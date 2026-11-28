@@ -1,0 +1,1316 @@
+{
+  "method": "Source occurrences, includes dead/overridden definitions. Not a coverage-complete control inventory.",
+  "controls": [
+    {
+      "line": 7510,
+      "kind": "act",
+      "target": "fmCat",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 7525,
+      "kind": "act",
+      "target": "fmClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 7540,
+      "kind": "act",
+      "target": "fmCat",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 7541,
+      "kind": "act",
+      "target": "fmCat",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 7553,
+      "kind": "act",
+      "target": "${p >= 1 ? ",
+      "dynamic": true,
+      "candidate": true
+    },
+    {
+      "line": 8022,
+      "kind": "act",
+      "target": "wmClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8024,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8025,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8026,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8027,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8033,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8044,
+      "kind": "act",
+      "target": "wmFReset",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8047,
+      "kind": "act",
+      "target": "wmClaimAll",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8059,
+      "kind": "act",
+      "target": "wmClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8059,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8059,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8060,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8064,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8071,
+      "kind": "act",
+      "target": "wmFail",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8073,
+      "kind": "go",
+      "target": "leaderboard",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8073,
+      "kind": "act",
+      "target": "wmDone",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8080,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8080,
+      "kind": "act",
+      "target": "wmRetry",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8124,
+      "kind": "act",
+      "target": "wqStep",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8130,
+      "kind": "go",
+      "target": "mission",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8131,
+      "kind": "act",
+      "target": "wqStep",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8131,
+      "kind": "act",
+      "target": "wqFinal",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8132,
+      "kind": "go",
+      "target": "mission",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8132,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8132,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8133,
+      "kind": "act",
+      "target": "wmHow",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8136,
+      "kind": "act",
+      "target": "wmHow",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8136,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8143,
+      "kind": "go",
+      "target": "mission",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8143,
+      "kind": "go",
+      "target": "leaderboard",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8146,
+      "kind": "act",
+      "target": "campaign",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8161,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8161,
+      "kind": "act",
+      "target": "wmOpen2",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8164,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8164,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8170,
+      "kind": "act",
+      "target": "wgSeg",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8172,
+      "kind": "act",
+      "target": "wgGame",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8176,
+      "kind": "act",
+      "target": "wgClr",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8184,
+      "kind": "act",
+      "target": "wgPicker",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8187,
+      "kind": "act",
+      "target": "wgClrS",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8187,
+      "kind": "act",
+      "target": "wmDone",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8192,
+      "kind": "oninput",
+      "target": "inline DOM handler",
+      "candidate": true
+    },
+    {
+      "line": 8193,
+      "kind": "act",
+      "target": "wgPick",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8194,
+      "kind": "act",
+      "target": "wgPick",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8195,
+      "kind": "act",
+      "target": "wgPick",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8206,
+      "kind": "act",
+      "target": "waClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8206,
+      "kind": "act",
+      "target": "waWait",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8206,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8206,
+      "kind": "act",
+      "target": "waNot",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8208,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8215,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8216,
+      "kind": "act",
+      "target": "waNot",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8218,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8219,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8219,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8222,
+      "kind": "onclick",
+      "target": "inline DOM handler",
+      "candidate": true
+    },
+    {
+      "line": 8224,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8227,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8228,
+      "kind": "act",
+      "target": "waDl",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8229,
+      "kind": "act",
+      "target": "waCancel",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8230,
+      "kind": "act",
+      "target": "waDl",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8231,
+      "kind": "act",
+      "target": "waUpd",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8232,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8233,
+      "kind": "act",
+      "target": "waToggleUpd",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8246,
+      "kind": "act",
+      "target": "waRetry",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8246,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8259,
+      "kind": "go",
+      "target": "${full ? ",
+      "dynamic": true,
+      "candidate": true
+    },
+    {
+      "line": 8259,
+      "kind": "go",
+      "target": "wQA",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8265,
+      "kind": "go",
+      "target": "wQAJoined",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8265,
+      "kind": "go",
+      "target": "wQAJoined",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8270,
+      "kind": "go",
+      "target": "wQAEmpty",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8271,
+      "kind": "act",
+      "target": "wNotify",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8271,
+      "kind": "go",
+      "target": "fmHist",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8278,
+      "kind": "act",
+      "target": "qaJoin",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8282,
+      "kind": "act",
+      "target": "qaWait",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8282,
+      "kind": "act",
+      "target": "qaWait",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8286,
+      "kind": "act",
+      "target": "qaPause",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8291,
+      "kind": "act",
+      "target": "qaClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8292,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8292,
+      "kind": "go",
+      "target": "wQARep",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8293,
+      "kind": "go",
+      "target": "wQAMine",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8294,
+      "kind": "act",
+      "target": "qaLeave",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8297,
+      "kind": "act",
+      "target": "qaLeft",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8307,
+      "kind": "act",
+      "target": "wAttach",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8309,
+      "kind": "go",
+      "target": "wQAKnown",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8310,
+      "kind": "act",
+      "target": "qaSend",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8317,
+      "kind": "act",
+      "target": "qaAnother",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8317,
+      "kind": "act",
+      "target": "qaBack",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8322,
+      "kind": "oninput",
+      "target": "inline DOM handler",
+      "candidate": true
+    },
+    {
+      "line": 8324,
+      "kind": "go",
+      "target": "wQARep",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8328,
+      "kind": "act",
+      "target": "qaClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8328,
+      "kind": "act",
+      "target": "qaRep",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8328,
+      "kind": "act",
+      "target": "qaRep",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8338,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8339,
+      "kind": "act",
+      "target": "qaLim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8343,
+      "kind": "act",
+      "target": "wTixOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8345,
+      "kind": "act",
+      "target": "wAttach",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8345,
+      "kind": "act",
+      "target": "qaMsg",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8355,
+      "kind": "go",
+      "target": "wSvQ",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8355,
+      "kind": "go",
+      "target": "wSvQ",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8356,
+      "kind": "act",
+      "target": "svWait",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8358,
+      "kind": "go",
+      "target": "wSvIntro",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8358,
+      "kind": "go",
+      "target": "wSvIntro",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8367,
+      "kind": "act",
+      "target": "svStart",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8376,
+      "kind": "act",
+      "target": "svLeave",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8379,
+      "kind": "act",
+      "target": "svPrev",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8379,
+      "kind": "act",
+      "target": "svLeave",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8379,
+      "kind": "act",
+      "target": "svNext",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8386,
+      "kind": "act",
+      "target": "svOut",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8389,
+      "kind": "act",
+      "target": "svCons",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8389,
+      "kind": "go",
+      "target": "wmSurveys",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8394,
+      "kind": "go",
+      "target": "wmSurveys",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8394,
+      "kind": "act",
+      "target": "svClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8394,
+      "kind": "go",
+      "target": "wmSurveys",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8405,
+      "kind": "act",
+      "target": "plClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8406,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8406,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8406,
+      "kind": "act",
+      "target": "plInvite",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8406,
+      "kind": "go",
+      "target": "profile",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8406,
+      "kind": "go",
+      "target": "shop",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8406,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8410,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8410,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8411,
+      "kind": "act",
+      "target": "plInvite",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8414,
+      "kind": "act",
+      "target": "plInvite",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8420,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8441,
+      "kind": "act",
+      "target": "whPending",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8451,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8451,
+      "kind": "act",
+      "target": "qaRep",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8453,
+      "kind": "onclick",
+      "target": "inline DOM handler",
+      "candidate": true
+    },
+    {
+      "line": 8454,
+      "kind": "act",
+      "target": "wgPicker",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8455,
+      "kind": "act",
+      "target": "whCal",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8455,
+      "kind": "onclick",
+      "target": "inline DOM handler",
+      "candidate": true
+    },
+    {
+      "line": 8477,
+      "kind": "act",
+      "target": "${o.act}",
+      "dynamic": true,
+      "candidate": true
+    },
+    {
+      "line": 8477,
+      "kind": "go",
+      "target": "${o.go}",
+      "dynamic": true,
+      "candidate": true
+    },
+    {
+      "line": 8483,
+      "kind": "act",
+      "target": "campaign",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8484,
+      "kind": "act",
+      "target": "${help}",
+      "dynamic": true,
+      "candidate": true
+    },
+    {
+      "line": 8484,
+      "kind": "act",
+      "target": "${filt}",
+      "dynamic": true,
+      "candidate": true
+    },
+    {
+      "line": 8495,
+      "kind": "act",
+      "target": "wmClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8497,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8499,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8502,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8507,
+      "kind": "act",
+      "target": "wgSeg",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8511,
+      "kind": "act",
+      "target": "wgClr",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8516,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8519,
+      "kind": "act",
+      "target": "waClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8520,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8521,
+      "kind": "act",
+      "target": "waNot",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8522,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8523,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8529,
+      "kind": "go",
+      "target": "${go}",
+      "dynamic": true,
+      "candidate": true
+    },
+    {
+      "line": 8533,
+      "kind": "go",
+      "target": "wQAJoined",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8534,
+      "kind": "go",
+      "target": "wQA",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8535,
+      "kind": "go",
+      "target": "wQA",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8536,
+      "kind": "go",
+      "target": "wQAFull",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8537,
+      "kind": "go",
+      "target": "wQAEmpty",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8542,
+      "kind": "go",
+      "target": "${go}",
+      "dynamic": true,
+      "candidate": true
+    },
+    {
+      "line": 8546,
+      "kind": "go",
+      "target": "wSvQ",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8548,
+      "kind": "go",
+      "target": "wSvIntro",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8549,
+      "kind": "go",
+      "target": "wSvIntro",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8550,
+      "kind": "go",
+      "target": "wSvIntro",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8556,
+      "kind": "act",
+      "target": "plClaim",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8557,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8557,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8557,
+      "kind": "act",
+      "target": "plInvite",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8557,
+      "kind": "go",
+      "target": "profile",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8557,
+      "kind": "go",
+      "target": "shop",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8557,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8562,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8563,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8725,
+      "kind": "act",
+      "target": "tSec",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8727,
+      "kind": "act",
+      "target": "tTopic",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8731,
+      "kind": "act",
+      "target": "tSend",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8733,
+      "kind": "act",
+      "target": "tSecPick",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8735,
+      "kind": "act",
+      "target": "tTopicPick",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8744,
+      "kind": "act",
+      "target": "wTixOpen",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8744,
+      "kind": "act",
+      "target": "tBack2",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8751,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8761,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8762,
+      "kind": "act",
+      "target": "wAttach",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8762,
+      "kind": "act",
+      "target": "tMsg",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8762,
+      "kind": "act",
+      "target": "tClose",
+      "dynamic": false,
+      "candidate": true
+    },
+    {
+      "line": 8767,
+      "kind": "act",
+      "target": "tClosed",
+      "dynamic": false,
+      "candidate": true
+    }
+  ]
+}

@@ -141,6 +141,12 @@ abstract class ViewerLocalizations {
   /// **'Components'**
   String get components;
 
+  /// Viewer UI: Games component gallery
+  ///
+  /// In en, this message translates to:
+  /// **'Games'**
+  String get games;
+
   /// Viewer UI: notAddedYet
   ///
   /// In en, this message translates to:
@@ -1556,6 +1562,24 @@ abstract class ViewerLocalizations {
   /// In en, this message translates to:
   /// **'Test'**
   String get testSkin;
+
+  /// No description provided for @fieldPresentation.
+  ///
+  /// In en, this message translates to:
+  /// **'Live presentation'**
+  String get fieldPresentation;
+
+  /// No description provided for @fieldPresentationDetached.
+  ///
+  /// In en, this message translates to:
+  /// **'Detached Shop field'**
+  String get fieldPresentationDetached;
+
+  /// No description provided for @fieldDetachedNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Engineering layout preview with representative registry artwork. The consuming feature owns its label, feedback, Apply action and product artwork; source catalog counts do not change.'**
+  String get fieldDetachedNotice;
 }
 
 class _ViewerLocalizationsDelegate

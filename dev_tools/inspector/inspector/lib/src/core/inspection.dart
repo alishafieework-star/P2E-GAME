@@ -5,6 +5,8 @@ import 'package:flutter/rendering.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:p2e_design_system/inspection.dart' show authEntrySpecData;
 
+import 'shop_frame_sources.dart';
+
 const inspectorBuildMarker = 'P2E_OPTIONAL_INSPECTOR_V1_20261022';
 const metricTolerance = .5; // Existing Viewer SizeComparison convention.
 
@@ -53,13 +55,14 @@ class SourceRecord {
     this.radius,
     this.artworkOnly = false,
     this.basisOnly = false,
+    this.frameGeometry = false,
   });
   final Map data;
   final Size size;
   final String? text;
   final EdgeInsetsDirectional? padding;
   final double? radius;
-  final bool artworkOnly, basisOnly;
+  final bool artworkOnly, basisOnly, frameGeometry;
 }
 
 /// Uses precisely the public registries consumed by the independent Viewer.
@@ -120,6 +123,16 @@ SourceRecord? sourceFor(ElementIdentity identity) {
         (rect['width'] as num).toDouble(),
         (rect['height'] as num).toDouble(),
       ),
+    );
+  }
+  final shop = shopFrameSource(id);
+  if (shop != null) {
+    return SourceRecord(
+      shop.data,
+      Size(shop.width, shop.height),
+      padding: shop.padding,
+      radius: shop.radius,
+      frameGeometry: true,
     );
   }
   return null;
@@ -206,6 +219,8 @@ class InspectionNode {
         ? 'source-backed'
         : metadata.declared['engineeringDecision'] != null
         ? 'engineering-defined'
+        : metadata.fileKey == shopWireframeFileKey && metadata.variantId != null
+        ? 'source geometry not recorded'
         : metadata.variantId != null
         ? 'source-backed; source role lookup unavailable'
         : field?['runtimeExtension'] != null ||
@@ -314,50 +329,71 @@ class InspectionNode {
       if (metadata.runtimeLocator?.slotPath == 'visibilityAction') 'owner source is available; independent visibility-action geometry is not mapped',
     ];
     final reason = reasons.isEmpty ? null : reasons.join('; ');
+    final frame = source?.frameGeometry == true;
+    final frameReasons = <String>[
+      if (effectiveScale != 1) 'scale ≠1.0',
+      if (skin.id != productSkin.id) 'skin ≠product',
+      if (metadata.declared['loading'] == true)
+        'loading visual has no source variant',
+    ];
+    final frameReason = frameReasons.isEmpty ? null : frameReasons.join('; ');
     final widthReason = [
       ...reasons,
-      if (source != null &&
+      if (!frame &&
+          source != null &&
           (bounds.width - source.size.width).abs() > metricTolerance)
         'width differs from source reference',
-      if (sameText != true) 'text/font equivalence unavailable or different',
+      if (!frame && sameText != true)
+        'text/font equivalence unavailable or different',
     ].join('; ');
     final comparisons = {
       'width': compareMetric(
         source: source?.size.width,
         resolved: null,
         measured: bounds.width,
-        reason: widthReason.isEmpty ? null : widthReason,
+        reason: frame
+            ? frameReason
+            : widthReason.isEmpty
+            ? null
+            : widthReason,
       ),
       'height': compareMetric(
         source: source?.size.height,
         resolved: source?.data['runtimeGeometry']?['minimumVisualHeight'],
         measured: bounds.height,
-        reason: widthReason.isEmpty ? null : widthReason,
-        engineering: source?.data['heightPaddingConflict'] == true,
+        reason: frame
+            ? frameReason
+            : widthReason.isEmpty
+            ? null
+            : widthReason,
+        engineering: !frame && source?.data['heightPaddingConflict'] == true,
       ),
       'padding': compareMetric(
         source: sourcePadding == null ? null : paddingData(sourcePadding),
         resolved: sourcePadding == null ? null : paddingData(sourcePadding),
         measured: actualPadding == null ? null : paddingData(actualPadding),
-        reason: reason,
+        reason: frame ? frameReason : reason,
       ),
       'radius': compareMetric(
         source: source?.radius,
         resolved: null,
         measured: actualRadius,
-        reason: reason,
+        reason: frame ? frameReason : reason,
       ),
       'gap': compareMetric(
-        source:
-            source?.data['geometry']?['itemSpacing'] ??
-            source?.data['body']?['itemSpacing'] ??
-            source?.data['gap'],
+        source: frame
+            ? source?.data['gap']
+            : source?.data['geometry']?['itemSpacing'] ??
+                  source?.data['body']?['itemSpacing'] ??
+                  source?.data['gap'],
         resolved: null,
         measured: null,
-        reason: reason,
+        reason: frame ? frameReason : reason,
       ),
       'typography': compareMetric(
-        source: source?.data['text']?['typography'],
+        source: frame
+            ? source?.data['typography']
+            : source?.data['text']?['typography'],
         resolved: paragraphs,
         measured: null,
         reason: sensitive ? 'Sensitive paragraphs are not collected' : 'Configured family chains/paragraph metrics are shown; glyph font and role equivalence unavailable',
@@ -368,10 +404,10 @@ class InspectionNode {
             : source?.data['icon'] ?? source?.data['iconSlot'],
         resolved: metadata.declared['iconId'],
         measured: null,
-        reason: reason,
+        reason: frame ? frameReason : reason,
       ),
       'colors': compareMetric(
-        source: null,
+        source: frame ? source?.data['colors'] : null,
         resolved: {
           for (final e in (descriptor['resolved'] as Map).entries)
             if (e.key.toString().toLowerCase().contains('color'))
@@ -381,10 +417,13 @@ class InspectionNode {
         reason: 'Resolved configuration only; no pixel sampling or visual equality claim',
       ),
       'motion': compareMetric(
-        source: null,
+        source: frame ? source?.data['motion'] : null,
         resolved: descriptor['declared'],
         measured: null,
-        reason: 'Motion is not sampled; see source reactions and engineering metadata',
+        reason: frame
+            ? 'Motion durations are engineering metadata; timing is not sampled'
+            : 'Motion is not sampled; see source reactions and engineering metadata',
+        engineering: frame,
       ),
     };
     final actual = {

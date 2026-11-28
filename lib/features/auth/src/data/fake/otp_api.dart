@@ -15,9 +15,10 @@ final class OtpApiRequest {
 }
 
 final class OtpApiResponse {
-  const OtpApiResponse(this.status, this.body);
+  const OtpApiResponse(this.status, this.body, {this.headers = const {}});
   final int status;
   final String body;
+  final Map<String, String> headers;
 }
 
 /// Feature data calls this. The socket implementation stays in app/platform.
@@ -33,25 +34,40 @@ abstract final class DevOtpApi {
   static const acceptedCode = 'P12345';
   static const resendSeconds = 94;
   static const port = 8787;
+  static final _sessionTokens = <String>{};
+  static final _sessionAccounts = <String, String>{};
+  static final _accountUsernames = <String, String>{};
+  static String usernameForAccount(String account) => _accountUsernames
+      .putIfAbsent(account, () => 'player_${_accountUsernames.length + 1}');
+  static String? accountForSession(String token) =>
+      isValidSessionToken(token) ? _sessionAccounts[token] : null;
+  static bool isValidSessionToken(String token) =>
+      _sessionTokens.contains(token);
+  static void revokeSession(String token) {
+    _sessionTokens.remove(token);
+    _sessionAccounts.remove(token);
+  }
 
   /// Replaceable in tests so suggestion output is deterministic.
   static Random random = Random();
 
-  /// HTML `suggest()`: up to three free names built from [base].
+  /// Up to three free names that match Users `CheckUserName` (D-161).
   static List<String> suggest(String base) {
-    final cleaned = base.toLowerCase().replaceAll(RegExp(r'[^a-z0-9_]'), '');
-    final short = cleaned.length > 11 ? cleaned.substring(0, 11) : cleaned;
-    final root = short.isEmpty ? 'player' : short;
+    final cleaned = UsernamePolicy.normalize(base)
+        .replaceAll(RegExp(r'[^a-z0-9]'), '');
+    final short = cleaned.length > 12 ? cleaned.substring(0, 12) : cleaned;
+    final root = short.isEmpty || !RegExp(r'^[a-z]').hasMatch(short)
+        ? 'player'
+        : short;
     final candidates = <String>{
-      '${root}_r',
-      '${root}_${1000 + random.nextInt(8999)}',
-      '${root}_rash',
-      '${root}_gg',
+      '${root}r',
+      '$root${1000 + random.nextInt(8999)}',
+      '${root}gg',
       '$root${10 + random.nextInt(89)}',
     };
     return [
       for (final name in candidates)
-        if (name.length >= 3 && name.length <= 16 && !takenNames.contains(name))
+        if (UsernamePolicy.matchesWire(name) && !takenNames.contains(name))
           name,
     ].take(3).toList();
   }
@@ -93,6 +109,8 @@ abstract final class DevOtpApi {
   }
 
   static void debugReset() {
+    _sessionTokens.clear();
+    _sessionAccounts.clear();
     passwords.clear();
     _attempts.clear();
     _lockedUntil.clear();
@@ -119,6 +137,36 @@ abstract final class DevOtpApi {
       RegExp('[^A-Za-z0-9]').hasMatch(password);
 
   static OtpApiResponse handle(
+    OtpApiRequest request, {
+    DateTime Function()? clock,
+  }) {
+    final response = _handle(request, clock: clock);
+    final data = _decode(response.body);
+    if (response.status != 200 ||
+        data == null ||
+        !(data['signedIn'] == true ||
+            data['created'] == true ||
+            (request.path == '/auth/otp/verify' && data['verified'] == true))) {
+      return response;
+    }
+    final rng = Random.secure();
+    final token = base64UrlEncode(List.generate(32, (_) => rng.nextInt(256)));
+    _sessionTokens.add(token);
+    final credentials = _decode(request.body);
+    final account = credentials?['phone'] ?? credentials?['email'];
+    _sessionAccounts[token] = account is String && account.isNotEmpty
+        ? account.trim().toLowerCase()
+        : token;
+    return OtpApiResponse(
+      response.status,
+      response.body,
+      headers: {
+        'set-cookie': 'AuthToken=$token; Path=/; HttpOnly; SameSite=Lax',
+      },
+    );
+  }
+
+  static OtpApiResponse _handle(
     OtpApiRequest request, {
     DateTime Function()? clock,
   }) {
@@ -271,11 +319,10 @@ abstract final class DevOtpApi {
         );
       case '/auth/account/username':
         final rawName = payload['username'];
-        if (rawName is! String ||
-            !RegExp(r'^[a-zA-Z0-9_]{3,16}$').hasMatch(rawName)) {
+        if (rawName is! String || !UsernamePolicy.matchesWire(rawName)) {
           return const OtpApiResponse(422, '{"error":"invalid_username"}');
         }
-        final username = rawName.toLowerCase();
+        final username = UsernamePolicy.normalize(rawName);
         final taken = takenNames.contains(username);
         return OtpApiResponse(
           200,
@@ -286,8 +333,10 @@ abstract final class DevOtpApi {
         );
       case '/auth/account/complete':
         final chosen = payload['username'];
-        final name = chosen is String ? chosen.toLowerCase() : null;
-        if (name == null || takenNames.contains(name)) {
+        final name = chosen is String ? UsernamePolicy.normalize(chosen) : null;
+        if (name == null ||
+            !UsernamePolicy.matchesWire(name) ||
+            takenNames.contains(name)) {
           return const OtpApiResponse(422, '{"error":"invalid_username"}');
         }
         takenNames.add(name);
@@ -300,6 +349,11 @@ abstract final class DevOtpApi {
           passwords[accountEmail] = accountPassword;
         }
         final accountPhone = payload['phone'];
+        for (final identifier in [accountEmail, accountPhone]) {
+          if (identifier is String && identifier.trim().isNotEmpty) {
+            _accountUsernames[identifier.trim().toLowerCase()] = name;
+          }
+        }
         if (accountPhone is String &&
             accountPhone.isNotEmpty &&
             accountPassword is String &&

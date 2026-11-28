@@ -33,3 +33,9 @@ flutter:
     - family: Vazirmatn
       fonts:
         - asset: assets/fonts/vazirmatn/Vazirmatn-Variable.ttf
+    - family: JetBrains Mono
+      fonts:
+        - asset: assets/fonts/jetbrains_mono/JetBrainsMono-500.ttf
+          weight: 500
+        - asset: assets/fonts/jetbrains_mono/JetBrainsMono-700.ttf
+          weight: 700

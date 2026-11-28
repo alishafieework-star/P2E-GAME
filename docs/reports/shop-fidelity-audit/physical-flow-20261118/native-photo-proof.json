@@ -1,0 +1,23 @@
+{
+  "platform": "Android",
+  "device": "Medium_Phone_API_37.0 / emulator-5554",
+  "application": "ir.mci.mygame.p2e",
+  "flow": [
+    "development OTP sign-in",
+    "Store product details",
+    "Buy with IRR",
+    "Verify your identity",
+    "native JPEG/PNG chooser",
+    "Downloads / identity-test.png",
+    "uploaded filename displayed after server acknowledgment"
+  ],
+  "fixture": "assets/images/shop/figma/coin_100.png",
+  "fixtureBytes": 548573,
+  "screenshot": "native-identity-photo-selected.png",
+  "sha256": "90be9d8a4110a43dfb7a31482b6f897e6ea1761297b960b84870c81835098521",
+  "limitations": [
+    "Synthetic non-document fixture; no real identity document",
+    "Native iOS not executed on this Windows host",
+    "APK precedes subsequent lifecycle/re-entry and semantics refinements; rebuild pending"
+  ]
+}

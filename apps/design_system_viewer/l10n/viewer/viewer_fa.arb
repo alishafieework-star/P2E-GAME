@@ -28,6 +28,10 @@
   "@components": {
     "description": "Viewer UI: components"
   },
+  "games": "Games",
+  "@games": {
+    "description": "Viewer UI: Games component gallery"
+  },
   "notAddedYet": "هنوز اضافه نشده",
   "@notAddedYet": {
     "description": "Viewer UI: notAddedYet"
@@ -1002,5 +1006,8 @@
   "buttonLoadingSemantics": "در حال انجام",
   "skin": "پوسته",
   "productSkin": "محصول",
-  "testSkin": "آزمایشی"
+  "testSkin": "آزمایشی",
+  "fieldPresentation": "نمایش تعاملی",
+  "fieldPresentationDetached": "فیلد مستقل فروشگاه",
+  "fieldDetachedNotice": "پیش‌نمایش چیدمان مهندسی با آیکون نمونه از رجیستری. عنوان، بازخورد، دکمه اعمال و تصویر محصول در اختیار بخش مصرف‌کننده است؛ تعداد نمونه‌های منبع تغییر نمی‌کند."
 }

@@ -1,0 +1,2767 @@
+{
+  "method": "Caption directional text and preceding trigger. Unnumbered destinations kept in description; no guessed IDs.",
+  "edges": [
+    {
+      "id": "W001",
+      "source": "M01",
+      "trigger": "Category tile",
+      "destinations": [
+        "M15",
+        "M19",
+        "M28",
+        "M46",
+        "M56"
+      ],
+      "description": "→  M15 Games · M19 Apps · M28 QA · M46 Surveys · M56 Platform",
+      "triggerTextNodeId": "19118:34622",
+      "destinationTextNodeId": "19118:34623",
+      "captionNodeId": "19118:34616",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W002",
+      "source": "M01",
+      "trigger": "Claim all (banner)",
+      "destinations": [
+        "M07"
+      ],
+      "description": "→  M07",
+      "triggerTextNodeId": "19118:34625",
+      "destinationTextNodeId": "19118:34626",
+      "captionNodeId": "19118:34616",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W003",
+      "source": "M01",
+      "trigger": "Claim on a card",
+      "destinations": [
+        "M06",
+        "M08"
+      ],
+      "description": "→  M06 (error: M08)",
+      "triggerTextNodeId": "19118:34628",
+      "destinationTextNodeId": "19118:34629",
+      "captionNodeId": "19118:34616",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W004",
+      "source": "M01",
+      "trigger": "Quest card",
+      "destinations": [
+        "M11",
+        "M12"
+      ],
+      "description": "→  M11 (or M12 when all steps done)",
+      "triggerTextNodeId": "19118:34631",
+      "destinationTextNodeId": "19118:34632",
+      "captionNodeId": "19118:34616",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W005",
+      "source": "M01",
+      "trigger": "Pending app card",
+      "destinations": [
+        "M26"
+      ],
+      "description": "→  M26",
+      "triggerTextNodeId": "19118:34634",
+      "destinationTextNodeId": "19118:34635",
+      "captionNodeId": "19118:34616",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W006",
+      "source": "M01",
+      "trigger": "QA Join / Survey Start",
+      "destinations": [
+        "M31",
+        "M49"
+      ],
+      "description": "→  M31 / M49",
+      "triggerTextNodeId": "19118:34637",
+      "destinationTextNodeId": "19118:34638",
+      "captionNodeId": "19118:34616",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W007",
+      "source": "M01",
+      "trigger": "Filters",
+      "destinations": [
+        "M03"
+      ],
+      "description": "→  M03",
+      "triggerTextNodeId": "19118:34640",
+      "destinationTextNodeId": "19118:34641",
+      "captionNodeId": "19118:34616",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W008",
+      "source": "M01",
+      "trigger": "History",
+      "destinations": [
+        "M59"
+      ],
+      "description": "→  M59",
+      "triggerTextNodeId": "19118:34643",
+      "destinationTextNodeId": "19118:34644",
+      "captionNodeId": "19118:34616",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W009",
+      "source": "M02",
+      "trigger": "Category tile",
+      "destinations": [],
+      "description": "→  That category's screen",
+      "triggerTextNodeId": "19118:34653",
+      "destinationTextNodeId": "19118:34654",
+      "captionNodeId": "19118:34647",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W010",
+      "source": "M02",
+      "trigger": "Claimed card",
+      "destinations": [
+        "M04"
+      ],
+      "description": "→  M04 read only",
+      "triggerTextNodeId": "19118:34656",
+      "destinationTextNodeId": "19118:34657",
+      "captionNodeId": "19118:34647",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W011",
+      "source": "M02",
+      "trigger": "History",
+      "destinations": [
+        "M59"
+      ],
+      "description": "→  M59",
+      "triggerTextNodeId": "19118:34659",
+      "destinationTextNodeId": "19118:34660",
+      "captionNodeId": "19118:34647",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W012",
+      "source": "M03",
+      "trigger": "Chips",
+      "destinations": [],
+      "description": "→  Toggle; at least one per group",
+      "triggerTextNodeId": "19118:34669",
+      "destinationTextNodeId": "19118:34670",
+      "captionNodeId": "19118:34663",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W013",
+      "source": "M03",
+      "trigger": "Show N missions",
+      "destinations": [
+        "M01"
+      ],
+      "description": "→  Apply, back to M01 with a count on the Filters button",
+      "triggerTextNodeId": "19118:34672",
+      "destinationTextNodeId": "19118:34673",
+      "captionNodeId": "19118:34663",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W014",
+      "source": "M03",
+      "trigger": "Reset",
+      "destinations": [],
+      "description": "→  All categories, all types, Full off, Ready to claim first",
+      "triggerTextNodeId": "19118:34675",
+      "destinationTextNodeId": "19118:34676",
+      "captionNodeId": "19118:34663",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W015",
+      "source": "M04",
+      "trigger": "Play / Go",
+      "destinations": [],
+      "description": "→  Game page or the screen the mission needs",
+      "triggerTextNodeId": "19118:34685",
+      "destinationTextNodeId": "19118:34686",
+      "captionNodeId": "19118:34679",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W016",
+      "source": "M04",
+      "trigger": "Report a problem",
+      "destinations": [
+        "P12"
+      ],
+      "description": "→  P12 New ticket · Section: Missions",
+      "triggerTextNodeId": "19118:34688",
+      "destinationTextNodeId": "19118:34689",
+      "captionNodeId": "19118:34679",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W017",
+      "source": "M04",
+      "trigger": "X / swipe down / scrim",
+      "destinations": [],
+      "description": "→  close",
+      "triggerTextNodeId": "19118:34691",
+      "destinationTextNodeId": "19118:34692",
+      "captionNodeId": "19118:34679",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W018",
+      "source": "M05",
+      "trigger": "Claim reward",
+      "destinations": [
+        "M06",
+        "M08"
+      ],
+      "description": "→  M06 (error: M08)",
+      "triggerTextNodeId": "19118:34701",
+      "destinationTextNodeId": "19118:34702",
+      "captionNodeId": "19118:34695",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W019",
+      "source": "M05",
+      "trigger": "X / swipe down / scrim",
+      "destinations": [],
+      "description": "→  close",
+      "triggerTextNodeId": "19118:34704",
+      "destinationTextNodeId": "19118:34705",
+      "captionNodeId": "19118:34695",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W020",
+      "source": "M06",
+      "trigger": "Done",
+      "destinations": [],
+      "description": "→  back; the card turns Claimed",
+      "triggerTextNodeId": "19118:34714",
+      "destinationTextNodeId": "19118:34715",
+      "captionNodeId": "19118:34708",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W021",
+      "source": "M06",
+      "trigger": "See board",
+      "destinations": [
+        "L08",
+        "L01"
+      ],
+      "description": "→  L08 for game Tokens · L01 for platform Tokens",
+      "triggerTextNodeId": "19118:34717",
+      "destinationTextNodeId": "19118:34718",
+      "captionNodeId": "19118:34708",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W022",
+      "source": "M07",
+      "trigger": "Done",
+      "destinations": [
+        "M01",
+        "M02"
+      ],
+      "description": "→  M01, or M02 if nothing is left",
+      "triggerTextNodeId": "19118:34727",
+      "destinationTextNodeId": "19118:34728",
+      "captionNodeId": "19118:34721",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W023",
+      "source": "M07",
+      "trigger": "See leaderboard",
+      "destinations": [
+        "L01"
+      ],
+      "description": "→  L01",
+      "triggerTextNodeId": "19118:34730",
+      "destinationTextNodeId": "19118:34731",
+      "captionNodeId": "19118:34721",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W024",
+      "source": "M08",
+      "trigger": "Try again",
+      "destinations": [
+        "M06",
+        "M07"
+      ],
+      "description": "→  claims again → M06 / M07 on success",
+      "triggerTextNodeId": "19118:28967",
+      "destinationTextNodeId": "19118:28968",
+      "captionNodeId": "19118:28961",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W025",
+      "source": "M08",
+      "trigger": "Contact support",
+      "destinations": [
+        "P12"
+      ],
+      "description": "→  P12 New ticket · Section: Missions (error code attached)",
+      "triggerTextNodeId": "19118:28970",
+      "destinationTextNodeId": "19118:28971",
+      "captionNodeId": "19118:28961",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W026",
+      "source": "M08",
+      "trigger": "Scrim",
+      "destinations": [],
+      "description": "→  close; reward stays ready",
+      "triggerTextNodeId": "19118:28973",
+      "destinationTextNodeId": "19118:28974",
+      "captionNodeId": "19118:28961",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W027",
+      "source": "M09",
+      "trigger": "Try again",
+      "destinations": [
+        "M01"
+      ],
+      "description": "→  reloads → M01 or that category",
+      "triggerTextNodeId": "19118:34740",
+      "destinationTextNodeId": "19118:34741",
+      "captionNodeId": "19118:34734",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W028",
+      "source": "M09",
+      "trigger": "Contact support",
+      "destinations": [
+        "P12"
+      ],
+      "description": "→  P12 New ticket · Section: Missions",
+      "triggerTextNodeId": "19118:34743",
+      "destinationTextNodeId": "19118:34744",
+      "captionNodeId": "19118:34734",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W029",
+      "source": "M10",
+      "trigger": "Got it / X / swipe down",
+      "destinations": [],
+      "description": "→  close",
+      "triggerTextNodeId": "19118:34753",
+      "destinationTextNodeId": "19118:34754",
+      "captionNodeId": "19118:34747",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W030",
+      "source": "M11",
+      "trigger": "Back",
+      "destinations": [],
+      "description": "→  the list it was opened from",
+      "triggerTextNodeId": "19118:34761",
+      "destinationTextNodeId": "19118:34762",
+      "captionNodeId": "19118:34755",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W031",
+      "source": "M11",
+      "trigger": "Claim (rewarded step)",
+      "destinations": [
+        "M06",
+        "M08"
+      ],
+      "description": "→  M06 · error M08",
+      "triggerTextNodeId": "19118:34764",
+      "destinationTextNodeId": "19118:34765",
+      "captionNodeId": "19118:34755",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W032",
+      "source": "M11",
+      "trigger": "Current step row",
+      "destinations": [
+        "M04"
+      ],
+      "description": "→  M04 (shows step progress)",
+      "triggerTextNodeId": "19118:34767",
+      "destinationTextNodeId": "19118:34768",
+      "captionNodeId": "19118:34755",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W033",
+      "source": "M11",
+      "trigger": "Play",
+      "destinations": [],
+      "description": "→  the game or screen the step needs",
+      "triggerTextNodeId": "19118:34770",
+      "destinationTextNodeId": "19118:34771",
+      "captionNodeId": "19118:34755",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W034",
+      "source": "M11",
+      "trigger": "Quest rules",
+      "destinations": [
+        "M10"
+      ],
+      "description": "→  M10",
+      "triggerTextNodeId": "19118:34773",
+      "destinationTextNodeId": "19118:34774",
+      "captionNodeId": "19118:34755",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W035",
+      "source": "M11",
+      "trigger": "Report a problem",
+      "destinations": [
+        "P12"
+      ],
+      "description": "→  P12 New ticket · Section: Missions",
+      "triggerTextNodeId": "19118:34776",
+      "destinationTextNodeId": "19118:34777",
+      "captionNodeId": "19118:34755",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W036",
+      "source": "M12",
+      "trigger": "Claim quest reward",
+      "destinations": [
+        "M13",
+        "M08"
+      ],
+      "description": "→  M13 (error: M08)",
+      "triggerTextNodeId": "19118:34786",
+      "destinationTextNodeId": "19118:34787",
+      "captionNodeId": "19118:34780",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W037",
+      "source": "M12",
+      "trigger": "Back",
+      "destinations": [],
+      "description": "→  the list it was opened from",
+      "triggerTextNodeId": "19118:34789",
+      "destinationTextNodeId": "19118:34790",
+      "captionNodeId": "19118:34780",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W038",
+      "source": "M13",
+      "trigger": "Find a new quest",
+      "destinations": [
+        "M01"
+      ],
+      "description": "→  M01 (For you)",
+      "triggerTextNodeId": "19118:34799",
+      "destinationTextNodeId": "19118:34800",
+      "captionNodeId": "19118:34793",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W039",
+      "source": "M13",
+      "trigger": "See board",
+      "destinations": [
+        "L08",
+        "L01"
+      ],
+      "description": "→  L08 game board · L01 platform board",
+      "triggerTextNodeId": "19118:34802",
+      "destinationTextNodeId": "19118:34803",
+      "captionNodeId": "19118:34793",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W040",
+      "source": "M14",
+      "trigger": "Find a new quest",
+      "destinations": [
+        "M01"
+      ],
+      "description": "→  M01",
+      "triggerTextNodeId": "19118:34812",
+      "destinationTextNodeId": "19118:34813",
+      "captionNodeId": "19118:34806",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W041",
+      "source": "M14",
+      "trigger": "Back",
+      "destinations": [
+        "M59"
+      ],
+      "description": "→  the list or M59",
+      "triggerTextNodeId": "19118:34815",
+      "destinationTextNodeId": "19118:34816",
+      "captionNodeId": "19118:34806",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W042",
+      "source": "M15",
+      "trigger": "Campaign · View",
+      "destinations": [
+        "C14"
+      ],
+      "description": "→  C14 Campaign page (Campaigns section)",
+      "triggerTextNodeId": "19118:34825",
+      "destinationTextNodeId": "19118:34826",
+      "captionNodeId": "19118:34819",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W043",
+      "source": "M15",
+      "trigger": "See all games",
+      "destinations": [
+        "M16"
+      ],
+      "description": "→  M16",
+      "triggerTextNodeId": "19118:34828",
+      "destinationTextNodeId": "19118:34829",
+      "captionNodeId": "19118:34819",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W044",
+      "source": "M15",
+      "trigger": "Filters",
+      "destinations": [
+        "M17"
+      ],
+      "description": "→  M17",
+      "triggerTextNodeId": "19118:34831",
+      "destinationTextNodeId": "19118:34832",
+      "captionNodeId": "19118:34819",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W045",
+      "source": "M15",
+      "trigger": "Mission card",
+      "destinations": [
+        "M04",
+        "M05"
+      ],
+      "description": "→  M04 / M05",
+      "triggerTextNodeId": "19118:34834",
+      "destinationTextNodeId": "19118:34835",
+      "captionNodeId": "19118:34819",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W046",
+      "source": "M15",
+      "trigger": "Claim",
+      "destinations": [
+        "M06",
+        "M08"
+      ],
+      "description": "→  M06 (error: M08)",
+      "triggerTextNodeId": "19118:34837",
+      "destinationTextNodeId": "19118:34838",
+      "captionNodeId": "19118:34819",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W047",
+      "source": "M15",
+      "trigger": "Quest card",
+      "destinations": [
+        "M11"
+      ],
+      "description": "→  M11",
+      "triggerTextNodeId": "19118:34840",
+      "destinationTextNodeId": "19118:34841",
+      "captionNodeId": "19118:34819",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W048",
+      "source": "M15",
+      "trigger": "Play / Try",
+      "destinations": [],
+      "description": "→  that game's page",
+      "triggerTextNodeId": "19118:34843",
+      "destinationTextNodeId": "19118:34844",
+      "captionNodeId": "19118:34819",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W049",
+      "source": "M16",
+      "trigger": "Campaign · View",
+      "destinations": [
+        "C14"
+      ],
+      "description": "→  C14 Campaign page (Campaigns section)",
+      "triggerTextNodeId": "19118:34853",
+      "destinationTextNodeId": "19118:34854",
+      "captionNodeId": "19118:34847",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W050",
+      "source": "M16",
+      "trigger": "Game row",
+      "destinations": [
+        "M15"
+      ],
+      "description": "→  M15 filtered to that game",
+      "triggerTextNodeId": "19118:34856",
+      "destinationTextNodeId": "19118:34857",
+      "captionNodeId": "19118:34847",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W051",
+      "source": "M16",
+      "trigger": "Filters",
+      "destinations": [
+        "M17"
+      ],
+      "description": "→  M17",
+      "triggerTextNodeId": "19118:34859",
+      "destinationTextNodeId": "19118:34860",
+      "captionNodeId": "19118:34847",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W052",
+      "source": "M17",
+      "trigger": "Show: For you / All games",
+      "destinations": [
+        "M15",
+        "M16"
+      ],
+      "description": "→  M15 / M16",
+      "triggerTextNodeId": "19118:29702",
+      "destinationTextNodeId": "19118:29703",
+      "captionNodeId": "19118:29696",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W053",
+      "source": "M17",
+      "trigger": "Show: Your games or Suggested",
+      "destinations": [
+        "M15"
+      ],
+      "description": "→  M15 with only that section",
+      "triggerTextNodeId": "19118:29705",
+      "destinationTextNodeId": "19118:29706",
+      "captionNodeId": "19118:29696",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W054",
+      "source": "M17",
+      "trigger": "Game select",
+      "destinations": [
+        "M18"
+      ],
+      "description": "→  M18 game picker",
+      "triggerTextNodeId": "19118:29708",
+      "destinationTextNodeId": "19118:29709",
+      "captionNodeId": "19118:29696",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W055",
+      "source": "M17",
+      "trigger": "Show N missions",
+      "destinations": [
+        "M15",
+        "M16"
+      ],
+      "description": "→  applies, back to M15 / M16",
+      "triggerTextNodeId": "19118:29711",
+      "destinationTextNodeId": "19118:29712",
+      "captionNodeId": "19118:29696",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W056",
+      "source": "M17",
+      "trigger": "Reset",
+      "destinations": [],
+      "description": "→  back to defaults",
+      "triggerTextNodeId": "19118:29714",
+      "destinationTextNodeId": "19118:29715",
+      "captionNodeId": "19118:29696",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W057",
+      "source": "M17",
+      "trigger": "X / swipe down / scrim",
+      "destinations": [],
+      "description": "→  close without applying",
+      "triggerTextNodeId": "19118:29717",
+      "destinationTextNodeId": "19118:29718",
+      "captionNodeId": "19118:29696",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W058",
+      "source": "M18",
+      "trigger": "Any game / a game row",
+      "destinations": [
+        "M17"
+      ],
+      "description": "→  selects it, back to M17",
+      "triggerTextNodeId": "19118:36987",
+      "destinationTextNodeId": "19118:36988",
+      "captionNodeId": "19118:36981",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W059",
+      "source": "M18",
+      "trigger": "Search",
+      "destinations": [],
+      "description": "→  filters the list as you type",
+      "triggerTextNodeId": "19118:36990",
+      "destinationTextNodeId": "19118:36991",
+      "captionNodeId": "19118:36981",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W060",
+      "source": "M18",
+      "trigger": "X / swipe down",
+      "destinations": [
+        "M17"
+      ],
+      "description": "→  back to M17 without changing",
+      "triggerTextNodeId": "19118:36993",
+      "destinationTextNodeId": "19118:36994",
+      "captionNodeId": "19118:36981",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W061",
+      "source": "M19",
+      "trigger": "Campaign · View",
+      "destinations": [
+        "C14"
+      ],
+      "description": "→  C14 Campaign page (Campaigns section)",
+      "triggerTextNodeId": "19118:35264",
+      "destinationTextNodeId": "19118:35265",
+      "captionNodeId": "19118:35258",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W062",
+      "source": "M19",
+      "trigger": "Claim",
+      "destinations": [
+        "M06"
+      ],
+      "description": "→  M06",
+      "triggerTextNodeId": "19118:35267",
+      "destinationTextNodeId": "19118:35268",
+      "captionNodeId": "19118:35258",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W063",
+      "source": "M19",
+      "trigger": "Download (new app)",
+      "destinations": [
+        "M23"
+      ],
+      "description": "→  M23 (download starts in P2E)",
+      "triggerTextNodeId": "19118:35270",
+      "destinationTextNodeId": "19118:35271",
+      "captionNodeId": "19118:35258",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W064",
+      "source": "M19",
+      "trigger": "Open (web app)",
+      "destinations": [],
+      "description": "→  web app opens inside P2E",
+      "triggerTextNodeId": "19118:35273",
+      "destinationTextNodeId": "19118:35274",
+      "captionNodeId": "19118:35258",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W065",
+      "source": "M19",
+      "trigger": "Open (your app) / card",
+      "destinations": [
+        "M21",
+        "M25"
+      ],
+      "description": "→  M21 or M25",
+      "triggerTextNodeId": "19118:35276",
+      "destinationTextNodeId": "19118:35277",
+      "captionNodeId": "19118:35258",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W066",
+      "source": "M19",
+      "trigger": "Retry",
+      "destinations": [
+        "M27"
+      ],
+      "description": "→  M27",
+      "triggerTextNodeId": "19118:35279",
+      "destinationTextNodeId": "19118:35280",
+      "captionNodeId": "19118:35258",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W067",
+      "source": "M19",
+      "trigger": "Filters",
+      "destinations": [
+        "M20"
+      ],
+      "description": "→  M20",
+      "triggerTextNodeId": "19118:35282",
+      "destinationTextNodeId": "19118:35283",
+      "captionNodeId": "19118:35258",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W068",
+      "source": "M20",
+      "trigger": "Show N apps",
+      "destinations": [
+        "M19"
+      ],
+      "description": "→  apply, back to M19",
+      "triggerTextNodeId": "19118:35292",
+      "destinationTextNodeId": "19118:35293",
+      "captionNodeId": "19118:35286",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W069",
+      "source": "M20",
+      "trigger": "Reset",
+      "destinations": [],
+      "description": "→  New + Your apps + Ready to claim, both app types, Most reward left",
+      "triggerTextNodeId": "19118:35295",
+      "destinationTextNodeId": "19118:35296",
+      "captionNodeId": "19118:35286",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W070",
+      "source": "M21",
+      "trigger": "Open",
+      "destinations": [],
+      "description": "→  launches the installed app",
+      "triggerTextNodeId": "19118:35305",
+      "destinationTextNodeId": "19118:35306",
+      "captionNodeId": "19118:35299",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W071",
+      "source": "M21",
+      "trigger": "Claim",
+      "destinations": [
+        "M06"
+      ],
+      "description": "→  M06",
+      "triggerTextNodeId": "19118:35308",
+      "destinationTextNodeId": "19118:35309",
+      "captionNodeId": "19118:35299",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W072",
+      "source": "M21",
+      "trigger": "Pending step",
+      "destinations": [
+        "M26"
+      ],
+      "description": "→  M26",
+      "triggerTextNodeId": "19118:35311",
+      "destinationTextNodeId": "19118:35312",
+      "captionNodeId": "19118:35299",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W073",
+      "source": "M21",
+      "trigger": "Open app (step)",
+      "destinations": [],
+      "description": "→  deep link into the app",
+      "triggerTextNodeId": "19118:35314",
+      "destinationTextNodeId": "19118:35315",
+      "captionNodeId": "19118:35299",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W074",
+      "source": "M21",
+      "trigger": "Update (new version)",
+      "destinations": [
+        "M22"
+      ],
+      "description": "→  M22",
+      "triggerTextNodeId": "19118:35317",
+      "destinationTextNodeId": "19118:35318",
+      "captionNodeId": "19118:35299",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W075",
+      "source": "M22",
+      "trigger": "Update · 12 MB",
+      "destinations": [
+        "M21"
+      ],
+      "description": "→  updates inside P2E, then back to M21",
+      "triggerTextNodeId": "19118:37003",
+      "destinationTextNodeId": "19118:37004",
+      "captionNodeId": "19118:36997",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W076",
+      "source": "M22",
+      "trigger": "Claim",
+      "destinations": [
+        "M06"
+      ],
+      "description": "→  M06",
+      "triggerTextNodeId": "19118:37006",
+      "destinationTextNodeId": "19118:37007",
+      "captionNodeId": "19118:36997",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W077",
+      "source": "M23",
+      "trigger": "Download · 38 MB",
+      "destinations": [],
+      "description": "→  starts the download inside P2E",
+      "triggerTextNodeId": "19118:35327",
+      "destinationTextNodeId": "19118:35328",
+      "captionNodeId": "19118:35321",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W078",
+      "source": "M23",
+      "trigger": "Cancel",
+      "destinations": [],
+      "description": "→  stops the download, button back to Download",
+      "triggerTextNodeId": "19118:35330",
+      "destinationTextNodeId": "19118:35331",
+      "captionNodeId": "19118:35321",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W079",
+      "source": "M23",
+      "trigger": "Steps after Install",
+      "destinations": [],
+      "description": "→  locked until installed",
+      "triggerTextNodeId": "19118:35333",
+      "destinationTextNodeId": "19118:35334",
+      "captionNodeId": "19118:35321",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W080",
+      "source": "M23",
+      "trigger": "Download fails",
+      "destinations": [
+        "M24"
+      ],
+      "description": "→  M24",
+      "triggerTextNodeId": "19118:35336",
+      "destinationTextNodeId": "19118:35337",
+      "captionNodeId": "19118:35321",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W081",
+      "source": "M24",
+      "trigger": "Try again",
+      "destinations": [
+        "M23"
+      ],
+      "description": "→  resumes from where it stopped → M23",
+      "triggerTextNodeId": "19118:37016",
+      "destinationTextNodeId": "19118:37017",
+      "captionNodeId": "19118:37010",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W082",
+      "source": "M25",
+      "trigger": "Open web app",
+      "destinations": [],
+      "description": "→  opens inside P2E, signed in with P2E",
+      "triggerTextNodeId": "19118:35346",
+      "destinationTextNodeId": "19118:35347",
+      "captionNodeId": "19118:35340",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W083",
+      "source": "M25",
+      "trigger": "Claim",
+      "destinations": [
+        "M06"
+      ],
+      "description": "→  M06",
+      "triggerTextNodeId": "19118:35349",
+      "destinationTextNodeId": "19118:35350",
+      "captionNodeId": "19118:35340",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W084",
+      "source": "M25",
+      "trigger": "Pending step",
+      "destinations": [
+        "M26"
+      ],
+      "description": "→  M26",
+      "triggerTextNodeId": "19118:35352",
+      "destinationTextNodeId": "19118:35353",
+      "captionNodeId": "19118:35340",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W085",
+      "source": "M26",
+      "trigger": "Open Partner App",
+      "destinations": [],
+      "description": "→  Deep link",
+      "triggerTextNodeId": "19118:31376",
+      "destinationTextNodeId": "19118:31377",
+      "captionNodeId": "19118:31370",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W086",
+      "source": "M26",
+      "trigger": "Close",
+      "destinations": [
+        "M21"
+      ],
+      "description": "→  M21",
+      "triggerTextNodeId": "19118:31379",
+      "destinationTextNodeId": "19118:31380",
+      "captionNodeId": "19118:31370",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W087",
+      "source": "M27",
+      "trigger": "Try again",
+      "destinations": [],
+      "description": "→  Restarts the 48 h window, once",
+      "triggerTextNodeId": "19118:31486",
+      "destinationTextNodeId": "19118:31487",
+      "captionNodeId": "19118:31480",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W088",
+      "source": "M27",
+      "trigger": "Contact support",
+      "destinations": [
+        "P12"
+      ],
+      "description": "→  P12 New ticket (Section: Missions · Apps, mission prefilled)",
+      "triggerTextNodeId": "19118:31489",
+      "destinationTextNodeId": "19118:31490",
+      "captionNodeId": "19118:31480",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W089",
+      "source": "M27",
+      "trigger": "Close",
+      "destinations": [
+        "M21"
+      ],
+      "description": "→  M21 (step shows Not confirmed)",
+      "triggerTextNodeId": "19118:31492",
+      "destinationTextNodeId": "19118:31493",
+      "captionNodeId": "19118:31480",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W090",
+      "source": "M28",
+      "trigger": "Campaign · View",
+      "destinations": [
+        "C14"
+      ],
+      "description": "→  C14 Campaign page (Campaigns section)",
+      "triggerTextNodeId": "19118:34869",
+      "destinationTextNodeId": "19118:34870",
+      "captionNodeId": "19118:34863",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W091",
+      "source": "M28",
+      "trigger": "Active test · Open",
+      "destinations": [
+        "M33"
+      ],
+      "description": "→  M33",
+      "triggerTextNodeId": "19118:34872",
+      "destinationTextNodeId": "19118:34873",
+      "captionNodeId": "19118:34863",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W092",
+      "source": "M28",
+      "trigger": "Open test · View",
+      "destinations": [
+        "M31"
+      ],
+      "description": "→  M31",
+      "triggerTextNodeId": "19118:34875",
+      "destinationTextNodeId": "19118:34876",
+      "captionNodeId": "19118:34863",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W093",
+      "source": "M28",
+      "trigger": "Full test",
+      "destinations": [
+        "M31"
+      ],
+      "description": "→  M31 (waitlist)",
+      "triggerTextNodeId": "19118:34878",
+      "destinationTextNodeId": "19118:34879",
+      "captionNodeId": "19118:34863",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W094",
+      "source": "M28",
+      "trigger": "Filters",
+      "destinations": [
+        "M30"
+      ],
+      "description": "→  M30",
+      "triggerTextNodeId": "19118:34881",
+      "destinationTextNodeId": "19118:34882",
+      "captionNodeId": "19118:34863",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W095",
+      "source": "M28",
+      "trigger": "No open tests",
+      "destinations": [
+        "M29"
+      ],
+      "description": "→  M29 (empty state, same for every category)",
+      "triggerTextNodeId": "19118:34884",
+      "destinationTextNodeId": "19118:34885",
+      "captionNodeId": "19118:34863",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W096",
+      "source": "M28",
+      "trigger": "Active test card · Paused by P2E",
+      "destinations": [
+        "M36"
+      ],
+      "description": "→  M36",
+      "triggerTextNodeId": "19118:34887",
+      "destinationTextNodeId": "19118:34888",
+      "captionNodeId": "19118:34863",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W097",
+      "source": "M29",
+      "trigger": "Notify me about new tests",
+      "destinations": [],
+      "description": "→  turns on push for new tests that match the device",
+      "triggerTextNodeId": "19118:37026",
+      "destinationTextNodeId": "19118:37027",
+      "captionNodeId": "19118:37020",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W098",
+      "source": "M29",
+      "trigger": "See your past tests",
+      "destinations": [
+        "M59"
+      ],
+      "description": "→  M59 filtered to QA",
+      "triggerTextNodeId": "19118:37029",
+      "destinationTextNodeId": "19118:37030",
+      "captionNodeId": "19118:37020",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W099",
+      "source": "M30",
+      "trigger": "Show N tests",
+      "destinations": [
+        "M28"
+      ],
+      "description": "→  Apply, back to M28",
+      "triggerTextNodeId": "19118:33199",
+      "destinationTextNodeId": "19118:33200",
+      "captionNodeId": "19118:33193",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W100",
+      "source": "M30",
+      "trigger": "Reset",
+      "destinations": [],
+      "description": "→  Open + Joined, my device's platform, Most spots left",
+      "triggerTextNodeId": "19118:33202",
+      "destinationTextNodeId": "19118:33203",
+      "captionNodeId": "19118:33193",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W101",
+      "source": "M31",
+      "trigger": "Join test",
+      "destinations": [
+        "M33"
+      ],
+      "description": "→  M33 (spot reserved)",
+      "triggerTextNodeId": "19118:34897",
+      "destinationTextNodeId": "19118:34898",
+      "captionNodeId": "19118:34891",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W102",
+      "source": "M31",
+      "trigger": "Back",
+      "destinations": [
+        "M28"
+      ],
+      "description": "→  M28",
+      "triggerTextNodeId": "19118:34900",
+      "destinationTextNodeId": "19118:34901",
+      "captionNodeId": "19118:34891",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W103",
+      "source": "M31",
+      "trigger": "Full: Join waitlist",
+      "destinations": [
+        "M32"
+      ],
+      "description": "→  M32",
+      "triggerTextNodeId": "19118:34903",
+      "destinationTextNodeId": "19118:34904",
+      "captionNodeId": "19118:34891",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W104",
+      "source": "M32",
+      "trigger": "Leave waitlist",
+      "destinations": [],
+      "description": "→  removes you; button back to Join waitlist",
+      "triggerTextNodeId": "19118:37039",
+      "destinationTextNodeId": "19118:37040",
+      "captionNodeId": "19118:37033",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W105",
+      "source": "M33",
+      "trigger": "Claim 80 pts",
+      "destinations": [
+        "M06"
+      ],
+      "description": "→  M06 reward dialog",
+      "triggerTextNodeId": "19118:30647",
+      "destinationTextNodeId": "19118:30648",
+      "captionNodeId": "19118:30641",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W106",
+      "source": "M33",
+      "trigger": "Open build",
+      "destinations": [],
+      "description": "→  Store / TestFlight / APK link",
+      "triggerTextNodeId": "19118:30650",
+      "destinationTextNodeId": "19118:30651",
+      "captionNodeId": "19118:30641",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W107",
+      "source": "M33",
+      "trigger": "Report a bug",
+      "destinations": [
+        "M37"
+      ],
+      "description": "→  M37",
+      "triggerTextNodeId": "19118:30653",
+      "destinationTextNodeId": "19118:30654",
+      "captionNodeId": "19118:30641",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W108",
+      "source": "M33",
+      "trigger": "See all",
+      "destinations": [
+        "M40"
+      ],
+      "description": "→  M40",
+      "triggerTextNodeId": "19118:30656",
+      "destinationTextNodeId": "19118:30657",
+      "captionNodeId": "19118:30641",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W109",
+      "source": "M33",
+      "trigger": "Leave test",
+      "destinations": [
+        "M35"
+      ],
+      "description": "→  M35",
+      "triggerTextNodeId": "19118:30659",
+      "destinationTextNodeId": "19118:30660",
+      "captionNodeId": "19118:30641",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W110",
+      "source": "M33",
+      "trigger": "Before first valid report",
+      "destinations": [
+        "M34"
+      ],
+      "description": "→  M34 (same screen, minimum locked)",
+      "triggerTextNodeId": "19118:30662",
+      "destinationTextNodeId": "19118:30663",
+      "captionNodeId": "19118:30641",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W111",
+      "source": "M33",
+      "trigger": "Test paused by P2E",
+      "destinations": [
+        "M36"
+      ],
+      "description": "→  M36",
+      "triggerTextNodeId": "19118:30665",
+      "destinationTextNodeId": "19118:30666",
+      "captionNodeId": "19118:30641",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W112",
+      "source": "M34",
+      "trigger": "Report a bug",
+      "destinations": [
+        "M37"
+      ],
+      "description": "→  M37",
+      "triggerTextNodeId": "19118:37049",
+      "destinationTextNodeId": "19118:37050",
+      "captionNodeId": "19118:37043",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W113",
+      "source": "M34",
+      "trigger": "Open build",
+      "destinations": [],
+      "description": "→  build download / web build",
+      "triggerTextNodeId": "19118:37052",
+      "destinationTextNodeId": "19118:37053",
+      "captionNodeId": "19118:37043",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W114",
+      "source": "M34",
+      "trigger": "Leave test",
+      "destinations": [
+        "M35"
+      ],
+      "description": "→  M35",
+      "triggerTextNodeId": "19118:37055",
+      "destinationTextNodeId": "19118:37056",
+      "captionNodeId": "19118:37043",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W115",
+      "source": "M35",
+      "trigger": "Leave test",
+      "destinations": [
+        "M28"
+      ],
+      "description": "→  frees the spot, back to M28",
+      "triggerTextNodeId": "19118:37065",
+      "destinationTextNodeId": "19118:37066",
+      "captionNodeId": "19118:37059",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W116",
+      "source": "M35",
+      "trigger": "Stay",
+      "destinations": [],
+      "description": "→  close",
+      "triggerTextNodeId": "19118:37068",
+      "destinationTextNodeId": "19118:37069",
+      "captionNodeId": "19118:37059",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W117",
+      "source": "M36",
+      "trigger": "Open build / Report a bug (disabled)",
+      "destinations": [],
+      "description": "→  test is paused",
+      "triggerTextNodeId": "19118:37733",
+      "destinationTextNodeId": "19118:37734",
+      "captionNodeId": "19118:37727",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W118",
+      "source": "M36",
+      "trigger": "Back",
+      "destinations": [
+        "M28"
+      ],
+      "description": "→  M28",
+      "triggerTextNodeId": "19118:37736",
+      "destinationTextNodeId": "19118:37737",
+      "captionNodeId": "19118:37727",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W119",
+      "source": "M37",
+      "trigger": "Send report",
+      "destinations": [
+        "M39"
+      ],
+      "description": "→  M39",
+      "triggerTextNodeId": "19118:30746",
+      "destinationTextNodeId": "19118:30747",
+      "captionNodeId": "19118:30740",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W120",
+      "source": "M37",
+      "trigger": "See known issues",
+      "destinations": [
+        "M38"
+      ],
+      "description": "→  M38",
+      "triggerTextNodeId": "19118:30749",
+      "destinationTextNodeId": "19118:30750",
+      "captionNodeId": "19118:30740",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W121",
+      "source": "M37",
+      "trigger": "Add attachment",
+      "destinations": [],
+      "description": "→  Gallery / screen recording",
+      "triggerTextNodeId": "19118:30752",
+      "destinationTextNodeId": "19118:30753",
+      "captionNodeId": "19118:30740",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W122",
+      "source": "M38",
+      "trigger": "Report a new bug",
+      "destinations": [
+        "M37"
+      ],
+      "description": "→  M37",
+      "triggerTextNodeId": "19118:37078",
+      "destinationTextNodeId": "19118:37079",
+      "captionNodeId": "19118:37072",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W123",
+      "source": "M38",
+      "trigger": "Issue row",
+      "destinations": [],
+      "description": "→  issue detail (read only)",
+      "triggerTextNodeId": "19118:37081",
+      "destinationTextNodeId": "19118:37082",
+      "captionNodeId": "19118:37072",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W124",
+      "source": "M39",
+      "trigger": "Report another bug",
+      "destinations": [
+        "M37"
+      ],
+      "description": "→  M37 (empty form)",
+      "triggerTextNodeId": "19118:30848",
+      "destinationTextNodeId": "19118:30849",
+      "captionNodeId": "19118:30842",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W125",
+      "source": "M39",
+      "trigger": "Back to test",
+      "destinations": [
+        "M33"
+      ],
+      "description": "→  M33 (report shows Under review)",
+      "triggerTextNodeId": "19118:30851",
+      "destinationTextNodeId": "19118:30852",
+      "captionNodeId": "19118:30842",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W126",
+      "source": "M40",
+      "trigger": "Claim",
+      "destinations": [
+        "M06"
+      ],
+      "description": "→  M06 reward dialog (+30)",
+      "triggerTextNodeId": "19118:30930",
+      "destinationTextNodeId": "19118:30931",
+      "captionNodeId": "19118:30924",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W127",
+      "source": "M40",
+      "trigger": "Reply",
+      "destinations": [
+        "M41"
+      ],
+      "description": "→  M41",
+      "triggerTextNodeId": "19118:30933",
+      "destinationTextNodeId": "19118:30934",
+      "captionNodeId": "19118:30924",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W128",
+      "source": "M40",
+      "trigger": "Report row",
+      "destinations": [
+        "M41"
+      ],
+      "description": "→  M41",
+      "triggerTextNodeId": "19118:30936",
+      "destinationTextNodeId": "19118:30937",
+      "captionNodeId": "19118:30924",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W129",
+      "source": "M40",
+      "trigger": "Needs a ticket",
+      "destinations": [
+        "P12"
+      ],
+      "description": "→  P12 New ticket (Section: Missions · QA)",
+      "triggerTextNodeId": "19118:30939",
+      "destinationTextNodeId": "19118:30940",
+      "captionNodeId": "19118:30924",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W130",
+      "source": "M40",
+      "trigger": "Dispute (Not a bug / Duplicate / Won't fix rows)",
+      "destinations": [
+        "M42"
+      ],
+      "description": "→  M42",
+      "triggerTextNodeId": "19118:30942",
+      "destinationTextNodeId": "19118:30943",
+      "captionNodeId": "19118:30924",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W131",
+      "source": "M41",
+      "trigger": "Send",
+      "destinations": [],
+      "description": "→  adds your reply; status back to Under review",
+      "triggerTextNodeId": "19118:37091",
+      "destinationTextNodeId": "19118:37092",
+      "captionNodeId": "19118:37085",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W132",
+      "source": "M41",
+      "trigger": "Attach",
+      "destinations": [],
+      "description": "→  gallery / screen recording",
+      "triggerTextNodeId": "19118:37094",
+      "destinationTextNodeId": "19118:37095",
+      "captionNodeId": "19118:37085",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W133",
+      "source": "M41",
+      "trigger": "Claim (when confirmed)",
+      "destinations": [
+        "M06"
+      ],
+      "description": "→  M06",
+      "triggerTextNodeId": "19118:37097",
+      "destinationTextNodeId": "19118:37098",
+      "captionNodeId": "19118:37085",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W134",
+      "source": "M41",
+      "trigger": "Closed as Not a bug",
+      "destinations": [
+        "M42"
+      ],
+      "description": "→  M42 (same screen, rejected state)",
+      "triggerTextNodeId": "19118:37100",
+      "destinationTextNodeId": "19118:37101",
+      "captionNodeId": "19118:37085",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W135",
+      "source": "M42",
+      "trigger": "Dispute via support ticket",
+      "destinations": [
+        "M44"
+      ],
+      "description": "→  M44 (prefilled)",
+      "triggerTextNodeId": "19118:37510",
+      "destinationTextNodeId": "19118:37511",
+      "captionNodeId": "19118:37504",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W136",
+      "source": "M42",
+      "trigger": "Limit reached · window closed · already disputed",
+      "destinations": [
+        "M43"
+      ],
+      "description": "→  M43",
+      "triggerTextNodeId": "19118:37513",
+      "destinationTextNodeId": "19118:37514",
+      "captionNodeId": "19118:37504",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W137",
+      "source": "M43",
+      "trigger": "Dispute (disabled)",
+      "destinations": [],
+      "description": "→  no action, reason shown on the card",
+      "triggerTextNodeId": "19118:37720",
+      "destinationTextNodeId": "19118:37721",
+      "captionNodeId": "19118:37714",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W138",
+      "source": "M43",
+      "trigger": "Back",
+      "destinations": [
+        "M40"
+      ],
+      "description": "→  M40",
+      "triggerTextNodeId": "19118:37723",
+      "destinationTextNodeId": "19118:37724",
+      "captionNodeId": "19118:37714",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W139",
+      "source": "M44",
+      "trigger": "Send",
+      "destinations": [
+        "M45"
+      ],
+      "description": "→  creates the ticket, report shows Disputed → M45",
+      "triggerTextNodeId": "19118:37523",
+      "destinationTextNodeId": "19118:37524",
+      "captionNodeId": "19118:37517",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W140",
+      "source": "M44",
+      "trigger": "Topic",
+      "destinations": [
+        "P16"
+      ],
+      "description": "→  P16 topic picker (preset: Developer rejected a real bug)",
+      "triggerTextNodeId": "19118:37526",
+      "destinationTextNodeId": "19118:37527",
+      "captionNodeId": "19118:37517",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W141",
+      "source": "M44",
+      "trigger": "Back",
+      "destinations": [
+        "M42"
+      ],
+      "description": "→  M42 without sending",
+      "triggerTextNodeId": "19118:37529",
+      "destinationTextNodeId": "19118:37530",
+      "captionNodeId": "19118:37517",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W142",
+      "source": "M45",
+      "trigger": "Open ticket #5120",
+      "destinations": [
+        "P15"
+      ],
+      "description": "→  P15 ticket conversation",
+      "triggerTextNodeId": "19118:37539",
+      "destinationTextNodeId": "19118:37540",
+      "captionNodeId": "19118:37533",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W143",
+      "source": "M46",
+      "trigger": "Campaign · View",
+      "destinations": [
+        "C14"
+      ],
+      "description": "→  C14 Campaign page (Campaigns section)",
+      "triggerTextNodeId": "19118:34913",
+      "destinationTextNodeId": "19118:34914",
+      "captionNodeId": "19118:34907",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W144",
+      "source": "M46",
+      "trigger": "Continue",
+      "destinations": [
+        "M50",
+        "M52"
+      ],
+      "description": "→  last unanswered question (M50 / M52)",
+      "triggerTextNodeId": "19118:34916",
+      "destinationTextNodeId": "19118:34917",
+      "captionNodeId": "19118:34907",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W145",
+      "source": "M46",
+      "trigger": "Start",
+      "destinations": [
+        "M49"
+      ],
+      "description": "→  M49",
+      "triggerTextNodeId": "19118:34919",
+      "destinationTextNodeId": "19118:34920",
+      "captionNodeId": "19118:34907",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W146",
+      "source": "M46",
+      "trigger": "Pending card",
+      "destinations": [
+        "M48"
+      ],
+      "description": "→  M48",
+      "triggerTextNodeId": "19118:34922",
+      "destinationTextNodeId": "19118:34923",
+      "captionNodeId": "19118:34907",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W147",
+      "source": "M46",
+      "trigger": "Filters",
+      "destinations": [
+        "M47"
+      ],
+      "description": "→  M47",
+      "triggerTextNodeId": "19118:34925",
+      "destinationTextNodeId": "19118:34926",
+      "captionNodeId": "19118:34907",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W148",
+      "source": "M47",
+      "trigger": "Show N surveys",
+      "destinations": [
+        "M46"
+      ],
+      "description": "→  Apply, back to M46",
+      "triggerTextNodeId": "19118:33471",
+      "destinationTextNodeId": "19118:33472",
+      "captionNodeId": "19118:33465",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W149",
+      "source": "M47",
+      "trigger": "Reset",
+      "destinations": [],
+      "description": "→  All sources and lengths, Full off, Ending soon",
+      "triggerTextNodeId": "19118:33474",
+      "destinationTextNodeId": "19118:33475",
+      "captionNodeId": "19118:33465",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W150",
+      "source": "M48",
+      "trigger": "Got it",
+      "destinations": [],
+      "description": "→  close",
+      "triggerTextNodeId": "19118:37110",
+      "destinationTextNodeId": "19118:37111",
+      "captionNodeId": "19118:37104",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W151",
+      "source": "M49",
+      "trigger": "Start survey",
+      "destinations": [
+        "M50"
+      ],
+      "description": "→  M50",
+      "triggerTextNodeId": "19118:34935",
+      "destinationTextNodeId": "19118:34936",
+      "captionNodeId": "19118:34929",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W152",
+      "source": "M49",
+      "trigger": "Back",
+      "destinations": [],
+      "description": "→  the list it was opened from",
+      "triggerTextNodeId": "19118:34938",
+      "destinationTextNodeId": "19118:34939",
+      "captionNodeId": "19118:34929",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W153",
+      "source": "M50",
+      "trigger": "Next",
+      "destinations": [
+        "M52"
+      ],
+      "description": "→  M52 (next question)",
+      "triggerTextNodeId": "19118:31043",
+      "destinationTextNodeId": "19118:31044",
+      "captionNodeId": "19118:31037",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W154",
+      "source": "M50",
+      "trigger": "Back",
+      "destinations": [],
+      "description": "→  Previous question",
+      "triggerTextNodeId": "19118:31046",
+      "destinationTextNodeId": "19118:31047",
+      "captionNodeId": "19118:31037",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W155",
+      "source": "M50",
+      "trigger": "App bar back",
+      "destinations": [
+        "M51"
+      ],
+      "description": "→  M51",
+      "triggerTextNodeId": "19118:31049",
+      "destinationTextNodeId": "19118:31050",
+      "captionNodeId": "19118:31037",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W156",
+      "source": "M51",
+      "trigger": "Keep going",
+      "destinations": [],
+      "description": "→  close",
+      "triggerTextNodeId": "19118:37120",
+      "destinationTextNodeId": "19118:37121",
+      "captionNodeId": "19118:37114",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W157",
+      "source": "M51",
+      "trigger": "Leave for now",
+      "destinations": [
+        "M46"
+      ],
+      "description": "→  M46; card shows Continue with time left",
+      "triggerTextNodeId": "19118:37123",
+      "destinationTextNodeId": "19118:37124",
+      "captionNodeId": "19118:37114",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W158",
+      "source": "M52",
+      "trigger": "Next",
+      "destinations": [
+        "M54"
+      ],
+      "description": "→  Last question → M54",
+      "triggerTextNodeId": "19118:31107",
+      "destinationTextNodeId": "19118:31108",
+      "captionNodeId": "19118:31101",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W159",
+      "source": "M52",
+      "trigger": "Back",
+      "destinations": [],
+      "description": "→  Previous question",
+      "triggerTextNodeId": "19118:31110",
+      "destinationTextNodeId": "19118:31111",
+      "captionNodeId": "19118:31101",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W160",
+      "source": "M53",
+      "trigger": "Claim 10 pts",
+      "destinations": [
+        "M06"
+      ],
+      "description": "→  M06",
+      "triggerTextNodeId": "19118:34948",
+      "destinationTextNodeId": "19118:34949",
+      "captionNodeId": "19118:34942",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W161",
+      "source": "M53",
+      "trigger": "See other surveys",
+      "destinations": [
+        "M46"
+      ],
+      "description": "→  M46",
+      "triggerTextNodeId": "19118:34951",
+      "destinationTextNodeId": "19118:34952",
+      "captionNodeId": "19118:34942",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W162",
+      "source": "M54",
+      "trigger": "Claim reward",
+      "destinations": [
+        "M06",
+        "M46"
+      ],
+      "description": "→  M06, then back to M46",
+      "triggerTextNodeId": "19118:34961",
+      "destinationTextNodeId": "19118:34962",
+      "captionNodeId": "19118:34955",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W163",
+      "source": "M54",
+      "trigger": "More surveys",
+      "destinations": [
+        "M46"
+      ],
+      "description": "→  M46",
+      "triggerTextNodeId": "19118:34964",
+      "destinationTextNodeId": "19118:34965",
+      "captionNodeId": "19118:34955",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W164",
+      "source": "M54",
+      "trigger": "Quality check flags answers",
+      "destinations": [
+        "M55"
+      ],
+      "description": "→  M55",
+      "triggerTextNodeId": "19118:34967",
+      "destinationTextNodeId": "19118:34968",
+      "captionNodeId": "19118:34955",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W165",
+      "source": "M55",
+      "trigger": "Back to surveys",
+      "destinations": [
+        "M46",
+        "M48"
+      ],
+      "description": "→  M46 (card shows Waiting for review → M48)",
+      "triggerTextNodeId": "19118:37133",
+      "destinationTextNodeId": "19118:37134",
+      "captionNodeId": "19118:37127",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W166",
+      "source": "M56",
+      "trigger": "Campaign · View",
+      "destinations": [
+        "C14"
+      ],
+      "description": "→  C14 Campaign page (Campaigns section)",
+      "triggerTextNodeId": "19118:34977",
+      "destinationTextNodeId": "19118:34978",
+      "captionNodeId": "19118:34971",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W167",
+      "source": "M56",
+      "trigger": "Claim",
+      "destinations": [
+        "M06",
+        "M08"
+      ],
+      "description": "→  M06 (error: M08)",
+      "triggerTextNodeId": "19118:34980",
+      "destinationTextNodeId": "19118:34981",
+      "captionNodeId": "19118:34971",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W168",
+      "source": "M56",
+      "trigger": "Quest card",
+      "destinations": [
+        "M11",
+        "M12"
+      ],
+      "description": "→  M11 / M12",
+      "triggerTextNodeId": "19118:34983",
+      "destinationTextNodeId": "19118:34984",
+      "captionNodeId": "19118:34971",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W169",
+      "source": "M56",
+      "trigger": "Spin",
+      "destinations": [],
+      "description": "→  Lucky Wheel",
+      "triggerTextNodeId": "19118:34986",
+      "destinationTextNodeId": "19118:34987",
+      "captionNodeId": "19118:34971",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W170",
+      "source": "M56",
+      "trigger": "Invite",
+      "destinations": [
+        "M58"
+      ],
+      "description": "→  M58",
+      "triggerTextNodeId": "19118:34989",
+      "destinationTextNodeId": "19118:34990",
+      "captionNodeId": "19118:34971",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W171",
+      "source": "M56",
+      "trigger": "Shop",
+      "destinations": [],
+      "description": "→  Shop tab",
+      "triggerTextNodeId": "19118:34992",
+      "destinationTextNodeId": "19118:34993",
+      "captionNodeId": "19118:34971",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W172",
+      "source": "M56",
+      "trigger": "Go (profile)",
+      "destinations": [],
+      "description": "→  Profile edit",
+      "triggerTextNodeId": "19118:34995",
+      "destinationTextNodeId": "19118:34996",
+      "captionNodeId": "19118:34971",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W173",
+      "source": "M56",
+      "trigger": "Filters",
+      "destinations": [
+        "M57"
+      ],
+      "description": "→  M57",
+      "triggerTextNodeId": "19118:34998",
+      "destinationTextNodeId": "19118:34999",
+      "captionNodeId": "19118:34971",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W174",
+      "source": "M57",
+      "trigger": "Show N missions",
+      "destinations": [
+        "M56"
+      ],
+      "description": "→  apply, back to M56",
+      "triggerTextNodeId": "19118:35008",
+      "destinationTextNodeId": "19118:35009",
+      "captionNodeId": "19118:35002",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W175",
+      "source": "M57",
+      "trigger": "Reset",
+      "destinations": [],
+      "description": "→  all types and topics, not claimed, Ready to claim first",
+      "triggerTextNodeId": "19118:35011",
+      "destinationTextNodeId": "19118:35012",
+      "captionNodeId": "19118:35002",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W176",
+      "source": "M58",
+      "trigger": "Copy",
+      "destinations": [],
+      "description": "→  copies the invite code",
+      "triggerTextNodeId": "19118:35019",
+      "destinationTextNodeId": "19118:35020",
+      "captionNodeId": "19118:35013",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W177",
+      "source": "M58",
+      "trigger": "Share invite link",
+      "destinations": [],
+      "description": "→  system share sheet",
+      "triggerTextNodeId": "19118:35022",
+      "destinationTextNodeId": "19118:35023",
+      "captionNodeId": "19118:35013",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W178",
+      "source": "M58",
+      "trigger": "X / swipe down",
+      "destinations": [],
+      "description": "→  close",
+      "triggerTextNodeId": "19118:35025",
+      "destinationTextNodeId": "19118:35026",
+      "captionNodeId": "19118:35013",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W179",
+      "source": "M59",
+      "trigger": "Category chips",
+      "destinations": [],
+      "description": "→  filter by Games / Apps / QA / Surveys / Platform / Quests",
+      "triggerTextNodeId": "19118:35035",
+      "destinationTextNodeId": "19118:35036",
+      "captionNodeId": "19118:35029",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W180",
+      "source": "M59",
+      "trigger": "Filters",
+      "destinations": [
+        "M61"
+      ],
+      "description": "→  M61",
+      "triggerTextNodeId": "19118:35038",
+      "destinationTextNodeId": "19118:35039",
+      "captionNodeId": "19118:35029",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W181",
+      "source": "M59",
+      "trigger": "Pending banner",
+      "destinations": [],
+      "description": "→  shows only waiting rows",
+      "triggerTextNodeId": "19118:35041",
+      "destinationTextNodeId": "19118:35042",
+      "captionNodeId": "19118:35029",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W182",
+      "source": "M59",
+      "trigger": "Row",
+      "destinations": [
+        "M60"
+      ],
+      "description": "→  M60",
+      "triggerTextNodeId": "19118:35044",
+      "destinationTextNodeId": "19118:35045",
+      "captionNodeId": "19118:35029",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W183",
+      "source": "M59",
+      "trigger": "Ticket link",
+      "destinations": [
+        "P12"
+      ],
+      "description": "→  P12 Ticket Center (Section: Missions · Apps)",
+      "triggerTextNodeId": "19118:35047",
+      "destinationTextNodeId": "19118:35048",
+      "captionNodeId": "19118:35029",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W184",
+      "source": "M60",
+      "trigger": "View report",
+      "destinations": [
+        "M41"
+      ],
+      "description": "→  M41 (QA rows)",
+      "triggerTextNodeId": "19118:37143",
+      "destinationTextNodeId": "19118:37144",
+      "captionNodeId": "19118:37137",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W185",
+      "source": "M60",
+      "trigger": "Report a problem",
+      "destinations": [
+        "P12"
+      ],
+      "description": "→  P12 New ticket · Section: Missions",
+      "triggerTextNodeId": "19118:37146",
+      "destinationTextNodeId": "19118:37147",
+      "captionNodeId": "19118:37137",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W186",
+      "source": "M61",
+      "trigger": "Custom",
+      "destinations": [
+        "M62"
+      ],
+      "description": "→  M62",
+      "triggerTextNodeId": "19118:32960",
+      "destinationTextNodeId": "19118:32961",
+      "captionNodeId": "19118:32954",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W187",
+      "source": "M61",
+      "trigger": "Game or app",
+      "destinations": [],
+      "description": "→  Searchable list of games and apps the user has history with",
+      "triggerTextNodeId": "19118:32963",
+      "destinationTextNodeId": "19118:32964",
+      "captionNodeId": "19118:32954",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W188",
+      "source": "M61",
+      "trigger": "Show N results",
+      "destinations": [],
+      "description": "→  Apply, totals card recalculates for the filter",
+      "triggerTextNodeId": "19118:32966",
+      "destinationTextNodeId": "19118:32967",
+      "captionNodeId": "19118:32954",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W189",
+      "source": "M62",
+      "trigger": "Quick chips",
+      "destinations": [],
+      "description": "→  set the range",
+      "triggerTextNodeId": "19118:37156",
+      "destinationTextNodeId": "19118:37157",
+      "captionNodeId": "19118:37150",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    },
+    {
+      "id": "W190",
+      "source": "M62",
+      "trigger": "Apply",
+      "destinations": [
+        "M61"
+      ],
+      "description": "→  back to M61 with the range set",
+      "triggerTextNodeId": "19118:37159",
+      "destinationTextNodeId": "19118:37160",
+      "captionNodeId": "19118:37150",
+      "sourceLayer": "older_wireframe_caption",
+      "currentApplicability": "requires_modern_reconciliation",
+      "runtimeVerified": false
+    }
+  ]
+}

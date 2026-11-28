@@ -1,0 +1,2118 @@
+import 'dart:convert';
+
+import 'mission_fixture_content.dart';
+import 'player_profile_fixture.dart';
+import 'app_fixture_content.dart';
+
+/// Temporary development contract for `/v1/missions/*` (D-197).
+///
+/// Host `tool/fake_backend/server.dart` and the in-app loopback both call
+/// [DevMissionsApi.handle]. Production does not. Sample copy and module order
+/// live here, not in widgets.
+final class MissionsApiRequest {
+  const MissionsApiRequest({
+    required this.method,
+    required this.path,
+    this.query = const {},
+    this.headers = const {},
+    this.body = '',
+    this.mediaBase,
+    this.accountKey,
+  });
+
+  final String method;
+  final String path;
+  final Map<String, String> query;
+  final Map<String, String> headers;
+  final String body;
+  final String? mediaBase;
+  final String? accountKey;
+}
+
+final class MissionsApiResponse {
+  const MissionsApiResponse(
+    this.status,
+    this.body, {
+    this.revokeSession = false,
+  });
+
+  final int status;
+  final String body;
+  final bool revokeSession;
+}
+
+abstract final class DevMissionsApi {
+  static final _accounts = <String, _Account>{};
+  static int pageReads = 0;
+  static int claimPosts = 0;
+  static int appliedClaims = 0;
+
+  static void debugReset() {
+    _accounts.clear();
+    pageReads = 0;
+    claimPosts = 0;
+    appliedClaims = 0;
+  }
+
+  static Future<MissionsApiResponse> handle(MissionsApiRequest request) async {
+    final token = request.accountKey;
+    if (token == null || token.isEmpty) {
+      return const MissionsApiResponse(401, '{"code":"unauthorized"}');
+    }
+    final account = _accounts.putIfAbsent(token, () => _Account(request));
+    if (account.deleted) {
+      return const MissionsApiResponse(401, '{"code":"unauthorized"}');
+    }
+    account.mediaBase = request.mediaBase;
+    if (request.path == '/v1/missions/account-actions' &&
+        request.method == 'POST') {
+      return account.accountAction(request.body, DateTime.now());
+    }
+    if (request.path == '/v1/missions/account-menu') {
+      if (request.method == 'GET') return _ok(account.accountMenu);
+      if (request.method != 'POST') {
+        return const MissionsApiResponse(405, '{"code":"method"}');
+      }
+      return account.updateAccountMenu(request.body);
+    }
+    if (request.path == '/v1/missions/profile') {
+      if (request.method == 'GET') return _ok(account.profilePage());
+      if (request.method == 'POST') return account.reviewProfile(request);
+      return const MissionsApiResponse(405, '{"code":"method"}');
+    }
+    if (request.method == 'GET' &&
+        request.path.startsWith('/v1/missions/launch-targets/')) {
+      final id = Uri.decodeComponent(
+        request.path.substring('/v1/missions/launch-targets/'.length),
+      );
+      if (id == 'app-web' || id == 'app-fitsteps' || id == 'app-quick-taxi') {
+        return _ok({
+          'id': id,
+          'name': _apps[id]!['title'],
+          'kind': 'web',
+          'url': '${request.mediaBase}/partner-apps/$id.html',
+        });
+      }
+      if (_apps.containsKey(id)) {
+        return _ok({
+          'id': id,
+          'name': _apps[id]!['title'],
+          'kind': 'native',
+          'packageName':
+              const {
+                'app-installed',
+                'app-pending',
+                'app-downloading',
+              }.contains(id)
+              ? 'com.instagram.android'
+              : 'dev.p2e.bookclub.reader',
+        });
+      }
+      if (id == 'clash_native') {
+        return _ok({
+          'id': id,
+          'name': 'Clash of Clans',
+          'kind': 'native',
+          'packageName': 'com.supercell.clashofclans',
+        });
+      }
+      if (id == 'clash_royal' ||
+          id == 'eight_ball_pool' ||
+          id == 'railway_canyon') {
+        return _ok({
+          'id': id,
+          'name': switch (id) {
+            'app-web' => 'Music Box',
+            'clash_royal' => 'Clash Royale',
+            'railway_canyon' => 'Railway Canyon',
+            _ => '8 Ball Pool',
+          },
+          'kind': 'html5',
+          'url': 'asset:tool/fake_backend/fixtures/games/sample_html5.html',
+        });
+      }
+      return const MissionsApiResponse(404, '{"code":"not_found"}');
+    }
+    final read = _header(request, 'x-mission-read');
+    if (request.method == 'GET' && request.path == '/v1/missions/page') {
+      pageReads++;
+      if (read == 'slow') {
+        await Future<void>.delayed(const Duration(milliseconds: 150));
+      }
+      if (read == 'serverError') {
+        return const MissionsApiResponse(500, '{"code":"server"}');
+      }
+      if (read == 'offline') {
+        return const MissionsApiResponse(503, '{"code":"offline"}');
+      }
+      final placement = request.query['placement'] ?? 'mission';
+      if (read == 'empty') {
+        return _ok(account.emptyPage(placement, request.mediaBase));
+      }
+      final body = account.page(placement, request.mediaBase);
+      if (body == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok(body);
+    }
+    if (request.method == 'GET' &&
+        request.path.startsWith('/v1/missions/quests/')) {
+      final id = request.path.substring('/v1/missions/quests/'.length);
+      final detail = account.questDetail(id, request.mediaBase);
+      if (detail == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok(detail);
+    }
+    if (request.method == 'GET' &&
+        request.path.startsWith('/v1/missions/invites/')) {
+      final id = request.path.substring('/v1/missions/invites/'.length);
+      if (id != 'invite-1') {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok({
+        'code': 'MILLER',
+        'description': 'Invite a friend',
+        'progressLabel': '1 of 3',
+        'timing': '7 days',
+      });
+    }
+    if (request.method == 'GET' &&
+        request.path.startsWith('/v1/missions/tasks/')) {
+      final id = request.path.substring('/v1/missions/tasks/'.length);
+      final detail = account.taskDetail(id);
+      if (detail == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok(detail);
+    }
+    if (request.method == 'POST' &&
+        request.path.startsWith('/v1/missions/apps/') &&
+        request.path.endsWith('/download')) {
+      final id = request.path.substring(
+        '/v1/missions/apps/'.length,
+        request.path.length - '/download'.length,
+      );
+      final app = account.download(id);
+      if (app == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok(app);
+    }
+    if (request.method == 'POST' &&
+        request.path.startsWith('/v1/missions/apps/') &&
+        request.path.endsWith('/cancel')) {
+      final id = request.path.substring(
+        '/v1/missions/apps/'.length,
+        request.path.length - '/cancel'.length,
+      );
+      final app = account.cancelDownload(id);
+      if (app == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok(app);
+    }
+    if (request.method == 'GET' &&
+        request.path.startsWith('/v1/missions/apps/')) {
+      final id = request.path.substring('/v1/missions/apps/'.length);
+      final app = account.appView(id, detail: true);
+      if (app == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok(app);
+    }
+    if (request.method == 'GET' &&
+        request.path.startsWith('/v1/missions/qa/')) {
+      final id = request.path.substring('/v1/missions/qa/'.length);
+      final detail = _qa[id];
+      if (detail == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok({
+        ...detail,
+        'presentation': missionFixtureContent(id, request.mediaBase),
+      });
+    }
+    if (request.method == 'GET' &&
+        request.path.startsWith('/v1/missions/campaigns/')) {
+      final id = request.path.substring('/v1/missions/campaigns/'.length);
+      if (id.endsWith('/join')) {
+        return const MissionsApiResponse(405, '{"code":"method"}');
+      }
+      if (!_campaigns.contains(id)) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok(account.campaign(id));
+    }
+    if (request.method == 'GET' &&
+        request.path.startsWith('/v1/missions/filters/')) {
+      final surface = request.path.substring('/v1/missions/filters/'.length);
+      final schema = _filters[surface];
+      if (schema == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok(schema);
+    }
+    if (request.method == 'POST' &&
+        request.path.startsWith('/v1/missions/filters/')) {
+      final surface = request.path.substring('/v1/missions/filters/'.length);
+      if (!_filters.containsKey(surface)) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok(account.applyFilter(surface, request.body));
+    }
+    if (request.method == 'POST' && request.path == '/v1/missions/claims') {
+      claimPosts++;
+      return account.claim(request);
+    }
+    if (request.method == 'GET' &&
+        request.path.startsWith('/v1/missions/operations/')) {
+      final id = request.path.substring('/v1/missions/operations/'.length);
+      final stored = account.operations[id];
+      if (stored == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return stored.take();
+    }
+    if (request.method == 'POST' &&
+        request.path.startsWith('/v1/missions/campaigns/') &&
+        request.path.endsWith('/join')) {
+      final id = request.path.substring(
+        '/v1/missions/campaigns/'.length,
+        request.path.length - '/join'.length,
+      );
+      if (!_campaigns.contains(id)) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return account.join(id, request);
+    }
+    if (request.method == 'GET' &&
+        request.path.startsWith('/v1/missions/surveys/attempts/')) {
+      final id = request.path.substring(
+        '/v1/missions/surveys/attempts/'.length,
+      );
+      final attempt = account.attemptView(id);
+      if (attempt == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return _ok(attempt);
+    }
+    if (request.method == 'POST' &&
+        request.path.startsWith('/v1/missions/surveys/') &&
+        request.path.endsWith('/start')) {
+      final id = request.path.substring(
+        '/v1/missions/surveys/'.length,
+        request.path.length - '/start'.length,
+      );
+      final count = _surveyLengths[id];
+      if (count == null) {
+        return const MissionsApiResponse(404, '{"code":"not_found"}');
+      }
+      return account.startSurvey(id, count, request);
+    }
+    if (request.method == 'POST' &&
+        request.path.startsWith('/v1/missions/surveys/') &&
+        request.path.endsWith('/answers')) {
+      final id = request.path.substring(
+        '/v1/missions/surveys/'.length,
+        request.path.length - '/answers'.length,
+      );
+      return account.answer(id, request);
+    }
+    return const MissionsApiResponse(404, '{"code":"not_found"}');
+  }
+}
+
+MissionsApiResponse _ok(Object body) =>
+    MissionsApiResponse(200, jsonEncode(body));
+
+String? _header(MissionsApiRequest request, String name) {
+  for (final entry in request.headers.entries) {
+    if (entry.key.toLowerCase() == name) return entry.value;
+  }
+  return null;
+}
+
+String _accountId(String token) {
+  var hash = 0xcbf29ce484222325;
+  for (final unit in token.codeUnits) {
+    hash ^= unit;
+    hash = (hash * 0x100000001b3) & 0xFFFFFFFFFFFFFFFF;
+  }
+  return 'acc-${hash.toRadixString(16).padLeft(16, '0')}';
+}
+
+String _art(String? media, String file) {
+  if (media == null || media.isEmpty) return 'home/$file';
+  return '${media.replaceAll(RegExp(r'/+$'), '')}/home/$file';
+}
+
+const _campaigns = {
+  'campaign-1',
+  'campaign-2',
+  'campaign-3',
+  'campaign-4',
+  'campaign-5',
+};
+
+const _surveyLengths = {
+  'survey-short': 1,
+  'survey-long': 5,
+  'survey-review': 1,
+  'survey-ideas': 3,
+  'survey-mobile': 12,
+};
+
+const _apps = {
+  'app-installed': {
+    'id': 'app-installed',
+    'title': 'Partner App',
+    'state': 'installed',
+  },
+  'app-downloadable': {
+    'id': 'app-downloadable',
+    'title': 'BookClub Reader',
+    'state': 'downloadable',
+  },
+  'app-downloading': {
+    'id': 'app-downloading',
+    'title': 'Partner App',
+    'state': 'downloading',
+    'progress': 0.42,
+  },
+  'app-cancelled': {
+    'id': 'app-cancelled',
+    'title': 'Fit Steps',
+    'state': 'cancelled',
+  },
+  'app-failed': {'id': 'app-failed', 'title': 'Fit Steps', 'state': 'failed'},
+  'app-update': {
+    'id': 'app-update',
+    'title': 'Fit Steps',
+    'state': 'updateRequired',
+  },
+  'app-web': {'id': 'app-web', 'title': 'Music Box', 'state': 'web'},
+  'app-pending': {
+    'id': 'app-pending',
+    'title': 'Partner App',
+    'state': 'installed',
+    'primaryAction': 'launch',
+  },
+  'app-quick-taxi': {
+    'id': 'app-quick-taxi',
+    'title': 'Quick Taxi',
+    'state': 'notConfirmed',
+  },
+  'app-fitsteps': {
+    'id': 'app-fitsteps',
+    'title': 'FitSteps',
+    'state': 'web',
+    'primaryAction': 'launch',
+  },
+};
+
+const _qa = {
+  'qa-open': {
+    'id': 'qa-open',
+    'title': 'Grabby Crab beta · new level pack',
+    'availability': 'open',
+  },
+  'qa-full': {
+    'id': 'qa-full',
+    'title': 'Railway Canyon UI refresh',
+    'availability': 'full',
+  },
+  'qa-partner': {
+    'id': 'qa-partner',
+    'title': 'Partner App checkout',
+    'availability': 'open',
+  },
+};
+
+const _filters = {
+  'apps': {
+    'surface': 'apps',
+    'groups': [
+      {
+        'id': 'state',
+        'title': 'Status',
+        'mode': 'multiple',
+        'defaultOptionIds': <String>[],
+        'options': [
+          {'id': 'installed', 'title': 'Installed'},
+          {'id': 'available', 'title': 'Available'},
+          {'id': 'web', 'title': 'Web apps'},
+        ],
+      },
+    ],
+  },
+  'games': {
+    'surface': 'games',
+    'groups': [
+      {
+        'id': 'type',
+        'title': 'Type',
+        'mode': 'multiple',
+        'defaultOptionIds': <String>[],
+        'options': [
+          {'id': 'quest', 'title': 'Quest'},
+          {'id': 'offer', 'title': 'Offer'},
+        ],
+      },
+      {
+        'id': 'status',
+        'title': 'Status',
+        'mode': 'multiple',
+        'defaultOptionIds': <String>[],
+        'options': [
+          {'id': 'ready', 'title': 'Ready'},
+          {'id': 'active', 'title': 'Active'},
+        ],
+      },
+      {
+        'id': 'reward',
+        'title': 'Reward',
+        'mode': 'single',
+        'defaultOptionIds': <String>[],
+        'options': [
+          {'id': 'points', 'title': 'Points'},
+          {'id': 'coins', 'title': 'Coins'},
+        ],
+      },
+    ],
+  },
+  'platform': {
+    'surface': 'platform',
+    'groups': [
+      {
+        'id': 'action',
+        'title': 'Action',
+        'mode': 'multiple',
+        'defaultOptionIds': <String>[],
+        'options': [
+          {'id': 'play', 'title': 'Play'},
+          {'id': 'invite', 'title': 'Invite'},
+        ],
+      },
+    ],
+  },
+};
+
+const _filterItems = {
+  'task-ready': {'type': 'quest', 'status': 'ready', 'reward': 'points'},
+  'task-letter': {'type': 'quest', 'status': 'ready', 'reward': 'points'},
+  'task-railway': {'type': 'quest', 'status': 'active', 'reward': 'points'},
+  'task-offer': {'type': 'offer', 'status': 'active', 'reward': 'coins'},
+  'backgammon': {'type': 'quest', 'status': 'active', 'reward': 'points'},
+  'chess': {'type': 'quest', 'status': 'active', 'reward': 'points'},
+  'grabby_crab': {'type': 'quest', 'status': 'active', 'reward': 'points'},
+  'letter_burp': {'type': 'quest', 'status': 'ready', 'reward': 'points'},
+  'oh_snack': {'type': 'quest', 'status': 'active', 'reward': 'points'},
+  'poker': {'type': 'quest', 'status': 'active', 'reward': 'points'},
+  'railway_canyon': {'type': 'quest', 'status': 'active', 'reward': 'points'},
+  'eight_ball_pool': {'type': 'offer', 'status': 'active', 'reward': 'coins'},
+  'task-play': {'action': 'play'},
+  'task-invite': {'action': 'invite'},
+};
+
+enum _Fixture { expand, beta }
+
+final class _Stored {
+  _Stored(this.status, this.body);
+
+  final int status;
+  String body;
+  var delivered = false;
+
+  /// The first read keeps `fresh`. Later reads of the same request id do not.
+  MissionsApiResponse take() {
+    if (!delivered) {
+      delivered = true;
+      return MissionsApiResponse(status, body);
+    }
+    final decoded = jsonDecode(body);
+    if (decoded is Map && decoded['fresh'] == true) {
+      decoded['fresh'] = false;
+      body = jsonEncode(decoded);
+    }
+    return MissionsApiResponse(status, body);
+  }
+}
+
+final class _Attempt {
+  _Attempt(this.id, this.surveyId, this.count);
+
+  final String id;
+  final String surveyId;
+  final int count;
+  int index = 0;
+  String? outcome;
+  final answers = <int, String>{};
+}
+
+List<Map<String, Object?>> _walletActivity() {
+  final now = DateTime.now();
+  String daysAgo(int days) => DateTime(
+    now.year,
+    now.month,
+    now.day - days,
+  ).toIso8601String().split('T').first;
+  return [
+    {'kind': 'topup', 'method': 'card', 'minor': 1000, 'date': daysAgo(2)},
+    {
+      'kind': 'purchase',
+      'method': 'store',
+      'minor': -1500,
+      'coinCount': 220,
+      'date': daysAgo(5),
+    },
+    {
+      'kind': 'seasonReward',
+      'method': 'rewardsPass',
+      'minor': 200,
+      'date': daysAgo(7),
+    },
+    {'kind': 'topup', 'method': 'mobile', 'minor': 500, 'date': daysAgo(14)},
+  ];
+}
+
+final class _Account {
+  _Account(MissionsApiRequest request)
+    : id = _accountId(request.accountKey!),
+      fixture = _header(request, 'x-mission-fixture') == 'beta'
+          ? _Fixture.beta
+          : _Fixture.expand,
+      points = _header(request, 'x-mission-fixture') == 'beta' ? 800 : 5325,
+      coins = _header(request, 'x-mission-fixture') == 'beta' ? 20 : 150;
+
+  final String id;
+  final _Fixture fixture;
+  final accountMenu = <String, Object?>{
+    'displayName': 'Ardeshir Rashidi',
+    'username': 'ardeshir_r2',
+    'contact': '+98 935 111 2233',
+    'linkedAccountsLabel': 'Google · PlayStation · Xbox',
+    'releaseLabel': 'Version 2.0.0 (prototype)',
+    'bio': '',
+    'avatarTheme': 0,
+    'level': 11,
+    'walletMinor': 1200,
+    'walletCurrency': 'USD',
+    'paymentMethods': [
+      {'kind': 'card', 'identifier': '•••• 9393', 'primary': true},
+      {'kind': 'mobile', 'identifier': '0935 111 2233'},
+    ],
+    'walletActivity': _walletActivity(),
+    'inviteCode': 'MG-ARDE-7Q',
+    'inviteLink': 'https://example.com/invite/MG-ARDE-7Q',
+    'inviteJoined': 4,
+    'invited': 7,
+    'invitePlayed': 2,
+    'inviteEarned': 1000,
+    'inviteRewardCoins': 500,
+    'installed': [
+      {
+        'id': 'clash_of_clans',
+        'title': 'Clash of Clans',
+        'category': 'Strategy',
+        'artwork': 'assets/images/account_menu/clash_of_clans.jpeg',
+        'sizeMb': 573,
+        'rating': 4.5,
+        'launchKind': 'native',
+        'launchTarget': 'clash_native',
+        'packageName': 'com.supercell.clashofclans',
+      },
+    ],
+    'bookmarked': [],
+    'favouriteOptions': [
+      '8 Ball Pool',
+      'Chess',
+      'Clash Royale',
+      'Hokm',
+      'Clash of Clans',
+      'MONOPOLY',
+      'Backgammon',
+      'Poker',
+    ],
+    'favouriteArtwork': {
+      '8 Ball Pool': 'assets/images/missions/pool.png',
+      'Chess': 'assets/images/missions/chess.png',
+      'Clash Royale': 'assets/images/account_menu/clash_royale.jpeg',
+      'Hokm': 'assets/images/onboarding/cards/hokm.jpg',
+      'Clash of Clans': 'assets/images/account_menu/clash_of_clans.jpeg',
+      'MONOPOLY': 'assets/images/account_menu/monopoly.jpeg',
+      'Backgammon': 'assets/images/missions/backgammon.png',
+      'Poker': 'assets/images/missions/poker.png',
+    },
+    'favourites': ['8 Ball Pool', 'Chess'],
+    'plusBenefits': [
+      {'kind': 'quest-points', 'label': '2× points on every quest'},
+      {'kind': 'season', 'label': 'Premium season rewards'},
+      {'kind': 'coins', 'label': '500 bonus coins every month'},
+      {'kind': 'avatars', 'label': 'Exclusive avatars and frames'},
+      {'kind': 'no-ads', 'label': 'No ads between games'},
+    ],
+    'plusCurrency': 'IRR',
+    'monthlyMinor': 1000000,
+    'yearlyMinor': 8000000,
+    'inviteMilestones': [
+      {'target': 3, 'progress': 3, 'reward': '+1,000 bonus coins'},
+      {'target': 5, 'progress': 4, 'reward': '1 month of My Game Plus'},
+      {'target': 10, 'progress': 4, 'reward': '5,000 coins + Ambassador badge'},
+    ],
+    'inviteActivity': [
+      {'name': 'Demo player', 'state': 'First game · +500'},
+    ],
+    'ambassadorTitle': 'Become an Ambassador at 10 successful invites',
+    'ambassadorDescription':
+        'Ambassadors earn 5% of their invitees’ coin purchases for a year.',
+    'ambassadorProgress': 4,
+    'ambassadorTarget': 10,
+    'leaderboard': true,
+    'online': true,
+    'discoverableByUsername': true,
+    'usernameVerified': true,
+    'memberSince': '2026-10-01',
+    'profileSections': [
+      'identity',
+      'stats',
+      'recent',
+      'achievements',
+      'account',
+    ],
+    'recentlyPlayed': [
+      {
+        'id': 'clash_of_clans',
+        'title': 'Clash of Clans',
+        'artwork': 'assets/images/account_menu/clash_of_clans.jpeg',
+        'creator': 'Supercell',
+        'rating': 4.5,
+        'rewardPoints': 75,
+      },
+      {
+        'id': 'chess',
+        'title': 'Chess',
+        'artwork': 'assets/images/missions/chess.png',
+        'creator': 'My Game',
+        'rating': 4.6,
+        'rewardPoints': 120,
+      },
+      {
+        'id': 'monopoly',
+        'title': 'MONOPOLY',
+        'artwork': 'assets/images/account_menu/monopoly.jpeg',
+        'creator': 'Marmalade Game',
+        'rating': 4.7,
+        'rewardPoints': 150,
+      },
+      {
+        'id': 'eight_ball_pool',
+        'title': '8 Ball Pool',
+        'artwork': 'assets/images/missions/pool.png',
+        'creator': 'Miniclip',
+        'rating': 4.6,
+        'rewardPoints': 200,
+      },
+    ],
+    'achievementGame': '8 Ball Pool',
+    'achievementCount': 11,
+    'achievementTotal': 44,
+    'nextAchievement': 'Score 2000 in 8 Ball Pool',
+    'achievementItems': [
+      {
+        'title': 'Score 1000',
+        'detail': 'Score at least 1000 points',
+        'earned': true,
+        'rarity': 'Uncommon',
+      },
+      {
+        'title': 'Leap 100m',
+        'detail': 'Leap at least 100m',
+        'earned': true,
+        'rarity': 'Rare',
+      },
+      {
+        'title': 'Score 750',
+        'detail': 'Score at least 750 points',
+        'earned': true,
+        'rarity': 'Uncommon',
+      },
+      {
+        'title': 'Phase 5',
+        'detail': 'Reach Phase 5',
+        'earned': true,
+        'rarity': 'Uncommon',
+      },
+      {
+        'title': 'Score 2000',
+        'detail': 'Score 2000 points in one run',
+        'earned': false,
+      },
+      {'title': 'Leap 200m', 'detail': 'Leap at least 200m', 'earned': false},
+    ],
+    'topUpAmounts': [1000, 2000, 5000, 10000],
+    'devices': [
+      {'label': 'Galaxy S23 · Android 14', 'current': true},
+      {'label': 'Chrome · Windows', 'detail': 'Tehran · 2 days ago'},
+      {'label': 'iPad · iPadOS 18', 'detail': 'Shiraz · 3 weeks ago'},
+    ],
+    'linkedAccounts': [
+      {'id': 'google', 'name': 'Google', 'connected': true},
+      {'id': 'xbox', 'name': 'Xbox', 'connected': false},
+      {'id': 'playstation', 'name': 'PlayStation', 'connected': false},
+    ],
+    'signInAlerts': true,
+    'twoStepVerification': true,
+    'playLimits': [0, 1, 2, 4],
+    'spendingLimits': [0, 100000, 250000, 500000],
+    'breakDurations': [1, 7, 30],
+    'playLimit': 0,
+    'spendingLimit': 0,
+    'breakReminders': false,
+    'nightMode': false,
+    'supportMessages': <String>[],
+    'missionAlerts': true,
+    'newQuests': true,
+    'friendMessages': true,
+    'offers': false,
+  };
+
+  MissionsApiResponse updateAccountMenu(String body) {
+    const editable = {
+      'displayName',
+      'bio',
+      'avatarTheme',
+      'favourites',
+      'leaderboard',
+      'online',
+      'discoverableByUsername',
+      'signInAlerts',
+      'twoStepVerification',
+      'missionAlerts',
+      'newQuests',
+      'friendMessages',
+      'offers',
+    };
+    try {
+      final values = jsonDecode(body);
+      if (values is! Map<String, dynamic> ||
+          values.isEmpty ||
+          values.entries.any((entry) {
+            final value = entry.value;
+            return !editable.contains(entry.key) ||
+                switch (entry.key) {
+                  'displayName' =>
+                    value is! String ||
+                        value.trim().isEmpty ||
+                        value.length > 80,
+                  'bio' => value is! String || value.length > 120,
+                  'avatarTheme' => value is! int || value < 0 || value > 4,
+                  'favourites' =>
+                    value is! List ||
+                        value.any(
+                          (item) => !(accountMenu['favouriteOptions'] as List)
+                              .contains(item),
+                        ),
+                  _ => value is! bool,
+                };
+          })) {
+        return const MissionsApiResponse(
+          400,
+          '{"code":"invalid_account_menu"}',
+        );
+      }
+      accountMenu.addAll(values);
+      return _ok(accountMenu);
+    } on FormatException {
+      return const MissionsApiResponse(400, '{"code":"invalid_account_menu"}');
+    }
+  }
+
+  bool deleted = false;
+
+  MissionsApiResponse accountAction(String body, DateTime now) {
+    const invalid = MissionsApiResponse(
+      400,
+      '{"code":"invalid_account_action"}',
+    );
+    final Object? payload;
+    try {
+      payload = jsonDecode(body);
+    } on FormatException {
+      return invalid;
+    }
+    if (payload is! Map || payload['values'] is! Map) return invalid;
+    final values = payload['values'] as Map;
+    switch (payload['operation']) {
+      case 'topUp':
+        final amount = values['amount'];
+        final method = values['method'];
+        if (amount is! int ||
+            !(accountMenu['topUpAmounts'] as List).contains(amount) ||
+            !(accountMenu['paymentMethods'] as List).any(
+              (row) => row['kind'] == method,
+            )) {
+          return invalid;
+        }
+        accountMenu['walletMinor'] =
+            (accountMenu['walletMinor'] as int) + amount;
+        (accountMenu['walletActivity'] as List).insert(0, {
+          'kind': 'topup',
+          'method': method,
+          'minor': amount,
+          'date': now.toIso8601String(),
+        });
+      case 'changePassword':
+        final current = values['current'];
+        final next = values['next'];
+        if (current is! String ||
+            current.isEmpty ||
+            next is! String ||
+            next.length < 8 ||
+            next == current) {
+          return invalid;
+        }
+        accountMenu['passwordChangedAt'] = now.toIso8601String();
+      case 'signOutOtherDevices':
+        (accountMenu['devices'] as List).removeWhere(
+          (device) => device['current'] != true,
+        );
+      case 'linkedAccount':
+        final accounts = accountMenu['linkedAccounts'] as List;
+        final index = accounts.indexWhere((row) => row['id'] == values['id']);
+        if (index < 0) return invalid;
+        final row = accounts[index] as Map<String, Object?>;
+        row['connected'] = row['connected'] != true;
+      case 'responsiblePlay':
+        final key = values['key'];
+        final value = values['value'];
+        final valid = switch (key) {
+          'playLimit' => (accountMenu['playLimits'] as List).contains(value),
+          'spendingLimit' => (accountMenu['spendingLimits'] as List).contains(
+            value,
+          ),
+          'breakReminders' || 'nightMode' => value is bool,
+          _ => false,
+        };
+        if (!valid) return invalid;
+        accountMenu[key as String] = value;
+      case 'takeBreak':
+        final days = values['days'];
+        if (days is! int ||
+            !(accountMenu['breakDurations'] as List).contains(days)) {
+          return invalid;
+        }
+        accountMenu['breakUntil'] = now
+            .add(Duration(days: days))
+            .toIso8601String();
+      case 'deleteAccount':
+        deleted = true;
+        accountMenu.clear();
+        return const MissionsApiResponse(
+          200,
+          '{"confirmed":true}',
+          revokeSession: true,
+        );
+      case 'supportMessage':
+        final message = values['message'];
+        if (message is! String ||
+            message.trim().isEmpty ||
+            message.length > 2000) {
+          return invalid;
+        }
+        (accountMenu['supportMessages'] as List<String>).add(message.trim());
+      default:
+        return invalid;
+    }
+    return _ok({'confirmed': true});
+  }
+
+  int points;
+  int coins;
+  int walletRevision = 0;
+  String? mediaBase;
+  final Set<String> claimed = {};
+  final Set<String> joined = {};
+  final Map<String, Map<String, Object?>> appOverrides = {};
+  final Map<String, DateTime> downloadStarts = {};
+  int? profileStars;
+  bool profileReviewDismissed = false;
+  final profileReviewRequests = <String, Map<String, Object?>>{};
+  Map<String, Object?> profilePage() => playerProfileFixture(
+    accountId: id,
+    coins: coins,
+    media: mediaBase,
+    stars: profileStars,
+    dismissed: profileReviewDismissed,
+  );
+  MissionsApiResponse reviewProfile(MissionsApiRequest request) {
+    final body = _json(request.body);
+    final requestId = body?['requestId'];
+    final stars = body?['stars'];
+    if (requestId is! String ||
+        requestId.isEmpty ||
+        body?['gameId'] != 'nine_kings' ||
+        (stars != null && (stars is! int || stars < 1 || stars > 5))) {
+      return const MissionsApiResponse(400, '{"code":"invalid"}');
+    }
+    final existing = profileReviewRequests[requestId];
+    if (existing != null) return _ok(existing);
+    profileStars = stars as int?;
+    profileReviewDismissed = stars == null;
+    final page = profilePage();
+    profileReviewRequests[requestId] = page;
+    return _ok(page);
+  }
+
+  final operations = <String, _Stored>{};
+  final attempts = <String, _Attempt>{};
+  final attemptByRequest = <String, Map<String, Object?>>{};
+  var surveySerial = 0;
+
+  Map<String, Object?> emptyPage(String placement, String? media) => {
+    'accountId': id,
+    'placement': placement,
+    'wallet': _wallet(),
+    'modules': <Object?>[],
+    'quests': _board(media),
+  };
+
+  Map<String, Object?>? page(String placement, String? media) {
+    final modules = _modules(placement, media);
+    if (modules == null) return null;
+    return {
+      'accountId': id,
+      'placement': placement,
+      'wallet': _wallet(),
+      'title': switch (placement) {
+        'games' || 'games-all' => 'Games',
+        'apps' => 'Apps',
+        'qa' => 'QA Testing',
+        'surveys' => 'Surveys',
+        'platform' => 'Platform',
+        _ => '',
+      },
+      'subtitle': switch (placement) {
+        'games' => '12 missions · 2 quests',
+        'games-all' => '8 games have missions now',
+        'apps' => '4 apps · 11 steps',
+        'qa' => '3 tests open',
+        'surveys' => '5 surveys',
+        'platform' => 'MyGame missions and quests',
+        'ready' => 'Finished quests. Collect your rewards.',
+        'waiting' => 'Partners are confirming these missions.',
+        _ => '',
+      },
+      'modules': modules,
+      'quests': _board(media),
+    };
+  }
+
+  Map<String, Object?>? questDetail(String questId, String? media) {
+    if (questId == 'railway_canyon' || questId == 'railway_canyon-completed') {
+      final done = questId.endsWith('-completed');
+      final rewardId = done ? 'reward-railway-completed' : 'reward-railway';
+      return {
+        'quest': _quest(
+          id: 'railway_canyon',
+          name: 'Railway Canyon',
+          creator: 'Darkmatter®',
+          icon: '${media ?? ''}/missions/railway.png',
+          started: true,
+          steps: [
+            {'rewardPoints': 100, 'completed': true},
+            {'rewardPoints': 150, 'completed': true},
+            {'rewardPoints': 300, 'completed': done},
+          ],
+        ),
+        'state': done ? 'completed' : 'active',
+        'rewardId': rewardId,
+        'rewardClaimed': claimed.contains(rewardId),
+        'presentation': {
+          'heading': 'Railway Canyon Master',
+          'subtitle': 'Quest · Railway Canyon · ends in 10h',
+          'rewardPoints': 300,
+          if (done)
+            'rows': [
+              {'label': 'Quest', 'value': 'Railway Canyon Master'},
+              {'label': 'Steps', 'value': '5 / 5'},
+              {'label': 'Tokens', 'value': '+80 T'},
+              {'label': 'Completed', 'value': '17 Nov 2026 · 18:20'},
+            ],
+        },
+        'checklist': [
+          for (final (index, title) in [
+            'Play Railway Canyon once',
+            'Score 300 in one game',
+            'Score 1,000 in one game',
+            'Play 5 games in one day',
+            'Finish in the top 100 this week',
+          ].indexed)
+            {'title': title, 'done': done || index < 2},
+        ],
+      };
+    }
+    final board = _board(media);
+    final quests = board['quests']! as List<Object?>;
+    for (final raw in quests) {
+      final quest = raw! as Map<String, Object?>;
+      if (quest['id'] != questId) continue;
+      final steps = quest['steps']! as List<Object?>;
+      final done = steps.every((step) => (step! as Map)['completed'] == true);
+      final name = (quest['game']! as Map)['name']! as String;
+      final title = '$name Master';
+      final total = steps.fold<int>(
+        0,
+        (sum, step) => sum + ((step! as Map)['rewardPoints']! as int),
+      );
+      return {
+        'quest': quest,
+        'presentation': {
+          'heading': title,
+          'subtitle': 'Quest · $name · ends in 10h',
+          'rewardPoints': total,
+          if (done)
+            'rows': [
+              {'label': 'Quest', 'value': title},
+              {'label': 'Steps', 'value': '${steps.length} / ${steps.length}'},
+              {'label': 'Tokens', 'value': '+80 T'},
+              {'label': 'Completed', 'value': '17 Nov 2026 · 18:20'},
+            ],
+        },
+        'checklist': [
+          for (final (index, raw) in steps.indexed)
+            {
+              'title': index == 0
+                  ? 'Play $name once'
+                  : 'Complete $name milestone ${index + 1}',
+              'done': (raw! as Map)['completed'],
+            },
+        ],
+        'state': done ? 'completed' : 'active',
+        'rewardClaimed':
+            (questId == 'clash_royal' && claimed.contains('reward-clash')) ||
+            (questId == 'beta_quest' && claimed.contains('reward-beta')),
+        'rewardId': switch (questId) {
+          'clash_royal' => 'reward-clash',
+          'beta_quest' => 'reward-beta',
+          _ => null,
+        },
+      };
+    }
+    return null;
+  }
+
+  Map<String, Object?>? taskDetail(String taskId) {
+    final ready = _readyTask();
+    if (taskId == ready['id']) {
+      return {
+        ...ready,
+        'rows': [
+          {'label': 'Progress', 'value': '5 / 5 levels'},
+          {'label': 'Type', 'value': 'Weekly'},
+          {'label': 'Claim before', 'value': 'Mon 00:00 · 3d 6h left'},
+          {'label': 'Counts', 'value': 'Crown quests finished in MyGame'},
+        ],
+        'steps': <Object?>[],
+      };
+    }
+    if (taskId == 'task-wait') {
+      return {
+        'id': 'task-wait',
+        'title': 'Install Partner App',
+        'state': claimed.contains('reward-wait') ? 'claimed' : 'waiting',
+        'rewardId': 'reward-wait',
+        'rewardPoints': 60,
+        'rows': [
+          {'label': 'Usually', 'value': 'A few minutes'},
+          {'label': 'At most', 'value': '48 hours'},
+        ],
+        'steps': [
+          {'title': 'Installed through MyGame · 30 Oct', 'done': true},
+          {'title': 'Waiting for Partner App to confirm', 'done': false},
+          {'title': 'We will notify you when it is confirmed', 'done': false},
+        ],
+      };
+    }
+    return null;
+  }
+
+  Map<String, Object?> campaign(String campaignId) => {
+    'id': campaignId,
+    'title': 'Hero Electro Wizard & Evolved Electro Giant',
+    'joined': joined.contains(campaignId),
+    'launchTargetId': 'clash_native',
+    'presentation': missionFixtureContent('campaign', mediaBase),
+  };
+
+  Map<String, Object?> applyFilter(String surface, String raw) {
+    Map<String, List<String>> selection = const {};
+    try {
+      final body = jsonDecode(raw);
+      if (body is Map && body['selection'] is Map) {
+        selection = {
+          for (final entry in (body['selection'] as Map).entries)
+            entry.key.toString(): [
+              for (final id in entry.value as List) id.toString(),
+            ],
+        };
+      }
+    } on FormatException {
+      selection = const {};
+    }
+    if (surface == 'apps') {
+      return {
+        'surface': surface,
+        'selection': selection,
+        'itemIds': [
+          for (final id in _apps.keys)
+            if ((selection['state'] ?? const []).isEmpty ||
+                selection['state']!.contains(
+                  id == 'app-web'
+                      ? 'web'
+                      : appView(id)?['state'] == 'installed'
+                      ? 'installed'
+                      : 'available',
+                ))
+              id,
+        ],
+      };
+    }
+    final ids = <String>[];
+    for (final entry in _filterItems.entries) {
+      final tags = entry.value;
+      final surfaceMatch = surface == 'platform'
+          ? tags.containsKey('action')
+          : tags.containsKey('type');
+      if (!surfaceMatch) continue;
+      final matches = selection.entries.every((group) {
+        if (group.value.isEmpty) return true;
+        final tag = tags[group.key];
+        return tag != null && group.value.contains(tag);
+      });
+      if (matches) ids.add(entry.key);
+    }
+    return {'surface': surface, 'selection': selection, 'itemIds': ids};
+  }
+
+  MissionsApiResponse claim(MissionsApiRequest request) {
+    final body = _json(request.body);
+    final requestId = body?['requestId'];
+    final rewardId = body?['rewardId'];
+    if (requestId is! String || requestId.isEmpty || rewardId is! String) {
+      return const MissionsApiResponse(400, '{"code":"invalid"}');
+    }
+    final stored = operations[requestId];
+    if (stored != null) return stored.take();
+    final mode = _header(request, 'x-mission-claim');
+    if (mode == 'timeout-before') {
+      return const MissionsApiResponse(504, '{"code":"timeout"}');
+    }
+    if (mode == 'server-error') {
+      return const MissionsApiResponse(500, '{"code":"server"}');
+    }
+    final response = _settleClaim(rewardId, requestId, request.mediaBase);
+    final saved = _Stored(response.status, response.body);
+    operations[requestId] = saved;
+    if (mode == 'timeout-after') {
+      return const MissionsApiResponse(504, '{"code":"timeout"}');
+    }
+    return saved.take();
+  }
+
+  MissionsApiResponse join(String campaignId, MissionsApiRequest request) {
+    final body = _json(request.body);
+    final requestId = body?['requestId'];
+    if (requestId is! String || requestId.isEmpty) {
+      return const MissionsApiResponse(400, '{"code":"invalid"}');
+    }
+    final stored = operations[requestId];
+    if (stored != null) return stored.take();
+    final fresh = joined.add(campaignId);
+    final saved = _Stored(
+      200,
+      jsonEncode(
+        _operation(
+          requestId: requestId,
+          status: 'succeeded',
+          fresh: fresh,
+          rewardPoints: 0,
+          media: request.mediaBase,
+        ),
+      ),
+    );
+    operations[requestId] = saved;
+    return saved.take();
+  }
+
+  MissionsApiResponse startSurvey(
+    String surveyId,
+    int count,
+    MissionsApiRequest request,
+  ) {
+    final body = _json(request.body);
+    final requestId = body?['requestId'];
+    if (requestId is! String || requestId.isEmpty) {
+      return const MissionsApiResponse(400, '{"code":"invalid"}');
+    }
+    final existing = attemptByRequest[requestId];
+    if (existing != null) {
+      return _ok({...existing, 'fresh': false});
+    }
+    final attempt = _Attempt('attempt-${++surveySerial}', surveyId, count);
+    attempts[attempt.id] = attempt;
+    final payload = _attemptJson(attempt, fresh: true);
+    attemptByRequest[requestId] = payload;
+    operations[requestId] = _Stored(200, jsonEncode(payload));
+    return _ok(payload);
+  }
+
+  MissionsApiResponse answer(String attemptId, MissionsApiRequest request) {
+    final attempt = attempts[attemptId];
+    if (attempt == null) {
+      return const MissionsApiResponse(404, '{"code":"not_found"}');
+    }
+    final body = _json(request.body);
+    final requestId = body?['requestId'];
+    final questionId = body?['questionId'];
+    final optionId = body?['optionId'];
+    if (requestId is! String ||
+        requestId.isEmpty ||
+        questionId is! String ||
+        optionId is! String) {
+      return const MissionsApiResponse(400, '{"code":"invalid"}');
+    }
+    final stored = operations[requestId];
+    if (stored != null) return stored.take();
+    final answerIndex = int.tryParse(questionId.replaceFirst('q-', ''));
+    if (attempt.outcome != null ||
+        answerIndex == null ||
+        answerIndex < 1 ||
+        answerIndex > attempt.index + 1) {
+      return const MissionsApiResponse(409, '{"code":"conflict"}');
+    }
+    if (optionId != 'a' && optionId != 'b') {
+      return const MissionsApiResponse(400, '{"code":"invalid"}');
+    }
+    attempt.answers.removeWhere((index, _) => index >= answerIndex);
+    attempt.answers[answerIndex] = optionId;
+    attempt.index = answerIndex - 1;
+    final forced = _header(request, 'x-mission-outcome');
+    if (forced == 'screenedOut' ||
+        forced == 'completed' ||
+        forced == 'review') {
+      attempt.outcome = forced;
+      attempt.index++;
+    } else if (optionId != 'a' && optionId != 'b') {
+      return const MissionsApiResponse(400, '{"code":"invalid"}');
+    } else if (attempt.index + 1 >= attempt.count) {
+      attempt.outcome = 'completed';
+      attempt.index++;
+    } else {
+      attempt.index++;
+    }
+    final saved = _Stored(200, jsonEncode(_attemptJson(attempt, fresh: true)));
+    operations[requestId] = saved;
+    return saved.take();
+  }
+
+  MissionsApiResponse _settleClaim(
+    String rewardId,
+    String requestId,
+    String? media,
+  ) {
+    final expected = fixture == _Fixture.beta ? 'reward-beta' : 'reward-clash';
+    if (rewardId == 'reward-wait' ||
+        rewardId == 'reward-railway' ||
+        rewardId == 'reward-pool') {
+      return MissionsApiResponse(
+        409,
+        jsonEncode({'code': 'pending', 'requestId': requestId}),
+      );
+    }
+    if (rewardId == 'reward-railway-completed' ||
+        rewardId == 'reward-letter' ||
+        rewardId == 'reward-platform' ||
+        rewardId == 'reward-app' ||
+        rewardId == 'reward-pool') {
+      if (!claimed.add(rewardId)) {
+        return MissionsApiResponse(
+          409,
+          jsonEncode({'code': 'already_claimed', 'requestId': requestId}),
+        );
+      }
+      final reward = rewardId == 'reward-railway-completed'
+          ? 300
+          : rewardId == 'reward-letter'
+          ? 60
+          : rewardId == 'reward-app'
+          ? 20
+          : rewardId == 'reward-pool'
+          ? 250
+          : 20;
+      points += reward;
+      walletRevision++;
+      DevMissionsApi.appliedClaims++;
+      return _ok(
+        _operation(
+          requestId: requestId,
+          status: 'succeeded',
+          fresh: true,
+          rewardPoints: reward,
+          media: media,
+        ),
+      );
+    }
+    if (rewardId != expected) {
+      return const MissionsApiResponse(404, '{"code":"not_found"}');
+    }
+    if (!claimed.add(rewardId)) {
+      return MissionsApiResponse(
+        409,
+        jsonEncode({'code': 'already_claimed', 'requestId': requestId}),
+      );
+    }
+    final reward = fixture == _Fixture.beta ? 50 : 1750;
+    points += reward;
+    walletRevision++;
+    DevMissionsApi.appliedClaims++;
+    return _ok(
+      _operation(
+        requestId: requestId,
+        status: 'succeeded',
+        fresh: true,
+        rewardPoints: reward,
+        media: media,
+      ),
+    );
+  }
+
+  Map<String, Object?> _operation({
+    required String requestId,
+    required String status,
+    required bool fresh,
+    required int rewardPoints,
+    required String? media,
+  }) => {
+    'accountId': id,
+    'requestId': requestId,
+    'status': status,
+    'fresh': fresh,
+    'rewardPoints': rewardPoints,
+    'wallet': _wallet(),
+    'quests': _board(media),
+  };
+
+  Map<String, Object?> _wallet() => {
+    'points': points,
+    'coins': coins,
+    'revision': walletRevision,
+  };
+
+  Map<String, Object?> _board(String? media) {
+    if (fixture == _Fixture.beta) {
+      final done = claimed.contains('reward-beta');
+      return {
+        'attentionCount': done ? 0 : 1,
+        'quests': [
+          _quest(
+            id: 'beta_quest',
+            name: 'Beta Quest',
+            creator: 'Beta Studio',
+            icon: _art(media, 'quest_icon_2.png'),
+            started: done,
+            steps: [
+              {'rewardPoints': 50, 'completed': done},
+            ],
+          ),
+        ],
+      };
+    }
+    final done = claimed.contains('reward-clash');
+    return {
+      'attentionCount': done ? 0 : 1,
+      'quests': [
+        _quest(
+          id: 'clash_royal',
+          name: 'Clash Royal',
+          creator: 'Supercell',
+          icon: _art(media, 'quest_icon_1.png'),
+          banner: _art(media, 'hero_background.jpg'),
+          offerTitle: 'Win the Crown',
+          offerSummary:
+              'Finish the remaining battles and claim the crown reward.',
+          started: true,
+          steps: [
+            {'rewardPoints': 250, 'completed': true},
+            {'rewardPoints': 500, 'completed': true},
+            {'rewardPoints': 1000, 'completed': true},
+          ],
+        ),
+        _quest(
+          id: 'eight_ball_pool',
+          name: '8 Ball Pool',
+          creator: 'Miniclip.com',
+          icon: _art(media, 'quest_icon_2.png'),
+          banner: _art(media, 'poker.jpg'),
+          offerTitle: 'Clear the table',
+          offerSummary: 'Win a match of 8 Ball Pool before the timer ends.',
+          started: false,
+          steps: [
+            {'rewardPoints': 250, 'completed': false},
+            {'rewardPoints': 500, 'completed': false},
+            {'rewardPoints': 1000, 'completed': false},
+          ],
+        ),
+      ],
+    };
+  }
+
+  Map<String, Object?> _quest({
+    required String id,
+    required String name,
+    required String creator,
+    required String icon,
+    required bool started,
+    required List<Map<String, Object?>> steps,
+    String? banner,
+    String? offerTitle,
+    String? offerSummary,
+  }) => {
+    'id': id,
+    'started': started,
+    'deadline': '2026-12-31T00:00:00.000Z',
+    'game': {
+      'gameId': id,
+      'name': name,
+      'creator': creator,
+      'icon': icon,
+      'banner': ?banner,
+      'offerTitle': ?offerTitle,
+      'offerSummary': ?offerSummary,
+      'access': 'freeToPlay',
+    },
+    'steps': steps,
+  };
+
+  List<Object?>? _modules(String placement, String? media) {
+    final ready = _taskModule('ready', _readyTask());
+    final waiting = _taskModule('waiting', {
+      'id': 'task-wait',
+      'title': 'Instagram',
+      'presentation': missionFixtureContent('task-wait', media),
+      'state': claimed.contains('reward-wait') ? 'claimed' : 'waiting',
+      'rewardId': 'reward-wait',
+      'rewardPoints': 30,
+      'progress': .72,
+    });
+    if (placement == 'games-all') {
+      return [
+        _tasks('all-games', [
+          for (final row in [
+            ('backgammon', 'Backgammon · 3 missions', 'backgammon'),
+            ('chess', 'Chess · 1 mission, not started', 'chess'),
+            ('grabby_crab', 'Grabby Crab · 1 starter mission', 'crab'),
+            ('letter_burp', 'Letter Burp · 1 ready to claim', 'letter_burp'),
+            ('oh_snack', 'Oh, Snack! · 1 mission', 'snack'),
+            ('poker', 'Poker · 2 missions', 'poker'),
+            ('railway_canyon', 'Railway Canyon · 2 in progress', 'railway'),
+            ('eight_ball_pool', '8 Ball Pool · new this week', 'pool'),
+          ])
+            {
+              'id': row.$1,
+              'title': row.$2,
+              'gameId': row.$1,
+              'state': 'active',
+              'rewardId': 'none',
+              'rewardPoints': 0,
+              'progress': 0,
+              'presentation': {
+                'iconUrl': '${media ?? ''}/missions/${row.$3}.png',
+              },
+            },
+        ], variant: 'compact'),
+      ];
+    }
+    if (placement == 'games') {
+      final tasks = [
+        for (final task in _gameTasks())
+          {
+            ...task,
+            'presentation': missionFixtureContent(task['id']! as String, media),
+          },
+      ];
+      return [_promo('games'), _tasks('quests', tasks, title: 'Your games')];
+    }
+    if (placement == 'ready') return [ready];
+    if (placement == 'waiting') return [waiting];
+    if (placement == 'apps') return _appModules();
+    if (placement == 'qa') return _qaModules(media);
+    if (placement == 'surveys') return _surveyModules();
+    if (placement == 'platform') return _platformModules();
+    if (placement != 'mission') return null;
+    final slider = _slider(media);
+    final categories = _categoryModule();
+    final modules = [slider, categories, ready, waiting];
+    if (fixture == _Fixture.beta) return modules.reversed.toList();
+    return modules;
+  }
+
+  Map<String, Object?> _promo(String placement) {
+    final copy = switch (placement) {
+      'apps' => (
+        'Autumn Boost',
+        'Campaign · ends 7 Nov',
+        '+50% Points on every Partner App step',
+      ),
+      'qa' => (
+        'Bug Hunt week',
+        'Campaign · 4 days left',
+        'Critical bugs pay at least +100 pts this week',
+      ),
+      'surveys' => (
+        'Your voice counts',
+        'Campaign · 2 days left',
+        'Finish 3 surveys, get +5 platform Tokens extra',
+      ),
+      'platform' => (
+        'Autumn Cup',
+        'Campaign · ends 10 Nov',
+        'Buy any Coin pack or invite a friend, get double platform Tokens',
+      ),
+      _ => (
+        'Double Points weekend',
+        'Campaign · 1d 6h left',
+        '2× Points on Railway Canyon and Oh, Snack! missions',
+      ),
+    };
+    return {
+      'id': 'slider',
+      'kind': 'slider',
+      'variant': 'hero',
+      'slides': [
+        {
+          'id': 'campaign-1',
+          'title': copy.$1,
+          'caption': copy.$2,
+          'description': copy.$3,
+          'imageUrl': '',
+          'action': {'intent': 'open', 'targetId': 'campaign-1'},
+        },
+      ],
+    };
+  }
+
+  List<Object?> _appModules() => [
+    _promo('apps'),
+    if (!claimed.contains('reward-app'))
+      {
+        'id': 'ready-apps',
+        'kind': 'apps',
+        'variant': 'hero',
+        'title': 'Ready to claim',
+        'apps': [appView('app-installed')],
+      },
+    {
+      'id': 'your-apps',
+      'kind': 'apps',
+      'variant': 'hero',
+      'title': 'Your apps',
+      'apps': [appView('app-pending'), appView('app-quick-taxi')],
+    },
+    {
+      'id': 'new-apps',
+      'kind': 'apps',
+      'variant': 'hero',
+      'title': 'New apps',
+      'apps': [appView('app-downloadable'), appView('app-fitsteps')],
+    },
+    {
+      'id': 'already-installed',
+      'kind': 'apps',
+      'variant': 'hero',
+      'title': 'Already installed',
+      'apps': [appView('app-web')],
+    },
+  ];
+
+  Map<String, Object?>? appView(String id, {bool detail = false}) {
+    final seed = _apps[id];
+    if (seed == null) return null;
+    if (id == 'app-downloading' &&
+        !appOverrides.containsKey(id) &&
+        !downloadStarts.containsKey(id)) {
+      downloadStarts[id] = DateTime.now().subtract(
+        const Duration(milliseconds: 3360),
+      );
+    }
+    final started = downloadStarts[id];
+    if (started != null) {
+      final progress =
+          (DateTime.now().difference(started).inMilliseconds / 8000).clamp(
+            0.0,
+            1.0,
+          );
+      appOverrides[id] = {
+        'state': progress >= 1 ? 'installed' : 'downloading',
+        'progress': progress,
+      };
+      if (progress >= 1) downloadStarts.remove(id);
+    }
+    final view = <String, Object?>{
+      ...seed,
+      ...?appOverrides[id],
+      'presentation': appFixtureContent(
+        id,
+        mediaBase,
+        detail: detail,
+        state: (appOverrides[id]?['state'] ?? seed['state'])! as String,
+      ),
+    };
+    if (view['state'] == 'downloading') {
+      final content = Map<String, Object?>.from(view['presentation']! as Map);
+      final panels = List<Map<String, Object?>>.from(
+        (content['panels']! as List).map(
+          (p) => Map<String, Object?>.from(p as Map),
+        ),
+      );
+      if (panels.isNotEmpty) {
+        panels[0] = {
+          ...panels[0],
+          'description':
+              'Downloading · ${((view['progress']! as num) * 38).round()} / 38 MB',
+          'note': 'Keep MyGame open',
+          'progress': view['progress'],
+        };
+      }
+      content['panels'] = panels;
+      view['presentation'] = content;
+    }
+    if (id == 'app-installed') {
+      view['rewardId'] = 'reward-app';
+      view['primaryAction'] = claimed.contains('reward-app')
+          ? 'launch'
+          : 'claim';
+      view['rewardPoints'] = 20;
+      view['rewardClaimed'] = claimed.contains('reward-app');
+    }
+    return view;
+  }
+
+  Map<String, Object?>? download(String id) {
+    if (_apps[id] == null) return null;
+    downloadStarts[id] = DateTime.now();
+    appOverrides[id] = {'state': 'downloading', 'progress': 0};
+    return appView(id);
+  }
+
+  Map<String, Object?>? cancelDownload(String id) {
+    if (_apps[id] == null) return null;
+    downloadStarts.remove(id);
+    appOverrides[id] = {'state': 'cancelled', 'progress': null};
+    return appView(id);
+  }
+
+  Map<String, Object?>? attemptView(String id) {
+    final attempt = attempts[id];
+    if (attempt == null) return null;
+    return _attemptJson(attempt, fresh: false);
+  }
+
+  List<Object?> _qaModules(String? media) => [
+    _promo('qa'),
+    {
+      'id': 'qa',
+      'kind': 'qa',
+      'variant': 'hero',
+      'title': 'Open tests',
+      'items': [
+        {
+          'id': 'qa-open',
+          'title': 'Grabby Crab beta',
+          'availability': 'open',
+          'presentation': missionFixtureContent('qa-open', media),
+        },
+        {
+          'id': 'qa-partner',
+          'title': 'Partner App checkout',
+          'availability': 'open',
+          'actionAppearance': 'tonal',
+          'presentation': missionFixtureContent('qa-partner', media),
+        },
+        {
+          'id': 'qa-full',
+          'title': 'Railway Canyon UI',
+          'availability': 'full',
+          'presentation': missionFixtureContent('qa-full', media),
+        },
+      ],
+    },
+    {
+      'id': 'your-tests',
+      'kind': 'qa',
+      'variant': 'hero',
+      'title': 'Your tests',
+      'items': [
+        {
+          'id': 'qa-ended',
+          'title': 'Dome Keeper playtest',
+          'availability': 'ended',
+          'presentation': missionFixtureContent('qa-ended', media),
+        },
+      ],
+    },
+  ];
+
+  List<Object?> _surveyModules() => [
+    _promo('surveys'),
+    {
+      'id': 'in-progress',
+      'kind': 'surveys',
+      'variant': 'hero',
+      'title': 'In progress',
+      'items': [
+        {
+          'id': 'survey-long',
+          'title': 'Gaming habits',
+          'listing': 'inProgress',
+          'presentation': missionFixtureContent('survey-long', mediaBase),
+        },
+      ],
+    },
+    {
+      'id': 'review',
+      'kind': 'surveys',
+      'variant': 'hero',
+      'title': 'Waiting for review',
+      'items': [
+        {
+          'id': 'survey-review',
+          'title': 'Shop experience',
+          'listing': 'review',
+          'presentation': missionFixtureContent('survey-review', mediaBase),
+        },
+      ],
+    },
+    {
+      'id': 'fresh',
+      'kind': 'surveys',
+      'variant': 'hero',
+      'title': 'New for you',
+      'items': [
+        {
+          'id': 'survey-short',
+          'title': 'Puzzle games',
+          'listing': 'fresh',
+          'presentation': missionFixtureContent('survey-short', mediaBase),
+        },
+        for (final row in [
+          ('survey-ideas', 'New game ideas'),
+          ('survey-mobile', 'Mobile data habits'),
+        ])
+          {
+            'id': row.$1,
+            'title': row.$2,
+            'listing': 'fresh',
+            'actionAppearance': 'tonal',
+            'presentation': missionFixtureContent(row.$1, mediaBase),
+          },
+      ],
+    },
+    {
+      'id': 'full',
+      'kind': 'surveys',
+      'variant': 'hero',
+      'title': 'Full',
+      'items': [
+        {
+          'id': 'survey-full',
+          'title': 'New games feedback',
+          'listing': 'full',
+          'presentation': missionFixtureContent('survey-full', mediaBase),
+        },
+      ],
+    },
+  ];
+
+  List<Object?> _platformModules() => [
+    _promo('platform'),
+    for (final group in [
+      (
+        'quest',
+        'Quest',
+        'task-quest',
+        'Claim Step Reward',
+        'open',
+        'quest:railway_canyon',
+      ),
+      (
+        'daily',
+        'Daily · resets in 9 h',
+        'task-claim',
+        claimed.contains('reward-platform') ? 'Reward claimed' : 'Claim Reward',
+        claimed.contains('reward-platform') ? 'open' : 'claim',
+        claimed.contains('reward-platform') ? 'claimed' : 'reward-platform',
+      ),
+      (
+        'weekly',
+        'Weekly · resets Monday',
+        'task-streak',
+        'View Streak',
+        'open',
+        'deferred',
+      ),
+      (
+        'once',
+        'One-time',
+        'task-invite',
+        'Invite Friends',
+        'invite',
+        'invite-1',
+      ),
+      (
+        'claimed',
+        'Claimed today',
+        'task-claimed',
+        'Reward claimed',
+        'open',
+        'deferred',
+      ),
+    ])
+      {
+        'id': group.$1,
+        'kind': 'platform',
+        'variant': 'hero',
+        'title': group.$2,
+        'entries': [
+          {
+            'id': group.$3,
+            'title': group.$4,
+            'intent': group.$5,
+            'targetId': group.$6,
+            'presentation': missionFixtureContent(group.$3, mediaBase),
+            if (group.$1 == 'quest')
+              'quest': _quest(
+                id: 'platform_journey',
+                name: 'New player journey',
+                creator: '3 steps · ends in 12 days',
+                icon: '${mediaBase ?? ''}/missions/partner.png',
+                started: true,
+                steps: [
+                  {'rewardPoints': 20, 'completed': true},
+                  {'rewardPoints': 50, 'completed': true},
+                  {'rewardPoints': 200, 'completed': false},
+                ],
+              ),
+          },
+        ],
+      },
+  ];
+
+  Map<String, Object?> _slider(String? media) {
+    final count = fixture == _Fixture.beta ? 5 : 1;
+    return {
+      'id': 'slider',
+      'kind': 'slider',
+      'variant': 'hero',
+      'slides': [
+        for (var i = 1; i <= count; i++)
+          {
+            'id': 'slide-$i',
+            'title': '',
+            'imageUrl': '',
+            'action': {'intent': 'open', 'targetId': 'campaign-$i'},
+          },
+      ],
+    };
+  }
+
+  Map<String, Object?> _categoryModule() => {
+    'id': 'categories',
+    'kind': 'categories',
+    'variant': 'hero',
+    'categories': [
+      {
+        'id': 'games',
+        'title': 'Games',
+        'badge': 4,
+        'progress': .42,
+        'summary': '12 missions • 2 quest',
+        'rewardPoints': 640,
+        'rewardTokens': 120,
+      },
+      {
+        'id': 'apps',
+        'title': 'Apps',
+        'badge': 0,
+        'progress': .88,
+        'summary': '11 apps • 4 steps',
+        'rewardPoints': 600,
+        'rewardTokens': 95,
+      },
+      {
+        'id': 'platform',
+        'title': 'Platform',
+        'badge': 0,
+        'progress': .6,
+        'summary': '32 missions • 8 quest',
+        'rewardPoints': 330,
+        'rewardTokens': 40,
+        'wide': true,
+      },
+      {
+        'id': 'qa',
+        'title': 'QA Testing',
+        'badge': 0,
+        'progress': .33,
+        'summary': '1 out of 3',
+        'completedCount': 1,
+        'totalCount': 3,
+        'rewardPoints': 850,
+        'rewardTokens': 15,
+      },
+      {
+        'id': 'surveys',
+        'title': 'Surveys',
+        'badge': 2,
+        'progress': .19,
+        'summary': '11 out of 58',
+        'completedCount': 11,
+        'totalCount': 58,
+        'rewardPoints': 235,
+        'rewardTokens': 30,
+      },
+    ],
+  };
+
+  Map<String, Object?> _readyTask() {
+    final reward = fixture == _Fixture.beta ? 'reward-beta' : 'reward-clash';
+    final points = fixture == _Fixture.beta ? 50 : 1750;
+    return {
+      'id': 'task-ready',
+      'title': 'Finish the crown quest',
+      'state': claimed.contains(reward) ? 'claimed' : 'ready',
+      'rewardId': reward,
+      'rewardPoints': points,
+      'progress': 1,
+      'questId': fixture == _Fixture.beta ? 'beta_quest' : 'clash_royal',
+    };
+  }
+
+  Map<String, Object?> _tasks(
+    String id,
+    List<Map<String, Object?>> tasks, {
+    String variant = 'hero',
+    String title = '',
+  }) => {
+    'id': id,
+    'kind': 'tasks',
+    'variant': variant,
+    'title': title,
+    'tasks': tasks,
+  };
+
+  List<Map<String, Object?>> _gameTasks() => [
+    {
+      'id': 'task-railway',
+      'title': 'Railway Canyon',
+      'state': 'active',
+      'rewardId': 'reward-railway',
+      'rewardPoints': 300,
+      'progress': .4,
+      'questId': 'railway_canyon',
+      'gameId': 'railway_canyon',
+    },
+    {
+      'id': 'task-letter',
+      'title': 'Letter Burp',
+      'state': claimed.contains('reward-letter') ? 'claimed' : 'ready',
+      'rewardId': 'reward-letter',
+      'rewardPoints': 60,
+      'progress': 1,
+      'gameId': 'letter_burp',
+    },
+    {
+      'id': 'task-offer',
+      'title': 'Clear the table',
+      'state': 'active',
+      'rewardId': 'reward-pool',
+      'rewardPoints': 250,
+      'progress': 0.2,
+      'questId': 'eight_ball_pool',
+      'gameId': 'eight_ball_pool',
+    },
+  ];
+
+  Map<String, Object?> _taskModule(
+    String id,
+    Map<String, Object?> task, {
+    String variant = 'hero',
+  }) => {
+    'id': id,
+    'kind': 'tasks',
+    'variant': variant,
+    'tasks': [task],
+  };
+
+  Map<String, Object?> _attemptJson(
+    _Attempt attempt, {
+    required bool fresh,
+  }) => {
+    'id': attempt.id,
+    'surveyId': attempt.surveyId,
+    'questionCount': attempt.count,
+    'index': attempt.index,
+    'fresh': fresh,
+    'outcome': ?attempt.outcome,
+    'answers': [
+      for (final entry in attempt.answers.entries)
+        {'question': _surveyQuestion(entry.key), 'optionId': entry.value},
+    ],
+    'presentation': {
+      'rewardPoints': attempt.outcome == 'screenedOut' ? 10 : 40,
+      'rows': [
+        {
+          'label': 'Survey',
+          'value': attempt.surveyId == 'survey-long'
+              ? 'Gaming habits'
+              : 'Puzzle games',
+        },
+        {
+          'label': attempt.outcome == 'screenedOut' ? 'Answered' : 'Questions',
+          'value': '${attempt.index} / ${attempt.count}',
+        },
+        if (attempt.outcome == 'screenedOut')
+          {'label': 'Why', 'value': 'The partner needs other players'}
+        else ...[
+          {'label': 'Time', 'value': '4 min'},
+          {'label': 'Tokens', 'value': '+5 T'},
+        ],
+      ],
+    },
+    'question': attempt.outcome == null
+        ? _surveyQuestion(attempt.index + 1)
+        : null,
+  };
+
+  Map<String, Object?> _surveyQuestion(int index) => {
+    'id': 'q-$index',
+    'kind': 'single',
+    'title': 'How often do you play puzzle games?',
+    'subtitle': 'Gaming habits · about 2 min left',
+    'options': [
+      {'id': 'a', 'title': 'Often'},
+      {'id': 'b', 'title': 'Rarely'},
+    ],
+  };
+}
+
+Map<String, dynamic>? _json(String raw) {
+  try {
+    final decoded = jsonDecode(raw);
+    if (decoded is Map<String, dynamic>) return decoded;
+    if (decoded is Map) return Map<String, dynamic>.from(decoded);
+  } on FormatException {
+    return null;
+  }
+  return null;
+}

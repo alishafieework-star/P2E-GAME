@@ -1,0 +1,1220 @@
+{
+  "priority": "Modern EN-Dark appearance first; wireframe as explicit older evidence only; no silent fallback",
+  "matches": [
+    {
+      "screenId": "mission",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19007:31244",
+          "name": "Mission Page",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19007-31244",
+          "source": "19007-31244.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        },
+        {
+          "nodeId": "19007:31414",
+          "name": "Mission Page (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19007-31414",
+          "source": "19007-31414.json",
+          "kind": "expanded_frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:30019",
+          "name": "M01 · Missions tab · For you · category grid (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 2513
+        },
+        {
+          "id": "19118:26468",
+          "name": "M02 · Missions tab · For you · all done (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1635
+        },
+        {
+          "id": "19118:29637",
+          "name": "M09 · Missions tab · couldn’t load",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wmGames",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19161:17659",
+          "name": "Mission Page - Games",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19161-17659",
+          "source": "19161-17659.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        },
+        {
+          "nodeId": "19161:16951",
+          "name": "Mission Page - Games (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19161-16951",
+          "source": "19161-16951.json",
+          "kind": "expanded_frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:26661",
+          "name": "M15 · Games category · For you (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1769
+        },
+        {
+          "id": "19118:29721",
+          "name": "M16 · Games category · All games (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1175
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wmApps",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19163:17991",
+          "name": "Mission Page - Apps",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19163-17991",
+          "source": "19163-17991.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        },
+        {
+          "nodeId": "19163:17101",
+          "name": "Mission Page - Apps (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19163-17101",
+          "source": "19163-17101.json",
+          "kind": "expanded_frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:32039",
+          "name": "M19 · Apps category · list (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1617
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wmQA",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19163:18849",
+          "name": "Mission Page - QA Testing",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19163-18849",
+          "source": "19163-18849.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        },
+        {
+          "nodeId": "19163:18308",
+          "name": "Mission Page - QA Testing (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19163-18308",
+          "source": "19163-18308.json",
+          "kind": "expanded_frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:30345",
+          "name": "M28 · QA category · list (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1251
+        },
+        {
+          "id": "19118:36052",
+          "name": "M29 · QA category · no open tests (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 651
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wmSurveys",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19164:18274",
+          "name": "Mission Page - Surveys",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19164-18274",
+          "source": "19164-18274.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        },
+        {
+          "nodeId": "19164:17385",
+          "name": "Mission Page - Surveys (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19164-17385",
+          "source": "19164-17385.json",
+          "kind": "expanded_frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:31852",
+          "name": "M46 · Surveys category · list (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1575
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wmPlatform",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19164:19561",
+          "name": "Mission Page - Platform",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19164-19561",
+          "source": "19164-19561.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        },
+        {
+          "nodeId": "19164:18593",
+          "name": "Mission Page - Platform (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19164-18593",
+          "source": "19164-18593.json",
+          "kind": "expanded_frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:33746",
+          "name": "M56 · Platform category · list (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 2027
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "fmHist",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19167:20320",
+          "name": "Mission Page - History",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-20320",
+          "source": "19167-20320.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:31661",
+          "name": "M59 · History · updated for categories, pending & bonuses (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1607
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wQuest",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19167:22711",
+          "name": "Mission Page - Quest",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-22711",
+          "source": "19167-22711.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:28977",
+          "name": "M11 · Quest detail · in progress (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1103
+        },
+        {
+          "id": "19118:29078",
+          "name": "M12 · Quest detail · all steps done, claim final reward (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1059
+        },
+        {
+          "id": "19118:29186",
+          "name": "M14 · Quest detail · ended, not finished (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1045
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wQuestDone",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19167:23152",
+          "name": "Mission Page - Quest Completed",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-23152",
+          "source": "19167-23152.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:29151",
+          "name": "M13 · Quest complete · reward claimed",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wApp",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:18368",
+          "name": "Mission Page - App Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-18368",
+          "source": "19170-18368.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        },
+        {
+          "nodeId": "19170:19042",
+          "name": "Mission Page - App Details - Downloading",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-19042",
+          "source": "19170-19042.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:31155",
+          "name": "M21 · App detail · downloadable · installed (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 947
+        },
+        {
+          "id": "19118:35656",
+          "name": "M22 · App detail · update available (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1013
+        },
+        {
+          "id": "19118:35084",
+          "name": "M23 · App detail · downloadable · not installed / downloading (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1023
+        },
+        {
+          "id": "19118:35747",
+          "name": "M24 · App detail · download failed (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1037
+        },
+        {
+          "id": "19118:35170",
+          "name": "M25 · App detail · web app (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 933
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wQA",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:20467",
+          "name": "Mission Page - QA Test Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-20467",
+          "source": "19170-20467.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:30491",
+          "name": "M31 · QA test detail · before joining (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1077
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wQAFull",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:21253",
+          "name": "Mission Page - QA Test Details - Full",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-21253",
+          "source": "19170-21253.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:35833",
+          "name": "M32 · QA test detail · full, on waitlist (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1143
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wQAJoined",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:21664",
+          "name": "Mission Page - QA Test - Joined",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-21664",
+          "source": "19170-21664.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:30576",
+          "name": "M33 · QA test · joined, in progress (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 881
+        },
+        {
+          "id": "19118:35994",
+          "name": "M34 · QA test · joined, no valid report yet (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 765
+        },
+        {
+          "id": "19118:37645",
+          "name": "M36 · QA test · paused by P2E (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 945
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wQAEmpty",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:25051",
+          "name": "Mission Page - QA - Past Tests",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-25051",
+          "source": "19170-25051.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:36052",
+          "name": "M29 · QA category · no open tests (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 651
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": "Modern frame is Past tests/no past tests yet, HTML title says No open tests. Split purpose discrepancy."
+    },
+    {
+      "screenId": "wQARep",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:22226",
+          "name": "Mission Page - QA - Report a Bug",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-22226",
+          "source": "19170-22226.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:30669",
+          "name": "M37 · Report a bug · form (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1173
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wQAKnown",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:24559",
+          "name": "Mission Page - QA - Known Issues",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-24559",
+          "source": "19170-24559.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:36074",
+          "name": "M38 · QA known issues (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 849
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wQAMine",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:23783",
+          "name": "Mission Page - QA - My Reports",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-23783",
+          "source": "19170-23783.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:30855",
+          "name": "M40 · My bug reports (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 799
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wQARepD",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:23207",
+          "name": "Mission Page - QA - Report Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-23207",
+          "source": "19170-23207.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:36125",
+          "name": "M41 · Bug report detail + developer thread (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 843
+        },
+        {
+          "id": "19118:37317",
+          "name": "M42 · Bug report detail · rejected, can dispute (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 967
+        },
+        {
+          "id": "19118:37576",
+          "name": "M43 · Bug report detail · rejected, dispute not available",
+          "type": "FRAME",
+          "width": 402,
+          "height": 1077
+        },
+        {
+          "id": "19118:37441",
+          "name": "M45 · Bug report detail · disputed, P2E reviewing (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 943
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wSvIntro",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19171:19075",
+          "name": "Mission Page - Survey Intro",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-19075",
+          "source": "19171-19075.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:30946",
+          "name": "M49 · Survey intro + consent (Expand)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 729
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wSvQ",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19171:19506",
+          "name": "Mission Page - Survey Question",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-19506",
+          "source": "19171-19506.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:31003",
+          "name": "M50 · Survey question · single choice",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        },
+        {
+          "id": "19118:31053",
+          "name": "M52 · Survey question · rating + text",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wSvOut",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19171:20614",
+          "name": "Mission Page - Survey Screened Out",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-20614",
+          "source": "19171-20614.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:31114",
+          "name": "M53 · Survey · screened out",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wSvDone",
+      "htmlType": "Page",
+      "modernCandidates": [
+        {
+          "nodeId": "19171:20262",
+          "name": "Mission Page - Survey Completed",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-20262",
+          "source": "19171-20262.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:31130",
+          "name": "M54 · Survey complete · reward",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        },
+        {
+          "id": "19118:36437",
+          "name": "M55 · Survey complete · under review",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": "Modern result defers reward until quality check; HTML immediate claim branch."
+    },
+    {
+      "screenId": "wTixNew",
+      "htmlType": "Page",
+      "modernCandidates": [],
+      "wireframeCandidates": [
+        {
+          "id": "19118:37383",
+          "name": "M44 · Dispute ticket · new (prefilled)",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wmDetail",
+      "htmlType": "Sheet",
+      "modernCandidates": [
+        {
+          "nodeId": "19167:17699",
+          "name": "Mission Page - Mission Details Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-17699",
+          "source": "19167-17699.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:27176",
+          "name": "M04 · Mission detail · in progress · bottom sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        },
+        {
+          "id": "19118:27546",
+          "name": "M05 · Mission detail · ready to claim · bottom sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wmWait",
+      "htmlType": "Sheet",
+      "modernCandidates": [
+        {
+          "nodeId": "19167:18446",
+          "name": "Mission Page - Waiting for Confirmation Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-18446",
+          "source": "19167-18446.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:31243",
+          "name": "M26 · Waiting for confirmation · sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wmClaimed",
+      "htmlType": "Dialog",
+      "modernCandidates": [
+        {
+          "nodeId": "19167:19255",
+          "name": "Mission Page - Reward Claimed",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-19255",
+          "source": "19167-19255.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        },
+        {
+          "nodeId": "19167:19953",
+          "name": "Mission Page - Claim All Result",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-19953",
+          "source": "19167-19953.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:27904",
+          "name": "M06 · Reward claimed · dialog",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        },
+        {
+          "id": "19118:28257",
+          "name": "M07 · Claim all · summary dialog",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": "Modern result is full page, HTML dialog; exits changed."
+    },
+    {
+      "screenId": "wmFail",
+      "htmlType": "Dialog",
+      "modernCandidates": [
+        {
+          "nodeId": "19167:19609",
+          "name": "Mission Page - Claim Failed",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-19609",
+          "source": "19167-19609.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:28625",
+          "name": "M08 · Claim failed · dialog",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wmHow",
+      "htmlType": "Sheet",
+      "modernCandidates": [
+        {
+          "nodeId": "19171:21782",
+          "name": "Mission Page - Platform - How It Works Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-21782",
+          "source": "19171-21782.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:29269",
+          "name": "M10 · How missions & quests work · bottom sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wgFilters",
+      "htmlType": "Sheet",
+      "modernCandidates": [
+        {
+          "nodeId": "19167:21934",
+          "name": "Mission Page - Games - Filter Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-21934",
+          "source": "19167-21934.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:26887",
+          "name": "M17 · Game missions filters · bottom sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "wgPicker",
+      "htmlType": "Sheet",
+      "modernCandidates": [],
+      "wireframeCandidates": [
+        {
+          "id": "19118:35378",
+          "name": "M18 · Game picker · sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "waFilters",
+      "htmlType": "Sheet",
+      "modernCandidates": [],
+      "wireframeCandidates": [
+        {
+          "id": "19118:33478",
+          "name": "M20 · Apps filters · sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "waNot",
+      "htmlType": "Dialog",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:19719",
+          "name": "Mission Page - Apps - Not Confirmed Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-19719",
+          "source": "19170-19719.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:31383",
+          "name": "M27 · Not confirmed · dialog",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "qaLeave",
+      "htmlType": "Dialog",
+      "modernCandidates": [],
+      "wireframeCandidates": [
+        {
+          "id": "19118:35921",
+          "name": "M35 · Leave test · dialog",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "qaSend",
+      "htmlType": "Dialog",
+      "modernCandidates": [
+        {
+          "nodeId": "19170:22855",
+          "name": "Mission Page - QA - Report Sent",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-22855",
+          "source": "19170-22855.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:30756",
+          "name": "M39 · Report sent · dialog",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "svWait",
+      "htmlType": "Sheet",
+      "modernCandidates": [],
+      "wireframeCandidates": [
+        {
+          "id": "19118:36187",
+          "name": "M48 · Survey waiting for review · sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "svLeave",
+      "htmlType": "Dialog",
+      "modernCandidates": [
+        {
+          "nodeId": "19171:19754",
+          "name": "Mission Page - Survey - Leave Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-19754",
+          "source": "19171-19754.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:36395",
+          "name": "M51 · Leave survey · dialog",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "plInvite",
+      "htmlType": "Sheet",
+      "modernCandidates": [
+        {
+          "nodeId": "19171:20958",
+          "name": "Mission Page - Platform - Invite Friends Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-20958",
+          "source": "19171-20958.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:34321",
+          "name": "M58 · Platform mission detail · Invite 3 friends · sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "whOpen",
+      "htmlType": "Sheet",
+      "modernCandidates": [],
+      "wireframeCandidates": [
+        {
+          "id": "19118:36461",
+          "name": "M60 · History detail · sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "whFilters",
+      "htmlType": "Sheet",
+      "modernCandidates": [
+        {
+          "nodeId": "19167:21072",
+          "name": "Mission Page - History - Filter Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-21072",
+          "source": "19167-21072.json",
+          "kind": "frame",
+          "verification": "live_metadata_read_only",
+          "prototypeEdgesVerified": false
+        }
+      ],
+      "wireframeCandidates": [
+        {
+          "id": "19118:32673",
+          "name": "M61 · History filters · sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    },
+    {
+      "screenId": "whCal",
+      "htmlType": "Sheet",
+      "modernCandidates": [],
+      "wireframeCandidates": [
+        {
+          "id": "19118:36684",
+          "name": "M62 · History date range · sheet",
+          "type": "FRAME",
+          "width": 402,
+          "height": 874
+        }
+      ],
+      "status": "semantic_candidate_live_metadata_and_caption_evidence; per-state_visual_review_pending",
+      "htmlRuntimeVerified": false,
+      "notes": ""
+    }
+  ]
+}

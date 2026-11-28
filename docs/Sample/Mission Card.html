@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mission card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+<style>
+:root { color-scheme: light; box-sizing: border-box; padding-top: env(safe-area-inset-top,0px); padding-bottom: env(safe-area-inset-bottom,0px); }
+img { max-width: 100%; }
+:root { color-scheme: dark; --surface-base: #0a0a0a; --container: #171717; --container-high: #262626; --container-highest: #404040; --outline-variant: #262626; --outline-base: #404040; --on-emphasis: #ffffff; --on-base: #a1a1a1; --on-variant: #737373; --on-muted: #525252; --on-disabled: #404040; --primary: #00a6f4; --primary-press: #0093d8; --primary-container: rgba(0,166,244,.1); --rose: #ff2056; --rose-container: rgba(255,32,86,.1); --green: #00c951; --green-container: rgba(0,201,81,.1); --amber: #ff9f0a; --c-purple: #d0c4e8; --p-purple: #604598; --c-teal: #d3f7ff; --p-teal: #014f5a; --c-pink: #eeb0c6; --p-pink: #83244d; --c-cyan: #c0f0ff; --p-cyan: #004a74; --c-emerald: #a1f2dc; --p-emerald: #005143; --ps: #1447e6; --xbox: #00a63e; --canvas: #1c1c1c; --panel: #111111; --f: 'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif; --sf: -apple-system,'SF Pro Text','Segoe UI',system-ui,sans-serif; }
+* { box-sizing: border-box; }
+button { font: inherit; color: inherit; letter-spacing: inherit; background: none; border: 0px; cursor: pointer; padding: 0px; }
+svg { display: block; flex: 0 0 auto; }
+@media (prefers-reduced-motion: reduce){*, ::before, ::after { animation: auto ease 0s 1 normal none running none !important; transition: none !important; }}
+:root { --ease: cubic-bezier(.22,1,.36,1); --spring: cubic-bezier(.34,1.56,.64,1); --ease-in: cubic-bezier(.4,0,1,1); }
+@media (prefers-reduced-motion: reduce){*, ::before, ::after { animation: auto ease 0s 1 normal none running none !important; transition: none !important; }}
+.hm-gc-row { display: flex; align-items: center; gap: 14px; padding: 14px; width: 100%; }
+.hm-ic { width: 48px; height: 48px; border-radius: 10px; overflow: hidden; flex: 0 0 auto; display: block; }
+.hm-ic img, .hm-ic svg { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hm-gi { flex: 1 1 0%; min-width: 0px; display: flex; flex-direction: column; }
+.hm-gi b { font-weight: 600; font-size: 20px; line-height: 26px; letter-spacing: -0.04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hm-gi span { font-weight: 600; font-size: 14px; line-height: 18px; letter-spacing: -0.04em; color: var(--on-base); white-space: nowrap; }
+.hm-gi sup { font-size: 9px; vertical-align: 4px; }
+.hm-cta { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 0 0 auto; }
+.hm-btn { height: 36px; padding: 0px 12px; border-radius: 10px; background: var(--surface-base,var(--surface-base)); font-weight: 600; font-size: 14px; line-height: 18px; letter-spacing: -0.04em; color: var(--on-emphasis); white-space: nowrap; transition: transform .15s var(--ease),background-color .2s; }
+.hm-cta small { font-weight: 600; font-size: 10px; line-height: 13px; letter-spacing: -0.04em; color: var(--on-base); white-space: nowrap; }
+.hm-slider > * { scroll-snap-align: start; flex: 0 0 auto; }
+.hm-slider.snap1 > * { width: 370px; }
+.hm-qc { border-radius: 20px; background: var(--container); display: flex; flex-direction: column; overflow: hidden; }
+.hm-qc > .hm-gc-row { padding: 16px; gap: 12px; }
+.hm-qc .hm-gi { gap: 2px; }
+.hm-qc .hm-cta { align-self: stretch; }
+.hm-qc .hm-ic { width: 46px; height: 46px; }
+.hm-qbody { padding: 0px 16px; }
+.hm-qbox { border-radius: 16px; background: var(--container-high); overflow: hidden; }
+.hm-qhead { padding: 56px 16px 24px; border-bottom: 1.5px solid var(--outline-base); }
+.hm-qtrack { display: flex; align-items: center; height: 12px; border-radius: 4px; }
+.hm-qm { position: relative; width: 28px; height: 28px; flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.hm-qm.end { align-items: flex-end; }
+.hm-qn { width: 28px; height: 28px; padding: 4px; border-radius: 8px; background: var(--container-highest); display: grid; place-items: center; flex: 0 0 auto; }
+.hm-qn svg { width: 20px; height: 20px; display: block; }
+.hm-qp { position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 2px; padding: 2px 6px; border-radius: 16px; background: var(--container-highest); white-space: nowrap; }
+.hm-qm.end .hm-qp { left: auto; right: 0px; transform: none; }
+.hm-qp b { font-weight: 600; font-size: 12px; line-height: 14px; letter-spacing: 0px; color: rgb(255, 255, 255); }
+.hm-qp small { font-weight: 400; font-size: 14px; line-height: 18px; letter-spacing: -0.04em; color: var(--on-variant); }
+.hm-qp.off b { color: var(--on-variant); }
+.hm-qbar { height: 12px; flex: 0 0 auto; width: 50px; background: rgba(64, 64, 64, 0.7); position: relative; }
+.hm-qbar.rest { flex: 1 1 0%; width: auto; }
+.hm-qbar.on { background: rgba(64, 64, 64, 0.7); overflow: hidden; }
+.hm-qbar.on::after { content: ""; position: absolute; inset: 0px; background: linear-gradient(-45deg, rgba(255, 255, 255, 0.16) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.16) 50%, rgba(255, 255, 255, 0.16) 75%, transparent 75%) 0px 0px / 14px 14px rgb(0, 201, 81); transform: scaleX(0); transform-origin: left center; box-shadow: rgba(0, 201, 81, 0.55) 0px 0px 8px; }
+.hm-qc.play .hm-qbar.on::after { animation: qFill .62s cubic-bezier(.65,0,.35,1) var(--d,0s) forwards,qStripes .9s linear calc(var(--d,0s) + .62s) infinite; }
+.hm-qn.done svg { opacity: 0; transform: scale(0.5); }
+.hm-qc.play .hm-qn.done svg { animation: qPop .42s var(--spring) var(--d,0s) forwards; }
+.hm-qc.play .hm-qn.done { animation: qRing .6s ease-out var(--d,0s) both; }
+.hm-qdet { display: flex; align-items: center; justify-content: space-between; padding: 16px; }
+.hm-qstep { display: flex; gap: 2px; font-weight: 600; font-size: 14px; line-height: 18px; letter-spacing: -0.04em; color: var(--on-base); }
+.hm-qstep em { font-style: normal; font-weight: 400; letter-spacing: 0px; }
+.hm-rw { height: 26px; display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px 4px 4px; border-radius: 16px; background: var(--container-highest); font-size: 14px; line-height: 18px; letter-spacing: 0px; }
+.hm-rw .ci { width: 18px; height: 18px; border-radius: 16px; background: var(--c-pink); display: grid; place-items: center; }
+.hm-rw b { font-weight: 600; color: var(--on-emphasis); }
+.hm-rw b.tot { color: var(--on-base); margin-right: -2px; }
+.hm-rw .sl, .hm-rw small { color: var(--on-variant); font-weight: 400; letter-spacing: -0.04em; }
+.hm-timer { display: flex; align-items: stretch; justify-content: center; gap: 6px; padding: 16px; }
+.hm-unit { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.hm-dig { display: flex; gap: 4px; }
+.hm-dig b { position: relative; display: block; height: 32px; width: 28px; border-radius: 5px; perspective: 140px; text-align: center; font-weight: 600; font-size: 16px; letter-spacing: 0px; color: var(--on-emphasis); font-variant-numeric: tabular-nums; }
+.hm-dig b i { position: absolute; left: 0px; right: 0px; height: 16px; overflow: hidden; background: var(--container-high); font-style: normal; backface-visibility: hidden; }
+.hm-dig b i span { position: absolute; left: 0px; right: 0px; height: 32px; line-height: 32px; }
+.hm-dig b .ft, .hm-dig b .ftf { top: 0px; border-radius: 5px 5px 0px 0px; box-shadow: rgba(0, 0, 0, 0.35) 0px -1px 0px inset; }
+.hm-dig b .fb, .hm-dig b .fbf { top: 16px; border-radius: 0px 0px 5px 5px; }
+.hm-dig b .fb span, .hm-dig b .fbf span { top: -16px; }
+.hm-dig b .ftf { z-index: 2; transform-origin: 50% 100%; animation: 0.24s cubic-bezier(0.55, 0, 0.9, 0.6) 0s 1 normal forwards running flapTop; }
+.hm-dig b .fbf { z-index: 2; transform-origin: 50% 0px; transform: rotateX(90deg); animation: 0.3s cubic-bezier(0.2, 0.6, 0.3, 1.25) 0.24s 1 normal forwards running flapBot; }
+.hm-unit small { font-weight: 600; font-size: 10px; line-height: 12px; letter-spacing: -0.04em; color: var(--on-emphasis); padding: 0px 2.5px; }
+.hm-colon { display: flex; flex-direction: column; gap: 5px; justify-content: center; padding-bottom: 20px; }
+.hm-colon i { width: 2.5px; height: 2.5px; border-radius: 50%; background: var(--on-emphasis); }
+.hm-sec.in .hm-slider > * { animation: hmCardIn .55s var(--ease) calc(.1s + var(--ci, 0) * 70ms) backwards; }
+@media (prefers-reduced-motion: reduce){.hm .hm-bar, .hm .hm-herocard, .hm .hm-nav, .hm .hm-obj, .hm-sec.in .hm-slider > *, .sk::after { animation: auto ease 0s 1 normal none running none; }}
+@media (prefers-reduced-motion: reduce){.hm-qbar.on::after { transform: scaleX(1) !important; animation: auto ease 0s 1 normal none running none !important; }}
+@media (prefers-reduced-motion: reduce){.hm-qn.done svg { opacity: 1 !important; transform: none !important; animation: auto ease 0s 1 normal none running none !important; }}
+:root { --f: 'Outfit','Alibaba',system-ui,-apple-system,'Segoe UI',sans-serif; }
+.phone[dir="rtl"] :is(.status, .sp, .otp, .hm-timer, .ob-art, .qs-time, .gc-foot, .code-box) { direction: ltr; }
+.phone[dir="rtl"] :is(.chip .amt b, .reward .pt .amt b, .hm-rwd b, .hm-qp b, .lbchip .sg, .lbchip .mp, .resend .t, .prize .lbchip span) { direction: ltr; unicode-bidi: isolate; }
+:root[data-theme="light"] { color-scheme: light; --surface-base: #f5f5f5; --container: #ffffff; --container-high: #e5e5e5; --container-highest: #d4d4d4; --outline-variant: #e5e5e5; --outline-base: #d4d4d4; --on-emphasis: #404040; --on-base: #525252; --on-variant: #737373; --on-muted: #a1a1a1; --on-disabled: #a1a1a1; --canvas: #e6e6e7; --panel: #ffffff; }
+[data-theme="light"] :is(.hm-xc, .hm-qc, .xcard, .gce) { box-shadow: rgb(229, 229, 229) 0px 0px 0px 1px inset; }
+:is(.ci, .pic).purple { background: var(--c-purple); color: var(--p-purple); }
+:is(.ci, .pic).cyan { background: var(--c-cyan); color: var(--p-cyan); }
+:is(.ci, .pic).emerald { background: var(--c-emerald); color: var(--p-emerald); }
+:is(.ci, .pic).pink { background: var(--c-pink); color: var(--p-pink); }
+.phone, .phone * { scrollbar-width: none !important; }
+@keyframes qFill { 
+  100% { transform: scaleX(1); }
+}
+@keyframes qStripes { 
+  100% { background-position: 14px 0px; }
+}
+@keyframes qPop { 
+  0% { opacity: 0; transform: scale(0.5); }
+  70% { opacity: 1; transform: scale(1.15); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes qRing { 
+  0% { box-shadow: rgba(0, 201, 81, 0.55) 0px 0px 0px 0px; }
+  100% { box-shadow: rgba(0, 201, 81, 0) 0px 0px 0px 8px; }
+}
+@keyframes flapTop { 
+  0% { transform: rotateX(0deg); filter: brightness(1); }
+  100% { transform: rotateX(-90deg); filter: brightness(0.55); }
+}
+@keyframes flapBot { 
+  0% { transform: rotateX(90deg); filter: brightness(1.35); }
+  100% { transform: rotateX(0deg); filter: brightness(1); }
+}
+@keyframes hmCardIn { 
+  0% { opacity: 0; translate: 0px 12px; }
+}
+/* ---- standalone page: just the card (370 x 316) and Replay, nothing scrolls ---- */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#0a0a0a}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-family:Outfit,system-ui,sans-serif;letter-spacing:-.04em;color:#fff;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:0;cursor:pointer;padding:0}
+svg{display:block;flex:none}
+.wrap,.phone-fit,.phone,.screen,.body,.hm-scroll,.hm-sec,.hm-slider{all:unset;display:block}
+.hm-slider{width:370px}
+.replay{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 14px 0 10px;border-radius:999px;background:#1c1c1c;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);color:#e5e5e5;font:600 13px Outfit,system-ui,sans-serif;letter-spacing:-.2px}
+</style></head>
+<body>
+<div class="wrap"><div class="phone-fit" id="fit"><div class="phone" id="phone" dir="ltr" lang="en"><div class="screen home hm-in" id="screen"><div class="body hm hm-ready"><div class="hm-scroll" id="hmScroll"><section class="hm-sec in"><div class="hm-slider snap1 hm-qs" id="hmQs"><div class="hm-qc">
+    <div class="hm-gc-row"><span class="hm-ic"><img decoding="async" src="data:image/jpeg;base64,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" alt=""></span><div class="hm-gi"><b>Clash Royal</b><span>Supercell <sup>®</sup></span></div><div class="hm-cta"><button type="button" class="hm-btn">Continue</button><small>Free to Play</small></div></div>
+    <div class="hm-qbody"><div class="hm-qbox">
+      <div class="hm-qhead"><div class="hm-qtrack">
+        <div class="hm-qm"><span class="hm-qn"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5l4.6 4L12 5l4.4 6.5L21 7.5 19.3 18H4.7z" style="fill:var(--on-emphasis)"></path><rect x="4.7" y="19.2" width="14.6" height="1.8" rx=".9" style="fill:var(--on-emphasis)"></rect></svg></span></div>
+        <i class="hm-qbar on" style="--d:.15s"></i>
+        <div class="hm-qm"><span class="hm-qp"><b>+250</b><small>pts</small></span><span class="hm-qn done" style="--d:0.74s"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.65 L12.40 1.70 L12.80 1.86 L13.17 2.11 L13.52 2.43 L13.83 2.78 L14.13 3.15 L14.40 3.49 L14.67 3.79 L14.94 4.03 L15.23 4.19 L15.56 4.28 L15.92 4.31 L16.32 4.29 L16.76 4.24 L17.22 4.18 L17.70 4.16 L18.17 4.18 L18.60 4.27 L18.99 4.43 L19.32 4.68 L19.57 5.01 L19.73 5.40 L19.82 5.83 L19.84 6.30 L19.82 6.78 L19.76 7.24 L19.71 7.68 L19.69 8.08 L19.72 8.44 L19.81 8.77 L19.97 9.06 L20.21 9.33 L20.51 9.60 L20.85 9.87 L21.22 10.17 L21.57 10.48 L21.89 10.83 L22.14 11.20 L22.30 11.60 L22.35 12.00 L22.30 12.40 L22.14 12.80 L21.89 13.17 L21.57 13.52 L21.22 13.83 L20.85 14.13 L20.51 14.40 L20.21 14.67 L19.97 14.94 L19.81 15.23 L19.72 15.56 L19.69 15.92 L19.71 16.32 L19.76 16.76 L19.82 17.22 L19.84 17.70 L19.82 18.17 L19.73 18.60 L19.57 18.99 L19.32 19.32 L18.99 19.57 L18.60 19.73 L18.17 19.82 L17.70 19.84 L17.22 19.82 L16.76 19.76 L16.32 19.71 L15.92 19.69 L15.56 19.72 L15.23 19.81 L14.94 19.97 L14.67 20.21 L14.40 20.51 L14.13 20.85 L13.83 21.22 L13.52 21.57 L13.17 21.89 L12.80 22.14 L12.40 22.30 L12.00 22.35 L11.60 22.30 L11.20 22.14 L10.83 21.89 L10.48 21.57 L10.17 21.22 L9.87 20.85 L9.60 20.51 L9.33 20.21 L9.06 19.97 L8.77 19.81 L8.44 19.72 L8.08 19.69 L7.68 19.71 L7.24 19.76 L6.78 19.82 L6.30 19.84 L5.83 19.82 L5.40 19.73 L5.01 19.57 L4.68 19.32 L4.43 18.99 L4.27 18.60 L4.18 18.17 L4.16 17.70 L4.18 17.22 L4.24 16.76 L4.29 16.32 L4.31 15.92 L4.28 15.56 L4.19 15.23 L4.03 14.94 L3.79 14.67 L3.49 14.40 L3.15 14.13 L2.78 13.83 L2.43 13.52 L2.11 13.17 L1.86 12.80 L1.70 12.40 L1.65 12.00 L1.70 11.60 L1.86 11.20 L2.11 10.83 L2.43 10.48 L2.78 10.17 L3.15 9.87 L3.49 9.60 L3.79 9.33 L4.03 9.06 L4.19 8.77 L4.28 8.44 L4.31 8.08 L4.29 7.68 L4.24 7.24 L4.18 6.78 L4.16 6.30 L4.18 5.83 L4.27 5.40 L4.43 5.01 L4.68 4.68 L5.01 4.43 L5.40 4.27 L5.83 4.18 L6.30 4.16 L6.78 4.18 L7.24 4.24 L7.68 4.29 L8.08 4.31 L8.44 4.28 L8.77 4.19 L9.06 4.03 L9.33 3.79 L9.60 3.49 L9.87 3.15 L10.17 2.78 L10.48 2.43 L10.83 2.11 L11.20 1.86 L11.60 1.70Z" fill="#ffffff"></path><path d="M8 12.3l2.7 2.7 5.3-5.6" fill="none" stroke="#404040" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+        <i class="hm-qbar on" style="--d:.9s"></i>
+        <div class="hm-qm"><span class="hm-qp"><b>+500</b><small>pts</small></span><span class="hm-qn done" style="--d:1.52s"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.65 L12.40 1.70 L12.80 1.86 L13.17 2.11 L13.52 2.43 L13.83 2.78 L14.13 3.15 L14.40 3.49 L14.67 3.79 L14.94 4.03 L15.23 4.19 L15.56 4.28 L15.92 4.31 L16.32 4.29 L16.76 4.24 L17.22 4.18 L17.70 4.16 L18.17 4.18 L18.60 4.27 L18.99 4.43 L19.32 4.68 L19.57 5.01 L19.73 5.40 L19.82 5.83 L19.84 6.30 L19.82 6.78 L19.76 7.24 L19.71 7.68 L19.69 8.08 L19.72 8.44 L19.81 8.77 L19.97 9.06 L20.21 9.33 L20.51 9.60 L20.85 9.87 L21.22 10.17 L21.57 10.48 L21.89 10.83 L22.14 11.20 L22.30 11.60 L22.35 12.00 L22.30 12.40 L22.14 12.80 L21.89 13.17 L21.57 13.52 L21.22 13.83 L20.85 14.13 L20.51 14.40 L20.21 14.67 L19.97 14.94 L19.81 15.23 L19.72 15.56 L19.69 15.92 L19.71 16.32 L19.76 16.76 L19.82 17.22 L19.84 17.70 L19.82 18.17 L19.73 18.60 L19.57 18.99 L19.32 19.32 L18.99 19.57 L18.60 19.73 L18.17 19.82 L17.70 19.84 L17.22 19.82 L16.76 19.76 L16.32 19.71 L15.92 19.69 L15.56 19.72 L15.23 19.81 L14.94 19.97 L14.67 20.21 L14.40 20.51 L14.13 20.85 L13.83 21.22 L13.52 21.57 L13.17 21.89 L12.80 22.14 L12.40 22.30 L12.00 22.35 L11.60 22.30 L11.20 22.14 L10.83 21.89 L10.48 21.57 L10.17 21.22 L9.87 20.85 L9.60 20.51 L9.33 20.21 L9.06 19.97 L8.77 19.81 L8.44 19.72 L8.08 19.69 L7.68 19.71 L7.24 19.76 L6.78 19.82 L6.30 19.84 L5.83 19.82 L5.40 19.73 L5.01 19.57 L4.68 19.32 L4.43 18.99 L4.27 18.60 L4.18 18.17 L4.16 17.70 L4.18 17.22 L4.24 16.76 L4.29 16.32 L4.31 15.92 L4.28 15.56 L4.19 15.23 L4.03 14.94 L3.79 14.67 L3.49 14.40 L3.15 14.13 L2.78 13.83 L2.43 13.52 L2.11 13.17 L1.86 12.80 L1.70 12.40 L1.65 12.00 L1.70 11.60 L1.86 11.20 L2.11 10.83 L2.43 10.48 L2.78 10.17 L3.15 9.87 L3.49 9.60 L3.79 9.33 L4.03 9.06 L4.19 8.77 L4.28 8.44 L4.31 8.08 L4.29 7.68 L4.24 7.24 L4.18 6.78 L4.16 6.30 L4.18 5.83 L4.27 5.40 L4.43 5.01 L4.68 4.68 L5.01 4.43 L5.40 4.27 L5.83 4.18 L6.30 4.16 L6.78 4.18 L7.24 4.24 L7.68 4.29 L8.08 4.31 L8.44 4.28 L8.77 4.19 L9.06 4.03 L9.33 3.79 L9.60 3.49 L9.87 3.15 L10.17 2.78 L10.48 2.43 L10.83 2.11 L11.20 1.86 L11.60 1.70Z" fill="#ffffff"></path><path d="M8 12.3l2.7 2.7 5.3-5.6" fill="none" stroke="#404040" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+        <i class="hm-qbar rest"></i>
+        <div class="hm-qm end"><span class="hm-qp off"><b>1,000</b><small>pts</small></span><span class="hm-qn"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21v-2h4v-3.1q-1.225-.275-2.187-1.037T7.4 12.95q-1.875-.225-3.137-1.637T3 8V7q0-.825.588-1.412T5 5h2V3h10v2h2q.825 0 1.413.588T21 7v1q0 1.9-1.263 3.313T16.6 12.95q-.45 1.15-1.412 1.913T13 15.9V19h4v2zm0-10.2V7H5v1q0 .95.55 1.713T7 10.8m10 0q.9-.325 1.45-1.088T19 8V7h-2z" fill="#a1a1a1"></path></svg></span></div>
+      </div></div>
+      <div class="hm-qdet"><span class="hm-qstep">Completed <em>2</em> of <em>3</em></span><span class="hm-rw"><span class="ci"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5l4.6 4L12 5l4.4 6.5L21 7.5 19.3 18H4.7z" style="fill:#83244d"></path><rect x="4.7" y="19.2" width="14.6" height="1.8" rx=".9" style="fill:#83244d"></rect></svg></span><b>750</b><span class="sl">/</span><b class="tot">1,750</b><small>pts</small></span></div>
+    </div></div>
+    <div class="hm-timer" data-left="24469"><span class="hm-unit"><span class="hm-dig"><b data-v="0"><i class="ft"><span>0</span></i><i class="fb"><span>0</span></i></b><b data-v="0"><i class="ft"><span>0</span></i><i class="fb"><span>0</span></i></b></span><small>Day</small></span><span class="hm-colon"><i></i><i></i></span><span class="hm-unit"><span class="hm-dig"><b data-v="0"><i class="ft"><span>0</span></i><i class="fb"><span>0</span></i></b><b data-v="6"><i class="ft"><span>6</span></i><i class="fb"><span>6</span></i></b></span><small>Hour</small></span><span class="hm-colon"><i></i><i></i></span><span class="hm-unit"><span class="hm-dig"><b data-v="4"><i class="ft"><span>4</span></i><i class="fb"><span>4</span></i></b><b data-v="7"><i class="ft"><span>7</span></i><i class="fb"><span>7</span></i></b></span><small>Minute</small></span><span class="hm-colon"><i></i><i></i></span><span class="hm-unit"><span class="hm-dig"><b data-v="4"><i class="ft"><span>4</span></i><i class="fb"><span>4</span></i></b><b data-v="7"><i class="ft"><span>7</span></i><i class="fb"><span>7</span></i></b></span><small>Second</small></span></div>
+  </div></div></section></div></div></div></div></div></div>
+<button type="button" class="replay" id="replay"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 1 0 2.34-5.66M4 4v4h4" stroke="#00a6f4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Replay</button>
+<script>
+(() => {
+  const card = document.querySelector('.hm-qc'), timer = card.querySelector('.hm-timer'), START = +timer.dataset.left;
+  const boxes = [...timer.querySelectorAll('.hm-dig b')];
+  const digits = left => { const p = n => String(n).padStart(2, '0'); return p(Math.floor(left / 86400)) + p(Math.floor(left % 86400 / 3600)) + p(Math.floor(left % 3600 / 60)) + p(left % 60); };
+  const half = (c, d) => `<i class="${c}"><span>${d}</span></i>`;
+  let left = START, prev = digits(left), id = 0;
+  const paint = () => { prev = digits(left); boxes.forEach((b, i) => { b.dataset.v = prev[i]; b.innerHTML = half('ft', prev[i]) + half('fb', prev[i]); }); };
+  /* a changed digit flips: split-flap, old top leaf folds down, new bottom leaf lands */
+  const tick = () => { left = Math.max(0, left - 1); const now = digits(left);
+    [...now].forEach((ch, i) => { if (ch === prev[i]) return; const b = boxes[i], old = b.dataset.v; b.dataset.v = ch; clearTimeout(b._t);
+      b.innerHTML = half('ft', ch) + half('fb', old) + half('ftf', old) + half('fbf', ch); b._t = setTimeout(() => { b.innerHTML = half('ft', ch) + half('fb', ch); }, 600); });
+    prev = now; };
+  const play = () => { clearInterval(id); left = START; paint(); card.classList.remove('play'); void card.offsetWidth; setTimeout(() => card.classList.add('play'), 120); id = setInterval(tick, 1000); };
+  document.getElementById('replay').onclick = play; play();
+})();
+</script>
+</body></html>

@@ -19,6 +19,8 @@ means disabled/unavailable. Balances are supplied strings, never reformatted.
 points/unit/coins, complete accessible labels and optional `CompactAppBarWallet`.
 No title, search, menu, automatic bookmark state or navigation is supplied.
 
+D-174 adds optional `HomeAppBar.leadingArtwork` and `trailingArtwork` slots for the detached Shop instances. The leading slot uses the measured Back surface anatomy with theme roles, replacing the circular avatar treatment. The trailing slot retains the source action hit region and icon extent. The Home wallet and action semantics are preserved. Defaults retain the original Home rendering. Source artwork is passed by the feature; the package does not depend on product assets. Gallery/Inspector checks for these detached instances remain pending.
+
 All five source variants ship: Home Dark/Light, Downloadable Game Dark/Light,
 Back Dark. Back Light deliberately throws an informative unsupported error;
 callers can check availability first. No theme parameter on the widget.
@@ -93,3 +95,14 @@ D-047 authorizes initial Windows source-variant goldens, pending review.
 ## Avatar content contract (delegated review, 2026-10-22)
 
 Caller-provided text is initials of1–2 graphemes, never a full name. Existing ClipOval/FittedBox bounds text and custom content to the circle at all supported chrome scales; anti-alias clipping is explicit. Regression tests include oversized text paint in the actual component. Fixtures use CM / سم. This does not add a runtime length exception or change avatar geometry.
+
+## Games composition
+
+`GamesAppBar` extends `app-bar.container` with the `games` category. It takes the
+existing wallet and avatar contracts, profile, add-coins, bookmark and search
+actions, and an optional display-ready bookmark count. The caller provides the
+count in the bookmark action's semantic label. Search artwork is an explicit
+input pending R-118. The detached source is `19191:20303` in
+`fIJ70UuEUkL93YMFsNeket`. The runtime identity names that source, and the
+provisional resolver reuses the current Home wallet and action tokens pending
+source extraction. Collections Gallery covers this provisional composition.

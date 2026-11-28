@@ -1,0 +1,16 @@
+{
+  "renderer": "flutter_svg 2.3.0 / vector_graphics",
+  "scope": "Original Social Leaderboard pair; decode, paint and shared renderer only; no golden or designer approval.",
+  "versions": {
+    "106:17650": {
+      "sha256": "176dc9bb04b1165169427338d32bd805f001ada199e72d73bc60786cca3502ac",
+      "rendered": true,
+      "nonempty": true
+    },
+    "106:17194": {
+      "sha256": "7343c8b7b4e6df0aea5aff68b7469ba11d95bfe51075acd1eb0471d9082966ec",
+      "rendered": true,
+      "nonempty": true
+    }
+  }
+}

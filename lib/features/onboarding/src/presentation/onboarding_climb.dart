@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
+import 'package:mygame_p2e/shared/widgets/leaderboard_board.dart';
 import 'package:mygame_p2e/shared/widgets/player_avatar.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -223,13 +224,14 @@ class _OnboardingClimbState extends State<OnboardingClimb>
               ),
               child: Transform.scale(
                 scale: 1 - (1 - HtmlJourneyTokens.obPuOutScale) * fall,
-                child: PodiumPlayer(
-                  person: lbPeople[id]!,
+                child: LeaderboardPodiumPlayer(
+                  entry: lbPeople[id]!.entry,
                   rank: count(rank),
                   tier: Color.lerp(tier(from), tier(to), tint)!,
                   points: count(lbPeople[id]!.points),
                   unit: unit,
                   hover: hover,
+                  hoverPhase: lbPeople[id]!.hoverPhase,
                 ),
               ),
             ),
@@ -249,13 +251,14 @@ class _OnboardingClimbState extends State<OnboardingClimb>
         top: HtmlJourneyTokens.podiumFirstTop,
         child: Opacity(
           opacity: window(base, _landAt, HtmlJourneyTokens.obPuEnterMs, ease),
-          child: PodiumPlayer(
-            person: lbPeople['A']!,
+          child: LeaderboardPodiumPlayer(
+            entry: lbPeople['A']!.entry,
             rank: count(1),
             tier: HtmlJourneyTokens.gold,
             points: count(lbPeople['A']!.points),
             unit: unit,
             hover: hover,
+            hoverPhase: lbPeople['A']!.hoverPhase,
             avatarKey: firstAvatarKey,
             avatarVisible: landed,
             avatarScale: landed ? landPop : 1,
@@ -426,10 +429,10 @@ class _OnboardingClimbState extends State<OnboardingClimb>
         opacity: opacity,
         child: Transform.translate(
           offset: Offset(0, shift),
-          child: BoardRow(
+          child: LeaderboardRankRow(
             rank: count(shownRank),
             rankColor: HtmlJourneyTokens.obGray,
-            person: lbPeople[id]!,
+            entry: lbPeople[id]!.entry,
             points: count(lbPeople[id]!.points),
             unit: unit,
           ),
@@ -501,10 +504,10 @@ class _OnboardingClimbState extends State<OnboardingClimb>
                 offset: Offset(meDrift, 0),
                 child: Transform.scale(
                   scale: meScale,
-                  child: BoardRow(
+                  child: LeaderboardRankRow(
                     rank: count(rank),
                     rankColor: top ? gold : HtmlJourneyTokens.obOnDarkSoft,
-                    person: lbPeople['A']!,
+                    entry: lbPeople['A']!.entry,
                     points: count(score),
                     unit: unit,
                     name: strings.onboardingYou,

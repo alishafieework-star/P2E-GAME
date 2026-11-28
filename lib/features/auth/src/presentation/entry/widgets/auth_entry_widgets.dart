@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+export 'continue_as_card.dart';
+
 // D-067: single-owner Auth Entry widgets. Generated tokens stay in the Design System.
 
 const _file = '7PGTHT5CQzbTsWZQnPIQce';

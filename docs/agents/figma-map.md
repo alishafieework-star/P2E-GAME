@@ -78,6 +78,22 @@ Only 28 of the 104 icons are used in the EN screens.
 - "(Expand)" frames show the full scroll length of the same screen.
 
 ## Reading gotchas
+
+Shop scoped revision, read-only extraction 2026-11-18 (D-186): file `6j6P4U7CuCpb2veyJfXKoW`,
+Shop expand `19200:25334`, Coin Packs `19200:25535`, inline card `19200:25547`,
+Physical Prizes `19177:19442`, Prize Details `19177:19693`.
+Evidence: `docs/reports/shop-fidelity-audit/revision-20261118/source/`; asset hashes: sibling `assets.json`.
+This is a scoped screen revision, not a replacement of the full Design System snapshot or `design/figma/LATEST`.
+
+Physical-prize journey source, read-only 2026-11-18 (D-188), same copy file:
+`19177:19693` product, `19177:20251` insufficient points, `19177:20811` identity,
+`19177:21179` review pending, `19177:21692` verified, `19177:22035` rejected,
+`19177:22531` address, `19177:22845` review, `19177:23644` received,
+`19180:19921` inventory active, `19180:20400` used/expired,
+`19177:23988` delivery, `19180:22160` owned voucher, `19180:23359` owned discount,
+`19180:20866` support form, `19180:21236` ticket sent, `19180:21597` conversation,
+`19180:22778` voucher how-to. Full source and SVG hashes live in
+`docs/reports/shop-fidelity-audit/physical-flow-20261118/`. Source extraction does not certify implementation fidelity.
 - Counts include hidden layers: scripts set `figma.skipInvisibleInstanceChildren = false`.
 - Call `page.loadAsync()` before reading a page (dynamic page loading).
 - Resolve bound variables with `figma.variables.getVariableByIdAsync`; colors on nodes are `#hex@Variable/Name`.

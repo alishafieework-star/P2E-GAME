@@ -2,17 +2,27 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show FlutterError;
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart' show Override;
 import 'package:mygame_p2e/app/config/app_config.dart';
+import 'package:mygame_p2e/app/platform/dev_games_server.dart';
+import 'package:mygame_p2e/app/platform/dev_game_reviews.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/app/router/app_router.dart';
 import 'package:mygame_p2e/app/startup/startup_controller.dart';
 import 'package:mygame_p2e/core/time/clock.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
 import 'package:mygame_p2e/features/games/games.dart';
+import 'package:mygame_p2e/features/games/games_data.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
+import 'package:mygame_p2e/features/missions/missions_data.dart';
+import 'package:mygame_p2e/features/player_profile/player_profile.dart';
+import 'package:mygame_p2e/features/shop/shop.dart';
+import 'package:mygame_p2e/features/shop/shop_data.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
+import 'package:mygame_p2e/shared/backend/json_transport.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/platform/one_time_code.dart';
 import 'package:mygame_p2e/shared/preferences/device_preferences.dart';
@@ -67,6 +77,8 @@ class ProductScenario {
     required this.id,
     required this.label,
     this.path,
+    this.parentPath,
+    this.revealKey,
     this.signedIn = false,
     this.fixtures = false,
     this.freezeStartup,
@@ -80,6 +92,8 @@ class ProductScenario {
   });
   final String id, label;
   final String? path;
+  final String? parentPath;
+  final String? revealKey;
   final bool signedIn, fixtures;
   final StartupState? freezeStartup;
   final AuthFlowResult Function()? flow;
@@ -95,12 +109,16 @@ class ProductScenario {
     if (id.startsWith('route.') || id.startsWith('startup.')) return 'startup';
     if (id.startsWith('auth.')) return 'auth';
     if (id == 'shell.home' || id.startsWith('home.')) return 'home';
-    if (id == 'shell.mission' || id == 'detail.quest') return 'missions';
+    if (id.startsWith('account.')) return 'home';
+    if (id == 'shell.mission' ||
+        id == 'detail.quest' ||
+        id.startsWith('mission.'))
+      return 'missions';
     if (id == 'shell.games' || id == 'detail.game' || id.startsWith('game.')) {
       return 'games';
     }
     if (id == 'shell.leaderboard') return 'leaderboard';
-    if (id == 'shell.shop') return 'shop';
+    if (id == 'shell.shop' || id.startsWith('shop.')) return 'shop';
     if (id.startsWith('legal.')) return 'legal';
     throw StateError('No scenario section for $id');
   }
@@ -143,6 +161,9 @@ class ProductScenario {
     ];
     final fixture = home;
     if (fixture == null) return rows;
+    final reviewDetails = id == 'game.catalog-reviews' || id == 'game.about'
+        ? _HostReviewDetails()
+        : null;
     final now = DateTime.utc(2026, 10, 24, 12);
     final media = Uri.parse(
       fixture == HomeFixture.brokenMedia
@@ -153,21 +174,193 @@ class ProductScenario {
       clockProvider.overrideWith((ref) => _FixedClock(now)),
       secondTickerProvider.overrideWith((ref) => Stream<DateTime>.value(now)),
       gamesRepositoryProvider.overrideWithValue(gamesFor(fixture, media)),
+      gamesCatalogRepositoryProvider.overrideWithValue(
+        _HostGamesCatalog(media),
+      ),
+      gameLeaderboardRepositoryProvider.overrideWithValue(
+        const _HostGameLeaderboard(),
+      ),
+      gamePlayProgressRepositoryProvider.overrideWithValue(
+        const _HostGamePlayProgress(),
+      ),
+      if (id == 'game.installed-progress')
+        androidInstallsProvider.overrideWith(_HostInstalledGame.new),
+      if (id == 'game.campaign')
+        missionsRepositoryProvider.overrideWithValue(
+          HttpMissionsRepository(
+            transport: _HostCampaignTransport(media.toString()),
+            base: Uri.parse(config.fakeApiBase),
+          ),
+        ),
+      gamesAccountRequestProvider.overrideWithValue((
+        group, {
+        id,
+        enabled,
+      }) async {
+        return switch (group) {
+          'search-history' => {'8 Ball Pool', 'Clash Royale', 'Chess'},
+          _ => <String>{},
+        };
+      }),
       questsRepositoryProvider.overrideWithValue(
         questsFor(fixture, media, now),
       ),
       balanceRepositoryProvider.overrideWithValue(balanceFor(fixture)),
       profileRepositoryProvider.overrideWithValue(profileFor(fixture)),
       gameDetailsRepositoryProvider.overrideWithValue(
-        HostGameDetailsRepository(
-          details ?? GameDetailsFixture.success,
-          mediaBase: media.toString(),
-        ),
+        reviewDetails ??
+            HostGameDetailsRepository(
+              details ?? GameDetailsFixture.success,
+              mediaBase: media.toString(),
+            ),
       ),
+      if (reviewDetails != null && id == 'game.catalog-reviews')
+        gameReviewSubmitProvider.overrideWithValue(reviewDetails.submit),
       gameBookmarkStoreProvider.overrideWithValue(HostBookmarks()),
+      shopRepositoryProvider.overrideWithValue(const FakeShopRepository()),
     ]);
     return rows;
   }
+}
+
+final class _HostGamesCatalog implements GamesCatalogRepository {
+  const _HostGamesCatalog(this.media);
+  final Uri media;
+
+  @override
+  Future<GamesCatalog> load(String language) async {
+    final raw = await buildDevGamesCatalog(
+      (asset) async {
+        try {
+          return await rootBundle.loadString('packages/mygame_p2e/$asset');
+        } on FlutterError {
+          return null;
+        }
+      },
+      media.toString().replaceFirst(RegExp(r'/+$'), ''),
+      language,
+    );
+    return decodeGamesCatalog(jsonDecode(raw) as Map<String, dynamic>);
+  }
+}
+
+final class _HostGameLeaderboard implements GameLeaderboardRepository {
+  const _HostGameLeaderboard();
+
+  @override
+  Future<GameLeaderboard> load({
+    required String gameId,
+    required String filter,
+    required String language,
+  }) async {
+    final raw = await buildDevGameLeaderboard(
+      (asset) async {
+        try {
+          return await rootBundle.loadString('packages/mygame_p2e/$asset');
+        } on FlutterError {
+          return null;
+        }
+      },
+      gameId: gameId,
+      filter: filter,
+      language: language,
+    );
+    return decodeGameLeaderboard(raw, expectedFilter: filter);
+  }
+}
+
+final class _HostCampaignTransport implements JsonHttpTransport {
+  _HostCampaignTransport(this.mediaBase);
+
+  static var _instance = 0;
+  final String mediaBase;
+  final String _account = 'inspector-campaign-${++_instance}';
+
+  @override
+  Future<JsonHttpResponse> send({
+    required Uri uri,
+    required JsonMethod method,
+    Map<String, String> headers = const {},
+    Object? body,
+    Duration? timeout,
+    void Function(void Function() abort)? attachAbort,
+  }) async {
+    final result = await DevMissionsApi.handle(
+      MissionsApiRequest(
+        method: method.name.toUpperCase(),
+        path: uri.path,
+        query: uri.queryParameters,
+        headers: headers,
+        body: body is String
+            ? body
+            : body == null
+            ? ''
+            : jsonEncode(body),
+        mediaBase: mediaBase,
+        accountKey: _account,
+      ),
+    );
+    return JsonHttpResponse(status: result.status, body: result.body);
+  }
+}
+
+final class _HostGamePlayProgress implements GamePlayProgressRepository {
+  const _HostGamePlayProgress();
+
+  @override
+  Future<GamePlayProgress?> load({
+    required String gameId,
+    required String language,
+  }) async => decodeGamePlayProgress(
+    buildDevGamePlayProgress(gameId, language),
+    gameId: gameId,
+  );
+}
+
+final class _HostReviewDetails implements GameDetailsRepository {
+  final _reviews = DevGameReviews();
+
+  Future<void> submit({
+    required String gameId,
+    required int rating,
+    required String text,
+  }) async {
+    if (!_reviews.submit(
+      gameId: gameId,
+      account: 'inspector',
+      username: 'inspector_player',
+      payload: {'rating': rating, 'text': text},
+      now: DateTime.utc(2026, 11, 25),
+    )) {
+      throw const BusinessFailure('games_review_submit_failed');
+    }
+  }
+
+  @override
+  Future<void> clear() async {}
+
+  @override
+  Future<Result<GameDetailsSnapshot>> details(
+    String id, {
+    required String languageCode,
+  }) async {
+    final raw = await rootBundle.loadString(
+      'packages/mygame_p2e/tool/fake_backend/fixtures/games/$id.json',
+    );
+    final body = _reviews
+        .mergeDetails(id, raw)
+        .replaceAll('{{media}}', 'http://127.0.0.1:8788');
+    return Success(
+      GameDetailsSnapshot(details: parseGameDetails(body), offline: false),
+    );
+  }
+}
+
+final class _HostInstalledGame extends AndroidInstalls {
+  @override
+  Map<String, AndroidInstallView> build() => const {
+    'clash_of_clans': AndroidInstallView(phase: AndroidInstallPhase.installed),
+  };
 }
 
 final class _FixedClock implements Clock {
@@ -393,13 +586,256 @@ final productScenarios = <ProductScenario>[
     AppLocations.home,
     HomeFixture.expiredQuest,
   ),
-  _home(
-    'shell.mission',
-    '[Missions] Tab',
-    AppLocations.missions,
-    HomeFixture.success,
+  ProductScenario(
+    id: 'shell.mission',
+    label: '[Missions] Tab',
+    path: AppLocations.missions,
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.ready',
+    label: '[Missions] Ready',
+    path: AppLocations.missionReady,
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.waiting',
+    label: '[Missions] Waiting',
+    path: AppLocations.missionWaiting,
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.games',
+    label: '[Missions] Games',
+    path: AppLocations.missionGames,
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.apps',
+    label: '[Missions] Apps',
+    path: AppLocations.missionApps,
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.app-detail',
+    label: '[Missions] App Detail',
+    path: AppLocations.missionApp('app-fitsteps'),
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.qa',
+    label: '[Missions] Qa',
+    path: AppLocations.missionQa,
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.qa-detail',
+    label: '[Missions] Qa Detail',
+    path: AppLocations.missionQaItem('qa-full'),
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.surveys',
+    label: '[Missions] Surveys',
+    path: AppLocations.missionSurveys,
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.survey-intro',
+    label: '[Missions] Survey Intro',
+    path: AppLocations.missionSurveyIntro('survey-short'),
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.platform',
+    label: '[Missions] Platform',
+    path: AppLocations.missionPlatform,
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.campaign',
+    label: '[Missions] Campaign',
+    path: AppLocations.campaign('campaign-1'),
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.quest',
+    label: '[Missions] Quest',
+    path: AppLocations.quest('railway_canyon'),
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'mission.profile',
+    label: '[Missions] Profile',
+    path: AppLocations.profile,
+    signedIn: true,
+  ),
+  const ProductScenario(
+    id: 'home.account',
+    label: '[Home] Account menu',
+    path: AppLocations.accountMenu,
+    signedIn: true,
+  ),
+  for (final destination in AccountDestination.values)
+    ProductScenario(
+      id: destination == AccountDestination.profile
+          ? 'account.you'
+          : 'account.${destination.slug}',
+      label: switch (destination) {
+        AccountDestination.edit => '[Account] Edit profile',
+        AccountDestination.plus => '[Account] My Game Plus',
+        AccountDestination.wallet => '[Account] Wallet',
+        AccountDestination.games => '[Account] My games',
+        AccountDestination.invite => '[Account] Invite friends',
+        AccountDestination.settings => '[Account] Settings',
+        AccountDestination.help => '[Account] Help & support',
+        AccountDestination.switchAccount => '[Account] Switch account',
+        AccountDestination.signout => '[Account] Sign out',
+        AccountDestination.profile => '[Account] Your profile',
+        AccountDestination.achievements => '[Account] Achievements',
+        AccountDestination.topUp => '[Account] Wallet · Top Up',
+        AccountDestination.security => '[Account] Password & security',
+        AccountDestination.changePassword => '[Account] Change password',
+        AccountDestination.otherDevices => '[Account] Sign out other devices',
+        AccountDestination.linked => '[Account] Linked accounts',
+        AccountDestination.responsible => '[Account] Responsible play',
+        AccountDestination.takeBreak => '[Account] Take a break',
+        AccountDestination.deleteAccount => '[Account] Delete account',
+        AccountDestination.supportChat => '[Account] Support chat',
+        AccountDestination.addAccount => '[Account] Add another account',
+      },
+      path: destination == AccountDestination.profile
+          ? AppLocations.profile
+          : AppLocations.accountDestination(destination.slug),
+      parentPath: switch (destination) {
+        AccountDestination.topUp => AppLocations.accountDestination(
+          AccountDestination.wallet.slug,
+        ),
+        AccountDestination.changePassword || AccountDestination.otherDevices =>
+          AppLocations.accountDestination(AccountDestination.security.slug),
+        AccountDestination.takeBreak => AppLocations.accountDestination(
+          AccountDestination.responsible.slug,
+        ),
+        AccountDestination.deleteAccount => AppLocations.accountDestination(
+          AccountDestination.settings.slug,
+        ),
+        _ => destination.sheet ? AppLocations.accountMenu : null,
+      },
+      signedIn: true,
+    ),
+  const ProductScenario(
+    id: 'account.you-achievements',
+    label: '[Account] Your profile · Achievements section',
+    path: AppLocations.profile,
+    revealKey: 'profile.achievements.open',
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'account.invite-ambassador',
+    label: '[Account] Invite friends · Ambassador',
+    path: AppLocations.accountDestination(AccountDestination.invite.slug),
+    revealKey: 'account.invite.ambassador-section',
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'account.wallet-activity',
+    label: '[Account] Wallet · Recent activity',
+    path: AppLocations.accountDestination(AccountDestination.wallet.slug),
+    revealKey: 'account.wallet.activity-section',
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'account.edit-save',
+    label: '[Account] Edit profile · Save changes',
+    path: AppLocations.accountDestination(AccountDestination.edit.slug),
+    revealKey: 'account.edit.save-anchor',
+    signedIn: true,
+  ),
+  ProductScenario(
+    id: 'account.settings-bottom',
+    label: '[Account] Settings · Account',
+    path: AppLocations.accountDestination(AccountDestination.settings.slug),
+    revealKey: 'account.settings.account-section',
+    signedIn: true,
   ),
   _home('shell.games', '[Games] Tab', AppLocations.games, HomeFixture.success),
+  _home(
+    'game.bookmarks',
+    '[Games] Bookmarks',
+    AppLocations.gamesBookmarks,
+    HomeFixture.success,
+  ),
+  _home(
+    'game.search',
+    '[Games] Search',
+    AppLocations.gamesSearch,
+    HomeFixture.success,
+  ),
+  _home(
+    'game.downloads',
+    '[Games] Downloads',
+    AppLocations.gamesDownloads,
+    HomeFixture.success,
+  ),
+  _home(
+    'game.about',
+    '[Games] About This Game',
+    '${AppLocations.gameOn(AppLocations.games, 'clash_of_clans')}/about',
+    HomeFixture.success,
+  ),
+  _home(
+    'game.catalog-reviews',
+    '[Games] Ratings & Reviews',
+    AppLocations.reviewsOn(AppLocations.games, 'clash_of_clans'),
+    HomeFixture.success,
+  ),
+  _home(
+    'game.missions',
+    '[Games] Missions for a game',
+    '${AppLocations.gameOn(AppLocations.games, 'clash_royal')}/missions',
+    HomeFixture.success,
+  ),
+  _home(
+    'game.leaderboard',
+    '[Games] Leaderboard and Your Position',
+    '${AppLocations.gameOn(AppLocations.games, 'clash_of_clans')}/leaderboard',
+    HomeFixture.success,
+  ),
+  ProductScenario(
+    id: 'game.installed-progress',
+    label: '[Games] Installed progress and Play Level',
+    path: AppLocations.gameOn(AppLocations.games, 'clash_of_clans'),
+    signedIn: true,
+    home: HomeFixture.success,
+    details: GameDetailsFixture.success,
+  ),
+  ProductScenario(
+    id: 'game.campaign',
+    label: '[Games] Campaign from Game Details',
+    path: AppLocations.campaign('campaign-1'),
+    parentPath: AppLocations.gameOn(AppLocations.games, 'clash_of_clans'),
+    signedIn: true,
+    home: HomeFixture.success,
+    details: GameDetailsFixture.success,
+  ),
+  _home(
+    'game.charts',
+    '[Games] Top Charts',
+    AppLocations.gamesCharts,
+    HomeFixture.success,
+  ),
+  _home(
+    'game.studio',
+    '[Games] Studio',
+    AppLocations.studioOn(AppLocations.games, 'supercell'),
+    HomeFixture.success,
+  ),
+  _home(
+    'game.reel',
+    '[Games] Reel',
+    AppLocations.gamesReel('sifu_combo'),
+    HomeFixture.success,
+  ),
   _home(
     'shell.leaderboard',
     '[Leaderboard] Tab',
@@ -407,6 +843,36 @@ final productScenarios = <ProductScenario>[
     HomeFixture.success,
   ),
   _home('shell.shop', '[Shop] Tab', AppLocations.shop, HomeFixture.success),
+  _home(
+    'shop.coins',
+    '[Shop] Coin Packs',
+    AppLocations.shopCoins,
+    HomeFixture.success,
+  ),
+  _home(
+    'shop.packages',
+    '[Shop] MCI Packages',
+    AppLocations.shopPackages,
+    HomeFixture.success,
+  ),
+  _home(
+    'shop.internet',
+    '[Shop] Internet Packages',
+    AppLocations.shopInternet,
+    HomeFixture.success,
+  ),
+  _home(
+    'shop.history',
+    '[Shop] History',
+    AppLocations.shopHistory,
+    HomeFixture.success,
+  ),
+  _home(
+    'shop.buy',
+    '[Shop] Buy Coins',
+    AppLocations.shopBuy(0),
+    HomeFixture.success,
+  ),
   _home(
     'detail.game',
     '[Game Details] Sample',
@@ -456,8 +922,8 @@ final productScenarios = <ProductScenario>[
     details: GameDetailsFixture.success,
   ),
   _home(
-    'game.studio',
-    '[Game Details] Studio placeholder',
+    'game.detail-studio',
+    '[Game Details] Studio',
     AppLocations.studioOn(AppLocations.home, 'sample'),
     HomeFixture.success,
   ),
@@ -531,7 +997,14 @@ Future<void> seedProductScenario(
   await Future<void>.delayed(Duration.zero);
   final path = scenario.path;
   if (path != null) {
-    container.read(appRouterProvider).go(path);
+    final router = container.read(appRouterProvider);
+    if (scenario.parentPath case final parent?) {
+      router.go(parent);
+      await Future<void>.delayed(Duration.zero);
+      unawaited(router.push<void>(path));
+    } else {
+      router.go(path);
+    }
   }
   await Future<void>.delayed(Duration.zero);
   // #region agent log
@@ -607,15 +1080,7 @@ void _scenarioLog(
   // #region agent log
   try {
     File(r'd:\projects\My-Game\.cursor\debug-e2ebb3.log').writeAsStringSync(
-      '${jsonEncode({
-        'sessionId': 'e2ebb3',
-        'runId': 'pre-fix',
-        'hypothesisId': hypothesisId,
-        'location': 'product_scenarios.dart',
-        'message': message,
-        'data': data,
-        'timestamp': DateTime.now().millisecondsSinceEpoch,
-      })}\n',
+      '${jsonEncode({'sessionId': 'e2ebb3', 'runId': 'pre-fix', 'hypothesisId': hypothesisId, 'location': 'product_scenarios.dart', 'message': message, 'data': data, 'timestamp': DateTime.now().millisecondsSinceEpoch})}\n',
       mode: FileMode.append,
     );
   } catch (_) {}

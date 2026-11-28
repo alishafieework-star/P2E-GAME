@@ -118,8 +118,8 @@ class RewardBadge extends StatelessWidget {
         horizontal: HomeTokens.rewardStepPadHorizontal,
         vertical: HomeTokens.rewardStepPadVertical,
       ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
+      child: Wrap(
+        crossAxisAlignment: WrapCrossAlignment.center,
         children: [
           _number(
             amount,
@@ -153,8 +153,8 @@ class RewardBadge extends StatelessWidget {
         HomeTokens.rewardTotalPadEnd,
         HomeTokens.rewardTotalPadBottom,
       ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
+      child: Wrap(
+        crossAxisAlignment: WrapCrossAlignment.center,
         children: [
           _Crown(plate: HomeRoles.totalPlate, artwork: HomeRoles.totalArtwork),
           const SizedBox(width: HomeTokens.rewardTotalGap),

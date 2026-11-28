@@ -1,0 +1,38 @@
+  0s compiling builders/aot
+  1s compiling builders/aot
+  2s compiling builders/aot
+  3s compiling builders/aot
+  4s compiling builders/aot
+  5s compiling builders/aot
+  6s compiling builders/aot
+  8s compiling builders/aot
+  9s compiling builders/aot
+  10s compiling builders/aot
+  11s compiling builders/aot
+  12s compiling builders/aot
+  13s compiling builders/aot
+  14s compiling builders/aot
+  15s compiling builders/aot
+  16s compiling builders/aot
+  17s compiling builders/aot
+  18s compiling builders/aot
+  19s compiling builders/aot
+  20s compiling builders/aot
+  21s compiling builders/aot
+  22s compiling builders/aot
+  23s compiling builders/aot
+  24s compiling builders/aot
+  25s compiling builders/aot
+  26s compiling builders/aot
+  27s compiling builders/aot
+  28s compiling builders/aot
+  29s compiling builders/aot
+  31s compiling builders/aot
+  31s compiling builders/aot
+  0s riverpod_generator on 456 inputs; integration_test/mission_live_test.dart
+  0s riverpod_generator on 456 inputs: 1 no-op; lib/app/app.dart
+  14s riverpod_generator on 456 inputs: 1 output, 1 no-op; spent 11s analyzing, 2s resolving; lib/app/auth_bindings.dart
+  15s riverpod_generator on 456 inputs: 19 output, 437 no-op; spent 11s analyzing, 2s resolving
+  0s source_gen:combining_builder on 456 inputs; integration_test/mission_live_test.dart
+  0s source_gen:combining_builder on 456 inputs: 19 output, 437 no-op
+  Built with build_runner/aot in 52s; wrote 38 outputs.

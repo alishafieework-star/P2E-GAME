@@ -1,0 +1,6 @@
+Analyzing design_system...                                      
+
+   info - The import of '../../tokens/specs/button_spec.dart' is unnecessary because all of the used elements are also provided by the import of '../../components/buttons/app_button.dart'. Try removing the import directive - lib\src\components\sheets\app_filter_sheet.dart:6:8 - unnecessary_import
+   info - The import of 'package:flutter/painting.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/animation.dart'. Try removing the import directive - lib\src\tokens\generated\html_journey_tokens.g.dart:4:8 - unnecessary_import
+
+2 issues found. (ran in 34.5s)

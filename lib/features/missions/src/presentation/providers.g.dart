@@ -224,3 +224,135 @@ final class MissionBadgeCountProvider
 }
 
 String _$missionBadgeCountHash() => r'4ab52c08bf3e08a03e88039ea0a0e331187cb0a9';
+
+@ProviderFor(missionsRepository)
+final missionsRepositoryProvider = MissionsRepositoryProvider._();
+
+final class MissionsRepositoryProvider
+    extends
+        $FunctionalProvider<
+          MissionsRepository,
+          MissionsRepository,
+          MissionsRepository
+        >
+    with $Provider<MissionsRepository> {
+  MissionsRepositoryProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'missionsRepositoryProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$missionsRepositoryHash();
+
+  @$internal
+  @override
+  $ProviderElement<MissionsRepository> $createElement(
+    $ProviderPointer pointer,
+  ) => $ProviderElement(pointer);
+
+  @override
+  MissionsRepository create(Ref ref) {
+    return missionsRepository(ref);
+  }
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(MissionsRepository value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<MissionsRepository>(value),
+    );
+  }
+}
+
+String _$missionsRepositoryHash() =>
+    r'd896e64c0e1159a5a0269c80f6e1d31d356ba7a6';
+
+/// Read model. Transient failures use the shared read policy. Mutations do not.
+
+@ProviderFor(missionPage)
+final missionPageProvider = MissionPageFamily._();
+
+/// Read model. Transient failures use the shared read policy. Mutations do not.
+
+final class MissionPageProvider
+    extends
+        $FunctionalProvider<
+          AsyncValue<MissionPage>,
+          MissionPage,
+          FutureOr<MissionPage>
+        >
+    with $FutureModifier<MissionPage>, $FutureProvider<MissionPage> {
+  /// Read model. Transient failures use the shared read policy. Mutations do not.
+  MissionPageProvider._({
+    required MissionPageFamily super.from,
+    required String super.argument,
+  }) : super(
+         retry: retryTransient,
+         name: r'missionPageProvider',
+         isAutoDispose: true,
+         dependencies: null,
+         $allTransitiveDependencies: null,
+       );
+
+  @override
+  String debugGetCreateSourceHash() => _$missionPageHash();
+
+  @override
+  String toString() {
+    return r'missionPageProvider'
+        ''
+        '($argument)';
+  }
+
+  @$internal
+  @override
+  $FutureProviderElement<MissionPage> $createElement(
+    $ProviderPointer pointer,
+  ) => $FutureProviderElement(pointer);
+
+  @override
+  FutureOr<MissionPage> create(Ref ref) {
+    final argument = this.argument as String;
+    return missionPage(ref, argument);
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return other is MissionPageProvider && other.argument == argument;
+  }
+
+  @override
+  int get hashCode {
+    return argument.hashCode;
+  }
+}
+
+String _$missionPageHash() => r'404e14888b9905aabadc875243f8c2b84a561349';
+
+/// Read model. Transient failures use the shared read policy. Mutations do not.
+
+final class MissionPageFamily extends $Family
+    with $FunctionalFamilyOverride<FutureOr<MissionPage>, String> {
+  MissionPageFamily._()
+    : super(
+        retry: retryTransient,
+        name: r'missionPageProvider',
+        dependencies: null,
+        $allTransitiveDependencies: null,
+        isAutoDispose: true,
+      );
+
+  /// Read model. Transient failures use the shared read policy. Mutations do not.
+
+  MissionPageProvider call(String placement) =>
+      MissionPageProvider._(argument: placement, from: this);
+
+  @override
+  String toString() => r'missionPageProvider';
+}

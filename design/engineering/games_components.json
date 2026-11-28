@@ -1,0 +1,619 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "metrics": {
+    "reelTileWidth": {
+      "node": "19346:23884",
+      "value": 140
+    },
+    "reelTileHeight": {
+      "node": "19346:23884",
+      "value": 248
+    },
+    "studioCardWidth": {
+      "node": "19406:24488",
+      "value": 300
+    },
+    "studioCardCoverHeight": {
+      "node": "19406:24489",
+      "value": 96
+    },
+    "chartGameIcon": {
+      "node": "19347:23714",
+      "value": 52
+    },
+    "chartActionHeight": {
+      "node": "19341:23907",
+      "value": 28
+    },
+    "chartRowGap": {"node": "19295:23479", "value": 12},
+    "chartRowInset": {"node": "19295:23479", "value": 10},
+    "chartListInset": {"node": "19346:23803", "value": 12},
+    "chartListVertical": {"node": "19346:23803", "value": 4},
+    "chartRuleStart": {"node": "19346:23812", "value": 114},
+    "chartRuleHeight": {"node": "19346:23812", "value": 1},
+    "chartChipRadius": {"node": "19341:23901", "value": 8},
+    "chartChipInset": {"node": "19341:23901", "value": 12},
+    "chartChipVertical": {"node": "19341:23901", "value": 6},
+    "searchBarHeight": {"node": "19191:21926", "value": 64},
+    "searchBackTarget": {"node": "19269:24507", "value": 48},
+    "searchBackGap": {"node": "19265:24546", "value": 8},
+    "studioPreviewIcon": {"node": "19295:23442", "value": 52},
+    "categoryIconRadius": {"node": "19228:25264", "value": 10},
+    "bookmarkGameIcon": {
+      "node": "19391:24261",
+      "value": 56
+    },
+    "searchHeight": {
+      "node": "19265:24546",
+      "value": 48
+    },
+    "searchBorder": {
+      "node": "19265:24546",
+      "value": 2
+    },
+    "searchInset": {
+      "node": "19265:24546",
+      "value": 16
+    },
+    "searchGap": {
+      "node": "19265:24546",
+      "value": 8
+    },
+    "searchIcon": {
+      "node": "19393:24944",
+      "value": 24
+    },
+    "searchClear": {
+      "node": "19265:24556",
+      "value": 32
+    },
+    "searchClearInset": {
+      "node": "19265:24551",
+      "value": 8
+    },
+    "searchRecentChipHeight": {
+      "node": "19191:22241",
+      "value": 36
+    },
+    "sponsoredWidth": {
+      "node": "19288:24260",
+      "value": 276
+    },
+    "sponsoredIcon": {
+      "node": "19288:24262",
+      "value": 80
+    },
+    "sponsoredPadding": {
+      "node": "19288:24260",
+      "value": 12
+    },
+    "sponsoredGroupGap": {
+      "node": "19288:24263",
+      "value": 4
+    },
+    "categoryIcon": {
+      "node": "19228:25264",
+      "value": 42
+    },
+    "categoryPadding": {
+      "node": "19228:25263",
+      "value": 12
+    },
+    "categoryGridGap": {
+      "node": "19228:25262",
+      "value": 12
+    },
+    "reelProgressInset": {
+      "node": "19347:23898",
+      "value": 16
+    },
+    "reelProgressHeight": {
+      "node": "19347:23898",
+      "value": 3
+    },
+    "reelProgressRadius": {
+      "node": "19347:23898",
+      "value": 2
+    },
+    "reelProgressTrackOpacity": {
+      "node": "19347:23898",
+      "value": 0.25
+    },
+    "reelProgressBottom": {"node": "19347:23898", "value": 21},
+    "reelHeaderOffset": {"node": "19347:23854", "value": 4},
+    "reelHeaderHeight": {"node": "19347:23854", "value": 56},
+    "reelHeaderGap": {"node": "19347:23854", "value": 12},
+    "reelBackSize": {"node": "19347:23855", "value": 32},
+    "reelBackRadius": {"node": "19347:23855", "value": 10},
+    "reelBackIcon": {"node": "19347:23856", "value": 20},
+    "reelBackOpacity": {"node": "19347:23855", "value": 0.4},
+    "reelTopShadeHeight": {"node": "19347:23850", "value": 200},
+    "reelTopShadeOpacity": {"node": "19347:23850", "value": 0.6},
+    "reelBottomShadeHeight": {"node": "19347:23851", "value": 420},
+    "reelBottomShadeOpacity": {"node": "19347:23851", "value": 0.9},
+    "reelCtaHeight": {"node": "19347:23888", "value": 52},
+    "suggestionIcon": {
+      "node": "19191:22422",
+      "value": 42
+    },
+    "suggestionDivider": {
+      "node": "19191:22421",
+      "value": 1.5
+    },
+    "newsImage": {
+      "node": "19397:24417",
+      "value": 64
+    },
+    "newsImageRadius": {
+      "node": "19397:24417",
+      "value": 12
+    },
+    "newsGap": {
+      "node": "19397:24418",
+      "value": 4
+    },
+    "newsMetaGap": {
+      "node": "19397:24419",
+      "value": 8
+    },
+    "newsTagHeight": {
+      "node": "19397:24420",
+      "value": 20
+    },
+    "newsTagInset": {
+      "node": "19397:24420",
+      "value": 6
+    },
+    "introInset": {
+      "node": "19391:24241",
+      "value": 8
+    },
+    "introGap": {
+      "node": "19391:24241",
+      "value": 2
+    },
+    "perkVerticalPadding": {
+      "node": "19397:24399",
+      "value": 14
+    },
+    "perkIcon": {
+      "node": "19397:24400",
+      "value": 40
+    },
+    "perkStatus": {
+      "node": "19400:24687",
+      "value": 28
+    },
+    "heroLogo": {
+      "node": "19469:26420",
+      "value": 64
+    },
+    "heroTop": {
+      "node": "19469:26419",
+      "value": 24
+    },
+    "heroBottom": {
+      "node": "19469:26419",
+      "value": 8
+    },
+    "heroStatsGap": {
+      "node": "19469:26427",
+      "value": 8
+    },
+    "eventWidth": {
+      "node": "19397:24327",
+      "value": 300
+    },
+    "eventMediaHeight": {
+      "node": "19397:24328",
+      "value": 140
+    },
+    "eventRadius": {
+      "node": "19397:24327",
+      "value": 20
+    },
+    "eventInset": {
+      "node": "19397:24333",
+      "value": 14
+    },
+    "eventContentGap": {
+      "node": "19397:24333",
+      "value": 6
+    },
+    "eventTagInset": {
+      "node": "19397:24330",
+      "value": 10
+    },
+    "comingSoonMediaHeight": {
+      "node": "19397:24452",
+      "value": 150
+    },
+    "comingSoonInset": {
+      "node": "19397:24455",
+      "value": 16
+    },
+    "comingSoonTop": {
+      "node": "19397:24455",
+      "value": 14
+    },
+    "comingSoonGap": {
+      "node": "19397:24455",
+      "value": 8
+    },
+    "reelViewInset": {
+      "node": "19346:23886",
+      "value": 8
+    },
+    "reelViewStartPadding": {
+      "node": "19346:23886",
+      "value": 6
+    },
+    "reelViewVertical": {
+      "node": "19346:23886",
+      "value": 3
+    },
+    "reelViewGap": {
+      "node": "19346:23886",
+      "value": 3
+    },
+    "reelViewRadius": {
+      "node": "19346:23886",
+      "value": 6
+    },
+    "reelViewIcon": {
+      "node": "19346:23887",
+      "value": 14
+    },
+    "reelCaptionInset": {
+      "node": "19346:23889",
+      "value": 10
+    },
+    "reelCaptionGap": {
+      "node": "19346:23889",
+      "value": 6
+    },
+    "reelGameIcon": {
+      "node": "19346:23892",
+      "value": 18
+    },
+    "reelGameRadius": {
+      "node": "19346:23892",
+      "value": 5
+    },
+    "reelRailGap": {
+      "node": "19347:23861",
+      "value": 18
+    },
+    "reelRailIcon": {
+      "node": "19347:23864",
+      "value": 24
+    },
+    "reelRailCircle": {
+      "node": "19347:23863",
+      "value": 44
+    },
+    "reelRailLabelGap": {
+      "node": "19347:23862",
+      "value": 4
+    },
+    "reelOverlayGap": {
+      "node": "19347:23882",
+      "value": 10
+    },
+    "reelOverlayIcon": {
+      "node": "19347:23884",
+      "value": 40
+    },
+    "whyAdTitleInset": {
+      "node": "19474:27533",
+      "value": 24
+    },
+    "whyAdHeaderVertical": {
+      "node": "19474:27533",
+      "value": 16
+    },
+    "whyAdRowsInset": {
+      "node": "19474:27541",
+      "value": 16
+    },
+    "whyAdRowsBottom": {
+      "node": "19474:27541",
+      "value": 8
+    },
+    "whyAdRowVertical": {
+      "node": "19474:27543",
+      "value": 12
+    },
+    "whyAdDivider": {
+      "node": "19474:27547",
+      "value": 2
+    },
+    "whyAdIcon": {
+      "node": "19474:27544",
+      "value": 22
+    },
+    "reelShadeStart": {
+      "node": "19346:23885",
+      "value": 0.35
+    },
+    "reelShadeDepth": {
+      "node": "19346:23885",
+      "value": 0.85
+    },
+    "reelViewOpacity": {
+      "node": "19346:23886",
+      "value": 0.55
+    },
+    "reelRailOpacity": {
+      "node": "19347:23863",
+      "value": 0.35
+    },
+    "bookmarkBadgeStart": {
+      "node": "19393:3202",
+      "value": 26
+    },
+    "bookmarkBadgeTop": {
+      "node": "19393:3202",
+      "value": 7
+    },
+    "bookmarkBadgeWidth": {
+      "node": "19393:3202",
+      "value": 16
+    },
+    "bookmarkBadgeHeight": {
+      "node": "19393:3202",
+      "value": 14
+    },
+    "bookmarkBadgeRadius": {
+      "node": "19393:3202",
+      "value": 16
+    },
+    "eventTagHeight": {
+      "node": "19397:24330",
+      "value": 24
+    },
+    "eventTagRadius": {
+      "node": "19397:24330",
+      "value": 8
+    },
+    "eventBodyTop": {
+      "node": "19397:24333",
+      "value": 12
+    },
+    "eventBodyBottom": {
+      "node": "19397:24333",
+      "value": 14
+    },
+    "reelRailTarget": {
+      "node": "19347:23863",
+      "value": 48
+    }
+  },
+  "text": {
+    "chartChipSelected": {"node": "19341:23902", "size": 13, "lineHeight": 18, "weight": 600, "tracking": 0},
+    "chartChipUnselected": {"node": "19341:23904", "size": 13, "lineHeight": 18, "weight": 500, "tracking": 0},
+    "reelHeaderTitle": {
+      "node": "19347:23858", "size": 16, "lineHeight": 20, "weight": 600, "tracking": 0
+    },
+    "reelRailCaption": {
+      "node": "19347:23866", "size": 12, "lineHeight": 15, "weight": 600, "tracking": 0
+    },
+    "rowTitle": {
+      "node": "19288:24272",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 600,
+      "tracking": 0
+    },
+    "rowBody": {
+      "node": "19288:24273",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 400,
+      "tracking": 0
+    },
+    "searchQuery": {
+      "node": "19265:24555",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 400,
+      "tracking": 0
+    },
+    "introTitle": {
+      "node": "19391:24242",
+      "size": 24,
+      "lineHeight": 30,
+      "weight": 600,
+      "tracking": -0.96
+    },
+    "introBody": {
+      "node": "19391:24243",
+      "size": 14,
+      "lineHeight": 20,
+      "weight": 400,
+      "tracking": 0
+    },
+    "studioTitle": {
+      "node": "19469:26424",
+      "size": 20,
+      "lineHeight": 26,
+      "weight": 600,
+      "tracking": -0.8
+    },
+    "studioMeta": {
+      "node": "19469:26426",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 400,
+      "tracking": -0.48
+    },
+    "studioStat": {
+      "node": "19469:26430",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 600,
+      "tracking": -0.64
+    },
+    "perkTitle": {
+      "node": "19397:24404",
+      "size": 15,
+      "lineHeight": 20,
+      "weight": 600,
+      "tracking": 0
+    },
+    "perkBody": {
+      "node": "19397:24405",
+      "size": 13,
+      "lineHeight": 18,
+      "weight": 400,
+      "tracking": 0
+    },
+    "newsTitle": {
+      "node": "19397:24423",
+      "size": 15,
+      "lineHeight": 20,
+      "weight": 600,
+      "tracking": 0
+    },
+    "newsTag": {
+      "node": "19397:24421",
+      "size": 11,
+      "lineHeight": 14,
+      "weight": 600,
+      "tracking": 0
+    },
+    "newsTime": {
+      "node": "19397:24422",
+      "size": 12,
+      "lineHeight": 16,
+      "weight": 400,
+      "tracking": 0
+    },
+    "adTitle": {
+      "node": "19474:27535",
+      "size": 20,
+      "lineHeight": 26,
+      "weight": 600,
+      "tracking": -0.8
+    },
+    "adReason": {
+      "node": "19474:27546",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "tracking": -0.56
+    },
+    "reelView": {
+      "node": "19346:23888",
+      "size": 11,
+      "lineHeight": 14,
+      "weight": 600,
+      "tracking": 0
+    },
+    "reelCaption": {
+      "node": "19346:23890",
+      "size": 13,
+      "lineHeight": 17,
+      "weight": 600,
+      "tracking": 0
+    },
+    "reelGame": {
+      "node": "19346:23893",
+      "size": 11,
+      "lineHeight": 14,
+      "weight": 500,
+      "tracking": 0
+    },
+    "reelOverlayName": {
+      "node": "19347:23886",
+      "size": 15,
+      "lineHeight": 20,
+      "weight": 600,
+      "tracking": 0
+    },
+    "reelOverlayCreator": {
+      "node": "19347:23887",
+      "size": 12,
+      "lineHeight": 16,
+      "weight": 400,
+      "tracking": 0
+    },
+    "reelOverlayCaption": {
+      "node": "19347:23892",
+      "size": 14,
+      "lineHeight": 20,
+      "weight": 400,
+      "tracking": 0
+    },
+    "eventTitle": {
+      "node": "19397:24337",
+      "size": 16,
+      "lineHeight": 22,
+      "weight": 600,
+      "tracking": 0
+    },
+    "eventMeta": {
+      "node": "19397:24336",
+      "size": 12,
+      "lineHeight": 16,
+      "weight": 400,
+      "tracking": 0
+    },
+    "comingSoonTitle": {
+      "node": "19397:24456",
+      "size": 18,
+      "lineHeight": 24,
+      "weight": 600,
+      "tracking": 0
+    },
+    "comingSoonMeta": {
+      "node": "19397:24457",
+      "size": 13,
+      "lineHeight": 18,
+      "weight": 400,
+      "tracking": 0
+    },
+    "bookmarkCount": {
+      "node": "19393:3204",
+      "size": 10,
+      "lineHeight": 14,
+      "weight": 700,
+      "tracking": 0
+    }
+  },
+  "paint": {
+    "searchCategoryCyan": {
+      "node": "19228:25272", "hex": "c0f0ff", "fallbackRole": "Countainer/Teal", "lightRole": "Countainer/Teal"
+    },
+    "newsTag": {
+      "node": "19397:24420",
+      "hex": "104e64",
+      "fallbackRole": "Surface Container/High",
+      "lightRole": "Surface Container/High"
+    },
+    "newsTagInk": {
+      "node": "19397:24421",
+      "hex": "53eafd",
+      "fallbackRole": "On Surface/Emphasis",
+      "lightRole": "On Surface/Emphasis"
+    },
+    "perkActive": {
+      "node": "19400:24478",
+      "hex": "fe9a00",
+      "fallbackRole": "Action/Accent",
+      "lightRole": "Action/Accent"
+    },
+    "eventTag": {
+      "node": "19397:24330",
+      "hex": "e7000b",
+      "fallbackRole": "Surface Container/Highest",
+      "lightRole": "Surface Container/Highest"
+    },
+    "bookmarkBadge": {
+      "node": "19393:3202",
+      "hex": "00a6f4",
+      "fallbackRole": "Action/Accent",
+      "lightRole": "Action/Accent"
+    }
+  }
+}

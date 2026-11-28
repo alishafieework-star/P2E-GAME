@@ -1,0 +1,358 @@
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 103.0.0 (111.0.0 available)
+  analysis_server_plugin 0.3.18 (0.3.26 available)
+  analyzer 13.3.0 (14.7.0 available)
+  analyzer_plugin 0.14.12 (0.14.20 available)
+  build 4.0.7 (5.0.0 available)
+  build_config 1.3.3 (1.4.0 available)
+  build_runner 2.15.1 (2.17.1 available)
+  built_collection 5.1.2 (6.0.0 available)
+  code_assets 1.2.1 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  cupertino_ui 1.1.4 (1.1.7 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  flutter_svg 2.3.0 (2.5.0 available)
+  go_router 18.1.1 (18.1.4 available)
+  hooks 2.0.2 (2.2.0 available)
+  jni 1.1.0 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  js 0.6.7 (0.7.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.8.0 (1.11.1 available)
+  meta 1.18.3 (1.19.0 available)
+  objective_c 9.5.0 (9.6.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  permission_handler 12.0.3 (13.0.2 available)
+  permission_handler_android 13.0.1 (14.1.1 available)
+  permission_handler_apple 9.6.4 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  petitparser 7.0.2 (7.1.0 available)
+  pubspec_parse 1.6.0 (1.7.0 available)
+  record_use 0.6.0 (1.1.1 available)
+  riverpod 3.4.3 (3.5.0 available)
+  riverpod_analyzer_utils 1.0.0-dev.12 (1.0.0 available)
+  riverpod_annotation 4.0.7 (4.0.8 available)
+  riverpod_generator 4.0.9 (4.0.10 available)
+  riverpod_lint 3.1.9 (3.2.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences_android 2.5.4 (2.5.5 available)
+  shared_preferences_foundation 2.5.7 (2.6.2 available)
+  source_gen 4.2.4 (4.3.1 available)
+  test_api 0.7.12 (0.7.15 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_graphics 1.2.4 (1.3.1 available)
+  vector_graphics_codec 1.1.13 (1.2.0 available)
+  vector_graphics_compiler 1.3.2 (1.3.6 available)
+  vector_math 2.4.0 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.15.0 (6.4.0 available)
+  xml 7.0.1 (7.1.0 available)
+Got dependencies!
+56 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleProfile'...                        
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/D:/.gradle/wrapper/dists/gradle-9.3.1-all/9ot9r568e8zfvvd4mn8rbu1j0/gradle-9.3.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Running Gradle task 'assembleProfile'...                          ۱۹۲٫۴s
+√ Built build\app\outputs\flutter-apk\app-profile.apk (69.2MB)
+Installing build\app\outputs\flutter-apk\app-profile.apk...         ۴٫۷s
+D/nativeloader(17146): Load /data/app/~~y5RfEL3ysET9-daBz1XU5w==/ir.mci.mygame.p2e-uKHWz1OnS0V2NbVBAVVd_w==/base.apk!/lib/x86_64/libdartjni.so using class loader ns clns-9 (caller=/data/app/~~y5RfEL3ysET9-daBz1XU5w==/ir.mci.mygame.p2e-uKHWz1OnS0V2NbVBAVVd_w==/base.apk!classes9.dex): ok
+I/.mci.mygame.p2e(17146): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e(17146): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e(17146): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e(17146): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+D/CompatChangeReporter(17146): Compat change id reported: 377864165; UID 10239; state: ENABLED
+W/HWUI    (17146): Unknown dataspace 0
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+W/libc    (17146): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+I/WindowExtensionsImpl(17146): Initializing Window Extensions, vendor API level=10, activity embedding enabled=true
+W/UiContextUtils(17146): Requested context is a non-UI Context. Creating a UI-Context with display: 0. Context: Context=android.app.Application@7496565, of which baseContext=android.app.ContextImpl@a1d62d6
+D/VRI[MainActivity](17146): WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+I/Surface (17146): Creating surface for consumer unnamed-17146-0 with slotExpansion=1 for 64 slots
+I/Surface (17146): Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+I/Surface (17146): Creating surface for consumer unnamed-17146-1 with slotExpansion=1 for 64 slots
+I/Surface (17146): Creating surface for consumer 99b329 SurfaceView[ir.mci.mygame.p2e/ir.mci.mygame.p2e.MainActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+I/.mci.mygame.p2e(17146): Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+I/Choreographer(17146): Skipped 67 frames!  The application may be doing too much work on its main thread.
+D/WindowLayoutComponentImpl(17146): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@eed5131, of which baseContext=android.app.ContextImpl@2606647
+I/HWUI    (17146): Using FreeType backend (prop=Auto)
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:3092/1fAo2r9j2sQ=/
+VMServiceFlutterDriver: Isolate found with number: 4596260404861143
+VMServiceFlutterDriver: Isolate 4596260404861143 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter (17146): 00:00 +0: Mission live journey uses authenticated loopback HTTP
+VMServiceFlutterDriver: Connected to Flutter application.
+D/InsetsController(17146): hide(ime())
+I/ImeTracker(17146): ir.mci.mygame.p2e:2cbcdf13: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/ProfileInstaller(17146): Installing profile for ir.mci.mygame.p2e
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+I/Surface (17146): Creating surface for consumer unnamed-17146-2 with slotExpansion=1 for 64 slots
+I/Surface (17146): Creating surface for consumer ImageReader-1080x2400f1m3-17146-0 with slotExpansion=1 for 64 slots
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@e9ee831
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@e9ee831
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@e9ee831
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@e9ee831
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@e9ee831
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(17146): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@e9ee831
+I/.mci.mygame.p2e(17146): Background young concurrent mark compact GC freed 1146KB AllocSpace bytes, 16(2060KB) LOS objects, 49% free, 3225KB/6402KB, paused 1.921ms,5.620ms total 23.001ms
+I/WebViewFactory(17146): Loading com.google.android.webview version 157.0.8103.50 (code 810305008)
+W/ResourcesManager(17146): Found a null ResourcesImpl, skipped.
+W/ResourcesManager(17146): Found a null ResourcesImpl, skipped.
+W/ResourcesManager(17146): Found a null ResourcesImpl, skipped.
+V/ResourcesManager(17146): The following library key has been added: ResourcesKey{ mHash=4256d38 mResDir=null mSplitDirs=[] mOverlayDirs=[] mLibDirs=[/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk,/system/framework/android.test.base.jar,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v37 mCompatInfo={420dpi always-compat} mLoaders=[]}
+D/ApplicationLoaders(17146): Returning zygote-cached class loader: /system/framework/android.test.base.jar
+D/ApplicationLoaders(17146): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+W/.mci.mygame.p2e(17146): Loading /data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/oat/x86_64/base.odex non-executable as it requires an image which we failed to load
+D/nativeloader(17146): Configuring clns-10 for other apk /data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/lib/x86_64:/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+I/cr_WVCFactoryProvider(17146): version=157.0.8103.50 (810305008) minSdkVersion=29 multiprocess=true packageId=2 splits=<none>
+D/nativeloader(17146): Load /data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk!/lib/x86_64/libwebviewchromium.so using class loader ns clns-10 (caller=/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk): ok
+D/nativeloader(17146): Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-10 (caller=/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk): ok
+I/chromium(17146): [1121/172059.494120:INFO:android_webview/browser/variations/variations_seed_loader.cc:63] Failed to open file for reading.: No such file or directory (2)
+I/chromium(17146): [1121/172059.529355:INFO:android_webview/browser/variations/variations_seed_loader.cc:63] Failed to open file for reading.: No such file or directory (2)
+I/cr_LibraryLoader(17146): Successfully loaded native library
+I/cr_CachingUmaRecorder(17146): Flushed 47 samples from 22 histograms, 0 samples were dropped.
+I/cr_ChildProcLH(17146): ScopedServiceBindingBatch.tryActivate: false
+I/cr_CombinedPProvider(17146): #registerProvider() provider:WV.rj@7a36641 isPolicyCacheEnabled:false policyProvidersSize:0
+I/cr_PolicyProvider(17146): #setManagerAndSource() 0
+I/cr_policy(17146): registerReceiver succeeded after 6ms
+I/cr_DisplayManager(17146): Is Display Topology available: false
+I/cr_CombinedPProvider(17146): #linkNativeInternal() 1
+I/cr_AppResProvider(17146): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+I/cr_PolicyProvider(17146): #notifySettingsAvailable() 0
+I/cr_CombinedPProvider(17146): #onSettingsAvailable() 0
+I/cr_CombinedPProvider(17146): #flushPolicies()
+W/chromium(17146): [WARNING:net/dns/dns_config_service_android.cc:69] Failed to read DnsConfig.
+D/InAppWebView(17146): Using InAppWebViewClientCompat implementation
+W/cr_WebSettings(17146): setForceDark() is a no-op in an app with targetSdkVersion>=T
+W/cr_SupportWebSettings(17146): setForceDarkBehavior() is a no-op in an app with targetSdkVersion>=T
+W/cr_media(17146): BLUETOOTH_CONNECT permission is missing.
+W/libc    (17146): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+W/cr_media(17146): getBluetoothAdapter() requires BLUETOOTH permission
+W/cr_media(17146): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+D/AudioSystem(17146): onNewService: media.audio_policy service obtained 0x795aa9c65c90
+D/AudioSystem(17146): getService: IAudioPolicyService retrieved: 0x795aa9c65c90  cached: 0x795aa9c65c90
+I/CameraManagerGlobal(17146): Connecting to camera service
+I/cr_AppResProvider(17146): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+I/cr_PolicyProvider(17146): #notifySettingsAvailable() 0
+I/cr_CombinedPProvider(17146): #onSettingsAvailable() 0
+I/cr_CombinedPProvider(17146): #flushPolicies()
+W/libc    (17146): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+I/Surface (17146): Creating surface for consumer unnamed-17146-3 with slotExpansion=1 for 64 slots
+I/Surface (17146): Creating surface for consumer ImageReader-1080x2400f1m3-17146-1 with slotExpansion=1 for 64 slots
+I/.mci.mygame.p2e(17146): Background concurrent mark compact GC freed 1793KB AllocSpace bytes, 9(408KB) LOS objects, 49% free, 4336KB/8673KB, paused 1.839ms,5.224ms total 269.018ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 725KB AllocSpace bytes, 5(228KB) LOS objects, 49% free, 4449KB/8898KB, paused 4.002ms,9.100ms total 87.842ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 1.783ms,9.739ms total 53.745ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 3.403ms,5.180ms total 60.747ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 863us,5.303ms total 27.838ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 978us,5.596ms total 28.596ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 1.115ms,5.778ms total 30.825ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.796ms,5.068ms total 34.559ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 3.808ms,9.182ms total 39.770ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.404ms,7.444ms total 35.602ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 1.078ms,5.719ms total 29.383ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.316ms,6.021ms total 72.647ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 6.956ms,6.572ms total 61.549ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.820ms,6.312ms total 44.645ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.189ms,8.053ms total 49.148ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.653ms,10.563ms total 100.456ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 12.048ms,6.909ms total 71.895ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 2.218ms,9.069ms total 81.182ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 11.279ms,11.176ms total 102.255ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.901ms,2.686ms total 38.079ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.094ms,5.895ms total 31.268ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 8.963ms,3.147ms total 64.466ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.588ms,7.415ms total 37.036ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.724ms,8.144ms total 75.766ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 1.062ms,5.178ms total 33.232ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4433KB/8866KB, paused 2.151ms,73.236ms total 290.724ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.128ms,9.897ms total 51.066ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4433KB/8866KB, paused 7.786ms,19.761ms total 162.086ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.388ms,27.855ms total 123.390ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 1.648ms,5.676ms total 38.567ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.405ms,3.429ms total 44.478ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 1.415ms,5.148ms total 38.338ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.894ms,6.327ms total 34.614ms
+I/.mci.mygame.p2e(17146): Waiting for a blocking GC ProfileSaver
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 6.647ms,2.193ms total 37.927ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.223ms,8.676ms total 39.511ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 4.416ms,5.624ms total 43.549ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.387ms,7.877ms total 32.029ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.833ms,5.885ms total 36.485ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.389ms,7.987ms total 45.674ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 3.018ms,5.833ms total 32.935ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.086ms,11.145ms total 40.188ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 2.449ms,5.274ms total 29.226ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 932us,6.928ms total 29.388ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 8.149ms,5.115ms total 62.521ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.711ms,7.679ms total 48.102ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 7.560ms,7.480ms total 51.058ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.958ms,19.426ms total 65.880ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 14.016ms,8.215ms total 62.012ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.303ms,6.451ms total 51.705ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.382ms,8.837ms total 39.111ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.803ms,5.422ms total 64.554ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 6.949ms,7.170ms total 69.863ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.641ms,7.583ms total 106.871ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.970ms,22.486ms total 119.899ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4433KB/8866KB, paused 3.983ms,20.743ms total 153.566ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.857ms,8.871ms total 69.312ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.192ms,11.688ms total 80.722ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 12.445ms,2.701ms total 59.488ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 6.854ms,13.357ms total 94.607ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4464KB/8929KB, paused 5.196ms,4.918ms total 67.091ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 132KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 6.410ms,4.897ms total 55.506ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4528KB/9057KB, paused 5.906ms,9.676ms total 91.443ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 192KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.428ms,5.313ms total 51.568ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.880ms,11.859ms total 60.112ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.434ms,8.137ms total 44.497ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.358ms,7.230ms total 52.564ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.129ms,9.319ms total 62.214ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.898ms,10.224ms total 72.472ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.901ms,5.814ms total 85.209ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.778ms,5.303ms total 51.048ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.963ms,12.615ms total 78.992ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 9.062ms,6.447ms total 63.398ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.851ms,6.865ms total 60.360ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 7.124ms,2.903ms total 64.223ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.422ms,6.698ms total 48.937ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.511ms,6.228ms total 40.181ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.360ms,7.380ms total 43.536ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.159ms,7.271ms total 42.764ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.783ms,9.087ms total 50.133ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.125ms,5.249ms total 47.387ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.665ms,8.048ms total 43.710ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.830ms,8.463ms total 45.927ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.964ms,7.395ms total 44.531ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.634ms,9.386ms total 48.982ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.350ms,9.009ms total 51.390ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.785ms,5.105ms total 42.521ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 6.261ms,6.666ms total 46.580ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.426ms,9.464ms total 55.316ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.836ms,6.332ms total 44.165ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 20.018ms,20.426ms total 176.800ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 11.235ms,9.171ms total 98.685ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.215ms,5.505ms total 91.546ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.163ms,7.250ms total 53.220ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.546ms,10.855ms total 67.195ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 1.930ms,7.465ms total 70.625ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 7.173ms,7.371ms total 54.924ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.713ms,5.271ms total 63.187ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.845ms,6.203ms total 51.586ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.227ms,5.496ms total 37.641ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.125ms,5.147ms total 30.087ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.938ms,6.882ms total 39.374ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.131ms,7.047ms total 48.176ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.633ms,5.630ms total 29.560ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.652ms,6.355ms total 62.857ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.151ms,9.021ms total 35.870ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.543ms,8.293ms total 32.949ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 952us,6.769ms total 32.241ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.051ms,5.703ms total 62.349ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.634ms,6.334ms total 37.608ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.396ms,5.731ms total 37.671ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.039ms,6.409ms total 28.107ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.409ms,5.171ms total 32.410ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.861ms,5.383ms total 67.450ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 8.398ms,2.050ms total 61.432ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.882ms,4.970ms total 50.832ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.328ms,6.946ms total 37.567ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.783ms,5.793ms total 50.595ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.771ms,4.545ms total 49.256ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.398ms,5.297ms total 61.679ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.887ms,6.969ms total 51.918ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.013ms,5.078ms total 34.582ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.496ms,5.269ms total 39.053ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.689ms,5.749ms total 40.928ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.413ms,6.060ms total 40.341ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.528ms,5.836ms total 76.771ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 9.757ms,6.832ms total 96.696ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.135ms,5.417ms total 32.764ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 5.612ms,6.187ms total 45.188ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.670ms,8.452ms total 53.055ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 6.067ms,5.368ms total 48.116ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.155ms,7.011ms total 36.607ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.109ms,8.113ms total 41.784ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.451ms,7.028ms total 53.716ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 1.995ms,10.990ms total 44.880ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.143ms,5.849ms total 41.061ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.337ms,5.193ms total 39.739ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.137ms,5.164ms total 35.939ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.835ms,8.897ms total 45.968ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.679ms,6.036ms total 38.827ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.515ms,5.045ms total 34.921ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.461ms,9.506ms total 48.399ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.827ms,6.913ms total 30.975ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.630ms,5.969ms total 33.447ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.565ms,5.744ms total 39.322ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.478ms,5.306ms total 56.665ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.503ms,5.194ms total 44.016ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.659ms,6.206ms total 31.051ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.241ms,8.564ms total 46.793ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 7.558ms,5.026ms total 99.474ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 8.753ms,4.780ms total 79.493ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.412ms,5.652ms total 38.284ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.059ms,6.097ms total 32.617ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.678ms,5.923ms total 30.505ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.881ms,5.085ms total 41.188ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.748ms,5.268ms total 40.694ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.033ms,5.345ms total 28.881ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 192KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.607ms,7.427ms total 57.013ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.794ms,6.462ms total 33.447ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.194ms,5.472ms total 39.337ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.384ms,8.008ms total 57.389ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.329ms,5.217ms total 43.926ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.737ms,6.774ms total 47.448ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.238ms,5.652ms total 58.889ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 7.165ms,2.525ms total 57.271ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.755ms,5.127ms total 36.813ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.307ms,6.681ms total 34.779ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.644ms,5.214ms total 47.650ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.459ms,5.451ms total 30.961ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 6.860ms,4.728ms total 57.972ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.267ms,5.806ms total 35.655ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.337ms,4.981ms total 59.049ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 10.544ms,5.016ms total 81.023ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.670ms,9.045ms total 67.021ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.445ms,6.760ms total 40.220ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.129ms,5.598ms total 29.638ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 886us,5.290ms total 23.474ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 100KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 1.398ms,5.372ms total 25.133ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 8.651ms,5.682ms total 56.082ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.963ms,6.515ms total 47.228ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.743ms,8.267ms total 46.270ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 5.179ms,8.232ms total 53.644ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 7.464ms,15.980ms total 68.226ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 3.647ms,5.232ms total 42.815ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.952ms,5.213ms total 34.258ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.432ms,10.913ms total 59.680ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 4.746ms,5.153ms total 64.631ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 6.758ms,2.308ms total 50.973ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 2.307ms,8.927ms total 65.785ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.517ms,12.456ms total 84.504ms
+I/.mci.mygame.p2e(17146): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 1.243ms,5.737ms total 35.310ms

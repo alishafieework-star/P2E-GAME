@@ -13,6 +13,13 @@ class CollectionsGallery extends StatefulWidget {
 
 class _CollectionsGalleryState extends State<CollectionsGallery> {
   int page = 0;
+  final searchController = TextEditingController();
+
+  @override
+  void dispose() {
+    searchController.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -28,10 +35,61 @@ class _CollectionsGalleryState extends State<CollectionsGallery> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              AppBarContent(
+                elementId: 'gallery.collections.games-bar',
+                configuration: GamesAppBar(
+                  avatar: const AppBarAvatar(text: 'A'),
+                  wallet: AppBarWallet(
+                    points: '150',
+                    unit: strings.appBarUnitSample,
+                    coins: '50',
+                    pointsSemanticLabel: strings.appBarPointsMeaning(
+                      '150',
+                      strings.appBarUnitSample,
+                    ),
+                    coinsSemanticLabel: strings.appBarCoinsMeaning('50'),
+                  ),
+                  profile: AppBarAction(
+                    label: strings.appBarProfile,
+                    onPressed: null,
+                  ),
+                  addCoins: AppBarAction(
+                    label: strings.appBarAddCoins,
+                    onPressed: null,
+                  ),
+                  bookmark: AppBarAction(
+                    label: strings.appBarBookmark,
+                    onPressed: () {},
+                  ),
+                  search: AppBarAction(label: strings.search, onPressed: null),
+                  searchArtwork: null,
+                  bookmarkCount: '4',
+                ),
+              ),
+              AppSearchField(
+                elementId: 'gallery.collections.search',
+                controller: searchController,
+                hint: strings.search,
+                clearLabel: strings.clearSearch,
+              ),
+              const SizedBox(height: 16),
               AppSectionHeader(
                 elementId: 'gallery.collections.header',
                 title: strings.collectionsSampleTitle,
                 actionLabel: strings.collectionsSampleAction,
+                onAction: () {},
+              ),
+              const SizedBox(height: 12),
+              AppSectionHeader(
+                elementId: 'gallery.collections.badged-header',
+                title: strings.collectionsSampleTitle,
+                badge: AppBadge(
+                  elementId: 'gallery.collections.badged-header.badge',
+                  size: BadgeSize.small,
+                  label: strings.collectionsSampleLead,
+                ),
+                actionLabel: strings.collectionsSampleAction,
+                actionChevron: false,
                 onAction: () {},
               ),
               const SizedBox(height: 12),
@@ -43,6 +101,27 @@ class _CollectionsGalleryState extends State<CollectionsGallery> {
                 actionLabel: strings.collectionsSampleAction,
                 actionChevron: false,
                 onAction: () {},
+              ),
+              const SizedBox(height: 16),
+              AppSectionHeader(
+                elementId: 'gallery.collections.shop-header',
+                presentation: AppSectionHeaderPresentation.shop,
+                title: strings.collectionsSampleTitle,
+                actionLabel: strings.collectionsSampleAction,
+                actionChevron: false,
+                onAction: () {},
+              ),
+              const SizedBox(height: 16),
+              SizedBox(
+                height: 80,
+                child: AppShelf(
+                  elementId: 'gallery.collections.scroll-tight',
+                  spacing: AppShelfSpacing.tight,
+                  children: [
+                    for (var index = 0; index < 4; index++)
+                      SizedBox(width: 116, child: ColoredBox(color: tile)),
+                  ],
+                ),
               ),
               const SizedBox(height: 16),
               SizedBox(

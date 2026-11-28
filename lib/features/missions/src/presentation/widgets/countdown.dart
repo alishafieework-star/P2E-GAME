@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -24,82 +26,107 @@ class Countdown extends StatelessWidget {
     final value = HomeRoles.countdownValue.resolve(context);
     final surface = HomeRoles.countdownSurface.resolve(context);
     final digitStyle = HomeText.countdownDigit.copyWith(color: value);
+    final labelStyle = HomeText.countdownLabel.copyWith(color: value);
+    final scaler = MediaQuery.textScalerOf(context);
+    final direction = Directionality.of(context);
+    final digitWidth = _digitBoxWidth(scaler.scale(digitStyle.fontSize!));
+    final separatorWidth =
+        HomeTokens.countdownGap * 2 + HomeTokens.countdownDot;
+    final labelPainter = TextPainter(
+      textDirection: direction,
+      textScaler: scaler,
+      locale: Localizations.maybeLocaleOf(context),
+    );
+    var rowWidth = separatorWidth * (units.length - 1);
+    final unitWidgets = <Widget>[];
+    for (final unit in units) {
+      final digits = unit.digits.characters;
+      labelPainter.text = TextSpan(text: unit.label, style: labelStyle);
+      labelPainter.layout();
+      rowWidth += math.max(
+        digits.length * digitWidth +
+            (digits.length - 1) * HomeTokens.countdownDigitGap,
+        labelPainter.width + HomeTokens.countdownLabelPadHorizontal * 2,
+      );
+      unitWidgets.add(
+        Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Row(
+              mainAxisSize: MainAxisSize.min,
+              // PHYSICAL: clock digits read in fixed order in both directions.
+              textDirection: TextDirection.ltr,
+              children: [
+                for (final (index, digit) in digits.indexed) ...[
+                  if (index > 0)
+                    const SizedBox(width: HomeTokens.countdownDigitGap),
+                  RepaintBoundary(
+                    child: _FlipDigit(
+                      digit: digit,
+                      style: digitStyle,
+                      value: value,
+                      surface: surface,
+                    ),
+                  ),
+                ],
+              ],
+            ),
+            const SizedBox(height: HomeTokens.countdownUnitGap),
+            Padding(
+              padding: const EdgeInsetsDirectional.symmetric(
+                horizontal: HomeTokens.countdownLabelPadHorizontal,
+              ),
+              child: Text(
+                unit.label,
+                textAlign: TextAlign.center,
+                style: labelStyle,
+              ),
+            ),
+          ],
+        ),
+      );
+    }
+    labelPainter.dispose();
     return Semantics(
       container: true,
       excludeSemantics: true,
       label: semanticLabel,
       child: Center(
-        child: IntrinsicHeight(
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              for (var i = 0; i < units.length; i++) ...[
-                if (i > 0) ...[
-                  const SizedBox(width: HomeTokens.countdownGap),
-                  _Dots(color: value),
-                  const SizedBox(width: HomeTokens.countdownGap),
-                ],
-                Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Row(
-                      mainAxisSize: MainAxisSize.min,
-                      // PHYSICAL: clock digits read in fixed ascending order
-                      // in every locale and direction.
-                      textDirection: TextDirection.ltr,
-                      children: [
-                        for (final (index, digit)
-                            in units[i].digits.characters.indexed) ...[
-                          if (index > 0)
-                            const SizedBox(width: HomeTokens.countdownDigitGap),
-                          SizedBox(
-                            width: HomeTokens.countdownDigitWidth,
-                            child: DecoratedBox(
-                              decoration: BoxDecoration(
-                                color: surface,
-                                borderRadius: const BorderRadiusDirectional.all(
-                                  Radius.circular(
-                                    HomeTokens.countdownDigitRadius,
-                                  ),
-                                ),
-                              ),
-                              child: Padding(
-                                padding: const EdgeInsetsDirectional.symmetric(
-                                  vertical: HomeTokens.countdownDigitPadding,
-                                ),
-                                child: Text(
-                                  digit,
-                                  textAlign: TextAlign.center,
-                                  style: digitStyle,
-                                ),
-                              ),
-                            ),
-                          ),
-                        ],
-                      ],
-                    ),
-                    const SizedBox(height: HomeTokens.countdownUnitGap),
-                    Padding(
-                      padding: const EdgeInsetsDirectional.symmetric(
-                        horizontal: HomeTokens.countdownLabelPadHorizontal,
-                      ),
-                      child: Text(
-                        units[i].label,
-                        textAlign: TextAlign.center,
-                        style: HomeText.countdownLabel.copyWith(color: value),
-                      ),
-                    ),
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            if (rowWidth > constraints.maxWidth) {
+              return Wrap(
+                alignment: WrapAlignment.center,
+                spacing: separatorWidth,
+                runSpacing: HomeTokens.countdownGap,
+                children: unitWidgets,
+              );
+            }
+            return IntrinsicHeight(
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  for (final (index, unit) in unitWidgets.indexed) ...[
+                    if (index > 0) ...[
+                      const SizedBox(width: HomeTokens.countdownGap),
+                      _Dots(color: value),
+                      const SizedBox(width: HomeTokens.countdownGap),
+                    ],
+                    unit,
                   ],
-                ),
-              ],
-            ],
-          ),
+                ],
+              ),
+            );
+          },
         ),
       ),
     );
   }
 }
+
+double _digitBoxWidth(double scaledFontSize) =>
+    math.max(HomeTokens.countdownDigitWidth, scaledFontSize);
 
 class _Dots extends StatelessWidget {
   const _Dots({required this.color});
@@ -122,6 +149,186 @@ class _Dots extends StatelessWidget {
           const SizedBox(height: HomeTokens.countdownDotGap),
           dot,
         ],
+      ),
+    );
+  }
+}
+
+/// Changed digits own their animation; neither the card nor other digits tick.
+class _FlipDigit extends StatefulWidget {
+  const _FlipDigit({
+    required this.digit,
+    required this.style,
+    required this.value,
+    required this.surface,
+  });
+  final String digit;
+  final TextStyle style;
+  final Color value, surface;
+  @override
+  State<_FlipDigit> createState() => _FlipDigitState();
+}
+
+class _FlipDigitState extends State<_FlipDigit>
+    with SingleTickerProviderStateMixin {
+  late String _old = widget.digit;
+  late final _clock = AnimationController(
+    vsync: this,
+    duration: ShopMotion.duration(
+      ShopMetrics.missionFlapTopMs + ShopMetrics.missionFlapBottomMs,
+    ),
+    value: 1,
+  );
+  @override
+  void didUpdateWidget(_FlipDigit oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.digit == widget.digit) return;
+    _old = oldWidget.digit;
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _clock.value = 1;
+    } else {
+      _clock.forward(from: 0);
+    }
+  }
+
+  @override
+  void dispose() {
+    _clock.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final fontSize = MediaQuery.textScalerOf(context)
+        .scale(widget.style.fontSize!);
+    final height =
+        fontSize * widget.style.height! + HomeTokens.countdownDigitPadding * 2;
+    final width = _digitBoxWidth(fontSize);
+    Widget half(String digit, bool top, {double brightness = 1}) =>
+        ColorFiltered(
+          colorFilter: ColorFilter.matrix([
+            brightness,
+            0,
+            0,
+            0,
+            0,
+            0,
+            brightness,
+            0,
+            0,
+            0,
+            0,
+            0,
+            brightness,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+          ]),
+          child: SizedBox(
+            width: width,
+            height: height / 2,
+            child: ClipRect(
+              child: OverflowBox(
+                alignment: top ? Alignment.topCenter : Alignment.bottomCenter,
+                minHeight: height,
+                maxHeight: height,
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    color: widget.surface,
+                    borderRadius: BorderRadiusDirectional.all(
+                      Radius.circular(HomeTokens.countdownDigitRadius),
+                    ),
+                  ),
+                  child: SizedBox(
+                    width: width,
+                    height: height,
+                    child: Center(child: Text(digit, style: widget.style)),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        );
+    return SizedBox(
+      width: width,
+      height: height,
+      child: AnimatedBuilder(
+        animation: _clock,
+        builder: (context, _) {
+          if (_clock.isCompleted) {
+            return DecoratedBox(
+              decoration: BoxDecoration(
+                color: widget.surface,
+                borderRadius: BorderRadiusDirectional.all(
+                  Radius.circular(HomeTokens.countdownDigitRadius),
+                ),
+              ),
+              child: Center(child: Text(widget.digit, style: widget.style)),
+            );
+          }
+          final ms =
+              _clock.value *
+              (ShopMetrics.missionFlapTopMs + ShopMetrics.missionFlapBottomMs);
+          final top = ShopMotion.flapTop.transform(
+            (ms / ShopMetrics.missionFlapTopMs).clamp(0.0, 1.0),
+          );
+          final bottom = ShopMotion.flapBottom.transform(
+            ((ms - ShopMetrics.missionFlapTopMs) /
+                    ShopMetrics.missionFlapBottomMs)
+                .clamp(0.0, 1.0),
+          );
+          return Stack(
+            children: [
+              PositionedDirectional(
+                top: 0,
+                start: 0,
+                child: half(widget.digit, true),
+              ),
+              PositionedDirectional(
+                bottom: 0,
+                start: 0,
+                child: half(_old, false),
+              ),
+              if (ms < ShopMetrics.missionFlapTopMs)
+                PositionedDirectional(
+                  top: 0,
+                  start: 0,
+                  child: Transform(
+                    alignment: Alignment.bottomCenter,
+                    transform: Matrix4.identity()
+                      ..setEntry(3, 2, ShopMetrics.missionPerspective)
+                      ..rotateX(-math.pi / 2 * top),
+                    child: half(
+                      _old,
+                      true,
+                      brightness: 1 - ShopMetrics.missionFlapDark * top,
+                    ),
+                  ),
+                ),
+              if (ms >= ShopMetrics.missionFlapTopMs)
+                PositionedDirectional(
+                  bottom: 0,
+                  start: 0,
+                  child: Transform(
+                    alignment: Alignment.topCenter,
+                    transform: Matrix4.identity()
+                      ..setEntry(3, 2, ShopMetrics.missionPerspective)
+                      ..rotateX(math.pi / 2 * (1 - bottom)),
+                    child: half(
+                      widget.digit,
+                      false,
+                      brightness:
+                          1 + ShopMetrics.missionFlapLight * (1 - bottom),
+                    ),
+                  ),
+                ),
+            ],
+          );
+        },
       ),
     );
   }

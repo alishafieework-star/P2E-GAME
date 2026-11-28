@@ -1,0 +1,234 @@
+flowchart TD
+ %% PARTIAL STATIC GRAPH
+ mission["Mission (Page)"]
+ fmCat_ready["Ready to Claim (Page)"]
+ fmCat_wait["Waiting for Confirmation (Page)"]
+ wmGames["Games missions (Page)"]
+ wmApps["Apps missions (Page)"]
+ wmQA["QA Testing (Page)"]
+ wmSurveys["Surveys (Page)"]
+ wmPlatform["Platform missions (Page)"]
+ fmHist["Mission History (Page)"]
+ wQuest["Quest details (Page)"]
+ wQuestDone["Quest complete (Page)"]
+ wApp["App details (Page)"]
+ wQA["Open QA test (Page)"]
+ wQAFull["Full QA test (Page)"]
+ wQAJoined["Joined QA test (Page)"]
+ wQAEmpty["No open QA tests (Page)"]
+ wQARep["Bug report form (Page)"]
+ wQAKnown["Known issues (Page)"]
+ wQAMine["My bug reports (Page)"]
+ wQARepD["Bug report detail (Page)"]
+ wSvIntro["Survey introduction (Page)"]
+ wSvQ["Survey question (Page)"]
+ wSvOut["Survey screened out (Page)"]
+ wSvDone["Survey complete or under review (Page)"]
+ wTixNew["Support ticket form (Page)"]
+ wTixSent["Ticket sent (Page)"]
+ wTix["Ticket center (Page)"]
+ wTixD["Ticket conversation (Page)"]
+ wmDetail["Mission details (Sheet)"]
+ wmWait["Waiting for partner (Sheet)"]
+ wmClaimed["Reward claimed (Dialog)"]
+ wmFail["Claim failed MQ-503 (Dialog)"]
+ wmHow["Mission and quest rules (Sheet)"]
+ wgFilters["Game missions filters (Sheet)"]
+ wgPicker["Game picker (Sheet)"]
+ waFilters["App filters (also reused by QA/Surveys/Platform) (Sheet)"]
+ waNot["App confirmation failed (Dialog)"]
+ qaLeave["Leave QA test confirmation (Dialog)"]
+ qaSend["Bug report sent (Dialog)"]
+ svWait["Survey waiting review (Sheet)"]
+ svLeave["Leave survey confirmation (Dialog)"]
+ plInvite["Invite friends mission (Sheet)"]
+ whOpen["History reward breakdown (Sheet)"]
+ whFilters["History filters (Sheet)"]
+ whCal["Custom date range (Sheet)"]
+ wAppHow["How apps work (Sheet)"]
+ wQAHow["How QA works (Sheet)"]
+ wSvHow["How surveys work (Sheet)"]
+ tSec["Ticket section picker (Sheet)"]
+ tTopic["Ticket topic picker (Sheet)"]
+ tClose["Ticket closure rating (Sheet)"]
+ _origin["origin (ContextReturn)"]
+ _leaderboard["leaderboard (ModuleBoundary)"]
+ _games["games (ModuleBoundary)"]
+ _placeholder["placeholder (Placeholder)"]
+ _profile["profile (ModuleBoundary)"]
+ _shop["shop (ModuleBoundary)"]
+ campaign["Campaign excursion (Page)"]
+ accountMenu["Account menu (Overlay)"]
+ _home["home (ModuleBoundary)"]
+ _social["social (ModuleBoundary)"]
+ _game["game (ModuleBoundary)"]
+ _wallet["wallet (ModuleBoundary)"]
+ _settings["settings (ModuleBoundary)"]
+ _editprofile["editprofile (ModuleBoundary)"]
+ _xopass["xopass (ModuleBoundary)"]
+ _history["history (ModuleBoundary)"]
+ _legal["legal (ModuleBoundary)"]
+ _switchAccount["switchAccount (ModuleBoundary)"]
+ _logout["logout (ModuleBoundary)"]
+ _invite["invite (ModuleBoundary)"]
+ _helpme["helpme (ModuleBoundary)"]
+ _gameplay["Game play simulation (ModuleBoundary)"]
+ mission -->|"fmCat:games"| wmGames
+ mission -->|"fmCat:apps"| wmApps
+ mission -->|"fmCat:qa"| wmQA
+ mission -->|"fmCat:surveys"| wmSurveys
+ mission -->|"fmCat:platform"| wmPlatform
+ mission -->|"View all Ready"| fmCat_ready
+ mission -->|"View all Waiting"| fmCat_wait
+ mission -->|"History"| fmHist
+ mission -->|"Claim all"| wmClaimed
+ wmClaimed -->|"retry failed item"| wmFail
+ wmFail -->|"Try again"| wmClaimed
+ wmFail -->|"Contact support"| wTixNew
+ wmClaimed -->|"Done"| _origin
+ wmClaimed -->|"See leaderboard"| _leaderboard
+ wmGames -->|"Filter"| wgFilters
+ wgFilters -->|"pick game"| wgPicker
+ wgPicker -->|"select game"| wmGames
+ wgFilters -->|"Show"| wmGames
+ wmGames -->|"mission details"| wmDetail
+ wmGames -->|"ready mission Claim"| wmClaimed
+ wmGames -->|"Railway quest"| wQuest
+ wmGames -->|"Play / Try it"| _games
+ wmDetail -->|"Claim"| wmClaimed
+ wmDetail -->|"Play / Go"| _games
+ wmDetail -->|"Report problem"| wTixNew
+ wQuest -->|"rules/help"| wmHow
+ wQuest -->|"claim step"| wmClaimed
+ wQuest -->|"claim final"| wQuestDone
+ wQuest -->|"play game"| _games
+ wQuest -->|"next platform step"| _placeholder
+ wQuest -->|"Report problem"| wTixNew
+ wQuest -->|"Find a new quest"| mission
+ wQuestDone -->|"Find a new quest"| mission
+ wQuestDone -->|"See board"| _leaderboard
+ wmApps -->|"app header/open/download"| wApp
+ wmApps -->|"Claim ready step"| wmClaimed
+ wmApps -->|"Pending step"| wmWait
+ wmApps -->|"Retry confirmation"| waNot
+ wmApps -->|"Fit Steps web app"| _placeholder
+ wmApps -->|"Filter"| waFilters
+ wmApps -->|"How it works"| wAppHow
+ wApp -->|"claim step"| wmClaimed
+ wApp -->|"pending step"| wmWait
+ wApp -->|"not confirmed step"| waNot
+ waNot -->|"Try again once"| _origin
+ waNot -->|"Support"| wTixNew
+ wmWait -->|"Open Partner App"| _placeholder
+ wmQA -->|"View open test"| wQA
+ wmQA -->|"Partner checkout test"| wQA
+ wmQA -->|"Full test"| wQAFull
+ wmQA -->|"Open active test"| wQAJoined
+ wmQA -->|"Past tests"| wQAEmpty
+ wmQA -->|"Filter"| waFilters
+ wmQA -->|"How it works"| wQAHow
+ wQA -->|"Join test"| wQAJoined
+ wQAEmpty -->|"Past tests"| fmHist
+ wQAJoined -->|"Report a bug"| wQARep
+ wQAJoined -->|"See all reports"| wQAMine
+ wQAJoined -->|"report row"| wQARepD
+ wQAJoined -->|"Claim earnings"| wmClaimed
+ wQAJoined -->|"Leave test"| qaLeave
+ qaLeave -->|"Leave"| wmQA
+ qaLeave -->|"Stay"| wQAJoined
+ wQARep -->|"known issues"| wQAKnown
+ wQAKnown -->|"new report"| wQARep
+ wQARep -->|"Submit"| qaSend
+ qaSend -->|"Another bug"| wQARep
+ qaSend -->|"Back to test"| wQAJoined
+ wQAMine -->|"report row"| wQARepD
+ wQARepD -->|"Dispute"| wTixNew
+ wQARepD -->|"Open ticket"| wTixD
+ wmSurveys -->|"Continue"| wSvQ
+ wmSurveys -->|"New survey Start"| wSvIntro
+ wmSurveys -->|"Waiting review"| svWait
+ wmSurveys -->|"Filter"| waFilters
+ wmSurveys -->|"How it works"| wSvHow
+ wSvIntro -->|"Start"| wSvQ
+ wSvQ -->|"Next screen-out answer"| wSvOut
+ wSvQ -->|"Finish"| wSvDone
+ wSvQ -->|"back arrow / leave"| svLeave
+ svLeave -->|"Leave for now"| wmSurveys
+ svLeave -->|"Keep going"| wSvQ
+ wSvOut -->|"Claim consolation"| wmClaimed
+ wSvOut -->|"Other surveys"| wmSurveys
+ wSvDone -->|"Claim"| wmClaimed
+ wSvDone -->|"Back / More surveys"| wmSurveys
+ wmPlatform -->|"new player quest"| wQuest
+ wmPlatform -->|"Claim"| wmClaimed
+ wmPlatform -->|"Invite"| plInvite
+ plInvite -->|"Share link"| _placeholder
+ wmPlatform -->|"Filter"| waFilters
+ wmPlatform -->|"Play"| _games
+ wmPlatform -->|"Profile"| _profile
+ wmPlatform -->|"Shop"| _shop
+ wmPlatform -->|"Spin / other Go"| _placeholder
+ fmHist -->|"quest row"| wQuest
+ fmHist -->|"non-quest row"| whOpen
+ fmHist -->|"Filter"| whFilters
+ whFilters -->|"game/app picker"| wgPicker
+ whFilters -->|"Custom date"| whCal
+ whCal -->|"Apply"| _origin
+ whOpen -->|"View report"| wQARepD
+ whOpen -->|"Support"| wTixNew
+ wTixNew -->|"Section"| tSec
+ tSec -->|"Pick"| wTixNew
+ wTixNew -->|"Topic"| tTopic
+ tTopic -->|"Pick"| wTixNew
+ wTixNew -->|"Send"| wTixSent
+ wTixSent -->|"View my ticket"| wTixD
+ wTixSent -->|"Back"| mission
+ wTix -->|"ticket"| wTixD
+ wTix -->|"New ticket"| wTixNew
+ wTixD -->|"My problem solved"| tClose
+ tClose -->|"Close ticket"| wTixD
+ wTixD -->|"New ticket"| wTixNew
+ wmGames -->|"Campaign banner"| campaign
+ wmApps -->|"Campaign banner"| campaign
+ wmQA -->|"Campaign banner"| campaign
+ wmSurveys -->|"Campaign banner"| campaign
+ wmPlatform -->|"Campaign banner"| campaign
+ campaign -->|"Play active quest"| _gameplay
+ campaign -->|"Continue campaign"| _game
+ mission -->|"Account avatar"| accountMenu
+ accountMenu -->|"profile"| _profile
+ accountMenu -->|"manage"| _editprofile
+ accountMenu -->|"wallet"| _wallet
+ accountMenu -->|"mygames"| _games
+ accountMenu -->|"settings"| _settings
+ accountMenu -->|"lang"| _settings
+ accountMenu -->|"history"| _history
+ accountMenu -->|"pass"| _xopass
+ accountMenu -->|"terms"| _legal
+ accountMenu -->|"privacy"| _legal
+ accountMenu -->|"switch"| _switchAccount
+ accountMenu -->|"logout"| _logout
+ accountMenu -->|"invite"| _invite
+ accountMenu -->|"help"| _helpme
+ mission -->|"Header buy coins"| _shop
+ fmCat_ready -->|"Header buy coins"| _shop
+ fmCat_ready -->|"Header History"| fmHist
+ fmCat_wait -->|"Header buy coins"| _shop
+ fmCat_wait -->|"Header History"| fmHist
+ wmGames -->|"Header buy coins"| _shop
+ wmGames -->|"Header History"| fmHist
+ wmApps -->|"Header buy coins"| _shop
+ wmApps -->|"Header History"| fmHist
+ wmQA -->|"Header buy coins"| _shop
+ wmQA -->|"Header History"| fmHist
+ wmSurveys -->|"Header buy coins"| _shop
+ wmSurveys -->|"Header History"| fmHist
+ wmPlatform -->|"Header buy coins"| _shop
+ wmPlatform -->|"Header History"| fmHist
+ fmHist -->|"Header buy coins"| _shop
+ wQAEmpty -->|"Header buy coins"| _shop
+ wQAEmpty -->|"Header History"| fmHist
+ mission -->|"Bottom navigation home"| _home
+ mission -->|"Bottom navigation games"| _games
+ mission -->|"Bottom navigation social"| _social
+ mission -->|"Bottom navigation shop"| _shop

@@ -14,7 +14,14 @@ globs:
   (`EdgeInsetsDirectional`, `AlignmentDirectional`, `BorderRadiusDirectional`, `PositionedDirectional`, `TextAlign.start/end`).
 - Physical left/right only with `// PHYSICAL: reason` (charts, media controls, sliders with a fixed physical meaning).
 - Directional icons (arrows, chevrons, back/forward) mirror in RTL. The mirroring flag lives in the icon registry, not at call sites.
-- No hard-coded user-visible strings. Add keys to `l10n/app_en.arb` with a description; `app_fa.arb` is added when Persian starts.
+- No hard-coded user-visible strings. Fixed interface copy uses ARB keys with descriptions. Dynamic product content
+  (titles, descriptions, slider copy, etc.) comes from the backend under its language contract, not duplicated ARB keys
+  (D-184). Client-owned number/date formatting and bidi safety still apply.
+- Persian interface copy uses clear, respectful written colloquial Persian (D-209).
+  Keep short controls concise and use standard Persian spelling, punctuation and half-spaces.
+  Preserve the approved meaning of legal copy.
+- OTP uses the same Latin code and LTR cell order in both languages (D-209).
+  Normalize Persian and Arabic-Indic input digits to ASCII before validation.
 - Locale: provisional product default is `en` (D-065) until Persian is ready. `fa` stays supported. No picker yet.
 - Dates, numbers and money go through `lib/shared/formatting` and `lib/shared/money` (Jalali and Persian digits for `fa`).
 - Fonts: Outfit for Latin; Vazirmatn is bundled now as the provisional Persian fallback so Persian user text renders the same

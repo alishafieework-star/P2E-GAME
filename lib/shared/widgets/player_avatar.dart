@@ -20,7 +20,12 @@ enum PlayerAvatarSize {
     HtmlJourneyTokens.avatarExtentLarge,
     HtmlJourneyTokens.avatarLetterLarge,
   ),
-  hero(HtmlJourneyTokens.avatarExtentHero, HtmlJourneyTokens.avatarLetterHero);
+  hero(HtmlJourneyTokens.avatarExtentHero, HtmlJourneyTokens.avatarLetterHero),
+  accountProfile(
+    HtmlJourneyTokens.avatarExtentHero,
+    AccountMenuTokens.headingTitleSize,
+  ),
+  profile(PlayerProfileMetrics.avatar, PlayerProfileMetrics.avatarLetter);
 
   const PlayerAvatarSize(this.extent, this.letterSize);
   final double extent;
@@ -64,7 +69,7 @@ class PlayerAvatar extends StatelessWidget {
     final paint = themes[theme.clamp(0, themes.length - 1)];
     final initial = letter.trim().isEmpty
         ? 'A'
-        : letter.trim().substring(0, 1).toUpperCase();
+        : letter.trim().characters.first.toUpperCase();
     final index = character;
     return SizedBox.square(
       dimension: size.extent,

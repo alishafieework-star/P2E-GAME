@@ -232,12 +232,14 @@ final class UsersApiClient {
     return _username(data);
   }
 
+  /// Users has no empty-field ideas endpoint (D-161). Suggestions exist only
+  /// on a taken `CheckUserName` Success.
   Future<List<String>> usernameIdeas(
     String baseName,
     AuthCancellation? cancellation,
   ) async {
     final checked = await checkUsername(baseName, cancellation);
-    return checked.suggestions;
+    return checked.available ? const [] : checked.suggestions;
   }
 
   Future<void> completeRegistration(

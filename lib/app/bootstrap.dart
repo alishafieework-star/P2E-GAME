@@ -1,3 +1,8 @@
+import '../shared/platform/receipt_export.dart';
+import 'platform/receipt_export_adapter.dart';
+import '../shared/platform/image_selection.dart';
+import 'platform/image_selection_adapter.dart';
+
 import 'dart:async';
 
 import 'package:flutter/services.dart';
@@ -6,6 +11,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart' show Override;
 
 import '../core/diagnostics/app_logger.dart';
+import '../features/games/games.dart';
 import '../shared/platform/notification_permission.dart';
 import '../shared/preferences/device_preferences.dart';
 import 'app.dart';
@@ -14,6 +20,7 @@ import 'config/app_config.dart';
 import 'home_bindings.dart';
 import 'startup/remote_session_probe.dart';
 
+import 'platform/android_game_installer.dart';
 import 'platform/dev_fake_stack.dart';
 import 'platform/notification_permission_adapter.dart';
 
@@ -45,6 +52,7 @@ ProviderScope composeApp({
   key: key,
   overrides: [
     appConfigProvider.overrideWithValue(config),
+    imageSelectionPortProvider.overrideWithValue(const SystemImageSelection()),
     ...authBindings(config),
     if (includeHomeBindings) ...homeBindings(config),
     ...providerOverrides,
@@ -79,6 +87,12 @@ void bootstrap({
         ),
         notificationPermissionPortProvider.overrideWith(
           (_) => const PermissionHandlerNotificationAdapter(),
+        ),
+        androidGameInstallerProvider.overrideWithValue(
+          const PlatformAndroidGameInstaller(),
+        ),
+        receiptExportPortProvider.overrideWithValue(
+          const SystemReceiptExport(),
         ),
         ...providerOverrides,
       ],

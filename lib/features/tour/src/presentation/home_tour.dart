@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/preferences/device_preferences.dart';
 import 'package:mygame_p2e/shared/tour/tour_target.dart';
 import 'package:p2e_design_system/design_system.dart';
@@ -426,8 +427,11 @@ class _Tip extends StatelessWidget {
   Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    final width = HtmlJourneyTokens.tourTooltipWidth;
     final margin = HtmlJourneyTokens.trMargin;
+    final width = math.min(
+      HtmlJourneyTokens.tourTooltipWidth,
+      screen.width - margin * 2,
+    );
     final gap = HtmlJourneyTokens.tourTooltipGap;
     final below =
         hole.bottom + gap + HtmlJourneyTokens.trTipFit <
@@ -519,27 +523,36 @@ class _Tip extends StatelessWidget {
                         const SizedBox(height: HtmlJourneyTokens.trBodyGap),
                         Text(body, style: bodyStyle),
                         const SizedBox(height: HtmlJourneyTokens.trFootGap),
-                        Row(
+                        OverflowBar(
+                          alignment: MainAxisAlignment.spaceBetween,
+                          spacing: HtmlJourneyTokens.trBtnGap,
+                          overflowSpacing: HtmlJourneyTokens.trFootGap,
+                          overflowAlignment: OverflowBarAlignment.end,
                           children: [
                             _Progress(step: step, count: count),
-                            const Spacer(),
-                            _TourButton(
-                              elementId: 'tour.skip',
-                              label: strings.onboardingSkip,
-                              fill: HtmlJourneyTokens.launchBackground,
-                              color: roles.onSurfaceBase,
-                              onTap: onSkip,
-                            ),
-                            const SizedBox(width: HtmlJourneyTokens.trBtnGap),
-                            _TourButton(
-                              elementId: 'tour.next',
-                              label: last
-                                  ? strings.tourGotIt
-                                  : strings.onboardingNext,
-                              fill: HtmlJourneyTokens.splashGradientMid,
-                              color: HtmlJourneyTokens.obWhite,
-                              minWidth: HtmlJourneyTokens.trNextMin,
-                              onTap: onNext,
+                            Wrap(
+                              alignment: WrapAlignment.end,
+                              spacing: HtmlJourneyTokens.trBtnGap,
+                              runSpacing: HtmlJourneyTokens.trBtnGap,
+                              children: [
+                                _TourButton(
+                                  elementId: 'tour.skip',
+                                  label: strings.onboardingSkip,
+                                  fill: HtmlJourneyTokens.launchBackground,
+                                  color: roles.onSurfaceBase,
+                                  onTap: onSkip,
+                                ),
+                                _TourButton(
+                                  elementId: 'tour.next',
+                                  label: last
+                                      ? strings.tourGotIt
+                                      : strings.onboardingNext,
+                                  fill: HtmlJourneyTokens.splashGradientMid,
+                                  color: HtmlJourneyTokens.obWhite,
+                                  minWidth: HtmlJourneyTokens.trNextMin,
+                                  onTap: onNext,
+                                ),
+                              ],
                             ),
                           ],
                         ),
@@ -564,8 +577,13 @@ class _Progress extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
+    final strings = AppLocalizations.of(context);
+    final progress = strings.tourProgress(
+      formatCount(step + 1, languageCode: strings.localeName),
+      formatCount(count, languageCode: strings.localeName),
+    );
     return Semantics(
-      label: '${step + 1} / $count',
+      label: progress,
       excludeSemantics: true,
       child: Row(
         mainAxisSize: MainAxisSize.min,

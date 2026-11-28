@@ -1,0 +1,185 @@
+  <frame id="18608:11451" name="Authentication" x="0" y="4.547473508864641e-13" width="402" height="874">
+  <frame id="18843:25220" name="Authentication - Remembered Phone Number" x="844" y="4.547473508864641e-13" width="402" height="874">
+  <frame id="18843:25329" name="Authentication - Remembered Email Address" x="422" y="4.547473508864641e-13" width="402" height="874">
+  <frame id="18618:12447" name="Authentication (Active Text Field)" x="1266" y="4.547473508864641e-13" width="402" height="874">
+  <frame id="18618:12126" name="Login with Phone" x="2460" y="-2018" width="402" height="874">
+  <frame id="18828:5454" name="Login with Phone - Password" x="3654" y="-3027" width="402" height="874">
+  <frame id="18828:5494" name="Login with Phone - Password" x="4076" y="-3027" width="402" height="874">
+  <frame id="18828:6729" name="Login with Phone - Password - Error" x="4076" y="-2133" width="402" height="874">
+  <frame id="18828:5534" name="Login with Phone - Forgot Password" x="4920" y="-3027" width="402" height="874">
+  <frame id="18828:5572" name="Login with Phone - Forgot Password" x="5342" y="-3027" width="402" height="874">
+  <frame id="18828:7206" name="Login with Phone - Forgot Password - Error" x="5342" y="-2133" width="402" height="874">
+  <frame id="18843:24988" name="Login with Phone - Welcome Back" x="6186" y="-3027" width="402" height="874">
+  <frame id="18664:13688" name="Register with Phone - Verify Phone Number" x="3654" y="-1009" width="402" height="874">
+  <frame id="18653:13337" name="Register with Phone - Verify Phone Number" x="4076" y="-1009" width="402" height="874">
+  <frame id="18828:6969" name="Register with Phone - Verify Phone Number - Error" x="4076" y="-115" width="402" height="874">
+  <frame id="18835:14209" name="Register with Phone - Create Username" x="4920" y="-1009" width="402" height="874">
+  <frame id="18835:14227" name="Register with Phone - Create Username - Error" x="4920" y="-115" width="402" height="874">
+  <frame id="18835:14245" name="Register with Phone - Create Username - Not Available" x="5342" y="-1009" width="402" height="874">
+  <frame id="18835:14270" name="Register with Phone - Create Username - Available" x="5764" y="-1009" width="402" height="874">
+  <frame id="18835:14288" name="Register with Phone - Create Password" x="6608" y="-1009" width="402" height="874">
+  <frame id="18835:14346" name="Register with Phone - Create Password" x="7030" y="-1009" width="402" height="874">
+  <frame id="18835:14404" name="Register with Phone - Create Password" x="7452" y="-1009" width="402" height="874">
+  <frame id="18836:17768" name="Register with Phone - Pick Avatar" x="8296" y="-1009" width="402" height="874">
+  <frame id="18835:17667" name="Register with Phone - Allow Notifications" x="9140" y="-1009" width="402" height="874">
+  <frame id="18843:24919" name="Register with Phone - All Set" x="9984" y="-1009" width="402" height="874">
+  <frame id="18618:12651" name="Login with Email" x="2460" y="2018" width="402" height="874">
+  <frame id="18618:12990" name="Login with Email - Password" x="3654" y="1009" width="402" height="874">
+  <frame id="18707:15349" name="Login with Email - Password" x="4076" y="1009" width="402" height="874">
+  <frame id="18828:7798" name="Login with Email - Password - Error" x="4076" y="1903" width="402" height="874">
+  <frame id="18707:16458" name="Login with Email - Forgot Password" x="4920" y="1009" width="402" height="874">
+  <frame id="18707:16986" name="Login with Email - Forgot Password" x="5342" y="1009" width="402" height="874">
+  <frame id="18828:7449" name="Login with Email - Forgot Password - Error" x="5342" y="1903" width="402" height="874">
+  <frame id="18843:25074" name="Login with Email - Welcome Back" x="6186" y="1009" width="402" height="874">
+  <frame id="18832:11124" name="Register with Email - Create Username" x="3654" y="3027" width="402" height="874">
+  <frame id="18835:13841" name="Register with Email - Create Username - Error" x="3654" y="3921" width="402" height="874">
+  <frame id="18835:12570" name="Register with Email - Create Username - Not Available" x="4076" y="3027" width="402" height="874">
+  <frame id="18835:12868" name="Register with Email - Create Username - Available" x="4498" y="3027" width="402" height="874">
+  <frame id="18707:15598" name="Register with Email - Create Password" x="5342" y="3027" width="402" height="874">
+  <frame id="18828:6474" name="Register with Email - Create Password" x="5764" y="3027" width="402" height="874">
+  <frame id="18707:16129" name="Register with Email - Create Password" x="6186" y="3027" width="402" height="874">
+  <frame id="18835:15511" name="Register with Email - Pick Avatar" x="7030" y="3027" width="402" height="874">
+  <frame id="18835:16791" name="Register with Email - Verify Email Address" x="7874" y="3027" width="402" height="874">
+  <frame id="18835:16821" name="Register with Email - Verify Email Address" x="8296" y="3027" width="402" height="874">
+  <frame id="18835:16851" name="Register with Email - Verify Email Address - Error" x="8296" y="3921" width="402" height="874">
+  <frame id="18835:17394" name="Register with Email - Allow Notifications" x="9140" y="3027" width="402" height="874">
+  <frame id="18843:24809" name="Register with Email - All Set" x="9984" y="3027" width="402" height="874">
+  <frame id="18437:9175" name="Home Page" x="11178" y="-3027" width="402" height="874">
+  <frame id="18457:13084" name="Home Page (Expand)" x="11600" y="-3027" width="402" height="2078">
+  <frame id="18879:11990" name="Home Page - Tour Guide 1/5" x="11178" y="1009" width="402" height="874">
+  <frame id="18880:13302" name="Home Page - Tour Guide 2/5" x="11600" y="1009" width="402" height="874">
+  <frame id="18880:13953" name="Home Page - Tour Guide 3/5" x="12022" y="1009" width="402" height="874">
+  <frame id="18880:14599" name="Home Page - Tour Guide 4/5" x="12444" y="1009" width="402" height="874">
+  <frame id="18880:15250" name="Home Page - Tour Guide 5/5" x="12866" y="1009" width="402" height="874">
+  <frame id="19007:31244" name="Mission Page" x="12794" y="-6500" width="402" height="874">
+  <frame id="19007:31414" name="Mission Page (Expand)" x="13216" y="-6500" width="402" height="1818.5">
+  <frame id="19004:19090" name="Shop Page - History" x="14060" y="-3030" width="402" height="874">
+  <frame id="19006:23566" name="Shop Page - History - Filter Modal" x="15326" y="-3030" width="402" height="874">
+  <frame id="19006:24183" name="Shop Page - History - Filter Modal" x="15748" y="-3030" width="402" height="874">
+  <frame id="19006:24800" name="Shop Page - History - Filter Modal" x="16170" y="-3030" width="402" height="874">
+  <frame id="19006:25478" name="Shop Page - History - MCI Packages - Payment Modal - Processing Your Order" x="17014" y="-3030" width="402" height="874">
+  <frame id="19006:25643" name="Shop Page - History - MCI Packages - Payment Modal - Printing Your Receipt" x="17436" y="-3030" width="402" height="874">
+  <frame id="19006:25808" name="Shop Page - History - MCI Packages - Payment Modal - Success" x="17858" y="-3030" width="402" height="874">
+  <frame id="19006:25973" name="Shop Page - History - MCI Packages - Payment Modal - Failed" x="18280" y="-3030" width="402" height="874">
+  <frame id="19006:29092" name="Shop Page - History - Coin Packs - Payment Modal - Processing Your Order" x="19124" y="-3030" width="402" height="874">
+  <frame id="19006:29267" name="Shop Page - History - Coin Packs - Payment Modal - Printing Your Receipt" x="19546" y="-3030" width="402" height="874">
+  <frame id="19006:29442" name="Shop Page - History - Coin Packs - Payment Modal - Success" x="19968" y="-3030" width="402" height="874">
+  <frame id="19006:29617" name="Shop Page - History - Coin Packs - Payment Modal - Failed" x="20390" y="-3030" width="402" height="874">
+  <frame id="18994:22594" name="Shop Page - Coin Packs - Buy Coins" x="15326" y="-1426" width="402" height="946">
+  <frame id="18994:24315" name="Shop Page - Coin Packs - Buy Coins" x="15748" y="-1426" width="402" height="946">
+  <frame id="18994:24867" name="Shop Page - Coin Packs - Buy Coins" x="16170" y="-1426" width="402" height="946">
+  <frame id="19082:23624" name="Shop Page - Coin Packs - Buy Coins" x="16592" y="-1426" width="402" height="946">
+  <frame id="19019:37390" name="Shop Page - Coin Packs - Modal - DCB Verification" x="17436" y="-1426" width="402" height="874">
+  <frame id="19020:38107" name="Shop Page - Coin Packs - Modal - DCB Verification" x="17858" y="-1426" width="402" height="874">
+  <frame id="19021:38724" name="Shop Page - Coin Packs - Modal - DCB Verification" x="17858" y="-532" width="402" height="874">
+  <frame id="19003:13249" name="Shop Page - Coin Packs - Payment Modal - Processing Your Order" x="18702" y="-1426" width="402" height="874">
+  <frame id="19003:15331" name="Shop Page - Coin Packs - Payment Modal - Printing Your Receipt" x="19124" y="-1426" width="402" height="874">
+  <frame id="19003:14802" name="Shop Page - Coin Packs - Payment Modal - Success" x="19546" y="-1426" width="402" height="874">
+  <frame id="19003:15859" name="Shop Page - Coin Packs - Payment Modal - Failed" x="19968" y="-1426" width="402" height="874">
+  <frame id="18994:22284" name="Shop Page - MCI Packages" x="14060" y="484" width="402" height="874">
+  <frame id="18983:14826" name="Shop Page - MCI Packages (Expand)" x="14482" y="484" width="402" height="1074">
+  <frame id="18983:15879" name="Shop Page - MCI Packages - Category" x="15326" y="484" width="402" height="922">
+  <frame id="19019:36304" name="Shop Page - MCI Packages - Modal" x="16170" y="484" width="402" height="874">
+  <frame id="19004:16391" name="Shop Page - MCI Packages - Payment Modal - Processing Your Order" x="17014" y="484" width="402" height="874">
+  <frame id="19004:16951" name="Shop Page - MCI Packages - Payment Modal - Printing Your Receipt" x="17436" y="484" width="402" height="874">
+  <frame id="19004:17468" name="Shop Page - MCI Packages - Payment Modal - Success" x="17858" y="484" width="402" height="874">
+  <frame id="19200:27695" name="Paper" x="19328" y="964" width="304" height="314" />
+  <frame id="19004:17985" name="Shop Page - MCI Packages - Payment Modal - Failed" x="18280" y="484" width="402" height="874">
+  <frame id="18983:19715" name="My Game Plus" x="15326" y="1614" width="402" height="874">
+  <frame id="18517:1302" name="Game (Downloadable)" x="12866" y="-12313" width="402" height="874">
+  <frame id="18526:11998" name="Game (Downloadable) (Expand)" x="13288" y="-12313" width="402" height="3241.5">
+  <frame id="18812:4375" name="Leaderboard" x="14190" y="-12313" width="402" height="874">
+  <frame id="19091:17092" name="Group 1" x="1714" y="-10166" width="17364" height="13630">
+  <frame id="19161:16951" name="Mission Page - Games (Expand)" x="14482" y="-8957" width="402" height="2321.5">
+  <frame id="19161:17659" name="Mission Page - Games" x="14060" y="-8957" width="402" height="874">
+  <frame id="19163:17101" name="Mission Page - Apps (Expand)" x="15122" y="-13241" width="402" height="2375.5">
+  <frame id="19163:17991" name="Mission Page - Apps" x="14700" y="-13241" width="402" height="874">
+  <frame id="19163:18308" name="Mission Page - QA Testing (Expand)" x="14482" y="-10730" width="402" height="1637.5">
+  <frame id="19163:18849" name="Mission Page - QA Testing" x="14060" y="-10730" width="402" height="874">
+  <frame id="19164:17385" name="Mission Page - Surveys (Expand)" x="14482" y="-15660" width="402" height="2283.5">
+  <frame id="19164:18274" name="Mission Page - Surveys" x="14060" y="-15660" width="402" height="874">
+  <frame id="19164:18593" name="Mission Page - Platform (Expand)" x="14482" y="-5491" width="402" height="2723.5">
+  <frame id="19164:19561" name="Mission Page - Platform" x="14060" y="-5491" width="402" height="874">
+  <frame id="19167:17699" name="Mission Page - Mission Details Modal" x="14060" y="-6500" width="402" height="874">
+  <frame id="19167:18446" name="Mission Page - Waiting for Confirmation Modal" x="14482" y="-6500" width="402" height="874">
+  <frame id="19167:19255" name="Mission Page - Reward Claimed" x="15326" y="-6500" width="402" height="874">
+  <frame id="19167:19609" name="Mission Page - Claim Failed" x="15748" y="-6500" width="402" height="874">
+  <frame id="19167:19953" name="Mission Page - Claim All Result" x="16592" y="-6500" width="402" height="874">
+  <frame id="19167:20320" name="Mission Page - History" x="17436" y="-6500" width="402" height="874">
+  <frame id="19167:21072" name="Mission Page - History - Filter Modal" x="18280" y="-6500" width="402" height="874">
+  <frame id="19167:21612" name="Mission Page - Games - All Games" x="15326" y="-8957" width="402" height="874">
+  <frame id="19167:21934" name="Mission Page - Games - Filter Modal" x="16170" y="-8957" width="402" height="874">
+  <frame id="19167:22711" name="Mission Page - Quest" x="17014" y="-8957" width="402" height="874">
+  <frame id="19167:23152" name="Mission Page - Quest Completed" x="17858" y="-8957" width="402" height="874">
+  <frame id="19170:18368" name="Mission Page - App Details" x="15966" y="-13241" width="402" height="1336">
+  <frame id="19170:19042" name="Mission Page - App Details - Downloading" x="16388" y="-13241" width="402" height="1336">
+  <frame id="19170:19719" name="Mission Page - Apps - Not Confirmed Modal" x="17232" y="-13241" width="402" height="874">
+  <frame id="19170:20467" name="Mission Page - QA Test Details" x="15326" y="-10730" width="402" height="1198">
+  <frame id="19170:21253" name="Mission Page - QA Test Details - Full" x="15748" y="-10730" width="402" height="874">
+  <frame id="19170:21664" name="Mission Page - QA Test - Joined" x="16592" y="-10730" width="402" height="874">
+  <frame id="19170:22226" name="Mission Page - QA - Report a Bug" x="17436" y="-10730" width="402" height="994">
+  <frame id="19170:22855" name="Mission Page - QA - Report Sent" x="18280" y="-10730" width="402" height="874">
+  <frame id="19170:23207" name="Mission Page - QA - Report Details" x="19968" y="-10730" width="402" height="962">
+  <frame id="19170:23783" name="Mission Page - QA - My Reports" x="19124" y="-10730" width="402" height="874">
+  <frame id="19170:24559" name="Mission Page - QA - Known Issues" x="20812" y="-10730" width="402" height="874">
+  <frame id="19170:25051" name="Mission Page - QA - Past Tests" x="21656" y="-10730" width="402" height="874">
+  <frame id="19171:19075" name="Mission Page - Survey Intro" x="15326" y="-15660" width="402" height="874">
+  <frame id="19171:19506" name="Mission Page - Survey Question" x="16170" y="-15660" width="402" height="874">
+  <frame id="19171:19754" name="Mission Page - Survey - Leave Modal" x="16592" y="-15660" width="402" height="874">
+  <frame id="19171:20262" name="Mission Page - Survey Completed" x="17436" y="-15660" width="402" height="874">
+  <frame id="19171:20614" name="Mission Page - Survey Screened Out" x="17858" y="-15660" width="402" height="874">
+  <frame id="19171:20958" name="Mission Page - Platform - Invite Friends Modal" x="15326" y="-5491" width="402" height="874">
+  <frame id="19171:21782" name="Mission Page - Platform - How It Works Modal" x="15748" y="-5491" width="402" height="874">
+  <frame id="19173:19470" name="Flow Arrows - Mission" x="13664" y="-15223" width="7946" height="10169">
+  <frame id="19177:19442" name="Shop Page - Physical Prizes" x="14060" y="2623" width="402" height="874">
+  <frame id="19177:19693" name="Shop Page - Physical Prizes - Prize Details" x="14904" y="2623" width="402" height="1196">
+  <frame id="19177:20251" name="Shop Page - Physical Prizes - Not Enough Points Modal" x="15326" y="2623" width="402" height="874">
+  <frame id="19177:20811" name="Shop Page - Physical Prizes - Verify Identity" x="16170" y="2623" width="402" height="874">
+  <frame id="19177:21179" name="Shop Page - Physical Prizes - Checking Your Details" x="17014" y="2623" width="402" height="874">
+  <frame id="19177:21692" name="Shop Page - Physical Prizes - Verified" x="18280" y="2623" width="402" height="874">
+  <frame id="19177:22035" name="Shop Page - Physical Prizes - Verification Failed" x="17858" y="2623" width="402" height="874">
+  <frame id="19177:22531" name="Shop Page - Physical Prizes - Address" x="19124" y="2623" width="402" height="874">
+  <frame id="19177:22845" name="Shop Page - Physical Prizes - Review" x="19968" y="2623" width="402" height="876">
+  <frame id="19177:23644" name="Shop Page - Physical Prizes - Request Received" x="20812" y="2623" width="402" height="874">
+  <frame id="19177:23988" name="Shop Page - Physical Prizes - Delivery Status" x="22500" y="3960" width="402" height="952">
+  <frame id="19180:19921" name="Shop Page - Inventory" x="21656" y="2623" width="402" height="874">
+  <frame id="19180:20395" name="Shop Page - Inventory - Used &amp; Expired" x="22500" y="2623" width="402" height="874">
+  <frame id="19180:20866" name="Shop Page - Inventory - Contact Support" x="23344" y="3960" width="402" height="874">
+  <frame id="19180:21236" name="Shop Page - Inventory - Ticket Sent" x="24188" y="3960" width="402" height="874">
+  <frame id="19180:21597" name="Shop Page - Inventory - Ticket Details" x="25032" y="3960" width="402" height="874">
+  <frame id="19180:22160" name="Shop Page - Inventory - Voucher Details" x="22500" y="5047" width="402" height="1056">
+  <frame id="19180:22778" name="Shop Page - Inventory - How to Use" x="23344" y="5047" width="402" height="970">
+  <frame id="19180:23359" name="Shop Page - Inventory - Discount Code Details" x="22500" y="6238" width="402" height="1028">
+  <frame id="19183:20315" name="Flow Arrows - Shop" x="13664" y="-86" width="11322" height="6761">
+  <frame id="19191:20299" name="Games Page (Expand)" x="13216" y="-20500" width="402" height="2321.5">
+  <frame id="19191:21767" name="Games Page" x="12794" y="-20500" width="402" height="874">
+  <frame id="19191:21923" name="Games Page - Search" x="14060" y="-20500" width="402" height="966">
+  <frame id="19191:22672" name="Game - About This Game" x="14060" y="-17700" width="402" height="1540">
+  <frame id="19191:23569" name="Game - Campaign" x="14904" y="-17700" width="402" height="1180">
+  <frame id="19191:24205" name="Game - Ratings &amp; Reviews" x="15748" y="-17700" width="402" height="1026">
+  <frame id="19191:24728" name="Game - Studio" x="16592" y="-17700" width="402" height="1302">
+  <frame id="19192:21557" name="Social Page (Expand)" x="13216" y="4100" width="402" height="1450">
+  <frame id="19192:22964" name="Social Page" x="12794" y="4100" width="402" height="874">
+  <frame id="19192:23139" name="Social Page - Channel" x="14060" y="4100" width="402" height="874">
+  <frame id="19192:23589" name="Social Page - New Post" x="14060" y="5109" width="402" height="874">
+  <frame id="19192:24049" name="Splash" x="-2532" y="0" width="402" height="874">
+  <frame id="19192:24126" name="Onboarding 1/3" x="-1688" y="0" width="402" height="874">
+  <frame id="19192:24332" name="Onboarding 2/3" x="-1266" y="0" width="402" height="874">
+  <frame id="19192:24497" name="Onboarding 3/3" x="-844" y="0" width="402" height="874">
+  <frame id="19193:22213" name="Profile Page (Expand)" x="13216" y="6200" width="402" height="1254">
+  <frame id="19193:23068" name="Profile Page" x="12794" y="6200" width="402" height="874">
+  <frame id="19193:23231" name="Profile - Edit Profile" x="14060" y="6200" width="402" height="874">
+  <frame id="19193:23829" name="Profile - Achievements" x="14060" y="7209" width="402" height="874">
+  <frame id="19193:24828" name="Profile - My Games" x="14060" y="8218" width="402" height="874">
+  <frame id="19193:25285" name="Profile - Wallet" x="14060" y="9227" width="402" height="874">
+  <frame id="19193:26048" name="Profile - Invite Friends" x="14060" y="10236" width="402" height="904">
+  <frame id="19193:26536" name="Profile - Settings (Expand)" x="14482" y="11275" width="402" height="1180">
+  <frame id="19193:27358" name="Profile - Settings" x="14060" y="11275" width="402" height="874">
+  <frame id="19193:27548" name="Profile - Password &amp; Security" x="15326" y="11275" width="402" height="874">
+  <frame id="19193:28239" name="Profile - Linked Accounts" x="15326" y="12284" width="402" height="874">
+  <frame id="19193:28730" name="Profile - Responsible Play" x="15326" y="13293" width="402" height="874">
+  <frame id="19194:22836" name="Flow Arrows - Games, Social, Profile" x="-2084" y="-20306" width="18630" height="34036">
+  <frame id="19200:25164" name="Shop Page" x="12794" y="-1426" width="402" height="874">
+  <frame id="19200:25334" name="Shop Page (Expand)" x="13216" y="-1426" width="402" height="2081.5">
+  <frame id="19200:25504" name="Shop Page - Coin Packs" x="14060" y="-1426" width="402" height="874">
+  <frame id="19200:25535" name="Shop Page - Coin Packs (Expand)" x="14482" y="-1426" width="402" height="1186">

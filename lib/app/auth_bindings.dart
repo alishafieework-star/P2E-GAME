@@ -2,6 +2,10 @@ import 'package:riverpod_annotation/riverpod_annotation.dart' show Override;
 
 import '../features/auth/auth.dart';
 import '../features/auth/auth_data.dart';
+import '../features/player_profile/player_profile.dart';
+import '../shared/balance/balance.dart';
+import '../shared/profile/profile.dart';
+import '../shared/session/session.dart';
 import '../core/diagnostics/app_logger.dart';
 import 'config/app_config.dart';
 import '../shared/platform/external_links.dart';
@@ -9,6 +13,7 @@ import '../shared/platform/one_time_code.dart';
 import 'platform/external_link_adapter.dart';
 import 'platform/one_time_code_adapter.dart';
 import 'platform/transports.dart';
+import 'platform/session_cookie_store.dart';
 import 'platform/users_api_provider.dart';
 
 /// Compile-time dead branch in remote builds: fake factories/marker are removed.
@@ -23,6 +28,30 @@ const _useFake =
     'fake';
 
 List<Override> authBindings(AppConfig config) => [
+  accountMenuLogoutProvider.overrideWith((ref) {
+    final remote = _remote(config);
+    final fake = _useFake && config.backendMode == BackendMode.fake;
+    if (!remote && !fake) return null;
+    return () async {
+      try {
+        if (remote) {
+          await ref.read(usersApiClientProvider(_bind(config))).logout();
+        } else {
+          await ref.read(jsonHttpTransportProvider).clearSession();
+        }
+      } finally {
+        ref.read(profileSelectionProvider.notifier).clear();
+        ref.invalidate(profileProvider);
+        ref.invalidate(balanceProvider);
+        ref.invalidate(accountMenuDataProvider);
+        ref
+            .read(sessionControllerProvider.notifier)
+            .update(SessionStatus.signedOut);
+      }
+    };
+  }),
+  if (_useFake && config.backendMode == BackendMode.fake)
+    sessionCookieStoreProvider.overrideWith((_) => MemorySessionCookieStore()),
   externalLinkPortProvider.overrideWithValue(SystemExternalLinks(config)),
   oneTimeCodePortProvider.overrideWithValue(const PlatformOneTimeCode()),
   oneTimeCodeAccessProvider.overrideWithValue(

@@ -1,7 +1,22 @@
 import 'package:flutter/services.dart';
+import 'package:mygame_p2e/shared/formatting/digits.dart';
 
 import '../../../../../app/platform/agent_debug_log.dart';
 import '../../domain/player_sms_code.dart';
+
+/// Case-independent OTP entry, including paste and native autofill edits.
+final class UppercaseOtpInputFormatter extends TextInputFormatter {
+  const UppercaseOtpInputFormatter();
+
+  @override
+  TextEditingValue formatEditUpdate(
+    TextEditingValue oldValue,
+    TextEditingValue newValue,
+  ) => newValue.copyWith(
+    text: normalizeDigits(newValue.text)
+        .replaceAllMapped(RegExp('[a-z]'), (match) => match[0]!.toUpperCase()),
+  );
+}
 
 /// Keeps a player SMS code as one letter plus up to five ASCII digits.
 final class PlayerOtpInputFormatter extends TextInputFormatter {
@@ -29,6 +44,11 @@ final class PlayerOtpInputFormatter extends TextInputFormatter {
     );
     // #endregion
     if (next == null) return oldValue;
+    // Case and digit normalization do not change offsets. Preserve native
+    // selection/composition during ordinary typing, replacement and deletion.
+    if (next.length == newValue.text.length) {
+      return newValue.copyWith(text: next);
+    }
     return TextEditingValue(
       text: next,
       selection: TextSelection.collapsed(offset: next.length),

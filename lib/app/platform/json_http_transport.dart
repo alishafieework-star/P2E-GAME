@@ -18,11 +18,10 @@ import 'session_cookie_store.dart';
 final class IoJsonTransport implements JsonHttpTransport {
   IoJsonTransport({
     HttpClient? client,
-    SessionCookieStore? cookies,
+    this._cookies,
     this.onUnauthorized,
     AppLogger? logger,
   }) : _client = client ?? HttpClient(),
-       _cookies = cookies,
        _logger = logger ?? AppLogger() {
     _ready = _restore();
   }
@@ -32,6 +31,7 @@ final class IoJsonTransport implements JsonHttpTransport {
   final void Function()? onUnauthorized;
   final AppLogger _logger;
   final Map<String, Map<String, String>> _jar = {};
+  int _sessionRevision = 0;
   late final Future<void> _ready;
 
   /// Completes after durable cookies are back in the jar.
@@ -41,10 +41,33 @@ final class IoJsonTransport implements JsonHttpTransport {
 
   /// D-154: forget the in-memory jar and the secure store.
   Future<void> clearSession() async {
+    _sessionRevision++;
     _jar.clear();
     _client.close(force: true);
     _client = HttpClient();
     await _cookies?.clear();
+  }
+
+  /// Install a verified development login after its isolated flow succeeds.
+  Future<bool> adoptDevelopmentSession(
+    Uri base,
+    SessionCookieStore verified, {
+    required bool Function() canCommit,
+  }) async {
+    await _ready;
+    final jar = (await verified.readAll())[base.host];
+    if (!canCommit()) return false;
+    if (jar == null || (jar['AuthToken']?.isEmpty ?? true)) {
+      throw StateError('No verified development session');
+    }
+    _sessionRevision++;
+    _client.close(force: true);
+    _client = HttpClient();
+    _jar
+      ..clear()
+      ..[base.host] = jar;
+    await _cookies?.writeAll(_jar);
+    return true;
   }
 
   Future<void> _restore() async {
@@ -67,7 +90,9 @@ final class IoJsonTransport implements JsonHttpTransport {
     Duration? timeout,
     void Function(void Function() abort)? attachAbort,
   }) async {
+    final revision = _sessionRevision;
     await _ready;
+    if (revision != _sessionRevision) throw const UnauthorizedFailure();
     final limit = timeout ?? const Duration(seconds: 8);
     final deadline = DateTime.now().add(limit);
     Future<T> within<T>(Future<T> step) {
@@ -84,6 +109,10 @@ final class IoJsonTransport implements JsonHttpTransport {
       final request = await within(
         method == JsonMethod.post ? _client.postUrl(uri) : _client.getUrl(uri),
       );
+      if (revision != _sessionRevision) {
+        request.abort();
+        throw const UnauthorizedFailure();
+      }
       headers.forEach(request.headers.set);
       _attachCookies(request, uri.host);
       if (body != null && method == JsonMethod.post) {
@@ -93,8 +122,10 @@ final class IoJsonTransport implements JsonHttpTransport {
       void abort() => request.abort();
       attachAbort?.call(abort);
       final response = await within(request.close());
+      if (revision != _sessionRevision) throw const UnauthorizedFailure();
       await _absorb(uri.host, response);
       final text = await within(utf8.decoder.bind(response).join());
+      if (revision != _sessionRevision) throw const UnauthorizedFailure();
       if (response.statusCode == 401 && hadSession) {
         await clearSession();
         onUnauthorized?.call();

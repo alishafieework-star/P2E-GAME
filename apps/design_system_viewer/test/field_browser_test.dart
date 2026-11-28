@@ -8,6 +8,91 @@ import 'package:p2e_design_system_viewer/inspection/inspection_record.dart';
 import 'package:p2e_design_system_viewer/l10n/generated/viewer_localizations.dart';
 
 void main() {
+  testWidgets(
+    'detached live preview retains editing state and reports its own geometry',
+    (tester) async {
+      tester.view.physicalSize = const Size(1600, 1600);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      InspectionRecord? record;
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppThemeFactory.build(brightness: Brightness.dark),
+          localizationsDelegates: ViewerLocalizations.localizationsDelegates,
+          supportedLocales: ViewerLocalizations.supportedLocales,
+          home: UiIdentityScope(
+            routeName: 'test.detached',
+            child: Scaffold(
+              body: FieldBrowser(
+                family: FieldFamily.textField,
+                selected: 'live.text',
+                onInspect: (value) => record = value,
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      final l = ViewerLocalizations.of(
+        tester.element(find.byType(FieldBrowser)),
+      );
+      final originalCount = tester
+          .widget<Text>(find.byKey(const ValueKey('fields-source-count')))
+          .data;
+      final native = find.descendant(
+        of: find.byType(AppTextField),
+        matching: find.byType(TextField),
+      );
+      await tester.ensureVisible(find.byType(AppTextField));
+      await tester.tap(find.byType(AppTextField));
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(native);
+      await tester.enterText(native, 'Private-discount-123');
+      await tester.pumpAndSettle();
+      final controller = tester.widget<TextField>(native).controller;
+      final presentation = find.byKey(
+        const ValueKey('fields-presentation-source'),
+      );
+      await tester.ensureVisible(presentation);
+      await tester.tap(presentation);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text(l.fieldPresentationDetached).last);
+      await tester.pumpAndSettle();
+      expect(tester.widget<TextField>(native).controller, same(controller));
+      expect(controller!.text, 'Private-discount-123');
+      expect(
+        tester
+            .widget<Text>(find.byKey(const ValueKey('fields-source-count')))
+            .data,
+        originalCount,
+      );
+      final styles =
+          record!.groups[InspectionGroup.visuals]!
+                  .firstWhere(
+                    (field) => field.id == InspectionFieldId.resolvedStyles,
+                  )
+                  .value
+              as Map;
+      expect(styles['kind'], 'detached');
+      expect(styles['minimumHeight'], 52);
+      expect(styles['borderWidth'], 1.5);
+      final typography = (styles['actualTypography'] as Map)['input'] as Map;
+      expect(typography['fontSize'], 16);
+      expect(typography['lineHeight'], 20);
+      expect(typography['fontWeight'], 400);
+      expect(
+        record!.groups[InspectionGroup.geometry]!
+            .firstWhere(
+              (field) => field.id == InspectionFieldId.sourceDimensions,
+            )
+            .value,
+        isNull,
+      );
+      expect(styles.toString(), isNot(contains('Private-discount-123')));
+      expect(tester.takeException(), isNull);
+    },
+  );
+
   for (final family in FieldFamily.values) {
     testWidgets(
       '${family.name} filters and source counts are scoped to its tab',

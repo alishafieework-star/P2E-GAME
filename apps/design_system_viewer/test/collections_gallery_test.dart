@@ -19,8 +19,14 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.byKey(const ValueKey('components-collections')));
       await tester.pumpAndSettle();
-      expect(find.byType(AppSectionHeader), findsNWidgets(2));
-      expect(find.byType(AppShelf), findsNWidgets(2));
+      expect(find.byType(AppSectionHeader), findsNWidgets(3));
+      expect(find.byType(AppShelf), findsNWidgets(3));
+      expect(
+        tester
+            .widgetList<AppShelf>(find.byType(AppShelf))
+            .map((s) => s.spacing),
+        containsAll(AppShelfSpacing.values),
+      );
       expect(find.byType(AppPageIndicator), findsOneWidget);
       expect(tester.takeException(), isNull);
     });

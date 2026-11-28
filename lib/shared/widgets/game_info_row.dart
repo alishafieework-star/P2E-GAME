@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'package:mygame_p2e/shared/tour/tour_target.dart';
+import 'package:mygame_p2e/shared/formatting/text_direction.dart';
 
 import 'cover_image.dart';
 
@@ -20,6 +21,7 @@ class GameInfoRow extends StatelessWidget {
     required this.actionLabel,
     this.showMark = true,
     this.onAction,
+    this.actionContent,
     this.caption,
     this.captionAnchorId,
     this.runtimeLocator,
@@ -31,6 +33,7 @@ class GameInfoRow extends StatelessWidget {
   final ImageProvider icon;
   final bool showMark;
   final VoidCallback? onAction;
+  final Widget? actionContent;
   final String? caption;
   final String? captionAnchorId;
   final UiRuntimeLocator? runtimeLocator;
@@ -70,94 +73,122 @@ class GameInfoRow extends StatelessWidget {
       ),
     };
     final supporting = HomeRoles.infoSupporting.resolve(context);
+    final direction = Directionality.of(context);
+    final nameDirection = contentTextDirection(name, direction);
+    final creatorDirection = contentTextDirection(creator, direction);
+    final picture = ClipRRect(
+      borderRadius: const BorderRadiusDirectional.all(
+        Radius.circular(HomeTokens.infoIconRadius),
+      ),
+      child: Image(
+        image: resizedCover(context, icon, spec.icon),
+        width: spec.icon,
+        height: spec.icon,
+        fit: BoxFit.cover,
+        filterQuality: FilterQuality.low,
+        excludeFromSemantics: true,
+        errorBuilder: (_, _, _) => SizedBox.square(dimension: spec.icon),
+      ),
+    );
+    final names = Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          name,
+          textDirection: nameDirection,
+          textAlign: nameDirection == direction
+              ? TextAlign.start
+              : TextAlign.end,
+          style: spec.nameStyle.copyWith(color: spec.nameRole.resolve(context)),
+        ),
+        SizedBox(height: spec.textGap),
+        Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Flexible(
+              child: Text(
+                creator,
+                textDirection: creatorDirection,
+                textAlign: creatorDirection == direction
+                    ? TextAlign.start
+                    : TextAlign.end,
+                style: HomeText.creator.copyWith(color: supporting),
+              ),
+            ),
+            if (showMark) ...[
+              const SizedBox(width: HomeTokens.infoMarkGap),
+              Text('®', style: HomeText.creator.copyWith(color: supporting)),
+            ],
+          ],
+        ),
+      ],
+    );
+    final action = Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        actionContent ??
+            AppButton(
+              elementId: '$elementId.action',
+              label: actionLabel,
+              onPressed: onAction,
+              family: AppButtonFamily.hug,
+              size: AppButtonSize.small,
+              type: AppButtonType.tonal,
+              backgroundColor: layout == GameInfoLayout.quest
+                  ? HomeRoles.questActionSurface.resolve(context)
+                  : null,
+              feedback: layout == GameInfoLayout.quest
+                  ? AppButtonFeedback.standard
+                  : AppButtonFeedback.playNow,
+            ),
+        if (caption != null) ...[
+          const SizedBox(height: HomeTokens.infoActionGap),
+          () {
+            final captionText = Text(
+              caption!,
+              style: HomeText.caption.copyWith(color: supporting),
+            );
+            final anchor = captionAnchorId;
+            if (anchor == null) return captionText;
+            return TourTarget(id: anchor, child: captionText);
+          }(),
+        ],
+      ],
+    );
+    final identityRow = Row(
+      children: [
+        picture,
+        SizedBox(width: spec.gap),
+        Expanded(child: names),
+      ],
+    );
     final row = ConstrainedBox(
       constraints: BoxConstraints(minHeight: spec.minHeight),
       child: Padding(
         padding: EdgeInsetsDirectional.all(spec.padding),
-        child: Row(
-          children: [
-            ClipRRect(
-              borderRadius: const BorderRadiusDirectional.all(
-                Radius.circular(HomeTokens.infoIconRadius),
-              ),
-              child: Image(
-                image: resizedCover(context, icon, spec.icon),
-                width: spec.icon,
-                height: spec.icon,
-                fit: BoxFit.cover,
-                filterQuality: FilterQuality.low,
-                excludeFromSemantics: true,
-                errorBuilder: (_, _, _) =>
-                    SizedBox.square(dimension: spec.icon),
-              ),
-            ),
-            SizedBox(width: spec.gap),
-            Expanded(
-              child: Column(
+        child: MediaQuery.textScalerOf(context).scale(1) > 1
+            ? Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
-                    name,
-                    textAlign: TextAlign.start,
-                    style: spec.nameStyle.copyWith(
-                      color: spec.nameRole.resolve(context),
-                    ),
+                  identityRow,
+                  SizedBox(height: spec.gap),
+                  Align(
+                    alignment: AlignmentDirectional.centerEnd,
+                    child: action,
                   ),
-                  SizedBox(height: spec.textGap),
-                  Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Flexible(
-                        child: Text(
-                          creator,
-                          textAlign: TextAlign.start,
-                          style: HomeText.creator.copyWith(color: supporting),
-                        ),
-                      ),
-                      if (showMark) ...[
-                        const SizedBox(width: HomeTokens.infoMarkGap),
-                        Text(
-                          '®',
-                          style: HomeText.creator.copyWith(color: supporting),
-                        ),
-                      ],
-                    ],
-                  ),
+                ],
+              )
+            : Row(
+                children: [
+                  picture,
+                  SizedBox(width: spec.gap),
+                  Expanded(child: names),
+                  SizedBox(width: spec.gap),
+                  action,
                 ],
               ),
-            ),
-            SizedBox(width: spec.gap),
-            Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                AppButton(
-                  elementId: '$elementId.action',
-                  label: actionLabel,
-                  onPressed: onAction,
-                  family: AppButtonFamily.hug,
-                  size: AppButtonSize.small,
-                  type: AppButtonType.tonal,
-                  feedback: layout == GameInfoLayout.quest
-                      ? AppButtonFeedback.standard
-                      : AppButtonFeedback.playNow,
-                ),
-                if (caption != null) ...[
-                  const SizedBox(height: HomeTokens.infoActionGap),
-                  () {
-                    final captionText = Text(
-                      caption!,
-                      style: HomeText.caption.copyWith(color: supporting),
-                    );
-                    final anchor = captionAnchorId;
-                    if (anchor == null) return captionText;
-                    return TourTarget(id: anchor, child: captionText);
-                  }(),
-                ],
-              ],
-            ),
-          ],
-        ),
       ),
     );
     final child = layout == GameInfoLayout.featured

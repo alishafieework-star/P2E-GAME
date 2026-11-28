@@ -1,3 +1,5 @@
+import '../shell/shop_mission_branch_motion.dart';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:p2e_design_system/design_system.dart';
@@ -8,23 +10,54 @@ import '../../features/auth/auth.dart';
 import '../../features/legal/legal.dart';
 import '../../features/onboarding/onboarding.dart';
 import '../../features/games/games.dart';
+import '../../features/tour/tour.dart';
 import '../../features/home/home.dart';
+import '../../features/missions/missions.dart';
+import '../../features/player_profile/player_profile.dart';
+import '../../features/shop/shop.dart';
 import '../../shared/navigation/app_locations.dart';
+import '../../shared/navigation/push_once.dart';
+import '../platform/app_navigator.dart';
 import '../shell/app_shell.dart';
 import '../shell/shell_placeholders.dart';
 import '../startup/registration_resume.dart';
 import '../startup/startup_controller.dart';
 import 'auth_transition.dart';
+import 'account_transition.dart';
 import 'onboarding_transition.dart';
 import 'game_detail_transition.dart';
+import 'game_missions_destination.dart';
+import 'games_tour_destination.dart';
+import 'shop_transition.dart';
 part 'app_router.g.dart';
+
+Page<void> _accountOriginPage(GoRouterState state, Widget child) =>
+    state.extra == RouteOrigin.account
+    ? AccountContentPage(key: state.pageKey, child: child)
+    : ShopTransitionPage(key: state.pageKey, child: child);
+
+Widget _buildProfileGame(RecentProfileGame game) => GameCompactCard(
+  elementId: 'profile.recently-played.game:${game.id}',
+  appearance: GameCompactCardAppearance.detailed,
+  image: game.image,
+  name: game.title,
+  creator: game.creator,
+  rating: game.rating,
+  ratingLabel: game.ratingLabel,
+  rewardAmount: game.reward,
+  rewardUnit: game.rewardUnit,
+  onPressed: game.open,
+);
 
 @riverpod
 GoRouter appRouter(Ref ref) {
+  final rootNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'app.root');
+  AppNavigator.root = rootNavigatorKey;
   final gate = ValueNotifier(0);
   ref.listen(startupControllerProvider, (_, _) => gate.value++);
   ref.listen(registrationResumeLockProvider, (_, _) => gate.value++);
   final router = GoRouter(
+    navigatorKey: rootNavigatorKey,
     initialLocation: '/startup',
     refreshListenable: gate,
     redirect: (_, state) {
@@ -166,7 +199,12 @@ GoRouter appRouter(Ref ref) {
           ),
         ),
       ),
-      StatefulShellRoute.indexedStack(
+      StatefulShellRoute(
+        navigatorContainerBuilder: (_, shell, children) =>
+            ShopMissionBranchMotion(
+              index: shell.currentIndex,
+              children: children,
+            ),
         pageBuilder: (_, state, shell) => AuthTransitionPage(
           key: state.pageKey,
           wholePage: true,
@@ -183,45 +221,262 @@ GoRouter appRouter(Ref ref) {
                   path: AppLocations.tabs[i],
                   builder: (_, _) => UiIdentityScope(
                     routeName: appTabIds[i],
-                    child: i == 0
-                        ? const HomeScreen()
-                        : TabPlaceholder(tab: appTabIds[i]),
+                    child: switch (i) {
+                      0 => const HomeScreen(),
+                      1 => const MissionScreen(),
+                      2 => const GamesTourDestination(
+                        page: GamesTourPage.games,
+                        child: GamesTabScreen(),
+                      ),
+                      4 => const ShopScreen(),
+                      _ => TabPlaceholder(tab: appTabIds[i]),
+                    },
                   ),
                   routes: [
-                    GoRoute(
-                      path: 'game/:id',
-                      pageBuilder: (_, state) => GameDetailTransitionPage(
-                        key: state.pageKey,
-                        child: UiIdentityScope(
-                          routeName: 'game.detail',
-                          child: GameDetailsScreen(
-                            id: state.pathParameters['id']!,
-                          ),
+                    if (i == 2) ...[
+                      _gamesDestination(
+                        rootNavigatorKey,
+                        'bookmarks',
+                        (_, _) => const GamesBookmarksScreen(),
+                      ),
+                      _gamesDestination(
+                        rootNavigatorKey,
+                        'downloads',
+                        (_, _) => const GamesTourDestination(
+                          page: GamesTourPage.downloads,
+                          child: GamesDownloadsScreen(),
                         ),
                       ),
-                      routes: [
+                      _gamesDestination(
+                        rootNavigatorKey,
+                        'search',
+                        (_, _) => const GamesSearchScreen(),
+                      ),
+                      _gamesDestination(
+                        rootNavigatorKey,
+                        'charts',
+                        (_, state) => GamesChartsScreen(
+                          initialFilter: state.uri.queryParameters['filter'],
+                        ),
+                      ),
+                      _gamesDestination(
+                        rootNavigatorKey,
+                        'reels/:id',
+                        (_, state) => GamesReelScreen(
+                          id: state.pathParameters['id']!,
+                          moduleId: state.uri.queryParameters['module'],
+                        ),
+                      ),
+                    ],
+                    if (i == 1)
+                      for (final placement in const [
+                        'ready',
+                        'waiting',
+                        'games',
+                        'apps',
+                        'qa',
+                        'surveys',
+                        'platform',
+                      ])
                         GoRoute(
-                          path: 'reviews',
-                          builder: (context, _) => UiIdentityScope(
-                            routeName: 'game.reviews',
-                            child: GameRoutePlaceholder(
-                              elementId: 'game.reviews.page',
-                              title: AppLocalizations.of(context).gameRatings,
+                          path: placement,
+                          parentNavigatorKey: rootNavigatorKey,
+                          pageBuilder: (_, state) => ShopTransitionPage(
+                            key: state.pageKey,
+                            child: UiIdentityScope(
+                              routeName: 'missions.$placement',
+                              child: switch (placement) {
+                                'games' => const GamesScreen(),
+                                'apps' => const AppsScreen(),
+                                'qa' => const QaScreen(),
+                                'surveys' => const SurveysScreen(),
+                                'platform' => const PlatformScreen(),
+                                _ => MissionScreen(placement: placement),
+                              },
+                            ),
+                          ),
+                          routes: [
+                            if (placement == 'games') ...[
+                              // This list already sits above the tab shell.
+                              // Keep its destinations on the same Navigator.
+                              _gameDetailsRoute(rootNavigatorKey),
+                              _gameStudioRoute(rootNavigatorKey),
+                            ],
+                            if (placement == 'apps')
+                              GoRoute(
+                                path: ':id',
+                                parentNavigatorKey: rootNavigatorKey,
+                                pageBuilder: (_, state) => ShopTransitionPage(
+                                  key: state.pageKey,
+                                  child: UiIdentityScope(
+                                    routeName: 'missions.app',
+                                    child: AppDetailScreen(
+                                      id: state.pathParameters['id']!,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            if (placement == 'qa')
+                              GoRoute(
+                                path: ':id',
+                                parentNavigatorKey: rootNavigatorKey,
+                                pageBuilder: (_, state) => ShopTransitionPage(
+                                  key: state.pageKey,
+                                  child: UiIdentityScope(
+                                    routeName: 'missions.qa.detail',
+                                    child: QaDetailScreen(
+                                      id: state.pathParameters['id']!,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            if (placement == 'surveys') ...[
+                              GoRoute(
+                                path: 'intro/:surveyId',
+                                parentNavigatorKey: rootNavigatorKey,
+                                pageBuilder: (_, state) => ShopTransitionPage(
+                                  key: state.pageKey,
+                                  child: UiIdentityScope(
+                                    routeName: 'missions.survey.intro',
+                                    child: SurveyIntroScreen(
+                                      surveyId:
+                                          state.pathParameters['surveyId']!,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                              GoRoute(
+                                path: 'attempt/:attemptId',
+                                parentNavigatorKey: rootNavigatorKey,
+                                pageBuilder: (_, state) => ShopTransitionPage(
+                                  key: state.pageKey,
+                                  child: UiIdentityScope(
+                                    routeName: 'missions.survey.attempt',
+                                    child: SurveyAttemptScreen(
+                                      attemptId:
+                                          state.pathParameters['attemptId']!,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ],
+                        ),
+                    if (i == 4) ...[
+                      GoRoute(
+                        path: 'physical/:step',
+                        parentNavigatorKey: rootNavigatorKey,
+                        pageBuilder: (_, state) => ShopTransitionPage(
+                          key: ValueKey('${state.pageKey.value}:${state.uri}'),
+                          child: UiIdentityScope(
+                            routeName: 'shop.physical',
+                            child: ShopPhysicalScreen(
+                              view: state.pathParameters['step'],
+                              initial: state.extra is ShopPhysicalSnapshot
+                                  ? state.extra as ShopPhysicalSnapshot
+                                  : null,
+                              reference: state.uri.queryParameters['reference'],
+                              sku: state.uri.queryParameters['sku'],
+                              openInventory:
+                                  state.pathParameters['step'] == 'inventory',
+                              cash:
+                                  state.uri.queryParameters['tender'] == 'cash',
                             ),
                           ),
                         ),
-                      ],
-                    ),
-                    GoRoute(
-                      path: 'studio/:studioId',
-                      builder: (context, _) => UiIdentityScope(
-                        routeName: 'game.studio',
-                        child: GameRoutePlaceholder(
-                          elementId: 'game.studio.page',
-                          title: AppLocalizations.of(context).gameStudioTitle,
+                      ),
+                      GoRoute(
+                        path: 'prizes',
+                        parentNavigatorKey: rootNavigatorKey,
+                        pageBuilder: (_, state) => ShopTransitionPage(
+                          key: state.pageKey,
+                          child: const UiIdentityScope(
+                            routeName: 'shop.prizes',
+                            child: ShopPrizesScreen(),
+                          ),
+                        ),
+                        routes: [
+                          GoRoute(
+                            path: ':id',
+                            parentNavigatorKey: rootNavigatorKey,
+                            pageBuilder: (_, state) => ShopTransitionPage(
+                              key: state.pageKey,
+                              child: UiIdentityScope(
+                                routeName: 'shop.prize.details',
+                                child: ShopPrizeDetailsScreen(
+                                  id: state.pathParameters['id']!,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      GoRoute(
+                        path: 'coins',
+                        parentNavigatorKey: rootNavigatorKey,
+                        pageBuilder: (_, state) => ShopTransitionPage(
+                          key: state.pageKey,
+                          child: const UiIdentityScope(
+                            routeName: 'shop.coins',
+                            child: ShopCoinPacksScreen(),
+                          ),
                         ),
                       ),
-                    ),
+                      GoRoute(
+                        path: 'packages',
+                        parentNavigatorKey: rootNavigatorKey,
+                        pageBuilder: (_, state) => ShopTransitionPage(
+                          key: state.pageKey,
+                          child: const UiIdentityScope(
+                            routeName: 'shop.packages',
+                            child: ShopMciPackagesScreen(),
+                          ),
+                        ),
+                        routes: [
+                          GoRoute(
+                            path: 'internet',
+                            parentNavigatorKey: rootNavigatorKey,
+                            pageBuilder: (_, state) => ShopTransitionPage(
+                              key: state.pageKey,
+                              child: const UiIdentityScope(
+                                routeName: 'shop.internet',
+                                child: ShopInternetPackagesScreen(),
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      GoRoute(
+                        path: 'history',
+                        parentNavigatorKey: rootNavigatorKey,
+                        pageBuilder: (_, state) => _accountOriginPage(
+                          state,
+                          const UiIdentityScope(
+                            routeName: 'shop.history',
+                            child: ShopHistoryScreen(),
+                          ),
+                        ),
+                      ),
+                      GoRoute(
+                        path: 'buy/:pack',
+                        parentNavigatorKey: rootNavigatorKey,
+                        pageBuilder: (_, state) => ShopTransitionPage(
+                          key: state.pageKey,
+                          child: UiIdentityScope(
+                            routeName: 'shop.buy',
+                            child: ShopBuyCoinsScreen(
+                              packIndex:
+                                  int.tryParse(
+                                    state.pathParameters['pack'] ?? '',
+                                  ) ??
+                                  -1,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
+                    _gameDetailsRoute(i == 2 ? rootNavigatorKey : null),
+                    _gameStudioRoute(i == 2 ? rootNavigatorKey : null),
                   ],
                 ),
               ],
@@ -235,10 +490,14 @@ GoRouter appRouter(Ref ref) {
       ),
       GoRoute(
         path: '/legal/:doc',
-        pageBuilder: (_, state) => CustomTransitionPage<void>(
+        pageBuilder: (context, state) => CustomTransitionPage<void>(
           key: state.pageKey,
-          transitionDuration: HtmlJourneyTokens.legalEnter,
-          reverseTransitionDuration: HtmlJourneyTokens.legalExit,
+          transitionDuration: MediaQuery.disableAnimationsOf(context)
+              ? Duration.zero
+              : HtmlJourneyTokens.legalEnter,
+          reverseTransitionDuration: MediaQuery.disableAnimationsOf(context)
+              ? Duration.zero
+              : HtmlJourneyTokens.legalExit,
           child: UiIdentityScope(
             routeName: 'legal.reader',
             child: LegalReaderScreen(
@@ -255,20 +514,189 @@ GoRouter appRouter(Ref ref) {
         ),
       ),
       GoRoute(
+        path: '/campaign/:id',
+        pageBuilder: (_, state) => ShopTransitionPage(
+          key: state.pageKey,
+          child: UiIdentityScope(
+            routeName: 'missions.campaign',
+            child: GamesTour(
+              page: GamesTourPage.campaign,
+              child: CampaignScreen(id: state.pathParameters['id']!),
+            ),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppLocations.accountMenu,
+        pageBuilder: (_, state) => AccountMenuTransitionPage(
+          key: state.pageKey,
+          child: const UiIdentityScope(
+            routeName: 'account.menu',
+            child: AccountMenuScreen(),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppLocations.profile,
+        pageBuilder: (_, state) => _accountOriginPage(
+          state,
+          const UiIdentityScope(
+            routeName: 'profile',
+            child: AccountDestinationScreen(
+              AccountDestination.profile,
+              buildGame: _buildProfileGame,
+            ),
+          ),
+        ),
+      ),
+      for (final destination in AccountDestination.values.where(
+        (page) => page != AccountDestination.profile,
+      ))
+        GoRoute(
+          path: AppLocations.accountDestination(destination.slug),
+          pageBuilder: (context, state) {
+            final child = UiIdentityScope(
+              routeName: 'account.${destination.slug}',
+              child: AccountDestinationScreen(destination),
+            );
+            if (!destination.sheet) {
+              return AccountContentPage(key: state.pageKey, child: child);
+            }
+            final reduced = MediaQuery.disableAnimationsOf(context);
+            return CustomTransitionPage<void>(
+              key: state.pageKey,
+              opaque: false,
+              barrierDismissible: true,
+              barrierLabel: MaterialLocalizations.of(context)
+                  .modalBarrierDismissLabel,
+              barrierColor: SkinTheme.of(context)
+                  .valuesFor(Theme.of(context).brightness)
+                  .color('Alpha/Black')
+                  .withValues(alpha: ShopMetrics.modalScrimAlpha),
+              transitionDuration: reduced
+                  ? Duration.zero
+                  : HtmlJourneyTokens.sheetEnter,
+              reverseTransitionDuration: reduced
+                  ? Duration.zero
+                  : HtmlJourneyTokens.sheetExit,
+              transitionsBuilder: (context, animation, _, child) =>
+                  AppSheet.routeTransition(context, animation, child),
+              child: child,
+            );
+          },
+        ),
+      GoRoute(
         path: '/quest/:id',
-        builder: (_, _) => const UiIdentityScope(
-          routeName: 'quest.detail',
-          child: DetailPlaceholder(kind: DetailKind.quest),
+        pageBuilder: (_, state) => ShopTransitionPage(
+          key: state.pageKey,
+          child: UiIdentityScope(
+            routeName: 'quest.detail',
+            child: QuestScreen(id: state.pathParameters['id']!),
+          ),
         ),
       ),
     ],
   );
   ref.onDispose(() {
+    if (AppNavigator.root == rootNavigatorKey) AppNavigator.root = null;
     router.dispose();
     gate.dispose();
   });
   return router;
 }
+
+GoRoute _gameDetailsRoute([GlobalKey<NavigatorState>? navigatorKey]) => GoRoute(
+  path: 'game/:id',
+  parentNavigatorKey: navigatorKey,
+  pageBuilder: (_, state) => GameDetailTransitionPage(
+    key: state.pageKey,
+    child: UiIdentityScope(
+      routeName: 'game.detail',
+      child: GameDetailsScreen(id: state.pathParameters['id']!),
+    ),
+  ),
+  routes: [
+    GoRoute(
+      path: 'missions',
+      parentNavigatorKey: navigatorKey,
+      builder: (context, state) => UiIdentityScope(
+        routeName: 'game.missions',
+        child: GameMissionsDestination(gameId: state.pathParameters['id']!),
+      ),
+    ),
+    GoRoute(
+      path: 'leaderboard',
+      parentNavigatorKey: navigatorKey,
+      builder: (context, state) => UiIdentityScope(
+        routeName: 'game.leaderboard',
+        child: GameLeaderboardScreen(gameId: state.pathParameters['id']!),
+      ),
+    ),
+    GoRoute(
+      path: 'reviews',
+      parentNavigatorKey: navigatorKey,
+      builder: (context, state) => UiIdentityScope(
+        routeName: 'game.reviews',
+        child: GamesTourDestination(
+          page: GamesTourPage.reviews,
+          gameId: state.pathParameters['id']!,
+          child: GameFollowUpScreen(
+            id: state.pathParameters['id']!,
+            page: GameFollowUpPage.reviews,
+          ),
+        ),
+      ),
+    ),
+    GoRoute(
+      path: 'about',
+      parentNavigatorKey: navigatorKey,
+      builder: (context, state) => UiIdentityScope(
+        routeName: 'game.about',
+        child: GamesTourDestination(
+          page: GamesTourPage.about,
+          gameId: state.pathParameters['id']!,
+          child: GameFollowUpScreen(
+            id: state.pathParameters['id']!,
+            page: GameFollowUpPage.about,
+          ),
+        ),
+      ),
+    ),
+  ],
+);
+
+GoRoute _gameStudioRoute([GlobalKey<NavigatorState>? navigatorKey]) => GoRoute(
+  path: 'studio/:studioId',
+  parentNavigatorKey: navigatorKey,
+  pageBuilder: (context, state) => AuthTransitionPage(
+    key: state.pageKey,
+    wholePage: true,
+    child: UiIdentityScope(
+      routeName: 'game.studio',
+      child: GamesTourDestination(
+        page: GamesTourPage.studio,
+        child: GamesStudioScreen(id: state.pathParameters['studioId']!),
+      ),
+    ),
+  ),
+);
+
+GoRoute _gamesDestination(
+  GlobalKey<NavigatorState> navigator,
+  String path,
+  Widget Function(BuildContext, GoRouterState) screen,
+) => GoRoute(
+  path: path,
+  parentNavigatorKey: navigator,
+  pageBuilder: (context, state) => AuthTransitionPage(
+    key: state.pageKey,
+    wholePage: true,
+    child: UiIdentityScope(
+      routeName: 'games.${path.split('/').first}',
+      child: screen(context, state),
+    ),
+  ),
+);
 
 class _Placeholder extends StatelessWidget {
   const _Placeholder();

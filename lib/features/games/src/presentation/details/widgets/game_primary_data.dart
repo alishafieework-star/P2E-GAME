@@ -252,8 +252,9 @@ class _Stats extends StatelessWidget {
                       ),
                     ],
                   ),
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
+                  Wrap(
+                    alignment: WrapAlignment.center,
+                    crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
                       Text(
                         reviewCount,
@@ -265,11 +266,15 @@ class _Stats extends StatelessWidget {
                         reviewUnit,
                         style: GameDetailsText.labelSmall.copyWith(color: body),
                       ),
-                      const SizedBox(width: GameDetailsTokens.creatorGap),
-                      Text(
-                        ratingCaption,
-                        style: GameDetailsText.mutedLabel.copyWith(
-                          color: muted,
+                      Padding(
+                        padding: const EdgeInsetsDirectional.only(
+                          start: GameDetailsTokens.creatorGap,
+                        ),
+                        child: Text(
+                          ratingCaption,
+                          style: GameDetailsText.mutedLabel.copyWith(
+                            color: muted,
+                          ),
                         ),
                       ),
                     ],

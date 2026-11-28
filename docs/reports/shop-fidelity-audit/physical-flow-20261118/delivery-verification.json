@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-19",
+  "scope": "Price containment and all18 supplied physical-prize flow frames",
+  "frameNodes": [
+    "19177:19693",
+    "19177:20251",
+    "19177:20811",
+    "19177:21179",
+    "19177:21692",
+    "19177:22035",
+    "19177:22531",
+    "19177:22845",
+    "19177:23644",
+    "19180:19921",
+    "19180:20400",
+    "19177:23988",
+    "19180:22160",
+    "19180:23359",
+    "19180:20866",
+    "19180:21236",
+    "19180:21597",
+    "19180:22778"
+  ],
+  "sourceFilesPresent": true,
+  "passedLogs": [
+    "shop-delivery-final-tests.log",
+    "shop-delivery-final-analyze.log",
+    "shop-final-recovery-and-motion.log"
+  ],
+  "assets": [
+    {
+      "manifest": "assets/images/shop/figma/provenance.json",
+      "assets": 76,
+      "allHashesMatch": true
+    },
+    {
+      "manifest": "docs\\reports\\shop-fidelity-audit\\physical-flow-20261118\\assets.json",
+      "assets": 22,
+      "allHashesMatch": true
+    }
+  ],
+  "flutterCaptures": 19,
+  "nativeCaptures": 16,
+  "installedApkMatchesBuilt": true,
+  "knownLimits": [
+    "Owner-deferred Back Light",
+    "Owner-deferred video playback",
+    "Existing unrelated root and Design System check failures",
+    "Native iOS not executed on Windows",
+    "Software-GPU Android functional check,not hardware performance certification"
+  ]
+}

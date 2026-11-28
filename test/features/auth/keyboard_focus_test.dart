@@ -53,6 +53,8 @@ void main() {
                   ),
                 ),
               );
+              // Startup stays covered until the splash releases Auth Entry.
+              await tester.pump(const Duration(seconds: 1));
               await tester.pumpAndSettle();
               tester
                   .widget<AppTextField>(find.byType(AppTextField))

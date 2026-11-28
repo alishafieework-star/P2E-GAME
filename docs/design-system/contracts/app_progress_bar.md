@@ -12,6 +12,7 @@
 | `runtimeLocator` | `UiRuntimeLocator?` | optional context override | route identity |
 | `value` | `double?` | `0.0` to `1.0` (null = indeterminate) | progress percentage |
 | `height` | `AppProgressHeight` | `sm` (6), `md` (8, default), `lg` (12) | track height |
+| `presentation` | `AppProgressPresentation` | `standard` (default), `reel` | source-backed track layout |
 | `tone` | `AppProgressTone` | `primary` (default), `emerald`, `amber`, `teal`, `purple` | semantic fill color |
 | `label` | `String?` | optional | leading label displayed above track |
 | `trailingLabel` | `String?` | optional | trailing label displayed above track (e.g. "3/5" or "75%") |
@@ -68,3 +69,10 @@ Track background role: `Surface Container/Highest` (Dark) / `Surface Container/H
   "variants": ["height", "tone", "hasHeader", "hasFooter", "isIndeterminate"]
 }
 ```
+
+## Reel presentation
+
+The `reel` presentation uses node `19347:23898` in `fIJ70UuEUkL93YMFsNeket`.
+The media track is 3 px high with a 2 px radius, white fill and a white track
+at 25% opacity. The Reel page owns the 16 px directional inset and supplies
+the playback fraction without a synthetic transition.

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/formatting/text_direction.dart';
 import 'package:mygame_p2e/shared/widgets/cover_image.dart';
 import 'package:mygame_p2e/shared/widgets/rating_badge.dart';
 import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
@@ -50,6 +51,9 @@ class GameCompactCard extends StatelessWidget {
       (false, false) => '18530:2929',
     };
     final supporting = HomeRoles.infoSupporting.resolve(context);
+    final direction = Directionality.of(context);
+    final nameDirection = contentTextDirection(name, direction);
+    final creatorDirection = contentTextDirection(creator ?? '', direction);
     final badge = RatingBadge(
       value: rating,
       semanticLabel: ratingLabel,
@@ -111,7 +115,10 @@ class GameCompactCard extends StatelessWidget {
                   name,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  textAlign: TextAlign.start,
+                  textDirection: nameDirection,
+                  textAlign: nameDirection == direction
+                      ? TextAlign.start
+                      : TextAlign.end,
                   style: HomeText.cardName.copyWith(
                     color: HomeRoles.cardName.resolve(context),
                   ),
@@ -125,7 +132,10 @@ class GameCompactCard extends StatelessWidget {
                           creator!,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          textAlign: TextAlign.start,
+                          textDirection: creatorDirection,
+                          textAlign: creatorDirection == direction
+                              ? TextAlign.start
+                              : TextAlign.end,
                           style: HomeText.creator.copyWith(color: supporting),
                         ),
                       ),

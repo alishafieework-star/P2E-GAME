@@ -1,0 +1,193 @@
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 103.0.0 (111.0.0 available)
+  analysis_server_plugin 0.3.18 (0.3.26 available)
+  analyzer 13.3.0 (14.7.0 available)
+  analyzer_plugin 0.14.12 (0.14.20 available)
+  build 4.0.7 (5.0.0 available)
+  build_config 1.3.3 (1.4.0 available)
+  build_runner 2.15.1 (2.17.1 available)
+  built_collection 5.1.2 (6.0.0 available)
+  code_assets 1.2.1 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  cupertino_ui 1.1.4 (1.1.7 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  flutter_svg 2.3.0 (2.5.0 available)
+  go_router 18.1.1 (18.1.4 available)
+  hooks 2.0.2 (2.2.0 available)
+  jni 1.1.0 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  js 0.6.7 (0.7.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.8.0 (1.11.1 available)
+  meta 1.18.3 (1.19.0 available)
+  objective_c 9.5.0 (9.6.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  permission_handler 12.0.3 (13.0.2 available)
+  permission_handler_android 13.0.1 (14.1.1 available)
+  permission_handler_apple 9.6.4 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  petitparser 7.0.2 (7.1.0 available)
+  pubspec_parse 1.6.0 (1.7.0 available)
+  record_use 0.6.0 (1.1.1 available)
+  riverpod 3.4.3 (3.5.0 available)
+  riverpod_analyzer_utils 1.0.0-dev.12 (1.0.0 available)
+  riverpod_annotation 4.0.7 (4.0.8 available)
+  riverpod_generator 4.0.9 (4.0.10 available)
+  riverpod_lint 3.1.9 (3.2.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences_android 2.5.4 (2.5.5 available)
+  shared_preferences_foundation 2.5.7 (2.6.2 available)
+  source_gen 4.2.4 (4.3.1 available)
+  test_api 0.7.12 (0.7.15 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_graphics 1.2.4 (1.3.1 available)
+  vector_graphics_codec 1.1.13 (1.2.0 available)
+  vector_graphics_compiler 1.3.2 (1.3.6 available)
+  vector_math 2.4.0 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.15.0 (6.4.0 available)
+  xml 7.0.1 (7.1.0 available)
+Got dependencies!
+56 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleProfile'...                        
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/D:/.gradle/wrapper/dists/gradle-9.3.1-all/9ot9r568e8zfvvd4mn8rbu1j0/gradle-9.3.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Running Gradle task 'assembleProfile'...                          ۱۹۲٫۴s
+√ Built build\app\outputs\flutter-apk\app-profile.apk (69.2MB)
+Installing build\app\outputs\flutter-apk\app-profile.apk...      ۱٬۱۱۰ms
+D/nativeloader(17667): Load /data/app/~~rDJZVI_x90RpJseJcn0wHw==/ir.mci.mygame.p2e-l-bKMcq1dO-ggFrfuaFuiQ==/base.apk!/lib/x86_64/libdartjni.so using class loader ns clns-9 (caller=/data/app/~~rDJZVI_x90RpJseJcn0wHw==/ir.mci.mygame.p2e-l-bKMcq1dO-ggFrfuaFuiQ==/base.apk!classes9.dex): ok
+I/.mci.mygame.p2e(17667): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e(17667): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e(17667): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e(17667): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+W/libc    (17667): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+D/CompatChangeReporter(17667): Compat change id reported: 377864165; UID 10239; state: ENABLED
+W/HWUI    (17667): Unknown dataspace 0
+W/libc    (17667): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+I/Choreographer(17667): Skipped 57 frames!  The application may be doing too much work on its main thread.
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@70e5013
+I/WindowExtensionsImpl(17667): Initializing Window Extensions, vendor API level=10, activity embedding enabled=true
+W/UiContextUtils(17667): Requested context is a non-UI Context. Creating a UI-Context with display: 0. Context: Context=android.app.Application@7496565, of which baseContext=android.app.ContextImpl@a247957
+D/VRI[MainActivity](17667): WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+I/Surface (17667): Creating surface for consumer unnamed-17667-0 with slotExpansion=1 for 64 slots
+I/Surface (17667): Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+I/Surface (17667): Creating surface for consumer unnamed-17667-1 with slotExpansion=1 for 64 slots
+I/Surface (17667): Creating surface for consumer 99b329 SurfaceView[ir.mci.mygame.p2e/ir.mci.mygame.p2e.MainActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+I/Choreographer(17667): Skipped 88 frames!  The application may be doing too much work on its main thread.
+D/WindowLayoutComponentImpl(17667): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@eed5131, of which baseContext=android.app.ContextImpl@2606647
+I/.mci.mygame.p2e(17667): Compiler allocated 5230KB to compile void android.view.ViewRootImpl.performTraversals(long)
+I/HWUI    (17667): Using FreeType backend (prop=Auto)
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:13029/ZqYY6powPSE=/
+VMServiceFlutterDriver: Isolate found with number: 3555302220885123
+VMServiceFlutterDriver: Isolate 3555302220885123 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter (17667): 00:00 +0: Mission live journey uses authenticated loopback HTTP
+VMServiceFlutterDriver: Connected to Flutter application.
+D/InsetsController(17667): hide(ime())
+I/ImeTracker(17667): ir.mci.mygame.p2e:aacdee58: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/ProfileInstaller(17667): Installing profile for ir.mci.mygame.p2e
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+I/Surface (17667): Creating surface for consumer unnamed-17667-2 with slotExpansion=1 for 64 slots
+I/Surface (17667): Creating surface for consumer ImageReader-1080x2400f1m3-17667-0 with slotExpansion=1 for 64 slots
+I/.mci.mygame.p2e(17667): NativeAlloc concurrent mark compact GC freed 1019KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 3185KB/6370KB, paused 5.382ms,2.208ms total 32.330ms
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@bb8cc97
+I/.mci.mygame.p2e(17667): NativeAlloc concurrent mark compact GC freed 626KB AllocSpace bytes, 15(1652KB) LOS objects, 49% free, 3241KB/6483KB, paused 1.060ms,7.548ms total 43.313ms
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@70e5013
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@bb8cc97
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@70e5013
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@bb8cc97
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@70e5013
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@bb8cc97
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@70e5013
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@bb8cc97
+I/.mci.mygame.p2e(17667): NativeAlloc concurrent mark compact GC freed 1405KB AllocSpace bytes, 18(1844KB) LOS objects, 49% free, 3265KB/6531KB, paused 10.654ms,6.038ms total 72.286ms
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@70e5013
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@bb8cc97
+I/WebViewFactory(17667): Loading com.google.android.webview version 157.0.8103.50 (code 810305008)
+W/ResourcesManager(17667): Found a null ResourcesImpl, skipped.
+W/ResourcesManager(17667): Found a null ResourcesImpl, skipped.
+W/ResourcesManager(17667): Found a null ResourcesImpl, skipped.
+V/ResourcesManager(17667): The following library key has been added: ResourcesKey{ mHash=4256d38 mResDir=null mSplitDirs=[] mOverlayDirs=[] mLibDirs=[/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk,/system/framework/android.test.base.jar,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v37 mCompatInfo={420dpi always-compat} mLoaders=[]}
+D/ApplicationLoaders(17667): Returning zygote-cached class loader: /system/framework/android.test.base.jar
+D/ApplicationLoaders(17667): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+W/.mci.mygame.p2e(17667): Loading /data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/oat/x86_64/base.odex non-executable as it requires an image which we failed to load
+D/nativeloader(17667): Configuring clns-10 for other apk /data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/lib/x86_64:/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+I/cr_WVCFactoryProvider(17667): version=157.0.8103.50 (810305008) minSdkVersion=29 multiprocess=true packageId=2 splits=<none>
+D/nativeloader(17667): Load /data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk!/lib/x86_64/libwebviewchromium.so using class loader ns clns-10 (caller=/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk): ok
+D/nativeloader(17667): Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-10 (caller=/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk): ok
+E/chromium(17667): [1121/172646.230453:ERROR:android_webview/browser/variations/variations_seed_loader.cc:36] Seed missing signature.
+I/chromium(17667): [1121/172646.231094:INFO:android_webview/browser/variations/variations_seed_loader.cc:63] Failed to open file for reading.: No such file or directory (2)
+I/cr_LibraryLoader(17667): Successfully loaded native library
+I/cr_CachingUmaRecorder(17667): Flushed 47 samples from 22 histograms, 0 samples were dropped.
+I/cr_ChildProcLH(17667): ScopedServiceBindingBatch.tryActivate: false
+I/cr_CombinedPProvider(17667): #registerProvider() provider:WV.rj@1c5a928 isPolicyCacheEnabled:false policyProvidersSize:0
+I/cr_PolicyProvider(17667): #setManagerAndSource() 0
+I/cr_policy(17667): registerReceiver succeeded after 4ms
+I/cr_DisplayManager(17667): Is Display Topology available: false
+I/cr_CombinedPProvider(17667): #linkNativeInternal() 1
+I/cr_AppResProvider(17667): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+I/cr_PolicyProvider(17667): #notifySettingsAvailable() 0
+I/cr_CombinedPProvider(17667): #onSettingsAvailable() 0
+I/cr_CombinedPProvider(17667): #flushPolicies()
+W/chromium(17667): [WARNING:net/dns/dns_config_service_android.cc:69] Failed to read DnsConfig.
+I/.mci.mygame.p2e(17667): Background young concurrent mark compact GC freed 1642KB AllocSpace bytes, 15(1168KB) LOS objects, 38% free, 3947KB/6378KB, paused 6.947ms,2.803ms total 53.807ms
+D/InAppWebView(17667): Using InAppWebViewClientCompat implementation
+W/cr_WebSettings(17667): setForceDark() is a no-op in an app with targetSdkVersion>=T
+W/cr_SupportWebSettings(17667): setForceDarkBehavior() is a no-op in an app with targetSdkVersion>=T
+W/cr_media(17667): BLUETOOTH_CONNECT permission is missing.
+W/libc    (17667): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+W/cr_media(17667): getBluetoothAdapter() requires BLUETOOTH permission
+W/cr_media(17667): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+D/AudioSystem(17667): onNewService: media.audio_policy service obtained 0x795aa9c675e0
+D/AudioSystem(17667): getService: IAudioPolicyService retrieved: 0x795aa9c675e0  cached: 0x795aa9c675e0
+I/CameraManagerGlobal(17667): Connecting to camera service
+I/cr_AppResProvider(17667): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+I/cr_PolicyProvider(17667): #notifySettingsAvailable() 0
+I/cr_CombinedPProvider(17667): #onSettingsAvailable() 0
+I/cr_CombinedPProvider(17667): #flushPolicies()
+W/libc    (17667): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+I/Surface (17667): Creating surface for consumer unnamed-17667-3 with slotExpansion=1 for 64 slots
+I/Surface (17667): Creating surface for consumer ImageReader-1080x2400f1m3-17667-1 with slotExpansion=1 for 64 slots
+I/.mci.mygame.p2e(17667): NativeAlloc concurrent mark compact GC freed 1443KB AllocSpace bytes, 2(104KB) LOS objects, 49% free, 4878KB/9757KB, paused 7.625ms,5.684ms total 220.956ms
+I/.mci.mygame.p2e(17667): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 5.772ms,3.579ms total 52.935ms
+I/.mci.mygame.p2e(17667): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4428KB/8857KB, paused 4.990ms,12.418ms total 62.343ms
+I/.mci.mygame.p2e(17667): NativeAlloc concurrent mark compact GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4432KB/8865KB, paused 11.552ms,14.332ms total 96.204ms
+I/cr_A11yState(17667): Enabled accessibility services list updated. []
+I/cr_A11yState(17667): New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+I/.mci.mygame.p2e(17667): NativeAlloc concurrent mark compact GC freed 244KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4448KB/8897KB, paused 1.722ms,6.347ms total 40.374ms
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@70e5013
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@bb8cc97
+W/.mci.mygame.p2e(17667): Cleared Reference was only reachable from finalizer (only reported once)
+I/.mci.mygame.p2e(17667): NativeAlloc concurrent mark compact GC freed 1236KB AllocSpace bytes, 8(1108KB) LOS objects, 49% free, 4528KB/9057KB, paused 1.063ms,13.237ms total 48.932ms
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@70e5013
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@bb8cc97
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@70e5013
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@bb8cc97
+I/.mci.mygame.p2e(17667): Background young concurrent mark compact GC freed 52KB AllocSpace bytes, 0(0B) LOS objects, 18% free, 7164KB/8801KB, paused 1.624ms,5.308ms total 24.025ms
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@70e5013
+D/WindowOnBackDispatcher(17667): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@bb8cc97
+I/flutter (17667): 01:42 +1: (tearDownAll)
+I/flutter (17667): 01:42 +2: All tests passed!
+All tests passed.

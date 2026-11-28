@@ -3,6 +3,16 @@ import 'package:mygame_p2e/shared/widgets/cover_image.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'game_surface.dart';
+import '../../widgets/games_component_identity.dart';
+import '../../widgets/games_item_parts.dart';
+
+enum StudioCardPresentation {
+  moreBy,
+  iconRow,
+  labeledRow,
+  singleGame,
+  sponsored,
+}
 
 /// More-by-studio card: cover, simple game shelf, identity and action.
 class StudioCard extends StatelessWidget {
@@ -14,21 +24,75 @@ class StudioCard extends StatelessWidget {
     required this.logo,
     required this.name,
     required this.tagline,
-    required this.actionLabel,
-    required this.onAction,
+    this.actionLabel,
+    this.onAction,
+    this.presentation = StudioCardPresentation.moreBy,
+    this.sponsorLabel,
+    this.sponsorIcon,
     this.showMark = true,
     this.runtimeLocator,
-  });
+  }) : assert(
+         presentation == StudioCardPresentation.sponsored
+             ? sponsorLabel != null && actionLabel == null && onAction == null
+             : actionLabel != null && sponsorLabel == null,
+       ),
+       assert(
+         (presentation != StudioCardPresentation.singleGame &&
+                 presentation != StudioCardPresentation.sponsored) ||
+             games.length == 1,
+       );
 
-  final String elementId, name, tagline, actionLabel;
+  final String elementId, name, tagline;
+  final String? actionLabel, sponsorLabel;
+  final AppIcon? sponsorIcon;
+  final StudioCardPresentation presentation;
   final ImageProvider cover, logo;
   final List<Widget> games;
   final bool showMark;
   final VoidCallback? onAction;
   final UiRuntimeLocator? runtimeLocator;
 
+  static Widget gamePreview({
+    required String name,
+    required ImageProvider image,
+    required bool showName,
+    VoidCallback? onPressed,
+  }) => GamesItemAction(
+    onPressed: onPressed,
+    child: Semantics(
+      label: showName ? null : name,
+      image: !showName,
+      child: SizedBox(
+        width: showName
+            ? GameDetailsTokens.studioLogo + GameDetailsTokens.cardPadding
+            : GamesComponentMetrics.studioPreviewIcon,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          spacing: GamesComponentMetrics.sponsoredGroupGap,
+          children: [
+            GamesItemImage(
+              image: image,
+              extent: showName
+                  ? GameDetailsTokens.studioLogo
+                  : GamesComponentMetrics.studioPreviewIcon,
+            ),
+            if (showName)
+              Text(
+                name,
+                textAlign: TextAlign.center,
+                style: GameDetailsText.labelSmall,
+              ),
+          ],
+        ),
+      ),
+    ),
+  );
+
   @override
   Widget build(BuildContext context) {
+    if (presentation != StudioCardPresentation.moreBy) {
+      return _buildGamesCard(context);
+    }
     final dark = Theme.of(context).brightness == Brightness.dark;
     return ElementIdentity(
       elementId: elementId,
@@ -172,7 +236,7 @@ class StudioCard extends StatelessWidget {
               ),
               child: AppButton(
                 elementId: '$elementId.action',
-                label: actionLabel,
+                label: actionLabel!,
                 family: AppButtonFamily.fill,
                 size: AppButtonSize.medium,
                 type: AppButtonType.tonal,
@@ -181,6 +245,149 @@ class StudioCard extends StatelessWidget {
               ),
             ),
           ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildGamesCard(BuildContext context) {
+    final source = switch (presentation) {
+      StudioCardPresentation.iconRow => '19249:24727',
+      StudioCardPresentation.labeledRow => '19295:23424',
+      StudioCardPresentation.singleGame => '19406:24488',
+      StudioCardPresentation.sponsored => '19310:23433',
+      StudioCardPresentation.moreBy => throw StateError(
+        'Use the more-by layout',
+      ),
+    };
+    final locator = UiIdentityScope.resolve(context, override: runtimeLocator);
+    return gamesComponentIdentity(
+      context,
+      elementId: elementId,
+      componentId: 'game.studio-card',
+      sourceNode: source,
+      sourceName: 'Studio Card',
+      locator: locator,
+      variants: {'presentation': presentation.name},
+      child: Align(
+        alignment: AlignmentDirectional.topStart,
+        child: SizedBox(
+          width: GamesComponentMetrics.studioCardWidth,
+          child: GameSurface(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                ClipRRect(
+                  borderRadius: const BorderRadiusDirectional.only(
+                    topStart: Radius.circular(GameDetailsTokens.cardRadius),
+                    topEnd: Radius.circular(GameDetailsTokens.cardRadius),
+                  ),
+                  child: SizedBox(
+                    height: GamesComponentMetrics.studioCardCoverHeight,
+                    child: Stack(
+                      fit: StackFit.expand,
+                      children: [
+                        Image(
+                          image: resizedCover(
+                            context,
+                            cover,
+                            GamesComponentMetrics.studioCardWidth,
+                          ),
+                          fit: BoxFit.cover,
+                          excludeFromSemantics: true,
+                          errorBuilder: (_, _, _) => const SizedBox.expand(),
+                        ),
+                        if (sponsorLabel case final String label)
+                          PositionedDirectional(
+                            top: GameDetailsTokens.cardGap,
+                            start: GameDetailsTokens.cardGap,
+                            child: AppBadge(
+                              elementId: '$elementId.sponsor',
+                              runtimeLocator: locator?.slot('sponsor'),
+                              label: label,
+                              size: BadgeSize.small,
+                              icon: sponsorIcon,
+                              iconMode: sponsorIcon == null
+                                  ? BadgeIconMode.none
+                                  : BadgeIconMode.fill,
+                            ),
+                          ),
+                      ],
+                    ),
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsetsDirectional.fromSTEB(
+                    GameDetailsTokens.cardGap,
+                    GamesComponentMetrics.sponsoredGroupGap,
+                    GameDetailsTokens.cardGap,
+                    GameDetailsTokens.cardGap,
+                  ),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Row(
+                        children: [
+                          GamesItemImage(
+                            image: logo,
+                            extent: GameDetailsTokens.studioLogo,
+                            fit: BoxFit.contain,
+                          ),
+                          const SizedBox(
+                            width: GameDetailsTokens.studioInfoGap,
+                          ),
+                          Expanded(
+                            child: GamesItemText(
+                              title: name,
+                              detail: tagline,
+                              markText: showMark ? '®' : null,
+                            ),
+                          ),
+                        ],
+                      ),
+                      if (games.isNotEmpty) ...[
+                        const SizedBox(
+                          height: GameDetailsTokens.studioLogoRadius,
+                        ),
+                        if (presentation == StudioCardPresentation.singleGame ||
+                            presentation == StudioCardPresentation.sponsored)
+                          games.first
+                        else
+                          Wrap(
+                            spacing:
+                                presentation == StudioCardPresentation.iconRow
+                                ? GamesComponentMetrics.sponsoredGroupGap
+                                : GameDetailsTokens.studioShelfGap,
+                            runSpacing: GameDetailsTokens.cardGap,
+                            children: games,
+                          ),
+                      ],
+                      if (actionLabel case final String label) ...[
+                        const SizedBox(height: GameDetailsTokens.cardGap),
+                        AppButton(
+                          elementId: '$elementId.action',
+                          runtimeLocator: locator?.slot('action'),
+                          label: label,
+                          family: AppButtonFamily.fill,
+                          size: AppButtonSize.small,
+                          type: AppButtonType.tonal,
+                          backgroundColor: onAction == null
+                              ? null
+                              : const ThemedRole(
+                                  dark: 'Surface Container/Highest',
+                                  light: 'Surface Container/Highest',
+                                ).resolve(context),
+                          onPressed: onAction,
+                        ),
+                      ],
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
         ),
       ),
     );

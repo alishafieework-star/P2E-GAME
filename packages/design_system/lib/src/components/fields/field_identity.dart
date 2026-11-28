@@ -28,6 +28,7 @@ class FieldRuntimeSnapshot {
     this.textScale = 1,
     this.motionReduced = false,
     this.resolvedTypography = const {},
+    this.resolvedPresentation = const {},
     this.identifierPrivacy = false,
     this.feedbackTone,
   });
@@ -45,6 +46,7 @@ class FieldRuntimeSnapshot {
   final String? effectiveFontFamily;
   final double textScale;
   final Map<String, Object?> resolvedTypography;
+  final Map<String, Object?> resolvedPresentation;
   final bool identifierPrivacy;
 
   /// D-069: omitted for the source tone so existing snapshots stay stable.
@@ -80,6 +82,8 @@ class FieldRuntimeSnapshot {
     'textScale': textScale,
     'motionReduced': motionReduced,
     'resolvedTypography': resolvedTypography,
+    if (resolvedPresentation.isNotEmpty)
+      'resolvedPresentation': resolvedPresentation,
     'supporting': supporting,
     'supportingIcon': supportingIcon,
     'focused': focused,

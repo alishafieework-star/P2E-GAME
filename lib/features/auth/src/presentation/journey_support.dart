@@ -191,6 +191,7 @@ class JourneyStep extends StatelessWidget {
                 children: [
                   AppButton(
                     elementId: '$elementId.next',
+                    key: ValueKey('$elementId.next'),
                     family: AppButtonFamily.fill,
                     tone: AppButtonTone.accent,
                     label: action,

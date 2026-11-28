@@ -101,8 +101,7 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
 
   void seedPrefix() {
     final challenge = ref.read(authOtpControllerProvider).challenge;
-    final segmented =
-        challenge != null && PlayerSmsCode.isSegmented(challenge);
+    final segmented = challenge != null && PlayerSmsCode.isSegmented(challenge);
     final prefix = challenge?.codePrefix ?? '';
     final willSeed = segmented && code.text.isEmpty;
     // #region agent log
@@ -306,6 +305,7 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
                                 ),
                               ]
                             : [
+                                const UppercaseOtpInputFormatter(),
                                 FilteringTextInputFormatter.allow(
                                   RegExp('[A-Za-z0-9]'),
                                 ),

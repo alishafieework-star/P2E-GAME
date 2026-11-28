@@ -1,0 +1,361 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/ba55d206-abc9-4556-87ca-388135c15257";
+const imgFill = `${assetPathPrefix}/ad2f3.svg`;
+const imgOutline = `${assetPathPrefix}/922b6.svg`;
+const imgFill1 = `${assetPathPrefix}/31457.svg`;
+const imgFill2 = `${assetPathPrefix}/8579d.svg`;
+const imgOutline1 = `${assetPathPrefix}/e2acd.svg`;
+const imgCellularConnection = `${assetPathPrefix}/bd8c3.svg`;
+const imgWifi = `${assetPathPrefix}/c5cc9.svg`;
+const imgVector = `${assetPathPrefix}/d991b.svg`;
+const imgOutline2 = `${assetPathPrefix}/c25a1.svg`;
+const imgHomeSlider = `${assetPathPrefix}/33c8b.svg`;
+
+type MediumFillButtonDarkModeProps = {
+  className?: string;
+  button?: "Filled";
+  fillIcon?: boolean;
+  icon?: boolean;
+  label?: string;
+  outlineIcon?: boolean;
+};
+
+function MediumFillButtonDarkMode({ className, button = "Filled", fillIcon = true, icon = true, label = "Text Label", outlineIcon = false }: MediumFillButtonDarkModeProps) {
+  return (
+    <div className={className || "bg-[var(--palette\\/primary,#00a6f4)] content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] w-[330px]"} data-node-id="18437:1810">
+      {icon && (
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="18437:1811" data-name="Icon (Optional)">
+          {fillIcon && (
+            <div className="relative shrink-0 size-[20px]" data-node-id="18437:1812" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+            </div>
+          )}
+          {outlineIcon && (
+            <div className="relative shrink-0 size-[20px]" data-node-id="18437:1813" data-name="Outline">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline} />
+            </div>
+          )}
+        </div>
+      )}
+      <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="18437:1814" data-name="Text Label">
+        <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--palette\/on-primary,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="18437:1815">
+          <p className="leading-[20px]" dir="auto">
+            {label}
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+type BaseTextFieldDarkModeProps = {
+  className?: string;
+  labelText?: string;
+  optional?: boolean;
+  required?: boolean;
+  state?: "Default";
+  supportingField?: boolean;
+  supportingText?: string;
+  supportingTextIcon?: boolean;
+};
+
+function BaseTextFieldDarkMode({ className, labelText = "Text Field Label", optional = true, required = true, state = "Default", supportingField = true, supportingText = "Supporting text.", supportingTextIcon = true }: BaseTextFieldDarkModeProps) {
+  return (
+    <div className={className || "content-stretch flex flex-col gap-[8px] items-center justify-center relative w-[370px]"} data-node-id="18562:5888">
+      <div className="bg-[var(--surface-container\/base,#171717)] border-2 border-[var(--outline\/variant,#262626)] border-solid content-stretch flex items-center justify-center min-h-[60px] overflow-clip px-[16px] py-[8px] relative rounded-[16px] shrink-0 w-full" data-node-id="18562:5898" data-name="Text Field Container">
+        <div className="content-stretch flex flex-[1_0_0] flex-col items-center justify-center min-w-px relative" data-node-id="18835:12068" data-name="Text Field">
+          <div className="content-stretch flex gap-[6px] h-[24px] items-center overflow-clip relative shrink-0 w-full" data-node-id="18562:6066" data-name="Label">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="18562:6067" data-name="Label Text">
+              <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="18562:6068">
+                <p className="leading-[20px]">{labelText}</p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="18562:6069" data-name="Indicator">
+              {required && (
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="18562:6070" data-name="Required">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/muted,#525252)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="18562:6071">
+                    <p className="leading-[18px]">(Required)</p>
+                  </div>
+                </div>
+              )}
+              {optional && (
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="18562:6102" data-name="Optional">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/muted,#525252)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="18562:6103">
+                    <p className="leading-[18px]">(Optional)</p>
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </div>
+      {supportingField && (
+        <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full" data-node-id="18563:6162" data-name="Supporting Text Container (Optional)">
+          <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex gap-[8px] items-center px-[10px] py-[8px] relative rounded-[12px] shrink-0 w-full" data-node-id="18562:5907" data-name="Supporting Text">
+            {supportingTextIcon && (
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="18562:5908" data-name="Icon (Required)">
+                <div className="relative shrink-0 size-[18px]" data-node-id="18562:5909" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+                </div>
+              </div>
+            )}
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="18562:5910" data-name="Text Label">
+              <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="18562:5911">
+                <p className="leading-[18px]">{supportingText}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+type AppBarContainerProps = {
+  className?: string;
+  page?: "Back - Dark";
+};
+
+function AppBarContainer({ className, page = "Back - Dark" }: AppBarContainerProps) {
+  return (
+    <div className={className || "content-stretch flex h-[64px] items-center justify-center overflow-clip px-[16px] relative w-[402px]"} data-node-id="18618:13169">
+      <div className="content-stretch flex items-center justify-center overflow-clip relative shrink-0 size-[48px]" data-node-id="18618:13170" data-name="Trailing Icon">
+        <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex items-center justify-center p-[4px] relative rounded-[10px] shrink-0" data-node-id="18618:13171" data-name="Icon">
+          <div className="relative shrink-0 size-[24px]" data-node-id="18618:13172" data-name="Fill">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill2} />
+          </div>
+        </div>
+      </div>
+      <div className="flex-[1_0_0] h-[48px] min-w-px relative" data-node-id="18618:13173" data-name="Empty Space" />
+      <div className="content-stretch flex items-center justify-center overflow-clip relative shrink-0 size-[48px]" data-node-id="18618:13178" data-name="Trailing Icon">
+        <div className="relative shrink-0 size-[24px]" data-node-id="18618:13179" data-name="Outline">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline1} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+type IPhoneStatusBarProps = {
+  className?: string;
+  theme?: "Dark";
+};
+
+function IPhoneStatusBar({ className, theme = "Dark" }: IPhoneStatusBarProps) {
+  return (
+    <div className={className || "content-stretch flex flex-col h-[54px] items-center justify-center pt-[10px] relative w-[410px]"} data-node-id="14433:646">
+      <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="14433:647" data-name="Status Bar Frame">
+        <div className="content-stretch flex flex-[1_0_0] items-center min-w-px pl-[40px] pr-[6px] relative" data-node-id="14433:648" data-name="Time">
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[17px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="14433:649" style={{ fontVariationSettings: '"wdth" 100' }}>
+            9:41
+          </p>
+        </div>
+        <div className="h-[10px] relative shrink-0 w-[125px]" data-node-id="14433:650" data-name="Dynamic Island Spacer" />
+        <div className="content-stretch flex flex-[1_0_0] gap-[10px] items-center justify-center min-w-px pl-[6px] pr-[16px] relative" data-node-id="14433:651" data-name="Levels">
+          <div className="h-[12.226px] relative shrink-0 w-[19.2px]" data-node-id="14433:652" data-name="Cellular Connection">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCellularConnection} />
+          </div>
+          <div className="h-[12.328px] relative shrink-0 w-[17.142px]" data-node-id="14433:654" data-name="Wifi">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWifi} />
+          </div>
+          <div className="content-stretch flex flex-col items-center justify-center relative shrink-0" data-node-id="14433:656" data-name="Battery">
+            <div className="h-[13px] relative shrink-0 w-[27.328px]" data-node-id="14433:657" data-name="Vector">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function ShopPageInventoryTicketDetails() {
+  return (
+    <div className="bg-[var(--surface\/base,#0a0a0a)] content-stretch flex flex-col isolate items-center justify-center relative size-full" data-node-id="19180:21597" data-name="Shop Page - Inventory - Ticket Details">
+      <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full z-[4]" data-node-id="19180:21598" data-name="Phone Components">
+        <IPhoneStatusBar className="content-stretch flex flex-col h-[54px] items-center justify-center pt-[10px] relative shrink-0 w-full" />
+      </div>
+      <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full z-[3]" data-node-id="19180:21600" data-name="Header">
+        <AppBarContainer className="content-stretch flex h-[64px] items-center justify-center overflow-x-clip overflow-y-auto px-[16px] relative shrink-0 w-full" />
+      </div>
+      <div className="content-stretch flex flex-col h-[744px] isolate items-center min-h-[744px] overflow-x-clip overflow-y-auto relative shrink-0 w-full z-[2]" data-node-id="19180:21602" data-name="Body">
+        <div className="content-stretch flex flex-col items-start justify-center overflow-clip px-[24px] py-[8px] relative shrink-0 w-full z-[6]" data-node-id="19180:21701" data-name="Header">
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="19180:21702" data-name="Title">
+            <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[24px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.96px] whitespace-nowrap" data-node-id="19180:21703">
+              <p className="leading-[30px]">Prize not delivered</p>
+            </div>
+          </div>
+          <div className="content-stretch flex h-[32px] items-center relative shrink-0 w-full" data-node-id="19180:21704" data-name="Subtitle">
+            <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.64px]" data-node-id="19180:21705">
+              <p className="leading-[20px]">#T-20418 · Shop · Answered</p>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[12px] items-center justify-center pb-[8px] px-[16px] relative shrink-0 w-full z-[5]" data-node-id="19180:21706" data-name="Group">
+          <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-col gap-[12px] items-center p-[12px] relative rounded-[16px] shrink-0 w-full" data-node-id="19180:21804" data-name="Details Card">
+            <div className="content-stretch flex flex-col gap-[10px] items-center justify-center p-[8px] relative shrink-0 w-full" data-node-id="19180:21805" data-name="Pack Information">
+              <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="19180:21854" data-name="Related order">
+                <div className="content-stretch flex h-[14px] items-center justify-center relative shrink-0" data-node-id="19180:21855" data-name="Text Label">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--on-surface\/muted,#525252)] text-center tracking-[-0.48px] whitespace-nowrap" data-node-id="19180:21856">
+                    <p className="leading-[14px]">Related order</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center justify-center px-[4px] relative shrink-0" data-node-id="19180:21857" data-name="Value">
+                  <div className="content-stretch flex items-center relative shrink-0" data-node-id="19180:21858" data-name="Value Amount">
+                    <div className="content-stretch flex gap-[2px] items-center relative shrink-0" data-node-id="19180:21859" data-name="Text Label">
+                      <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="19180:21860">
+                        <p className="leading-[18px]">iPhone 18 Pro · R-5601 0042</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="19180:21862" data-name="Status">
+                <div className="content-stretch flex h-[14px] items-center justify-center relative shrink-0" data-node-id="19180:21863" data-name="Text Label">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--on-surface\/muted,#525252)] text-center tracking-[-0.48px] whitespace-nowrap" data-node-id="19180:21864">
+                    <p className="leading-[14px]">Status</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center justify-center px-[4px] relative shrink-0" data-node-id="19180:21865" data-name="Value">
+                  <div className="content-stretch flex items-center relative shrink-0" data-node-id="19180:21866" data-name="Value Amount">
+                    <div className="content-stretch flex gap-[2px] items-center relative shrink-0" data-node-id="19180:21867" data-name="Text Label">
+                      <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="19180:21868">
+                        <p className="leading-[18px]">Answered</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="19180:21870" data-name="Opened">
+                <div className="content-stretch flex h-[14px] items-center justify-center relative shrink-0" data-node-id="19180:21871" data-name="Text Label">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--on-surface\/muted,#525252)] text-center tracking-[-0.48px] whitespace-nowrap" data-node-id="19180:21872">
+                    <p className="leading-[14px]">Opened</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center justify-center px-[4px] relative shrink-0" data-node-id="19180:21873" data-name="Value">
+                  <div className="content-stretch flex items-center relative shrink-0" data-node-id="19180:21874" data-name="Value Amount">
+                    <div className="content-stretch flex gap-[2px] items-center relative shrink-0" data-node-id="19180:21875" data-name="Text Label">
+                      <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="19180:21876">
+                        <p className="leading-[18px]">17 Nov 2026 · 11:05</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[12px] items-center justify-center px-[16px] py-[8px] relative shrink-0 w-full z-[4]" data-node-id="19180:21878" data-name="Today">
+          <div className="content-stretch flex gap-[6px] items-center overflow-clip px-[8px] relative shrink-0 w-full" data-node-id="19180:21879" data-name="Text Label">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="19180:21880" data-name="Label Text">
+              <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="19180:21881">
+                <p className="leading-[18px]">Today</p>
+              </div>
+            </div>
+            <div className="content-stretch flex h-[18px] items-center justify-center relative shrink-0 w-[117px]" data-node-id="19180:21882" data-name="Indicator" />
+          </div>
+          <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full" data-node-id="19180:21976" data-name="Comment">
+            <div className="content-stretch flex h-[48px] items-center justify-between relative shrink-0 w-full" data-node-id="I19180:21976;18526:11889" data-name="Header">
+              <div className="content-stretch flex gap-[12px] items-center justify-center relative shrink-0" data-node-id="I19180:21976;18526:11890" data-name="Author">
+                <div className="bg-[var(--countainer\/purple,#d0c4e8)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[16px] shrink-0 size-[32px]" data-node-id="I19180:21976;18526:11891" data-name="Avatar">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--primary\/purple,#604598)] text-center tracking-[-0.8px] whitespace-nowrap" data-node-id="I19180:21976;18526:11892">
+                    <p className="leading-[20px]">A</p>
+                  </div>
+                </div>
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="I19180:21976;18526:11893">
+                  <p className="leading-[20px]" dir="auto">
+                    You
+                  </p>
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-end overflow-clip relative shrink-0 size-[48px]" data-node-id="I19180:21976;18526:11894" data-name="Trailing Icon">
+                <div className="relative shrink-0 size-[20px]" data-node-id="I19180:21976;18526:11895" data-name="Outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline2} />
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[12px] items-center py-[8px] relative shrink-0 w-full" data-node-id="I19180:21976;18526:11896" data-name="Rate and Date">
+              <div className="content-stretch flex items-center relative shrink-0" data-node-id="I19180:21976;18526:11903" data-name="Date">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] text-center whitespace-nowrap" data-node-id="I19180:21976;18526:11904">
+                  <p className="leading-[18px]">11:05</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="I19180:21976;18526:11905" data-name="Comment">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Outfit:Regular'] font-normal justify-center leading-[0] min-w-px relative text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.56px]" data-node-id="I19180:21976;18526:11906">
+                <p className="leading-[18px]">The tracking code doesn’t work on the post website.</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full" data-node-id="19180:22001" data-name="Comment">
+            <div className="content-stretch flex h-[48px] items-center justify-between relative shrink-0 w-full" data-node-id="I19180:22001;18526:11889" data-name="Header">
+              <div className="content-stretch flex gap-[12px] items-center justify-center relative shrink-0" data-node-id="I19180:22001;18526:11890" data-name="Author">
+                <div className="bg-[var(--countainer\/purple,#d0c4e8)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[16px] shrink-0 size-[32px]" data-node-id="I19180:22001;18526:11891" data-name="Avatar">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--primary\/purple,#604598)] text-center tracking-[-0.8px] whitespace-nowrap" data-node-id="I19180:22001;18526:11892">
+                    <p className="leading-[20px]">M</p>
+                  </div>
+                </div>
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="I19180:22001;18526:11893">
+                  <p className="leading-[20px]" dir="auto">
+                    MyGame Support
+                  </p>
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-end overflow-clip relative shrink-0 size-[48px]" data-node-id="I19180:22001;18526:11894" data-name="Trailing Icon">
+                <div className="relative shrink-0 size-[20px]" data-node-id="I19180:22001;18526:11895" data-name="Outline">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline2} />
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[12px] items-center py-[8px] relative shrink-0 w-full" data-node-id="I19180:22001;18526:11896" data-name="Rate and Date">
+              <div className="content-stretch flex items-center relative shrink-0" data-node-id="I19180:22001;18526:11903" data-name="Date">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] text-center whitespace-nowrap" data-node-id="I19180:22001;18526:11904">
+                  <p className="leading-[18px]">11:40</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="I19180:22001;18526:11905" data-name="Comment">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Outfit:Regular'] font-normal justify-center leading-[0] min-w-px relative text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.56px]" data-node-id="I19180:22001;18526:11906">
+                <p className="leading-[18px]">Hi! Tracking codes start working within 24 hours of sending. Please try again tomorrow, and reply here if it still doesn’t work.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[12px] items-center justify-center px-[16px] py-[8px] relative shrink-0 w-full z-[3]" data-node-id="19180:22026" data-name="Group">
+          <BaseTextFieldDarkMode className="content-stretch flex flex-col gap-[8px] items-center justify-center relative shrink-0 w-full" labelText="Reply" optional={false} required={false} supportingField={false} />
+        </div>
+        <div className="flex-[1_0_0] min-h-px relative w-full z-[2]" data-node-id="19180:22142" data-name="Spacer" />
+        <div className="content-stretch flex gap-[12px] items-center justify-center pb-[4px] pt-[16px] px-[16px] relative shrink-0 w-full z-[1]" data-node-id="19180:22143" data-name="CTA Section">
+          <div className="bg-[var(--surface-container\/high,#262626)] content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] shrink-0" data-node-id="19180:22144" data-name="Medium Button - Dark Mode">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I19180:22144;18437:1882" data-name="Text Label">
+              <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="I19180:22144;18437:1883">
+                <p className="leading-[20px]" dir="auto">
+                  My Problem Is Solved
+                </p>
+              </div>
+            </div>
+          </div>
+          <MediumFillButtonDarkMode className="bg-[var(--palette\/primary,#00a6f4)] content-stretch flex flex-[1_0_0] gap-[8px] h-[46px] items-center justify-center min-w-px overflow-clip p-[16px] relative rounded-[12px]" icon={false} label="Send Reply" />
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full z-[1]" data-node-id="19180:21648" data-name="Footer">
+        <div className="h-[12px] relative shrink-0 w-full" data-node-id="19180:21650" data-name="Home Slider">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHomeSlider} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: English/Baseline/Headline-Small: Font(family: "Outfit", style: SemiBold, size: 24, weight: 600, lineHeight: 30, letterSpacing: -4), English/Variant/Body-Large: Font(family: "Outfit", style: Medium, size: 16, weight: 500, lineHeight: 20, letterSpacing: -4), English/Variant/Status-Large: Font(family: "Outfit", style: Medium, size: 12, weight: 500, lineHeight: 14, letterSpacing: -4), English/Baseline/Number-Medium: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: 0), English/Baseline/Label-Small: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: -4), English/Baseline/Label-Medium: Font(family: "Outfit", style: SemiBold, size: 16, weight: 600, lineHeight: 20, letterSpacing: -4), English/Muted/Body-Medium: Font(family: "Outfit", style: Regular, size: 14, weight: 400, lineHeight: 18, letterSpacing: -4), English/Variant/Button-Medium: Font(family: "Outfit", style: Medium, size: 16, weight: 500, lineHeight: 20, letterSpacing: -4), English/Baseline/Button-Medium: Font(family: "Outfit", style: SemiBold, size: 16, weight: 600, lineHeight: 20, letterSpacing: -4).
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

@@ -1,0 +1,1516 @@
+{
+  "status": "all_62_wireframe_states_accounted_for; current_state_matching_qualified",
+  "rows": [
+    {
+      "code": "M01",
+      "name": "M01 · Missions tab · For you · category grid (Expand)",
+      "wireframeNodeId": "19118:30019",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-30019",
+      "htmlContexts": [
+        "mission"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19007:31244",
+          "name": "Mission Page",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19007-31244"
+        },
+        {
+          "nodeId": "19007:31414",
+          "name": "Mission Page (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19007-31414"
+        }
+      ],
+      "captionNodeId": "19118:34616",
+      "captionText": "M01 · Missions tab · For you · category grid\nOpened by\nMissions in the navigator bar · Go to Missions on Home and Leaderboard\nButtons on this screen\nCategory tile\n→  M15 Games · M19 Apps · M28 QA · M46 Surveys · M56 Platform\nClaim all (banner)\n→  M07\nClaim on a card\n→  M06 (error: M08)\nQuest card\n→  M11 (or M12 when all steps done)\nPending app card\n→  M26\nQA Join / Survey Start\n→  M31 / M49\nFilters\n→  M03\nHistory\n→  M59\nState rule\nNo Missions/Quests tabs and no category chips: the grid opens each category. Each tile shows items still open, Points and Tokens still earnable, and how many are ready to claim. For you mixes missions and quests from every category: Ready to claim, Waiting for confirmation, Ends soon, Full (24 h). Missions the player can't join are never shown.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Older For You composition is superseded by final HTML and modern section layout.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M02",
+      "name": "M02 · Missions tab · For you · all done (Expand)",
+      "wireframeNodeId": "19118:26468",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-26468",
+      "htmlContexts": [
+        "mission"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19007:31244",
+          "name": "Mission Page",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19007-31244"
+        },
+        {
+          "nodeId": "19007:31414",
+          "name": "Mission Page (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19007-31414"
+        }
+      ],
+      "captionNodeId": "19118:34647",
+      "captionText": "M02 · Missions tab · For you · all done\nOpened by\nM01 when nothing is left to do or claim in For you\nButtons on this screen\nCategory tile\n→  That category's screen\nClaimed card\n→  M04 read only\nHistory\n→  M59\nState rule\nThe grid stays so players can still reach one-time missions, tests, surveys and apps. For you refills at the daily reset (00:00).",
+      "classification": "older_composition_no_current_entry",
+      "caveat": "Old For You all-done state; final HTML removed For You; do not restore without current reference.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "no_effective_entry",
+      "stateDesignDisposition": "older_composition_removed_or_unentered"
+    },
+    {
+      "code": "M03",
+      "name": "M03 · Missions filters · all categories · sheet",
+      "wireframeNodeId": "19118:32237",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-32237",
+      "htmlContexts": [
+        "wmFilters (handler exists; no active entry)"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:34663",
+      "captionText": "M03 · For you filters\nOpened by\nFilters on M01\nButtons on this screen\nChips\n→  Toggle; at least one per group\nShow N missions\n→  Apply, back to M01 with a count on the Filters button\nReset\n→  All categories, all types, Full off, Ready to claim first\nState rule\nMissions the player can't join are never listed, so there is no locked option. Each category screen has its own filters (M17, M20, M30, M47, M57).",
+      "classification": "older_composition_no_current_entry",
+      "caveat": "Old For You filter has no entry in final HTML/current Mission frame.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "no_effective_entry",
+      "stateDesignDisposition": "older_composition_removed_or_unentered"
+    },
+    {
+      "code": "M04",
+      "name": "M04 · Mission detail · in progress · bottom sheet",
+      "wireframeNodeId": "19118:27176",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-27176",
+      "htmlContexts": [
+        "wmDetail"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:17699",
+          "name": "Mission Page - Mission Details Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-17699"
+        }
+      ],
+      "captionNodeId": "19118:34679",
+      "captionText": "M04 · Mission detail · in progress\nOpened by\nA mission card (in progress or not started) on M01 or any category screen · claimed card on M02 / M59 (read only)\nButtons on this screen\nPlay / Go\n→  Game page or the screen the mission needs\nReport a problem\n→  P12 New ticket · Section: Missions\nX / swipe down / scrim\n→  close\nState rule\nNot started shows 0 progress with the same button. Progress comes only from server or SDK events; nothing can be entered by hand.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M05",
+      "name": "M05 · Mission detail · ready to claim · bottom sheet",
+      "wireframeNodeId": "19118:27546",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-27546",
+      "htmlContexts": [
+        "wmDetail"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:17699",
+          "name": "Mission Page - Mission Details Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-17699"
+        }
+      ],
+      "captionNodeId": "19118:34695",
+      "captionText": "M05 · Mission detail · ready to claim\nOpened by\nA ready card on M01 or any category screen\nButtons on this screen\nClaim reward\n→  M06 (error: M08)\nX / swipe down / scrim\n→  close\nState rule\nIf the period ends before Claim, the mission moves to History (M59) as Expired and the reward is lost.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M06",
+      "name": "M06 · Reward claimed · dialog",
+      "wireframeNodeId": "19118:27904",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-27904",
+      "htmlContexts": [
+        "wmClaimed"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:19255",
+          "name": "Mission Page - Reward Claimed",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-19255"
+        },
+        {
+          "nodeId": "19167:19953",
+          "name": "Mission Page - Claim All Result",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-19953"
+        }
+      ],
+      "captionNodeId": "19118:34708",
+      "captionText": "M06 · Reward claimed · dialog\nOpened by\nClaim on any card · Claim reward on M05 · a quest step claim on M11\nButtons on this screen\nDone\n→  back; the card turns Claimed\nSee board\n→  L08 for game Tokens · L01 for platform Tokens\nState rule\nPoints land in the Wallet and Tokens count on the leaderboard the moment the claim succeeds.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M07",
+      "name": "M07 · Claim all · summary dialog",
+      "wireframeNodeId": "19118:28257",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-28257",
+      "htmlContexts": [
+        "wmClaimed"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:19255",
+          "name": "Mission Page - Reward Claimed",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-19255"
+        },
+        {
+          "nodeId": "19167:19953",
+          "name": "Mission Page - Claim All Result",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-19953"
+        }
+      ],
+      "captionNodeId": "19118:34721",
+      "captionText": "M07 · Claim all · summary dialog\nOpened by\nClaim all on the M01 banner (2 or more rewards ready)\nButtons on this screen\nDone\n→  M01, or M02 if nothing is left\nSee leaderboard\n→  L01\nState rule\nClaims every ready reward across categories, including quest steps and confirmed app steps. Failed claims are listed with Try again (M08); the rest still go through.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M08",
+      "name": "M08 · Claim failed · dialog",
+      "wireframeNodeId": "19118:28625",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-28625",
+      "htmlContexts": [
+        "wmFail"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:19609",
+          "name": "Mission Page - Claim Failed",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-19609"
+        }
+      ],
+      "captionNodeId": "19118:28961",
+      "captionText": "M08 · Claim failed · dialog\nOpened by\nA claim error on M01, M05, M07, M11 or M12 (network or server)\nButtons on this screen\nTry again\n→  claims again → M06 / M07 on success\nContact support\n→  P12 New ticket · Section: Missions (error code attached)\nScrim\n→  close; reward stays ready\nState rule\nA failed claim never takes the reward away. A claim tapped before reset but answered after it still counts (server checks the tap time).",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M09",
+      "name": "M09 · Missions tab · couldn’t load",
+      "wireframeNodeId": "19118:29637",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-29637",
+      "htmlContexts": [],
+      "modernCandidates": [
+        {
+          "nodeId": "19007:31244",
+          "name": "Mission Page",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19007-31244"
+        },
+        {
+          "nodeId": "19007:31414",
+          "name": "Mission Page (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19007-31414"
+        }
+      ],
+      "captionNodeId": "19118:34734",
+      "captionText": "M09 · Missions tab · couldn't load\nOpened by\nMissions tab or a category screen when the list can't be fetched\nButtons on this screen\nTry again\n→  reloads → M01 or that category\nContact support\n→  P12 New ticket · Section: Missions\nState rule\nWhile loading, skeleton cards show without the error card. Progress is counted on the server, so nothing is lost.",
+      "classification": "figma_only_not_in_html",
+      "caveat": "Figma-only loading/error scenario; no corresponding HTML list-fetch renderer.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "absent_renderer",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M10",
+      "name": "M10 · How missions & quests work · bottom sheet",
+      "wireframeNodeId": "19118:29269",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-29269",
+      "htmlContexts": [
+        "wmHow"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19171:21782",
+          "name": "Mission Page - Platform - How It Works Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-21782"
+        }
+      ],
+      "captionNodeId": "19118:34747",
+      "captionText": "M10 · How missions & quests work · sheet\nOpened by\nHow missions work on M01 · Quest rules on M11\nButtons on this screen\nGot it / X / swipe down\n→  close",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Current shared-help frame exists but modern entry placement is not visible.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M11",
+      "name": "M11 · Quest detail · in progress (Expand)",
+      "wireframeNodeId": "19118:28977",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-28977",
+      "htmlContexts": [
+        "wQuest"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:22711",
+          "name": "Mission Page - Quest",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-22711"
+        }
+      ],
+      "captionNodeId": "19118:34755",
+      "captionText": "M11 · Quest detail · in progress\nOpened by\nA quest card on M01 or any category screen · a quest row in History (M59)\nButtons on this screen\nBack\n→  the list it was opened from\nClaim (rewarded step)\n→  M06 · error M08\nCurrent step row\n→  M04 (shows step progress)\nPlay\n→  the game or screen the step needs\nQuest rules\n→  M10\nReport a problem\n→  P12 New ticket · Section: Missions\nState rule\nQuests are listed among missions with a Quest tag. They never mix categories. Steps unlock in order; a step either has its own reward or just unlocks the next one. The final reward pays when every step is done.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M12",
+      "name": "M12 · Quest detail · all steps done, claim final reward (Expand)",
+      "wireframeNodeId": "19118:29078",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-29078",
+      "htmlContexts": [
+        "wQuest"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:22711",
+          "name": "Mission Page - Quest",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-22711"
+        }
+      ],
+      "captionNodeId": "19118:34780",
+      "captionText": "M12 · Quest detail · all steps done\nOpened by\nA quest card with every step done · Claim on the last step of M11\nButtons on this screen\nClaim quest reward\n→  M13 (error: M08)\nBack\n→  the list it was opened from\nState rule\nShows when every step is done and every step reward is claimed. If a rewarded step is done but not claimed, its Claim shows here first.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Modern Quest Completed exposes Claim Reward; must separate completion from final claim.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M13",
+      "name": "M13 · Quest complete · reward claimed",
+      "wireframeNodeId": "19118:29151",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-29151",
+      "htmlContexts": [
+        "wQuestDone"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:23152",
+          "name": "Mission Page - Quest Completed",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-23152"
+        }
+      ],
+      "captionNodeId": "19118:34793",
+      "captionText": "M13 · Quest complete · reward claimed\nOpened by\nClaim quest reward on M12 · Claim on a ready quest card\nButtons on this screen\nFind a new quest\n→  M01 (For you)\nSee board\n→  L08 game board · L01 platform board\nState rule\nThe quest moves to History (M59) as Completed.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Modern same conceptual completion outcome is before pictured Claim, unlike older reward-claimed state.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M14",
+      "name": "M14 · Quest detail · ended, not finished (Expand)",
+      "wireframeNodeId": "19118:29186",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-29186",
+      "htmlContexts": [
+        "wQuest"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:22711",
+          "name": "Mission Page - Quest",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-22711"
+        }
+      ],
+      "captionNodeId": "19118:34806",
+      "captionText": "M14 · Quest detail · ended, not finished\nOpened by\nAn ended quest row in M59 · a quest open on M11 when its time runs out\nButtons on this screen\nFind a new quest\n→  M01\nBack\n→  the list or M59\nState rule\nRead only. Claimed step rewards stay; done-but-unclaimed rewarded steps show Expired. Removed from lists, kept in History for 30 days.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M15",
+      "name": "M15 · Games category · For you (Expand)",
+      "wireframeNodeId": "19118:26661",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-26661",
+      "htmlContexts": [
+        "wmGames"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19161:17659",
+          "name": "Mission Page - Games",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19161-17659"
+        },
+        {
+          "nodeId": "19161:16951",
+          "name": "Mission Page - Games (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19161-16951"
+        }
+      ],
+      "captionNodeId": "19118:34819",
+      "captionText": "M15 · Games category · For you\nOpened by\nGames tile on M01 / M02 · Show missions on M17\nButtons on this screen\nCampaign · View\n→  C14 Campaign page (Campaigns section)\nSee all games\n→  M16\nFilters\n→  M17\nMission card\n→  M04 / M05\nClaim\n→  M06 (error: M08)\nQuest card\n→  M11\nPlay / Try\n→  that game's page\nState rule\nCampaign banner carousel on top: one slide per running Games campaign, hidden when there is none. Your games = played in the last 30 days; Suggested = up to 3 unplayed games. Game quests sit in the list with a Quest tag.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M16",
+      "name": "M16 · Games category · All games (Expand)",
+      "wireframeNodeId": "19118:29721",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-29721",
+      "htmlContexts": [
+        "wmGames"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19161:17659",
+          "name": "Mission Page - Games",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19161-17659"
+        },
+        {
+          "nodeId": "19161:16951",
+          "name": "Mission Page - Games (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19161-16951"
+        }
+      ],
+      "captionNodeId": "19118:34847",
+      "captionText": "M16 · Games category · All games\nOpened by\nSee all games on M15 · Show: All games on M17\nButtons on this screen\nCampaign · View\n→  C14 Campaign page (Campaigns section)\nGame row\n→  M15 filtered to that game\nFilters\n→  M17\nState rule\nEvery game with at least one mission this period, A–Z. Games with no missions right now are greyed until they get one.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M17",
+      "name": "M17 · Game missions filters · bottom sheet",
+      "wireframeNodeId": "19118:26887",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-26887",
+      "htmlContexts": [
+        "wgFilters"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:21934",
+          "name": "Mission Page - Games - Filter Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-21934"
+        }
+      ],
+      "captionNodeId": "19118:29696",
+      "captionText": "M17 · Game missions filters · bottom sheet\nOpened by\nFilters on M15 / M16 (a count badge on the button shows how many filters are on)\nButtons on this screen\nShow: For you / All games\n→  M15 / M16\nShow: Your games or Suggested\n→  M15 with only that section\nGame select\n→  M18 game picker\nShow N missions\n→  applies, back to M15 / M16\nReset\n→  back to defaults\nX / swipe down / scrim\n→  close without applying\nState rule\nDefaults: For you · any game · all types · not claimed · ready to claim first. The button counts matching missions live. Filters reset when the player leaves the Missions tab.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M18",
+      "name": "M18 · Game picker · sheet",
+      "wireframeNodeId": "19118:35378",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-35378",
+      "htmlContexts": [
+        "wgPicker"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:36981",
+      "captionText": "M18 · Game picker · sheet\nOpened by\nGame on the Games filters (M17)\nButtons on this screen\nAny game / a game row\n→  selects it, back to M17\nSearch\n→  filters the list as you type\nX / swipe down\n→  back to M17 without changing\nState rule\nYour games first (played in the last 30 days), then other games that have missions now. Only games with missions are listed.",
+      "classification": "older_reference_only_modern_variant_not_found",
+      "caveat": "Older game picker entry removed from current Game Filter; retain as older-only context.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M19",
+      "name": "M19 · Apps category · list (Expand)",
+      "wireframeNodeId": "19118:32039",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-32039",
+      "htmlContexts": [
+        "wmApps"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19163:17991",
+          "name": "Mission Page - Apps",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19163-17991"
+        },
+        {
+          "nodeId": "19163:17101",
+          "name": "Mission Page - Apps (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19163-17101"
+        }
+      ],
+      "captionNodeId": "19118:35258",
+      "captionText": "M19 · Apps category · list\nOpened by\nApps tile on M01, Home, or a campaign page\nButtons on this screen\nCampaign · View\n→  C14 Campaign page (Campaigns section)\nClaim\n→  M06\nDownload (new app)\n→  M23 (download starts in P2E)\nOpen (web app)\n→  web app opens inside P2E\nOpen (your app) / card\n→  M21 or M25\nRetry\n→  M27\nFilters\n→  M20\nState rule\nApps work like games: downloadable apps install straight from P2E, web apps open inside P2E. No external store links. One card per app showing the next step and what's still earnable. If the app was already on the phone before, the install step is removed.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M20",
+      "name": "M20 · Apps filters · sheet",
+      "wireframeNodeId": "19118:33478",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-33478",
+      "htmlContexts": [
+        "waFilters"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:35286",
+      "captionText": "M20 · Apps filters · sheet\nOpened by\nFilters on M19\nButtons on this screen\nShow N apps\n→  apply, back to M19\nReset\n→  New + Your apps + Ready to claim, both app types, Most reward left\nState rule\nApp type = Downloadable (installed from P2E) or Web app (runs inside P2E). Step type keeps an app if any of its open steps match.",
+      "classification": "older_reference_only_modern_variant_not_found",
+      "caveat": "Older dedicated design exists; modern Apps filter target frame not found.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M21",
+      "name": "M21 · App detail · downloadable · installed (Expand)",
+      "wireframeNodeId": "19118:31155",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-31155",
+      "htmlContexts": [
+        "wApp"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:18368",
+          "name": "Mission Page - App Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-18368"
+        },
+        {
+          "nodeId": "19170:19042",
+          "name": "Mission Page - App Details - Downloading",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-19042"
+        }
+      ],
+      "captionNodeId": "19118:35299",
+      "captionText": "M21 · App detail · downloadable · installed\nOpened by\nAn installed app card on M19 or M01, a campaign, or a Shop promo\nButtons on this screen\nOpen\n→  launches the installed app\nClaim\n→  M06\nPending step\n→  M26\nOpen app (step)\n→  deep link into the app\nUpdate (new version)\n→  M22\nState rule\nMain button follows the game page: Download → Downloading → Open (Update when a new version exists). Install is confirmed by P2E because the download happened here; later steps come from the partner's SDK. A step with no SDK confirmation after 48 h becomes Not confirmed (M27).",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M22",
+      "name": "M22 · App detail · update available (Expand)",
+      "wireframeNodeId": "19118:35656",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-35656",
+      "htmlContexts": [
+        "wApp"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:18368",
+          "name": "Mission Page - App Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-18368"
+        },
+        {
+          "nodeId": "19170:19042",
+          "name": "Mission Page - App Details - Downloading",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-19042"
+        }
+      ],
+      "captionNodeId": "19118:36997",
+      "captionText": "M22 · App detail · update available\nOpened by\nAn installed app that has a newer version (card on M19 shows Update)\nButtons on this screen\nUpdate · 12 MB\n→  updates inside P2E, then back to M21\nClaim\n→  M06\nState rule\nOpen-app steps are paused while the installed version is too old for the partner SDK. Claimed rewards are not affected.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M23",
+      "name": "M23 · App detail · downloadable · not installed / downloading (Expand)",
+      "wireframeNodeId": "19118:35084",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-35084",
+      "htmlContexts": [
+        "wApp"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:18368",
+          "name": "Mission Page - App Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-18368"
+        },
+        {
+          "nodeId": "19170:19042",
+          "name": "Mission Page - App Details - Downloading",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-19042"
+        }
+      ],
+      "captionNodeId": "19118:35321",
+      "captionText": "M23 · App detail · not installed / downloading\nOpened by\nDownload on M19, or a new app card on M01\nButtons on this screen\nDownload · 38 MB\n→  starts the download inside P2E\nCancel\n→  stops the download, button back to Download\nSteps after Install\n→  locked until installed\nDownload fails\n→  M24\nState rule\nInstall completes when the package is installed. If the download fails, the button shows Try again. Same states as the downloadable game page (Download / Downloading / Open / Update).",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M24",
+      "name": "M24 · App detail · download failed (Expand)",
+      "wireframeNodeId": "19118:35747",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-35747",
+      "htmlContexts": [
+        "wApp"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:18368",
+          "name": "Mission Page - App Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-18368"
+        },
+        {
+          "nodeId": "19170:19042",
+          "name": "Mission Page - App Details - Downloading",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-19042"
+        }
+      ],
+      "captionNodeId": "19118:37010",
+      "captionText": "M24 · App detail · download failed\nOpened by\nA download on M23 that stops (no connection, no space)\nButtons on this screen\nTry again\n→  resumes from where it stopped → M23\nState rule\nShows the % reached and the space needed. Steps stay locked until the app is installed.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M25",
+      "name": "M25 · App detail · web app (Expand)",
+      "wireframeNodeId": "19118:35170",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-35170",
+      "htmlContexts": [
+        "wApp"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:18368",
+          "name": "Mission Page - App Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-18368"
+        },
+        {
+          "nodeId": "19170:19042",
+          "name": "Mission Page - App Details - Downloading",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-19042"
+        }
+      ],
+      "captionNodeId": "19118:35340",
+      "captionText": "M25 · App detail · web app\nOpened by\nA web app card on M19 or M01, a campaign\nButtons on this screen\nOpen web app\n→  opens inside P2E, signed in with P2E\nClaim\n→  M06\nPending step\n→  M26\nState rule\nNo download. The first step is 'Open the web app', confirmed by P2E. Other steps come from the web app through our SDK. Leaving the web app returns to this screen.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "HTML web-app detail branch exists in renderer but effective Fit Steps button uses soon; normal entry not established.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "renderer_exists_normal_entry_unproven",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M26",
+      "name": "M26 · Waiting for confirmation · sheet",
+      "wireframeNodeId": "19118:31243",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-31243",
+      "htmlContexts": [
+        "wmWait"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:18446",
+          "name": "Mission Page - Waiting for Confirmation Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-18446"
+        }
+      ],
+      "captionNodeId": "19118:31370",
+      "captionText": "M26 · Waiting sheet\nOpened by\nPending step or Pending tag on M21 / M01.\nButtons on this screen\nOpen Partner App\n→  Deep link\nClose\n→  M21\nState rule\nTimer starts at the user's action. Countdown shows hours left of the 48 h window. When the SDK confirms, the card switches to Claim and a push is sent.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M27",
+      "name": "M27 · Not confirmed · dialog",
+      "wireframeNodeId": "19118:31383",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-31383",
+      "htmlContexts": [
+        "waNot"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:19719",
+          "name": "Mission Page - Apps - Not Confirmed Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-19719"
+        }
+      ],
+      "captionNodeId": "19118:31480",
+      "captionText": "M27 · Not confirmed\nOpened by\n48 h passed with no SDK confirmation (push or M21 card).\nButtons on this screen\nTry again\n→  Restarts the 48 h window, once\nContact support\n→  P12 New ticket (Section: Missions · Apps, mission prefilled)\nClose\n→  M21 (step shows Not confirmed)\nState rule\nTry again is allowed once per step. After that only support can credit the reward manually.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M28",
+      "name": "M28 · QA category · list (Expand)",
+      "wireframeNodeId": "19118:30345",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-30345",
+      "htmlContexts": [
+        "wmQA"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19163:18849",
+          "name": "Mission Page - QA Testing",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19163-18849"
+        },
+        {
+          "nodeId": "19163:18308",
+          "name": "Mission Page - QA Testing (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19163-18308"
+        }
+      ],
+      "captionNodeId": "19118:34863",
+      "captionText": "M28 · QA category · list\nOpened by\nQA tile on M01, or a QA card on Home / a game page\nButtons on this screen\nCampaign · View\n→  C14 Campaign page (Campaigns section)\nActive test · Open\n→  M33\nOpen test · View\n→  M31\nFull test\n→  M31 (waitlist)\nFilters\n→  M30\nNo open tests\n→  M29 (empty state, same for every category)\nActive test card · Paused by P2E\n→  M36\nState rule\nCards show spots left (orange under 10) and the reward formula. Tests move to Full for 24 h when spots or the developer's reserved Points run out.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Modern category Your tests uses See All instead of old Past tests button.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M29",
+      "name": "M29 · QA category · no open tests (Expand)",
+      "wireframeNodeId": "19118:36052",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-36052",
+      "htmlContexts": [
+        "wmQA",
+        "wQAEmpty"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19163:18849",
+          "name": "Mission Page - QA Testing",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19163-18849"
+        },
+        {
+          "nodeId": "19163:18308",
+          "name": "Mission Page - QA Testing (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19163-18308"
+        },
+        {
+          "nodeId": "19170:25051",
+          "name": "Mission Page - QA - Past Tests",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-25051"
+        }
+      ],
+      "captionNodeId": "19118:37020",
+      "captionText": "M29 · QA category · no open tests\nOpened by\nQA tile on M01 when no test is open for this player\nButtons on this screen\nNotify me about new tests\n→  turns on push for new tests that match the device\nSee your past tests\n→  M59 filtered to QA\nState rule\nSame empty-state pattern for every category with nothing to show (Apps, Surveys, Platform, Games). The campaign banner still shows if a campaign is running.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Modern Past tests empty is semantically different from no open tests; preserve both states.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M30",
+      "name": "M30 · QA filters · sheet",
+      "wireframeNodeId": "19118:32970",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-32970",
+      "htmlContexts": [
+        "qaFilters -> waFilters (wrong category)"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:33193",
+      "captionText": "M30 · QA filters\nOpened by\nFilters on M28 QA list.\nButtons on this screen\nShow N tests\n→  Apply, back to M28\nReset\n→  Open + Joined, my device's platform, Most spots left\nState rule\nPlatform defaults to the user's current device. 'Has bonus for critical bugs' shows tests whose developer wallet has balance above the guaranteed-reward reserve.",
+      "classification": "older_reference_only_modern_variant_not_found",
+      "caveat": "Dedicated older QA filter; HTML incorrectly delegates to App filters.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "placeholder_wrong_filter_variant",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M31",
+      "name": "M31 · QA test detail · before joining (Expand)",
+      "wireframeNodeId": "19118:30491",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-30491",
+      "htmlContexts": [
+        "wQA"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:20467",
+          "name": "Mission Page - QA Test Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-20467"
+        }
+      ],
+      "captionNodeId": "19118:34891",
+      "captionText": "M31 · QA test detail · before joining\nOpened by\nAn open test on M28 or M01, or a QA mission in a campaign\nButtons on this screen\nJoin test\n→  M33 (spot reserved)\nBack\n→  M28\nFull: Join waitlist\n→  M32\nState rule\nJoin is disabled until the checkbox is ticked. Players who don't meet the test's requirements never see it. 'Guaranteed max' excludes bonuses. Publishing a test reserves its guaranteed rewards from the developer's Points wallet; bonuses come only from balance above that reserve.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M32",
+      "name": "M32 · QA test detail · full, on waitlist (Expand)",
+      "wireframeNodeId": "19118:35833",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-35833",
+      "htmlContexts": [
+        "wQAFull"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:21253",
+          "name": "Mission Page - QA Test Details - Full",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-21253"
+        }
+      ],
+      "captionNodeId": "19118:37033",
+      "captionText": "M32 · QA test detail · full, on waitlist\nOpened by\nJoin waitlist on M31 when spots are 0\nButtons on this screen\nLeave waitlist\n→  removes you; button back to Join waitlist\nState rule\nWhen a spot frees up the first person on the list gets a push and has 2 hours to join, then it passes to the next.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Modern Full frame shows Join Waitlist; post-join waitlist state is only older design.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M33",
+      "name": "M33 · QA test · joined, in progress (Expand)",
+      "wireframeNodeId": "19118:30576",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-30576",
+      "htmlContexts": [
+        "wQAJoined"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:21664",
+          "name": "Mission Page - QA Test - Joined",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-21664"
+        }
+      ],
+      "captionNodeId": "19118:30641",
+      "captionText": "M33 · QA joined\nOpened by\nM31 Join test, or the active test card on M28.\nButtons on this screen\nClaim 80 pts\n→  M06 reward dialog\nOpen build\n→  Store / TestFlight / APK link\nReport a bug\n→  M37\nSee all\n→  M40\nLeave test\n→  M35\nBefore first valid report\n→  M34 (same screen, minimum locked)\nTest paused by P2E\n→  M36\nState rule\nClaim appears only when something is ready. Minimum reward shows 'Locked until first valid report' before any report is reviewed. Leaving after claiming keeps claimed Points.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M34",
+      "name": "M34 · QA test · joined, no valid report yet (Expand)",
+      "wireframeNodeId": "19118:35994",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-35994",
+      "htmlContexts": [
+        "wQAJoined"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:21664",
+          "name": "Mission Page - QA Test - Joined",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-21664"
+        }
+      ],
+      "captionNodeId": "19118:37043",
+      "captionText": "M34 · QA test · joined, no valid report yet\nOpened by\nM33 right after joining, until the first report is reviewed as valid\nButtons on this screen\nReport a bug\n→  M37\nOpen build\n→  build download / web build\nLeave test\n→  M35\nState rule\nMinimum reward shows 'Locked until first valid report'. No Claim button until something is ready.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M35",
+      "name": "M35 · Leave test · dialog",
+      "wireframeNodeId": "19118:35921",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-35921",
+      "htmlContexts": [
+        "qaLeave"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:37059",
+      "captionText": "M35 · Leave test · dialog\nOpened by\nLeave test on M33 / M34\nButtons on this screen\nLeave test\n→  frees the spot, back to M28\nStay\n→  close\nState rule\nClaimed Points stay. Reports still under review keep paying if confirmed.",
+      "classification": "older_reference_only_modern_variant_not_found",
+      "caveat": "Leave test exists in old HTML/caption but no visible modern Joined entry.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M36",
+      "name": "M36 · QA test · paused by P2E (Expand)",
+      "wireframeNodeId": "19118:37645",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-37645",
+      "htmlContexts": [
+        "wQAJoined"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:21664",
+          "name": "Mission Page - QA Test - Joined",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-21664"
+        }
+      ],
+      "captionNodeId": "19118:37727",
+      "captionText": "M36 · QA test · paused by P2E\nOpened by\nActive test card on M28 or M33 after P2E pauses the test · push to every joined tester\nButtons on this screen\nOpen build / Report a bug (disabled)\n→  test is paused\nBack\n→  M28\nState rule\nP2E pauses a developer's tests when it upholds repeated disputes against them. Points already earned or claimed are kept. Reports already sent are reviewed by P2E support and paid from the developer's reserve. Test stays hidden from Open tests until P2E lifts the pause.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "HTML pause is a scenario toggle, not server transition verification.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M37",
+      "name": "M37 · Report a bug · form (Expand)",
+      "wireframeNodeId": "19118:30669",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-30669",
+      "htmlContexts": [
+        "wQARep"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:22226",
+          "name": "Mission Page - QA - Report a Bug",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-22226"
+        }
+      ],
+      "captionNodeId": "19118:30740",
+      "captionText": "M37 · Report a bug\nOpened by\nM33 Report a bug, or the in-build SDK shake-to-report shortcut.\nButtons on this screen\nSend report\n→  M39\nSee known issues\n→  M38\nAdd attachment\n→  Gallery / screen recording\nState rule\nSend is enabled when title, where, severity and steps are filled. Drafts autosave. If the test has ended or the user hit max paid bugs, a banner says reports still help but won't pay.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M38",
+      "name": "M38 · QA known issues (Expand)",
+      "wireframeNodeId": "19118:36074",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-36074",
+      "htmlContexts": [
+        "wQAKnown"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:24559",
+          "name": "Mission Page - QA - Known Issues",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-24559"
+        }
+      ],
+      "captionNodeId": "19118:37072",
+      "captionText": "M38 · QA known issues\nOpened by\nSee known issues on M37, or the test detail\nButtons on this screen\nReport a new bug\n→  M37\nIssue row\n→  issue detail (read only)\nState rule\nDeveloper keeps this list. Reporting a listed issue counts toward the minimum reward but doesn't pay per bug.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Older caption says issue-row detail; HTML/current list rows do not prove that detail destination.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M39",
+      "name": "M39 · Report sent · dialog",
+      "wireframeNodeId": "19118:30756",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-30756",
+      "htmlContexts": [
+        "qaSend"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:22855",
+          "name": "Mission Page - QA - Report Sent",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-22855"
+        }
+      ],
+      "captionNodeId": "19118:30842",
+      "captionText": "M39 · Report sent\nOpened by\nM37 Send report.\nButtons on this screen\nReport another bug\n→  M37 (empty form)\nBack to test\n→  M33 (report shows Under review)\nState rule\nFirst report of a test shows the minimum reward line. Later reports show only the per-bug line.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Modern Report sent is full page with My Reports/Done and3day copy; older HTML dialog48h.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M40",
+      "name": "M40 · My bug reports (Expand)",
+      "wireframeNodeId": "19118:30855",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-30855",
+      "htmlContexts": [
+        "wQAMine"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:23783",
+          "name": "Mission Page - QA - My Reports",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-23783"
+        }
+      ],
+      "captionNodeId": "19118:30924",
+      "captionText": "M40 · My bug reports\nOpened by\nM33 See all, or a notification when a report changes status.\nButtons on this screen\nClaim\n→  M06 reward dialog (+30)\nReply\n→  M41\nReport row\n→  M41\nNeeds a ticket\n→  P12 New ticket (Section: Missions · QA)\nDispute (Not a bug / Duplicate / Won't fix rows)\n→  M42\nState rule\nStatuses: Under review → Confirmed / Duplicate / Needs more info / Not a bug. Needs more info expires after 48 h and becomes Not a bug. Duplicate and Confirmed both unlock the minimum reward. Confirmed bugs always pay the guaranteed amount; the developer can add a custom bonus (critical / important) when confirming, shown with a short reason. Bonuses are charged to the developer's Points wallet and are only allowed from the balance above what's reserved for guaranteed QA rewards.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M41",
+      "name": "M41 · Bug report detail + developer thread (Expand)",
+      "wireframeNodeId": "19118:36125",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-36125",
+      "htmlContexts": [
+        "wQARepD"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:23207",
+          "name": "Mission Page - QA - Report Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-23207"
+        }
+      ],
+      "captionNodeId": "19118:37085",
+      "captionText": "M41 · Bug report detail + developer thread\nOpened by\nA report row or Reply on M40 · a push when status changes · View report on M60\nButtons on this screen\nSend\n→  adds your reply; status back to Under review\nAttach\n→  gallery / screen recording\nClaim (when confirmed)\n→  M06\nClosed as Not a bug\n→  M42 (same screen, rejected state)\nState rule\nThread is between the player and the test's developer. Needs more info closes as Not a bug after 48 h without a reply.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M42",
+      "name": "M42 · Bug report detail · rejected, can dispute (Expand)",
+      "wireframeNodeId": "19118:37317",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-37317",
+      "htmlContexts": [
+        "wQARepD"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:23207",
+          "name": "Mission Page - QA - Report Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-23207"
+        }
+      ],
+      "captionNodeId": "19118:37504",
+      "captionText": "M42 · Bug report detail · rejected, can dispute\nOpened by\nDispute on M40 · a report row closed as Not a bug, Duplicate or Won't fix · push when the developer closes a report\nButtons on this screen\nDispute via support ticket\n→  M44 (prefilled)\nLimit reached · window closed · already disputed\n→  M43\nState rule\nDispute is open for 7 days after the developer rejects a report; the card counts down the days left. One dispute per report. Max 3 open disputes per player per test. If any limit blocks it → M43.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M43",
+      "name": "M43 · Bug report detail · rejected, dispute not available",
+      "wireframeNodeId": "19118:37576",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-37576",
+      "htmlContexts": [
+        "wQARepD"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:23207",
+          "name": "Mission Page - QA - Report Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-23207"
+        }
+      ],
+      "captionNodeId": "19118:37714",
+      "captionText": "M43 · Bug report detail · rejected, dispute not available\nOpened by\nDispute on M40 / M42 when a limit blocks it\nButtons on this screen\nDispute (disabled)\n→  no action, reason shown on the card\nBack\n→  M40\nState rule\nDisabled when: the player already has 3 open disputes in this test (re-enables when one closes, if the 7 days are not over), the 7-day window after rejection has passed, or this report was already disputed once. The card names the reason.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Only open-dispute-cap scenario is toggled in HTML; time-expiry/already-disputed reasons not demonstrated.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M44",
+      "name": "M44 · Dispute ticket · new (prefilled)",
+      "wireframeNodeId": "19118:37383",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-37383",
+      "htmlContexts": [
+        "wTixNew"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:37517",
+      "captionText": "M44 · Dispute ticket · new (prefilled)\nOpened by\nDispute via support ticket on M42\nButtons on this screen\nSend\n→  creates the ticket, report shows Disputed → M45\nTopic\n→  P16 topic picker (preset: Developer rejected a real bug)\nBack\n→  M42 without sending\nState rule\nSame screen as Shop's P12 New ticket, with Section = Missions · QA testing, the report linked, and the report, screenshots, developer thread and device info attached automatically. Ticket appears in the Ticket Center (P23) under Missions.",
+      "classification": "older_reference_only_modern_variant_not_found",
+      "caveat": "Shared support form context; sending enters Ticket Sent in HTML, while caption calls out Disputed report state.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M45",
+      "name": "M45 · Bug report detail · disputed, P2E reviewing (Expand)",
+      "wireframeNodeId": "19118:37441",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-37441",
+      "htmlContexts": [
+        "wQARepD"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19170:23207",
+          "name": "Mission Page - QA - Report Details",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19170-23207"
+        }
+      ],
+      "captionNodeId": "19118:37533",
+      "captionText": "M45 · Bug report detail · disputed, P2E reviewing\nOpened by\nAfter sending the dispute ticket · push updates on the ticket\nButtons on this screen\nOpen ticket #5120\n→  P15 ticket conversation\nState rule\nP2E upholds → report becomes Confirmed and pays the guaranteed amount from the developer's reserved Points (bonus stays the developer's choice). P2E rejects → stays Not a bug, ticket closes. Upheld disputes count against the developer (repeated upheld disputes pause their tests → M36).",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M46",
+      "name": "M46 · Surveys category · list (Expand)",
+      "wireframeNodeId": "19118:31852",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-31852",
+      "htmlContexts": [
+        "wmSurveys"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19164:18274",
+          "name": "Mission Page - Surveys",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19164-18274"
+        },
+        {
+          "nodeId": "19164:17385",
+          "name": "Mission Page - Surveys (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19164-17385"
+        }
+      ],
+      "captionNodeId": "19118:34907",
+      "captionText": "M46 · Surveys category · list\nOpened by\nSurveys tile on M01, or a Surveys card on Home\nButtons on this screen\nCampaign · View\n→  C14 Campaign page (Campaigns section)\nContinue\n→  last unanswered question (M50 / M52)\nStart\n→  M49\nPending card\n→  M48\nFilters\n→  M47\nState rule\nOrder: In progress, Waiting for review, New for you, Full (24 h). Surveys the player was screened out of, already did, or doesn't match are never shown.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M47",
+      "name": "M47 · Surveys filters · sheet",
+      "wireframeNodeId": "19118:33206",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-33206",
+      "htmlContexts": [
+        "svFilters -> waFilters (wrong category)"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:33465",
+      "captionText": "M47 · Surveys filters\nOpened by\nFilters on M46 Surveys list.\nButtons on this screen\nShow N surveys\n→  Apply, back to M46\nReset\n→  All sources and lengths, Full off, Ending soon\nState rule\nSurveys the user was screened out of or already finished never appear, whatever the filter.",
+      "classification": "older_reference_only_modern_variant_not_found",
+      "caveat": "Dedicated older Survey filter; HTML incorrectly delegates to App filters.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "placeholder_wrong_filter_variant",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M48",
+      "name": "M48 · Survey waiting for review · sheet",
+      "wireframeNodeId": "19118:36187",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-36187",
+      "htmlContexts": [
+        "svWait"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:37104",
+      "captionText": "M48 · Survey waiting for review · sheet\nOpened by\nA pending survey card on M46\nButtons on this screen\nGot it\n→  close\nState rule\nQuality check usually takes under 1 h, up to 24 h. Pass → card turns Claim; fail → closes with no reward.",
+      "classification": "older_reference_only_modern_variant_not_found",
+      "caveat": "Review sheet design exists; current disabled waiting button alone does not prove full-card hit area.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M49",
+      "name": "M49 · Survey intro + consent (Expand)",
+      "wireframeNodeId": "19118:30946",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-30946",
+      "htmlContexts": [
+        "wSvIntro"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19171:19075",
+          "name": "Mission Page - Survey Intro",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-19075"
+        }
+      ],
+      "captionNodeId": "19118:34929",
+      "captionText": "M49 · Survey intro + consent\nOpened by\nA survey card on M46 or M01, or a campaign step\nButtons on this screen\nStart survey\n→  M50\nBack\n→  the list it was opened from\nState rule\nStart is disabled until consent is ticked. A spot is held for 30 min after Start, then returns to the pool. The survey hides when spots or budget run out.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Consent checkbox required in older/HTML, absent from modern screenshot.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M50",
+      "name": "M50 · Survey question · single choice",
+      "wireframeNodeId": "19118:31003",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-31003",
+      "htmlContexts": [
+        "wSvQ"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19171:19506",
+          "name": "Mission Page - Survey Question",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-19506"
+        }
+      ],
+      "captionNodeId": "19118:31037",
+      "captionText": "M50 · Single choice\nOpened by\nM49 Start survey, or previous question.\nButtons on this screen\nNext\n→  M52 (next question)\nBack\n→  Previous question\nApp bar back\n→  M51\nState rule\nNext disabled until an option is picked. Screener questions come first; a non-matching answer jumps to M53.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M51",
+      "name": "M51 · Leave survey · dialog",
+      "wireframeNodeId": "19118:36395",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-36395",
+      "htmlContexts": [
+        "svLeave"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19171:19754",
+          "name": "Mission Page - Survey - Leave Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-19754"
+        }
+      ],
+      "captionNodeId": "19118:37114",
+      "captionText": "M51 · Leave survey · dialog\nOpened by\nApp bar back during a survey (M50 / M52)\nButtons on this screen\nKeep going\n→  close\nLeave for now\n→  M46; card shows Continue with time left\nState rule\nAnswers and spot are held for 30 min from Start. After that the spot returns to the pool.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M52",
+      "name": "M52 · Survey question · rating + text",
+      "wireframeNodeId": "19118:31053",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-31053",
+      "htmlContexts": [
+        "wSvQ"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19171:19506",
+          "name": "Mission Page - Survey Question",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-19506"
+        }
+      ],
+      "captionNodeId": "19118:31101",
+      "captionText": "M52 · Rating + text\nOpened by\nPrevious question.\nButtons on this screen\nNext\n→  Last question → M54\nBack\n→  Previous question\nState rule\nOther question types use the same shell: multi-choice (checkboxes), image choice, ranking. Text answers have a minimum length to block one-word spam.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "HTML rating+text variant exists; no modern standalone rating/text frame found.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M53",
+      "name": "M53 · Survey · screened out",
+      "wireframeNodeId": "19118:31114",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-31114",
+      "htmlContexts": [
+        "wSvOut"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19171:20614",
+          "name": "Mission Page - Survey Screened Out",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-20614"
+        }
+      ],
+      "captionNodeId": "19118:34942",
+      "captionText": "M53 · Survey · screened out\nOpened by\nA screener answer on M50 that doesn't match the target\nButtons on this screen\nClaim 10 pts\n→  M06\nSee other surveys\n→  M46\nState rule\nConsolation is set per survey (can be 0). The survey is then hidden for this player. Screened-out players don't use a spot.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Modern outcome has no separate consolation Claim CTA; server issuance must be resolved.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M54",
+      "name": "M54 · Survey complete · reward",
+      "wireframeNodeId": "19118:31130",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-31130",
+      "htmlContexts": [
+        "wSvDone"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19171:20262",
+          "name": "Mission Page - Survey Completed",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-20262"
+        }
+      ],
+      "captionNodeId": "19118:34955",
+      "captionText": "M54 · Survey complete · reward\nOpened by\nNext on the last question (M52)\nButtons on this screen\nClaim reward\n→  M06, then back to M46\nMore surveys\n→  M46\nQuality check flags answers\n→  M55\nState rule\nIf the quality check flags the answers, this screen shows Under review instead of Claim; the reward is released or rejected within 24 h.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Modern quality-check outcome differs from immediate Claim in old HTML.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M55",
+      "name": "M55 · Survey complete · under review",
+      "wireframeNodeId": "19118:36437",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-36437",
+      "htmlContexts": [
+        "wSvDone"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19171:20262",
+          "name": "Mission Page - Survey Completed",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-20262"
+        }
+      ],
+      "captionNodeId": "19118:37127",
+      "captionText": "M55 · Survey complete · under review\nOpened by\nLast question Next when the quality check flags the answers\nButtons on this screen\nBack to surveys\n→  M46 (card shows Waiting for review → M48)\nState rule\nReward greyed until released (Claim) or rejected (closed, no reward) within 24 h.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Renderer branch exists but svFlagNext has no assignment; not naturally source-reachable.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "renderer_exists_normal_entry_unproven",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M56",
+      "name": "M56 · Platform category · list (Expand)",
+      "wireframeNodeId": "19118:33746",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-33746",
+      "htmlContexts": [
+        "wmPlatform"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19164:19561",
+          "name": "Mission Page - Platform",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19164-19561"
+        },
+        {
+          "nodeId": "19164:18593",
+          "name": "Mission Page - Platform (Expand)",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19164-18593"
+        }
+      ],
+      "captionNodeId": "19118:34971",
+      "captionText": "M56 · Platform category · list\nOpened by\nPlatform tile on M01, Home, or a campaign page\nButtons on this screen\nCampaign · View\n→  C14 Campaign page (Campaigns section)\nClaim\n→  M06 (error: M08)\nQuest card\n→  M11 / M12\nSpin\n→  Lucky Wheel\nInvite\n→  M58\nShop\n→  Shop tab\nGo (profile)\n→  Profile edit\nFilters\n→  M57\nState rule\nP2E's own missions: daily, weekly, one-time and quests, grouped in that order after Ready to claim. Platform missions pay platform Tokens (amber). Claimed-today cards stay greyed until the daily reset.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M57",
+      "name": "M57 · Platform filters · sheet",
+      "wireframeNodeId": "19118:33993",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-33993",
+      "htmlContexts": [
+        "plFilters -> waFilters (wrong category)"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:35002",
+      "captionText": "M57 · Platform filters · sheet\nOpened by\nFilters on M56\nButtons on this screen\nShow N missions\n→  apply, back to M56\nReset\n→  all types and topics, not claimed, Ready to claim first",
+      "classification": "older_reference_only_modern_variant_not_found",
+      "caveat": "Dedicated older Platform filter; HTML incorrectly delegates to App filters.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "placeholder_wrong_filter_variant",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M58",
+      "name": "M58 · Platform mission detail · Invite 3 friends · sheet",
+      "wireframeNodeId": "19118:34321",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-34321",
+      "htmlContexts": [
+        "plInvite"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19171:20958",
+          "name": "Mission Page - Platform - Invite Friends Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19171-20958"
+        }
+      ],
+      "captionNodeId": "19118:35013",
+      "captionText": "M58 · Platform mission detail · Invite 3 friends\nOpened by\nInvite on M56, or the card body of any platform mission\nButtons on this screen\nCopy\n→  copies the invite code\nShare invite link\n→  system share sheet\nX / swipe down\n→  close\nState rule\nA friend counts after signing up with the code and finishing one game. Only new P2E accounts count, max 3 for this mission. Other platform missions use the same sheet with their own progress and rules.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Source association identified; runtime behavior and per-branch coverage remain unverified.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_same_purpose_state_identified"
+    },
+    {
+      "code": "M59",
+      "name": "M59 · History · updated for categories, pending & bonuses (Expand)",
+      "wireframeNodeId": "19118:31661",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-31661",
+      "htmlContexts": [
+        "fmHist"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:20320",
+          "name": "Mission Page - History",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-20320"
+        }
+      ],
+      "captionNodeId": "19118:35029",
+      "captionText": "M59 · History\nOpened by\nHistory on M01 and every category screen · Profile › Rewards history\nButtons on this screen\nCategory chips\n→  filter by Games / Apps / QA / Surveys / Platform / Quests\nFilters\n→  M61\nPending banner\n→  shows only waiting rows\nRow\n→  M60\nTicket link\n→  P12 Ticket Center (Section: Missions · Apps)\nState rule\nLists reward events (bug reports live in M40). Waiting rows show greyed amounts and don't count in the 30-day totals until confirmed. QA rows split guaranteed and developer bonus. Keeps 30 days by default.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Current history omits old summary/pending banner and replaces category chips with removable filter summaries.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M60",
+      "name": "M60 · History detail · sheet",
+      "wireframeNodeId": "19118:36461",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-36461",
+      "htmlContexts": [
+        "whOpen"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:37137",
+      "captionText": "M60 · History detail · sheet\nOpened by\nA row on M59\nButtons on this screen\nView report\n→  M41 (QA rows)\nReport a problem\n→  P12 New ticket · Section: Missions\nState rule\nShows the reward breakdown (guaranteed / bonus / campaign extra) and the timeline. App rows show who confirmed each step (P2E or the partner SDK).",
+      "classification": "older_reference_only_modern_variant_not_found",
+      "caveat": "HTML non-quest rows always show fixed QA breakdown; older design requires context-specific breakdown.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    },
+    {
+      "code": "M61",
+      "name": "M61 · History filters · sheet",
+      "wireframeNodeId": "19118:32673",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-32673",
+      "htmlContexts": [
+        "whFilters"
+      ],
+      "modernCandidates": [
+        {
+          "nodeId": "19167:21072",
+          "name": "Mission Page - History - Filter Modal",
+          "url": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19167-21072"
+        }
+      ],
+      "captionNodeId": "19118:32954",
+      "captionText": "M61 · History filters\nOpened by\nFilters on M59 History.\nButtons on this screen\nCustom\n→  M62\nGame or app\n→  Searchable list of games and apps the user has history with\nShow N results\n→  Apply, totals card recalculates for the filter\nState rule\nThe 30-day summary on M59 follows the Date filter. 'Developer bonus' finds QA rewards with a bonus. Default: all categories and statuses, last 30 days.",
+      "classification": "modern_semantic_family_found_state_may_differ",
+      "caveat": "Modern filter omits old game/app picker and custom calendar.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "modern_related_state_with_material_control_or_semantic_change"
+    },
+    {
+      "code": "M62",
+      "name": "M62 · History date range · sheet",
+      "wireframeNodeId": "19118:36684",
+      "wireframeUrl": "https://www.figma.com/design/6j6P4U7CuCpb2veyJfXKoW/?node-id=19118-36684",
+      "htmlContexts": [
+        "whCal"
+      ],
+      "modernCandidates": [],
+      "captionNodeId": "19118:37150",
+      "captionText": "M62 · History date range · sheet\nOpened by\nCustom on M61\nButtons on this screen\nQuick chips\n→  set the range\nApply\n→  back to M61 with the range set\nState rule\nUp to 12 months back. The summary card on M59 follows the range.",
+      "classification": "older_reference_only_modern_variant_not_found",
+      "caveat": "Date picker exists only in older reference/HTML; no current custom-date trigger.",
+      "confidence": "semantic_source_evidence_not_interactive_certification",
+      "runtimeVerified": false,
+      "actualHTMLStatus": "source_path_or_conditional_state_identified_not_runtime_verified",
+      "stateDesignDisposition": "older_state_design_only_modern_exact_variant_not_established"
+    }
+  ]
+}

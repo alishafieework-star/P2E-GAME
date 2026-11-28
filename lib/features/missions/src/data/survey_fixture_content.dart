@@ -1,0 +1,111 @@
+/// Temporary server-owned copy for the scoped Surveys frame19164:17385.
+Map<String, Object?> surveyFixtureContent(
+  String id,
+  String Function(String) art,
+) {
+  final row = switch (id) {
+    'survey-long' => (
+      'progress',
+      'Nova Games · sponsored',
+      '22 min',
+      'Question 3 of 8',
+      'Your spot is held until the timer ends',
+      'About 2 min left',
+      40,
+      5,
+      .375,
+    ),
+    'survey-review' => (
+      'review',
+      'MyGame · finished today',
+      '',
+      'Quality check of your answers',
+      'Usually under 1 h · up to 24 h',
+      'Reward after review',
+      30,
+      0,
+      .7,
+    ),
+    'survey-ideas' => (
+      'ideas',
+      'MyGame · 3 questions',
+      '1 min',
+      'Vote for the next game',
+      'Ends today · no limit',
+      '',
+      15,
+      0,
+      null,
+    ),
+    'survey-mobile' => (
+      'mobile',
+      'Telecom sponsor · 12 questions',
+      '6 min',
+      'How you use mobile data',
+      'Screened out: +5 pts',
+      '8 / 500 spots left',
+      60,
+      0,
+      .984,
+    ),
+    'survey-full' => (
+      'full',
+      'Nova Games',
+      'Full',
+      'Feedback on new games',
+      'All 500 spots taken · back in 24 h',
+      '',
+      0,
+      0,
+      null,
+    ),
+    _ => (
+      'puzzle',
+      'Partner · 10 questions',
+      '5 min',
+      'Your take on puzzle games',
+      'Screened out: +10 pts',
+      '42 / 300 spots left',
+      50,
+      10,
+      .86,
+    ),
+  };
+  return {
+    'iconUrl': art('survey_${row.$1}').replaceFirst('.png', '.svg'),
+    'subtitle': row.$2,
+    'badgeLabel': row.$3,
+    'rewardPoints': row.$7,
+    'rewardTokens': row.$8,
+    'panels': [
+      {
+        'title': row.$4,
+        'description': row.$5,
+        'note': row.$6,
+        'rewardPoints': row.$7,
+        'rewardTokens': row.$8,
+        'progress': row.$9,
+      },
+    ],
+    'sections': [
+      {
+        'title': '',
+        'rows': [
+          {'label': 'Questions', 'value': '10'},
+          {'label': 'Time', 'value': 'About 5 min'},
+          {'label': 'Who gets your answers', 'value': 'Puzzle Partner'},
+          {'label': 'Not a match', 'value': '+10 pts'},
+        ],
+      },
+      {
+        'title': 'Before you start',
+        'presentation': 'surveyInstructions',
+        'paragraphs': [
+          'Your spot is held for 30 minutes',
+          'Rushed answers are rejected with no reward',
+          'Your answers are anonymous',
+        ],
+      },
+    ],
+  };
+}

@@ -5,7 +5,15 @@
   "heroParallaxForeground": 0.55,
   "heroParallaxMax": 48,
   "heroVignetteFallbackRoles": {
-    "dark": ["Surface/Base", "Surface/Base"],
-    "light": ["Alpha/White", "Outline/Variant"]
-  }
+    "dark": [
+      "Surface/Base",
+      "Surface/Base"
+    ],
+    "light": [
+      "Alpha/White",
+      "Outline/Variant"
+    ]
+  },
+  "shelfGapTight": 10,
+  "sectionShopActionPadding": 12
 }

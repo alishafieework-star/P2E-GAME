@@ -1,0 +1,31 @@
+{
+  "header": "  <frame id=\"19167:19953\" name=\"Mission Page - Claim All Result\" x=\"16592\" y=\"-6500\" width=\"402\" height=\"874\">",
+  "nodes": [
+    "      <instance id=\"19167:19955\" name=\"iPhone - Status Bar\" x=\"0\" y=\"0\" width=\"402\" height=\"54\" />",
+    "      <instance id=\"19167:19957\" name=\"App Bar Container\" x=\"0\" y=\"0\" width=\"402\" height=\"64\" />",
+    "          <instance id=\"19167:19961\" name=\"Fill\" x=\"0\" y=\"0\" width=\"52\" height=\"52\" />",
+    "          <instance id=\"19167:19962\" name=\"Outline\" x=\"30\" y=\"0\" width=\"20\" height=\"20\" hidden=\"true\" />",
+    "            <text id=\"19167:19965\" name=\"3 rewards claimed\" x=\"0\" y=\"1\" width=\"370\" height=\"28\" />",
+    "              <text id=\"19167:19968\" name=\"1 reward couldn’t be claimed. You can tr\" x=\"0\" y=\"0\" width=\"370\" height=\"18\" />",
+    "            <text id=\"19167:20109\" name=\"Rewards\" x=\"0\" y=\"0\" width=\"52\" height=\"18\" />",
+    "              <text id=\"19167:20112\" name=\"(Required)\" x=\"0\" y=\"0\" width=\"59\" height=\"18\" />",
+    "              <text id=\"19167:20114\" name=\"(Optional)\" x=\"0\" y=\"0\" width=\"58\" height=\"18\" />",
+    "                <instance id=\"19167:20253\" name=\"Fill\" x=\"0\" y=\"0\" width=\"24\" height=\"24\" />",
+    "              <text id=\"19167:20255\" name=\"Log in today · +20 pts\" x=\"0\" y=\"0\" width=\"230\" height=\"20\" />",
+    "                <instance id=\"19167:20258\" name=\"Fill\" x=\"0\" y=\"0\" width=\"24\" height=\"24\" />",
+    "                <instance id=\"19167:20266\" name=\"Fill\" x=\"0\" y=\"0\" width=\"24\" height=\"24\" />",
+    "              <text id=\"19167:20268\" name=\"Finish 5 Letter Burp levels · +60 pts\" x=\"0\" y=\"0\" width=\"230\" height=\"20\" />",
+    "                <instance id=\"19167:20271\" name=\"Fill\" x=\"0\" y=\"0\" width=\"24\" height=\"24\" />",
+    "                <instance id=\"19167:20279\" name=\"Fill\" x=\"0\" y=\"0\" width=\"24\" height=\"24\" />",
+    "              <text id=\"19167:20281\" name=\"Sign up in Partner App · +100 pts\" x=\"0\" y=\"0\" width=\"230\" height=\"20\" />",
+    "                <instance id=\"19167:20284\" name=\"Fill\" x=\"0\" y=\"0\" width=\"24\" height=\"24\" />",
+    "                <instance id=\"19167:20292\" name=\"Fill\" x=\"0\" y=\"0\" width=\"24\" height=\"24\" />",
+    "              <text id=\"19167:20294\" name=\"Score 500 in Railway Canyon · not claime\" x=\"0\" y=\"0\" width=\"230\" height=\"40\" />",
+    "                <instance id=\"19167:20297\" name=\"Fill\" x=\"0\" y=\"0\" width=\"24\" height=\"24\" />",
+    "        <instance id=\"19167:20304\" name=\"Medium Button - Dark Mode\" x=\"16\" y=\"16\" width=\"112\" height=\"46\" />",
+    "        <instance id=\"19167:20305\" name=\"Medium Fill Button - Dark Mode\" x=\"140\" y=\"16\" width=\"246\" height=\"46\" />",
+    "      <instance id=\"19167:20100\" name=\"Navigator Bar Container - Dark\" x=\"0\" y=\"0\" width=\"402\" height=\"68\" hidden=\"true\" />",
+    "        <vector id=\"19167:20102\" name=\"Home Bar\" x=\"150\" y=\"6\" width=\"102\" height=\"0\" />",
+    "        <instance id=\"19167:20104\" name=\"ios Keyboard Basic\" x=\"0\" y=\"0\" width=\"402\" height=\"331\" />"
+  ]
+}

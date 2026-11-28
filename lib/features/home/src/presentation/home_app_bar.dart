@@ -3,12 +3,13 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
+import 'package:mygame_p2e/shared/navigation/app_locations.dart';
+import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/widgets/player_avatar.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-/// Home App Bar content over the hero. Profile, help and add-coins accept a
-/// press and do not open a page (D-133).
+/// Home App Bar content over the hero. The avatar opens Account (D-202).
 class HomeAppBarContent extends ConsumerWidget {
   const HomeAppBarContent({super.key});
 
@@ -52,7 +53,7 @@ class HomeAppBarContent extends ConsumerWidget {
         ),
         profile: AppBarAction(
           label: strings.homeProfile,
-          onPressed: _pressWithoutRoute,
+          onPressed: () => pushOnce<void>(context, AppLocations.accountMenu),
         ),
         help: AppBarAction(
           label: strings.homeHelp,

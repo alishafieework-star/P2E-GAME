@@ -1,4 +1,5 @@
 import '../../theme/skin_theme.dart';
+import '../../theme/themed_role.dart';
 
 import 'package:flutter/material.dart';
 
@@ -7,6 +8,7 @@ import '../../identity/element_identity.dart';
 import '../../interaction/press_action.dart';
 import '../../tokens/app_bar_spec.dart';
 import '../../tokens/button_motion.dart';
+import '../../tokens/generated/games_components.g.dart';
 import '../../tokens/generated/readiness_tokens.g.dart';
 import 'app_bar_configuration.dart';
 import 'app_bar_layout.dart';
@@ -30,8 +32,11 @@ class AppBarContent extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final games = configuration is GamesAppBar;
+    // The detached Games variant borrows the verified wallet and action
+    // envelope until its scoped source can be extracted.
     final spec = AppBarSpec.lookup(
-      configuration.category,
+      games ? AppBarCategory.home : configuration.category,
       Theme.of(context).brightness,
     )?.withSkin(SkinTheme.of(context));
     if (spec == null) {
@@ -83,11 +88,11 @@ class AppBarContent extends StatelessWidget {
             componentId: 'app-bar.container',
             structureRef:
                 'app-bar.${configuration.category.name == 'downloadableGame' ? 'downloadable-game' : configuration.category.name}',
-            fileKey: spec.fileKey,
-            variantId: spec.id,
-            componentSetId: spec.setId,
+            fileKey: games ? 'fIJ70UuEUkL93YMFsNeket' : spec.fileKey,
+            variantId: games ? '19191:20303' : spec.id,
+            componentSetId: games ? null : spec.setId,
             rawSetName: spec.setName,
-            rawVariantName: spec.rawName,
+            rawVariantName: games ? 'Games' : spec.rawName,
             variants: {
               'category': configuration.category.name,
               'theme': spec.brightness.name,
@@ -211,15 +216,17 @@ class _AppBarPresentation extends StatelessWidget {
     AppBarAction data,
     Widget Function(bool pressed, bool hovered) artwork, {
     String? label,
+    String? envelopeRole,
   }) {
+    final tokenRole = envelopeRole ?? role;
     final nodeRole = role == 'profile'
         ? 'avatarAction'
         : role == 'addCoins'
         ? 'addSurface'
-        : '${role}Action';
+        : '${tokenRole}Action';
     final foreground = role == 'profile'
         ? spec.color('avatarText')
-        : spec.iconColor(role);
+        : spec.iconColor(tokenRole);
     final focusColor = foreground!;
     final style = ButtonStyle(
       backgroundColor: WidgetStatePropertyAll(focusColor.withValues(alpha: 0)),
@@ -256,12 +263,14 @@ class _AppBarPresentation extends StatelessWidget {
     }
     return ElementIdentity(
       elementId: '$elementId.${role == 'addCoins' ? 'add-coins' : role}',
-      runtimeLocator: runtimeLocator,
+      runtimeLocator: envelopeRole == null
+          ? runtimeLocator
+          : runtimeLocator?.slot(role),
       componentId: 'app-bar.action',
       structureRef: 'app-bar.action.${role == 'addCoins' ? 'add-coins' : role}',
-      fileKey: spec.fileKey,
-      variantId: spec.part(nodeRole)['id'],
-      componentSetId: spec.setId,
+      fileKey: envelopeRole == null ? spec.fileKey : 'fIJ70UuEUkL93YMFsNeket',
+      variantId: envelopeRole == null ? spec.part(nodeRole)['id'] : null,
+      componentSetId: envelopeRole == null ? spec.setId : null,
       rawSetName: spec.setName,
       rawVariantName: spec.part(nodeRole)['name'],
       variants: {'role': role, 'enabled': (data.onPressed != null).toString()},
@@ -324,6 +333,28 @@ class _AppBarPresentation extends StatelessWidget {
     );
   }
 
+  Widget _detachedBack(BuildContext context, AppIcon artwork, bool hovered) {
+    final back = AppBarSpec.lookup(AppBarCategory.back, Brightness.dark)!;
+    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: hovered
+            ? roles.surfaceContainerHigh
+            : roles.surfaceContainerBase,
+        borderRadius: BorderRadiusDirectional.all(
+          Radius.circular(back.metric('backSurface', 'cornerRadius')),
+        ),
+      ),
+      child: Padding(
+        padding: back.padding('backSurface'),
+        child: SizedBox.square(
+          dimension: back.iconExtent('back'),
+          child: artwork,
+        ),
+      ),
+    );
+  }
+
   Widget downloads(DownloadableGameAppBar game) => action(
     'downloads',
     game.downloads,
@@ -374,7 +405,7 @@ class _AppBarPresentation extends StatelessWidget {
       textAlign: TextAlign.start,
     ),
   );
-  Widget wallet(BuildContext context, HomeAppBar home) {
+  Widget wallet(BuildContext context, WalletAppBarConfiguration home) {
     final scaler = MediaQuery.textScalerOf(context);
     double textWidth(String role, String text) => AppBarLayout.textWidth(
       text,
@@ -514,11 +545,98 @@ class _AppBarPresentation extends StatelessWidget {
     padding: spec.padding('body'),
     child: Row(
       children: switch (configuration) {
+        final GamesAppBar games => [
+          action('profile', games.profile, (_, _) => avatar(games.avatar)),
+          const Spacer(),
+          wallet(context, games),
+          action(
+            'bookmark',
+            games.bookmark,
+            (_, _) => SizedBox.square(
+              dimension: spec.actionExtent,
+              child: Stack(
+                alignment: AlignmentDirectional.center,
+                clipBehavior: Clip.none,
+                children: [
+                  AssetAppIcon(
+                    AppIconId.bookmark,
+                    style: AppIconStyle.outline,
+                    size: GamesComponentMetrics.searchIcon,
+                    color: spec.iconColor('help'),
+                  ),
+                  if (games.bookmarkCount case final String count)
+                    PositionedDirectional(
+                      start: GamesComponentMetrics.bookmarkBadgeStart,
+                      top: GamesComponentMetrics.bookmarkBadgeTop,
+                      end: 0,
+                      child: Align(
+                        alignment: AlignmentDirectional.centerStart,
+                        child: Container(
+                          constraints: const BoxConstraints(
+                            minWidth: GamesComponentMetrics.bookmarkBadgeWidth,
+                            minHeight:
+                                GamesComponentMetrics.bookmarkBadgeHeight,
+                          ),
+                          decoration: BoxDecoration(
+                            color: GamesComponentPaints.bookmarkBadge.resolve(
+                              context,
+                            ),
+                            borderRadius: const BorderRadiusDirectional.all(
+                              Radius.circular(
+                                GamesComponentMetrics.bookmarkBadgeRadius,
+                              ),
+                            ),
+                          ),
+                          child: Text(
+                            count,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            textAlign: TextAlign.center,
+                            style: GamesComponentText.bookmarkCount.copyWith(
+                              color: const ThemedRole(
+                                dark: 'Alpha/White',
+                                light: 'Alpha/White',
+                              ).resolve(context),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+            envelopeRole: 'help',
+          ),
+          if (games.searchArtwork != null)
+            action(
+              'search',
+              games.search,
+              (_, _) => games.searchArtwork!,
+              envelopeRole: 'help',
+            )
+          else
+            SizedBox.square(dimension: spec.actionExtent),
+        ],
         final HomeAppBar home => [
-          action('profile', home.profile, (_, _) => avatar(home.avatar)),
+          action(
+            'profile',
+            home.profile,
+            (_, hovered) => home.leadingArtwork == null
+                ? avatar(home.avatar)
+                : _detachedBack(context, home.leadingArtwork!, hovered),
+          ),
           const Spacer(),
           wallet(context, home),
-          action('help', home.help, (_, _) => icon('help')),
+          action(
+            'help',
+            home.help,
+            (_, _) => home.trailingArtwork == null
+                ? icon('help')
+                : SizedBox.square(
+                    dimension: spec.iconExtent('help'),
+                    child: home.trailingArtwork,
+                  ),
+          ),
         ],
         final DownloadableGameAppBar game => [
           action(

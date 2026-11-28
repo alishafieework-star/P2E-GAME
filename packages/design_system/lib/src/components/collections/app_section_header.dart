@@ -6,6 +6,8 @@ import '../../interaction/press_action.dart';
 import '../../tokens/button_motion.dart';
 import '../../tokens/generated/collection_tokens.g.dart';
 
+enum AppSectionHeaderPresentation { standard, shop }
+
 /// Provisional section title with an optional trailing text action.
 /// Source: detached frame 18533:4266, and the two-tone Game Details headers
 /// (D-101, D-121, E-114).
@@ -13,20 +15,37 @@ class AppSectionHeader extends StatelessWidget {
   const AppSectionHeader({
     super.key,
     required this.elementId,
+    this.presentation = AppSectionHeaderPresentation.standard,
     this.title = '',
     this.lead,
     this.subject,
     this.showMark = false,
+    this.badge,
     this.actionLabel,
     this.onAction,
     this.actionChevron = true,
     this.runtimeLocator,
-  }) : assert(title != '' || (subject != null && subject != '')),
+  }) : assert(
+         presentation != AppSectionHeaderPresentation.shop ||
+             (subject == null &&
+                 !showMark &&
+                 !actionChevron &&
+                 actionLabel != null),
+         'Shop has only a one-tone title and a non-chevron action.',
+       ),
+       assert(title != '' || (subject != null && subject != '')),
        assert(title == '' || (lead == null && subject == null)),
        assert(!showMark || (subject != null && subject != '')),
+       assert(
+         badge == null ||
+             (presentation == AppSectionHeaderPresentation.standard &&
+                 subject == null),
+         'Only the standard one-tone title supports a badge.',
+       ),
        assert(actionLabel == null || actionLabel != '');
 
   final String elementId;
+  final AppSectionHeaderPresentation presentation;
 
   /// One-tone title used by Home. Empty when [subject] carries the title.
   final String title;
@@ -37,6 +56,7 @@ class AppSectionHeader extends StatelessWidget {
   /// Emphasized subject of a two-tone title. Replaces [title].
   final String? subject;
   final bool showMark;
+  final Widget? badge;
   final String? actionLabel;
   final VoidCallback? onAction;
 
@@ -50,6 +70,15 @@ class AppSectionHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final split = subject != null;
+    final shop = presentation == AppSectionHeaderPresentation.shop;
+    final hasBadge = badge != null;
+    final source = hasBadge
+        ? '19218:25168'
+        : shop
+        ? '106:25201'
+        : split
+        ? '18526:12060'
+        : '18533:4266';
     return ElementIdentity(
       elementId: elementId,
       runtimeLocator: UiIdentityScope.resolve(
@@ -58,21 +87,38 @@ class AppSectionHeader extends StatelessWidget {
       ),
       componentId: 'collection.section-header',
       structureRef: 'collection.section-header',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
-      variantId: split ? '18526:12060' : '18533:4266',
+      fileKey: hasBadge
+          ? 'fIJ70UuEUkL93YMFsNeket'
+          : shop
+          ? 'zfeAauxjuQsZW3ymibOIFi'
+          : '7PGTHT5CQzbTsWZQnPIQce',
+      variantId: source,
       componentSetId: null,
       rawSetName: 'Section Header',
-      rawVariantName: split ? 'two-tone' : 'detached',
+      rawVariantName: hasBadge
+          ? 'Section Header'
+          : shop
+          ? 'shop'
+          : split
+          ? 'two-tone'
+          : 'detached',
       variants: {
+        'presentation': presentation.name,
         'action': actionLabel == null ? 'hidden' : 'visible',
         'title': split ? 'twoTone' : 'single',
+        if (hasBadge) 'badge': 'visible',
         'chevron': actionLabel == null
             ? 'hidden'
             : actionChevron
             ? 'visible'
             : 'hidden',
       },
-      resolved: const {'source': '18533:4266'},
+      resolved: {
+        'source': hasBadge ? source : (shop ? '106:25201' : '18533:4266'),
+        'actionPadding': shop
+            ? CollectionTokens.sectionShopActionPadding
+            : CollectionTokens.sectionActionPadding,
+      },
       declared: const {},
       child: ConstrainedBox(
         constraints: const BoxConstraints(
@@ -92,18 +138,13 @@ class AppSectionHeader extends StatelessWidget {
                         subject: subject!,
                         showMark: showMark,
                       )
-                    : Text(
-                        title,
-                        textAlign: TextAlign.start,
-                        style: CollectionText.sectionTitle.copyWith(
-                          color: CollectionRoles.sectionTitle.resolve(context),
-                        ),
-                      ),
+                    : _buildTitle(context),
               ),
             ),
             if (actionLabel != null) ...[
               const SizedBox(width: CollectionTokens.sectionGap),
               _SectionAction(
+                presentation: presentation,
                 label: actionLabel!,
                 onPressed: onAction,
                 showChevron: actionChevron,
@@ -112,6 +153,21 @@ class AppSectionHeader extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+
+  Widget _buildTitle(BuildContext context) {
+    final label = Text(
+      title,
+      textAlign: TextAlign.start,
+      style: CollectionText.sectionTitle.copyWith(
+        color: CollectionRoles.sectionTitle.resolve(context),
+      ),
+    );
+    if (badge == null) return label;
+    return Wrap(
+      crossAxisAlignment: WrapCrossAlignment.center,
+      children: [label, badge!],
     );
   }
 }
@@ -162,27 +218,34 @@ class _SplitTitle extends StatelessWidget {
 
 class _SectionAction extends StatelessWidget {
   const _SectionAction({
+    required this.presentation,
     required this.label,
     required this.onPressed,
     required this.showChevron,
   });
 
   final String label;
+  final AppSectionHeaderPresentation presentation;
   final VoidCallback? onPressed;
   final bool showChevron;
 
   @override
   Widget build(BuildContext context) {
+    final enabled = onPressed != null;
     final color = CollectionRoles.sectionAction.resolve(context);
+    final ink = enabled ? color : color.withValues(alpha: 0.38);
     return PressAction(
       onPressed: onPressed,
       pressedScale: ButtonMotion.viewMorePressedScale,
       style:
           TextButton.styleFrom(
-            foregroundColor: color,
+            foregroundColor: ink,
             backgroundColor: color.withValues(alpha: 0),
-            padding: const EdgeInsetsDirectional.all(
-              CollectionTokens.sectionActionPadding,
+            padding: EdgeInsetsDirectional.symmetric(
+              horizontal: presentation == AppSectionHeaderPresentation.shop
+                  ? CollectionTokens.sectionShopActionPadding
+                  : CollectionTokens.sectionActionPadding,
+              vertical: CollectionTokens.sectionActionPadding,
             ),
             minimumSize: const Size(0, CollectionTokens.sectionHeaderHeight),
             tapTargetSize: MaterialTapTargetSize.shrinkWrap,
@@ -205,7 +268,7 @@ class _SectionAction extends StatelessWidget {
         children: [
           Text(
             label,
-            style: CollectionText.sectionAction.copyWith(color: color),
+            style: CollectionText.sectionAction.copyWith(color: ink),
           ),
           if (showChevron) ...[
             const SizedBox(width: CollectionTokens.sectionActionGap),
@@ -213,7 +276,7 @@ class _SectionAction extends StatelessWidget {
               AppIconId.chevronRight,
               style: AppIconStyle.fill,
               size: CollectionTokens.sectionActionIcon,
-              color: color,
+              color: ink,
             ),
           ],
         ],

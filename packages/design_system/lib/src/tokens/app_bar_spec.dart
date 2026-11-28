@@ -8,7 +8,7 @@ import '../icons/app_icon.dart';
 import 'generated/app_bar_data.g.dart';
 import 'button_motion.dart';
 
-enum AppBarCategory { home, downloadableGame, back }
+enum AppBarCategory { home, downloadableGame, back, games }
 
 /// Generated source facts and a pure resolver. Theme is never a widget axis.
 class AppBarSpec {

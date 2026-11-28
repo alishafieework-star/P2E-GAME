@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show MethodChannel;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/core/time/clock.dart';
@@ -18,6 +19,8 @@ import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
 import 'package:p2e_design_system/design_system.dart';
+
+import '../../support/persian_auth_home_capture.dart';
 
 final _now = DateTime.utc(2026, 10, 24, 12);
 final _media = Uri.parse('http://media.test/');
@@ -61,6 +64,7 @@ Future<StreamController<DateTime>> _pumpHome(
         ),
       ],
       child: MaterialApp(
+        debugShowCheckedModeBanner: false,
         theme: AppThemeFactory.build(brightness: brightness, skin: productSkin),
         locale: Locale(locale),
         localizationsDelegates: AppLocalizations.localizationsDelegates,
@@ -86,6 +90,63 @@ Future<StreamController<DateTime>> _pumpHome(
 }
 
 void main() {
+  for (final locale in ['en', 'fa']) {
+    testWidgets('Home shelves scroll forward and back in $locale', (
+      tester,
+    ) async {
+      await _pumpHome(tester, locale: locale);
+      final strings = lookupAppLocalizations(Locale(locale));
+      final forward = locale == 'fa' ? 360.0 : -360.0;
+      for (final kind in GameShelfKind.values) {
+        final shelf = find.byWidgetPredicate(
+          (widget) =>
+              widget is AppShelf &&
+              widget.elementId == 'home.${kind.name}.shelf',
+        );
+        await tester.ensureVisible(shelf);
+        await tester.pumpAndSettle();
+        final scroll = find.descendant(
+          of: shelf,
+          matching: find.byType(Scrollable),
+        );
+        final position = tester.state<ScrollableState>(scroll).position;
+        expect(
+          position.axisDirection,
+          locale == 'fa' ? AxisDirection.left : AxisDirection.right,
+        );
+        expect(position.pixels, 0);
+        await tester.fling(shelf, Offset(forward, 0), 800);
+        await tester.pumpAndSettle();
+        expect(position.pixels, greaterThan(0), reason: kind.name);
+        if (kind == GameShelfKind.multiplayer) {
+          final page = locale == 'fa'
+              ? strings.homePageLabel('۲', '۳')
+              : strings.homePageLabel('2', '3');
+          expect(find.bySemanticsLabel(page), findsOneWidget);
+        }
+        await tester.fling(shelf, Offset(-forward, 0), 800);
+        await tester.pumpAndSettle();
+        expect(position.pixels, closeTo(0, 1), reason: kind.name);
+        expect(tester.takeException(), isNull);
+      }
+    });
+  }
+  for (final locale in ['en', 'fa']) {
+    testWidgets('Home screenshot reference $locale', (tester) async {
+      const accelerometer = MethodChannel(
+        'dev.fluttercommunity.plus/sensors/accelerometer',
+      );
+      final messenger =
+          TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+      messenger.setMockMethodCallHandler(accelerometer, (_) async => null);
+      addTearDown(
+        () => messenger.setMockMethodCallHandler(accelerometer, null),
+      );
+      await _pumpHome(tester, locale: locale);
+      expect(tester.takeException(), isNull);
+      await capturePersianAuthHome(tester, 'home-$locale-dark-402-1x');
+    }, skip: !const bool.fromEnvironment('CAPTURE_PERSIAN_AUTH_HOME'));
+  }
   for (final brightness in Brightness.values) {
     testWidgets('Home follows the Figma Home Expand frame at 402 ($brightness)', (
       tester,
@@ -204,6 +265,10 @@ void main() {
     await _pumpHome(tester, locale: 'fa');
     expect(tester.takeException(), isNull);
     expect(find.text('پیشنهاد برای شما'), findsOneWidget);
+    expect(
+      tester.widget<Text>(find.text('9 Kings')).textDirection,
+      TextDirection.ltr,
+    );
     expect(find.text('۵٬۳۲۵'), findsOneWidget);
     expect(find.text('هنوز شروع نشده!'), findsOneWidget);
     expect(
@@ -213,9 +278,50 @@ void main() {
       findsOneWidget,
     );
     expect(tester.getRect(find.byType(GameCompactCard).first).right, 402 - 16);
+    await tester.fling(
+      find.byType(QuestCard).first,
+      const Offset(300, 0),
+      1000,
+    );
+    await tester.pumpAndSettle();
+    expect(tester.getRect(find.byType(QuestCard).last).right, 402 - 16);
+    expect(find.bySemanticsLabel('صفحه ۲ از ۲'), findsOneWidget);
+    await tester.fling(
+      find.byType(QuestCard).last,
+      const Offset(-300, 0),
+      1000,
+    );
+    await tester.pumpAndSettle();
+    expect(tester.getRect(find.byType(QuestCard).first).right, 402 - 16);
+    expect(find.bySemanticsLabel('صفحه ۱ از ۲'), findsOneWidget);
   });
 
   for (final brightness in Brightness.values) {
+    for (final width in [320.0, 600.0, 840.0]) {
+      testWidgets('Persian Home fits ${width}px at 2x ($brightness)', (
+        tester,
+      ) async {
+        await _pumpHome(
+          tester,
+          locale: 'fa',
+          brightness: brightness,
+          scale: 2,
+          width: width,
+          height: 874,
+        );
+        expect(tester.takeException(), isNull);
+        final scroll = find.byWidgetPredicate(
+          (widget) =>
+              widget is Scrollable &&
+              widget.axisDirection == AxisDirection.down,
+        );
+        for (var i = 0; i < 5; i++) {
+          await tester.drag(scroll.first, const Offset(0, -400));
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull);
+        }
+      });
+    }
     testWidgets('Home lays out at text scale 2.0 ($brightness)', (
       tester,
     ) async {

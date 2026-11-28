@@ -11,6 +11,7 @@ import '../core/catalog.dart';
 import '../core/device.dart';
 import '../core/problems.dart';
 import '../core/inspection.dart';
+import '../core/shop_frame_sources.dart';
 import '../core/performance.dart';
 import '../core/report.dart';
 import '../core/selection.dart';
@@ -58,6 +59,7 @@ class InspectorHost extends StatefulWidget {
 class InspectorHostState extends State<InspectorHost>
     with SingleTickerProviderStateMixin {
   final appKey = GlobalKey(debugLabel: 'inspected-app');
+  final _highlight = GlobalKey(debugLabel: 'select-highlight');
   late final device = widget.device ?? SimulatedDevice(widget.initialSettings);
   FrameSettings get settings => device.settings;
   late final session = InspectionSession(
@@ -266,54 +268,62 @@ class InspectorHostState extends State<InspectorHost>
 
   Widget surface() {
     readResult();
-    return ListenableBuilder(
-      listenable: session,
-      child: widget.appBuilder(settings, appKey),
-      builder: (context, child) => Stack(
-        fit: StackFit.expand,
-        children: [
-          child!,
-          if (session.selecting)
+    return NotificationListener<ScrollNotification>(
+      onNotification: (_) {
+        final object = _highlight.currentContext?.findRenderObject();
+        if (object is RenderBox && object.attached) object.markNeedsPaint();
+        return false;
+      },
+      child: ListenableBuilder(
+        listenable: session,
+        child: widget.appBuilder(settings, appKey),
+        builder: (context, child) => Stack(
+          fit: StackFit.expand,
+          children: [
+            child!,
+            if (session.selecting)
+              Positioned.fill(
+                child: ExcludeSemantics(
+                  child: MouseRegion(
+                    opaque: true,
+                    child: Listener(
+                      behavior: HitTestBehavior.opaque,
+                      onPointerDown: (e) => session.pick(e.position),
+                      child: const ColoredBox(color: Colors.transparent),
+                    ),
+                  ),
+                ),
+              ),
             Positioned.fill(
-              child: ExcludeSemantics(
-                child: MouseRegion(
-                  opaque: true,
-                  child: Listener(
-                    behavior: HitTestBehavior.opaque,
-                    onPointerDown: (e) => session.pick(e.localPosition),
-                    child: const ColoredBox(color: Colors.transparent),
+              child: IgnorePointer(
+                child: ExcludeSemantics(
+                  child: InspectorSelectHighlight(
+                    key: _highlight,
+                    node: session.selected,
                   ),
                 ),
               ),
             ),
-          Positioned.fill(
-            child: IgnorePointer(
-              child: ExcludeSemantics(
-                child: CustomPaint(
-                  painter: _Highlight(session.selected, session.snapshot),
-                ),
-              ),
-            ),
-          ),
-          ListenableBuilder(
-            listenable: gorilla,
-            builder: (context, _) {
-              final tap = gorilla.lastDispatchedTapLocal;
-              if (!gorilla.running || tap == null) {
-                return const SizedBox.shrink();
-              }
-              return Positioned(
-                left: tap.dx,
-                top: tap.dy,
-                child: IgnorePointer(
-                  child: _TapRippleIndicator(
-                    key: ValueKey(gorilla.dispatchedEvents),
+            ListenableBuilder(
+              listenable: gorilla,
+              builder: (context, _) {
+                final tap = gorilla.lastDispatchedTapLocal;
+                if (!gorilla.running || tap == null) {
+                  return const SizedBox.shrink();
+                }
+                return Positioned(
+                  left: tap.dx,
+                  top: tap.dy,
+                  child: IgnorePointer(
+                    child: _TapRippleIndicator(
+                      key: ValueKey(gorilla.dispatchedEvents),
+                    ),
                   ),
-                ),
-              );
-            },
-          ),
-        ],
+                );
+              },
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -995,7 +1005,7 @@ class _SelectedIdentity extends StatelessWidget {
           _IdentityLine(
             id: 'identity-set',
             label: toolCopy('identitySet'),
-            value: identity.componentSetId ?? unavailable,
+            value: shopComponentSetLabel(identity, unavailable),
           ),
         ],
       ),
@@ -1193,43 +1203,81 @@ class _PerformancePanel extends StatelessWidget {
   );
 }
 
-class _Highlight extends CustomPainter {
-  _Highlight(this.node, this.snapshot);
+/// One cyan outline of the selected identity's overlay paint rect.
+/// A scroll notification draws that same rect from the current transform.
+class InspectorSelectHighlight extends LeafRenderObjectWidget {
+  const InspectorSelectHighlight({super.key, required this.node});
+
   final InspectionNode? node;
-  final Map<String, Object?>? snapshot;
+
   @override
-  void paint(Canvas canvas, Size size) {
-    if (node == null || !node!.visible) return;
-    canvas.drawRect(
-      node!.clipBounds,
+  RenderObject createRenderObject(BuildContext context) =>
+      InspectorSelectHighlightBox(node);
+
+  @override
+  void updateRenderObject(
+    BuildContext context,
+    InspectorSelectHighlightBox renderObject,
+  ) {
+    renderObject.node = node;
+  }
+}
+
+class InspectorSelectHighlightBox extends RenderBox {
+  InspectorSelectHighlightBox(this._node);
+
+  InspectionNode? _node;
+
+  /// The single outline painted for the current selection.
+  Rect? paintedRect;
+
+  set node(InspectionNode? value) {
+    if (_node == value) return;
+    _node = value;
+    markNeedsPaint();
+  }
+
+  @override
+  bool get sizedByParent => true;
+
+  @override
+  Size computeDryLayout(BoxConstraints constraints) => constraints.biggest;
+
+  @override
+  void performLayout() {}
+
+  @override
+  void paint(PaintingContext context, Offset offset) {
+    final element = _node?.element;
+    // mounted stays true while an element is inactive. findRenderObject
+    // rejects that state, which happens for one frame after the selected
+    // widget is replaced.
+    if (element == null || !element.mounted) {
+      paintedRect = null;
+      return;
+    }
+    final RenderObject? object;
+    try {
+      object = element.findRenderObject();
+    } on FlutterError {
+      paintedRect = null;
+      return;
+    }
+    if (object is! RenderBox || !object.attached || !object.hasSize) {
+      paintedRect = null;
+      return;
+    }
+    final rect = overlayPaintRect(this, object);
+    paintedRect = rect;
+    if (rect == null) return;
+    context.canvas.drawRect(
+      rect.shift(offset),
       Paint()
         ..color = Colors.cyan
         ..style = PaintingStyle.stroke
         ..strokeWidth = 2,
     );
-    final resolved = snapshot?['resolved'] as Map?;
-    final hit =
-        ((resolved?['inspectionActual'] as Map?)?['value']
-                as Map?)?['hitRegionInApp']
-            as Map?;
-    if (hit != null) {
-      canvas.drawRect(
-        Rect.fromLTWH(
-          (hit['x'] as num).toDouble(),
-          (hit['y'] as num).toDouble(),
-          (hit['width'] as num).toDouble(),
-          (hit['height'] as num).toDouble(),
-        ),
-        Paint()
-          ..color = Colors.amber
-          ..style = PaintingStyle.stroke,
-      );
-    }
   }
-
-  @override
-  bool shouldRepaint(_Highlight oldDelegate) =>
-      oldDelegate.node != node || oldDelegate.snapshot != snapshot;
 }
 
 // PHYSICAL: ruler and cap guides use simulated display coordinates.

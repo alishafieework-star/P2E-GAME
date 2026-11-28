@@ -33,7 +33,9 @@ IoJsonTransport jsonHttpTransport(Ref ref) {
 
 @Riverpod(keepAlive: true)
 IoDevOtpTransport devOtpTransport(Ref ref) {
-  final transport = IoDevOtpTransport();
+  final transport = IoDevOtpTransport.shared(
+    ref.watch(jsonHttpTransportProvider),
+  );
   ref.onDispose(transport.close);
   return transport;
 }

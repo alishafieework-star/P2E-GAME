@@ -1,0 +1,3831 @@
+{
+  "status": "partial_static_discovery",
+  "edges": [
+    {
+      "id": "E001",
+      "source": "mission",
+      "trigger": "fmCat:games",
+      "destination": "wmGames",
+      "htmlLine": 8147,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8147,
+        "excerpt": "ACTX.fmCat = a => { const k = a.dataset.k; const to = {games:'wmGames', apps:'wmApps', qa:'wmQA', surveys:'wmSurveys', platform:'wmPlatform'}[k]; if (to) return go(to); U.fmCat = k; go('fmCat'); };",
+        "nearbyRange": [
+          8145,
+          8149
+        ]
+      }
+    },
+    {
+      "id": "E002",
+      "source": "mission",
+      "trigger": "fmCat:apps",
+      "destination": "wmApps",
+      "htmlLine": 8147,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8147,
+        "excerpt": "ACTX.fmCat = a => { const k = a.dataset.k; const to = {games:'wmGames', apps:'wmApps', qa:'wmQA', surveys:'wmSurveys', platform:'wmPlatform'}[k]; if (to) return go(to); U.fmCat = k; go('fmCat'); };",
+        "nearbyRange": [
+          8145,
+          8149
+        ]
+      }
+    },
+    {
+      "id": "E003",
+      "source": "mission",
+      "trigger": "fmCat:qa",
+      "destination": "wmQA",
+      "htmlLine": 8147,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8147,
+        "excerpt": "ACTX.fmCat = a => { const k = a.dataset.k; const to = {games:'wmGames', apps:'wmApps', qa:'wmQA', surveys:'wmSurveys', platform:'wmPlatform'}[k]; if (to) return go(to); U.fmCat = k; go('fmCat'); };",
+        "nearbyRange": [
+          8145,
+          8149
+        ]
+      }
+    },
+    {
+      "id": "E004",
+      "source": "mission",
+      "trigger": "fmCat:surveys",
+      "destination": "wmSurveys",
+      "htmlLine": 8147,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8147,
+        "excerpt": "ACTX.fmCat = a => { const k = a.dataset.k; const to = {games:'wmGames', apps:'wmApps', qa:'wmQA', surveys:'wmSurveys', platform:'wmPlatform'}[k]; if (to) return go(to); U.fmCat = k; go('fmCat'); };",
+        "nearbyRange": [
+          8145,
+          8149
+        ]
+      }
+    },
+    {
+      "id": "E005",
+      "source": "mission",
+      "trigger": "fmCat:platform",
+      "destination": "wmPlatform",
+      "htmlLine": 8147,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8147,
+        "excerpt": "ACTX.fmCat = a => { const k = a.dataset.k; const to = {games:'wmGames', apps:'wmApps', qa:'wmQA', surveys:'wmSurveys', platform:'wmPlatform'}[k]; if (to) return go(to); U.fmCat = k; go('fmCat'); };",
+        "nearbyRange": [
+          8145,
+          8149
+        ]
+      }
+    },
+    {
+      "id": "E006",
+      "source": "mission",
+      "trigger": "View all Ready",
+      "destination": "fmCat.ready",
+      "htmlLine": 7540,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7540,
+        "excerpt": "  <section class=\"fsec\">${head(tr('آماده دریافت', 'Ready to Claim', 'جاهز للاستلام'), VIEW_ALL(), 'data-act=\"fmCat\" data-k=\"ready\"')}<div class=\"fsl fcards\">${READY.map(readyCard).join('')}</div>${dots(3)}</section>",
+        "nearbyRange": [
+          7538,
+          7542
+        ]
+      }
+    },
+    {
+      "id": "E007",
+      "source": "mission",
+      "trigger": "View all Waiting",
+      "destination": "fmCat.wait",
+      "htmlLine": 7541,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7541,
+        "excerpt": "  <section class=\"fsec\">${head(tr('در انتظار تأیید', 'Waiting for Confirmation', 'بانتظار التأكيد'), VIEW_ALL(), 'data-act=\"fmCat\" data-k=\"wait\"')}<div class=\"fsl fcards\">${WAIT.map(waitCard).join('')}</div>${dots(3)}</section>`),",
+        "nearbyRange": [
+          7539,
+          7543
+        ]
+      }
+    },
+    {
+      "id": "E008",
+      "source": "mission",
+      "trigger": "History",
+      "destination": "fmHist",
+      "htmlLine": 7537,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7537,
+        "excerpt": "screens.mission = () => ({ cls:'home', html: fTab('mission', 'fmHist', `${pageTitle(tr('مأموریت', 'Mission', 'المهام'))}",
+        "nearbyRange": [
+          7535,
+          7539
+        ]
+      }
+    },
+    {
+      "id": "E009",
+      "source": "fmCat.ready",
+      "trigger": "Claim",
+      "destination": "fmCat.ready",
+      "htmlLine": 7544,
+      "type": "State",
+      "condition": "unclaimed",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7544,
+        "excerpt": "ACTX.fmClaim = async a => { const g = a.dataset.g, v = +a.dataset.v; U.fClaimed = Object.assign(U.fClaimed || {}, {[g]:1}); await busy(a, 500); bump('pts', v); confetti();",
+        "nearbyRange": [
+          7542,
+          7546
+        ]
+      }
+    },
+    {
+      "id": "E010",
+      "source": "fmCat.wait",
+      "trigger": "Pending button",
+      "destination": "fmCat.wait",
+      "htmlLine": 7532,
+      "type": "Disabled",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7532,
+        "excerpt": "  <button type=\"button\" class=\"fbtn\" disabled>${tr('در انتظار تأیید', 'Pending for Confirmation', 'بانتظار التأكيد')}</button></div>`;",
+        "nearbyRange": [
+          7530,
+          7534
+        ]
+      }
+    },
+    {
+      "id": "E011",
+      "source": "mission",
+      "trigger": "Claim all",
+      "destination": "wmClaimed",
+      "htmlLine": 8075,
+      "type": "Dialog",
+      "condition": "at least one available reward",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8075,
+        "excerpt": "ACTX.wmClaimAll = async a => { const R = wmReady(); await busy(a, 700); const items = R.map(m => { WS().c[m.id] = Date.now(); bump('pts', m.p); wmLog(m.t, m.p, WM.tk(m) + (m.g2 || 0), m.cat); return [m.t, m.p, WM.tk(m), m.g2]; });",
+        "nearbyRange": [
+          8073,
+          8077
+        ]
+      }
+    },
+    {
+      "id": "E012",
+      "source": "wmClaimed",
+      "trigger": "retry failed item",
+      "destination": "wmFail",
+      "htmlLine": 8071,
+      "type": "Dialog",
+      "condition": "partial failure only",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8071,
+        "excerpt": "      : `<div class=\"w-box dk\">${items.map(x => `<div class=\"w-mc-f\"><span class=\"w-meta\" style=\"color:var(--on-base);font-size:14px;line-height:18px\">${x[0]}</span><div class=\"w-rw\">${wP(x[1])}</div></div>`).join('')}${failed ? `<div class=\"w-mc-f\"><span class=\"w-meta\" style=\"color:var(--rose-500);font-size:14px;line-height:18px\">${failed}</span>${wB(T('تلاش دوباره', 'Try again', 'أعد المحاولة'), 'dng', 'data-act=\"wmFail\"')}</div>` : ''}<div class=\"w-dash\"></div><div class=\"w-mc-f\"><b style=\"color:var(--on-emph)\">${T('جمع', 'Total', 'المجموع')}</b><div class=\"w-rw\">${wP(P)}${Tk ? wT(Tk) : ''}</div></div></div>`}",
+        "nearbyRange": [
+          8069,
+          8073
+        ]
+      }
+    },
+    {
+      "id": "E013",
+      "source": "wmFail",
+      "trigger": "Try again",
+      "destination": "wmClaimed",
+      "htmlLine": 8081,
+      "type": "Dialog",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8081,
+        "excerpt": "ACTX.wmRetry = async a => { await busy(a, 600); bump('pts', 100); wmLog(T('ورود ۷ روز پشت سر هم', 'Log in 7 days in a row', '7 أيام'), 100, 20, 'platform'); wmClaimed([[T('ورود ۷ روز پشت سر هم', 'Log in 7 days in a row', '7 أيام'), 100, 20, 0]]); };",
+        "nearbyRange": [
+          8079,
+          8083
+        ]
+      }
+    },
+    {
+      "id": "E014",
+      "source": "wmFail",
+      "trigger": "Contact support",
+      "destination": "wTixNew",
+      "htmlLine": 8080,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8080,
+        "excerpt": "  <div class=\"w-acts\">${wB(T('پشتیبانی', 'Contact support', 'الدعم'), 'ton m', 'data-act=\"wTicket\" data-sec=\"missions\" data-ref=\"MQ-503\"')}${wB(T('تلاش دوباره', 'Try again', 'أعد المحاولة'), 'pri m', 'data-act=\"wmRetry\"')}</div>`);",
+        "nearbyRange": [
+          8078,
+          8082
+        ]
+      }
+    },
+    {
+      "id": "E015",
+      "source": "wmClaimed",
+      "trigger": "Done",
+      "destination": "@origin",
+      "htmlLine": 8074,
+      "type": "Dismiss",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8074,
+        "excerpt": "ACTX.wmDone = () => { closeOverlay(); render(false); };",
+        "nearbyRange": [
+          8072,
+          8076
+        ]
+      }
+    },
+    {
+      "id": "E016",
+      "source": "wmClaimed",
+      "trigger": "See leaderboard",
+      "destination": "@leaderboard",
+      "htmlLine": 8073,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8073,
+        "excerpt": "    <div class=\"w-acts\">${wB(T('لیدربورد', 'See leaderboard', 'لوحة الصدارة'), 'ton m', 'data-go=\"leaderboard\"')}${wB(T('تمام', 'Done', 'تم'), 'pri m', 'data-act=\"wmDone\"')}</div>`); }",
+        "nearbyRange": [
+          8071,
+          8075
+        ]
+      }
+    },
+    {
+      "id": "E017",
+      "source": "wmGames",
+      "trigger": "For you / All games",
+      "destination": "wmGames",
+      "htmlLine": 8178,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8178,
+        "excerpt": "ACTX.wgSeg = a => { WS().gv = a.dataset.v; render(false); };",
+        "nearbyRange": [
+          8176,
+          8180
+        ]
+      }
+    },
+    {
+      "id": "E018",
+      "source": "wmGames",
+      "trigger": "select game",
+      "destination": "wmGames",
+      "htmlLine": 8179,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8179,
+        "excerpt": "ACTX.wgGame = a => { WS().gGame = a.dataset.g; WS().gv = 'fy'; render(false); };",
+        "nearbyRange": [
+          8177,
+          8181
+        ]
+      }
+    },
+    {
+      "id": "E019",
+      "source": "wmGames",
+      "trigger": "clear selected game",
+      "destination": "wmGames",
+      "htmlLine": 8180,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8180,
+        "excerpt": "ACTX.wgClr = () => { WS().gGame = null; render(false); };",
+        "nearbyRange": [
+          8178,
+          8182
+        ]
+      }
+    },
+    {
+      "id": "E020",
+      "source": "wmGames",
+      "trigger": "Filter",
+      "destination": "wgFilters",
+      "htmlLine": 8512,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8512,
+        "excerpt": "     ${v === 'all' ? cSec(T('۸ بازی الان مأموریت دارند', '8 games have missions now', ''), all) : fy}`, 'wgFilters') }; };",
+        "nearbyRange": [
+          8510,
+          8514
+        ]
+      }
+    },
+    {
+      "id": "E021",
+      "source": "wgFilters",
+      "trigger": "pick game",
+      "destination": "wgPicker",
+      "htmlLine": 8184,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8184,
+        "excerpt": "    <div class=\"w-fg\"><span class=\"w-cap\">${T('بازی', 'Game', 'اللعبة')}</span><button type=\"button\" class=\"w-sel\" data-act=\"wgPicker\"><span><small>${T('انتخاب بازی', 'Pick a game', 'اختر')}</small>${pick ? gname(pick) : T('هر بازی', 'Any game', 'أي لعبة')}</span>${ms('expand_more')}</button></div>",
+        "nearbyRange": [
+          8182,
+          8186
+        ]
+      }
+    },
+    {
+      "id": "E022",
+      "source": "wgPicker",
+      "trigger": "select game",
+      "destination": "wmGames",
+      "htmlLine": 8196,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8196,
+        "excerpt": "ACTX.wgPick = a => { WS().gGame = a.dataset.g || null; WS().gv = 'fy'; closeOverlay(); render(false); };",
+        "nearbyRange": [
+          8194,
+          8198
+        ]
+      }
+    },
+    {
+      "id": "E023",
+      "source": "wgFilters",
+      "trigger": "Show",
+      "destination": "wmGames",
+      "htmlLine": 8187,
+      "type": "Dismiss",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8187,
+        "excerpt": "    <div class=\"w-acts\">${wB(ms('filter_alt_off', 'fill') + T('پاک کردن فیلتر', 'Clear filter', ''), 'dng m', 'data-act=\"wgClrS\"')}${wB(`${T('نمایش', 'Show', 'عرض')} <span class=\"fn\">6</span> ${T('مأموریت', 'missions', 'مهام')}`, 'pri m', 'data-act=\"wmDone\"')}</div>`);",
+        "nearbyRange": [
+          8185,
+          8189
+        ]
+      }
+    },
+    {
+      "id": "E024",
+      "source": "wmGames",
+      "trigger": "mission details",
+      "destination": "wmDetail",
+      "htmlLine": 8160,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8160,
+        "excerpt": "ACTX.wmOpen2 = a => { const m = wmAny(a.dataset.id); if (m) wmDetail(m); };",
+        "nearbyRange": [
+          8158,
+          8162
+        ]
+      }
+    },
+    {
+      "id": "E025",
+      "source": "wmGames",
+      "trigger": "ready mission Claim",
+      "destination": "wmClaimed",
+      "htmlLine": 8495,
+      "type": "Dialog",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8495,
+        "excerpt": "      act:'wmOpen2', attrs:`data-id=\"${m.id}\"`, btn:ready ? cBtnS(T('دریافت', 'Claim', 'استلم'), 'grad', `data-act=\"wmClaim\" data-id=\"${m.id}\"`) : ''}); };",
+        "nearbyRange": [
+          8493,
+          8497
+        ]
+      }
+    },
+    {
+      "id": "E026",
+      "source": "wmGames",
+      "trigger": "Railway quest",
+      "destination": "wQuest",
+      "htmlLine": 8497,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8497,
+        "excerpt": "    note:`${T('مرحلهٔ', 'Step', 'الخطوة')} <b class=\"fn\">3</b> ${T('از', 'of', 'من')} <span class=\"fn\">5</span> · ${T('۱۰ ساعت مانده', 'ends in 10h', '')}`, tok:80, pts:300, act:'wmOpen', attrs:'data-id=\"rail_master\"', btn:cBtnS(T('ادامه', 'Continue', 'تابع'), '', 'data-act=\"wmOpen\" data-id=\"rail_master\"')});",
+        "nearbyRange": [
+          8495,
+          8499
+        ]
+      }
+    },
+    {
+      "id": "E027",
+      "source": "wmGames",
+      "trigger": "Play / Try it",
+      "destination": "@games",
+      "htmlLine": 8499,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared; Mission not preserved",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8499,
+        "excerpt": "  const gCard = r => cCard(cHead(cImg(r.g), gname(r.g), r.line, tk(r)), `${r.g === 'railway' ? qBox() : ''}${r.ms.map(gBox).join('')}`, cBtn(`${ms('play_arrow', 'fill')}${T('بازی', 'Play', 'العب')} ${gname(r.g)}`, 'dark', 'data-go=\"games\"'));",
+        "nearbyRange": [
+          8497,
+          8501
+        ]
+      }
+    },
+    {
+      "id": "E028",
+      "source": "wmDetail",
+      "trigger": "Claim",
+      "destination": "wmClaimed",
+      "htmlLine": 8065,
+      "type": "Dialog",
+      "condition": "ready",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8065,
+        "excerpt": "ACTX.wmClaim = async a => { const m = wmById(a.dataset.id); if (!m || wmDone(m.id)) return; await busy(a, 550); WS().c[m.id] = Date.now(); bump('pts', m.p); wmLog(m.t, m.p, WM.tk(m) + (m.g2 || 0), m.cat); wmClaimed([[m.t, m.p, WM.tk(m), m.g2, m.g]]); };",
+        "nearbyRange": [
+          8063,
+          8067
+        ]
+      }
+    },
+    {
+      "id": "E029",
+      "source": "wmDetail",
+      "trigger": "Play / Go",
+      "destination": "@games",
+      "htmlLine": 8059,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared; Mission not preserved",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8059,
+        "excerpt": "    ${done ? wB(T('دریافت شد', 'Claimed', 'تم الاستلام'), 'm blk', 'disabled') : ready ? wB(T('دریافت جایزه', 'Claim reward', 'استلم المكافأة'), 'grad m blk', `data-act=\"wmClaim\" data-id=\"${m.id}\"`) : wB(m.g ? `${T('بازی', 'Play', 'العب')} ${gname(m.g)}` : T('برو', 'Go', 'اذهب'), 'pri m blk', m.g ? 'data-go=\"games\"' : 'data-go=\"games\"')}",
+        "nearbyRange": [
+          8057,
+          8061
+        ]
+      }
+    },
+    {
+      "id": "E030",
+      "source": "wmDetail",
+      "trigger": "Report problem",
+      "destination": "wTixNew",
+      "htmlLine": 8060,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8060,
+        "excerpt": "    <button type=\"button\" class=\"w-btn txt\" data-act=\"wTicket\" data-sec=\"missions\" data-ref=\"${esc(m.t)}\">${T('پیشرفت ثبت نمی‌شود؟ گزارش مشکل', 'Progress not counting? Report a problem', 'أبلغ عن مشكلة')}</button>`); }",
+        "nearbyRange": [
+          8058,
+          8062
+        ]
+      }
+    },
+    {
+      "id": "E031",
+      "source": "wQuest",
+      "trigger": "rules/help",
+      "destination": "wmHow",
+      "htmlLine": 8133,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8133,
+        "excerpt": "  return { html: wPage(wBar('', `<button type=\"button\" class=\"w-ib\" data-act=\"wmHow\" aria-label=\"?\">${ms('help')}</button>`),",
+        "nearbyRange": [
+          8131,
+          8135
+        ]
+      }
+    },
+    {
+      "id": "E032",
+      "source": "wQuest",
+      "trigger": "claim step",
+      "destination": "wmClaimed",
+      "htmlLine": 8137,
+      "type": "Dialog",
+      "condition": "done, unclaimed, not expired",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8137,
+        "excerpt": "ACTX.wqStep = async a => { const id = U.wq, q = WQ()[id], s = q.steps[+a.dataset.i]; await busy(a, 500); (WS().step[id] = WS().step[id] || {})[a.dataset.i] = 1; bump('pts', s[3]); wmLog(`${q.t} · ${s[0]}`, s[3], s[4], q.plat ? 'platform' : 'games'); wmClaimed([[s[0], s[3], q.plat ? s[4] : 0, q.plat ? 0 : s[4]]]); };",
+        "nearbyRange": [
+          8135,
+          8139
+        ]
+      }
+    },
+    {
+      "id": "E033",
+      "source": "wQuest",
+      "trigger": "claim final",
+      "destination": "wQuestDone",
+      "htmlLine": 8138,
+      "type": "Push",
+      "condition": "all steps done and step rewards claimed",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8138,
+        "excerpt": "ACTX.wqFinal = async a => { const id = U.wq, q = WQ()[id]; await busy(a, 700); WS().c['q_' + id] = 1; bump('pts', q.fin[0]); wmLog(q.t, q.fin[0], q.fin[1], 'quest'); confetti(); go('wQuestDone'); };",
+        "nearbyRange": [
+          8136,
+          8140
+        ]
+      }
+    },
+    {
+      "id": "E034",
+      "source": "wQuest",
+      "trigger": "play game",
+      "destination": "@games",
+      "htmlLine": 8132,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared; Mission not preserved",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8132,
+        "excerpt": "    : fin ? wB(T('یک کوئست تازه پیدا کن', 'Find a new quest', 'ابحث'), 'pri m blk', 'data-go=\"mission\"') : wB(q.g ? `${T('بازی', 'Play', 'العب')} ${gname(q.g)}` : T('برو به مرحلهٔ بعد', 'Go to the next step', 'التالي'), 'pri m blk', q.g ? 'data-go=\"games\"' : 'data-act=\"soon\"');",
+        "nearbyRange": [
+          8130,
+          8134
+        ]
+      }
+    },
+    {
+      "id": "E035",
+      "source": "wQuest",
+      "trigger": "next platform step",
+      "destination": "@placeholder",
+      "htmlLine": 8132,
+      "type": "Placeholder",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8132,
+        "excerpt": "    : fin ? wB(T('یک کوئست تازه پیدا کن', 'Find a new quest', 'ابحث'), 'pri m blk', 'data-go=\"mission\"') : wB(q.g ? `${T('بازی', 'Play', 'العب')} ${gname(q.g)}` : T('برو به مرحلهٔ بعد', 'Go to the next step', 'التالي'), 'pri m blk', q.g ? 'data-go=\"games\"' : 'data-act=\"soon\"');",
+        "nearbyRange": [
+          8130,
+          8134
+        ]
+      }
+    },
+    {
+      "id": "E036",
+      "source": "wQuest",
+      "trigger": "Report problem",
+      "destination": "wTixNew",
+      "htmlLine": 8136,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8136,
+        "excerpt": "     <div class=\"w-acts\">${wB(ms('help') + T('قوانین کوئست', 'Quest rules', 'القواعد'), 'ton', 'data-act=\"wmHow\"')}${wB(ms('flag') + T('گزارش مشکل', 'Report a problem', 'أبلغ'), 'ton', `data-act=\"wTicket\" data-sec=\"missions\" data-ref=\"${esc(q.t)}\"`)}</div>`, foot) }; };",
+        "nearbyRange": [
+          8134,
+          8138
+        ]
+      }
+    },
+    {
+      "id": "E037",
+      "source": "wQuest",
+      "trigger": "Find a new quest",
+      "destination": "mission",
+      "htmlLine": 8130,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared; Mission not preserved",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8130,
+        "excerpt": "  const foot = q.ended ? wB(T('یک کوئست تازه پیدا کن', 'Find a new quest', 'ابحث عن مهمة'), 'pri m blk', 'data-go=\"mission\"')",
+        "nearbyRange": [
+          8128,
+          8132
+        ]
+      }
+    },
+    {
+      "id": "E038",
+      "source": "wQuestDone",
+      "trigger": "Find a new quest",
+      "destination": "mission",
+      "htmlLine": 8143,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared; Mission not preserved",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8143,
+        "excerpt": "    `${wB(T('یک کوئست تازه پیدا کن', 'Find a new quest', 'ابحث عن مهمة'), 'pri m blk', 'data-go=\"mission\"')}${wB(q.g ? `${T('لیدربورد', 'See board', 'اللوحة')} ${gname(q.g)}` : T('لیدربورد', 'See leaderboard', 'اللوحة'), 'ton m blk', 'data-go=\"leaderboard\"')}`) }; };",
+        "nearbyRange": [
+          8141,
+          8145
+        ]
+      }
+    },
+    {
+      "id": "E039",
+      "source": "wQuestDone",
+      "trigger": "See board",
+      "destination": "@leaderboard",
+      "htmlLine": 8143,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8143,
+        "excerpt": "    `${wB(T('یک کوئست تازه پیدا کن', 'Find a new quest', 'ابحث عن مهمة'), 'pri m blk', 'data-go=\"mission\"')}${wB(q.g ? `${T('لیدربورد', 'See board', 'اللوحة')} ${gname(q.g)}` : T('لیدربورد', 'See leaderboard', 'اللوحة'), 'ton m blk', 'data-go=\"leaderboard\"')}`) }; };",
+        "nearbyRange": [
+          8141,
+          8145
+        ]
+      }
+    },
+    {
+      "id": "E040",
+      "source": "wmApps",
+      "trigger": "app header/open/download",
+      "destination": "wApp",
+      "htmlLine": 8224,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8224,
+        "excerpt": "ACTX.waOpen = (a, e) => { if (e && e.target.closest('button') && e.target.closest('button') !== a && !e.target.closest('[data-act=\"waOpen\"]')) return; U.wapp = a.dataset.k; go('wApp'); };",
+        "nearbyRange": [
+          8222,
+          8226
+        ]
+      }
+    },
+    {
+      "id": "E041",
+      "source": "wmApps",
+      "trigger": "Claim ready step",
+      "destination": "wmClaimed",
+      "htmlLine": 8519,
+      "type": "Dialog",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8519,
+        "excerpt": "     ${cl ? '' : cSec(T('آمادهٔ دریافت', 'Ready to claim', 'جاهزة'), app('partner', '', cBox({t:A.partner.steps[0][0], s:T('از «بازی من» نصب شد · مرحلهٔ ۱ از ۴', 'Installed through MyGame · step 1 of 4', ''), p:1, note:T('جایزهٔ مرحله', 'Step reward', ''), pts:20}), cBtn(T('دریافت جایزه', 'Claim Reward', 'استلم المكافأة'), 'grad', 'data-act=\"waClaim\" data-k=\"partner\" data-i=\"0\"')))}",
+        "nearbyRange": [
+          8517,
+          8521
+        ]
+      }
+    },
+    {
+      "id": "E042",
+      "source": "wmApps",
+      "trigger": "Pending step",
+      "destination": "wmWait",
+      "htmlLine": 8520,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8520,
+        "excerpt": "     ${cSec(T('اپ‌های تو', 'Your apps', 'تطبيقاتك'), app('partner', cTag('schedule', T('در انتظار', 'Pending', ''), 'warn'), cBox({t:A.partner.steps[1][0], s:T('بعدی: ثبت‌نام · ۳ مرحلهٔ دیگر', 'Next: sign up · 3 steps left', ''), p:.6, note:T('معمولاً چند دقیقه · حداکثر ۴۸ ساعت', 'Usually minutes · up to 48 h', ''), tok:5, pts:30, act:'waWait', attrs:'data-k=\"partner\" data-i=\"1\"'}), cBtn(T('باز کردن اپ', 'Open app', ''), 'dark', 'data-act=\"waOpen\" data-k=\"partner\"'))",
+        "nearbyRange": [
+          8518,
+          8522
+        ]
+      }
+    },
+    {
+      "id": "E043",
+      "source": "wmApps",
+      "trigger": "Retry confirmation",
+      "destination": "waNot",
+      "htmlLine": 8521,
+      "type": "Dialog",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8521,
+        "excerpt": "       + app('taxi', cTag('error', T('تأیید نشد', 'Not confirmed', ''), 'bad'), cBox({t:A.taxi.steps[2][0], s:T('۱ تلاش دیگر · با همین گوشی و حساب وارد شو', '1 retry left · use this phone and account', ''), p:.3, note:T('۲ مرحلهٔ دیگر', '2 steps left', ''), tok:15, pts:90}), cBtn(T('تلاش دوباره', 'Retry', 'أعد'), 'rose', 'data-act=\"waNot\" data-k=\"taxi\" data-i=\"2\"'), '#00a63e'))}",
+        "nearbyRange": [
+          8519,
+          8523
+        ]
+      }
+    },
+    {
+      "id": "E044",
+      "source": "wmApps",
+      "trigger": "Fit Steps web app",
+      "destination": "@placeholder",
+      "htmlLine": 8523,
+      "type": "Placeholder",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8523,
+        "excerpt": "       + cCard(cHead(cApp('directions_walk', '#fe9a00'), 'Fit Steps', T('وب‌اپ · داخل «بازی من» باز می‌شود', 'Web app · opens inside MyGame', ''), ''), cBox({t:T('۳ مرحله · بدون دانلود', '3 steps · no download', ''), s:T('۱۰ هزار قدم در یک روز راه برو', 'Walk 10k steps in a day', ''), note:T('همهٔ مرحله‌ها تا', 'All steps up to', ''), tok:20, pts:150}), cBtn(T('باز کردن وب‌اپ', 'Open web app', ''), 'dark', 'data-act=\"soon\"')))}",
+        "nearbyRange": [
+          8521,
+          8525
+        ]
+      }
+    },
+    {
+      "id": "E045",
+      "source": "wmApps",
+      "trigger": "Filter",
+      "destination": "waFilters",
+      "htmlLine": 8524,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8524,
+        "excerpt": "     ${cSec(T('از قبل نصب بوده', 'Already installed', 'مثبت مسبقًا'), cCard(cHead(cApp('music_note', '#ff2056'), 'Music Box', T('این اپ را قبل از پیوستن داشتی', 'You had this app before joining', '')), cBox({t:T('مرحلهٔ نصب در دسترس نیست', 'Install step not available', ''), s:T('ثبت‌نام هنوز در دسترس است', 'Sign up is still available', ''), note:T('باقی‌مانده', 'Remaining', ''), pts:60})))}`, 'waFilters', 'wAppHow') }; };",
+        "nearbyRange": [
+          8522,
+          8526
+        ]
+      }
+    },
+    {
+      "id": "E046",
+      "source": "wmApps",
+      "trigger": "How it works",
+      "destination": "wAppHow",
+      "htmlLine": 8524,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8524,
+        "excerpt": "     ${cSec(T('از قبل نصب بوده', 'Already installed', 'مثبت مسبقًا'), cCard(cHead(cApp('music_note', '#ff2056'), 'Music Box', T('این اپ را قبل از پیوستن داشتی', 'You had this app before joining', '')), cBox({t:T('مرحلهٔ نصب در دسترس نیست', 'Install step not available', ''), s:T('ثبت‌نام هنوز در دسترس است', 'Sign up is still available', ''), note:T('باقی‌مانده', 'Remaining', ''), pts:60})))}`, 'waFilters', 'wAppHow') }; };",
+        "nearbyRange": [
+          8522,
+          8526
+        ]
+      }
+    },
+    {
+      "id": "E047",
+      "source": "wApp",
+      "trigger": "Download / Cancel / Retry / install timer",
+      "destination": "wApp",
+      "htmlLine": 8240,
+      "type": "State",
+      "condition": "initial failure then next attempt succeeds",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8240,
+        "excerpt": "ACTX.waDl = a => { const k = a.dataset.k; WS().dl = WS().dl || {}; WS().dl[k] = 'ing'; render(false); clearTimeout(WS()._dlT); WS()._dlT = setTimeout(() => { if (WS().dl[k] === 'ing') { WS().dl[k] = WS().dlTry ? 'done' : 'fail'; WS().dlTry = 1; if (WS().dl[k] === 'done') { toast(T('نصب شد', 'Installed', 'تم التثبيت'), 'check_circle'); WAPP.done = 1; } render(false); } }, 2200); };",
+        "nearbyRange": [
+          8238,
+          8242
+        ]
+      }
+    },
+    {
+      "id": "E048",
+      "source": "wApp",
+      "trigger": "Update",
+      "destination": "wApp",
+      "htmlLine": 8239,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8239,
+        "excerpt": "ACTX.waUpd = async a => { await busy(a, 900); WS().appUpd = 0; toast(T('به‌روز شد', 'Updated', 'تم التحديث'), 'check_circle'); render(false); };",
+        "nearbyRange": [
+          8237,
+          8241
+        ]
+      }
+    },
+    {
+      "id": "E049",
+      "source": "wApp",
+      "trigger": "claim step",
+      "destination": "wmClaimed",
+      "htmlLine": 8242,
+      "type": "Dialog",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8242,
+        "excerpt": "ACTX.waClaim = async a => { const s = WAPP()[a.dataset.k].steps[+a.dataset.i]; await busy(a, 500); WS().c['app_' + a.dataset.k + a.dataset.i] = 1; bump('pts', s[2]); wmLog(s[0], s[2], s[3], 'apps'); wmClaimed([[s[0], s[2], s[3]]]); };",
+        "nearbyRange": [
+          8240,
+          8244
+        ]
+      }
+    },
+    {
+      "id": "E050",
+      "source": "wApp",
+      "trigger": "pending step",
+      "destination": "wmWait",
+      "htmlLine": 8243,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8243,
+        "excerpt": "ACTX.waWait = a => { const s = WAPP()[a.dataset.k].steps[+a.dataset.i]; wmWait({t:s[0], p:s[2]}); };",
+        "nearbyRange": [
+          8241,
+          8245
+        ]
+      }
+    },
+    {
+      "id": "E051",
+      "source": "wApp",
+      "trigger": "not confirmed step",
+      "destination": "waNot",
+      "htmlLine": 8244,
+      "type": "Dialog",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8244,
+        "excerpt": "ACTX.waNot = a => { const s = WAPP()[a.dataset.k].steps[+a.dataset.i];",
+        "nearbyRange": [
+          8242,
+          8246
+        ]
+      }
+    },
+    {
+      "id": "E052",
+      "source": "waNot",
+      "trigger": "Try again once",
+      "destination": "@origin",
+      "htmlLine": 8247,
+      "type": "Dismiss",
+      "condition": "toast only",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8247,
+        "excerpt": "ACTX.waRetry = () => { closeOverlay(); toast(T('پنجرهٔ ۴۸ ساعته دوباره شروع شد', 'The 48 h window restarted', 'بدأت المهلة'), 'schedule'); };",
+        "nearbyRange": [
+          8245,
+          8249
+        ]
+      }
+    },
+    {
+      "id": "E053",
+      "source": "waNot",
+      "trigger": "Support",
+      "destination": "wTixNew",
+      "htmlLine": 8246,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8246,
+        "excerpt": "  <div class=\"w-acts\" style=\"flex-direction:column\">${wB(T('تلاش دوباره (یک بار)', 'Try again (once)', 'أعد'), 'pri m blk', 'data-act=\"waRetry\"')}${wB(T('تماس با پشتیبانی', 'Contact support', 'الدعم'), 'ton m blk', `data-act=\"wTicket\" data-sec=\"missions\" data-ref=\"${esc(s[0])}\"`)}${wB(T('بستن', 'Close', 'إغلاق'), 'txt', 'data-close')}</div>`); };",
+        "nearbyRange": [
+          8244,
+          8248
+        ]
+      }
+    },
+    {
+      "id": "E054",
+      "source": "wmWait",
+      "trigger": "Open Partner App",
+      "destination": "@placeholder",
+      "htmlLine": 8064,
+      "type": "Placeholder",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8064,
+        "excerpt": "  <div class=\"w-acts\">${wB(T('بستن', 'Close', 'إغلاق'), 'ton m', 'data-close')}${wB(T('باز کردن اپ', 'Open Partner App', 'افتح التطبيق'), 'pri m', 'data-act=\"soon\"')}</div>`); }",
+        "nearbyRange": [
+          8062,
+          8066
+        ]
+      }
+    },
+    {
+      "id": "E055",
+      "source": "wmQA",
+      "trigger": "View open test",
+      "destination": "wQA",
+      "htmlLine": 8534,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8534,
+        "excerpt": "     ${cSec(T('تست‌های باز', 'Open tests', 'اختبارات مفتوحة'), (q.joined ? '' : test(cImg('grabby'), T('Grabby Crab بتا', 'Grabby Crab beta', ''), 'Nova Games · Android', '', cBox({t:T('کرش‌ها و مرحله‌های گیرکرده را پیدا کن', 'Find crashes and stuck levels', ''), s:T('تا ۱۰ باگ', 'Up to 10 bugs', ''), p:38 / 50, note:spots(12, 50), tok:5, pts:40}), cBtn(T('مشاهدهٔ تست', 'View test', ''), 'pri', 'data-go=\"wQA\"'), 'wQA'))",
+        "nearbyRange": [
+          8532,
+          8536
+        ]
+      }
+    },
+    {
+      "id": "E056",
+      "source": "wmQA",
+      "trigger": "Partner checkout test",
+      "destination": "wQA",
+      "htmlLine": 8535,
+      "type": "Push",
+      "condition": "same hard-coded test; content mismatch",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8535,
+        "excerpt": "       + test(cApp('i:insta'), T('پرداخت اپ همکار', 'Partner App checkout', ''), 'Partner Co. · iOS + Android', '', cBox({t:T('صفحه‌های ثبت‌نام و پرداخت را تست کن', 'Test sign up and payment screens', ''), s:T('تا ۵ باگ', 'Up to 5 bugs', ''), p:26 / 30, note:spots(4, 30), tok:10, pts:60}), cBtn(T('مشاهدهٔ تست', 'View test', ''), 'dark', 'data-go=\"wQA\"'), 'wQA')",
+        "nearbyRange": [
+          8533,
+          8537
+        ]
+      }
+    },
+    {
+      "id": "E057",
+      "source": "wmQA",
+      "trigger": "Full test",
+      "destination": "wQAFull",
+      "htmlLine": 8536,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8536,
+        "excerpt": "       + test(cImg('railway'), T('ظاهر تازهٔ Railway Canyon', 'Railway Canyon UI refresh', ''), 'Nova Games · Android', cTag('block', T('پر', 'Full', ''), 'bad'), cBox({t:T('منوها و صفحه‌های مرحلهٔ تازه', 'New menus and level screens', ''), s:T('همهٔ ۴۰ جا پر شد · بودجه تمام شد', 'All 40 spots taken · budget used', ''), note:T('جایزهٔ حداقل', 'Minimum reward', ''), pts:50, dim:1}), cBtn(T('پیوستن به فهرست انتظار', 'Join the waitlist', ''), 'dark', 'data-go=\"wQAFull\"'), 'wQAFull'))}",
+        "nearbyRange": [
+          8534,
+          8538
+        ]
+      }
+    },
+    {
+      "id": "E058",
+      "source": "wmQA",
+      "trigger": "Open active test",
+      "destination": "wQAJoined",
+      "htmlLine": 8533,
+      "type": "Push",
+      "condition": "joined",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8533,
+        "excerpt": "     ${q.joined ? cSec(T('تست‌های فعال تو', 'Your active tests', 'اختباراتك'), test(cImg('grabby'), T('Grabby Crab بتا', 'Grabby Crab beta', ''), T('اندروید ۰.۹.۲ · ۲ گزارش فرستادی', 'Android 0.9.2 · 2 reports sent', ''), '', cBox({t:T('کسب‌شده ۸۰ از حداکثر ۳۵۰', 'Earned 80 of max 350 pts', ''), s:T('۱ گزارش تأییدشده · ۳ روز مانده', '1 report confirmed · ends in 3 days', ''), p:80 / 350, note:T('حداکثر جایزه', 'Max reward', ''), tok:5, pts:350}), cBtn(T('باز کردن تست', 'Open test', ''), 'pri', 'data-go=\"wQAJoined\"'), 'wQAJoined')) : ''}",
+        "nearbyRange": [
+          8531,
+          8535
+        ]
+      }
+    },
+    {
+      "id": "E059",
+      "source": "wmQA",
+      "trigger": "Past tests",
+      "destination": "wQAEmpty",
+      "htmlLine": 8537,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8537,
+        "excerpt": "     <div class=\"cseg\">${wB(ms('history') + T('تست‌های گذشته‌ات', 'Your past tests', ''), 'ton m blk', 'data-go=\"wQAEmpty\"')}</div>`, 'qaFilters', 'wQAHow') }; };",
+        "nearbyRange": [
+          8535,
+          8539
+        ]
+      }
+    },
+    {
+      "id": "E060",
+      "source": "wmQA",
+      "trigger": "Filter",
+      "destination": "waFilters",
+      "htmlLine": 8273,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8273,
+        "excerpt": "ACTX.qaFilters = () => ACTX.waFilters();",
+        "nearbyRange": [
+          8271,
+          8275
+        ]
+      }
+    },
+    {
+      "id": "E061",
+      "source": "wmQA",
+      "trigger": "How it works",
+      "destination": "wQAHow",
+      "htmlLine": 8537,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8537,
+        "excerpt": "     <div class=\"cseg\">${wB(ms('history') + T('تست‌های گذشته‌ات', 'Your past tests', ''), 'ton m blk', 'data-go=\"wQAEmpty\"')}</div>`, 'qaFilters', 'wQAHow') }; };",
+        "nearbyRange": [
+          8535,
+          8539
+        ]
+      }
+    },
+    {
+      "id": "E062",
+      "source": "wQA",
+      "trigger": "Agree checkbox",
+      "destination": "wQA",
+      "htmlLine": 8278,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8278,
+        "excerpt": "  ${wCk('qaAgree', T('قوانین را خواندم و قبول دارم.', 'I read the rules and agree to them.', ''))}`, wB(T('پیوستن به تست', 'Join test', 'انضم'), 'pri m blk', 'id=\"qaJoin\" data-act=\"qaJoin\" disabled')), mount(el){ $('#qaAgree', el).addEventListener('change', e => { $('#qaJoin', el).disabled = !e.target.checked; }); } });",
+        "nearbyRange": [
+          8276,
+          8280
+        ]
+      }
+    },
+    {
+      "id": "E063",
+      "source": "wQA",
+      "trigger": "Join test",
+      "destination": "wQAJoined",
+      "htmlLine": 8279,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8279,
+        "excerpt": "ACTX.qaJoin = async a => { await busy(a, 600); QA().joined = 1; QA().valid = 0; toast(T('جایت رزرو شد', 'Your spot is reserved', 'تم الحجز'), 'check_circle'); go('wQAJoined'); };",
+        "nearbyRange": [
+          8277,
+          8281
+        ]
+      }
+    },
+    {
+      "id": "E064",
+      "source": "wQAFull",
+      "trigger": "Join / Leave waitlist",
+      "destination": "wQAFull",
+      "htmlLine": 8283,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8283,
+        "excerpt": "ACTX.qaWait = () => { QA().wait = !QA().wait; render(false); };",
+        "nearbyRange": [
+          8281,
+          8285
+        ]
+      }
+    },
+    {
+      "id": "E065",
+      "source": "wQAEmpty",
+      "trigger": "Notify me",
+      "destination": "wQAEmpty",
+      "htmlLine": 8272,
+      "type": "State",
+      "condition": "local feedback only",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8272,
+        "excerpt": "ACTX.wNotify = a => { a.disabled = true; a.innerHTML = ms('notifications_active', 'fill') + T('اعلان روشن شد', 'Alerts on', 'تم التفعيل'); toast(T('خبرت می‌کنیم', 'We’ll let you know', 'سنخبرك'), 'notifications_active'); };",
+        "nearbyRange": [
+          8270,
+          8274
+        ]
+      }
+    },
+    {
+      "id": "E066",
+      "source": "wQAEmpty",
+      "trigger": "Past tests",
+      "destination": "fmHist",
+      "htmlLine": 8271,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8271,
+        "excerpt": "screens.wQAEmpty = () => ({ html: wSub('fmHist', T('تست کیفیت', 'QA testing', ''), '', wEmpty('science', T('فعلاً تست بازی نیست', 'No open tests right now', 'لا اختبارات'), T('معمولاً هر هفته تست تازه باز می‌شود. اعلان را روشن کن تا وقتی تستی برای دستگاهت آمد خبرت کنیم.', 'New tests usually open every week. Turn on alerts and we’ll tell you when one matches your device.', ''), wB(ms('notifications') + T('خبرم کن', 'Notify me about new tests', ''), 'pri m blk', 'data-act=\"wNotify\"') + wB(T('تست‌های گذشته', 'See your past tests', ''), 'ton m blk', 'data-go=\"fmHist\"'))) });",
+        "nearbyRange": [
+          8269,
+          8273
+        ]
+      }
+    },
+    {
+      "id": "E067",
+      "source": "wQAJoined",
+      "trigger": "Report a bug",
+      "destination": "wQARep",
+      "htmlLine": 8291,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8291,
+        "excerpt": "       ${q.valid && !q.claimed ? wB(`${T('دریافت', 'Claim', 'استلم')} <span class=\"fn\">150</span> ${PTS()}`, 'grad m blk', 'data-act=\"qaClaim\"') : ''}</div>",
+        "nearbyRange": [
+          8289,
+          8293
+        ]
+      }
+    },
+    {
+      "id": "E068",
+      "source": "wQAJoined",
+      "trigger": "See all reports",
+      "destination": "wQAMine",
+      "htmlLine": 8292,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8292,
+        "excerpt": "     <div class=\"w-acts\">${wB(ms('download') + T('باز کردن نسخه', 'Open build', ''), 'ton m', paused ? 'disabled' : 'data-act=\"soon\"')}${wB(ms('bug_report') + T('گزارش باگ', 'Report a bug', ''), 'pri m', paused ? 'disabled' : 'data-go=\"wQARep\"')}</div>",
+        "nearbyRange": [
+          8290,
+          8294
+        ]
+      }
+    },
+    {
+      "id": "E069",
+      "source": "wQAJoined",
+      "trigger": "report row",
+      "destination": "wQARepD",
+      "htmlLine": 8330,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8330,
+        "excerpt": "ACTX.qaRep = a => { WS().qaR = a.dataset.id; go('wQARepD'); };",
+        "nearbyRange": [
+          8328,
+          8332
+        ]
+      }
+    },
+    {
+      "id": "E070",
+      "source": "wQAJoined",
+      "trigger": "Claim earnings",
+      "destination": "wmClaimed",
+      "htmlLine": 8296,
+      "type": "Dialog",
+      "condition": "valid and unclaimed",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8296,
+        "excerpt": "ACTX.qaClaim = async a => { await busy(a, 600); QA().claimed = 1; bump('pts', 150); wmLog(T('تست Grabby Crab · باگ تأییدشده', 'Grabby Crab beta · confirmed bug', ''), 150, 0, 'qa'); wmClaimed([[T('حداقل جایزه', 'Minimum reward', ''), 50], [T('باگ تأییدشده', 'Confirmed bug', ''), 30], [T('پاداش بحرانی · Nova Games', 'Critical bonus · Nova Games', ''), 70]]); };",
+        "nearbyRange": [
+          8294,
+          8298
+        ]
+      }
+    },
+    {
+      "id": "E071",
+      "source": "wQAJoined",
+      "trigger": "Leave test",
+      "destination": "qaLeave",
+      "htmlLine": 8297,
+      "type": "Dialog",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8297,
+        "excerpt": "ACTX.qaLeave = () => wDlg(`<div class=\"w-hero\"><h1>${T('از این تست خارج می‌شوی؟', 'Leave this test?', '')}</h1><p>${T('جایت به نفر بعدی فهرست انتظار می‌رسد. امتیازهایی که گرفتی می‌مانند و گزارش‌های در حال بررسی اگر تأیید شوند باز هم پرداخت می‌شوند.', 'Your spot goes to the next player on the waitlist. Points you already claimed stay. Reports under review still pay if they’re confirmed.', '')}</p></div><div class=\"w-acts\">${wB(T('می‌مانم', 'Stay', ''), 'ton m', 'data-close')}${wB(T('خروج از تست', 'Leave test', ''), 'dng m', 'data-act=\"qaLeft\"')}</div>`);",
+        "nearbyRange": [
+          8295,
+          8299
+        ]
+      }
+    },
+    {
+      "id": "E072",
+      "source": "qaLeave",
+      "trigger": "Leave",
+      "destination": "wmQA",
+      "htmlLine": 8298,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8298,
+        "excerpt": "ACTX.qaLeft = () => { QA().joined = 0; closeOverlay(); go('wmQA'); };",
+        "nearbyRange": [
+          8296,
+          8300
+        ]
+      }
+    },
+    {
+      "id": "E073",
+      "source": "qaLeave",
+      "trigger": "Stay",
+      "destination": "wQAJoined",
+      "htmlLine": 8297,
+      "type": "Dismiss",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8297,
+        "excerpt": "ACTX.qaLeave = () => wDlg(`<div class=\"w-hero\"><h1>${T('از این تست خارج می‌شوی؟', 'Leave this test?', '')}</h1><p>${T('جایت به نفر بعدی فهرست انتظار می‌رسد. امتیازهایی که گرفتی می‌مانند و گزارش‌های در حال بررسی اگر تأیید شوند باز هم پرداخت می‌شوند.', 'Your spot goes to the next player on the waitlist. Points you already claimed stay. Reports under review still pay if they’re confirmed.', '')}</p></div><div class=\"w-acts\">${wB(T('می‌مانم', 'Stay', ''), 'ton m', 'data-close')}${wB(T('خروج از تست', 'Leave test', ''), 'dng m', 'data-act=\"qaLeft\"')}</div>`);",
+        "nearbyRange": [
+          8295,
+          8299
+        ]
+      }
+    },
+    {
+      "id": "E074",
+      "source": "wQARep",
+      "trigger": "known issues",
+      "destination": "wQAKnown",
+      "htmlLine": 8309,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8309,
+        "excerpt": "    ${wInfo('info', `${T('اول «مشکلات شناخته‌شده» را ببین. گزارش باگی که قبلاً تأیید شده برای حداقل جایزه حساب می‌شود ولی جایزهٔ باگ ندارد.', 'Check ‘Known issues’ first. A report of a bug that’s already confirmed counts toward your minimum reward but won’t pay per-bug Points.', '')} <button type=\"button\" class=\"w-btn txt\" data-go=\"wQAKnown\" style=\"height:auto;padding:0\">${T('مشکلات شناخته‌شده', 'See known issues', '')}</button>`, 'warn')}`,",
+        "nearbyRange": [
+          8307,
+          8311
+        ]
+      }
+    },
+    {
+      "id": "E075",
+      "source": "wQAKnown",
+      "trigger": "new report",
+      "destination": "wQARep",
+      "htmlLine": 8324,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8324,
+        "excerpt": "    ${wEmpty('add_circle', T('باگت را نمی‌بینی؟', 'Don’t see your bug?', ''), T('گزارش تازه بفرست.', 'Send a new report.', ''), wB(T('گزارش باگ تازه', 'Report a new bug', ''), 'pri m blk', 'data-go=\"wQARep\"'))}`) }; };",
+        "nearbyRange": [
+          8322,
+          8326
+        ]
+      }
+    },
+    {
+      "id": "E076",
+      "source": "wQARep",
+      "trigger": "Submit",
+      "destination": "qaSend",
+      "htmlLine": 8314,
+      "type": "Dialog",
+      "condition": "title, where, reproduction, severity required",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8314,
+        "excerpt": "ACTX.qaSend = async a => { await busy(a, 700); const D = WS().qaDraft || {}; QA().reports.unshift({id:'QA-' + (8813 + QA().reports.length), t:esc(D.t || ''), st:'review'}); WS().qaDraft = null;",
+        "nearbyRange": [
+          8312,
+          8316
+        ]
+      }
+    },
+    {
+      "id": "E077",
+      "source": "qaSend",
+      "trigger": "Another bug",
+      "destination": "wQARep",
+      "htmlLine": 8318,
+      "type": "Dismiss",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8318,
+        "excerpt": "ACTX.qaAnother = () => { closeOverlay(); render(false); };",
+        "nearbyRange": [
+          8316,
+          8320
+        ]
+      }
+    },
+    {
+      "id": "E078",
+      "source": "qaSend",
+      "trigger": "Back to test",
+      "destination": "wQAJoined",
+      "htmlLine": 8319,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8319,
+        "excerpt": "ACTX.qaBack = () => { closeOverlay(); go('wQAJoined'); };",
+        "nearbyRange": [
+          8317,
+          8321
+        ]
+      }
+    },
+    {
+      "id": "E079",
+      "source": "wQAMine",
+      "trigger": "filter",
+      "destination": "wQAMine",
+      "htmlLine": 8329,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8329,
+        "excerpt": "ACTX.qaF = a => { WS().qaF = a.dataset.v; render(false); };",
+        "nearbyRange": [
+          8327,
+          8331
+        ]
+      }
+    },
+    {
+      "id": "E080",
+      "source": "wQAMine",
+      "trigger": "report row",
+      "destination": "wQARepD",
+      "htmlLine": 8330,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8330,
+        "excerpt": "ACTX.qaRep = a => { WS().qaR = a.dataset.id; go('wQARepD'); };",
+        "nearbyRange": [
+          8328,
+          8332
+        ]
+      }
+    },
+    {
+      "id": "E081",
+      "source": "wQARepD",
+      "trigger": "Reply",
+      "destination": "wQARepD",
+      "htmlLine": 8347,
+      "type": "State",
+      "condition": "needs info -> review",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8347,
+        "excerpt": "ACTX.qaMsg = () => { const v = ($('#qaMsg') || {}).value; if (!v) return; (WS().qaMsgs = WS().qaMsgs || []).push(v); const r = QA().reports.find(x => x.id === WS().qaR); if (r) r.st = 'review'; toast(T('پاسخ ارسال شد · دوباره در حال بررسی', 'Reply sent · back to Under review', ''), 'send'); render(false); };",
+        "nearbyRange": [
+          8345,
+          8349
+        ]
+      }
+    },
+    {
+      "id": "E082",
+      "source": "wQARepD",
+      "trigger": "Dispute",
+      "destination": "wTixNew",
+      "htmlLine": 8337,
+      "type": "Push",
+      "condition": "rejected/duplicate and not limit-capped",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8337,
+        "excerpt": "  const dispCard = rej && !disp ? (lim ? wInfo('block', `<b>${T('فعلاً امکان اعتراض نیست', 'Dispute not available right now', '')}</b>${T('در این تست ۳ اعتراض باز داری. وقتی یکی پاسخ بگیرد، تا پایان مهلت ۷ روزه می‌توانی اعتراض کنی.', 'You already have 3 open disputes in this test. You can dispute this report when one of them is answered, while the 7-day window is still open.', '')}<br><span class=\"w-meta\">${T('۵ روز مانده · ۳ از ۳ اعتراض باز', '5 days left · 3 of 3 open disputes', '')}</span>`, 'bad')",
+        "nearbyRange": [
+          8335,
+          8339
+        ]
+      }
+    },
+    {
+      "id": "E083",
+      "source": "wQARepD",
+      "trigger": "Open ticket",
+      "destination": "wTixD",
+      "htmlLine": 8342,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8342,
+        "excerpt": "     <div class=\"w-card\"><span class=\"w-cap\">${T('وضعیت', 'Status', '')}</span>${wTL(tl)}</div>${dispCard}",
+        "nearbyRange": [
+          8340,
+          8344
+        ]
+      }
+    },
+    {
+      "id": "E084",
+      "source": "wmSurveys",
+      "trigger": "Continue",
+      "destination": "wSvQ",
+      "htmlLine": 8546,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8546,
+        "excerpt": "     ${sv.done ? '' : cSec(T('در حال انجام', 'In progress', ''), s('quiz', '#0084d1', T('عادت‌های بازی', 'Gaming habits', ''), T('Nova Games · اسپانسر', 'Nova Games · sponsored', ''), cTag('timer', T('۲۲ دقیقه', '22 min', ''), 'warn'), cBox({t:T('سؤال ۳ از ۸', 'Question 3 of 8', ''), s:T('جایت تا پایان زمان نگه داشته می‌شود · ~۲ دقیقه سؤال مانده', 'Your spot is held until the timer ends · ~2 min of questions left', ''), p:3 / 8, note:T('بعد از پایان', 'When you finish', ''), tok:5, pts:40}), cBtn(T('ادامه', 'Continue', 'تابع'), 'pri', 'data-go=\"wSvQ\"'), 'wSvQ'))}",
+        "nearbyRange": [
+          8544,
+          8548
+        ]
+      }
+    },
+    {
+      "id": "E085",
+      "source": "wmSurveys",
+      "trigger": "New survey Start",
+      "destination": "wSvIntro",
+      "htmlLine": 8548,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8548,
+        "excerpt": "     ${cSec(T('تازه برای تو', 'New for you', ''), s('extension', '#00a63e', T('بازی‌های پازلی', 'Puzzle games', ''), T('همکار · ۱۰ سؤال', 'Partner · 10 questions', ''), cTag('schedule', T('۵ دقیقه', '5 min', ''), 'mute'), cBox({t:T('نظرت دربارهٔ بازی‌های پازلی', 'Your take on puzzle games', ''), s:T('اگر مناسب نباشی: ۱۰+ امتیاز', 'Screened out: +10 pts', ''), p:258 / 300, note:left(42, 300), tok:10, pts:50}), cBtn(T('شروع', 'Start', ''), 'pri', 'data-go=\"wSvIntro\"'), 'wSvIntro')",
+        "nearbyRange": [
+          8546,
+          8550
+        ]
+      }
+    },
+    {
+      "id": "E086",
+      "source": "wmSurveys",
+      "trigger": "Waiting review",
+      "destination": "svWait",
+      "htmlLine": 8547,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8547,
+        "excerpt": "     ${cSec(T('در انتظار بررسی', 'Waiting for review', ''), s('storefront', '#737373', T('تجربهٔ فروشگاه', 'Shop experience', ''), T('«بازی من» · امروز تمام شد', 'MyGame · finished today', ''), '', cBox({t:T('بررسی کیفیت پاسخ‌ها', 'Quality check of your answers', ''), s:T('معمولاً کمتر از ۱ ساعت · حداکثر ۲۴ ساعت', 'Usually under 1 h · up to 24 h', ''), p:.7, note:T('جایزه بعد از بررسی', 'Reward after review', ''), pts:30, act:'svWait'}), cBtn(T('در انتظار بررسی', 'Waiting for review', ''), '', 'disabled')))}",
+        "nearbyRange": [
+          8545,
+          8549
+        ]
+      }
+    },
+    {
+      "id": "E087",
+      "source": "wmSurveys",
+      "trigger": "Filter",
+      "destination": "waFilters",
+      "htmlLine": 8360,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8360,
+        "excerpt": "ACTX.svFilters = () => ACTX.waFilters();",
+        "nearbyRange": [
+          8358,
+          8362
+        ]
+      }
+    },
+    {
+      "id": "E088",
+      "source": "wmSurveys",
+      "trigger": "How it works",
+      "destination": "wSvHow",
+      "htmlLine": 8551,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8551,
+        "excerpt": "     ${cSec(T('پر شده', 'Full', ''), s('quiz', '', T('بازخورد بازی‌های تازه', 'New games feedback', ''), 'Nova Games', cTag('block', T('پر', 'Full', ''), 'bad'), cBox({t:T('بازخورد دربارهٔ بازی‌های تازه', 'Feedback on new games', ''), s:T('همهٔ ۵۰۰ جا پر شد · ۲۴ ساعت دیگر برمی‌گردد', 'All 500 spots taken · back in 24 h', ''), dim:1})))}`, 'svFilters', 'wSvHow') }; };",
+        "nearbyRange": [
+          8549,
+          8553
+        ]
+      }
+    },
+    {
+      "id": "E089",
+      "source": "wSvIntro",
+      "trigger": "consent checkbox",
+      "destination": "wSvIntro",
+      "htmlLine": 8367,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8367,
+        "excerpt": "  ${wCk('svAgree', T('موافقم پاسخ‌هایم با Nova Games به اشتراک گذاشته شود.', 'I agree to share my answers with Nova Games.', ''))}`, wB(T('شروع نظرسنجی', 'Start survey', ''), 'pri m blk', 'id=\"svGo\" data-act=\"svStart\" disabled')), mount(el){ $('#svAgree', el).addEventListener('change', e => { $('#svGo', el).disabled = !e.target.checked; }); } });",
+        "nearbyRange": [
+          8365,
+          8369
+        ]
+      }
+    },
+    {
+      "id": "E090",
+      "source": "wSvIntro",
+      "trigger": "Start",
+      "destination": "wSvQ",
+      "htmlLine": 8368,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8368,
+        "excerpt": "ACTX.svStart = () => { WS().sv = {q:0, a:{}}; go('wSvQ'); };",
+        "nearbyRange": [
+          8366,
+          8370
+        ]
+      }
+    },
+    {
+      "id": "E091",
+      "source": "wSvQ",
+      "trigger": "answer / next / previous",
+      "destination": "wSvQ",
+      "htmlLine": 8380,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8380,
+        "excerpt": "    mount(el){ $$('[data-sv]', el).forEach(b => b.addEventListener('click', () => { S.a[S.q] = +b.dataset.sv; $$('[data-sv]', el).forEach(x => x.classList.toggle('on', x === b)); $('#svNext', el).disabled = false; })); } }; };",
+        "nearbyRange": [
+          8378,
+          8382
+        ]
+      }
+    },
+    {
+      "id": "E092",
+      "source": "wSvQ",
+      "trigger": "Next screen-out answer",
+      "destination": "wSvOut",
+      "htmlLine": 8383,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8383,
+        "excerpt": "  if (q.screen != null && S.a[S.q] === q.screen) { S.out = 1; return go('wSvOut'); }",
+        "nearbyRange": [
+          8381,
+          8385
+        ]
+      }
+    },
+    {
+      "id": "E093",
+      "source": "wSvQ",
+      "trigger": "Finish",
+      "destination": "wSvDone",
+      "htmlLine": 8385,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8385,
+        "excerpt": "  await busy(a, 700); S.done = 1; S.flag = !!WS().svFlagNext; go('wSvDone'); };",
+        "nearbyRange": [
+          8383,
+          8387
+        ]
+      }
+    },
+    {
+      "id": "E094",
+      "source": "wSvQ",
+      "trigger": "back arrow / leave",
+      "destination": "svLeave",
+      "htmlLine": 8376,
+      "type": "Dialog",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8376,
+        "excerpt": "  return { html: wPage(`<div class=\"w-bar\"><button type=\"button\" class=\"w-ib\" data-act=\"svLeave\" aria-label=\"back\">${I.back}</button><b>${T('نظرسنجی عادت‌های بازی', 'Gaming habits survey', '')}</b></div>`,",
+        "nearbyRange": [
+          8374,
+          8378
+        ]
+      }
+    },
+    {
+      "id": "E095",
+      "source": "svLeave",
+      "trigger": "Leave for now",
+      "destination": "wmSurveys",
+      "htmlLine": 8387,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8387,
+        "excerpt": "ACTX.svOut = () => { closeOverlay(); go('wmSurveys'); };",
+        "nearbyRange": [
+          8385,
+          8389
+        ]
+      }
+    },
+    {
+      "id": "E096",
+      "source": "svLeave",
+      "trigger": "Keep going",
+      "destination": "wSvQ",
+      "htmlLine": 8386,
+      "type": "Dismiss",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8386,
+        "excerpt": "ACTX.svLeave = () => wDlg(`<div class=\"w-hero\"><h1>${T('از نظرسنجی خارج می‌شوی؟', 'Leave the survey?', '')}</h1><p>${T('پاسخ‌هایت ذخیره است و جایت ۲۹ دقیقهٔ دیگر نگه داشته می‌شود. بعد از آن جا به نفر دیگری می‌رسد.', 'Your answers are saved and your spot is held for 29 more minutes. After that the spot goes to someone else.', '')}</p></div><div class=\"w-acts\">${wB(T('خروج فعلاً', 'Leave for now', ''), 'ton m', 'data-act=\"svOut\"')}${wB(T('ادامه می‌دهم', 'Keep going', ''), 'pri m', 'data-close')}</div>`);",
+        "nearbyRange": [
+          8384,
+          8388
+        ]
+      }
+    },
+    {
+      "id": "E097",
+      "source": "wSvOut",
+      "trigger": "Claim consolation",
+      "destination": "wmClaimed",
+      "htmlLine": 8390,
+      "type": "Dialog",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8390,
+        "excerpt": "ACTX.svCons = async a => { await busy(a, 500); WS().svCons = 1; bump('pts', 10); wmLog(T('نظرسنجی · دلداری', 'Survey · consolation', ''), 10, 0, 'surveys'); wmClaimed([[T('نظرسنجی عادت‌های بازی', 'Gaming habits survey', ''), 10]]); };",
+        "nearbyRange": [
+          8388,
+          8392
+        ]
+      }
+    },
+    {
+      "id": "E098",
+      "source": "wSvOut",
+      "trigger": "Other surveys",
+      "destination": "wmSurveys",
+      "htmlLine": 8389,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8389,
+        "excerpt": "  `${WS().svCons ? wB(T('دریافت شد', 'Claimed', ''), 'm blk', 'disabled') : wB(`${T('دریافت', 'Claim', '')} <span class=\"fn\">10</span> ${PTS()}`, 'grad m blk', 'data-act=\"svCons\"')}${wB(T('نظرسنجی‌های دیگر', 'See other surveys', ''), 'ton m blk', 'data-go=\"wmSurveys\"')}`) });",
+        "nearbyRange": [
+          8387,
+          8391
+        ]
+      }
+    },
+    {
+      "id": "E099",
+      "source": "wSvDone",
+      "trigger": "Claim",
+      "destination": "wmClaimed",
+      "htmlLine": 8395,
+      "type": "Dialog",
+      "condition": "not flagged",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8395,
+        "excerpt": "ACTX.svClaim = async a => { await busy(a, 500); WS().sv.claimed = 1; bump('pts', 40); wmLog(T('نظرسنجی عادت‌های بازی', 'Gaming habits survey', ''), 40, 5, 'surveys'); wmClaimed([[T('نظرسنجی عادت‌های بازی', 'Gaming habits survey', ''), 40, 5]]); };",
+        "nearbyRange": [
+          8393,
+          8397
+        ]
+      }
+    },
+    {
+      "id": "E100",
+      "source": "wSvDone",
+      "trigger": "Back / More surveys",
+      "destination": "wmSurveys",
+      "htmlLine": 8394,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8394,
+        "excerpt": "    flag ? wB(T('برگشت به نظرسنجی‌ها', 'Back to surveys', ''), 'pri m blk', 'data-go=\"wmSurveys\"') : `${S.claimed ? wB(T('دریافت شد', 'Claimed', ''), 'm blk', 'disabled') : wB(T('دریافت جایزه', 'Claim reward', ''), 'grad m blk', 'data-act=\"svClaim\"')}${wB(T('نظرسنجی‌های بیشتر', 'More surveys', ''), 'ton m blk', 'data-go=\"wmSurveys\"')}`) }; };",
+        "nearbyRange": [
+          8392,
+          8396
+        ]
+      }
+    },
+    {
+      "id": "E101",
+      "source": "wmPlatform",
+      "trigger": "new player quest",
+      "destination": "wQuest",
+      "htmlLine": 8563,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8563,
+        "excerpt": "       cBox({t:T('۲ مرحله از ۴ انجام شد', '2 of 4 steps done', ''), s:T('بعدی: خط همراه اول را وصل کن', 'Next: link your MCI line', ''), p:2 / 4, note:`${T('جایزهٔ نهایی', 'Final reward', 'المكافأة النهائية')}`, tok:40, pts:200, act:'wmOpen', attrs:'data-id=\"nplayer\"'}), cBtn(T('دریافت جایزهٔ مرحله', 'Claim step reward', ''), 'grad', 'data-act=\"wmOpen\" data-id=\"nplayer\"')))}",
+        "nearbyRange": [
+          8561,
+          8565
+        ]
+      }
+    },
+    {
+      "id": "E102",
+      "source": "wmPlatform",
+      "trigger": "Claim",
+      "destination": "wmClaimed",
+      "htmlLine": 8412,
+      "type": "Dialog",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "dialog CSS / shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8412,
+        "excerpt": "ACTX.plClaim = async a => { await busy(a, 500); WS().c['pl_' + a.dataset.id] = 1; WS().c.login = 1; bump('pts', 20); wmLog(T('امروز وارد شو', 'Log in today', ''), 20, 5, 'platform'); wmClaimed([[T('امروز وارد شو', 'Log in today', ''), 20, 5]]); };",
+        "nearbyRange": [
+          8410,
+          8414
+        ]
+      }
+    },
+    {
+      "id": "E103",
+      "source": "wmPlatform",
+      "trigger": "Invite",
+      "destination": "plInvite",
+      "htmlLine": 8414,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8414,
+        "excerpt": "ACTX.plInvite = (a, e) => { if (e && e.target.closest('button') && e.target.closest('button') !== a && !e.target.closest('[data-act=\"plInvite\"]')) return;",
+        "nearbyRange": [
+          8412,
+          8416
+        ]
+      }
+    },
+    {
+      "id": "E104",
+      "source": "plInvite",
+      "trigger": "Share link",
+      "destination": "@placeholder",
+      "htmlLine": 8420,
+      "type": "Placeholder",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8420,
+        "excerpt": "   ${wB(ms('share') + T('اشتراک لینک دعوت', 'Share invite link', ''), 'pri m blk', 'data-act=\"soon\"')}`); };",
+        "nearbyRange": [
+          8418,
+          8422
+        ]
+      }
+    },
+    {
+      "id": "E105",
+      "source": "wmPlatform",
+      "trigger": "Filter",
+      "destination": "waFilters",
+      "htmlLine": 8413,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8413,
+        "excerpt": "ACTX.plFilters = () => ACTX.waFilters();",
+        "nearbyRange": [
+          8411,
+          8415
+        ]
+      }
+    },
+    {
+      "id": "E106",
+      "source": "wmPlatform",
+      "trigger": "Play",
+      "destination": "@games",
+      "htmlLine": 8557,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared; Mission not preserved",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8557,
+        "excerpt": "    return k === 'spin' ? cBtnS(T('بچرخان', 'Spin', ''), 'pri', 'data-act=\"soon\"') : k === 'play' ? cBtnS(T('بازی', 'Play', ''), '', 'data-go=\"games\"') : k === 'invite' ? cBtnS(T('دعوت', 'Invite', ''), 'pri', 'data-act=\"plInvite\"') : k === 'profile' ? cBtnS(T('برو', 'Go', ''), '', 'data-go=\"profile\"') : k === 'shop' ? cBtnS(T('فروشگاه', 'Shop', ''), '', 'data-go=\"shop\"') : cBtnS(T('برو', 'Go', ''), '', 'data-act=\"soon\"'); };",
+        "nearbyRange": [
+          8555,
+          8559
+        ]
+      }
+    },
+    {
+      "id": "E107",
+      "source": "wmPlatform",
+      "trigger": "Profile",
+      "destination": "@profile",
+      "htmlLine": 8557,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8557,
+        "excerpt": "    return k === 'spin' ? cBtnS(T('بچرخان', 'Spin', ''), 'pri', 'data-act=\"soon\"') : k === 'play' ? cBtnS(T('بازی', 'Play', ''), '', 'data-go=\"games\"') : k === 'invite' ? cBtnS(T('دعوت', 'Invite', ''), 'pri', 'data-act=\"plInvite\"') : k === 'profile' ? cBtnS(T('برو', 'Go', ''), '', 'data-go=\"profile\"') : k === 'shop' ? cBtnS(T('فروشگاه', 'Shop', ''), '', 'data-go=\"shop\"') : cBtnS(T('برو', 'Go', ''), '', 'data-act=\"soon\"'); };",
+        "nearbyRange": [
+          8555,
+          8559
+        ]
+      }
+    },
+    {
+      "id": "E108",
+      "source": "wmPlatform",
+      "trigger": "Shop",
+      "destination": "@shop",
+      "htmlLine": 8557,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared; Mission not preserved",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8557,
+        "excerpt": "    return k === 'spin' ? cBtnS(T('بچرخان', 'Spin', ''), 'pri', 'data-act=\"soon\"') : k === 'play' ? cBtnS(T('بازی', 'Play', ''), '', 'data-go=\"games\"') : k === 'invite' ? cBtnS(T('دعوت', 'Invite', ''), 'pri', 'data-act=\"plInvite\"') : k === 'profile' ? cBtnS(T('برو', 'Go', ''), '', 'data-go=\"profile\"') : k === 'shop' ? cBtnS(T('فروشگاه', 'Shop', ''), '', 'data-go=\"shop\"') : cBtnS(T('برو', 'Go', ''), '', 'data-act=\"soon\"'); };",
+        "nearbyRange": [
+          8555,
+          8559
+        ]
+      }
+    },
+    {
+      "id": "E109",
+      "source": "wmPlatform",
+      "trigger": "Spin / other Go",
+      "destination": "@placeholder",
+      "htmlLine": 8557,
+      "type": "Placeholder",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8557,
+        "excerpt": "    return k === 'spin' ? cBtnS(T('بچرخان', 'Spin', ''), 'pri', 'data-act=\"soon\"') : k === 'play' ? cBtnS(T('بازی', 'Play', ''), '', 'data-go=\"games\"') : k === 'invite' ? cBtnS(T('دعوت', 'Invite', ''), 'pri', 'data-act=\"plInvite\"') : k === 'profile' ? cBtnS(T('برو', 'Go', ''), '', 'data-go=\"profile\"') : k === 'shop' ? cBtnS(T('فروشگاه', 'Shop', ''), '', 'data-go=\"shop\"') : cBtnS(T('برو', 'Go', ''), '', 'data-act=\"soon\"'); };",
+        "nearbyRange": [
+          8555,
+          8559
+        ]
+      }
+    },
+    {
+      "id": "E110",
+      "source": "fmHist",
+      "trigger": "category",
+      "destination": "fmHist",
+      "htmlLine": 8444,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8444,
+        "excerpt": "ACTX.whCat = a => { WS().hc = a.dataset.v; render(false); };",
+        "nearbyRange": [
+          8442,
+          8446
+        ]
+      }
+    },
+    {
+      "id": "E111",
+      "source": "fmHist",
+      "trigger": "waiting strip",
+      "destination": "fmHist",
+      "htmlLine": 8445,
+      "type": "Feedback",
+      "condition": "does not filter",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8445,
+        "excerpt": "ACTX.whPending = () => { WS().hc = 'all'; toast(T('فقط ردیف‌های در انتظار', 'Showing waiting rows', ''), 'hourglass_top'); };",
+        "nearbyRange": [
+          8443,
+          8447
+        ]
+      }
+    },
+    {
+      "id": "E112",
+      "source": "fmHist",
+      "trigger": "quest row",
+      "destination": "wQuest",
+      "htmlLine": 8446,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8446,
+        "excerpt": "ACTX.whQuest = a => { U.wq = a.dataset.q; if (a.dataset.q === 'snack_starter') WS().c['q_snack_starter'] = 1; go('wQuest'); };",
+        "nearbyRange": [
+          8444,
+          8448
+        ]
+      }
+    },
+    {
+      "id": "E113",
+      "source": "fmHist",
+      "trigger": "non-quest row",
+      "destination": "whOpen",
+      "htmlLine": 8447,
+      "type": "Sheet",
+      "condition": "all rows share fixed detail",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8447,
+        "excerpt": "ACTX.whOpen = a => wSheet(`${wSH(T('Grabby Crab بتا · باگ تأییدشده', 'QA · Grabby Crab beta · confirmed bug', ''), T('کرش در شروع دوبارهٔ مرحلهٔ ۱۲', 'Crash on level 12 restart', ''), 'bug_report')}",
+        "nearbyRange": [
+          8445,
+          8449
+        ]
+      }
+    },
+    {
+      "id": "E114",
+      "source": "fmHist",
+      "trigger": "Filter",
+      "destination": "whFilters",
+      "htmlLine": 8443,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8443,
+        "excerpt": "     <div class=\"w-mc-f\"><span class=\"w-meta\">${T('وضعیت: همه · ۳۰ روز اخیر', 'Status: All · Last 30 days', '')}</span>${wFiltBtn(0, 'whFilters')}</div><div class=\"w-sec\">${rows || wEmpty('history', T('چیزی نیست', 'Nothing here', ''), '')}</div>`) }; };",
+        "nearbyRange": [
+          8441,
+          8445
+        ]
+      }
+    },
+    {
+      "id": "E115",
+      "source": "whFilters",
+      "trigger": "game/app picker",
+      "destination": "wgPicker",
+      "htmlLine": 8454,
+      "type": "Sheet",
+      "condition": "selection mutates game filter, not history",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8454,
+        "excerpt": "  <div class=\"w-fg\"><span class=\"w-cap\">${T('بازی یا اپ', 'Game or app', '')}</span><button type=\"button\" class=\"w-sel\" data-act=\"wgPicker\"><span>${T('هر بازی یا اپ', 'Any game or app', '')}</span>${ms('expand_more')}</button></div>",
+        "nearbyRange": [
+          8452,
+          8456
+        ]
+      }
+    },
+    {
+      "id": "E116",
+      "source": "whFilters",
+      "trigger": "Custom date",
+      "destination": "whCal",
+      "htmlLine": 8455,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8455,
+        "excerpt": "  <div class=\"w-fg\"><span class=\"w-cap\">${T('تاریخ', 'Date', '')}</span><div class=\"w-chips\">${[T('۷ روز', 'Last 7 days', ''), T('۳۰ روز', 'Last 30 days', ''), T('۹۰ روز', 'Last 90 days', ''), T('سفارشی', 'Custom', '')].map((l, i) => `<button type=\"button\" class=\"w-chip${i === 1 ? ' on' : ''}\" ${i === 3 ? 'data-act=\"whCal\"' : 'onclick=\"[...this.parentElement.children].forEach(c=>c.classList.toggle(\\'on\\',c===this))\"'}>${l}</button>`).join('')}</div></div>",
+        "nearbyRange": [
+          8453,
+          8457
+        ]
+      }
+    },
+    {
+      "id": "E117",
+      "source": "whCal",
+      "trigger": "Apply",
+      "destination": "@origin",
+      "htmlLine": 8462,
+      "type": "Dismiss",
+      "condition": "date range not persisted",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8462,
+        "excerpt": "   ${wB('', 'pri m blk', 'id=\"cOk\" data-close')}`);",
+        "nearbyRange": [
+          8460,
+          8464
+        ]
+      }
+    },
+    {
+      "id": "E118",
+      "source": "whOpen",
+      "trigger": "View report",
+      "destination": "wQARepD",
+      "htmlLine": 8451,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8451,
+        "excerpt": "  <div class=\"w-acts\">${wB(T('گزارش مشکل', 'Report a problem', ''), 'ton m', 'data-act=\"wTicket\" data-sec=\"missions\" data-ref=\"QA-8790\"')}${wB(T('مشاهدهٔ گزارش', 'View report', ''), 'pri m', 'data-act=\"qaRep\" data-id=\"QA-8790\"')}</div>`);",
+        "nearbyRange": [
+          8449,
+          8453
+        ]
+      }
+    },
+    {
+      "id": "E119",
+      "source": "whOpen",
+      "trigger": "Support",
+      "destination": "wTixNew",
+      "htmlLine": 8451,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8451,
+        "excerpt": "  <div class=\"w-acts\">${wB(T('گزارش مشکل', 'Report a problem', ''), 'ton m', 'data-act=\"wTicket\" data-sec=\"missions\" data-ref=\"QA-8790\"')}${wB(T('مشاهدهٔ گزارش', 'View report', ''), 'pri m', 'data-act=\"qaRep\" data-id=\"QA-8790\"')}</div>`);",
+        "nearbyRange": [
+          8449,
+          8453
+        ]
+      }
+    },
+    {
+      "id": "E120",
+      "source": "wTixNew",
+      "trigger": "Section",
+      "destination": "tSec",
+      "htmlLine": 8733,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8733,
+        "excerpt": "ACTX.tSec = () => wSheet(`${wSH(T('بخش', 'Section', ''), '')}${Object.entries(TSEC()).map(([k, l]) => `<button type=\"button\" class=\"w-opt${WS().tnew.sec === k ? ' on' : ''}\" data-act=\"tSecPick\" data-k=\"${k}\"><i></i>${l}</button>`).join('')}`);",
+        "nearbyRange": [
+          8731,
+          8735
+        ]
+      }
+    },
+    {
+      "id": "E121",
+      "source": "tSec",
+      "trigger": "Pick",
+      "destination": "wTixNew",
+      "htmlLine": 8734,
+      "type": "State",
+      "condition": "resets topic",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8734,
+        "excerpt": "ACTX.tSecPick = a => { WS().tnew.sec = a.dataset.k; WS().tnew.topic = ''; closeOverlay(); render(false); };",
+        "nearbyRange": [
+          8732,
+          8736
+        ]
+      }
+    },
+    {
+      "id": "E122",
+      "source": "wTixNew",
+      "trigger": "Topic",
+      "destination": "tTopic",
+      "htmlLine": 8735,
+      "type": "Sheet",
+      "condition": "",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8735,
+        "excerpt": "ACTX.tTopic = () => { const N = WS().tnew; wSheet(`${wSH(`${T('یک موضوع انتخاب کن', 'Choose a topic', '')} · ${TSEC()[N.sec].split(' (')[0]}`, '')}${TTOP()[N.sec].map(l => `<button type=\"button\" class=\"w-opt${N.topic === l ? ' on' : ''}\" data-act=\"tTopicPick\" data-v=\"${esc(l)}\"><i></i>${l}</button>`).join('')}`); };",
+        "nearbyRange": [
+          8733,
+          8737
+        ]
+      }
+    },
+    {
+      "id": "E123",
+      "source": "tTopic",
+      "trigger": "Pick",
+      "destination": "wTixNew",
+      "htmlLine": 8736,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8736,
+        "excerpt": "ACTX.tTopicPick = a => { WS().tnew.topic = a.dataset.v; closeOverlay(); render(false); };",
+        "nearbyRange": [
+          8734,
+          8738
+        ]
+      }
+    },
+    {
+      "id": "E124",
+      "source": "wTixNew",
+      "trigger": "Send",
+      "destination": "wTixSent",
+      "htmlLine": 8737,
+      "type": "Push",
+      "condition": "topic required; QA changes report to dispute",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8737,
+        "excerpt": "ACTX.tSend = async a => { const N = WS().tnew; await busy(a, 700); const id = N.sec === 'qa' ? 'T-5120' : 'T-' + (20460 + TIX().length);",
+        "nearbyRange": [
+          8735,
+          8739
+        ]
+      }
+    },
+    {
+      "id": "E125",
+      "source": "wTixSent",
+      "trigger": "View my ticket",
+      "destination": "wTixD",
+      "htmlLine": 8744,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8744,
+        "excerpt": "    `${wB(T('مشاهدهٔ تیکت', 'View my ticket', ''), 'pri m blk', `data-act=\"wTixOpen\" data-id=\"${t.id}\"`)}${wB(T('برگشت', 'Back', ''), 'ton m blk', 'data-act=\"tBack2\"')}`) }; };",
+        "nearbyRange": [
+          8742,
+          8746
+        ]
+      }
+    },
+    {
+      "id": "E126",
+      "source": "wTixSent",
+      "trigger": "Back",
+      "destination": "mission",
+      "htmlLine": 8745,
+      "type": "Tab",
+      "condition": "missions/qa section; otherwise section-specific landing",
+      "backBehavior": "history cleared; Mission not preserved",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8745,
+        "excerpt": "ACTX.tBack2 = () => { const t = TIX().find(x => x.id === WS().tlast) || {}; go({shop:'shop', wallet:'shop', games:'games', account:'home'}[t.sec] || 'mission', {clear:true, mode:'tab'}); };",
+        "nearbyRange": [
+          8743,
+          8747
+        ]
+      }
+    },
+    {
+      "id": "E127",
+      "source": "wTix",
+      "trigger": "section/status filters",
+      "destination": "wTix",
+      "htmlLine": 8752,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8752,
+        "excerpt": "ACTX.tSecF = a => { WS().tsec = a.dataset.v; render(false); };",
+        "nearbyRange": [
+          8750,
+          8754
+        ]
+      }
+    },
+    {
+      "id": "E128",
+      "source": "wTix",
+      "trigger": "ticket",
+      "destination": "wTixD",
+      "htmlLine": 8754,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8754,
+        "excerpt": "ACTX.wTixOpen = a => { closeOverlay(); WS().topen = a.dataset.id; if (!TIX().find(t => t.id === a.dataset.id)) TIX().unshift({id:a.dataset.id, sec:'qa', t:TTOP().qa[0], ord:'QA-8812', st:'open', last:'', at:'1 Nov', msgs:[['me', T('Galaxy A36 در فهرست پشتیبانی است و قیمت‌ها روی دکمهٔ خرید می‌افتند.', 'Galaxy A36 is on the supported list and the prices overlap the Buy button.', ''), '1 Nov']]}); go('wTixD'); };",
+        "nearbyRange": [
+          8752,
+          8756
+        ]
+      }
+    },
+    {
+      "id": "E129",
+      "source": "wTix",
+      "trigger": "New ticket",
+      "destination": "wTixNew",
+      "htmlLine": 8751,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8751,
+        "excerpt": "    wB(ms('add') + T('تیکت تازه', 'New ticket', ''), 'pri m blk', `data-act=\"wTicket\" data-sec=\"${sec === 'all' ? 'shop' : sec}\"`)) }; };",
+        "nearbyRange": [
+          8749,
+          8753
+        ]
+      }
+    },
+    {
+      "id": "E130",
+      "source": "wTixD",
+      "trigger": "Send reply",
+      "destination": "wTixD",
+      "htmlLine": 8763,
+      "type": "State",
+      "condition": "nonempty; status becomes open",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8763,
+        "excerpt": "ACTX.tMsg = () => { const v = ($('#tMsg') || {}).value, t = TIX().find(x => x.id === WS().topen); if (!v || !t) return; t.msgs.push(['me', esc(v), wDate(Date.now())]); t.st = 'open'; render(false); };",
+        "nearbyRange": [
+          8761,
+          8765
+        ]
+      }
+    },
+    {
+      "id": "E131",
+      "source": "wTixD",
+      "trigger": "My problem solved",
+      "destination": "tClose",
+      "htmlLine": 8764,
+      "type": "Sheet",
+      "condition": "answered only",
+      "backBehavior": "scrim/data-close dismiss; replacement overlays are not stacked",
+      "transition": "sheet up / down, shared scrim",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8764,
+        "excerpt": "ACTX.tClose = () => { let r = 0; const sc = wSheet(`${wSH(T('مشکلت حل شد؟', 'Was your problem solved?', ''), T('به کمک ما امتیاز بده. بستن تیکت این گفت‌وگو را تمام می‌کند.', 'Rate our help. Closing the ticket ends this conversation.', ''))}",
+        "nearbyRange": [
+          8762,
+          8766
+        ]
+      }
+    },
+    {
+      "id": "E132",
+      "source": "tClose",
+      "trigger": "Close ticket",
+      "destination": "wTixD",
+      "htmlLine": 8769,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "stays in current view or refreshes it",
+      "transition": "source-specific state refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8769,
+        "excerpt": "ACTX.tClosed = () => { const t = TIX().find(x => x.id === WS().topen); if (t) { t.st = 'closed'; t.rate = WS().trate || 4; } closeOverlay(); render(false); };",
+        "nearbyRange": [
+          8767,
+          8771
+        ]
+      }
+    },
+    {
+      "id": "E133",
+      "source": "wTixD",
+      "trigger": "New ticket",
+      "destination": "wTixNew",
+      "htmlLine": 8761,
+      "type": "Push",
+      "condition": "closed only",
+      "backBehavior": "HTML history pop; context mutations are not restored",
+      "transition": "shared render forward/back CSS",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8761,
+        "excerpt": "     ${closed ? wEmpty('task_alt', T('این تیکت بسته شده', 'This ticket is closed', ''), T('هنوز کمک لازم داری؟', 'Still need help?', ''), wB(T('تیکت تازه', 'Open a new ticket', ''), 'pri m blk', `data-act=\"wTicket\" data-sec=\"${t.sec}\"`)) : ''}`,",
+        "nearbyRange": [
+          8759,
+          8763
+        ]
+      }
+    },
+    {
+      "id": "E134",
+      "source": "wmGames",
+      "trigger": "Campaign banner",
+      "destination": "campaign",
+      "htmlLine": 8483,
+      "type": "Push",
+      "condition": "banner uses fixed coc campaign context; k selects event",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8483,
+        "excerpt": "const cBanner = (t, s, ends, k = 0) => `<div class=\"cban-w\"><div class=\"fhc cban\" data-act=\"campaign\" data-id=\"coc\" data-k=\"${k}\" role=\"button\" tabindex=\"0\">${wSt('pur', `${T('کمپین', 'Campaign', 'حملة')} · ${ends}`, 'campaign')}<div class=\"fhc-t\"><b>${cB(t)}</b><small>${cB(s)}</small></div></div></div>`;"
+      }
+    },
+    {
+      "id": "E135",
+      "source": "wmApps",
+      "trigger": "Campaign banner",
+      "destination": "campaign",
+      "htmlLine": 8483,
+      "type": "Push",
+      "condition": "banner uses fixed coc campaign context; k selects event",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8483,
+        "excerpt": "const cBanner = (t, s, ends, k = 0) => `<div class=\"cban-w\"><div class=\"fhc cban\" data-act=\"campaign\" data-id=\"coc\" data-k=\"${k}\" role=\"button\" tabindex=\"0\">${wSt('pur', `${T('کمپین', 'Campaign', 'حملة')} · ${ends}`, 'campaign')}<div class=\"fhc-t\"><b>${cB(t)}</b><small>${cB(s)}</small></div></div></div>`;"
+      }
+    },
+    {
+      "id": "E136",
+      "source": "wmQA",
+      "trigger": "Campaign banner",
+      "destination": "campaign",
+      "htmlLine": 8483,
+      "type": "Push",
+      "condition": "banner uses fixed coc campaign context; k selects event",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8483,
+        "excerpt": "const cBanner = (t, s, ends, k = 0) => `<div class=\"cban-w\"><div class=\"fhc cban\" data-act=\"campaign\" data-id=\"coc\" data-k=\"${k}\" role=\"button\" tabindex=\"0\">${wSt('pur', `${T('کمپین', 'Campaign', 'حملة')} · ${ends}`, 'campaign')}<div class=\"fhc-t\"><b>${cB(t)}</b><small>${cB(s)}</small></div></div></div>`;"
+      }
+    },
+    {
+      "id": "E137",
+      "source": "wmSurveys",
+      "trigger": "Campaign banner",
+      "destination": "campaign",
+      "htmlLine": 8483,
+      "type": "Push",
+      "condition": "banner uses fixed coc campaign context; k selects event",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8483,
+        "excerpt": "const cBanner = (t, s, ends, k = 0) => `<div class=\"cban-w\"><div class=\"fhc cban\" data-act=\"campaign\" data-id=\"coc\" data-k=\"${k}\" role=\"button\" tabindex=\"0\">${wSt('pur', `${T('کمپین', 'Campaign', 'حملة')} · ${ends}`, 'campaign')}<div class=\"fhc-t\"><b>${cB(t)}</b><small>${cB(s)}</small></div></div></div>`;"
+      }
+    },
+    {
+      "id": "E138",
+      "source": "wmPlatform",
+      "trigger": "Campaign banner",
+      "destination": "campaign",
+      "htmlLine": 8483,
+      "type": "Push",
+      "condition": "banner uses fixed coc campaign context; k selects event",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8483,
+        "excerpt": "const cBanner = (t, s, ends, k = 0) => `<div class=\"cban-w\"><div class=\"fhc cban\" data-act=\"campaign\" data-id=\"coc\" data-k=\"${k}\" role=\"button\" tabindex=\"0\">${wSt('pur', `${T('کمپین', 'Campaign', 'حملة')} · ${ends}`, 'campaign')}<div class=\"fhc-t\"><b>${cB(t)}</b><small>${cB(s)}</small></div></div></div>`;"
+      }
+    },
+    {
+      "id": "E139",
+      "source": "campaign",
+      "trigger": "Join",
+      "destination": "campaign",
+      "htmlLine": 6682,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "same view",
+      "transition": "source refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6682,
+        "excerpt": "  joinCamp: () => { const c = U.camp; (U.joined || (U.joined = {}))[c.id + c.k] = 1; confetti(); toast(tr('در کمپین ثبت‌نام شدی', 'You joined the campaign', 'انضممت إلى الحملة'), 'campaign'); render(false, 'tab'); },"
+      }
+    },
+    {
+      "id": "E140",
+      "source": "campaign",
+      "trigger": "Claim completed campaign step",
+      "destination": "campaign",
+      "htmlLine": 6851,
+      "type": "State",
+      "condition": "",
+      "backBehavior": "same view",
+      "transition": "source refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6851,
+        "excerpt": "ACTX.campClaim = a => { (U.campGot || (U.campGot = new Set())).add(a.dataset.k); bump('pts', +a.dataset.r); confetti(); toast(`<bdi dir=\"ltr\">+${fmtN(+a.dataset.r)}</bdi> ${tr('امتیاز کمپین گرفتی', 'campaign points claimed', 'نقطة من الحملة')}`); render(false, 'tab'); };"
+      }
+    },
+    {
+      "id": "E141",
+      "source": "campaign",
+      "trigger": "Play active quest",
+      "destination": "@gameplay",
+      "htmlLine": 6839,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6839,
+        "excerpt": "      .replace('<button type=\"button\" class=\"hm-btn\">', `<button type=\"button\" class=\"hm-btn\" data-act=\"play\" data-id=\"${c.id}\">`);"
+      }
+    },
+    {
+      "id": "E142",
+      "source": "campaign",
+      "trigger": "Continue campaign",
+      "destination": "@game",
+      "htmlLine": 6585,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6585,
+        "excerpt": "      <div class=\"px16 cp-cta\">${joined ? `<button type=\"button\" class=\"gp-btn pri\" data-go=\"game\" data-id=\"${c.id}\">${ms('play_arrow', 'fill')}${tr('ادامهٔ کمپین', 'Continue campaign', 'متابعة الحملة')}</button>` : `<button type=\"button\" class=\"gp-btn pri\" data-act=\"joinCamp\">${tr('شرکت در کمپین', 'Join campaign', 'انضم إلى الحملة')}</button>`}</div></div>${NAVB('games')}</div>`,"
+      }
+    },
+    {
+      "id": "E143",
+      "source": "campaign",
+      "trigger": "Share",
+      "destination": "campaign",
+      "htmlLine": 6685,
+      "type": "ExternalAction",
+      "condition": "native share or toast fallback; not executed",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6685,
+        "excerpt": "  share: () => { const t = location.href; if (navigator.share) navigator.share({title:'My Game', url:t}).catch(() => {}); else toast(tr('لینک کپی شد', 'Link copied', 'تم نسخ الرابط'), 'share'); }"
+      }
+    },
+    {
+      "id": "E144",
+      "source": "mission",
+      "trigger": "Account avatar",
+      "destination": "accountMenu",
+      "htmlLine": 5831,
+      "type": "Overlay",
+      "condition": "",
+      "backBehavior": "shared overlay; source-specific close behavior",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5831,
+        "excerpt": "const walletBar = () => `<div class=\"hm-bar\"><button type=\"button\" class=\"hm-av\" data-act=\"account\" aria-label=\"Account\">${avatarHTML(S.avatar || {mode:'initial', theme:0}, S.username || 'A', 32)}</button><span class=\"hm-sp\"></span>"
+      }
+    },
+    {
+      "id": "E145",
+      "source": "accountMenu",
+      "trigger": "profile",
+      "destination": "@profile",
+      "htmlLine": 6186,
+      "type": "Push",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186,
+        "excerpt": "    if (k === 'profile') after(() => go('profile'));"
+      }
+    },
+    {
+      "id": "E147",
+      "source": "accountMenu",
+      "trigger": "manage",
+      "destination": "@editprofile",
+      "htmlLine": 6194,
+      "type": "Push",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6194,
+        "excerpt": "    else if (k === 'manage') after(() => go('editprofile'));"
+      }
+    },
+    {
+      "id": "E148",
+      "source": "accountMenu",
+      "trigger": "wallet",
+      "destination": "@wallet",
+      "htmlLine": 6198,
+      "type": "Push",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6198,
+        "excerpt": "    else if (k === 'wallet') after(() => go('wallet'));"
+      }
+    },
+    {
+      "id": "E149",
+      "source": "accountMenu",
+      "trigger": "mygames",
+      "destination": "@games",
+      "htmlLine": 6189,
+      "type": "Tab",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6189,
+        "excerpt": "    else if (k === 'mygames') after(() => ACTX.mygames());"
+      }
+    },
+    {
+      "id": "E150",
+      "source": "accountMenu",
+      "trigger": "settings",
+      "destination": "@settings",
+      "htmlLine": 6191,
+      "type": "Push",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6191,
+        "excerpt": "    else if (k === 'settings' || k === 'lang') after(() => go('settings'));"
+      }
+    },
+    {
+      "id": "E151",
+      "source": "accountMenu",
+      "trigger": "lang",
+      "destination": "@settings",
+      "htmlLine": 6191,
+      "type": "Push",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6191,
+        "excerpt": "    else if (k === 'settings' || k === 'lang') after(() => go('settings'));"
+      }
+    },
+    {
+      "id": "E152",
+      "source": "accountMenu",
+      "trigger": "history",
+      "destination": "@history",
+      "htmlLine": 6197,
+      "type": "Push",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6197,
+        "excerpt": "    else if (k === 'history') after(() => go('history'));"
+      }
+    },
+    {
+      "id": "E153",
+      "source": "accountMenu",
+      "trigger": "pass",
+      "destination": "@xopass",
+      "htmlLine": 6195,
+      "type": "Push",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6195,
+        "excerpt": "    else if (k === 'pass') after(() => go('xopass'));"
+      }
+    },
+    {
+      "id": "E154",
+      "source": "accountMenu",
+      "trigger": "terms",
+      "destination": "@legal",
+      "htmlLine": 6193,
+      "type": "Overlay",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "shared overlay; source-specific close behavior",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6193,
+        "excerpt": "    else if (k === 'terms' || k === 'privacy') after(() => openLegal(k));"
+      }
+    },
+    {
+      "id": "E155",
+      "source": "accountMenu",
+      "trigger": "privacy",
+      "destination": "@legal",
+      "htmlLine": 6193,
+      "type": "Overlay",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "shared overlay; source-specific close behavior",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6193,
+        "excerpt": "    else if (k === 'terms' || k === 'privacy') after(() => openLegal(k));"
+      }
+    },
+    {
+      "id": "E156",
+      "source": "accountMenu",
+      "trigger": "switch",
+      "destination": "@switchAccount",
+      "htmlLine": 6196,
+      "type": "Overlay",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "shared overlay; source-specific close behavior",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6196,
+        "excerpt": "    else if (k === 'switch') after(() => ACTX.switchacct());"
+      }
+    },
+    {
+      "id": "E157",
+      "source": "accountMenu",
+      "trigger": "logout",
+      "destination": "@logout",
+      "htmlLine": 6199,
+      "type": "Overlay",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "shared overlay; source-specific close behavior",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6199,
+        "excerpt": "    else if (k === 'logout') after(() => ACTX.logout());"
+      }
+    },
+    {
+      "id": "E158",
+      "source": "accountMenu",
+      "trigger": "invite",
+      "destination": "@invite",
+      "htmlLine": 6190,
+      "type": "Overlay",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "shared overlay; source-specific close behavior",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6190,
+        "excerpt": "    else if (k === 'invite') after(() => ACTX.invite());"
+      }
+    },
+    {
+      "id": "E159",
+      "source": "accountMenu",
+      "trigger": "help",
+      "destination": "@helpme",
+      "htmlLine": 6192,
+      "type": "Overlay",
+      "condition": "global-module boundary; do not crawl unrelated destination actions",
+      "backBehavior": "shared overlay; source-specific close behavior",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6192,
+        "excerpt": "    else if (k === 'help') after(() => ACTX.helpme());"
+      }
+    },
+    {
+      "id": "E160",
+      "source": "mission",
+      "trigger": "Header buy coins",
+      "destination": "@shop",
+      "htmlLine": 5833,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5833,
+        "excerpt": "  <span class=\"hm-pill coins\"><span class=\"ci emerald\">${HM_ICON.coin}</span><b data-bal=\"coins\">${fmtN(U.coins)}</b><button type=\"button\" class=\"hm-add\" data-go=\"shop\" aria-label=\"Buy Coins\">${HM_ICON.plus}</button></span></div>"
+      }
+    },
+    {
+      "id": "E161",
+      "source": "fmCat.ready",
+      "trigger": "Header buy coins",
+      "destination": "@shop",
+      "htmlLine": 5833,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5833,
+        "excerpt": "  <span class=\"hm-pill coins\"><span class=\"ci emerald\">${HM_ICON.coin}</span><b data-bal=\"coins\">${fmtN(U.coins)}</b><button type=\"button\" class=\"hm-add\" data-go=\"shop\" aria-label=\"Buy Coins\">${HM_ICON.plus}</button></span></div>"
+      }
+    },
+    {
+      "id": "E162",
+      "source": "fmCat.ready",
+      "trigger": "Header History",
+      "destination": "fmHist",
+      "htmlLine": 7483,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7483,
+        "excerpt": "const tabBar = (to) => walletBar().replace(/<button class=\"hm-help\"[\\s\\S]*?<\\/button>/, histBtn(to));"
+      }
+    },
+    {
+      "id": "E163",
+      "source": "fmCat.wait",
+      "trigger": "Header buy coins",
+      "destination": "@shop",
+      "htmlLine": 5833,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5833,
+        "excerpt": "  <span class=\"hm-pill coins\"><span class=\"ci emerald\">${HM_ICON.coin}</span><b data-bal=\"coins\">${fmtN(U.coins)}</b><button type=\"button\" class=\"hm-add\" data-go=\"shop\" aria-label=\"Buy Coins\">${HM_ICON.plus}</button></span></div>"
+      }
+    },
+    {
+      "id": "E164",
+      "source": "fmCat.wait",
+      "trigger": "Header History",
+      "destination": "fmHist",
+      "htmlLine": 7483,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7483,
+        "excerpt": "const tabBar = (to) => walletBar().replace(/<button class=\"hm-help\"[\\s\\S]*?<\\/button>/, histBtn(to));"
+      }
+    },
+    {
+      "id": "E165",
+      "source": "wmGames",
+      "trigger": "Header buy coins",
+      "destination": "@shop",
+      "htmlLine": 5833,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5833,
+        "excerpt": "  <span class=\"hm-pill coins\"><span class=\"ci emerald\">${HM_ICON.coin}</span><b data-bal=\"coins\">${fmtN(U.coins)}</b><button type=\"button\" class=\"hm-add\" data-go=\"shop\" aria-label=\"Buy Coins\">${HM_ICON.plus}</button></span></div>"
+      }
+    },
+    {
+      "id": "E166",
+      "source": "wmGames",
+      "trigger": "Header History",
+      "destination": "fmHist",
+      "htmlLine": 7483,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7483,
+        "excerpt": "const tabBar = (to) => walletBar().replace(/<button class=\"hm-help\"[\\s\\S]*?<\\/button>/, histBtn(to));"
+      }
+    },
+    {
+      "id": "E167",
+      "source": "wmApps",
+      "trigger": "Header buy coins",
+      "destination": "@shop",
+      "htmlLine": 5833,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5833,
+        "excerpt": "  <span class=\"hm-pill coins\"><span class=\"ci emerald\">${HM_ICON.coin}</span><b data-bal=\"coins\">${fmtN(U.coins)}</b><button type=\"button\" class=\"hm-add\" data-go=\"shop\" aria-label=\"Buy Coins\">${HM_ICON.plus}</button></span></div>"
+      }
+    },
+    {
+      "id": "E168",
+      "source": "wmApps",
+      "trigger": "Header History",
+      "destination": "fmHist",
+      "htmlLine": 7483,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7483,
+        "excerpt": "const tabBar = (to) => walletBar().replace(/<button class=\"hm-help\"[\\s\\S]*?<\\/button>/, histBtn(to));"
+      }
+    },
+    {
+      "id": "E169",
+      "source": "wmQA",
+      "trigger": "Header buy coins",
+      "destination": "@shop",
+      "htmlLine": 5833,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5833,
+        "excerpt": "  <span class=\"hm-pill coins\"><span class=\"ci emerald\">${HM_ICON.coin}</span><b data-bal=\"coins\">${fmtN(U.coins)}</b><button type=\"button\" class=\"hm-add\" data-go=\"shop\" aria-label=\"Buy Coins\">${HM_ICON.plus}</button></span></div>"
+      }
+    },
+    {
+      "id": "E170",
+      "source": "wmQA",
+      "trigger": "Header History",
+      "destination": "fmHist",
+      "htmlLine": 7483,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7483,
+        "excerpt": "const tabBar = (to) => walletBar().replace(/<button class=\"hm-help\"[\\s\\S]*?<\\/button>/, histBtn(to));"
+      }
+    },
+    {
+      "id": "E171",
+      "source": "wmSurveys",
+      "trigger": "Header buy coins",
+      "destination": "@shop",
+      "htmlLine": 5833,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5833,
+        "excerpt": "  <span class=\"hm-pill coins\"><span class=\"ci emerald\">${HM_ICON.coin}</span><b data-bal=\"coins\">${fmtN(U.coins)}</b><button type=\"button\" class=\"hm-add\" data-go=\"shop\" aria-label=\"Buy Coins\">${HM_ICON.plus}</button></span></div>"
+      }
+    },
+    {
+      "id": "E172",
+      "source": "wmSurveys",
+      "trigger": "Header History",
+      "destination": "fmHist",
+      "htmlLine": 7483,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7483,
+        "excerpt": "const tabBar = (to) => walletBar().replace(/<button class=\"hm-help\"[\\s\\S]*?<\\/button>/, histBtn(to));"
+      }
+    },
+    {
+      "id": "E173",
+      "source": "wmPlatform",
+      "trigger": "Header buy coins",
+      "destination": "@shop",
+      "htmlLine": 5833,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5833,
+        "excerpt": "  <span class=\"hm-pill coins\"><span class=\"ci emerald\">${HM_ICON.coin}</span><b data-bal=\"coins\">${fmtN(U.coins)}</b><button type=\"button\" class=\"hm-add\" data-go=\"shop\" aria-label=\"Buy Coins\">${HM_ICON.plus}</button></span></div>"
+      }
+    },
+    {
+      "id": "E174",
+      "source": "wmPlatform",
+      "trigger": "Header History",
+      "destination": "fmHist",
+      "htmlLine": 7483,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7483,
+        "excerpt": "const tabBar = (to) => walletBar().replace(/<button class=\"hm-help\"[\\s\\S]*?<\\/button>/, histBtn(to));"
+      }
+    },
+    {
+      "id": "E175",
+      "source": "fmHist",
+      "trigger": "Header buy coins",
+      "destination": "@shop",
+      "htmlLine": 5833,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5833,
+        "excerpt": "  <span class=\"hm-pill coins\"><span class=\"ci emerald\">${HM_ICON.coin}</span><b data-bal=\"coins\">${fmtN(U.coins)}</b><button type=\"button\" class=\"hm-add\" data-go=\"shop\" aria-label=\"Buy Coins\">${HM_ICON.plus}</button></span></div>"
+      }
+    },
+    {
+      "id": "E176",
+      "source": "fmHist",
+      "trigger": "Header History",
+      "destination": "fmHist",
+      "htmlLine": 7483,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7483,
+        "excerpt": "const tabBar = (to) => walletBar().replace(/<button class=\"hm-help\"[\\s\\S]*?<\\/button>/, histBtn(to));"
+      }
+    },
+    {
+      "id": "E177",
+      "source": "wQAEmpty",
+      "trigger": "Header buy coins",
+      "destination": "@shop",
+      "htmlLine": 5833,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5833,
+        "excerpt": "  <span class=\"hm-pill coins\"><span class=\"ci emerald\">${HM_ICON.coin}</span><b data-bal=\"coins\">${fmtN(U.coins)}</b><button type=\"button\" class=\"hm-add\" data-go=\"shop\" aria-label=\"Buy Coins\">${HM_ICON.plus}</button></span></div>"
+      }
+    },
+    {
+      "id": "E178",
+      "source": "wQAEmpty",
+      "trigger": "Header History",
+      "destination": "fmHist",
+      "htmlLine": 7483,
+      "type": "Push",
+      "condition": "",
+      "backBehavior": "history pop; account-menu-origin can reopen menu",
+      "transition": "shared render or overlay CSS; see motion report",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7483,
+        "excerpt": "const tabBar = (to) => walletBar().replace(/<button class=\"hm-help\"[\\s\\S]*?<\\/button>/, histBtn(to));"
+      }
+    },
+    {
+      "id": "E179",
+      "source": "mission",
+      "trigger": "Bottom navigation home",
+      "destination": "@home",
+      "htmlLine": 5829,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5829,
+        "excerpt": "const NAVB = active => `<nav class=\"hm-nav\">${NAV.map(([ic, l, b]) => `<button type=\"button\" class=\"hm-ni${ic === active ? ' on' : ''}\" data-tab=\"${ic}\" ${ic === active ? 'aria-current=\"page\"' : ''}><span class=\"hm-ind\">${hmNavIcon(ic)}${b ? `<span class=\"hm-badge\">${b}</span>` : ''}</span><span class=\"hm-nl\">${l}</span></button>`).join('')}<i class=\"hm-homebar\"></i></nav>`;"
+      }
+    },
+    {
+      "id": "E180",
+      "source": "mission",
+      "trigger": "Bottom navigation games",
+      "destination": "@games",
+      "htmlLine": 5829,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5829,
+        "excerpt": "const NAVB = active => `<nav class=\"hm-nav\">${NAV.map(([ic, l, b]) => `<button type=\"button\" class=\"hm-ni${ic === active ? ' on' : ''}\" data-tab=\"${ic}\" ${ic === active ? 'aria-current=\"page\"' : ''}><span class=\"hm-ind\">${hmNavIcon(ic)}${b ? `<span class=\"hm-badge\">${b}</span>` : ''}</span><span class=\"hm-nl\">${l}</span></button>`).join('')}<i class=\"hm-homebar\"></i></nav>`;"
+      }
+    },
+    {
+      "id": "E181",
+      "source": "mission",
+      "trigger": "Bottom navigation social",
+      "destination": "@social",
+      "htmlLine": 5829,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5829,
+        "excerpt": "const NAVB = active => `<nav class=\"hm-nav\">${NAV.map(([ic, l, b]) => `<button type=\"button\" class=\"hm-ni${ic === active ? ' on' : ''}\" data-tab=\"${ic}\" ${ic === active ? 'aria-current=\"page\"' : ''}><span class=\"hm-ind\">${hmNavIcon(ic)}${b ? `<span class=\"hm-badge\">${b}</span>` : ''}</span><span class=\"hm-nl\">${l}</span></button>`).join('')}<i class=\"hm-homebar\"></i></nav>`;"
+      }
+    },
+    {
+      "id": "E182",
+      "source": "mission",
+      "trigger": "Bottom navigation shop",
+      "destination": "@shop",
+      "htmlLine": 5829,
+      "type": "Tab",
+      "condition": "",
+      "backBehavior": "history cleared",
+      "transition": "tab fade",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5829,
+        "excerpt": "const NAVB = active => `<nav class=\"hm-nav\">${NAV.map(([ic, l, b]) => `<button type=\"button\" class=\"hm-ni${ic === active ? ' on' : ''}\" data-tab=\"${ic}\" ${ic === active ? 'aria-current=\"page\"' : ''}><span class=\"hm-ind\">${hmNavIcon(ic)}${b ? `<span class=\"hm-badge\">${b}</span>` : ''}</span><span class=\"hm-nl\">${l}</span></button>`).join('')}<i class=\"hm-homebar\"></i></nav>`;"
+      }
+    },
+    {
+      "id": "E183",
+      "source": "mission",
+      "trigger": "Bottom navigation current tab",
+      "destination": "mission",
+      "htmlLine": 5830,
+      "type": "State",
+      "condition": "scrolls to top",
+      "backBehavior": "same view",
+      "transition": "source refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5830,
+        "excerpt": "function navTo(tab){ if (S.screen === tab) { const sc = $('#screen .hm-scroll'); sc && sc.scrollTo({top:0, behavior:'smooth'}); return; } go(tab, {clear:true, mode:'tab'}); }"
+      }
+    },
+    {
+      "id": "E184",
+      "source": "mission",
+      "trigger": "Carousel swipe",
+      "destination": "mission",
+      "htmlLine": 7489,
+      "type": "State",
+      "condition": "updates dots only; no click target established",
+      "backBehavior": "same view",
+      "transition": "source refresh",
+      "evidenceStatus": "static_only",
+      "figmaStatus": "unverified",
+      "evidence": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7489,
+        "excerpt": "const wireSliders = el => $$('.fsl', el).forEach(sl => { const d = sl.parentElement.querySelector('.fdots'); if (!d) return; const n = d.children.length;"
+      }
+    }
+  ]
+}

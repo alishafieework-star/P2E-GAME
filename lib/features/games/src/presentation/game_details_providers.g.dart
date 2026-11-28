@@ -256,7 +256,7 @@ final class GameBookmarksProvider
   GameBookmarks create() => GameBookmarks();
 }
 
-String _$gameBookmarksHash() => r'2cd13a18e010bd1e4e1438fc734bb8535cfb8901';
+String _$gameBookmarksHash() => r'e2a7f90208a447cdb46ed6bd3d40beeec61cba3a';
 
 abstract class _$GameBookmarks extends $AsyncNotifier<Set<String>> {
   FutureOr<Set<String>> build();

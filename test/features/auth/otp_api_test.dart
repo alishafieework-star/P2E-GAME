@@ -77,6 +77,19 @@ void main() {
     final ideas = DevOtpApi.suggest('ardeshir');
     expect(ideas.length, inInclusiveRange(1, 3));
     expect(ideas.every((n) => !DevOtpApi.takenNames.contains(n)), isTrue);
+    expect(ideas.every(UsernamePolicy.matchesWire), isTrue);
+  });
+
+  test('username endpoint rejects Users-illegal names', () {
+    final rejected = DevOtpApi.handle(
+      const OtpApiRequest(
+        method: 'POST',
+        path: '/auth/account/username',
+        body: '{"username":"nova_1"}',
+      ),
+    );
+    expect(rejected.status, 422);
+    expect(rejected.body, '{"error":"invalid_username"}');
   });
   test('handler accepts only P12345 and does not echo the code', () {
     final rejected = DevOtpApi.handle(

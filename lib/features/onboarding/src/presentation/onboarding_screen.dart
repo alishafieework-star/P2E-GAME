@@ -62,6 +62,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
   Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
     final padding = MediaQuery.paddingOf(context);
+    final reducedMotion = MediaQuery.disableAnimationsOf(context);
     final slides = [
       (
         strings.onboardingPlayTitle,
@@ -78,7 +79,9 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
         strings.onboardingClimbBody,
         OnboardingClimb(
           active: index == 2,
-          onLanded: () => setState(() => celebration++),
+          onLanded: () {
+            if (!reducedMotion) setState(() => celebration++);
+          },
         ),
       ),
     ];

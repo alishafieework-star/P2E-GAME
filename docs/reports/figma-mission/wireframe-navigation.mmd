@@ -1,0 +1,228 @@
+flowchart TD
+ %% OLDER WIREFRAME CAPTION GRAPH; not current approved routes
+ M01["M01 Missions tab · For you · category grid (Expand) "]
+ M02["M02 Missions tab · For you · all done (Expand) "]
+ M03["M03 Missions filters · all categories · sheet "]
+ M04["M04 Mission detail · in progress · bottom sheet "]
+ M05["M05 Mission detail · ready to claim · bottom sheet "]
+ M06["M06 Reward claimed · dialog "]
+ M07["M07 Claim all · summary dialog "]
+ M08["M08 Claim failed · dialog "]
+ M09["M09 Missions tab · couldn’t load "]
+ M10["M10 How missions & quests work · bottom sheet "]
+ M11["M11 Quest detail · in progress (Expand) "]
+ M12["M12 Quest detail · all steps done, claim final reward (Expand) "]
+ M13["M13 Quest complete · reward claimed "]
+ M14["M14 Quest detail · ended, not finished (Expand) "]
+ M15["M15 Games category · For you (Expand) "]
+ M16["M16 Games category · All games (Expand) "]
+ M17["M17 Game missions filters · bottom sheet "]
+ M18["M18 Game picker · sheet "]
+ M19["M19 Apps category · list (Expand) "]
+ M20["M20 Apps filters · sheet "]
+ M21["M21 App detail · downloadable · installed (Expand) "]
+ M22["M22 App detail · update available (Expand) "]
+ M23["M23 App detail · downloadable · not installed / downloading (Expand) "]
+ M24["M24 App detail · download failed (Expand) "]
+ M25["M25 App detail · web app (Expand) "]
+ M26["M26 Waiting for confirmation · sheet "]
+ M27["M27 Not confirmed · dialog "]
+ M28["M28 QA category · list (Expand) "]
+ M29["M29 QA category · no open tests (Expand) "]
+ M30["M30 QA filters · sheet "]
+ M31["M31 QA test detail · before joining (Expand) "]
+ M32["M32 QA test detail · full, on waitlist (Expand) "]
+ M33["M33 QA test · joined, in progress (Expand) "]
+ M34["M34 QA test · joined, no valid report yet (Expand) "]
+ M35["M35 Leave test · dialog "]
+ M36["M36 QA test · paused by P2E (Expand) "]
+ M37["M37 Report a bug · form (Expand) "]
+ M38["M38 QA known issues (Expand) "]
+ M39["M39 Report sent · dialog "]
+ M40["M40 My bug reports (Expand) "]
+ M41["M41 Bug report detail + developer thread (Expand) "]
+ M42["M42 Bug report detail · rejected, can dispute (Expand) "]
+ M43["M43 Bug report detail · rejected, dispute not available "]
+ M44["M44 Dispute ticket · new (prefilled) "]
+ M45["M45 Bug report detail · disputed, P2E reviewing (Expand) "]
+ M46["M46 Surveys category · list (Expand) "]
+ M47["M47 Surveys filters · sheet "]
+ M48["M48 Survey waiting for review · sheet "]
+ M49["M49 Survey intro + consent (Expand) "]
+ M50["M50 Survey question · single choice "]
+ M51["M51 Leave survey · dialog "]
+ M52["M52 Survey question · rating + text "]
+ M53["M53 Survey · screened out "]
+ M54["M54 Survey complete · reward "]
+ M55["M55 Survey complete · under review "]
+ M56["M56 Platform category · list (Expand) "]
+ M57["M57 Platform filters · sheet "]
+ M58["M58 Platform mission detail · Invite 3 friends · sheet "]
+ M59["M59 History · updated for categories, pending & bonuses (Expand) "]
+ M60["M60 History detail · sheet "]
+ M61["M61 History filters · sheet "]
+ M62["M62 History date range · sheet "]
+ P12["P12 module boundary / older reference"]
+ L08["L08 module boundary / older reference"]
+ L01["L01 module boundary / older reference"]
+ C14["C14 module boundary / older reference"]
+ P16["P16 module boundary / older reference"]
+ P15["P15 module boundary / older reference"]
+ M01 -->|"Category tile"| M15
+ M01 -->|"Category tile"| M19
+ M01 -->|"Category tile"| M28
+ M01 -->|"Category tile"| M46
+ M01 -->|"Category tile"| M56
+ M01 -->|"Claim all (banner)"| M07
+ M01 -->|"Claim on a card"| M06
+ M01 -->|"Claim on a card"| M08
+ M01 -->|"Quest card"| M11
+ M01 -->|"Quest card"| M12
+ M01 -->|"Pending app card"| M26
+ M01 -->|"QA Join / Survey Start"| M31
+ M01 -->|"QA Join / Survey Start"| M49
+ M01 -->|"Filters"| M03
+ M01 -->|"History"| M59
+ M02 -->|"Claimed card"| M04
+ M02 -->|"History"| M59
+ M03 -->|"Show N missions"| M01
+ M04 -->|"Report a problem"| P12
+ M05 -->|"Claim reward"| M06
+ M05 -->|"Claim reward"| M08
+ M06 -->|"See board"| L08
+ M06 -->|"See board"| L01
+ M07 -->|"Done"| M01
+ M07 -->|"Done"| M02
+ M07 -->|"See leaderboard"| L01
+ M08 -->|"Try again"| M06
+ M08 -->|"Try again"| M07
+ M08 -->|"Contact support"| P12
+ M09 -->|"Try again"| M01
+ M09 -->|"Contact support"| P12
+ M11 -->|"Claim (rewarded step)"| M06
+ M11 -->|"Claim (rewarded step)"| M08
+ M11 -->|"Current step row"| M04
+ M11 -->|"Quest rules"| M10
+ M11 -->|"Report a problem"| P12
+ M12 -->|"Claim quest reward"| M13
+ M12 -->|"Claim quest reward"| M08
+ M13 -->|"Find a new quest"| M01
+ M13 -->|"See board"| L08
+ M13 -->|"See board"| L01
+ M14 -->|"Find a new quest"| M01
+ M14 -->|"Back"| M59
+ M15 -->|"Campaign · View"| C14
+ M15 -->|"See all games"| M16
+ M15 -->|"Filters"| M17
+ M15 -->|"Mission card"| M04
+ M15 -->|"Mission card"| M05
+ M15 -->|"Claim"| M06
+ M15 -->|"Claim"| M08
+ M15 -->|"Quest card"| M11
+ M16 -->|"Campaign · View"| C14
+ M16 -->|"Game row"| M15
+ M16 -->|"Filters"| M17
+ M17 -->|"Show: For you / All games"| M15
+ M17 -->|"Show: For you / All games"| M16
+ M17 -->|"Show: Your games or Suggested"| M15
+ M17 -->|"Game select"| M18
+ M17 -->|"Show N missions"| M15
+ M17 -->|"Show N missions"| M16
+ M18 -->|"Any game / a game row"| M17
+ M18 -->|"X / swipe down"| M17
+ M19 -->|"Campaign · View"| C14
+ M19 -->|"Claim"| M06
+ M19 -->|"Download (new app)"| M23
+ M19 -->|"Open (your app) / card"| M21
+ M19 -->|"Open (your app) / card"| M25
+ M19 -->|"Retry"| M27
+ M19 -->|"Filters"| M20
+ M20 -->|"Show N apps"| M19
+ M21 -->|"Claim"| M06
+ M21 -->|"Pending step"| M26
+ M21 -->|"Update (new version)"| M22
+ M22 -->|"Update · 12 MB"| M21
+ M22 -->|"Claim"| M06
+ M23 -->|"Download fails"| M24
+ M24 -->|"Try again"| M23
+ M25 -->|"Claim"| M06
+ M25 -->|"Pending step"| M26
+ M26 -->|"Close"| M21
+ M27 -->|"Contact support"| P12
+ M27 -->|"Close"| M21
+ M28 -->|"Campaign · View"| C14
+ M28 -->|"Active test · Open"| M33
+ M28 -->|"Open test · View"| M31
+ M28 -->|"Full test"| M31
+ M28 -->|"Filters"| M30
+ M28 -->|"No open tests"| M29
+ M28 -->|"Active test card · Paused by P2E"| M36
+ M29 -->|"See your past tests"| M59
+ M30 -->|"Show N tests"| M28
+ M31 -->|"Join test"| M33
+ M31 -->|"Back"| M28
+ M31 -->|"Full: Join waitlist"| M32
+ M33 -->|"Claim 80 pts"| M06
+ M33 -->|"Report a bug"| M37
+ M33 -->|"See all"| M40
+ M33 -->|"Leave test"| M35
+ M33 -->|"Before first valid report"| M34
+ M33 -->|"Test paused by P2E"| M36
+ M34 -->|"Report a bug"| M37
+ M34 -->|"Leave test"| M35
+ M35 -->|"Leave test"| M28
+ M36 -->|"Back"| M28
+ M37 -->|"Send report"| M39
+ M37 -->|"See known issues"| M38
+ M38 -->|"Report a new bug"| M37
+ M39 -->|"Report another bug"| M37
+ M39 -->|"Back to test"| M33
+ M40 -->|"Claim"| M06
+ M40 -->|"Reply"| M41
+ M40 -->|"Report row"| M41
+ M40 -->|"Needs a ticket"| P12
+ M40 -->|"Dispute (Not a bug / Duplicate / Won't fix rows)"| M42
+ M41 -->|"Claim (when confirmed)"| M06
+ M41 -->|"Closed as Not a bug"| M42
+ M42 -->|"Dispute via support ticket"| M44
+ M42 -->|"Limit reached · window closed · already disputed"| M43
+ M43 -->|"Back"| M40
+ M44 -->|"Send"| M45
+ M44 -->|"Topic"| P16
+ M44 -->|"Back"| M42
+ M45 -->|"Open ticket #5120"| P15
+ M46 -->|"Campaign · View"| C14
+ M46 -->|"Continue"| M50
+ M46 -->|"Continue"| M52
+ M46 -->|"Start"| M49
+ M46 -->|"Pending card"| M48
+ M46 -->|"Filters"| M47
+ M47 -->|"Show N surveys"| M46
+ M49 -->|"Start survey"| M50
+ M50 -->|"Next"| M52
+ M50 -->|"App bar back"| M51
+ M51 -->|"Leave for now"| M46
+ M52 -->|"Next"| M54
+ M53 -->|"Claim 10 pts"| M06
+ M53 -->|"See other surveys"| M46
+ M54 -->|"Claim reward"| M06
+ M54 -->|"Claim reward"| M46
+ M54 -->|"More surveys"| M46
+ M54 -->|"Quality check flags answers"| M55
+ M55 -->|"Back to surveys"| M46
+ M55 -->|"Back to surveys"| M48
+ M56 -->|"Campaign · View"| C14
+ M56 -->|"Claim"| M06
+ M56 -->|"Claim"| M08
+ M56 -->|"Quest card"| M11
+ M56 -->|"Quest card"| M12
+ M56 -->|"Invite"| M58
+ M56 -->|"Filters"| M57
+ M57 -->|"Show N missions"| M56
+ M59 -->|"Filters"| M61
+ M59 -->|"Row"| M60
+ M59 -->|"Ticket link"| P12
+ M60 -->|"View report"| M41
+ M60 -->|"Report a problem"| P12
+ M61 -->|"Custom"| M62
+ M62 -->|"Apply"| M61

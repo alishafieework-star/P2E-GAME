@@ -1,0 +1,136 @@
+Running Gradle task 'assembleDebug'...                          
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/D:/.gradle/wrapper/dists/gradle-9.3.1-all/9ot9r568e8zfvvd4mn8rbu1j0/gradle-9.3.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Running Gradle task 'assembleDebug'...                             ۴۴٫۴s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           ۳٫۱s
+D/nativeloader( 7016): Load /data/app/~~KBKs_chMASzHTxhdZPYvgQ==/ir.mci.mygame.p2e-hZ7gR1R9Q3nPvfwX9T6B-g==/base.apk!/lib/x86_64/libdartjni.so using class loader ns clns-9 (caller=/data/app/~~KBKs_chMASzHTxhdZPYvgQ==/ir.mci.mygame.p2e-hZ7gR1R9Q3nPvfwX9T6B-g==/base.apk!classes9.dex): ok
+I/.mci.mygame.p2e( 7016): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e( 7016): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e( 7016): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e( 7016): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+D/AccessibilityBridge( 7016): Setting not found: accessibility_display_inversion_enabled, using default: 0
+D/FlutterRenderer( 7016): Width is zero. 0,0
+D/CompatChangeReporter( 7016): Compat change id reported: 377864165; UID 10236; state: ENABLED
+W/HWUI    ( 7016): Unknown dataspace 0
+W/libc    ( 7016): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@b3f4614
+D/ProfileInstaller( 7016): Installing profile for ir.mci.mygame.p2e
+I/WindowExtensionsImpl( 7016): Initializing Window Extensions, vendor API level=10, activity embedding enabled=true
+W/UiContextUtils( 7016): Requested context is a non-UI Context. Creating a UI-Context with display: 0. Context: Context=android.app.Application@7496565, of which baseContext=android.app.ContextImpl@5639e61
+D/VRI[MainActivity]( 7016): WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+D/FlutterRenderer( 7016): Width is zero. 0,0
+I/Surface ( 7016): Creating surface for consumer unnamed-7016-0 with slotExpansion=1 for 64 slots
+I/Surface ( 7016): Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+D/FlutterJNI( 7016): Sending viewport metrics to the engine.
+I/Surface ( 7016): Creating surface for consumer unnamed-7016-1 with slotExpansion=1 for 64 slots
+I/Surface ( 7016): Creating surface for consumer 9331fe3 SurfaceView[ir.mci.mygame.p2e/ir.mci.mygame.p2e.MainActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+W/libc    ( 7016): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+I/HWUI    ( 7016): Using FreeType backend (prop=Auto)
+I/Choreographer( 7016): Skipped 35 frames!  The application may be doing too much work on its main thread.
+D/WindowLayoutComponentImpl( 7016): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@566c71c, of which baseContext=android.app.ContextImpl@e572dc2
+I/.mci.mygame.p2e( 7016): Compiler allocated 5230KB to compile void android.view.ViewRootImpl.performTraversals(long)
+D/FlutterJNI( 7016): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:14353/LXCh-fb1Xsc=/
+VMServiceFlutterDriver: Isolate found with number: 2120545821482691
+VMServiceFlutterDriver: Isolate 2120545821482691 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 7016): 00:00 +0: Mission live journey uses authenticated loopback HTTP
+VMServiceFlutterDriver: Connected to Flutter application.
+I/Choreographer( 7016): Skipped 54 frames!  The application may be doing too much work on its main thread.
+I/Choreographer( 7016): Skipped 102 frames!  The application may be doing too much work on its main thread.
+I/HWUI    ( 7016): Davey! duration=1829ms; Flags=1, FrameTimelineVsyncId=77846, IntendedVsync=4550899243051, Vsync=4552599242983, InputEventId=0, HandleInputStart=4552613573468, AnimationStart=4552613672968, PerformTraversalsStart=4552614245468, DrawStart=4552623706068, FrameDeadline=4550915909717, FrameStartTime=4552609580768, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=4552599242983, SyncQueued=4552626834568, SyncStart=4552630132868, IssueDrawCommandsStart=4552631903068, SwapBuffers=4552659987468, FrameCompleted=4552731804168, DequeueBufferDuration=60793500, QueueBufferDuration=5287100, GpuCompleted=4552686553968, SwapBuffersCompleted=4552731804168, DisplayPresentTime=953, CommandSubmissionCompleted=4552659987468, 
+I/.mci.mygame.p2e( 7016): Background concurrent mark compact GC freed 2495KB AllocSpace bytes, 4(164KB) LOS objects, 49% free, 3105KB/6210KB, paused 1.634ms,12.371ms total 68.492ms
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+D/InsetsController( 7016): hide(ime())
+I/ImeTracker( 7016): ir.mci.mygame.p2e:c7a47303: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/Surface ( 7016): Creating surface for consumer unnamed-7016-2 with slotExpansion=1 for 64 slots
+I/Surface ( 7016): Creating surface for consumer ImageReader-1080x2400f1m3-7016-0 with slotExpansion=1 for 64 slots
+I/.mci.mygame.p2e( 7016): NativeAlloc concurrent mark compact GC freed 925KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 3193KB/6387KB, paused 5.083ms,20.209ms total 155.235ms
+I/.mci.mygame.p2e( 7016): Background young concurrent mark compact GC freed 160KB AllocSpace bytes, 7(1720KB) LOS objects, 12% free, 5557KB/6387KB, paused 1.618ms,8.414ms total 36.394ms
+I/.mci.mygame.p2e( 7016): Background concurrent mark compact GC freed 64KB AllocSpace bytes, 3(2396KB) LOS objects, 49% free, 3193KB/6386KB, paused 1.775ms,11.061ms total 51.132ms
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@3b5f98e
+I/.mci.mygame.p2e( 7016): NativeAlloc concurrent mark compact GC freed 272KB AllocSpace bytes, 6(292KB) LOS objects, 49% free, 3277KB/6555KB, paused 1.547ms,14.069ms total 66.103ms
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@b3f4614
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@3b5f98e
+I/.mci.mygame.p2e( 7016): NativeAlloc concurrent mark compact GC freed 336KB AllocSpace bytes, 16(2360KB) LOS objects, 49% free, 3177KB/6354KB, paused 3.250ms,11.215ms total 74.821ms
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@b3f4614
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@3b5f98e
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@b3f4614
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@3b5f98e
+I/.mci.mygame.p2e( 7016): NativeAlloc concurrent mark compact GC freed 596KB AllocSpace bytes, 16(1988KB) LOS objects, 49% free, 3213KB/6426KB, paused 1.827ms,11.308ms total 66.316ms
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@b3f4614
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@3b5f98e
+I/.mci.mygame.p2e( 7016): NativeAlloc concurrent mark compact GC freed 335KB AllocSpace bytes, 15(1640KB) LOS objects, 49% free, 3213KB/6427KB, paused 5.472ms,12.576ms total 71.861ms
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@b3f4614
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@3b5f98e
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@b3f4614
+D/WindowOnBackDispatcher( 7016): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@3b5f98e
+I/.mci.mygame.p2e( 7016): NativeAlloc concurrent mark compact GC freed 464KB AllocSpace bytes, 21(1740KB) LOS objects, 49% free, 3277KB/6555KB, paused 2.781ms,8.139ms total 89.670ms
+I/flutter ( 7016): ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+I/flutter ( 7016): The following StateError was thrown running a test:
+I/flutter ( 7016): Bad state: No element
+I/flutter ( 7016): 
+I/flutter ( 7016): When the exception was thrown, this was the stack:
+I/flutter ( 7016): #0      Iterable.single (dart:core/iterable.dart:694:25)
+I/flutter ( 7016): #1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+I/flutter ( 7016): #2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+I/flutter ( 7016): #3      main.<anonymous closure> (file:///D:/My_Script/Hamrah-Aval/My-Game/integration_test/mission_live_test.dart:160:18)
+I/flutter ( 7016): <asynchronous suspension>
+I/flutter ( 7016): #4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+I/flutter ( 7016): <asynchronous suspension>
+I/flutter ( 7016): #5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+I/flutter ( 7016): <asynchronous suspension>
+I/flutter ( 7016): #6      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1707:12)
+I/flutter ( 7016): <asynchronous suspension>
+I/flutter ( 7016): 
+I/flutter ( 7016): The test description was:
+I/flutter ( 7016):   Mission live journey uses authenticated loopback HTTP
+I/flutter ( 7016): ════════════════════════════════════════════════════════════════════════════════════════════════════
+I/flutter ( 7016): 01:12 +0: Mission live journey uses authenticated loopback HTTP [E]
+I/flutter ( 7016):   Test failed. See exception logs above.
+I/flutter ( 7016):   The test description was: Mission live journey uses authenticated loopback HTTP
+I/flutter ( 7016):   
+E/ConsumerBase( 7016): [ImageReader-1080x2400f1m3-7016-0] abandonLocked: ConsumerBase is abandoned!
+I/flutter ( 7016): 01:12 +0 -1: (tearDownAll)
+I/Choreographer( 7016): Skipped 40 frames!  The application may be doing too much work on its main thread.
+I/flutter ( 7016): 01:13 +1 -1: Some tests failed.
+Failure Details:
+Failure in method: Mission live journey uses authenticated loopback HTTP
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞═════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure> (file:///D:/My_Script/Hamrah-Aval/My-Game/integration_test/mission_live_test.dart:160:18)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1707:12)
+<asynchronous suspension>
+
+The test description was:
+  Mission live journey uses authenticated loopback HTTP
+═════════════════════════════════════════════════════════════════
+
+end of failure 1
+
+
+

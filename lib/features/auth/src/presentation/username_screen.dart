@@ -14,18 +14,16 @@ import 'auth_flow.dart';
 import 'journey_support.dart';
 import 'widgets/journey_layout.dart';
 
-const _taken = {'ardeshir', 'ardeshir_r', 'admin', 'player', 'gamer', 'nova'};
-
-enum _NameState { empty, invalid, short, checking, available, taken }
+enum _NameState { empty, invalid, short, checking, available, taken, unknown }
 
 /// Choose a Username (HTML `screens.username`, D-140).
-class UsernameScreen extends StatefulWidget {
+class UsernameScreen extends ConsumerStatefulWidget {
   const UsernameScreen({super.key});
   @override
-  State<UsernameScreen> createState() => _UsernameScreenState();
+  ConsumerState<UsernameScreen> createState() => _UsernameScreenState();
 }
 
-class _UsernameScreenState extends State<UsernameScreen> {
+class _UsernameScreenState extends ConsumerState<UsernameScreen> {
   final name = TextEditingController();
   var status = _NameState.empty;
   var ideas = const <String>[];
@@ -55,38 +53,27 @@ class _UsernameScreenState extends State<UsernameScreen> {
     super.dispose();
   }
 
-  static final _legal = RegExp(r'^[a-zA-Z0-9_]+$');
-
-  /// HTML `ideaBase`: the first meaningful part of the email local part.
-  String get _ideaBase {
-    final email = currentJourney(context)?.email?.normalized;
-    if (email == null || !email.contains('@')) return '';
-    final parts = email.split('@').first.split(RegExp(r'[._]'));
-    return parts.firstWhere((part) => part.length > 2, orElse: () => '');
-  }
-
   void changed(String value) {
     timer?.cancel();
     final ticket = ++serial;
-    if (value.isEmpty) {
+    final trimmed = value.trim();
+    if (trimmed.isEmpty) {
       setState(() {
         status = _NameState.empty;
         ideas = const [];
       });
-      final base = _ideaBase;
-      if (base.isNotEmpty) _loadIdeas(base, ticket);
       return;
     }
-    if (!_legal.hasMatch(value)) {
+    if (trimmed.length < UsernamePolicy.minLength) {
       setState(() {
-        status = _NameState.invalid;
+        status = _NameState.short;
         ideas = const [];
       });
       return;
     }
-    if (value.length < 3) {
+    if (!UsernamePolicy.hasLegalShape(trimmed)) {
       setState(() {
-        status = _NameState.short;
+        status = _NameState.invalid;
         ideas = const [];
       });
       return;
@@ -96,49 +83,42 @@ class _UsernameScreenState extends State<UsernameScreen> {
       ideas = const [];
     });
     timer = Timer(HtmlJourneyTokens.unCheckMs, () async {
-      final checked = await _lookup(value);
+      final checked = await _lookup(trimmed);
       if (!mounted || ticket != serial) return;
+      if (name.text.trim().toLowerCase() != trimmed.toLowerCase()) return;
+      if (checked == null) {
+        setState(() {
+          status = _NameState.unknown;
+          ideas = const [];
+        });
+        return;
+      }
       setState(() {
         status = checked.available ? _NameState.available : _NameState.taken;
-        ideas = checked.available ? const [] : checked.suggestions;
+        ideas = checked.available
+            ? const []
+            : List<String>.from(checked.suggestions);
       });
     });
   }
 
-  Future<void> _loadIdeas(String base, int ticket) async {
-    var names = const <String>[];
-    try {
-      final result = await ProviderScope.containerOf(context)
-          .read(accountSetupRepositoryProvider)
-          .usernameIdeas(base);
-      if (result is Success<List<String>>) names = result.value;
-    } on StateError {
-      names = ['${base}_r', '${base}_gg', '${base}_rash'];
-    }
-    if (!mounted || ticket != serial) return;
-    setState(() => ideas = names);
-  }
-
-  Future<UsernameCheck> _lookup(String value) async {
+  /// Only a `CheckUserName` Success may mark the name available (D-161).
+  Future<UsernameCheck?> _lookup(String value) async {
     try {
       final result = await ProviderScope.containerOf(context)
           .read(accountSetupRepositoryProvider)
           .checkUsername(value);
       if (result is Success<UsernameCheck>) return result.value;
-    } on StateError {
-      // Hosts that have not composed the setup repository keep the local list.
+    } catch (_) {
+      // Missing composition or a thrown provider: never claim available.
     }
-    final taken = _taken.contains(value.toLowerCase());
-    return UsernameCheck(
-      available: !taken,
-      suggestions: taken
-          ? ['${value}_r', '${value}_gg', '${value}_rash']
-          : const [],
-    );
+    return null;
   }
 
   @override
   Widget build(BuildContext context) {
+    // Auto-dispose flow state must stay alive or the router returns to /entry.
+    ref.watch(authFlowProvider);
     final strings = AppLocalizations.of(context);
     final feedback = switch (status) {
       _NameState.invalid => FieldFeedback.error(strings.authUsernameInvalid),
@@ -190,6 +170,8 @@ class _UsernameScreenState extends State<UsernameScreen> {
             elementId: 'auth.username.field',
             label: strings.authUsernameLabel,
             options: FieldInputOptions(
+              // PHYSICAL: usernames use Latin letters and digits.
+              textDirection: TextDirection.ltr,
               controller: name,
               hint: strings.authUsernameHint,
               supportingText: strings.authUsernameRule,
@@ -197,7 +179,9 @@ class _UsernameScreenState extends State<UsernameScreen> {
               trailing: badge,
               autocorrect: false,
               enableSuggestions: false,
-              inputFormatters: [LengthLimitingTextInputFormatter(16)],
+              inputFormatters: [
+                LengthLimitingTextInputFormatter(UsernamePolicy.maxLength),
+              ],
               onChanged: changed,
             ),
           ),

@@ -8,6 +8,7 @@ import 'package:mygame_p2e/features/auth/auth.dart';
 import 'package:mygame_p2e/features/games/games.dart';
 import 'package:mygame_p2e/features/home/home.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
+import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:p2e_dev_inspector/inspector.dart';
@@ -28,10 +29,24 @@ void main() {
       '/entry/create-password',
       '/entry/forgot-password',
       '/home',
+      AppLocations.accountMenu,
       '/missions',
+      AppLocations.missionReady,
+      AppLocations.missionWaiting,
+      AppLocations.missionGames,
+      AppLocations.missionApps,
+      AppLocations.missionQa,
+      AppLocations.missionSurveys,
+      AppLocations.missionPlatform,
+      AppLocations.profile,
       '/games',
       '/leaderboard',
       '/shop',
+      '/shop/coins',
+      '/shop/packages',
+      '/shop/packages/internet',
+      '/shop/history',
+      '/shop/buy/0',
     ];
     for (final path in paths) {
       expect(
@@ -40,6 +55,26 @@ void main() {
         reason: path,
       );
     }
+    for (final destination in AccountDestination.values) {
+      if (destination == AccountDestination.profile) continue;
+      final scenario = productScenarioById('account.${destination.slug}');
+      expect(scenario.path, AppLocations.accountDestination(destination.slug));
+      expect(scenario.signedIn, isTrue);
+      if (destination.sheet) expect(scenario.parentPath, isNotNull);
+    }
+    expect(productScenarioById('account.you').path, AppLocations.profile);
+    expect(
+      productScenarioById('account.you-achievements').revealKey,
+      'profile.achievements.open',
+    );
+    expect(
+      productScenarioById('account.invite-ambassador').revealKey,
+      'account.invite.ambassador-section',
+    );
+    expect(
+      productScenarioById('account.settings-bottom').revealKey,
+      'account.settings.account-section',
+    );
     expect(
       productScenarios.any(
         (scenario) => scenario.path == AppLocations.game('sample'),
@@ -77,6 +112,19 @@ void main() {
     expect(productScenarioById('auth.otp.player').path, '/entry/otp');
     expect(productScenarioById('home.tour').tourPending, isTrue);
     expect(
+      productScenarios
+          .where((scenario) => scenario.sectionId == 'shop')
+          .map((scenario) => scenario.id),
+      [
+        'shell.shop',
+        'shop.coins',
+        'shop.packages',
+        'shop.internet',
+        'shop.history',
+        'shop.buy',
+      ],
+    );
+    expect(
       productScenarioById('game.studio').path,
       AppLocations.studioOn(AppLocations.home, 'sample'),
     );
@@ -111,6 +159,45 @@ void main() {
       final container = ProviderScope.containerOf(host.appKey.currentContext!);
       expect(container.read(appRouterProvider).state.uri.path, '/home');
       expect(find.byKey(const ValueKey('home.page')), findsOneWidget);
+    },
+  );
+
+  testWidgets(
+    'updated Account pages and sheets mount with their registered paths',
+    (tester) async {
+      tester.view.physicalSize = const Size(1600, 1400);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+
+      for (final id in [
+        'account.you',
+        'account.achievements',
+        'account.top-up',
+        'account.change-password',
+        'account.support-chat',
+      ]) {
+        final scenario = productScenarioById(id);
+        await tester.pumpWidget(
+          ProductInspectionHost(key: ValueKey(id), initialScenario: id),
+        );
+        for (var frame = 0; frame < 8; frame++) {
+          await tester.pump(const Duration(milliseconds: 100));
+        }
+        final host = tester.state<InspectorHostState>(
+          find.byType(InspectorHost),
+        );
+        final container = ProviderScope.containerOf(
+          host.appKey.currentContext!,
+        );
+        final router = container.read(appRouterProvider);
+        expect(router.state.uri.path, scenario.path, reason: id);
+        if (scenario.parentPath != null) {
+          expect(find.byType(AppSheet), findsOneWidget, reason: id);
+          router.pop();
+          await tester.pump();
+          expect(router.state.uri.path, scenario.parentPath, reason: id);
+        }
+      }
     },
   );
 

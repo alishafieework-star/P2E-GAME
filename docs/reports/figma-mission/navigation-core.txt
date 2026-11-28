@@ -1,0 +1,41 @@
+4540:     if (!d.startsWith('+') || d.length < 11 || d.length > 16 || (d.startsWith('+98') && !/^\+989\d{9}$/.test(d))) return {type:'bad', why:'phone'};
+4541:     return {type:'phone', id:d, display:fmtPhone(d)};
+4542:   }
+4543:   return {type:'bad', why:'any'};
+4544: }
+4545: function fmtPhone(d){ if (/^\+98\d{10}$/.test(d)){ const n = d.slice(3); return `+98 ${n.slice(0,3)} ${n.slice(3,6)} ${n.slice(6)}`; } return d; }
+4546: const isEmail = () => S.idType === 'email';
+4547: function maskedId(){ if (isEmail()){ const [u, dm] = S.id.split('@'); return (u.length > 8 ? u.slice(0,8) + '...' : u) + '@' + dm; } return S.display; }
+4548: 
+4549: /* ---------- one-time codes: letter + 5 digits, shown P-46883 ---------- */
+4550: const OTP_TTL = 5*60*1000, RESEND = 94, MAX_TRIES = 5;
+4551: const fmtCode = c => c ? c[0] + '-' + c.slice(1) : '—';
+4552: function sendOtp(purpose){
+4553:   S.otp = 'ABCDEFGHJKLMNPRSTUVWXYZ'[rand(23)] + String(10000 + rand(90000));
+4554:   Object.assign(S, {otpPurpose:purpose, otpSentAt:Date.now(), otpAttempts:0});
+4555:   $('#pCode').textContent = fmtCode(S.otp);
+4556:   $('#pCodeFor').textContent = `Sent to ${S.display} for ${({verify:'sign-up', reset:'password reset', login:'login'})[purpose]}.`;
+4557:   setTimeout(showBanner, 900);
+4558: }
+4559: let bannerT;
+4560: function showBanner(){
+4561:   if (!S.otp) return;
+4562:   const b = $('#banner'), email = isEmail();
+4563:   b.innerHTML = `<span class="b-ic" style="background:${email ? '#0a84ff' : '#30d158'}">${email ? I.mail : I.msg}</span>
+4564:     <span style="flex:1;min-width:0"><span class="b-top"><b>${email ? 'Mail' : 'Messages'}</b><span>now</span></span>
+4565:     <p><b>${fmtCode(S.otp)}</b> is your My Game code. It expires in 5 minutes. Don't share it with anyone.</p><small>Tap to fill the code</small></span>`;
+4566:   b.classList.add('show'); clearTimeout(bannerT); bannerT = setTimeout(() => b.classList.remove('show'), 7000);
+4567: }
+4568: $('#banner').addEventListener('click', () => { $('#banner').classList.remove('show'); const inp = $('#otp'); if (inp && !inp.disabled){ inp.value = S.otp; inp.dispatchEvent(new Event('input')); } });
+4569: 
+4570: /* ---------- navigation ---------- */
+4571: const screens = {};
+4572: function go(name, opts = {}){ if (opts.clear) S.history = []; else if (S.screen && S.screen !== name) S.history.push(S.screen); S.screen = name; render(false, opts.mode); }
+4573: function back(){ const p = S.history.pop() || (['mission','games','game','social','shop','profile','settings','achievements','compose'].includes(S.screen) ? 'home' : S.screen !== 'welcome' ? 'welcome' : null); if (p){ S.screen = p; render(true); } }
+4574: let firstRender = true, SCALE = 1;
+4575: function fit(){
+4576:   const ph = $('#phone'), box = $('#fit');
+4577:   const availW = Math.min(document.documentElement.clientWidth - 32, 402);
+4578:   const availH = window.innerHeight - 48;
+4579:   SCALE = Math.min(1, availW / 402, Math.max(availH, 480) / 874);
+4580:   ph.style.transform = SCALE < 1 ? `scale(${SCALE})` : '';

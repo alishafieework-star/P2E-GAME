@@ -155,9 +155,9 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
         : strings.authContinue;
     final remembered =
         ref.watch(devicePreferencesProvider).value?.rememberedRaw ?? '';
-    final rememberedLabel =
-        ref.watch(devicePreferencesProvider).value?.rememberedLabel ??
-        remembered;
+    final storedLabel =
+        ref.watch(devicePreferencesProvider).value?.rememberedLabel ?? '';
+    final rememberedLabel = storedLabel.isEmpty ? remembered : storedLabel;
     final language = Localizations.localeOf(context).languageCode;
     final offer = state.welcomeOffer;
     final amount = offer == null
@@ -288,45 +288,31 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
                       padding: const EdgeInsetsDirectional.only(
                         bottom: AuthEntryTokens.fieldGap,
                       ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                          Text(rememberedLabel),
-                          AppButton(
-                            elementId: 'auth.entry.continue-as',
-                            label: strings.authContinueAs,
-                            onPressed: state.busy
-                                ? null
-                                : () {
-                                    controller.identifierChanged(remembered);
-                                    unawaited(controller.submit());
-                                  },
-                          ),
-                          AppButton(
-                            elementId: 'auth.entry.not-you',
-                            label: strings.authNotYou,
-                            type: AppButtonType.text,
-                            onPressed: state.busy
-                                ? null
-                                : () async {
-                                    final current =
-                                        ref
-                                            .read(devicePreferencesProvider)
-                                            .value ??
-                                        const DevicePreferences();
-                                    await ref
-                                        .read(
-                                          devicePreferencesProvider.notifier,
-                                        )
-                                        .save(
-                                          current.copyWith(
-                                            rememberedRaw: '',
-                                            rememberedLabel: '',
-                                          ),
-                                        );
-                                  },
-                          ),
-                        ],
+                      child: ContinueAsCard(
+                        label: rememberedLabel,
+                        continueLabel: strings.authContinueAs,
+                        notYouLabel: strings.authNotYou,
+                        onContinue: state.busy
+                            ? null
+                            : () {
+                                controller.identifierChanged(remembered);
+                                unawaited(controller.submit());
+                              },
+                        onNotYou: state.busy
+                            ? null
+                            : () async {
+                                final current =
+                                    ref.read(devicePreferencesProvider).value ??
+                                    const DevicePreferences();
+                                await ref
+                                    .read(devicePreferencesProvider.notifier)
+                                    .save(
+                                      current.copyWith(
+                                        rememberedRaw: '',
+                                        rememberedLabel: '',
+                                      ),
+                                    );
+                              },
                       ),
                     ),
                   AppTextField(

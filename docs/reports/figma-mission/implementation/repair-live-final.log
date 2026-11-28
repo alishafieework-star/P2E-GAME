@@ -1,0 +1,216 @@
+Waiting for another flutter command to release the startup lock...
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 103.0.0 (111.0.0 available)
+  analysis_server_plugin 0.3.18 (0.3.26 available)
+  analyzer 13.3.0 (14.7.0 available)
+  analyzer_plugin 0.14.12 (0.14.20 available)
+  build 4.0.7 (5.0.0 available)
+  build_config 1.3.3 (1.4.0 available)
+  build_runner 2.15.1 (2.17.1 available)
+  built_collection 5.1.2 (6.0.0 available)
+  code_assets 1.2.1 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  cupertino_ui 1.1.4 (1.1.7 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  flutter_svg 2.3.0 (2.5.0 available)
+  go_router 18.1.1 (18.1.4 available)
+  hooks 2.0.2 (2.2.0 available)
+  jni 1.1.0 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  js 0.6.7 (0.7.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.8.0 (1.11.1 available)
+  meta 1.18.3 (1.19.0 available)
+  objective_c 9.5.0 (9.6.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  permission_handler 12.0.3 (13.0.2 available)
+  permission_handler_android 13.0.1 (14.1.1 available)
+  permission_handler_apple 9.6.4 (9.6.5 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  petitparser 7.0.2 (7.1.0 available)
+  pubspec_parse 1.6.0 (1.7.0 available)
+  record_use 0.6.0 (1.1.1 available)
+  riverpod 3.4.3 (3.5.0 available)
+  riverpod_analyzer_utils 1.0.0-dev.12 (1.0.0 available)
+  riverpod_annotation 4.0.7 (4.0.8 available)
+  riverpod_generator 4.0.9 (4.0.10 available)
+  riverpod_lint 3.1.9 (3.2.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences_android 2.5.4 (2.5.5 available)
+  shared_preferences_foundation 2.5.7 (2.6.2 available)
+  source_gen 4.2.4 (4.3.1 available)
+  test_api 0.7.12 (0.7.15 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_graphics 1.2.4 (1.3.1 available)
+  vector_graphics_codec 1.1.13 (1.2.0 available)
+  vector_graphics_compiler 1.3.2 (1.3.6 available)
+  vector_math 2.4.0 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.15.0 (6.4.0 available)
+  xml 7.0.1 (7.1.0 available)
+Got dependencies!
+56 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleProfile'...                        
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/D:/.gradle/wrapper/dists/gradle-9.3.1-all/9ot9r568e8zfvvd4mn8rbu1j0/gradle-9.3.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Running Gradle task 'assembleProfile'...                          ۲۶۳٫۳s
+√ Built build\app\outputs\flutter-apk\app-profile.apk (69.2MB)
+Installing build\app\outputs\flutter-apk\app-profile.apk...      ۲٬۶۵۰ms
+D/nativeloader(19002): Load /data/app/~~4zozjkAt6HmaoKZbzXJUQQ==/ir.mci.mygame.p2e-iXjRsvyUXa59vQEEzyKfpQ==/base.apk!/lib/x86_64/libdartjni.so using class loader ns clns-9 (caller=/data/app/~~4zozjkAt6HmaoKZbzXJUQQ==/ir.mci.mygame.p2e-iXjRsvyUXa59vQEEzyKfpQ==/base.apk!classes9.dex): ok
+I/.mci.mygame.p2e(19002): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e(19002): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e(19002): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+I/.mci.mygame.p2e(19002): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+D/CompatChangeReporter(19002): Compat change id reported: 377864165; UID 10241; state: ENABLED
+W/HWUI    (19002): Unknown dataspace 0
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+W/libc    (19002): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+I/WindowExtensionsImpl(19002): Initializing Window Extensions, vendor API level=10, activity embedding enabled=true
+W/UiContextUtils(19002): Requested context is a non-UI Context. Creating a UI-Context with display: 0. Context: Context=android.app.Application@7496565, of which baseContext=android.app.ContextImpl@a1d62d6
+D/VRI[MainActivity](19002): WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+I/Surface (19002): Creating surface for consumer unnamed-19002-0 with slotExpansion=1 for 64 slots
+I/Surface (19002): Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+I/Surface (19002): Creating surface for consumer unnamed-19002-1 with slotExpansion=1 for 64 slots
+I/Surface (19002): Creating surface for consumer 99b329 SurfaceView[ir.mci.mygame.p2e/ir.mci.mygame.p2e.MainActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+I/.mci.mygame.p2e(19002): Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+I/Choreographer(19002): Skipped 61 frames!  The application may be doing too much work on its main thread.
+D/WindowLayoutComponentImpl(19002): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@eed5131, of which baseContext=android.app.ContextImpl@2606647
+I/HWUI    (19002): Using FreeType backend (prop=Auto)
+D/ProfileInstaller(19002): Installing profile for ir.mci.mygame.p2e
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:4413/Eg_38vINCvM=/
+VMServiceFlutterDriver: Isolate found with number: 3660624499505367
+VMServiceFlutterDriver: Isolate 3660624499505367 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter (19002): 00:00 +0: Mission authenticated live journey and source captures
+VMServiceFlutterDriver: Connected to Flutter application.
+D/InsetsController(19002): hide(ime())
+I/ImeTracker(19002): ir.mci.mygame.p2e:661195e4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 2531KB AllocSpace bytes, 1(108KB) LOS objects, 49% free, 3101KB/6202KB, paused 3.097ms,5.246ms total 131.428ms
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+I/WebViewFactory(19002): Loading com.google.android.webview version 157.0.8103.50 (code 810305008)
+W/ResourcesManager(19002): Found a null ResourcesImpl, skipped.
+W/ResourcesManager(19002): Found a null ResourcesImpl, skipped.
+W/ResourcesManager(19002): Found a null ResourcesImpl, skipped.
+V/ResourcesManager(19002): The following library key has been added: ResourcesKey{ mHash=4256d38 mResDir=null mSplitDirs=[] mOverlayDirs=[] mLibDirs=[/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk,/system/framework/android.test.base.jar,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v37 mCompatInfo={420dpi always-compat} mLoaders=[]}
+D/ApplicationLoaders(19002): Returning zygote-cached class loader: /system/framework/android.test.base.jar
+D/ApplicationLoaders(19002): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+W/.mci.mygame.p2e(19002): Loading /data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/oat/x86_64/base.odex non-executable as it requires an image which we failed to load
+D/nativeloader(19002): Configuring clns-10 for other apk /data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/lib/x86_64:/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+I/cr_WVCFactoryProvider(19002): version=157.0.8103.50 (810305008) minSdkVersion=29 multiprocess=true packageId=2 splits=<none>
+D/nativeloader(19002): Load /data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk!/lib/x86_64/libwebviewchromium.so using class loader ns clns-10 (caller=/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk): ok
+D/nativeloader(19002): Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-10 (caller=/data/app/~~CLHu0UXB5V64DM0gaNaQ_g==/com.google.android.webview-HbpeJbWhD2leR2TLMTkEkQ==/base.apk): ok
+I/chromium(19002): [1121/174341.202630:INFO:android_webview/browser/variations/variations_seed_loader.cc:63] Failed to open file for reading.: No such file or directory (2)
+I/chromium(19002): [1121/174341.216556:INFO:android_webview/browser/variations/variations_seed_loader.cc:63] Failed to open file for reading.: No such file or directory (2)
+I/cr_LibraryLoader(19002): Successfully loaded native library
+I/cr_CachingUmaRecorder(19002): Flushed 47 samples from 22 histograms, 0 samples were dropped.
+I/cr_ChildProcLH(19002): ScopedServiceBindingBatch.tryActivate: false
+I/cr_CombinedPProvider(19002): #registerProvider() provider:WV.rj@fe3aba7 isPolicyCacheEnabled:false policyProvidersSize:0
+I/cr_PolicyProvider(19002): #setManagerAndSource() 0
+I/cr_policy(19002): registerReceiver succeeded after 2ms
+I/cr_DisplayManager(19002): Is Display Topology available: false
+I/cr_CombinedPProvider(19002): #linkNativeInternal() 1
+I/cr_AppResProvider(19002): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+I/cr_PolicyProvider(19002): #notifySettingsAvailable() 0
+I/cr_CombinedPProvider(19002): #onSettingsAvailable() 0
+I/cr_CombinedPProvider(19002): #flushPolicies()
+W/chromium(19002): [WARNING:net/dns/dns_config_service_android.cc:69] Failed to read DnsConfig.
+D/InAppWebView(19002): Using InAppWebViewClientCompat implementation
+W/cr_WebSettings(19002): setForceDark() is a no-op in an app with targetSdkVersion>=T
+W/cr_SupportWebSettings(19002): setForceDarkBehavior() is a no-op in an app with targetSdkVersion>=T
+W/cr_media(19002): BLUETOOTH_CONNECT permission is missing.
+W/cr_media(19002): getBluetoothAdapter() requires BLUETOOTH permission
+W/cr_media(19002): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+W/libc    (19002): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+D/AudioSystem(19002): onNewService: media.audio_policy service obtained 0x795aa9c6ab50
+I/.mci.mygame.p2e(19002): Background young concurrent mark compact GC freed 1935KB AllocSpace bytes, 9(408KB) LOS objects, 32% free, 4200KB/6202KB, paused 1.018ms,5.469ms total 228.097ms
+D/AudioSystem(19002): getService: IAudioPolicyService retrieved: 0x795aa9c6ab50  cached: 0x795aa9c6ab50
+I/CameraManagerGlobal(19002): Connecting to camera service
+I/cr_AppResProvider(19002): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+I/cr_PolicyProvider(19002): #notifySettingsAvailable() 0
+I/cr_CombinedPProvider(19002): #onSettingsAvailable() 0
+I/cr_CombinedPProvider(19002): #flushPolicies()
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+W/libc    (19002): Access denied finding property "vendor.mesa.virtgpu.kumquat"
+I/Surface (19002): Creating surface for consumer unnamed-19002-2 with slotExpansion=1 for 64 slots
+I/Surface (19002): Creating surface for consumer ImageReader-1080x2400f1m3-19002-0 with slotExpansion=1 for 64 slots
+I/Surface (19002): Creating surface for consumer unnamed-19002-3 with slotExpansion=1 for 64 slots
+I/Surface (19002): Creating surface for consumer ImageReader-1080x2400f1m3-19002-1 with slotExpansion=1 for 64 slots
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 810KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4196KB/8393KB, paused 1.604ms,10.638ms total 55.184ms
+W/.mci.mygame.p2e(19002): Suspending all threads took: 45.161ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 593KB AllocSpace bytes, 5(228KB) LOS objects, 49% free, 4405KB/8810KB, paused 55.897ms,1.693ms total 116.226ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 152KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4412KB/8825KB, paused 1.879ms,5.174ms total 77.575ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 188KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4384KB/8769KB, paused 5.657ms,3.991ms total 52.717ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4380KB/8761KB, paused 1.984ms,12.469ms total 39.221ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4388KB/8777KB, paused 894us,5.295ms total 32.552ms
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4388KB/8777KB, paused 4.464ms,8.072ms total 42.556ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4388KB/8777KB, paused 7.141ms,6.363ms total 53.853ms
+E/ConsumerBase(19002): [ImageReader-1080x2400f1m3-19002-0] abandonLocked: ConsumerBase is abandoned!
+I/Surface (19002): Creating surface for consumer unnamed-19002-4 with slotExpansion=1 for 64 slots
+I/Surface (19002): Creating surface for consumer ImageReader-1080x2400f1m3-19002-2 with slotExpansion=1 for 64 slots
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+W/.mci.mygame.p2e(19002): Cleared Reference was only reachable from finalizer (only reported once)
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 1252KB AllocSpace bytes, 7(556KB) LOS objects, 49% free, 4496KB/8993KB, paused 6.091ms,2.669ms total 73.450ms
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 723KB AllocSpace bytes, 17(3076KB) LOS objects, 49% free, 4460KB/8921KB, paused 16.908ms,5.547ms total 91.604ms
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 1305KB AllocSpace bytes, 22(2100KB) LOS objects, 49% free, 4476KB/8953KB, paused 6.017ms,6.715ms total 79.293ms
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 1160KB AllocSpace bytes, 16(1976KB) LOS objects, 49% free, 4468KB/8937KB, paused 1.481ms,5.250ms total 62.120ms
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 1334KB AllocSpace bytes, 16(1964KB) LOS objects, 49% free, 4464KB/8929KB, paused 4.076ms,5.573ms total 60.388ms
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 1520KB AllocSpace bytes, 23(2724KB) LOS objects, 49% free, 4464KB/8929KB, paused 6.337ms,4.223ms total 71.337ms
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@59af02
+D/WindowOnBackDispatcher(19002): setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@8e2a2f5
+E/ConsumerBase(19002): [ImageReader-1080x2400f1m3-19002-2] abandonLocked: ConsumerBase is abandoned!
+I/flutter (19002): 01:43 +1: Mission frame timings without screenshot surface conversion
+I/.mci.mygame.p2e(19002): Background young concurrent mark compact GC freed 426KB AllocSpace bytes, 12(4224KB) LOS objects, 49% free, 4696KB/9257KB, paused 2.006ms,6.470ms total 38.943ms
+D/InAppWebView(19002): Using InAppWebViewClientCompat implementation
+W/cr_WebSettings(19002): setForceDark() is a no-op in an app with targetSdkVersion>=T
+W/cr_SupportWebSettings(19002): setForceDarkBehavior() is a no-op in an app with targetSdkVersion>=T
+I/Surface (19002): Creating surface for consumer unnamed-19002-5 with slotExpansion=1 for 64 slots
+I/Surface (19002): Creating surface for consumer ImageReader-1080x2400f1m3-19002-3 with slotExpansion=1 for 64 slots
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4448KB/8897KB, paused 9.461ms,1.893ms total 46.435ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4440KB/8881KB, paused 1.786ms,10.190ms total 34.957ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4440KB/8881KB, paused 1.355ms,6.721ms total 39.294ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4440KB/8881KB, paused 6.199ms,5.104ms total 39.293ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 96KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4440KB/8881KB, paused 949us,6.323ms total 25.258ms
+I/.mci.mygame.p2e(19002): NativeAlloc concurrent mark compact GC freed 228KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4596KB/9193KB, paused 3.292ms,6.681ms total 61.635ms
+E/ConsumerBase(19002): [ImageReader-1080x2400f1m3-19002-3] abandonLocked: ConsumerBase is abandoned!
+I/flutter (19002): 03:20 +2: (tearDownAll)
+I/flutter (19002): 03:20 +3: All tests passed!
+All tests passed.

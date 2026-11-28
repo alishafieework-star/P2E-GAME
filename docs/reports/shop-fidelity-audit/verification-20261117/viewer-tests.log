@@ -1,0 +1,53 @@
+Resolving dependencies...
+Downloading packages...
+  flutter_svg 2.3.0 (2.4.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.12 (0.7.15 available)
+  vector_graphics 1.2.4 (1.3.1 available)
+  vector_graphics_codec 1.1.13 (1.2.0 available)
+  vector_graphics_compiler 1.3.2 (1.3.6 available)
+  vector_math 2.4.3 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  xml 7.0.1 (7.1.0 available)
+Got dependencies!
+9 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart
+00:00 +0: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:05 +1: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:07 +2: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:11 +3: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:12 +4: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:14 +5: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:15 +6: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:18 +7: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:20 +8: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:22 +9: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:23 +10: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:27 +11: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:28 +12: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:28 +13: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:29 +14: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:30 +15: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:31 +16: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:33 +17: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:35 +18: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:35 +19: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:40 +20: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:40 +21: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:41 +22: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:43 +23: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:45 +24: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:46 +25: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:51 +26: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:51 +27: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:51 +28: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:58 +29: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart: en navigation source counts, controlled live state, host measurements and inspector
+01:02 +30: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart: en navigation source counts, controlled live state, host measurements and inspector
+01:03 +31: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: all nine tabs isolate field families and keep localized states
+01:11 +32: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart: fa navigation source counts, controlled live state, host measurements and inspector
+01:14 +33: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: selection survives preview changes and keeps exact inspector data
+01:16 +34: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: none icon, bounded Fill and unstretched Hug use real fonts
+01:18 +35: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: en narrow inspector and long localized 1.3 preview
+01:24 +36: D:/My_Script/Hamrah-Aval/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: fa narrow inspector and long localized 1.3 preview
+01:28 +37: All tests passed!

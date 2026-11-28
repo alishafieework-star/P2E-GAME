@@ -1,0 +1,85 @@
+{
+  "source": "Figma 6j6P4U7CuCpb2veyJfXKoW 19007:31414, read-only 2026-11-21; status badge19164:17555 and group headings19164:17471 read-only",
+  "metrics": {
+    "pageInset": 16,
+    "gap": 12,
+    "sectionGap": 32,
+    "cardRadius": 20,
+    "panelRadius": 16,
+    "categoryPadding": 12,
+    "categoryIcon": 50,
+    "categoryIconGlyph": 24,
+    "categoryIconRadius": 12,
+    "bannerHeight": 180,
+    "trackHeight": 6,
+    "innerGap": 6,
+    "categoryMinHeight": 182,
+    "wideCategoryMinHeight": 146,
+    "headingPadding": 24,
+    "actionHeight": 36,
+    "categoryTitleHeight": 24,
+    "rewardPadding": 4,
+    "actionRadius": 10,
+    "badgeMinWidth": 24,
+    "badgeMinHeight": 16,
+    "platformProgressMiddleStop": 0.4968884289264679,
+    "rewardIcon": 16,
+    "carouselGap": 14,
+    "choiceIcon": 48,
+    "choiceRadius": 16,
+    "choiceGap": 12,
+    "choicePadding": 10,
+    "choiceStroke": 2,
+    "choiceRadio": 24,
+    "choiceRadioInset": 6,
+    "resultIcon": 52,
+    "ticketNotch": 8,
+    "stepIcon": 42,
+    "readyCardHeight": 296,
+    "waitingCardHeight": 274,
+    "rootHeadingHeight": 32,
+    "statusOpacity": 0.1,
+    "statusPadding": 8,
+    "statusLabelPadding": 2,
+    "resultTitleInset": 1,
+    "resultFooterBottom": 4,
+    "receiptRowGap": 10,
+    "receiptFooterVertical": 12,
+    "receiptFooterHeight": 24
+  },
+  "text": {
+    "subtitle": {
+      "size": 14,
+      "lineHeight": 20,
+      "weight": 500,
+      "letterSpacing": -0.56
+    },
+    "rewardUnit": {
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 500,
+      "letterSpacing": 0
+    },
+    "sectionHeading": {
+      "size": 18,
+      "lineHeight": 24,
+      "weight": 600,
+      "letterSpacing": -0.72
+    },
+    "resultTitle": {
+      "size": 22,
+      "lineHeight": 28,
+      "weight": 600,
+      "letterSpacing": -0.88
+    }
+  },
+  "paints": {
+    "platformProgressStart": "#FDC700",
+    "platformProgressMiddle": "#00A6F4",
+    "platformProgressEnd": "#00BBA7",
+    "choiceStart": "#8A38F5",
+    "choiceMiddle": "#00A6F4",
+    "choiceEnd": "#00BBA7",
+    "statusInfo": "#00A6F4"
+  }
+}

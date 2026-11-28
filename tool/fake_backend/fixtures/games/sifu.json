@@ -135,5 +135,17 @@
       "access": "freeToPlay"
     }
   ],
-  "moreByStudio": []
+  "moreByStudio": [],
+  "androidRelease": {
+    "packageName": "com.example.p2esample",
+    "versionCode": 2,
+    "versionName": "1.1.0",
+    "minSdk": 26,
+    "targetSdk": 35,
+    "supportedAbis": [],
+    "fileSize": 8595,
+    "sha256": "51e96d073569688ad2c9383b7a1cb8801a76d1893e89bb62f0e45308435f0ca2",
+    "signingCertDigest": "ce9f7b8fa862b1f48364001fce79f217bc5b62360b3a1e29d253e7b4c22e410f",
+    "downloadUrl": "http://127.0.0.1:8787/v1/games/sifu/package.apk"
+  }
 }

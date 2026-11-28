@@ -8,12 +8,13 @@ import '../../identity/element_identity.dart';
 import '../../tokens/button_motion.dart';
 import '../../tokens/field_spec.dart';
 import '../../tokens/generated/auth_entry_tokens.g.dart';
+import '../../tokens/generated/shop_components_tokens.g.dart';
 import 'field_identity.dart';
 import 'field_surface.dart';
 import 'input_lease.dart';
 
 /// Shared native editing configuration; no source-style/size/color overrides.
-enum FieldInputPresentation { source, phoneNumber }
+enum FieldInputPresentation { source, phoneNumber, detached }
 
 class FieldInputOptions {
   const FieldInputOptions({
@@ -44,6 +45,7 @@ class FieldInputOptions {
     this.wrapHint = false,
     this.presentation = FieldInputPresentation.source,
     this.trailing,
+    this.leading,
   });
   final TextEditingController? controller;
   final FocusNode? focusNode;
@@ -73,6 +75,7 @@ class FieldInputOptions {
 
   /// Optional status widget at the field end (for example an availability badge).
   final Widget? trailing;
+  final AppIcon? leading;
 }
 
 class AppTextField extends StatelessWidget {
@@ -186,6 +189,10 @@ class _EditableFieldState extends State<_EditableField> {
     final o = widget.options,
         focused = lease.focus.hasFocus,
         hasContent = lease.controller.text.isNotEmpty;
+    assert(
+      !widget.password || o.presentation != FieldInputPresentation.detached,
+      'Detached Shop presentation exists only for AppTextField',
+    );
     final family = widget.password
         ? FieldFamily.password
         : FieldFamily.textField;
@@ -229,6 +236,16 @@ class _EditableFieldState extends State<_EditableField> {
                     PhoneInputTypographyTokens.size,
                 letterSpacing: PhoneInputTypographyTokens.spacing,
               )
+        : o.presentation == FieldInputPresentation.detached
+        ? textSpec
+              .textStyle('input', persian: persian)
+              .copyWith(
+                fontSize: ShopText.discountInput.fontSize,
+                height: ShopText.discountInput.height,
+                fontWeight: ShopText.discountInput.fontWeight,
+                letterSpacing: ShopText.discountInput.letterSpacing,
+                color: ShopRoles.emphasis.resolve(context),
+              )
         : textSpec.textStyle('input', persian: persian);
     final snapshot = FieldRuntimeSnapshot(
       spec: spec,
@@ -237,37 +254,79 @@ class _EditableFieldState extends State<_EditableField> {
       locator: UiIdentityScope.resolve(context, override: widget.locator),
       validation: o.feedback.validation,
       requirement: o.requirement,
-      supporting: message?.trim().isNotEmpty ?? false,
+      supporting:
+          o.presentation != FieldInputPresentation.detached &&
+          (message?.trim().isNotEmpty ?? false),
       supportingIcon:
-          o.showSupportingIcon && (message?.trim().isNotEmpty ?? false),
+          o.presentation != FieldInputPresentation.detached &&
+          o.showSupportingIcon &&
+          (message?.trim().isNotEmpty ?? false),
       focused: focused,
       hasContent: hasContent,
       enabled: o.enabled,
       readOnly: o.readOnly,
       identifierPrivacy: o.identifierPrivacy,
+      runtimeExtension: o.presentation == FieldInputPresentation.detached
+          ? 'detached-shop-discount'
+          : null,
       passwordVisible: widget.password ? visible : null,
-      showRequirement: o.showRequirement,
+      showRequirement:
+          o.presentation != FieldInputPresentation.detached &&
+          o.showRequirement,
       effectiveFontFamily: textSpec
           .textStyle('input', persian: persian)
           .fontFamily,
       textScale: MediaQuery.textScalerOf(context).scale(1),
       motionReduced: MediaQuery.disableAnimationsOf(context),
       resolvedTypography: {
-        'label': spec.typographyMetadata('label', persian: persian),
-        'indicator': spec.typographyMetadata('indicator', persian: persian),
+        if (o.presentation != FieldInputPresentation.detached) ...{
+          'label': spec.typographyMetadata('label', persian: persian),
+          'indicator': spec.typographyMetadata('indicator', persian: persian),
+        },
         'input': {
           ...textSpec.typographyMetadata('input', persian: persian),
           'fontSize': inputStyle.fontSize,
           'lineHeight': inputStyle.fontSize! * inputStyle.height!,
           'letterSpacing': inputStyle.letterSpacing,
+          'fontWeight': inputStyle.fontWeight?.value,
+          'color': inputStyle.color?.toARGB32(),
           'presentation': o.presentation.name,
         },
-        if (message?.trim().isNotEmpty ?? false)
+        if (o.presentation == FieldInputPresentation.detached)
+          'hint': {
+            'fontFamily': inputStyle.fontFamily,
+            'fontSize': inputStyle.fontSize,
+            'fontWeight': inputStyle.fontWeight?.value,
+            'lineHeight': inputStyle.fontSize! * inputStyle.height!,
+            'letterSpacing': inputStyle.letterSpacing,
+            'color': ShopRoles.onSurfaceMuted.resolve(context).toARGB32(),
+          },
+        if (o.presentation != FieldInputPresentation.detached &&
+            (message?.trim().isNotEmpty ?? false))
           'supportText': spec.typographyMetadata(
             'supportText',
             persian: persian,
           ),
       },
+      resolvedPresentation: o.presentation == FieldInputPresentation.detached
+          ? {
+              'kind': o.presentation.name,
+              'minimumHeight': ShopMetrics.inputHeight,
+              'radius': ShopMetrics.discountRadius,
+              'horizontalInset': ShopMetrics.discountInset,
+              'borderWidth': ShopMetrics.discountStroke,
+              'leadingSize': o.leading == null ? null : ShopMetrics.mark,
+              'leadingGap': o.leading == null ? null : ShopMetrics.gapXl,
+              'leadingArtworkId': o.leading?.iconId,
+              'background': ShopRoles.surface.resolve(context).toARGB32(),
+              'borderColor':
+                  (focused
+                          ? ShopPaints.plusHeroStart.resolve(context)
+                          : ShopRoles.outlineVariant.resolve(context))
+                      .toARGB32(),
+              'hintColor': ShopRoles.onSurfaceMuted.resolve(context).toARGB32(),
+            }
+          : const {},
     );
     final descriptor = snapshot.toJson();
     if (!identityValueEquals(published, descriptor)) {
@@ -277,12 +336,16 @@ class _EditableFieldState extends State<_EditableField> {
       });
     }
     // One focused-state lookup serves the inline and the collapsed hint.
-    final hintStyle = FieldSpec.lookup(
-      family,
-      FieldVisualState.focused,
-      Theme.of(context).brightness,
-      passwordVisible: visible,
-    ).withSkin(SkinTheme.of(context)).textStyle('input', persian: persian);
+    final hintStyle = o.presentation == FieldInputPresentation.detached
+        ? inputStyle.copyWith(color: ShopRoles.onSurfaceMuted.resolve(context))
+        : FieldSpec.lookup(
+                family,
+                FieldVisualState.focused,
+                Theme.of(context).brightness,
+                passwordVisible: visible,
+              )
+              .withSkin(SkinTheme.of(context))
+              .textStyle('input', persian: persian);
     final editor = Semantics(
       label: widget.label,
       child: TextField(
@@ -383,6 +446,45 @@ class _EditableFieldState extends State<_EditableField> {
     }
     if (action != null) {
       action = snapshot.wrap(action, slotPath: 'visibilityAction');
+    }
+    if (o.presentation == FieldInputPresentation.detached) {
+      return snapshot.wrap(
+        Semantics(
+          label: widget.label,
+          child: AnimatedContainer(
+            duration: FieldMotion.effective(context, FieldMotion.color),
+            constraints: BoxConstraints(minHeight: ShopMetrics.inputHeight),
+            padding: EdgeInsetsDirectional.symmetric(
+              horizontal: ShopMetrics.discountInset,
+            ),
+            decoration: BoxDecoration(
+              color: ShopRoles.surface.resolve(context),
+              borderRadius: BorderRadiusDirectional.all(
+                Radius.circular(ShopMetrics.discountRadius),
+              ),
+              border: Border.all(
+                width: ShopMetrics.discountStroke,
+                color: focused
+                    ? ShopPaints.plusHeroStart.resolve(context)
+                    : ShopRoles.outlineVariant.resolve(context),
+              ),
+            ),
+            child: Row(
+              children: [
+                if (o.leading != null) ...[
+                  SizedBox.square(
+                    dimension: ShopMetrics.mark,
+                    child: o.leading,
+                  ),
+                  SizedBox(width: ShopMetrics.gapXl),
+                ],
+                Expanded(child: editor),
+                ?o.trailing,
+              ],
+            ),
+          ),
+        ),
+      );
     }
     return snapshot.wrap(
       Semantics(

@@ -5,6 +5,13 @@ import 'package:p2e_design_system/design_system.dart';
 /// Every color is read through the public Design System token API
 /// (ButtonThemeTokens, dark set); no raw Material palette colors and no
 /// product-facing tokens are introduced by this dev-only viewer.
+/// Web prints `1.0` as `1`. Dropdown keys stay decimal strings on every target.
+String viewerScaleChoice(double scale) {
+  if ((scale - 1.3).abs() < 0.001) return '1.3';
+  if ((scale - 2).abs() < 0.001) return '2.0';
+  return '1.0';
+}
+
 abstract final class ViewerStyle {
   static final ButtonThemeTokens tokens = ButtonThemeTokens.forBrightness(
     Brightness.dark,

@@ -1,0 +1,430 @@
+[
+  {
+    "name": "history",
+    "nodeId": "106:25342",
+    "implementation": "dart-history.png",
+    "reference": "reference-history.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "8fe78b8df9876aa75c60690bdbddbbef5dedb92f9bd21afc181447a1b4fc67ae",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "65085f51c6e9312c036545e502ed44ad62a7dd9be3d2ba2cc38f1db1ea25c422"
+  },
+  {
+    "name": "filter-all",
+    "nodeId": "106:25402",
+    "implementation": "dart-filter-all.png",
+    "reference": "reference-filter-all.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "19b8726d1f99bc468447d1dda5111625523e014ef6c327564d4727de766205d0",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "f04ed877146a605d6672cc2f9a01e4e7b3825913ebc72d2ce8cd639c2a7591d0"
+  },
+  {
+    "name": "filter-coins",
+    "nodeId": "106:25637",
+    "implementation": "dart-filter-coins.png",
+    "reference": "reference-filter-coins.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "9942eb094c7d111b8748d268b8633e9bba3ca187f0197cbee9a5d8cd893707a1",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "b901fde11c0b72670311f45346272caa5f6e9b47be4427b7dfa96b368bd037d0"
+  },
+  {
+    "name": "filter-mci",
+    "nodeId": "106:25875",
+    "implementation": "dart-filter-mci.png",
+    "reference": "reference-filter-mci.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "d3feb097f8a64eb94a63333f8c9ac3b844e5144d1f25e747a0f6ab8482872900",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "ef256241d1548a557557ce1e14b33a61b3861c5b4f02204c01c5270d68f4a42f"
+  },
+  {
+    "name": "history-receipt-processing",
+    "nodeId": "106:26092",
+    "implementation": "dart-history-receipt-processing.png",
+    "reference": "reference-history-receipt-processing.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "4d7a2e191b7888c480d64ca73a51ec5196d2a35a024034181f960e1b7267e888",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "7473eac63b924418fc7190f277ff6b268b2f9e26955da2a3b467c9ca001bd19a"
+  },
+  {
+    "name": "history-receipt-printing",
+    "nodeId": "106:26273",
+    "implementation": "dart-history-receipt-printing.png",
+    "reference": "reference-history-receipt-printing.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "a699367282166e173f6e13910ecaadf025161f641f6497a042c62fa1f1afb68c",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "ac6ace573dd746a71d74e15454e1e118d27e40f73ae2eb08c65e07cc8dd5d1e6"
+  },
+  {
+    "name": "history-receipt-success",
+    "nodeId": "106:26454",
+    "implementation": "dart-history-receipt-success.png",
+    "reference": "reference-history-receipt-success.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "ce42f3c156f8d6db4834c31bc01cb8cea70003a39c9948f7090adc5faaede734",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "bf9340e413c5dc646897d85f1ce60ddb1153f4bb7e04ce61c3db003b3090a4fe"
+  },
+  {
+    "name": "history-coins-failed",
+    "nodeId": "106:27389",
+    "implementation": "dart-history-coins-failed.png",
+    "reference": "reference-history-coins-failed.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "6e28802a6d122fb352636ca63f03732540adc768f3180361454c10c3b8914dc1",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "fbb5acd470b6db03a3dd45794f03c935957296cd76710a7d3155a53434f1f6d8"
+  },
+  {
+    "name": "buy-points",
+    "nodeId": "106:27642",
+    "implementation": "dart-buy-points.png",
+    "reference": "reference-buy-points.png",
+    "pixels": [
+      402,
+      946
+    ],
+    "sha256": "bfa77cccc95f09b40e96c50c7fb879dcdefd125cce00a93cedecc2ed75171bdc",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "b2721ab5e8290dc73d028c82edde5d9abbd11d23a4b25dd16c5c6b7b435e2367"
+  },
+  {
+    "name": "buy-wallet",
+    "nodeId": "106:27833",
+    "implementation": "dart-buy-wallet.png",
+    "reference": "reference-buy-wallet.png",
+    "pixels": [
+      402,
+      946
+    ],
+    "sha256": "137337db2556c91298a8d97a25988a538497df997d5bf2e4b3130f035d5427f2",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "bc8fcbfb5ff992ae215449cbe37b1d406d648b5512fb29d63e3b1615c22f154e"
+  },
+  {
+    "name": "buy-bank",
+    "nodeId": "106:28024",
+    "implementation": "dart-buy-bank.png",
+    "reference": "reference-buy-bank.png",
+    "pixels": [
+      402,
+      946
+    ],
+    "sha256": "a2b556af5d1691134ac896fa5b1245697ed66e48cb0ba67a1824ce47c7d28f96",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "b1d459fedce226be52cd8cb9f1750422b954a29571e81870c746b8509b5626bf"
+  },
+  {
+    "name": "buy-bill",
+    "nodeId": "106:28215",
+    "implementation": "dart-buy-bill.png",
+    "reference": "reference-buy-bill.png",
+    "pixels": [
+      402,
+      946
+    ],
+    "sha256": "4f0869ff119fe7aecbbf7de254c6348092483fc3b5439f5dd2cf6282ee7e9fd6",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "ef0944f4dae2ee27640cc11ad3491c00a8aa1393d73949ca87eae0a2e15a89de"
+  },
+  {
+    "name": "otp-empty",
+    "nodeId": "106:28406",
+    "implementation": "dart-otp-empty.png",
+    "reference": "reference-otp-empty.png",
+    "pixels": [
+      402,
+      946
+    ],
+    "sha256": "ae2ac7235dee65be2d0e9cf5f0e0d8af50af16413502e3d6d16f16b1d37fad28",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "943e3cd716c5802f90bfc8bf6f7e980bc517cd0cd773f09d463806719775a07a"
+  },
+  {
+    "name": "otp-full",
+    "nodeId": "106:28618",
+    "implementation": "dart-otp-full.png",
+    "reference": "reference-otp-full.png",
+    "pixels": [
+      402,
+      946
+    ],
+    "sha256": "1b2270d765ddb72cb1362845d9e167ab5af8afd77e5f6780ddb3096a59cc7a16",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "b1598fdfd3296e8096ffd547c9bcc880121b03c2b2f403b260ae5d612b03bd7c"
+  },
+  {
+    "name": "otp-error",
+    "nodeId": "106:28830",
+    "implementation": "dart-otp-error.png",
+    "reference": "reference-otp-error.png",
+    "pixels": [
+      402,
+      946
+    ],
+    "sha256": "4b6fbf7e67124b06fd676735b10be0768987787b6c20abdce5f1cc1068500a26",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "12a0e017bec4c76feaeb7560107dcd5da2f8467d2c0644961214fff183c60d88"
+  },
+  {
+    "name": "checkout-receipt-processing",
+    "nodeId": "106:29042",
+    "implementation": "dart-checkout-receipt-processing.png",
+    "reference": "reference-checkout-receipt-processing.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "c87cc50165eea4226e8b504992fb15aafe0e195d2dcd5be7cc48a51030900c1f",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "e1e43a95857b29fbeb8b743677f5dec5a9e36969974e3af495828094a385bd28"
+  },
+  {
+    "name": "checkout-receipt-printing",
+    "nodeId": "106:29199",
+    "implementation": "dart-checkout-receipt-printing.png",
+    "reference": "reference-checkout-receipt-printing.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "1738fc15a1a76d3d5f3e56a75712dcd8ea35f242aee0ff725dba4cef108444a7",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "954e1f3ed25bf0be7393cc99a5f6ea955ccde298555f0cd777ad3de24c5e1b34"
+  },
+  {
+    "name": "checkout-receipt-success",
+    "nodeId": "106:29346",
+    "implementation": "dart-checkout-receipt-success.png",
+    "reference": "reference-checkout-receipt-success.png",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "6714094bfa00375e459daad0d36487adb1bbea208b44bb791c94ffb1d9f6b376",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "434b190da1f2520bfead9bb16ac7e7aba6c69bc4ef6a3cb53b87fef89696f3c7"
+  },
+  {
+    "name": "mission",
+    "nodeId": "18457:13272",
+    "implementation": "dart-mission.png",
+    "reference": "reference-mission.png",
+    "pixels": [
+      370,
+      315
+    ],
+    "sha256": "42bb0356ee337b246660cdd54925e88f38d4765780d1c340884a9226bcfb586b",
+    "status": "captured; visual/timestamp closure pending",
+    "referenceSha256": "4e969d1ac5202c2db44bccf5ce78ce7f05796649003f7a2a62fbd78946e8ae78"
+  },
+  {
+    "name": "otp-success",
+    "nodeId": null,
+    "implementation": "dart-otp-success.png",
+    "reference": null,
+    "pixels": [
+      402,
+      946
+    ],
+    "sha256": "5fe60bc609188a24b13029eb26f689603af36759c742e4b0a34afa3083651a54",
+    "status": "engineering success state; no dedicated Figma source"
+  },
+  {
+    "name": "history-coins-processing",
+    "nodeId": "106:26816",
+    "implementation": "dart-history-coins-processing.png",
+    "reference": "reference-history-coins-processing.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "5fa33edc68d569e5ecd5459448676a4de37ecc2d02b54eb6cb4c7f35ca2177a3",
+    "referenceSha256": "f34972afb8439cd05fd6a1d8cf78ce744bbb5d392384eb308dcc9f304cc94fb2"
+  },
+  {
+    "name": "history-coins-printing",
+    "nodeId": "106:27007",
+    "implementation": "dart-history-coins-printing.png",
+    "reference": "reference-history-coins-printing.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "38110f38852c17a0270db899ffc2c74bafaf4fc119c730746f624f9ffd166094",
+    "referenceSha256": "61ba115afad9d8e776406b1b192ecba0baad4f47b00785b21fd2f5199890b7f5"
+  },
+  {
+    "name": "history-coins-success",
+    "nodeId": "106:27198",
+    "implementation": "dart-history-coins-success.png",
+    "reference": "reference-history-coins-success.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "3661189aae535b1d0bba7e9863d381094e1a079f39be8adca5ccf2b367df6911",
+    "referenceSha256": "d12f223d888cdf7e8111b72af241c034877ec14e0a0bc54e77386ceea5c615a5"
+  },
+  {
+    "name": "history-goods-failed",
+    "nodeId": "106:26635",
+    "implementation": "dart-history-goods-failed.png",
+    "reference": "reference-history-goods-failed.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "0be30fb33329e428ca1a02af168894d14e396666a37db0f22c741f826e3c9dc7",
+    "referenceSha256": "67ee276ed1b62e5b8f68743e746e5c23808ab63b743957a07231eb5132eb3990"
+  },
+  {
+    "name": "checkout-receipt-failed",
+    "nodeId": "106:29498",
+    "implementation": "dart-checkout-receipt-failed.png",
+    "reference": "reference-checkout-receipt-failed.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      402,
+      874
+    ],
+    "sha256": "3b90d142f7aab92f23906b17ce495e2057893203f586b2997e594e59df857c73",
+    "referenceSha256": "0a67061089d572735d1de5dfb5229b6e15ea4d52c1e1cdd721653e8fb7d26d05"
+  },
+  {
+    "name": "coin-card",
+    "nodeId": "106:25208",
+    "implementation": "dart-coin-card.png",
+    "reference": "reference-coin-card.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      116,
+      276
+    ],
+    "sha256": "a885f071bdbe543c921e035691fac5020941f2ca98fd064364161d5797a82389",
+    "referenceSha256": "9694038ff96d046fcf57afe1db3933fb308332e7b964281050405438825706c9"
+  },
+  {
+    "name": "transaction-25374",
+    "nodeId": "106:25374",
+    "implementation": "dart-transaction-25374.png",
+    "reference": "reference-transaction-25374.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      370,
+      82
+    ],
+    "sha256": "8d00aa56a5cfbe25d8df7e0848783438605539eb1d7934fcf4ad076d7f30f4e6",
+    "referenceSha256": "a6de66adab3d5d7330a1ca5b1cdcf87954593e15ba861b834429a66fd7d995aa"
+  },
+  {
+    "name": "transaction-25375",
+    "nodeId": "106:25375",
+    "implementation": "dart-transaction-25375.png",
+    "reference": "reference-transaction-25375.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      370,
+      82
+    ],
+    "sha256": "287af471bd1597bc6e6540419b720dac7be1321c829cdf1fc83ddbde6ce9285b",
+    "referenceSha256": "f2677016b02af8fdc4ebffe9694d965afc1b4fbed25da077ea35968d80ae2ad4"
+  },
+  {
+    "name": "transaction-25376",
+    "nodeId": "106:25376",
+    "implementation": "dart-transaction-25376.png",
+    "reference": "reference-transaction-25376.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      370,
+      82
+    ],
+    "sha256": "55f5bbd58a046bf4a0c4cf058195a33b7a298580e9b6728ed2b06af4fe951ad7",
+    "referenceSha256": "717d129fbcc35a2086d1da260e89b447b8e1720e6d5fc18f8ac52bce31ed1ca2"
+  },
+  {
+    "name": "transaction-25387",
+    "nodeId": "106:25387",
+    "implementation": "dart-transaction-25387.png",
+    "reference": "reference-transaction-25387.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      370,
+      82
+    ],
+    "sha256": "2ea02cad108bb79b68dd1eb1a2bb9a33edfc73fbe412da03c64479db2774f9f9",
+    "referenceSha256": "f472b56b53b07d3c5db121a466d397180738abc5eba8fd02983e51fb228abf15"
+  },
+  {
+    "name": "transaction-25388",
+    "nodeId": "106:25388",
+    "implementation": "dart-transaction-25388.png",
+    "reference": "reference-transaction-25388.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      370,
+      82
+    ],
+    "sha256": "b42532365a4d25e4129d7a4edd950708880bb087871acfe53f77098c3d0d1ef9",
+    "referenceSha256": "0e225996a8f4f4b2cea88a05db64c294607bcee29942376bc90877ddb1a96d0c"
+  },
+  {
+    "name": "transaction-25389",
+    "nodeId": "106:25389",
+    "implementation": "dart-transaction-25389.png",
+    "reference": "reference-transaction-25389.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      370,
+      82
+    ],
+    "sha256": "8d1ccbee02e9f2c2eb43863bc655adefdb666d05f2cf8463eac822d0706ae17f",
+    "referenceSha256": "e4b89ef490893d6fe5efbdbc8d147981b8eb445ad2bce96bf077956055bf470f"
+  },
+  {
+    "name": "transaction-25390",
+    "nodeId": "106:25390",
+    "implementation": "dart-transaction-25390.png",
+    "reference": "reference-transaction-25390.png",
+    "status": "captured; visual/timestamp closure pending",
+    "pixels": [
+      370,
+      82
+    ],
+    "sha256": "236513434bb808c2a4de69074049553d0920912d343788365445083814c02536",
+    "referenceSha256": "acf3006098c9f128f7efa88558283b463af7de45cd2de00c1de1f26fd22302f1"
+  }
+]

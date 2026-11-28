@@ -58,3 +58,23 @@ The engineering OTP group helper reuses Base TextField supportText typography (1
 D-026 supersedes the same-name-only derived Light rule above. Per-part variable bindings are generated from the actual Base TextField Dark/Light twins: body and helper use different Light surface roles; label/input/icon roles follow their matching anatomy. Existing source geometry, shared error paints and null dedicated source IDs remain.
 
 D-069 adds `AppOtpFeedbackTone`. `source` keeps the Figma OTP appearance, including the white verified icon and the red error digit on a neutral border. `status` is an owner-requested engineering appearance: Success uses a green border and green verified icon and hides the digit; Error uses a red border and red digit. Fills stay neutral. Colors come from the Actions/Success and Actions/Error On Container skin roles. Status color moves over the generated 250ms easeOut. Entering Error shakes at most 8dp for 400ms. Reduced motion changes color immediately and does not shake. This narrowly supersedes the no-shake sentence in the motion paragraph above for the status tone only.
+
+D-174 adds `AppOtpField.rejectionEpoch` (default 0). Increment it for each server rejection, including a repeated submission of the unchanged code. Transport failures must not increment it. It is an event counter, not a Figma visual axis.
+
+D-174 adds `FieldInputPresentation.detached` for the detached Shop discount instance `106:27715`. It retains the existing native editor, controller/focus lease, formatting and semantics. The feature owns the external label, Apply control and animated feedback. Geometry is generated from `design/engineering/shop_components.json`: 52px minimum input height, 16px radius, 14px inset, 24px leading artwork and 12px gap. `FieldInputOptions.leading` accepts source artwork; default source/phone presentations remain unchanged. Detached is an engineering extension; its parent Shop identity owns the source frame. Live Gallery and Inspector coverage is documented below; visual approval remains pending.
+
+
+D-174 detached follow-up: the original Shop instance uses Regular16/20 with
+tracking -0.64 and a 1.5px outline. The native editor preserves the selected script
+font family (including provisional Vazirmatn) while replacing only these measured
+metrics and paints. Hint uses On Surface/Muted; entered text uses On Surface/Emphasis.
+`FieldRuntimeSnapshot.resolvedPresentation` records detached geometry, paints and
+artwork identity without entered text. Its dedicated source IDs remain null.
+The Viewer Live presentation selector exposes Source and Detached independently of
+the source catalog; source counts and source-reference cards are unchanged. The
+representative registry artwork is explicitly labelled. Inspector presents resolved
+detached values and retains base styles only as basis metadata, with no source-size
+claim. Tests cover editor/controller retention, metadata privacy and the 2x matrix.
+This does not authorize or implement the deferred Checkout Light screen (D-175).
+
+`FieldInputPresentation.detached` is invalid for `AppPasswordField`; debug asserts reject that unsupported combination.

@@ -1,0 +1,1378 @@
+{
+  "id": "19118:26467",
+  "name": "Missions & Quests · Wireframes (20 Oct 2026)",
+  "children": [
+    {
+      "id": "19118:26468",
+      "name": "M02 · Missions tab · For you · all done (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1635
+    },
+    {
+      "id": "19118:26661",
+      "name": "M15 · Games category · For you (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1769
+    },
+    {
+      "id": "19118:26887",
+      "name": "M17 · Game missions filters · bottom sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:27176",
+      "name": "M04 · Mission detail · in progress · bottom sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:27546",
+      "name": "M05 · Mission detail · ready to claim · bottom sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:27904",
+      "name": "M06 · Reward claimed · dialog",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:28257",
+      "name": "M07 · Claim all · summary dialog",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:28625",
+      "name": "M08 · Claim failed · dialog",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:28961",
+      "name": "Caption · M08",
+      "type": "FRAME",
+      "width": 402,
+      "height": 284
+    },
+    {
+      "id": "19118:28977",
+      "name": "M11 · Quest detail · in progress (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1103
+    },
+    {
+      "id": "19118:29078",
+      "name": "M12 · Quest detail · all steps done, claim final reward (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1059
+    },
+    {
+      "id": "19118:29151",
+      "name": "M13 · Quest complete · reward claimed",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:29186",
+      "name": "M14 · Quest detail · ended, not finished (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1045
+    },
+    {
+      "id": "19118:29269",
+      "name": "M10 · How missions & quests work · bottom sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:29637",
+      "name": "M09 · Missions tab · couldn’t load",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:29682",
+      "name": "Notes · defaults & open questions",
+      "type": "FRAME",
+      "width": 560,
+      "height": 1066
+    },
+    {
+      "id": "19118:29696",
+      "name": "Caption · M17",
+      "type": "FRAME",
+      "width": 402,
+      "height": 368
+    },
+    {
+      "id": "19118:29721",
+      "name": "M16 · Games category · All games (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1175
+    },
+    {
+      "id": "19118:29854",
+      "name": "Viewport lines · M02",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29865",
+      "name": "Viewport lines · M15",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29876",
+      "name": "Viewport lines · M17",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29887",
+      "name": "Viewport lines · M04",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29898",
+      "name": "Viewport lines · M05",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29909",
+      "name": "Viewport lines · M06",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29920",
+      "name": "Viewport lines · M07",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29931",
+      "name": "Viewport lines · M08",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29942",
+      "name": "Viewport lines · M11",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29953",
+      "name": "Viewport lines · M12",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29964",
+      "name": "Viewport lines · M13",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29975",
+      "name": "Viewport lines · M14",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29986",
+      "name": "Viewport lines · M10",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:29997",
+      "name": "Viewport lines · M09",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:30008",
+      "name": "Viewport lines · M16",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:30019",
+      "name": "M01 · Missions tab · For you · category grid (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 2513
+    },
+    {
+      "id": "19118:30345",
+      "name": "M28 · QA category · list (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1251
+    },
+    {
+      "id": "19118:30491",
+      "name": "M31 · QA test detail · before joining (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1077
+    },
+    {
+      "id": "19118:30576",
+      "name": "M33 · QA test · joined, in progress (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 881
+    },
+    {
+      "id": "19118:30641",
+      "name": "Caption · M33",
+      "type": "FRAME",
+      "width": 402,
+      "height": 372
+    },
+    {
+      "id": "19118:30669",
+      "name": "M37 · Report a bug · form (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1173
+    },
+    {
+      "id": "19118:30740",
+      "name": "Caption · M37",
+      "type": "FRAME",
+      "width": 402,
+      "height": 284
+    },
+    {
+      "id": "19118:30756",
+      "name": "M39 · Report sent · dialog",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:30842",
+      "name": "Caption · M39",
+      "type": "FRAME",
+      "width": 402,
+      "height": 244
+    },
+    {
+      "id": "19118:30855",
+      "name": "M40 · My bug reports (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 799
+    },
+    {
+      "id": "19118:30924",
+      "name": "Caption · M40",
+      "type": "FRAME",
+      "width": 402,
+      "height": 418
+    },
+    {
+      "id": "19118:30946",
+      "name": "M49 · Survey intro + consent (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 729
+    },
+    {
+      "id": "19118:31003",
+      "name": "M50 · Survey question · single choice",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:31037",
+      "name": "Caption · M50",
+      "type": "FRAME",
+      "width": 402,
+      "height": 266
+    },
+    {
+      "id": "19118:31053",
+      "name": "M52 · Survey question · rating + text",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:31101",
+      "name": "Caption · M52",
+      "type": "FRAME",
+      "width": 402,
+      "height": 262
+    },
+    {
+      "id": "19118:31114",
+      "name": "M53 · Survey · screened out",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:31130",
+      "name": "M54 · Survey complete · reward",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:31155",
+      "name": "M21 · App detail · downloadable · installed (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 947
+    },
+    {
+      "id": "19118:31243",
+      "name": "M26 · Waiting for confirmation · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:31370",
+      "name": "Caption · M26",
+      "type": "FRAME",
+      "width": 402,
+      "height": 262
+    },
+    {
+      "id": "19118:31383",
+      "name": "M27 · Not confirmed · dialog",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:31480",
+      "name": "Caption · M27",
+      "type": "FRAME",
+      "width": 402,
+      "height": 280
+    },
+    {
+      "id": "19118:31496",
+      "name": "Viewport lines · M01",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31507",
+      "name": "Viewport lines · M28",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31518",
+      "name": "Viewport lines · M31",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31529",
+      "name": "Viewport lines · M33",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31540",
+      "name": "Viewport lines · M37",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31551",
+      "name": "Viewport lines · M39",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31562",
+      "name": "Viewport lines · M40",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31573",
+      "name": "Viewport lines · M49",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31584",
+      "name": "Viewport lines · M50",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31595",
+      "name": "Viewport lines · M52",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31606",
+      "name": "Viewport lines · M53",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31617",
+      "name": "Viewport lines · M54",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31628",
+      "name": "Viewport lines · M21",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31639",
+      "name": "Viewport lines · M26",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31650",
+      "name": "Viewport lines · M27",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31661",
+      "name": "M59 · History · updated for categories, pending & bonuses (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1607
+    },
+    {
+      "id": "19118:31841",
+      "name": "Viewport lines · M59",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:31852",
+      "name": "M46 · Surveys category · list (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1575
+    },
+    {
+      "id": "19118:32028",
+      "name": "Viewport lines · M46",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:32039",
+      "name": "M19 · Apps category · list (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1617
+    },
+    {
+      "id": "19118:32226",
+      "name": "Viewport lines · M19",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:32237",
+      "name": "M03 · Missions filters · all categories · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:32662",
+      "name": "Viewport lines · M03",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:32673",
+      "name": "M61 · History filters · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:32943",
+      "name": "Viewport lines · M61",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:32954",
+      "name": "Caption · M61",
+      "type": "FRAME",
+      "width": 402,
+      "height": 284
+    },
+    {
+      "id": "19118:32970",
+      "name": "M30 · QA filters · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:33182",
+      "name": "Viewport lines · M30",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:33193",
+      "name": "Caption · M30",
+      "type": "FRAME",
+      "width": 402,
+      "height": 262
+    },
+    {
+      "id": "19118:33206",
+      "name": "M47 · Surveys filters · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:33454",
+      "name": "Viewport lines · M47",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:33465",
+      "name": "Caption · M47",
+      "type": "FRAME",
+      "width": 402,
+      "height": 244
+    },
+    {
+      "id": "19118:33478",
+      "name": "M20 · Apps filters · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:33735",
+      "name": "Viewport lines · M20",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:33746",
+      "name": "M56 · Platform category · list (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 2027
+    },
+    {
+      "id": "19118:33993",
+      "name": "M57 · Platform filters · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:34321",
+      "name": "M58 · Platform mission detail · Invite 3 friends · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:34616",
+      "name": "Caption · M01",
+      "type": "FRAME",
+      "width": 402,
+      "height": 480
+    },
+    {
+      "id": "19118:34647",
+      "name": "Caption · M02",
+      "type": "FRAME",
+      "width": 402,
+      "height": 266
+    },
+    {
+      "id": "19118:34663",
+      "name": "Caption · M03",
+      "type": "FRAME",
+      "width": 402,
+      "height": 284
+    },
+    {
+      "id": "19118:34679",
+      "name": "Caption · M04",
+      "type": "FRAME",
+      "width": 402,
+      "height": 302
+    },
+    {
+      "id": "19118:34695",
+      "name": "Caption · M05",
+      "type": "FRAME",
+      "width": 402,
+      "height": 244
+    },
+    {
+      "id": "19118:34708",
+      "name": "Caption · M06",
+      "type": "FRAME",
+      "width": 402,
+      "height": 262
+    },
+    {
+      "id": "19118:34721",
+      "name": "Caption · M07",
+      "type": "FRAME",
+      "width": 402,
+      "height": 262
+    },
+    {
+      "id": "19118:34734",
+      "name": "Caption · M09",
+      "type": "FRAME",
+      "width": 402,
+      "height": 244
+    },
+    {
+      "id": "19118:34747",
+      "name": "Caption · M10",
+      "type": "FRAME",
+      "width": 402,
+      "height": 152
+    },
+    {
+      "id": "19118:34755",
+      "name": "Caption · M11",
+      "type": "FRAME",
+      "width": 402,
+      "height": 386
+    },
+    {
+      "id": "19118:34780",
+      "name": "Caption · M12",
+      "type": "FRAME",
+      "width": 402,
+      "height": 262
+    },
+    {
+      "id": "19118:34793",
+      "name": "Caption · M13",
+      "type": "FRAME",
+      "width": 402,
+      "height": 226
+    },
+    {
+      "id": "19118:34806",
+      "name": "Caption · M14",
+      "type": "FRAME",
+      "width": 402,
+      "height": 280
+    },
+    {
+      "id": "19118:34819",
+      "name": "Caption · M15",
+      "type": "FRAME",
+      "width": 402,
+      "height": 390
+    },
+    {
+      "id": "19118:34847",
+      "name": "Caption · M16",
+      "type": "FRAME",
+      "width": 402,
+      "height": 266
+    },
+    {
+      "id": "19118:34863",
+      "name": "Caption · M28",
+      "type": "FRAME",
+      "width": 402,
+      "height": 372
+    },
+    {
+      "id": "19118:34891",
+      "name": "Caption · M31",
+      "type": "FRAME",
+      "width": 402,
+      "height": 320
+    },
+    {
+      "id": "19118:34907",
+      "name": "Caption · M46",
+      "type": "FRAME",
+      "width": 402,
+      "height": 328
+    },
+    {
+      "id": "19118:34929",
+      "name": "Caption · M49",
+      "type": "FRAME",
+      "width": 402,
+      "height": 262
+    },
+    {
+      "id": "19118:34942",
+      "name": "Caption · M53",
+      "type": "FRAME",
+      "width": 402,
+      "height": 244
+    },
+    {
+      "id": "19118:34955",
+      "name": "Caption · M54",
+      "type": "FRAME",
+      "width": 402,
+      "height": 284
+    },
+    {
+      "id": "19118:34971",
+      "name": "Caption · M56",
+      "type": "FRAME",
+      "width": 402,
+      "height": 412
+    },
+    {
+      "id": "19118:35002",
+      "name": "Caption · M57",
+      "type": "FRAME",
+      "width": 402,
+      "height": 174
+    },
+    {
+      "id": "19118:35013",
+      "name": "Caption · M58",
+      "type": "FRAME",
+      "width": 402,
+      "height": 302
+    },
+    {
+      "id": "19118:35029",
+      "name": "Caption · M59",
+      "type": "FRAME",
+      "width": 402,
+      "height": 364
+    },
+    {
+      "id": "19118:35051",
+      "name": "Viewport lines · M56",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:35062",
+      "name": "Viewport lines · M57",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:35073",
+      "name": "Viewport lines · M58",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:35084",
+      "name": "M23 · App detail · downloadable · not installed / downloading (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1023
+    },
+    {
+      "id": "19118:35170",
+      "name": "M25 · App detail · web app (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 933
+    },
+    {
+      "id": "19118:35258",
+      "name": "Caption · M19",
+      "type": "FRAME",
+      "width": 402,
+      "height": 390
+    },
+    {
+      "id": "19118:35286",
+      "name": "Caption · M20",
+      "type": "FRAME",
+      "width": 402,
+      "height": 258
+    },
+    {
+      "id": "19118:35299",
+      "name": "Caption · M21",
+      "type": "FRAME",
+      "width": 402,
+      "height": 382
+    },
+    {
+      "id": "19118:35321",
+      "name": "Caption · M23",
+      "type": "FRAME",
+      "width": 402,
+      "height": 324
+    },
+    {
+      "id": "19118:35340",
+      "name": "Caption · M25",
+      "type": "FRAME",
+      "width": 402,
+      "height": 284
+    },
+    {
+      "id": "19118:35356",
+      "name": "Viewport lines · M23",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:35367",
+      "name": "Viewport lines · M25",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:35378",
+      "name": "M18 · Game picker · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:35656",
+      "name": "M22 · App detail · update available (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1013
+    },
+    {
+      "id": "19118:35747",
+      "name": "M24 · App detail · download failed (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1037
+    },
+    {
+      "id": "19118:35833",
+      "name": "M32 · QA test detail · full, on waitlist (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1143
+    },
+    {
+      "id": "19118:35921",
+      "name": "M35 · Leave test · dialog",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:35994",
+      "name": "M34 · QA test · joined, no valid report yet (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 765
+    },
+    {
+      "id": "19118:36052",
+      "name": "M29 · QA category · no open tests (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 651
+    },
+    {
+      "id": "19118:36074",
+      "name": "M38 · QA known issues (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 849
+    },
+    {
+      "id": "19118:36125",
+      "name": "M41 · Bug report detail + developer thread (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 843
+    },
+    {
+      "id": "19118:36187",
+      "name": "M48 · Survey waiting for review · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:36395",
+      "name": "M51 · Leave survey · dialog",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:36437",
+      "name": "M55 · Survey complete · under review",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:36461",
+      "name": "M60 · History detail · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:36684",
+      "name": "M62 · History date range · sheet",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:36981",
+      "name": "Caption · M18",
+      "type": "FRAME",
+      "width": 402,
+      "height": 266
+    },
+    {
+      "id": "19118:36997",
+      "name": "Caption · M22",
+      "type": "FRAME",
+      "width": 402,
+      "height": 262
+    },
+    {
+      "id": "19118:37010",
+      "name": "Caption · M24",
+      "type": "FRAME",
+      "width": 402,
+      "height": 222
+    },
+    {
+      "id": "19118:37020",
+      "name": "Caption · M29",
+      "type": "FRAME",
+      "width": 402,
+      "height": 276
+    },
+    {
+      "id": "19118:37033",
+      "name": "Caption · M32",
+      "type": "FRAME",
+      "width": 402,
+      "height": 222
+    },
+    {
+      "id": "19118:37043",
+      "name": "Caption · M34",
+      "type": "FRAME",
+      "width": 402,
+      "height": 266
+    },
+    {
+      "id": "19118:37059",
+      "name": "Caption · M35",
+      "type": "FRAME",
+      "width": 402,
+      "height": 244
+    },
+    {
+      "id": "19118:37072",
+      "name": "Caption · M38",
+      "type": "FRAME",
+      "width": 402,
+      "height": 244
+    },
+    {
+      "id": "19118:37085",
+      "name": "Caption · M41",
+      "type": "FRAME",
+      "width": 402,
+      "height": 306
+    },
+    {
+      "id": "19118:37104",
+      "name": "Caption · M48",
+      "type": "FRAME",
+      "width": 402,
+      "height": 222
+    },
+    {
+      "id": "19118:37114",
+      "name": "Caption · M51",
+      "type": "FRAME",
+      "width": 402,
+      "height": 244
+    },
+    {
+      "id": "19118:37127",
+      "name": "Caption · M55",
+      "type": "FRAME",
+      "width": 402,
+      "height": 222
+    },
+    {
+      "id": "19118:37137",
+      "name": "Caption · M60",
+      "type": "FRAME",
+      "width": 402,
+      "height": 262
+    },
+    {
+      "id": "19118:37150",
+      "name": "Caption · M62",
+      "type": "FRAME",
+      "width": 402,
+      "height": 244
+    },
+    {
+      "id": "19118:37163",
+      "name": "Viewport lines · M18",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37174",
+      "name": "Viewport lines · M22",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37185",
+      "name": "Viewport lines · M24",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37196",
+      "name": "Viewport lines · M29",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37207",
+      "name": "Viewport lines · M32",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37218",
+      "name": "Viewport lines · M34",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37229",
+      "name": "Viewport lines · M35",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37240",
+      "name": "Viewport lines · M38",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37251",
+      "name": "Viewport lines · M41",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37262",
+      "name": "Viewport lines · M48",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37273",
+      "name": "Viewport lines · M51",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37284",
+      "name": "Viewport lines · M55",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37295",
+      "name": "Viewport lines · M60",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37306",
+      "name": "Viewport lines · M62",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37317",
+      "name": "M42 · Bug report detail · rejected, can dispute (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 967
+    },
+    {
+      "id": "19118:37383",
+      "name": "M44 · Dispute ticket · new (prefilled)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "19118:37441",
+      "name": "M45 · Bug report detail · disputed, P2E reviewing (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 943
+    },
+    {
+      "id": "19118:37504",
+      "name": "Caption · M42",
+      "type": "FRAME",
+      "width": 402,
+      "height": 280
+    },
+    {
+      "id": "19118:37517",
+      "name": "Caption · M44",
+      "type": "FRAME",
+      "width": 402,
+      "height": 302
+    },
+    {
+      "id": "19118:37533",
+      "name": "Caption · M45",
+      "type": "FRAME",
+      "width": 402,
+      "height": 276
+    },
+    {
+      "id": "19118:37543",
+      "name": "Viewport lines · M42",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37554",
+      "name": "Viewport lines · M44",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37565",
+      "name": "Viewport lines · M45",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37576",
+      "name": "M43 · Bug report detail · rejected, dispute not available",
+      "type": "FRAME",
+      "width": 402,
+      "height": 1077
+    },
+    {
+      "id": "19118:37645",
+      "name": "M36 · QA test · paused by P2E (Expand)",
+      "type": "FRAME",
+      "width": 402,
+      "height": 945
+    },
+    {
+      "id": "19118:37714",
+      "name": "Caption · M43",
+      "type": "FRAME",
+      "width": 402,
+      "height": 280
+    },
+    {
+      "id": "19118:37727",
+      "name": "Caption · M36",
+      "type": "FRAME",
+      "width": 402,
+      "height": 316
+    },
+    {
+      "id": "19118:37740",
+      "name": "Row label · 1 · Missions tab · For you",
+      "type": "FRAME",
+      "width": 652,
+      "height": 54
+    },
+    {
+      "id": "19118:37743",
+      "name": "Row label · 2 · Quests",
+      "type": "FRAME",
+      "width": 690,
+      "height": 54
+    },
+    {
+      "id": "19118:37746",
+      "name": "Row label · 3 · Games",
+      "type": "FRAME",
+      "width": 533,
+      "height": 54
+    },
+    {
+      "id": "19118:37749",
+      "name": "Row label · 4 · Apps",
+      "type": "FRAME",
+      "width": 755,
+      "height": 54
+    },
+    {
+      "id": "19118:37752",
+      "name": "Row label · 5 · QA testing · join",
+      "type": "FRAME",
+      "width": 490,
+      "height": 54
+    },
+    {
+      "id": "19118:37755",
+      "name": "Viewport lines · M36",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37766",
+      "name": "Row label · 6 · QA testing · bug reports & disputes",
+      "type": "FRAME",
+      "width": 935,
+      "height": 54
+    },
+    {
+      "id": "19118:37769",
+      "name": "Viewport lines · M43",
+      "type": "GROUP",
+      "width": 511,
+      "height": 215
+    },
+    {
+      "id": "19118:37780",
+      "name": "Row label · 7 · Surveys",
+      "type": "FRAME",
+      "width": 570,
+      "height": 54
+    },
+    {
+      "id": "19118:37783",
+      "name": "Row label · 8 · Platform",
+      "type": "FRAME",
+      "width": 374,
+      "height": 54
+    },
+    {
+      "id": "19118:37786",
+      "name": "Row label · 9 · History",
+      "type": "FRAME",
+      "width": 442,
+      "height": 54
+    }
+  ]
+}

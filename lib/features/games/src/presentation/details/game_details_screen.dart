@@ -12,16 +12,25 @@ import 'package:mygame_p2e/shared/platform/external_links.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/scroll_debug_log.dart';
+import 'package:mygame_p2e/shared/widgets/section_error.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import '../../domain/android_install.dart';
 import '../../domain/game_details.dart';
+import '../android_install_controller.dart';
 import '../../stage/html5_game_registry.dart';
 import '../../stage/html5_game_stage.dart';
 import '../game_details_providers.dart';
+import '../game_leaderboard_screen.dart';
+import '../games_catalog_providers.dart';
 import '../game_labels.dart';
 import '../widgets/game_compact_card.dart';
+import '../widgets/games_back_bar.dart';
+import '../widgets/games_filter_options.dart';
 import 'game_about_section.dart';
 import 'game_events_section.dart';
+import 'game_play_progress_section.dart';
+import 'game_review_composer.dart';
 import 'widgets/game_media_tile.dart';
 import 'widgets/game_media_viewer.dart';
 import 'widgets/game_primary_data.dart';
@@ -239,7 +248,10 @@ class _GameDetailsBar extends ConsumerWidget {
           label: strings.shellBack,
           onPressed: () => _leave(context),
         ),
-        downloads: AppBarAction(label: strings.gameDownloads, onPressed: null),
+        downloads: AppBarAction(
+          label: strings.gameDownloads,
+          onPressed: () => _push(context, AppLocations.gamesDownloads),
+        ),
         bookmark: AppBarAction(label: strings.gameBookmark, onPressed: null),
         profile: AppBarAction(label: strings.homeProfile, onPressed: null),
       ),
@@ -304,8 +316,23 @@ class _GameDetailsBody extends ConsumerWidget {
     final strings = AppLocalizations.of(context);
     final language = Localizations.localeOf(context).languageCode;
     final details = snapshot.details;
+    final installView = ref.watch(androidInstallsProvider)[details.id];
+    final release = details.androidRelease;
+    if (release != null && installView == null) {
+      Future<void>(
+        () => ref
+            .read(androidInstallsProvider.notifier)
+            .prime(
+              details.id,
+              packageName: release.packageName,
+              versionCode: release.versionCode,
+            ),
+      );
+    }
     final wide = SizeClass.of(context) != SizeClass.compact;
-    final saved = ref.watch(gameBookmarksProvider).value?.contains(id) ?? false;
+    final bookmarks = ref.watch(gameBookmarksProvider);
+    final saved =
+        !bookmarks.isReloading && (bookmarks.value?.contains(id) ?? false);
     final reviews = details.rating;
     final reviewCompact = formatCompact(reviews.count, languageCode: language);
     final downloads = formatCompact(details.downloads, languageCode: language);
@@ -378,9 +405,11 @@ class _GameDetailsBody extends ConsumerWidget {
                 downloadsCaption: strings.gameDownloads,
                 sizeValue: size.amount,
                 sizeUnit: size.unit,
-                downloadLabel: Html5GameRegistry.isHtml5(details.id)
-                    ? strings.homePlayNow
-                    : strings.gameDownload,
+                downloadLabel: _androidDownloadLabel(
+                  strings,
+                  details,
+                  installView,
+                ),
                 bookmarkLabel: saved
                     ? strings.gameBookmarked
                     : strings.gameBookmark,
@@ -391,23 +420,21 @@ class _GameDetailsBody extends ConsumerWidget {
                   '${size.amount} ${size.unit}',
                 ),
                 bookmarked: saved,
-                onDownload: () {
-                  final html5Url = Html5GameRegistry.urlFor(details.id);
-                  if (html5Url != null) {
-                    Html5GameStage.open(
-                      context,
-                      gameId: details.id,
-                      url: html5Url,
-                      gameName: details.name,
+                onDownload: installView?.isTransferring == true
+                    ? null
+                    : () => _startAndroidInstall(context, ref, details),
+                onBookmark: () async {
+                  try {
+                    await ref.read(gameBookmarksProvider.notifier).toggle(id);
+                  } catch (_) {
+                    if (!context.mounted) return;
+                    AppSheet.show<void>(
+                      context: context,
+                      elementId: 'game.details.bookmark-error',
+                      child: Text(strings.homeSectionError),
                     );
-                    return;
                   }
-                  ref
-                      .read(externalLinkPortProvider)
-                      .openUri(details.install.url);
                 },
-                onBookmark: () =>
-                    ref.read(gameBookmarksProvider.notifier).toggle(id),
               ),
               if (details.media.isNotEmpty)
                 Padding(
@@ -434,9 +461,43 @@ class _GameDetailsBody extends ConsumerWidget {
                     ],
                   ),
                 ),
-              GameAboutSection(name: details.name, about: details.about),
+              GameAboutSection(
+                name: details.name,
+                about: details.about,
+                onReadMore: () => _push(
+                  context,
+                  '${AppLocations.gameFrom(_path(context), id)}/about',
+                ),
+              ),
               GameEventsSection(gameId: id, events: details.events),
-              if (reviews.count > 0 || details.reviews.items.isNotEmpty)
+              if (installView?.isInstalled == true)
+                GameMissionsSection(
+                  gameId: id,
+                  openPage: () => _push(
+                    context,
+                    '${AppLocations.gameFrom(_path(context), id)}/missions',
+                  ),
+                ),
+              if (installView?.isInstalled == true &&
+                  ref.watch(gamePlayProgressRepositoryProvider) != null)
+                GamePlayProgressSection(
+                  gameId: id,
+                  name: details.name,
+                  icon: details.icon.url,
+                ),
+              if (installView?.isInstalled == true &&
+                  ref.watch(gameLeaderboardRepositoryProvider) != null)
+                GameLeaderboardPreview(
+                  gameId: id,
+                  onOpen: () => _push(
+                    context,
+                    '${AppLocations.gameFrom(_path(context), id)}/leaderboard',
+                  ),
+                ),
+              if (reviews.count > 0 ||
+                  details.reviews.total > 0 ||
+                  details.reviews.items.isNotEmpty ||
+                  ref.watch(gameReviewAvailableProvider))
                 _Reviews(details: details),
               if (details.similar.isNotEmpty)
                 _RelatedShelf(
@@ -455,14 +516,106 @@ class _GameDetailsBody extends ConsumerWidget {
   }
 }
 
-class _Reviews extends StatelessWidget {
-  const _Reviews({required this.details});
+enum GameFollowUpPage { about, reviews, missions }
+
+class GameFollowUpScreen extends ConsumerWidget {
+  const GameFollowUpScreen({super.key, required this.id, required this.page});
+
+  final String id;
+  final GameFollowUpPage page;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final strings = AppLocalizations.of(context);
+    final provider = gameDetailsProvider(
+      id,
+      Localizations.localeOf(context).languageCode,
+    );
+    final state = ref.watch(provider);
+    final scope = 'game.${page.name}';
+    return PageScaffold(
+      elementId: '$scope.page',
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          GamesBackBar(
+            elementId: '$scope.header',
+            backLabel: MaterialLocalizations.of(context).backButtonTooltip,
+            helpLabel: strings.homeHelp,
+            onBack: () {
+              if (context.canPop()) {
+                context.pop();
+              } else {
+                context.go(AppLocations.gameFrom(_path(context), id));
+              }
+            },
+          ),
+          state.when(
+            data: (snapshot) => Column(
+              children: [
+                if (snapshot.offline) Text(strings.gameOffline),
+                switch (page) {
+                  GameFollowUpPage.about => GameAboutPageContent(
+                    details: snapshot.details,
+                  ),
+                  GameFollowUpPage.reviews => _Reviews(
+                    details: snapshot.details,
+                    isPreview: false,
+                  ),
+                  GameFollowUpPage.missions => Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (ref.watch(gamePlayProgressRepositoryProvider) != null)
+                        GamePlayProgressSection(
+                          gameId: id,
+                          name: snapshot.details.name,
+                          icon: snapshot.details.icon.url,
+                          playLevelOnly: true,
+                        ),
+                      GameMissionsSection(key: ValueKey(id), gameId: id),
+                    ],
+                  ),
+                },
+              ],
+            ),
+            loading: () => Text(strings.gameLoading),
+            error: (error, _) => SectionError(
+              elementId: '$scope.error',
+              message: strings.gameLoadError,
+              retryLabel: strings.homeRetry,
+              onRetry: () => ref.invalidate(provider),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _Reviews extends StatefulWidget {
+  const _Reviews({required this.details, this.isPreview = true});
   final GameDetails details;
+  final bool isPreview;
+
+  @override
+  State<_Reviews> createState() => _ReviewsState();
+}
+
+class _ReviewsState extends State<_Reviews> {
+  static const _scores = [0, 5, 4, 3, 2, 1];
+  var _filter = 0;
 
   @override
   Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
     final language = Localizations.localeOf(context).languageCode;
+    final details = widget.details;
+    final isPreview = widget.isPreview;
+    final reviews = _filter == 0
+        ? details.reviews.items
+        : details.reviews.items.where(
+            (review) => review.rating == _scores[_filter],
+          );
     final rating = details.rating;
     final compact = formatCompact(rating.count, languageCode: language);
     final total = rating.count == 0
@@ -477,16 +630,23 @@ class _Reviews extends StatelessWidget {
           AppSectionHeader(
             elementId: 'game.details.reviews.header',
             title: strings.gameRatings,
-            actionLabel: strings.gameSeeAll,
+            actionLabel: isPreview ? strings.gameSeeAll : null,
             actionChevron: false,
-            onAction: () => _push(
-              context,
-              AppLocations.reviewsOn(
-                AppLocations.tabOf(_path(context)),
-                details.id,
-              ),
-            ),
+            onAction: isPreview
+                ? () => _push(
+                    context,
+                    AppLocations.reviewsOn(
+                      AppLocations.gameBaseOf(_path(context)),
+                      details.id,
+                    ),
+                  )
+                : null,
           ),
+          if (!isPreview)
+            Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: Text(details.name, style: GameDetailsText.mutedLabel),
+            ),
           const SizedBox(height: GameDetailsTokens.cardGap),
           RatingSummary(
             elementId: 'game.details.reviews.summary',
@@ -518,7 +678,50 @@ class _Reviews extends StatelessWidget {
               moreLabel: strings.gameMore,
             ),
           ],
-          if (details.reviews.items.isNotEmpty) ...[
+          if (!isPreview) ...[
+            const SizedBox(height: GameDetailsTokens.cardGap),
+            GameReviewAction(gameId: details.id, name: details.name),
+            const SizedBox(height: GameDetailsTokens.cardGap),
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    '${strings.gameReviews} ${formatCount(details.reviews.total, languageCode: language)}',
+                    style: GameDetailsText.titleSmall,
+                  ),
+                ),
+                Text(
+                  strings.gameReviewMostRelevant,
+                  key: const ValueKey('game.reviews.sort'),
+                  style: GameDetailsText.mutedLabel,
+                ),
+              ],
+            ),
+            const SizedBox(height: GameDetailsTokens.cardGap),
+            gamesFilterOptions(
+              id: 'game.reviews',
+              leadingIcon: const AssetAppIcon(
+                AppIconId.star,
+                style: AppIconStyle.outline,
+              ),
+              labels: [
+                strings.gamesFilterAll,
+                for (final score in _scores.skip(1))
+                  formatCount(score, languageCode: language),
+              ],
+              selected: _filter,
+              onSelect: (index) => setState(() => _filter = index),
+              wrap: true,
+            ),
+            if (reviews.isEmpty)
+              Text(
+                strings.gameReviewNoMatches,
+                style: GamesComponentText.introBody.copyWith(
+                  color: GameDetailsRoles.body.resolve(context),
+                ),
+              ),
+          ],
+          if (reviews.isNotEmpty) ...[
             const SizedBox(height: GameDetailsTokens.cardGap),
             DecoratedBox(
               decoration: BoxDecoration(
@@ -530,7 +733,7 @@ class _Reviews extends StatelessWidget {
               ),
               child: const SizedBox(height: GameDetailsTokens.cardGap),
             ),
-            for (final review in details.reviews.items) ...[
+            for (final review in reviews) ...[
               ReviewTile(
                 elementId: 'game.details.reviews.item:${review.id}',
                 initial: profileInitial(review.author.name),
@@ -553,7 +756,8 @@ class _Reviews extends StatelessWidget {
               const SizedBox(height: GameDetailsTokens.cardGap),
             ],
           ],
-          if (details.reviews.total > details.reviews.items.length) ...[
+          if (isPreview &&
+              details.reviews.total > details.reviews.items.length) ...[
             if (details.reviews.items.isEmpty)
               const SizedBox(height: GameDetailsTokens.cardGap),
             AppButton(
@@ -565,7 +769,7 @@ class _Reviews extends StatelessWidget {
               onPressed: () => _push(
                 context,
                 AppLocations.reviewsOn(
-                  AppLocations.tabOf(_path(context)),
+                  AppLocations.gameBaseOf(_path(context)),
                   details.id,
                 ),
               ),
@@ -670,7 +874,7 @@ class _Studio extends StatelessWidget {
             onAction: () => _push(
               context,
               AppLocations.studioOn(
-                AppLocations.tabOf(_path(context)),
+                AppLocations.gameBaseOf(_path(context)),
                 studio.id,
               ),
             ),
@@ -701,6 +905,76 @@ class _Studio extends StatelessWidget {
       ),
     );
   }
+}
+
+String _androidDownloadLabel(
+  AppLocalizations strings,
+  GameDetails details,
+  AndroidInstallView? view,
+) {
+  if (details.androidRelease == null || view?.usesInstaller != true) {
+    return Html5GameRegistry.isHtml5(details.id)
+        ? strings.homePlayNow
+        : strings.gameDownload;
+  }
+  return androidTransferLabel(strings, view) ??
+      switch (view?.phase) {
+        AndroidInstallPhase.installed =>
+          view?.updateAvailable == true
+              ? strings.gameInstallUpdate
+              : strings.gameInstallOpen,
+        AndroidInstallPhase.cancelled => strings.gameInstallCancelled,
+        AndroidInstallPhase.failed => switch (view?.fault) {
+          AndroidInstallFault.permission => strings.gameInstallPermission,
+          AndroidInstallFault.network => strings.gameInstallNetwork,
+          _ => strings.gameInstallRejected,
+        },
+        _ => strings.gameDownload,
+      };
+}
+
+Future<void> _startAndroidInstall(
+  BuildContext context,
+  WidgetRef ref,
+  GameDetails details,
+) async {
+  final release = details.androidRelease;
+  final installer = ref.read(androidGameInstallerProvider);
+  final accountEpoch = ref.read(gamesAccountEpochProvider);
+  final native = release != null && await installer.isAvailable();
+  if (!context.mounted || ref.read(gamesAccountEpochProvider) != accountEpoch) {
+    return;
+  }
+  if (release != null && native) {
+    final view = ref.read(androidInstallsProvider)[details.id];
+    if (view?.canLaunch == true) {
+      await ref
+          .read(androidInstallsProvider.notifier)
+          .launch(release.packageName);
+      return;
+    }
+    final strings = AppLocalizations.of(context);
+    await ref
+        .read(androidInstallsProvider.notifier)
+        .start(
+          details.id,
+          release,
+          permissionTitle: strings.gameInstallPermissionTitle,
+          permissionBody: strings.gameInstallPermissionBody,
+        );
+    return;
+  }
+  final html5Url = Html5GameRegistry.urlFor(details.id);
+  if (html5Url != null) {
+    await Html5GameStage.open(
+      context,
+      gameId: details.id,
+      url: html5Url,
+      gameName: details.name,
+    );
+    return;
+  }
+  await ref.read(externalLinkPortProvider).openUri(details.install.url);
 }
 
 String _path(BuildContext context) =>

@@ -12,6 +12,7 @@ String appBarCategoryName(ViewerLocalizations l, AppBarCategory category) =>
       AppBarCategory.home => l.appBarHome,
       AppBarCategory.downloadableGame => l.appBarGame,
       AppBarCategory.back => l.appBarBack,
+      AppBarCategory.games => l.appBarGame,
     };
 
 class AppBarBrowser extends StatefulWidget {
@@ -161,6 +162,9 @@ class _AppBarBrowserState extends State<AppBarBrowser> {
         back: action('back', local.appBarBack),
         help: action('help', local.appBarHelp),
       ),
+      AppBarCategory.games => throw StateError(
+        'Games has a provisional composition in Collections Gallery.',
+      ),
     };
   }
 
@@ -195,7 +199,10 @@ class _AppBarBrowserState extends State<AppBarBrowser> {
                   children: [
                     select('category', l.appBarCategory, category, {
                       'all': l.all,
-                      for (final c in AppBarCategory.values)
+                      for (final c
+                          in AppBarSpec.all
+                              .map((spec) => spec.category)
+                              .toSet())
                         c.name: appBarCategoryName(l, c),
                     }, (v) => category = v),
                     select('theme', l.theme, theme, {
@@ -223,7 +230,7 @@ class _AppBarBrowserState extends State<AppBarBrowser> {
                         reference = false;
                       },
                     ),
-                    select('scale', l.textScale, scale.toString(), {
+                    select('scale', l.textScale, viewerScaleChoice(scale), {
                       '1.0': '1.0',
                       '1.3': '1.3',
                     }, (v) => scale = double.parse(v)),
@@ -445,7 +452,7 @@ class _AppBarSampleState extends State<AppBarSample> {
             // This catalog contains editable synthetic data only. Do not collect
             // product user data into the Viewer inspection contract.
             f(InspectionFieldId.label, switch (widget.configuration) {
-              final HomeAppBar home => {
+              final WalletAppBarConfiguration home => {
                 'avatar': home.avatar.text,
                 'customAvatarContent': home.avatar.content != null,
                 'points': home.wallet.points,

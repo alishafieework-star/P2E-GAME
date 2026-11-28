@@ -1,0 +1,838 @@
+{
+  "method": "Lexical assignment scan only. Last assignment may be a wrapper; earlier captured implementations can remain effective. Does not prove reachability.",
+  "definitions": [
+    {
+      "kind": "screens",
+      "name": "mission",
+      "line": 7537,
+      "source": "screens.mission = () => ({ cls:'home', html: fTab('mission', 'fmHist', `${pageTitle(tr('مأموریت', 'Mission', 'المهام'))}",
+      "lastAssignment": false
+    },
+    {
+      "kind": "ACTX",
+      "name": "fmCat",
+      "line": 7543,
+      "source": "ACTX.fmCat = a => { U.fmCat = a.dataset.k; go('fmCat'); };",
+      "lastAssignment": false
+    },
+    {
+      "kind": "ACTX",
+      "name": "fmClaim",
+      "line": 7544,
+      "source": "ACTX.fmClaim = async a => { const g = a.dataset.g, v = +a.dataset.v; U.fClaimed = Object.assign(U.fClaimed || {}, {[g]:1}); await busy(a, 500); bump('pts', v); confetti();",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "fmRowClaim",
+      "line": 7554,
+      "source": "ACTX.fmRowClaim = async a => { await busy(a, 450); bump('pts', +a.dataset.v); toast(`<bdi dir=\"ltr\">+${fmtN(+a.dataset.v)}</bdi> ${tr('امتیاز', 'pts', 'نقطة')}`); a.closest('.fmrow').classList.add('done'); a.disabled = true; a.textContent = tr('دریافت شد', 'Claimed', 'تم'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "fmCat",
+      "line": 7555,
+      "source": "screens.fmCat = () => { const k = U.fmCat || 'games', c = MCATS.find(x => x.k === k);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "fmHist",
+      "line": 7561,
+      "source": "screens.fmHist = () => { const L = (U.fmHist || []).map(h => ({t:GT[h.g] ? GT[h.g].n : h.g, v:h.v, d:new Date(h.d)})).concat([",
+      "lastAssignment": false
+    },
+    {
+      "kind": "screens",
+      "name": "mission",
+      "line": 8049,
+      "source": "{ const _m = screens.mission; screens.mission = (...a) => { const o = _m(...a);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wmOpen",
+      "line": 8052,
+      "source": "ACTX.wmOpen = (a, e) => { if (e && e.target.closest('button') && e.target.closest('button') !== a) return; const m = wmById(a.dataset.id); if (!m) return;",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wmClaim",
+      "line": 8065,
+      "source": "ACTX.wmClaim = async a => { const m = wmById(a.dataset.id); if (!m || wmDone(m.id)) return; await busy(a, 550); WS().c[m.id] = Date.now(); bump('pts', m.p); wmLog(m.t, m.p, WM.tk(m) + (m.g2 || 0), m.cat); wmClaimed([[m.t, m.p, WM.tk(m), m.g2, m.g]]); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wmDone",
+      "line": 8074,
+      "source": "ACTX.wmDone = () => { closeOverlay(); render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wmClaimAll",
+      "line": 8075,
+      "source": "ACTX.wmClaimAll = async a => { const R = wmReady(); await busy(a, 700); const items = R.map(m => { WS().c[m.id] = Date.now(); bump('pts', m.p); wmLog(m.t, m.p, WM.tk(m) + (m.g2 || 0), m.cat); return [m.t, m.p, WM.tk(m), m.g2]; });",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wmFail",
+      "line": 8078,
+      "source": "ACTX.wmFail = () => wDlg(`${wSeal('bad')}<div class=\"w-hero\" style=\"margin-top:-8px\"><h1>${T('جایزه دریافت نشد', 'Couldn’t claim your reward', 'تعذّر الاستلام')}</h1><p>${T('جایزه‌ات امن است و تا ریست مأموریت (۶ ساعت و ۱۲ دقیقه دیگر) آمادهٔ دریافت می‌ماند. اتصال را بررسی کن و دوباره امتحان کن.', 'Your reward is safe. It stays ready to claim until the mission resets in 6h 12m. Check your connection and try again.', 'مكافأتك آمنة.')}</p></div>",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wmRetry",
+      "line": 8081,
+      "source": "ACTX.wmRetry = async a => { await busy(a, 600); bump('pts', 100); wmLog(T('ورود ۷ روز پشت سر هم', 'Log in 7 days in a row', '7 أيام'), 100, 20, 'platform'); wmClaimed([[T('ورود ۷ روز پشت سر هم', 'Log in 7 days in a row', '7 أيام'), 100, 20, 0]]); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wmHow",
+      "line": 8082,
+      "source": "ACTX.wmHow = () => wSheet(`${wSH(T('مأموریت‌ها و کوئست‌ها چطور کار می‌کنند', 'How missions & quests work', 'كيف تعمل المهام'), T('جایزه، ریست و دریافت', 'Rewards, resets and claims', 'المكافآت والاستلام'), 'help')}",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wmFilters",
+      "line": 8091,
+      "source": "ACTX.wmFilters = () => { const f = JSON.parse(JSON.stringify(wmFilt()));",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wmFReset",
+      "line": 8106,
+      "source": "ACTX.wmFReset = () => { WS().f.mis = null; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wQuest",
+      "line": 8118,
+      "source": "screens.wQuest = () => { const id = U.wq || 'rail_master', q = WQ()[id], st = WS().step[id] || {}, fin = WS().c['q_' + id];",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wqStep",
+      "line": 8137,
+      "source": "ACTX.wqStep = async a => { const id = U.wq, q = WQ()[id], s = q.steps[+a.dataset.i]; await busy(a, 500); (WS().step[id] = WS().step[id] || {})[a.dataset.i] = 1; bump('pts', s[3]); wmLog(`${q.t} · ${s[0]}`, s[3], s[4], q.plat ? 'platform' : 'games'); wmClaimed([[s[0], s[3], q.plat ? s[4] : 0, q.plat ? 0 : s[4]]]); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wqFinal",
+      "line": 8138,
+      "source": "ACTX.wqFinal = async a => { const id = U.wq, q = WQ()[id]; await busy(a, 700); WS().c['q_' + id] = 1; bump('pts', q.fin[0]); wmLog(q.t, q.fin[0], q.fin[1], 'quest'); confetti(); go('wQuestDone'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wQuestDone",
+      "line": 8139,
+      "source": "screens.wQuestDone = () => { const q = WQ()[U.wq || 'snack_starter'];",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "fmCat",
+      "line": 8147,
+      "source": "ACTX.fmCat = a => { const k = a.dataset.k; const to = {games:'wmGames', apps:'wmApps', qa:'wmQA', surveys:'wmSurveys', platform:'wmPlatform'}[k]; if (to) return go(to); U.fmCat = k; go('fmCat'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wmOpen2",
+      "line": 8160,
+      "source": "ACTX.wmOpen2 = a => { const m = wmAny(a.dataset.id); if (m) wmDetail(m); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wmGames",
+      "line": 8166,
+      "source": "screens.wmGames = () => { const v = WS().gv || 'fy', gf = WS().gGame;",
+      "lastAssignment": false
+    },
+    {
+      "kind": "ACTX",
+      "name": "wgSeg",
+      "line": 8178,
+      "source": "ACTX.wgSeg = a => { WS().gv = a.dataset.v; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wgGame",
+      "line": 8179,
+      "source": "ACTX.wgGame = a => { WS().gGame = a.dataset.g; WS().gv = 'fy'; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wgClr",
+      "line": 8180,
+      "source": "ACTX.wgClr = () => { WS().gGame = null; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wgFilters",
+      "line": 8181,
+      "source": "ACTX.wgFilters = () => { const pick = WS().gGame;",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wgSegS",
+      "line": 8189,
+      "source": "ACTX.wgSegS = a => { WS().gv = a.dataset.v; $$('.w-seg button', a.parentElement.parentElement).forEach(b => b.classList.toggle('on', b === a)); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wgClrS",
+      "line": 8190,
+      "source": "ACTX.wgClrS = () => { WS().gGame = null; WS().gv = 'fy'; closeOverlay(); render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wgPicker",
+      "line": 8191,
+      "source": "ACTX.wgPicker = () => wSheet(`${wSH(T('یک بازی انتخاب کن', 'Pick a game', 'اختر لعبة'), T('از فیلتر بازی‌ها باز شد.', 'Opened from Game on the Games filters.', ''))}",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wgPick",
+      "line": 8196,
+      "source": "ACTX.wgPick = a => { WS().gGame = a.dataset.g || null; WS().gv = 'fy'; closeOverlay(); render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wmApps",
+      "line": 8207,
+      "source": "screens.wmApps = () => { const A = WAPP();",
+      "lastAssignment": false
+    },
+    {
+      "kind": "ACTX",
+      "name": "waFilters",
+      "line": 8221,
+      "source": "ACTX.waFilters = () => wSheet(`${wSH(T('فیلتر اپ‌ها', 'App filters', 'فلاتر'), T('اپ‌های همکار و مرحله‌های قابل انجام را پیدا کن.', 'Find partner apps and steps to do.', ''))}",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "waOpen",
+      "line": 8224,
+      "source": "ACTX.waOpen = (a, e) => { if (e && e.target.closest('button') && e.target.closest('button') !== a && !e.target.closest('[data-act=\"waOpen\"]')) return; U.wapp = a.dataset.k; go('wApp'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wApp",
+      "line": 8225,
+      "source": "screens.wApp = () => { const k = U.wapp || 'partner', a = WAPP()[k], dl = WS().dl || {}, d = dl[k];",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "waToggleUpd",
+      "line": 8238,
+      "source": "ACTX.waToggleUpd = () => { WS().appUpd = !WS().appUpd; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "waUpd",
+      "line": 8239,
+      "source": "ACTX.waUpd = async a => { await busy(a, 900); WS().appUpd = 0; toast(T('به‌روز شد', 'Updated', 'تم التحديث'), 'check_circle'); render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "waDl",
+      "line": 8240,
+      "source": "ACTX.waDl = a => { const k = a.dataset.k; WS().dl = WS().dl || {}; WS().dl[k] = 'ing'; render(false); clearTimeout(WS()._dlT); WS()._dlT = setTimeout(() => { if (WS().dl[k] === 'ing') { WS().dl[k] = WS().dlTry ? 'done' : 'fail'; WS().dlTry = 1; if (WS().dl[k] === 'done') { toast(T('نصب شد', 'Installed', 'تم التثبيت'), 'check_circle'); WAPP.done = 1; } render(false); } }, 2200); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "waCancel",
+      "line": 8241,
+      "source": "ACTX.waCancel = a => { WS().dl[a.dataset.k] = 0; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "waClaim",
+      "line": 8242,
+      "source": "ACTX.waClaim = async a => { const s = WAPP()[a.dataset.k].steps[+a.dataset.i]; await busy(a, 500); WS().c['app_' + a.dataset.k + a.dataset.i] = 1; bump('pts', s[2]); wmLog(s[0], s[2], s[3], 'apps'); wmClaimed([[s[0], s[2], s[3]]]); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "waWait",
+      "line": 8243,
+      "source": "ACTX.waWait = a => { const s = WAPP()[a.dataset.k].steps[+a.dataset.i]; wmWait({t:s[0], p:s[2]}); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "waNot",
+      "line": 8244,
+      "source": "ACTX.waNot = a => { const s = WAPP()[a.dataset.k].steps[+a.dataset.i];",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "waRetry",
+      "line": 8247,
+      "source": "ACTX.waRetry = () => { closeOverlay(); toast(T('پنجرهٔ ۴۸ ساعته دوباره شروع شد', 'The 48 h window restarted', 'بدأت المهلة'), 'schedule'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wmQA",
+      "line": 8260,
+      "source": "screens.wmQA = () => { const q = QA();",
+      "lastAssignment": false
+    },
+    {
+      "kind": "screens",
+      "name": "wQAEmpty",
+      "line": 8271,
+      "source": "screens.wQAEmpty = () => ({ html: wSub('fmHist', T('تست کیفیت', 'QA testing', ''), '', wEmpty('science', T('فعلاً تست بازی نیست', 'No open tests right now', 'لا اختبارات'), T('معمولاً هر هفته تست تازه باز می‌شود. اعلان را روشن کن تا وقتی تستی برای دستگاهت آمد خبرت کنیم.', 'New tests usually open every week. Turn on alerts and we’ll tell you when one matches your device.', ''), wB(ms('notifications') + T('خبرم کن', 'Notify me about new tests', ''), 'pri m blk', 'data-act=\"wNotify\"') + wB(T('تست‌های گذشته', 'See your past tests', ''), 'ton m blk', 'data-go=\"fmHist\"'))) });",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wNotify",
+      "line": 8272,
+      "source": "ACTX.wNotify = a => { a.disabled = true; a.innerHTML = ms('notifications_active', 'fill') + T('اعلان روشن شد', 'Alerts on', 'تم التفعيل'); toast(T('خبرت می‌کنیم', 'We’ll let you know', 'سنخبرك'), 'notifications_active'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaFilters",
+      "line": 8273,
+      "source": "ACTX.qaFilters = () => ACTX.waFilters();",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wQA",
+      "line": 8276,
+      "source": "screens.wQA = () => ({ html: wPage(wBar(T('تست کیفیت', 'QA testing', '')), `<div class=\"w-it\">${wIc('g:grabby', 'lg')}<div class=\"w-tx\"><b style=\"font-size:22px;line-height:28px\">${T('تست نسخهٔ بتای Grabby Crab', 'Grabby Crab beta · new level pack', '')}</b><span>Nova Games · Android 0.9.3 · <span class=\"fn\">120</span> MB</span><div class=\"w-rw\" style=\"margin-top:4px\">${wSt('pri', T('۱۲ از ۵۰ جا', '12 / 50 spots left', ''), 'group')}${wSt('warn', T('تا ۷ نوامبر', 'Ends 7 Nov', ''), 'timer')}</div></div></div>",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaJoin",
+      "line": 8279,
+      "source": "ACTX.qaJoin = async a => { await busy(a, 600); QA().joined = 1; QA().valid = 0; toast(T('جایت رزرو شد', 'Your spot is reserved', 'تم الحجز'), 'check_circle'); go('wQAJoined'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wQAFull",
+      "line": 8280,
+      "source": "screens.wQAFull = () => ({ html: wPage(wBar(T('تست کیفیت', 'QA testing', '')), `<div class=\"w-it\">${wIc('g:railway', 'lg')}<div class=\"w-tx\"><b style=\"font-size:22px;line-height:28px\">${T('ظاهر تازهٔ Railway Canyon', 'Railway Canyon UI refresh', '')}</b><span>Nova Games · Android</span><div class=\"w-rw\" style=\"margin-top:4px\">${wSt('bad', T('۰ از ۴۰ · پر', '0 / 40 spots · full', ''), 'group')}</div></div></div>",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaWait",
+      "line": 8283,
+      "source": "ACTX.qaWait = () => { QA().wait = !QA().wait; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wQAJoined",
+      "line": 8284,
+      "source": "screens.wQAJoined = () => { const q = QA(), paused = WS().qaPause, earned = q.valid ? 150 : 0;",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaPause",
+      "line": 8295,
+      "source": "ACTX.qaPause = () => { WS().qaPause = !WS().qaPause; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaClaim",
+      "line": 8296,
+      "source": "ACTX.qaClaim = async a => { await busy(a, 600); QA().claimed = 1; bump('pts', 150); wmLog(T('تست Grabby Crab · باگ تأییدشده', 'Grabby Crab beta · confirmed bug', ''), 150, 0, 'qa'); wmClaimed([[T('حداقل جایزه', 'Minimum reward', ''), 50], [T('باگ تأییدشده', 'Confirmed bug', ''), 30], [T('پاداش بحرانی · Nova Games', 'Critical bonus · Nova Games', ''), 70]]); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaLeave",
+      "line": 8297,
+      "source": "ACTX.qaLeave = () => wDlg(`<div class=\"w-hero\"><h1>${T('از این تست خارج می‌شوی؟', 'Leave this test?', '')}</h1><p>${T('جایت به نفر بعدی فهرست انتظار می‌رسد. امتیازهایی که گرفتی می‌مانند و گزارش‌های در حال بررسی اگر تأیید شوند باز هم پرداخت می‌شوند.', 'Your spot goes to the next player on the waitlist. Points you already claimed stay. Reports under review still pay if they’re confirmed.', '')}</p></div><div class=\"w-acts\">${wB(T('می‌مانم', 'Stay', ''), 'ton m', 'data-close')}${wB(T('خروج از تست', 'Leave test', ''), 'dng m', 'data-act=\"qaLeft\"')}</div>`);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaLeft",
+      "line": 8298,
+      "source": "ACTX.qaLeft = () => { QA().joined = 0; closeOverlay(); go('wmQA'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wQARep",
+      "line": 8299,
+      "source": "screens.wQARep = () => { const sev = [T('کرش', 'Crash', ''), T('مانع پیشرفت', 'Blocks progress', ''), T('جایزهٔ اشتباه', 'Wrong reward', ''), T('ظاهری', 'Visual', ''), T('دیگر', 'Other', '')], d = WS().qaDraft || {};",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wAttach",
+      "line": 8313,
+      "source": "ACTX.wAttach = a => { a.innerHTML = ms('check_circle', 'fill') + T('۱ فایل پیوست شد', '1 file attached', ''); a.style.borderColor = 'var(--green-500)'; };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaSend",
+      "line": 8314,
+      "source": "ACTX.qaSend = async a => { await busy(a, 700); const D = WS().qaDraft || {}; QA().reports.unshift({id:'QA-' + (8813 + QA().reports.length), t:esc(D.t || ''), st:'review'}); WS().qaDraft = null;",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaAnother",
+      "line": 8318,
+      "source": "ACTX.qaAnother = () => { closeOverlay(); render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaBack",
+      "line": 8319,
+      "source": "ACTX.qaBack = () => { closeOverlay(); go('wQAJoined'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wQAKnown",
+      "line": 8320,
+      "source": "screens.wQAKnown = () => { const K = [[T('کرش در شروع دوبارهٔ مرحلهٔ ۱۲', 'Crash on level 12 restart', ''), 'ok', T('تأیید · در حال رفع', 'Confirmed · fixing', ''), 14], [T('سکه بعد از تبلیغ اضافه نمی‌شود', 'Coins not added after rewarded ad', ''), 'ok', T('تأیید', 'Confirmed', ''), 9], [T('موسیقی بعد از خروج قطع نمی‌شود', 'Music keeps playing after quit', ''), '', T('در ۰.۹.۳ رفع شد', 'Fixed in 0.9.3', ''), 6], [T('قیمت‌ها در گوشی کوچک روی هم می‌افتند', 'Shop prices overlap on small phones', ''), 'warn', T('در حال بررسی', 'Under review', ''), 3], [T('فونت صفحهٔ تنظیمات', 'Wrong font on settings page', ''), 'bad', T('رفع نمی‌شود', 'Won’t fix', ''), 2]];",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wQAMine",
+      "line": 8325,
+      "source": "screens.wQAMine = () => { const q = QA(), f = WS().qaF || 'all';",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaF",
+      "line": 8329,
+      "source": "ACTX.qaF = a => { WS().qaF = a.dataset.v; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaRep",
+      "line": 8330,
+      "source": "ACTX.qaRep = a => { WS().qaR = a.dataset.id; go('wQARepD'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wQARepD",
+      "line": 8331,
+      "source": "screens.wQARepD = () => { const q = QA(), r = q.reports.find(x => x.id === WS().qaR) || q.reports[3], rej = r.st === 'rej' || r.st === 'dup', disp = r.st === 'disp';",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaLim",
+      "line": 8346,
+      "source": "ACTX.qaLim = () => { WS().dispLim = !WS().dispLim; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "qaMsg",
+      "line": 8347,
+      "source": "ACTX.qaMsg = () => { const v = ($('#qaMsg') || {}).value; if (!v) return; (WS().qaMsgs = WS().qaMsgs || []).push(v); const r = QA().reports.find(x => x.id === WS().qaR); if (r) r.st = 'review'; toast(T('پاسخ ارسال شد · دوباره در حال بررسی', 'Reply sent · back to Under review', ''), 'send'); render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wmSurveys",
+      "line": 8350,
+      "source": "screens.wmSurveys = () => { const sv = WS().sv || {};",
+      "lastAssignment": false
+    },
+    {
+      "kind": "ACTX",
+      "name": "svFilters",
+      "line": 8360,
+      "source": "ACTX.svFilters = () => ACTX.waFilters();",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "svWait",
+      "line": 8361,
+      "source": "ACTX.svWait = () => wSheet(`${wSH(T('نظرسنجی تجربهٔ فروشگاه', 'Shop experience survey', ''), T('«بازی من» · امروز ۱۰:۱۲ تمام شد', 'MyGame · finished today 10:12', ''), 'storefront')}",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wSvIntro",
+      "line": 8364,
+      "source": "screens.wSvIntro = () => ({ html: wPage(wBar(T('نظرسنجی‌ها', 'Surveys', '')), `<div class=\"w-it\">${wIc('quiz', 'lg pri')}<div class=\"w-tx\"><b style=\"font-size:22px;line-height:28px\">${T('نظرسنجی عادت‌های بازی', 'Gaming habits survey', '')}</b><span>${T('از Nova Games · اسپانسر', 'By Nova Games · sponsored', '')}</span><div class=\"w-rw\" style=\"margin-top:4px\">${wSt('', T('~۴ دقیقه · ۸ سؤال', '~4 min · 8 questions', ''), 'schedule')}${wSt('pri', T('۸۶ از ۵۰۰ جا', '86 / 500 spots left', ''), 'group')}</div></div></div>",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "svStart",
+      "line": 8368,
+      "source": "ACTX.svStart = () => { WS().sv = {q:0, a:{}}; go('wSvQ'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wSvQ",
+      "line": 8372,
+      "source": "screens.wSvQ = () => { const S = WS().sv || (WS().sv = {q:0, a:{}}), q = SVQ()[S.q], n = 8, idx = S.q + (S.q === 2 ? 5 : 1) + (S.q === 1 ? 1 : 0);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "svPrev",
+      "line": 8381,
+      "source": "ACTX.svPrev = () => { WS().sv.q--; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "svNext",
+      "line": 8382,
+      "source": "ACTX.svNext = async a => { const S = WS().sv, q = SVQ()[S.q];",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "svLeave",
+      "line": 8386,
+      "source": "ACTX.svLeave = () => wDlg(`<div class=\"w-hero\"><h1>${T('از نظرسنجی خارج می‌شوی؟', 'Leave the survey?', '')}</h1><p>${T('پاسخ‌هایت ذخیره است و جایت ۲۹ دقیقهٔ دیگر نگه داشته می‌شود. بعد از آن جا به نفر دیگری می‌رسد.', 'Your answers are saved and your spot is held for 29 more minutes. After that the spot goes to someone else.', '')}</p></div><div class=\"w-acts\">${wB(T('خروج فعلاً', 'Leave for now', ''), 'ton m', 'data-act=\"svOut\"')}${wB(T('ادامه می‌دهم', 'Keep going', ''), 'pri m', 'data-close')}</div>`);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "svOut",
+      "line": 8387,
+      "source": "ACTX.svOut = () => { closeOverlay(); go('wmSurveys'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wSvOut",
+      "line": 8388,
+      "source": "screens.wSvOut = () => ({ html: wPage(wBar(''), `${wSeal('pri')}<div class=\"w-hero\" style=\"margin-top:-8px\"><h1>${T('این بار مناسب نبودی', 'Not a match this time', '')}</h1><p>${T('این نظرسنجی دنبال بازیکنانی با پروفایل دیگری است. ممنون از وقتت؛ این جایزهٔ کوچک برای توست.', 'This survey is looking for players with a different profile. Thanks for your time, here’s a small reward.', '')}</p></div><div class=\"w-card\">${wKV([[T('جایزهٔ دلداری', 'Consolation reward', ''), `<span class=\"fn\">+10</span> ${PTS()}`]])}</div>`,",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "svCons",
+      "line": 8390,
+      "source": "ACTX.svCons = async a => { await busy(a, 500); WS().svCons = 1; bump('pts', 10); wmLog(T('نظرسنجی · دلداری', 'Survey · consolation', ''), 10, 0, 'surveys'); wmClaimed([[T('نظرسنجی عادت‌های بازی', 'Gaming habits survey', ''), 10]]); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wSvDone",
+      "line": 8391,
+      "source": "screens.wSvDone = () => { const S = WS().sv || {}, flag = S.flag;",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "svClaim",
+      "line": 8395,
+      "source": "ACTX.svClaim = async a => { await busy(a, 500); WS().sv.claimed = 1; bump('pts', 40); wmLog(T('نظرسنجی عادت‌های بازی', 'Gaming habits survey', ''), 40, 5, 'surveys'); wmClaimed([[T('نظرسنجی عادت‌های بازی', 'Gaming habits survey', ''), 40, 5]]); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wmPlatform",
+      "line": 8404,
+      "source": "screens.wmPlatform = () => { const H = {ready:[T('آمادهٔ دریافت', 'Ready to claim', ''), 'redeem'], daily:[T('روزانه · ۹ ساعت تا ریست', 'Daily · resets in 9 h', ''), 'today'], weekly:[T('هفتگی · ریست دوشنبه', 'Weekly · resets Mon', ''), 'date_range'], once:[T('یک‌باره', 'One-time', ''), 'flag'], claimed:[T('امروز دریافت شد', 'Claimed today', ''), 'check_circle']};",
+      "lastAssignment": false
+    },
+    {
+      "kind": "ACTX",
+      "name": "plClaim",
+      "line": 8412,
+      "source": "ACTX.plClaim = async a => { await busy(a, 500); WS().c['pl_' + a.dataset.id] = 1; WS().c.login = 1; bump('pts', 20); wmLog(T('امروز وارد شو', 'Log in today', ''), 20, 5, 'platform'); wmClaimed([[T('امروز وارد شو', 'Log in today', ''), 20, 5]]); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "plFilters",
+      "line": 8413,
+      "source": "ACTX.plFilters = () => ACTX.waFilters();",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "plInvite",
+      "line": 8414,
+      "source": "ACTX.plInvite = (a, e) => { if (e && e.target.closest('button') && e.target.closest('button') !== a && !e.target.closest('[data-act=\"plInvite\"]')) return;",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "fmHist",
+      "line": 8433,
+      "source": "screens.fmHist = () => { const cat = WS().hc || 'all', live = (WS().h || []).map(x => [0, x.t, T('همین الان', 'Just now', ''), x.p, x.tk, x.cat, 'ok', T('دریافت شد', 'Claimed', '')]);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "whCat",
+      "line": 8444,
+      "source": "ACTX.whCat = a => { WS().hc = a.dataset.v; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "whPending",
+      "line": 8445,
+      "source": "ACTX.whPending = () => { WS().hc = 'all'; toast(T('فقط ردیف‌های در انتظار', 'Showing waiting rows', ''), 'hourglass_top'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "whQuest",
+      "line": 8446,
+      "source": "ACTX.whQuest = a => { U.wq = a.dataset.q; if (a.dataset.q === 'snack_starter') WS().c['q_snack_starter'] = 1; go('wQuest'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "whOpen",
+      "line": 8447,
+      "source": "ACTX.whOpen = a => wSheet(`${wSH(T('Grabby Crab بتا · باگ تأییدشده', 'QA · Grabby Crab beta · confirmed bug', ''), T('کرش در شروع دوبارهٔ مرحلهٔ ۱۲', 'Crash on level 12 restart', ''), 'bug_report')}",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "whFilters",
+      "line": 8452,
+      "source": "ACTX.whFilters = () => { const sc = wSheet(`${wSH(T('فیلتر تاریخچه', 'Filter history', ''), T('جایزه‌های گذشته، در انتظار و مأموریت‌های منقضی را پیدا کن.', 'Find past rewards, pending ones and expired missions.', ''))}",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "whCal",
+      "line": 8457,
+      "source": "ACTX.whCal = () => { const days = Array.from({length:31}, (_, i) => i + 1); let a = 10, b = 30;",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wmGames",
+      "line": 8491,
+      "source": "screens.wmGames = () => { const v = WS().gv || 'fy', gf = WS().gGame;",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wmApps",
+      "line": 8515,
+      "source": "screens.wmApps = () => { const A = WAPP(), cl = WS().c.app_partner0;",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wAppHow",
+      "line": 8525,
+      "source": "ACTX.wAppHow = () => cHow(T('اپ‌ها چطور کار می‌کنند', 'How apps work', ''), [T('اپ‌های قابل دانلود همین‌جا نصب می‌شوند و وب‌اپ‌ها داخل «بازی من» باز می‌شوند.', 'Download apps right here, or open web apps inside MyGame.', ''), T('هر مرحله (نصب، ثبت‌نام، رسیدن به یک سطح) جداگانه جایزه دارد.', 'Each step (install, sign up, reach a level) pays on its own.', ''), T('نصب را «بازی من» تأیید می‌کند؛ بقیهٔ مرحله‌ها را اپ همکار با SDK ما گزارش می‌دهد.', 'MyGame confirms the install; the partner app reports later steps through our SDK.', '')]);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wmQA",
+      "line": 8528,
+      "source": "screens.wmQA = () => { const q = QA();",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wQAHow",
+      "line": 8538,
+      "source": "ACTX.wQAHow = () => cHow(T('تست کیفیت چطور کار می‌کند', 'How QA testing works', ''), [T('به یک تست بپیوند، نسخه را بازی کن و باگ گزارش بده.', 'Join a test, play the build, report bugs.', ''), T('اولین گزارش معتبر حداقل جایزه را باز می‌کند.', 'Your first valid report unlocks the minimum reward.', ''), T('هر باگ تأییدشده مبلغ تضمینی دارد و سازنده می‌تواند برای باگ بحرانی پاداش اضافه بدهد.', 'Every confirmed bug pays a guaranteed amount, and the developer can add a bonus for critical bugs.', ''), T('تست‌ها با تمام شدن ظرفیت یا بودجه بسته می‌شوند.', 'Tests close when spots or the Points budget run out.', '')]);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wmSurveys",
+      "line": 8541,
+      "source": "screens.wmSurveys = () => { const sv = WS().sv || {};",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wSvHow",
+      "line": 8552,
+      "source": "ACTX.wSvHow = () => cHow(T('نظرسنجی‌ها چطور کار می‌کنند', 'How surveys work', ''), [T('نظرسنجی‌های «بازی من»، همکاران و اسپانسرها؛ قبل از شروع می‌بینی پاسخ‌هایت به دست چه کسی می‌رسد.', 'Surveys from MyGame, partners and sponsors. Each one says who gets your answers before you start.', ''), T('اگر مناسب نباشی، جایزهٔ کوچک دلداری می‌گیری.', 'If you’re screened out, you still get a small reward.', ''), T('پاسخ‌های عجولانه بدون جایزه رد می‌شوند.', 'Rushed answers are rejected with no reward.', '')]);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wmPlatform",
+      "line": 8555,
+      "source": "screens.wmPlatform = () => { const L = WPL(), done = id => WS().c['pl_' + id];",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wTicket",
+      "line": 8721,
+      "source": "ACTX.wTicket = a => { closeOverlay(); WS().tnew = {sec:a.dataset.sec || 'shop', ref:a.dataset.ref || '', topic:a.dataset.topic === 'dispute' ? TTOP().qa[0] : '', desc:''}; go('wTixNew'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wTixNew",
+      "line": 8722,
+      "source": "screens.wTixNew = () => { const N = WS().tnew || (WS().tnew = {sec:'shop', ref:'', topic:'', desc:''}), disp = N.sec === 'qa';",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tSec",
+      "line": 8733,
+      "source": "ACTX.tSec = () => wSheet(`${wSH(T('بخش', 'Section', ''), '')}${Object.entries(TSEC()).map(([k, l]) => `<button type=\"button\" class=\"w-opt${WS().tnew.sec === k ? ' on' : ''}\" data-act=\"tSecPick\" data-k=\"${k}\"><i></i>${l}</button>`).join('')}`);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tSecPick",
+      "line": 8734,
+      "source": "ACTX.tSecPick = a => { WS().tnew.sec = a.dataset.k; WS().tnew.topic = ''; closeOverlay(); render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tTopic",
+      "line": 8735,
+      "source": "ACTX.tTopic = () => { const N = WS().tnew; wSheet(`${wSH(`${T('یک موضوع انتخاب کن', 'Choose a topic', '')} · ${TSEC()[N.sec].split(' (')[0]}`, '')}${TTOP()[N.sec].map(l => `<button type=\"button\" class=\"w-opt${N.topic === l ? ' on' : ''}\" data-act=\"tTopicPick\" data-v=\"${esc(l)}\"><i></i>${l}</button>`).join('')}`); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tTopicPick",
+      "line": 8736,
+      "source": "ACTX.tTopicPick = a => { WS().tnew.topic = a.dataset.v; closeOverlay(); render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tSend",
+      "line": 8737,
+      "source": "ACTX.tSend = async a => { const N = WS().tnew; await busy(a, 700); const id = N.sec === 'qa' ? 'T-5120' : 'T-' + (20460 + TIX().length);",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wTixSent",
+      "line": 8741,
+      "source": "screens.wTixSent = () => { const t = TIX().find(x => x.id === WS().tlast) || TIX()[0];",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tBack2",
+      "line": 8745,
+      "source": "ACTX.tBack2 = () => { const t = TIX().find(x => x.id === WS().tlast) || {}; go({shop:'shop', wallet:'shop', games:'games', account:'home'}[t.sec] || 'mission', {clear:true, mode:'tab'}); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wTix",
+      "line": 8746,
+      "source": "screens.wTix = () => { const sec = WS().tsec || 'all', st = WS().tst || 'all', L = TIX().filter(t => (sec === 'all' || t.sec === sec || (sec === 'missions' && t.sec === 'qa')) && (st === 'all' || t.st === st));",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tSecF",
+      "line": 8752,
+      "source": "ACTX.tSecF = a => { WS().tsec = a.dataset.v; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tStF",
+      "line": 8753,
+      "source": "ACTX.tStF = a => { WS().tst = a.dataset.v; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "wTixOpen",
+      "line": 8754,
+      "source": "ACTX.wTixOpen = a => { closeOverlay(); WS().topen = a.dataset.id; if (!TIX().find(t => t.id === a.dataset.id)) TIX().unshift({id:a.dataset.id, sec:'qa', t:TTOP().qa[0], ord:'QA-8812', st:'open', last:'', at:'1 Nov', msgs:[['me', T('Galaxy A36 در فهرست پشتیبانی است و قیمت‌ها روی دکمهٔ خرید می‌افتند.', 'Galaxy A36 is on the supported list and the prices overlap the Buy button.', ''), '1 Nov']]}); go('wTixD'); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "wTixD",
+      "line": 8755,
+      "source": "screens.wTixD = () => { const t = TIX().find(x => x.id === WS().topen) || TIX()[0], closed = t.st === 'closed';",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tMsg",
+      "line": 8763,
+      "source": "ACTX.tMsg = () => { const v = ($('#tMsg') || {}).value, t = TIX().find(x => x.id === WS().topen); if (!v || !t) return; t.msgs.push(['me', esc(v), wDate(Date.now())]); t.st = 'open'; render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tClose",
+      "line": 8764,
+      "source": "ACTX.tClose = () => { let r = 0; const sc = wSheet(`${wSH(T('مشکلت حل شد؟', 'Was your problem solved?', ''), T('به کمک ما امتیاز بده. بستن تیکت این گفت‌وگو را تمام می‌کند.', 'Rate our help. Closing the ticket ends this conversation.', ''))}",
+      "lastAssignment": true
+    },
+    {
+      "kind": "ACTX",
+      "name": "tClosed",
+      "line": 8769,
+      "source": "ACTX.tClosed = () => { const t = TIX().find(x => x.id === WS().topen); if (t) { t.st = 'closed'; t.rate = WS().trate || 4; } closeOverlay(); render(false); };",
+      "lastAssignment": true
+    },
+    {
+      "kind": "screens",
+      "name": "settings",
+      "line": 8777,
+      "source": "  screens.settings = (...a) => { const o = _set(...a); if (o && o.html){",
+      "lastAssignment": true
+    }
+  ]
+}

@@ -141,6 +141,8 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
                         showPasswordLabel: strings.authPasswordShow,
                         hidePasswordLabel: strings.authPasswordHide,
                         options: FieldInputOptions(
+                          // PHYSICAL: keep the password editor LTR in Persian.
+                          textDirection: TextDirection.ltr,
                           controller: password,
                           focusNode: focus,
                           hint: strings.authPasswordHint,

@@ -1,0 +1,66 @@
+{
+  "source": "C:\\Users\\alish\\.codex\\tmp\\shop-motion-profile.json",
+  "platform": "windows",
+  "mode": "profile",
+  "inspector": false,
+  "refreshHz": 144.0,
+  "budgetMs": 6.944444444444445,
+  "viewportPhysical": [
+    1582.0,
+    853.0
+  ],
+  "devicePixelRatio": 1.25,
+  "classification": "FrameTiming delivery workload; first receipt run is cold. Raw vsync timestamps retained.",
+  "groups": {
+    "receipt-cold": {
+      "renderedFrames": 745,
+      "uiP95Ms": 1.064,
+      "rasterP95Ms": 5.883,
+      "uiMaxMs": 3.714,
+      "rasterMaxMs": 33.554,
+      "uiSlowFrames": 0,
+      "rasterSlowFrames": 12,
+      "eitherThreadSlowPercent": 1.6107382550335572,
+      "targetMet": false
+    },
+    "receipt-warm": {
+      "renderedFrames": 2288,
+      "uiP95Ms": 1.196,
+      "rasterP95Ms": 7.264,
+      "uiMaxMs": 10.354,
+      "rasterMaxMs": 14.507,
+      "uiSlowFrames": 2,
+      "rasterSlowFrames": 130,
+      "eitherThreadSlowPercent": 5.769230769230769,
+      "targetMet": false
+    },
+    "mission-cold": {
+      "renderedFrames": 861,
+      "uiP95Ms": 1.583,
+      "rasterP95Ms": 6.635,
+      "uiMaxMs": 15.426,
+      "rasterMaxMs": 13.222,
+      "uiSlowFrames": 1,
+      "rasterSlowFrames": 37,
+      "eitherThreadSlowPercent": 4.413472706155633,
+      "targetMet": false
+    },
+    "mission-warm": {
+      "renderedFrames": 856,
+      "uiP95Ms": 1.633,
+      "rasterP95Ms": 6.321,
+      "uiMaxMs": 5.676,
+      "rasterMaxMs": 11.409,
+      "uiSlowFrames": 0,
+      "rasterSlowFrames": 25,
+      "eitherThreadSlowPercent": 2.9205607476635516,
+      "targetMet": false
+    }
+  },
+  "limits": [
+    "Development Windows host only; no physical phone was measured.",
+    "Rendered frames only; sparse idle intervals are not an FPS estimate.",
+    "Workloads are assigned when FrameTiming batches arrive; raw vsync timestamps are retained.",
+    "Cold workload groups are not a process-launch/startup measurement."
+  ]
+}

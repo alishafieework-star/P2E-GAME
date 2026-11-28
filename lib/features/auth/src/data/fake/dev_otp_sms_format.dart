@@ -9,6 +9,7 @@ final class DevOtpSmsFormat implements OtpSmsFormat {
   String? read(String message) {
     final matches = _code.allMatches(message).toList();
     if (matches.length != 1) return null;
-    return matches.single.group(1);
+    // SMS assignments bypass TextInputFormatter; match typed/pasted display.
+    return matches.single.group(1)!.toUpperCase();
   }
 }

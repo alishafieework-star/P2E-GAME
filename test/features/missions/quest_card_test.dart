@@ -11,6 +11,10 @@ const _locator = UiRuntimeLocator(
 Widget _host(Widget child, {TextDirection direction = TextDirection.ltr}) =>
     MaterialApp(
       theme: AppThemeFactory.build(brightness: Brightness.dark),
+      builder: (context, child) => MediaQuery(
+        data: MediaQuery.of(context).copyWith(disableAnimations: true),
+        child: child!,
+      ),
       home: Directionality(
         textDirection: direction,
         child: UiIdentityScope(

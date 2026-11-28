@@ -8,6 +8,9 @@ globs:
 
 - iOS and Android behave the same. Only `lib/app/platform` may inspect the platform, and only for an approved entry in
   `docs/agents/registers/platform-exceptions.md`. Mark code with `// PLATFORM(PE-###): reason`.
+- D-190 / PE-007: identity images use the shared ImageSelectionPort and the system JPEG/PNG chooser through file_selector.
+  OS chooser chrome is native; app fields, file/cancel/failure semantics and upload flow remain shared. No feature receives
+  filesystem paths, imports the plugin, branches by platform or requests blanket storage permission.
 - Approved now: PE-001 scroll physics (iOS bounce, Android stretch), PE-002 system back (Android back/predictive back,
   iOS edge-swipe back), PE-005 OTP SMS (Android SMS User Consent for one message from
   `+9810000001950`; iOS keeps the oneTimeCode keyboard suggestion). Page transitions are one shared transition on both platforms.
@@ -51,3 +54,5 @@ D-141: `/legal/:doc` is reachable in every startup state. Auth legal links open 
 D-142: the shell hosts the Home tour above the Navigator. `lib/app` may import the tour feature. The tour does not import games, missions or home.
 
 D-159: an `APP_ENV=dev` build keeps Home games, quests, balance, profile and game details on the temporary in-app catalog even when auth uses `BACKEND_MODE=remote`. The loopback API and media servers start for that catalog. Stage and prod keep the unconfigured remote stubs. Auth stays on `REMOTE_API_BASE`.
+
+D-160: Android native game install uses `PackageInstaller` and the system confirmation (PE-006). The floor stays API 26. iOS keeps the external install link and gains no new file. HTML5 stays on `Html5GameStage`.

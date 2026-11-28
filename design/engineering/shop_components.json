@@ -1,0 +1,762 @@
+{
+  "source": "Wireframe copy zfeAauxjuQsZW3ymibOIFi, verified read-only 2026-11-16; cached evidence docs/reports/shop-fidelity-audit. D-174 approved motion repair.; Shop revision 6j6P4U7CuCpb2veyJfXKoW read-only 2026-11-18; docs/reports/shop-fidelity-audit/revision-20261118/source.",
+  "fileKey": "zfeAauxjuQsZW3ymibOIFi",
+  "metrics": {
+    "physicalConfirmHeight": 36,
+    "physicalOutcomeTitleSlot": 30,
+    "physicalConfirmMiddleStop": 0.49689,
+    "gapXs": 4,
+    "gapSm": 6,
+    "gapMd": 8,
+    "gapLg": 10,
+    "gapXl": 12,
+    "padSm": 6,
+    "padMd": 8,
+    "padLg": 10,
+    "padXl": 12,
+    "padSheet": 16,
+    "radiusSm": 12,
+    "radiusMd": 14,
+    "radiusLg": 16,
+    "radiusXl": 18,
+    "coinCardWidth": 116,
+    "dataCardWidth": 180,
+    "physicalCardWidth": 180,
+    "physicalImageHeight": 92,
+    "bannerHeight": 180,
+    "blockWidth": 370,
+    "inventoryMinHeight": 68,
+    "categoryWidth": 180,
+    "categoryHeight": 60,
+    "noteMinHeight": 56,
+    "noteIconSize": 20,
+    "noteIconFrameHeight": 40,
+    "catalogHeaderInset": 24,
+    "catalogSubtitleHeight": 52,
+    "mciSubtitleHeight": 32,
+    "categoryIconSlot": 44,
+    "categoryIconSize": 20,
+    "categoryIconRadius": 10,
+    "categoryBadgeWidth": 24,
+    "categoryBadgeHeight": 16,
+    "categoryBadgeRadius": 6,
+    "categoryBadgeLabelBottom": 1,
+    "inventoryCoinSize": 40,
+    "inventoryCoinWidthFactor": 4.4776,
+    "inventoryCoinHeightFactor": 4.562,
+    "inventoryCoinStartFactor": -3.3861,
+    "inventoryCoinTopFactor": -3.4256,
+    "inventoryActionHeight": 36,
+    "inventoryActionRadius": 10,
+    "inventoryAmountHeight": 26,
+    "passInfoTitleHeight": 28,
+    "passInfoHeight": 64,
+    "passSeasonHeight": 20,
+    "passSeasonRadius": 8,
+    "passDaysIconSize": 16,
+    "passPointsPlate": 24,
+    "passPointsGlyph": 16,
+    "passTrackHeight": 8,
+    "passDotShadowBlur": 10,
+    "passDotShadowAlpha": 0.5,
+    "passValueHeight": 32,
+    "passNextCaptionHeight": 14,
+    "passNextValueHeight": 24,
+    "passCtaHeight": 40,
+    "passCtaStopFirst": 0.08671,
+    "passCtaStopSecond": 0.54051,
+    "iconSlot": 48,
+    "methodMinHeight": 68,
+    "radioSlot": 64,
+    "transactionMinHeight": 68,
+    "passTrackRadius": 12,
+    "passBarWidth": 322,
+    "passBarRadius": 4,
+    "passDot": 16,
+    "passGapFirst": 24,
+    "passGapSecond": 32,
+    "passGapThird": 24,
+    "passGapFourth": 16,
+    "passGapFifth": 12,
+    "passGapLast": 102,
+    "passStopCyan": 0.498,
+    "passStopGreen": 0.986,
+    "passFillMs": 620,
+    "passStripeMs": 900,
+    "passStripePeriod": 14,
+    "passStripeAlpha": 0.16,
+    "plusHeroMinHeight": 150,
+    "plusPlanWidth": 180,
+    "plusPlanMinHeight": 68,
+    "benefitIconSlot": 40,
+    "strokeHairline": 1,
+    "strokeSelected": 1.5,
+    "chipHeight": 36,
+    "chipIcon": 20,
+    "chipBorder": 2,
+    "notch": 16,
+    "dash": 4,
+    "badgeHeight": 18,
+    "mark": 24,
+    "track": 8,
+    "inputHeight": 52,
+    "artHeight": 96,
+    "txRadius": 16,
+    "clearAlpha": 0.2,
+    "receiptBody": 530,
+    "receiptSlot": 320,
+    "receiptPaper": 304,
+    "receiptRadius": 20,
+    "receiptSeal": 52,
+    "receiptSteps": 10,
+    "receiptProcessMs": 1100,
+    "receiptPrintMs": 1750,
+    "receiptBurstMs": 1800,
+    "receiptPopMs": 500,
+    "receiptSpinMs": 700,
+    "receiptSealMs": 150,
+    "receiptPopFrom": 0.4,
+    "receiptPopTurn": -30,
+    "receiptWait": 0.4,
+    "receiptCoinBody": 570,
+    "receiptWindow": 460,
+    "receiptHeader": 140,
+    "receiptFadeMs": 300,
+    "receiptSwapMs": 180,
+    "receiptSwapDelayMs": 120,
+    "receiptHoldFraction": 0.65,
+    "receiptConfettiCount": 160,
+    "receiptNoiseAlpha": 0.3,
+    "receiptShadowAlpha": 0.5,
+    "receiptPrintExit": 11,
+    "receiptCut": 10,
+    "receiptLogoWidth": 60,
+    "receiptLogoHeight": 40,
+    "receiptPaperTop": 24,
+    "receiptBurstWidthMin": 5,
+    "receiptBurstWidthRange": 6,
+    "receiptBurstOrigin": -8,
+    "receiptBurstOriginY": 60,
+    "receiptBurstSway": 0.8,
+    "receiptBurstSwayStep": 0.12,
+    "receiptBurstGravity": 0.34,
+    "receiptBurstDragX": 0.975,
+    "receiptBurstDragY": 0.99,
+    "receiptBurstSpeedMin": 11,
+    "receiptBurstSpeedRange": 9,
+    "receiptBurstAngleRange": 0.6,
+    "receiptBurstSpinRange": 22,
+    "receiptBurstShapeRadius": 1.5,
+    "receiptBurstFrameMs": 16.7,
+    "receiptExportScale": 3,
+    "receiptMetaSize": 10,
+    "transactionIcon": 52,
+    "transactionStatusWidth": 120,
+    "transactionCut": 14,
+    "transactionGap": 12,
+    "transactionRowGap": 10,
+    "transactionStatusHeight": 20,
+    "handleHeight": 32,
+    "handleWidth": 48,
+    "handleStroke": 5,
+    "modalScrimAlpha": 0.8,
+    "transitionMs": 200,
+    "otpSuccessMs": 500,
+    "missionFillMs": 620,
+    "missionStripeMs": 900,
+    "missionStripePeriod": 14,
+    "missionPopMs": 420,
+    "missionRingMs": 600,
+    "missionStartDelayMs": 120,
+    "missionFirstDelayMs": 150,
+    "missionStepDelayMs": 750,
+    "missionMarkerDelayMs": 740,
+    "missionFlapTopMs": 240,
+    "missionFlapBottomMs": 300,
+    "missionEntranceMs": 550,
+    "missionEntranceDelayMs": 100,
+    "missionEntranceShift": 12,
+    "missionRingRadius": 8,
+    "missionRingAlpha": 0.55,
+    "missionPerspective": 0.007142857143,
+    "missionFlapDark": 0.45,
+    "missionFlapLight": 0.35,
+    "sourceRadio": 24,
+    "sourceRadioInner": 14,
+    "receiptMachineHeight": 164,
+    "receiptMachineGrowth": 72,
+    "receiptMaskStart": 0.06,
+    "receiptMaskMid": 0.55,
+    "receiptSpinnerAlpha": 0.22,
+    "missionPopFrom": 0.5,
+    "missionPopPeak": 0.7,
+    "missionPopOvershoot": 1.15,
+    "missionStripeAlpha": 0.16,
+    "statusBackgroundAlpha": 0.1,
+    "summaryHeader": 80,
+    "summaryPad": 20,
+    "summaryCardHeight": 160,
+    "buyCancelWidth": 92,
+    "methodRadius": 16,
+    "methodBorder": 2,
+    "methodIcon": 20,
+    "discountRadius": 16,
+    "discountInset": 14,
+    "missionEntranceStaggerMs": 70,
+    "summaryOuterPad": 12,
+    "summaryInfoPad": 8,
+    "summaryInfoGap": 10,
+    "summaryDividerInset": 14,
+    "summaryDividerStroke": 2,
+    "summaryDividerDash": 6,
+    "methodTitleHeight": 24,
+    "methodSubtitleHeight": 22,
+    "methodLimitRowHeight": 24,
+    "transactionStatusIcon": 14,
+    "transactionStatusGap": 2,
+    "statusFailureBackgroundAlpha": 0.2,
+    "filterChipLabelPad": 2,
+    "historyHeadingHeight": 50,
+    "coinArtHeight": 100,
+    "coinArtSize": 80,
+    "coinInfoPad": 10,
+    "coinCaptionRow": 14,
+    "coinValueRow": 20,
+    "coinBonusRow": 18,
+    "coinPriceRow": 24,
+    "coinUnitGap": 2,
+    "coinNotch": 14,
+    "coinDividerNotchInset": 17,
+    "coinRewardBlur": 2.5,
+    "coinRewardAlpha": 0.5,
+    "coinRewardHeight": 24,
+    "coinCompactCtaHeight": 32,
+    "discountApplyInset": 14,
+    "discountApplyMinWidth": 56,
+    "coinPriceGlyph": 12,
+    "coinRewardGlyph": 14,
+    "discountStroke": 1.5,
+    "historyFilterMinWidth": 76,
+    "historyFilterMinHeight": 34,
+    "historyFilterGlyph": 20,
+    "transactionDividerStroke": 1.5,
+    "transactionDividerInset": 10,
+    "transactionTitleRow": 26,
+    "transactionDescriptionRow": 20,
+    "transactionPriceRow": 24,
+    "receiptBurstAngleDivisor": 2.6,
+    "receiptBurstSquareChance": 0.3,
+    "receiptBurstHeightMin": 1.4,
+    "receiptBurstRoundChance": 0.25,
+    "receiptBurstSwayRange": 6.28,
+    "receiptBurstOriginYRatio": 0.42,
+    "receiptBurstDeathInset": 20,
+    "receiptBurstDtMax": 2,
+    "promoPrizeTop": 44,
+    "promoCodeRadius": 6,
+    "promoActionHeight": 32,
+    "promoActionRadius": 10,
+    "promoBodyGap": 6,
+    "promoPrizeOverlap": 4,
+    "promoIndicatorGap": 14,
+    "promoIndicatorHeight": 7.5,
+    "storeHeaderHeight": 32,
+    "storeTitleInset": 8,
+    "storeHeaderBottom": 14,
+    "prizeImageHeight": 80,
+    "prizePortraitImageWidth": 48,
+    "prizeImageInset": 6,
+    "prizeImageRadius": 10,
+    "prizeInfoInset": 10,
+    "prizeTextInset": 4,
+    "prizeHeaderHeight": 34,
+    "prizeDetailHeight": 16,
+    "prizePriceHeight": 80,
+    "prizeNotch": 14,
+    "prizeNotchOffset": 17,
+    "prizeDividerInset": 2,
+    "prizeDividerStroke": 1.5,
+    "prizeCaptionRow": 14,
+    "prizePriceRow": 24,
+    "prizeOrRow": 18,
+    "prizePriceIcon": 16,
+    "dataImageHeight": 80,
+    "dataIconSize": 32,
+    "dataInfoInset": 10,
+    "dataTextInset": 4,
+    "dataDetailHeight": 14,
+    "dataPriceHeight": 24,
+    "dataProgressAlpha": 0.6,
+    "dataProgressLabelRadius": 8,
+    "dataProgressLabelPadVertical": 2,
+    "internetHeaderHeight": 32,
+    "coinInlineWidth": 180,
+    "coinInlineArtHeight": 100,
+    "coinInlineArtSize": 80,
+    "prizeDetailHeroHeight": 220,
+    "prizeDetailIconPlate": 42,
+    "prizeVideoHeight": 200,
+    "prizeVideoInset": 7.5,
+    "prizeVideoRadius": 20,
+    "prizeVideoPlaySize": 50,
+    "prizeDetailRowGap": 10,
+    "prizeDetailButtonHeight": 46,
+    "prizeDetailNotchOffset": 20,
+    "prizeDetailDividerStroke": 2,
+    "physicalOutcomeIcon": 52,
+    "physicalFieldHeight": 60,
+    "physicalHeaderHeight": 64,
+    "physicalRowInset": 20,
+    "physicalStatusInset": 16,
+    "physicalIconGap": 16,
+    "physicalInventoryThumb": 52,
+    "physicalReviewPollMs": 2000,
+    "physicalAvatar": 32,
+    "physicalMessageHeader": 48,
+    "physicalCodeInset": 14,
+    "physicalCopyWidth": 56
+  },
+  "roles": {
+    "purplePlate": "Countainer/Purple",
+    "primaryPurple": "Primary/Purple",
+    "surface": "Surface Container/Base",
+    "surfaceHigh": "Surface Container/High",
+    "canvas": "Surface/Base",
+    "outline": "Outline/Base",
+    "outlineVariant": "Outline/Variant",
+    "onSurface": "On Surface/Base",
+    "onSurfaceMuted": "On Surface/Muted",
+    "emphasis": "On Surface/Emphasis",
+    "variant": "On Surface/Variant",
+    "surfaceHighest": "Surface Container/Highest",
+    "ink": "Alpha/Black",
+    "accent": "Primary/Pink",
+    "paper": "Alpha/White",
+    "physicalAvatarInk": "Primary/Purple"
+  },
+  "paints": {
+    "categoryBadgeFill": {
+      "hex": "#FF2056",
+      "fallback": "Primary/Pink"
+    },
+    "plusHeroStart": {
+      "hex": "#00A6F4",
+      "fallback": "Primary/Teal"
+    },
+    "plusHeroMiddle": {
+      "hex": "#8A38F5",
+      "fallback": "Primary/Purple"
+    },
+    "plusHeroEnd": {
+      "hex": "#FF2056",
+      "fallback": "Primary/Pink"
+    },
+    "ctaTeal": {
+      "hex": "#00BBA7",
+      "fallback": "Primary/Teal"
+    },
+    "statusSuccess": {
+      "hex": "#00C951",
+      "fallback": "Primary/Teal"
+    },
+    "badgeMint": {
+      "hex": "#A1F2DC",
+      "fallback": "Primary/Teal"
+    },
+    "badgeTealText": {
+      "hex": "#00B5A2",
+      "fallback": "Primary/Teal"
+    },
+    "limitStart": {
+      "hex": "#6556F5",
+      "fallback": "Primary/Purple"
+    },
+    "limitEnd": {
+      "hex": "#00BA81",
+      "fallback": "Primary/Teal"
+    },
+    "receiptChassis": {
+      "hex": "#404040",
+      "fallback": "Surface Container/Highest"
+    },
+    "receiptReward": {
+      "hex": "#C0F0FF",
+      "fallback": "Primary/Teal"
+    },
+    "paperInk": {
+      "hex": "#525252",
+      "fallback": "Alpha/Black"
+    },
+    "paperMuted": {
+      "hex": "#A1A1A1",
+      "fallback": "On Surface/Base"
+    },
+    "paperLine": {
+      "hex": "#D4D4D4",
+      "fallback": "Outline/Variant"
+    },
+    "passTrack": {
+      "hex": "#404040",
+      "fallback": "Surface Container/Highest"
+    },
+    "passFillEnd": {
+      "hex": "#00BC7D",
+      "fallback": "Primary/Teal"
+    },
+    "passDotIdle": {
+      "hex": "#262626",
+      "fallback": "Surface Container/Highest"
+    },
+    "confettiYellow": {
+      "hex": "#FACC15",
+      "fallback": "Primary/Teal"
+    },
+    "confettiOrange": {
+      "hex": "#FF8A00",
+      "fallback": "Primary/Pink"
+    },
+    "confettiMint": {
+      "hex": "#2DD4BF",
+      "fallback": "Primary/Teal"
+    },
+    "confettiPink": {
+      "hex": "#F472B6",
+      "fallback": "Primary/Pink"
+    },
+    "badgePink": {
+      "hex": "#EEB0C6",
+      "fallback": "Primary/Pink"
+    },
+    "badgePinkInk": {
+      "hex": "#83244D",
+      "fallback": "On Surface/Base"
+    },
+    "badgeCyan": {
+      "hex": "#C0F0FF",
+      "fallback": "Primary/Teal"
+    },
+    "badgeCyanInk": {
+      "hex": "#004A74",
+      "fallback": "On Surface/Base"
+    },
+    "badgeMintInk": {
+      "hex": "#005143",
+      "fallback": "On Surface/Base"
+    },
+    "coinPlate": {
+      "hex": "#CEE4C8",
+      "fallback": "Surface Container/High"
+    },
+    "statusSuccessBackground": {
+      "hex": "#032E15",
+      "fallback": "Surface Container/High"
+    },
+    "promoInk": {
+      "hex": "#604598",
+      "fallback": "Primary/Purple"
+    },
+    "promoPink": {
+      "hex": "#FB33AC",
+      "fallback": "Primary/Pink"
+    },
+    "promoCode": {
+      "hex": "#E60076",
+      "fallback": "Primary/Pink"
+    },
+    "physicalExpiring": {
+      "hex": "#FE9A00",
+      "fallback": "On Surface/Base"
+    }
+  },
+  "text": {
+    "page": {
+      "size": 24,
+      "height": 30,
+      "weight": 600,
+      "tracking": -0.96
+    },
+    "sheet": {
+      "size": 20,
+      "height": 26,
+      "weight": 600,
+      "tracking": -0.8
+    },
+    "title": {
+      "size": 16,
+      "height": 20,
+      "weight": 600,
+      "tracking": -0.64
+    },
+    "body": {
+      "size": 14,
+      "height": 18,
+      "weight": 500,
+      "tracking": -0.56
+    },
+    "caption": {
+      "size": 12,
+      "height": 16,
+      "weight": 500,
+      "tracking": -0.48
+    },
+    "label": {
+      "size": 11,
+      "height": 14,
+      "weight": 500,
+      "tracking": -0.44
+    },
+    "slip": {
+      "size": 12,
+      "height": 20,
+      "weight": 500,
+      "tracking": -0.48,
+      "family": "JetBrains Mono"
+    },
+    "reference": {
+      "size": 10,
+      "height": 20,
+      "weight": 500,
+      "tracking": 1.6,
+      "family": "JetBrains Mono"
+    },
+    "bodyStrong": {
+      "size": 14,
+      "height": 18,
+      "weight": 600,
+      "tracking": -0.56
+    },
+    "bodyRegular": {
+      "size": 14,
+      "height": 18,
+      "weight": 400,
+      "tracking": -0.56
+    },
+    "categoryBadge": {
+      "size": 10,
+      "height": 10,
+      "weight": 800,
+      "tracking": 0
+    },
+    "inventoryCaption": {
+      "size": 12,
+      "height": 14,
+      "weight": 500,
+      "tracking": -0.48
+    },
+    "inventoryNumber": {
+      "size": 24,
+      "height": 20,
+      "weight": 600,
+      "tracking": 0
+    },
+    "inventoryUnit": {
+      "size": 16,
+      "height": 20,
+      "weight": 400,
+      "tracking": -0.64
+    },
+    "passSeason": {
+      "size": 12,
+      "height": 14,
+      "weight": 600,
+      "tracking": -0.48
+    },
+    "catalogSubtitle": {
+      "size": 16,
+      "height": 20,
+      "weight": 500,
+      "tracking": -0.64
+    },
+    "titleMedium": {
+      "size": 16,
+      "height": 20,
+      "weight": 500,
+      "tracking": -0.64
+    },
+    "receiptHeading": {
+      "size": 22,
+      "height": 28,
+      "weight": 600,
+      "tracking": -0.88
+    },
+    "slipMeta": {
+      "family": "JetBrains Mono",
+      "size": 10,
+      "height": 20,
+      "weight": 500,
+      "tracking": -0.4
+    },
+    "slipTotal": {
+      "family": "JetBrains Mono",
+      "size": 16,
+      "height": 20,
+      "weight": 700,
+      "tracking": -0.64
+    },
+    "productTitle": {
+      "size": 18,
+      "height": 24,
+      "weight": 600,
+      "tracking": -0.72
+    },
+    "summaryLabel": {
+      "size": 12,
+      "height": 14,
+      "weight": 500,
+      "tracking": -0.48
+    },
+    "numberMedium": {
+      "size": 14,
+      "height": 18,
+      "weight": 600,
+      "tracking": 0
+    },
+    "packCaption": {
+      "size": 10,
+      "height": 12,
+      "weight": 500,
+      "tracking": -0.4
+    },
+    "packNumber": {
+      "size": 16,
+      "height": 20,
+      "weight": 600,
+      "tracking": 0
+    },
+    "packRewardNumber": {
+      "size": 12,
+      "height": 14,
+      "weight": 600,
+      "tracking": 0
+    },
+    "discountInput": {
+      "size": 16,
+      "height": 20,
+      "weight": 400,
+      "tracking": -0.64
+    },
+    "promoKicker": {
+      "size": 24,
+      "height": 26,
+      "weight": 700,
+      "tracking": -0.96
+    },
+    "promoTitle": {
+      "size": 22,
+      "height": 26,
+      "weight": 700,
+      "tracking": -0.88
+    },
+    "promoPrizeTitle": {
+      "size": 20,
+      "height": 26,
+      "weight": 600,
+      "tracking": -0.8
+    },
+    "promoPrizeBody": {
+      "size": 20,
+      "height": 26,
+      "weight": 700,
+      "tracking": -0.8
+    },
+    "promoCode": {
+      "size": 12,
+      "height": 18,
+      "weight": 700,
+      "tracking": -0.48
+    },
+    "dataDuration": {
+      "size": 12,
+      "height": 14,
+      "weight": 500,
+      "tracking": -0.48
+    },
+    "internetHeading": {
+      "size": 18,
+      "height": 24,
+      "weight": 600,
+      "tracking": -0.72
+    },
+    "prizeDetailCaption": {
+      "family": "Outfit",
+      "size": 12,
+      "weight": 500,
+      "height": 14,
+      "tracking": -0.48
+    },
+    "physicalOutcomeTitle": {
+      "size": 22,
+      "height": 28,
+      "weight": 600,
+      "tracking": -0.88
+    },
+    "physicalAvatar": {
+      "size": 16,
+      "height": 20,
+      "weight": 600,
+      "tracking": -0.8
+    },
+    "physicalInventoryDescription": {
+      "size": 14,
+      "height": 18,
+      "weight": 400,
+      "tracking": 0
+    },
+    "physicalInventoryNote": {
+      "size": 12,
+      "height": 14,
+      "weight": 400,
+      "tracking": -0.48
+    }
+  },
+  "curves": {
+    "fill": [
+      0.65,
+      0,
+      0.35,
+      1
+    ],
+    "spring": [
+      0.34,
+      1.56,
+      0.64,
+      1
+    ],
+    "ease": [
+      0.22,
+      1,
+      0.36,
+      1
+    ],
+    "flapTop": [
+      0.55,
+      0,
+      0.9,
+      0.6
+    ],
+    "flapBottom": [
+      0.2,
+      0.6,
+      0.3,
+      1.25
+    ],
+    "statusSwap": [
+      0.25,
+      0.1,
+      0.25,
+      1
+    ],
+    "receiptPop": [
+      0.3,
+      1.5,
+      0.5,
+      1
+    ],
+    "receiptFade": [
+      0.25,
+      0.1,
+      0.25,
+      1
+    ]
+  }
+}

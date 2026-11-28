@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/games/src/stage/game_bridge_controller.dart';
 import 'package:mygame_p2e/features/games/src/stage/html5_game_registry.dart';
 import 'package:mygame_p2e/features/games/src/stage/stage_hud.dart';
+import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
@@ -56,6 +57,11 @@ void main() {
 
       notifier.setGameOver();
       expect(container.read(gameBridgeProvider).isGameOver, isTrue);
+
+      notifier.markLoadFailed();
+      expect(container.read(gameBridgeProvider).loadFailed, isTrue);
+      notifier.reset();
+      expect(container.read(gameBridgeProvider).loadFailed, isFalse);
     });
   });
 
@@ -73,6 +79,9 @@ void main() {
 
       await tester.pumpWidget(
         MaterialApp(
+          locale: const Locale('fa'),
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
           theme: ThemeData.dark(),
           home: Scaffold(
             body: StageHud(
@@ -86,7 +95,13 @@ void main() {
         ),
       );
 
-      expect(find.text('420'), findsOneWidget);
+      expect(find.text('۴۲۰'), findsOneWidget);
+      expect(find.bySemanticsLabel('خروج از بازی'), findsOneWidget);
+      expect(find.bySemanticsLabel('توقف موقت بازی'), findsOneWidget);
+      expect(
+        find.bySemanticsLabel('پنهان کردن کنترل‌های بازی'),
+        findsOneWidget,
+      );
 
       // Tap exit button
       final exitFinder = find.byWidgetPredicate(

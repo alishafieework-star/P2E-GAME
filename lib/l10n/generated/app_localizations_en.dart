@@ -12,6 +12,530 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
+  String get gameAboutPageTitle => 'About this game';
+
+  @override
+  String get gameAboutYes => 'Yes';
+
+  @override
+  String get gameAboutNo => 'No';
+
+  @override
+  String get gameAboutFeatures => 'Features';
+
+  @override
+  String get gameAboutRelease => 'What’s new';
+
+  @override
+  String get gameAboutInformation => 'Information';
+
+  @override
+  String get gameAboutDeveloper => 'Developer';
+
+  @override
+  String get gameAboutSize => 'Size';
+
+  @override
+  String get gameAboutPurchases => 'In-app purchases';
+
+  @override
+  String get gamesTour1Step1Title => 'Bookmarks';
+
+  @override
+  String get gamesTour1Step1Body =>
+      'Opens your bookmarked games. Tap one to go straight to it.';
+
+  @override
+  String get gamesTour1Step2Title => 'Downloads';
+
+  @override
+  String get gamesTour1Step2Body =>
+      'Your download queue, game updates and everything you installed.';
+
+  @override
+  String get gamesTour1Step3Title => 'Search';
+
+  @override
+  String get gamesTour1Step3Body =>
+      'Find any game by name, studio or category.';
+
+  @override
+  String get gamesTour1Step4Title => 'Game of the week';
+
+  @override
+  String get gamesTour1Step4Body =>
+      'Our pick for this week. Play it straight from here.';
+
+  @override
+  String get gamesTour1Step5Title => 'Play instantly';
+
+  @override
+  String get gamesTour1Step5Body =>
+      'No download needed. These games open right away.';
+
+  @override
+  String get gamesTour1Step6Title => 'Sponsored games';
+
+  @override
+  String get gamesTour1Step6Body =>
+      'Studios pay to show these games here. “Why this ad?” tells you why you see them.';
+
+  @override
+  String get gamesTour1Step7Title => 'Picked for you';
+
+  @override
+  String get gamesTour1Step7Body =>
+      'Chosen from the games you play. The badge shows the points each one pays out.';
+
+  @override
+  String get gamesTour1Step8Title => 'Install games';
+
+  @override
+  String get gamesTour1Step8Body =>
+      'Bigger games you download once. They usually pay the most points.';
+
+  @override
+  String get gamesTour1Step9Title => 'Competitive games';
+
+  @override
+  String get gamesTour1Step9Body =>
+      'Ranked games. Every win moves you up that game’s leaderboard.';
+
+  @override
+  String get gamesTour1Step10Title => 'Game reels';
+
+  @override
+  String get gamesTour1Step10Body =>
+      'Short clips from players and studios. Tap one to watch.';
+
+  @override
+  String get gamesTour1Step11Title => 'Featured studios';
+
+  @override
+  String get gamesTour1Step11Body =>
+      'Sponsored studio picks. Follow a studio to hear about its new games and events first.';
+
+  @override
+  String get gamesTour1Step12Title => 'Top charts';
+
+  @override
+  String get gamesTour1Step12Body =>
+      'Switch between popular, trending and new games.';
+
+  @override
+  String get gamesTour1Step13Title => 'All studios';
+
+  @override
+  String get gamesTour1Step13Body =>
+      'Every studio on My Game. View Studio shows its games, news and live events.';
+
+  @override
+  String get gamesTour2Step1Title => 'Storage';
+
+  @override
+  String get gamesTour2Step1Body =>
+      'See how much space is available for game downloads on this phone.';
+
+  @override
+  String get gamesTour2Step2Title => 'Downloading';
+
+  @override
+  String get gamesTour2Step2Body =>
+      'The game being downloaded and the queue after it. Pause or cancel any of them.';
+
+  @override
+  String get gamesTour2Step3Title => 'Updates';
+
+  @override
+  String get gamesTour2Step3Body =>
+      'Installed games with a new version. Update one, or all at once.';
+
+  @override
+  String get gamesTour2Step4Title => 'Installed';
+
+  @override
+  String get gamesTour2Step4Body =>
+      'Everything you installed. Open a game straight from here.';
+
+  @override
+  String get gamesTour2Step5Title => 'Auto-update';
+
+  @override
+  String get gamesTour2Step5Body =>
+      'Keep games up to date on Wi-Fi without using mobile data.';
+
+  @override
+  String get gamesTour3Step1Title => 'About this game';
+
+  @override
+  String get gamesTour3Step1Body =>
+      'What the game is, when it was updated and where it runs.';
+
+  @override
+  String get gamesTour3Step2Title => 'Features';
+
+  @override
+  String get gamesTour3Step2Body => 'What you can do in the game.';
+
+  @override
+  String get gamesTour3Step3Title => 'What’s new';
+
+  @override
+  String get gamesTour3Step3Body => 'The latest version and what changed.';
+
+  @override
+  String get gamesTour3Step4Title => 'Information';
+
+  @override
+  String get gamesTour3Step4Body =>
+      'Developer, size, platforms and in-app purchases.';
+
+  @override
+  String get gamesTour4Step1Title => 'Rating';
+
+  @override
+  String get gamesTour4Step1Body =>
+      'The average rating and how the stars split.';
+
+  @override
+  String get gamesTour4Step2Title => 'Summary';
+
+  @override
+  String get gamesTour4Step2Body => 'What players say most, summed up by AI.';
+
+  @override
+  String get gamesTour4Step3Title => 'Rate it';
+
+  @override
+  String get gamesTour4Step3Body => 'Tap the stars, then Write a review.';
+
+  @override
+  String get gamesTour4Step4Title => 'Sort';
+
+  @override
+  String get gamesTour4Step4Body => 'Most relevant first, or switch the order.';
+
+  @override
+  String get gamesTour4Step5Title => 'Filter by stars';
+
+  @override
+  String get gamesTour4Step5Body => 'Show only reviews with a certain rating.';
+
+  @override
+  String get gamesTour4Step6Title => 'Reviews';
+
+  @override
+  String get gamesTour4Step6Body =>
+      'What players wrote. Like a review or report it.';
+
+  @override
+  String get gamesTour5Step1Title => 'The studio';
+
+  @override
+  String get gamesTour5Step1Body =>
+      'Its games, followers and rating. Follow to get its news; the bell turns its alerts on.';
+
+  @override
+  String get gamesTour5Step2Title => 'Live events';
+
+  @override
+  String get gamesTour5Step2Body =>
+      'Events running now in this studio’s games.';
+
+  @override
+  String get gamesTour5Step3Title => 'Follower perk';
+
+  @override
+  String get gamesTour5Step3Body => 'Following this studio unlocks this bonus.';
+
+  @override
+  String get gamesTour5Step4Title => 'Games';
+
+  @override
+  String get gamesTour5Step4Body =>
+      'Every game from this studio. Open one or install it.';
+
+  @override
+  String get gamesTour5Step5Title => 'News';
+
+  @override
+  String get gamesTour5Step5Body => 'Updates and events from the studio.';
+
+  @override
+  String get gamesTour5Step6Title => 'Coming soon';
+
+  @override
+  String get gamesTour5Step6Body =>
+      'Pre-register now to get points when it launches.';
+
+  @override
+  String get gamesTour5Step7Title => 'Most popular';
+
+  @override
+  String get gamesTour5Step7Body => 'This studio’s most played games.';
+
+  @override
+  String get gamesTour5Step8Title => 'Other studios';
+
+  @override
+  String get gamesTour5Step8Body => 'More studios you might like.';
+
+  @override
+  String get gamesTour6Step1Title => 'The campaign';
+
+  @override
+  String get gamesTour6Step1Body => 'What it is and the total reward.';
+
+  @override
+  String get gamesTour6Step2Title => 'Details';
+
+  @override
+  String get gamesTour6Step2Body => 'Time left, how many joined and the game.';
+
+  @override
+  String get gamesTour6Step3Title => 'Steps';
+
+  @override
+  String get gamesTour6Step3Body =>
+      'Each step and what it pays. Your progress fills in as you play.';
+
+  @override
+  String get gamesTour6Step4Title => 'Join';
+
+  @override
+  String get gamesTour6Step4Body =>
+      'Join Campaign starts counting your progress.';
+
+  @override
+  String get gamesTour7Step1Title => 'Play level';
+
+  @override
+  String get gamesTour7Step1Body =>
+      'Your play level in this game and how long until the next one.';
+
+  @override
+  String get gamesTour7Step2Title => 'Active or history';
+
+  @override
+  String get gamesTour7Step2Body =>
+      'Missions you can do now, or the ones you finished.';
+
+  @override
+  String get gamesTour7Step3Title => 'A mission';
+
+  @override
+  String get gamesTour7Step3Body =>
+      'Its steps and the points it pays. Continue picks up where you left off.';
+
+  @override
+  String get gameWriteReview => 'Write a review';
+
+  @override
+  String gameReviewRate(String game) {
+    return 'Rate $game';
+  }
+
+  @override
+  String get gameReviewRateThisGame => 'Rate this game';
+
+  @override
+  String get gameReviewPrompt =>
+      'Your review is public and shows your username.';
+
+  @override
+  String get gameReviewText => 'Your review';
+
+  @override
+  String get gameReviewTextHint => 'What did you like or dislike?';
+
+  @override
+  String get gameReviewTextOptional => '(Optional)';
+
+  @override
+  String gameReviewCount(String count, String limit) {
+    return '$count / $limit';
+  }
+
+  @override
+  String get gameReviewSubmit => 'Post review';
+
+  @override
+  String get gameReviewSubmitting => 'Posting review';
+
+  @override
+  String get gameReviewFailure =>
+      'Your review couldn\'t be submitted. Try again.';
+
+  @override
+  String get gameReviewMostRelevant => 'Most relevant';
+
+  @override
+  String get gameReviewNoMatches => 'No reviews match this rating.';
+
+  @override
+  String gameReviewTooLong(String limit) {
+    return 'Use $limit characters or fewer.';
+  }
+
+  @override
+  String get gameProgressHeading => 'Your progress in this game';
+
+  @override
+  String get gameProgressOffline =>
+      'You are offline. Reconnect to view your game progress.';
+
+  @override
+  String get gameProgressLoading => 'Loading game progress…';
+
+  @override
+  String get gamePlayLevel => 'Play level';
+
+  @override
+  String get gameProgressAchievements => 'Achievements';
+
+  @override
+  String get gameProgressMinutesPlayed => 'minutes played';
+
+  @override
+  String gameProgressMinutes(String minutes) {
+    return '$minutes min';
+  }
+
+  @override
+  String gameProgressHours(int hours) {
+    final intl.NumberFormat hoursNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
+    final String hoursString = hoursNumberFormat.format(hours);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      hours,
+      locale: localeName,
+      other: '$hoursString hours',
+      one: '1 hour',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String gameProgressCurrent(String minutes) {
+    return '$minutes min · now';
+  }
+
+  @override
+  String gameProgressNextLevel(String minutes, String level) {
+    return '$minutes min until $level';
+  }
+
+  @override
+  String gameProgressCardNext(String minutes, String level) {
+    return '$minutes min · next: $level';
+  }
+
+  @override
+  String gameProgressEarned(String percent) {
+    return '$percent% earned';
+  }
+
+  @override
+  String get gameLeaderboard => 'Leaderboard';
+
+  @override
+  String get gameLeaderboardLoading => 'Loading leaderboard…';
+
+  @override
+  String get gameLeaderboardUnavailableOffline =>
+      'Connect to the internet to load the leaderboard.';
+
+  @override
+  String get gameLeaderboardPosition => 'Your position';
+
+  @override
+  String get gameLeaderboardRank => 'Rank';
+
+  @override
+  String get gameLeaderboardPoints => 'Points';
+
+  @override
+  String get gameLeaderboardNextRank => 'to next rank';
+
+  @override
+  String get gameLeaderboardSearchPlayers => 'Search players';
+
+  @override
+  String get gamesViewAll => 'View All';
+
+  @override
+  String get gamesEmptyBookmarksFilter => 'No saved games match this filter.';
+
+  @override
+  String get gamesEmptyCatalog => 'No games are available right now.';
+
+  @override
+  String get gamesSearchRecents => 'Recent searches';
+
+  @override
+  String get gamesSearchHint => 'Search games or studios';
+
+  @override
+  String get gamesSearchClear => 'Clear';
+
+  @override
+  String get gamesSearchTop => 'Top searches';
+
+  @override
+  String get gamesSearchStudios => 'Studios';
+
+  @override
+  String gamesSearchResultCount(int count, String displayCount) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$displayCount results',
+      one: '$displayCount result',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get gamesSearchCategories => 'Categories';
+
+  @override
+  String get gamesFilterAll => 'All';
+
+  @override
+  String get gamesFilterInstant => 'Instant';
+
+  @override
+  String get gamesFilterInstall => 'Install';
+
+  @override
+  String get gamesNoSearchResults => 'No results found';
+
+  @override
+  String get gamesFollow => 'Follow';
+
+  @override
+  String get gamesFollowing => 'Following';
+
+  @override
+  String get gamesNotify => 'Notifications';
+
+  @override
+  String get gamesReelLike => 'Like';
+
+  @override
+  String get gamesReelComment => 'Comment';
+
+  @override
+  String get gamesReelSave => 'Save reel';
+
+  @override
+  String get gamesReelShare => 'Share';
+
+  @override
+  String get gamesBookmarksDescription => 'Games you saved for later';
+
+  @override
   String get appTitle => 'MyGame P2E';
 
   @override
@@ -431,10 +955,582 @@ class AppLocalizationsEn extends AppLocalizations {
   String get navGames => 'Games';
 
   @override
-  String get navLeaderboard => 'Leaderboard';
+  String get navLeaderboard => 'Social';
 
   @override
-  String get navShop => 'Shop';
+  String get navShop => 'Store';
+
+  @override
+  String get shopTitle => 'Store';
+
+  @override
+  String get shopViewAll => 'View All';
+
+  @override
+  String get shopCoinPacks => 'Coin Packs';
+
+  @override
+  String get shopMciPackages => 'MCI Packages';
+
+  @override
+  String get shopPhysicalPrizes => 'Physical prizes';
+
+  @override
+  String get shopPackValue => 'Pack Value';
+
+  @override
+  String get shopPackPrice => 'Pack Price';
+
+  @override
+  String shopBonus(String count) {
+    return '+ $count Bonus';
+  }
+
+  @override
+  String get shopBonusLabel => 'Bonus';
+
+  @override
+  String shopCoinCount(String count) {
+    return '$count Coins';
+  }
+
+  @override
+  String shopToken(String count) {
+    return '+$count T';
+  }
+
+  @override
+  String shopGigabytes(String count) {
+    return '$count GB';
+  }
+
+  @override
+  String shopDataTitle(String amount, String kind) {
+    return '$amount $kind';
+  }
+
+  @override
+  String get shopInternet => 'Internet';
+
+  @override
+  String get shopSms => 'SMS';
+
+  @override
+  String shopDuration(String days) {
+    return '$days days duration';
+  }
+
+  @override
+  String get shopBuyPack => 'Buy Pack';
+
+  @override
+  String get shopInternetPackages => 'Internet Packages';
+
+  @override
+  String get shopUnlimited => 'Unlimited';
+
+  @override
+  String get shopRedeemPack => 'Redeem Pack';
+
+  @override
+  String shopProgressPercent(String count) {
+    return '$count %';
+  }
+
+  @override
+  String get shopReceiptDuration => 'Duration';
+
+  @override
+  String shopReceiptDays(String days) {
+    return '$days Days';
+  }
+
+  @override
+  String shopReceiptPackAdded(String pack, String line) {
+    return '$pack added to ($line).';
+  }
+
+  @override
+  String get shopReceiptPackLine => '+98 912 8279503';
+
+  @override
+  String get shopViewPack => 'View Pack';
+
+  @override
+  String get shopOr => 'or';
+
+  @override
+  String get shopCashUnit => 'IRR';
+
+  @override
+  String get shopPromoDiscountKicker => '20% Discount';
+
+  @override
+  String get shopPromoDiscountTitle => 'First Coin Purchase';
+
+  @override
+  String get shopPromoDiscountBody => 'Code WELCOME20';
+
+  @override
+  String get shopPromoDiscountAction => 'Buy with discount';
+
+  @override
+  String get shopPromoPrizeKicker => 'Earn It. Own It.';
+
+  @override
+  String get shopPromoPrizeTitle => 'Real prizes';
+
+  @override
+  String get shopPromoPrizeBody => 'for real players';
+
+  @override
+  String get shopPromoPrizeAction => 'View Prizes';
+
+  @override
+  String get shopPrizeIphone => 'iPhone 18 Pro';
+
+  @override
+  String get shopPrizeIphoneDetail => '256 GB';
+
+  @override
+  String get shopPrizePs5 => 'PS5 Pro';
+
+  @override
+  String get shopPrizePs5Detail => '1 TB';
+
+  @override
+  String get shopLoading => 'Loading the shop';
+
+  @override
+  String get shopEmpty => 'The shop is empty';
+
+  @override
+  String get shopError => 'The shop couldn\'t load.';
+
+  @override
+  String get shopOffline => 'You are offline. Please try again.';
+
+  @override
+  String get shopRetry => 'Try again';
+
+  @override
+  String get shopCoinPacksBody =>
+      'Every pack in one place. Each one comes with bonus points.';
+
+  @override
+  String get shopPayNoteTitle => 'Pay by bank card (IPG) or mobile bill (DCB).';
+
+  @override
+  String get shopPayNoteBody => 'Coins land in your account instantly.';
+
+  @override
+  String get shopHistory => 'History';
+
+  @override
+  String get shopFilter => 'Filter';
+
+  @override
+  String get shopAllTransactions => 'All Transactions';
+
+  @override
+  String get shopAllTime => 'All Time';
+
+  @override
+  String get shopFilterTitle => 'Transaction History Filter';
+
+  @override
+  String get shopFilterCategories => 'Categories';
+
+  @override
+  String get shopFilterPrizes => 'Physical Prizes';
+
+  @override
+  String get shopFilterPaymentWith => 'Payment With';
+
+  @override
+  String get shopFilterAll => 'All';
+
+  @override
+  String get shopFilterCash => 'Cash';
+
+  @override
+  String get shopFilterIrr => '(IRR)';
+
+  @override
+  String get shopFilterCoins => 'Coins';
+
+  @override
+  String get shopFilterPoints => 'Points';
+
+  @override
+  String get shopFilterAllMethods => 'All Methods';
+
+  @override
+  String get shopFilterDate => 'Payment Date';
+
+  @override
+  String get shopFilterToday => 'Today';
+
+  @override
+  String get shopFilterYesterday => 'Yesterday';
+
+  @override
+  String get shopFilterLastWeek => 'Last Week';
+
+  @override
+  String get shopFilterLastMonth => 'Last Month';
+
+  @override
+  String get shopFilterLastYear => 'Last Year';
+
+  @override
+  String get shopFilterClear => 'Clear Filter';
+
+  @override
+  String get shopFilterAllPackages => 'All Packages';
+
+  @override
+  String get shopFilterInternet => 'Internet Packages';
+
+  @override
+  String get shopFilterMessages => 'Message Packages';
+
+  @override
+  String get shopFilterCalls => 'Call Packages';
+
+  @override
+  String get shopFilterCombo => 'Combo Packages';
+
+  @override
+  String get shopReceiptBuy => 'Buy';
+
+  @override
+  String get shopReceiptProcessing => 'Processing your order';
+
+  @override
+  String get shopReceiptPrinting => 'Printing your receipt';
+
+  @override
+  String get shopReceiptComplete => 'Order complete';
+
+  @override
+  String get shopReceiptOrderFailed => 'Order failed';
+
+  @override
+  String get shopReceiptConfirmed => 'Payment confirmed';
+
+  @override
+  String get shopReceiptFailed => 'Payment failed';
+
+  @override
+  String get shopReceiptFailedBody =>
+      'Something might have run into a problem.';
+
+  @override
+  String shopReceiptCoinsAdded(String count) {
+    return '+$count coins added to your account';
+  }
+
+  @override
+  String shopReceiptBonusPoints(String count) {
+    return '+$count bonus points';
+  }
+
+  @override
+  String get shopReceiptPackReady => 'Your pack is ready to use.';
+
+  @override
+  String get shopReceiptSave => 'Save Receipt';
+
+  @override
+  String get shopReceiptClose => 'Close';
+
+  @override
+  String get shopReceiptTitle => 'Title';
+
+  @override
+  String get shopReceiptSubtotal => 'Subtotal';
+
+  @override
+  String get shopReceiptTax => 'Tax 10%';
+
+  @override
+  String get shopReceiptTotal => 'TOTAL PAID';
+
+  @override
+  String get shopReceiptOrder => 'Order';
+
+  @override
+  String get shopReceiptMethod => 'Payment Method';
+
+  @override
+  String get shopReceiptDate => 'Date';
+
+  @override
+  String get shopReceiptStatus => 'Status';
+
+  @override
+  String get shopReceiptPackPrice => 'Pack Price';
+
+  @override
+  String get shopReceiptCoin => 'Coin';
+
+  @override
+  String get shopReceiptInternet => 'Internet';
+
+  @override
+  String get shopReceiptCalls => 'Calls';
+
+  @override
+  String get shopReceiptBank => 'Bank Card';
+
+  @override
+  String get shopReceiptCard => '6037 •••• 5046';
+
+  @override
+  String get shopReceiptOrderId => 'MG-635306';
+
+  @override
+  String get shopReceiptToken => 'T';
+
+  @override
+  String get shopReceiptBrand => 'MY GAME';
+
+  @override
+  String shopReceiptBonus(String count) {
+    return '+$count Bonus';
+  }
+
+  @override
+  String get shopRecent => 'Recent Transactions';
+
+  @override
+  String shopDismiss(String label) {
+    return 'Remove $label';
+  }
+
+  @override
+  String shopHistoryCoins(String count) {
+    return 'Buy $count Coins';
+  }
+
+  @override
+  String shopHistoryInternet(String amount) {
+    return 'Buy $amount Internet';
+  }
+
+  @override
+  String shopHistoryCalls(String count) {
+    return 'Buy $count Calls';
+  }
+
+  @override
+  String get shopWhen5gb => '16 Dec 08:49';
+
+  @override
+  String get shopWhen2800 => '14 Dec 22:05';
+
+  @override
+  String get shopWhen1300 => '14 Dec 15:20';
+
+  @override
+  String get shopWhen220 => '10 Nov 12:32';
+
+  @override
+  String get shopWhenCalls => '4 Nov 14:26';
+
+  @override
+  String get shopWhen100 => '28 Oct 18:26';
+
+  @override
+  String get shopWhen1gb => '24 Oct 22:48';
+
+  @override
+  String get shopWhen1gbFailed => '24 Oct 22:36';
+
+  @override
+  String get shopWhen1300Oct => '5 Oct 04:11';
+
+  @override
+  String get shopSuccess => 'Success';
+
+  @override
+  String get shopFailed => 'Failed';
+
+  @override
+  String shopBuyCoin(String count) {
+    return 'Buy $count Coin';
+  }
+
+  @override
+  String get shopLeaderboardTokens => 'Leaderboard Tokens';
+
+  @override
+  String shopTokenCount(String count) {
+    return '+$count Tokens';
+  }
+
+  @override
+  String get shopTotalPrice => 'Total Price';
+
+  @override
+  String get shopDiscountCode => 'Discount Code';
+
+  @override
+  String get shopDiscountHint => 'Text Field Place Holder';
+
+  @override
+  String get shopApply => 'Apply';
+
+  @override
+  String get shopPaymentMethod => 'Payment Method';
+
+  @override
+  String get shopPayPoints => 'My Game Points';
+
+  @override
+  String get shopPayWallet => 'My Game Wallet';
+
+  @override
+  String get shopPayBank => 'Bank Card (IPG)';
+
+  @override
+  String get shopPayBill => 'Mobile Bill (DCB)';
+
+  @override
+  String get shopPopular => 'Popular';
+
+  @override
+  String get shopMci => 'MCI';
+
+  @override
+  String shopBalance(String amount) {
+    return 'Balance: $amount';
+  }
+
+  @override
+  String get shopBankDetail => 'Any Shetab card · Shaparak gateway';
+
+  @override
+  String shopBillDetail(String number) {
+    return 'Billed to $number.';
+  }
+
+  @override
+  String get shopBillNumber => '0912 827 9503';
+
+  @override
+  String get shopBillTitle => 'Check Your Messages';
+
+  @override
+  String get shopBillLead => 'Enter the code we sent to ';
+
+  @override
+  String get shopBillPhone => '+98 912 827 9503';
+
+  @override
+  String get shopBillStop => '.';
+
+  @override
+  String get shopBillContinue => 'Continue to My Mobile Bill';
+
+  @override
+  String get shopReceiptCheckoutDate => '13 Nov 2026 • 14:26';
+
+  @override
+  String get shopLimitLeft => 'Left this month';
+
+  @override
+  String shopLimitAmount(String spent, String total, String unit) {
+    return '$spent / $total $unit';
+  }
+
+  @override
+  String get shopContinueWallet => 'Continue with Game Wallet';
+
+  @override
+  String get shopCancel => 'Cancel';
+
+  @override
+  String shopMciLine(String line) {
+    return 'Sent to your linked MCI line ($line).';
+  }
+
+  @override
+  String get shopMciLineValue => '+98 912 *** 9503';
+
+  @override
+  String get shopMciLineLead => 'Sent to your linked MCI line ';
+
+  @override
+  String shopMciLinePhone(String line) {
+    return '($line)';
+  }
+
+  @override
+  String get shopMciLineEnd => '.';
+
+  @override
+  String get shopCategoryCalls => 'Calls';
+
+  @override
+  String get shopCategoryMessage => 'Message';
+
+  @override
+  String get shopCategoryCombo => 'Combo';
+
+  @override
+  String get shopCategoryPacks => 'Packs';
+
+  @override
+  String get shopRewardsDaysUnit => 'Days left';
+
+  @override
+  String get shopYourPoints => 'Your Points';
+
+  @override
+  String get shopEarnMore => 'Earn More';
+
+  @override
+  String get shopCallsPacks => 'Calls Packs';
+
+  @override
+  String get shopMessagePacks => 'Message Packs';
+
+  @override
+  String get shopInternetPacks => 'Internet Packs';
+
+  @override
+  String get shopComboPacks => 'Combo Packs';
+
+  @override
+  String get shopReadyToBuy => 'Ready To Buy Packages';
+
+  @override
+  String get shopRewardsTitle => 'Rewards Pass';
+
+  @override
+  String get shopRewardsBody =>
+      'Every point you earn in games moves you along the pass. Points are never spent.';
+
+  @override
+  String get shopRewardsSeason => 'Season 3';
+
+  @override
+  String shopRewardsDays(String days) {
+    return '$days Days left';
+  }
+
+  @override
+  String get shopRewardsNext => 'To Next Reward';
+
+  @override
+  String get shopRewardsUnlock => 'Unlock premium rewards with My Game Plus';
+
+  @override
+  String shopPointsLine(String points, String unit) {
+    return '$points $unit';
+  }
 
   @override
   String navBadge(String label, String count) {
@@ -459,6 +1555,53 @@ class AppLocalizationsEn extends AppLocalizations {
   String get gameDownload => 'Download and Install';
 
   @override
+  String get gameInstallDownloading => 'Downloading';
+
+  @override
+  String get gameInstallQueued => 'Queued';
+
+  @override
+  String get gameInstallPaused => 'Download paused';
+
+  @override
+  String get gamePauseDownload => 'Pause download';
+
+  @override
+  String get gameResumeDownload => 'Resume download';
+
+  @override
+  String get gameCancelDownload => 'Cancel download';
+
+  @override
+  String get gameInstallInstalling => 'Installing';
+
+  @override
+  String get gameInstallOpen => 'Open';
+
+  @override
+  String get gameInstallUpdate => 'Update';
+
+  @override
+  String get gameInstallCancelled => 'Install cancelled';
+
+  @override
+  String get gameInstallPermission =>
+      'Allow installs from the notification, then try again';
+
+  @override
+  String get gameInstallPermissionTitle => 'Allow game installs';
+
+  @override
+  String get gameInstallPermissionBody =>
+      'Tap once to let MyGame install and update games.';
+
+  @override
+  String get gameInstallNetwork => 'Download failed';
+
+  @override
+  String get gameInstallRejected => 'This package cannot be installed';
+
+  @override
   String get gameBookmark => 'Bookmark';
 
   @override
@@ -469,6 +1612,53 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get gameDownloads => 'Downloads';
+
+  @override
+  String get gamesDownloadsLoading => 'Checking installed games…';
+
+  @override
+  String get gamesDownloadsUpdates => 'Updates';
+
+  @override
+  String get gamesDownloadsStorage => 'Storage';
+
+  @override
+  String gamesDownloadsStorageUsed(String used, String total) {
+    return '$used of $total used';
+  }
+
+  @override
+  String gamesDownloadsStorageFree(String available) {
+    return '$available free on the storage used for game downloads.';
+  }
+
+  @override
+  String get gamesDownloadsUpdateAll => 'Update all';
+
+  @override
+  String gamesDownloadCounts(
+    String downloading,
+    String updates,
+    String installed,
+  ) {
+    return '$downloading downloading · $updates updates · $installed installed';
+  }
+
+  @override
+  String gamesDownloadGroupCount(String title, String count) {
+    return '$title · $count';
+  }
+
+  @override
+  String get gamesDownloadUpdateReady => 'Update ready';
+
+  @override
+  String gamesDownloadUpdateSize(String amount, String unit) {
+    return 'Update ready · $amount $unit';
+  }
+
+  @override
+  String get gamesDownloadUpToDate => 'Up to date';
 
   @override
   String get gameAboutLead => 'About';
@@ -534,6 +1724,24 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get gameLoadError => 'This game couldn\'t load.';
+
+  @override
+  String get gameStageRetry => 'Retry';
+
+  @override
+  String get gameStageExit => 'Exit game';
+
+  @override
+  String get gameStagePause => 'Pause game';
+
+  @override
+  String get gameStageResume => 'Resume game';
+
+  @override
+  String get gameStageHideControls => 'Hide game controls';
+
+  @override
+  String get gameStageShowControls => 'Show game controls';
 
   @override
   String get gameNotFound => 'This game is not available.';
@@ -669,14 +1877,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get authUsernameRule =>
-      '3–16 letters or numbers · You can change it later';
+      '5–20 letters or numbers · You can change it later';
 
   @override
   String get authUsernameInvalid =>
-      'Use only letters, numbers and _ (no spaces).';
+      'Start with a letter. Use only letters and numbers (no spaces).';
 
   @override
-  String get authUsernameShort => 'Too short. Use 3–16 characters.';
+  String get authUsernameShort => 'Too short. Use 5–20 characters.';
 
   @override
   String get authUsernameIdeas => 'Need ideas?';
@@ -1063,6 +2271,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tourGotIt => 'Got it';
 
   @override
+  String tourProgress(String step, String count) {
+    return 'Step $step of $count';
+  }
+
+  @override
   String gameStatsLabel(
     String rating,
     String reviews,
@@ -1070,5 +2283,1377 @@ class AppLocalizationsEn extends AppLocalizations {
     String size,
   ) {
     return 'Rated $rating, $reviews reviews, $downloads downloads, $size';
+  }
+
+  @override
+  String get shopReceiptExportError =>
+      'Could not export your receipt. Please try again.';
+
+  @override
+  String get shopRequestFailed =>
+      'Could not complete the request. Please try again.';
+
+  @override
+  String get shopDiscountInvalid => 'This discount code is invalid or expired.';
+
+  @override
+  String get shopDiscountApplied => 'Discount applied.';
+
+  @override
+  String get shopPackBonusUnit => 'Bonus';
+
+  @override
+  String get shopAdditionSign => '+';
+
+  @override
+  String get shopPromoCodeLabel => 'With code:';
+
+  @override
+  String get shopPromoCode => 'WELCOME20';
+
+  @override
+  String get shopDurationUnit => 'days duration';
+
+  @override
+  String get shopPrizesBody => 'Save your points or buy outright';
+
+  @override
+  String get shopVouchers => 'Vouchers & discount codes';
+
+  @override
+  String get shopPrizeModel => 'Model';
+
+  @override
+  String get shopPrizeDelivery => 'Delivery';
+
+  @override
+  String get shopPrizeRequirements => 'You need';
+
+  @override
+  String get shopPrizeIdentity => 'Identity';
+
+  @override
+  String get shopPrizeBalance => 'Your balance';
+
+  @override
+  String get shopPrizePrice => 'Price';
+
+  @override
+  String get shopPrizeHow => 'How it works';
+
+  @override
+  String get shopPrizeBuyCash => 'Buy with IRR';
+
+  @override
+  String get shopPrizeInsufficient => 'Not Enough Points';
+
+  @override
+  String shopPrizeSubtitle(String details, String delivery) {
+    return '$details · $delivery';
+  }
+
+  @override
+  String shopPrizeModelValue(String title, String details) {
+    return '$title · $details';
+  }
+
+  @override
+  String get shopPhysicalTitleIdentity => 'Verify your identity';
+
+  @override
+  String get shopPhysicalBodyIdentity =>
+      'Do this once, before you redeem a prize. No points are taken until you are verified.';
+
+  @override
+  String get shopPhysicalNameField => 'Full name, as on your national ID card';
+
+  @override
+  String get shopPhysicalNationalIdField => 'National ID number';
+
+  @override
+  String get shopPhysicalBirthField => 'Birth date';
+
+  @override
+  String get shopPhysicalPhotoField => 'Photo of your national ID card';
+
+  @override
+  String get shopPhysicalPhoneField => 'Mobile number';
+
+  @override
+  String get shopPhysicalIdentityPrivacy =>
+      'We use these details only to check who receives the prize';
+
+  @override
+  String get shopPhysicalSubmitIdentity => 'Submit for Verification';
+
+  @override
+  String get shopPhysicalTitleReviewing => 'We’re checking your details';
+
+  @override
+  String get shopPhysicalBodyReviewing =>
+      'We’ll notify you when it’s done. You can redeem your prize as soon as you are verified.';
+
+  @override
+  String get shopPhysicalSent => 'Sent';
+
+  @override
+  String get shopPhysicalStatus => 'Status';
+
+  @override
+  String get shopPhysicalInReview => 'In review';
+
+  @override
+  String get shopPhysicalPointsTaken => 'Points taken';
+
+  @override
+  String get shopPhysicalNone => 'None';
+
+  @override
+  String get shopPhysicalNeedHelp => 'Need help?';
+
+  @override
+  String get shopPhysicalSupportEmail => 'Support email';
+
+  @override
+  String get shopPhysicalSupportPhone => 'Support phone';
+
+  @override
+  String get shopPhysicalBackShop => 'Back to Shop';
+
+  @override
+  String get shopPhysicalTitleVerified => 'You’re verified';
+
+  @override
+  String get shopPhysicalBodyVerified =>
+      'You can now redeem physical prizes. We won’t ask for this again.';
+
+  @override
+  String get shopPhysicalName => 'Name';
+
+  @override
+  String get shopPhysicalNationalId => 'National ID';
+
+  @override
+  String get shopPhysicalVerified => 'Verified';
+
+  @override
+  String get shopPhysicalNotNow => 'Not Now';
+
+  @override
+  String get shopPhysicalContinueRedeem => 'Continue to Redeem';
+
+  @override
+  String get shopPhysicalTitleRejected => 'We couldn’t verify you';
+
+  @override
+  String get shopPhysicalBodyRejected =>
+      'No points were taken. Fix the problem below and send your details again.';
+
+  @override
+  String get shopPhysicalPhotoRejected =>
+      'The photo of your ID card was not readable';
+
+  @override
+  String get shopPhysicalContactSupport => 'Contact Support';
+
+  @override
+  String get shopPhysicalTryAgain => 'Try Again';
+
+  @override
+  String get shopPhysicalTitleAddress => 'Step 1 of 2 · Address';
+
+  @override
+  String get shopPhysicalBodyAddress => 'Where should we send it?';
+
+  @override
+  String get shopPhysicalProvince => 'Province';
+
+  @override
+  String get shopPhysicalCity => 'City';
+
+  @override
+  String get shopPhysicalAddress => 'Home address';
+
+  @override
+  String get shopPhysicalPostal => 'Postal code';
+
+  @override
+  String get shopPhysicalReceiver => 'Receiver phone number';
+
+  @override
+  String get shopPhysicalContinue => 'Continue';
+
+  @override
+  String get shopPhysicalTitleReview => 'Step 2 of 2 · Review';
+
+  @override
+  String get shopPhysicalBodyReview => 'Check before you confirm';
+
+  @override
+  String get shopPhysicalPrize => 'Prize';
+
+  @override
+  String get shopPhysicalItem => 'Item';
+
+  @override
+  String get shopPhysicalCost => 'Cost';
+
+  @override
+  String get shopPhysicalBalanceAfter => 'Balance after';
+
+  @override
+  String get shopPhysicalIdentity => 'Identity';
+
+  @override
+  String get shopPhysicalDeliveryAddress => 'Delivery address';
+
+  @override
+  String get shopPhysicalPhone => 'Phone';
+
+  @override
+  String get shopPhysicalConfirmWarning =>
+      'Points are taken when you confirm. The address can be changed only through support.';
+
+  @override
+  String get shopPhysicalConfirm => 'Confirm and Redeem';
+
+  @override
+  String get shopPhysicalTitleReceived => 'Prize request received';
+
+  @override
+  String shopPhysicalBodyReceived(String prize) {
+    return 'Your $prize is being prepared. Follow the delivery in your Inventory.';
+  }
+
+  @override
+  String get shopPhysicalReference => 'Reference';
+
+  @override
+  String get shopPhysicalSendTo => 'Send to';
+
+  @override
+  String get shopPhysicalInventory => 'Inventory';
+
+  @override
+  String get shopPhysicalViewInventory => 'View in Inventory';
+
+  @override
+  String get shopPhysicalActive => 'Active';
+
+  @override
+  String get shopPhysicalUsed => 'Used & expired';
+
+  @override
+  String get shopPhysicalInventoryNote =>
+      'Items move to “Used & expired” after you use them or when their date passes.';
+
+  @override
+  String get shopPhysicalDeliveryStatus => 'Delivery status';
+
+  @override
+  String get shopPhysicalReceivedDate => 'Request received';
+
+  @override
+  String get shopPhysicalPreparedDate => 'Preparing your prize';
+
+  @override
+  String get shopPhysicalPostedDate => 'Sent by post';
+
+  @override
+  String get shopPhysicalNotDelivered => 'Delivered · not yet';
+
+  @override
+  String get shopPhysicalReport => 'Report a Problem';
+
+  @override
+  String get shopPhysicalYourCode => 'Your code';
+
+  @override
+  String get shopPhysicalCopy => 'Copy';
+
+  @override
+  String get shopPhysicalCopied => 'Copied';
+
+  @override
+  String get shopPhysicalValue => 'Value';
+
+  @override
+  String get shopPhysicalUseAt => 'Use at';
+
+  @override
+  String get shopPhysicalRedeemed => 'Redeemed';
+
+  @override
+  String get shopPhysicalHowTo => 'How to use';
+
+  @override
+  String get shopPhysicalHowAction => 'How to Use';
+
+  @override
+  String get shopPhysicalPartnerStore => 'Open Partner Store';
+
+  @override
+  String get shopPhysicalVoucherProblem =>
+      'Problem with this voucher? Contact support';
+
+  @override
+  String get shopPhysicalPartnerStep =>
+      'Open the partner store site or app and fill your basket.';
+
+  @override
+  String get shopPhysicalCheckoutStep =>
+      'At checkout, type the code or show the QR.';
+
+  @override
+  String get shopPhysicalVoucherTaken =>
+      'The voucher value is taken off your total.';
+
+  @override
+  String get shopPhysicalVoucherChoice =>
+      'At checkout, choose “Voucher or gift code”.';
+
+  @override
+  String get shopPhysicalVoucherCode =>
+      'Type your code, or show the QR from your Inventory.';
+
+  @override
+  String get shopPhysicalStepByStep => 'Step by step';
+
+  @override
+  String get shopPhysicalGoodToKnow => 'Good to know';
+
+  @override
+  String get shopPhysicalOneUse =>
+      'One use only, before the date shown on the voucher.';
+
+  @override
+  String get shopPhysicalNoExchange =>
+      'It can’t be exchanged or turned back into Points.';
+
+  @override
+  String get shopPhysicalDiscount => 'Discount';
+
+  @override
+  String get shopPhysicalWorksOn => 'Works on';
+
+  @override
+  String get shopPhysicalAnyCoin => 'Any Coin pack, once';
+
+  @override
+  String get shopPhysicalValidUntil => 'Valid until';
+
+  @override
+  String get shopPhysicalCopyCode => 'Copy the code.';
+
+  @override
+  String get shopPhysicalCoinStep =>
+      'On the Store, tap the price of a Coin pack.';
+
+  @override
+  String get shopPhysicalPasteStep =>
+      'Paste the code in “Discount code” and tap Apply.';
+
+  @override
+  String get shopPhysicalGoCoins => 'Copy Code and Go to Coins';
+
+  @override
+  String get shopPhysicalTitleSupport => 'Contact support';
+
+  @override
+  String get shopPhysicalBodySupport =>
+      'Tell us what went wrong. We will reply in the app and by SMS.';
+
+  @override
+  String get shopPhysicalSection => 'Section';
+
+  @override
+  String get shopPhysicalRelated => 'Related order';
+
+  @override
+  String get shopPhysicalRelatedLabel => 'Related';
+
+  @override
+  String get shopPhysicalTopic => 'Topic';
+
+  @override
+  String get shopPhysicalDescription => 'Describe the problem';
+
+  @override
+  String get shopPhysicalContactNumber => 'Contact number';
+
+  @override
+  String get shopPhysicalSupportContext =>
+      'Section and order are filled in from where you opened support.';
+
+  @override
+  String get shopPhysicalSendTicket => 'Send Ticket';
+
+  @override
+  String get shopPhysicalTitleTicketSent => 'Ticket sent';
+
+  @override
+  String get shopPhysicalBodyTicketSent =>
+      'You can follow it in the Ticket center. We will also send you an SMS when there is an answer.';
+
+  @override
+  String get shopPhysicalTicket => 'Ticket';
+
+  @override
+  String get shopPhysicalViewTicket => 'View My Ticket';
+
+  @override
+  String get shopPhysicalOpened => 'Opened';
+
+  @override
+  String get shopPhysicalToday => 'Today';
+
+  @override
+  String get shopPhysicalReply => 'Reply';
+
+  @override
+  String get shopPhysicalSendReply => 'Send Reply';
+
+  @override
+  String get shopPhysicalSolved => 'My Problem Is Solved';
+
+  @override
+  String get shopPhysicalPhotoMock => 'Use development sample photo';
+
+  @override
+  String get shopPhysicalCashConfirm =>
+      'No points are taken for this purchase. Check the delivery address before you confirm.';
+
+  @override
+  String get shopPhysicalNotEnough => 'Not enough points';
+
+  @override
+  String get shopPhysicalYourBalance => 'Your balance';
+
+  @override
+  String get shopPhysicalPrizePrice => 'Prize price';
+
+  @override
+  String get shopPhysicalYouNeed => 'You need';
+
+  @override
+  String get shopPhysicalEarnPoints => 'Earn Points';
+
+  @override
+  String shopPhysicalTracking(String code) {
+    return 'On the way · tracking $code';
+  }
+
+  @override
+  String get shopPhysicalAddressLabel => 'Address';
+
+  @override
+  String get shopPhysicalImageTypes => 'JPEG and PNG images';
+
+  @override
+  String shopPhysicalInventorySummary(String active, String expiring) {
+    return '$active active · $expiring expiring soon';
+  }
+
+  @override
+  String shopPhysicalExpiryNotice(String date, String time) {
+    return 'Use it before $date, $time. After that it moves to Used & expired.';
+  }
+
+  @override
+  String shopPhysicalVoucherStatus(String date) {
+    return 'Active · until $date';
+  }
+
+  @override
+  String shopPhysicalDiscountStatus(String days) {
+    return 'Expiring soon · $days days left';
+  }
+
+  @override
+  String get shopPhysicalDiscountStatusOne => 'Expiring soon · 1 day left';
+
+  @override
+  String get missionCouldNotLoad => 'Couldn\'t load missions';
+
+  @override
+  String get missionEmpty => 'Nothing to show';
+
+  @override
+  String get missionReadyTitle => 'Ready to Claim';
+
+  @override
+  String get missionWaitingTitle => 'Waiting for Confirmation';
+
+  @override
+  String get missionClaimReward => 'Claim Reward';
+
+  @override
+  String get missionPending => 'Pending for Confirmation';
+
+  @override
+  String get missionCouldNotClaim => 'Couldn\'t claim reward';
+
+  @override
+  String get missionRewardKept =>
+      'Nothing was added. Your reward is still waiting.';
+
+  @override
+  String get missionClaimed => 'Reward claimed';
+
+  @override
+  String missionRewardAdded(String amount) {
+    return '$amount pts added to your account';
+  }
+
+  @override
+  String get missionClose => 'Close';
+
+  @override
+  String get missionGotIt => 'Got it';
+
+  @override
+  String get missionViewQuests => 'View Quests';
+
+  @override
+  String get missionJoin => 'Join';
+
+  @override
+  String get missionContinue => 'Continue';
+
+  @override
+  String get missionJoined => 'You joined the campaign';
+
+  @override
+  String get missionCouldNotJoin => 'Couldn\'t join';
+
+  @override
+  String get missionHelp => 'Help';
+
+  @override
+  String get missionForYou => 'For you';
+
+  @override
+  String get missionAllGames => 'All games';
+
+  @override
+  String get missionOpenApp => 'Open app';
+
+  @override
+  String get missionSignUp => 'Sign up';
+
+  @override
+  String get missionDownload => 'Download';
+
+  @override
+  String get missionCancelDownload => 'Cancel';
+
+  @override
+  String get missionUpdate => 'Update';
+
+  @override
+  String get missionSupport => 'Support';
+
+  @override
+  String get missionPrevious => 'Previous';
+
+  @override
+  String get missionNext => 'Next';
+
+  @override
+  String get missionLeave => 'Leave';
+
+  @override
+  String get missionKeepAnswering => 'Keep answering';
+
+  @override
+  String get missionStart => 'Start';
+
+  @override
+  String get missionDone => 'Done';
+
+  @override
+  String get missionMoreSurveys => 'More surveys';
+
+  @override
+  String get missionWaitlist => 'Waitlist';
+
+  @override
+  String missionQuestionProgress(String current, String total) {
+    return 'Question $current of $total';
+  }
+
+  @override
+  String get missionCopyCode => 'Copy code';
+
+  @override
+  String get missionShare => 'Share';
+
+  @override
+  String get missionLaunchFailed => 'Could not open this app. Try again.';
+
+  @override
+  String get missionQaTitle => 'QA Testing';
+
+  @override
+  String get missionViewTest => 'View Test';
+
+  @override
+  String get missionAppsTitle => 'Apps';
+
+  @override
+  String get missionSurveysTitle => 'Surveys';
+
+  @override
+  String get missionPlatformTitle => 'Platform';
+
+  @override
+  String get missionSurveyThanks => 'Thanks for your answers';
+
+  @override
+  String get missionSurveyReviewNote =>
+      'Your reward is added after a quick quality check';
+
+  @override
+  String get missionSurveyNotMatch => 'Not a match this time';
+
+  @override
+  String get missionSurveyNotMatchNote =>
+      'You still get a small reward for your time';
+
+  @override
+  String get missionCampaignSteps => 'Campaign steps';
+
+  @override
+  String get missionJoinCampaign => 'Join Campaign';
+
+  @override
+  String get missionJoiningCampaign => 'Joining campaign';
+
+  @override
+  String get missionContinueCampaign => 'Continue campaign';
+
+  @override
+  String get missionJoinTest => 'Join Test';
+
+  @override
+  String get missionOutOf => 'out of';
+
+  @override
+  String get missionTokenUnit => 'T';
+
+  @override
+  String get missionReward => 'Reward';
+
+  @override
+  String get profileRequestFailed =>
+      'Couldn’t complete this request. Try again.';
+
+  @override
+  String get profilePlaytime => 'Playtime';
+
+  @override
+  String get profileContinue => 'Continue';
+
+  @override
+  String get profilePlay => 'Play';
+
+  @override
+  String get profileWritePost => 'Write a post';
+
+  @override
+  String get profileSkip => 'Skip';
+
+  @override
+  String get profileLearnMore => 'Learn more';
+
+  @override
+  String profileStars(int count) {
+    return '$count stars';
+  }
+
+  @override
+  String get missionStartSurvey => 'Start Survey';
+
+  @override
+  String get missionWaitingForReview => 'Waiting for Review';
+
+  @override
+  String get missionJoinWaitlist => 'Join the Waitlist';
+
+  @override
+  String get missionQuestCompleted => 'Quest completed';
+
+  @override
+  String get missionFinalReward => 'Final reward';
+
+  @override
+  String get missionStepsTitle => 'Steps';
+
+  @override
+  String missionQuestProgress(String done, String total) {
+    return 'Completed $done of $total';
+  }
+
+  @override
+  String missionPlayGame(String game) {
+    return 'Play $game';
+  }
+
+  @override
+  String missionAllStepsComplete(String quest, String count) {
+    return '$quest · all $count steps are done';
+  }
+
+  @override
+  String get missionOpenWebApp => 'Open web app';
+
+  @override
+  String get accountMenuPoints => 'Points';
+
+  @override
+  String get accountMenuCoins => 'Coins';
+
+  @override
+  String get accountMenuLevel => 'Level';
+
+  @override
+  String get accountMenuManage => 'Manage your My Game account';
+
+  @override
+  String get accountMenuPlus => 'Get My Game Plus';
+
+  @override
+  String get accountMenuProfile => 'Your profile';
+
+  @override
+  String get accountMenuWallet => 'Wallet';
+
+  @override
+  String get accountMenuGames => 'My games';
+
+  @override
+  String get accountMenuInvite => 'Invite friends';
+
+  @override
+  String get accountMenuHistory => 'Purchase history';
+
+  @override
+  String get accountMenuLanguage => 'Language';
+
+  @override
+  String get accountMenuCurrentLanguage => 'English';
+
+  @override
+  String get accountMenuSettings => 'Settings';
+
+  @override
+  String get accountMenuHelp => 'Help & support';
+
+  @override
+  String get accountMenuSignOut => 'Sign out';
+
+  @override
+  String get accountMenuSwitch => 'Switch account';
+
+  @override
+  String get accountMenuTerms => 'Terms of Use';
+
+  @override
+  String get accountMenuPrivacy => 'Privacy';
+
+  @override
+  String get accountDetailEdit => 'Edit profile';
+
+  @override
+  String get accountDetailDisplay => 'Display name';
+
+  @override
+  String get accountDetailUsername => 'Username';
+
+  @override
+  String get accountDetailBio => 'Bio';
+
+  @override
+  String get accountDetailBioHint => 'A few words about how you play…';
+
+  @override
+  String get accountDetailAvatarHint => 'Tap to change the colour';
+
+  @override
+  String get accountDetailPlusTitle => 'My Game Plus';
+
+  @override
+  String get accountDetailEnglishRegion => 'English (US)';
+
+  @override
+  String get accountDetailPersianNative => 'فارسی';
+
+  @override
+  String get accountDetailArabicNative => 'العربية';
+
+  @override
+  String get accountDetailLimitsNote => 'Play time and spending limits';
+
+  @override
+  String get accountDetailSupportHours => 'Every day, 9:00–21:00';
+
+  @override
+  String get accountDetailTourNote => 'Wallet, games and missions walkthrough';
+
+  @override
+  String get accountDetailLogout => 'Log out';
+
+  @override
+  String accountDetailDaysAgo(int days) {
+    final intl.NumberFormat daysNumberFormat = intl.NumberFormat.decimalPattern(
+      localeName,
+    );
+    final String daysString = daysNumberFormat.format(days);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: '$daysString days ago',
+      one: '1 day ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String accountDetailWeeksAgo(int weeks) {
+    final intl.NumberFormat weeksNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
+    final String weeksString = weeksNumberFormat.format(weeks);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      weeks,
+      locale: localeName,
+      other: '$weeksString weeks ago',
+      one: 'Last week',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String accountDetailBoughtCoins(String count) {
+    return 'Bought $count coins';
+  }
+
+  @override
+  String get accountDetailSeasonReward => 'Season reward';
+
+  @override
+  String get accountDetailRewardsPass => 'Rewards Pass';
+
+  @override
+  String get accountDetailActivityBank => 'Bank card (IPG)';
+
+  @override
+  String get accountDetailActivityStore => 'Store';
+
+  @override
+  String get accountDetailActivityMobile => 'Mobile bill (DCB)';
+
+  @override
+  String get accountDetailActivityUnknown => 'Wallet activity';
+
+  @override
+  String get accountDetailToday => 'Today';
+
+  @override
+  String get accountDetailActivityTopUp => 'Top-up';
+
+  @override
+  String get accountDetailCoinsUnit => 'coins';
+
+  @override
+  String get accountDetailCopyShort => 'Copy code';
+
+  @override
+  String get accountDetailSave => 'Save changes';
+
+  @override
+  String get accountDetailFavorites => 'Favourite games';
+
+  @override
+  String get accountDetailLeaderboard => 'Show me on leaderboards';
+
+  @override
+  String get accountDetailOnline => 'Friends can see when I’m online';
+
+  @override
+  String get accountDetailPlusSubtitle => 'Play more, win more.';
+
+  @override
+  String get accountDetailPlusBenefits => 'My Game Plus benefits';
+
+  @override
+  String get accountDetailSubscribe => 'Get My Game Plus';
+
+  @override
+  String get accountDetailWalletBalance => 'Available balance';
+
+  @override
+  String get accountDetailActivity => 'Recent activity';
+
+  @override
+  String get accountDetailAddFunds => 'Add funds';
+
+  @override
+  String get accountDetailInstalled => 'Installed';
+
+  @override
+  String get accountDetailSaved => 'Bookmarks';
+
+  @override
+  String get accountDetailInviteCode => 'Your invite code';
+
+  @override
+  String get accountDetailCopy => 'Copy invite code';
+
+  @override
+  String get accountDetailCopied => 'Invite code copied';
+
+  @override
+  String get accountDetailInviteDescription =>
+      'When a friend plays their first game, you both get 500 coins.';
+
+  @override
+  String get accountDetailJoined => 'Joined';
+
+  @override
+  String get accountDetailPlayed => 'Played';
+
+  @override
+  String get accountDetailEarned => 'Coins earned';
+
+  @override
+  String get accountDetailAppearance => 'Appearance';
+
+  @override
+  String get accountDetailTheme => 'Theme';
+
+  @override
+  String get accountDetailSystem => 'System';
+
+  @override
+  String get accountDetailLight => 'Light';
+
+  @override
+  String get accountDetailDark => 'Dark';
+
+  @override
+  String get accountDetailSoon => 'Coming soon';
+
+  @override
+  String get accountDetailNotifications => 'Notifications';
+
+  @override
+  String get accountDetailMissionAlerts => 'Mission alerts';
+
+  @override
+  String get accountDetailNewQuests => 'New quests';
+
+  @override
+  String get accountDetailFriendMessages => 'Friend messages';
+
+  @override
+  String get accountDetailOffers => 'Special offers';
+
+  @override
+  String get accountDetailAccount => 'Account';
+
+  @override
+  String get accountDetailSecurity => 'Password & security';
+
+  @override
+  String get accountDetailLinked => 'Linked accounts';
+
+  @override
+  String get accountDetailLimits => 'Responsible play';
+
+  @override
+  String get accountDetailLegal => 'Terms & privacy';
+
+  @override
+  String get accountDetailSupport => 'Support';
+
+  @override
+  String get accountDetailTour => 'Replay the home tour';
+
+  @override
+  String get accountDetailDelete => 'Delete account';
+
+  @override
+  String get accountDetailNeedHelp => 'Need help?';
+
+  @override
+  String get accountDetailHelpBody =>
+      'Code not arriving, or locked out? Our support team answers in the in-app chat every day, 9:00–21:00.';
+
+  @override
+  String get accountDetailContact => 'Contact Support';
+
+  @override
+  String get accountDetailAddAccount => 'Add another account';
+
+  @override
+  String get accountDetailExitTitle => 'Log out?';
+
+  @override
+  String get accountDetailExitBody =>
+      'You can sign in again with your account and a password or one-time code.';
+
+  @override
+  String get accountDetailStay => 'Stay';
+
+  @override
+  String get accountDetailExit => 'Exit';
+
+  @override
+  String get accountDetailRetry => 'Try again';
+
+  @override
+  String get accountDetailError => 'Account information is unavailable.';
+
+  @override
+  String get accountDetailEmpty => 'Nothing to show yet.';
+
+  @override
+  String get accountDetailTrial => 'First 7 days free';
+
+  @override
+  String get accountDetailMonthly => 'Monthly';
+
+  @override
+  String get accountDetailYearly => 'Yearly';
+
+  @override
+  String get accountDetailTrialAction => 'Start 7-day free trial';
+
+  @override
+  String get accountDetailCancelAny => 'Cancel anytime in Settings.';
+
+  @override
+  String get accountDetailPaymentMethods => 'Payment methods';
+
+  @override
+  String get accountDetailCard => 'Bank card';
+
+  @override
+  String get accountDetailMobileBill => 'Mobile bill';
+
+  @override
+  String get accountDetailAddCard => 'Add a card';
+
+  @override
+  String get accountDetailHistory => 'History';
+
+  @override
+  String get accountDetailActive => 'Active';
+
+  @override
+  String get accountDetailShare => 'Share link';
+
+  @override
+  String get accountDetailInvited => 'Invited';
+
+  @override
+  String get accountDetailMilestones => 'Milestones';
+
+  @override
+  String get accountDetailInvites => 'Your invites';
+
+  @override
+  String get accountDetailAmbassador => 'Ambassador program';
+
+  @override
+  String get accountDetailAmbassadorBody =>
+      'Become an Ambassador at 10 successful invites';
+
+  @override
+  String get accountDetailHow => 'How it works';
+
+  @override
+  String get accountDetailHowOne => 'Send your code or link to a friend';
+
+  @override
+  String get accountDetailHowTwo => 'Your friend signs up with your code';
+
+  @override
+  String get accountDetailHowThree =>
+      'After their first game, you both get 500 coins';
+
+  @override
+  String get accountDetailEnglish => 'English';
+
+  @override
+  String get accountDetailPersian => 'Persian';
+
+  @override
+  String get accountDetailArabic => 'Arabic';
+
+  @override
+  String get accountDetailBrand => 'My Game · a service of Hamrah-e Aval (MCI)';
+
+  @override
+  String get accountDetailUsernameNote => 'Can be changed once every 30 days';
+
+  @override
+  String get accountReferenceOpen => 'Open';
+
+  @override
+  String get accountReferenceNoInstalled => 'No installed games yet';
+
+  @override
+  String get accountReferenceNoBookmarks =>
+      'Use the bookmark button on any game page to keep it here.';
+
+  @override
+  String accountReferenceGameSize(String size) {
+    return '$size MB';
+  }
+
+  @override
+  String accountReferenceMilestone(String count) {
+    return '$count friends join';
+  }
+
+  @override
+  String get accountReferenceWalletIntro =>
+      'Your My Game balance for coins and Plus.';
+
+  @override
+  String get accountReferenceTopUp => 'Top up';
+
+  @override
+  String get accountReferenceCardProvider => 'Shaparak gateway · IPG';
+
+  @override
+  String get accountReferenceBillProvider => 'Hamrah-e Aval · DCB';
+
+  @override
+  String get accountReferenceDefault => 'Default';
+
+  @override
+  String get accountReferenceCoinPurchase => 'Coin pack';
+
+  @override
+  String get accountFlowAchievements => 'Achievements';
+
+  @override
+  String get accountFlowTopUpTitle => 'Top up wallet';
+
+  @override
+  String get accountFlowOtherDevices => 'Sign out other devices';
+
+  @override
+  String get accountFlowChangePassword => 'Change password';
+
+  @override
+  String get accountFlowTakeBreak => 'Take a break';
+
+  @override
+  String get accountFlowSupportChat => 'Support chat';
+
+  @override
+  String get accountFlowAddAccountTitle => 'Add another account';
+
+  @override
+  String get accountFlowDiscoverable => 'Let friends find me by username';
+
+  @override
+  String get accountFlowSelectionUnknown => 'No preference saved';
+
+  @override
+  String get accountFlowYes => 'Allow';
+
+  @override
+  String get accountFlowNo => 'Don\'t allow';
+
+  @override
+  String accountFlowMemberSince(String date) {
+    return 'Member since $date';
+  }
+
+  @override
+  String get accountFlowRecentlyPlayed => 'Recently played';
+
+  @override
+  String get accountFlowAchievementProgress => 'Achievement progress';
+
+  @override
+  String accountFlowAchievementCount(String earned, String total) {
+    return '$earned of $total earned';
+  }
+
+  @override
+  String get accountFlowEarned => 'Earned';
+
+  @override
+  String get accountFlowLocked => 'Locked';
+
+  @override
+  String get accountFlowAmount => 'Amount';
+
+  @override
+  String get accountFlowPaymentMethod => 'Payment method';
+
+  @override
+  String get accountFlowBankCard => 'Bank card (IPG)';
+
+  @override
+  String get accountFlowMobileBill => 'Mobile bill (DCB)';
+
+  @override
+  String get accountFlowDevices => 'Active devices';
+
+  @override
+  String get accountFlowThisDevice => 'This device';
+
+  @override
+  String get accountFlowSignInAlerts => 'Sign-in alerts';
+
+  @override
+  String get accountFlowTwoStep => 'Two-step verification';
+
+  @override
+  String get accountFlowCurrentPassword => 'Current password';
+
+  @override
+  String get accountFlowNewPassword => 'New password';
+
+  @override
+  String get accountFlowConfirmPassword => 'Confirm new password';
+
+  @override
+  String get accountFlowShowPassword => 'Show password';
+
+  @override
+  String get accountFlowHidePassword => 'Hide password';
+
+  @override
+  String get accountFlowPasswordMismatch =>
+      'Passwords must match and the new password must have at least 8 characters.';
+
+  @override
+  String get accountFlowOtherDevicesBody =>
+      'Sign out of other devices and keep this device signed in?';
+
+  @override
+  String get accountFlowConnected => 'Connected';
+
+  @override
+  String get accountFlowNotConnected => 'Not connected';
+
+  @override
+  String get accountFlowConnect => 'Connect';
+
+  @override
+  String get accountFlowDisconnect => 'Disconnect';
+
+  @override
+  String get accountFlowLinkedIntro =>
+      'Link accounts to sync game progress and access connected services.';
+
+  @override
+  String get accountFlowLimitsIntro =>
+      'Set your own limits for play time and spending.';
+
+  @override
+  String get accountFlowDailyTime => 'Daily play time limit';
+
+  @override
+  String get accountFlowSpending => 'Monthly spending limit (IRR)';
+
+  @override
+  String get accountFlowNone => 'None';
+
+  @override
+  String accountFlowHours(String count) {
+    return '$count h';
+  }
+
+  @override
+  String accountFlowDays(String count) {
+    return '$count days';
+  }
+
+  @override
+  String get accountFlowBreakReminders => 'Break reminders · Every 45 minutes';
+
+  @override
+  String get accountFlowNightMode =>
+      'Night mode · No notifications 23:00–07:00';
+
+  @override
+  String get accountFlowBreakBody =>
+      'Choose how long to pause play on this account.';
+
+  @override
+  String get accountFlowDeleteBody =>
+      'Delete this account and its data? This action is permanent.';
+
+  @override
+  String get accountFlowSupportIntro =>
+      'How can we help? Our team answers every day, 9:00–21:00.';
+
+  @override
+  String get accountFlowMessage => 'Message';
+
+  @override
+  String get accountFlowSend => 'Send';
+
+  @override
+  String get accountFlowUnavailable => 'This action is currently unavailable.';
+
+  @override
+  String get accountFlowEmpty => 'There is nothing to show yet.';
+
+  @override
+  String get accountFlowDone => 'Saved';
+
+  @override
+  String get accountFlowContinue => 'Continue';
+
+  @override
+  String get accountFlowConfirm => 'Confirm';
+
+  @override
+  String get accountFlowPasswordChanged => 'Password updated';
+
+  @override
+  String get accountFlowEditProfile => 'Edit profile';
+
+  @override
+  String get accountFlowEmailOrPhone => 'Phone number';
+
+  @override
+  String get accountFlowVerificationCode => 'Verification code';
+
+  @override
+  String get accountFlowGetCode => 'Send verification code';
+
+  @override
+  String get accountFlowSignIn => 'Sign in';
+
+  @override
+  String accountFlowWalletBalance(String amount) {
+    return 'Balance: $amount';
+  }
+
+  @override
+  String accountFlowTopUpAmount(String amount) {
+    return 'Top up $amount';
+  }
+
+  @override
+  String accountFlowInstalledSummary(String count) {
+    return '$count installed';
+  }
+
+  @override
+  String accountFlowInviteSummary(String count) {
+    return 'Get $count coins';
   }
 }

@@ -28,6 +28,17 @@ Log it in `docs/agents/registers/errata.md` and ask the owner.
 When Figma says nothing about behavior (loading, error, empty state, keyboard, focus, motion timing), propose an option,
 wait for approval, then record it in `decisions.md`. Never invent a design silently.
 
+## Server-driven product — D-184 / D-185
+
+The app is a modular rendering and interaction stage. The backend owns configurable page composition, module order,
+content, supported presentation-variant selection and business outcomes. The client implements the supported modules,
+their presentation contracts and interactions; it does not invent product content or business decisions locally.
+All user-authenticated server requests carry that user's authentication token according to the API contract.
+Cache improves delivery and remains account-scoped, never an authority for authentication or financial operations.
+Read `docs/agents/rules/server-driven-product.md` for the complete rule before changing product composition, API access,
+authentication, cache or development fixtures. These decisions define requirements, not a claim that every existing flow
+already complies. They do not authorize a broad runtime rewrite as part of a documentation change.
+
 ## Non-negotiable rules
 1. **Figma is read-only.** Never call Figma tools that write: `use_figma` with mutating code, `generate_*`, `upload_assets`,
    `create_new_file`, `add_code_connect_map`, `send_code_connect_mappings`, `send_code_to_figma`, `create_*`/`update_*`.
@@ -58,7 +69,8 @@ wait for approval, then record it in `decisions.md`. Never invent a design silen
    Never `Icons.*`, `CupertinoIcons.*` or an icon package.
 9. **Fonts are bundled.** No runtime font download. Latin: Outfit (from Figma). Persian: Vazirmatn as a provisional fallback until
    the designer defines Persian typography.
-10. **No hard-coded user-visible strings.** Every string goes through `l10n/` ARB files (`app_en.arb` now, `app_fa.arb` later).
+10. **No hard-coded user-visible strings.** Fixed interface copy goes through `l10n/` ARB files. Dynamic product content
+    comes from the backend and is rendered through the locale/formatting contract; it is not copied into ARB (D-184).
 11. **Dev tools never reach product builds.** Gallery, verification, dev strings and diagnostic specs live in
     `apps/design_system_viewer`. Both apps consume `package:p2e_design_system/design_system.dart`; consumers never import `src/`.
     The package depends on neither app. Product uses root `lib/main.dart`; viewer uses its own `lib/main.dart` (D-019).
@@ -120,6 +132,7 @@ Cursor, Claude Code and Antigravity load these automatically. **Codex: open the 
 
 | Files | Rule file |
 |---|---|
+| Product composition, API/authentication, cache and development fixtures | `docs/agents/rules/server-driven-product.md` |
 | `lib/ui/**` | `docs/agents/rules/ui-components.md` |
 | `lib/ui/tokens/**`, `lib/ui/theme/**`, `design/**`, `tool/tokens/**` | `docs/agents/rules/tokens-theme.md` |
 | `lib/features/**`, `lib/shared/widgets/**` | `docs/agents/rules/features-screens.md` |

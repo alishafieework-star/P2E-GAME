@@ -30,7 +30,23 @@ enum EmailAccountStatus { registered, notRegistered }
 /// HTML account split for a phone number (D-139).
 enum PhoneAccountStatus { registeredWithPassword, registered, notRegistered }
 
-/// Username availability from the development account contract (D-139).
+/// Users `CheckUserName` / `SaveUserName` shape (D-161).
+///
+/// Server trims and lower-cases, then applies `\A[a-z][a-z0-9]{4,19}\z`.
+abstract final class UsernamePolicy {
+  static const minLength = 5;
+  static const maxLength = 20;
+  static final shape = RegExp(r'^[A-Za-z][A-Za-z0-9]{4,19}$');
+  static final wire = RegExp(r'^[a-z][a-z0-9]{4,19}$');
+
+  static String normalize(String value) => value.trim().toLowerCase();
+
+  static bool hasLegalShape(String value) => shape.hasMatch(value.trim());
+
+  static bool matchesWire(String value) => wire.hasMatch(normalize(value));
+}
+
+/// Username availability from Users `CheckUserName` (D-161).
 final class UsernameCheck {
   const UsernameCheck({required this.available, this.suggestions = const []});
   final bool available;

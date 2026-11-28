@@ -1,0 +1,19 @@
+{
+  "source": "docs/Sample/Payment Machine.html",
+  "decision": "D-174",
+  "assets": {
+    "assets/images/shop/paper_noise.png": "b398e8bc6c93786a23c4168a435b6ca47eff9de75ed6295ead2e403712d3b9cb",
+    "assets/images/shop/paper_noise.svg": "79021ffd7e33cfaf2d2b3e45086c6b1a3ef0931a80a863f2e897ef0c8de2e8f4",
+    "assets/images/shop/receipt_cash.svg": "3567df8fb96c4451c89c9948ab1b1f5eeabf02e7e5e3472e56cf5eb1a853aa72",
+    "assets/images/shop/receipt_cut.svg": "2d492c8aa163c458f2a1e18e93c532ceb015389521eead388c7f615dc681e7f9",
+    "assets/images/shop/receipt_failure.svg": "8fb3cc00169d4148d06265c7e00606d16f22655601f4eac3efa1f99431a4abaa",
+    "assets/images/shop/receipt_logo.svg": "192a21388e85aed0acf5c9329a2351cab7b38722f282df9a65e6cb1c1577b2e5",
+    "assets/images/shop/receipt_points.svg": "3a45022340a619db1c8a5a56d5f3e2a84a93d97418eee5c7efe1c534c9faa014",
+    "assets/images/shop/receipt_success.svg": "5c0340615ee5dbb88b583c02c9d71e34a26d3c76d69a7d7db21071b361a4b7a0",
+    "assets/images/shop/receipt_token.svg": "3a45022340a619db1c8a5a56d5f3e2a84a93d97418eee5c7efe1c534c9faa014",
+    "assets/images/shop/receipt_cut.png": "8658792fd0174c5b94ab739800b73b2209270d8d68ef6de2aa5d7e0aa154ff8a"
+  },
+  "noise": "Original SVG feTurbulence tile rendered by Chromium at 200x200, transparent background; not regenerated per frame.",
+  "extraction": "HTML5 foreign-content parser retains SVG element and attribute case; original geometry and filter definitions preserved.",
+  "cutRaster": "Original source SVG rendered by Chromium at 3x (912x30) with its original filter/clip definitions; no geometry edits."
+}

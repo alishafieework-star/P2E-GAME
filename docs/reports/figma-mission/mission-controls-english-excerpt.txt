@@ -1,0 +1,635 @@
+8004: /* ===================== Missions & Quests (wireframe M01–M62) ===================== */
+8005: const MT = {daily:() => "Daily", weekly:() => "Weekly", once:() => "One-time"};
+8006: /* For-you missions (one list, every category) */
+8007: const WM = () => [
+8008:   {id:'login', cat:'platform', ic:'login', t:"Log in today", meta:`${MT.daily()} · ${"platform mission"}`, cur:1, max:1, lbl:"Completed", p:20, tk:5, st:'ready', reset:"Resets in 6h 12m"},
+8009:   {id:'psign', cat:'apps', ic:'i:insta', t:"Sign up in Partner App", meta:`${MT.once()} · ${"confirmed by Partner App"}`, cur:1, max:1, lbl:"Confirmed 10:42", p:100, st:'ready'},
+8010:   {id:'letter5', cat:'games', g:'letter', ic:'g:letter', t:"Finish 5 Letter Burp levels", meta:`${MT.weekly()} · Letter Burp`, cur:5, max:5, unit:"levels", p:60, g2:25, st:'ready', reset:"Claim before Mon 00:00 · 3d 6h left"},
+8011:   {id:'pinstall', cat:'apps', ic:'i:insta', t:"Install Partner App", meta:`${MT.once()} · ${"Partner App is confirming your install"}`, p:30, tk:5, st:'pending', note:"Usually minutes · up to 48 h"},
+8012:   {id:'rail_master', cat:'games', g:'railway', ic:'g:railway', quest:1, t:"Railway Canyon Master", meta:"Score 1,000 in one game", step:[3, 5], p:300, g2:80, st:'soon', ends:"Ends in 10h"},
+8013:   {id:'railscore', cat:'games', g:'railway', ic:'g:railway', t:"Score 500 in Railway Canyon", meta:`${MT.daily()} · Railway Canyon`, cur:320, max:500, unit:"score", p:40, g2:15, st:'prog', reset:"Resets in 6h 12m"},
+8014:   {id:'play3', cat:'platform', ic:'stadia_controller', t:"Play any 3 games", meta:`${MT.daily()} · ${"any game counts"}`, cur:2, max:3, unit:"games", p:30, tk:5, st:'prog'},
+8015:   {id:'nplayer', cat:'platform', ic:'rocket_launch', quest:1, t:"New player journey", meta:"Next: Link your MCI line", step:[2, 4], p:200, tk:40, st:'prog'},
+8016:   {id:'qa_grabby', cat:'qa', ic:'g:grabby', qa:1, t:"Test Grabby Crab beta", meta:"Game test · build 0.9.3 · ends in 2d", spots:[12, 50], p:350, g2:5, st:'new'},
+8017:   {id:'sv_habits', cat:'surveys', ic:'quiz', sv:1, t:"Gaming habits survey", meta:"Nova Games · sponsored · ~4 min", p:40, tk:5, st:'new'}];
+8018: const wmById = id => WM().find(m => m.id === id);
+8019: const wmDone = id => !!WS().c[id];
+8020: const wmReady = () => WM().filter(m => m.st === 'ready' && !wmDone(m.id));
+8021: const wmBtn = m => wmDone(m.id) ? wSt('', "Claimed", 'check_circle')
+8022:   : m.st === 'ready' ? wB("Claim", 'grad', `data-act="wmClaim" data-id="${m.id}"`)
+8023:   : m.st === 'pending' ? wSt('warn', "Pending", 'schedule')
+8024:   : m.quest ? wB("Continue", '', `data-act="wmOpen" data-id="${m.id}"`)
+8025:   : m.qa ? wB("Join", '', `data-act="wmOpen" data-id="${m.id}"`)
+8026:   : m.sv ? wB("Continue", '', `data-act="wmOpen" data-id="${m.id}"`)
+8027:   : wB("Play", '', `data-act="wmOpen" data-id="${m.id}"`);
+8028: const wmCard = m => { const done = wmDone(m.id);
+8029:   const tag = m.quest ? wSt('pur', "Quest", 'flag') : m.qa ? wSt('pri', "QA · testing", 'bug_report') : m.sv ? wSt('pri', "Survey", 'quiz') : '';
+8030:   const prog = m.quest ? `<div class="w-pr"><div class="w-pr-l"><span>${"Step"} <b class="fn">${m.step[0]}</b> ${"of"} <span class="fn">${m.step[1]}</span></span><span>${"Final reward"}</span></div><div class="w-steps">${Array.from({length:m.step[1]}, (_, i) => `<i class="${i < m.step[0] - 1 ? 'on' : i === m.step[0] - 1 ? 'cur' : ''}"></i>`).join('')}</div></div>`
+8031:     : m.qa ? wProg(m.spots[1] - m.spots[0], m.spots[1], '', "spots taken")
+8032:     : m.max ? (done || m.st === 'ready' ? '' : wProg(m.cur, m.max, '', m.unit || '')) : '';
+8033:   return `<div class="w-mc${done ? ' dim' : ''}" data-act="wmOpen" data-id="${m.id}" role="button" tabindex="0">
+8034:     <div class="w-it">${wIc(m.ic)}<div class="w-tx"><b>${m.t}</b><small>${m.meta}</small>${tag}</div>${wmBtn(m)}</div>${prog}
+8035:     <div class="w-mc-f">${wRw(m.p, WM.tk(m), m.g2, done)}${m.note ? `<span class="w-meta">${m.note}</span>` : m.ends ? wSt('warn', m.ends, 'timer') : ''}</div></div>`; };
+8036: WM.tk = m => m.tk || 0;
+8037: 
+8038: const wmFilt = () => WS().f.mis || (WS().f.mis = {cat:[], type:[], st:[], sort:'ready'});
+8039: const wmFiltN = () => { const f = wmFilt(); return f.cat.length + f.type.length + f.st.length + (f.sort !== 'ready' ? 1 : 0); };
+8040: const wmForYou = () => { const f = wmFilt(); let L = WM();
+8041:   if (f.cat.length) L = L.filter(m => f.cat.includes(m.cat));
+8042:   if (f.st.length) L = L.filter(m => f.st.includes(m.st === 'soon' || m.st === 'new' ? 'prog' : m.st));
+8043:   const g = [['ready', "Ready to claim", 'redeem'], ['pending', "Waiting for confirmation", 'schedule'], ['soon', "Ends soon", 'timer'], ['prog', "In progress", 'trending_up'], ['new', "New for you", 'auto_awesome']];
+8044:   return g.map(([k, t, ic]) => { const it = L.filter(m => m.st === k); return it.length ? `<div class="w-grp"><span class="w-cap">${ms(ic, 'fill')}${t}</span>${it.map(wmCard).join('')}</div>` : ''; }).join('') || wEmpty('filter_alt_off', "Nothing matches these filters", "Loosen the filters or reset them.", wB("Reset filters", 'ton m blk', 'data-act="wmFReset"')); };
+8045: const wmClaimAll = () => { const R = wmReady(), n = R.length + READY.filter(q => !(U.fClaimed || {})[q.g]).length; if (!n) return '';
+8046:   const p = R.reduce((a, m) => a + m.p, 0), t = R.reduce((a, m) => a + WM.tk(m), 0);
+8047:   return `<div class="w-ca">${wIc('redeem', 'pri')}<div class="w-tx"><b><span class="fn">${n}</span> ${"rewards ready to claim"}</b><small>${"Missions and quests together"} · <span class="fn">+${fmtN(p)}</span> ${PTS()} · <span class="fn">+${fmtN(t)}</span> T</small></div>${wB("Claim all", 'grad', 'data-act="wmClaimAll"')}</div>`; };
+8048: /* Mission tab: Figma page stays as is — only the Claim all strip is added (For you removed 15 Nov) */
+8049: { const _m = screens.mission; screens.mission = (...a) => { const o = _m(...a);
+8050:     const ca = wmClaimAll(); if (ca) { const k = o.html.indexOf('<section class="fsec">', o.html.indexOf('fsec fcats')); if (k > 0) o.html = o.html.slice(0, k) + `<section class="fsec w-pad">${ca}</section>` + o.html.slice(k); }
+8051:     return o; }; }
+8052: ACTX.wmOpen = (a, e) => { if (e && e.target.closest('button') && e.target.closest('button') !== a) return; const m = wmById(a.dataset.id); if (!m) return;
+8053:   if (m.quest) { U.wq = m.id; return go('wQuest'); } if (m.qa) return go('wQA'); if (m.sv) return go('wSvIntro'); if (m.st === 'pending') return wmWait(m); wmDetail(m); };
+8054: function wmDetail(m){ const ready = m.st === 'ready' && !wmDone(m.id), done = wmDone(m.id);
+8055:   wSheet(`${wSH(m.t, m.meta, m.ic)}
+8056:     <div class="w-card"><div class="w-big"><span class="fn">${fmtN(done || ready ? m.max : m.cur)}</span><small>/ <span class="fn">${fmtN(m.max)}</span> ${m.unit || ''}</small></div>${bar(done || ready ? 1 : m.cur / m.max)}<div class="w-mc-f"><span class="w-meta">${ready ? "Completed" : "Your best score today"}</span>${m.reset ? wSt(ready ? 'warn' : '', m.reset, 'timer') : ''}</div></div>
+8057:     <div class="w-sec"><span class="w-cap">${"Reward"}</span><div class="w-box"><div class="w-it">${wIc('account_balance_wallet', 'pri')}<div class="w-tx"><b><span class="fn">+${fmtN(m.p)}</span> ${"Points"}</b><small>${"to your Wallet"}</small></div></div>${m.g2 || WM.tk(m) ? `<div class="w-it">${wIc(m.g ? 'g:' + m.g : 'token', 'pur')}<div class="w-tx"><b><span class="fn">+${fmtN(m.g2 || WM.tk(m))}</span> ${m.g ? gname(m.g) + ' Token' : "Platform Tokens"}</b><small>${"ranks you on the leaderboard"}</small></div></div>` : ''}</div></div>
+8058:     <div class="w-sec"><span class="w-cap">${"How it counts"}</span>${wUL(["Counts by itself when you play in MyGame.", m.cat === 'games' ? "Your best single-game score today counts." : "Progress comes only from server events.", "Claim before the reset, or the reward expires."])}</div>
+8059:     ${done ? wB("Claimed", 'm blk', 'disabled') : ready ? wB("Claim reward", 'grad m blk', `data-act="wmClaim" data-id="${m.id}"`) : wB(m.g ? `${"Play"} ${gname(m.g)}` : "Go", 'pri m blk', m.g ? 'data-go="games"' : 'data-go="games"')}
+8060:     <button type="button" class="w-btn txt" data-act="wTicket" data-sec="missions" data-ref="${esc(m.t)}">${"Progress not counting? Report a problem"}</button>`); }
+8061: function wmWait(m){ wSheet(`${wSH("Waiting for Partner App", `${m.t} · <span class="fn">+${fmtN(m.p)}</span> ${PTS()}`, 'schedule')}
+8062:   <div class="w-card">${wTL([["You opened Partner App", wDate(Date.now() - 3 * 36e5, 1), 'done'], ["Partner App sends the confirmation", "Usually a few minutes, up to 48 h · 45 h left", 'cur'], ["Reward ready to claim", T('اعلان می‌گیری', "You'll get a notification", 'ستصلك إشعار')]])}</div>
+8063:   ${wInfo('info', wUL(["Make sure you signed in with your MyGame account in the app.", "Keep the app installed until the reward is confirmed."]))}
+8064:   <div class="w-acts">${wB("Close", 'ton m', 'data-close')}${wB("Open Partner App", 'pri m', 'data-act="soon"')}</div>`); }
+8065: ACTX.wmClaim = async a => { const m = wmById(a.dataset.id); if (!m || wmDone(m.id)) return; await busy(a, 550); WS().c[m.id] = Date.now(); bump('pts', m.p); wmLog(m.t, m.p, WM.tk(m) + (m.g2 || 0), m.cat); wmClaimed([[m.t, m.p, WM.tk(m), m.g2, m.g]]); };
+8066: const wmLog = (t, p, tk, cat) => { (WS().h = WS().h || []).unshift({t, p, tk, cat, at:Date.now(), s:'ok'}); };
+8067: function wmClaimed(items, failed){ const P = items.reduce((a, x) => a + (x[1] || 0), 0), Tk = items.reduce((a, x) => a + (x[2] || 0) + (x[3] || 0), 0), one = items.length === 1 && !failed;
+8068:   confetti();
+8069:   wDlg(`${wSeal('ok')}<div class="w-hero" style="margin-top:-8px"><h1>${one ? "Reward claimed" : `<span class="fn">${items.length}</span> ${"rewards claimed"}`}</h1>${one ? `<p>${items[0][0]}</p>` : ''}</div>
+8070:     ${one ? `<div class="w-rw" style="justify-content:center">${wP(items[0][1])}${items[0][2] ? wT(items[0][2]) : ''}${items[0][3] ? wGT(items[0][3]) : ''}</div>`
+8071:       : `<div class="w-box dk">${items.map(x => `<div class="w-mc-f"><span class="w-meta" style="color:var(--on-base);font-size:14px;line-height:18px">${x[0]}</span><div class="w-rw">${wP(x[1])}</div></div>`).join('')}${failed ? `<div class="w-mc-f"><span class="w-meta" style="color:var(--rose-500);font-size:14px;line-height:18px">${failed}</span>${wB("Try again", 'dng', 'data-act="wmFail"')}</div>` : ''}<div class="w-dash"></div><div class="w-mc-f"><b style="color:var(--on-emph)">${"Total"}</b><div class="w-rw">${wP(P)}${Tk ? wT(Tk) : ''}</div></div></div>`}
+8072:     ${wKV([["Points balance", `<span class="fn">${fmtN(ptsNow())}</span> ${PTS()}`]])}
+8073:     <div class="w-acts">${wB("See leaderboard", 'ton m', 'data-go="leaderboard"')}${wB("Done", 'pri m', 'data-act="wmDone"')}</div>`); }
+8074: ACTX.wmDone = () => { closeOverlay(); render(false); };
+8075: ACTX.wmClaimAll = async a => { const R = wmReady(); await busy(a, 700); const items = R.map(m => { WS().c[m.id] = Date.now(); bump('pts', m.p); wmLog(m.t, m.p, WM.tk(m) + (m.g2 || 0), m.cat); return [m.t, m.p, WM.tk(m), m.g2]; });
+8076:   READY.forEach(q => { if (!(U.fClaimed || {})[q.g]) { U.fClaimed = Object.assign(U.fClaimed || {}, {[q.g]:1}); bump('pts', q.of); items.push([(GT[q.g] || {}).n || q.g, q.of, 0, 0]); } });
+8077:   const failFirst = !WS().failOnce; WS().failOnce = 1; wmClaimed(items, failFirst ? `${"Log in 7 days in a row"} · ${"couldn’t claim"}` : ''); };
+8078: ACTX.wmFail = () => wDlg(`${wSeal('bad')}<div class="w-hero" style="margin-top:-8px"><h1>${"Couldn’t claim your reward"}</h1><p>${"Your reward is safe. It stays ready to claim until the mission resets in 6h 12m. Check your connection and try again."}</p></div>
+8079:   <span class="w-meta" style="text-align:center">${"Error"} <span class="en">MQ-503</span></span>
+8080:   <div class="w-acts">${wB("Contact support", 'ton m', 'data-act="wTicket" data-sec="missions" data-ref="MQ-503"')}${wB("Try again", 'pri m', 'data-act="wmRetry"')}</div>`);
+8081: ACTX.wmRetry = async a => { await busy(a, 600); bump('pts', 100); wmLog("Log in 7 days in a row", 100, 20, 'platform'); wmClaimed([["Log in 7 days in a row", 100, 20, 0]]); };
+8082: ACTX.wmHow = () => wSheet(`${wSH("How missions & quests work", "Rewards, resets and claims", 'help')}
+8083:   ${[['today', "Daily missions", "New every day at 00:00. Claim before reset or the reward expires."],
+8084:      ['date_range', "Weekly missions", "Reset on Monday 00:00, when the leaderboard week closes."],
+8085:      ['flag', "Quests", "3 to 5 steps, done in order, with an end date. Finishing always pays a final reward; some steps pay too."],
+8086:      ['redeem', "Rewards", "Points go to your Wallet. Tokens rank you on leaderboards: game missions pay that game’s Token, the rest pay the platform Token."],
+8087:      ['verified_user', "Fair play", "Only games played in MyGame count. Cheating removes the rewards and Tokens."]]
+8088:     .map(([ic, t, p]) => `<div class="w-it" style="align-items:flex-start">${wIc(ic, 'sm')}<div class="w-tx"><b>${t}</b><span>${p}</span></div></div>`).join('')}
+8089:   ${wB("Got it", 'pri m blk', 'data-close')}`);
+8090: /* M03 filters sheet */
+8091: ACTX.wmFilters = () => { const f = JSON.parse(JSON.stringify(wmFilt()));
+8092:   const grp = (k, t, items) => `<div class="w-fg"><span class="w-cap">${t}</span><div class="w-chips">${items.map(([v, l]) => `<button type="button" class="w-chip${f[k].includes(v) ? ' on' : ''}" data-fk="${k}" data-fv="${v}">${l}</button>`).join('')}</div></div>`;
+8093:   const cnt = () => WM().filter(m => (!f.cat.length || f.cat.includes(m.cat)) && (!f.st.length || f.st.includes(m.st === 'soon' || m.st === 'new' ? 'prog' : m.st))).length;
+8094:   const sc = wSheet(`${wSH("Filters", "Narrow the For you list on the Missions tab.")}
+8095:     ${grp('cat', "Category (pick any)", [['games', "Games"], ['apps', "Apps"], ['qa', "QA"], ['surveys', "Surveys"], ['platform', "Platform"]])}
+8096:     ${grp('type', "Mission type", [['daily', MT.daily()], ['weekly', MT.weekly()], ['once', MT.once()], ['camp', "Campaign"]])}
+8097:     ${grp('st', "Status (pick any)", [['ready', "Ready to claim"], ['pending', "Waiting"], ['prog', "In progress"]])}
+8098:     <div class="w-fg"><span class="w-cap">${"Sort by"}</span><div class="w-chips">${[['ready', "Ready to claim first"], ['end', "Ending soonest"], ['big', "Biggest reward"]].map(([v, l]) => `<button type="button" class="w-chip${f.sort === v ? ' on' : ''}" data-sort="${v}">${l}</button>`).join('')}</div></div>
+8099:     <div class="w-acts">${wB(ms('filter_alt_off', 'fill') + "Clear filter", 'dng m', 'data-x="reset"')}${wB('', 'pri m', 'data-x="apply"')}</div>`);
+8100:   const sync = () => { $('[data-x="apply"]', sc).innerHTML = `${ms('filter_alt', 'fill')}${"Show"} <span class="fn">${cnt()}</span> ${"missions"}`; };
+8101:   sync(); sc.addEventListener('click', e => { const c = e.target.closest('[data-fk]'), s = e.target.closest('[data-sort]'), x = e.target.closest('[data-x]');
+8102:     if (c) { const a = f[c.dataset.fk], v = c.dataset.fv; a.includes(v) ? a.splice(a.indexOf(v), 1) : a.push(v); c.classList.toggle('on'); sync(); }
+8103:     if (s) { f.sort = s.dataset.sort; $$('[data-sort]', sc).forEach(n => n.classList.toggle('on', n === s)); }
+8104:     if (x && x.dataset.x === 'reset') { f.cat = []; f.type = []; f.st = []; f.sort = 'ready'; $$('.w-chip', sc).forEach(n => n.classList.toggle('on', n.dataset.sort === 'ready')); sync(); }
+8105:     if (x && x.dataset.x === 'apply') { WS().f.mis = f; closeOverlay(); render(false); } }); };
+8106: ACTX.wmFReset = () => { WS().f.mis = null; render(false); };
+8107: 
+8108: /* ---------- Quest detail (M11–M14) ---------- */
+8109: const WQ = () => ({
+8110:   rail_master:{g:'railway', t:"Railway Canyon Master", sub:"Railway Canyon quest · 5 steps in order · 3 steps pay a reward", ends:"Ends in 4d 6h", fin:[500, 100],
+8111:     steps:[["Play Railway Canyon 3 times", 3, 3, 0, 0], ["Build 20 rails", 20, 20, 30, 10], ["Score 1,000 in one game", 640, 1000, 40, 15], ["Deliver 4 trains at once", 0, 1, 0, 0], ["Score 2,500 in one game", 0, 2500, 80, 30]]},
+8112:   nplayer:{ic:'rocket_launch', t:"New player journey", sub:"Platform quest · 4 steps in order", ends:"Ends in 12d", fin:[200, 40], plat:1,
+8113:     steps:[["Create your account", 1, 1, 0, 0], ["Play your first game", 1, 1, 20, 5], ["Link your MCI line", 0, 1, 0, 0], ["Claim your first daily streak", 0, 1, 0, 0]]},
+8114:   snack_starter:{g:'snack', t:"Oh, Snack! Starter", sub:"Oh, Snack! quest · 4 steps in order · final reward only", ends:"Ends in 1d 3h", fin:[300, 80],
+8115:     steps:[["Play 3 times", 3, 3, 0, 0], ["Eat 50 fruits", 50, 50, 0, 0], ["Reach length 40", 40, 40, 0, 0], ["Win 3 rounds", 3, 3, 0, 0]]},
+8116:   hokm_pro:{g:'hokm', t:"Hokm Pro", sub:"Hokm quest · 5 steps, done in order", ended:"Ended Sun 19 Oct", fin:[400, 90],
+8117:     steps:[["Play 3 times", 3, 3, 0, 0, 'ok'], ["Win 10 hands", 10, 10, 30, 10, 'claimed'], ["Win a Kot", 1, 1, 40, 15, 'expired'], ["Win 3 games in a row", 1, 3, 0, 0], ["Win 20 games", 6, 20, 80, 30]]}});
+8118: screens.wQuest = () => { const id = U.wq || 'rail_master', q = WQ()[id], st = WS().step[id] || {}, fin = WS().c['q_' + id];
+8119:   const doneN = q.steps.filter((s, i) => s[1] >= s[2]).length, all = doneN === q.steps.length, cur = q.steps.findIndex(s => s[1] < s[2]);
+8120:   const unclaimed = q.steps.findIndex((s, i) => s[1] >= s[2] && s[3] && !st[i] && s[5] !== 'claimed' && s[5] !== 'expired');
+8121:   const icon = q.g ? 'g:' + q.g : q.ic, tk = (v, off) => q.plat ? wT(v, off) : wGT(v, off);
+8122:   const status = q.ended ? wSt('bad', "Ended", 'event_busy') : fin ? wSt('ok', "Completed", 'check_circle') : all ? wSt('ok', "All steps done", 'check_circle') : wSt('pri', "In progress", 'trending_up');
+8123:   const row = (s, i) => { const done = s[1] >= s[2], lock = !done && i > cur && !q.ended, isCur = i === cur && !q.ended, cl = st[i] || s[5] === 'claimed', exp = s[5] === 'expired' || (q.ended && done && s[3] && !cl);
+8124:     const right = s[3] ? (done && !cl && !exp && !q.ended ? wB("Claim", 'grad', `data-act="wqStep" data-i="${i}"`) : `<div class="w-rw">${wP(s[3], cl || exp || lock)}${tk(s[4], cl || exp || lock)}</div>`) : '';
+8125:     const line = exp ? "Done but not claimed · expired" : cl ? "Claimed" : done ? "Done" : lock ? T('بعد از مرحلهٔ قبل باز می‌شود', `Unlocks after step ${i}`, 'تُفتح لاحقًا') : q.ended ? "Not finished" : `<span class="fn">${fmtN(s[1])}</span> / <span class="fn">${fmtN(s[2])}</span>`;
+8126:     return `<div class="w-qst${done ? ' done' : ''}${isCur ? ' cur' : ''}${lock ? ' lock' : ''}"><i>${done ? ms('check', 'fill') : lock ? ms('lock', 'fill') : `<span class="fn">${i + 1}</span>`}</i><div class="w-tx"><b>${s[0]}</b><small>${line}${s[3] ? '' : (done ? ' · ' + "No step reward" : '')}</small>${isCur && s[2] > 1 ? bar(s[1] / s[2]) : ''}</div>${right}</div>`; };
+8127:   const finCard = `<div class="w-card" style="background:linear-gradient(135deg,rgba(0,166,244,.14),rgba(138,56,245,.16) 60%,rgba(255,32,86,.12)),var(--sc-base)"><div class="w-mc-f"><span class="w-cap" style="padding:0">${all && !fin ? "Final reward is ready" : T('جایزهٔ نهایی · همهٔ مرحله‌ها را تمام کن', `Final reward · finish all ${q.steps.length} steps`, 'المكافأة النهائية')}</span>${q.ended || fin || all ? status : ''}</div><div class="w-rw">${wP(q.fin[0], fin)}${tk(q.fin[1], fin)}</div>
+8128:     <div class="w-pr"><div class="w-pr-l"><span>${"Step"} <b class="fn">${Math.min(doneN + 1, q.steps.length)}</b> ${"of"} <span class="fn">${q.steps.length}</span> · <span class="fn">${doneN}</span> ${"done"}</span><span>${q.ended || q.ends}</span></div><div class="w-steps">${q.steps.map((s, i) => `<i class="${s[1] >= s[2] ? 'on' : i === cur && !q.ended ? 'cur' : ''}"></i>`).join('')}</div></div></div>`;
+8129:   const ended = q.ended ? wInfo('event_busy', `<b>${"This quest has ended"}</b>${T(`${doneN} از ${q.steps.length} مرحله را انجام دادی. جایزه‌هایی که گرفتی مال توست؛ جایزهٔ نهایی و مرحله‌های دریافت‌نشده بسته شدند.`, `You finished ${doneN} of ${q.steps.length} steps. Rewards you claimed are yours. The final reward and unclaimed steps are closed.`, 'انتهت.')}`, 'bad') : '';
+8130:   const foot = q.ended ? wB("Find a new quest", 'pri m blk', 'data-go="mission"')
+8131:     : all && !fin ? (unclaimed >= 0 ? wB("Claim the step reward first", 'grad m blk', `data-act="wqStep" data-i="${unclaimed}"`) : `${wB("Claim quest reward", 'grad m blk', 'data-act="wqFinal"')}<small>${"Claim before the quest ends"} · ${q.ends}</small>`)
+8132:     : fin ? wB("Find a new quest", 'pri m blk', 'data-go="mission"') : wB(q.g ? `${"Play"} ${gname(q.g)}` : "Go to the next step", 'pri m blk', q.g ? 'data-go="games"' : 'data-act="soon"');
+8133:   return { html: wPage(wBar('', `<button type="button" class="w-ib" data-act="wmHow" aria-label="?">${ms('help')}</button>`),
+8134:     `<div class="w-it">${wIc(icon, 'lg')}<div class="w-tx"><b style="font-size:22px;line-height:28px">${q.t}</b><span>${q.sub}</span></div></div>${ended}${finCard}
+8135:      <div class="w-sec">${wH("Steps")}<div class="w-qs">${q.steps.map(row).join('')}</div></div>
+8136:      <div class="w-acts">${wB(ms('help') + "Quest rules", 'ton', 'data-act="wmHow"')}${wB(ms('flag') + "Report a problem", 'ton', `data-act="wTicket" data-sec="missions" data-ref="${esc(q.t)}"`)}</div>`, foot) }; };
+8137: ACTX.wqStep = async a => { const id = U.wq, q = WQ()[id], s = q.steps[+a.dataset.i]; await busy(a, 500); (WS().step[id] = WS().step[id] || {})[a.dataset.i] = 1; bump('pts', s[3]); wmLog(`${q.t} · ${s[0]}`, s[3], s[4], q.plat ? 'platform' : 'games'); wmClaimed([[s[0], s[3], q.plat ? s[4] : 0, q.plat ? 0 : s[4]]]); };
+8138: ACTX.wqFinal = async a => { const id = U.wq, q = WQ()[id]; await busy(a, 700); WS().c['q_' + id] = 1; bump('pts', q.fin[0]); wmLog(q.t, q.fin[0], q.fin[1], 'quest'); confetti(); go('wQuestDone'); };
+8139: screens.wQuestDone = () => { const q = WQ()[U.wq || 'snack_starter'];
+8140:   return { html: wPage(wBar(''), `${wSeal('ok')}<div class="w-hero" style="margin-top:-8px"><h1>${"Quest complete!"}</h1><p>${q.t} · <span class="fn">${q.steps.length}</span> ${"of"} <span class="fn">${q.steps.length}</span> ${"steps"}</p></div>
+8141:     <div class="w-rw" style="justify-content:center">${wP(q.fin[0])}${q.plat ? wT(q.fin[1]) : wGT(q.fin[1])}</div>
+8142:     <div class="w-card">${wKV([["Points balance", `<span class="fn">${fmtN(ptsNow())}</span> ${PTS()}`], [q.g ? `${gname(q.g)} Tokens` : "Platform Tokens", `<span class="fn">${fmtN(332 + q.fin[1])}</span>`]])}</div>`,
+8143:     `${wB("Find a new quest", 'pri m blk', 'data-go="mission"')}${wB(q.g ? `${"See board"} ${gname(q.g)}` : "See leaderboard", 'ton m blk', 'data-go="leaderboard"')}`) }; };
+8144: 
+8145: /* ===================== Mission categories: Games · Apps · QA · Surveys · Platform · History ===================== */
+8146: const wCamp = (t, s, ends, k = 0) => `<div class="w-camp"><div class="w-mc-f">${wSt('pur', "Campaign", 'campaign')}${wSt('warn', ends, 'timer')}</div><b>${t}</b><span>${s}</span>${wB("View", 'ton', `data-act="campaign" data-id="coc" data-k="${k}"`)}</div>`;
+8147: ACTX.fmCat = a => { const k = a.dataset.k; const to = {games:'wmGames', apps:'wmApps', qa:'wmQA', surveys:'wmSurveys', platform:'wmPlatform'}[k]; if (to) return go(to); U.fmCat = k; go('fmCat'); };
+8148: 
+8149: /* ---------- Games (M15–M18) ---------- */
+8150: const WGM = () => [
+8151:   {g:'railway', tk:340, line:"2 missions · played today", ms:['railscore', 'rail5']},
+8152:   {g:'letter', tk:85, line:"1 mission · 1 ready to claim", ms:['letter5']},
+8153:   {g:'snack', tk:120, line:"1 mission · played 2 days ago", ms:['snack2']}];
+8154: const WGX = () => ({rail5:{id:'rail5', cat:'games', g:'railway', ic:'g:railway', t:"Play Railway Canyon 5 times", meta:`${MT.weekly()} · Railway Canyon`, cur:3, max:5, unit:"games", p:60, g2:25, st:'prog'},
+8155:   snack2:{id:'snack2', cat:'games', g:'snack', ic:'g:snack', t:"Win 2 rounds of Oh, Snack!", meta:`${MT.daily()} · Oh, Snack!`, cur:0, max:2, unit:"wins", p:40, g2:10, st:'prog'},
+8156:   grab1:{id:'grab1', cat:'games', g:'grabby', ic:'g:grabby', t:"Play Grabby Crab once", meta:`${MT.daily()} · Grabby Crab · ${"starter"}`, cur:0, max:1, unit:"game", p:30, g2:10, st:'new'},
+8157:   ball1:{id:'ball1', cat:'games', g:'ball8', ic:'g:ball8', t:"Score 200 in 8 Ball Pool", meta:`${MT.weekly()} · 8 Ball Pool`, cur:0, max:200, unit:"score", p:50, g2:20, st:'new'}});
+8158: const wmAny = id => wmById(id) || WGX()[id];
+8159: { const _o = wmById; }
+8160: ACTX.wmOpen2 = a => { const m = wmAny(a.dataset.id); if (m) wmDetail(m); };
+8161: const wmCard2 = m => wmCard(m).replace(/data-act="wmOpen"/g, 'data-act="wmOpen2"');
+8162: const MI = {railscore:'scoreboard', rail5:'replay', letter5:'flag', snack2:'trophy'};
+8163: const wmCardIn = m => wmCard2(Object.assign({}, m, {ic:MI[m.id] || 'flag', meta:String(m.meta).split(' · ')[0]})).replace('class="w-mc', 'class="w-mc w-in2');
+8164: const questIn = () => `<div class="w-mc w-in2" data-act="wmOpen" data-id="rail_master"><div class="w-it">${wIc('flag')}<div class="w-tx"><b>${"Railway Canyon Master"}</b><small>${"Step 3 of 5 · Score 1,000 in one game"}</small>${wSt('pur', "Quest", 'flag')}</div>${wB("Continue", '', 'data-act="wmOpen" data-id="rail_master"')}</div><div class="w-steps">${[1, 1, 2, 0, 0].map(x => `<i class="${x === 1 ? 'on' : x === 2 ? 'cur' : ''}"></i>`).join('')}</div><div class="w-mc-f">${wRw(300, 0, 80)}<span class="w-meta">${"Final reward"}</span></div></div>`;
+8165: const gHead = (r) => `<div class="w-it">${wIc('g:' + r.g)}<div class="w-tx"><b>${gname(r.g)}</b><small>${r.line}</small></div><span class="w-tk">${ICT(18)}<b class="fn">${fmtN(r.tk)}</b><small class="en">T</small></span></div>`;
+8166: screens.wmGames = () => { const v = WS().gv || 'fy', gf = WS().gGame;
+8167:   const fy = `
+8168:     <div class="w-grp"><span class="w-cap">${ms('history', 'fill')}${"Your games · last 30 days"}</span>${WGM().filter(r => !gf || r.g === gf).map(r => `<div class="w-card" style="gap:10px">${gHead(r)}${r.g === 'railway' ? questIn() : ''}${r.ms.map(id => wmCardIn(wmAny(id))).join('')}</div>`).join('')}</div>
+8169:     ${gf ? '' : `<div class="w-grp"><span class="w-cap">${ms('auto_awesome', 'fill')}${"Suggested for you"}</span><p class="w-sub" style="margin:-6px 0 0">${"Based on the games you play most · you haven’t played these yet"}</p>${['grab1', 'ball1'].map(id => wmCard2(WGX()[id])).join('')}</div>
+8170:     ${wB("See all games with missions", 'ton m blk', 'data-act="wgSeg" data-v="all"')}`}`;
+8171:   const AG = [['railway', "Your game · 2 missions in progress", ''], ['letter', "1 mission", 'claim'], ['chess', "1 mission · not started"], ['hokm', "No missions right now", 'off'], ['ball8', "1 mission · new this week", 'new'], ['poker', "2 missions · not started"], ['snack', "1 mission"], ['grabby', "1 starter mission"], ['backgammon', "3 missions"]];
+8172:   const all = `<span class="w-cap">${"8 games have missions now · A–Z"}</span>${AG.sort((a, b) => gname(a[0]).localeCompare(gname(b[0]))).map(([g, l, s]) => `<button type="button" class="w-inv${s === 'off' ? ' dim' : ''}" data-act="wgGame" data-g="${g}" ${s === 'off' ? 'disabled' : ''}>${wIc('g:' + g)}<div class="w-tx"><b>${gname(g)}</b><small>${l}</small></div>${s === 'claim' ? wSt('ok', "Claim", 'redeem') : s === 'new' ? wSt('pri', "New") : ''}${ms(ar())}</button>`).join('')}`;
+8173:   return { html: wSub('fmHist', "Games", `<span class="fn">12</span> ${"missions"} · <span class="fn">2</span> ${"quests"}`,
+8174:     `${wCamp("Double Points weekend", "2× Points on every Railway Canyon and Oh, Snack! mission", "Ends in 1d 6h")}
+8175:      <div class="w-mc-f">${wSeg([['fy', "For you"], ['all', "All games"]], v, 'wgSeg')}${wFiltBtn(gf ? 1 : 0, 'wgFilters')}</div>
+8176:      ${gf ? `<div class="w-chips"><button type="button" class="w-chip on" data-act="wgClr">${gname(gf)} ${ms('close_small')}</button></div>` : ''}
+8177:      <div class="w-sec">${v === 'all' ? all : fy}</div>`) }; };
+8178: ACTX.wgSeg = a => { WS().gv = a.dataset.v; render(false); };
+8179: ACTX.wgGame = a => { WS().gGame = a.dataset.g; WS().gv = 'fy'; render(false); };
+8180: ACTX.wgClr = () => { WS().gGame = null; render(false); };
+8181: ACTX.wgFilters = () => { const pick = WS().gGame;
+8182:   const sc = wSheet(`${wSH("Filters", "Narrow the game missions list.")}
+8183:     <div class="w-fg"><span class="w-cap">${"Show"}</span>${wSeg([['fy', "For you"], ['all', "All games"]], WS().gv || 'fy', 'wgSegS')}</div>
+8184:     <div class="w-fg"><span class="w-cap">${"Game"}</span><button type="button" class="w-sel" data-act="wgPicker"><span><small>${"Pick a game"}</small>${pick ? gname(pick) : "Any game"}</span>${ms('expand_more')}</button></div>
+8185:     <div class="w-fg"><span class="w-cap">${"Mission type"}</span><div class="w-chips">${["All", MT.daily(), MT.weekly(), "Quest"].map((l, i) => `<button type="button" class="w-chip${i ? '' : ' on'}" data-t>${l}</button>`).join('')}</div></div>
+8186:     <div class="w-fg"><span class="w-cap">${"Status (pick any)"}</span><div class="w-chips">${["Ready to claim", "In progress", "Not started", "Claimed"].map((l, i) => `<button type="button" class="w-chip${i < 3 ? ' on' : ''}" data-t>${l}</button>`).join('')}</div></div>
+8187:     <div class="w-acts">${wB(ms('filter_alt_off', 'fill') + "Clear filter", 'dng m', 'data-act="wgClrS"')}${wB(`${"Show"} <span class="fn">6</span> ${"missions"}`, 'pri m', 'data-act="wmDone"')}</div>`);
+8188:   sc.addEventListener('click', e => { const c = e.target.closest('[data-t]'); if (c) c.classList.toggle('on'); }); };
+8189: ACTX.wgSegS = a => { WS().gv = a.dataset.v; $$('.w-seg button', a.parentElement.parentElement).forEach(b => b.classList.toggle('on', b === a)); };
+8190: ACTX.wgClrS = () => { WS().gGame = null; WS().gv = 'fy'; closeOverlay(); render(false); };
+8191: ACTX.wgPicker = () => wSheet(`${wSH("Pick a game", "Opened from Game on the Games filters.")}
+8192:   <input class="w-in" placeholder="${"Search games"}" oninput="[...this.parentElement.querySelectorAll('[data-g]')].forEach(b=>b.style.display=b.textContent.toLowerCase().includes(this.value.toLowerCase())?'':'none')">
+8193:   <button type="button" class="w-inv" data-act="wgPick" data-g="">${wIc('stadia_controller')}<div class="w-tx"><b>${"Any game"}</b><small>${"All games with missions"}</small></div></button>
+8194:   <span class="w-cap">${"Your games"}</span>${[['railway', "2 missions · 1 quest"], ['letter', "1 mission ready"], ['snack', "1 mission"]].map(([g, l]) => `<button type="button" class="w-inv" data-act="wgPick" data-g="${g}">${wIc('g:' + g)}<div class="w-tx"><b>${gname(g)}</b><small>${l}</small></div></button>`).join('')}
+8195:   <span class="w-cap">${"Other games with missions"}</span>${[['grabby', "1 mission · suggested"], ['ball8', "1 mission"]].map(([g, l]) => `<button type="button" class="w-inv" data-act="wgPick" data-g="${g}">${wIc('g:' + g)}<div class="w-tx"><b>${gname(g)}</b><small>${l}</small></div></button>`).join('')}`);
+8196: ACTX.wgPick = a => { WS().gGame = a.dataset.g || null; WS().gv = 'fy'; closeOverlay(); render(false); };
+8197: 
+8198: /* ---------- Apps (M19–M27) ---------- */
+8199: const WAPP = () => ({
+8200:   partner:{n:"Partner App", ic:'i:insta', by:"Food delivery · by Partner Co.", kind:'apk', mb:38, ver:'2.4',
+8201:     steps:[["Install Partner App", 'claim', 20, 0, "Installed through MyGame · 30 Oct"], ["Open the app and sign in with MyGame", 'pending', 30, 5, "Waiting for Partner App to confirm"], ["Sign up for an account", 'open', 50, 10, "Do this in the app. Confirms within 48 h."], ["Reach level 5 in rewards club", 'sdk', 100, 20, "0 / 5 · tracked by SDK"]]},
+8202:   taxi:{n:'Quick Taxi', ic:'local_taxi', by:"Taxi booking · web app by Quick Taxi Co.", kind:'web',
+8203:     steps:[["Open the web app", 'claim', 20, 0, "Opened in MyGame · 30 Oct"], ["Book your first ride", 'pending', 30, 5, "Waiting for Quick Taxi to confirm"], ["Sign up for an account", 'notconf', 50, 10, "Not confirmed · 1 retry left"], ["Rate 3 rides", 'sdk', 100, 20, "0 / 3 rides · tracked by SDK"]]},
+8204:   book:{n:'Book Club Reader', ic:'menu_book', by:"Reading · by Book Club", kind:'apk', mb:38, fresh:1,
+8205:     steps:[["Install Book Club Reader", 'lockdl', 40, 0, "Finish the download to complete this step"], ["Sign up", 'locked', 60, 10, "Unlocks after install"], ["Read 3 books", 'locked', 150, 30, "Unlocks after install"]]}});
+8206: const appStepBtn = (k, s, i) => s[1] === 'claim' && !WS().c['app_' + k + i] ? wB("Claim", 'grad', `data-act="waClaim" data-k="${k}" data-i="${i}"`) : s[1] === 'claim' ? wSt('ok', "Claimed", 'check_circle') : s[1] === 'pending' ? `<button type="button" class="w-st warn" data-act="waWait" data-k="${k}" data-i="${i}" style="border:0;cursor:pointer">${ms('schedule', 'fill')}${"Pending"}</button>` : s[1] === 'open' ? wB("Open app", 'ton', 'data-act="soon"') : s[1] === 'notconf' ? wB("Retry", 'dng', `data-act="waNot" data-k="${k}" data-i="${i}"`) : s[1] === 'locked' || s[1] === 'lockdl' ? ms('lock', 'fill') : '';
+8207: screens.wmApps = () => { const A = WAPP();
+8208:   const card = (k, line, btn, extra = '') => { const a = A[k]; return `<div class="w-mc" data-act="waOpen" data-k="${k}"><div class="w-it">${wIc(a.ic)}<div class="w-tx"><b>${a.n}</b><small>${line}</small></div>${btn}</div>${extra}</div>`; };
+8209:   return { html: wSub('fmHist', "Apps", `<span class="fn">4</span> ${"apps"} · <span class="fn">11</span> ${"steps"}`,
+8210:     `${wCamp("Autumn Boost", "+50% Points on every Partner App step", "Ends 7 Nov", 1)}
+8211:      ${wInfo('apps', `<b>${"Try partner apps, earn per step"}</b>${"Download right here or open the web app. Each step (install, sign up, reach a level) pays on its own."}`)}
+8212:      <div class="w-mc-f"><span class="w-meta">${"Sort: Most reward · apps you haven’t finished"}</span>${wFiltBtn(0, 'waFilters')}</div>
+8213:      <div class="w-grp"><span class="w-cap">${ms('redeem', 'fill')}${"Ready to claim"}</span>${card('partner', `${"Install · confirmed by app"} · <span class="fn">1</span> ${"of"} <span class="fn">4</span> ${"steps done"}`, appStepBtn('partner', A.partner.steps[0], 0), `<div class="w-mc-f">${wRw(20)}<span class="w-meta">${"Step reward"}</span></div>`)}</div>
+8214:      <div class="w-grp"><span class="w-cap">${ms('apps', 'fill')}${"Your apps"}</span>
+8215:        ${card('partner', "Next: Sign up for an account · 1 step waiting", wB("Open", 'ton', 'data-act="waOpen" data-k="partner"'), `<div class="w-mc-f">${wRw(180, 35)}<span class="w-meta">${"3 steps left · up to"}</span></div>`)}
+8216:        ${card('taxi', "Sign up · not confirmed · 1 retry left", wB("Retry", 'dng', 'data-act="waNot" data-k="taxi" data-i="2"'), `<div class="w-mc-f">${wRw(90, 15)}<span class="w-meta">${"2 steps left · up to"}</span></div>`)}</div>
+8217:      <div class="w-grp"><span class="w-cap">${ms('auto_awesome', 'fill')}${"New apps"} · <span class="fn">2</span></span>
+8218:        ${card('book', `<span class="fn">3</span> ${"steps"} · ${"Download"} · <span class="fn">38</span> MB`, wB("Download", 'pri', 'data-act="waOpen" data-k="book"'), `${wProg(880, 1000, "Spots taken")}<div class="w-mc-f">${wRw(250, 40)}<span class="w-meta">${"All steps up to"}</span></div>`)}
+8219:        <div class="w-mc" data-act="waOpen" data-k="taxi"><div class="w-it">${wIc('directions_walk')}<div class="w-tx"><b>Fit Steps</b><small><span class="fn">3</span> ${"steps · Web app · opens in MyGame"}</small></div>${wB("Open web app", 'ton', 'data-act="soon"')}</div><div class="w-mc-f">${wRw(150, 20)}</div></div></div>
+8220:      <div class="w-grp"><span class="w-cap">${ms('check_circle', 'fill')}${"Already installed"}</span><div class="w-mc"><div class="w-it">${wIc('music_note')}<div class="w-tx"><b>Music Box</b><small>${"Install skipped: you had this app before joining · install step not available"}</small></div></div><div class="w-mc-f">${wRw(60)}<span class="w-meta">${"Sign up still available"}</span></div></div></div>`) }; };
+8221: ACTX.waFilters = () => wSheet(`${wSH("App filters", "Find partner apps and steps to do.")}
+8222:   ${[["Show", ["New apps", "Your apps", "Ready to claim", "Already installed"], 3], ["App type", ["Downloadable", "Web app"], 2], ["Step type", ["Install", "Open", "Sign up", "Reach a level / goal"], 0], ["Reward", ["Points only", "Has Tokens"], 0], ["Sort by", ["Most reward left", "Fewest steps", "Newest"], 1]].map(([t, a, on]) => `<div class="w-fg"><span class="w-cap">${t}</span><div class="w-chips">${a.map((l, i) => `<button type="button" class="w-chip${i < on ? ' on' : ''}" onclick="this.classList.toggle('on')">${l}</button>`).join('')}</div></div>`).join('')}
+8223:   <div class="w-acts">${wB(ms('filter_alt_off', 'fill') + "Clear filter", 'dng m', 'data-close')}${wB(`${"Show"} <span class="fn">5</span> ${"apps"}`, 'pri m', 'data-close')}</div>`);
+8224: ACTX.waOpen = (a, e) => { if (e && e.target.closest('button') && e.target.closest('button') !== a && !e.target.closest('[data-act="waOpen"]')) return; U.wapp = a.dataset.k; go('wApp'); };
+8225: screens.wApp = () => { const k = U.wapp || 'partner', a = WAPP()[k], dl = WS().dl || {}, d = dl[k];
+8226:   const upd = k === 'partner' && WS().appUpd;
+8227:   const main = a.kind === 'web' ? `${wB("Open web app", 'pri m blk', 'data-act="soon"')}<small>${"Runs inside MyGame · no download · you stay signed in with MyGame"}</small>`
+8228:     : a.fresh ? (d === 'fail' ? `${wB(ms('refresh') + "Try again", 'dng m blk', `data-act="waDl" data-k="${k}"`)}<small>${"Download failed at 62% · check your connection or free space (38 MB needed)"}</small>`
+8229:       : d === 'ing' ? `<div class="w-card" style="padding:12px"><div class="w-mc-f"><b style="color:var(--on-emph)">${"Downloading"} · <span class="fn">62%</span></b>${wB("Cancel", 'ton', `data-act="waCancel" data-k="${k}"`)}</div>${bar(.62)}<span class="w-meta"><span class="fn">24</span> ${"of"} <span class="fn">38</span> MB · ${"installs automatically when done"}</span></div>`
+8230:       : `${wB(ms('download') + `${"Download"} · <span class="fn">38</span> MB`, 'pri m blk', `data-act="waDl" data-k="${k}"`)}<small>${"Missions after Install stay locked until the app is installed."}</small>`)
+8231:     : upd ? `${wB(ms('system_update') + `${"Update"} · <span class="fn">12</span> MB`, 'pri m blk', 'data-act="waUpd"')}<small>${"New version 2.5 · update to keep earning"}</small>`
+8232:     : `${wB("Open", 'pri m blk', 'data-act="soon"')}<small>${"Installed through MyGame"} · v${a.ver} · <span class="fn">${a.mb}</span> MB · Android</small>`;
+8233:   return { html: wPage(wBar("Apps", k === 'partner' ? `<button type="button" class="w-ib" data-act="waToggleUpd" aria-label="update">${ms('system_update')}</button>` : ''),
+8234:     `<div class="w-it">${wIc(a.ic, 'lg')}<div class="w-tx"><b style="font-size:22px;line-height:28px">${a.n}</b><span>${a.by}</span><div class="w-rw" style="margin-top:4px">${wSt('', `<span class="fn">${a.steps.length}</span> ${"missions"}`)}${wSt('pur', "Campaign: Autumn Boost", 'campaign')}</div></div></div>
+8235:      ${upd ? wInfo('system_update', `<b>${"Partner App needs an update"}</b>${"Open-app steps are paused until you update. Claimed rewards are not affected."}`, 'warn') : ''}
+8236:      <div class="w-sec">${wH("Missions")}<div class="w-qs">${a.steps.map((s, i) => { const lock = s[1] === 'locked' || s[1] === 'lockdl'; return `<div class="w-qst${lock ? ' lock' : ''}"><i>${s[1] === 'claim' ? ms('check', 'fill') : `<span class="fn">${i + 1}</span>`}</i><div class="w-tx"><b>${s[0]}</b><small>${s[4]}</small>${wRw(s[2], s[3], 0, lock)}</div>${appStepBtn(k, s, i)}</div>`; }).join('')}</div></div>
+8237:      <div class="w-card"><span class="w-cap">${"How it’s confirmed"}</span>${wUL([a.kind === 'web' ? "The web app opens inside MyGame, so opening it is confirmed by MyGame. Other steps are reported by the web app through our SDK." : "Install is confirmed by MyGame itself, because the app was downloaded here. Later steps are reported by the partner app through our SDK.", "Use the same phone and sign in with your MyGame account, or the step can’t be matched.", "Each mission pays on its own, in any order the app allows."])}</div>`, main) }; };
+8238: ACTX.waToggleUpd = () => { WS().appUpd = !WS().appUpd; render(false); };
+8239: ACTX.waUpd = async a => { await busy(a, 900); WS().appUpd = 0; toast("Updated", 'check_circle'); render(false); };
+8240: ACTX.waDl = a => { const k = a.dataset.k; WS().dl = WS().dl || {}; WS().dl[k] = 'ing'; render(false); clearTimeout(WS()._dlT); WS()._dlT = setTimeout(() => { if (WS().dl[k] === 'ing') { WS().dl[k] = WS().dlTry ? 'done' : 'fail'; WS().dlTry = 1; if (WS().dl[k] === 'done') { toast("Installed", 'check_circle'); WAPP.done = 1; } render(false); } }, 2200); };
+8241: ACTX.waCancel = a => { WS().dl[a.dataset.k] = 0; render(false); };
+8242: ACTX.waClaim = async a => { const s = WAPP()[a.dataset.k].steps[+a.dataset.i]; await busy(a, 500); WS().c['app_' + a.dataset.k + a.dataset.i] = 1; bump('pts', s[2]); wmLog(s[0], s[2], s[3], 'apps'); wmClaimed([[s[0], s[2], s[3]]]); };
+8243: ACTX.waWait = a => { const s = WAPP()[a.dataset.k].steps[+a.dataset.i]; wmWait({t:s[0], p:s[2]}); };
+8244: ACTX.waNot = a => { const s = WAPP()[a.dataset.k].steps[+a.dataset.i];
+8245:   wDlg(`${wSeal('warn')}<div class="w-hero" style="margin-top:-8px"><h1>${"Not confirmed yet"}</h1><p>${T(`اپ «${s[0]}» را ظرف ۴۸ ساعت تأیید نکرد. معمولاً یعنی ثبت‌نام با حساب یا گوشی دیگری انجام شده.`, `The app didn’t confirm ‘${s[0]}’ within 48 hours. This usually means it used a different account or phone.`, '')}</p></div>
+8246:   <div class="w-acts" style="flex-direction:column">${wB("Try again (once)", 'pri m blk', 'data-act="waRetry"')}${wB("Contact support", 'ton m blk', `data-act="wTicket" data-sec="missions" data-ref="${esc(s[0])}"`)}${wB("Close", 'txt', 'data-close')}</div>`); };
+8247: ACTX.waRetry = () => { closeOverlay(); toast("The 48 h window restarted", 'schedule'); };
+8248: 
+8249: /* ---------- QA testing (M28–M45) ---------- */
+8250: const QA = () => WS().qa || (WS().qa = {joined:0, wait:0, claimed:0, valid:1, reports:[
+8251:   {id:'QA-8790', t:"Crash on level 12 restart", st:'ok', amt:30, bonus:70, dev:"Critical. Restarting crashes the game and loses the level. Bonus +70."},
+8252:   {id:'QA-8801', t:"Music keeps playing after quit", st:'paid'},
+8253:   {id:'QA-8805', t:"Coins not added after ad", st:'review'},
+8254:   {id:'QA-8809', t:"Level 7 can’t be finished", st:'info', dev:"Which device and level mode were you on? A short video would help."},
+8255:   {id:'QA-8811', t:"Wrong font on settings page", st:'dup'},
+8256:   {id:'QA-8812', t:"Shop prices overlap on small phones", st:'rej'}]});
+8257: const QST = {ok:['ok', () => "Confirmed"], paid:['', () => "Claimed"], review:['warn', () => "In review"], info:['pri', () => "Needs info"], dup:['', () => "Duplicate"], rej:['bad', () => "Not a bug"], disp:['pur', () => "Disputed"]};
+8258: const QSD = {ok:() => "Reward ready to claim", paid:() => "Reward claimed", review:() => "The developer is reviewing it", info:() => "The developer asked a question", dup:() => "Counts toward your minimum", rej:() => "Closed by developer · 7 days to dispute", disp:() => "MyGame is reviewing it"};
+8259: const qaTest = (t, by, spots, plat, max, rw, tok, full) => `<div class="w-mc" data-go="${full ? 'wQAFull' : 'wQA'}"><div class="w-it">${wIc(t[1])}<div class="w-tx"><b>${t[0]}</b><small>${by}</small></div>${full ? wSt('bad', "Full") : wB("View", 'ton', `data-go="wQA"`)}</div>${full ? `<span class="w-meta">${full}</span>` : wProg(spots[1] - spots[0], spots[1], `<span style="color:${spots[0] < 10 ? 'var(--amber-500)' : 'inherit'}"><span class="fn">${spots[0]}</span> / <span class="fn">${spots[1]}</span> ${"spots left"}</span>`)}<div class="w-mc-f"><div class="w-rw">${wSt('', plat, 'phone_android')}${wSt('', max)}</div><div class="w-rw">${wP(rw)}${tok ? wGT(tok) : ''}</div></div></div>`;
+8260: screens.wmQA = () => { const q = QA();
+8261:   return { html: wSub('fmHist', "QA testing", `<span class="fn">3</span> ${"tests open"}`,
+8262:     `${wCamp("Bug Hunt week", "Critical bugs pay at least +100 pts this week", "Ends in 4 d")}
+8263:      ${wInfo('bug_report', `<b>${"How QA testing works"}</b>${"Join a test, play the build, report bugs. First valid report unlocks the minimum reward. Every confirmed bug pays a guaranteed amount, and the developer can add a bonus for critical bugs."}`)}
+8264:      <div class="w-mc-f"><span class="w-meta">${"Showing tests you can join. Tests close when spots or the Points budget run out."}</span>${wFiltBtn(0, 'qaFilters')}</div>
+8265:      ${q.joined ? `<div class="w-grp"><span class="w-cap">${ms('play_circle', 'fill')}${"Your active tests"}</span><div class="w-mc" data-go="wQAJoined"><div class="w-it">${wIc('g:grabby')}<div class="w-tx"><b>${"Test Grabby Crab beta"}</b><small>${"Android build 0.9.2 · 2 reports sent"}</small></div>${wB("Open", 'ton', 'data-go="wQAJoined"')}</div><div class="w-mc-f"><div class="w-rw">${wSt('ok', "1 confirmed", 'check_circle')}${wSt('warn', "Ends in 3 d", 'timer')}</div><span class="w-meta">${"Earned 80 / max 350 pts"}</span></div></div></div>` : ''}
+8266:      <div class="w-grp"><span class="w-cap">${ms('science', 'fill')}${"Open tests · spots refresh weekly"}</span>
+8267:        ${q.joined ? '' : qaTest(["Test Grabby Crab beta", 'g:grabby'], "Nova Games · find crashes and stuck levels", [12, 50], 'Android', "Up to 10 bugs", 40, 5)}
+8268:        ${qaTest(["Partner App checkout flow", 'i:insta'], "Test sign up and payment screens", [4, 30], 'iOS + Android', "Up to 5 bugs", 60, 10)}
+8269:        ${qaTest(["Railway Canyon UI refresh", 'g:railway'], '', [0, 40], 'Android', '', 50, 0, "All 40 spots taken · budget used · join the waitlist on the detail page")}</div>
+8270:      ${wB(ms('history') + "Your past tests", 'ton m blk', 'data-go="wQAEmpty"')}`) }; };
+8271: screens.wQAEmpty = () => ({ html: wSub('fmHist', "QA testing", '', wEmpty('science', "No open tests right now", "New tests usually open every week. Turn on alerts and we’ll tell you when one matches your device.", wB(ms('notifications') + "Notify me about new tests", 'pri m blk', 'data-act="wNotify"') + wB("See your past tests", 'ton m blk', 'data-go="fmHist"'))) });
+8272: ACTX.wNotify = a => { a.disabled = true; a.innerHTML = ms('notifications_active', 'fill') + "Alerts on"; toast("We’ll let you know", 'notifications_active'); };
+8273: ACTX.qaFilters = () => ACTX.waFilters();
+8274: const qaEarn = full => `<div class="w-card"><span class="w-cap">${"How you earn"}</span>${wKV([["Minimum reward", `<span class="fn">+40</span> ${PTS()}`], ["Each confirmed bug (guaranteed)", `${"at least"} <span class="fn">+25</span>`], ["Critical or important bug", "+ bonus set by developer"], ["Bonus for finishing the test", `<span class="fn">+5</span> ${"game Tokens"}`], ["Max confirmed bugs paid", '<span class="fn">10</span>'], ["Guaranteed max", `<span class="fn">290</span> ${PTS()} + <span class="fn">5</span> T`, 'tot']])}<span class="w-meta">${"Minimum unlocks after your first report is reviewed as a real issue (confirmed or duplicate). Bonuses come from the developer’s own Points wallet; your guaranteed rewards are reserved up front."}</span></div>`;
+8275: const qaWhat = () => `<div class="w-card"><span class="w-cap">${"What to test"}</span>${wUL(["Play levels 21 to 40 of the new pack", "Try pause, resume and losing connection mid-level", "Check rewards after finishing each level"])}<span class="w-cap" style="margin-top:4px">${"Rules"}</span>${wUL(["One account per device. Reports from emulators are rejected.", "Duplicates of a confirmed bug count toward the minimum but don’t pay per-bug Points.", "Don’t share the build or screenshots outside the platform."])}</div>`;
+8276: screens.wQA = () => ({ html: wPage(wBar("QA testing"), `<div class="w-it">${wIc('g:grabby', 'lg')}<div class="w-tx"><b style="font-size:22px;line-height:28px">${"Grabby Crab beta · new level pack"}</b><span>Nova Games · Android 0.9.3 · <span class="fn">120</span> MB</span><div class="w-rw" style="margin-top:4px">${wSt('pri', "12 / 50 spots left", 'group')}${wSt('warn', "Ends 7 Nov", 'timer')}</div></div></div>
+8277:   ${qaEarn()}${qaWhat()}<div class="w-card"><span class="w-cap">${"Who can join"}</span>${wKV([["Device", 'Android 10+'], ["Account level", "Level 5+"]])}</div>
+8278:   ${wCk('qaAgree', "I read the rules and agree to them.")}`, wB("Join test", 'pri m blk', 'id="qaJoin" data-act="qaJoin" disabled')), mount(el){ $('#qaAgree', el).addEventListener('change', e => { $('#qaJoin', el).disabled = !e.target.checked; }); } });
+8279: ACTX.qaJoin = async a => { await busy(a, 600); QA().joined = 1; QA().valid = 0; toast("Your spot is reserved", 'check_circle'); go('wQAJoined'); };
+8280: screens.wQAFull = () => ({ html: wPage(wBar("QA testing"), `<div class="w-it">${wIc('g:railway', 'lg')}<div class="w-tx"><b style="font-size:22px;line-height:28px">${"Railway Canyon UI refresh"}</b><span>Nova Games · Android</span><div class="w-rw" style="margin-top:4px">${wSt('bad', "0 / 40 spots · full", 'group')}</div></div></div>
+8281:   ${QA().wait ? wInfo('hourglass_top', `<b>${"You’re #4 on the waitlist"}</b>${"We’ll notify you when a spot opens; you then have 2 hours to join."}`) : ''}${qaEarn()}${qaWhat()}`,
+8282:   QA().wait ? wB("Leave waitlist", 'ton m blk', 'data-act="qaWait"') : wB("Join waitlist", 'pri m blk', 'data-act="qaWait"')) });
+8283: ACTX.qaWait = () => { QA().wait = !QA().wait; render(false); };
+8284: screens.wQAJoined = () => { const q = QA(), paused = WS().qaPause, earned = q.valid ? 150 : 0;
+8285:   const rep = r => wRow({act:'qaRep', attrs:`data-id="${r.id}"`, ic:'bug_report', icls:QST[r.st][0], t:r.t, s:QSD[r.st](), r:`${wSt(QST[r.st][0], QST[r.st][1]())}${r.amt ? wP(r.amt + (r.bonus || 0)) : ''}`});
+8286:   return { html: wPage(wBar("QA testing", `<button type="button" class="w-ib" data-act="qaPause" aria-label="pause">${ms('pause_circle')}</button>`),
+8287:     `<div class="w-it">${wIc('g:grabby', 'lg')}<div class="w-tx"><b style="font-size:22px;line-height:28px">${"Test Grabby Crab beta"}</b><span>${"You joined 2 days ago · ends in 3 days"}</span>${paused ? `<div class="w-rw" style="margin-top:4px">${wSt('bad', "Paused by MyGame", 'pause_circle')}</div>` : ''}</div></div>
+8288:      ${paused ? wInfo('pause_circle', `<b>${"This test is paused"}</b>${"MyGame upheld several disputes against Nova Games, so this test is paused while we review it. Points you earned are safe. Reports already sent are now reviewed by MyGame support."}`, 'bad') : ''}
+8289:      <div class="w-card"><span class="w-cap">${"Your earnings"}</span><div class="w-big"><span class="fn">${earned}</span><small>${PTS()} · <span class="fn">350</span> ${"guaranteed + bonuses"}</small></div>
+8290:        ${wKV([["Minimum reward", q.valid ? `<span class="fn">+50</span> · ${"ready"}` : "Locked until first valid report"], ["Confirmed bugs", q.valid ? `<span class="fn">1 × 30 = +30</span> · ${"ready"}` : "None yet"], q.valid ? ["Critical bug bonus", `<span class="fn">+70</span> · ${"ready"}`] : null, ["Under review", `<span class="fn">1</span> ${"report"}`]])}
+8291:        ${q.valid && !q.claimed ? wB(`${"Claim"} <span class="fn">150</span> ${PTS()}`, 'grad m blk', 'data-act="qaClaim"') : ''}</div>
+8292:      <div class="w-acts">${wB(ms('download') + "Open build", 'ton m', paused ? 'disabled' : 'data-act="soon"')}${wB(ms('bug_report') + "Report a bug", 'pri m', paused ? 'disabled' : 'data-go="wQARep"')}</div>
+8293:      <div class="w-sec">${wH(`${"My reports"} · <span class="fn">${q.valid ? q.reports.length : 1}</span>`, "See all", 'data-go="wQAMine"')}${(q.valid ? q.reports.slice(0, 2) : [q.reports[2]]).map(rep).join('')}</div>
+8294:      ${qaWhat()}${wB("Leave test", 'dng m blk', 'data-act="qaLeave"')}`) }; };
+8295: ACTX.qaPause = () => { WS().qaPause = !WS().qaPause; render(false); };
+8296: ACTX.qaClaim = async a => { await busy(a, 600); QA().claimed = 1; bump('pts', 150); wmLog("Grabby Crab beta · confirmed bug", 150, 0, 'qa'); wmClaimed([["Minimum reward", 50], ["Confirmed bug", 30], ["Critical bonus · Nova Games", 70]]); };
+8297: ACTX.qaLeave = () => wDlg(`<div class="w-hero"><h1>${"Leave this test?"}</h1><p>${"Your spot goes to the next player on the waitlist. Points you already claimed stay. Reports under review still pay if they’re confirmed."}</p></div><div class="w-acts">${wB("Stay", 'ton m', 'data-close')}${wB("Leave test", 'dng m', 'data-act="qaLeft"')}</div>`);
+8298: ACTX.qaLeft = () => { QA().joined = 0; closeOverlay(); go('wmQA'); };
+8299: screens.wQARep = () => { const sev = ["Crash", "Blocks progress", "Wrong reward", "Visual", "Other"], d = WS().qaDraft || {};
+8300:   return { html: wPage(wBar("Report a bug"), `${wInfo('bug_report', `<b>${"Test Grabby Crab beta"}</b>${"1 confirmed · 1 under review · 8 bugs left that can pay Points"}`)}
+8301:     <div class="w-fg"><label>${"Title"}</label><input class="w-in" data-k="t" value="${esc(d.t || '')}" placeholder="${"e.g. Coins not added after watching ad"}"></div>
+8302:     <div class="w-fg"><label>${"Where did it happen?"}</label><input class="w-in" data-k="w" value="${esc(d.w || '')}" placeholder="${"Shop › Free coins"}"></div>
+8303:     <div class="w-fg"><label>${"How bad is it?"}</label><div class="w-chips">${sev.map((l, i) => `<button type="button" class="w-chip${d.s == i ? ' on' : ''}" data-sev="${i}">${l}</button>`).join('')}</div></div>
+8304:     <div class="w-fg"><label>${"Steps to reproduce"}</label><textarea class="w-in" data-k="r" placeholder="1. … 2. … 3. …">${esc(d.r || '')}</textarea></div>
+8305:     <div class="w-fg"><label>${"What did you expect?"}</label><input class="w-in" data-k="e" value="${esc(d.e || '')}"></div>
+8306:     <div class="w-fg"><label>${"What happened instead?"}</label><input class="w-in" data-k="h" value="${esc(d.h || '')}"></div>
+8307:     <div class="w-fg"><label>${"Screenshots or video (recommended)"}</label><button type="button" class="w-up" data-act="wAttach">${ms('add_photo_alternate')}${"Add from gallery or screen recording"}</button></div>
+8308:     <div class="w-card"><span class="w-cap">${"Added automatically"}</span>${wKV([["Device", 'Galaxy A36 · Android 15'], ["Build", '0.9.2 (412)'], ["Time", wDate(Date.now(), 1)]])}</div>
+8309:     ${wInfo('info', `${"Check ‘Known issues’ first. A report of a bug that’s already confirmed counts toward your minimum reward but won’t pay per-bug Points."} <button type="button" class="w-btn txt" data-go="wQAKnown" style="height:auto;padding:0">${"See known issues"}</button>`, 'warn')}`,
+8310:     wB("Send report", 'pri m blk', 'id="qaSend" data-act="qaSend" disabled')),
+8311:     mount(el){ const chk = () => { const D = WS().qaDraft || {}; $('#qaSend', el).disabled = !(D.t && D.w && D.r && D.s != null); }; $$('[data-k]', el).forEach(n => n.addEventListener('input', () => { (WS().qaDraft = WS().qaDraft || {})[n.dataset.k] = n.value; chk(); }));
+8312:       $$('[data-sev]', el).forEach(b => b.addEventListener('click', () => { $$('[data-sev]', el).forEach(x => x.classList.toggle('on', x === b)); (WS().qaDraft = WS().qaDraft || {}).s = b.dataset.sev; chk(); })); chk(); } }; };
+8313: ACTX.wAttach = a => { a.innerHTML = ms('check_circle', 'fill') + "1 file attached"; a.style.borderColor = 'var(--green-500)'; };
+8314: ACTX.qaSend = async a => { await busy(a, 700); const D = WS().qaDraft || {}; QA().reports.unshift({id:'QA-' + (8813 + QA().reports.length), t:esc(D.t || ''), st:'review'}); WS().qaDraft = null;
+8315:   wDlg(`${wSeal('ok')}<div class="w-hero" style="margin-top:-8px"><h1>${"Report sent"}</h1><p>${"Nova Games usually reviews reports within 48 hours. We’ll notify you when it’s confirmed."}</p></div>
+8316:    <div class="w-box dk">${wKV([["Minimum reward", `<span class="fn">+50</span> · ${"unlocks if valid"}`], ["If confirmed", `<span class="fn">+30</span> ${PTS()}${", more if critical"}`]])}</div>
+8317:    <div class="w-acts">${wB("Report another bug", 'ton m', 'data-act="qaAnother"')}${wB("Back to test", 'pri m', 'data-act="qaBack"')}</div>`); };
+8318: ACTX.qaAnother = () => { closeOverlay(); render(false); };
+8319: ACTX.qaBack = () => { closeOverlay(); go('wQAJoined'); };
+8320: screens.wQAKnown = () => { const K = [["Crash on level 12 restart", 'ok', "Confirmed · fixing", 14], ["Coins not added after rewarded ad", 'ok', "Confirmed", 9], ["Music keeps playing after quit", '', "Fixed in 0.9.3", 6], ["Shop prices overlap on small phones", 'warn', "Under review", 3], ["Wrong font on settings page", 'bad', "Won’t fix", 2]];
+8321:   return { html: wPage(wBar("Known issues"), `<p class="w-sub" style="margin:0">${"Grabby Crab beta · 5 known issues. Reporting these again counts toward your minimum but doesn’t pay per bug."}</p>
+8322:     <input class="w-in" placeholder="${"Search known issues"}" oninput="[...document.querySelectorAll('#screen .w-inv')].forEach(b=>b.style.display=b.textContent.toLowerCase().includes(this.value.toLowerCase())?'':'none')">
+8323:     ${K.map(k => wRow({ic:'bug_report', icls:k[1], t:k[0], s:`${"Reported by"} <span class="fn">${k[3]}</span> ${"players"}`, r:wSt(k[1], k[2])})).join('')}
+8324:     ${wEmpty('add_circle', "Don’t see your bug?", "Send a new report.", wB("Report a new bug", 'pri m blk', 'data-go="wQARep"'))}`) }; };
+8325: screens.wQAMine = () => { const q = QA(), f = WS().qaF || 'all';
+8326:   const F = [['all', "All", q.reports.length], ['ok', "Confirmed"], ['review', "Under review"], ['info', "Needs info"], ['closed', "Closed"]];
+8327:   const L = q.reports.filter(r => f === 'all' || r.st === f || (f === 'closed' && ['rej', 'dup', 'disp'].includes(r.st)) || (f === 'ok' && r.st === 'paid'));
+8328:   return { html: wPage(wBar("My reports"), `${wChips(F, f, 'qaF')}${L.map(r => `<div class="w-rep"><div class="w-it">${wIc('bug_report', QST[r.st][0])}<div class="w-tx"><b>${r.t}</b>${wSt(QST[r.st][0], QST[r.st][1]())}</div>${r.st === 'ok' && !QA().claimed ? wB(`${"Claim"} <span class="fn">${r.amt + r.bonus}</span>`, 'grad', 'data-act="qaClaim"') : r.st === 'info' ? wB("Reply", 'ton', `data-act="qaRep" data-id="${r.id}"`) : ['rej', 'dup'].includes(r.st) ? wB("Dispute", 'ton', `data-act="qaRep" data-id="${r.id}"`) : ''}</div>${r.dev ? `<p><b style="color:var(--on-emph)">${"Developer"}:</b> ${r.dev}</p>` : ''}</div>`).join('') || wEmpty('bug_report', "No reports", '')}`) }; };
+8329: ACTX.qaF = a => { WS().qaF = a.dataset.v; render(false); };
+8330: ACTX.qaRep = a => { WS().qaR = a.dataset.id; go('wQARepD'); };
+8331: screens.wQARepD = () => { const q = QA(), r = q.reports.find(x => x.id === WS().qaR) || q.reports[3], rej = r.st === 'rej' || r.st === 'dup', disp = r.st === 'disp';
+8332:   const lim = WS().dispLim; /* demo: tap the shield to see the "not available" state */
+8333:   const tl = [["Sent", '30 Oct, 14:22', 'done'], ["Under review", "Nova Games opened it · 30 Oct", 'done'],
+8334:     r.st === 'info' ? ["Needs more info", "Reply by 2 Nov or it closes as Not a bug", 'cur'] : rej || disp ? ["Closed as Not a bug", "Developer: works as designed · 1 Nov", 'done'] : ["Confirmed", "+30 pts, bonus if critical", 'done'],
+8335:     disp ? ["Dispute opened · ticket #5120", "1 Nov · MyGame replies within 3 working days", 'cur'] : r.st === 'info' ? ["Confirmed or closed", "+30 pts if confirmed"] : null].filter(Boolean);
+8336:   const chat = `<div class="w-chat"><div class="w-msg"><b>Nova Games · ${"developer"}</b>${rej || disp ? "Works as designed on supported devices. Closing." : r.dev || "Thanks, we’re looking into it."}</div>${rej || disp ? `<div class="w-msg me">${"Galaxy A36 is on the supported list and the prices overlap the Buy button. Screenshot attached."}</div>` : ''}${(WS().qaMsgs || []).map(m => `<div class="w-msg me">${esc(m)}</div>`).join('')}</div>`;
+8337:   const dispCard = rej && !disp ? (lim ? wInfo('block', `<b>${"Dispute not available right now"}</b>${"You already have 3 open disputes in this test. You can dispute this report when one of them is answered, while the 7-day window is still open."}<br><span class="w-meta">${"5 days left · 3 of 3 open disputes"}</span>`, 'bad')
+8338:     : `<div class="w-card" style="box-shadow:inset 0 0 0 1px var(--ol-base)"><b style="color:var(--on-emph)">${"Think this is a real bug?"}</b><span class="w-sub" style="margin:0">${"Open a support ticket and MyGame will review the developer’s decision. Your report, screenshots and the thread are attached for you. One dispute per report."}</span><span class="w-meta">${"5 days left to dispute · 1 of 3 open disputes in this test"}</span>${wB("Dispute via support ticket", 'pri m blk', `data-act="wTicket" data-sec="qa" data-ref="${r.id}" data-topic="dispute"`)}</div>`) : '';
+8339:   return { html: wPage(wBar("Report detail", rej && !disp ? `<button type="button" class="w-ib" data-act="qaLim" aria-label="limit">${ms('shield')}</button>` : ''),
+8340:     `<div class="w-tx"><b style="font-size:20px;line-height:26px">${r.t}</b>${wSt(QST[r.st][0], QST[r.st][1]() + (disp ? ' · #5120' : ''))}</div>
+8341:      <div class="w-card">${wKV([["Test", 'Grabby Crab beta · 0.9.2'], ["Severity", rej || disp ? "Visual" : "Blocks progress"], ["Device", 'Galaxy A36 · Android 15']])}</div>
+8342:      <div class="w-card"><span class="w-cap">${"Status"}</span>${wTL(tl)}</div>${dispCard}
+8343:      ${disp ? `<div class="w-card"><b style="color:var(--on-emph)">${"What happens next"}</b><span class="w-sub" style="margin:0">${"If MyGame agrees it’s a real bug, it’s marked Confirmed and you get the guaranteed +30 pts, paid from the Points Nova Games reserved for this test. If not, the decision stays and the ticket closes."}</span>${wB("Open ticket #5120", 'ton m blk', 'data-act="wTixOpen" data-id="T-5120"')}</div>` : ''}
+8344:      <div class="w-sec">${wH("Conversation")}${chat}</div>`,
+8345:     r.st === 'info' ? `<div class="w-comp"><button type="button" class="w-x" data-act="wAttach" aria-label="attach">${ms('attach_file')}</button><textarea class="w-in" id="qaMsg" rows="1" placeholder="${"Write a reply…"}"></textarea><button type="button" class="w-x pri" data-act="qaMsg" aria-label="send">${ms('send', 'fill')}</button></div>` : '') }; };
+8346: ACTX.qaLim = () => { WS().dispLim = !WS().dispLim; render(false); };
+8347: ACTX.qaMsg = () => { const v = ($('#qaMsg') || {}).value; if (!v) return; (WS().qaMsgs = WS().qaMsgs || []).push(v); const r = QA().reports.find(x => x.id === WS().qaR); if (r) r.st = 'review'; toast("Reply sent · back to Under review", 'send'); render(false); };
+8348: 
+8349: /* ---------- Surveys (M46–M55) ---------- */
+8350: screens.wmSurveys = () => { const sv = WS().sv || {};
+8351:   return { html: wSub('fmHist', "Surveys", `<span class="fn">5</span> ${"surveys"}`,
+8352:     `${wCamp("Your voice counts", "Finish 3 surveys, get +5 platform Tokens extra", "Ends in 2 d")}
+8353:      ${wInfo('quiz', `<b>${"Share your opinion, earn Points"}</b>${"Surveys from MyGame, partners and sponsors. Each one says who gets your answers before you start."}`)}
+8354:      <div class="w-mc-f"><span class="w-meta">${"Sort: Ending soon · shows surveys you match"}</span>${wFiltBtn(0, 'svFilters')}</div>
+8355:      ${sv.done ? '' : `<div class="w-grp"><span class="w-cap">${ms('play_circle', 'fill')}${"In progress"}</span><div class="w-mc" data-go="wSvQ"><div class="w-it">${wIc('quiz', 'pri')}<div class="w-tx"><b>${"Gaming habits survey"}</b><small>${"Nova Games · sponsored · question 3 of 8"}</small></div>${wB("Continue", '', 'data-go="wSvQ"')}</div>${bar(.3)}<div class="w-mc-f">${wRw(40, 5)}<span class="w-meta">${"Spot held 22 min · ~2 min left"}</span></div></div></div>`}
+8356:      <div class="w-grp"><span class="w-cap">${ms('hourglass_top', 'fill')}${"Waiting for review"}</span><div class="w-mc" data-act="svWait"><div class="w-it">${wIc('storefront')}<div class="w-tx"><b>${"Shop experience survey"}</b><small>${"MyGame · finished today"}</small></div>${wSt('warn', "Pending", 'schedule')}</div><div class="w-mc-f">${wRw(30, 0, 0, 1)}<span class="w-meta">${"Quality check · up to 24 h"}</span></div></div></div>
+8357:      <div class="w-grp"><span class="w-cap">${ms('auto_awesome', 'fill')}${"New for you"} · <span class="fn">3</span></span>
+8358:        ${[["Favourite puzzle games", "Partner · ~5 min · 10 questions", [42, 300], 50, 10, "Screened out: +10"], ["New game ideas · vote", "MyGame · ~1 min · 3 questions", 0, 15, 0, "Ends today · No limit"], ["Mobile data habits", "Telecom sponsor · ~6 min · 12 questions", [8, 500], 60, 0, "Screened out: +5"]].map(([t, s, sp, p, tk, n]) => `<div class="w-mc" data-go="wSvIntro"><div class="w-it">${wIc('quiz', 'pri')}<div class="w-tx"><b>${t}</b><small>${s}</small></div>${wB("Start", 'pri', 'data-go="wSvIntro"')}</div>${sp ? `<span class="w-meta" style="color:${sp[0] < 10 ? 'var(--amber-500)' : ''}"><span class="fn">${sp[0]}</span> / <span class="fn">${sp[1]}</span> ${"spots left"}</span>` : ''}<div class="w-mc-f">${wRw(p, tk)}<span class="w-meta">${n}</span></div></div>`).join('')}</div>
+8359:      <div class="w-grp"><span class="w-cap">${ms('block', 'fill')}${"Full · 24 h"}</span><div class="w-mc dim"><div class="w-it">${wIc('quiz')}<div class="w-tx"><b>${"New games feedback"}</b><small>${"Nova Games · all 500 spots taken · budget used"}</small></div>${wSt('bad', "Full")}</div></div></div>`) }; };
+8360: ACTX.svFilters = () => ACTX.waFilters();
+8361: ACTX.svWait = () => wSheet(`${wSH("Shop experience survey", "MyGame · finished today 10:12", 'storefront')}
+8362:   <div class="w-card">${wTL([["Answers sent", "Today 10:12", 'done'], ["Quality check", "Usually under 1 h, up to 24 h", 'cur'], ["Reward ready to claim", "+30 pts · we’ll notify you"]])}</div>
+8363:   ${wInfo('info', "We check that answers weren’t rushed or copy-pasted. If they fail, the survey closes with no reward and you can’t retake it.", 'warn')}${wB("Got it", 'pri m blk', 'data-close')}`);
+8364: screens.wSvIntro = () => ({ html: wPage(wBar("Surveys"), `<div class="w-it">${wIc('quiz', 'lg pri')}<div class="w-tx"><b style="font-size:22px;line-height:28px">${"Gaming habits survey"}</b><span>${"By Nova Games · sponsored"}</span><div class="w-rw" style="margin-top:4px">${wSt('', "~4 min · 8 questions", 'schedule')}${wSt('pri', "86 / 500 spots left", 'group')}</div></div></div>
+8365:   <div class="w-card"><span class="w-cap">${"Reward"}</span>${wKV([["Finish the survey", `<span class="fn">+40</span> ${PTS()} + <span class="fn">5</span> T`], ["Not a match after first questions", `<span class="fn">+10</span> ${PTS()}`]])}</div>
+8366:   <div class="w-card"><span class="w-cap">${"Who gets your answers"}</span>${wUL(["Nova Games (survey creator) sees your answers.", "Linked to your age range and country only. No name, email or phone.", "MyGame keeps a copy to check quality."])}<span class="w-cap" style="margin-top:4px">${"Keep it honest"}</span>${wUL(["Rushed or copy-paste answers are rejected with no reward.", "One try per account."])}</div>
+8367:   ${wCk('svAgree', "I agree to share my answers with Nova Games.")}`, wB("Start survey", 'pri m blk', 'id="svGo" data-act="svStart" disabled')), mount(el){ $('#svAgree', el).addEventListener('change', e => { $('#svGo', el).disabled = !e.target.checked; }); } });
+8368: ACTX.svStart = () => { WS().sv = {q:0, a:{}}; go('wSvQ'); };
+8369: const SVQ = () => [{t:"How often do you play mobile games?", o:["Every day", "A few times a week", "A few times a month", "Rarely"], screen:3},
+8370:   {t:"What kind of games do you play most?", o:["Puzzle", "Strategy", "Action", "Card & board"]},
+8371:   {t:"How likely are you to recommend Grabby Crab to a friend?", nps:1}];
+8372: screens.wSvQ = () => { const S = WS().sv || (WS().sv = {q:0, a:{}}), q = SVQ()[S.q], n = 8, idx = S.q + (S.q === 2 ? 5 : 1) + (S.q === 1 ? 1 : 0);
+8373:   const body = q.nps ? `<div class="w-nps">${Array.from({length:11}, (_, i) => `<button type="button" class="${S.a[S.q] == i ? 'on' : ''}" data-sv="${i}"><span class="fn">${i}</span></button>`).join('')}</div><div class="w-mc-f"><span class="w-meta">${"Not likely"}</span><span class="w-meta">${"Very likely"}</span></div>
+8374:       <div class="w-fg"><label>${"What’s the main reason? (optional)"}</label><textarea class="w-in" id="svTx" maxlength="500" placeholder="${"e.g. Levels are short and fun, but too many ads."}"></textarea><span class="w-help">${"minimum 10 characters"}</span></div>`
+8375:     : q.o.map((o, i) => `<button type="button" class="w-opt${S.a[S.q] == i ? ' on' : ''}" data-sv="${i}"><i></i>${o}</button>`).join('');
+8376:   return { html: wPage(`<div class="w-bar"><button type="button" class="w-ib" data-act="svLeave" aria-label="back">${I.back}</button><b>${"Gaming habits survey"}</b></div>`,
+8377:     `<div class="w-pr"><div class="w-pr-l"><span>${"Question"} <b class="fn">${idx}</b> ${"of"} <span class="fn">${n}</span></span></div><div class="w-steps">${Array.from({length:n}, (_, i) => `<i class="${i < idx ? 'on' : ''}"></i>`).join('')}</div></div>
+8378:      <h2 style="margin:8px 0 0;font-size:22px;line-height:28px;font-weight:600;letter-spacing:-.04em;color:var(--on-emph)">${q.t}</h2><div class="w-sec">${body}</div>`,
+8379:     `<div class="w-acts">${wB("Back", 'ton m', S.q ? 'data-act="svPrev"' : 'data-act="svLeave"')}${wB(S.q === 2 ? "Finish" : "Next", 'pri m', `id="svNext" data-act="svNext" ${S.a[S.q] == null ? 'disabled' : ''}`)}</div>`),
+8380:     mount(el){ $$('[data-sv]', el).forEach(b => b.addEventListener('click', () => { S.a[S.q] = +b.dataset.sv; $$('[data-sv]', el).forEach(x => x.classList.toggle('on', x === b)); $('#svNext', el).disabled = false; })); } }; };
+8381: ACTX.svPrev = () => { WS().sv.q--; render(false); };
+8382: ACTX.svNext = async a => { const S = WS().sv, q = SVQ()[S.q];
+8383:   if (q.screen != null && S.a[S.q] === q.screen) { S.out = 1; return go('wSvOut'); }
+8384:   if (S.q < 2) { S.q++; return render(false); }
+8385:   await busy(a, 700); S.done = 1; S.flag = !!WS().svFlagNext; go('wSvDone'); };
+8386: ACTX.svLeave = () => wDlg(`<div class="w-hero"><h1>${"Leave the survey?"}</h1><p>${"Your answers are saved and your spot is held for 29 more minutes. After that the spot goes to someone else."}</p></div><div class="w-acts">${wB("Leave for now", 'ton m', 'data-act="svOut"')}${wB("Keep going", 'pri m', 'data-close')}</div>`);
+8387: ACTX.svOut = () => { closeOverlay(); go('wmSurveys'); };
+8388: screens.wSvOut = () => ({ html: wPage(wBar(''), `${wSeal('pri')}<div class="w-hero" style="margin-top:-8px"><h1>${"Not a match this time"}</h1><p>${"This survey is looking for players with a different profile. Thanks for your time, here’s a small reward."}</p></div><div class="w-card">${wKV([["Consolation reward", `<span class="fn">+10</span> ${PTS()}`]])}</div>`,
+8389:   `${WS().svCons ? wB("Claimed", 'm blk', 'disabled') : wB(`${"Claim"} <span class="fn">10</span> ${PTS()}`, 'grad m blk', 'data-act="svCons"')}${wB("See other surveys", 'ton m blk', 'data-go="wmSurveys"')}`) });
+8390: ACTX.svCons = async a => { await busy(a, 500); WS().svCons = 1; bump('pts', 10); wmLog("Survey · consolation", 10, 0, 'surveys'); wmClaimed([["Gaming habits survey", 10]]); };
+8391: screens.wSvDone = () => { const S = WS().sv || {}, flag = S.flag;
+8392:   return { html: wPage(wBar(''), `${wSeal(flag ? 'warn' : 'ok')}<div class="w-hero" style="margin-top:-8px"><h1>${flag ? "Answers under review" : "Survey complete!"}</h1><p>${flag ? "Some answers came in very fast, so we’re checking them. This takes up to 24 hours." : "Thanks for your answers. Your reward is ready."}</p></div>
+8393:     <div class="w-rw" style="justify-content:center">${wP(40, flag)}${wT(5, flag)}</div>${wInfo(flag ? 'info' : 'check_circle', flag ? "If the answers pass, the reward becomes Claim here and in Surveys." : "Answers passed the quality check. Points count toward weekly and monthly leaderboards.", flag ? '' : 'ok')}`,
+8394:     flag ? wB("Back to surveys", 'pri m blk', 'data-go="wmSurveys"') : `${S.claimed ? wB("Claimed", 'm blk', 'disabled') : wB("Claim reward", 'grad m blk', 'data-act="svClaim"')}${wB("More surveys", 'ton m blk', 'data-go="wmSurveys"')}`) }; };
+8395: ACTX.svClaim = async a => { await busy(a, 500); WS().sv.claimed = 1; bump('pts', 40); wmLog("Gaming habits survey", 40, 5, 'surveys'); wmClaimed([["Gaming habits survey", 40, 5]]); };
+8396: 
+8397: /* ---------- Platform (M56–M58) ---------- */
+8398: const WPL = () => [
+8399:   ['ready', [['login', "Log in today", MT.daily(), 1, 1, 20, 5]]],
+8400:   ['daily', [['lucky', "Spin the Lucky Wheel", "Daily · free spin", 0, 1, 0, 0, 'spin'], ['play3', "Play any 3 games", "Daily · any game counts", 2, 3, 30, 5, 'play']]],
+8401:   ['weekly', [['streak7', "Log in 7 days in a row", "Weekly · streak", 4, 7, 100, 20, 'go']]],
+8402:   ['once', [['inv3', "Invite 3 friends", "They sign up and play one game · Campaign: Autumn Cup", 1, 3, 150, 30, 'invite'], ['prof', "Complete your profile", "Add avatar, birthday and city", 2, 3, 50, 0, 'profile'], ['coin', "Buy any Coin pack", "One-time · Shop · ends with the campaign", 0, 1, 80, 20, 'shop']]],
+8403:   ['claimed', [['notif', "Turn on notifications", "Done 09:10", 1, 1, 30, 0, 'done']]]];
+8404: screens.wmPlatform = () => { const H = {ready:["Ready to claim", 'redeem'], daily:["Daily · resets in 9 h", 'today'], weekly:["Weekly · resets Mon", 'date_range'], once:["One-time", 'flag'], claimed:["Claimed today", 'check_circle']};
+8405:   const btn = (x) => { const [id, , , c, m, , , k] = x; if (k === 'done' || WS().c['pl_' + id]) return wSt('', "Claimed", 'check_circle'); if (!k) return wB("Claim", 'grad', `data-act="plClaim" data-id="${id}"`);
+8406:     return k === 'spin' ? wB("Spin", 'pri', 'data-act="soon"') : k === 'play' ? wB("Play", '', 'data-go="games"') : k === 'invite' ? wB("Invite", 'pri', 'data-act="plInvite"') : k === 'profile' ? wB("Go", '', 'data-go="profile"') : k === 'shop' ? wB("Shop", '', 'data-go="shop"') : wB("Go", '', 'data-act="soon"'); };
+8407:   return { html: wSub('fmHist', "Platform", "Daily, weekly, one-time missions and quests from MyGame",
+8408:     `${wCamp('Autumn Cup', "Buy any Coin pack or invite a friend, get double platform Tokens", "Ends 10 Nov")}
+8409:      <div class="w-mc-f"><span></span>${wFiltBtn(0, 'plFilters')}</div>
+8410:      <div class="w-grp"><span class="w-cap">${ms('flag', 'fill')}${"Quest"}</span><div class="w-mc" data-act="wmOpen" data-id="nplayer"><div class="w-it">${wIc('rocket_launch', 'pri')}<div class="w-tx"><b>${"New player journey"}</b><small>${"Step 2 reward ready · next: Link your MCI line"}</small></div>${wB("Claim", 'grad', 'data-act="wmOpen" data-id="nplayer"')}</div><div class="w-steps"><i class="on"></i><i class="on"></i><i class="cur"></i><i></i></div><div class="w-mc-f">${wRw(200, 40)}<span class="w-meta">${"Final reward"}</span></div></div></div>
+8411:      ${WPL().map(([k, L]) => `<div class="w-grp"><span class="w-cap">${ms(H[k][1], 'fill')}${H[k][0]}</span>${L.map(x => `<div class="w-mc${k === 'claimed' || WS().c['pl_' + x[0]] ? ' dim' : ''}" ${x[7] === 'invite' ? 'data-act="plInvite"' : ''}><div class="w-it">${wIc(x[0] === 'lucky' ? 'casino' : x[0] === 'inv3' ? 'group_add' : x[0] === 'prof' ? 'person' : x[0] === 'coin' ? 'toll' : x[0] === 'notif' ? 'notifications' : x[0] === 'streak7' ? 'local_fire_department' : x[0] === 'play3' ? 'stadia_controller' : 'login')}<div class="w-tx"><b>${x[1]}</b><small>${x[2]}</small></div>${btn(x)}</div>${x[4] > 1 ? wProg(x[3], x[4], "Progress") : ''}${x[5] ? `<div class="w-mc-f">${wRw(x[5], x[6], 0, k === 'claimed')}</div>` : ''}</div>`).join('')}</div>`).join('')}`) }; };
+8412: ACTX.plClaim = async a => { await busy(a, 500); WS().c['pl_' + a.dataset.id] = 1; WS().c.login = 1; bump('pts', 20); wmLog("Log in today", 20, 5, 'platform'); wmClaimed([["Log in today", 20, 5]]); };
+8413: ACTX.plFilters = () => ACTX.waFilters();
+8414: ACTX.plInvite = (a, e) => { if (e && e.target.closest('button') && e.target.closest('button') !== a && !e.target.closest('[data-act="plInvite"]')) return;
+8415:   wSheet(`${wSH("Invite 3 friends", "Platform · one-time · part of Autumn Cup", 'group_add')}
+8416:    <div class="w-card"><div class="w-mc-f"><b style="color:var(--on-emph)"><span class="fn">1</span> ${"of"} <span class="fn">3</span> ${"friends joined"}</b>${wRw(150, 30)}</div>${bar(1 / 3)}
+8417:      ${[['Sara K.', "Signed up and played · counted", 'ok'], ['Reza M.', "Signed up · needs to play 1 game", 'warn']].map(([n, s, c]) => `<div class="w-it"><span class="w-ic sm" style="border-radius:18px;background:var(--sc-purple);color:var(--sp-purple);font-weight:600">${n[0]}</span><div class="w-tx"><b style="font-size:14px">${n}</b><small>${s}</small></div>${wSt(c, c === 'ok' ? '✓' : '1/2')}</div>`).join('')}</div>
+8418:    <div class="w-fg"><span class="w-cap">${"Your invite code"}</span>${wCopy('HUB-7Q2K')}</div>
+8419:    ${wUL(["A friend counts after they sign up with your code and finish one game.", "Friends must be new to MyGame. Max 3 count for this mission.", "Campaign bonus: Tokens are doubled until 10 Nov."])}
+8420:    ${wB(ms('share') + "Share invite link", 'pri m blk', 'data-act="soon"')}`); };
+8421: 
+8422: /* ---------- History (M59–M62) ---------- */
+8423: const WH0 = () => [[0, "Partner App sign-in", "Partner App · confirms within 48 h", 30, 5, 'apps', 'wait', "41 h left to confirm"],
+8424:   [0, "Gaming habits survey", "Nova Games · sponsored", 40, 0, 'surveys', 'review', "Quality check · up to 24 h"],
+8425:   [0, "Crash on level 12", "Grabby Crab beta · confirmed bug", 100, 0, 'qa', 'ok', "30 guaranteed + 70 bonus", 1],
+8426:   [0, "Install Partner App", "Confirmed by Partner App", 20, 0, 'apps', 'ok', "Claimed 09:02"],
+8427:   [1, "Sign up in Partner App", "Not confirmed by Partner App", 0, 0, 'apps', 'not', "Ticket #4821 open"],
+8428:   [1, "New games feedback", "Screened out", 10, 0, 'surveys', 'ok', "Claimed 18:40 · consolation"],
+8429:   [1, "Score 500", "Daily · Railway Canyon", 40, 15, 'games', 'ok', "Claimed 10:42"],
+8430:   [2, "Oh, Snack! Starter", "Games quest · 4 of 4 steps", 300, 80, 'quests', 'ok', "Completed", 0, 'snack_starter'],
+8431:   [3, "Hokm Pro", "Games quest · 3 of 5 steps", 30, 10, 'quests', 'exp', "3 of 5 steps · not finished", 0, 'hokm_pro'],
+8432:   [4, "Finish 5 levels", "Weekly · Letter Burp", 60, 25, 'games', 'exp', "Not claimed in time"]];
+8433: screens.fmHist = () => { const cat = WS().hc || 'all', live = (WS().h || []).map(x => [0, x.t, "Just now", x.p, x.tk, x.cat, 'ok', "Claimed"]);
+8434:   const L = live.concat(WH0()).filter(x => cat === 'all' || x[5] === cat), days = ["Today", "Yesterday", "Wed · 29 Oct", "Tue · 28 Oct", "Mon · 27 Oct"];
+8435:   const stc = {ok:'ok', wait:'warn', review:'warn', not:'bad', exp:''};
+8436:   const SB = {ok:"Claimed", wait:"Waiting", review:"In review", not:"Not confirmed", exp:"Expired"};
+8437:   const row = (x, i) => wRow({act:x[9] ? 'whQuest' : 'whOpen', attrs:`data-i="${i}" ${x[9] ? `data-q="${x[9]}"` : ''}`, ic:x[5] === 'qa' ? 'bug_report' : x[5] === 'apps' ? 'apps' : x[5] === 'surveys' ? 'quiz' : x[5] === 'quests' ? 'flag' : x[5] === 'platform' ? 'rocket_launch' : 'stadia_controller', icls:stc[x[6]] === 'bad' ? 'bad' : '', dim:x[6] === 'exp', t:x[1], s:x[6] === 'ok' ? x[2] : x[7], r:`${x[3] ? wP(x[3], x[6] !== 'ok') : ''}${x[4] ? wT(x[4], x[6] !== 'ok') : ''}${wSt(stc[x[6]], SB[x[6]])}`});
+8438:   let last = -1; const rows = L.map((x, i) => { const h = x[0] !== last ? `<span class="w-cap" style="margin-top:4px">${days[x[0]]}</span>` : ''; last = x[0]; return h + row(x, i); }).join('');
+8439:   return { html: wSub('fmHist', "History", "Last 30 days",
+8440:     `<div class="w-card"><div class="w-rw" style="justify-content:space-between">${[[ICP(20), 1240 + (WS().h || []).reduce((a, x) => a + x.p, 0), PTS()], [ICT(20), 85, "platform T"], [ICT(20), 140, "game T"]].map(([ic, v, l]) => `<div class="w-tx" style="align-items:center;flex:1">${ic}<b class="fn">${fmtN(v)}</b><small>${l}</small></div>`).join('')}</div>
+8441:       <button type="button" class="w-ca" data-act="whPending" style="border:0;font:inherit;width:100%;text-align:start;cursor:pointer;padding:10px 12px">${ms('hourglass_top', 'fill')}<div class="w-tx"><b style="font-size:14px">${"2 rewards waiting for confirmation or review"}</b><small><span class="fn">+70</span> ${PTS()}, <span class="fn">+10</span> T</small></div>${ms(ar())}</button></div>
+8442:      ${wChips([['all', "All"], ['games', "Games"], ['apps', "Apps"], ['qa', 'QA'], ['surveys', "Surveys"], ['platform', "Platform"], ['quests', "Quests"]], cat, 'whCat')}
+8443:      <div class="w-mc-f"><span class="w-meta">${"Status: All · Last 30 days"}</span>${wFiltBtn(0, 'whFilters')}</div><div class="w-sec">${rows || wEmpty('history', "Nothing here", '')}</div>`) }; };
+8444: ACTX.whCat = a => { WS().hc = a.dataset.v; render(false); };
+8445: ACTX.whPending = () => { WS().hc = 'all'; toast("Showing waiting rows", 'hourglass_top'); };
+8446: ACTX.whQuest = a => { U.wq = a.dataset.q; if (a.dataset.q === 'snack_starter') WS().c['q_snack_starter'] = 1; go('wQuest'); };
+8447: ACTX.whOpen = a => wSheet(`${wSH("QA · Grabby Crab beta · confirmed bug", "Crash on level 12 restart", 'bug_report')}
+8448:   <div class="w-card">${wKV([["Guaranteed per bug", `<span class="fn">+30</span> ${PTS()}`], ["Critical bonus · Nova Games", `<span class="fn">+70</span> ${PTS()}`], ["Total", `<span class="fn">+100</span> ${PTS()}`, 'tot']])}</div>
+8449:   ${wInfo('chat', `<b>${"Developer note"}</b>${"Restarting crashes the game and loses the level."}`)}
+8450:   <div class="w-card">${wTL([["Reported", '30 Oct, 14:22', 'done'], ["Confirmed", '31 Oct, 10:05', 'done'], ["Claimed", '31 Oct, 11:20', 'done']])}</div>
+8451:   <div class="w-acts">${wB("Report a problem", 'ton m', 'data-act="wTicket" data-sec="missions" data-ref="QA-8790"')}${wB("View report", 'pri m', 'data-act="qaRep" data-id="QA-8790"')}</div>`);
+8452: ACTX.whFilters = () => { const sc = wSheet(`${wSH("Filter history", "Find past rewards, pending ones and expired missions.")}
+8453:   ${[["Status (pick any)", ["Claimed", "Waiting for confirmation", "Under review", "Not confirmed", "Expired"]], ["Reward", ["Points", "Platform Tokens", "Game Tokens", "Developer bonus"]]].map(([t, a]) => `<div class="w-fg"><span class="w-cap">${t}</span><div class="w-chips">${a.map(l => `<button type="button" class="w-chip on" onclick="this.classList.toggle('on')">${l}</button>`).join('')}</div></div>`).join('')}
+8454:   <div class="w-fg"><span class="w-cap">${"Game or app"}</span><button type="button" class="w-sel" data-act="wgPicker"><span>${"Any game or app"}</span>${ms('expand_more')}</button></div>
+8455:   <div class="w-fg"><span class="w-cap">${"Date"}</span><div class="w-chips">${["Last 7 days", "Last 30 days", "Last 90 days", "Custom"].map((l, i) => `<button type="button" class="w-chip${i === 1 ? ' on' : ''}" ${i === 3 ? 'data-act="whCal"' : 'onclick="[...this.parentElement.children].forEach(c=>c.classList.toggle(\'on\',c===this))"'}>${l}</button>`).join('')}</div></div>
+8456:   <div class="w-acts">${wB(ms('filter_alt_off', 'fill') + "Clear filter", 'dng m', 'data-close')}${wB(`${"Show"} <span class="fn">38</span> ${"results"}`, 'pri m', 'data-close')}</div>`); };
+8457: ACTX.whCal = () => { const days = Array.from({length:31}, (_, i) => i + 1); let a = 10, b = 30;
+8458:   const sc = wSheet(`${wSH("Custom dates", "History keeps up to 12 months.")}
+8459:    <div class="w-chips">${["7 days", "30 days", "90 days", "This year"].map(l => `<button type="button" class="w-chip">${l}</button>`).join('')}</div>
+8460:    <div class="w-card"><b style="color:var(--on-emph);text-align:center">${"October 2026"}</b><div class="w-cal">${['Sa', 'Su', 'Mo', 'Tu', 'We', 'Th', 'Fr'].map(d => `<span>${d}</span>`).join('')}${'<span></span>'.repeat(4)}${days.map(d => `<button type="button" data-d="${d}"><span class="fn">${d}</span></button>`).join('')}</div></div>
+8461:    <div class="w-acts"><div class="w-box" style="flex:1"><span class="w-meta">${"From"}</span><b id="cA" class="fn" style="color:var(--on-emph)"></b></div><div class="w-box" style="flex:1"><span class="w-meta">${"To"}</span><b id="cB" class="fn" style="color:var(--on-emph)"></b></div></div>
+8462:    ${wB('', 'pri m blk', 'id="cOk" data-close')}`);
+8463:   const draw = () => { $$('[data-d]', sc).forEach(n => { const d = +n.dataset.d; n.className = d === a || d === b ? 'on' : d > a && d < b ? 'in' : ''; }); $('#cA', sc).textContent = `${a} Oct 2026`; $('#cB', sc).textContent = `${b} Oct 2026`; $('#cOk', sc).innerHTML = `${"Apply"} · <span class="fn">${b - a + 1}</span> ${"days"}`; };
+8464:   let pick = 0; sc.addEventListener('click', e => { const n = e.target.closest('[data-d]'); if (!n) return; const d = +n.dataset.d; if (!pick || d < a) { a = d; b = Math.max(b, d); pick = 1; } else { b = d; pick = 0; } draw(); }); draw(); };
+8465: 
+8466: /* ===================== Category pages v2 — built from the Figma mission card (fqc / Game Card):
+8467:    header (icon 46 · name + line · tag) · inner Quest boxes (SC/High: title, line, bar/track, note + reward chips) · full-width CTA.
+8468:    Data, detail pages and actions stay in wf_cat.js. ===================== */
+8469: /* Persian pages: isolate Latin names (game / app / company) so punctuation and digits stay with them */
+8470: const cB = x => LANG !== 'fa' || x == null ? x : String(x).split(/(<[^>]+>)/).map(g => g[0] === '<' || /^[a-z_0-9]+$/.test(g) ? g : g.replace(/(?:\d+ )?[A-Za-z][A-Za-z0-9 ,.!'’&+\-]*[A-Za-z0-9.!]|[A-Za-z]/g, m => `<bdi class="en">${m}</bdi>`)).join('');
+8471: const cRw = (tok, pts, off) => tok || pts ? `<div class="frw${off ? ' off' : ''}">${tok ? chipT(tok) : ''}${pts ? chipP(pts) : ''}</div>` : '';
+8472: const cHead = (ic, n, by, tag = '', attrs = '') => `<div class="fqc-h"${attrs ? ` ${attrs} role="button" tabindex="0"` : ''}><span class="fgi">${ic}</span><div class="fgn"><b>${cB(n)}</b><span>${cB(by)}</span></div>${tag}</div>`;
+8473: const cTag = (ic, t, cls = '') => `<span class="ftag ${cls}">${ms(ic, 'fill')}${t}</span>`;
+8474: const cImg = g => `<img src="${gimg(g)}" alt="" draggable="false">`;
+8475: const cApp = (ic, col) => ic.startsWith('i:') ? `<img src="${FI(ic.slice(2))}" alt="" draggable="false">` : `<span class="fapp${col ? '' : ' neu'}" style="--c:${col || 'var(--sc-high)'}">${ms(ic, 'fill')}</span>`;
+8476: /* one mission box (Figma Quest Card); btn = small action when the card holds several missions */
+8477: const cBox = o => `<div class="fqbox pad cbox${o.dim ? ' dim' : ''}"${o.act ? ` data-act="${o.act}" ${o.attrs || ''} role="button" tabindex="0"` : o.go ? ` data-go="${o.go}" role="button" tabindex="0"` : ''}>
+8478:   <div class="cbox-h"><div><b class="fq-t">${cB(o.t)}</b>${o.s ? `<small class="fq-s">${cB(o.s)}</small>` : ''}</div>${o.btn || ''}</div>${o.p != null ? bar(o.p) : ''}${o.track || ''}
+8479:   ${o.note || o.tok || o.pts ? `<div class="fqfoot">${o.note ? `<small>${o.note}</small>` : '<span></span>'}${cRw(o.tok, o.pts, o.dim)}</div>` : ''}</div>`;
+8480: const cCard = (head, boxes, cta = '') => `<div class="fqc ccard">${head}<div class="cboxes">${boxes}</div>${cta}</div>`;
+8481: const cBtn = (t, cls = '', attrs = '') => `<button type="button" class="fbtn ${cls}" ${attrs}>${cB(t)}</button>`;
+8482: const cBtnS = (t, cls = '', attrs = '') => `<button type="button" class="fbtn cbtn ${cls}" ${attrs}>${t}</button>`;
+8483: const cBanner = (t, s, ends, k = 0) => `<div class="cban-w"><div class="fhc cban" data-act="campaign" data-id="coc" data-k="${k}" role="button" tabindex="0">${wSt('pur', `${"Campaign"} · ${ends}`, 'campaign')}<div class="fhc-t"><b>${cB(t)}</b><small>${cB(s)}</small></div></div></div>`;
+8484: const cSide = (filt, help) => `<span class="ctl">${help ? `<button type="button" class="fbtn dark sm ico" data-act="${help}" aria-label="${"How it works"}">${ms('help')}</button>` : ''}<button type="button" class="fbtn dark sm" data-act="${filt}">${ms('filter_alt', 'fill')}${"Filter"}</button></span>`;
+8485: const cPage = (t, sub, body, filt, help) => `<div class="body hm fpg fsub"><div class="hm-topbg"></div>${subBar('fmHist')}<div class="hm-scroll tabpg">${pageTitle(t, sub, cSide(filt, help))}<div class="cpg">${body}</div></div></div>`;
+8486: const cSec = (t, inner, more = '', attrs = '') => `<section class="fsec csec">${head(t, more, attrs)}<div class="cstack">${inner}</div></section>`;
+8487: const cOf = (a, b, u = '') => `<b class="fn">${fmtN(a)}</b> / <span class="fn">${fmtN(b)}</span>${u ? ' ' + u : ''}`;
+8488: const cHow = (t, items) => wSheet(`${wSH(t, '')}${wUL(items)}${wB("Got it", 'pri m blk', 'data-close')}`);
+8489: 
+8490: /* ---------- Games ---------- */
+8491: screens.wmGames = () => { const v = WS().gv || 'fy', gf = WS().gGame;
+8492:   const gBox = id => { const m = wmAny(id), done = wmDone(m.id), ready = m.st === 'ready' && !done;
+8493:     return cBox({t:m.t, s:[String(m.meta).split(' · ')[0], m.reset].filter(Boolean).join(' · '), p:done || ready ? 1 : m.cur / m.max,
+8494:       note:done ? "Claimed" : ready ? "Completed" : cOf(m.cur, m.max, m.unit), tok:m.g2, pts:m.p, dim:done,
+8495:       act:'wmOpen2', attrs:`data-id="${m.id}"`, btn:ready ? cBtnS("Claim", 'grad', `data-act="wmClaim" data-id="${m.id}"`) : ''}); };
+8496:   const qBox = () => cBox({t:"Railway Canyon Master", s:`${"Quest"} · ${"Score 1,000 in one game"}`, p:2 / 5,
+8497:     note:`${"Step"} <b class="fn">3</b> ${"of"} <span class="fn">5</span> · ${"ends in 10h"}`, tok:80, pts:300, act:'wmOpen', attrs:'data-id="rail_master"', btn:cBtnS("Continue", '', 'data-act="wmOpen" data-id="rail_master"')});
+8498:   const tk = r => `<span class="w-tk">${ICT(18)}<b class="fn">${fmtN(r.tk)}</b><small class="en">T</small></span>`;
+8499:   const gCard = r => cCard(cHead(cImg(r.g), gname(r.g), r.line, tk(r)), `${r.g === 'railway' ? qBox() : ''}${r.ms.map(gBox).join('')}`, cBtn(`${ms('play_arrow', 'fill')}${"Play"} ${gname(r.g)}`, 'dark', 'data-go="games"'));
+8500:   const sug = id => { const m = WGX()[id];
+8501:     return cCard(cHead(cImg(m.g), gname(m.g), id === 'grab1' ? "Like the games you play most" : "New this week", ''),
+8502:       cBox({t:m.t, s:String(m.meta).split(' · ')[0], p:0, note:cOf(0, m.max, m.unit), tok:m.g2, pts:m.p, act:'wmOpen2', attrs:`data-id="${m.id}"`}), cBtn("Try it", 'dark', 'data-go="games"')); };
+8503:   const AG = [['railway', "Your game · 2 missions in progress", ''], ['letter', "1 mission", 'claim'], ['chess', "1 mission · not started"], ['hokm', "No missions right now", 'off'], ['ball8', "1 mission · new this week", 'new'], ['poker', "2 missions · not started"], ['snack', "1 mission"], ['grabby', "1 starter mission"], ['backgammon', "3 missions"]];
+8504:   const all = AG.sort((a, b) => gname(a[0]).localeCompare(gname(b[0]))).map(([g, l, s]) => wRow({act:s === 'off' ? '' : 'wgGame', attrs:`data-g="${g}"`, img:gimg(g), t:cB(gname(g)), s:l, dim:s === 'off',
+8505:     r:s === 'claim' ? wSt('ok', "Ready", 'redeem') : s === 'new' ? wSt('pri', "New", 'auto_awesome') : s === 'off' ? wSt('', "None", 0) : wSt('', "View", 0)})).join('');
+8506:   const fy = `${cSec("Your games", WGM().filter(r => !gf || r.g === gf).map(gCard).join(''))}
+8507:     ${gf ? '' : cSec("Suggested for you", ['grab1', 'ball1'].map(sug).join('') + wB("See all games with missions", 'ton m blk', 'data-act="wgSeg" data-v="all"'))}`;
+8508:   return { html: cPage("Games", `<span class="fn">12</span> ${"missions"} · <span class="fn">2</span> ${"quests"}`,
+8509:     `${cBanner("Double Points weekend", "2× Points on Railway Canyon and Oh, Snack! missions", "1d 6h left")}
+8510:      <div class="cseg">${wSeg([['fy', "For you"], ['all', "All games"]], v, 'wgSeg')}</div>
+8511:      ${gf ? `<div class="cseg"><div class="w-chips"><button type="button" class="w-chip on" data-act="wgClr">${gname(gf)} ${ms('close_small')}</button></div></div>` : ''}
+8512:      ${v === 'all' ? cSec("8 games have missions now", all) : fy}`, 'wgFilters') }; };
+8513: 
+8514: /* ---------- Apps ---------- */
+8515: screens.wmApps = () => { const A = WAPP(), cl = WS().c.app_partner0;
+8516:   const app = (k, tag, box, cta, col) => cCard(cHead(cApp(A[k].ic, col), A[k].n, A[k].by, tag, `data-act="waOpen" data-k="${k}"`), box, cta);
+8517:   return { html: cPage("Apps", `<span class="fn">4</span> ${"apps"} · <span class="fn">11</span> ${"steps"}`,
+8518:     `${cBanner("Autumn Boost", "+50% Points on every Partner App step", "until 7 Nov", 1)}
+8519:      ${cl ? '' : cSec("Ready to claim", app('partner', '', cBox({t:A.partner.steps[0][0], s:"Installed through MyGame · step 1 of 4", p:1, note:"Step reward", pts:20}), cBtn("Claim Reward", 'grad', 'data-act="waClaim" data-k="partner" data-i="0"')))}
+8520:      ${cSec("Your apps", app('partner', cTag('schedule', "Pending", 'warn'), cBox({t:A.partner.steps[1][0], s:"Next: sign up · 3 steps left", p:.6, note:"Usually minutes · up to 48 h", tok:5, pts:30, act:'waWait', attrs:'data-k="partner" data-i="1"'}), cBtn("Open app", 'dark', 'data-act="waOpen" data-k="partner"'))
+8521:        + app('taxi', cTag('error', "Not confirmed", 'bad'), cBox({t:A.taxi.steps[2][0], s:"1 retry left · use this phone and account", p:.3, note:"2 steps left", tok:15, pts:90}), cBtn("Retry", 'rose', 'data-act="waNot" data-k="taxi" data-i="2"'), '#00a63e'))}
+8522:      ${cSec("New apps", app('book', cTag('download', "38 MB", 'mute'), cBox({t:"3 steps · download right here", s:"Steps unlock after install", p:.88, note:`<span class="fn">120</span> / <span class="fn">1,000</span> ${"spots left"}`, tok:40, pts:250}), cBtn(`${ms('download')}${"Download"}`, 'pri', 'data-act="waOpen" data-k="book"'), '#8e51ff')
+8523:        + cCard(cHead(cApp('directions_walk', '#fe9a00'), 'Fit Steps', "Web app · opens inside MyGame", ''), cBox({t:"3 steps · no download", s:"Walk 10k steps in a day", note:"All steps up to", tok:20, pts:150}), cBtn("Open web app", 'dark', 'data-act="soon"')))}
+8524:      ${cSec("Already installed", cCard(cHead(cApp('music_note', '#ff2056'), 'Music Box', "You had this app before joining"), cBox({t:"Install step not available", s:"Sign up is still available", note:"Remaining", pts:60})))}`, 'waFilters', 'wAppHow') }; };
+8525: ACTX.wAppHow = () => cHow("How apps work", ["Download apps right here, or open web apps inside MyGame.", "Each step (install, sign up, reach a level) pays on its own.", "MyGame confirms the install; the partner app reports later steps through our SDK."]);
+8526: 
+8527: /* ---------- QA ---------- */
+8528: screens.wmQA = () => { const q = QA();
+8529:   const test = (ic, n, by, tag, box, cta, go) => cCard(cHead(ic, n, by, tag, `data-go="${go}"`), box, cta);
+8530:   const spots = (l, of) => `<span${l < 10 ? ' style="color:var(--amber-500)"' : ''}><span class="fn">${l}</span> / <span class="fn">${of}</span> ${"spots left"}</span>`;
+8531:   return { html: cPage("QA testing", `<span class="fn">3</span> ${"tests open"}`,
+8532:     `${cBanner("Bug Hunt week", "Critical bugs pay at least +100 pts this week", "4 days left")}
+8533:      ${q.joined ? cSec("Your active tests", test(cImg('grabby'), "Grabby Crab beta", "Android 0.9.2 · 2 reports sent", '', cBox({t:"Earned 80 of max 350 pts", s:"1 report confirmed · ends in 3 days", p:80 / 350, note:"Max reward", tok:5, pts:350}), cBtn("Open test", 'pri', 'data-go="wQAJoined"'), 'wQAJoined')) : ''}
+8534:      ${cSec("Open tests", (q.joined ? '' : test(cImg('grabby'), "Grabby Crab beta", 'Nova Games · Android', '', cBox({t:"Find crashes and stuck levels", s:"Up to 10 bugs", p:38 / 50, note:spots(12, 50), tok:5, pts:40}), cBtn("View test", 'pri', 'data-go="wQA"'), 'wQA'))
+8535:        + test(cApp('i:insta'), "Partner App checkout", 'Partner Co. · iOS + Android', '', cBox({t:"Test sign up and payment screens", s:"Up to 5 bugs", p:26 / 30, note:spots(4, 30), tok:10, pts:60}), cBtn("View test", 'dark', 'data-go="wQA"'), 'wQA')
+8536:        + test(cImg('railway'), "Railway Canyon UI refresh", 'Nova Games · Android', cTag('block', "Full", 'bad'), cBox({t:"New menus and level screens", s:"All 40 spots taken · budget used", note:"Minimum reward", pts:50, dim:1}), cBtn("Join the waitlist", 'dark', 'data-go="wQAFull"'), 'wQAFull'))}
+8537:      <div class="cseg">${wB(ms('history') + "Your past tests", 'ton m blk', 'data-go="wQAEmpty"')}</div>`, 'qaFilters', 'wQAHow') }; };
+8538: ACTX.wQAHow = () => cHow("How QA testing works", ["Join a test, play the build, report bugs.", "Your first valid report unlocks the minimum reward.", "Every confirmed bug pays a guaranteed amount, and the developer can add a bonus for critical bugs.", "Tests close when spots or the Points budget run out."]);
+8539: 
+8540: /* ---------- Surveys ---------- */
+8541: screens.wmSurveys = () => { const sv = WS().sv || {};
+8542:   const s = (ic, col, n, by, tag, box, cta, go) => cCard(cHead(cApp(ic, col), n, by, tag, go ? `data-go="${go}"` : ''), box, cta);
+8543:   const left = (l, of) => `<span${l < 10 ? ' style="color:var(--amber-500)"' : ''}><span class="fn">${l}</span> / <span class="fn">${of}</span> ${"spots left"}</span>`;
+8544:   return { html: cPage("Surveys", `<span class="fn">5</span> ${"surveys"}`,
+8545:     `${cBanner("Your voice counts", "Finish 3 surveys, get +5 platform Tokens extra", "2 days left")}
+8546:      ${sv.done ? '' : cSec("In progress", s('quiz', '#0084d1', "Gaming habits", "Nova Games · sponsored", cTag('timer', "22 min", 'warn'), cBox({t:"Question 3 of 8", s:"Your spot is held until the timer ends · ~2 min of questions left", p:3 / 8, note:"When you finish", tok:5, pts:40}), cBtn("Continue", 'pri', 'data-go="wSvQ"'), 'wSvQ'))}
+8547:      ${cSec("Waiting for review", s('storefront', '#737373', "Shop experience", "MyGame · finished today", '', cBox({t:"Quality check of your answers", s:"Usually under 1 h · up to 24 h", p:.7, note:"Reward after review", pts:30, act:'svWait'}), cBtn("Waiting for review", '', 'disabled')))}
+8548:      ${cSec("New for you", s('extension', '#00a63e', "Puzzle games", "Partner · 10 questions", cTag('schedule', "5 min", 'mute'), cBox({t:"Your take on puzzle games", s:"Screened out: +10 pts", p:258 / 300, note:left(42, 300), tok:10, pts:50}), cBtn("Start", 'pri', 'data-go="wSvIntro"'), 'wSvIntro')
+8549:        + s('how_to_vote', '#0084d1', "New game ideas", "MyGame · 3 questions", cTag('schedule', "1 min", 'mute'), cBox({t:"Vote", s:"Ends today · no limit", pts:15}), cBtn("Start", 'dark', 'data-go="wSvIntro"'), 'wSvIntro')
+8550:        + s('wifi', '#fe9a00', "Mobile data habits", "Telecom sponsor · 12 questions", cTag('schedule', "6 min", 'mute'), cBox({t:"How you use mobile data", s:"Screened out: +5 pts", p:492 / 500, note:left(8, 500), pts:60}), cBtn("Start", 'dark', 'data-go="wSvIntro"'), 'wSvIntro'))}
+8551:      ${cSec("Full", s('quiz', '', "New games feedback", 'Nova Games', cTag('block', "Full", 'bad'), cBox({t:"Feedback on new games", s:"All 500 spots taken · back in 24 h", dim:1})))}`, 'svFilters', 'wSvHow') }; };
+8552: ACTX.wSvHow = () => cHow("How surveys work", ["Surveys from MyGame, partners and sponsors. Each one says who gets your answers before you start.", "If you’re screened out, you still get a small reward.", "Rushed answers are rejected with no reward."]);
+8553: 
+8554: /* ---------- Platform ---------- */
+8555: screens.wmPlatform = () => { const L = WPL(), done = id => WS().c['pl_' + id];
+8556:   const btnFor = x => { const [id, , , , , , , k] = x; if (k === 'done' || done(id)) return ''; if (!k) return cBtnS("Claim", 'grad', `data-act="plClaim" data-id="${id}"`);
+8557:     return k === 'spin' ? cBtnS("Spin", 'pri', 'data-act="soon"') : k === 'play' ? cBtnS("Play", '', 'data-go="games"') : k === 'invite' ? cBtnS("Invite", 'pri', 'data-act="plInvite"') : k === 'profile' ? cBtnS("Go", '', 'data-go="profile"') : k === 'shop' ? cBtnS("Shop", '', 'data-go="shop"') : cBtnS("Go", '', 'data-act="soon"'); };
+8558:   const box = (x, cl, pre) => { const off = cl || done(x[0]); return cBox({t:x[1], s:pre && String(x[2]).startsWith(pre + ' · ') ? (y => y[0].toUpperCase() + y.slice(1))(String(x[2]).slice(pre.length + 3)) : x[2], p:x[4] > 1 ? x[3] / x[4] : null, note:off ? "Claimed" : x[4] > 1 ? cOf(x[3], x[4]) : '', tok:x[6], pts:x[5], dim:off, btn:btnFor(x), act:x[7] === 'invite' ? 'plInvite' : ''}); };
+8559:   const grp = (k, ic, t, by) => cCard(cHead(cApp(ic), t, by), L.find(z => z[0] === k)[1].map(x => box(x, k === 'claimed', k === 'ready' ? '' : t)).join(''));
+8560:   return { html: cPage("Platform", "MyGame’s own missions and quests",
+8561:     `${cBanner('Autumn Cup', "Buy any Coin pack or invite a friend, get double platform Tokens", "until 10 Nov")}
+8562:      ${cSec("Quest", cCard(cHead(cApp('rocket_launch', '#0084d1'), "New player journey", "4 steps · ends in 12d", '', 'data-act="wmOpen" data-id="nplayer"'),
+8563:        cBox({t:"2 of 4 steps done", s:"Next: link your MCI line", p:2 / 4, note:`${"Final reward"}`, tok:40, pts:200, act:'wmOpen', attrs:'data-id="nplayer"'}), cBtn("Claim step reward", 'grad', 'data-act="wmOpen" data-id="nplayer"')))}
+8564:      ${cSec("Missions", grp('ready', 'redeem', "Ready to claim", "Collect now") + grp('daily', 'today', MT.daily(), "Resets in 9 h") + grp('weekly', 'date_range', MT.weekly(), "Resets Monday") + grp('once', 'flag', MT.once(), "No reset") + grp('claimed', 'check_circle', "Claimed today", "Until the daily reset"))}`, 'plFilters') }; };
+8565: 
+8708: /* ===================== Support tickets (P12–P18, P23, M44) — shared by Shop, Missions, Games ===================== */
+8709: const TSEC = () => ({shop:"Shop (coins, rewards, orders)", missions:"Missions", qa:"Missions · QA testing", games:"Games", wallet:"Wallet", account:"Account"});
+8710: const TTOP = () => ({shop:["Package not activated", "Package sent to the wrong line", "Points balance looks wrong", "Coins not added after payment", "Charged twice", "Other"],
+8711:   missions:["Mission progress not counted", "Couldn’t claim a reward", "Partner app didn’t confirm", "Other"],
+8712:   qa:["Developer rejected a real bug", "Test reward not paid", "Other"], games:["Game will not load", "Other"], wallet:["Wallet top up", "Other"], account:["Signing in", "Other"]});
+8713: const TIX = () => WS().tix || (WS().tix = [
+8714:   {id:'T-20418', sec:'shop', t:"Package not activated", ord:"Order R-5512 0348 · 3 GB Internet", st:'ans', last:"Support: MCI had a short outage…", at:'17 Oct · 20:02',
+8715:     msgs:[['me', "I did not get an SMS from MCI and my data balance did not change.", '19:10'], ['sup', "Hi! MCI had a short outage on your line, so the package could not be activated. Your 5,000 pts are back in your balance and you can redeem it again now.", '20:02']]},
+8716:   {id:'T-20455', sec:'games', t:"Game will not load", ord:'Railway Canyon · Android', st:'open', last:"You: It freezes at 90%…", at:'17 Oct · 11:02', msgs:[['me', "It freezes at 90% while loading.", '11:02']]},
+8717:   {id:'T-20431', sec:'missions', t:"Mission progress not counted", ord:"Play Railway Canyon 3 times", st:'ans', last:"Support: Fixed, your 150 pts are in.", at:'16 Oct · 18:40', msgs:[['me', "I played three times but it didn’t count.", '18:10'], ['sup', "Fixed, your 150 pts are in.", '18:40']]},
+8718:   {id:'T-20377', sec:'shop', t:"Coins not added after payment", ord:"Order 7843 2291 0041 · 600 Coins", st:'open', last:"You: I paid with my card but…", at:'15 Oct · 12:20', msgs:[['me', "I paid with my card but the coins never came.", '12:20']]},
+8719:   {id:'T-20102', sec:'shop', t:"Charged twice", ord:"Order 7843 2290 0977 · 220 Coins", st:'closed', rate:5, last:"Support: The extra charge was refunded.", at:'2 Oct · 09:45', msgs:[['me', "My card was charged twice.", '09:00'], ['sup', "The extra charge was refunded.", '09:45']]}]);
+8720: const TST = {open:['warn', () => "Open"], ans:['pri', () => "Answered"], closed:['', () => "Closed"]};
+8721: ACTX.wTicket = a => { closeOverlay(); WS().tnew = {sec:a.dataset.sec || 'shop', ref:a.dataset.ref || '', topic:a.dataset.topic === 'dispute' ? TTOP().qa[0] : '', desc:''}; go('wTixNew'); };
+8722: screens.wTixNew = () => { const N = WS().tnew || (WS().tnew = {sec:'shop', ref:'', topic:'', desc:''}), disp = N.sec === 'qa';
+8723:   return { html: wPage(wBar(disp ? "Dispute a bug decision" : "Contact support"),
+8724:     `<p class="w-sub" style="margin:0">${disp ? "MyGame support will review the developer’s decision. We reply here and by SMS." : "Tell us what went wrong. We will reply in the app and by SMS."}</p>
+8725:      <div class="w-fg"><label>${"Section"}</label><button type="button" class="w-sel" data-act="tSec"><span>${TSEC()[N.sec]}</span>${ms('expand_more')}</button><span class="w-help">${"Filled in from where you opened support. Topics change with the section."}</span></div>
+8726:      ${N.ref ? `<div class="w-fg"><label>${disp ? "Related bug report" : "Related order"}</label><div class="w-card" style="padding:12px"><div class="w-it">${wIc(disp ? 'bug_report' : 'receipt_long')}<div class="w-tx"><b>${esc(N.ref)}</b><small>${disp ? "Grabby Crab beta · Not a bug · closed 1 Nov" : wDate(Date.now(), 1)}</small></div></div></div></div>` : ''}
+8727:      <div class="w-fg"><label>${"Topic"}</label><button type="button" class="w-sel" data-act="tTopic"><span${N.topic ? '' : ' style="color:var(--on-mut)"'}>${N.topic || "Choose a topic"}</span>${ms('expand_more')}</button></div>
+8728:      <div class="w-fg"><label>${"Describe the problem"}</label><textarea class="w-in" id="tDesc" placeholder="${"For example: I did not get an SMS from MCI and my data balance did not change."}">${esc(N.desc || '')}</textarea></div>
+8729:      ${disp ? `<div class="w-card"><span class="w-cap">${"Attached automatically"}</span>${wUL(["Bug report + 1 screenshot", "Developer thread (2 messages)", 'Galaxy A36 · Android 15'])}</div>` : ''}
+8730:      <div class="w-fg"><label>${"Contact number"}</label><div class="w-sel" style="cursor:default"><span class="en" dir="ltr">0912 ••• 4567</span>${ms('lock', 'fill')}</div><span class="w-help">${"Your linked MCI line. We use it to reply by SMS."}</span></div>`,
+8731:     wB("Send ticket", 'pri m blk', `id="tSend" data-act="tSend" ${N.topic ? '' : 'disabled'}`)),
+8732:     mount(el){ $('#tDesc', el).addEventListener('input', e => { N.desc = e.target.value; }); } }; };
+8733: ACTX.tSec = () => wSheet(`${wSH("Section", '')}${Object.entries(TSEC()).map(([k, l]) => `<button type="button" class="w-opt${WS().tnew.sec === k ? ' on' : ''}" data-act="tSecPick" data-k="${k}"><i></i>${l}</button>`).join('')}`);
+8734: ACTX.tSecPick = a => { WS().tnew.sec = a.dataset.k; WS().tnew.topic = ''; closeOverlay(); render(false); };
+8735: ACTX.tTopic = () => { const N = WS().tnew; wSheet(`${wSH(`${"Choose a topic"} · ${TSEC()[N.sec].split(' (')[0]}`, '')}${TTOP()[N.sec].map(l => `<button type="button" class="w-opt${N.topic === l ? ' on' : ''}" data-act="tTopicPick" data-v="${esc(l)}"><i></i>${l}</button>`).join('')}`); };
+8736: ACTX.tTopicPick = a => { WS().tnew.topic = a.dataset.v; closeOverlay(); render(false); };
+8737: ACTX.tSend = async a => { const N = WS().tnew; await busy(a, 700); const id = N.sec === 'qa' ? 'T-5120' : 'T-' + (20460 + TIX().length);
+8738:   TIX().unshift({id, sec:N.sec, t:N.topic, ord:N.ref, st:'open', last:`${"You"}: ${esc((N.desc || N.topic).slice(0, 34))}…`, at:wDate(Date.now()), msgs:[['me', esc(N.desc || N.topic), wDate(Date.now())]]});
+8739:   if (N.sec === 'qa') { const r = QA().reports.find(x => x.id === N.ref); if (r) r.st = 'disp'; }
+8740:   WS().tlast = id; WS().tnew = null; go('wTixSent'); };
+8741: screens.wTixSent = () => { const t = TIX().find(x => x.id === WS().tlast) || TIX()[0];
+8742:   return { html: wPage(wBar(''), `${wSeal('ok')}<div class="w-hero" style="margin-top:-8px"><h1>${"Ticket sent"}</h1><p>${"You can follow it in the Ticket center. We will also send you an SMS when there is an answer."}</p></div>
+8743:     ${wRcpt([["Ticket", `<span class="en">#${t.id}</span>`], ["Section", TSEC()[t.sec].split(' (')[0]], ["Topic", t.t], t.ord ? ["Related", esc(t.ord)] : null, ["Status", wSt('warn', "Open")]])}`,
+8744:     `${wB("View my ticket", 'pri m blk', `data-act="wTixOpen" data-id="${t.id}"`)}${wB("Back", 'ton m blk', 'data-act="tBack2"')}`) }; };
+8745: ACTX.tBack2 = () => { const t = TIX().find(x => x.id === WS().tlast) || {}; go({shop:'shop', wallet:'shop', games:'games', account:'home'}[t.sec] || 'mission', {clear:true, mode:'tab'}); };
+8746: screens.wTix = () => { const sec = WS().tsec || 'all', st = WS().tst || 'all', L = TIX().filter(t => (sec === 'all' || t.sec === sec || (sec === 'missions' && t.sec === 'qa')) && (st === 'all' || t.st === st));
+8747:   return { html: wPage(wBar("Ticket center"), `<p class="w-sub" style="margin:0">${sec === 'all' ? "All your support tickets, labelled by the section they came from." : "Showing this section’s tickets. Clear the filter to see tickets from every section."}</p>
+8748:     ${wChips([['all', "All"], ['shop', "Shop"], ['missions', "Missions"], ['games', "Games"], ['wallet', "Wallet"], ['account', "Account"]], sec, 'tSecF')}
+8749:     ${wChips([['all', "All statuses"], ['open', "Open"], ['ans', "Answered"], ['closed', "Closed"]], st, 'tStF')}
+8750:     ${L.map(t => wRow({act:'wTixOpen', attrs:`data-id="${t.id}"`, ic:t.sec === 'shop' ? 'storefront' : t.sec === 'games' ? 'stadia_controller' : t.sec === 'qa' ? 'bug_report' : 'flag', t:t.t, s:`<span class="en">#${t.id}</span> · ${t.last}`, r:`${wSt(TST[t.st][0], TST[t.st][1]())}<span class="w-meta">${t.at}</span>`})).join('') || wEmpty('support_agent', "No tickets", "If something went wrong, open a new ticket.")}`,
+8751:     wB(ms('add') + "New ticket", 'pri m blk', `data-act="wTicket" data-sec="${sec === 'all' ? 'shop' : sec}"`)) }; };
+8752: ACTX.tSecF = a => { WS().tsec = a.dataset.v; render(false); };
+8753: ACTX.tStF = a => { WS().tst = a.dataset.v; render(false); };
+8754: ACTX.wTixOpen = a => { closeOverlay(); WS().topen = a.dataset.id; if (!TIX().find(t => t.id === a.dataset.id)) TIX().unshift({id:a.dataset.id, sec:'qa', t:TTOP().qa[0], ord:'QA-8812', st:'open', last:'', at:'1 Nov', msgs:[['me', "Galaxy A36 is on the supported list and the prices overlap the Buy button.", '1 Nov']]}); go('wTixD'); };
+8755: screens.wTixD = () => { const t = TIX().find(x => x.id === WS().topen) || TIX()[0], closed = t.st === 'closed';
+8756:   return { html: wPage(wBar(`<span class="en">#${t.id}</span>`, wSt(TST[t.st][0], TST[t.st][1]())),
+8757:     `<div class="w-tx"><b style="font-size:20px;line-height:26px">${t.t}</b><small>${TSEC()[t.sec].split(' (')[0]}</small></div>
+8758:      ${t.ord ? `<div class="w-card" style="padding:12px"><div class="w-it">${wIc('receipt_long')}<div class="w-tx"><b>${esc(t.ord)}</b><small>${t.at}</small></div></div></div>` : ''}
+8759:      <div class="w-chat"><span class="w-day">${"Today"}</span>${t.msgs.map(m => `<div class="w-msg${m[0] === 'me' ? ' me' : ''}">${m[0] === 'me' ? '' : `<b>${"MyGame Support"}</b>`}${m[1]}<small>${m[2]}${m[0] === 'me' ? ' · ' + "Sent" : ''}</small></div>`).join('')}
+8760:      ${closed ? `<span class="w-day">${"You closed this ticket"} · ${"rated"} <span class="fn">${t.rate || 4}</span>/<span class="fn">5</span></span>` : ''}</div>
+8761:      ${closed ? wEmpty('task_alt', "This ticket is closed", "Still need help?", wB("Open a new ticket", 'pri m blk', `data-act="wTicket" data-sec="${t.sec}"`)) : ''}`,
+8762:     closed ? '' : `<div class="w-comp"><button type="button" class="w-x" data-act="wAttach" aria-label="attach">${ms('attach_file')}</button><textarea class="w-in" id="tMsg" rows="1" placeholder="${"Write a reply…"}"></textarea><button type="button" class="w-x pri" data-act="tMsg" aria-label="send">${ms('send', 'fill')}</button></div>${t.st === 'ans' ? wB(ms('task_alt') + "My problem is solved", 'ton m blk', 'data-act="tClose"') : ''}`) }; };
+8763: ACTX.tMsg = () => { const v = ($('#tMsg') || {}).value, t = TIX().find(x => x.id === WS().topen); if (!v || !t) return; t.msgs.push(['me', esc(v), wDate(Date.now())]); t.st = 'open'; render(false); };
+8764: ACTX.tClose = () => { let r = 0; const sc = wSheet(`${wSH("Was your problem solved?", "Rate our help. Closing the ticket ends this conversation.")}
+8765:   <div class="w-stars">${[1, 2, 3, 4, 5].map(i => `<button type="button" data-r="${i}" aria-label="${i}">${ms('star', 'fill')}</button>`).join('')}</div>
+8766:   <textarea class="w-in" placeholder="${"Add a comment (optional)"}"></textarea>
+8767:   <div class="w-acts">${wB("Not yet", 'ton m', 'data-close')}${wB("Close ticket", 'pri m', 'data-act="tClosed"')}</div>`);
+8768:   sc.addEventListener('click', e => { const s = e.target.closest('[data-r]'); if (!s) return; r = +s.dataset.r; WS().trate = r; $$('[data-r]', sc).forEach(b => b.classList.toggle('on', +b.dataset.r <= r)); }); };
+8769: ACTX.tClosed = () => { const t = TIX().find(x => x.id === WS().topen); if (t) { t.st = 'closed'; t.rate = WS().trate || 4; } closeOverlay(); render(false); };
+8770: 
+8771: })();
+8772: 
+8773: /* ---------- English only for now; Theme + Language live in Settings, shown but not functional yet ---------- */
+8774: { const SOON = () => toast("Coming soon", 'schedule');
+8775:   setTheme = () => SOON(); switchLang = () => SOON();
+8776:   const _set = screens.settings;
+8777:   screens.settings = (...a) => { const o = _set(...a); if (o && o.html){
+8778:       const soonT = "Coming soon";
+8779:       o.html = o.html.replace(/<span class="glabel">(Appearance|Language|ظاهر|زبان|المظهر|اللغة)<\/span>/g, (m0, l) => `<span class="glabel">${l} <em class="soon">${soonT}</em></span>`); }
+8780:     const m0 = o.mount; o.mount = el => { m0 && m0(el);

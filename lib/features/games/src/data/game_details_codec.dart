@@ -18,25 +18,28 @@ final class _GameJson {
   final String path;
 
   GameDetails object() {
-    _exact({
-      'schemaVersion',
-      'id',
-      'kind',
-      'name',
-      'icon',
-      'access',
-      'studio',
-      'rating',
-      'downloads',
-      'installSizeBytes',
-      'install',
-      'media',
-      'about',
-      'events',
-      'reviews',
-      'similar',
-      'moreByStudio',
-    });
+    _exact(
+      {
+        'schemaVersion',
+        'id',
+        'kind',
+        'name',
+        'icon',
+        'access',
+        'studio',
+        'rating',
+        'downloads',
+        'installSizeBytes',
+        'install',
+        'media',
+        'about',
+        'events',
+        'reviews',
+        'similar',
+        'moreByStudio',
+      },
+      optional: {'androidRelease'},
+    );
     if (integer('schemaVersion') != 1) {
       throw FormatException('$path.schemaVersion must be 1');
     }
@@ -58,6 +61,9 @@ final class _GameJson {
       reviews: _child('reviews').reviews(),
       similar: list('similar').map((item) => item.related()).toList(),
       moreByStudio: list('moreByStudio').map((item) => item.related()).toList(),
+      androidRelease: value.containsKey('androidRelease')
+          ? _child('androidRelease').androidRelease()
+          : null,
     );
   }
 
@@ -83,6 +89,33 @@ final class _GameJson {
       distribution: [
         for (final star in ['5', '4', '3', '2', '1']) distribution.count(star),
       ],
+    );
+  }
+
+  AndroidRelease androidRelease() {
+    _exact({
+      'packageName',
+      'versionCode',
+      'versionName',
+      'minSdk',
+      'targetSdk',
+      'supportedAbis',
+      'fileSize',
+      'sha256',
+      'signingCertDigest',
+      'downloadUrl',
+    });
+    return AndroidRelease(
+      packageName: text('packageName'),
+      versionCode: count('versionCode'),
+      versionName: text('versionName'),
+      minSdk: count('minSdk'),
+      targetSdk: count('targetSdk'),
+      supportedAbis: stringList('supportedAbis'),
+      fileSize: count('fileSize'),
+      sha256: _digest('sha256'),
+      signingCertDigest: _digest('signingCertDigest'),
+      downloadUrl: _http('downloadUrl'),
     );
   }
 
@@ -112,7 +145,12 @@ final class _GameJson {
   }
 
   GameAbout about() {
-    _exact({'description', 'updatedOn', 'platforms'});
+    _exact(
+      {'description', 'updatedOn', 'platforms'},
+      optional: {'features', 'release'},
+    );
+    final release = value['release'] == null ? null : _child('release');
+    release?._exact({'version', 'changes'});
     return GameAbout(
       description: text('description'),
       updatedOn: _date('updatedOn'),
@@ -120,24 +158,49 @@ final class _GameJson {
         for (final item in stringList('platforms'))
           _enum(item, GamePlatform.values, 'platforms'),
       ],
+      features: value['features'] == null
+          ? const []
+          : List.unmodifiable(stringList('features')),
+      release: release == null
+          ? null
+          : (
+              version: release.text('version'),
+              changes: List.unmodifiable(release.stringList('changes')),
+            ),
     );
   }
 
   GameEvent event() {
     _exact({'id', 'title', 'description', 'banner', 'rewardPoints', 'action'});
     final action = _child('action');
-    action._exact({'type', 'url'});
-    if (action.text('type') != 'external') {
-      throw FormatException('${action.path}.type must be external');
-    }
+    final (url, campaignId) = switch (action.text('type')) {
+      'external' => (action.checkedEventUrl(), null),
+      'campaign' => (null, action.checkedCampaignId()),
+      _ => throw FormatException('${action.path}.type is unsupported'),
+    };
     return GameEvent(
       id: ident('id'),
       title: text('title'),
       description: text('description'),
       banner: image('banner'),
       rewardPoints: count('rewardPoints'),
-      url: action.https('url'),
+      url: url,
+      campaignId: campaignId,
     );
+  }
+
+  Uri checkedEventUrl() {
+    _exact({'type', 'url'});
+    return https('url');
+  }
+
+  String checkedCampaignId() {
+    _exact({'type', 'campaignId'});
+    final id = text('campaignId');
+    if (!RegExp(r'^[a-z0-9_-]+$').hasMatch(id)) {
+      throw FormatException('$path.campaignId must be a lowercase id');
+    }
+    return id;
   }
 
   GameReviews reviews() {
@@ -166,7 +229,7 @@ final class _GameJson {
       author: _child('author').author(),
       rating: distributionAverage(number('rating')),
       createdOn: _date('createdOn'),
-      text: text('text'),
+      text: text('text', allowEmpty: true),
     );
   }
 
@@ -215,8 +278,9 @@ final class _GameJson {
     );
   }
 
-  void _exact(Set<String> keys) {
-    final extra = value.keys.where((key) => !keys.contains(key)).toList();
+  void _exact(Set<String> keys, {Set<String> optional = const {}}) {
+    final allowed = {...keys, ...optional};
+    final extra = value.keys.where((key) => !allowed.contains(key)).toList();
     final missing = keys.where((key) => !value.containsKey(key)).toList();
     if (extra.isNotEmpty || missing.isNotEmpty) {
       throw FormatException('$path keys extra=$extra missing=$missing');
@@ -310,6 +374,22 @@ final class _GameJson {
     }
     if (uri.scheme != 'http' && uri.scheme != 'https') {
       throw FormatException('$path.$key must be http or https');
+    }
+    return uri;
+  }
+
+  String _digest(String key) {
+    final raw = text(key).toLowerCase();
+    if (!RegExp(r'^[0-9a-f]{64}$').hasMatch(raw)) {
+      throw FormatException('$path.$key must be a sha256 hex digest');
+    }
+    return raw;
+  }
+
+  Uri _http(String key) {
+    final uri = absolute(key);
+    if (uri.scheme != 'https' && uri.scheme != 'http') {
+      throw FormatException('$path.$key must be an http(s) URL');
     }
     return uri;
   }

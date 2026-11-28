@@ -13,6 +13,7 @@ abstract final class CollectionTokens {
   static const double sectionTitleInsetStart = 12;
   static const double sectionTitleInsetEnd = 12;
   static const double sectionActionPadding = 8;
+  static const double sectionShopActionPadding = 12;
   static const double sectionActionGap = 4;
   static const double sectionActionRadius = 10;
   static const double sectionActionIcon = 20;
@@ -22,6 +23,7 @@ abstract final class CollectionTokens {
   static const double pageIndicatorInactive = 5;
   static const double pageIndicatorGap = 5;
   static const double shelfGapRegular = 12;
+  static const double shelfGapTight = 10;
   static const double shelfGapRelaxed = 16;
   static const double sectionTitlePartGap = 6;
   static const double sectionMarkGap = 2;

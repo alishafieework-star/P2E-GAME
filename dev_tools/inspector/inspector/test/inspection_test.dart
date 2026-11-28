@@ -89,6 +89,481 @@ void main() {
     );
   });
 
+  test('shop frame label names the frame and does not invent a set id', () {
+    final identity = ElementIdentity(
+      elementId: 'shop.packages.rewards',
+      runtimeLocator: const UiRuntimeLocator(
+        routeName: 'shop',
+        routeInstanceId: 'one',
+      ),
+      componentId: 'shop.rewards-pass',
+      structureRef: 'shop.rewards-pass',
+      fileKey: shopWireframeFileKey,
+      variantId: '106:29868',
+      componentSetId: null,
+      rawSetName: 'Rewards Pass Card',
+      rawVariantName: 'pass',
+      variants: const {'steps': '4/7'},
+      resolved: const {},
+      declared: const {},
+      status: 'provisional',
+      child: const SizedBox.shrink(),
+    );
+    expect(identity.componentSetId, isNull);
+    expect(
+      shopComponentSetLabel(identity, 'unavailable'),
+      'Rewards Pass Card · provisional frame, not a component set',
+    );
+    expect(
+      shopComponentSetLabel(
+        ElementIdentity(
+          elementId: 'badge.probe',
+          runtimeLocator: const UiRuntimeLocator(
+            routeName: 'shop',
+            routeInstanceId: 'one',
+          ),
+          componentId: 'badge.base',
+          structureRef: 'badge.base',
+          fileKey: 'notAShopFileKey000000',
+          variantId: null,
+          componentSetId: 'set-1',
+          rawSetName: 'Badge',
+          rawVariantName: 'small',
+          variants: const {},
+          resolved: const {},
+          declared: const {},
+          child: const SizedBox.shrink(),
+        ),
+        'unavailable',
+      ),
+      'set-1',
+    );
+  });
+
+  testWidgets('shop rewards frame width matches 370 and differs at 360', (
+    tester,
+  ) async {
+    Future<String> widthStatus(double width) async {
+      final key = GlobalKey();
+      await tester.pumpWidget(
+        sample(
+          key,
+          Center(
+            child: Builder(
+              builder: (context) => ElementIdentity(
+                elementId: 'shop.packages.rewards',
+                runtimeLocator: UiIdentityScope.resolve(context),
+                componentId: 'shop.rewards-pass',
+                structureRef: 'shop.rewards-pass',
+                fileKey: shopWireframeFileKey,
+                variantId: '106:29868',
+                componentSetId: null,
+                rawSetName: 'Rewards Pass Card',
+                rawVariantName: 'pass',
+                variants: const {'steps': '4/7'},
+                resolved: const {},
+                declared: const {},
+                child: SizedBox(width: width, height: 282),
+              ),
+            ),
+          ),
+        ),
+      );
+      final session = InspectionSession(key);
+      addTearDown(session.dispose);
+      session.scan();
+      final node = session.tree.single;
+      final comparison =
+          (node.capture()['resolved'] as Map)['inspectionComparison']['value']
+              as Map;
+      return comparison['width']['status'] as String;
+    }
+
+    expect(await widthStatus(370), 'match');
+    expect(await widthStatus(360), 'differs');
+  });
+
+  testWidgets(
+    'select highlight tracks scrolled cards and ignores inner listeners',
+    (tester) async {
+      final rootKey = GlobalKey();
+      final verticalList = GlobalKey();
+      final horizontalList = GlobalKey();
+      final verticalCard = GlobalKey();
+      final horizontalCard = GlobalKey();
+      final selected = ValueNotifier<InspectionNode?>(null);
+      addTearDown(selected.dispose);
+
+      Widget card(BuildContext context, Key key, String id) => ElementIdentity(
+        key: key,
+        elementId: id,
+        runtimeLocator: UiIdentityScope.resolve(context),
+        componentId: 'probe.card',
+        structureRef: 'probe.card',
+        fileKey: shopWireframeFileKey,
+        variantId: null,
+        componentSetId: null,
+        rawSetName: 'Probe',
+        rawVariantName: 'card',
+        variants: const {},
+        resolved: const {},
+        declared: const {},
+        child: const Column(
+          children: [
+            Listener(child: SizedBox(width: 40, height: 20)),
+            SizedBox(width: 100, height: 40),
+          ],
+        ),
+      );
+
+      await tester.pumpWidget(
+        MaterialApp(
+          home: SizedBox.expand(
+            key: rootKey,
+            child: UiIdentityScope(
+              routeName: 'probe',
+              instanceKey: 'one',
+              child: Stack(
+                children: [
+                  Column(
+                    children: [
+                      Expanded(
+                        child: ListView(
+                          key: verticalList,
+                          children: [
+                            const SizedBox(height: 900),
+                            Builder(
+                              builder: (context) =>
+                                  card(context, verticalCard, 'probe.vertical'),
+                            ),
+                            const SizedBox(height: 900),
+                          ],
+                        ),
+                      ),
+                      SizedBox(
+                        height: 80,
+                        child: ListView(
+                          key: horizontalList,
+                          scrollDirection: Axis.horizontal,
+                          children: [
+                            const SizedBox(width: 900),
+                            Builder(
+                              builder: (context) => card(
+                                context,
+                                horizontalCard,
+                                'probe.horizontal',
+                              ),
+                            ),
+                            const SizedBox(width: 900),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                  Positioned.fill(
+                    child: ValueListenableBuilder<InspectionNode?>(
+                      valueListenable: selected,
+                      builder: (_, node, _) =>
+                          InspectorSelectHighlight(node: node),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+
+      void expectPainted(Key cardKey) {
+        final highlight = tester.renderObject<InspectorSelectHighlightBox>(
+          find.byType(InspectorSelectHighlight),
+        );
+        final card = tester.renderObject<RenderBox>(find.byKey(cardKey));
+        final painted = highlight.paintedRect;
+        expect(painted, isNotNull);
+        expect(
+          highlight.localToGlobal(painted!.topLeft),
+          offsetMoreOrLessEquals(
+            card.localToGlobal(card.paintBounds.topLeft),
+            epsilon: 0.5,
+          ),
+        );
+        expect(
+          highlight.localToGlobal(painted.bottomRight),
+          offsetMoreOrLessEquals(
+            card.localToGlobal(card.paintBounds.bottomRight),
+            epsilon: 0.5,
+          ),
+        );
+        expect(painted.width, greaterThan(50));
+        expect(painted.height, greaterThan(30));
+      }
+
+      Future<void> show(Key list, Key cardKey, Offset delta) async {
+        await tester.dragUntilVisible(
+          find.byKey(cardKey),
+          find.byKey(list),
+          delta,
+        );
+        await tester.ensureVisible(find.byKey(cardKey));
+        await tester.pump();
+        final session = InspectionSession(rootKey);
+        addTearDown(session.dispose);
+        session.scan();
+        selected.value = session.tree.firstWhere(
+          (node) => node.element.widget.key == cardKey,
+        );
+        await tester.pump();
+        expectPainted(cardKey);
+        final before = tester.getTopLeft(find.byKey(cardKey));
+        await tester.drag(find.byKey(list), delta / 4);
+        tester
+            .renderObject<InspectorSelectHighlightBox>(
+              find.byType(InspectorSelectHighlight),
+            )
+            .markNeedsPaint();
+        await tester.pump();
+        expect(tester.getTopLeft(find.byKey(cardKey)), isNot(before));
+        expectPainted(cardKey);
+      }
+
+      await show(verticalList, verticalCard, const Offset(0, -200));
+      await show(horizontalList, horizontalCard, const Offset(-200, 0));
+    },
+  );
+
+  testWidgets(
+    'scrolled card hits select that card and a front layer does not',
+    (tester) async {
+      final rootKey = GlobalKey();
+      final verticalList = GlobalKey();
+      final horizontalList = GlobalKey();
+      final verticalCard = GlobalKey();
+      final horizontalCard = GlobalKey();
+      final selected = ValueNotifier<InspectionNode?>(null);
+      addTearDown(selected.dispose);
+
+      Widget card(BuildContext context, Key key, String id) => ElementIdentity(
+        key: key,
+        elementId: id,
+        runtimeLocator: UiIdentityScope.resolve(context),
+        componentId: 'probe.card',
+        structureRef: 'probe.card',
+        fileKey: shopWireframeFileKey,
+        variantId: null,
+        componentSetId: null,
+        rawSetName: 'Probe',
+        rawVariantName: 'card',
+        variants: const {},
+        resolved: const {},
+        declared: const {},
+        child: const ColoredBox(
+          color: Color(0xFF123456),
+          child: SizedBox(width: 120, height: 64),
+        ),
+      );
+
+      await tester.pumpWidget(
+        MaterialApp(
+          home: SizedBox.expand(
+            key: rootKey,
+            child: UiIdentityScope(
+              routeName: 'probe',
+              instanceKey: 'one',
+              child: Stack(
+                children: [
+                  Column(
+                    children: [
+                      Expanded(
+                        child: ListView(
+                          key: verticalList,
+                          children: [
+                            const SizedBox(height: 900),
+                            Builder(
+                              builder: (context) =>
+                                  card(context, verticalCard, 'probe.vertical'),
+                            ),
+                            const SizedBox(height: 900),
+                          ],
+                        ),
+                      ),
+                      SizedBox(
+                        height: 80,
+                        child: ListView(
+                          key: horizontalList,
+                          scrollDirection: Axis.horizontal,
+                          children: [
+                            const SizedBox(width: 900),
+                            Builder(
+                              builder: (context) => card(
+                                context,
+                                horizontalCard,
+                                'probe.horizontal',
+                              ),
+                            ),
+                            const SizedBox(width: 900),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                  Positioned.fill(
+                    child: IgnorePointer(
+                      child: ValueListenableBuilder<InspectionNode?>(
+                        valueListenable: selected,
+                        builder: (_, node, _) =>
+                            InspectorSelectHighlight(node: node),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+
+      void expectPainted(Key cardKey) {
+        final highlight = tester.renderObject<InspectorSelectHighlightBox>(
+          find.byType(InspectorSelectHighlight),
+        );
+        final cardBox = tester.renderObject<RenderBox>(find.byKey(cardKey));
+        final painted = highlight.paintedRect;
+        expect(painted, isNotNull);
+        expect(
+          highlight.localToGlobal(painted!.topLeft),
+          offsetMoreOrLessEquals(
+            cardBox.localToGlobal(cardBox.paintBounds.topLeft),
+            epsilon: 0.5,
+          ),
+        );
+        expect(
+          highlight.localToGlobal(painted.bottomRight),
+          offsetMoreOrLessEquals(
+            cardBox.localToGlobal(cardBox.paintBounds.bottomRight),
+            epsilon: 0.5,
+          ),
+        );
+      }
+
+      Future<void> show(Key list, Key cardKey, String id, Offset delta) async {
+        await tester.dragUntilVisible(
+          find.byKey(cardKey),
+          find.byKey(list),
+          delta,
+        );
+        await tester.ensureVisible(find.byKey(cardKey));
+        await tester.pump();
+        final session = InspectionSession(rootKey);
+        addTearDown(session.dispose);
+        final box = tester.renderObject<RenderBox>(find.byKey(cardKey));
+        session.pick(box.localToGlobal(box.paintBounds.center));
+        expect(session.selected?.identity.elementId, id);
+        selected.value = session.selected;
+        await tester.pump();
+        expectPainted(cardKey);
+
+        final before = tester.getTopLeft(find.byKey(cardKey));
+        await tester.drag(find.byKey(list), delta / 4);
+        tester
+            .renderObject<InspectorSelectHighlightBox>(
+              find.byType(InspectorSelectHighlight),
+            )
+            .markNeedsPaint();
+        await tester.pump();
+        expect(tester.getTopLeft(find.byKey(cardKey)), isNot(before));
+        expectPainted(cardKey);
+        final moved = tester.renderObject<RenderBox>(find.byKey(cardKey));
+        session.pick(moved.localToGlobal(moved.paintBounds.center));
+        expect(session.selected?.identity.elementId, id);
+        selected.value = session.selected;
+        await tester.pump();
+        expectPainted(cardKey);
+      }
+
+      await show(
+        verticalList,
+        verticalCard,
+        'probe.vertical',
+        const Offset(0, -200),
+      );
+      await show(
+        horizontalList,
+        horizontalCard,
+        'probe.horizontal',
+        const Offset(-200, 0),
+      );
+
+      final coveredKey = GlobalKey();
+      final frontKey = GlobalKey();
+      final coveredRoot = GlobalKey();
+      await tester.pumpWidget(
+        MaterialApp(
+          home: SizedBox.expand(
+            key: coveredRoot,
+            child: UiIdentityScope(
+              routeName: 'probe',
+              instanceKey: 'cover',
+              child: Stack(
+                fit: StackFit.expand,
+                children: [
+                  Offstage(
+                    child: Builder(
+                      builder: (context) =>
+                          card(context, GlobalKey(), 'probe.offstage'),
+                    ),
+                  ),
+                  Builder(
+                    builder: (context) =>
+                        card(context, coveredKey, 'probe.covered'),
+                  ),
+                  Positioned.fill(
+                    child: Builder(
+                      builder: (context) => ElementIdentity(
+                        key: frontKey,
+                        elementId: 'probe.front',
+                        runtimeLocator: UiIdentityScope.resolve(context),
+                        componentId: 'probe.card',
+                        structureRef: 'probe.card',
+                        fileKey: shopWireframeFileKey,
+                        variantId: null,
+                        componentSetId: null,
+                        rawSetName: 'Probe',
+                        rawVariantName: 'front',
+                        variants: const {},
+                        resolved: const {},
+                        declared: const {},
+                        child: const ColoredBox(color: Color(0xCC101820)),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pump();
+      final coverSession = InspectionSession(coveredRoot);
+      addTearDown(coverSession.dispose);
+      final covered = tester.renderObject<RenderBox>(find.byKey(coveredKey));
+      coverSession.pick(covered.localToGlobal(covered.paintBounds.center));
+      expect(coverSession.selected?.identity.elementId, 'probe.front');
+      expect(
+        coverSession.candidates.any(
+          (node) => node.identity.elementId == 'probe.covered',
+        ),
+        isFalse,
+      );
+      expect(
+        coverSession.candidates.any(
+          (node) => node.identity.elementId == 'probe.offstage',
+        ),
+        isFalse,
+      );
+    },
+  );
+
   testWidgets(
     'rendered padding deviation is detected without altering source',
     (tester) async {
@@ -159,7 +634,7 @@ void main() {
     session.scan();
     final nodes = List.of(session.tree);
     for (final n in nodes) {
-      session.pick(n.clipBounds.center);
+      session.pick(n.root.localToGlobal(n.clipBounds.center));
       expect(session.selected!.key, n.key);
     }
     expect(calls, 0);
@@ -201,10 +676,12 @@ void main() {
       session.scan();
       final node = session.tree.single;
       expect(node.bounds.right, greaterThan(node.clipBounds.right));
-      session.pick(node.clipBounds.center);
+      session.pick(node.root.localToGlobal(node.clipBounds.center));
       expect(session.selected!.key, node.key);
       session.pick(
-        Offset(node.clipBounds.right + 5, node.clipBounds.center.dy),
+        node.root.localToGlobal(
+          Offset(node.clipBounds.right + 5, node.clipBounds.center.dy),
+        ),
       );
       expect(session.candidates, isEmpty);
     },
@@ -355,14 +832,14 @@ void main() {
       final slot = session.tree.firstWhere(
         (n) => n.identity.runtimeLocator?.slotPath == 'visibilityAction',
       );
-      session.pick(slot.clipBounds.center);
+      session.pick(slot.root.localToGlobal(slot.clipBounds.center));
       expect(session.selected!.key, slot.key);
       expect(session.candidates.length, greaterThan(1));
       expect(slot.owner!.identity.elementId, 'probe.password');
       final cell = session.tree.firstWhere(
         (n) => n.identity.runtimeLocator?.slotPath == 'cells.cell1',
       );
-      session.pick(cell.clipBounds.center);
+      session.pick(cell.root.localToGlobal(cell.clipBounds.center));
       expect(session.selected!.key, cell.key);
       expect(
         session.tree

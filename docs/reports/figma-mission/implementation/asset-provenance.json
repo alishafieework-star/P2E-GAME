@@ -1,0 +1,484 @@
+{
+  "captured": "2026-11-21",
+  "figmaAccess": "read-only",
+  "htmlSha256": "EC44978BC1EE768610D90DE58C33EB1642215D19FF6EA0968104C8A9F1EF3009",
+  "note": "Null node ids are not fabricated; consult scoped source frame evidence. Original artwork is preserved.",
+  "assets": [
+    {
+      "path": "assets/images/missions/app_download.svg",
+      "bytes": 1362,
+      "sha256": "157631efc610889d37510ed3b2f821de81d4c94c83dfb499d9c6abad73f6717b",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": "19170:19010"
+    },
+    {
+      "path": "assets/images/missions/app_fitsteps.svg",
+      "bytes": 3132,
+      "sha256": "82cd30ffefe3474af7d785b3870cf22b20e1813f282a313a01c88cf01f0b50b0",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": "19163:17791"
+    },
+    {
+      "path": "assets/images/missions/app_music.svg",
+      "bytes": 1301,
+      "sha256": "aeaad1b6d113674889911face724b27f63b694fef54d84c098e77379d674a21f",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": "19163:17951"
+    },
+    {
+      "path": "assets/images/missions/app_reader.svg",
+      "bytes": 1237,
+      "sha256": "26121ef34ec24154749f963596b5cd70bf4a7deca1b7ccdbc0569209c937d820",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": "19163:17705"
+    },
+    {
+      "path": "assets/images/missions/app_taxi.svg",
+      "bytes": 1336,
+      "sha256": "df7346b410e3a04e4bb98078e842930dc37c79886c645a058e34b6a8e0e9786b",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": "19163:17543"
+    },
+    {
+      "path": "assets/images/missions/backgammon.png",
+      "bytes": 39232,
+      "sha256": "2e70d1b2a44dc2dfda337444a8d24418a9fbe3e3fbb5638f81372a66f2d8d908",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/campaign.png",
+      "bytes": 432076,
+      "sha256": "511d39b6c8c9518a9c773ca25244eb757859b5f2d8da38f19d75d6cc90fe33f7",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/category_apps.svg",
+      "bytes": 1782,
+      "sha256": "c0235ce9834fcc35f72ba4e2499e8b9539a065a0f437a776bdab3e395176186e",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/category_games.svg",
+      "bytes": 3633,
+      "sha256": "a2aba97e8929982b628e00e6a524336f5860032283f75683b9f9ce7939bcf449",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/category_platform.svg",
+      "bytes": 3131,
+      "sha256": "1e7de011117f11302519bedb4a67b1c58117f790e1ff7fccbe3543ee97aac849",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/category_qa.svg",
+      "bytes": 3131,
+      "sha256": "1e7de011117f11302519bedb4a67b1c58117f790e1ff7fccbe3543ee97aac849",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/category_surveys.svg",
+      "bytes": 2669,
+      "sha256": "d0889faa0918df3aaf2afc86b9f15d88a2ade2602a55ae3954681690a57339d5",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/chess.png",
+      "bytes": 22562,
+      "sha256": "eb007b21e234f5acdcc8c7bb9c514e8aadc2d251d5f7c176e036a22471f2bc62",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/crab.png",
+      "bytes": 37991,
+      "sha256": "e3158148bd59ce425701afb2d935153870710a365267650b7c967ee992c4a9f9",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/dome.png",
+      "bytes": 38255,
+      "sha256": "2aec67741a8e63f044298a0d64d4213b65ce6e2d898a24a419dfe8f7ec7ce770",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/filter.svg",
+      "bytes": 586,
+      "sha256": "befedcae936dcae54706ae559a83ce1a92c4ec2609925e76d759c6727cc21e92",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/letter_burp.png",
+      "bytes": 32842,
+      "sha256": "439c940241f2ddbe9114cf3027184e4c3918bb83026259c8ab974663bda24795",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/partner.png",
+      "bytes": 16300,
+      "sha256": "2db62548e1b5190bf924a1daa67e6818db6e0c97ad6b5ad43d21418e1b978b31",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/platform_daily.svg",
+      "bytes": 693,
+      "sha256": "31b82ef25ea0e64c38833547b2bac6a56dcb8b79d24d9059a2813257f3a105e3",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/platform_once.svg",
+      "bytes": 3705,
+      "sha256": "1ec604ac7bc7e7d9938484edc08e1061d919c436993c58f9fe019bcbaaadf84f",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/platform_quest.svg",
+      "bytes": 837,
+      "sha256": "367c517245c8e9e838f61b94567bbe93089531f54aa23738237987edf81f3057",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/platform_weekly.svg",
+      "bytes": 1787,
+      "sha256": "f0cbed699d38d538609f58f26f23715de17b619b41646f295641f3fe65c21b6e",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/points_badge.svg",
+      "bytes": 2230,
+      "sha256": "f09ccc4a8498a1531199394235db62e61d4fe6d904bae85fdc97451167acd5f1",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/poker.png",
+      "bytes": 36119,
+      "sha256": "2c3e9fe242cd7c25b2f3080c1b45c8b4cb59b5e911457d0ebc19144ebac5dd28",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/pool.png",
+      "bytes": 36773,
+      "sha256": "13f869298fe60bb39aaa33f18e727c4afa0fb77d227ffc1603d1b3e682f4b8ca",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/qa_check.svg",
+      "bytes": 1301,
+      "sha256": "f84bdcbe156f14c48f1f63cf51aeb7fb49bfdfef001b1fe151e301a08cc0ffb7",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": "19170:20863"
+    },
+    {
+      "path": "assets/images/missions/qa_icon.png",
+      "bytes": 18734,
+      "sha256": "62b562bc84de37cfb9048cd30991d669735496904624b353e0b3bf1122a44e9f",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/quest_active.svg",
+      "bytes": 1702,
+      "sha256": "4a939c6baa60e0019073af4f499e19242d9e05913ce631d87c1da5319821a8b0",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/quest_check.svg",
+      "bytes": 1245,
+      "sha256": "1fed929420fb1c9d6864169e2d8333c826ced13ede1db0463c1cff4fcf5e6db0",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/quest_done.svg",
+      "bytes": 2035,
+      "sha256": "e70150931363fbe3dab69bccc093b85a80a81e0e7dad2eef8025632bf7118d8c",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/quest_locked.svg",
+      "bytes": 1122,
+      "sha256": "5ec5f0737ba0c1a4f194e355945ee8162838b44569dc4e872c998ac3b817d8aa",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/quest_result.svg",
+      "bytes": 1953,
+      "sha256": "82da599831993a19f9bda011295fa26ce86063e927979c65d88d30183f895d1d",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": "19167:23159"
+    },
+    {
+      "path": "assets/images/missions/railway.png",
+      "bytes": 32473,
+      "sha256": "16f8969d1b0446091761c53b104c9293f9bca8ada1e4f8a963339732a60b2329",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/railway_ui.png",
+      "bytes": 32473,
+      "sha256": "16f8969d1b0446091761c53b104c9293f9bca8ada1e4f8a963339732a60b2329",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/snack.png",
+      "bytes": 32456,
+      "sha256": "cf7e2e9c92680f1de42fc5683c25cdcc73e2aabdd3847f35c5a56ce13a87ffc6",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/status_download.svg",
+      "bytes": 1606,
+      "sha256": "f96a91e0b3d7e868b8af300de05fa25e95da4170b0831c88749246cbf8075269",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/status_full.svg",
+      "bytes": 1825,
+      "sha256": "af297bd166e98f2937fb0442f7603bbf7e2c02b960910b4874317d7f960c44e9",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": "19164:18212"
+    },
+    {
+      "path": "assets/images/missions/status_timer.svg",
+      "bytes": 1840,
+      "sha256": "d14aa3fd91e75fd8c83a07018df05225dd790de3f92f86868a55cc75c0bba860",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": "19164:17556"
+    },
+    {
+      "path": "assets/images/missions/status_warning.svg",
+      "bytes": 1491,
+      "sha256": "7caa908f8bb051b591374db2683eba14692d52f8a44a91183062e6937dbdf149",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_choice.svg",
+      "bytes": 689,
+      "sha256": "ba6901472775857c16d951234544dde5cab434fe70650e6d5d4f76ff7f4c980e",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_full.svg",
+      "bytes": 2638,
+      "sha256": "92c31eef3f17f7a998f6f40d0e4c56a9a2bd8b89105f57c3711832b42b17c041",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_ideas.svg",
+      "bytes": 1348,
+      "sha256": "75e0becf3834f559c0722840eee0815e5239a940d17692b2fd39eeceb2159b41",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_mobile.svg",
+      "bytes": 2078,
+      "sha256": "f519efdc8fecbea6f5cc09d9b395723bbca3c268376b84f64e23de64533774cc",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_privacy.svg",
+      "bytes": 1124,
+      "sha256": "9d56d8bd6e7d494303e04f9e7858471a104d5fab72c375637ee5ea84f14430bd",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_progress.svg",
+      "bytes": 2638,
+      "sha256": "92c31eef3f17f7a998f6f40d0e4c56a9a2bd8b89105f57c3711832b42b17c041",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_puzzle.svg",
+      "bytes": 1344,
+      "sha256": "187ac3aad2d9eb626dd0c2247fa8733e711f0208e6d8de1bc40e2b1165357c05",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_result.svg",
+      "bytes": 1953,
+      "sha256": "82da599831993a19f9bda011295fa26ce86063e927979c65d88d30183f895d1d",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_review.svg",
+      "bytes": 1505,
+      "sha256": "e278f3321c946a687b1296ec48e2f2b8b3476f8dbd33f7cb464cd419ac3ffcbc",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_time.svg",
+      "bytes": 1704,
+      "sha256": "af4ec7053c00a8a431288466b18251f6b802fb7dad5b636c44f488b91c448816",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/survey_warning.svg",
+      "bytes": 1471,
+      "sha256": "53a26490701f5f241d43685a6b8742f426fda496a1436c158fd1bcb8b0f04de4",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/tab_all.svg",
+      "bytes": 1471,
+      "sha256": "763d525d5f5e22d583a80008c0fa2b2db63d60e64c0006ad86aefc0a93d5501c",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/tab_for_you.svg",
+      "bytes": 1471,
+      "sha256": "763d525d5f5e22d583a80008c0fa2b2db63d60e64c0006ad86aefc0a93d5501c",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/missions/token_badge.svg",
+      "bytes": 1598,
+      "sha256": "d63dd0d8f05c9effd1b528c78e0f9f51e8ef72ebda910aa392b12c2d972543b1",
+      "source": "Figma 6j6P4U7CuCpb2veyJfXKoW scoped Mission exports",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/gallery_event.jpg",
+      "bytes": 43156,
+      "sha256": "54a7bd8273d14c55ad62719023d1993fb4ac4e4cc947ede751c1891d143ef25a",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing.svg",
+      "bytes": 187,
+      "sha256": "9df78ba9a66124e8709f670f00acf184503fae5189dfe09d778fa277bdc17020",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_0.svg",
+      "bytes": 187,
+      "sha256": "9df78ba9a66124e8709f670f00acf184503fae5189dfe09d778fa277bdc17020",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_1.svg",
+      "bytes": 187,
+      "sha256": "9df78ba9a66124e8709f670f00acf184503fae5189dfe09d778fa277bdc17020",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_10.svg",
+      "bytes": 558,
+      "sha256": "32050d25a2a2756d956d6628cc2f5cc8289500bb93da61dffd77727bba12515d",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_11.svg",
+      "bytes": 558,
+      "sha256": "32050d25a2a2756d956d6628cc2f5cc8289500bb93da61dffd77727bba12515d",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_12.svg",
+      "bytes": 558,
+      "sha256": "32050d25a2a2756d956d6628cc2f5cc8289500bb93da61dffd77727bba12515d",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_2.svg",
+      "bytes": 187,
+      "sha256": "9df78ba9a66124e8709f670f00acf184503fae5189dfe09d778fa277bdc17020",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_3.svg",
+      "bytes": 289,
+      "sha256": "42e2b70122d87649ceddce3fe741c84291d389c21faee556192738331ba6456b",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_4.svg",
+      "bytes": 320,
+      "sha256": "dbbf2e0a90d95b6155ccd7f1060618d5e80a1814f5b39d02256213460ee04d02",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_5.svg",
+      "bytes": 320,
+      "sha256": "dbbf2e0a90d95b6155ccd7f1060618d5e80a1814f5b39d02256213460ee04d02",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_6.svg",
+      "bytes": 423,
+      "sha256": "48c6f2bf2b8866a833034a2ee8edaf2db92c92a559d66c841f66ee66819e9950",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_7.svg",
+      "bytes": 454,
+      "sha256": "16377847f1c1670c235377e5834aa88ca9becfa824d77eb864c31134565ee289",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_8.svg",
+      "bytes": 454,
+      "sha256": "16377847f1c1670c235377e5834aa88ca9becfa824d77eb864c31134565ee289",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    },
+    {
+      "path": "assets/images/profile/wing_9.svg",
+      "bytes": 558,
+      "sha256": "32050d25a2a2756d956d6628cc2f5cc8289500bb93da61dffd77727bba12515d",
+      "source": "HTML P2E - v2.0 effective Profile / wing or ev1 asset",
+      "nodeId": null
+    }
+  ]
+}

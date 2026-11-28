@@ -14,6 +14,7 @@ final Map<String, List<int>> _fixtures = {
   'docs/snapshots/2026-10-24_home/assets/hero_background.jpg': [1, 2, 3, 4],
   'docs/snapshots/2026-10-24_home/assets/featured_icon.png': [5, 6, 7],
   'docs/snapshots/2026-10-25_game-details/assets/media_1.jpg': [8, 9],
+  'assets/images/shop/figma/coin_100.png': [10, 11, 12],
   'tool/fake_backend/fixtures/games/chess.json': utf8.encode(
     '{"name":"Chess","hero":"{{media}}/games/media_1.jpg"}',
   ),
@@ -103,6 +104,26 @@ void main() {
     expect(unknown.$1, 404);
   });
 
+  test('shop artwork media has GET, HEAD and safe path behavior', () async {
+    final base = Uri.parse('http://127.0.0.1:${media.port}/');
+    final picture = await _send(client, base.resolve('shop/coin_100.png'));
+    expect(picture.$1, 200);
+    expect(picture.$4, startsWith('image/png'));
+    expect(picture.$2.codeUnits, [10, 11, 12]);
+    final head = await _send(
+      client,
+      base.resolve('shop/coin_100.png'),
+      method: 'HEAD',
+    );
+    expect(head.$1, 200);
+    expect(head.$2, isEmpty);
+    expect((await _send(client, base.resolve('shop/missing.png'))).$1, 404);
+    expect(
+      (await _send(client, base.resolve('shop/deep/coin_100.png'))).$1,
+      404,
+    );
+  });
+
   test('api serves the OTP fake endpoints', () async {
     final rejected = await _send(
       client,
@@ -148,5 +169,40 @@ void main() {
       method: 'POST',
     );
     expect(post.$1, 405);
+  });
+
+  test('api serves shop catalog, history and checkout', () async {
+    final base = Uri.parse('http://127.0.0.1:${api.port}');
+    final catalog = await _send(client, base.resolve('v1/shop/catalog'));
+    expect(catalog.$1, 200);
+    expect(catalog.$2, contains('coin-100'));
+    final data = jsonDecode(catalog.$2) as Map<String, dynamic>;
+    expect(
+      (data['coins'] as List).first['imageUrl'],
+      'http://127.0.0.1:8788/shop/coin_100.png',
+    );
+    expect(data['internet'], hasLength(6));
+
+    final history = await _send(client, base.resolve('v1/shop/history'));
+    expect(history.$1, 200);
+    expect(history.$2, contains('internet'));
+
+    final paid = await _send(
+      client,
+      base.resolve('v1/shop/checkout'),
+      method: 'POST',
+      body: '{"sku":"data-internet-1","tender":"points"}',
+    );
+    expect(paid.$1, 200);
+    expect(paid.$2, contains('"succeeded":true'));
+
+    final rejected = await _send(
+      client,
+      base.resolve('v1/shop/checkout'),
+      method: 'POST',
+      body: '{"sku":"internet-5","tender":"points"}',
+    );
+    expect(rejected.$1, 200);
+    expect(rejected.$2, contains('"succeeded":false'));
   });
 }

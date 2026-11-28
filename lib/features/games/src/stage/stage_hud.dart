@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import '../../../../shared/formatting/numbers.dart';
 import 'game_bridge_controller.dart';
 
 /// Floating in-game HUD for [Html5GameStage].
@@ -27,6 +29,7 @@ class StageHud extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final strings = AppLocalizations.of(context);
     final surfaceColor = GameDetailsRoles.card.resolve(context);
     final emphasisColor = GameDetailsRoles.emphasis.resolve(context);
     final bodyColor = GameDetailsRoles.body.resolve(context);
@@ -42,6 +45,7 @@ class StageHud extends StatelessWidget {
                 // Exit button
                 _CircleIconButton(
                   icon: AppIconId.close,
+                  label: strings.gameStageExit,
                   backgroundColor: surfaceColor,
                   iconColor: emphasisColor,
                   onTap: onExit,
@@ -53,6 +57,9 @@ class StageHud extends StatelessWidget {
                   icon: session.isPaused
                       ? AppIconId.playCircle
                       : AppIconId.pauseCircle,
+                  label: session.isPaused
+                      ? strings.gameStageResume
+                      : strings.gameStagePause,
                   backgroundColor: surfaceColor,
                   iconColor: emphasisColor,
                   onTap: onTogglePause,
@@ -84,7 +91,10 @@ class StageHud extends StatelessWidget {
                         ),
                         const SizedBox(width: GameDetailsTokens.creatorGap),
                         Text(
-                          '${session.score}',
+                          formatCount(
+                            session.score,
+                            languageCode: strings.localeName,
+                          ),
                           style: GameDetailsText.numberLarge.copyWith(
                             color: emphasisColor,
                           ),
@@ -99,6 +109,7 @@ class StageHud extends StatelessWidget {
                 // Hide HUD button
                 _CircleIconButton(
                   icon: AppIconId.visibilityOff,
+                  label: strings.gameStageHideControls,
                   backgroundColor: surfaceColor,
                   iconColor: bodyColor,
                   onTap: onHide,
@@ -115,33 +126,41 @@ class StageHud extends StatelessWidget {
 class _CircleIconButton extends StatelessWidget {
   const _CircleIconButton({
     required this.icon,
+    required this.label,
     required this.backgroundColor,
     required this.iconColor,
     required this.onTap,
   });
 
   final AppIconId icon;
+  final String label;
   final Color backgroundColor;
   final Color iconColor;
   final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
-    return GestureDetector(
-      onTap: onTap,
-      behavior: HitTestBehavior.opaque,
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          color: backgroundColor,
-          shape: BoxShape.circle,
-          border: GameDetailsStrokes.card.resolve(context),
-        ),
-        child: Padding(
-          padding: const EdgeInsetsDirectional.all(GameDetailsTokens.statsGap),
-          child: AssetAppIcon(
-            icon,
-            size: GameDetailsTokens.star,
-            color: iconColor,
+    return Semantics(
+      button: true,
+      label: label,
+      child: GestureDetector(
+        onTap: onTap,
+        behavior: HitTestBehavior.opaque,
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            color: backgroundColor,
+            shape: BoxShape.circle,
+            border: GameDetailsStrokes.card.resolve(context),
+          ),
+          child: Padding(
+            padding: const EdgeInsetsDirectional.all(
+              GameDetailsTokens.statsGap,
+            ),
+            child: AssetAppIcon(
+              icon,
+              size: GameDetailsTokens.star,
+              color: iconColor,
+            ),
           ),
         ),
       ),

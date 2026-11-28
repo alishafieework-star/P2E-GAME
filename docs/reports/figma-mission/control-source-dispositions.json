@@ -1,0 +1,2336 @@
+{
+  "method": "Manual source-range review of lexical candidates, supplemented with helper parameters and mount listeners. No runtime reachability certification.",
+  "records": [
+    {
+      "line": 7510,
+      "kind": "act",
+      "target": "fmCat",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C001",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 7525,
+      "kind": "act",
+      "target": "fmClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C002",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 7540,
+      "kind": "act",
+      "target": "fmCat",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C003",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 7541,
+      "kind": "act",
+      "target": "fmCat",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C004",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 7553,
+      "kind": "act",
+      "target": "${p >= 1 ? ",
+      "dynamic": true,
+      "candidate": true,
+      "id": "C005",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8022,
+      "kind": "act",
+      "target": "wmClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C006",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8024,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C007",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8025,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C008",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8026,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C009",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8027,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C010",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8033,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C011",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8044,
+      "kind": "act",
+      "target": "wmFReset",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C012",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8047,
+      "kind": "act",
+      "target": "wmClaimAll",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C013",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8059,
+      "kind": "act",
+      "target": "wmClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C014",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8059,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C015",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8059,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C016",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8060,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C017",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8064,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C018",
+      "sourceDisposition": "placeholder_feedback",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8071,
+      "kind": "act",
+      "target": "wmFail",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C019",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8073,
+      "kind": "go",
+      "target": "leaderboard",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C020",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8073,
+      "kind": "act",
+      "target": "wmDone",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C021",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8080,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C022",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8080,
+      "kind": "act",
+      "target": "wmRetry",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C023",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8124,
+      "kind": "act",
+      "target": "wqStep",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C024",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8130,
+      "kind": "go",
+      "target": "mission",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C025",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8131,
+      "kind": "act",
+      "target": "wqStep",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C026",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8131,
+      "kind": "act",
+      "target": "wqFinal",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C027",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8132,
+      "kind": "go",
+      "target": "mission",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C028",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8132,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C029",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8132,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C030",
+      "sourceDisposition": "placeholder_feedback",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8133,
+      "kind": "act",
+      "target": "wmHow",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C031",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8136,
+      "kind": "act",
+      "target": "wmHow",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C032",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8136,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C033",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8143,
+      "kind": "go",
+      "target": "mission",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C034",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8143,
+      "kind": "go",
+      "target": "leaderboard",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C035",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8146,
+      "kind": "act",
+      "target": "campaign",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C036",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8161,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C037",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8161,
+      "kind": "act",
+      "target": "wmOpen2",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C038",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8164,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C039",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8164,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C040",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8170,
+      "kind": "act",
+      "target": "wgSeg",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C041",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8172,
+      "kind": "act",
+      "target": "wgGame",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C042",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8176,
+      "kind": "act",
+      "target": "wgClr",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C043",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8184,
+      "kind": "act",
+      "target": "wgPicker",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C044",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8187,
+      "kind": "act",
+      "target": "wgClrS",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C045",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8187,
+      "kind": "act",
+      "target": "wmDone",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C046",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8192,
+      "kind": "oninput",
+      "target": "inline DOM handler",
+      "candidate": true,
+      "id": "C047",
+      "sourceDisposition": "inline_search_or_cosmetic_toggle",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8193,
+      "kind": "act",
+      "target": "wgPick",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C048",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8194,
+      "kind": "act",
+      "target": "wgPick",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C049",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8195,
+      "kind": "act",
+      "target": "wgPick",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C050",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8206,
+      "kind": "act",
+      "target": "waClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C051",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8206,
+      "kind": "act",
+      "target": "waWait",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C052",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8206,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C053",
+      "sourceDisposition": "placeholder_feedback",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8206,
+      "kind": "act",
+      "target": "waNot",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C054",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8208,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C055",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8215,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C056",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8216,
+      "kind": "act",
+      "target": "waNot",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C057",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8218,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C058",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8219,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C059",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8219,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C060",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8222,
+      "kind": "onclick",
+      "target": "inline DOM handler",
+      "candidate": true,
+      "id": "C061",
+      "sourceDisposition": "inline_search_or_cosmetic_toggle",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8224,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C062",
+      "sourceDisposition": "selector_reference_in_handler_not_control",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8227,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C063",
+      "sourceDisposition": "placeholder_feedback",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8228,
+      "kind": "act",
+      "target": "waDl",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C064",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8229,
+      "kind": "act",
+      "target": "waCancel",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C065",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8230,
+      "kind": "act",
+      "target": "waDl",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C066",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8231,
+      "kind": "act",
+      "target": "waUpd",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C067",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8232,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C068",
+      "sourceDisposition": "placeholder_feedback",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8233,
+      "kind": "act",
+      "target": "waToggleUpd",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C069",
+      "sourceDisposition": "prototype_scenario_toggle",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8246,
+      "kind": "act",
+      "target": "waRetry",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C070",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8246,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C071",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8259,
+      "kind": "go",
+      "target": "${full ? ",
+      "dynamic": true,
+      "candidate": true,
+      "id": "C072",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8259,
+      "kind": "go",
+      "target": "wQA",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C073",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8265,
+      "kind": "go",
+      "target": "wQAJoined",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C074",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8265,
+      "kind": "go",
+      "target": "wQAJoined",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C075",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8270,
+      "kind": "go",
+      "target": "wQAEmpty",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C076",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8271,
+      "kind": "act",
+      "target": "wNotify",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C077",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8271,
+      "kind": "go",
+      "target": "fmHist",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C078",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8278,
+      "kind": "act",
+      "target": "qaJoin",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C079",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8282,
+      "kind": "act",
+      "target": "qaWait",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C080",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8282,
+      "kind": "act",
+      "target": "qaWait",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C081",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8286,
+      "kind": "act",
+      "target": "qaPause",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C082",
+      "sourceDisposition": "prototype_scenario_toggle",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8291,
+      "kind": "act",
+      "target": "qaClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C083",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8292,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C084",
+      "sourceDisposition": "placeholder_feedback",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8292,
+      "kind": "go",
+      "target": "wQARep",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C085",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8293,
+      "kind": "go",
+      "target": "wQAMine",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C086",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8294,
+      "kind": "act",
+      "target": "qaLeave",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C087",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8297,
+      "kind": "act",
+      "target": "qaLeft",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C088",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8307,
+      "kind": "act",
+      "target": "wAttach",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C089",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8309,
+      "kind": "go",
+      "target": "wQAKnown",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C090",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8310,
+      "kind": "act",
+      "target": "qaSend",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C091",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8317,
+      "kind": "act",
+      "target": "qaAnother",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C092",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8317,
+      "kind": "act",
+      "target": "qaBack",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C093",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8322,
+      "kind": "oninput",
+      "target": "inline DOM handler",
+      "candidate": true,
+      "id": "C094",
+      "sourceDisposition": "inline_search_or_cosmetic_toggle",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8324,
+      "kind": "go",
+      "target": "wQARep",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C095",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8328,
+      "kind": "act",
+      "target": "qaClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C096",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8328,
+      "kind": "act",
+      "target": "qaRep",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C097",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8328,
+      "kind": "act",
+      "target": "qaRep",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C098",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8338,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C099",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8339,
+      "kind": "act",
+      "target": "qaLim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C100",
+      "sourceDisposition": "prototype_scenario_toggle",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8343,
+      "kind": "act",
+      "target": "wTixOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C101",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8345,
+      "kind": "act",
+      "target": "wAttach",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C102",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8345,
+      "kind": "act",
+      "target": "qaMsg",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C103",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8355,
+      "kind": "go",
+      "target": "wSvQ",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C104",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8355,
+      "kind": "go",
+      "target": "wSvQ",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C105",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8356,
+      "kind": "act",
+      "target": "svWait",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C106",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8358,
+      "kind": "go",
+      "target": "wSvIntro",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C107",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8358,
+      "kind": "go",
+      "target": "wSvIntro",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C108",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8367,
+      "kind": "act",
+      "target": "svStart",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C109",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8376,
+      "kind": "act",
+      "target": "svLeave",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C110",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8379,
+      "kind": "act",
+      "target": "svPrev",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C111",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8379,
+      "kind": "act",
+      "target": "svLeave",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C112",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8379,
+      "kind": "act",
+      "target": "svNext",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C113",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8386,
+      "kind": "act",
+      "target": "svOut",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C114",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8389,
+      "kind": "act",
+      "target": "svCons",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C115",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8389,
+      "kind": "go",
+      "target": "wmSurveys",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C116",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8394,
+      "kind": "go",
+      "target": "wmSurveys",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C117",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8394,
+      "kind": "act",
+      "target": "svClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C118",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8394,
+      "kind": "go",
+      "target": "wmSurveys",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C119",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8405,
+      "kind": "act",
+      "target": "plClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C120",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8406,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C121",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8406,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C122",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8406,
+      "kind": "act",
+      "target": "plInvite",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C123",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8406,
+      "kind": "go",
+      "target": "profile",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C124",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8406,
+      "kind": "go",
+      "target": "shop",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C125",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8406,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C126",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8410,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C127",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8410,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C128",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8411,
+      "kind": "act",
+      "target": "plInvite",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C129",
+      "sourceDisposition": "superseded_renderer_or_unentered_helper",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8414,
+      "kind": "act",
+      "target": "plInvite",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C130",
+      "sourceDisposition": "selector_reference_in_handler_not_control",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8420,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C131",
+      "sourceDisposition": "placeholder_feedback",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8441,
+      "kind": "act",
+      "target": "whPending",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C132",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8451,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C133",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8451,
+      "kind": "act",
+      "target": "qaRep",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C134",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8453,
+      "kind": "onclick",
+      "target": "inline DOM handler",
+      "candidate": true,
+      "id": "C135",
+      "sourceDisposition": "inline_search_or_cosmetic_toggle",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8454,
+      "kind": "act",
+      "target": "wgPicker",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C136",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8455,
+      "kind": "act",
+      "target": "whCal",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C137",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8455,
+      "kind": "onclick",
+      "target": "inline DOM handler",
+      "candidate": true,
+      "id": "C138",
+      "sourceDisposition": "inline_search_or_cosmetic_toggle",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8477,
+      "kind": "act",
+      "target": "${o.act}",
+      "dynamic": true,
+      "candidate": true,
+      "id": "C139",
+      "sourceDisposition": "active_template_slot_resolved_by_callers",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8477,
+      "kind": "go",
+      "target": "${o.go}",
+      "dynamic": true,
+      "candidate": true,
+      "id": "C140",
+      "sourceDisposition": "active_template_slot_resolved_by_callers",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8483,
+      "kind": "act",
+      "target": "campaign",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C141",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8484,
+      "kind": "act",
+      "target": "${help}",
+      "dynamic": true,
+      "candidate": true,
+      "id": "C142",
+      "sourceDisposition": "active_template_slot_resolved_by_callers",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8484,
+      "kind": "act",
+      "target": "${filt}",
+      "dynamic": true,
+      "candidate": true,
+      "id": "C143",
+      "sourceDisposition": "active_template_slot_resolved_by_callers",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8495,
+      "kind": "act",
+      "target": "wmClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C144",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8497,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C145",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8499,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C146",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8502,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C147",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8507,
+      "kind": "act",
+      "target": "wgSeg",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C148",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8511,
+      "kind": "act",
+      "target": "wgClr",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C149",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8516,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C150",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8519,
+      "kind": "act",
+      "target": "waClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C151",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8520,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C152",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8521,
+      "kind": "act",
+      "target": "waNot",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C153",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8522,
+      "kind": "act",
+      "target": "waOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C154",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8523,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C155",
+      "sourceDisposition": "placeholder_feedback",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8529,
+      "kind": "go",
+      "target": "${go}",
+      "dynamic": true,
+      "candidate": true,
+      "id": "C156",
+      "sourceDisposition": "active_template_slot_resolved_by_callers",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8533,
+      "kind": "go",
+      "target": "wQAJoined",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C157",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8534,
+      "kind": "go",
+      "target": "wQA",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C158",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8535,
+      "kind": "go",
+      "target": "wQA",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C159",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8536,
+      "kind": "go",
+      "target": "wQAFull",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C160",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8537,
+      "kind": "go",
+      "target": "wQAEmpty",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C161",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8542,
+      "kind": "go",
+      "target": "${go}",
+      "dynamic": true,
+      "candidate": true,
+      "id": "C162",
+      "sourceDisposition": "active_template_slot_resolved_by_callers",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8546,
+      "kind": "go",
+      "target": "wSvQ",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C163",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8548,
+      "kind": "go",
+      "target": "wSvIntro",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C164",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8549,
+      "kind": "go",
+      "target": "wSvIntro",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C165",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8550,
+      "kind": "go",
+      "target": "wSvIntro",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C166",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8556,
+      "kind": "act",
+      "target": "plClaim",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C167",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8557,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C168",
+      "sourceDisposition": "placeholder_feedback",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8557,
+      "kind": "go",
+      "target": "games",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C169",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8557,
+      "kind": "act",
+      "target": "plInvite",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C170",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8557,
+      "kind": "go",
+      "target": "profile",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C171",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8557,
+      "kind": "go",
+      "target": "shop",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C172",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8557,
+      "kind": "act",
+      "target": "soon",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C173",
+      "sourceDisposition": "placeholder_feedback",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8562,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C174",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8563,
+      "kind": "act",
+      "target": "wmOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C175",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8725,
+      "kind": "act",
+      "target": "tSec",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C176",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8727,
+      "kind": "act",
+      "target": "tTopic",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C177",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8731,
+      "kind": "act",
+      "target": "tSend",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C178",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8733,
+      "kind": "act",
+      "target": "tSecPick",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C179",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8735,
+      "kind": "act",
+      "target": "tTopicPick",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C180",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8744,
+      "kind": "act",
+      "target": "wTixOpen",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C181",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8744,
+      "kind": "act",
+      "target": "tBack2",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C182",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8751,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C183",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8761,
+      "kind": "act",
+      "target": "wTicket",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C184",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8762,
+      "kind": "act",
+      "target": "wAttach",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C185",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8762,
+      "kind": "act",
+      "target": "tMsg",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C186",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8762,
+      "kind": "act",
+      "target": "tClose",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C187",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    },
+    {
+      "line": 8767,
+      "kind": "act",
+      "target": "tClosed",
+      "dynamic": false,
+      "candidate": true,
+      "id": "C188",
+      "sourceDisposition": "active_source_control_conditional",
+      "runtimeVerified": false,
+      "figmaVerified": false
+    }
+  ],
+  "dynamicSlots": [
+    {
+      "line": 8477,
+      "slot": "cBox.act/go",
+      "callers": [
+        8495,
+        8497,
+        8502,
+        8520,
+        8547,
+        8558,
+        8563
+      ],
+      "targets": [
+        "wmOpen2",
+        "wmOpen",
+        "waWait",
+        "svWait",
+        "plInvite"
+      ],
+      "note": "No active nonempty go supplied to cBox was found in final category definitions."
+    },
+    {
+      "line": 8484,
+      "slot": "cSide.help/filt",
+      "callers": [
+        8512,
+        8524,
+        8537,
+        8551,
+        8564
+      ],
+      "targets": [
+        "wgFilters",
+        "waFilters",
+        "qaFilters",
+        "svFilters",
+        "plFilters",
+        "wAppHow",
+        "wQAHow",
+        "wSvHow"
+      ],
+      "note": "Games/Platform omit help parameter; no generic help action should be invented."
+    },
+    {
+      "line": 8529,
+      "slot": "QA card go",
+      "callers": [
+        8533,
+        8534,
+        8535,
+        8536
+      ],
+      "targets": [
+        "wQAJoined",
+        "wQA",
+        "wQAFull"
+      ]
+    },
+    {
+      "line": 8542,
+      "slot": "Survey card go",
+      "callers": [
+        8546,
+        8548,
+        8549,
+        8550
+      ],
+      "targets": [
+        "wSvQ",
+        "wSvIntro"
+      ],
+      "note": "Pending review uses cBox.act=svWait; Full card has no go."
+    }
+  ],
+  "supplementalControls": [
+    {
+      "line": 8183,
+      "targets": [
+        "wgSegS"
+      ],
+      "kind": "helper-generated segmented control"
+    },
+    {
+      "line": 8188,
+      "targets": [
+        "toggle CSS on data-t"
+      ],
+      "kind": "filter mount listener"
+    },
+    {
+      "line": 8278,
+      "targets": [
+        "enable qaJoin"
+      ],
+      "kind": "consent change"
+    },
+    {
+      "line": 8285,
+      "targets": [
+        "qaRep"
+      ],
+      "kind": "wRow act parameter"
+    },
+    {
+      "line": 8311,
+      "targets": [
+        "draft input / validate"
+      ],
+      "kind": "form input listeners"
+    },
+    {
+      "line": 8312,
+      "targets": [
+        "severity / validate"
+      ],
+      "kind": "severity click listener"
+    },
+    {
+      "line": 8328,
+      "targets": [
+        "qaF"
+      ],
+      "kind": "wChips helper"
+    },
+    {
+      "line": 8367,
+      "targets": [
+        "enable svStart"
+      ],
+      "kind": "consent change"
+    },
+    {
+      "line": 8380,
+      "targets": [
+        "answer select / enable Next"
+      ],
+      "kind": "question click listener"
+    },
+    {
+      "line": 8437,
+      "targets": [
+        "whQuest",
+        "whOpen"
+      ],
+      "kind": "wRow conditional act"
+    },
+    {
+      "line": 8442,
+      "targets": [
+        "whCat"
+      ],
+      "kind": "wChips helper"
+    },
+    {
+      "line": 8443,
+      "targets": [
+        "whFilters"
+      ],
+      "kind": "wFiltBtn helper"
+    },
+    {
+      "line": 8464,
+      "targets": [
+        "date range select"
+      ],
+      "kind": "calendar listener"
+    },
+    {
+      "line": 8504,
+      "targets": [
+        "wgGame",
+        "none for Hokm"
+      ],
+      "kind": "wRow conditional act"
+    },
+    {
+      "line": 8510,
+      "targets": [
+        "wgSeg"
+      ],
+      "kind": "wSeg helper"
+    },
+    {
+      "line": 8732,
+      "targets": [
+        "ticket draft desc"
+      ],
+      "kind": "form input"
+    },
+    {
+      "line": 8748,
+      "targets": [
+        "tSecF"
+      ],
+      "kind": "wChips helper; Ticket center entry unproven"
+    },
+    {
+      "line": 8749,
+      "targets": [
+        "tStF"
+      ],
+      "kind": "wChips helper; Ticket center entry unproven"
+    },
+    {
+      "line": 8750,
+      "targets": [
+        "wTixOpen"
+      ],
+      "kind": "wRow; Ticket center entry unproven"
+    },
+    {
+      "line": 8768,
+      "targets": [
+        "rating"
+      ],
+      "kind": "stars listener"
+    },
+    {
+      "line": 5831,
+      "targets": [
+        "account"
+      ],
+      "kind": "global header"
+    },
+    {
+      "line": 5833,
+      "targets": [
+        "shop"
+      ],
+      "kind": "global header"
+    },
+    {
+      "line": 7483,
+      "targets": [
+        "fmHist"
+      ],
+      "kind": "histBtn parameter"
+    },
+    {
+      "line": 7489,
+      "targets": [
+        "scroll dots"
+      ],
+      "kind": "slider mount"
+    },
+    {
+      "line": 7632,
+      "targets": [
+        "sheet tap/drag expand/collapse/dismiss"
+      ],
+      "kind": "sheet gesture"
+    },
+    {
+      "line": 6681,
+      "targets": [
+        "campaign"
+      ],
+      "kind": "Object.assign ACTX handler"
+    },
+    {
+      "line": 6682,
+      "targets": [
+        "joinCamp"
+      ],
+      "kind": "Object.assign ACTX handler"
+    }
+  ]
+}

@@ -69,6 +69,81 @@ void main() {
       expect(selectedText.style!.color, expectedSelectedFg);
       expect(unselectedText.style!.color, expectedUnselectedFg);
     });
+
+    testWidgets('Selected Games chart chip resolves its $brightness roles', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        _host(
+          brightness,
+          AppFilterChip(
+            elementId: 'chip.test-chart-selected',
+            label: 'Popular',
+            presentation: AppFilterChipPresentation.gamesChart,
+            selected: true,
+            onSelected: (_) {},
+          ),
+        ),
+      );
+
+      final dark = brightness == Brightness.dark;
+      final fill = role(
+        brightness,
+        dark ? 'On Surface/Emphasis' : 'Surface Container/Highest',
+      );
+      final ink = role(
+        brightness,
+        dark ? 'Alpha/Black' : 'On Surface/Emphasis',
+      );
+      final chip = find.byType(AppFilterChip);
+      final decorations = tester.widgetList<DecoratedBox>(
+        find.descendant(of: chip, matching: find.byType(DecoratedBox)),
+      );
+      expect(
+        decorations.map((box) => box.decoration),
+        contains(
+          isA<BoxDecoration>().having(
+            (decoration) => decoration.color,
+            'color',
+            fill,
+          ),
+        ),
+      );
+      expect(tester.widget<Text>(find.text('Popular')).style!.color, ink);
+    });
+
+    testWidgets('Unselected Games chart chip resolves its $brightness fill', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        _host(
+          brightness,
+          AppFilterChip(
+            elementId: 'chip.test-chart-unselected',
+            label: 'Trending',
+            presentation: AppFilterChipPresentation.gamesChart,
+            onSelected: (_) {},
+          ),
+        ),
+      );
+
+      final fill = role(brightness, 'Surface Container/Base');
+      final expected = brightness == Brightness.dark
+          ? fill
+          : fill.withValues(alpha: 0);
+      final decorations = tester.widgetList<DecoratedBox>(
+        find.descendant(
+          of: find.byType(AppFilterChip),
+          matching: find.byType(DecoratedBox),
+        ),
+      );
+      expect(
+        decorations.map((box) => box.decoration),
+        contains(
+          isA<BoxDecoration>().having((box) => box.color, 'color', expected),
+        ),
+      );
+    });
   }
 
   testWidgets(
@@ -203,6 +278,69 @@ void main() {
     // In RTL, first item starts near right edge
     expect(chip1Rect.right, lessThanOrEqualTo(800 - 16));
     expect(chip2Rect.right, lessThan(chip1Rect.left));
+  });
+
+  testWidgets('dismiss removes the chip without changing selection', (
+    tester,
+  ) async {
+    var dismissed = false;
+    bool? selectedResult;
+    await tester.pumpWidget(
+      _host(
+        Brightness.dark,
+        AppFilterChip(
+          elementId: 'chip.test-dismiss',
+          label: 'Coins',
+          selected: true,
+          leadingIcon: const AssetAppIcon(AppIconId.check, decorative: true),
+          onSelected: (value) => selectedResult = value,
+          onDismiss: () => dismissed = true,
+          dismissLabel: 'Remove Coins',
+        ),
+      ),
+    );
+
+    expect(find.text('Coins'), findsOneWidget);
+    await tester.tap(find.bySemanticsLabel('Remove Coins'));
+    await tester.pump();
+    expect(dismissed, isTrue);
+    expect(selectedResult, isNull);
+  });
+
+  testWidgets('inline dismiss shares its pill and keeps independent actions', (
+    tester,
+  ) async {
+    var dismissals = 0;
+    var selections = 0;
+    await tester.pumpWidget(
+      _host(
+        Brightness.dark,
+        AppFilterChip(
+          elementId: 'chip.inline-recent',
+          label: 'Chess',
+          dismissLabel: 'Remove Chess',
+          dismissPlacement: AppFilterChipDismissPlacement.inline,
+          onSelected: (_) => selections++,
+          onDismiss: () => dismissals++,
+        ),
+      ),
+    );
+
+    final chip = find.byType(AppFilterChip);
+    final metadata = find.descendant(
+      of: chip,
+      matching: find.byType(ElementIdentity),
+    );
+    expect(tester.widget<ElementIdentity>(metadata).variantId, '19191:22241');
+    final pill = find.descendant(of: chip, matching: find.byType(DecoratedBox));
+    expect(tester.getSize(pill).height, 36);
+    final remove = find.bySemanticsLabel('Remove Chess');
+    expect(tester.getSize(remove), const Size(48, 48));
+    await tester.tap(remove);
+    expect(dismissals, 1);
+    expect(selections, 0);
+    await tester.tap(find.text('Chess'));
+    expect(selections, 1);
   });
 }
 

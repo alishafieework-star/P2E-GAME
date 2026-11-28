@@ -6,7 +6,9 @@ import '../inspection/inspection_record.dart';
 import '../l10n/generated/viewer_localizations.dart';
 import 'action_bar_gallery.dart';
 import 'chips_gallery.dart';
+import 'mission_overlay_gallery.dart';
 import 'collections_gallery.dart';
+import 'games_gallery.dart';
 import 'key_value_gallery.dart';
 import 'page_scaffold_gallery.dart';
 import 'progress_gallery.dart';
@@ -22,6 +24,8 @@ enum _Category {
   appBar,
   navigation,
   adaptive,
+  overlays,
+  games,
 }
 
 class ComponentsBrowser extends StatefulWidget {
@@ -142,6 +146,26 @@ class _ComponentsBrowserState extends State<ComponentsBrowser> {
                   widget.onInspect(null);
                 },
               ),
+              ChoiceChip(
+                key: const ValueKey('components-games'),
+                label: Text(isPersian ? 'کامپوننت‌های Games' : 'Games'),
+                selected: category == _Category.games,
+                onSelected: (_) {
+                  setState(() => category = _Category.games);
+                  widget.onInspect(null);
+                },
+              ),
+              ChoiceChip(
+                key: const ValueKey('components-overlays'),
+                label: Text(
+                  isPersian ? 'لایهٔ موقت Mission' : 'Mission overlays',
+                ),
+                selected: category == _Category.overlays,
+                onSelected: (_) {
+                  setState(() => category = _Category.overlays);
+                  widget.onInspect(null);
+                },
+              ),
             ],
           ),
         ),
@@ -163,6 +187,8 @@ class _ComponentsBrowserState extends State<ComponentsBrowser> {
               onInspect: widget.onInspect,
             ),
             _Category.adaptive => const PageScaffoldGallery(),
+            _Category.overlays => const MissionOverlayGallery(),
+            _Category.games => const GamesGallery(),
           },
         ),
       ],

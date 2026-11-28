@@ -9,7 +9,7 @@ class GameSessionState {
     this.score = 0,
     this.rewardPoints = 0,
     this.isGameOver = false,
-    this.errorMessage,
+    this.loadFailed = false,
   });
 
   final bool isReady;
@@ -18,7 +18,7 @@ class GameSessionState {
   final int score;
   final int rewardPoints;
   final bool isGameOver;
-  final String? errorMessage;
+  final bool loadFailed;
 
   GameSessionState copyWith({
     bool? isReady,
@@ -27,7 +27,7 @@ class GameSessionState {
     int? score,
     int? rewardPoints,
     bool? isGameOver,
-    String? errorMessage,
+    bool? loadFailed,
   }) {
     return GameSessionState(
       isReady: isReady ?? this.isReady,
@@ -36,7 +36,7 @@ class GameSessionState {
       score: score ?? this.score,
       rewardPoints: rewardPoints ?? this.rewardPoints,
       isGameOver: isGameOver ?? this.isGameOver,
-      errorMessage: errorMessage ?? this.errorMessage,
+      loadFailed: loadFailed ?? this.loadFailed,
     );
   }
 }
@@ -70,8 +70,8 @@ class GameBridgeController extends Notifier<GameSessionState> {
     state = state.copyWith(isGameOver: true);
   }
 
-  void setError(String message) {
-    state = state.copyWith(errorMessage: message);
+  void markLoadFailed() {
+    state = state.copyWith(loadFailed: true);
   }
 
   void reset() {

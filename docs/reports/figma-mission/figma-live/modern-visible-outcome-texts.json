@@ -1,0 +1,690 @@
+[
+  {
+    "id": "19167:19255",
+    "name": "Mission Page - Reward Claimed",
+    "texts": [
+      {
+        "id": "19167:19267",
+        "text": "Reward claimed"
+      },
+      {
+        "id": "19167:19270",
+        "text": "+60 points and +25 tokens were added to your balance"
+      },
+      {
+        "id": "19167:19558",
+        "text": "Mission"
+      },
+      {
+        "id": "19167:19562",
+        "text": "Finish 5 Letter Burp levels"
+      },
+      {
+        "id": "19167:19566",
+        "text": "Type"
+      },
+      {
+        "id": "19167:19570",
+        "text": "Weekly"
+      },
+      {
+        "id": "19167:19574",
+        "text": "Tokens"
+      },
+      {
+        "id": "19167:19578",
+        "text": "+25"
+      },
+      {
+        "id": "19167:19579",
+        "text": "T"
+      },
+      {
+        "id": "19167:19582",
+        "text": "Claimed"
+      },
+      {
+        "id": "19167:19586",
+        "text": "17 Nov 2026 · 10:42"
+      },
+      {
+        "id": "19167:19540",
+        "text": "Reward"
+      },
+      {
+        "id": "19167:19546",
+        "text": "60"
+      },
+      {
+        "id": "19167:19547",
+        "text": "pts"
+      }
+    ]
+  },
+  {
+    "id": "19167:19609",
+    "name": "Mission Page - Claim Failed",
+    "texts": [
+      {
+        "id": "19167:19621",
+        "text": "Couldn’t claim reward"
+      },
+      {
+        "id": "19167:19624",
+        "text": "Nothing was added. Your reward is still waiting for you."
+      },
+      {
+        "id": "19167:19912",
+        "text": "Mission"
+      },
+      {
+        "id": "19167:19916",
+        "text": "Finish 5 Letter Burp levels"
+      },
+      {
+        "id": "19167:19920",
+        "text": "Reason"
+      },
+      {
+        "id": "19167:19924",
+        "text": "Connection lost"
+      },
+      {
+        "id": "19167:19928",
+        "text": "Tried"
+      },
+      {
+        "id": "19167:19932",
+        "text": "17 Nov 2026 · 10:42"
+      },
+      {
+        "id": "19167:19894",
+        "text": "Reward"
+      },
+      {
+        "id": "19167:19900",
+        "text": "60"
+      },
+      {
+        "id": "19167:19901",
+        "text": "pts"
+      }
+    ]
+  },
+  {
+    "id": "19167:19953",
+    "name": "Mission Page - Claim All Result",
+    "texts": [
+      {
+        "id": "19167:19965",
+        "text": "3 rewards claimed"
+      },
+      {
+        "id": "19167:19968",
+        "text": "1 reward couldn’t be claimed. You can try it again."
+      },
+      {
+        "id": "19167:20109",
+        "text": "Rewards"
+      },
+      {
+        "id": "19167:20255",
+        "text": "Log in today · +20 pts"
+      },
+      {
+        "id": "19167:20268",
+        "text": "Finish 5 Letter Burp levels · +60 pts"
+      },
+      {
+        "id": "19167:20281",
+        "text": "Sign up in Partner App · +100 pts"
+      },
+      {
+        "id": "19167:20294",
+        "text": "Score 500 in Railway Canyon · not claimed"
+      }
+    ]
+  },
+  {
+    "id": "19167:22711",
+    "name": "Mission Page - Quest",
+    "texts": [
+      {
+        "id": "19167:22770",
+        "text": "Railway Canyon Master"
+      },
+      {
+        "id": "19167:22772",
+        "text": "Quest · Railway Canyon · ends in 10h"
+      },
+      {
+        "id": "19167:22877",
+        "text": "Railway Canyon"
+      },
+      {
+        "id": "19167:22879",
+        "text": "Darkmatter"
+      },
+      {
+        "id": "19167:22880",
+        "text": "®"
+      },
+      {
+        "id": "19167:22892",
+        "text": "+100"
+      },
+      {
+        "id": "19167:22893",
+        "text": "pts"
+      },
+      {
+        "id": "19167:22900",
+        "text": "+150"
+      },
+      {
+        "id": "19167:22901",
+        "text": "pts"
+      },
+      {
+        "id": "19167:22908",
+        "text": "+300"
+      },
+      {
+        "id": "19167:22909",
+        "text": "pts"
+      },
+      {
+        "id": "19167:22915",
+        "text": "Completed"
+      },
+      {
+        "id": "19167:22917",
+        "text": "2"
+      },
+      {
+        "id": "19167:22919",
+        "text": "of"
+      },
+      {
+        "id": "19167:22921",
+        "text": "5"
+      },
+      {
+        "id": "19167:22927",
+        "text": "250"
+      },
+      {
+        "id": "19167:22929",
+        "text": "/"
+      },
+      {
+        "id": "19167:22931",
+        "text": "550"
+      },
+      {
+        "id": "19167:22932",
+        "text": "pts"
+      },
+      {
+        "id": "19167:22952",
+        "text": "Steps"
+      },
+      {
+        "id": "19167:23098",
+        "text": "Play Railway Canyon once"
+      },
+      {
+        "id": "19167:23111",
+        "text": "Score 300 in one game"
+      },
+      {
+        "id": "19167:23124",
+        "text": "Score 1,000 in one game"
+      },
+      {
+        "id": "19167:23135",
+        "text": "Play 5 games in one day"
+      },
+      {
+        "id": "19167:23146",
+        "text": "Finish in the top 100 this week"
+      }
+    ]
+  },
+  {
+    "id": "19167:23152",
+    "name": "Mission Page - Quest Completed",
+    "texts": [
+      {
+        "id": "19167:23164",
+        "text": "Quest completed"
+      },
+      {
+        "id": "19167:23167",
+        "text": "Railway Canyon Master · all 5 steps are done"
+      },
+      {
+        "id": "19167:23455",
+        "text": "Quest"
+      },
+      {
+        "id": "19167:23459",
+        "text": "Railway Canyon Master"
+      },
+      {
+        "id": "19167:23463",
+        "text": "Steps"
+      },
+      {
+        "id": "19167:23467",
+        "text": "5 / 5"
+      },
+      {
+        "id": "19167:23471",
+        "text": "Tokens"
+      },
+      {
+        "id": "19167:23475",
+        "text": "+80"
+      },
+      {
+        "id": "19167:23476",
+        "text": "T"
+      },
+      {
+        "id": "19167:23479",
+        "text": "Completed"
+      },
+      {
+        "id": "19167:23483",
+        "text": "17 Nov 2026 · 18:20"
+      },
+      {
+        "id": "19167:23437",
+        "text": "Final reward"
+      },
+      {
+        "id": "19167:23443",
+        "text": "300"
+      },
+      {
+        "id": "19167:23444",
+        "text": "pts"
+      }
+    ]
+  },
+  {
+    "id": "19170:22855",
+    "name": "Mission Page - QA - Report Sent",
+    "texts": [
+      {
+        "id": "19170:22867",
+        "text": "Report sent"
+      },
+      {
+        "id": "19170:22870",
+        "text": "Nova Games will review it within 3 days"
+      },
+      {
+        "id": "19170:23158",
+        "text": "Report"
+      },
+      {
+        "id": "19170:23162",
+        "text": "Level 7 can’t be finished"
+      },
+      {
+        "id": "19170:23166",
+        "text": "Severity"
+      },
+      {
+        "id": "19170:23170",
+        "text": "Blocks progress"
+      },
+      {
+        "id": "19170:23174",
+        "text": "Test"
+      },
+      {
+        "id": "19170:23178",
+        "text": "Grabby Crab beta"
+      },
+      {
+        "id": "19170:23182",
+        "text": "Sent"
+      },
+      {
+        "id": "19170:23186",
+        "text": "17 Nov 2026 · 10:23"
+      },
+      {
+        "id": "19170:23140",
+        "text": "If confirmed"
+      },
+      {
+        "id": "19170:23146",
+        "text": "30"
+      },
+      {
+        "id": "19170:23147",
+        "text": "pts"
+      }
+    ]
+  },
+  {
+    "id": "19170:25051",
+    "name": "Mission Page - QA - Past Tests",
+    "texts": [
+      {
+        "id": "19170:25110",
+        "text": "Past tests"
+      },
+      {
+        "id": "19170:25217",
+        "text": "No past tests yet"
+      },
+      {
+        "id": "19170:25219",
+        "text": "Tests you join show up here"
+      },
+      {
+        "id": "19170:25262",
+        "text": "New tests usually open every week"
+      },
+      {
+        "id": "19170:25264",
+        "text": "Turn on alerts and we’ll tell you when one matches your device"
+      }
+    ]
+  },
+  {
+    "id": "19171:19075",
+    "name": "Mission Page - Survey Intro",
+    "texts": [
+      {
+        "id": "19171:19134",
+        "text": "Puzzle games"
+      },
+      {
+        "id": "19171:19136",
+        "text": "Partner survey · 10 questions · about 5 min"
+      },
+      {
+        "id": "19171:19287",
+        "text": "Questions"
+      },
+      {
+        "id": "19171:19291",
+        "text": "10"
+      },
+      {
+        "id": "19171:19295",
+        "text": "Time"
+      },
+      {
+        "id": "19171:19299",
+        "text": "About 5 min"
+      },
+      {
+        "id": "19171:19303",
+        "text": "Who gets your answers"
+      },
+      {
+        "id": "19171:19307",
+        "text": "Puzzle Partner"
+      },
+      {
+        "id": "19171:19311",
+        "text": "Not a match"
+      },
+      {
+        "id": "19171:19315",
+        "text": "+10"
+      },
+      {
+        "id": "19171:19316",
+        "text": "pts"
+      },
+      {
+        "id": "19171:19269",
+        "text": "Reward"
+      },
+      {
+        "id": "19171:19275",
+        "text": "50"
+      },
+      {
+        "id": "19171:19276",
+        "text": "pts"
+      },
+      {
+        "id": "19171:19321",
+        "text": "Before you start"
+      },
+      {
+        "id": "19171:19467",
+        "text": "Your spot is held for 30 minutes"
+      },
+      {
+        "id": "19171:19478",
+        "text": "Rushed answers are rejected with no reward"
+      },
+      {
+        "id": "19171:19489",
+        "text": "Your answers are anonymous"
+      }
+    ]
+  },
+  {
+    "id": "19171:19506",
+    "name": "Mission Page - Survey Question",
+    "texts": [
+      {
+        "id": "19171:19565",
+        "text": "Question 3 of 8"
+      },
+      {
+        "id": "19171:19567",
+        "text": "Gaming habits · about 2 min left"
+      },
+      {
+        "id": "19171:19571",
+        "text": "How often do you play puzzle games?"
+      },
+      {
+        "id": "19171:19672",
+        "text": "Every day"
+      },
+      {
+        "id": "19171:19689",
+        "text": "A few times a week"
+      },
+      {
+        "id": "19171:19706",
+        "text": "A few times a month"
+      },
+      {
+        "id": "19171:19723",
+        "text": "Rarely or never"
+      }
+    ]
+  },
+  {
+    "id": "19171:19754",
+    "name": "Mission Page - Survey - Leave Modal",
+    "texts": [
+      {
+        "id": "19171:19763",
+        "text": "Leave this survey?"
+      },
+      {
+        "id": "19171:20229",
+        "text": "Answered"
+      },
+      {
+        "id": "19171:20233",
+        "text": "2 of 8"
+      },
+      {
+        "id": "19171:20237",
+        "text": "Spot held until"
+      },
+      {
+        "id": "19171:20241",
+        "text": "10:52"
+      },
+      {
+        "id": "19171:20211",
+        "text": "Reward"
+      },
+      {
+        "id": "19171:20217",
+        "text": "40"
+      },
+      {
+        "id": "19171:20218",
+        "text": "pts"
+      },
+      {
+        "id": "19171:19997",
+        "text": "Question 3 of 8"
+      },
+      {
+        "id": "19171:19999",
+        "text": "Gaming habits · about 2 min left"
+      },
+      {
+        "id": "19171:20003",
+        "text": "How often do you play puzzle games?"
+      },
+      {
+        "id": "19171:20015",
+        "text": "Every day"
+      },
+      {
+        "id": "19171:20030",
+        "text": "A few times a week"
+      },
+      {
+        "id": "19171:20045",
+        "text": "A few times a month"
+      },
+      {
+        "id": "19171:20060",
+        "text": "Rarely or never"
+      }
+    ]
+  },
+  {
+    "id": "19171:20262",
+    "name": "Mission Page - Survey Completed",
+    "texts": [
+      {
+        "id": "19171:20274",
+        "text": "Thanks for your answers"
+      },
+      {
+        "id": "19171:20277",
+        "text": "Your reward is added after a quick quality check"
+      },
+      {
+        "id": "19171:20565",
+        "text": "Survey"
+      },
+      {
+        "id": "19171:20569",
+        "text": "Gaming habits"
+      },
+      {
+        "id": "19171:20573",
+        "text": "Questions"
+      },
+      {
+        "id": "19171:20577",
+        "text": "8 / 8"
+      },
+      {
+        "id": "19171:20581",
+        "text": "Time"
+      },
+      {
+        "id": "19171:20585",
+        "text": "4 min"
+      },
+      {
+        "id": "19171:20589",
+        "text": "Tokens"
+      },
+      {
+        "id": "19171:20593",
+        "text": "+5"
+      },
+      {
+        "id": "19171:20594",
+        "text": "T"
+      },
+      {
+        "id": "19171:20547",
+        "text": "Reward"
+      },
+      {
+        "id": "19171:20553",
+        "text": "40"
+      },
+      {
+        "id": "19171:20554",
+        "text": "pts"
+      }
+    ]
+  },
+  {
+    "id": "19171:20614",
+    "name": "Mission Page - Survey Screened Out",
+    "texts": [
+      {
+        "id": "19171:20626",
+        "text": "Not a match this time"
+      },
+      {
+        "id": "19171:20629",
+        "text": "You still get a small reward for your time"
+      },
+      {
+        "id": "19171:20917",
+        "text": "Survey"
+      },
+      {
+        "id": "19171:20921",
+        "text": "Puzzle games"
+      },
+      {
+        "id": "19171:20925",
+        "text": "Answered"
+      },
+      {
+        "id": "19171:20929",
+        "text": "2 of 10"
+      },
+      {
+        "id": "19171:20933",
+        "text": "Why"
+      },
+      {
+        "id": "19171:20937",
+        "text": "The partner needs other players"
+      },
+      {
+        "id": "19171:20899",
+        "text": "Reward"
+      },
+      {
+        "id": "19171:20905",
+        "text": "10"
+      },
+      {
+        "id": "19171:20906",
+        "text": "pts"
+      }
+    ]
+  }
+]

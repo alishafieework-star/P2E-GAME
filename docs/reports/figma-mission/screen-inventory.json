@@ -1,0 +1,1561 @@
+{
+  "status": "partial_static_discovery",
+  "note": "HTML logical screens and overlays; supplied Figma links are unverified hypotheses. Shared headers and deeper module exits remain to audit.",
+  "nodes": [
+    {
+      "id": "mission",
+      "name": "Mission",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8049
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": "19007:31414",
+        "status": "owner_supplied_hypothesis_unverified"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wQuest",
+        "wQuestDone",
+        "wTixSent",
+        "mission"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "fmCat.ready",
+      "name": "Ready to Claim",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7555
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission",
+        "fmCat.ready"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "fmCat.wait",
+      "name": "Waiting for Confirmation",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 7555
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission",
+        "fmCat.wait"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wmGames",
+      "name": "Games missions",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8491
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": "19161:16951",
+        "status": "owner_supplied_hypothesis_unverified"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission",
+        "wmGames",
+        "wgPicker",
+        "wgFilters"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wmApps",
+      "name": "Apps missions",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8515
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": "19163:17106",
+        "status": "owner_supplied_hypothesis_unverified"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wmQA",
+      "name": "QA Testing",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8528
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": "19163:18308",
+        "status": "owner_supplied_hypothesis_unverified"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission",
+        "qaLeave"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wmSurveys",
+      "name": "Surveys",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8541
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": "19164:17385",
+        "status": "owner_supplied_hypothesis_unverified"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission",
+        "svLeave",
+        "wSvOut",
+        "wSvDone"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wmPlatform",
+      "name": "Platform missions",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8555
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": "19164:18593",
+        "status": "owner_supplied_hypothesis_unverified"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "fmHist",
+      "name": "Mission History",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8433
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission",
+        "wQAEmpty",
+        "fmHist",
+        "fmCat.ready",
+        "fmCat.wait",
+        "wmGames",
+        "wmApps",
+        "wmQA",
+        "wmSurveys",
+        "wmPlatform"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQuest",
+      "name": "Quest details",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8118
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmGames",
+        "wmPlatform",
+        "fmHist"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQuestDone",
+      "name": "Quest complete",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8139
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wQuest"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wApp",
+      "name": "App details",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8225
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmApps",
+        "wApp"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQA",
+      "name": "Open QA test",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8276
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmQA",
+        "wQA"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQAFull",
+      "name": "Full QA test",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8280
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmQA",
+        "wQAFull"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQAJoined",
+      "name": "Joined QA test",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8284
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmQA",
+        "wQA",
+        "qaLeave",
+        "qaSend"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQAEmpty",
+      "name": "No open QA tests",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8271
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmQA",
+        "wQAEmpty"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQARep",
+      "name": "Bug report form",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8299
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wQAJoined",
+        "wQAKnown",
+        "qaSend"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQAKnown",
+      "name": "Known issues",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8320
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wQARep"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQAMine",
+      "name": "My bug reports",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8325
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wQAJoined",
+        "wQAMine"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQARepD",
+      "name": "Bug report detail",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8331
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wQAJoined",
+        "wQAMine",
+        "wQARepD",
+        "whOpen"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wSvIntro",
+      "name": "Survey introduction",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8364
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmSurveys",
+        "wSvIntro"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wSvQ",
+      "name": "Survey question",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8372
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmSurveys",
+        "wSvIntro",
+        "wSvQ",
+        "svLeave"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wSvOut",
+      "name": "Survey screened out",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8388
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wSvQ"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wSvDone",
+      "name": "Survey complete or under review",
+      "type": "Page",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8391
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wSvQ"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wTixNew",
+      "name": "Support ticket form",
+      "type": "Page",
+      "module": "shared-support",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8722
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmFail",
+        "wmDetail",
+        "wQuest",
+        "waNot",
+        "wQARepD",
+        "whOpen",
+        "tSec",
+        "tTopic",
+        "wTix",
+        "wTixD"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wTixSent",
+      "name": "Ticket sent",
+      "type": "Page",
+      "module": "shared-support",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8741
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wTixNew"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wTix",
+      "name": "Ticket center",
+      "type": "Page",
+      "module": "shared-support",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8746
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wTix"
+      ],
+      "staticReachability": "no_entry_in_current_graph"
+    },
+    {
+      "id": "wTixD",
+      "name": "Ticket conversation",
+      "type": "Page",
+      "module": "shared-support",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8755
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wQARepD",
+        "wTixSent",
+        "wTix",
+        "wTixD",
+        "tClose"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wmDetail",
+      "name": "Mission details",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8054
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmGames"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wmWait",
+      "name": "Waiting for partner",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8061
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmApps",
+        "wApp"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wmClaimed",
+      "name": "Reward claimed",
+      "type": "Dialog",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8067
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission",
+        "wmFail",
+        "wmGames",
+        "wmDetail",
+        "wQuest",
+        "wmApps",
+        "wApp",
+        "wQAJoined",
+        "wSvOut",
+        "wSvDone",
+        "wmPlatform"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wmFail",
+      "name": "Claim failed MQ-503",
+      "type": "Dialog",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8078
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmClaimed"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wmHow",
+      "name": "Mission and quest rules",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8082
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wQuest"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wgFilters",
+      "name": "Game missions filters",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8181
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmGames"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wgPicker",
+      "name": "Game picker",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8191
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wgFilters",
+        "whFilters"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "waFilters",
+      "name": "App filters (also reused by QA/Surveys/Platform)",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8221
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmApps",
+        "wmQA",
+        "wmSurveys",
+        "wmPlatform"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "waNot",
+      "name": "App confirmation failed",
+      "type": "Dialog",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8244
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmApps",
+        "wApp"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "qaLeave",
+      "name": "Leave QA test confirmation",
+      "type": "Dialog",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8297
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wQAJoined"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "qaSend",
+      "name": "Bug report sent",
+      "type": "Dialog",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8314
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wQARep"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "svWait",
+      "name": "Survey waiting review",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8361
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmSurveys"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "svLeave",
+      "name": "Leave survey confirmation",
+      "type": "Dialog",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8386
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wSvQ"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "plInvite",
+      "name": "Invite friends mission",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8414
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmPlatform"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "whOpen",
+      "name": "History reward breakdown",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8447
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "fmHist"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "whFilters",
+      "name": "History filters",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8452
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "fmHist"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "whCal",
+      "name": "Custom date range",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8457
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "whFilters"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wAppHow",
+      "name": "How apps work",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8525
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmApps"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wQAHow",
+      "name": "How QA works",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8538
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmQA"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "wSvHow",
+      "name": "How surveys work",
+      "type": "Sheet",
+      "module": "missions",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8552
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmSurveys"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "tSec",
+      "name": "Ticket section picker",
+      "type": "Sheet",
+      "module": "shared-support",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8733
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wTixNew"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "tTopic",
+      "name": "Ticket topic picker",
+      "type": "Sheet",
+      "module": "shared-support",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8735
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wTixNew"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "tClose",
+      "name": "Ticket closure rating",
+      "type": "Sheet",
+      "module": "shared-support",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 8764
+      },
+      "figma": {
+        "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+        "nodeId": null,
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wTixD"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@origin",
+      "name": "origin",
+      "type": "ContextReturn",
+      "status": "boundary_needs_scoped_followup",
+      "runtimeVerified": false,
+      "figma": {
+        "status": "unverified"
+      },
+      "parents": [
+        "wmClaimed",
+        "waNot",
+        "whCal"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@leaderboard",
+      "name": "leaderboard",
+      "type": "ModuleBoundary",
+      "status": "boundary_needs_scoped_followup",
+      "runtimeVerified": false,
+      "figma": {
+        "status": "unverified"
+      },
+      "parents": [
+        "wmClaimed",
+        "wQuestDone"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@games",
+      "name": "games",
+      "type": "ModuleBoundary",
+      "status": "boundary_needs_scoped_followup",
+      "runtimeVerified": false,
+      "figma": {
+        "status": "unverified"
+      },
+      "parents": [
+        "wmGames",
+        "wmDetail",
+        "wQuest",
+        "wmPlatform",
+        "accountMenu",
+        "mission"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@placeholder",
+      "name": "placeholder",
+      "type": "Placeholder",
+      "status": "boundary_needs_scoped_followup",
+      "runtimeVerified": false,
+      "figma": {
+        "status": "unverified"
+      },
+      "parents": [
+        "wQuest",
+        "wmApps",
+        "wmWait",
+        "plInvite",
+        "wmPlatform"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@profile",
+      "name": "profile",
+      "type": "ModuleBoundary",
+      "status": "boundary_needs_scoped_followup",
+      "runtimeVerified": false,
+      "figma": {
+        "status": "unverified"
+      },
+      "parents": [
+        "wmPlatform",
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@shop",
+      "name": "shop",
+      "type": "ModuleBoundary",
+      "status": "boundary_needs_scoped_followup",
+      "runtimeVerified": false,
+      "figma": {
+        "status": "unverified"
+      },
+      "parents": [
+        "wmPlatform",
+        "mission",
+        "fmCat.ready",
+        "fmCat.wait",
+        "wmGames",
+        "wmApps",
+        "wmQA",
+        "wmSurveys",
+        "fmHist",
+        "wQAEmpty"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "campaign",
+      "name": "Campaign excursion",
+      "type": "Page",
+      "module": "shared",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6836
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "wmGames",
+        "wmApps",
+        "wmQA",
+        "wmSurveys",
+        "wmPlatform",
+        "campaign"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "accountMenu",
+      "name": "Account menu",
+      "type": "Overlay",
+      "module": "shared",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6159
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@home",
+      "name": "home",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@social",
+      "name": "social",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "mission"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@game",
+      "name": "game",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "campaign"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@wallet",
+      "name": "wallet",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@settings",
+      "name": "settings",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@editprofile",
+      "name": "editprofile",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@xopass",
+      "name": "xopass",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@history",
+      "name": "history",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@legal",
+      "name": "legal",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@switchAccount",
+      "name": "switchAccount",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@logout",
+      "name": "logout",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@invite",
+      "name": "invite",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@helpme",
+      "name": "helpme",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 6186
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "accountMenu"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    },
+    {
+      "id": "@gameplay",
+      "name": "Game play simulation",
+      "type": "ModuleBoundary",
+      "module": "outside-mission",
+      "html": {
+        "file": "docs/Sample/P2E - v2.0.html",
+        "line": 5960
+      },
+      "figma": {
+        "status": "not_searched_live"
+      },
+      "status": "static_source_identified",
+      "runtimeVerified": false,
+      "parents": [
+        "campaign"
+      ],
+      "staticReachability": "graph_reachable_under_recorded_conditions"
+    }
+  ]
+}

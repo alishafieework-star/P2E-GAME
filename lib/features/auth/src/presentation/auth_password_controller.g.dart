@@ -48,7 +48,7 @@ final class AuthPasswordControllerProvider
 }
 
 String _$authPasswordControllerHash() =>
-    r'6248dac25f3d1b6466f20a38d8d2a2dcba8d0da4';
+    r'607140df8d81c03fd954208f3e64925273693739';
 
 /// AutoDispose like the entry and OTP controllers: leaving the screen drops
 /// the state, so no stale email or length survives into the next flow.

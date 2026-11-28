@@ -1,0 +1,93 @@
+{
+  "concepts": [
+    {
+      "key": "icon.social_leaderboard",
+      "id": "social_leaderboard",
+      "dartId": "socialLeaderboard",
+      "rawName": "Social Leaderboard",
+      "aliases": [
+        "social_leaderboard"
+      ],
+      "mirrorInRtl": false,
+      "styles": [
+        "fill",
+        "outline"
+      ],
+      "missingStyles": []
+    }
+  ],
+  "versions": [
+    {
+      "logicalKey": "icon.social_leaderboard",
+      "iconId": "social_leaderboard",
+      "dartId": "socialLeaderboard",
+      "style": "outline",
+      "fileKey": "zfeAauxjuQsZW3ymibOIFi",
+      "nodeId": "106:17650",
+      "rawName": "Icon=⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠‌Social Leaderboard",
+      "setId": "106:17381",
+      "setName": "Outline",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "variantProperties": {
+        "Icon": "⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠‌Social Leaderboard"
+      },
+      "componentPropertyDefinitionsRef": "106:17381",
+      "description": "",
+      "documentationLinks": [],
+      "originalColors": [
+        "white"
+      ],
+      "features": [
+        "path",
+        "svg"
+      ],
+      "monochrome": true,
+      "file": "icons/outline/social_leaderboard.svg",
+      "assetPath": "assets/icons/system/outline/social_leaderboard.svg",
+      "sha256": "176dc9bb04b1165169427338d32bd805f001ada199e72d73bc60786cca3502ac",
+      "extractionStatus": "exported",
+      "renderStatus": "renderer-validated",
+      "issue": null,
+      "derived": false,
+      "sourceSnapshot": "docs/snapshots/2026-11-16_shop-navigation-icons"
+    },
+    {
+      "logicalKey": "icon.social_leaderboard",
+      "iconId": "social_leaderboard",
+      "dartId": "socialLeaderboard",
+      "style": "fill",
+      "fileKey": "zfeAauxjuQsZW3ymibOIFi",
+      "nodeId": "106:17194",
+      "rawName": "Icon=⁠⁣⁡⁢⁣Social Leaderboard",
+      "setId": "106:16925",
+      "setName": "Fill",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "variantProperties": {
+        "Icon": "⁠⁣⁡⁢⁣Social Leaderboard"
+      },
+      "componentPropertyDefinitionsRef": "106:16925",
+      "description": "",
+      "documentationLinks": [],
+      "originalColors": [
+        "white"
+      ],
+      "features": [
+        "path",
+        "svg"
+      ],
+      "monochrome": true,
+      "file": "icons/fill/social_leaderboard.svg",
+      "assetPath": "assets/icons/system/fill/social_leaderboard.svg",
+      "sha256": "7343c8b7b4e6df0aea5aff68b7469ba11d95bfe51075acd1eb0471d9082966ec",
+      "extractionStatus": "exported",
+      "renderStatus": "renderer-validated",
+      "issue": null,
+      "derived": false,
+      "sourceSnapshot": "docs/snapshots/2026-11-16_shop-navigation-icons"
+    }
+  ]
+}

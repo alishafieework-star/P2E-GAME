@@ -196,6 +196,10 @@ abstract final class HomeRoles {
     dark: 'Surface Container/Base',
     light: 'Surface Container/Lowest',
   );
+  static const questActionSurface = ThemedRole(
+    dark: 'Surface Container/Low',
+    light: 'Surface Container/High',
+  );
   static const questSurface = ThemedRole(
     dark: 'Surface Container/Base',
     light: 'Surface Container/Lowest',

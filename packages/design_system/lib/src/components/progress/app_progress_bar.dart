@@ -3,9 +3,12 @@ import 'package:flutter/material.dart';
 import '../../identity/element_identity.dart';
 import '../../theme/bundled_typography.dart';
 import '../../theme/themed_role.dart';
+import '../../tokens/generated/games_components.g.dart';
 
 /// Heights for [AppProgressBar].
 enum AppProgressHeight { sm, md, lg }
+
+enum AppProgressPresentation { standard, reel }
 
 /// Color tones for [AppProgressBar].
 enum AppProgressTone { primary, emerald, amber, teal, purple }
@@ -92,13 +95,23 @@ class AppProgressBar extends StatelessWidget {
     this.runtimeLocator,
     this.value,
     this.height = AppProgressHeight.md,
+    this.presentation = AppProgressPresentation.standard,
     this.tone = AppProgressTone.primary,
     this.label,
     this.trailingLabel,
     this.minLabel,
     this.maxLabel,
     this.animated = true,
-  });
+  }) : assert(
+         presentation != AppProgressPresentation.reel ||
+             (value != null &&
+                 label == null &&
+                 trailingLabel == null &&
+                 minLabel == null &&
+                 maxLabel == null &&
+                 !animated),
+         'The Reel track displays playback position without labels or animation.',
+       );
 
   /// Identity contract v1.1 identifier.
   final String elementId;
@@ -112,6 +125,7 @@ class AppProgressBar extends StatelessWidget {
 
   /// Height scale for the track.
   final AppProgressHeight height;
+  final AppProgressPresentation presentation;
 
   /// Semantic tone of the progress fill.
   final AppProgressTone tone;
@@ -133,15 +147,29 @@ class AppProgressBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final trackHeight = switch (height) {
-      AppProgressHeight.sm => 6.0,
-      AppProgressHeight.md => 8.0,
-      AppProgressHeight.lg => 12.0,
-    };
-    final radius = trackHeight / 2;
+    final reel = presentation == AppProgressPresentation.reel;
+    final trackHeight = reel
+        ? GamesComponentMetrics.reelProgressHeight
+        : switch (height) {
+            AppProgressHeight.sm => 6.0,
+            AppProgressHeight.md => 8.0,
+            AppProgressHeight.lg => 12.0,
+          };
+    final radius = reel
+        ? GamesComponentMetrics.reelProgressRadius
+        : trackHeight / 2;
 
-    final fillColor = _ProgressRoles.fillFor(tone).resolve(context);
-    final trackColor = _ProgressRoles.track.resolve(context);
+    final fillColor = reel
+        ? const ThemedRole(
+            dark: 'Alpha/White',
+            light: 'Alpha/White',
+          ).resolve(context)
+        : _ProgressRoles.fillFor(tone).resolve(context);
+    final trackColor = reel
+        ? fillColor.withValues(
+            alpha: GamesComponentMetrics.reelProgressTrackOpacity,
+          )
+        : _ProgressRoles.track.resolve(context);
     final isIndeterminate = value == null;
 
     final hasHeader = label != null || trailingLabel != null;
@@ -252,24 +280,25 @@ class AppProgressBar extends StatelessWidget {
       ),
       componentId: 'progress.bar',
       structureRef: 'progress.bar',
-      fileKey: '7BurKbCwclcabEGJ7cLcKz',
-      variantId: '1:7706',
+      fileKey: reel ? 'fIJ70UuEUkL93YMFsNeket' : '7BurKbCwclcabEGJ7cLcKz',
+      variantId: reel ? '19347:23898' : '1:7706',
       componentSetId: null,
-      rawSetName: 'Progress Bar',
-      rawVariantName: tone.name,
+      rawSetName: reel ? 'Video Progress' : 'Progress Bar',
+      rawVariantName: reel ? 'Reel' : tone.name,
       variants: {
-        'height': height.name,
-        'tone': tone.name,
+        if (!reel) 'height': height.name,
+        if (!reel) 'tone': tone.name,
         'hasHeader': hasHeader.toString(),
         'hasFooter': hasFooter.toString(),
         'isIndeterminate': isIndeterminate.toString(),
+        if (reel) 'presentation': presentation.name,
       },
       declared: {
         'value': value,
         'label': label,
         'trailingLabel': trailingLabel,
       },
-      resolved: {'source': '1:7706', 'progress': value},
+      resolved: {'source': reel ? '19347:23898' : '1:7706', 'progress': value},
       status: 'provisional',
       child: Column(
         mainAxisSize: MainAxisSize.min,

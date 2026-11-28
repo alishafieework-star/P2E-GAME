@@ -1,0 +1,20 @@
+{
+  "status": "partial_static_only",
+  "nodeCount": 73,
+  "edgeGroups": 183,
+  "nodeTypes": {
+    "Page": 29,
+    "Sheet": 17,
+    "Dialog": 6,
+    "ContextReturn": 1,
+    "ModuleBoundary": 18,
+    "Placeholder": 1,
+    "Overlay": 1
+  },
+  "danglingReferences": [],
+  "unreached": [
+    "wTix"
+  ],
+  "runtimeVerifiedNodes": 0,
+  "liveFigmaVerifiedNodes": 0
+}

@@ -99,6 +99,912 @@ abstract class AppLocalizations {
     Locale('fa'),
   ];
 
+  /// Standalone About page title.
+  ///
+  /// In en, this message translates to:
+  /// **'About this game'**
+  String get gameAboutPageTitle;
+
+  /// The game supports in-app purchases.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes'**
+  String get gameAboutYes;
+
+  /// The game does not support in-app purchases.
+  ///
+  /// In en, this message translates to:
+  /// **'No'**
+  String get gameAboutNo;
+
+  /// Heading of the capabilities listed in About This Game.
+  ///
+  /// In en, this message translates to:
+  /// **'Features'**
+  String get gameAboutFeatures;
+
+  /// Heading of release notes in About This Game.
+  ///
+  /// In en, this message translates to:
+  /// **'What’s new'**
+  String get gameAboutRelease;
+
+  /// Heading of the app facts in About This Game.
+  ///
+  /// In en, this message translates to:
+  /// **'Information'**
+  String get gameAboutInformation;
+
+  /// Label for the game developer.
+  ///
+  /// In en, this message translates to:
+  /// **'Developer'**
+  String get gameAboutDeveloper;
+
+  /// Label for the install size.
+  ///
+  /// In en, this message translates to:
+  /// **'Size'**
+  String get gameAboutSize;
+
+  /// Label for whether the game offers purchases.
+  ///
+  /// In en, this message translates to:
+  /// **'In-app purchases'**
+  String get gameAboutPurchases;
+
+  /// Games tour 1, step 1, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmarks'**
+  String get gamesTour1Step1Title;
+
+  /// Games tour 1, step 1, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Opens your bookmarked games. Tap one to go straight to it.'**
+  String get gamesTour1Step1Body;
+
+  /// Games tour 1, step 2, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloads'**
+  String get gamesTour1Step2Title;
+
+  /// Games tour 1, step 2, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your download queue, game updates and everything you installed.'**
+  String get gamesTour1Step2Body;
+
+  /// Games tour 1, step 3, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Search'**
+  String get gamesTour1Step3Title;
+
+  /// Games tour 1, step 3, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Find any game by name, studio or category.'**
+  String get gamesTour1Step3Body;
+
+  /// Games tour 1, step 4, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Game of the week'**
+  String get gamesTour1Step4Title;
+
+  /// Games tour 1, step 4, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Our pick for this week. Play it straight from here.'**
+  String get gamesTour1Step4Body;
+
+  /// Games tour 1, step 5, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Play instantly'**
+  String get gamesTour1Step5Title;
+
+  /// Games tour 1, step 5, body.
+  ///
+  /// In en, this message translates to:
+  /// **'No download needed. These games open right away.'**
+  String get gamesTour1Step5Body;
+
+  /// Games tour 1, step 6, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Sponsored games'**
+  String get gamesTour1Step6Title;
+
+  /// Games tour 1, step 6, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Studios pay to show these games here. “Why this ad?” tells you why you see them.'**
+  String get gamesTour1Step6Body;
+
+  /// Games tour 1, step 7, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Picked for you'**
+  String get gamesTour1Step7Title;
+
+  /// Games tour 1, step 7, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Chosen from the games you play. The badge shows the points each one pays out.'**
+  String get gamesTour1Step7Body;
+
+  /// Games tour 1, step 8, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Install games'**
+  String get gamesTour1Step8Title;
+
+  /// Games tour 1, step 8, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Bigger games you download once. They usually pay the most points.'**
+  String get gamesTour1Step8Body;
+
+  /// Games tour 1, step 9, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Competitive games'**
+  String get gamesTour1Step9Title;
+
+  /// Games tour 1, step 9, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Ranked games. Every win moves you up that game’s leaderboard.'**
+  String get gamesTour1Step9Body;
+
+  /// Games tour 1, step 10, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Game reels'**
+  String get gamesTour1Step10Title;
+
+  /// Games tour 1, step 10, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Short clips from players and studios. Tap one to watch.'**
+  String get gamesTour1Step10Body;
+
+  /// Games tour 1, step 11, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Featured studios'**
+  String get gamesTour1Step11Title;
+
+  /// Games tour 1, step 11, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Sponsored studio picks. Follow a studio to hear about its new games and events first.'**
+  String get gamesTour1Step11Body;
+
+  /// Games tour 1, step 12, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Top charts'**
+  String get gamesTour1Step12Title;
+
+  /// Games tour 1, step 12, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch between popular, trending and new games.'**
+  String get gamesTour1Step12Body;
+
+  /// Games tour 1, step 13, title.
+  ///
+  /// In en, this message translates to:
+  /// **'All studios'**
+  String get gamesTour1Step13Title;
+
+  /// Games tour 1, step 13, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Every studio on My Game. View Studio shows its games, news and live events.'**
+  String get gamesTour1Step13Body;
+
+  /// Games tour 2, step 1, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Storage'**
+  String get gamesTour2Step1Title;
+
+  /// Games tour 2, step 1, body.
+  ///
+  /// In en, this message translates to:
+  /// **'See how much space is available for game downloads on this phone.'**
+  String get gamesTour2Step1Body;
+
+  /// Games tour 2, step 2, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading'**
+  String get gamesTour2Step2Title;
+
+  /// Games tour 2, step 2, body.
+  ///
+  /// In en, this message translates to:
+  /// **'The game being downloaded and the queue after it. Pause or cancel any of them.'**
+  String get gamesTour2Step2Body;
+
+  /// Games tour 2, step 3, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Updates'**
+  String get gamesTour2Step3Title;
+
+  /// Games tour 2, step 3, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Installed games with a new version. Update one, or all at once.'**
+  String get gamesTour2Step3Body;
+
+  /// Games tour 2, step 4, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Installed'**
+  String get gamesTour2Step4Title;
+
+  /// Games tour 2, step 4, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything you installed. Open a game straight from here.'**
+  String get gamesTour2Step4Body;
+
+  /// Games tour 2, step 5, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto-update'**
+  String get gamesTour2Step5Title;
+
+  /// Games tour 2, step 5, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep games up to date on Wi-Fi without using mobile data.'**
+  String get gamesTour2Step5Body;
+
+  /// Games tour 3, step 1, title.
+  ///
+  /// In en, this message translates to:
+  /// **'About this game'**
+  String get gamesTour3Step1Title;
+
+  /// Games tour 3, step 1, body.
+  ///
+  /// In en, this message translates to:
+  /// **'What the game is, when it was updated and where it runs.'**
+  String get gamesTour3Step1Body;
+
+  /// Games tour 3, step 2, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Features'**
+  String get gamesTour3Step2Title;
+
+  /// Games tour 3, step 2, body.
+  ///
+  /// In en, this message translates to:
+  /// **'What you can do in the game.'**
+  String get gamesTour3Step2Body;
+
+  /// Games tour 3, step 3, title.
+  ///
+  /// In en, this message translates to:
+  /// **'What’s new'**
+  String get gamesTour3Step3Title;
+
+  /// Games tour 3, step 3, body.
+  ///
+  /// In en, this message translates to:
+  /// **'The latest version and what changed.'**
+  String get gamesTour3Step3Body;
+
+  /// Games tour 3, step 4, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Information'**
+  String get gamesTour3Step4Title;
+
+  /// Games tour 3, step 4, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Developer, size, platforms and in-app purchases.'**
+  String get gamesTour3Step4Body;
+
+  /// Games tour 4, step 1, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Rating'**
+  String get gamesTour4Step1Title;
+
+  /// Games tour 4, step 1, body.
+  ///
+  /// In en, this message translates to:
+  /// **'The average rating and how the stars split.'**
+  String get gamesTour4Step1Body;
+
+  /// Games tour 4, step 2, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Summary'**
+  String get gamesTour4Step2Title;
+
+  /// Games tour 4, step 2, body.
+  ///
+  /// In en, this message translates to:
+  /// **'What players say most, summed up by AI.'**
+  String get gamesTour4Step2Body;
+
+  /// Games tour 4, step 3, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate it'**
+  String get gamesTour4Step3Title;
+
+  /// Games tour 4, step 3, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the stars, then Write a review.'**
+  String get gamesTour4Step3Body;
+
+  /// Games tour 4, step 4, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Sort'**
+  String get gamesTour4Step4Title;
+
+  /// Games tour 4, step 4, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Most relevant first, or switch the order.'**
+  String get gamesTour4Step4Body;
+
+  /// Games tour 4, step 5, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter by stars'**
+  String get gamesTour4Step5Title;
+
+  /// Games tour 4, step 5, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Show only reviews with a certain rating.'**
+  String get gamesTour4Step5Body;
+
+  /// Games tour 4, step 6, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviews'**
+  String get gamesTour4Step6Title;
+
+  /// Games tour 4, step 6, body.
+  ///
+  /// In en, this message translates to:
+  /// **'What players wrote. Like a review or report it.'**
+  String get gamesTour4Step6Body;
+
+  /// Games tour 5, step 1, title.
+  ///
+  /// In en, this message translates to:
+  /// **'The studio'**
+  String get gamesTour5Step1Title;
+
+  /// Games tour 5, step 1, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Its games, followers and rating. Follow to get its news; the bell turns its alerts on.'**
+  String get gamesTour5Step1Body;
+
+  /// Games tour 5, step 2, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Live events'**
+  String get gamesTour5Step2Title;
+
+  /// Games tour 5, step 2, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Events running now in this studio’s games.'**
+  String get gamesTour5Step2Body;
+
+  /// Games tour 5, step 3, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Follower perk'**
+  String get gamesTour5Step3Title;
+
+  /// Games tour 5, step 3, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Following this studio unlocks this bonus.'**
+  String get gamesTour5Step3Body;
+
+  /// Games tour 5, step 4, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Games'**
+  String get gamesTour5Step4Title;
+
+  /// Games tour 5, step 4, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Every game from this studio. Open one or install it.'**
+  String get gamesTour5Step4Body;
+
+  /// Games tour 5, step 5, title.
+  ///
+  /// In en, this message translates to:
+  /// **'News'**
+  String get gamesTour5Step5Title;
+
+  /// Games tour 5, step 5, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Updates and events from the studio.'**
+  String get gamesTour5Step5Body;
+
+  /// Games tour 5, step 6, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming soon'**
+  String get gamesTour5Step6Title;
+
+  /// Games tour 5, step 6, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Pre-register now to get points when it launches.'**
+  String get gamesTour5Step6Body;
+
+  /// Games tour 5, step 7, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Most popular'**
+  String get gamesTour5Step7Title;
+
+  /// Games tour 5, step 7, body.
+  ///
+  /// In en, this message translates to:
+  /// **'This studio’s most played games.'**
+  String get gamesTour5Step7Body;
+
+  /// Games tour 5, step 8, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Other studios'**
+  String get gamesTour5Step8Title;
+
+  /// Games tour 5, step 8, body.
+  ///
+  /// In en, this message translates to:
+  /// **'More studios you might like.'**
+  String get gamesTour5Step8Body;
+
+  /// Games tour 6, step 1, title.
+  ///
+  /// In en, this message translates to:
+  /// **'The campaign'**
+  String get gamesTour6Step1Title;
+
+  /// Games tour 6, step 1, body.
+  ///
+  /// In en, this message translates to:
+  /// **'What it is and the total reward.'**
+  String get gamesTour6Step1Body;
+
+  /// Games tour 6, step 2, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Details'**
+  String get gamesTour6Step2Title;
+
+  /// Games tour 6, step 2, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Time left, how many joined and the game.'**
+  String get gamesTour6Step2Body;
+
+  /// Games tour 6, step 3, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Steps'**
+  String get gamesTour6Step3Title;
+
+  /// Games tour 6, step 3, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Each step and what it pays. Your progress fills in as you play.'**
+  String get gamesTour6Step3Body;
+
+  /// Games tour 6, step 4, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Join'**
+  String get gamesTour6Step4Title;
+
+  /// Games tour 6, step 4, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Join Campaign starts counting your progress.'**
+  String get gamesTour6Step4Body;
+
+  /// Games tour 7, step 1, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Play level'**
+  String get gamesTour7Step1Title;
+
+  /// Games tour 7, step 1, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your play level in this game and how long until the next one.'**
+  String get gamesTour7Step1Body;
+
+  /// Games tour 7, step 2, title.
+  ///
+  /// In en, this message translates to:
+  /// **'Active or history'**
+  String get gamesTour7Step2Title;
+
+  /// Games tour 7, step 2, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Missions you can do now, or the ones you finished.'**
+  String get gamesTour7Step2Body;
+
+  /// Games tour 7, step 3, title.
+  ///
+  /// In en, this message translates to:
+  /// **'A mission'**
+  String get gamesTour7Step3Title;
+
+  /// Games tour 7, step 3, body.
+  ///
+  /// In en, this message translates to:
+  /// **'Its steps and the points it pays. Continue picks up where you left off.'**
+  String get gamesTour7Step3Body;
+
+  /// Action that opens the game review composer.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a review'**
+  String get gameWriteReview;
+
+  /// Review composer heading.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate {game}'**
+  String gameReviewRate(String game);
+
+  /// Label above the inline star selector on the reviews page.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate this game'**
+  String get gameReviewRateThisGame;
+
+  /// Review composer subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your review is public and shows your username.'**
+  String get gameReviewPrompt;
+
+  /// Multiline game review field label.
+  ///
+  /// In en, this message translates to:
+  /// **'Your review'**
+  String get gameReviewText;
+
+  /// Placeholder for optional review text.
+  ///
+  /// In en, this message translates to:
+  /// **'What did you like or dislike?'**
+  String get gameReviewTextHint;
+
+  /// Indicates that written feedback is optional.
+  ///
+  /// In en, this message translates to:
+  /// **'(Optional)'**
+  String get gameReviewTextOptional;
+
+  /// Number of characters typed followed by the allowed limit.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} / {limit}'**
+  String gameReviewCount(String count, String limit);
+
+  /// Publishes the current review.
+  ///
+  /// In en, this message translates to:
+  /// **'Post review'**
+  String get gameReviewSubmit;
+
+  /// Accessible status while the review request is pending.
+  ///
+  /// In en, this message translates to:
+  /// **'Posting review'**
+  String get gameReviewSubmitting;
+
+  /// Review submission failed and the text is still editable.
+  ///
+  /// In en, this message translates to:
+  /// **'Your review couldn\'t be submitted. Try again.'**
+  String get gameReviewFailure;
+
+  /// Label for the server's default review ordering.
+  ///
+  /// In en, this message translates to:
+  /// **'Most relevant'**
+  String get gameReviewMostRelevant;
+
+  /// Review list empty state for the selected rating filter.
+  ///
+  /// In en, this message translates to:
+  /// **'No reviews match this rating.'**
+  String get gameReviewNoMatches;
+
+  /// Review exceeds the current submission limit.
+  ///
+  /// In en, this message translates to:
+  /// **'Use {limit} characters or fewer.'**
+  String gameReviewTooLong(String limit);
+
+  /// Heading above play level and achievements in an installed game.
+  ///
+  /// In en, this message translates to:
+  /// **'Your progress in this game'**
+  String get gameProgressHeading;
+
+  /// Shown when play progress cannot be read without a connection.
+  ///
+  /// In en, this message translates to:
+  /// **'You are offline. Reconnect to view your game progress.'**
+  String get gameProgressOffline;
+
+  /// Status while fetching play level and achievement progress.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading game progress…'**
+  String get gameProgressLoading;
+
+  /// Play level card and sheet title.
+  ///
+  /// In en, this message translates to:
+  /// **'Play level'**
+  String get gamePlayLevel;
+
+  /// Game achievement progress card title.
+  ///
+  /// In en, this message translates to:
+  /// **'Achievements'**
+  String get gameProgressAchievements;
+
+  /// Caption under the total play time in minutes.
+  ///
+  /// In en, this message translates to:
+  /// **'minutes played'**
+  String get gameProgressMinutesPlayed;
+
+  /// Localized abbreviated duration with a preformatted number.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} min'**
+  String gameProgressMinutes(String minutes);
+
+  /// Whole-hour play level milestone threshold.
+  ///
+  /// In en, this message translates to:
+  /// **'{hours, plural, one{1 hour} other{{hours} hours}}'**
+  String gameProgressHours(int hours);
+
+  /// Time played at the current milestone.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} min · now'**
+  String gameProgressCurrent(String minutes);
+
+  /// Remaining minutes to the next play level.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} min until {level}'**
+  String gameProgressNextLevel(String minutes, String level);
+
+  /// Total play time and the next level on the progress card.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} min · next: {level}'**
+  String gameProgressCardNext(String minutes, String level);
+
+  /// Percentage of game achievements earned.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% earned'**
+  String gameProgressEarned(String percent);
+
+  /// Heading of the game leaderboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Leaderboard'**
+  String get gameLeaderboard;
+
+  /// Status while fetching rankings.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading leaderboard…'**
+  String get gameLeaderboardLoading;
+
+  /// Error when rankings cannot be fetched because the network is unavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect to the internet to load the leaderboard.'**
+  String get gameLeaderboardUnavailableOffline;
+
+  /// Opens the player's position sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Your position'**
+  String get gameLeaderboardPosition;
+
+  /// Rank statistic in the player's position sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Rank'**
+  String get gameLeaderboardRank;
+
+  /// Points statistic in the player's position sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Points'**
+  String get gameLeaderboardPoints;
+
+  /// Points needed to reach the next rank.
+  ///
+  /// In en, this message translates to:
+  /// **'to next rank'**
+  String get gameLeaderboardNextRank;
+
+  /// Search field in the player's position sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Search players'**
+  String get gameLeaderboardSearchPlayers;
+
+  /// Label for the disabled Reel section header action when the catalog omits it.
+  ///
+  /// In en, this message translates to:
+  /// **'View All'**
+  String get gamesViewAll;
+
+  /// Empty result for the selected category on Games Bookmarks.
+  ///
+  /// In en, this message translates to:
+  /// **'No saved games match this filter.'**
+  String get gamesEmptyBookmarksFilter;
+
+  /// Empty Games tab when the server supplies no modules.
+  ///
+  /// In en, this message translates to:
+  /// **'No games are available right now.'**
+  String get gamesEmptyCatalog;
+
+  /// Title of the account search history.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent searches'**
+  String get gamesSearchRecents;
+
+  /// Placeholder in the Games catalog search field.
+  ///
+  /// In en, this message translates to:
+  /// **'Search games or studios'**
+  String get gamesSearchHint;
+
+  /// Clears search history or the selected search category.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear'**
+  String get gamesSearchClear;
+
+  /// Title for ranked Games search suggestions.
+  ///
+  /// In en, this message translates to:
+  /// **'Top searches'**
+  String get gamesSearchTop;
+
+  /// Heading above the studio matches in Games search.
+  ///
+  /// In en, this message translates to:
+  /// **'Studios'**
+  String get gamesSearchStudios;
+
+  /// Heading above the matching games in Games search.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{displayCount} result} other{{displayCount} results}}'**
+  String gamesSearchResultCount(int count, String displayCount);
+
+  /// Title for the Games search categories.
+  ///
+  /// In en, this message translates to:
+  /// **'Categories'**
+  String get gamesSearchCategories;
+
+  /// Bookmark filter for all games.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get gamesFilterAll;
+
+  /// Bookmark filter for instant games.
+  ///
+  /// In en, this message translates to:
+  /// **'Instant'**
+  String get gamesFilterInstant;
+
+  /// Bookmark filter for downloadable games.
+  ///
+  /// In en, this message translates to:
+  /// **'Install'**
+  String get gamesFilterInstall;
+
+  /// Empty Games search results.
+  ///
+  /// In en, this message translates to:
+  /// **'No results found'**
+  String get gamesNoSearchResults;
+
+  /// Follow a game studio.
+  ///
+  /// In en, this message translates to:
+  /// **'Follow'**
+  String get gamesFollow;
+
+  /// Status of a followed game studio.
+  ///
+  /// In en, this message translates to:
+  /// **'Following'**
+  String get gamesFollowing;
+
+  /// Accessibility label for the Studio notification control.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get gamesNotify;
+
+  /// Accessibility label for liking a Reel.
+  ///
+  /// In en, this message translates to:
+  /// **'Like'**
+  String get gamesReelLike;
+
+  /// Accessibility label for Reel comments.
+  ///
+  /// In en, this message translates to:
+  /// **'Comment'**
+  String get gamesReelComment;
+
+  /// Accessibility label for saving a Reel.
+  ///
+  /// In en, this message translates to:
+  /// **'Save reel'**
+  String get gamesReelSave;
+
+  /// Accessibility label for sharing a Reel.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get gamesReelShare;
+
+  /// Supporting copy on the Games Bookmarks page.
+  ///
+  /// In en, this message translates to:
+  /// **'Games you saved for later'**
+  String get gamesBookmarksDescription;
+
   /// No description provided for @appTitle.
   ///
   /// In en, this message translates to:
@@ -816,14 +1722,1052 @@ abstract class AppLocalizations {
   /// Navigator tab.
   ///
   /// In en, this message translates to:
-  /// **'Leaderboard'**
+  /// **'Social'**
   String get navLeaderboard;
 
   /// Navigator tab.
   ///
   /// In en, this message translates to:
-  /// **'Shop'**
+  /// **'Store'**
   String get navShop;
+
+  /// Shop page title on frame 106:25172.
+  ///
+  /// In en, this message translates to:
+  /// **'Store'**
+  String get shopTitle;
+
+  /// Section action on the shop page. The destination frame is not open yet.
+  ///
+  /// In en, this message translates to:
+  /// **'View All'**
+  String get shopViewAll;
+
+  /// Shop section title.
+  ///
+  /// In en, this message translates to:
+  /// **'Coin Packs'**
+  String get shopCoinPacks;
+
+  /// Shop section title.
+  ///
+  /// In en, this message translates to:
+  /// **'MCI Packages'**
+  String get shopMciPackages;
+
+  /// Shop section title.
+  ///
+  /// In en, this message translates to:
+  /// **'Physical prizes'**
+  String get shopPhysicalPrizes;
+
+  /// Caption above a pack amount.
+  ///
+  /// In en, this message translates to:
+  /// **'Pack Value'**
+  String get shopPackValue;
+
+  /// Caption above a pack price.
+  ///
+  /// In en, this message translates to:
+  /// **'Pack Price'**
+  String get shopPackPrice;
+
+  /// Bonus line on a coin pack. Count is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'+ {count} Bonus'**
+  String shopBonus(String count);
+
+  /// Receipt label for the bonus line.
+  ///
+  /// In en, this message translates to:
+  /// **'Bonus'**
+  String get shopBonusLabel;
+
+  /// Coin amount on a pack. Count is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} Coins'**
+  String shopCoinCount(String count);
+
+  /// Token badge on a coin pack. Count is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'+{count} T'**
+  String shopToken(String count);
+
+  /// Data size. Count is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} GB'**
+  String shopGigabytes(String count);
+
+  /// MCI pack title, such as 1 GB Internet.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} {kind}'**
+  String shopDataTitle(String amount, String kind);
+
+  /// Kind of an MCI data pack.
+  ///
+  /// In en, this message translates to:
+  /// **'Internet'**
+  String get shopInternet;
+
+  /// Kind of an MCI message pack.
+  ///
+  /// In en, this message translates to:
+  /// **'SMS'**
+  String get shopSms;
+
+  /// How long an MCI pack lasts. Days is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'{days} days duration'**
+  String shopDuration(String days);
+
+  /// MCI pack action. The checkout frame is not open yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy Pack'**
+  String get shopBuyPack;
+
+  /// Title of the only MCI category frame, 106:29922.
+  ///
+  /// In en, this message translates to:
+  /// **'Internet Packages'**
+  String get shopInternetPackages;
+
+  /// Internet pack with no gigabyte amount.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlimited'**
+  String get shopUnlimited;
+
+  /// Confirms an Internet pack from the redeem sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Redeem Pack'**
+  String get shopRedeemPack;
+
+  /// Percent shown on an in-progress Internet pack.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} %'**
+  String shopProgressPercent(String count);
+
+  /// Duration label on an Internet receipt and its confirm sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Duration'**
+  String get shopReceiptDuration;
+
+  /// Duration value for the selected Internet pack. Days is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'{days} Days'**
+  String shopReceiptDays(String days);
+
+  /// Seal detail after a successful Internet pack redeem.
+  ///
+  /// In en, this message translates to:
+  /// **'{pack} added to ({line}).'**
+  String shopReceiptPackAdded(String pack, String line);
+
+  /// MCI line printed on the Internet pack receipt, frame 106:30321.
+  ///
+  /// In en, this message translates to:
+  /// **'+98 912 8279503'**
+  String get shopReceiptPackLine;
+
+  /// Physical prize action. The detail frame is not open yet.
+  ///
+  /// In en, this message translates to:
+  /// **'View Pack'**
+  String get shopViewPack;
+
+  /// Between a points price and a cash price.
+  ///
+  /// In en, this message translates to:
+  /// **'or'**
+  String get shopOr;
+
+  /// Cash unit on a shop price.
+  ///
+  /// In en, this message translates to:
+  /// **'IRR'**
+  String get shopCashUnit;
+
+  /// First shop banner kicker. The artwork file is not in the repo yet.
+  ///
+  /// In en, this message translates to:
+  /// **'20% Discount'**
+  String get shopPromoDiscountKicker;
+
+  /// First shop banner title.
+  ///
+  /// In en, this message translates to:
+  /// **'First Coin Purchase'**
+  String get shopPromoDiscountTitle;
+
+  /// First shop banner code.
+  ///
+  /// In en, this message translates to:
+  /// **'Code WELCOME20'**
+  String get shopPromoDiscountBody;
+
+  /// First shop banner action.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy with discount'**
+  String get shopPromoDiscountAction;
+
+  /// Prize banner kicker. The artwork file is not in the repo yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn It. Own It.'**
+  String get shopPromoPrizeKicker;
+
+  /// Prize banner title.
+  ///
+  /// In en, this message translates to:
+  /// **'Real prizes'**
+  String get shopPromoPrizeTitle;
+
+  /// Prize banner supporting line.
+  ///
+  /// In en, this message translates to:
+  /// **'for real players'**
+  String get shopPromoPrizeBody;
+
+  /// Prize banner action.
+  ///
+  /// In en, this message translates to:
+  /// **'View Prizes'**
+  String get shopPromoPrizeAction;
+
+  /// Physical prize name from the shop frame.
+  ///
+  /// In en, this message translates to:
+  /// **'iPhone 18 Pro'**
+  String get shopPrizeIphone;
+
+  /// iPhone prize specification.
+  ///
+  /// In en, this message translates to:
+  /// **'256 GB'**
+  String get shopPrizeIphoneDetail;
+
+  /// Physical prize name from the shop frame.
+  ///
+  /// In en, this message translates to:
+  /// **'PS5 Pro'**
+  String get shopPrizePs5;
+
+  /// Console prize specification.
+  ///
+  /// In en, this message translates to:
+  /// **'1 TB'**
+  String get shopPrizePs5Detail;
+
+  /// Provisional shop loading state. Figma shows only the ready page.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading the shop'**
+  String get shopLoading;
+
+  /// Provisional shop empty state.
+  ///
+  /// In en, this message translates to:
+  /// **'The shop is empty'**
+  String get shopEmpty;
+
+  /// Provisional shop error state.
+  ///
+  /// In en, this message translates to:
+  /// **'The shop couldn\'t load.'**
+  String get shopError;
+
+  /// Provisional shop offline state.
+  ///
+  /// In en, this message translates to:
+  /// **'You are offline. Please try again.'**
+  String get shopOffline;
+
+  /// Retry action for a failed shop page.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get shopRetry;
+
+  /// Subtitle on the Coin Packs page.
+  ///
+  /// In en, this message translates to:
+  /// **'Every pack in one place. Each one comes with bonus points.'**
+  String get shopCoinPacksBody;
+
+  /// First line under the coin-pack grid.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay by bank card (IPG) or mobile bill (DCB).'**
+  String get shopPayNoteTitle;
+
+  /// Second line under the coin-pack grid.
+  ///
+  /// In en, this message translates to:
+  /// **'Coins land in your account instantly.'**
+  String get shopPayNoteBody;
+
+  /// History page title and the header action that opens it.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get shopHistory;
+
+  /// History filter button and the action that applies the filter sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter'**
+  String get shopFilter;
+
+  /// History filter chip and the second section title.
+  ///
+  /// In en, this message translates to:
+  /// **'All Transactions'**
+  String get shopAllTransactions;
+
+  /// History time filter chip.
+  ///
+  /// In en, this message translates to:
+  /// **'All Time'**
+  String get shopAllTime;
+
+  /// Title of the history filter sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Transaction History Filter'**
+  String get shopFilterTitle;
+
+  /// Category group in the history filter sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Categories'**
+  String get shopFilterCategories;
+
+  /// Physical prize category in the history filter.
+  ///
+  /// In en, this message translates to:
+  /// **'Physical Prizes'**
+  String get shopFilterPrizes;
+
+  /// Currency group in the history filter sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment With'**
+  String get shopFilterPaymentWith;
+
+  /// All currencies in the history filter.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get shopFilterAll;
+
+  /// Cash currency in the history filter.
+  ///
+  /// In en, this message translates to:
+  /// **'Cash'**
+  String get shopFilterCash;
+
+  /// Muted cash unit beside Cash in the history filter.
+  ///
+  /// In en, this message translates to:
+  /// **'(IRR)'**
+  String get shopFilterIrr;
+
+  /// Coin currency in the history filter.
+  ///
+  /// In en, this message translates to:
+  /// **'Coins'**
+  String get shopFilterCoins;
+
+  /// Points currency in the history filter. MCI Packages leaves only this choice.
+  ///
+  /// In en, this message translates to:
+  /// **'Points'**
+  String get shopFilterPoints;
+
+  /// All payment methods in the history filter. Hidden for MCI Packages.
+  ///
+  /// In en, this message translates to:
+  /// **'All Methods'**
+  String get shopFilterAllMethods;
+
+  /// Date group in the history filter sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment Date'**
+  String get shopFilterDate;
+
+  /// History filter date.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get shopFilterToday;
+
+  /// History filter date.
+  ///
+  /// In en, this message translates to:
+  /// **'Yesterday'**
+  String get shopFilterYesterday;
+
+  /// History filter date.
+  ///
+  /// In en, this message translates to:
+  /// **'Last Week'**
+  String get shopFilterLastWeek;
+
+  /// History filter date.
+  ///
+  /// In en, this message translates to:
+  /// **'Last Month'**
+  String get shopFilterLastMonth;
+
+  /// History filter date.
+  ///
+  /// In en, this message translates to:
+  /// **'Last Year'**
+  String get shopFilterLastYear;
+
+  /// Resets the history filter draft. The funnel glyph is missing (R-109).
+  ///
+  /// In en, this message translates to:
+  /// **'Clear Filter'**
+  String get shopFilterClear;
+
+  /// MCI package group shown only when MCI Packages is selected.
+  ///
+  /// In en, this message translates to:
+  /// **'All Packages'**
+  String get shopFilterAllPackages;
+
+  /// MCI internet packages in the history filter.
+  ///
+  /// In en, this message translates to:
+  /// **'Internet Packages'**
+  String get shopFilterInternet;
+
+  /// MCI message packages in the history filter.
+  ///
+  /// In en, this message translates to:
+  /// **'Message Packages'**
+  String get shopFilterMessages;
+
+  /// MCI call packages in the history filter.
+  ///
+  /// In en, this message translates to:
+  /// **'Call Packages'**
+  String get shopFilterCalls;
+
+  /// MCI combo packages in the history filter.
+  ///
+  /// In en, this message translates to:
+  /// **'Combo Packages'**
+  String get shopFilterCombo;
+
+  /// Machine label above the product name.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy'**
+  String get shopReceiptBuy;
+
+  /// Receipt machine status while the order is checked.
+  ///
+  /// In en, this message translates to:
+  /// **'Processing your order'**
+  String get shopReceiptProcessing;
+
+  /// Receipt machine status while the slip feeds out.
+  ///
+  /// In en, this message translates to:
+  /// **'Printing your receipt'**
+  String get shopReceiptPrinting;
+
+  /// Receipt machine status after a successful print.
+  ///
+  /// In en, this message translates to:
+  /// **'Order complete'**
+  String get shopReceiptComplete;
+
+  /// Receipt machine status after a failed print.
+  ///
+  /// In en, this message translates to:
+  /// **'Order failed'**
+  String get shopReceiptOrderFailed;
+
+  /// Seal headline after a successful receipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment confirmed'**
+  String get shopReceiptConfirmed;
+
+  /// Seal headline after a failed receipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment failed'**
+  String get shopReceiptFailed;
+
+  /// Seal detail after a failed receipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Something might have run into a problem.'**
+  String get shopReceiptFailedBody;
+
+  /// Seal detail after a coin purchase. Count is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'+{count} coins added to your account'**
+  String shopReceiptCoinsAdded(String count);
+
+  /// Extra seal detail when the coin pack includes a bonus. Count is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'+{count} bonus points'**
+  String shopReceiptBonusPoints(String count);
+
+  /// Seal detail after a real-goods purchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Your pack is ready to use.'**
+  String get shopReceiptPackReady;
+
+  /// Receipt action. File export is not wired yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Receipt'**
+  String get shopReceiptSave;
+
+  /// Closes the receipt sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get shopReceiptClose;
+
+  /// Printed slip row label.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get shopReceiptTitle;
+
+  /// Printed slip row label.
+  ///
+  /// In en, this message translates to:
+  /// **'Subtotal'**
+  String get shopReceiptSubtotal;
+
+  /// Printed slip row label. Points receipts show a zero tax.
+  ///
+  /// In en, this message translates to:
+  /// **'Tax 10%'**
+  String get shopReceiptTax;
+
+  /// Printed slip total label.
+  ///
+  /// In en, this message translates to:
+  /// **'TOTAL PAID'**
+  String get shopReceiptTotal;
+
+  /// Printed slip row label.
+  ///
+  /// In en, this message translates to:
+  /// **'Order'**
+  String get shopReceiptOrder;
+
+  /// Printed slip row label.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment Method'**
+  String get shopReceiptMethod;
+
+  /// Printed slip row label.
+  ///
+  /// In en, this message translates to:
+  /// **'Date'**
+  String get shopReceiptDate;
+
+  /// Printed slip row label.
+  ///
+  /// In en, this message translates to:
+  /// **'Status'**
+  String get shopReceiptStatus;
+
+  /// Machine price label for a real-goods pack.
+  ///
+  /// In en, this message translates to:
+  /// **'Pack Price'**
+  String get shopReceiptPackPrice;
+
+  /// Machine product kind for a coin purchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Coin'**
+  String get shopReceiptCoin;
+
+  /// Machine product kind for an internet pack.
+  ///
+  /// In en, this message translates to:
+  /// **'Internet'**
+  String get shopReceiptInternet;
+
+  /// Machine product kind for a call pack.
+  ///
+  /// In en, this message translates to:
+  /// **'Calls'**
+  String get shopReceiptCalls;
+
+  /// Cash tender printed on the slip.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank Card'**
+  String get shopReceiptBank;
+
+  /// Sample card mask printed on a cash receipt.
+  ///
+  /// In en, this message translates to:
+  /// **'6037 •••• 5046'**
+  String get shopReceiptCard;
+
+  /// Sample order id shared by the wireframe receipts.
+  ///
+  /// In en, this message translates to:
+  /// **'MG-635306'**
+  String get shopReceiptOrderId;
+
+  /// Reward unit on the receipt machine.
+  ///
+  /// In en, this message translates to:
+  /// **'T'**
+  String get shopReceiptToken;
+
+  /// Wordmark on the slip until the bird logo is a feature asset (R-110).
+  ///
+  /// In en, this message translates to:
+  /// **'MY GAME'**
+  String get shopReceiptBrand;
+
+  /// Bonus line on a coin slip. Count is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'+{count} Bonus'**
+  String shopReceiptBonus(String count);
+
+  /// First history section title.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent Transactions'**
+  String get shopRecent;
+
+  /// Spoken name for dismissing a history filter chip.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove {label}'**
+  String shopDismiss(String label);
+
+  /// History row for a coin purchase. Count is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy {count} Coins'**
+  String shopHistoryCoins(String count);
+
+  /// History row for an internet pack. Amount is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy {amount} Internet'**
+  String shopHistoryInternet(String amount);
+
+  /// History row for a call pack. Count is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy {count} Calls'**
+  String shopHistoryCalls(String count);
+
+  /// Sample timestamp for the 5 GB history row.
+  ///
+  /// In en, this message translates to:
+  /// **'16 Dec 08:49'**
+  String get shopWhen5gb;
+
+  /// Sample timestamp for the 2,800 coin history row.
+  ///
+  /// In en, this message translates to:
+  /// **'14 Dec 22:05'**
+  String get shopWhen2800;
+
+  /// Sample timestamp for the 1,300 coin history row.
+  ///
+  /// In en, this message translates to:
+  /// **'14 Dec 15:20'**
+  String get shopWhen1300;
+
+  /// Sample timestamp for the 220 coin history row.
+  ///
+  /// In en, this message translates to:
+  /// **'10 Nov 12:32'**
+  String get shopWhen220;
+
+  /// Sample timestamp for the calls history row.
+  ///
+  /// In en, this message translates to:
+  /// **'4 Nov 14:26'**
+  String get shopWhenCalls;
+
+  /// Sample timestamp for the 100 coin history row.
+  ///
+  /// In en, this message translates to:
+  /// **'28 Oct 18:26'**
+  String get shopWhen100;
+
+  /// Sample timestamp for the successful 1 GB history row.
+  ///
+  /// In en, this message translates to:
+  /// **'24 Oct 22:48'**
+  String get shopWhen1gb;
+
+  /// Sample timestamp for the failed 1 GB history row, frame 106:25391.
+  ///
+  /// In en, this message translates to:
+  /// **'24 Oct 22:36'**
+  String get shopWhen1gbFailed;
+
+  /// Sample timestamp for the successful 1,300 coin history row, frame 106:25392.
+  ///
+  /// In en, this message translates to:
+  /// **'5 Oct 04:11'**
+  String get shopWhen1300Oct;
+
+  /// Successful history status.
+  ///
+  /// In en, this message translates to:
+  /// **'Success'**
+  String get shopSuccess;
+
+  /// Failed history status.
+  ///
+  /// In en, this message translates to:
+  /// **'Failed'**
+  String get shopFailed;
+
+  /// Payment page title. Count is already localized. The wireframe uses the singular Coin.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy {count} Coin'**
+  String shopBuyCoin(String count);
+
+  /// Receipt line for bonus tokens.
+  ///
+  /// In en, this message translates to:
+  /// **'Leaderboard Tokens'**
+  String get shopLeaderboardTokens;
+
+  /// Token amount on a receipt. Count is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'+{count} Tokens'**
+  String shopTokenCount(String count);
+
+  /// Receipt total label.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Price'**
+  String get shopTotalPrice;
+
+  /// Discount field label on the payment page.
+  ///
+  /// In en, this message translates to:
+  /// **'Discount Code'**
+  String get shopDiscountCode;
+
+  /// Discount field placeholder from the wireframe.
+  ///
+  /// In en, this message translates to:
+  /// **'Text Field Place Holder'**
+  String get shopDiscountHint;
+
+  /// Discount apply action. No shop API applies it yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply'**
+  String get shopApply;
+
+  /// Heading above the four payment rows.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment Method'**
+  String get shopPaymentMethod;
+
+  /// Points payment method.
+  ///
+  /// In en, this message translates to:
+  /// **'My Game Points'**
+  String get shopPayPoints;
+
+  /// Wallet payment method.
+  ///
+  /// In en, this message translates to:
+  /// **'My Game Wallet'**
+  String get shopPayWallet;
+
+  /// Bank card payment method.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank Card (IPG)'**
+  String get shopPayBank;
+
+  /// Mobile bill payment method.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile Bill (DCB)'**
+  String get shopPayBill;
+
+  /// Badge on the bank card method.
+  ///
+  /// In en, this message translates to:
+  /// **'Popular'**
+  String get shopPopular;
+
+  /// Badge on the mobile bill method.
+  ///
+  /// In en, this message translates to:
+  /// **'MCI'**
+  String get shopMci;
+
+  /// Payment method balance line. Amount is already localized and includes its unit.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance: {amount}'**
+  String shopBalance(String amount);
+
+  /// Bank card method subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Any Shetab card · Shaparak gateway'**
+  String get shopBankDetail;
+
+  /// Mobile bill method subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Billed to {number}.'**
+  String shopBillDetail(String number);
+
+  /// Sample mobile bill number from the wireframe.
+  ///
+  /// In en, this message translates to:
+  /// **'0912 827 9503'**
+  String get shopBillNumber;
+
+  /// DCB verification sheet title.
+  ///
+  /// In en, this message translates to:
+  /// **'Check Your Messages'**
+  String get shopBillTitle;
+
+  /// DCB verification lead, before the emphasized phone number.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the code we sent to '**
+  String get shopBillLead;
+
+  /// Emphasized destination on the DCB verification sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'+98 912 827 9503'**
+  String get shopBillPhone;
+
+  /// Sentence stop after the DCB phone number.
+  ///
+  /// In en, this message translates to:
+  /// **'.'**
+  String get shopBillStop;
+
+  /// Submits the DCB code.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue to My Mobile Bill'**
+  String get shopBillContinue;
+
+  /// Sample date printed on a checkout receipt until a payment API exists.
+  ///
+  /// In en, this message translates to:
+  /// **'13 Nov 2026 • 14:26'**
+  String get shopReceiptCheckoutDate;
+
+  /// Mobile bill remaining-limit label.
+  ///
+  /// In en, this message translates to:
+  /// **'Left this month'**
+  String get shopLimitLeft;
+
+  /// Mobile bill limit. Spent, total and unit are already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'{spent} / {total} {unit}'**
+  String shopLimitAmount(String spent, String total, String unit);
+
+  /// Payment continue label. The wireframe keeps this label on every selected method.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue with Game Wallet'**
+  String get shopContinueWallet;
+
+  /// Leaves the payment page.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get shopCancel;
+
+  /// MCI Packages subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent to your linked MCI line ({line}).'**
+  String shopMciLine(String line);
+
+  /// Masked MCI line from the wireframe.
+  ///
+  /// In en, this message translates to:
+  /// **'+98 912 *** 9503'**
+  String get shopMciLineValue;
+
+  /// MCI header copy before the emphasized linked phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent to your linked MCI line '**
+  String get shopMciLineLead;
+
+  /// Parenthesized linked MCI phone.
+  ///
+  /// In en, this message translates to:
+  /// **'({line})'**
+  String shopMciLinePhone(String line);
+
+  /// MCI header copy following the linked phone.
+  ///
+  /// In en, this message translates to:
+  /// **'.'**
+  String get shopMciLineEnd;
+
+  /// Calls category headline, above Packs.
+  ///
+  /// In en, this message translates to:
+  /// **'Calls'**
+  String get shopCategoryCalls;
+
+  /// Message category headline, above Packs.
+  ///
+  /// In en, this message translates to:
+  /// **'Message'**
+  String get shopCategoryMessage;
+
+  /// Combo category headline, above Packs.
+  ///
+  /// In en, this message translates to:
+  /// **'Combo'**
+  String get shopCategoryCombo;
+
+  /// Second line on MCI category tiles.
+  ///
+  /// In en, this message translates to:
+  /// **'Packs'**
+  String get shopCategoryPacks;
+
+  /// Remaining-days unit following the pass countdown number.
+  ///
+  /// In en, this message translates to:
+  /// **'Days left'**
+  String get shopRewardsDaysUnit;
+
+  /// Points inventory label on MCI Packages.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Points'**
+  String get shopYourPoints;
+
+  /// Points inventory action. Its destination is a later frame.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn More'**
+  String get shopEarnMore;
+
+  /// MCI calls category.
+  ///
+  /// In en, this message translates to:
+  /// **'Calls Packs'**
+  String get shopCallsPacks;
+
+  /// MCI message category.
+  ///
+  /// In en, this message translates to:
+  /// **'Message Packs'**
+  String get shopMessagePacks;
+
+  /// MCI internet category.
+  ///
+  /// In en, this message translates to:
+  /// **'Internet Packs'**
+  String get shopInternetPacks;
+
+  /// MCI combo category.
+  ///
+  /// In en, this message translates to:
+  /// **'Combo Packs'**
+  String get shopComboPacks;
+
+  /// MCI section of packs that can be bought now.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready To Buy Packages'**
+  String get shopReadyToBuy;
+
+  /// Rewards pass title on MCI Packages.
+  ///
+  /// In en, this message translates to:
+  /// **'Rewards Pass'**
+  String get shopRewardsTitle;
+
+  /// Rewards pass explanation.
+  ///
+  /// In en, this message translates to:
+  /// **'Every point you earn in games moves you along the pass. Points are never spent.'**
+  String get shopRewardsBody;
+
+  /// Rewards pass season from the wireframe.
+  ///
+  /// In en, this message translates to:
+  /// **'Season 3'**
+  String get shopRewardsSeason;
+
+  /// Rewards pass time remaining. Days is already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'{days} Days left'**
+  String shopRewardsDays(String days);
+
+  /// Rewards pass next-reward label.
+  ///
+  /// In en, this message translates to:
+  /// **'To Next Reward'**
+  String get shopRewardsNext;
+
+  /// Rewards pass action. My Game Plus is a later frame.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlock premium rewards with My Game Plus'**
+  String get shopRewardsUnlock;
+
+  /// A points amount with its unit. Both parts are already localized.
+  ///
+  /// In en, this message translates to:
+  /// **'{points} {unit}'**
+  String shopPointsLine(String points, String unit);
 
   /// Accessible Navigator badge.
   ///
@@ -861,6 +2805,96 @@ abstract class AppLocalizations {
   /// **'Download and Install'**
   String get gameDownload;
 
+  /// Android package download is in progress (D-160).
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading'**
+  String get gameInstallDownloading;
+
+  /// An Android game is waiting in the download queue.
+  ///
+  /// In en, this message translates to:
+  /// **'Queued'**
+  String get gameInstallQueued;
+
+  /// The player has paused an Android game download.
+  ///
+  /// In en, this message translates to:
+  /// **'Download paused'**
+  String get gameInstallPaused;
+
+  /// Accessible label for the queue pause button.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause download'**
+  String get gamePauseDownload;
+
+  /// Accessible label for the queue resume button.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume download'**
+  String get gameResumeDownload;
+
+  /// Accessible label for the queue cancel button.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel download'**
+  String get gameCancelDownload;
+
+  /// The system installer is confirming an Android package.
+  ///
+  /// In en, this message translates to:
+  /// **'Installing'**
+  String get gameInstallInstalling;
+
+  /// Launches an Android game that is already installed.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get gameInstallOpen;
+
+  /// Replaces an older Android build that has the same signature.
+  ///
+  /// In en, this message translates to:
+  /// **'Update'**
+  String get gameInstallUpdate;
+
+  /// The player dismissed the system install dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Install cancelled'**
+  String get gameInstallCancelled;
+
+  /// The app is not yet allowed to install packages.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow installs from the notification, then try again'**
+  String get gameInstallPermission;
+
+  /// Notification title for the one-time Android install permission.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow game installs'**
+  String get gameInstallPermissionTitle;
+
+  /// Notification body for the one-time Android install permission.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap once to let MyGame install and update games.'**
+  String get gameInstallPermissionBody;
+
+  /// The package download did not finish.
+  ///
+  /// In en, this message translates to:
+  /// **'Download failed'**
+  String get gameInstallNetwork;
+
+  /// Hash, signature, version, ABI, or free space blocked the install.
+  ///
+  /// In en, this message translates to:
+  /// **'This package cannot be installed'**
+  String get gameInstallRejected;
+
   /// Save this game on the device.
   ///
   /// In en, this message translates to:
@@ -884,6 +2918,76 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Downloads'**
   String get gameDownloads;
+
+  /// Status while checking the device for installed games.
+  ///
+  /// In en, this message translates to:
+  /// **'Checking installed games…'**
+  String get gamesDownloadsLoading;
+
+  /// Heading for installed games with updates available.
+  ///
+  /// In en, this message translates to:
+  /// **'Updates'**
+  String get gamesDownloadsUpdates;
+
+  /// Heading for the storage volume used for game downloads.
+  ///
+  /// In en, this message translates to:
+  /// **'Storage'**
+  String get gamesDownloadsStorage;
+
+  /// Used space on the storage volume, including other files and apps.
+  ///
+  /// In en, this message translates to:
+  /// **'{used} of {total} used'**
+  String gamesDownloadsStorageUsed(String used, String total);
+
+  /// Available space on the storage volume where game downloads are saved.
+  ///
+  /// In en, this message translates to:
+  /// **'{available} free on the storage used for game downloads.'**
+  String gamesDownloadsStorageFree(String available);
+
+  /// Starts the available game updates in sequence.
+  ///
+  /// In en, this message translates to:
+  /// **'Update all'**
+  String get gamesDownloadsUpdateAll;
+
+  /// Download overview. Installed includes games with an update available.
+  ///
+  /// In en, this message translates to:
+  /// **'{downloading} downloading · {updates} updates · {installed} installed'**
+  String gamesDownloadCounts(
+    String downloading,
+    String updates,
+    String installed,
+  );
+
+  /// Download group title followed by its game count.
+  ///
+  /// In en, this message translates to:
+  /// **'{title} · {count}'**
+  String gamesDownloadGroupCount(String title, String count);
+
+  /// Status of an installed game with an update available.
+  ///
+  /// In en, this message translates to:
+  /// **'Update ready'**
+  String get gamesDownloadUpdateReady;
+
+  /// Status and download size of an available update.
+  ///
+  /// In en, this message translates to:
+  /// **'Update ready · {amount} {unit}'**
+  String gamesDownloadUpdateSize(String amount, String unit);
+
+  /// Status of a game with its latest version installed.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to date'**
+  String get gamesDownloadUpToDate;
 
   /// Muted prefix of the about section title.
   ///
@@ -1010,6 +3114,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This game couldn\'t load.'**
   String get gameLoadError;
+
+  /// Button to reload the game after the game stage fails to load.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get gameStageRetry;
+
+  /// Accessible label for the exit control in the game stage.
+  ///
+  /// In en, this message translates to:
+  /// **'Exit game'**
+  String get gameStageExit;
+
+  /// Accessible label for pausing the game.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause game'**
+  String get gameStagePause;
+
+  /// Accessible label for resuming a paused game.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume game'**
+  String get gameStageResume;
+
+  /// Accessible label for hiding the in-game controls.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide game controls'**
+  String get gameStageHideControls;
+
+  /// Accessible label for revealing the hidden in-game controls.
+  ///
+  /// In en, this message translates to:
+  /// **'Show game controls'**
+  String get gameStageShowControls;
 
   /// Shown when the server has no such game.
   ///
@@ -1272,19 +3412,19 @@ abstract class AppLocalizations {
   /// No description provided for @authUsernameRule.
   ///
   /// In en, this message translates to:
-  /// **'3–16 letters or numbers · You can change it later'**
+  /// **'5–20 letters or numbers · You can change it later'**
   String get authUsernameRule;
 
   /// No description provided for @authUsernameInvalid.
   ///
   /// In en, this message translates to:
-  /// **'Use only letters, numbers and _ (no spaces).'**
+  /// **'Start with a letter. Use only letters and numbers (no spaces).'**
   String get authUsernameInvalid;
 
   /// No description provided for @authUsernameShort.
   ///
   /// In en, this message translates to:
-  /// **'Too short. Use 3–16 characters.'**
+  /// **'Too short. Use 5–20 characters.'**
   String get authUsernameShort;
 
   /// No description provided for @authUsernameIdeas.
@@ -1977,6 +4117,12 @@ abstract class AppLocalizations {
   /// **'Got it'**
   String get tourGotIt;
 
+  /// Screen reader announcement for the current Home tour step.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {step} of {count}'**
+  String tourProgress(String step, String count);
+
   /// Accessible summary of rating, reviews, downloads and install size.
   ///
   /// In en, this message translates to:
@@ -1987,6 +4133,2514 @@ abstract class AppLocalizations {
     String downloads,
     String size,
   );
+
+  /// Receipt PNG export failure; retry leaves the rendered paper unchanged.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not export your receipt. Please try again.'**
+  String get shopReceiptExportError;
+
+  /// Retryable transport failure; no payment result is inferred.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not complete the request. Please try again.'**
+  String get shopRequestFailed;
+
+  /// Shop discount quote feedback.
+  ///
+  /// In en, this message translates to:
+  /// **'This discount code is invalid or expired.'**
+  String get shopDiscountInvalid;
+
+  /// Shop discount quote feedback.
+  ///
+  /// In en, this message translates to:
+  /// **'Discount applied.'**
+  String get shopDiscountApplied;
+
+  /// Bonus unit separated from the number on the source Coin Pack card.
+  ///
+  /// In en, this message translates to:
+  /// **'Bonus'**
+  String get shopPackBonusUnit;
+
+  /// Standalone addition sign between pack value and bonus on Coin Pack cards.
+  ///
+  /// In en, this message translates to:
+  /// **'+'**
+  String get shopAdditionSign;
+
+  /// Label preceding the original Shop discount code.
+  ///
+  /// In en, this message translates to:
+  /// **'With code:'**
+  String get shopPromoCodeLabel;
+
+  /// Promotion code supplied in the Figma example.
+  ///
+  /// In en, this message translates to:
+  /// **'WELCOME20'**
+  String get shopPromoCode;
+
+  /// Unit after the numeric duration on an MCI pack card.
+  ///
+  /// In en, this message translates to:
+  /// **'days duration'**
+  String get shopDurationUnit;
+
+  /// No description provided for @shopPrizesBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Save your points or buy outright'**
+  String get shopPrizesBody;
+
+  /// No description provided for @shopVouchers.
+  ///
+  /// In en, this message translates to:
+  /// **'Vouchers & discount codes'**
+  String get shopVouchers;
+
+  /// No description provided for @shopPrizeModel.
+  ///
+  /// In en, this message translates to:
+  /// **'Model'**
+  String get shopPrizeModel;
+
+  /// No description provided for @shopPrizeDelivery.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery'**
+  String get shopPrizeDelivery;
+
+  /// No description provided for @shopPrizeRequirements.
+  ///
+  /// In en, this message translates to:
+  /// **'You need'**
+  String get shopPrizeRequirements;
+
+  /// No description provided for @shopPrizeIdentity.
+  ///
+  /// In en, this message translates to:
+  /// **'Identity'**
+  String get shopPrizeIdentity;
+
+  /// No description provided for @shopPrizeBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Your balance'**
+  String get shopPrizeBalance;
+
+  /// No description provided for @shopPrizePrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Price'**
+  String get shopPrizePrice;
+
+  /// No description provided for @shopPrizeHow.
+  ///
+  /// In en, this message translates to:
+  /// **'How it works'**
+  String get shopPrizeHow;
+
+  /// No description provided for @shopPrizeBuyCash.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy with IRR'**
+  String get shopPrizeBuyCash;
+
+  /// No description provided for @shopPrizeInsufficient.
+  ///
+  /// In en, this message translates to:
+  /// **'Not Enough Points'**
+  String get shopPrizeInsufficient;
+
+  /// No description provided for @shopPrizeSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{details} · {delivery}'**
+  String shopPrizeSubtitle(String details, String delivery);
+
+  /// No description provided for @shopPrizeModelValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{title} · {details}'**
+  String shopPrizeModelValue(String title, String details);
+
+  /// Physical prize redemption and inventory journey: TitleIdentity
+  ///
+  /// In en, this message translates to:
+  /// **'Verify your identity'**
+  String get shopPhysicalTitleIdentity;
+
+  /// Physical prize redemption and inventory journey: BodyIdentity
+  ///
+  /// In en, this message translates to:
+  /// **'Do this once, before you redeem a prize. No points are taken until you are verified.'**
+  String get shopPhysicalBodyIdentity;
+
+  /// Physical prize redemption and inventory journey: NameField
+  ///
+  /// In en, this message translates to:
+  /// **'Full name, as on your national ID card'**
+  String get shopPhysicalNameField;
+
+  /// Physical prize redemption and inventory journey: NationalIdField
+  ///
+  /// In en, this message translates to:
+  /// **'National ID number'**
+  String get shopPhysicalNationalIdField;
+
+  /// Physical prize redemption and inventory journey: BirthField
+  ///
+  /// In en, this message translates to:
+  /// **'Birth date'**
+  String get shopPhysicalBirthField;
+
+  /// Physical prize redemption and inventory journey: PhotoField
+  ///
+  /// In en, this message translates to:
+  /// **'Photo of your national ID card'**
+  String get shopPhysicalPhotoField;
+
+  /// Physical prize redemption and inventory journey: PhoneField
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile number'**
+  String get shopPhysicalPhoneField;
+
+  /// Physical prize redemption and inventory journey: IdentityPrivacy
+  ///
+  /// In en, this message translates to:
+  /// **'We use these details only to check who receives the prize'**
+  String get shopPhysicalIdentityPrivacy;
+
+  /// Physical prize redemption and inventory journey: SubmitIdentity
+  ///
+  /// In en, this message translates to:
+  /// **'Submit for Verification'**
+  String get shopPhysicalSubmitIdentity;
+
+  /// Physical prize redemption and inventory journey: TitleReviewing
+  ///
+  /// In en, this message translates to:
+  /// **'We’re checking your details'**
+  String get shopPhysicalTitleReviewing;
+
+  /// Physical prize redemption and inventory journey: BodyReviewing
+  ///
+  /// In en, this message translates to:
+  /// **'We’ll notify you when it’s done. You can redeem your prize as soon as you are verified.'**
+  String get shopPhysicalBodyReviewing;
+
+  /// Physical prize redemption and inventory journey: Sent
+  ///
+  /// In en, this message translates to:
+  /// **'Sent'**
+  String get shopPhysicalSent;
+
+  /// Physical prize redemption and inventory journey: Status
+  ///
+  /// In en, this message translates to:
+  /// **'Status'**
+  String get shopPhysicalStatus;
+
+  /// Physical prize redemption and inventory journey: InReview
+  ///
+  /// In en, this message translates to:
+  /// **'In review'**
+  String get shopPhysicalInReview;
+
+  /// Physical prize redemption and inventory journey: PointsTaken
+  ///
+  /// In en, this message translates to:
+  /// **'Points taken'**
+  String get shopPhysicalPointsTaken;
+
+  /// Physical prize redemption and inventory journey: None
+  ///
+  /// In en, this message translates to:
+  /// **'None'**
+  String get shopPhysicalNone;
+
+  /// Physical prize redemption and inventory journey: NeedHelp
+  ///
+  /// In en, this message translates to:
+  /// **'Need help?'**
+  String get shopPhysicalNeedHelp;
+
+  /// Physical prize redemption and inventory journey: SupportEmail
+  ///
+  /// In en, this message translates to:
+  /// **'Support email'**
+  String get shopPhysicalSupportEmail;
+
+  /// Physical prize redemption and inventory journey: SupportPhone
+  ///
+  /// In en, this message translates to:
+  /// **'Support phone'**
+  String get shopPhysicalSupportPhone;
+
+  /// Physical prize redemption and inventory journey: BackShop
+  ///
+  /// In en, this message translates to:
+  /// **'Back to Shop'**
+  String get shopPhysicalBackShop;
+
+  /// Physical prize redemption and inventory journey: TitleVerified
+  ///
+  /// In en, this message translates to:
+  /// **'You’re verified'**
+  String get shopPhysicalTitleVerified;
+
+  /// Physical prize redemption and inventory journey: BodyVerified
+  ///
+  /// In en, this message translates to:
+  /// **'You can now redeem physical prizes. We won’t ask for this again.'**
+  String get shopPhysicalBodyVerified;
+
+  /// Physical prize redemption and inventory journey: Name
+  ///
+  /// In en, this message translates to:
+  /// **'Name'**
+  String get shopPhysicalName;
+
+  /// Physical prize redemption and inventory journey: NationalId
+  ///
+  /// In en, this message translates to:
+  /// **'National ID'**
+  String get shopPhysicalNationalId;
+
+  /// Physical prize redemption and inventory journey: Verified
+  ///
+  /// In en, this message translates to:
+  /// **'Verified'**
+  String get shopPhysicalVerified;
+
+  /// Physical prize redemption and inventory journey: NotNow
+  ///
+  /// In en, this message translates to:
+  /// **'Not Now'**
+  String get shopPhysicalNotNow;
+
+  /// Physical prize redemption and inventory journey: ContinueRedeem
+  ///
+  /// In en, this message translates to:
+  /// **'Continue to Redeem'**
+  String get shopPhysicalContinueRedeem;
+
+  /// Physical prize redemption and inventory journey: TitleRejected
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn’t verify you'**
+  String get shopPhysicalTitleRejected;
+
+  /// Physical prize redemption and inventory journey: BodyRejected
+  ///
+  /// In en, this message translates to:
+  /// **'No points were taken. Fix the problem below and send your details again.'**
+  String get shopPhysicalBodyRejected;
+
+  /// Physical prize redemption and inventory journey: PhotoRejected
+  ///
+  /// In en, this message translates to:
+  /// **'The photo of your ID card was not readable'**
+  String get shopPhysicalPhotoRejected;
+
+  /// Physical prize redemption and inventory journey: ContactSupport
+  ///
+  /// In en, this message translates to:
+  /// **'Contact Support'**
+  String get shopPhysicalContactSupport;
+
+  /// Physical prize redemption and inventory journey: TryAgain
+  ///
+  /// In en, this message translates to:
+  /// **'Try Again'**
+  String get shopPhysicalTryAgain;
+
+  /// Physical prize redemption and inventory journey: TitleAddress
+  ///
+  /// In en, this message translates to:
+  /// **'Step 1 of 2 · Address'**
+  String get shopPhysicalTitleAddress;
+
+  /// Physical prize redemption and inventory journey: BodyAddress
+  ///
+  /// In en, this message translates to:
+  /// **'Where should we send it?'**
+  String get shopPhysicalBodyAddress;
+
+  /// Physical prize redemption and inventory journey: Province
+  ///
+  /// In en, this message translates to:
+  /// **'Province'**
+  String get shopPhysicalProvince;
+
+  /// Physical prize redemption and inventory journey: City
+  ///
+  /// In en, this message translates to:
+  /// **'City'**
+  String get shopPhysicalCity;
+
+  /// Physical prize redemption and inventory journey: Address
+  ///
+  /// In en, this message translates to:
+  /// **'Home address'**
+  String get shopPhysicalAddress;
+
+  /// Physical prize redemption and inventory journey: Postal
+  ///
+  /// In en, this message translates to:
+  /// **'Postal code'**
+  String get shopPhysicalPostal;
+
+  /// Physical prize redemption and inventory journey: Receiver
+  ///
+  /// In en, this message translates to:
+  /// **'Receiver phone number'**
+  String get shopPhysicalReceiver;
+
+  /// Physical prize redemption and inventory journey: Continue
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get shopPhysicalContinue;
+
+  /// Physical prize redemption and inventory journey: TitleReview
+  ///
+  /// In en, this message translates to:
+  /// **'Step 2 of 2 · Review'**
+  String get shopPhysicalTitleReview;
+
+  /// Physical prize redemption and inventory journey: BodyReview
+  ///
+  /// In en, this message translates to:
+  /// **'Check before you confirm'**
+  String get shopPhysicalBodyReview;
+
+  /// Physical prize redemption and inventory journey: Prize
+  ///
+  /// In en, this message translates to:
+  /// **'Prize'**
+  String get shopPhysicalPrize;
+
+  /// Physical prize redemption and inventory journey: Item
+  ///
+  /// In en, this message translates to:
+  /// **'Item'**
+  String get shopPhysicalItem;
+
+  /// Physical prize redemption and inventory journey: Cost
+  ///
+  /// In en, this message translates to:
+  /// **'Cost'**
+  String get shopPhysicalCost;
+
+  /// Physical prize redemption and inventory journey: BalanceAfter
+  ///
+  /// In en, this message translates to:
+  /// **'Balance after'**
+  String get shopPhysicalBalanceAfter;
+
+  /// Physical prize redemption and inventory journey: Identity
+  ///
+  /// In en, this message translates to:
+  /// **'Identity'**
+  String get shopPhysicalIdentity;
+
+  /// Physical prize redemption and inventory journey: DeliveryAddress
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery address'**
+  String get shopPhysicalDeliveryAddress;
+
+  /// Physical prize redemption and inventory journey: Phone
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get shopPhysicalPhone;
+
+  /// Physical prize redemption and inventory journey: ConfirmWarning
+  ///
+  /// In en, this message translates to:
+  /// **'Points are taken when you confirm. The address can be changed only through support.'**
+  String get shopPhysicalConfirmWarning;
+
+  /// Physical prize redemption and inventory journey: Confirm
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm and Redeem'**
+  String get shopPhysicalConfirm;
+
+  /// Physical prize redemption and inventory journey: TitleReceived
+  ///
+  /// In en, this message translates to:
+  /// **'Prize request received'**
+  String get shopPhysicalTitleReceived;
+
+  /// Physical prize request result, with the backend product name.
+  ///
+  /// In en, this message translates to:
+  /// **'Your {prize} is being prepared. Follow the delivery in your Inventory.'**
+  String shopPhysicalBodyReceived(String prize);
+
+  /// Physical prize redemption and inventory journey: Reference
+  ///
+  /// In en, this message translates to:
+  /// **'Reference'**
+  String get shopPhysicalReference;
+
+  /// Physical prize redemption and inventory journey: SendTo
+  ///
+  /// In en, this message translates to:
+  /// **'Send to'**
+  String get shopPhysicalSendTo;
+
+  /// Physical prize redemption and inventory journey: Inventory
+  ///
+  /// In en, this message translates to:
+  /// **'Inventory'**
+  String get shopPhysicalInventory;
+
+  /// Physical prize redemption and inventory journey: ViewInventory
+  ///
+  /// In en, this message translates to:
+  /// **'View in Inventory'**
+  String get shopPhysicalViewInventory;
+
+  /// Physical prize redemption and inventory journey: Active
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get shopPhysicalActive;
+
+  /// Physical prize redemption and inventory journey: Used
+  ///
+  /// In en, this message translates to:
+  /// **'Used & expired'**
+  String get shopPhysicalUsed;
+
+  /// Physical prize redemption and inventory journey: InventoryNote
+  ///
+  /// In en, this message translates to:
+  /// **'Items move to “Used & expired” after you use them or when their date passes.'**
+  String get shopPhysicalInventoryNote;
+
+  /// Physical prize redemption and inventory journey: DeliveryStatus
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery status'**
+  String get shopPhysicalDeliveryStatus;
+
+  /// Physical prize redemption and inventory journey: ReceivedDate
+  ///
+  /// In en, this message translates to:
+  /// **'Request received'**
+  String get shopPhysicalReceivedDate;
+
+  /// Physical prize redemption and inventory journey: PreparedDate
+  ///
+  /// In en, this message translates to:
+  /// **'Preparing your prize'**
+  String get shopPhysicalPreparedDate;
+
+  /// Physical prize redemption and inventory journey: PostedDate
+  ///
+  /// In en, this message translates to:
+  /// **'Sent by post'**
+  String get shopPhysicalPostedDate;
+
+  /// Physical prize redemption and inventory journey: NotDelivered
+  ///
+  /// In en, this message translates to:
+  /// **'Delivered · not yet'**
+  String get shopPhysicalNotDelivered;
+
+  /// Physical prize redemption and inventory journey: Report
+  ///
+  /// In en, this message translates to:
+  /// **'Report a Problem'**
+  String get shopPhysicalReport;
+
+  /// Physical prize redemption and inventory journey: YourCode
+  ///
+  /// In en, this message translates to:
+  /// **'Your code'**
+  String get shopPhysicalYourCode;
+
+  /// Physical prize redemption and inventory journey: Copy
+  ///
+  /// In en, this message translates to:
+  /// **'Copy'**
+  String get shopPhysicalCopy;
+
+  /// Physical prize redemption and inventory journey: Copied
+  ///
+  /// In en, this message translates to:
+  /// **'Copied'**
+  String get shopPhysicalCopied;
+
+  /// Physical prize redemption and inventory journey: Value
+  ///
+  /// In en, this message translates to:
+  /// **'Value'**
+  String get shopPhysicalValue;
+
+  /// Physical prize redemption and inventory journey: UseAt
+  ///
+  /// In en, this message translates to:
+  /// **'Use at'**
+  String get shopPhysicalUseAt;
+
+  /// Physical prize redemption and inventory journey: Redeemed
+  ///
+  /// In en, this message translates to:
+  /// **'Redeemed'**
+  String get shopPhysicalRedeemed;
+
+  /// Physical prize redemption and inventory journey: HowTo
+  ///
+  /// In en, this message translates to:
+  /// **'How to use'**
+  String get shopPhysicalHowTo;
+
+  /// Physical prize redemption and inventory journey: HowAction
+  ///
+  /// In en, this message translates to:
+  /// **'How to Use'**
+  String get shopPhysicalHowAction;
+
+  /// Physical prize redemption and inventory journey: PartnerStore
+  ///
+  /// In en, this message translates to:
+  /// **'Open Partner Store'**
+  String get shopPhysicalPartnerStore;
+
+  /// Physical prize redemption and inventory journey: VoucherProblem
+  ///
+  /// In en, this message translates to:
+  /// **'Problem with this voucher? Contact support'**
+  String get shopPhysicalVoucherProblem;
+
+  /// Physical prize redemption and inventory journey: PartnerStep
+  ///
+  /// In en, this message translates to:
+  /// **'Open the partner store site or app and fill your basket.'**
+  String get shopPhysicalPartnerStep;
+
+  /// Physical prize redemption and inventory journey: CheckoutStep
+  ///
+  /// In en, this message translates to:
+  /// **'At checkout, type the code or show the QR.'**
+  String get shopPhysicalCheckoutStep;
+
+  /// Physical prize redemption and inventory journey: VoucherTaken
+  ///
+  /// In en, this message translates to:
+  /// **'The voucher value is taken off your total.'**
+  String get shopPhysicalVoucherTaken;
+
+  /// Physical prize redemption and inventory journey: VoucherChoice
+  ///
+  /// In en, this message translates to:
+  /// **'At checkout, choose “Voucher or gift code”.'**
+  String get shopPhysicalVoucherChoice;
+
+  /// Physical prize redemption and inventory journey: VoucherCode
+  ///
+  /// In en, this message translates to:
+  /// **'Type your code, or show the QR from your Inventory.'**
+  String get shopPhysicalVoucherCode;
+
+  /// Physical prize redemption and inventory journey: StepByStep
+  ///
+  /// In en, this message translates to:
+  /// **'Step by step'**
+  String get shopPhysicalStepByStep;
+
+  /// Physical prize redemption and inventory journey: GoodToKnow
+  ///
+  /// In en, this message translates to:
+  /// **'Good to know'**
+  String get shopPhysicalGoodToKnow;
+
+  /// Physical prize redemption and inventory journey: OneUse
+  ///
+  /// In en, this message translates to:
+  /// **'One use only, before the date shown on the voucher.'**
+  String get shopPhysicalOneUse;
+
+  /// Physical prize redemption and inventory journey: NoExchange
+  ///
+  /// In en, this message translates to:
+  /// **'It can’t be exchanged or turned back into Points.'**
+  String get shopPhysicalNoExchange;
+
+  /// Physical prize redemption and inventory journey: Discount
+  ///
+  /// In en, this message translates to:
+  /// **'Discount'**
+  String get shopPhysicalDiscount;
+
+  /// Physical prize redemption and inventory journey: WorksOn
+  ///
+  /// In en, this message translates to:
+  /// **'Works on'**
+  String get shopPhysicalWorksOn;
+
+  /// Physical prize redemption and inventory journey: AnyCoin
+  ///
+  /// In en, this message translates to:
+  /// **'Any Coin pack, once'**
+  String get shopPhysicalAnyCoin;
+
+  /// Physical prize redemption and inventory journey: ValidUntil
+  ///
+  /// In en, this message translates to:
+  /// **'Valid until'**
+  String get shopPhysicalValidUntil;
+
+  /// Physical prize redemption and inventory journey: CopyCode
+  ///
+  /// In en, this message translates to:
+  /// **'Copy the code.'**
+  String get shopPhysicalCopyCode;
+
+  /// Physical prize redemption and inventory journey: CoinStep
+  ///
+  /// In en, this message translates to:
+  /// **'On the Store, tap the price of a Coin pack.'**
+  String get shopPhysicalCoinStep;
+
+  /// Physical prize redemption and inventory journey: PasteStep
+  ///
+  /// In en, this message translates to:
+  /// **'Paste the code in “Discount code” and tap Apply.'**
+  String get shopPhysicalPasteStep;
+
+  /// Physical prize redemption and inventory journey: GoCoins
+  ///
+  /// In en, this message translates to:
+  /// **'Copy Code and Go to Coins'**
+  String get shopPhysicalGoCoins;
+
+  /// Physical prize redemption and inventory journey: TitleSupport
+  ///
+  /// In en, this message translates to:
+  /// **'Contact support'**
+  String get shopPhysicalTitleSupport;
+
+  /// Physical prize redemption and inventory journey: BodySupport
+  ///
+  /// In en, this message translates to:
+  /// **'Tell us what went wrong. We will reply in the app and by SMS.'**
+  String get shopPhysicalBodySupport;
+
+  /// Physical prize redemption and inventory journey: Section
+  ///
+  /// In en, this message translates to:
+  /// **'Section'**
+  String get shopPhysicalSection;
+
+  /// Physical prize redemption and inventory journey: Related
+  ///
+  /// In en, this message translates to:
+  /// **'Related order'**
+  String get shopPhysicalRelated;
+
+  /// Related item label in the ticket-sent summary
+  ///
+  /// In en, this message translates to:
+  /// **'Related'**
+  String get shopPhysicalRelatedLabel;
+
+  /// Physical prize redemption and inventory journey: Topic
+  ///
+  /// In en, this message translates to:
+  /// **'Topic'**
+  String get shopPhysicalTopic;
+
+  /// Physical prize redemption and inventory journey: Description
+  ///
+  /// In en, this message translates to:
+  /// **'Describe the problem'**
+  String get shopPhysicalDescription;
+
+  /// Physical prize redemption and inventory journey: ContactNumber
+  ///
+  /// In en, this message translates to:
+  /// **'Contact number'**
+  String get shopPhysicalContactNumber;
+
+  /// Physical prize redemption and inventory journey: SupportContext
+  ///
+  /// In en, this message translates to:
+  /// **'Section and order are filled in from where you opened support.'**
+  String get shopPhysicalSupportContext;
+
+  /// Physical prize redemption and inventory journey: SendTicket
+  ///
+  /// In en, this message translates to:
+  /// **'Send Ticket'**
+  String get shopPhysicalSendTicket;
+
+  /// Physical prize redemption and inventory journey: TitleTicketSent
+  ///
+  /// In en, this message translates to:
+  /// **'Ticket sent'**
+  String get shopPhysicalTitleTicketSent;
+
+  /// Physical prize redemption and inventory journey: BodyTicketSent
+  ///
+  /// In en, this message translates to:
+  /// **'You can follow it in the Ticket center. We will also send you an SMS when there is an answer.'**
+  String get shopPhysicalBodyTicketSent;
+
+  /// Physical prize redemption and inventory journey: Ticket
+  ///
+  /// In en, this message translates to:
+  /// **'Ticket'**
+  String get shopPhysicalTicket;
+
+  /// Physical prize redemption and inventory journey: ViewTicket
+  ///
+  /// In en, this message translates to:
+  /// **'View My Ticket'**
+  String get shopPhysicalViewTicket;
+
+  /// Physical prize redemption and inventory journey: Opened
+  ///
+  /// In en, this message translates to:
+  /// **'Opened'**
+  String get shopPhysicalOpened;
+
+  /// Physical prize redemption and inventory journey: Today
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get shopPhysicalToday;
+
+  /// Physical prize redemption and inventory journey: Reply
+  ///
+  /// In en, this message translates to:
+  /// **'Reply'**
+  String get shopPhysicalReply;
+
+  /// Physical prize redemption and inventory journey: SendReply
+  ///
+  /// In en, this message translates to:
+  /// **'Send Reply'**
+  String get shopPhysicalSendReply;
+
+  /// Physical prize redemption and inventory journey: Solved
+  ///
+  /// In en, this message translates to:
+  /// **'My Problem Is Solved'**
+  String get shopPhysicalSolved;
+
+  /// Physical prize redemption and inventory journey: PhotoMock
+  ///
+  /// In en, this message translates to:
+  /// **'Use development sample photo'**
+  String get shopPhysicalPhotoMock;
+
+  /// Cash physical redemption confirmation notice.
+  ///
+  /// In en, this message translates to:
+  /// **'No points are taken for this purchase. Check the delivery address before you confirm.'**
+  String get shopPhysicalCashConfirm;
+
+  /// Physical prize insufficient-points sheet: NotEnough
+  ///
+  /// In en, this message translates to:
+  /// **'Not enough points'**
+  String get shopPhysicalNotEnough;
+
+  /// Physical prize insufficient-points sheet: YourBalance
+  ///
+  /// In en, this message translates to:
+  /// **'Your balance'**
+  String get shopPhysicalYourBalance;
+
+  /// Physical prize insufficient-points sheet: PrizePrice
+  ///
+  /// In en, this message translates to:
+  /// **'Prize price'**
+  String get shopPhysicalPrizePrice;
+
+  /// Physical prize insufficient-points sheet: YouNeed
+  ///
+  /// In en, this message translates to:
+  /// **'You need'**
+  String get shopPhysicalYouNeed;
+
+  /// Physical prize insufficient-points sheet: EarnPoints
+  ///
+  /// In en, this message translates to:
+  /// **'Earn Points'**
+  String get shopPhysicalEarnPoints;
+
+  /// Delivery tracking subtitle with backend tracking number
+  ///
+  /// In en, this message translates to:
+  /// **'On the way · tracking {code}'**
+  String shopPhysicalTracking(String code);
+
+  /// Address value label in physical delivery summary
+  ///
+  /// In en, this message translates to:
+  /// **'Address'**
+  String get shopPhysicalAddressLabel;
+
+  /// Native file selection filter for an identity photo
+  ///
+  /// In en, this message translates to:
+  /// **'JPEG and PNG images'**
+  String get shopPhysicalImageTypes;
+
+  /// Backend-owned inventory status counts
+  ///
+  /// In en, this message translates to:
+  /// **'{active} active · {expiring} expiring soon'**
+  String shopPhysicalInventorySummary(String active, String expiring);
+
+  /// Owned discount expiration warning with backend date/time
+  ///
+  /// In en, this message translates to:
+  /// **'Use it before {date}, {time}. After that it moves to Used & expired.'**
+  String shopPhysicalExpiryNotice(String date, String time);
+
+  /// Owned voucher status subtitle with server expiration date
+  ///
+  /// In en, this message translates to:
+  /// **'Active · until {date}'**
+  String shopPhysicalVoucherStatus(String date);
+
+  /// Owned discount status subtitle with server remaining days
+  ///
+  /// In en, this message translates to:
+  /// **'Expiring soon · {days} days left'**
+  String shopPhysicalDiscountStatus(String days);
+
+  /// Singular remaining day in owned discount status
+  ///
+  /// In en, this message translates to:
+  /// **'Expiring soon · 1 day left'**
+  String get shopPhysicalDiscountStatusOne;
+
+  /// Mission page load failure
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t load missions'**
+  String get missionCouldNotLoad;
+
+  /// Mission page has no modules
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to show'**
+  String get missionEmpty;
+
+  /// Section title for rewards the player can claim
+  ///
+  /// In en, this message translates to:
+  /// **'Ready to Claim'**
+  String get missionReadyTitle;
+
+  /// Section title for partner confirmation
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for Confirmation'**
+  String get missionWaitingTitle;
+
+  /// Action that asks the server to grant one reward
+  ///
+  /// In en, this message translates to:
+  /// **'Claim Reward'**
+  String get missionClaimReward;
+
+  /// Disabled state while a partner has not confirmed
+  ///
+  /// In en, this message translates to:
+  /// **'Pending for Confirmation'**
+  String get missionPending;
+
+  /// Claim failure dialog title
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t claim reward'**
+  String get missionCouldNotClaim;
+
+  /// Claim failure dialog body
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing was added. Your reward is still waiting.'**
+  String get missionRewardKept;
+
+  /// Disabled label after the server confirms a claim
+  ///
+  /// In en, this message translates to:
+  /// **'Reward claimed'**
+  String get missionClaimed;
+
+  /// Bottom confirmation after a newly confirmed reward
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} pts added to your account'**
+  String missionRewardAdded(String amount);
+
+  /// Closes a Mission sheet or error dialog
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get missionClose;
+
+  /// Closes the waiting-for-confirmation sheet
+  ///
+  /// In en, this message translates to:
+  /// **'Got it'**
+  String get missionGotIt;
+
+  /// Returns from a completed quest to the Games missions list
+  ///
+  /// In en, this message translates to:
+  /// **'View Quests'**
+  String get missionViewQuests;
+
+  /// Asks the server to join the open campaign
+  ///
+  /// In en, this message translates to:
+  /// **'Join'**
+  String get missionJoin;
+
+  /// Launches the game for a joined campaign
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get missionContinue;
+
+  /// Bottom confirmation after a newly confirmed campaign join
+  ///
+  /// In en, this message translates to:
+  /// **'You joined the campaign'**
+  String get missionJoined;
+
+  /// Join failure dialog title
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t join'**
+  String get missionCouldNotJoin;
+
+  /// Disabled campaign help control
+  ///
+  /// In en, this message translates to:
+  /// **'Help'**
+  String get missionHelp;
+
+  /// Games tab for the server's recommended list
+  ///
+  /// In en, this message translates to:
+  /// **'For you'**
+  String get missionForYou;
+
+  /// Games tab for the full server list
+  ///
+  /// In en, this message translates to:
+  /// **'All games'**
+  String get missionAllGames;
+
+  /// Opens an installed partner app
+  ///
+  /// In en, this message translates to:
+  /// **'Open app'**
+  String get missionOpenApp;
+
+  /// Opens a web partner sign-up
+  ///
+  /// In en, this message translates to:
+  /// **'Sign up'**
+  String get missionSignUp;
+
+  /// Starts a partner app download
+  ///
+  /// In en, this message translates to:
+  /// **'Download'**
+  String get missionDownload;
+
+  /// Cancels the current partner download
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get missionCancelDownload;
+
+  /// Starts the required partner update
+  ///
+  /// In en, this message translates to:
+  /// **'Update'**
+  String get missionUpdate;
+
+  /// Disabled support control on an app
+  ///
+  /// In en, this message translates to:
+  /// **'Support'**
+  String get missionSupport;
+
+  /// Returns to the previous survey question
+  ///
+  /// In en, this message translates to:
+  /// **'Previous'**
+  String get missionPrevious;
+
+  /// Submits the selected survey answer
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get missionNext;
+
+  /// Asks before leaving a survey question
+  ///
+  /// In en, this message translates to:
+  /// **'Leave'**
+  String get missionLeave;
+
+  /// Closes the leave prompt and stays on the question
+  ///
+  /// In en, this message translates to:
+  /// **'Keep answering'**
+  String get missionKeepAnswering;
+
+  /// Starts the selected survey
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get missionStart;
+
+  /// Disabled control on a survey result
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get missionDone;
+
+  /// Disabled control on a survey result
+  ///
+  /// In en, this message translates to:
+  /// **'More surveys'**
+  String get missionMoreSurveys;
+
+  /// Disabled control on a QA detail
+  ///
+  /// In en, this message translates to:
+  /// **'Waitlist'**
+  String get missionWaitlist;
+
+  /// The server's question position
+  ///
+  /// In en, this message translates to:
+  /// **'Question {current} of {total}'**
+  String missionQuestionProgress(String current, String total);
+
+  /// Copies the server invite code
+  ///
+  /// In en, this message translates to:
+  /// **'Copy code'**
+  String get missionCopyCode;
+
+  /// Disabled invite share control
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get missionShare;
+
+  /// App or game launch failed; no reward was granted.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not open this app. Try again.'**
+  String get missionLaunchFailed;
+
+  /// Fixed Mission interface copy: missionQaTitle
+  ///
+  /// In en, this message translates to:
+  /// **'QA Testing'**
+  String get missionQaTitle;
+
+  /// Fixed Mission interface copy: missionViewTest
+  ///
+  /// In en, this message translates to:
+  /// **'View Test'**
+  String get missionViewTest;
+
+  /// Fixed Mission interface copy: missionAppsTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Apps'**
+  String get missionAppsTitle;
+
+  /// Fixed Mission interface copy: missionSurveysTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Surveys'**
+  String get missionSurveysTitle;
+
+  /// Fixed Mission interface copy: missionPlatformTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Platform'**
+  String get missionPlatformTitle;
+
+  /// Fixed Mission interface copy: missionSurveyThanks
+  ///
+  /// In en, this message translates to:
+  /// **'Thanks for your answers'**
+  String get missionSurveyThanks;
+
+  /// Fixed Mission interface copy: missionSurveyReviewNote
+  ///
+  /// In en, this message translates to:
+  /// **'Your reward is added after a quick quality check'**
+  String get missionSurveyReviewNote;
+
+  /// Fixed Mission interface copy: missionSurveyNotMatch
+  ///
+  /// In en, this message translates to:
+  /// **'Not a match this time'**
+  String get missionSurveyNotMatch;
+
+  /// Fixed Mission interface copy: missionSurveyNotMatchNote
+  ///
+  /// In en, this message translates to:
+  /// **'You still get a small reward for your time'**
+  String get missionSurveyNotMatchNote;
+
+  /// Fixed Mission interface copy: missionCampaignSteps
+  ///
+  /// In en, this message translates to:
+  /// **'Campaign steps'**
+  String get missionCampaignSteps;
+
+  /// Fixed Mission interface copy: missionJoinCampaign
+  ///
+  /// In en, this message translates to:
+  /// **'Join Campaign'**
+  String get missionJoinCampaign;
+
+  /// Accessible status while the campaign join request is pending.
+  ///
+  /// In en, this message translates to:
+  /// **'Joining campaign'**
+  String get missionJoiningCampaign;
+
+  /// Fixed Mission interface copy: missionContinueCampaign
+  ///
+  /// In en, this message translates to:
+  /// **'Continue campaign'**
+  String get missionContinueCampaign;
+
+  /// Fixed Mission interface copy: missionJoinTest
+  ///
+  /// In en, this message translates to:
+  /// **'Join Test'**
+  String get missionJoinTest;
+
+  /// Connects completed and total Mission category counts
+  ///
+  /// In en, this message translates to:
+  /// **'out of'**
+  String get missionOutOf;
+
+  /// Platform Token short unit
+  ///
+  /// In en, this message translates to:
+  /// **'T'**
+  String get missionTokenUnit;
+
+  /// Reward row label on a Mission result receipt
+  ///
+  /// In en, this message translates to:
+  /// **'Reward'**
+  String get missionReward;
+
+  /// Profile HTML interface: profileRequestFailed
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn’t complete this request. Try again.'**
+  String get profileRequestFailed;
+
+  /// Profile HTML interface: profilePlaytime
+  ///
+  /// In en, this message translates to:
+  /// **'Playtime'**
+  String get profilePlaytime;
+
+  /// Profile HTML interface: profileContinue
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get profileContinue;
+
+  /// Profile HTML interface: profilePlay
+  ///
+  /// In en, this message translates to:
+  /// **'Play'**
+  String get profilePlay;
+
+  /// Profile HTML interface: profileWritePost
+  ///
+  /// In en, this message translates to:
+  /// **'Write a post'**
+  String get profileWritePost;
+
+  /// Profile HTML interface: profileSkip
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get profileSkip;
+
+  /// Profile HTML interface: profileLearnMore
+  ///
+  /// In en, this message translates to:
+  /// **'Learn more'**
+  String get profileLearnMore;
+
+  /// Profile HTML interface: profileStars
+  ///
+  /// In en, this message translates to:
+  /// **'{count} stars'**
+  String profileStars(int count);
+
+  /// Survey intro primary action
+  ///
+  /// In en, this message translates to:
+  /// **'Start Survey'**
+  String get missionStartSurvey;
+
+  /// Disabled survey review confirmation status.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for Review'**
+  String get missionWaitingForReview;
+
+  /// Disabled full QA listing waitlist action, pending downstream scope.
+  ///
+  /// In en, this message translates to:
+  /// **'Join the Waitlist'**
+  String get missionJoinWaitlist;
+
+  /// Mission Quest state interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Quest completed'**
+  String get missionQuestCompleted;
+
+  /// Mission Quest state interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Final reward'**
+  String get missionFinalReward;
+
+  /// Mission Quest state interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Steps'**
+  String get missionStepsTitle;
+
+  /// Completed quest steps, with display-ready localized counts.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed {done} of {total}'**
+  String missionQuestProgress(String done, String total);
+
+  /// Open the named game from its active quest.
+  ///
+  /// In en, this message translates to:
+  /// **'Play {game}'**
+  String missionPlayGame(String game);
+
+  /// Completed Quest subtitle with the server quest name and display count.
+  ///
+  /// In en, this message translates to:
+  /// **'{quest} · all {count} steps are done'**
+  String missionAllStepsComplete(String quest, String count);
+
+  /// Launches the selected partner web app inside the app.
+  ///
+  /// In en, this message translates to:
+  /// **'Open web app'**
+  String get missionOpenWebApp;
+
+  /// No description provided for @accountMenuPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Points'**
+  String get accountMenuPoints;
+
+  /// No description provided for @accountMenuCoins.
+  ///
+  /// In en, this message translates to:
+  /// **'Coins'**
+  String get accountMenuCoins;
+
+  /// No description provided for @accountMenuLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'Level'**
+  String get accountMenuLevel;
+
+  /// No description provided for @accountMenuManage.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage your My Game account'**
+  String get accountMenuManage;
+
+  /// No description provided for @accountMenuPlus.
+  ///
+  /// In en, this message translates to:
+  /// **'Get My Game Plus'**
+  String get accountMenuPlus;
+
+  /// No description provided for @accountMenuProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Your profile'**
+  String get accountMenuProfile;
+
+  /// No description provided for @accountMenuWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet'**
+  String get accountMenuWallet;
+
+  /// No description provided for @accountMenuGames.
+  ///
+  /// In en, this message translates to:
+  /// **'My games'**
+  String get accountMenuGames;
+
+  /// No description provided for @accountMenuInvite.
+  ///
+  /// In en, this message translates to:
+  /// **'Invite friends'**
+  String get accountMenuInvite;
+
+  /// No description provided for @accountMenuHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase history'**
+  String get accountMenuHistory;
+
+  /// No description provided for @accountMenuLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get accountMenuLanguage;
+
+  /// No description provided for @accountMenuCurrentLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get accountMenuCurrentLanguage;
+
+  /// No description provided for @accountMenuSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get accountMenuSettings;
+
+  /// No description provided for @accountMenuHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Help & support'**
+  String get accountMenuHelp;
+
+  /// No description provided for @accountMenuSignOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out'**
+  String get accountMenuSignOut;
+
+  /// No description provided for @accountMenuSwitch.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch account'**
+  String get accountMenuSwitch;
+
+  /// No description provided for @accountMenuTerms.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms of Use'**
+  String get accountMenuTerms;
+
+  /// No description provided for @accountMenuPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy'**
+  String get accountMenuPrivacy;
+
+  /// No description provided for @accountDetailEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit profile'**
+  String get accountDetailEdit;
+
+  /// No description provided for @accountDetailDisplay.
+  ///
+  /// In en, this message translates to:
+  /// **'Display name'**
+  String get accountDetailDisplay;
+
+  /// No description provided for @accountDetailUsername.
+  ///
+  /// In en, this message translates to:
+  /// **'Username'**
+  String get accountDetailUsername;
+
+  /// No description provided for @accountDetailBio.
+  ///
+  /// In en, this message translates to:
+  /// **'Bio'**
+  String get accountDetailBio;
+
+  /// Placeholder in the profile biography field.
+  ///
+  /// In en, this message translates to:
+  /// **'A few words about how you play…'**
+  String get accountDetailBioHint;
+
+  /// Label for the control that cycles avatar colours.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to change the colour'**
+  String get accountDetailAvatarHint;
+
+  /// Title of the My Game Plus account destination.
+  ///
+  /// In en, this message translates to:
+  /// **'My Game Plus'**
+  String get accountDetailPlusTitle;
+
+  /// Secondary label for the US English language option.
+  ///
+  /// In en, this message translates to:
+  /// **'English (US)'**
+  String get accountDetailEnglishRegion;
+
+  /// Endonym for Persian in the language settings.
+  ///
+  /// In en, this message translates to:
+  /// **'فارسی'**
+  String get accountDetailPersianNative;
+
+  /// Endonym for Arabic in the language settings.
+  ///
+  /// In en, this message translates to:
+  /// **'العربية'**
+  String get accountDetailArabicNative;
+
+  /// Explanation under Responsible play in Settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Play time and spending limits'**
+  String get accountDetailLimitsNote;
+
+  /// Support hours displayed in the Settings account list.
+  ///
+  /// In en, this message translates to:
+  /// **'Every day, 9:00–21:00'**
+  String get accountDetailSupportHours;
+
+  /// Explanation under Replay the home tour.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet, games and missions walkthrough'**
+  String get accountDetailTourNote;
+
+  /// Label of the logout control in Settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Log out'**
+  String get accountDetailLogout;
+
+  /// Age in days of a wallet activity.
+  ///
+  /// In en, this message translates to:
+  /// **'{days, plural, one{1 day ago} other{{days} days ago}}'**
+  String accountDetailDaysAgo(int days);
+
+  /// Age in weeks of a wallet activity.
+  ///
+  /// In en, this message translates to:
+  /// **'{weeks, plural, one{Last week} other{{weeks} weeks ago}}'**
+  String accountDetailWeeksAgo(int weeks);
+
+  /// Wallet coin purchase with a localized quantity.
+  ///
+  /// In en, this message translates to:
+  /// **'Bought {count} coins'**
+  String accountDetailBoughtCoins(String count);
+
+  /// No description provided for @accountDetailSeasonReward.
+  ///
+  /// In en, this message translates to:
+  /// **'Season reward'**
+  String get accountDetailSeasonReward;
+
+  /// No description provided for @accountDetailRewardsPass.
+  ///
+  /// In en, this message translates to:
+  /// **'Rewards Pass'**
+  String get accountDetailRewardsPass;
+
+  /// No description provided for @accountDetailActivityBank.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank card (IPG)'**
+  String get accountDetailActivityBank;
+
+  /// No description provided for @accountDetailActivityStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Store'**
+  String get accountDetailActivityStore;
+
+  /// No description provided for @accountDetailActivityMobile.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile bill (DCB)'**
+  String get accountDetailActivityMobile;
+
+  /// No description provided for @accountDetailActivityUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet activity'**
+  String get accountDetailActivityUnknown;
+
+  /// Wallet activity date when it occurred on the current day.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get accountDetailToday;
+
+  /// Title of a completed wallet top-up in the activity list.
+  ///
+  /// In en, this message translates to:
+  /// **'Top-up'**
+  String get accountDetailActivityTopUp;
+
+  /// Lowercase unit label on the wallet balance pill.
+  ///
+  /// In en, this message translates to:
+  /// **'coins'**
+  String get accountDetailCoinsUnit;
+
+  /// Short label on the invite card button that copies the invite code.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy code'**
+  String get accountDetailCopyShort;
+
+  /// No description provided for @accountDetailSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save changes'**
+  String get accountDetailSave;
+
+  /// No description provided for @accountDetailFavorites.
+  ///
+  /// In en, this message translates to:
+  /// **'Favourite games'**
+  String get accountDetailFavorites;
+
+  /// No description provided for @accountDetailLeaderboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Show me on leaderboards'**
+  String get accountDetailLeaderboard;
+
+  /// No description provided for @accountDetailOnline.
+  ///
+  /// In en, this message translates to:
+  /// **'Friends can see when I’m online'**
+  String get accountDetailOnline;
+
+  /// No description provided for @accountDetailPlusSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Play more, win more.'**
+  String get accountDetailPlusSubtitle;
+
+  /// No description provided for @accountDetailPlusBenefits.
+  ///
+  /// In en, this message translates to:
+  /// **'My Game Plus benefits'**
+  String get accountDetailPlusBenefits;
+
+  /// No description provided for @accountDetailSubscribe.
+  ///
+  /// In en, this message translates to:
+  /// **'Get My Game Plus'**
+  String get accountDetailSubscribe;
+
+  /// No description provided for @accountDetailWalletBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Available balance'**
+  String get accountDetailWalletBalance;
+
+  /// No description provided for @accountDetailActivity.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent activity'**
+  String get accountDetailActivity;
+
+  /// No description provided for @accountDetailAddFunds.
+  ///
+  /// In en, this message translates to:
+  /// **'Add funds'**
+  String get accountDetailAddFunds;
+
+  /// No description provided for @accountDetailInstalled.
+  ///
+  /// In en, this message translates to:
+  /// **'Installed'**
+  String get accountDetailInstalled;
+
+  /// No description provided for @accountDetailSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmarks'**
+  String get accountDetailSaved;
+
+  /// No description provided for @accountDetailInviteCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Your invite code'**
+  String get accountDetailInviteCode;
+
+  /// No description provided for @accountDetailCopy.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy invite code'**
+  String get accountDetailCopy;
+
+  /// No description provided for @accountDetailCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'Invite code copied'**
+  String get accountDetailCopied;
+
+  /// No description provided for @accountDetailInviteDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'When a friend plays their first game, you both get 500 coins.'**
+  String get accountDetailInviteDescription;
+
+  /// No description provided for @accountDetailJoined.
+  ///
+  /// In en, this message translates to:
+  /// **'Joined'**
+  String get accountDetailJoined;
+
+  /// No description provided for @accountDetailPlayed.
+  ///
+  /// In en, this message translates to:
+  /// **'Played'**
+  String get accountDetailPlayed;
+
+  /// No description provided for @accountDetailEarned.
+  ///
+  /// In en, this message translates to:
+  /// **'Coins earned'**
+  String get accountDetailEarned;
+
+  /// No description provided for @accountDetailAppearance.
+  ///
+  /// In en, this message translates to:
+  /// **'Appearance'**
+  String get accountDetailAppearance;
+
+  /// No description provided for @accountDetailTheme.
+  ///
+  /// In en, this message translates to:
+  /// **'Theme'**
+  String get accountDetailTheme;
+
+  /// No description provided for @accountDetailSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'System'**
+  String get accountDetailSystem;
+
+  /// No description provided for @accountDetailLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get accountDetailLight;
+
+  /// No description provided for @accountDetailDark.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get accountDetailDark;
+
+  /// No description provided for @accountDetailSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming soon'**
+  String get accountDetailSoon;
+
+  /// No description provided for @accountDetailNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get accountDetailNotifications;
+
+  /// No description provided for @accountDetailMissionAlerts.
+  ///
+  /// In en, this message translates to:
+  /// **'Mission alerts'**
+  String get accountDetailMissionAlerts;
+
+  /// No description provided for @accountDetailNewQuests.
+  ///
+  /// In en, this message translates to:
+  /// **'New quests'**
+  String get accountDetailNewQuests;
+
+  /// No description provided for @accountDetailFriendMessages.
+  ///
+  /// In en, this message translates to:
+  /// **'Friend messages'**
+  String get accountDetailFriendMessages;
+
+  /// No description provided for @accountDetailOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'Special offers'**
+  String get accountDetailOffers;
+
+  /// No description provided for @accountDetailAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Account'**
+  String get accountDetailAccount;
+
+  /// No description provided for @accountDetailSecurity.
+  ///
+  /// In en, this message translates to:
+  /// **'Password & security'**
+  String get accountDetailSecurity;
+
+  /// No description provided for @accountDetailLinked.
+  ///
+  /// In en, this message translates to:
+  /// **'Linked accounts'**
+  String get accountDetailLinked;
+
+  /// No description provided for @accountDetailLimits.
+  ///
+  /// In en, this message translates to:
+  /// **'Responsible play'**
+  String get accountDetailLimits;
+
+  /// No description provided for @accountDetailLegal.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms & privacy'**
+  String get accountDetailLegal;
+
+  /// No description provided for @accountDetailSupport.
+  ///
+  /// In en, this message translates to:
+  /// **'Support'**
+  String get accountDetailSupport;
+
+  /// No description provided for @accountDetailTour.
+  ///
+  /// In en, this message translates to:
+  /// **'Replay the home tour'**
+  String get accountDetailTour;
+
+  /// No description provided for @accountDetailDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete account'**
+  String get accountDetailDelete;
+
+  /// No description provided for @accountDetailNeedHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Need help?'**
+  String get accountDetailNeedHelp;
+
+  /// No description provided for @accountDetailHelpBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Code not arriving, or locked out? Our support team answers in the in-app chat every day, 9:00–21:00.'**
+  String get accountDetailHelpBody;
+
+  /// No description provided for @accountDetailContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact Support'**
+  String get accountDetailContact;
+
+  /// No description provided for @accountDetailAddAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Add another account'**
+  String get accountDetailAddAccount;
+
+  /// No description provided for @accountDetailExitTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Log out?'**
+  String get accountDetailExitTitle;
+
+  /// No description provided for @accountDetailExitBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You can sign in again with your account and a password or one-time code.'**
+  String get accountDetailExitBody;
+
+  /// No description provided for @accountDetailStay.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay'**
+  String get accountDetailStay;
+
+  /// No description provided for @accountDetailExit.
+  ///
+  /// In en, this message translates to:
+  /// **'Exit'**
+  String get accountDetailExit;
+
+  /// No description provided for @accountDetailRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get accountDetailRetry;
+
+  /// No description provided for @accountDetailError.
+  ///
+  /// In en, this message translates to:
+  /// **'Account information is unavailable.'**
+  String get accountDetailError;
+
+  /// No description provided for @accountDetailEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to show yet.'**
+  String get accountDetailEmpty;
+
+  /// No description provided for @accountDetailTrial.
+  ///
+  /// In en, this message translates to:
+  /// **'First 7 days free'**
+  String get accountDetailTrial;
+
+  /// No description provided for @accountDetailMonthly.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly'**
+  String get accountDetailMonthly;
+
+  /// No description provided for @accountDetailYearly.
+  ///
+  /// In en, this message translates to:
+  /// **'Yearly'**
+  String get accountDetailYearly;
+
+  /// No description provided for @accountDetailTrialAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Start 7-day free trial'**
+  String get accountDetailTrialAction;
+
+  /// No description provided for @accountDetailCancelAny.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel anytime in Settings.'**
+  String get accountDetailCancelAny;
+
+  /// No description provided for @accountDetailPaymentMethods.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment methods'**
+  String get accountDetailPaymentMethods;
+
+  /// No description provided for @accountDetailCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank card'**
+  String get accountDetailCard;
+
+  /// No description provided for @accountDetailMobileBill.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile bill'**
+  String get accountDetailMobileBill;
+
+  /// No description provided for @accountDetailAddCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a card'**
+  String get accountDetailAddCard;
+
+  /// No description provided for @accountDetailHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get accountDetailHistory;
+
+  /// No description provided for @accountDetailActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get accountDetailActive;
+
+  /// No description provided for @accountDetailShare.
+  ///
+  /// In en, this message translates to:
+  /// **'Share link'**
+  String get accountDetailShare;
+
+  /// No description provided for @accountDetailInvited.
+  ///
+  /// In en, this message translates to:
+  /// **'Invited'**
+  String get accountDetailInvited;
+
+  /// No description provided for @accountDetailMilestones.
+  ///
+  /// In en, this message translates to:
+  /// **'Milestones'**
+  String get accountDetailMilestones;
+
+  /// No description provided for @accountDetailInvites.
+  ///
+  /// In en, this message translates to:
+  /// **'Your invites'**
+  String get accountDetailInvites;
+
+  /// No description provided for @accountDetailAmbassador.
+  ///
+  /// In en, this message translates to:
+  /// **'Ambassador program'**
+  String get accountDetailAmbassador;
+
+  /// No description provided for @accountDetailAmbassadorBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Become an Ambassador at 10 successful invites'**
+  String get accountDetailAmbassadorBody;
+
+  /// No description provided for @accountDetailHow.
+  ///
+  /// In en, this message translates to:
+  /// **'How it works'**
+  String get accountDetailHow;
+
+  /// No description provided for @accountDetailHowOne.
+  ///
+  /// In en, this message translates to:
+  /// **'Send your code or link to a friend'**
+  String get accountDetailHowOne;
+
+  /// No description provided for @accountDetailHowTwo.
+  ///
+  /// In en, this message translates to:
+  /// **'Your friend signs up with your code'**
+  String get accountDetailHowTwo;
+
+  /// No description provided for @accountDetailHowThree.
+  ///
+  /// In en, this message translates to:
+  /// **'After their first game, you both get 500 coins'**
+  String get accountDetailHowThree;
+
+  /// No description provided for @accountDetailEnglish.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get accountDetailEnglish;
+
+  /// No description provided for @accountDetailPersian.
+  ///
+  /// In en, this message translates to:
+  /// **'Persian'**
+  String get accountDetailPersian;
+
+  /// No description provided for @accountDetailArabic.
+  ///
+  /// In en, this message translates to:
+  /// **'Arabic'**
+  String get accountDetailArabic;
+
+  /// No description provided for @accountDetailBrand.
+  ///
+  /// In en, this message translates to:
+  /// **'My Game · a service of Hamrah-e Aval (MCI)'**
+  String get accountDetailBrand;
+
+  /// No description provided for @accountDetailUsernameNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Can be changed once every 30 days'**
+  String get accountDetailUsernameNote;
+
+  /// No description provided for @accountReferenceOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get accountReferenceOpen;
+
+  /// No description provided for @accountReferenceNoInstalled.
+  ///
+  /// In en, this message translates to:
+  /// **'No installed games yet'**
+  String get accountReferenceNoInstalled;
+
+  /// No description provided for @accountReferenceNoBookmarks.
+  ///
+  /// In en, this message translates to:
+  /// **'Use the bookmark button on any game page to keep it here.'**
+  String get accountReferenceNoBookmarks;
+
+  /// No description provided for @accountReferenceGameSize.
+  ///
+  /// In en, this message translates to:
+  /// **'{size} MB'**
+  String accountReferenceGameSize(String size);
+
+  /// No description provided for @accountReferenceMilestone.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} friends join'**
+  String accountReferenceMilestone(String count);
+
+  /// No description provided for @accountReferenceWalletIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Your My Game balance for coins and Plus.'**
+  String get accountReferenceWalletIntro;
+
+  /// No description provided for @accountReferenceTopUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Top up'**
+  String get accountReferenceTopUp;
+
+  /// No description provided for @accountReferenceCardProvider.
+  ///
+  /// In en, this message translates to:
+  /// **'Shaparak gateway · IPG'**
+  String get accountReferenceCardProvider;
+
+  /// No description provided for @accountReferenceBillProvider.
+  ///
+  /// In en, this message translates to:
+  /// **'Hamrah-e Aval · DCB'**
+  String get accountReferenceBillProvider;
+
+  /// No description provided for @accountReferenceDefault.
+  ///
+  /// In en, this message translates to:
+  /// **'Default'**
+  String get accountReferenceDefault;
+
+  /// No description provided for @accountReferenceCoinPurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Coin pack'**
+  String get accountReferenceCoinPurchase;
+
+  /// Account flow Achievements label.
+  ///
+  /// In en, this message translates to:
+  /// **'Achievements'**
+  String get accountFlowAchievements;
+
+  /// Account flow TopUpTitle label.
+  ///
+  /// In en, this message translates to:
+  /// **'Top up wallet'**
+  String get accountFlowTopUpTitle;
+
+  /// Account flow OtherDevices label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out other devices'**
+  String get accountFlowOtherDevices;
+
+  /// Account flow ChangePassword label.
+  ///
+  /// In en, this message translates to:
+  /// **'Change password'**
+  String get accountFlowChangePassword;
+
+  /// Account flow TakeBreak label.
+  ///
+  /// In en, this message translates to:
+  /// **'Take a break'**
+  String get accountFlowTakeBreak;
+
+  /// Account flow SupportChat label.
+  ///
+  /// In en, this message translates to:
+  /// **'Support chat'**
+  String get accountFlowSupportChat;
+
+  /// Account flow AddAccountTitle label.
+  ///
+  /// In en, this message translates to:
+  /// **'Add another account'**
+  String get accountFlowAddAccountTitle;
+
+  /// Account flow Discoverable label.
+  ///
+  /// In en, this message translates to:
+  /// **'Let friends find me by username'**
+  String get accountFlowDiscoverable;
+
+  /// Account flow SelectionUnknown label.
+  ///
+  /// In en, this message translates to:
+  /// **'No preference saved'**
+  String get accountFlowSelectionUnknown;
+
+  /// Account flow Yes label.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow'**
+  String get accountFlowYes;
+
+  /// Account flow No label.
+  ///
+  /// In en, this message translates to:
+  /// **'Don\'t allow'**
+  String get accountFlowNo;
+
+  /// Account flow MemberSince label.
+  ///
+  /// In en, this message translates to:
+  /// **'Member since {date}'**
+  String accountFlowMemberSince(String date);
+
+  /// Account flow RecentlyPlayed label.
+  ///
+  /// In en, this message translates to:
+  /// **'Recently played'**
+  String get accountFlowRecentlyPlayed;
+
+  /// Account flow AchievementProgress label.
+  ///
+  /// In en, this message translates to:
+  /// **'Achievement progress'**
+  String get accountFlowAchievementProgress;
+
+  /// Account flow AchievementCount label.
+  ///
+  /// In en, this message translates to:
+  /// **'{earned} of {total} earned'**
+  String accountFlowAchievementCount(String earned, String total);
+
+  /// Account flow Earned label.
+  ///
+  /// In en, this message translates to:
+  /// **'Earned'**
+  String get accountFlowEarned;
+
+  /// Account flow Locked label.
+  ///
+  /// In en, this message translates to:
+  /// **'Locked'**
+  String get accountFlowLocked;
+
+  /// Account flow Amount label.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount'**
+  String get accountFlowAmount;
+
+  /// Account flow PaymentMethod label.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment method'**
+  String get accountFlowPaymentMethod;
+
+  /// Account flow BankCard label.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank card (IPG)'**
+  String get accountFlowBankCard;
+
+  /// Account flow MobileBill label.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile bill (DCB)'**
+  String get accountFlowMobileBill;
+
+  /// Account flow Devices label.
+  ///
+  /// In en, this message translates to:
+  /// **'Active devices'**
+  String get accountFlowDevices;
+
+  /// Account flow ThisDevice label.
+  ///
+  /// In en, this message translates to:
+  /// **'This device'**
+  String get accountFlowThisDevice;
+
+  /// Account flow SignInAlerts label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign-in alerts'**
+  String get accountFlowSignInAlerts;
+
+  /// Account flow TwoStep label.
+  ///
+  /// In en, this message translates to:
+  /// **'Two-step verification'**
+  String get accountFlowTwoStep;
+
+  /// Account flow CurrentPassword label.
+  ///
+  /// In en, this message translates to:
+  /// **'Current password'**
+  String get accountFlowCurrentPassword;
+
+  /// Account flow NewPassword label.
+  ///
+  /// In en, this message translates to:
+  /// **'New password'**
+  String get accountFlowNewPassword;
+
+  /// Account flow ConfirmPassword label.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm new password'**
+  String get accountFlowConfirmPassword;
+
+  /// Account flow ShowPassword label.
+  ///
+  /// In en, this message translates to:
+  /// **'Show password'**
+  String get accountFlowShowPassword;
+
+  /// Account flow HidePassword label.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide password'**
+  String get accountFlowHidePassword;
+
+  /// Account flow PasswordMismatch label.
+  ///
+  /// In en, this message translates to:
+  /// **'Passwords must match and the new password must have at least 8 characters.'**
+  String get accountFlowPasswordMismatch;
+
+  /// Account flow OtherDevicesBody label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out of other devices and keep this device signed in?'**
+  String get accountFlowOtherDevicesBody;
+
+  /// Account flow Connected label.
+  ///
+  /// In en, this message translates to:
+  /// **'Connected'**
+  String get accountFlowConnected;
+
+  /// Account flow NotConnected label.
+  ///
+  /// In en, this message translates to:
+  /// **'Not connected'**
+  String get accountFlowNotConnected;
+
+  /// Account flow Connect label.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect'**
+  String get accountFlowConnect;
+
+  /// Account flow Disconnect label.
+  ///
+  /// In en, this message translates to:
+  /// **'Disconnect'**
+  String get accountFlowDisconnect;
+
+  /// Account flow LinkedIntro label.
+  ///
+  /// In en, this message translates to:
+  /// **'Link accounts to sync game progress and access connected services.'**
+  String get accountFlowLinkedIntro;
+
+  /// Account flow LimitsIntro label.
+  ///
+  /// In en, this message translates to:
+  /// **'Set your own limits for play time and spending.'**
+  String get accountFlowLimitsIntro;
+
+  /// Account flow DailyTime label.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily play time limit'**
+  String get accountFlowDailyTime;
+
+  /// Account flow Spending label.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly spending limit (IRR)'**
+  String get accountFlowSpending;
+
+  /// Account flow None label.
+  ///
+  /// In en, this message translates to:
+  /// **'None'**
+  String get accountFlowNone;
+
+  /// Account flow Hours label.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} h'**
+  String accountFlowHours(String count);
+
+  /// Account flow Days label.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} days'**
+  String accountFlowDays(String count);
+
+  /// Account flow BreakReminders label.
+  ///
+  /// In en, this message translates to:
+  /// **'Break reminders · Every 45 minutes'**
+  String get accountFlowBreakReminders;
+
+  /// Account flow NightMode label.
+  ///
+  /// In en, this message translates to:
+  /// **'Night mode · No notifications 23:00–07:00'**
+  String get accountFlowNightMode;
+
+  /// Account flow BreakBody label.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose how long to pause play on this account.'**
+  String get accountFlowBreakBody;
+
+  /// Account flow DeleteBody label.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this account and its data? This action is permanent.'**
+  String get accountFlowDeleteBody;
+
+  /// Account flow SupportIntro label.
+  ///
+  /// In en, this message translates to:
+  /// **'How can we help? Our team answers every day, 9:00–21:00.'**
+  String get accountFlowSupportIntro;
+
+  /// Account flow Message label.
+  ///
+  /// In en, this message translates to:
+  /// **'Message'**
+  String get accountFlowMessage;
+
+  /// Account flow Send label.
+  ///
+  /// In en, this message translates to:
+  /// **'Send'**
+  String get accountFlowSend;
+
+  /// Account flow Unavailable label.
+  ///
+  /// In en, this message translates to:
+  /// **'This action is currently unavailable.'**
+  String get accountFlowUnavailable;
+
+  /// Account flow Empty label.
+  ///
+  /// In en, this message translates to:
+  /// **'There is nothing to show yet.'**
+  String get accountFlowEmpty;
+
+  /// Account flow Done label.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get accountFlowDone;
+
+  /// Account flow Continue label.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get accountFlowContinue;
+
+  /// Account flow Confirm label.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm'**
+  String get accountFlowConfirm;
+
+  /// Account flow PasswordChanged label.
+  ///
+  /// In en, this message translates to:
+  /// **'Password updated'**
+  String get accountFlowPasswordChanged;
+
+  /// Account flow EditProfile label.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit profile'**
+  String get accountFlowEditProfile;
+
+  /// Account flow EmailOrPhone label.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone number'**
+  String get accountFlowEmailOrPhone;
+
+  /// Account flow VerificationCode label.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification code'**
+  String get accountFlowVerificationCode;
+
+  /// Account flow GetCode label.
+  ///
+  /// In en, this message translates to:
+  /// **'Send verification code'**
+  String get accountFlowGetCode;
+
+  /// Account flow SignIn label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in'**
+  String get accountFlowSignIn;
+
+  /// Top-up sheet balance.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance: {amount}'**
+  String accountFlowWalletBalance(String amount);
+
+  /// Top-up confirmation label.
+  ///
+  /// In en, this message translates to:
+  /// **'Top up {amount}'**
+  String accountFlowTopUpAmount(String amount);
+
+  /// Profile account row summary.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} installed'**
+  String accountFlowInstalledSummary(String count);
+
+  /// Profile account row summary.
+  ///
+  /// In en, this message translates to:
+  /// **'Get {count} coins'**
+  String accountFlowInviteSummary(String count);
 }
 
 class _AppLocalizationsDelegate

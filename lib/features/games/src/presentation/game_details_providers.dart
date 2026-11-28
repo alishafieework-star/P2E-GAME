@@ -46,23 +46,62 @@ Future<GameDetailsSnapshot> gameDetails(
 @Riverpod(keepAlive: true)
 class GameBookmarks extends _$GameBookmarks {
   Future<void> _pending = Future.value();
+  final _pendingServerGames = <(GameBookmarkStore, String), Future<void>>{};
 
   @override
-  Future<Set<String>> build() => ref.watch(gameBookmarkStoreProvider).read();
+  Future<Set<String>> build() {
+    final store = ref.watch(gameBookmarkStoreProvider);
+    if (store is ServerGameBookmarkStore &&
+        ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+      return Future.value(const {});
+    }
+    return store.read();
+  }
 
   /// Serializes read-modify-write cycles so overlapping toggles accumulate
   /// instead of overwriting each other. Caller futures keep their own errors;
   /// the chain itself survives a failed write.
   Future<void> toggle(String id) {
-    final operation = _pending.then((_) => _toggleNow(id));
+    final store = ref.read(gameBookmarkStoreProvider);
+    if (store is! ServerGameBookmarkStore) return _queueToggle(id, store);
+    final key = (store, id);
+    return _pendingServerGames.putIfAbsent(
+      key,
+      () => _queueToggle(id, store).whenComplete(() {
+        _pendingServerGames.remove(key);
+      }),
+    );
+  }
+
+  Future<void> _queueToggle(String id, GameBookmarkStore store) {
+    final operation = _pending.then((_) => _toggleNow(id, store));
     _pending = operation.catchError((_) {});
     return operation;
   }
 
-  Future<void> _toggleNow(String id) async {
-    final store = ref.read(gameBookmarkStoreProvider);
+  Future<void> _toggleNow(String id, GameBookmarkStore store) async {
+    if (!ref.mounted ||
+        !identical(store, ref.read(gameBookmarkStoreProvider))) {
+      return;
+    }
     // The initial store read may still be running; deriving the set from a
     // null value would persist a partial set and lose the stored bookmarks.
+    if (store is ServerGameBookmarkStore) {
+      if (ref.read(sessionControllerProvider) != SessionStatus.signedIn) return;
+      final previous = state.isReloading
+          ? await store.read()
+          : state.value ?? await store.read();
+      if (!ref.mounted ||
+          !identical(store, ref.read(gameBookmarkStoreProvider))) {
+        return;
+      }
+      final next = await store.setBookmarked(id, !previous.contains(id));
+      if (ref.mounted &&
+          identical(store, ref.read(gameBookmarkStoreProvider))) {
+        state = AsyncData(next);
+      }
+      return;
+    }
     final previous = state.value ?? await store.read();
     final next = {...previous};
     if (!next.add(id)) next.remove(id);
@@ -77,7 +116,10 @@ class GameBookmarks extends _$GameBookmarks {
   }
 
   Future<void> clear() async {
-    await ref.read(gameBookmarkStoreProvider).clear();
-    state = const AsyncData({});
+    final store = ref.read(gameBookmarkStoreProvider);
+    await store.clear();
+    if (ref.mounted && identical(store, ref.read(gameBookmarkStoreProvider))) {
+      state = const AsyncData({});
+    }
   }
 }

@@ -10,8 +10,9 @@ import 'package:p2e_design_system/design_system.dart';
 /// Slots on a scrolling page, like Home. [featuredHeight] stands for "today's
 /// game is different": the frame must follow the slot, not the content.
 class _Page extends StatelessWidget {
-  const _Page({required this.featuredHeight});
+  const _Page({required this.featuredHeight, this.allStops = false});
   final double featuredHeight;
+  final bool allStops;
 
   @override
   Widget build(BuildContext context) {
@@ -30,6 +31,7 @@ class _Page extends StatelessWidget {
       children: [
         ListView(
           children: [
+            if (allStops) box('wallet', 56),
             box('featured', featuredHeight),
             const SizedBox(height: 500),
             box('score', 160),
@@ -38,6 +40,11 @@ class _Page extends StatelessWidget {
             const SizedBox(height: 900),
           ],
         ),
+        if (allStops)
+          Align(
+            alignment: Alignment.bottomCenter,
+            child: box('navigator', 56),
+          ),
         const HomeTour(),
       ],
     );
@@ -92,9 +99,15 @@ class _ShelfPage extends StatelessWidget {
   }
 }
 
-Future<void> _pump(WidgetTester tester, Widget page) async {
+Future<void> _pump(
+  WidgetTester tester,
+  Widget page, {
+  Locale locale = const Locale('en'),
+  double width = 402,
+  double scale = 1,
+}) async {
   tester.view.devicePixelRatio = 1;
-  tester.view.physicalSize = const Size(402, 874);
+  tester.view.physicalSize = Size(width, 874);
   addTearDown(tester.view.reset);
   addTearDown(TourTarget.contexts.clear);
   final prefs = EphemeralDevicePreferences()
@@ -106,9 +119,14 @@ Future<void> _pump(WidgetTester tester, Widget page) async {
     ProviderScope(
       overrides: [devicePreferencesRepositoryProvider.overrideWithValue(prefs)],
       child: MaterialApp(
-        locale: const Locale('en'),
+        locale: locale,
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
+        builder: (context, child) => MediaQuery(
+          data: MediaQuery.of(context)
+              .copyWith(textScaler: TextScaler.linear(scale)),
+          child: child!,
+        ),
         theme: AppThemeFactory.build(
           brightness: Brightness.dark,
           skin: productSkin,
@@ -135,6 +153,41 @@ Rect _slot(WidgetTester tester, String id) =>
     tester.getRect(find.byKey(ValueKey('slot.$id')));
 
 void main() {
+  testWidgets('Persian tour advances through every visible target and closes', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const _Page(featuredHeight: 200, allStops: true),
+      locale: const Locale('fa'),
+    );
+    await _settle(tester);
+    for (final stop in tourStops) {
+      expect(_hole(tester).overlaps(_slot(tester, stop.id)), isTrue);
+      await tester.tap(find.byKey(const ValueKey('tour.next')));
+      await _settle(tester);
+      expect(tester.takeException(), isNull);
+    }
+    expect(find.byType(TourSpotlight), findsNothing);
+  });
+
+  testWidgets('Persian tour announces progress with Persian digits', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const _Page(featuredHeight: 200),
+      locale: const Locale('fa'),
+      width: 320,
+      scale: 2,
+    );
+    await _settle(tester);
+
+    // The fixture has no wallet slot, so the first visible stop is Featured.
+    expect(find.bySemanticsLabel('مرحلهٔ ۲ از ۵'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('frame hugs the slot, follows it, and tracks scrolled targets', (
     tester,
   ) async {

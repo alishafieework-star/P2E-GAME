@@ -28,6 +28,10 @@
   "@components": {
     "description": "Viewer UI: components"
   },
+  "games": "Games",
+  "@games": {
+    "description": "Viewer UI: Games component gallery"
+  },
   "notAddedYet": "Not added yet",
   "@notAddedYet": {
     "description": "Viewer UI: notAddedYet"
@@ -1040,5 +1044,8 @@
   "buttonLoadingSemantics": "Loading",
   "skin": "Skin",
   "productSkin": "Product",
-  "testSkin": "Test"
+  "testSkin": "Test",
+  "fieldPresentation": "Live presentation",
+  "fieldPresentationDetached": "Detached Shop field",
+  "fieldDetachedNotice": "Engineering layout preview with representative registry artwork. The consuming feature owns its label, feedback, Apply action and product artwork; source catalog counts do not change."
 }

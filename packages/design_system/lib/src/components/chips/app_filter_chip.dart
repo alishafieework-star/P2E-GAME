@@ -6,9 +6,14 @@ import '../../interaction/press_action.dart';
 import '../../theme/bundled_typography.dart';
 import '../../theme/themed_role.dart';
 import '../../tokens/button_motion.dart';
+import '../../tokens/generated/games_components.g.dart';
 
 /// Size variants for [AppFilterChip].
 enum AppFilterChipSize { small, medium }
+
+enum AppFilterChipDismissPlacement { adjacent, inline }
+
+enum AppFilterChipPresentation { standard, gamesChart }
 
 /// Roles for [AppFilterChip] per brightness.
 abstract final class _FilterChipRoles {
@@ -104,9 +109,17 @@ class AppFilterChip extends StatelessWidget {
     this.onSelected,
     this.leadingIcon,
     this.count,
+    this.onDismiss,
+    this.dismissLabel,
+    this.dismissEnabled = true,
+    this.dismissPlacement = AppFilterChipDismissPlacement.adjacent,
     this.enabled = true,
     this.size = AppFilterChipSize.medium,
-  });
+    this.presentation = AppFilterChipPresentation.standard,
+  }) : assert(
+         onDismiss == null || (dismissLabel != null && dismissLabel.length > 0),
+         'A dismissible chip needs a dismiss label',
+       );
 
   /// Identity contract v1.1 identifier.
   final String elementId;
@@ -129,23 +142,65 @@ class AppFilterChip extends StatelessWidget {
   /// Optional count / badge number displayed after the label, e.g. "All (12)".
   final int? count;
 
+  /// Removes the chip. Null keeps the existing selected/unselected chip.
+  final VoidCallback? onDismiss;
+
+  /// Spoken name for [onDismiss]. Required when [onDismiss] is set.
+  final String? dismissLabel;
+
+  final bool dismissEnabled;
+
+  final AppFilterChipDismissPlacement dismissPlacement;
+
   /// Whether the chip is interactive.
   final bool enabled;
 
   /// Size variant determining height, padding, and text metrics.
   final AppFilterChipSize size;
+  final AppFilterChipPresentation presentation;
 
   @override
   Widget build(BuildContext context) {
     final isInteractive = enabled && onSelected != null;
     final isSmall = size == AppFilterChipSize.small;
+    final chart = presentation == AppFilterChipPresentation.gamesChart;
+    final inlineDismiss =
+        onDismiss != null &&
+        dismissPlacement == AppFilterChipDismissPlacement.inline;
+    const target = 48.0;
 
     // Tokens resolution
     final Color backgroundColor;
     final Color foregroundColor;
     final BorderSide borderSide;
 
-    if (!enabled) {
+    if (chart) {
+      final inactiveFill = _FilterChipRoles.unselectedBackground.resolve(
+        context,
+      );
+      backgroundColor = enabled && selected
+          ? const ThemedRole(
+              dark: 'On Surface/Emphasis',
+              light: 'Surface Container/Highest',
+            ).resolve(context)
+          : enabled && Theme.of(context).brightness == Brightness.dark
+          ? inactiveFill
+          : inactiveFill.withValues(alpha: 0);
+      foregroundColor = enabled && selected
+          ? const ThemedRole(
+              dark: 'Alpha/Black',
+              light: 'On Surface/Emphasis',
+            ).resolve(context)
+          : const ThemedRole(
+              dark: 'On Surface/Base',
+              light: 'On Surface/Base',
+            ).resolve(context);
+      borderSide = enabled && selected
+          ? BorderSide.none
+          : BorderSide(
+              color: _FilterChipRoles.unselectedBorder.resolve(context),
+            );
+    } else if (!enabled) {
       backgroundColor = _FilterChipRoles.unselectedBackground.resolve(context);
       foregroundColor = _FilterChipRoles.disabledForeground.resolve(context);
       borderSide = BorderSide(
@@ -168,7 +223,13 @@ class AppFilterChip extends StatelessWidget {
     }
 
     final TextStyle textStyle;
-    if (isSmall) {
+    if (chart) {
+      textStyle =
+          (selected
+                  ? GamesComponentText.chartChipSelected
+                  : GamesComponentText.chartChipUnselected)
+              .copyWith(color: foregroundColor);
+    } else if (isSmall) {
       textStyle =
           (selected
                   ? _FilterChipText.smallSelected
@@ -182,8 +243,12 @@ class AppFilterChip extends StatelessWidget {
               .copyWith(color: foregroundColor);
     }
 
-    final hPadding = isSmall ? 10.0 : 14.0;
-    final vPadding = isSmall ? 4.0 : 7.0;
+    final hPadding = chart
+        ? GamesComponentMetrics.chartChipInset
+        : (isSmall ? 10.0 : 14.0);
+    final vPadding = chart
+        ? GamesComponentMetrics.chartChipVertical
+        : (isSmall ? 4.0 : 7.0);
     final internalGap = isSmall ? 4.0 : 6.0;
     final iconSize = isSmall ? 14.0 : 16.0;
 
@@ -200,12 +265,14 @@ class AppFilterChip extends StatelessWidget {
           ),
           SizedBox(width: internalGap),
         ],
-        Text(
-          label,
-          style: textStyle,
-          textAlign: TextAlign.start,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
+        Flexible(
+          child: Text(
+            label,
+            style: textStyle,
+            textAlign: TextAlign.start,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+          ),
         ),
         if (count != null) ...[
           SizedBox(width: internalGap),
@@ -224,14 +291,17 @@ class AppFilterChip extends StatelessWidget {
       ],
     );
 
-    final visualPill = DecoratedBox(
-      decoration: BoxDecoration(
-        color: backgroundColor,
-        borderRadius: const BorderRadiusDirectional.all(Radius.circular(100)),
-        border: borderSide != BorderSide.none
-            ? Border.fromBorderSide(borderSide)
-            : null,
+    final decoration = BoxDecoration(
+      color: backgroundColor,
+      borderRadius: BorderRadiusDirectional.all(
+        Radius.circular(chart ? GamesComponentMetrics.chartChipRadius : 100),
       ),
+      border: borderSide != BorderSide.none
+          ? Border.fromBorderSide(borderSide)
+          : null,
+    );
+    final visualPill = DecoratedBox(
+      decoration: decoration,
       child: Padding(
         padding: EdgeInsetsDirectional.symmetric(
           horizontal: hPadding,
@@ -242,8 +312,21 @@ class AppFilterChip extends StatelessWidget {
     );
 
     final touchBoundary = ConstrainedBox(
-      constraints: const BoxConstraints(minHeight: 48, minWidth: 48),
-      child: Center(child: visualPill),
+      constraints: const BoxConstraints(minHeight: target, minWidth: target),
+      child: Center(
+        widthFactor: inlineDismiss ? 1 : null,
+        heightFactor: inlineDismiss ? 1 : null,
+        child: inlineDismiss
+            ? Padding(
+                padding: EdgeInsetsDirectional.only(
+                  start: hPadding,
+                  top: vPadding,
+                  bottom: vPadding,
+                ),
+                child: chipContent,
+              )
+            : visualPill,
+      ),
     );
 
     final Widget interactiveWidget;
@@ -266,6 +349,59 @@ class AppFilterChip extends StatelessWidget {
       );
     }
 
+    final Widget? dismiss = onDismiss == null
+        ? null
+        : PressAction(
+            onPressed: enabled && dismissEnabled ? onDismiss : null,
+            style: TextButton.styleFrom(
+              padding: EdgeInsets.zero,
+              minimumSize: Size.zero,
+              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+              shape: const StadiumBorder(),
+            ),
+            pressedScale: ButtonMotion.pressedScale,
+            child: Semantics(
+              button: true,
+              label: dismissLabel,
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(
+                  minHeight: target,
+                  minWidth: target,
+                ),
+                child: Center(
+                  widthFactor: inlineDismiss ? 1 : null,
+                  heightFactor: inlineDismiss ? 1 : null,
+                  child: AssetAppIcon(
+                    AppIconId.closeSmall,
+                    style: AppIconStyle.outline,
+                    size: iconSize,
+                    color: foregroundColor,
+                    decorative: true,
+                  ),
+                ),
+              ),
+            ),
+          );
+    final controls = dismiss == null
+        ? interactiveWidget
+        : Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              if (inlineDismiss)
+                Flexible(child: interactiveWidget)
+              else
+                interactiveWidget,
+              if (!inlineDismiss) SizedBox(width: internalGap),
+              dismiss,
+            ],
+          );
+    const inlineInset =
+        (target - GamesComponentMetrics.searchRecentChipHeight) / 2;
+    final source = chart
+        ? (selected ? '19341:23901' : '19341:23903')
+        : inlineDismiss
+        ? '19191:22241'
+        : (selected ? '1:4364' : '1:4366');
     return ElementIdentity(
       elementId: elementId,
       runtimeLocator: UiIdentityScope.resolve(
@@ -274,8 +410,10 @@ class AppFilterChip extends StatelessWidget {
       ),
       componentId: 'chip.filter-chip',
       structureRef: 'chip.filter-chip',
-      fileKey: '7BurKbCwclcabEGJ7cLcKz',
-      variantId: selected ? '1:4364' : '1:4366',
+      fileKey: inlineDismiss || chart
+          ? 'fIJ70UuEUkL93YMFsNeket'
+          : '7BurKbCwclcabEGJ7cLcKz',
+      variantId: source,
       componentSetId: null,
       rawSetName: 'Filter Chips',
       rawVariantName: selected ? 'selected' : 'unselected',
@@ -285,14 +423,27 @@ class AppFilterChip extends StatelessWidget {
         'enabled': enabled.toString(),
         'hasIcon': (leadingIcon != null).toString(),
         'hasCount': (count != null).toString(),
+        if (onDismiss != null) 'hasDismiss': 'true',
+        if (inlineDismiss) 'dismissPlacement': dismissPlacement.name,
+        if (chart) 'presentation': presentation.name,
       },
       declared: {'label': label, 'count': count},
-      resolved: {
-        'source': selected ? '1:4364' : '1:4366',
-        'selected': selected,
-      },
+      resolved: {'source': source, 'selected': selected},
       status: 'provisional',
-      child: interactiveWidget,
+      child: inlineDismiss
+          ? Stack(
+              children: [
+                PositionedDirectional(
+                  start: 0,
+                  end: 0,
+                  top: inlineInset,
+                  bottom: inlineInset,
+                  child: DecoratedBox(decoration: decoration),
+                ),
+                controls,
+              ],
+            )
+          : controls,
     );
   }
 }
@@ -310,6 +461,7 @@ class AppFilterBar extends StatelessWidget {
     this.padding = const EdgeInsetsDirectional.symmetric(horizontal: 16),
     this.gap = 8.0,
     this.isScrollable = true,
+    this.wrap = false,
   });
 
   /// Identity contract v1.1 identifier.
@@ -329,6 +481,7 @@ class AppFilterBar extends StatelessWidget {
 
   /// Whether the bar scrolls horizontally when content overflows.
   final bool isScrollable;
+  final bool wrap;
 
   @override
   Widget build(BuildContext context) {
@@ -347,7 +500,12 @@ class AppFilterBar extends StatelessWidget {
     );
 
     final Widget barContent;
-    if (isScrollable) {
+    if (wrap) {
+      barContent = Padding(
+        padding: padding,
+        child: Wrap(spacing: gap, children: chips),
+      );
+    } else if (isScrollable) {
       barContent = SingleChildScrollView(
         scrollDirection: Axis.horizontal,
         physics: const BouncingScrollPhysics(),
@@ -372,7 +530,8 @@ class AppFilterBar extends StatelessWidget {
       rawSetName: 'Filter Chips',
       rawVariantName: 'row',
       variants: {
-        'scrollable': isScrollable.toString(),
+        'scrollable': (isScrollable && !wrap).toString(),
+        if (wrap) 'wrap': 'true',
         'chipCount': chips.length.toString(),
       },
       declared: const {},

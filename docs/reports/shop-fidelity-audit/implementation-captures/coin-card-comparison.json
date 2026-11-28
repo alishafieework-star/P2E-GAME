@@ -1,0 +1,41 @@
+{
+  "sourceNode": "106:25208",
+  "sourceAccess": "read-only",
+  "comparisonStatus": "measured geometry repaired; pixel identity not achieved",
+  "measurement": {
+    "width": 116,
+    "height": 276,
+    "packValueTextY": 111,
+    "packPriceTextY": 205
+  },
+  "pixelMetric": "mean absolute channel difference on complete 116x276 RGB render; no tolerance/pass threshold inferred",
+  "renders": {
+    "reference": {
+      "path": "reference-coin-card.png",
+      "sha256": "9694038ff96d046fcf57afe1db3933fb308332e7b964281050405438825706c9",
+      "meanAbsoluteDifferenceRGB": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "beforeAnatomyRepair": {
+      "path": "before/coin-card-pre-anatomy.png",
+      "sha256": "460ce8b768da6f21309c01be064e3eaedfdc159da1b0077588e3900561e09662",
+      "meanAbsoluteDifferenceRGB": [
+        26.964424037981008,
+        27.436469265367318,
+        26.638680659670165
+      ]
+    },
+    "afterAnatomyRepair": {
+      "path": "dart-coin-card.png",
+      "sha256": "a885f071bdbe543c921e035691fac5020941f2ca98fd064364161d5797a82389",
+      "meanAbsoluteDifferenceRGB": [
+        3.0422913543228387,
+        2.9681409295352323,
+        2.9497438780609695
+      ]
+    }
+  }
+}

@@ -1,16 +1,18 @@
 import 'dart:async';
+import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart' show Override;
 
-import 'dart:convert';
-import 'dart:io';
-
 import 'package:mygame_p2e/app/app.dart';
 import 'package:mygame_p2e/app/bootstrap.dart';
 import 'package:mygame_p2e/app/config/app_config.dart';
+import 'package:mygame_p2e/app/platform/dev_otp_transport.dart';
+import 'package:mygame_p2e/app/platform/json_http_transport.dart';
+import 'package:mygame_p2e/app/platform/session_cookie_store.dart';
+import 'package:mygame_p2e/app/platform/transports.dart';
 import 'package:mygame_p2e/app/startup/startup_controller.dart';
 import 'package:mygame_p2e/core/platform/device_inputs.dart';
 import 'package:mygame_p2e/features/auth/auth_data.dart';
@@ -42,42 +44,36 @@ class ProductSensorDriver implements InspectorSensorDriver {
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final config = AppConfig.fromEnvironment();
+  IoJsonTransport? missionTransport;
   if (config.backendMode == BackendMode.fake) {
     await startDevFakeStack(config);
-    // #region agent log
+    final transport = IoJsonTransport(cookies: MemorySessionCookieStore());
     try {
-      final sample = await rootBundle.load(
-        'packages/mygame_p2e/docs/snapshots/2026-10-24_home/assets/hero_background.jpg',
+      final auth = await IoDevOtpTransport.shared(transport).post(
+        Uri.parse(config.fakeApiBase).resolve('auth/otp/verify'),
+        jsonEncode({
+          'challengeId': 'dev-challenge-1',
+          'code': DevOtpApi.acceptedCode,
+        }),
+        null,
       );
-      File(r'd:\projects\My-Game\.cursor\debug-e2ebb3.log').writeAsStringSync(
-        '${jsonEncode({
-          'sessionId': 'e2ebb3',
-          'runId': 'post-fix',
-          'hypothesisId': 'F',
-          'location': 'product_host/main.dart',
-          'message': 'fake media stack started',
-          'data': {'heroBytes': sample.lengthInBytes},
-          'timestamp': DateTime.now().millisecondsSinceEpoch,
-        })}\n',
-        mode: FileMode.append,
-      );
-    } catch (error) {
-      File(r'd:\projects\My-Game\.cursor\debug-e2ebb3.log').writeAsStringSync(
-        '${jsonEncode({
-          'sessionId': 'e2ebb3',
-          'runId': 'post-fix',
-          'hypothesisId': 'F',
-          'location': 'product_host/main.dart',
-          'message': 'hero asset missing',
-          'data': {'error': error.runtimeType.toString()},
-          'timestamp': DateTime.now().millisecondsSinceEpoch,
-        })}\n',
-        mode: FileMode.append,
-      );
+      if (auth.status == 200) {
+        missionTransport = transport;
+      } else {
+        debugPrint('Mission fixtures sign-in failed: ${auth.status}');
+      }
+    } on AuthDataException catch (error) {
+      debugPrint('Mission fixture transport unavailable: ${error.fault}');
+    } finally {
+      if (missionTransport == null) transport.close();
     }
-    // #endregion
   }
-  runApp(const ProductInspectionHost());
+  runApp(
+    ProductInspectionHost(
+      initialScenario: 'shell.games',
+      missionTransport: missionTransport,
+    ),
+  );
 }
 
 class ProductInspectionHost extends StatefulWidget {
@@ -86,10 +82,12 @@ class ProductInspectionHost extends StatefulWidget {
     this.fixtures = false,
     this.device,
     this.initialScenario = 'auth.entry',
+    this.missionTransport,
   });
   final bool fixtures;
   final SimulatedDevice? device;
   final String initialScenario;
+  final IoJsonTransport? missionTransport;
   @override
   State<ProductInspectionHost> createState() => _ProductInspectionHostState();
 }
@@ -156,6 +154,47 @@ class _ProductInspectionHostState extends State<ProductInspectionHost> {
       ProviderScope.containerOf(context),
       productScenarioById(id),
     );
+    final anchor = productScenarioById(id).revealKey;
+    if (anchor != null) unawaited(_reveal(id, ValueKey(anchor)));
+  }
+
+  Future<void> _reveal(String id, Key key) async {
+    for (var attempt = 0; attempt < 24; attempt++) {
+      await WidgetsBinding.instance.endOfFrame;
+      if (!mounted || id != scenarioId || fixtures) return;
+      final root = _host.currentState?.appKey.currentContext;
+      if (root == null) continue;
+      Element? target;
+      ScrollPosition? scroll;
+      void find(Element element) {
+        if (target != null) return;
+        if (element.widget.key == key) {
+          target = element;
+          return;
+        }
+        if (element is StatefulElement && element.state is ScrollableState) {
+          final position = (element.state as ScrollableState).position;
+          if (axisDirectionToAxis(position.axisDirection) == Axis.vertical &&
+              position.haveDimensions &&
+              position.maxScrollExtent > 0 &&
+              ModalRoute.isCurrentOf(element) == true) {
+            scroll ??= position;
+          }
+        }
+        element.visitChildElements(find);
+      }
+
+      root.visitChildElements(find);
+      if (target case final element?) {
+        await Scrollable.ensureVisible(element, alignment: 0.05);
+        return;
+      }
+      if (scroll case final position?) {
+        final offset = (position.pixels + position.viewportDimension * 0.75)
+            .clamp(position.minScrollExtent, position.maxScrollExtent);
+        if (offset != position.pixels) position.jumpTo(offset);
+      }
+    }
   }
 
   @override
@@ -205,6 +244,15 @@ class _ProductInspectionHostState extends State<ProductInspectionHost> {
       providerOverrides: [
         splashCueProvider.overrideWithValue(scenarioId),
         ...scenarioOverrides(),
+        if (widget.missionTransport case final transport?)
+          if (scenarioId == 'home.account' ||
+              scenarioId.startsWith('account.')) ...[
+            jsonHttpTransportProvider.overrideWithValue(transport),
+          ],
+        if (widget.missionTransport != null &&
+            productScenarioById(scenarioId).sectionId == 'missions' &&
+            productScenarioById(scenarioId).home == null)
+          jsonHttpTransportProvider.overrideWithValue(widget.missionTransport!),
         deviceLocalesProvider.overrideWithBuild(
           (ref, notifier) => settings.locales,
         ),

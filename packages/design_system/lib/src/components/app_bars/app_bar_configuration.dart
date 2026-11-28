@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 import '../../tokens/app_bar_spec.dart';
+import '../../icons/app_icon.dart';
 
 /// Consumer-localized action metadata; null callback is honestly unavailable.
 @immutable
@@ -58,17 +59,35 @@ sealed class AppBarConfiguration {
   Map<String, AppBarAction> get actions;
 }
 
-class HomeAppBar extends AppBarConfiguration {
+sealed class WalletAppBarConfiguration extends AppBarConfiguration {
+  const WalletAppBarConfiguration();
+
+  AppBarAvatar get avatar;
+  AppBarWallet get wallet;
+  AppBarAction get profile;
+  AppBarAction get addCoins;
+}
+
+class HomeAppBar extends WalletAppBarConfiguration {
   const HomeAppBar({
     required this.avatar,
     required this.wallet,
     required this.profile,
     required this.help,
     required this.addCoins,
+    this.leadingArtwork,
+    this.trailingArtwork,
   });
+  @override
   final AppBarAvatar avatar;
+  @override
   final AppBarWallet wallet;
-  final AppBarAction profile, help, addCoins;
+  @override
+  final AppBarAction profile, addCoins;
+  final AppBarAction help;
+
+  /// Detached Figma instances may replace source artwork in the existing slots.
+  final AppIcon? leadingArtwork, trailingArtwork;
   @override
   AppBarCategory get category => AppBarCategory.home;
   @override
@@ -76,6 +95,40 @@ class HomeAppBar extends AppBarConfiguration {
     'profile': profile,
     'addCoins': addCoins,
     'help': help,
+  };
+}
+
+class GamesAppBar extends WalletAppBarConfiguration {
+  const GamesAppBar({
+    required this.avatar,
+    required this.wallet,
+    required this.profile,
+    required this.addCoins,
+    required this.bookmark,
+    required this.search,
+    required this.searchArtwork,
+    this.bookmarkCount,
+  });
+
+  @override
+  final AppBarAvatar avatar;
+  @override
+  final AppBarWallet wallet;
+  @override
+  final AppBarAction profile, addCoins;
+  final AppBarAction bookmark, search;
+  final AppIcon? searchArtwork;
+  final String? bookmarkCount;
+
+  @override
+  AppBarCategory get category => AppBarCategory.games;
+
+  @override
+  Map<String, AppBarAction> get actions => {
+    'profile': profile,
+    'addCoins': addCoins,
+    'bookmark': bookmark,
+    'search': search,
   };
 }
 

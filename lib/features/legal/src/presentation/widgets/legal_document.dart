@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
+import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'legal_type.dart';
@@ -510,9 +511,13 @@ class _TocRowState extends State<_TocRow> {
     final roles = widget.roles;
     final reduced = MediaQuery.disableAnimationsOf(context);
     final quick = reduced ? Duration.zero : HtmlJourneyTokens.lgTopBtnMs ~/ 2;
+    final number = formatCount(
+      widget.number,
+      languageCode: Localizations.localeOf(context).languageCode,
+    );
     return Semantics(
       button: true,
-      label: '${widget.number}. ${widget.title}',
+      label: '$number. ${widget.title}',
       excludeSemantics: true,
       onTap: widget.onPressed,
       child: MouseRegion(
@@ -530,7 +535,9 @@ class _TocRowState extends State<_TocRow> {
             curve: HtmlJourneyTokens.ease,
             child: AnimatedContainer(
               duration: quick,
-              height: HtmlJourneyTokens.lgTocRowH,
+              constraints: const BoxConstraints(
+                minHeight: HtmlJourneyTokens.lgTocRowH,
+              ),
               padding: const EdgeInsetsDirectional.symmetric(
                 horizontal: HtmlJourneyTokens.lgTocRowPadH,
               ),
@@ -553,7 +560,7 @@ class _TocRowState extends State<_TocRow> {
                       dimension: HtmlJourneyTokens.lgNumSize,
                       child: Center(
                         child: Text(
-                          '${widget.number}',
+                          number,
                           style: LegalType.semibold(
                             HtmlJourneyTokens.lgNumTextSize,
                             HtmlJourneyTokens.lgNumTextSize,
@@ -585,9 +592,7 @@ class _TocRowState extends State<_TocRow> {
                       0,
                     ),
                     child: AssetAppIcon(
-                      widget.rtl
-                          ? AppIconId.chevronLeft
-                          : AppIconId.chevronRight,
+                      AppIconId.chevronRight,
                       size: HtmlJourneyTokens.lgChevron,
                       color: hover ? roles.onSurfaceBase : roles.onSurfaceMuted,
                     ),
@@ -631,6 +636,10 @@ class _Section extends StatelessWidget {
     const accent = HtmlJourneyTokens.splashGradientMid;
     // The HTML waits .3s before the mark; start from 0.3 / 1.8 of the run.
     const wait = 0.3 / 1.8;
+    final sectionNumber = formatCount(
+      number,
+      languageCode: Localizations.localeOf(context).languageCode,
+    );
     return Padding(
       padding: const EdgeInsetsDirectional.only(
         start: HtmlJourneyTokens.lgSecInset,
@@ -651,7 +660,7 @@ class _Section extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '$number.',
+                      '$sectionNumber.',
                       style: LegalType.semibold(
                         HtmlJourneyTokens.lgSecTitleSize,
                         HtmlJourneyTokens.lgSecTitleLine,

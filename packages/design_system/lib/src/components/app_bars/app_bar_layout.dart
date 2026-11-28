@@ -47,7 +47,9 @@ class AppBarLayout {
     required TextScaler scaler,
     bool persian = false,
   }) {
-    final home = configuration is HomeAppBar ? configuration : null;
+    final home = configuration is WalletAppBarConfiguration
+        ? configuration
+        : null;
     String points = home?.wallet.points ?? '', coins = home?.wallet.coins ?? '';
     bool showUnit = home?.wallet.unit.isNotEmpty ?? false, compact = false;
     double pw = 0, cw = 0, ww = 0;
@@ -87,9 +89,12 @@ class AppBarLayout {
     }
 
     measure();
-    final fixed =
-        spec.horizontalPadding * 2 +
-        spec.actionExtent * (configuration is DownloadableGameAppBar ? 4 : 2);
+    final actionCount = switch (configuration) {
+      DownloadableGameAppBar() => 4,
+      GamesAppBar() => 3,
+      _ => 2,
+    };
+    final fixed = spec.horizontalPadding * 2 + spec.actionExtent * actionCount;
     if (home?.wallet.compact case final CompactAppBarWallet alternative
         when ww + fixed > width) {
       points = alternative.points;

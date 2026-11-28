@@ -138,7 +138,7 @@ class _BadgeBrowserState extends State<BadgeBrowser> {
                       },
                       (v) => reference = v == 'source',
                     ),
-                    control('scale', l.textScale, scale.toString(), {
+                    control('scale', l.textScale, viewerScaleChoice(scale), {
                       '1.0': '1.0',
                       '1.3': '1.3',
                     }, (v) => scale = double.parse(v)),

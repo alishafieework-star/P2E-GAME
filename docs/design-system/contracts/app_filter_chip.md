@@ -15,6 +15,10 @@
 | `onSelected` | `ValueChanged<bool>?` | null disables interaction | interactive tap callback |
 | `leadingIcon` | `AppIcon?` | optional leading icon | icon slot |
 | `count` | `int?` | optional counter badge | e.g. "All (12)" |
+| `onDismiss`, `dismissLabel` | `VoidCallback?`, `String?` | optional remove action with a required accessible label | Recent searches |
+| `dismissEnabled` | `bool` | default `true` | disables only the remove action |
+| `dismissPlacement` | `AppFilterChipDismissPlacement` | `adjacent` (default), `inline` | Games Search chip `19191:22241` |
+| `presentation` | `AppFilterChipPresentation` | `standard` (default), `gamesChart` | Games chart chips `19341:23901` and `19341:23903` |
 | `enabled` | `bool` | default `true` | enabled / disabled appearance |
 | `size` | `AppFilterChipSize` | `small`, `medium` (default `medium`) | height & padding scale |
 
@@ -26,6 +30,7 @@ Brightness is not a parameter. The chip resolves its colors from `SkinTheme.of(c
 |---|---|---|---|---|---|---|
 | `medium` (default) | 34 | 14 / 7 | 100 (stadium) | unselected 1.0, selected 0.0 | 6 | min 48 |
 | `small` | 28 | 10 / 4 | 100 (stadium) | unselected 1.0, selected 0.0 | 4 | min 48 |
+| Games Recent Search with inline remove | 36 at 1.0× | uses the chip text insets | stadium | uses the chip state | shared pill | 48 per action |
 | `AppFilterBar` (row) | 48 | start 16, end 16 | 0 | 0 | 8 (between chips) | — |
 
 ## Roles
@@ -54,6 +59,10 @@ Brightness is not a parameter. The chip resolves its colors from `SkinTheme.of(c
 - **Press motion:** Uses `PressAction` with `ButtonMotion.pressedScale` (0.97) for smooth tactile response without layout reflow.
 - **Directional layout:** All insets and alignments use `EdgeInsetsDirectional` and `AlignmentDirectional`. Icons and counts respect RTL mirroring.
 - **Text scaling:** Supports content text scaling up to 2.0x (D-044) without clipping.
+- Inline remove is sourced from Games copy `fIJ70UuEUkL93YMFsNeket` at `19191:22241`. The two actions share a pill background and have separate press and focus targets. Identity reports `dismissPlacement: inline` for this usage.
+- Games chart chips use the detached 8 px radius and the source chart colors. The filter bar can wrap Search recents in the given order while preserving separate select and dismiss targets.
+- The enabled, selected `gamesChart` chip in Dark uses `On Surface/Emphasis` for the fill and `Alpha/Black` for the label, as seen in the [Games chart preview](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket/MY-P2E------Copy-?node-id=19191-21541) and [full Top Charts](https://www.figma.com/design/fIJ70UuEUkL93YMFsNeket/MY-P2E------Copy-?node-id=19347-23610) supplied by the owner. The chart-specific Light color pairing awaits source verification.
+- The enabled and unselected `gamesChart` chip in Dark uses `Surface Container/Base`. Both supplied captures sample at `#171717` inside Trending and New. The captured corner silhouette is rounder than the detached 8 px source measurement. Confirm the radius on the live revision.
 
 ## Inspector spec
 

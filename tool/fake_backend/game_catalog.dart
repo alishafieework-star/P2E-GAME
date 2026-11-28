@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:crypto/crypto.dart';
+import 'package:mygame_p2e/app/platform/dev_game_reviews.dart';
 
 /// One catalog request. Headers are matched without case.
 final class CatalogRequest {
@@ -65,7 +66,7 @@ CatalogResponse handleGameCatalog(
       json,
     );
   }
-  final raw = file.readAsStringSync();
+  final raw = devGameReviews.mergeDetails(segments[2], file.readAsStringSync());
   final etag = '"${sha256.convert(utf8.encode(raw))}"';
   final headers = {
     ...json,

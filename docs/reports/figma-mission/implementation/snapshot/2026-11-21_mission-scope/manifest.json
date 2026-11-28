@@ -1,0 +1,40 @@
+{
+  "kind": "mission-limited-snapshot",
+  "date": "2026-11-21",
+  "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+  "fileRole": "product copy, not the design-system file 7PGTHT5CQzbTsWZQnPIQce",
+  "canonicalDesignSystemLatest": null,
+  "tokenGeneratorInput": false,
+  "figmaAccess": "read-only get_screenshot for 19004:19090 and 19191:23569; other frames hashed from the existing discovery PNGs and not re-downloaded",
+  "html": {
+    "path": "docs/Sample/P2E - v2.0.html",
+    "sha256": "EC44978BC1EE768610D90DE58C33EB1642215D19FF6EA0968104C8A9F1EF3009",
+    "executed": false
+  },
+  "frames": [
+    {"nodeId": "19007:31414", "role": "mission-root-expand", "sha256": "DAAF7A3B2A3ADAA4CBB25A64132BC7D27CD662215F296BA649FF6923BAA6F5F2", "path": "docs/reports/figma-mission/figma-live/19007-31414.png", "capturedThisTurn": false},
+    {"nodeId": "19167:17699", "role": "mission-detail", "sha256": "9A4E98AAD8398AAD61C1FAB2F2152FAA09703070018BFD5D9D6213500880600B", "path": "docs/reports/figma-mission/figma-live/19167-17699.png", "capturedThisTurn": false},
+    {"nodeId": "19167:18446", "role": "waiting-detail", "sha256": "4CEFE6C51200B0B25A46B3385207B317FABEB11C36DE972EF1A2E64191C13EA3", "path": "docs/reports/figma-mission/figma-live/19167-18446.png", "capturedThisTurn": false},
+    {"nodeId": "19167:19609", "role": "claim-failure-content", "sha256": "0A507BF8D428626B5016ADE7669CB7B53EBEEEC494D275C73670F94277DFDD4D", "path": "docs/reports/figma-mission/figma-live/19167-19609.png", "capturedThisTurn": false, "note": "Full-screen Back/Try Again. Product modal is E-135."},
+    {"nodeId": "19161:16951", "role": "games-for-you", "sha256": "3AF42CD2DA62896143A563C1CB1DE6E7E6C46035B2D92FE6912966F30A47D104", "path": "docs/reports/figma-mission/figma-live/19161-16951.png", "capturedThisTurn": false},
+    {"nodeId": "19167:21612", "role": "games-all", "sha256": "850F2E25B56EAD0AFD6E985CB076F66DD799C5A3C7B1F402CFA9CE917FCA0920", "path": "docs/reports/figma-mission/figma-live/19167-21612.png", "capturedThisTurn": false},
+    {"nodeId": "19167:21934", "role": "game-filter", "sha256": "2C118AD5F753B412FBD4712F4E31A9A9E5946E052D2494EE11C0E4C519BFBF49", "path": "docs/reports/figma-mission/figma-live/19167-21934.png", "capturedThisTurn": false},
+    {"nodeId": "19167:22711", "role": "quest-active", "sha256": "ECE67E69E617AE7667A72DC59E5E132410623218B8AA762D06037A0039E31EE8", "path": "docs/reports/figma-mission/figma-live/19167-22711.png", "capturedThisTurn": false},
+    {"nodeId": "19167:23152", "role": "quest-completed", "sha256": "3985A36219293F198A73B28B179075E4F8704F82048024F36B84B71D1639AD08", "path": "docs/reports/figma-mission/figma-live/19167-23152.png", "capturedThisTurn": false},
+    {"nodeId": "19163:17101", "role": "apps", "sha256": "D1132FCAE104CBD8852DF9709B633E391EA4BF37DD37341AC9F105576A65B7E3", "path": "docs/reports/figma-mission/figma-live/19163-17101.png", "capturedThisTurn": false},
+    {"nodeId": "19170:18368", "role": "app-detail", "sha256": "BED342982310AAB49E764E8170E1043A0CA9D240EDEDFD43429E37FA9910AD6A", "path": "docs/reports/figma-mission/figma-live/19170-18368.png", "capturedThisTurn": false},
+    {"nodeId": "19170:19042", "role": "app-downloading", "sha256": "27A52DAEC59480BB7C336F4C23D1CA4A4BF107825C6D1749673F269951CB7992", "path": "docs/reports/figma-mission/figma-live/19170-19042.png", "capturedThisTurn": false},
+    {"nodeId": "19163:18308", "role": "qa", "sha256": "0B9E99ABEDF972B2C40621FD37F9901B78463DA47DD10DDA4164CBFFDB5F6E77", "path": "docs/reports/figma-mission/figma-live/19163-18308.png", "capturedThisTurn": false},
+    {"nodeId": "19170:20467", "role": "qa-detail", "sha256": "48FBE743BD331109756ECF7436DB276B158ABBF66C0809567BF6782AA2388E74", "path": "docs/reports/figma-mission/figma-live/19170-20467.png", "capturedThisTurn": false},
+    {"nodeId": "19170:21253", "role": "qa-full", "sha256": "868BB2ACEA792FEDF9297CEC84AE8DD3DF7577210BA15E3BE6CAAC50211014EC", "path": "docs/reports/figma-mission/figma-live/19170-21253.png", "capturedThisTurn": false},
+    {"nodeId": "19164:17385", "role": "surveys", "sha256": "CDA1F096ADD2E2BA904F9D6F89F2AAFBA8CAB778210DB394D9F7832FFC7792B6", "path": "docs/reports/figma-mission/figma-live/19164-17385.png", "capturedThisTurn": false},
+    {"nodeId": "19171:19075", "role": "survey-intro", "sha256": "B76FC6E9CB295425A55A72B377BD93987B87DEDA37845B4E7DBE98EABADFF64D", "path": "docs/reports/figma-mission/figma-live/19171-19075.png", "capturedThisTurn": false},
+    {"nodeId": "19171:19506", "role": "survey-question", "sha256": "0F4ABE0F6DEB270AA8C9B5C5288710FF83A753333DC1135020B8D3FE1943C638", "path": "docs/reports/figma-mission/figma-live/19171-19506.png", "capturedThisTurn": false},
+    {"nodeId": "19171:19754", "role": "survey-leave", "sha256": "FF3A0C747CF3ACB330FFF31449F3DB93F5180BEC058C3CE6F04A2BD1FAEC0D99", "path": "docs/reports/figma-mission/figma-live/19171-19754.png", "capturedThisTurn": false},
+    {"nodeId": "19171:20262", "role": "survey-completed", "sha256": "068C4D5F4F238F67E7DE0EC8243ECB71DEC71CA7E78ACC594F1B0B62213F9F34", "path": "docs/reports/figma-mission/figma-live/19171-20262.png", "capturedThisTurn": false},
+    {"nodeId": "19171:20614", "role": "survey-screened-out", "sha256": "A707EA7698A8C25145ECE787404A98845ED1D26B36E6A891D7D0830F28C25983", "path": "docs/reports/figma-mission/figma-live/19171-20614.png", "capturedThisTurn": false},
+    {"nodeId": "19164:18593", "role": "platform", "sha256": "9AA044EFF3992B40E102040A1AD23959916C102894F92C76AEC4B52773544112", "path": "docs/reports/figma-mission/figma-live/19164-18593.png", "capturedThisTurn": false},
+    {"nodeId": "19004:19090", "role": "shared-history", "sha256": "3B75537B6FA6AD505C7513A2C2345F2C5B7017F807B3C12BEF3D83480C6AA433", "path": "docs/reports/figma-mission/implementation/snapshot/2026-11-21_mission-scope/frames/19004-19090.png", "capturedThisTurn": true, "originalWidth": 402, "originalHeight": 874},
+    {"nodeId": "19191:23569", "role": "campaign-join", "sha256": "6C50E9B47BF5E235F6CF5EABC1E590AAC48E459271272937DB2D99281A123AF0", "path": "docs/reports/figma-mission/implementation/snapshot/2026-11-21_mission-scope/frames/19191-23569.png", "capturedThisTurn": true, "originalWidth": 402, "originalHeight": 1180}
+  ]
+}

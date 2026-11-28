@@ -12,12 +12,14 @@ class CollectionSection extends StatelessWidget {
     required this.header,
     required this.content,
     this.footer,
+    this.compact = false,
     this.runtimeLocator,
   });
 
   final String elementId;
   final Widget header, content;
   final Widget? footer;
+  final bool compact;
   final UiRuntimeLocator? runtimeLocator;
 
   @override
@@ -32,15 +34,17 @@ class CollectionSection extends StatelessWidget {
     rawSetName: 'Section',
     rawVariantName: footer == null ? 'plain' : 'paged',
     variants: {'footer': (footer != null).toString()},
-    resolved: const {
-      'padding': CollectionTokens.sectionPadding,
+    resolved: {
+      'padding': compact ? 0 : CollectionTokens.sectionPadding,
       'gap': CollectionTokens.sectionContentGap,
     },
     declared: const {},
     child: Padding(
-      padding: const EdgeInsetsDirectional.symmetric(
-        vertical: CollectionTokens.sectionPadding,
-      ),
+      padding: compact
+          ? EdgeInsetsDirectional.zero
+          : const EdgeInsetsDirectional.symmetric(
+              vertical: CollectionTokens.sectionPadding,
+            ),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,

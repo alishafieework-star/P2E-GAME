@@ -11,6 +11,8 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   intl: any
+  mygame_p2e:
+    path: ../..
   p2e_design_system:
     path: ../../packages/design_system
 dev_dependencies:

@@ -4,6 +4,7 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'badges/badge_browser.dart';
 import 'components/components_browser.dart';
+import 'components/games_gallery.dart';
 import 'board/button_board.dart';
 import 'board/button_sample.dart';
 import 'board/preview_settings.dart';
@@ -215,7 +216,7 @@ class _ViewerShellState extends State<ViewerShell> {
               for (final type in AppButtonType.values)
                 type.name: appearanceName(l, type),
             }, (v) => change(() => appearance = v, filter: true)),
-            dropdown('scale', l.textScale, scale.toString(), {
+            dropdown('scale', l.textScale, viewerScaleChoice(scale), {
               '1.0': '1.0',
               '1.3': '1.3',
               '2.0': '2.0',
@@ -382,7 +383,7 @@ class _ViewerShellState extends State<ViewerShell> {
   Widget body() => UiIdentityScope(
     key: ValueKey('identity-route-$tab'),
     routeName:
-        'viewer.${["buttons", "badges", "text-fields", "password", "otp", "radio", "icons", "colors", "components"][tab]}',
+        'viewer.${["buttons", "badges", "text-fields", "password", "otp", "radio", "icons", "colors", "components", "games"][tab]}',
     child: browserBody(),
   );
   Widget browserBody() => tab == 1
@@ -403,6 +404,8 @@ class _ViewerShellState extends State<ViewerShell> {
       ? IconBrowser(selected: selected, onInspect: inspectRecord)
       : tab == 8
       ? ComponentsBrowser(selected: selected, onInspect: inspectRecord)
+      : tab == 9
+      ? const GamesGallery()
       : tab != 0
       ? Center(key: ValueKey('future-section-$tab'), child: Text(l.notAddedYet))
       : buttonsTab();
@@ -419,6 +422,7 @@ class _ViewerShellState extends State<ViewerShell> {
       l.icons,
       l.colors,
       l.components,
+      l.games,
     ];
     List<Widget> railItems() => [
       for (var i = 0; i < tabs.length; i++)

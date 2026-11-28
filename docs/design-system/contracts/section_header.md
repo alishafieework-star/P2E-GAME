@@ -8,6 +8,7 @@
 | Parameter | Type | Values / default | Figma source |
 |---|---|---|---|
 | elementId | `String` | required | identity |
+| presentation | `AppSectionHeaderPresentation` | `standard` (default), `shop` | Shop instance106:25201 |
 | title | `String` | one-tone title; empty when `subject` is set | Home section title |
 | lead | `String?` | muted prefix of a two-tone title | "About", "More Like", "More by" |
 | subject | `String?` | emphasized subject; replaces `title` | game or studio name |
@@ -24,6 +25,14 @@ Brightness is not a parameter. The Home action owns its trailing chevron, so `Ap
 | row | 36 | 0 | 10 | 0 | — |
 | title | 24 | start 12, end 12 | — | — | — |
 | action | 36 | 8 | 4 | 10 | chevron Fill 20 |
+| Shop action | 36 | horizontal12, vertical8 | no chevron | 10 | none |
+
+`shop` is the measured one-tone instance on the wireframe copy (D-180). It
+requires a nonempty action label and `actionChevron:false`; split titles and
+the registered mark have no Shop source and assert. Existing Home/Game Details
+padding remains8. The Shop title retains12px insets and the action uses the same
+14/18 Button-Small text. Native action semantics, press motion and2x growth stay
+shared. Light Shop fidelity awaits the owner's deferred source, not a new claim.
 
 ## Roles
 | Part | Dark | Light |
@@ -38,6 +47,12 @@ Title `English/Baseline/Title-Small`; action `English/Baseline/Button-Small`. Pe
 The action is a native button with D-021 press scale. A null callback keeps source paint and disabled semantics. The chevron mirrors in RTL through the icon registry. The title grows at text scale 2.0; there is no chrome cap.
 
 ## Inspector spec
+The optional `badge` slot is valid on the standard one-tone title. Games
+supplies a small tonal `AppBadge` with its own element identity. The badge
+immediately follows the title in reading order, with wrapping at constrained
+widths. The detached header `19218:25168` in file
+`fIJ70UuEUkL93YMFsNeket` is the Dark reference.
+
 ```json
-{"component": "AppSectionHeader", "componentId": "collection.section-header", "status": "provisional", "figma": {"dark": "18457:13111", "light": "18457:14912"}, "variants": ["title", "titleAndAction"]}
+{"component": "AppSectionHeader", "componentId": "collection.section-header", "status": "provisional", "figma": {"dark": "18457:13111", "light": "18457:14912", "shop": {"fileKey": "zfeAauxjuQsZW3ymibOIFi", "nodeId": "106:25201"}}, "variants": ["title", "titleAndAction", "shop"]}
 ```

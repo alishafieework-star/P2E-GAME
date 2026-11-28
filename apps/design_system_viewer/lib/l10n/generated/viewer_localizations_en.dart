@@ -33,6 +33,9 @@ class ViewerLocalizationsEn extends ViewerLocalizations {
   String get components => 'Components';
 
   @override
+  String get games => 'Games';
+
+  @override
   String get notAddedYet => 'Not added yet';
 
   @override
@@ -982,4 +985,14 @@ class ViewerLocalizationsEn extends ViewerLocalizations {
 
   @override
   String get testSkin => 'Test';
+
+  @override
+  String get fieldPresentation => 'Live presentation';
+
+  @override
+  String get fieldPresentationDetached => 'Detached Shop field';
+
+  @override
+  String get fieldDetachedNotice =>
+      'Engineering layout preview with representative registry artwork. The consuming feature owns its label, feedback, Apply action and product artwork; source catalog counts do not change.';
 }

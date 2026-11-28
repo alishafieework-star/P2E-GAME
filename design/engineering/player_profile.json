@@ -1,0 +1,192 @@
+{
+  "source": "P2E - v2.0.html effective screens.profile and CSS .you (D-200, D-204)",
+  "metrics": {
+    "avatar": 88,
+    "avatarLetter": 24,
+    "inset": 16,
+    "gap": 12,
+    "smallGap": 8,
+    "columnGap": 10,
+    "sectionGap": 32,
+    "cardPadding": 18,
+    "statsPadding": 14,
+    "cardRadius": 24,
+    "tileRadius": 22,
+    "coverHeight": 160,
+    "achievementWidth": 150,
+    "achievementArt": 76,
+    "gameIcon": 64,
+    "ratingIcon": 56,
+    "starTarget": 44,
+    "starGlyph": 36,
+    "starSelectedScale": 1.08,
+    "levelWidth": 70,
+    "levelArt": 44,
+    "barHeight": 8,
+    "badgeHeight": 26,
+    "badgeRadius": 9,
+    "achievementGlyph": 40,
+    "achievementGap": 6,
+    "arcStroke": 3,
+    "badgeTextLift": 2,
+    "badgeVertical": 4,
+    "arcInset": 0.1,
+    "arcBottom": 0.38,
+    "arcHeight": 0.76,
+    "arcStemWidth": 3,
+    "arcStemInset": 4,
+    "arcStemLength": 0.45,
+    "badgeGradientX": 0.3420201433,
+    "badgeGradientY": 0.9396926208,
+    "summaryCenterX": -0.2,
+    "summaryCenterY": -0.3,
+    "summaryRadius": 0.8845903,
+    "shadowOffset": 6,
+    "shadowSigma": 6,
+    "shadowAlpha": 0.18,
+    "statGlyph": 24,
+    "rankArt": 40,
+    "sheetHeroArt": 72,
+    "rankWidth": 48,
+    "rankPadding": 10,
+    "rankTextTop": 4,
+    "rankConnectorStart": 23,
+    "rankConnectorTop": 52,
+    "rankConnectorEnd": 8,
+    "rankCurrentConnectorEnd": 24,
+    "rankConnectorWidth": 3,
+    "rankCurrentGap": 22,
+    "rankConnectorRadius": 2,
+    "heroTop": 6,
+    "heroBottom": 14,
+    "heroRule": 1,
+    "sheetGameIcon": 28,
+    "galleryHeight": 190,
+    "reviewGlyph": 16,
+    "actionHeight": 40,
+    "actionRadius": 20,
+    "actionBorder": 1.5,
+    "questBarHeight": 5,
+    "questBarAlpha": 0.25,
+    "questGradientMidpoint": 0.6,
+    "questLabelGap": 8,
+    "questBadgeGlyph": 15,
+    "compactCoinGlyph": 16,
+    "reviewGap": 14,
+    "reviewImageRadius": 14,
+    "recentArtworkY": -0.4
+  },
+  "motion": {
+    "ratingHold": 500,
+    "ratingFade": 300,
+    "starChange": 200
+  },
+  "text": {
+    "heading": {
+      "size": 20,
+      "lineHeight": 28,
+      "weight": 600,
+      "letterSpacing": -0.8
+    },
+    "amount": {
+      "size": 30,
+      "lineHeight": 30,
+      "weight": 600,
+      "letterSpacing": -1.2
+    },
+    "caption": {
+      "size": 13,
+      "lineHeight": 18,
+      "weight": 500,
+      "letterSpacing": -0.52
+    },
+    "achievementAmount": {
+      "size": 15,
+      "lineHeight": 20,
+      "weight": 800,
+      "letterSpacing": 0
+    },
+    "badge": {
+      "size": 13,
+      "lineHeight": 18,
+      "weight": 600,
+      "letterSpacing": -0.52
+    },
+    "rank": {
+      "size": 18,
+      "lineHeight": 24,
+      "weight": 600,
+      "letterSpacing": -0.72
+    },
+    "playtimeAmount": {
+      "size": 40,
+      "lineHeight": 44,
+      "weight": 600,
+      "letterSpacing": -1.6
+    },
+    "playtimeTitle": {
+      "size": 28,
+      "lineHeight": 36,
+      "weight": 600,
+      "letterSpacing": -1.12
+    },
+    "reviewLink": {
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 600,
+      "letterSpacing": -0.56
+    },
+    "action": {
+      "size": 15,
+      "lineHeight": 20,
+      "weight": 600,
+      "letterSpacing": -0.6
+    }
+  },
+  "paints": {
+    "level": {
+      "dark": "#7CC4F4",
+      "light": "#0B84C6"
+    },
+    "star": "#7CACF8",
+    "badgeStart": "#FF3B4A",
+    "badgeEnd": "#C3121F",
+    "summaryStart": "#55D0E6",
+    "summaryEnd": "#118AA1",
+    "uncommonBackground": {
+      "dark": "#0E3B26",
+      "light": "#D6F5E3"
+    },
+    "uncommonText": {
+      "dark": "#6FDC9A",
+      "light": "#0B6B3A"
+    },
+    "rareBackground": {
+      "dark": "#2A2F6B",
+      "light": "#E1E4FF"
+    },
+    "rareText": {
+      "dark": "#B3BBFF",
+      "light": "#3240A8"
+    },
+    "badgeInk": "#FFFFFF",
+    "badgeShadow": "#000000",
+    "statStart": "#57D6E8",
+    "statEnd": "#0B8AA0",
+    "statStar": "#FFD84A",
+    "coinPlate": "#A1F2DC",
+    "coinInk": "#005143",
+    "reviewSuccess": "#00C951",
+    "questStart": "#00A6F4",
+    "questMiddle": "#8B5CF6",
+    "questEnd": "#EC4899",
+    "reviewLink": {
+      "dark": "#00A6F4",
+      "light": "#006794"
+    },
+    "action": {
+      "dark": "#7CACF8",
+      "light": "#0B57D0"
+    }
+  }
+}

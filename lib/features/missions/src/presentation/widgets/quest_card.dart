@@ -1,3 +1,5 @@
+import 'quest_entrance.dart';
+
 import 'package:flutter/material.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
 import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
@@ -50,6 +52,8 @@ class QuestCard extends StatelessWidget {
     this.showMark = true,
     this.onAction,
     this.runtimeLocator,
+    this.countdownChild,
+    this.entranceIndex = 0,
   }) : assert(status.length > 0);
 
   final String elementId, gameName, creator, actionLabel;
@@ -65,6 +69,8 @@ class QuestCard extends StatelessWidget {
   final bool showMark;
   final VoidCallback? onAction;
   final UiRuntimeLocator? runtimeLocator;
+  final Widget? countdownChild;
+  final int entranceIndex;
 
   static const _radius = BorderRadiusDirectional.all(
     Radius.circular(HomeTokens.questRadius),
@@ -73,132 +79,77 @@ class QuestCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final dark = Theme.of(context).brightness == Brightness.dark;
-    final statusColor = HomeRoles.questStatus.resolve(context);
-    return ElementIdentity(
-      elementId: elementId,
-      runtimeLocator: UiIdentityScope.resolve(
-        context,
-        override: runtimeLocator,
-      ),
-      componentId: 'quest.card',
-      structureRef: 'quest.card',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
-      variantId: dark ? '18457:13272' : '18457:15685',
-      componentSetId: null,
-      rawSetName: 'Game Card',
-      rawVariantName: started ? 'started' : 'not-started',
-      variants: {'started': started.toString()},
-      resolved: const {},
-      declared: {'steps': rewards.length, 'completed': completed},
-      child: DecoratedBox(
-        position: DecorationPosition.foreground,
-        decoration: BoxDecoration(
-          border: HomeStrokes.quest.resolve(context),
-          borderRadius: _radius,
+    return QuestEntrance(
+      index: entranceIndex,
+      child: ElementIdentity(
+        elementId: elementId,
+        runtimeLocator: UiIdentityScope.resolve(
+          context,
+          override: runtimeLocator,
         ),
+        componentId: 'quest.card',
+        structureRef: 'quest.card',
+        fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+        variantId: dark ? '18457:13272' : '18457:15685',
+        componentSetId: null,
+        rawSetName: 'Game Card',
+        rawVariantName: started ? 'started' : 'not-started',
+        variants: {'started': started.toString()},
+        resolved: const {},
+        declared: {'steps': rewards.length, 'completed': completed},
         child: DecoratedBox(
+          position: DecorationPosition.foreground,
           decoration: BoxDecoration(
-            color: HomeRoles.questSurface.resolve(context),
+            border: HomeStrokes.quest.resolve(context),
             borderRadius: _radius,
           ),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              GameInfoRow(
-                elementId: '$elementId.info',
-                layout: GameInfoLayout.quest,
-                icon: icon,
-                name: gameName,
-                creator: creator,
-                actionLabel: actionLabel,
-                caption: caption,
-                showMark: showMark,
-                onAction: onAction,
-              ),
-              Padding(
-                padding: const EdgeInsetsDirectional.symmetric(
-                  horizontal: HomeTokens.questBodyPadHorizontal,
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              color: HomeRoles.questSurface.resolve(context),
+              borderRadius: _radius,
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                GameInfoRow(
+                  elementId: '$elementId.info',
+                  layout: GameInfoLayout.quest,
+                  icon: icon,
+                  name: gameName,
+                  creator: creator,
+                  actionLabel: actionLabel,
+                  caption: caption,
+                  showMark: showMark,
+                  onAction: onAction,
                 ),
-                child: ClipRRect(
-                  borderRadius: const BorderRadiusDirectional.all(
-                    Radius.circular(HomeTokens.questPanelRadius),
+                Padding(
+                  padding: const EdgeInsetsDirectional.symmetric(
+                    horizontal: HomeTokens.questBodyPadHorizontal,
                   ),
-                  child: ColoredBox(
-                    color: HomeRoles.questPanel.resolve(context),
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        CustomPaint(
-                          foregroundPainter: _BottomRule(
-                            HomeRoles.questDivider.resolve(context),
-                          ),
-                          child: Padding(
-                            padding: const EdgeInsetsDirectional.fromSTEB(
-                              HomeTokens.questTrackPadHorizontal,
-                              HomeTokens.questTrackInsetTop,
-                              HomeTokens.questTrackPadHorizontal,
-                              HomeTokens.questTrackInsetBottom,
-                            ),
-                            child: QuestProgress(
-                              elementId: '$elementId.progress',
-                              rewards: rewards,
-                              completed: completed,
-                              started: started,
-                              semanticLabel: progressLabel,
-                            ),
-                          ),
-                        ),
-                        Padding(
-                          padding: const EdgeInsetsDirectional.all(
-                            HomeTokens.questDetailsPadding,
-                          ),
-                          child: Row(
-                            children: [
-                              Expanded(
-                                child: Wrap(
-                                  spacing: HomeTokens.questStatusGap,
-                                  crossAxisAlignment: WrapCrossAlignment.center,
-                                  children: [
-                                    for (final part in status)
-                                      Text(
-                                        part.text,
-                                        style:
-                                            (part.numeric
-                                                    ? HomeText.questStatusNumber
-                                                    : HomeText.questStatus)
-                                                .copyWith(color: statusColor),
-                                      ),
-                                  ],
-                                ),
-                              ),
-                              const SizedBox(width: HomeTokens.questDetailsGap),
-                              RewardBadge(
-                                elementId: '$elementId.total',
-                                appearance: RewardBadgeAppearance.total,
-                                amount: total.earned,
-                                secondaryAmount: total.possible,
-                                unit: total.unit,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
+                  child: QuestPanel(
+                    elementId: elementId,
+                    rewards: rewards,
+                    completed: completed,
+                    started: started,
+                    progressLabel: progressLabel,
+                    status: status,
+                    total: total,
                   ),
                 ),
-              ),
-              Padding(
-                padding: const EdgeInsetsDirectional.all(
-                  HomeTokens.questFooterPadding,
+                Padding(
+                  padding: const EdgeInsetsDirectional.all(
+                    HomeTokens.questFooterPadding,
+                  ),
+                  child:
+                      countdownChild ??
+                      Countdown(
+                        units: countdown,
+                        semanticLabel: countdownLabel,
+                      ),
                 ),
-                child: Countdown(
-                  units: countdown,
-                  semanticLabel: countdownLabel,
-                ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),
@@ -224,4 +175,126 @@ class _BottomRule extends CustomPainter {
 
   @override
   bool shouldRepaint(_BottomRule oldDelegate) => oldDelegate.color != color;
+}
+
+/// Shared source body for Home and Mission. Header/footer remain caller-owned.
+class QuestPanel extends StatelessWidget {
+  const QuestPanel({
+    super.key,
+    required this.elementId,
+    required this.rewards,
+    required this.completed,
+    required this.started,
+    required this.progressLabel,
+    required this.status,
+    required this.total,
+  });
+  final String elementId, progressLabel;
+  final List<QuestStepReward> rewards;
+  final int completed;
+  final bool started;
+  final List<QuestStatusPart> status;
+  final QuestTotal total;
+  @override
+  Widget build(BuildContext context) {
+    final statusColor = HomeRoles.questStatus.resolve(context);
+    return ClipRRect(
+      borderRadius: const BorderRadiusDirectional.all(
+        Radius.circular(HomeTokens.questPanelRadius),
+      ),
+      child: ColoredBox(
+        color: HomeRoles.questPanel.resolve(context),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            CustomPaint(
+              foregroundPainter: _BottomRule(
+                HomeRoles.questDivider.resolve(context),
+              ),
+              child: Padding(
+                padding: const EdgeInsetsDirectional.fromSTEB(
+                  HomeTokens.questTrackPadHorizontal,
+                  HomeTokens.questTrackInsetTop,
+                  HomeTokens.questTrackPadHorizontal,
+                  HomeTokens.questTrackInsetBottom,
+                ),
+                child: QuestProgress(
+                  elementId: '$elementId.progress',
+                  rewards: rewards,
+                  completed: completed,
+                  started: started,
+                  semanticLabel: progressLabel,
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsetsDirectional.all(
+                HomeTokens.questDetailsPadding,
+              ),
+              child: MediaQuery.textScalerOf(context).scale(1) > 1
+                  ? Wrap(
+                      spacing: HomeTokens.questDetailsGap,
+                      runSpacing: HomeTokens.questDetailsGap,
+                      alignment: WrapAlignment.spaceBetween,
+                      crossAxisAlignment: WrapCrossAlignment.center,
+                      children: [
+                        Wrap(
+                          spacing: HomeTokens.questStatusGap,
+                          children: [
+                            for (final part in status)
+                              Text(
+                                part.text,
+                                style:
+                                    (part.numeric
+                                            ? HomeText.questStatusNumber
+                                            : HomeText.questStatus)
+                                        .copyWith(color: statusColor),
+                              ),
+                          ],
+                        ),
+                        RewardBadge(
+                          elementId: '$elementId.total',
+                          appearance: RewardBadgeAppearance.total,
+                          amount: total.earned,
+                          secondaryAmount: total.possible,
+                          unit: total.unit,
+                        ),
+                      ],
+                    )
+                  : Row(
+                      children: [
+                        Expanded(
+                          child: Wrap(
+                            spacing: HomeTokens.questStatusGap,
+                            crossAxisAlignment: WrapCrossAlignment.center,
+                            children: [
+                              for (final part in status)
+                                Text(
+                                  part.text,
+                                  style:
+                                      (part.numeric
+                                              ? HomeText.questStatusNumber
+                                              : HomeText.questStatus)
+                                          .copyWith(color: statusColor),
+                                ),
+                            ],
+                          ),
+                        ),
+                        const SizedBox(width: HomeTokens.questDetailsGap),
+                        RewardBadge(
+                          elementId: '$elementId.total',
+                          appearance: RewardBadgeAppearance.total,
+                          amount: total.earned,
+                          secondaryAmount: total.possible,
+                          unit: total.unit,
+                        ),
+                      ],
+                    ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
 }

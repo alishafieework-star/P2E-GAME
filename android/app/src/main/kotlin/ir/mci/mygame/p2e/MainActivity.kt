@@ -8,9 +8,17 @@ import io.flutter.plugin.common.MethodChannel
 
 class MainActivity : FlutterActivity() {
     private var sms: SmsUserConsentHandler? = null
+    private var installs: AndroidGameInstallHandler? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        val installHandler = AndroidGameInstallHandler(this)
+        installs = installHandler
+        installHandler.register()
+        MethodChannel(
+            flutterEngine.dartExecutor.binaryMessenger,
+            "ir.mci.mygame.p2e/android_game_install",
+        ).setMethodCallHandler(installHandler)
         val handler = SmsUserConsentHandler(this)
         sms = handler
         EventChannel(
@@ -28,6 +36,26 @@ class MainActivity : FlutterActivity() {
                 result.notImplemented()
             }
         }
+    }
+
+    override fun onRequestPermissionsResult(
+        requestCode: Int,
+        permissions: Array<out String>,
+        grantResults: IntArray,
+    ) {
+        if (requestCode == AndroidGameInstallHandler.NOTIFICATION_REQUEST) {
+            installs?.onNotificationPermission(
+                grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
+            )
+            return
+        }
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+    }
+
+    override fun onDestroy() {
+        installs?.dispose()
+        installs = null
+        super.onDestroy()
     }
 
     @Deprecated("FlutterActivity still delivers the consent result here.")

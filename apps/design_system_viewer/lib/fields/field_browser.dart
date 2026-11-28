@@ -34,6 +34,7 @@ class _FieldBrowserState extends State<FieldBrowser> {
       direction = 'auto',
       feedback = 'neutral',
       tone = 'source';
+  String presentation = 'source';
   double scale = 1;
   bool required = true,
       indicator = true,
@@ -93,6 +94,8 @@ class _FieldBrowserState extends State<FieldBrowser> {
       FieldSpec.all.where((s) => s.family == widget.family).toList();
   bool get isText => widget.family == FieldFamily.textField || isPassword;
   bool get isPassword => widget.family == FieldFamily.password;
+  bool get isDetached =>
+      widget.family == FieldFamily.textField && presentation == 'detached';
   bool get isRadio => widget.family == FieldFamily.radio;
   bool get hasDerived => isPassword || widget.family == FieldFamily.otp;
   Set<String> get states => {
@@ -156,10 +159,25 @@ class _FieldBrowserState extends State<FieldBrowser> {
           f(InspectionFieldId.enabled, snapshot.enabled),
         ],
         InspectionGroup.visuals: [
-          f(InspectionFieldId.background, spec.color('body')),
-          f(InspectionFieldId.borderColor, spec.color('body', stroke: true)),
+          f(
+            InspectionFieldId.background,
+            snapshot.resolvedPresentation.isEmpty
+                ? spec.color('body')
+                : snapshot.resolvedPresentation['background'],
+          ),
+          f(
+            InspectionFieldId.borderColor,
+            snapshot.resolvedPresentation.isEmpty
+                ? spec.color('body', stroke: true)
+                : snapshot.resolvedPresentation['borderColor'],
+          ),
           f(InspectionFieldId.resolvedStyles, {
-            ...spec.visualMetadata,
+            if (snapshot.resolvedPresentation.isEmpty)
+              ...spec.visualMetadata
+            else ...{
+              'basisStyles': spec.visualMetadata,
+              ...snapshot.resolvedPresentation,
+            },
             'effectiveFontFamily': snapshot.effectiveFontFamily,
             'actualTypography': snapshot.resolvedTypography,
             'textScale': snapshot.textScale,
@@ -168,12 +186,18 @@ class _FieldBrowserState extends State<FieldBrowser> {
               'groupHelperRole':
                   'Base TextField/supportText (engineering composition)',
           }),
-          f(InspectionFieldId.artworkSource, spec.icons),
+          f(
+            InspectionFieldId.artworkSource,
+            snapshot.resolvedPresentation.isEmpty
+                ? spec.icons
+                : snapshot.resolvedPresentation['leadingArtworkId'],
+          ),
         ],
         InspectionGroup.geometry: [
           f(
             InspectionFieldId.sourceDimensions,
-            snapshot.runtimeExtension?.startsWith('otp-group') == true
+            snapshot.resolvedPresentation.isNotEmpty ||
+                    snapshot.runtimeExtension?.startsWith('otp-group') == true
                 ? null
                 : spec.sourceSize,
           ),
@@ -291,13 +315,19 @@ class _FieldBrowserState extends State<FieldBrowser> {
   FieldInputOptions options(String id, TextEditingController controller) =>
       FieldInputOptions(
         controller: controller,
+        presentation: widget.family == FieldFamily.textField
+            ? FieldInputPresentation.values.byName(presentation)
+            : FieldInputPresentation.source,
+        leading: isDetached
+            ? const AssetAppIcon(AppIconId.crown, decorative: true)
+            : null,
         hint: l.fieldHint,
         supportingText: longCopy ? l.fieldLongHelper : l.fieldHelper,
         feedback: validation,
         requirement: requirement,
         requirementLabels: labels,
-        showRequirement: indicator,
-        showSupporting: supporting,
+        showRequirement: !isDetached && indicator,
+        showSupporting: !isDetached && supporting,
         showSupportingIcon: supportIcon,
         onSnapshot: (s) => observe(id, s),
       );
@@ -611,6 +641,17 @@ class _FieldBrowserState extends State<FieldBrowser> {
                       'dark': l.dark,
                       'light': l.light,
                     }, (v) => change(() => theme = v)),
+                    if (widget.family == FieldFamily.textField)
+                      control(
+                        'presentation',
+                        l.fieldPresentation,
+                        presentation,
+                        {
+                          'source': l.fieldSource,
+                          'detached': l.fieldPresentationDetached,
+                        },
+                        (v) => change(() => presentation = v),
+                      ),
                     if (hasDerived)
                       control('coverage', l.fieldSourceStatus, coverage, {
                         'source': l.fieldSource,
@@ -649,9 +690,10 @@ class _FieldBrowserState extends State<FieldBrowser> {
                         'success': l.fieldSuccess,
                         'error': l.fieldError,
                       }, (v) => change(() => feedback = v)),
-                    control('scale', l.textScale, scale.toString(), {
+                    control('scale', l.textScale, viewerScaleChoice(scale), {
                       '1.0': '1.0',
                       '1.3': '1.3',
+                      '2.0': '2.0',
                     }, (v) => change(() => scale = double.parse(v))),
                     control('direction', l.previewDirection, direction, {
                       'auto': l.followLanguage,
@@ -725,6 +767,7 @@ class _FieldBrowserState extends State<FieldBrowser> {
                   key: const ValueKey('fields-visible-count'),
                 ),
                 if (isText || isRadio) Text(l.fieldSourceIndicatorNotice),
+                if (isDetached) Text(l.fieldDetachedNotice),
               ],
             ),
           ),

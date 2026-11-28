@@ -33,6 +33,9 @@ class ViewerLocalizationsFa extends ViewerLocalizations {
   String get components => 'کامپوننت‌ها';
 
   @override
+  String get games => 'Games';
+
+  @override
   String get notAddedYet => 'هنوز اضافه نشده';
 
   @override
@@ -979,4 +982,14 @@ class ViewerLocalizationsFa extends ViewerLocalizations {
 
   @override
   String get testSkin => 'آزمایشی';
+
+  @override
+  String get fieldPresentation => 'نمایش تعاملی';
+
+  @override
+  String get fieldPresentationDetached => 'فیلد مستقل فروشگاه';
+
+  @override
+  String get fieldDetachedNotice =>
+      'پیش‌نمایش چیدمان مهندسی با آیکون نمونه از رجیستری. عنوان، بازخورد، دکمه اعمال و تصویر محصول در اختیار بخش مصرف‌کننده است؛ تعداد نمونه‌های منبع تغییر نمی‌کند.';
 }

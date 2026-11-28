@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../features/missions/missions.dart';
+import '../../features/shop/shop.dart';
 import '../../features/tour/tour.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../../shared/formatting/numbers.dart';
@@ -13,7 +14,7 @@ import '../../shared/tour/tour_target.dart';
 /// reference). The Navigator stays at every size class (D-102).
 const appTabIds = ['home', 'mission', 'games', 'leaderboard', 'shop'];
 
-/// Five-tab shell. The Shop badge waits for the shop feature.
+/// Five-tab shell. Badge counts come from each feature's read model.
 class AppShell extends ConsumerWidget {
   const AppShell({super.key, required this.shell});
   final StatefulNavigationShell shell;
@@ -23,6 +24,7 @@ class AppShell extends ConsumerWidget {
     final strings = AppLocalizations.of(context);
     final language = Localizations.localeOf(context).languageCode;
     final missions = ref.watch(missionBadgeCountProvider);
+    final shopCount = ref.watch(shopNavigationBadgeCountProvider);
     return Stack(
       fit: StackFit.expand,
       children: [
@@ -64,12 +66,24 @@ class AppShell extends ConsumerWidget {
                   AppNavigationDestination(
                     id: appTabIds[3],
                     label: strings.navLeaderboard,
-                    icon: AppIconId.leaderboard,
+                    icon: AppIconId.socialLeaderboard,
                   ),
                   AppNavigationDestination(
                     id: appTabIds[4],
                     label: strings.navShop,
                     icon: AppIconId.store,
+                    badge: shopCount == null
+                        ? null
+                        : AppNavigationBadge(
+                            label: formatCount(
+                              shopCount,
+                              languageCode: language,
+                            ),
+                            semanticLabel: strings.navBadge(
+                              strings.navShop,
+                              formatCount(shopCount, languageCode: language),
+                            ),
+                          ),
                   ),
                 ],
                 selectedDestinationId: appTabIds[shell.currentIndex],

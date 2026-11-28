@@ -1,3 +1,6 @@
+import 'widgets/countdown.dart';
+import 'widgets/quest_visibility.dart';
+
 import 'package:flutter/material.dart';
 import 'package:mygame_p2e/shared/tour/tour_target.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -68,11 +71,17 @@ class _QuestHomeSectionState extends ConsumerState<QuestHomeSection> {
           for (final (index, quest) in quests.indexed)
             _tourSlot(
               index,
-              _QuestEntry(
-                elementId: '$id.quest:${quest.id}',
-                quest: quest,
-                strings: strings,
-                language: language,
+              QuestVisibility(
+                child: TickerMode(
+                  enabled: index == page,
+                  child: QuestBoardEntry(
+                    elementId: '$id.quest:${quest.id}',
+                    entranceIndex: index,
+                    quest: quest,
+                    strings: strings,
+                    language: language,
+                  ),
+                ),
               ),
             ),
         ],
@@ -92,17 +101,22 @@ class _QuestHomeSectionState extends ConsumerState<QuestHomeSection> {
   }
 }
 
-class _QuestEntry extends ConsumerWidget {
-  const _QuestEntry({
+class QuestBoardEntry extends ConsumerWidget {
+  const QuestBoardEntry({
+    super.key,
     required this.elementId,
     required this.quest,
     required this.strings,
     required this.language,
+    this.entranceIndex = 0,
+    this.archived = false,
   });
 
   final String elementId, language;
+  final int entranceIndex;
   final Quest quest;
   final AppLocalizations strings;
+  final bool archived;
 
   String _count(int value) => formatCount(value, languageCode: language);
   String _two(int value) => formatTwoDigits(value, languageCode: language);
@@ -111,8 +125,7 @@ class _QuestEntry extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     // Each card owns its second tick, so the section shell, header and page
     // indicator stay still between ticks.
-    final now =
-        ref.watch(secondTickerProvider).value ?? ref.read(clockProvider).now();
+    final now = ref.read(clockProvider).now();
     final unit = strings.homePointsUnit;
     final done = quest.completedSteps, total = quest.steps.length;
     final left = quest.deadline.difference(now);
@@ -121,13 +134,16 @@ class _QuestEntry extends ConsumerWidget {
         hours = remaining.inHours % 24,
         minutes = remaining.inMinutes % 60,
         seconds = remaining.inSeconds % 60;
-    return QuestCard(
+    final card = QuestCard(
       elementId: elementId,
+      entranceIndex: entranceIndex,
       icon: NetworkImage(quest.game.icon.toString()),
       gameName: quest.game.name,
       creator: quest.game.creator,
       showMark: quest.game.registeredMark,
-      actionLabel: quest.started
+      actionLabel: archived
+          ? strings.gameMore
+          : quest.started
           ? strings.homeQuestContinue
           : strings.homeQuestStart,
       caption: switch (quest.game.access) {
@@ -155,6 +171,13 @@ class _QuestEntry extends ConsumerWidget {
         possible: _count(quest.possiblePoints),
         unit: unit,
       ),
+      countdownChild: archived
+          ? const SizedBox.shrink()
+          : _LiveQuestCountdown(
+              deadline: quest.deadline,
+              strings: strings,
+              language: language,
+            ),
       countdown: [
         CountdownUnit(digits: _two(days), label: strings.homeCountdownDay),
         CountdownUnit(digits: _two(hours), label: strings.homeCountdownHour),
@@ -169,6 +192,12 @@ class _QuestEntry extends ConsumerWidget {
       ],
       countdownLabel: strings.homeCountdownLabel(days, hours, minutes, seconds),
     );
+    return archived
+        ? MediaQuery(
+            data: MediaQuery.of(context).copyWith(disableAnimations: true),
+            child: card,
+          )
+        : card;
   }
 }
 
@@ -201,3 +230,37 @@ List<QuestStatusPart> _status(
 /// The first quest card is the tour's missions slot (D-146).
 Widget _tourSlot(int index, Widget card) =>
     index == 0 ? TourTarget(id: 'quests', child: card) : card;
+
+class _LiveQuestCountdown extends ConsumerWidget {
+  const _LiveQuestCountdown({
+    required this.deadline,
+    required this.strings,
+    required this.language,
+  });
+  final DateTime deadline;
+  final AppLocalizations strings;
+  final String language;
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final ticking = TickerMode.valuesOf(context).enabled;
+    final now =
+        (ticking ? ref.watch(secondTickerProvider).value : null) ??
+        ref.read(clockProvider).now();
+    final delta = deadline.difference(now);
+    final left = delta.isNegative ? Duration.zero : delta;
+    final days = left.inDays,
+        hours = left.inHours % 24,
+        minutes = left.inMinutes % 60,
+        seconds = left.inSeconds % 60;
+    String two(int n) => formatTwoDigits(n, languageCode: language);
+    return Countdown(
+      units: [
+        CountdownUnit(digits: two(days), label: strings.homeCountdownDay),
+        CountdownUnit(digits: two(hours), label: strings.homeCountdownHour),
+        CountdownUnit(digits: two(minutes), label: strings.homeCountdownMinute),
+        CountdownUnit(digits: two(seconds), label: strings.homeCountdownSecond),
+      ],
+      semanticLabel: strings.homeCountdownLabel(days, hours, minutes, seconds),
+    );
+  }
+}

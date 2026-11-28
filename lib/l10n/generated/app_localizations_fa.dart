@@ -12,6 +12,511 @@ class AppLocalizationsFa extends AppLocalizations {
   AppLocalizationsFa([String locale = 'fa']) : super(locale);
 
   @override
+  String get gameAboutPageTitle => 'دربارهٔ این بازی';
+
+  @override
+  String get gameAboutYes => 'دارد';
+
+  @override
+  String get gameAboutNo => 'ندارد';
+
+  @override
+  String get gameAboutFeatures => 'ویژگی‌ها';
+
+  @override
+  String get gameAboutRelease => 'تازه‌ها';
+
+  @override
+  String get gameAboutInformation => 'اطلاعات';
+
+  @override
+  String get gameAboutDeveloper => 'سازنده';
+
+  @override
+  String get gameAboutSize => 'حجم';
+
+  @override
+  String get gameAboutPurchases => 'خرید درون‌برنامه‌ای';
+
+  @override
+  String get gamesTour1Step1Title => 'نشان‌شده‌ها';
+
+  @override
+  String get gamesTour1Step1Body =>
+      'بازی‌های نشان‌شده‌تان را باز کنید و مستقیم به بازی بروید.';
+
+  @override
+  String get gamesTour1Step2Title => 'دانلودها';
+
+  @override
+  String get gamesTour1Step2Body =>
+      'صف دانلودها، به‌روزرسانی‌ها و بازی‌های نصب‌شده را ببینید.';
+
+  @override
+  String get gamesTour1Step3Title => 'جست‌وجو';
+
+  @override
+  String get gamesTour1Step3Body =>
+      'بازی‌ها را با نام، استودیو یا دسته پیدا کنید.';
+
+  @override
+  String get gamesTour1Step4Title => 'بازی هفته';
+
+  @override
+  String get gamesTour1Step4Body => 'بازی منتخب هفته را همین‌جا باز کنید.';
+
+  @override
+  String get gamesTour1Step5Title => 'بازی فوری';
+
+  @override
+  String get gamesTour1Step5Body => 'این بازی‌ها بدون دانلود باز می‌شوند.';
+
+  @override
+  String get gamesTour1Step6Title => 'بازی‌های تبلیغاتی';
+
+  @override
+  String get gamesTour1Step6Body =>
+      'در «چرا این تبلیغ؟» دلیل نمایش این بازی‌ها را ببینید.';
+
+  @override
+  String get gamesTour1Step7Title => 'پیشنهاد برای شما';
+
+  @override
+  String get gamesTour1Step7Body =>
+      'پیشنهادها بر اساس بازی‌های شما هستند. نشان، امتیاز هر بازی را می‌گوید.';
+
+  @override
+  String get gamesTour1Step8Title => 'بازی‌های نصبی';
+
+  @override
+  String get gamesTour1Step8Body =>
+      'این بازی‌ها را یک‌بار دانلود می‌کنید و معمولاً امتیاز بیشتری دارند.';
+
+  @override
+  String get gamesTour1Step9Title => 'بازی‌های رقابتی';
+
+  @override
+  String get gamesTour1Step9Body =>
+      'با هر برد می‌توانید در جدول همان بازی بالاتر بروید.';
+
+  @override
+  String get gamesTour1Step10Title => 'ریلز بازی';
+
+  @override
+  String get gamesTour1Step10Body =>
+      'برای دیدن ویدیوهای کوتاه بازیکنان و استودیوها روی آن‌ها بزنید.';
+
+  @override
+  String get gamesTour1Step11Title => 'استودیوهای ویژه';
+
+  @override
+  String get gamesTour1Step11Body =>
+      'استودیو را دنبال کنید تا از بازی‌ها و رویدادهای جدیدش باخبر شوید.';
+
+  @override
+  String get gamesTour1Step12Title => 'جدول برترین‌ها';
+
+  @override
+  String get gamesTour1Step12Body =>
+      'بین بازی‌های محبوب، پرطرفدار و تازه جابه‌جا شوید.';
+
+  @override
+  String get gamesTour1Step13Title => 'همهٔ استودیوها';
+
+  @override
+  String get gamesTour1Step13Body =>
+      'در صفحهٔ استودیو بازی‌ها، اخبار و رویدادهایش را ببینید.';
+
+  @override
+  String get gamesTour2Step1Title => 'فضای ذخیره‌سازی';
+
+  @override
+  String get gamesTour2Step1Body =>
+      'فضای خالی برای دانلود بازی‌ها روی این گوشی را ببینید.';
+
+  @override
+  String get gamesTour2Step2Title => 'در حال دانلود';
+
+  @override
+  String get gamesTour2Step2Body => 'دانلود جاری و صف دانلودها را ببینید.';
+
+  @override
+  String get gamesTour2Step3Title => 'به‌روزرسانی‌ها';
+
+  @override
+  String get gamesTour2Step3Body => 'بازی‌هایی را ببینید که نسخهٔ جدید دارند.';
+
+  @override
+  String get gamesTour2Step4Title => 'نصب‌شده';
+
+  @override
+  String get gamesTour2Step4Body => 'بازی‌های نصب‌شده را از اینجا باز کنید.';
+
+  @override
+  String get gamesTour2Step5Title => 'به‌روزرسانی خودکار';
+
+  @override
+  String get gamesTour2Step5Body => 'بازی‌ها را با وای‌فای به‌روز نگه دارید.';
+
+  @override
+  String get gamesTour3Step1Title => 'دربارهٔ این بازی';
+
+  @override
+  String get gamesTour3Step1Body =>
+      'دربارهٔ بازی، زمان به‌روزرسانی و دستگاه‌های سازگار بخوانید.';
+
+  @override
+  String get gamesTour3Step2Title => 'ویژگی‌ها';
+
+  @override
+  String get gamesTour3Step2Body => 'کارهایی که در بازی می‌توانید انجام دهید.';
+
+  @override
+  String get gamesTour3Step3Title => 'تازه‌ها';
+
+  @override
+  String get gamesTour3Step3Body => 'تغییرات آخرین نسخه را بخوانید.';
+
+  @override
+  String get gamesTour3Step4Title => 'اطلاعات';
+
+  @override
+  String get gamesTour3Step4Body =>
+      'سازنده، حجم، پلتفرم‌ها و خرید درون‌برنامه‌ای را ببینید.';
+
+  @override
+  String get gamesTour4Step1Title => 'امتیاز';
+
+  @override
+  String get gamesTour4Step1Body => 'میانگین و توزیع امتیازها را ببینید.';
+
+  @override
+  String get gamesTour4Step2Title => 'خلاصه';
+
+  @override
+  String get gamesTour4Step2Body => 'خلاصهٔ نظرهای بازیکنان به کمک هوش مصنوعی.';
+
+  @override
+  String get gamesTour4Step3Title => 'امتیاز بدهید';
+
+  @override
+  String get gamesTour4Step3Body => 'روی ستاره‌ها بزنید و نقدتان را بنویسید.';
+
+  @override
+  String get gamesTour4Step4Title => 'مرتب‌سازی';
+
+  @override
+  String get gamesTour4Step4Body =>
+      'نقدها ابتدا بر اساس ارتباط نمایش داده می‌شوند.';
+
+  @override
+  String get gamesTour4Step5Title => 'فیلتر ستاره‌ها';
+
+  @override
+  String get gamesTour4Step5Body =>
+      'فقط نقدهای دارای یک امتیاز مشخص را ببینید.';
+
+  @override
+  String get gamesTour4Step6Title => 'نقدها';
+
+  @override
+  String get gamesTour4Step6Body => 'نوشته‌های بازیکنان را بخوانید.';
+
+  @override
+  String get gamesTour5Step1Title => 'استودیو';
+
+  @override
+  String get gamesTour5Step1Body =>
+      'بازی‌ها و امتیاز استودیو را ببینید و برای دریافت خبرها دنبالش کنید.';
+
+  @override
+  String get gamesTour5Step2Title => 'رویدادهای زنده';
+
+  @override
+  String get gamesTour5Step2Body => 'رویدادهای جاری بازی‌های این استودیو.';
+
+  @override
+  String get gamesTour5Step3Title => 'پاداش دنبال‌کننده';
+
+  @override
+  String get gamesTour5Step3Body =>
+      'با دنبال کردن استودیو این پاداش باز می‌شود.';
+
+  @override
+  String get gamesTour5Step4Title => 'بازی‌ها';
+
+  @override
+  String get gamesTour5Step4Body => 'بازی‌های استودیو را باز یا نصب کنید.';
+
+  @override
+  String get gamesTour5Step5Title => 'خبرها';
+
+  @override
+  String get gamesTour5Step5Body => 'خبرها و رویدادهای استودیو.';
+
+  @override
+  String get gamesTour5Step6Title => 'به‌زودی';
+
+  @override
+  String get gamesTour5Step6Body =>
+      'پیش‌ثبت‌نام کنید تا هنگام انتشار امتیاز بگیرید.';
+
+  @override
+  String get gamesTour5Step7Title => 'محبوب‌ترین‌ها';
+
+  @override
+  String get gamesTour5Step7Body => 'پربازی‌ترین عنوان‌های این استودیو.';
+
+  @override
+  String get gamesTour5Step8Title => 'استودیوهای دیگر';
+
+  @override
+  String get gamesTour5Step8Body =>
+      'استودیوهای دیگری که ممکن است دوست داشته باشید.';
+
+  @override
+  String get gamesTour6Step1Title => 'کمپین';
+
+  @override
+  String get gamesTour6Step1Body => 'دربارهٔ کمپین و مجموع پاداشش بخوانید.';
+
+  @override
+  String get gamesTour6Step2Title => 'جزئیات';
+
+  @override
+  String get gamesTour6Step2Body =>
+      'زمان باقی‌مانده، تعداد شرکت‌کننده‌ها و بازی را ببینید.';
+
+  @override
+  String get gamesTour6Step3Title => 'مراحل';
+
+  @override
+  String get gamesTour6Step3Body =>
+      'پاداش هر مرحله و پیشرفتتان را هنگام بازی ببینید.';
+
+  @override
+  String get gamesTour6Step4Title => 'پیوستن';
+
+  @override
+  String get gamesTour6Step4Body =>
+      'با پیوستن به کمپین، ثبت پیشرفت شروع می‌شود.';
+
+  @override
+  String get gamesTour7Step1Title => 'سطح بازی';
+
+  @override
+  String get gamesTour7Step1Body =>
+      'سطح فعلی و زمان باقی‌مانده تا سطح بعدی را ببینید.';
+
+  @override
+  String get gamesTour7Step2Title => 'فعال یا تاریخچه';
+
+  @override
+  String get gamesTour7Step2Body => 'مأموریت‌های فعال یا تمام‌شده را ببینید.';
+
+  @override
+  String get gamesTour7Step3Title => 'مأموریت';
+
+  @override
+  String get gamesTour7Step3Body =>
+      'مراحل و امتیاز مأموریت را ببینید و از همان‌جا ادامه دهید.';
+
+  @override
+  String get gameWriteReview => 'نوشتن نقد';
+
+  @override
+  String gameReviewRate(String game) {
+    return 'به $game امتیاز بدهید';
+  }
+
+  @override
+  String get gameReviewRateThisGame => 'به این بازی امتیاز بدهید';
+
+  @override
+  String get gameReviewPrompt =>
+      'نقد شما عمومی است و با نام کاربری‌تان نمایش داده می‌شود.';
+
+  @override
+  String get gameReviewText => 'نقد شما';
+
+  @override
+  String get gameReviewTextHint => 'چه چیزی را دوست داشتید یا نداشتید؟';
+
+  @override
+  String get gameReviewTextOptional => '(اختیاری)';
+
+  @override
+  String gameReviewCount(String count, String limit) {
+    return '$count / $limit';
+  }
+
+  @override
+  String get gameReviewSubmit => 'ارسال نقد';
+
+  @override
+  String get gameReviewSubmitting => 'در حال ارسال نقد';
+
+  @override
+  String get gameReviewFailure => 'نقد ارسال نشد. دوباره امتحان کنید.';
+
+  @override
+  String get gameReviewMostRelevant => 'مرتبط‌ترین';
+
+  @override
+  String get gameReviewNoMatches => 'نقدی با این امتیاز پیدا نشد.';
+
+  @override
+  String gameReviewTooLong(String limit) {
+    return 'حداکثر $limit نویسه وارد کنید.';
+  }
+
+  @override
+  String get gameProgressHeading => 'پیشرفت شما در این بازی';
+
+  @override
+  String get gameProgressOffline =>
+      'اینترنت قطع است. برای دیدن پیشرفت بازی دوباره وصل شوید.';
+
+  @override
+  String get gameProgressLoading => 'در حال بارگذاری پیشرفت بازی…';
+
+  @override
+  String get gamePlayLevel => 'سطح بازی';
+
+  @override
+  String get gameProgressAchievements => 'دستاوردها';
+
+  @override
+  String get gameProgressMinutesPlayed => 'دقیقه بازی‌شده';
+
+  @override
+  String gameProgressMinutes(String minutes) {
+    return '$minutes دقیقه';
+  }
+
+  @override
+  String gameProgressHours(int hours) {
+    final intl.NumberFormat hoursNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
+    final String hoursString = hoursNumberFormat.format(hours);
+
+    return '$hoursString ساعت';
+  }
+
+  @override
+  String gameProgressCurrent(String minutes) {
+    return '$minutes دقیقه · اکنون';
+  }
+
+  @override
+  String gameProgressNextLevel(String minutes, String level) {
+    return '$minutes دقیقه تا $level';
+  }
+
+  @override
+  String gameProgressCardNext(String minutes, String level) {
+    return '$minutes دقیقه · سطح بعدی $level';
+  }
+
+  @override
+  String gameProgressEarned(String percent) {
+    return '$percent٪ به‌دست‌آمده';
+  }
+
+  @override
+  String get gameLeaderboard => 'جدول رتبه‌بندی';
+
+  @override
+  String get gameLeaderboardLoading => 'در حال بارگذاری جدول رتبه‌بندی…';
+
+  @override
+  String get gameLeaderboardUnavailableOffline =>
+      'برای دیدن جدول رتبه‌بندی به اینترنت وصل شوید.';
+
+  @override
+  String get gameLeaderboardPosition => 'جایگاه شما';
+
+  @override
+  String get gameLeaderboardRank => 'رتبه';
+
+  @override
+  String get gameLeaderboardPoints => 'امتیاز';
+
+  @override
+  String get gameLeaderboardNextRank => 'تا رتبهٔ بعدی';
+
+  @override
+  String get gameLeaderboardSearchPlayers => 'جست‌وجوی بازیکنان';
+
+  @override
+  String get gamesViewAll => 'مشاهده همه';
+
+  @override
+  String get gamesEmptyBookmarksFilter => 'در این دسته بازی ذخیره‌شده‌ای نیست.';
+
+  @override
+  String get gamesEmptyCatalog => 'فعلاً بازی‌ای برای نمایش وجود ندارد.';
+
+  @override
+  String get gamesSearchRecents => 'جست‌وجوهای اخیر';
+
+  @override
+  String get gamesSearchHint => 'جست‌وجوی بازی یا استودیو';
+
+  @override
+  String get gamesSearchClear => 'پاک کردن';
+
+  @override
+  String get gamesSearchTop => 'جست‌وجوهای برتر';
+
+  @override
+  String get gamesSearchStudios => 'استودیوها';
+
+  @override
+  String gamesSearchResultCount(int count, String displayCount) {
+    return '$displayCount نتیجه';
+  }
+
+  @override
+  String get gamesSearchCategories => 'دسته‌ها';
+
+  @override
+  String get gamesFilterAll => 'همه';
+
+  @override
+  String get gamesFilterInstant => 'فوری';
+
+  @override
+  String get gamesFilterInstall => 'نصبی';
+
+  @override
+  String get gamesNoSearchResults => 'نتیجه‌ای پیدا نشد';
+
+  @override
+  String get gamesFollow => 'دنبال کردن';
+
+  @override
+  String get gamesFollowing => 'دنبال می‌کنید';
+
+  @override
+  String get gamesNotify => 'اعلان‌ها';
+
+  @override
+  String get gamesReelLike => 'پسندیدن';
+
+  @override
+  String get gamesReelComment => 'نظر';
+
+  @override
+  String get gamesReelSave => 'ذخیرهٔ ریل';
+
+  @override
+  String get gamesReelShare => 'اشتراک‌گذاری';
+
+  @override
+  String get gamesBookmarksDescription => 'بازی‌هایی که برای بعد ذخیره کردید';
+
+  @override
   String get appTitle => 'مای‌گیم P2E';
 
   @override
@@ -26,11 +531,11 @@ class AppLocalizationsFa extends AppLocalizations {
       'جای‌نگهدار موقت آماده — صفحه‌های محصول هنوز ساخته نشده‌اند.';
 
   @override
-  String get authTitle => 'بازی کنید. امتیاز بگیرید. برنده شوید.';
+  String get authTitle => 'بازی کن. امتیاز بگیر. برنده شو.';
 
   @override
   String get authSubtitle =>
-      'ایمیل یا شماره موبایل خود را وارد کنید و بازی را شروع کنید.';
+      'ایمیل یا شمارهٔ موبایلت رو وارد کن و بازی رو شروع کن.';
 
   @override
   String get authPoints => 'امتیاز';
@@ -42,10 +547,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authIdentifier => 'ایمیل یا شماره موبایل';
 
   @override
-  String get authHint => 'ایمیل یا شماره موبایل را وارد کنید';
+  String get authHint => 'ایمیل یا شمارهٔ موبایلت رو وارد کن';
 
   @override
-  String get authRemember => 'مرا برای دفعه بعد به خاطر بسپار.';
+  String get authRemember => 'من رو برای دفعهٔ بعد به خاطر بسپار';
 
   @override
   String get authContinue => 'ادامه';
@@ -57,11 +562,11 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authContinueEmail => 'ادامه با ایمیل';
 
   @override
-  String get authPhoneHelper => 'یک کد یک‌بارمصرف برایتان پیامک می‌کنیم';
+  String get authPhoneHelper => 'یه کد یک‌بارمصرف برات پیامک می‌کنیم.';
 
   @override
   String get authEmailHelper =>
-      'اگر قبلاً ثبت‌نام کرده‌اید، در مرحله بعد رمز عبور را وارد می‌کنید.';
+      'اگه قبلاً ثبت‌نام کردی، مرحلهٔ بعد رمز عبورت رو وارد کن.';
 
   @override
   String get authDivider => 'یا ادامه با';
@@ -94,10 +599,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authLoading => 'در حال ورود';
 
   @override
-  String get authOffline => 'اتصال اینترنت برقرار نیست. دوباره تلاش کنید.';
+  String get authOffline => 'اینترنت وصل نیست. دوباره امتحان کن.';
 
   @override
-  String get authServer => 'سرویس در دسترس نیست. دوباره تلاش کنید.';
+  String get authServer => 'سرویس در دسترس نیست. دوباره امتحان کن.';
 
   @override
   String get authNotConfigured => 'ارتباط با سرور هنوز پیکربندی نشده است.';
@@ -110,10 +615,10 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get authRateLimited =>
-      'تعداد تلاش‌ها بیش از حد مجاز است. بعداً دوباره تلاش کنید.';
+      'تعداد تلاش‌ها از حد مجاز گذشته. بعداً دوباره امتحان کن.';
 
   @override
-  String get authUnknown => 'خطایی رخ داده است. دوباره تلاش کنید.';
+  String get authUnknown => 'خطایی پیش اومد. دوباره امتحان کن.';
 
   @override
   String get authUrlMissing => 'این پیوند هنوز پیکربندی نشده است.';
@@ -138,19 +643,19 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authBack => 'بازگشت';
 
   @override
-  String get authOtpTitle => 'صندوق پیام را بررسی کنید';
+  String get authOtpTitle => 'پیام‌هات رو بررسی کن';
 
   @override
   String get authOtpSubtitleLead => 'کد ارسال‌شده به ';
 
   @override
-  String get authOtpSubtitleEnd => ' را وارد کنید.';
+  String get authOtpSubtitleEnd => ' رو وارد کن.';
 
   @override
   String get authOtpLabel => 'کد یک‌بارمصرف';
 
   @override
-  String get authOtpResendPrompt => 'کد را نگرفتید؟';
+  String get authOtpResendPrompt => 'کد رو نگرفتی؟';
 
   @override
   String get authOtpResend => 'ارسال دوباره';
@@ -165,7 +670,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authOtpVerify => 'تأیید شماره موبایل';
 
   @override
-  String get authOtpInvalid => 'این کد درست نیست. دوباره تلاش کنید.';
+  String get authOtpInvalid => 'کد درست نیست. دوباره امتحان کن.';
 
   @override
   String get authOtpPrefix => 'این حرف با این کد یکی نیست.';
@@ -177,11 +682,11 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authOtpLoading => 'در حال بررسی';
 
   @override
-  String get authPasswordTitle => 'رمز عبور را وارد کنید';
+  String get authPasswordTitle => 'رمز عبورت رو وارد کن';
 
   @override
   String get authPasswordSubtitle =>
-      'برای برگشت به بازی، رمز عبور را وارد کنید.';
+      'برای برگشتن به بازی، رمز عبورت رو وارد کن.';
 
   @override
   String get authPasswordLoggingIn => 'ورود به‌عنوان';
@@ -193,7 +698,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authPasswordLabel => 'رمز عبور';
 
   @override
-  String get authPasswordHint => 'رمز عبور را وارد کنید';
+  String get authPasswordHint => 'رمز عبورت رو وارد کن';
 
   @override
   String get authPasswordShow => 'نمایش رمز عبور';
@@ -202,16 +707,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authPasswordHide => 'پنهان کردن رمز عبور';
 
   @override
-  String get authPasswordRemember => 'مرا به خاطر بسپار';
+  String get authPasswordRemember => 'من رو به خاطر بسپار';
 
   @override
-  String get authPasswordForgot => 'رمز عبور را فراموش کرده‌اید؟';
+  String get authPasswordForgot => 'رمز عبورت یادت رفته؟';
 
   @override
   String get authPasswordLogin => 'ورود';
 
   @override
-  String get authPasswordInvalid => 'این رمز عبور درست نیست. دوباره تلاش کنید.';
+  String get authPasswordInvalid => 'رمز عبور درست نیست. دوباره امتحان کن.';
 
   @override
   String get authResetWrongEmail => 'ایمیل اشتباه است؟';
@@ -223,22 +728,23 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authResetLoading => 'در حال بازنشانی';
 
   @override
-  String get authCreateTitle => 'رمز تازه بسازید';
+  String get authCreateTitle => 'یه رمز جدید بساز';
 
   @override
-  String get authCreateSubtitle => 'رمزی بگذارید که اینجا استفاده نکرده باشید.';
+  String get authCreateSubtitle =>
+      'رمزی انتخاب کن که قبلاً اینجا استفاده نکردی.';
 
   @override
   String get authCreatePasswordLabel => 'رمز تازه';
 
   @override
-  String get authCreatePasswordHint => 'رمز تازه را وارد کنید';
+  String get authCreatePasswordHint => 'رمز جدیدت رو وارد کن';
 
   @override
   String get authCreateConfirmLabel => 'تکرار رمز';
 
   @override
-  String get authCreateConfirmHint => 'رمز را دوباره وارد کنید';
+  String get authCreateConfirmHint => 'رمزت رو دوباره وارد کن';
 
   @override
   String get authCreateSubmit => 'ساخت رمز';
@@ -286,7 +792,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeSectionQuests => 'مأموریت و کوئست';
 
   @override
-  String get homeViewMore => 'مشاهده بیشتر';
+  String get homeViewMore => 'بیشتر ببین';
 
   @override
   String get homeViewAllMissions => 'همه مأموریت‌ها';
@@ -326,7 +832,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String homeQuestCompleted(String done, String total) {
-    return '$done از $total تکمیل شده';
+    return '$done از $total انجام شده';
   }
 
   @override
@@ -369,7 +875,7 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
-  String get homeSectionError => 'این بخش بارگذاری نشد.';
+  String get homeSectionError => 'این بخش باز نشد.';
 
   @override
   String get homeRetry => 'تلاش دوباره';
@@ -406,10 +912,581 @@ class AppLocalizationsFa extends AppLocalizations {
   String get navGames => 'بازی‌ها';
 
   @override
-  String get navLeaderboard => 'رتبه‌بندی';
+  String get navLeaderboard => 'اجتماعی';
 
   @override
   String get navShop => 'فروشگاه';
+
+  @override
+  String get shopTitle => 'فروشگاه';
+
+  @override
+  String get shopViewAll => 'مشاهده همه';
+
+  @override
+  String get shopCoinPacks => 'بسته‌های سکه';
+
+  @override
+  String get shopMciPackages => 'بسته‌های همراه اول';
+
+  @override
+  String get shopPhysicalPrizes => 'جوایز فیزیکی';
+
+  @override
+  String get shopPackValue => 'ارزش بسته';
+
+  @override
+  String get shopPackPrice => 'قیمت بسته';
+
+  @override
+  String shopBonus(String count) {
+    return '+ $count پاداش';
+  }
+
+  @override
+  String get shopBonusLabel => 'پاداش';
+
+  @override
+  String shopCoinCount(String count) {
+    return '$count سکه';
+  }
+
+  @override
+  String shopToken(String count) {
+    return '+$count T';
+  }
+
+  @override
+  String shopGigabytes(String count) {
+    return '$count گیگابایت';
+  }
+
+  @override
+  String shopDataTitle(String amount, String kind) {
+    return '$amount $kind';
+  }
+
+  @override
+  String get shopInternet => 'اینترنت';
+
+  @override
+  String get shopSms => 'پیامک';
+
+  @override
+  String shopDuration(String days) {
+    return '$days روز اعتبار';
+  }
+
+  @override
+  String get shopBuyPack => 'خرید بسته';
+
+  @override
+  String get shopInternetPackages => 'بسته‌های اینترنت';
+
+  @override
+  String get shopUnlimited => 'نامحدود';
+
+  @override
+  String get shopRedeemPack => 'دریافت بسته';
+
+  @override
+  String shopProgressPercent(String count) {
+    return '$count ٪';
+  }
+
+  @override
+  String get shopReceiptDuration => 'مدت';
+
+  @override
+  String shopReceiptDays(String days) {
+    return '$days روز';
+  }
+
+  @override
+  String shopReceiptPackAdded(String pack, String line) {
+    return '$pack به ($line) اضافه شد.';
+  }
+
+  @override
+  String get shopReceiptPackLine => '+۹۸ ۹۱۲ ۸۲۷۹۵۰۳';
+
+  @override
+  String get shopViewPack => 'مشاهده بسته';
+
+  @override
+  String get shopOr => 'یا';
+
+  @override
+  String get shopCashUnit => 'ریال';
+
+  @override
+  String get shopPromoDiscountKicker => '۲۰٪ تخفیف';
+
+  @override
+  String get shopPromoDiscountTitle => 'اولین خرید سکه';
+
+  @override
+  String get shopPromoDiscountBody => 'کد WELCOME20';
+
+  @override
+  String get shopPromoDiscountAction => 'خرید با تخفیف';
+
+  @override
+  String get shopPromoPrizeKicker => 'به دست بیاور. مال تو باشد.';
+
+  @override
+  String get shopPromoPrizeTitle => 'جوایز واقعی';
+
+  @override
+  String get shopPromoPrizeBody => 'برای بازیکن‌های واقعی';
+
+  @override
+  String get shopPromoPrizeAction => 'مشاهده جوایز';
+
+  @override
+  String get shopPrizeIphone => 'iPhone 18 Pro';
+
+  @override
+  String get shopPrizeIphoneDetail => '۲۵۶ گیگابایت';
+
+  @override
+  String get shopPrizePs5 => 'PS5 Pro';
+
+  @override
+  String get shopPrizePs5Detail => '۱ ترابایت';
+
+  @override
+  String get shopLoading => 'فروشگاه در حال بارگذاری است';
+
+  @override
+  String get shopEmpty => 'فروشگاه خالی است';
+
+  @override
+  String get shopError => 'فروشگاه بارگذاری نشد.';
+
+  @override
+  String get shopOffline => 'آفلاین هستید. دوباره تلاش کنید.';
+
+  @override
+  String get shopRetry => 'تلاش دوباره';
+
+  @override
+  String get shopCoinPacksBody =>
+      'هر بسته در یک جا. هر کدام امتیاز جایزه دارد.';
+
+  @override
+  String get shopPayNoteTitle => 'پرداخت با کارت بانکی یا قبض همراه.';
+
+  @override
+  String get shopPayNoteBody => 'سکه‌ها فوراً به حساب شما می‌نشینند.';
+
+  @override
+  String get shopHistory => 'تاریخچه';
+
+  @override
+  String get shopFilter => 'فیلتر';
+
+  @override
+  String get shopAllTransactions => 'همه تراکنش‌ها';
+
+  @override
+  String get shopAllTime => 'همه زمان‌ها';
+
+  @override
+  String get shopFilterTitle => 'فیلتر تاریخچه تراکنش';
+
+  @override
+  String get shopFilterCategories => 'دسته‌ها';
+
+  @override
+  String get shopFilterPrizes => 'جوایز فیزیکی';
+
+  @override
+  String get shopFilterPaymentWith => 'پرداخت با';
+
+  @override
+  String get shopFilterAll => 'همه';
+
+  @override
+  String get shopFilterCash => 'نقد';
+
+  @override
+  String get shopFilterIrr => '(ریال)';
+
+  @override
+  String get shopFilterCoins => 'سکه';
+
+  @override
+  String get shopFilterPoints => 'امتیاز';
+
+  @override
+  String get shopFilterAllMethods => 'همه روش‌ها';
+
+  @override
+  String get shopFilterDate => 'تاریخ پرداخت';
+
+  @override
+  String get shopFilterToday => 'امروز';
+
+  @override
+  String get shopFilterYesterday => 'دیروز';
+
+  @override
+  String get shopFilterLastWeek => 'هفته گذشته';
+
+  @override
+  String get shopFilterLastMonth => 'ماه گذشته';
+
+  @override
+  String get shopFilterLastYear => 'سال گذشته';
+
+  @override
+  String get shopFilterClear => 'پاک کردن فیلتر';
+
+  @override
+  String get shopFilterAllPackages => 'همه بسته‌ها';
+
+  @override
+  String get shopFilterInternet => 'بسته‌های اینترنت';
+
+  @override
+  String get shopFilterMessages => 'بسته‌های پیام';
+
+  @override
+  String get shopFilterCalls => 'بسته‌های تماس';
+
+  @override
+  String get shopFilterCombo => 'بسته‌های ترکیبی';
+
+  @override
+  String get shopReceiptBuy => 'خرید';
+
+  @override
+  String get shopReceiptProcessing => 'در حال پردازش سفارش';
+
+  @override
+  String get shopReceiptPrinting => 'در حال چاپ رسید';
+
+  @override
+  String get shopReceiptComplete => 'سفارش تکمیل شد';
+
+  @override
+  String get shopReceiptOrderFailed => 'سفارش ناموفق بود';
+
+  @override
+  String get shopReceiptConfirmed => 'پرداخت تأیید شد';
+
+  @override
+  String get shopReceiptFailed => 'پرداخت ناموفق بود';
+
+  @override
+  String get shopReceiptFailedBody => 'ممکن است مشکلی پیش آمده باشد.';
+
+  @override
+  String shopReceiptCoinsAdded(String count) {
+    return '+$count سکه به حساب شما اضافه شد';
+  }
+
+  @override
+  String shopReceiptBonusPoints(String count) {
+    return '+$count امتیاز جایزه';
+  }
+
+  @override
+  String get shopReceiptPackReady => 'بسته شما آماده استفاده است.';
+
+  @override
+  String get shopReceiptSave => 'ذخیره رسید';
+
+  @override
+  String get shopReceiptClose => 'بستن';
+
+  @override
+  String get shopReceiptTitle => 'عنوان';
+
+  @override
+  String get shopReceiptSubtotal => 'جمع جزء';
+
+  @override
+  String get shopReceiptTax => 'مالیات ۱۰٪';
+
+  @override
+  String get shopReceiptTotal => 'مجموع پرداخت';
+
+  @override
+  String get shopReceiptOrder => 'سفارش';
+
+  @override
+  String get shopReceiptMethod => 'روش پرداخت';
+
+  @override
+  String get shopReceiptDate => 'تاریخ';
+
+  @override
+  String get shopReceiptStatus => 'وضعیت';
+
+  @override
+  String get shopReceiptPackPrice => 'قیمت بسته';
+
+  @override
+  String get shopReceiptCoin => 'سکه';
+
+  @override
+  String get shopReceiptInternet => 'اینترنت';
+
+  @override
+  String get shopReceiptCalls => 'تماس';
+
+  @override
+  String get shopReceiptBank => 'کارت بانکی';
+
+  @override
+  String get shopReceiptCard => '۶۰۳۷ •••• ۵۰۴۶';
+
+  @override
+  String get shopReceiptOrderId => 'MG-۶۳۵۳۰۶';
+
+  @override
+  String get shopReceiptToken => 'ت';
+
+  @override
+  String get shopReceiptBrand => 'مای‌گیم';
+
+  @override
+  String shopReceiptBonus(String count) {
+    return '+$count جایزه';
+  }
+
+  @override
+  String get shopRecent => 'تراکنش‌های اخیر';
+
+  @override
+  String shopDismiss(String label) {
+    return 'حذف $label';
+  }
+
+  @override
+  String shopHistoryCoins(String count) {
+    return 'خرید $count سکه';
+  }
+
+  @override
+  String shopHistoryInternet(String amount) {
+    return 'خرید $amount اینترنت';
+  }
+
+  @override
+  String shopHistoryCalls(String count) {
+    return 'خرید $count تماس';
+  }
+
+  @override
+  String get shopWhen5gb => '۱۶ دسامبر ۰۸:۴۹';
+
+  @override
+  String get shopWhen2800 => '۱۴ دسامبر ۲۲:۰۵';
+
+  @override
+  String get shopWhen1300 => '۱۴ دسامبر ۱۵:۲۰';
+
+  @override
+  String get shopWhen220 => '۱۰ نوامبر ۱۲:۳۲';
+
+  @override
+  String get shopWhenCalls => '۴ نوامبر ۱۴:۲۶';
+
+  @override
+  String get shopWhen100 => '۲۸ اکتبر ۱۸:۲۶';
+
+  @override
+  String get shopWhen1gb => '۲۴ اکتبر ۲۲:۴۸';
+
+  @override
+  String get shopWhen1gbFailed => '۲۴ اکتبر ۲۲:۳۶';
+
+  @override
+  String get shopWhen1300Oct => '۵ اکتبر ۰۴:۱۱';
+
+  @override
+  String get shopSuccess => 'موفق';
+
+  @override
+  String get shopFailed => 'ناموفق';
+
+  @override
+  String shopBuyCoin(String count) {
+    return 'خرید $count سکه';
+  }
+
+  @override
+  String get shopLeaderboardTokens => 'توکن لیدربورد';
+
+  @override
+  String shopTokenCount(String count) {
+    return '+$count توکن';
+  }
+
+  @override
+  String get shopTotalPrice => 'قیمت نهایی';
+
+  @override
+  String get shopDiscountCode => 'کد تخفیف';
+
+  @override
+  String get shopDiscountHint => 'متن نمونه فیلد';
+
+  @override
+  String get shopApply => 'اعمال';
+
+  @override
+  String get shopPaymentMethod => 'روش پرداخت';
+
+  @override
+  String get shopPayPoints => 'امتیازهای مای‌گیم';
+
+  @override
+  String get shopPayWallet => 'کیف پول مای‌گیم';
+
+  @override
+  String get shopPayBank => 'کارت بانکی';
+
+  @override
+  String get shopPayBill => 'قبض همراه';
+
+  @override
+  String get shopPopular => 'پرطرفدار';
+
+  @override
+  String get shopMci => 'همراه اول';
+
+  @override
+  String shopBalance(String amount) {
+    return 'موجودی: $amount';
+  }
+
+  @override
+  String get shopBankDetail => 'هر کارت شتاب · درگاه شاپرک';
+
+  @override
+  String shopBillDetail(String number) {
+    return 'صورتحساب برای $number.';
+  }
+
+  @override
+  String get shopBillNumber => '۰۹۱۲ ۸۲۷ ۹۵۰۳';
+
+  @override
+  String get shopBillTitle => 'پیام‌هایتان را بررسی کنید';
+
+  @override
+  String get shopBillLead => 'کد ارسال‌شده به ';
+
+  @override
+  String get shopBillPhone => '+۹۸ ۹۱۲ ۸۲۷ ۹۵۰۳';
+
+  @override
+  String get shopBillStop => '.';
+
+  @override
+  String get shopBillContinue => 'ادامه با قبض همراه من';
+
+  @override
+  String get shopReceiptCheckoutDate => '۱۳ نوامبر ۲۰۲۶ • ۱۴:۲۶';
+
+  @override
+  String get shopLimitLeft => 'باقی‌مانده این ماه';
+
+  @override
+  String shopLimitAmount(String spent, String total, String unit) {
+    return '$spent / $total $unit';
+  }
+
+  @override
+  String get shopContinueWallet => 'ادامه با کیف پول بازی';
+
+  @override
+  String get shopCancel => 'انصراف';
+
+  @override
+  String shopMciLine(String line) {
+    return 'به خط همراه اول متصل ($line) ارسال می‌شود.';
+  }
+
+  @override
+  String get shopMciLineValue => '+۹۸ ۹۱۲ *** ۹۵۰۳';
+
+  @override
+  String get shopMciLineLead => 'به خط همراه اول متصل ';
+
+  @override
+  String shopMciLinePhone(String line) {
+    return '($line)';
+  }
+
+  @override
+  String get shopMciLineEnd => ' ارسال می‌شود.';
+
+  @override
+  String get shopCategoryCalls => 'تماس';
+
+  @override
+  String get shopCategoryMessage => 'پیام';
+
+  @override
+  String get shopCategoryCombo => 'ترکیبی';
+
+  @override
+  String get shopCategoryPacks => 'بسته‌ها';
+
+  @override
+  String get shopRewardsDaysUnit => 'روز مانده';
+
+  @override
+  String get shopYourPoints => 'امتیازهای شما';
+
+  @override
+  String get shopEarnMore => 'امتیاز بیشتر';
+
+  @override
+  String get shopCallsPacks => 'بسته‌های تماس';
+
+  @override
+  String get shopMessagePacks => 'بسته‌های پیام';
+
+  @override
+  String get shopInternetPacks => 'بسته‌های اینترنت';
+
+  @override
+  String get shopComboPacks => 'بسته‌های ترکیبی';
+
+  @override
+  String get shopReadyToBuy => 'بسته‌های آماده خرید';
+
+  @override
+  String get shopRewardsTitle => 'گذر پاداش';
+
+  @override
+  String get shopRewardsBody =>
+      'هر امتیازی که در بازی می‌گیری تو را در گذر جلو می‌برد. امتیازها خرج نمی‌شوند.';
+
+  @override
+  String get shopRewardsSeason => 'فصل ۳';
+
+  @override
+  String shopRewardsDays(String days) {
+    return '$days روز مانده';
+  }
+
+  @override
+  String get shopRewardsNext => 'تا پاداش بعد';
+
+  @override
+  String get shopRewardsUnlock => 'پاداش ویژه را با مای‌گیم پلاس باز کن';
+
+  @override
+  String shopPointsLine(String points, String unit) {
+    return '$points $unit';
+  }
 
   @override
   String navBadge(String label, String count) {
@@ -434,6 +1511,53 @@ class AppLocalizationsFa extends AppLocalizations {
   String get gameDownload => 'دانلود و نصب';
 
   @override
+  String get gameInstallDownloading => 'در حال دانلود';
+
+  @override
+  String get gameInstallQueued => 'در صف دانلود';
+
+  @override
+  String get gameInstallPaused => 'دانلود متوقف شده';
+
+  @override
+  String get gamePauseDownload => 'توقف دانلود';
+
+  @override
+  String get gameResumeDownload => 'ادامهٔ دانلود';
+
+  @override
+  String get gameCancelDownload => 'لغو دانلود';
+
+  @override
+  String get gameInstallInstalling => 'در حال نصب';
+
+  @override
+  String get gameInstallOpen => 'اجرا';
+
+  @override
+  String get gameInstallUpdate => 'به‌روزرسانی';
+
+  @override
+  String get gameInstallCancelled => 'نصب لغو شد';
+
+  @override
+  String get gameInstallPermission =>
+      'از اعلان اجازه نصب را بدهید و دوباره تلاش کنید';
+
+  @override
+  String get gameInstallPermissionTitle => 'اجازه نصب بازی‌ها';
+
+  @override
+  String get gameInstallPermissionBody =>
+      'یک بار لمس کنید تا مای‌گیم بتواند بازی‌ها را نصب و به‌روزرسانی کند.';
+
+  @override
+  String get gameInstallNetwork => 'دانلود ناموفق بود';
+
+  @override
+  String get gameInstallRejected => 'این بسته نصب نمی‌شود';
+
+  @override
   String get gameBookmark => 'نشان کردن';
 
   @override
@@ -444,6 +1568,53 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get gameDownloads => 'دانلودها';
+
+  @override
+  String get gamesDownloadsLoading => 'در حال بررسی بازی‌های نصب‌شده…';
+
+  @override
+  String get gamesDownloadsUpdates => 'به‌روزرسانی‌ها';
+
+  @override
+  String get gamesDownloadsStorage => 'فضای ذخیره‌سازی';
+
+  @override
+  String gamesDownloadsStorageUsed(String used, String total) {
+    return '$used از $total استفاده شده';
+  }
+
+  @override
+  String gamesDownloadsStorageFree(String available) {
+    return '$available فضای خالی در حافظهٔ دانلود بازی‌ها.';
+  }
+
+  @override
+  String get gamesDownloadsUpdateAll => 'به‌روزرسانی همه';
+
+  @override
+  String gamesDownloadCounts(
+    String downloading,
+    String updates,
+    String installed,
+  ) {
+    return '$downloading در حال دانلود · $updates به‌روزرسانی · $installed نصب‌شده';
+  }
+
+  @override
+  String gamesDownloadGroupCount(String title, String count) {
+    return '$title · $count';
+  }
+
+  @override
+  String get gamesDownloadUpdateReady => 'به‌روزرسانی آماده است';
+
+  @override
+  String gamesDownloadUpdateSize(String amount, String unit) {
+    return 'به‌روزرسانی آماده است · $amount $unit';
+  }
+
+  @override
+  String get gamesDownloadUpToDate => 'به‌روز';
 
   @override
   String get gameAboutLead => 'درباره';
@@ -509,6 +1680,24 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get gameLoadError => 'این بازی بارگذاری نشد.';
+
+  @override
+  String get gameStageRetry => 'تلاش دوباره';
+
+  @override
+  String get gameStageExit => 'خروج از بازی';
+
+  @override
+  String get gameStagePause => 'توقف موقت بازی';
+
+  @override
+  String get gameStageResume => 'ادامهٔ بازی';
+
+  @override
+  String get gameStageHideControls => 'پنهان کردن کنترل‌های بازی';
+
+  @override
+  String get gameStageShowControls => 'نمایش کنترل‌های بازی';
 
   @override
   String get gameNotFound => 'این بازی در دسترس نیست.';
@@ -634,23 +1823,24 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authUsernameTitle => 'یک نام کاربری انتخاب کن';
 
   @override
-  String get authUsernameBody => 'نامی که بقیه می‌بینند.';
+  String get authUsernameBody => 'نامی که بقیه می‌بینن.';
 
   @override
-  String get authUsernameLabel => 'نام مستعار';
+  String get authUsernameLabel => 'نام کاربری';
 
   @override
-  String get authUsernameHint => 'نام مستعار خود را اینجا بنویس';
+  String get authUsernameHint => 'نام کاربری‌ات رو بنویس';
 
   @override
   String get authUsernameRule =>
-      '۳ تا ۱۶ حرف یا عدد · بعداً می‌توانی تغییرش بدهی';
+      '۵ تا ۲۰ حرف یا رقم لاتین، با شروع از یک حرف لاتین';
 
   @override
-  String get authUsernameInvalid => 'فقط حرف، عدد و _ (بدون فاصله).';
+  String get authUsernameInvalid =>
+      'با یه حرف لاتین شروع کن و فقط از حروف و رقم‌های لاتین استفاده کن.';
 
   @override
-  String get authUsernameShort => 'خیلی کوتاه است. ۳ تا ۱۶ نویسه بنویس.';
+  String get authUsernameShort => 'کوتاهه. ۵ تا ۲۰ حرف یا رقم لاتین بنویس.';
 
   @override
   String get authUsernameIdeas => 'ایده می‌خواهی؟';
@@ -668,7 +1858,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authAvatarTitle => 'آواتار خود را انتخاب کن';
 
   @override
-  String get authAvatarBody => 'یکی را که به تو می‌آید بردار.';
+  String get authAvatarBody => 'یکی رو که بهت میاد انتخاب کن.';
 
   @override
   String get authSmsTitle => 'کد به‌صورت خودکار وارد شود؟';
@@ -703,7 +1893,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get authAvatarSheetBody =>
-      'یک شخصیت انتخاب کن، سپس تمش را در صفحه اصلی بگذار.';
+      'یه شخصیت انتخاب کن، بعد تمش رو توی صفحهٔ اصلی تنظیم کن.';
 
   @override
   String get authAvatarDone => 'تمام';
@@ -719,7 +1909,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get authNotifyBody =>
-      'وقتی مأموریتی تمام شود، مأموریت روزانه جدید بیاید یا پرداخت تأیید شود خبر می‌دهیم.';
+      'وقتی مأموریتی تموم بشه، مأموریت روزانهٔ تازه‌ای بیاد یا پرداختت تأیید بشه، بهت خبر می‌دیم.';
 
   @override
   String get authNotifyAllow => 'اجازه اعلان';
@@ -790,7 +1980,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authContinueAs => 'ادامه به عنوان';
 
   @override
-  String get authNotYou => 'شما نیستید؟';
+  String get authNotYou => 'تو نیستی؟';
 
   @override
   String get legalTerms => 'شرایط و قوانین';
@@ -1038,6 +2228,11 @@ class AppLocalizationsFa extends AppLocalizations {
   String get tourGotIt => 'فهمیدم';
 
   @override
+  String tourProgress(String step, String count) {
+    return 'مرحلهٔ $step از $count';
+  }
+
+  @override
   String gameStatsLabel(
     String rating,
     String reviews,
@@ -1045,5 +2240,1366 @@ class AppLocalizationsFa extends AppLocalizations {
     String size,
   ) {
     return 'امتیاز $rating، $reviews نظر، $downloads دانلود، $size';
+  }
+
+  @override
+  String get shopReceiptExportError =>
+      'ذخیره رسید انجام نشد. دوباره تلاش کنید.';
+
+  @override
+  String get shopRequestFailed => 'انجام درخواست ممکن نشد. دوباره تلاش کنید.';
+
+  @override
+  String get shopDiscountInvalid => 'کد تخفیف نامعتبر است یا منقضی شده است.';
+
+  @override
+  String get shopDiscountApplied => 'تخفیف اعمال شد.';
+
+  @override
+  String get shopPackBonusUnit => 'پاداش';
+
+  @override
+  String get shopAdditionSign => '+';
+
+  @override
+  String get shopPromoCodeLabel => 'با کد:';
+
+  @override
+  String get shopPromoCode => 'WELCOME20';
+
+  @override
+  String get shopDurationUnit => 'روز مدت';
+
+  @override
+  String get shopPrizesBody => 'امتیاز جمع کن یا مستقیم خرید کن';
+
+  @override
+  String get shopVouchers => 'کارت‌های هدیه و کدهای تخفیف';
+
+  @override
+  String get shopPrizeModel => 'مدل';
+
+  @override
+  String get shopPrizeDelivery => 'ارسال';
+
+  @override
+  String get shopPrizeRequirements => 'نیازمندی‌ها';
+
+  @override
+  String get shopPrizeIdentity => 'احراز هویت';
+
+  @override
+  String get shopPrizeBalance => 'موجودی شما';
+
+  @override
+  String get shopPrizePrice => 'قیمت';
+
+  @override
+  String get shopPrizeHow => 'نحوهٔ دریافت';
+
+  @override
+  String get shopPrizeBuyCash => 'خرید با ریال';
+
+  @override
+  String get shopPrizeInsufficient => 'امتیاز کافی نیست';
+
+  @override
+  String shopPrizeSubtitle(String details, String delivery) {
+    return '$details · $delivery';
+  }
+
+  @override
+  String shopPrizeModelValue(String title, String details) {
+    return '$title · $details';
+  }
+
+  @override
+  String get shopPhysicalTitleIdentity => 'تأیید هویت';
+
+  @override
+  String get shopPhysicalBodyIdentity =>
+      'پیش از دریافت جایزه، یک بار هویت خود را تأیید کنید. تا زمان تأیید، امتیازی کسر نمی‌شود.';
+
+  @override
+  String get shopPhysicalNameField => 'نام کامل مطابق کارت ملی';
+
+  @override
+  String get shopPhysicalNationalIdField => 'کد ملی';
+
+  @override
+  String get shopPhysicalBirthField => 'تاریخ تولد';
+
+  @override
+  String get shopPhysicalPhotoField => 'تصویر کارت ملی';
+
+  @override
+  String get shopPhysicalPhoneField => 'شماره موبایل';
+
+  @override
+  String get shopPhysicalIdentityPrivacy =>
+      'این اطلاعات فقط برای تأیید هویت دریافت‌کنندهٔ جایزه استفاده می‌شوند';
+
+  @override
+  String get shopPhysicalSubmitIdentity => 'ارسال برای تأیید';
+
+  @override
+  String get shopPhysicalTitleReviewing => 'در حال بررسی اطلاعات شما';
+
+  @override
+  String get shopPhysicalBodyReviewing =>
+      'نتیجه را به شما اطلاع می‌دهیم. پس از تأیید می‌توانید جایزه را دریافت کنید.';
+
+  @override
+  String get shopPhysicalSent => 'ارسال‌شده';
+
+  @override
+  String get shopPhysicalStatus => 'وضعیت';
+
+  @override
+  String get shopPhysicalInReview => 'در حال بررسی';
+
+  @override
+  String get shopPhysicalPointsTaken => 'امتیاز کسرشده';
+
+  @override
+  String get shopPhysicalNone => 'هیچ';
+
+  @override
+  String get shopPhysicalNeedHelp => 'به کمک نیاز دارید؟';
+
+  @override
+  String get shopPhysicalSupportEmail => 'ایمیل پشتیبانی';
+
+  @override
+  String get shopPhysicalSupportPhone => 'تلفن پشتیبانی';
+
+  @override
+  String get shopPhysicalBackShop => 'بازگشت به فروشگاه';
+
+  @override
+  String get shopPhysicalTitleVerified => 'هویت شما تأیید شد';
+
+  @override
+  String get shopPhysicalBodyVerified =>
+      'اکنون می‌توانید جوایز فیزیکی دریافت کنید. دوباره این اطلاعات را درخواست نمی‌کنیم.';
+
+  @override
+  String get shopPhysicalName => 'نام';
+
+  @override
+  String get shopPhysicalNationalId => 'کد ملی';
+
+  @override
+  String get shopPhysicalVerified => 'تأییدشده';
+
+  @override
+  String get shopPhysicalNotNow => 'فعلاً نه';
+
+  @override
+  String get shopPhysicalContinueRedeem => 'ادامهٔ دریافت جایزه';
+
+  @override
+  String get shopPhysicalTitleRejected => 'هویت شما تأیید نشد';
+
+  @override
+  String get shopPhysicalBodyRejected =>
+      'امتیازی کسر نشد. مشکل زیر را برطرف کنید و دوباره اطلاعات را بفرستید.';
+
+  @override
+  String get shopPhysicalPhotoRejected => 'تصویر کارت ملی خوانا نبود';
+
+  @override
+  String get shopPhysicalContactSupport => 'تماس با پشتیبانی';
+
+  @override
+  String get shopPhysicalTryAgain => 'تلاش دوباره';
+
+  @override
+  String get shopPhysicalTitleAddress => 'مرحلهٔ ۱ از ۲ · آدرس';
+
+  @override
+  String get shopPhysicalBodyAddress => 'به کجا ارسال کنیم؟';
+
+  @override
+  String get shopPhysicalProvince => 'استان';
+
+  @override
+  String get shopPhysicalCity => 'شهر';
+
+  @override
+  String get shopPhysicalAddress => 'آدرس منزل';
+
+  @override
+  String get shopPhysicalPostal => 'کد پستی';
+
+  @override
+  String get shopPhysicalReceiver => 'شماره تماس گیرنده';
+
+  @override
+  String get shopPhysicalContinue => 'ادامه';
+
+  @override
+  String get shopPhysicalTitleReview => 'مرحلهٔ ۲ از ۲ · بررسی';
+
+  @override
+  String get shopPhysicalBodyReview => 'پیش از تأیید بررسی کنید';
+
+  @override
+  String get shopPhysicalPrize => 'جایزه';
+
+  @override
+  String get shopPhysicalItem => 'محصول';
+
+  @override
+  String get shopPhysicalCost => 'هزینه';
+
+  @override
+  String get shopPhysicalBalanceAfter => 'موجودی پس از خرید';
+
+  @override
+  String get shopPhysicalIdentity => 'هویت';
+
+  @override
+  String get shopPhysicalDeliveryAddress => 'آدرس ارسال';
+
+  @override
+  String get shopPhysicalPhone => 'تلفن';
+
+  @override
+  String get shopPhysicalConfirmWarning =>
+      'با تأیید شما امتیاز کسر می‌شود. تغییر آدرس فقط از طریق پشتیبانی امکان‌پذیر است.';
+
+  @override
+  String get shopPhysicalConfirm => 'تأیید و دریافت';
+
+  @override
+  String get shopPhysicalTitleReceived => 'درخواست جایزه ثبت شد';
+
+  @override
+  String shopPhysicalBodyReceived(String prize) {
+    return 'جایزهٔ $prize در حال آماده‌سازی است. ارسال را از دارایی‌ها پیگیری کنید.';
+  }
+
+  @override
+  String get shopPhysicalReference => 'کد پیگیری';
+
+  @override
+  String get shopPhysicalSendTo => 'مقصد';
+
+  @override
+  String get shopPhysicalInventory => 'دارایی‌ها';
+
+  @override
+  String get shopPhysicalViewInventory => 'مشاهده در دارایی‌ها';
+
+  @override
+  String get shopPhysicalActive => 'فعال';
+
+  @override
+  String get shopPhysicalUsed => 'استفاده‌شده و منقضی';
+
+  @override
+  String get shopPhysicalInventoryNote =>
+      'پس از استفاده یا پایان اعتبار، موارد به بخش «استفاده‌شده و منقضی» منتقل می‌شوند.';
+
+  @override
+  String get shopPhysicalDeliveryStatus => 'وضعیت ارسال';
+
+  @override
+  String get shopPhysicalReceivedDate => 'درخواست ثبت شد';
+
+  @override
+  String get shopPhysicalPreparedDate => 'آماده‌سازی جایزه';
+
+  @override
+  String get shopPhysicalPostedDate => 'تحویل به پست';
+
+  @override
+  String get shopPhysicalNotDelivered => 'هنوز تحویل نشده';
+
+  @override
+  String get shopPhysicalReport => 'گزارش مشکل';
+
+  @override
+  String get shopPhysicalYourCode => 'کد شما';
+
+  @override
+  String get shopPhysicalCopy => 'کپی';
+
+  @override
+  String get shopPhysicalCopied => 'کپی شد';
+
+  @override
+  String get shopPhysicalValue => 'ارزش';
+
+  @override
+  String get shopPhysicalUseAt => 'قابل استفاده در';
+
+  @override
+  String get shopPhysicalRedeemed => 'دریافت‌شده';
+
+  @override
+  String get shopPhysicalHowTo => 'راهنمای استفاده';
+
+  @override
+  String get shopPhysicalHowAction => 'راهنمای استفاده';
+
+  @override
+  String get shopPhysicalPartnerStore => 'باز کردن فروشگاه همکار';
+
+  @override
+  String get shopPhysicalVoucherProblem =>
+      'برای این اعتبار مشکلی دارید؟ با پشتیبانی تماس بگیرید';
+
+  @override
+  String get shopPhysicalPartnerStep =>
+      'سایت یا برنامهٔ فروشگاه همکار را باز کنید و سبد خرید را پر کنید.';
+
+  @override
+  String get shopPhysicalCheckoutStep =>
+      'هنگام پرداخت کد را وارد کنید یا QR را نشان دهید.';
+
+  @override
+  String get shopPhysicalVoucherTaken => 'مبلغ اعتبار از مجموع خرید کم می‌شود.';
+
+  @override
+  String get shopPhysicalVoucherChoice =>
+      'هنگام پرداخت «اعتبار یا کد هدیه» را انتخاب کنید.';
+
+  @override
+  String get shopPhysicalVoucherCode =>
+      'کد را وارد کنید یا QR را از دارایی‌ها نشان دهید.';
+
+  @override
+  String get shopPhysicalStepByStep => 'گام به گام';
+
+  @override
+  String get shopPhysicalGoodToKnow => 'نکات مهم';
+
+  @override
+  String get shopPhysicalOneUse =>
+      'فقط یک بار و پیش از تاریخ درج‌شده روی اعتبار قابل استفاده است.';
+
+  @override
+  String get shopPhysicalNoExchange =>
+      'قابل تعویض یا تبدیل دوباره به امتیاز نیست.';
+
+  @override
+  String get shopPhysicalDiscount => 'تخفیف';
+
+  @override
+  String get shopPhysicalWorksOn => 'قابل استفاده برای';
+
+  @override
+  String get shopPhysicalAnyCoin => 'هر بستهٔ سکه، یک بار';
+
+  @override
+  String get shopPhysicalValidUntil => 'معتبر تا';
+
+  @override
+  String get shopPhysicalCopyCode => 'کد را کپی کنید.';
+
+  @override
+  String get shopPhysicalCoinStep => 'در فروشگاه روی قیمت بستهٔ سکه بزنید.';
+
+  @override
+  String get shopPhysicalPasteStep =>
+      'کد را در «کد تخفیف» قرار دهید و اعمال را بزنید.';
+
+  @override
+  String get shopPhysicalGoCoins => 'کپی کد و رفتن به سکه‌ها';
+
+  @override
+  String get shopPhysicalTitleSupport => 'تماس با پشتیبانی';
+
+  @override
+  String get shopPhysicalBodySupport =>
+      'مشکل را توضیح دهید. در برنامه و با پیامک پاسخ می‌دهیم.';
+
+  @override
+  String get shopPhysicalSection => 'بخش';
+
+  @override
+  String get shopPhysicalRelated => 'سفارش مرتبط';
+
+  @override
+  String get shopPhysicalRelatedLabel => 'مرتبط';
+
+  @override
+  String get shopPhysicalTopic => 'موضوع';
+
+  @override
+  String get shopPhysicalDescription => 'توضیح مشکل';
+
+  @override
+  String get shopPhysicalContactNumber => 'شماره تماس';
+
+  @override
+  String get shopPhysicalSupportContext =>
+      'بخش و سفارش بر اساس محل ورود به پشتیبانی پر شده‌اند.';
+
+  @override
+  String get shopPhysicalSendTicket => 'ارسال تیکت';
+
+  @override
+  String get shopPhysicalTitleTicketSent => 'تیکت ارسال شد';
+
+  @override
+  String get shopPhysicalBodyTicketSent =>
+      'می‌توانید تیکت را در مرکز پشتیبانی پیگیری کنید. با دریافت پاسخ پیامک هم ارسال می‌کنیم.';
+
+  @override
+  String get shopPhysicalTicket => 'تیکت';
+
+  @override
+  String get shopPhysicalViewTicket => 'مشاهدهٔ تیکت';
+
+  @override
+  String get shopPhysicalOpened => 'زمان ثبت';
+
+  @override
+  String get shopPhysicalToday => 'امروز';
+
+  @override
+  String get shopPhysicalReply => 'پاسخ';
+
+  @override
+  String get shopPhysicalSendReply => 'ارسال پاسخ';
+
+  @override
+  String get shopPhysicalSolved => 'مشکلم حل شد';
+
+  @override
+  String get shopPhysicalPhotoMock => 'استفاده از تصویر آزمایشی';
+
+  @override
+  String get shopPhysicalCashConfirm =>
+      'برای این خرید امتیازی کسر نمی‌شود. پیش از تأیید آدرس ارسال را بررسی کنید.';
+
+  @override
+  String get shopPhysicalNotEnough => 'امتیاز کافی نیست';
+
+  @override
+  String get shopPhysicalYourBalance => 'موجودی شما';
+
+  @override
+  String get shopPhysicalPrizePrice => 'قیمت جایزه';
+
+  @override
+  String get shopPhysicalYouNeed => 'امتیاز مورد نیاز';
+
+  @override
+  String get shopPhysicalEarnPoints => 'کسب امتیاز';
+
+  @override
+  String shopPhysicalTracking(String code) {
+    return 'در راه · کد رهگیری $code';
+  }
+
+  @override
+  String get shopPhysicalAddressLabel => 'آدرس';
+
+  @override
+  String get shopPhysicalImageTypes => 'تصاویر JPEG و PNG';
+
+  @override
+  String shopPhysicalInventorySummary(String active, String expiring) {
+    return '$active فعال · $expiring مورد نزدیک انقضا';
+  }
+
+  @override
+  String shopPhysicalExpiryNotice(String date, String time) {
+    return 'پیش از $date، ساعت $time استفاده کنید. پس از آن به استفاده‌شده و منقضی منتقل می‌شود.';
+  }
+
+  @override
+  String shopPhysicalVoucherStatus(String date) {
+    return 'فعال · تا $date';
+  }
+
+  @override
+  String shopPhysicalDiscountStatus(String days) {
+    return 'نزدیک انقضا · $days روز باقی‌مانده';
+  }
+
+  @override
+  String get shopPhysicalDiscountStatusOne => 'نزدیک انقضا · ۱ روز باقی‌مانده';
+
+  @override
+  String get missionCouldNotLoad => 'مأموریت‌ها بارگذاری نشد';
+
+  @override
+  String get missionEmpty => 'چیزی برای نمایش نیست';
+
+  @override
+  String get missionReadyTitle => 'آماده دریافت';
+
+  @override
+  String get missionWaitingTitle => 'در انتظار تأیید';
+
+  @override
+  String get missionClaimReward => 'دریافت جایزه';
+
+  @override
+  String get missionPending => 'در انتظار تأیید';
+
+  @override
+  String get missionCouldNotClaim => 'جایزه دریافت نشد';
+
+  @override
+  String get missionRewardKept => 'چیزی اضافه نشد. جایزه‌ات هنوز منتظر است.';
+
+  @override
+  String get missionClaimed => 'جایزه دریافت شد';
+
+  @override
+  String missionRewardAdded(String amount) {
+    return '$amount اضافه شد';
+  }
+
+  @override
+  String get missionClose => 'بستن';
+
+  @override
+  String get missionGotIt => 'متوجه شدم';
+
+  @override
+  String get missionViewQuests => 'دیدن مأموریت‌ها';
+
+  @override
+  String get missionJoin => 'پیوستن';
+
+  @override
+  String get missionContinue => 'ادامه';
+
+  @override
+  String get missionJoined => 'وارد شدی';
+
+  @override
+  String get missionCouldNotJoin => 'پیوستن انجام نشد';
+
+  @override
+  String get missionHelp => 'راهنما';
+
+  @override
+  String get missionForYou => 'برای تو';
+
+  @override
+  String get missionAllGames => 'همه بازی‌ها';
+
+  @override
+  String get missionOpenApp => 'باز کردن برنامه';
+
+  @override
+  String get missionSignUp => 'ثبت‌نام';
+
+  @override
+  String get missionDownload => 'دانلود';
+
+  @override
+  String get missionCancelDownload => 'لغو';
+
+  @override
+  String get missionUpdate => 'به‌روزرسانی';
+
+  @override
+  String get missionSupport => 'پشتیبانی';
+
+  @override
+  String get missionPrevious => 'قبلی';
+
+  @override
+  String get missionNext => 'بعدی';
+
+  @override
+  String get missionLeave => 'ترک';
+
+  @override
+  String get missionKeepAnswering => 'ادامه پاسخ';
+
+  @override
+  String get missionStart => 'شروع';
+
+  @override
+  String get missionDone => 'تمام';
+
+  @override
+  String get missionMoreSurveys => 'نظرسنجی‌های بیشتر';
+
+  @override
+  String get missionWaitlist => 'فهرست انتظار';
+
+  @override
+  String missionQuestionProgress(String current, String total) {
+    return 'سؤال $current از $total';
+  }
+
+  @override
+  String get missionCopyCode => 'کپی کد';
+
+  @override
+  String get missionShare => 'اشتراک';
+
+  @override
+  String get missionLaunchFailed =>
+      'بازکردن برنامه ممکن نشد. دوباره تلاش کنید.';
+
+  @override
+  String get missionQaTitle => 'آزمایش کیفیت';
+
+  @override
+  String get missionViewTest => 'مشاهدهٔ تست';
+
+  @override
+  String get missionAppsTitle => 'اپلیکیشن‌ها';
+
+  @override
+  String get missionSurveysTitle => 'نظرسنجی‌ها';
+
+  @override
+  String get missionPlatformTitle => 'پلتفرم';
+
+  @override
+  String get missionSurveyThanks => 'از پاسخ‌های شما سپاسگزاریم';
+
+  @override
+  String get missionSurveyReviewNote =>
+      'پاداش شما پس از بررسی کوتاه کیفیت اضافه می‌شود';
+
+  @override
+  String get missionSurveyNotMatch => 'این بار مناسب نبود';
+
+  @override
+  String get missionSurveyNotMatchNote =>
+      'برای زمانی که گذاشتید پاداش کوچکی می‌گیرید';
+
+  @override
+  String get missionCampaignSteps => 'مراحل کمپین';
+
+  @override
+  String get missionJoinCampaign => 'پیوستن به کمپین';
+
+  @override
+  String get missionJoiningCampaign => 'در حال پیوستن به کمپین';
+
+  @override
+  String get missionContinueCampaign => 'ادامهٔ کمپین';
+
+  @override
+  String get missionJoinTest => 'پیوستن به تست';
+
+  @override
+  String get missionOutOf => 'از';
+
+  @override
+  String get missionTokenUnit => 'T';
+
+  @override
+  String get missionReward => 'پاداش';
+
+  @override
+  String get profileRequestFailed => 'این درخواست انجام نشد. دوباره تلاش کنید.';
+
+  @override
+  String get profilePlaytime => 'زمان بازی';
+
+  @override
+  String get profileContinue => 'ادامه';
+
+  @override
+  String get profilePlay => 'بازی';
+
+  @override
+  String get profileWritePost => 'نوشتن پست';
+
+  @override
+  String get profileSkip => 'رد شدن';
+
+  @override
+  String get profileLearnMore => 'بیشتر بدانید';
+
+  @override
+  String profileStars(int count) {
+    return '$count ستاره';
+  }
+
+  @override
+  String get missionStartSurvey => 'شروع نظرسنجی';
+
+  @override
+  String get missionWaitingForReview => 'در انتظار بررسی';
+
+  @override
+  String get missionJoinWaitlist => 'عضویت در فهرست انتظار';
+
+  @override
+  String get missionQuestCompleted => 'کوئست تکمیل شد';
+
+  @override
+  String get missionFinalReward => 'پاداش نهایی';
+
+  @override
+  String get missionStepsTitle => 'مراحل';
+
+  @override
+  String missionQuestProgress(String done, String total) {
+    return '$done از $total تکمیل شد';
+  }
+
+  @override
+  String missionPlayGame(String game) {
+    return 'اجرای $game';
+  }
+
+  @override
+  String missionAllStepsComplete(String quest, String count) {
+    return '$quest · هر $count مرحله تکمیل شد';
+  }
+
+  @override
+  String get missionOpenWebApp => 'باز کردن اپ وب';
+
+  @override
+  String get accountMenuPoints => 'امتیاز';
+
+  @override
+  String get accountMenuCoins => 'سکه';
+
+  @override
+  String get accountMenuLevel => 'سطح';
+
+  @override
+  String get accountMenuManage => 'مدیریت حساب مای‌گیم';
+
+  @override
+  String get accountMenuPlus => 'دریافت مای‌گیم پلاس';
+
+  @override
+  String get accountMenuProfile => 'پروفایل شما';
+
+  @override
+  String get accountMenuWallet => 'کیف پول';
+
+  @override
+  String get accountMenuGames => 'بازی‌های من';
+
+  @override
+  String get accountMenuInvite => 'دعوت از دوستان';
+
+  @override
+  String get accountMenuHistory => 'سوابق خرید';
+
+  @override
+  String get accountMenuLanguage => 'زبان';
+
+  @override
+  String get accountMenuCurrentLanguage => 'فارسی';
+
+  @override
+  String get accountMenuSettings => 'تنظیمات';
+
+  @override
+  String get accountMenuHelp => 'راهنما و پشتیبانی';
+
+  @override
+  String get accountMenuSignOut => 'خروج از حساب';
+
+  @override
+  String get accountMenuSwitch => 'تعویض حساب';
+
+  @override
+  String get accountMenuTerms => 'شرایط استفاده';
+
+  @override
+  String get accountMenuPrivacy => 'حریم خصوصی';
+
+  @override
+  String get accountDetailEdit => 'ویرایش پروفایل';
+
+  @override
+  String get accountDetailDisplay => 'نام نمایشی';
+
+  @override
+  String get accountDetailUsername => 'نام کاربری';
+
+  @override
+  String get accountDetailBio => 'درباره من';
+
+  @override
+  String get accountDetailBioHint => 'چند کلمه دربارهٔ سبک بازی‌ات…';
+
+  @override
+  String get accountDetailAvatarHint => 'برای تغییر رنگ بزن';
+
+  @override
+  String get accountDetailPlusTitle => 'بازی من پلاس';
+
+  @override
+  String get accountDetailEnglishRegion => 'انگلیسی (آمریکا)';
+
+  @override
+  String get accountDetailPersianNative => 'فارسی';
+
+  @override
+  String get accountDetailArabicNative => 'العربية';
+
+  @override
+  String get accountDetailLimitsNote => 'محدودیت زمان بازی و هزینه‌کرد';
+
+  @override
+  String get accountDetailSupportHours => 'هر روز، ۹:۰۰ تا ۲۱:۰۰';
+
+  @override
+  String get accountDetailTourNote => 'راهنمای کیف پول، بازی‌ها و مأموریت‌ها';
+
+  @override
+  String get accountDetailLogout => 'خروج';
+
+  @override
+  String accountDetailDaysAgo(int days) {
+    final intl.NumberFormat daysNumberFormat = intl.NumberFormat.decimalPattern(
+      localeName,
+    );
+    final String daysString = daysNumberFormat.format(days);
+
+    return '$daysString روز پیش';
+  }
+
+  @override
+  String accountDetailWeeksAgo(int weeks) {
+    final intl.NumberFormat weeksNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
+    final String weeksString = weeksNumberFormat.format(weeks);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      weeks,
+      locale: localeName,
+      other: '$weeksString هفته پیش',
+      one: 'هفتهٔ پیش',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String accountDetailBoughtCoins(String count) {
+    return 'خرید $count سکه';
+  }
+
+  @override
+  String get accountDetailSeasonReward => 'جایزهٔ فصل';
+
+  @override
+  String get accountDetailRewardsPass => 'گذرگاه جایزه';
+
+  @override
+  String get accountDetailActivityBank => 'درگاه بانکی (IPG)';
+
+  @override
+  String get accountDetailActivityStore => 'فروشگاه';
+
+  @override
+  String get accountDetailActivityMobile => 'قبض موبایل (DCB)';
+
+  @override
+  String get accountDetailActivityUnknown => 'فعالیت کیف پول';
+
+  @override
+  String get accountDetailToday => 'امروز';
+
+  @override
+  String get accountDetailActivityTopUp => 'افزایش موجودی';
+
+  @override
+  String get accountDetailCoinsUnit => 'سکه';
+
+  @override
+  String get accountDetailCopyShort => 'کپی کد';
+
+  @override
+  String get accountDetailSave => 'ذخیرهٔ تغییرات';
+
+  @override
+  String get accountDetailFavorites => 'بازی‌های موردعلاقه';
+
+  @override
+  String get accountDetailLeaderboard => 'نمایش من در رتبه‌بندی';
+
+  @override
+  String get accountDetailOnline => 'نمایش وضعیت آنلاین من به دوستان';
+
+  @override
+  String get accountDetailPlusSubtitle => 'بیشتر بازی کن، بیشتر ببر.';
+
+  @override
+  String get accountDetailPlusBenefits => 'مزایای مای‌گیم پلاس';
+
+  @override
+  String get accountDetailSubscribe => 'دریافت مای‌گیم پلاس';
+
+  @override
+  String get accountDetailWalletBalance => 'موجودی قابل استفاده';
+
+  @override
+  String get accountDetailActivity => 'فعالیت اخیر';
+
+  @override
+  String get accountDetailAddFunds => 'افزایش موجودی';
+
+  @override
+  String get accountDetailInstalled => 'نصب‌شده';
+
+  @override
+  String get accountDetailSaved => 'نشان‌شده';
+
+  @override
+  String get accountDetailInviteCode => 'کد دعوت';
+
+  @override
+  String get accountDetailCopy => 'کپی کد دعوت';
+
+  @override
+  String get accountDetailCopied => 'کد دعوت کپی شد';
+
+  @override
+  String get accountDetailInviteDescription =>
+      'وقتی دوستت اولین بازی‌اش را انجام دهد، هر دو ۵۰۰ سکه می‌گیرید.';
+
+  @override
+  String get accountDetailJoined => 'عضو شدند';
+
+  @override
+  String get accountDetailPlayed => 'بازی کردند';
+
+  @override
+  String get accountDetailEarned => 'پاداش';
+
+  @override
+  String get accountDetailAppearance => 'ظاهر';
+
+  @override
+  String get accountDetailTheme => 'پوسته';
+
+  @override
+  String get accountDetailSystem => 'سیستم';
+
+  @override
+  String get accountDetailLight => 'روشن';
+
+  @override
+  String get accountDetailDark => 'تیره';
+
+  @override
+  String get accountDetailSoon => 'به‌زودی';
+
+  @override
+  String get accountDetailNotifications => 'اعلان‌ها';
+
+  @override
+  String get accountDetailMissionAlerts => 'اعلان مأموریت‌ها';
+
+  @override
+  String get accountDetailNewQuests => 'کوئست‌های جدید';
+
+  @override
+  String get accountDetailFriendMessages => 'پیام دوستان';
+
+  @override
+  String get accountDetailOffers => 'پیشنهادهای ویژه';
+
+  @override
+  String get accountDetailAccount => 'حساب کاربری';
+
+  @override
+  String get accountDetailSecurity => 'رمز عبور و امنیت';
+
+  @override
+  String get accountDetailLinked => 'حساب‌های متصل';
+
+  @override
+  String get accountDetailLimits => 'بازی مسئولانه';
+
+  @override
+  String get accountDetailLegal => 'شرایط و حریم خصوصی';
+
+  @override
+  String get accountDetailSupport => 'پشتیبانی';
+
+  @override
+  String get accountDetailTour => 'اجرای دوبارهٔ راهنمای خانه';
+
+  @override
+  String get accountDetailDelete => 'حذف حساب';
+
+  @override
+  String get accountDetailNeedHelp => 'کمک می‌خواهید؟';
+
+  @override
+  String get accountDetailHelpBody =>
+      'کد به دستت نمی‌رسد یا حسابت قفل شده؟ تیم پشتیبانی هر روز از ۹ تا ۲۱ در گفت‌وگوی درون برنامه پاسخ می‌دهد.';
+
+  @override
+  String get accountDetailContact => 'تماس با پشتیبانی';
+
+  @override
+  String get accountDetailAddAccount => 'افزودن حساب دیگر';
+
+  @override
+  String get accountDetailExitTitle => 'از حساب خارج می‌شوید؟';
+
+  @override
+  String get accountDetailExitBody =>
+      'با حساب خود و رمز عبور یا کد یک‌بارمصرف می‌توانید دوباره وارد شوید.';
+
+  @override
+  String get accountDetailStay => 'ماندن';
+
+  @override
+  String get accountDetailExit => 'خروج';
+
+  @override
+  String get accountDetailRetry => 'تلاش دوباره';
+
+  @override
+  String get accountDetailError => 'اطلاعات حساب در دسترس نیست.';
+
+  @override
+  String get accountDetailEmpty => 'هنوز موردی برای نمایش نیست.';
+
+  @override
+  String get accountDetailTrial => '۷ روز اول رایگان';
+
+  @override
+  String get accountDetailMonthly => 'ماهانه';
+
+  @override
+  String get accountDetailYearly => 'سالانه';
+
+  @override
+  String get accountDetailTrialAction => 'شروع ۷ روز رایگان';
+
+  @override
+  String get accountDetailCancelAny => 'هر وقت خواستی از تنظیمات لغو کن.';
+
+  @override
+  String get accountDetailPaymentMethods => 'روش‌های پرداخت';
+
+  @override
+  String get accountDetailCard => 'کارت بانکی';
+
+  @override
+  String get accountDetailMobileBill => 'قبض موبایل';
+
+  @override
+  String get accountDetailAddCard => 'افزودن کارت';
+
+  @override
+  String get accountDetailHistory => 'سوابق';
+
+  @override
+  String get accountDetailActive => 'فعال';
+
+  @override
+  String get accountDetailShare => 'اشتراک لینک';
+
+  @override
+  String get accountDetailInvited => 'دعوت‌شده';
+
+  @override
+  String get accountDetailMilestones => 'پاداش‌های پله‌ای';
+
+  @override
+  String get accountDetailInvites => 'دعوت‌شده‌ها';
+
+  @override
+  String get accountDetailAmbassador => 'برنامهٔ سفیران';
+
+  @override
+  String get accountDetailAmbassadorBody => 'با ۱۰ دعوت موفق سفیر شو';
+
+  @override
+  String get accountDetailHow => 'چطور کار می‌کند؟';
+
+  @override
+  String get accountDetailHowOne => 'کد یا لینک را برای دوستت بفرست';
+
+  @override
+  String get accountDetailHowTwo => 'دوستت با کد تو ثبت‌نام می‌کند';
+
+  @override
+  String get accountDetailHowThree =>
+      'پس از اولین بازی، هر دو ۵۰۰ سکه می‌گیرید';
+
+  @override
+  String get accountDetailEnglish => 'انگلیسی';
+
+  @override
+  String get accountDetailPersian => 'فارسی';
+
+  @override
+  String get accountDetailArabic => 'عربی';
+
+  @override
+  String get accountDetailBrand => 'بازی من · سرویسی از همراه اول';
+
+  @override
+  String get accountDetailUsernameNote => 'هر ۳۰ روز یک بار قابل تغییر است';
+
+  @override
+  String get accountReferenceOpen => 'باز کردن';
+
+  @override
+  String get accountReferenceNoInstalled => 'هنوز بازی‌ای نصب نکرده‌اید';
+
+  @override
+  String get accountReferenceNoBookmarks =>
+      'با دکمهٔ نشان در صفحهٔ بازی، آن را اینجا نگه دارید.';
+
+  @override
+  String accountReferenceGameSize(String size) {
+    return '$size مگابایت';
+  }
+
+  @override
+  String accountReferenceMilestone(String count) {
+    return 'عضویت $count دوست';
+  }
+
+  @override
+  String get accountReferenceWalletIntro =>
+      'موجودی بازی من برای خرید سکه و اشتراک.';
+
+  @override
+  String get accountReferenceTopUp => 'افزایش موجودی';
+
+  @override
+  String get accountReferenceCardProvider => 'درگاه شاپرک · IPG';
+
+  @override
+  String get accountReferenceBillProvider => 'همراه اول · DCB';
+
+  @override
+  String get accountReferenceDefault => 'پیش‌فرض';
+
+  @override
+  String get accountReferenceCoinPurchase => 'بستهٔ سکه';
+
+  @override
+  String get accountFlowAchievements => 'دستاوردها';
+
+  @override
+  String get accountFlowTopUpTitle => 'افزایش موجودی کیف پول';
+
+  @override
+  String get accountFlowOtherDevices => 'خروج از سایر دستگاه‌ها';
+
+  @override
+  String get accountFlowChangePassword => 'تغییر رمز عبور';
+
+  @override
+  String get accountFlowTakeBreak => 'وقفه در بازی';
+
+  @override
+  String get accountFlowSupportChat => 'گفت‌وگوی پشتیبانی';
+
+  @override
+  String get accountFlowAddAccountTitle => 'افزودن حساب دیگر';
+
+  @override
+  String get accountFlowDiscoverable =>
+      'دوستانم با نام کاربری بتوانند من را پیدا کنند';
+
+  @override
+  String get accountFlowSelectionUnknown => 'ترجیحی ثبت نشده';
+
+  @override
+  String get accountFlowYes => 'مجاز';
+
+  @override
+  String get accountFlowNo => 'غیرمجاز';
+
+  @override
+  String accountFlowMemberSince(String date) {
+    return 'عضو از $date';
+  }
+
+  @override
+  String get accountFlowRecentlyPlayed => 'بازی‌های اخیر';
+
+  @override
+  String get accountFlowAchievementProgress => 'پیشرفت دستاوردها';
+
+  @override
+  String accountFlowAchievementCount(String earned, String total) {
+    return '$earned از $total به‌دست آمده';
+  }
+
+  @override
+  String get accountFlowEarned => 'به‌دست آمده';
+
+  @override
+  String get accountFlowLocked => 'قفل‌شده';
+
+  @override
+  String get accountFlowAmount => 'مبلغ';
+
+  @override
+  String get accountFlowPaymentMethod => 'روش پرداخت';
+
+  @override
+  String get accountFlowBankCard => 'کارت بانکی';
+
+  @override
+  String get accountFlowMobileBill => 'قبض موبایل';
+
+  @override
+  String get accountFlowDevices => 'دستگاه‌های فعال';
+
+  @override
+  String get accountFlowThisDevice => 'این دستگاه';
+
+  @override
+  String get accountFlowSignInAlerts => 'هشدارهای ورود';
+
+  @override
+  String get accountFlowTwoStep => 'تأیید دومرحله‌ای';
+
+  @override
+  String get accountFlowCurrentPassword => 'رمز فعلی';
+
+  @override
+  String get accountFlowNewPassword => 'رمز جدید';
+
+  @override
+  String get accountFlowConfirmPassword => 'تکرار رمز جدید';
+
+  @override
+  String get accountFlowShowPassword => 'نمایش رمز';
+
+  @override
+  String get accountFlowHidePassword => 'پنهان کردن رمز';
+
+  @override
+  String get accountFlowPasswordMismatch =>
+      'رمزها باید یکسان باشند و رمز جدید دست‌کم ۸ نویسه داشته باشد.';
+
+  @override
+  String get accountFlowOtherDevicesBody =>
+      'از دستگاه‌های دیگر خارج می‌شوید و نشست این دستگاه فعال می‌ماند. ادامه می‌دهید؟';
+
+  @override
+  String get accountFlowConnected => 'متصل';
+
+  @override
+  String get accountFlowNotConnected => 'متصل نیست';
+
+  @override
+  String get accountFlowConnect => 'اتصال';
+
+  @override
+  String get accountFlowDisconnect => 'قطع اتصال';
+
+  @override
+  String get accountFlowLinkedIntro =>
+      'حساب‌ها را متصل کنید تا پیشرفت بازی همگام شود و به سرویس‌های متصل دسترسی داشته باشید.';
+
+  @override
+  String get accountFlowLimitsIntro =>
+      'برای زمان بازی و هزینه‌تان محدودیت بگذارید.';
+
+  @override
+  String get accountFlowDailyTime => 'محدودیت روزانهٔ زمان بازی';
+
+  @override
+  String get accountFlowSpending => 'محدودیت ماهانهٔ هزینه (ریال)';
+
+  @override
+  String get accountFlowNone => 'بدون محدودیت';
+
+  @override
+  String accountFlowHours(String count) {
+    return '$count ساعت';
+  }
+
+  @override
+  String accountFlowDays(String count) {
+    return '$count روز';
+  }
+
+  @override
+  String get accountFlowBreakReminders => 'یادآوری استراحت · هر ۴۵ دقیقه';
+
+  @override
+  String get accountFlowNightMode =>
+      'حالت شب · توقف اعلان‌ها از ۲۳:۰۰ تا ۰۷:۰۰';
+
+  @override
+  String get accountFlowBreakBody =>
+      'مدت وقفه در بازی برای این حساب را انتخاب کنید.';
+
+  @override
+  String get accountFlowDeleteBody =>
+      'این حساب و داده‌هایش حذف شوند؟ این کار دائمی است.';
+
+  @override
+  String get accountFlowSupportIntro =>
+      'چطور می‌توانیم کمک کنیم؟ هر روز از ۹:۰۰ تا ۲۱:۰۰ پاسخ می‌دهیم.';
+
+  @override
+  String get accountFlowMessage => 'پیام';
+
+  @override
+  String get accountFlowSend => 'ارسال';
+
+  @override
+  String get accountFlowUnavailable => 'این عملیات فعلاً در دسترس نیست.';
+
+  @override
+  String get accountFlowEmpty => 'فعلاً موردی برای نمایش نیست.';
+
+  @override
+  String get accountFlowDone => 'ذخیره شد';
+
+  @override
+  String get accountFlowContinue => 'ادامه';
+
+  @override
+  String get accountFlowConfirm => 'تأیید';
+
+  @override
+  String get accountFlowPasswordChanged => 'رمز به‌روز شد';
+
+  @override
+  String get accountFlowEditProfile => 'ویرایش پروفایل';
+
+  @override
+  String get accountFlowEmailOrPhone => 'شمارهٔ موبایل';
+
+  @override
+  String get accountFlowVerificationCode => 'کد تأیید';
+
+  @override
+  String get accountFlowGetCode => 'ارسال کد تأیید';
+
+  @override
+  String get accountFlowSignIn => 'ورود';
+
+  @override
+  String accountFlowWalletBalance(String amount) {
+    return 'موجودی $amount';
+  }
+
+  @override
+  String accountFlowTopUpAmount(String amount) {
+    return 'افزایش موجودی به مبلغ $amount';
+  }
+
+  @override
+  String accountFlowInstalledSummary(String count) {
+    return '$count نصب‌شده';
+  }
+
+  @override
+  String accountFlowInviteSummary(String count) {
+    return 'دریافت $count سکه';
   }
 }

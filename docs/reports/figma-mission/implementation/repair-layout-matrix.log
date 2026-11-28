@@ -1,0 +1,64 @@
+00:00 +0: loading D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart
+00:00 +0: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:04 +1: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:07 +2: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:09 +3: Mission source payloads at320 Brightness.dark rtl=true scale=2.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<A RenderFlex overflowed by 9.0 pixels on the right.>
+SurveyAttemptScreen initial
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart:115:15)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart line 115
+The test description was:
+  Mission source payloads at320 Brightness.dark rtl=true scale=2.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +3 -1: Mission source payloads at320 Brightness.dark rtl=true scale=2.0 [E]
+  Test failed. See exception logs above.
+  The test description was: Mission source payloads at320 Brightness.dark rtl=true scale=2.0
+  
+00:10 +3 -1: Mission source payloads at320 Brightness.light rtl=false scale=1.0
+00:12 +4 -1: Mission source payloads at320 Brightness.light rtl=false scale=2.0
+00:13 +5 -1: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:14 +6 -1: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<A RenderFlex overflowed by 9.0 pixels on the right.>
+SurveyAttemptScreen initial
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart:115:15)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart line 115
+The test description was:
+  Mission source payloads at320 Brightness.light rtl=true scale=2.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +6 -2: Mission source payloads at320 Brightness.light rtl=true scale=2.0 [E]
+  Test failed. See exception logs above.
+  The test description was: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+  
+00:16 +6 -2: Some tests failed.
+
+Failing tests:
+  D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=2.0
+  D:/My_Script/Hamrah-Aval/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0

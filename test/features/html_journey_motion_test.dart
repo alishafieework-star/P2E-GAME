@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/auth/src/presentation/account_journey_screens.dart';
 import 'package:mygame_p2e/features/legal/src/presentation/legal_reader_screen.dart';
 import 'package:mygame_p2e/features/onboarding/src/presentation/onboarding_quests.dart';
+import 'package:mygame_p2e/features/onboarding/src/presentation/onboarding_screen.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/preferences/device_preferences.dart';
 import 'package:p2e_design_system/design_system.dart';
@@ -12,6 +13,7 @@ Future<void> _pump(
   WidgetTester tester,
   Widget child, {
   bool reduced = false,
+  Locale locale = const Locale('en'),
   EphemeralDevicePreferences? preferences,
 }) async {
   tester.view.devicePixelRatio = 1;
@@ -24,7 +26,7 @@ Future<void> _pump(
           devicePreferencesRepositoryProvider.overrideWithValue(preferences),
       ],
       child: MaterialApp(
-        locale: const Locale('en'),
+        locale: locale,
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         theme: AppThemeFactory.build(
@@ -48,6 +50,65 @@ Future<void> _pump(
 }
 
 void main() {
+  for (final language in ['en', 'fa']) {
+    testWidgets('Onboarding advances through all three slides in $language', (
+      tester,
+    ) async {
+      final locale = Locale(language);
+      final strings = lookupAppLocalizations(locale);
+      final preferences = EphemeralDevicePreferences()
+        ..value = const DevicePreferences();
+      await _pump(
+        tester,
+        const OnboardingScreen(),
+        locale: locale,
+        preferences: preferences,
+        reduced: true,
+      );
+      expect(find.text(strings.onboardingPlayTitle), findsOneWidget);
+      await tester.drag(
+        find.byType(PageView),
+        Offset(language == 'fa' ? 300 : -300, 0),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text(strings.onboardingQuestTitle), findsOneWidget);
+      await tester.tap(find.text(strings.onboardingNext));
+      await tester.pumpAndSettle();
+      expect(find.text(strings.onboardingClimbTitle), findsOneWidget);
+      await tester.tap(find.text(strings.onboardingStart));
+      await tester.pumpAndSettle();
+      expect(preferences.value.onboardingSeen, isTrue);
+      expect(tester.takeException(), isNull);
+    });
+  }
+
+  testWidgets(
+    'Persian legal contents use Persian digits and one mirrored icon',
+    (tester) async {
+      await _pump(
+        tester,
+        const LegalReaderScreen(doc: 'terms'),
+        reduced: true,
+        locale: const Locale('fa'),
+      );
+      final toc = find.byKey(const ValueKey('legal.toc.terms.0'));
+      expect(
+        find.descendant(of: toc, matching: find.text('۱')),
+        findsOneWidget,
+      );
+      expect(
+        find.descendant(
+          of: toc,
+          matching: find.byWidgetPredicate(
+            (widget) =>
+                widget is AssetAppIcon && widget.id == AppIconId.chevronRight,
+          ),
+        ),
+        findsOneWidget,
+      );
+    },
+  );
+
   testWidgets('quest clock rests on the HTML time when motion is reduced', (
     tester,
   ) async {

@@ -5,11 +5,20 @@ import 'digits.dart';
 /// Grouping in English digits; reused, because per-call intl allocation is
 /// pure waste on every badge and row build.
 final NumberFormat _grouped = NumberFormat.decimalPattern('en');
+final NumberFormat _compact = NumberFormat.compact(locale: 'en')
+  ..maximumFractionDigits = 1;
 
 /// Display-only grouped integer in the locale's digits and separator.
 String formatCount(int value, {required String languageCode}) =>
     localizedDigits(
       _grouped.format(value).replaceAll(',', languageCode == 'fa' ? '٬' : ','),
+      languageCode: languageCode,
+    );
+
+/// Compact display count for dense badges, with the caller's digits.
+String formatCompactCount(int value, {required String languageCode}) =>
+    localizedDigits(
+      _compact.format(value).replaceAll('.', languageCode == 'fa' ? '٫' : '.'),
       languageCode: languageCode,
     );
 

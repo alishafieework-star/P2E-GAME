@@ -1,0 +1,8 @@
+Running build hooks...Running build hooks...lib/app/startup/splash_overlay.dart: dart:io outside core/app/platform
+lib/features/auth/src/data/remote/users_api_client.dart: forbidden layer features -> app: package:mygame_p2e/app/platform/agent_debug_log.dart
+lib/features/auth/src/data/remote/users_api_client.dart: data layer dependency outside domain/backend/core
+lib/features/auth/src/presentation/auth_entry_controller.dart: forbidden layer features -> app: package:mygame_p2e/app/platform/agent_debug_log.dart
+lib/features/auth/src/presentation/auth_otp_controller.dart: forbidden layer features -> app: package:mygame_p2e/app/platform/agent_debug_log.dart
+lib/features/auth/src/presentation/auth_otp_screen.dart: forbidden layer features -> app: ../../../../app/platform/agent_debug_log.dart
+lib/features/auth/src/presentation/otp/player_otp_input.dart: forbidden layer features -> app: ../../../../../app/platform/agent_debug_log.dart
+lib/shared/widgets/scroll_debug_log.dart: dart:io outside core/app/platform

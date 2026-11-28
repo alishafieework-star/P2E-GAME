@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
+import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'game_bridge_controller.dart';
@@ -153,6 +154,7 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
 
   @override
   Widget build(BuildContext context) {
+    final strings = AppLocalizations.of(context);
     final session = ref.watch(gameBridgeProvider);
     final pageBg = GameDetailsRoles.page.resolve(context);
     final emphasisColor = GameDetailsRoles.emphasis.resolve(context);
@@ -211,11 +213,9 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
               ''',
               );
             },
-            onReceivedError: (controller, request, error) {
+            onReceivedError: (_, request, _) {
               if (request.isForMainFrame ?? false) {
-                ref
-                    .read(gameBridgeProvider.notifier)
-                    .setError(error.description);
+                ref.read(gameBridgeProvider.notifier).markLoadFailed();
               }
             },
             onConsoleMessage: (controller, consoleMessage) {
@@ -244,23 +244,27 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
                   padding: const EdgeInsetsDirectional.all(
                     GameDetailsTokens.pagePadding,
                   ),
-                  child: GestureDetector(
-                    onTap: () => setState(() => _hudVisible = true),
-                    behavior: HitTestBehavior.opaque,
-                    child: DecoratedBox(
-                      decoration: BoxDecoration(
-                        color: GameDetailsRoles.card.resolve(context),
-                        shape: BoxShape.circle,
-                        border: GameDetailsStrokes.card.resolve(context),
-                      ),
-                      child: Padding(
-                        padding: const EdgeInsetsDirectional.all(
-                          GameDetailsTokens.statsGap,
+                  child: Semantics(
+                    label: strings.gameStageShowControls,
+                    button: true,
+                    child: GestureDetector(
+                      onTap: () => setState(() => _hudVisible = true),
+                      behavior: HitTestBehavior.opaque,
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          color: GameDetailsRoles.card.resolve(context),
+                          shape: BoxShape.circle,
+                          border: GameDetailsStrokes.card.resolve(context),
                         ),
-                        child: AssetAppIcon(
-                          AppIconId.visibility,
-                          size: GameDetailsTokens.star,
-                          color: emphasisColor,
+                        child: Padding(
+                          padding: const EdgeInsetsDirectional.all(
+                            GameDetailsTokens.statsGap,
+                          ),
+                          child: AssetAppIcon(
+                            AppIconId.visibility,
+                            size: GameDetailsTokens.star,
+                            color: emphasisColor,
+                          ),
                         ),
                       ),
                     ),
@@ -270,7 +274,7 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
             ),
 
           // ── Loading Skeleton / Overlay ────────────────────────────────────
-          if (!session.isReady && session.errorMessage == null)
+          if (!session.isReady && !session.loadFailed)
             DecoratedBox(
               decoration: BoxDecoration(color: pageBg),
               child: Center(
@@ -285,7 +289,7 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
             ),
 
           // ── Error Fallback View ───────────────────────────────────────────
-          if (session.errorMessage != null)
+          if (session.loadFailed)
             DecoratedBox(
               decoration: BoxDecoration(color: pageBg),
               child: Center(
@@ -297,23 +301,15 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
                     mainAxisSize: MainAxisSize.min,
                     children: [
                       Text(
-                        'Unable to load game',
+                        strings.gameLoadError,
                         style: GameDetailsText.numberLarge.copyWith(
                           color: emphasisColor,
                         ),
                       ),
-                      const SizedBox(height: GameDetailsTokens.statsGap),
-                      Text(
-                        session.errorMessage!,
-                        style: GameDetailsText.labelMedium.copyWith(
-                          color: GameDetailsRoles.body.resolve(context),
-                        ),
-                        textAlign: TextAlign.center,
-                      ),
                       const SizedBox(height: GameDetailsTokens.primaryGap),
                       AppButton(
                         elementId: 'stage.retry',
-                        label: 'Retry',
+                        label: strings.gameStageRetry,
                         family: AppButtonFamily.fill,
                         size: AppButtonSize.medium,
                         type: AppButtonType.tonal,

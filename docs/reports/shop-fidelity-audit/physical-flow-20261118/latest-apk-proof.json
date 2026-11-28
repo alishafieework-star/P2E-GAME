@@ -1,0 +1,89 @@
+{
+  "builtAt": "2026-11-19T12:48:45.417Z",
+  "apkSha256": "a501b2d0bcc128c9836bb74206eb96853fd2586aa9bb6657b528252a80794f80",
+  "sourceHashes": {
+    "lib/features/shop/src/presentation/shop_physical_screen.dart": "fa880a89fa49836b5719e2f09caa4c420ec8a2e6abf27db204c69325f708835e",
+    "lib/features/shop/src/presentation/widgets/shop_physical_content.dart": "44929ca4827fedf1349e0cb98acfa4adf3763db8537272f6699182793d1c89ad",
+    "lib/features/shop/src/presentation/widgets/shop_prize_detail_content.dart": "af5b1a94bf57e9d255361fa6f83626fe4ef44c498dc1e2e8b0bba9311c7e9f93",
+    "lib/features/shop/src/presentation/widgets/shop_pack_card.dart": "3187bdbe39b51b616f2718d2a4ffdfc1ae0f96d6cb4adef5cbeb20827b0d4bef",
+    "lib/features/shop/src/presentation/shop_prizes_screen.dart": "bc84ddf90106cdff182c6a5d1caa9a0b4d2f908089011e10abf4e0c87886607f",
+    "lib/features/shop/src/data/dev_physical_shop_api.dart": "6bbe66fab6c418f2d2bba788f7ea4e8114e15decaa81df8f6aeb362ace28c28f",
+    "lib/features/shop/src/data/shop_api.dart": "a802bb5ac06a24f7f68b890db32e6196e722522ad0712813c57611610c4ee50e"
+  },
+  "installed": "Confirmed adb install -r Success; package update time2026-11-19 13:49:53",
+  "nativeInspection": {
+    "flow": "OTP test login, Store/prizes/detail/insufficient sheet, cash mock identity picker/upload, approval, address/review/received, inventory/used/delivery, support/ticket/reply/close, voucher copy/how-to, discount copy-to-Coins",
+    "rendering": "Same AVD cold-booted with software GPU after Android HardwareRenderer/input ANR; not a hardware performance certification",
+    "minorRebuild": "Full native flow preceded final number tracking, receipt-unit weight and semantics refinements; final APK rebuilt, installed and launch inspected after those scoped changes",
+    "realCharge": false,
+    "realIdentityDocument": false
+  },
+  "captures": [
+    {
+      "file": "native-coins-after-discount-final.png",
+      "sha256": "12eeede9b79e18a03f4bab89839b091d4cf30fb53e00c9ed91a9501ceb84c133"
+    },
+    {
+      "file": "native-delivery-final.png",
+      "sha256": "757877ec969407ef04083a9cc47b3a38f6aecf79e1ffe34ca9e848addbed0e81"
+    },
+    {
+      "file": "native-discount-final.png",
+      "sha256": "a5171586a15d5bc6119c8658cb2a3c574e2f76c7dce394d91fe15cddf937704e"
+    },
+    {
+      "file": "native-howto-final.png",
+      "sha256": "ab29702c63154469882f0855991e61236f2b9131cd620c041db6e3961bf2912b"
+    },
+    {
+      "file": "native-identity-final.png",
+      "sha256": "72dfb24cfbfe215ab077ca1b780450160c6660780ecfc4454d6e6cb6afbf69d8"
+    },
+    {
+      "file": "native-insufficient-final.png",
+      "sha256": "8fa2acfe43d2ac8f2c2fb11989b5996963780608e7768ef3e25057b006896c93"
+    },
+    {
+      "file": "native-inventory-final.png",
+      "sha256": "9ff220f428bde5c7c72b1da85ccc17541ccefb4df74b18d203b43ba4ff69aef2"
+    },
+    {
+      "file": "native-long-coin-final.png",
+      "sha256": "5e731d6fedbd2262362d509f479ebc7517ff4686515d7067ba954e270a7538dc"
+    },
+    {
+      "file": "native-photo-final.png",
+      "sha256": "cbfb5889cf9f82fbd60cec619dbb845ec2262d93e9baa27de1df2a0cd9542227"
+    },
+    {
+      "file": "native-received-final.png",
+      "sha256": "cc658d2f63d35c305ab7b1f2d7260016f91a22319427abd5517cbca1ddbf774f"
+    },
+    {
+      "file": "native-review-cash-final.png",
+      "sha256": "d593186f9fe4dc1bf45506a3b14aaff0f0244100c80f2484574e0eee78846db5"
+    },
+    {
+      "file": "native-ticket-final.png",
+      "sha256": "6d358fda9ea5e7ba3f8da9a792d1635a29d70ad93297c1a5bad92d9bb4c601bf"
+    },
+    {
+      "file": "native-ticket-sent-final.png",
+      "sha256": "4ba9d1775497682e3b4375ec61e04eeb8bb79c66b27d9c5916196c8f7dab75d4"
+    },
+    {
+      "file": "native-used-final.png",
+      "sha256": "8ece18f1f8a231931c0ba58ce2b7e295cb8ddeb5426b6df925958af243433269"
+    },
+    {
+      "file": "native-verified-final.png",
+      "sha256": "93fa5dc580df8789768d9fcef195d7e1449242dc4fd74302888e073239489306"
+    },
+    {
+      "file": "native-voucher-final.png",
+      "sha256": "da65f3ca2d0c56aedaa5b40e51cb5502c18c7189d6a3be8b0711fe0011d9add8"
+    }
+  ],
+  "installedSha256": "a501b2d0bcc128c9836bb74206eb96853fd2586aa9bb6657b528252a80794f80",
+  "installedMatchesBuiltApk": true
+}

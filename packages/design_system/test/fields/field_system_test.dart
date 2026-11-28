@@ -47,6 +47,84 @@ Future<void> mount(
 }
 
 void main() {
+  testWidgets(
+    'detached field preserves native editing and reports source-sized presentation',
+    (tester) async {
+      final controller = TextEditingController();
+      addTearDown(controller.dispose);
+      FieldRuntimeSnapshot? snapshot;
+      for (final direction in TextDirection.values) {
+        for (final scale in [1.0, 2.0]) {
+          await mount(
+            tester,
+            AppTextField(
+              elementId: 'test.detached',
+              runtimeLocator: locator,
+              label: 'Discount',
+              options: FieldInputOptions(
+                controller: controller,
+                presentation: FieldInputPresentation.detached,
+                hint: direction == TextDirection.rtl
+                    ? 'کد تخفیف'
+                    : 'Discount code',
+                leading: const AssetAppIcon(AppIconId.crown, decorative: true),
+                onSnapshot: (value) => snapshot = value,
+              ),
+            ),
+            direction: direction,
+            scale: scale,
+          );
+          final field = tester.widget<TextField>(find.byType(TextField));
+          expect(field.controller, same(controller));
+          expect(field.style!.fontSize, 16);
+          expect(field.style!.fontSize! * field.style!.height!, 20);
+          expect(field.style!.fontWeight, FontWeight.w400);
+          expect(field.style!.letterSpacing, -.64);
+          expect(
+            tester.getSize(find.byType(AppTextField)).height,
+            greaterThanOrEqualTo(52),
+          );
+          expect(snapshot!.sourceCovered, isFalse);
+          expect(snapshot!.resolvedPresentation['borderWidth'], 1.5);
+          expect(snapshot!.resolvedPresentation['leadingSize'], 24);
+          await tester.enterText(find.byType(TextField), 'Private-discount');
+          await tester.pumpAndSettle();
+          expect(
+            snapshot!.toJson().toString(),
+            isNot(contains('Private-discount')),
+          );
+          expect(tester.takeException(), isNull);
+        }
+      }
+      await tester.pumpWidget(const SizedBox.shrink());
+    },
+  );
+
+  testWidgets(
+    'detached presentation rejects an unsupported Password combination',
+    (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppThemeFactory.build(brightness: Brightness.dark),
+          home: const Scaffold(
+            body: AppPasswordField(
+              elementId: 'invalid.detached.password',
+              runtimeLocator: locator,
+              label: 'Password',
+              showPasswordLabel: 'Show',
+              hidePasswordLabel: 'Hide',
+              options: FieldInputOptions(
+                presentation: FieldInputPresentation.detached,
+              ),
+            ),
+          ),
+        ),
+      );
+      expect(tester.takeException(), isAssertionError);
+      await tester.pumpWidget(const SizedBox.shrink());
+    },
+  );
+
   test('derived Light follows paired TextField anatomy and preserves source identity', () {
     for (final state in [
       FieldVisualState.defaultState,

@@ -1,4 +1,5 @@
 import 'dart:math' as math;
+import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
@@ -16,7 +17,7 @@ class QuestStepReward {
 /// otherwise) and the final step (trophy). Each theme keeps its own marker
 /// colors (E-105). Rewards sit above step markers; the last one aligns to the
 /// end so it stays inside the track.
-class QuestProgress extends StatelessWidget {
+class QuestProgress extends StatefulWidget {
   const QuestProgress({
     super.key,
     required this.elementId,
@@ -33,6 +34,109 @@ class QuestProgress extends StatelessWidget {
   final int completed;
   final bool started;
   final String semanticLabel;
+
+  @override
+  State<QuestProgress> createState() => _QuestProgressState();
+}
+
+class _QuestProgressState extends State<QuestProgress>
+    with TickerProviderStateMixin {
+  late final AnimationController _sequence = AnimationController(vsync: this);
+  late final AnimationController _stripe = AnimationController(
+    vsync: this,
+    duration: ShopMotion.duration(ShopMetrics.missionStripeMs),
+  );
+  Timer? _delay;
+  Timer? _stripeDelay;
+  var _armed = false;
+  var _from = 0;
+  List<QuestStepReward> get rewards => widget.rewards;
+  int get completed => widget.completed;
+  bool get started => widget.started;
+  String get elementId => widget.elementId;
+  String get semanticLabel => widget.semanticLabel;
+
+  double get _totalMs =>
+      math.max(0, completed - _from - 1) * ShopMetrics.missionStepDelayMs +
+      ShopMetrics.missionMarkerDelayMs +
+      ShopMetrics.missionRingMs;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (!_armed) {
+      _armed = true;
+      _play();
+    }
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _delay?.cancel();
+      _stripeDelay?.cancel();
+      _sequence.value = 1;
+      _stripe.stop();
+    }
+  }
+
+  @override
+  void didUpdateWidget(QuestProgress oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.completed != completed || oldWidget.started != started) {
+      _from = completed > oldWidget.completed ? oldWidget.completed : 0;
+      _play();
+    }
+  }
+
+  void _play() {
+    _delay?.cancel();
+    _stripeDelay?.cancel();
+    _sequence.stop();
+    _stripe.stop();
+    _sequence.duration = ShopMotion.duration(_totalMs);
+    if (completed == 0 || MediaQuery.disableAnimationsOf(context)) {
+      _sequence.value = 1;
+      return;
+    }
+    _sequence.value = 0;
+    _delay = Timer(ShopMotion.duration(ShopMetrics.missionStartDelayMs), () {
+      if (mounted) _sequence.forward();
+    });
+    _stripeDelay = Timer(
+      ShopMotion.duration(
+        ShopMetrics.missionStartDelayMs +
+            ShopMetrics.missionFirstDelayMs +
+            ShopMetrics.missionFillMs,
+      ),
+      () {
+        if (mounted) _stripe.repeat();
+      },
+    );
+  }
+
+  @override
+  void dispose() {
+    _delay?.cancel();
+    _stripeDelay?.cancel();
+    _sequence.dispose();
+    _stripe.dispose();
+    super.dispose();
+  }
+
+  double _fill(int i) {
+    if (i < _from || MediaQuery.disableAnimationsOf(context)) return 1;
+    final elapsed =
+        _sequence.value * _totalMs -
+        ShopMetrics.missionFirstDelayMs -
+        (i - _from) * ShopMetrics.missionStepDelayMs;
+    return ShopMotion.fill.transform(
+      (elapsed / ShopMetrics.missionFillMs).clamp(0.0, 1.0),
+    );
+  }
+
+  double _markerTime(int i) =>
+      i < _from || MediaQuery.disableAnimationsOf(context)
+      ? ShopMetrics.missionRingMs
+      : _sequence.value * _totalMs -
+            ShopMetrics.missionMarkerDelayMs -
+            (i - _from) * ShopMetrics.missionStepDelayMs;
 
   @override
   Widget build(BuildContext context) {
@@ -72,33 +176,68 @@ class QuestProgress extends StatelessWidget {
             children: [
               // Each reward is centered on its marker; the last one ends with
               // its marker. The tallest reward sets the row height.
-              Stack(
-                alignment: AlignmentDirectional.bottomStart,
-                children: [
-                  const SizedBox(width: double.infinity),
-                  for (var i = 0; i < steps; i++)
-                    SizedBox(
-                      width: i == steps - 1
-                          ? markerEnds[i]
-                          : (markerEnds[i] - marker / 2) * 2,
-                      child: Align(
-                        heightFactor: 1,
-                        alignment: i == steps - 1
-                            ? AlignmentDirectional.bottomEnd
-                            : AlignmentDirectional.bottomCenter,
-                        child: RewardBadge(
-                          elementId: '$elementId.reward:$i',
-                          appearance: RewardBadgeAppearance.step,
-                          emphasis: i < completed
-                              ? RewardBadgeEmphasis.active
-                              : RewardBadgeEmphasis.upcoming,
-                          amount: rewards[i].amount,
-                          unit: rewards[i].unit,
+              if (MediaQuery.textScalerOf(context).scale(1) > 1)
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                  children: [
+                    for (var i = 0; i < steps; i++)
+                      Expanded(
+                        child: Align(
+                          alignment: AlignmentDirectional.bottomEnd,
+                          child: RewardBadge(
+                            elementId: '$elementId.reward:$i',
+                            appearance: RewardBadgeAppearance.step,
+                            emphasis: i < completed
+                                ? RewardBadgeEmphasis.active
+                                : RewardBadgeEmphasis.upcoming,
+                            amount: rewards[i].amount,
+                            unit: rewards[i].unit,
+                          ),
                         ),
                       ),
-                    ),
-                ],
-              ),
+                  ],
+                )
+              else
+                Stack(
+                  alignment: AlignmentDirectional.bottomStart,
+                  children: [
+                    const SizedBox(width: double.infinity),
+                    for (var i = 0; i < steps; i++)
+                      SizedBox(
+                        width: constraints.maxWidth,
+                        child: Align(
+                          heightFactor: 1,
+                          alignment: i == steps - 1
+                              ? AlignmentDirectional.bottomEnd
+                              : AlignmentDirectional.bottomCenter,
+                          child: Transform.translate(
+                            // PHYSICAL: convert a logical center shift to physical x.
+                            offset: Offset(
+                              i == steps - 1
+                                  ? 0
+                                  : (markerEnds[i] -
+                                            marker / 2 -
+                                            constraints.maxWidth / 2) *
+                                        (Directionality.of(context) ==
+                                                TextDirection.rtl
+                                            ? -1
+                                            : 1),
+                              0,
+                            ),
+                            child: RewardBadge(
+                              elementId: '$elementId.reward:$i',
+                              appearance: RewardBadgeAppearance.step,
+                              emphasis: i < completed
+                                  ? RewardBadgeEmphasis.active
+                                  : RewardBadgeEmphasis.upcoming,
+                              amount: rewards[i].amount,
+                              unit: rewards[i].unit,
+                            ),
+                          ),
+                        ),
+                      ),
+                  ],
+                ),
               const SizedBox(height: HomeTokens.progressRewardGap),
               Row(
                 children: [
@@ -111,22 +250,46 @@ class QuestProgress extends StatelessWidget {
                     SizedBox(
                       width: segments[i],
                       height: HomeTokens.progressTrackHeight,
-                      child: ColoredBox(
-                        color:
-                            (i < completed
-                                    ? HomePaints.progressSegmentDone
-                                    : HomePaints.progressSegmentPending)
-                                .resolve(context),
-                      ),
+                      child: i < completed
+                          ? AnimatedBuilder(
+                              animation: _sequence,
+                              builder: (context, _) => RepaintBoundary(
+                                child: CustomPaint(
+                                  painter: _SegmentPaint(
+                                    _stripe,
+                                    fill: _fill(i),
+                                    index: i - _from,
+                                    ink: HomePaints.progressSegmentDone.resolve(
+                                      context,
+                                    ),
+                                    pending: HomePaints.progressSegmentPending
+                                        .resolve(context),
+                                    stripe: ShopRoles.paper.resolve(context),
+                                    reduced: MediaQuery.disableAnimationsOf(
+                                      context,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            )
+                          : ColoredBox(
+                              color: HomePaints.progressSegmentPending.resolve(
+                                context,
+                              ),
+                            ),
                     ),
-                    _Marker(
-                      icon: i == steps - 1
-                          ? AppIconId.trophy
-                          : i < completed
-                          ? AppIconId.verified
-                          : AppIconId.workspacePremium_2,
-                      done: i < completed,
-                      idleIcon: HomePaints.progressWaitingIcon,
+                    AnimatedBuilder(
+                      animation: _sequence,
+                      builder: (context, _) => _Marker(
+                        icon: i == steps - 1
+                            ? AppIconId.trophy
+                            : i < completed
+                            ? AppIconId.verified
+                            : AppIconId.workspacePremium_2,
+                        done: i < completed,
+                        idleIcon: HomePaints.progressWaitingIcon,
+                        elapsed: _markerTime(i),
+                      ),
                     ),
                   ],
                 ],
@@ -144,31 +307,134 @@ class _Marker extends StatelessWidget {
     required this.icon,
     required this.done,
     required this.idleIcon,
+    this.elapsed,
   });
   final AppIconId icon;
   final bool done;
   final ThemedPaint idleIcon;
+  final double? elapsed;
 
   @override
-  Widget build(BuildContext context) => DecoratedBox(
-    decoration: BoxDecoration(
-      color:
-          (done ? HomePaints.progressMarkerDone : HomePaints.progressMarkerIdle)
-              .resolve(context),
-      borderRadius: const BorderRadiusDirectional.all(
+  Widget build(BuildContext context) {
+    final p = ((elapsed ?? ShopMetrics.missionPopMs) / ShopMetrics.missionPopMs)
+        .clamp(0.0, 1.0);
+    final curved = ShopMotion.spring.transform(p);
+    final ring =
+        ((elapsed ?? ShopMetrics.missionRingMs) / ShopMetrics.missionRingMs)
+            .clamp(0.0, 1.0);
+    return CustomPaint(
+      painter: done && elapsed != null
+          ? _RingPaint(ring, HomePaints.progressSegmentDone.resolve(context))
+          : null,
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          color:
+              (done
+                      ? HomePaints.progressMarkerDone
+                      : HomePaints.progressMarkerIdle)
+                  .resolve(context),
+          borderRadius: const BorderRadiusDirectional.all(
+            Radius.circular(HomeTokens.progressMarkerRadius),
+          ),
+        ),
+        child: Padding(
+          padding: const EdgeInsetsDirectional.all(
+            HomeTokens.progressMarkerPadding,
+          ),
+          child: Opacity(
+            opacity: done ? p : 1,
+            child: Transform.scale(
+              scale: done
+                  ? ShopMetrics.missionPopFrom +
+                        (1 - ShopMetrics.missionPopFrom) * curved
+                  : 1,
+              child: AssetAppIcon(
+                icon,
+                style: AppIconStyle.fill,
+                size: HomeTokens.progressIcon,
+                color: (done ? HomePaints.progressDoneIcon : idleIcon).resolve(
+                  context,
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _SegmentPaint extends CustomPainter {
+  _SegmentPaint(
+    this.clock, {
+    required this.fill,
+    required this.index,
+    required this.ink,
+    required this.pending,
+    required this.stripe,
+    required this.reduced,
+  }) : super(repaint: clock);
+  final Animation<double> clock;
+  final double fill;
+  final int index;
+  final Color ink, pending, stripe;
+  final bool reduced;
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.drawRect(Offset.zero & size, Paint()..color = pending);
+    canvas.save();
+    canvas.clipRect(Rect.fromLTWH(0, 0, size.width * fill, size.height));
+    canvas.drawRect(Offset.zero & size, Paint()..color = ink);
+    final period = ShopMetrics.missionStripePeriod;
+    final shift = reduced
+        ? 0.0
+        : ((clock.value -
+                      index *
+                          ShopMetrics.missionStepDelayMs /
+                          ShopMetrics.missionStripeMs) %
+                  1) *
+              period;
+    final paint = Paint()
+      ..color = stripe.withValues(alpha: ShopMetrics.missionStripeAlpha);
+    for (var x = -period * 2 + shift; x < size.width + period; x += period) {
+      final path = Path()
+        ..moveTo(x, 0)
+        ..lineTo(x + period / 2, 0)
+        ..lineTo(x + period / 2 - size.height, size.height)
+        ..lineTo(x - size.height, size.height)
+        ..close();
+      canvas.drawPath(path, paint);
+    }
+    canvas.restore();
+  }
+
+  @override
+  bool shouldRepaint(_SegmentPaint oldDelegate) =>
+      oldDelegate.fill != fill ||
+      oldDelegate.ink != ink ||
+      oldDelegate.pending != pending ||
+      oldDelegate.reduced != reduced ||
+      oldDelegate.clock != clock;
+}
+
+class _RingPaint extends CustomPainter {
+  const _RingPaint(this.t, this.ink);
+  final double t;
+  final Color ink;
+  @override
+  void paint(Canvas canvas, Size size) {
+    if (t <= 0 || t >= 1) return;
+    canvas.drawRRect(
+      RRect.fromRectAndRadius(
+        (Offset.zero & size).inflate(t * ShopMetrics.missionRingRadius),
         Radius.circular(HomeTokens.progressMarkerRadius),
       ),
-    ),
-    child: Padding(
-      padding: const EdgeInsetsDirectional.all(
-        HomeTokens.progressMarkerPadding,
-      ),
-      child: AssetAppIcon(
-        icon,
-        style: AppIconStyle.fill,
-        size: HomeTokens.progressIcon,
-        color: (done ? HomePaints.progressDoneIcon : idleIcon).resolve(context),
-      ),
-    ),
-  );
+      Paint()
+        ..color = ink.withValues(alpha: ShopMetrics.missionRingAlpha * (1 - t)),
+    );
+  }
+
+  @override
+  bool shouldRepaint(_RingPaint oldDelegate) =>
+      oldDelegate.t != t || oldDelegate.ink != ink;
 }

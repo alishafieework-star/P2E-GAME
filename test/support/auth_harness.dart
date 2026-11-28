@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:riverpod_annotation/riverpod_annotation.dart' show Override;
 import 'package:mygame_p2e/app/app.dart';
 import 'package:mygame_p2e/app/config/app_config.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
 import 'package:mygame_p2e/shared/platform/one_time_code.dart';
+import 'package:mygame_p2e/shared/preferences/device_preferences.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 class ImmediateRepositories
@@ -191,6 +193,8 @@ Future<void> pumpAuth(
   ImmediateRepositories? repositories,
   OneTimeCodePort? smsPort,
   OtpSmsFormat? smsFormat,
+  DevicePreferences? preferences,
+  List<Override> extraOverrides = const [],
 }) async {
   tester.view.devicePixelRatio = 1;
   tester.view.physicalSize = Size(width, height);
@@ -206,9 +210,14 @@ Future<void> pumpAuth(
         phoneSignInRepositoryProvider.overrideWith((_) => repos),
         emailSignInRepositoryProvider.overrideWith((_) => repos),
         socialSignInRepositoryProvider.overrideWith((_) => repos),
+        ...extraOverrides,
         if (smsPort != null) oneTimeCodePortProvider.overrideWithValue(smsPort),
         if (smsFormat != null)
           otpSmsFormatProvider.overrideWithValue(smsFormat),
+        if (preferences != null)
+          devicePreferencesRepositoryProvider.overrideWithValue(
+            EphemeralDevicePreferences()..value = preferences,
+          ),
       ],
       child: RepaintBoundary(
         key: const ValueKey('auth-boundary'),

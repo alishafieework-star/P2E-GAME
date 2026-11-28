@@ -1,0 +1,232 @@
+{
+  "device": "emulator-5554 Medium_Phone_API_37.0",
+  "buildMode": "profile",
+  "figmaFileKey": "6j6P4U7CuCpb2veyJfXKoW",
+  "note": "These are review captures, not pixel goldens. Source frames may include full scroll/iPhone chrome; native safe-area and viewport normalization are required. Server values and counts are inputs. The native partner document was captured separately via ADB.",
+  "captures": [
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-app-cancelled.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "205e91d2d725f758b773a0e1bab75dd7ffaf1605fb4abfd3be23f74e4d6acf23",
+      "sourceFrame": null,
+      "sourceKind": "interaction state"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-app-detail.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "a4c7757325d61156e834c0d5d24fe2c77ded17f4880a307cd4c56333ddd00926",
+      "sourceFrame": "19170-18368",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-app-downloading.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "a9a2cb68801475fc09aac605120392dd604e6d939f2bcb410563bc160ec8e1e6",
+      "sourceFrame": "19170-19042",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-app-instructions.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "4349d3b375f14ed6c2b6ae9bb98e0acd25dc16f3c2d7b3cf996310ae9f4f5691",
+      "sourceFrame": "19170-18368",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-apps.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "09a172350b718a1b0e8735d87eb4f990e6d331ba6c5656c9eb06acd52301fa7a",
+      "sourceFrame": "19163-17101",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-campaign-joined.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "9fb58d8c0be43e4c17f8ae9794670853ec7a4f804038ee733af06d4355f7ee4c",
+      "sourceFrame": "19191-23569",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-campaign.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "0e716ab433e49b6b40ee1d412372a8faba0f6525a0033ca79509935d34b67a0e",
+      "sourceFrame": "19191-23569",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-claim.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "fbaf528e4d28cf3d1d6113ee2c1746ee17606844b7c8cc596c4efba1dd52d1d6",
+      "sourceFrame": null,
+      "sourceKind": "interaction state"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-games-all.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "c87236dcb94a99ce331202381c47eb542c151cd48ae0e7fe6bb12dcbe7b3dc10",
+      "sourceFrame": "19167-21612",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-games.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "bf1f2eaf533b447d461cc8810b4e1e4bffb0f00eef551931614f9fc920fb963d",
+      "sourceFrame": "19161-16951",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-mission-root.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "6c2afdd59762c5c35f022e731f6e07b1a7e9b1054f9bdd5e20549c1549e711cd",
+      "sourceFrame": "19007-31414",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-partner-web-app-native.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "44e1981851d7627aa8b8a7ad45e5df73873cea07bcb0b4759227823432f8bd1f",
+      "sourceFrame": null,
+      "sourceKind": "public mock partner document"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-platform.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "5958d4b0f9fd896667f28bca76ab3851a34b80aec56d244f5c3017bfef1eec96",
+      "sourceFrame": "19164-18593",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-profile-installed.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "a244a47ace96e8a6077b2f529c60d1bfa49e90e4013a3cca61b07e08168b680f",
+      "sourceFrame": null,
+      "sourceKind": "effective HTML"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-profile-playtime.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "dae694a7dfcfa12d6c039c6f7cbb6273e337ff8978fcac2a5897ba21443c1209",
+      "sourceFrame": null,
+      "sourceKind": "effective HTML"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-profile-reviewed.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "a244a47ace96e8a6077b2f529c60d1bfa49e90e4013a3cca61b07e08168b680f",
+      "sourceFrame": null,
+      "sourceKind": "effective HTML"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-profile.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "ebe0430a790f6d0bf821600f59ab24dbaa746c4cde94a0b84cb367d3ec2ab295",
+      "sourceFrame": null,
+      "sourceKind": "effective HTML"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-qa-detail.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "4af332ae14ad16cf4f1a97ea4ca53eb2be3c714099ed98457c9d207076444d7b",
+      "sourceFrame": "19170-20467",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-qa-full.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "b79d3c2527e1ad1dccae01d352c6ff01c9658c4d47c1ad8617f62e4d661c36f5",
+      "sourceFrame": "19170-21253",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-qa.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "564d4be576c64f04048173f0dd3533e621fd45408c96c8c10c8624079996aa21",
+      "sourceFrame": "19163-18308",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-quest-active.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "3189c159174adc81432b73155f030e8fff7a1f242ee58d653be9c0fd113449c8",
+      "sourceFrame": "19167-22711",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-quest-completed.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "645abe09242dbda1a68014a9b592c16e322fbf2f83008b7ceefe7d678c37875e",
+      "sourceFrame": "19167-23152",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-ready.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "1bf0f793206760dc633181911f04d5d6a2265f10e7be9911f772dba65792d8f8",
+      "sourceFrame": null,
+      "sourceKind": "effective HTML"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-survey-intro.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "acbc8873ba61d976774020a19a05dedfcb0d28576172e889251f04eb83c2c8d4",
+      "sourceFrame": "19171-19075",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-survey-question.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "b72f006536c3db4cf2ae4b0902ed253bcbfc2f57f9c8990ef30d82dfc1646ec4",
+      "sourceFrame": "19171-19506",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-survey-result.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "540663efebad5939f570ba2d0b1ee7ceff4ec45ed806f960a9e67cd53428e96d",
+      "sourceFrame": "19171-20262",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-surveys.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "fb705d56b0598d3adbe5f77a526e4ea785fbb5cbcc593b4b920d84c707af8e67",
+      "sourceFrame": "19164-17385",
+      "sourceKind": "Figma"
+    },
+    {
+      "path": "docs/reports/figma-mission/implementation/live/repair-waiting.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "457269c799fb1348c905e8d7980b2bad69d37aeac2554a5658e2f6119d376424",
+      "sourceFrame": null,
+      "sourceKind": "effective HTML"
+    }
+  ]
+}

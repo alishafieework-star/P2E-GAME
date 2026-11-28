@@ -19,6 +19,7 @@ void main() {
 
   test('development SMS parser accepts one code and rejects ambiguity', () {
     expect(format.read('MyGame code: P12345 abcdefghijk'), 'P12345');
+    expect(format.read('MyGame code: p12345 abcdefghijk'), 'P12345');
     expect(format.read('MyGame code: 123456 abcdefghijk'), '123456');
     expect(format.read('Your code is 123456'), isNull);
     expect(
