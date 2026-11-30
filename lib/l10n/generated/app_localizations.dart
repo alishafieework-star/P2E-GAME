@@ -5472,6 +5472,12 @@ abstract class AppLocalizations {
   /// **'Points'**
   String get accountMenuPoints;
 
+  /// Accessible loading status for the Account menu server read.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading account'**
+  String get accountMenuLoading;
+
   /// No description provided for @accountMenuCoins.
   ///
   /// In en, this message translates to:
@@ -5562,6 +5568,12 @@ abstract class AppLocalizations {
   /// **'Switch account'**
   String get accountMenuSwitch;
 
+  /// Figma Settings v2 Switch Account sheet subtitle, node 23168:224247.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick an account to continue, or add another one.'**
+  String get accountMenuSwitchBodyV2;
+
   /// No description provided for @accountMenuTerms.
   ///
   /// In en, this message translates to:
@@ -5573,6 +5585,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Privacy'**
   String get accountMenuPrivacy;
+
+  /// Account v2 Help & FAQ row; temporarily disabled under D-235.
+  ///
+  /// In en, this message translates to:
+  /// **'Help & FAQ'**
+  String get accountMenuHelpFaq;
+
+  /// Account v2 identity-verification row label.
+  ///
+  /// In en, this message translates to:
+  /// **'Identity verification'**
+  String get accountMenuVerification;
+
+  /// Account v2 address-book row label.
+  ///
+  /// In en, this message translates to:
+  /// **'Addresses'**
+  String get accountMenuAddresses;
+
+  /// Account v2 inventory row label.
+  ///
+  /// In en, this message translates to:
+  /// **'Inventory'**
+  String get accountMenuInventory;
+
+  /// Account v2 verification action badge when the server requests verification.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify now'**
+  String get accountMenuVerifyNow;
+
+  /// Account v2 saved-address count badge; count is server-owned and already locale-formatted.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} saved'**
+  String accountMenuSavedCount(String count);
+
+  /// Account v2 active-inventory count badge; count is server-owned and already locale-formatted.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} active'**
+  String accountMenuActiveCount(String count);
+
+  /// Decorative separator between Account v2 Terms of Use and Privacy links.
+  ///
+  /// In en, this message translates to:
+  /// **'·'**
+  String get accountMenuLegalSeparator;
+
+  /// Account v2 logout-confirmation explanation from Figma 23168:224627.
+  ///
+  /// In en, this message translates to:
+  /// **'Next time you’ll sign in with your account and your password or a one-time code.'**
+  String get accountMenuExitBodyV2;
 
   /// No description provided for @accountDetailEdit.
   ///
@@ -6653,6 +6719,96 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Get {count} coins'**
   String accountFlowInviteSummary(String count);
+
+  /// Mission sponsorship interface label: missionAdLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'AD'**
+  String get missionAdLabel;
+
+  /// Mission sponsorship interface label: missionWhyAd.
+  ///
+  /// In en, this message translates to:
+  /// **'Why this ad?'**
+  String get missionWhyAd;
+
+  /// Mission sponsorship interface label: missionSponsored.
+  ///
+  /// In en, this message translates to:
+  /// **'Sponsored'**
+  String get missionSponsored;
+
+  /// Mission Hub Tour step 1 title; read-only Figma 23115:62222.
+  ///
+  /// In en, this message translates to:
+  /// **'Shop history'**
+  String get missionHubTourStep1Title;
+
+  /// Mission Hub Tour step 1 body; read-only Figma 23115:62222.
+  ///
+  /// In en, this message translates to:
+  /// **'Your purchases and redemptions, with their status and receipts, in one list.'**
+  String get missionHubTourStep1Body;
+
+  /// Mission Hub Tour step 2 title; read-only Figma 23115:62389.
+  ///
+  /// In en, this message translates to:
+  /// **'Campaigns'**
+  String get missionHubTourStep2Title;
+
+  /// Mission Hub Tour step 2 body; read-only Figma 23115:62389.
+  ///
+  /// In en, this message translates to:
+  /// **'Step-by-step campaigns from game studios. Finish every step for the big reward.'**
+  String get missionHubTourStep2Body;
+
+  /// Mission Hub Tour step 3 title; read-only Figma 23115:62556.
+  ///
+  /// In en, this message translates to:
+  /// **'Sponsored quest'**
+  String get missionHubTourStep3Title;
+
+  /// Mission Hub Tour step 3 body; read-only Figma 23115:62556.
+  ///
+  /// In en, this message translates to:
+  /// **'A studio pays to show this quest here. It earns points like any other quest.'**
+  String get missionHubTourStep3Body;
+
+  /// Mission Hub Tour step 4 title; read-only Figma 23115:62723.
+  ///
+  /// In en, this message translates to:
+  /// **'Mission groups'**
+  String get missionHubTourStep4Title;
+
+  /// Mission Hub Tour step 4 body; read-only Figma 23115:62723.
+  ///
+  /// In en, this message translates to:
+  /// **'Games, partner apps, platform tasks, bug testing and surveys. Each card shows what it can pay; tap one to see its missions.'**
+  String get missionHubTourStep4Body;
+
+  /// Mission Hub Tour step 5 title; read-only Figma 23115:62890.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready to claim'**
+  String get missionHubTourStep5Title;
+
+  /// Mission Hub Tour step 5 body; read-only Figma 23115:62890.
+  ///
+  /// In en, this message translates to:
+  /// **'Finished quests wait here. Tap Claim to move the points to your wallet.'**
+  String get missionHubTourStep5Body;
+
+  /// Mission Hub Tour step 6 title; read-only Figma 23115:63057.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for confirmation'**
+  String get missionHubTourStep6Title;
+
+  /// Mission Hub Tour step 6 body; read-only Figma 23115:63057.
+  ///
+  /// In en, this message translates to:
+  /// **'Done, but a partner still has to check it. Once they confirm, it moves to Ready to claim.'**
+  String get missionHubTourStep6Body;
 }
 
 class _AppLocalizationsDelegate

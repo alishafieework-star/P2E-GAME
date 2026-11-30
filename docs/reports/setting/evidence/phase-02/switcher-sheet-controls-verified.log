@@ -1,0 +1,14 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/account_switcher_controller_test.dart: unconfigured adapter has no fabricated roster or selection success
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:00 +3: /D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:00 +4: /D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:00 +5: /D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:00 +6: /D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:00 +7: /D:/projects/My-Game/test/features/player_profile/account_switcher_controller_test.dart: account epoch change discards late selection and emits no navigation outcome
+00:00 +8: /D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 0 1.0 TextDirection.ltr
+00:00 +9: /D:/projects/My-Game/test/features/player_profile/account_switcher_controller_test.dart: logout hides roster and suppresses a late successful selection
+00:00 +10: /D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 3 1.0 TextDirection.ltr
+00:00 +11: /D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 3 2.0 TextDirection.rtl
+00:00 +12: All tests passed!

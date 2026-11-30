@@ -71,6 +71,9 @@ Map<String, Object?> missionFixtureContent(String id, String? media) {
       return {
         'heading': 'Instagram',
         'subtitle': 'Meta',
+        'subtitleMark': '®',
+        'badgeLabel': 'Apps',
+        'badgeKind': 'apps',
         'iconUrl': art('partner'),
         'description': 'Install Partner App',
         'note': 'Usually minutes · up to 48 h',
@@ -78,11 +81,11 @@ Map<String, Object?> missionFixtureContent(String id, String? media) {
         'panels': [
           panel(
             'Install Partner App',
-            'One-Time · Partner App is confirming your install',
+            'One-Time. Partner App is confirming your install',
             'Usually minutes · up to 48 h',
             30,
             5,
-            .72,
+            1,
           ),
         ],
       };

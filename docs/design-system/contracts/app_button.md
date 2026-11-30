@@ -74,6 +74,12 @@ Reference comparisons use settled, unpressed visual bounds.
 
 ## D-045 loading contract
 
+The native ButtonStyle uses non-inheriting text styles for both text and
+icon-only variants so a mounted control can interpolate between them without
+mixing source Outfit and Material's inherited/default style. This does not
+change source metrics or add text to icon-only controls. Existing loading tests
+exercise source-variant transitions as well as retained focus and suppression.
+
 loading defaultsfalse; loadingSemanticsLabel is caller-localized. Loading wins over disabled, never invokes onPressed, remains focusable and retains focus, with press/hover effects suppressed. Normal label/icon stay in layout with zero opacity; an excluded centered indicator uses icon dimensions, foreground role and generated engineering stroke/static-progress tokens. Reduced motion renders a non-ticking static indicator. Missing/blank loading label reports one non-blocking debug/profile FlutterError per mounted instance and is silent in release; accessible fallback is the button label. Otherwise semantics is label + comma + loadingSemanticsLabel, button=true, enabled=false. Loading is declared boolean configuration, not a fabricated Figma axis; existing identity schema supports it and effective instance identity stays stable. No schema change.
 
 Read-only live Button metadata/context on2026-10-21 found18 sets/90 variants, each Filled/Tonal/Outlined/Text/Disable; no loading/busy/progress variant. The D-045 visual is provisional (D-013), tracked by R-012. Existing normal source rows/geometry are retained; loading on an explicitly disabled row uses filled enabled-state paints while preserving that row's geometry.
@@ -89,3 +95,9 @@ Visual frames remain36/46/56. ButtonHitRegion is layout/paint/semantics-neutral 
 Inspector Problems reports button-hit-envelope-constrained when a visible envelope is clipped or not contained by an ancestor. Layout-only bounds inside ButtonHitRegion are delegated to that region; actual clips are always checked. Fully scrolled-out envelopes are inactive until scrolled into view, while partial visibility remains reportable.
 
 D-062: the Auth product host uses shared CompleteTapEnvelope to reveal a partly visible target with the minimum post-frame scroll correction after user scrolling settles. It observes both width/layout and viewport-height changes. Fully offscreen targets never pull the page; active drags are not interrupted. This changes neither the Button visual frame nor its native activation/semantics. The Inspector rule remains active and unfiltered.
+
+### Shared layout-neutral control envelope
+
+ButtonHitTarget exposes the existing D-059/D-061 native-control hit envelope; AppButton uses that same implementation. Hosts may wrap source-sized PressAction controls (for example Settings32/40/46 visuals) without changing their layout or paint, and place ButtonHitRegion around the reserved host space. The private render algorithm,48dp minimum from FieldMotion, nearest-visual overlap resolution, native gestures/focus and merged semantics remain unchanged. This is interaction infrastructure, like ButtonHitRegion, with no independent action, visual variant or ElementIdentity. The consuming control owns identity and its Figma contract. It does not authorize new paint/motion or an undersized host that clips the target. Existing Button Gallery entries continue to exercise the envelope; additional direct regressions cover small native controls and overlap selection. No golden update follows this API exposure.
+
+D-061 non-clipping overflow repair: ButtonHitRegion also delegates a hit inside a native control's own painted bounds when a smaller non-clipping ancestor layout slot would otherwise block it. This is needed for the source Account edit-badge overhang, while its avatar slot remains48. Ordinary in-bounds hit ordering, nearest-visual resolution and actual ancestor clips remain authoritative; explicit ClipRect is not bypassed. Direct regressions cover both visible overflow and real clipping. This repairs the existing non-clipping-host contract without changing paint/layout/motion or platform behavior.

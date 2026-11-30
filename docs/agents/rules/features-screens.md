@@ -7,7 +7,34 @@ globs:
 ---
 # Features and screens
 
-- D-193–D-198: Mission stays in `lib/features/missions`. Active scope, deferrals, claim feedback, routes and the temporary `/v1/missions/*` contract are in `docs/reports/figma-mission/implementation/manifest.md`. Root appearance is Expand `19007:31414` (E-133). New Light is deferred (E-134, R-113). History reuses `/shop/history`. Deferred controls stay disabled. Production does not call the temporary missions endpoints. Mission motion durations are generated from the engineering source required by D-198 and are not written as feature literals.
+- D-229/D-230/D-231: Settings migration uses only read-only Figma copy `fIJ70UuEUkL93YMFsNeket`,
+  section `23168:224048`, with the ten-phase PRD in `docs/reports/setting/settings-implementation-prd-v2.md`.
+  Reuse approved Account page and AppSheet motion. Dedicated KYC/chart motion needs evidence or owner approval.
+  New Settings Light appearance waits for its Figma twin; it is not synthesized from existing tokens.
+  Account content/outcomes stay server-owned; development examples come from the mock server. Read the previous
+  phase report, retain visual/functional evidence and pass the phase gate before advancing.
+
+- D-232/D-235: Settings v2 Help & FAQ's eventual destination is Help Center directly; keep the link disabled for now
+  by owner direction because that destination is not implemented. Do not add a Help Center dependency to Phase02.
+  Its separate Help & Support modal trigger remains deliberately open under D-233.
+  Add another account preserves the current account until new authentication succeeds. Account/Settings logout share
+  confirmation content on their respective hosts, then SessionTeardown and main Authentication.
+
+- D-235: Switch-account network failure keeps the current account and its Sheet open with Retry; it is not invalid-token
+  authentication. Account Menu My games opens the My Games family; Terms of Use and Privacy open the matching Legal tabs.
+  D-236 accepts only the identified standard-row raster pair's low residual, never a global tolerance or future screen.
+
+- D-233 temporarily maps Settings v2 Manage account to `/account/edit`, Plus to `/account/plus` and Inventory to
+  `/shop/physical/inventory`. This is route equivalence only. Keep the Help & Support modal entry trigger open
+  until the owner supplies it; do not invent or certify that trigger.
+
+- D-227: Mission Ready tracks fill once and remain solid green afterward; no repeating diagonal stripe. Home retains its existing motion.
+
+- D-225 approves all 18 Mission tours with Games first-visit/account persistence and D-220 motion. D-226 requires the
+  Ready reference sample's independent backend progress label even where it disagrees with the green step count (E-139).
+  These approvals do not certify tour implementation or visual acceptance.
+
+- D-221 updates the Mission appearance reference to read-only file `fIJ70UuEUkL93YMFsNeket`, section `23115:58746`; root viewport `23115:58748` and Expand `23115:58887`. Follow the frame comparison/repair/recheck workflow in `docs/reports/Mission/frame-repair-progress.md`. D-193–D-198 still govern feature ownership, unresolved deferrals, claim feedback, routes and the temporary `/v1/missions/*` contract in `docs/reports/figma-mission/implementation/manifest.md`. New Light remains deferred (E-134, R-113). D-223 retains `/shop/history` by explicit owner choice. Sponsored actions follow D-222; D-224 wires Bell only to the existing OS notification permission port, without navigation or a backend preference write. Deferred controls stay disabled until their scope is resolved. Production does not call the temporary missions endpoints. Mission motion durations are generated from the engineering source required by D-198 and are not written as feature literals.
 
 - D-191 / D-217: Inventory Active status text stays readable green, matching its source glyph (E-132).
   Inline Coin Pack amount/Bonus rows keep the complete value on one line and scale down only as needed.

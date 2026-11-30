@@ -80,6 +80,54 @@ Future<void> mount(
 Finder key(String value) => find.byKey(ValueKey('test.bar.$value'));
 
 void main() {
+  for (final direction in TextDirection.values) {
+    testWidgets(
+      'Mission history and notification actions are independent $direction',
+      (tester) async {
+        var historyCalls = 0, notificationCalls = 0;
+        await mount(
+          tester,
+          MissionAppBar(
+            avatar: const AppBarAvatar(text: 'A'),
+            wallet: const AppBarWallet(
+              points: '5,325',
+              unit: 'pts',
+              coins: '150',
+              pointsSemanticLabel: '5,325 points',
+              coinsSemanticLabel: '150 coins',
+            ),
+            profile: action('Profile'),
+            addCoins: action('Add coins'),
+            history: action('History', () => historyCalls++),
+            notifications: action(
+              'Allow notifications',
+              () => notificationCalls++,
+            ),
+            historyArtwork: const AssetAppIcon(AppIconId.timer),
+            notificationArtwork: const AssetAppIcon(AppIconId.notifications),
+          ),
+          direction: direction,
+          scale: 2,
+        );
+        expect(tester.getSize(key('history.hit')), const Size.square(48));
+        expect(tester.getSize(key('notifications.hit')), const Size.square(48));
+        await tester.ensureVisible(key('history.hit'));
+        await tester.pumpAndSettle();
+        await tester.tap(key('history.hit'));
+        await tester.ensureVisible(key('notifications.hit'));
+        await tester.pumpAndSettle();
+        await tester.tap(key('notifications.hit'));
+        expect(historyCalls, 1);
+        expect(notificationCalls, 1);
+        expect(tester.takeException(), isNull);
+        final identity = tester
+            .widgetList<ElementIdentity>(find.byType(ElementIdentity))
+            .singleWhere((identity) => identity.elementId == 'test.bar');
+        expect(identity.variantId, '23115:58752');
+        expect(identity.variants['category'], 'mission');
+      },
+    );
+  }
   testWidgets('Games bar exposes wallet actions and a bookmark count', (
     tester,
   ) async {

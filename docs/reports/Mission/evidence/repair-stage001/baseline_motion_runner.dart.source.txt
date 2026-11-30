@@ -1,0 +1,86 @@
+import 'dart:io';
+import 'dart:convert';
+import 'dart:typed_data';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:flutter/foundation.dart';
+import 'package:test_api/src/backend/declarer.dart';
+import 'package:test_api/src/backend/group.dart';
+import 'package:test_api/src/backend/operating_system.dart';
+import 'package:test_api/src/backend/runtime.dart';
+import 'package:test_api/src/backend/suite.dart';
+import 'package:test_api/src/backend/suite_platform.dart';
+import 'package:test_api/src/backend/test.dart' as backend;
+
+import '../../test/features/missions/mission_screen_test.dart' as mission;
+import '../../test/features/missions/sponsored_quest_codec_test.dart' as codec;
+import '../../packages/design_system/test/app_bars/app_bar_test.dart' as bars;
+import '../../test/features/games/widgets/ad_explanation_content_test.dart' as explanation;
+import 'capture_sponsored.dart' as capture;
+import 'capture_hub.dart' as hub;
+import '../../test/features/missions/mission_hub_layout_test.dart' as hubLayout;
+import '../../test/features/missions/sponsored_quest_layout_test.dart' as layout;
+import '../../test/features/missions/mission_category_geometry_test.dart' as category;
+import '../../test/features/missions/mission_geometry_test.dart' as geometry;
+import '../../test/features/missions/mission_ready_track_test.dart' as readyTrack;
+import '../../test/features/missions/quest_card_test.dart' as homeQuest;
+import '../../test/features/tour/mission_hub_tour_test.dart' as missionTour;
+import '../../test/features/tour/games_tour_test.dart' as gamesTour;
+import 'baseline_motion_test.dart' as gamesMotion;
+import '../../test/features/tour/games_tour_message_test.dart' as gamesMessage;
+import '../../test/features/tour/games_tour_spotlight_test.dart' as gamesFocus;
+import '../../test/flutter_test_config.dart' as configuration;
+
+Future<void> main() async {
+  installAssets('${Directory.current.absolute.path}/build/unit_test_assets');
+  stdout.writeln('DIRECT_BOOT: bundled assets and normal project font configuration');
+  await configuration.testExecutable(runDirectTests);
+}
+
+void installAssets(String assetRoot) {
+  final binding = TestWidgetsFlutterBinding.ensureInitialized();
+  binding.defaultBinaryMessenger.setMockMessageHandler('flutter/assets', (message) {
+    final key = utf8.decode(message!.buffer.asUint8List(message.offsetInBytes, message.lengthInBytes));
+    final file = File('$assetRoot/$key');
+    if (!file.existsSync()) return SynchronousFuture(null);
+    return SynchronousFuture(ByteData.sublistView(file.readAsBytesSync()));
+  });
+}
+
+Future<void> runDirectTests() async {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  final projectRoot = Directory.current.absolute.path;
+  var passed = 0, failed = 0;
+  for (final entry in <String, void Function()>{'baseline-motion': gamesMotion.main,}.entries) {
+    Directory.current = entry.key == 'bars' ? '$projectRoot/packages/design_system' : projectRoot;
+    final declarer = Declarer();
+    declarer.declare(entry.value);
+    final suite = Suite(declarer.build(), SuitePlatform(Runtime.vm, os: OperatingSystem.windows));
+    Future<void> runTest(backend.Test test, List<Group> groups) async {
+      installAssets('$projectRoot/build/unit_test_assets');
+      final live = test.load(suite, groups: groups);
+      final errors = live.onError.listen((error) => stdout.writeln('ERROR ${test.name}: $error'));
+      final messages = live.onMessage.listen((message) => stdout.writeln(message.text));
+      await live.run();
+      if (live.errors.isEmpty) { passed++; stdout.writeln('PASS ${test.name}'); }
+      else { failed++; stdout.writeln('FAIL ${test.name}'); }
+      await errors.cancel();
+      await messages.cancel();
+      await live.close();
+    }
+    Future<void> runGroup(Group group, List<Group> parents) async {
+      final groups = [...parents, group];
+      if (group.setUpAll case final setup?) await runTest(setup, groups);
+      for (final child in group.entries) {
+        if (child is Group) { await runGroup(child, groups); }
+        else if (child is backend.Test && !child.metadata.tags.contains('golden')) {
+          await runTest(child, groups);
+        }
+      }
+      if (group.tearDownAll case final teardown?) await runTest(teardown, groups);
+    }
+    await runGroup(suite.group, []);
+  }
+  stdout.writeln('DIRECT_FLUTTER_TESTS passed=$passed failed=$failed');
+  exit(failed == 0 && passed > 0 ? 0 : 1);
+}

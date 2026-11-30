@@ -1,0 +1,14 @@
+00:00 +0: loading D:/projects/My-Game/test/features/games/game_details_repository_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/games/game_details_repository_test.dart: clear rejects a late old-account response and never saves it
+00:00 +1: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: ordered preparation preserves pending financial records and publishes scope only at commit
+00:00 +2: /D:/projects/My-Game/test/features/games/game_details_repository_test.dart: clear drains an in-flight cache write before deleting, retaining pending records
+00:00 +3: /D:/projects/My-Game/test/features/games/game_details_repository_test.dart: clear drains an in-flight cache write before deleting, retaining pending records
+00:00 +4: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: web failure leaves the scope unpublished and releases preparation
+00:00 +5: /D:/projects/My-Game/test/features/games/game_details_repository_test.dart: parser rejects a bad version and a missing field
+00:00 +6: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: cache failure leaves the scope unpublished and releases preparation
+00:00 +7: /D:/projects/My-Game/test/features/games/game_details_repository_test.dart: event actions preserve campaign identifiers and external URLs
+00:00 +8: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: suspend failure leaves the scope unpublished and releases preparation
+00:00 +9: /D:/projects/My-Game/test/features/games/game_details_repository_test.dart: cache serves fresh data, then 304, then offline
+00:00 +10: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: push network failure records retry then continues; a stale preparation cannot commit
+00:00 +11: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: prepared lease excludes parallel account changes and abort publishes no new user
+00:00 +12: All tests passed!

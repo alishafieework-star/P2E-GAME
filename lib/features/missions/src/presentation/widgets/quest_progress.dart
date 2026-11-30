@@ -12,6 +12,8 @@ class QuestStepReward {
   final String amount, unit;
 }
 
+enum QuestProgressPresentation { home, mission }
+
 /// Feature-internal stepped progress from the quest card `18457:13272`.
 /// Markers: start (crown), one per step (verified when done, waiting badge
 /// otherwise) and the final step (trophy). Each theme keeps its own marker
@@ -25,6 +27,7 @@ class QuestProgress extends StatefulWidget {
     required this.completed,
     required this.started,
     required this.semanticLabel,
+    this.presentation = QuestProgressPresentation.home,
   }) : assert(rewards.length > 0),
        assert(completed >= 0 && completed <= rewards.length),
        assert(completed == 0 || started);
@@ -34,6 +37,7 @@ class QuestProgress extends StatefulWidget {
   final int completed;
   final bool started;
   final String semanticLabel;
+  final QuestProgressPresentation presentation;
 
   @override
   State<QuestProgress> createState() => _QuestProgressState();
@@ -79,7 +83,9 @@ class _QuestProgressState extends State<QuestProgress>
   @override
   void didUpdateWidget(QuestProgress oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (oldWidget.completed != completed || oldWidget.started != started) {
+    if (oldWidget.completed != completed ||
+        oldWidget.started != started ||
+        oldWidget.presentation != widget.presentation) {
       _from = completed > oldWidget.completed ? oldWidget.completed : 0;
       _play();
     }
@@ -99,16 +105,18 @@ class _QuestProgressState extends State<QuestProgress>
     _delay = Timer(ShopMotion.duration(ShopMetrics.missionStartDelayMs), () {
       if (mounted) _sequence.forward();
     });
-    _stripeDelay = Timer(
-      ShopMotion.duration(
-        ShopMetrics.missionStartDelayMs +
-            ShopMetrics.missionFirstDelayMs +
-            ShopMetrics.missionFillMs,
-      ),
-      () {
-        if (mounted) _stripe.repeat();
-      },
-    );
+    if (widget.presentation == QuestProgressPresentation.home) {
+      _stripeDelay = Timer(
+        ShopMotion.duration(
+          ShopMetrics.missionStartDelayMs +
+              ShopMetrics.missionFirstDelayMs +
+              ShopMetrics.missionFillMs,
+        ),
+        () {
+          if (mounted) _stripe.repeat();
+        },
+      );
+    }
   }
 
   @override
@@ -159,7 +167,7 @@ class _QuestProgressState extends State<QuestProgress>
               HomeTokens.progressSegment;
           final segments = [
             for (var i = 0; i < steps; i++)
-              !fixed
+              widget.presentation == QuestProgressPresentation.mission || !fixed
                   ? free / steps
                   : i < steps - 1
                   ? HomeTokens.progressSegment
@@ -265,6 +273,9 @@ class _QuestProgressState extends State<QuestProgress>
                                     pending: HomePaints.progressSegmentPending
                                         .resolve(context),
                                     stripe: ShopRoles.paper.resolve(context),
+                                    striped:
+                                        widget.presentation ==
+                                        QuestProgressPresentation.home,
                                     reduced: MediaQuery.disableAnimationsOf(
                                       context,
                                     ),
@@ -372,6 +383,7 @@ class _SegmentPaint extends CustomPainter {
     required this.ink,
     required this.pending,
     required this.stripe,
+    required this.striped,
     required this.reduced,
   }) : super(repaint: clock);
   final Animation<double> clock;
@@ -379,12 +391,18 @@ class _SegmentPaint extends CustomPainter {
   final int index;
   final Color ink, pending, stripe;
   final bool reduced;
+  final bool striped;
   @override
   void paint(Canvas canvas, Size size) {
     canvas.drawRect(Offset.zero & size, Paint()..color = pending);
     canvas.save();
     canvas.clipRect(Rect.fromLTWH(0, 0, size.width * fill, size.height));
     canvas.drawRect(Offset.zero & size, Paint()..color = ink);
+    if (!striped) {
+      // D-227: no repeating or static diagonal artwork on Mission's source rail.
+      canvas.restore();
+      return;
+    }
     final period = ShopMetrics.missionStripePeriod;
     final shift = reduced
         ? 0.0
@@ -411,6 +429,7 @@ class _SegmentPaint extends CustomPainter {
   @override
   bool shouldRepaint(_SegmentPaint oldDelegate) =>
       oldDelegate.fill != fill ||
+      oldDelegate.striped != striped ||
       oldDelegate.ink != ink ||
       oldDelegate.pending != pending ||
       oldDelegate.reduced != reduced ||

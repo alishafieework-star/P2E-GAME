@@ -18,6 +18,8 @@ final class MissionsApiRequest {
     this.body = '',
     this.mediaBase,
     this.accountKey,
+    this.accountUsername,
+    this.accountContact,
   });
 
   final String method;
@@ -27,6 +29,9 @@ final class MissionsApiRequest {
   final String body;
   final String? mediaBase;
   final String? accountKey;
+
+  /// Trusted host metadata after authentication, never accepted from JSON.
+  final String? accountUsername, accountContact;
 }
 
 final class MissionsApiResponse {
@@ -64,6 +69,12 @@ abstract final class DevMissionsApi {
       return const MissionsApiResponse(401, '{"code":"unauthorized"}');
     }
     account.mediaBase = request.mediaBase;
+    if (request.accountUsername case final username?) {
+      account.accountMenu['username'] = username;
+    }
+    if (request.accountContact case final contact?) {
+      account.accountMenu['contact'] = contact;
+    }
     if (request.path == '/v1/missions/account-actions' &&
         request.method == 'POST') {
       return account.accountAction(request.body, DateTime.now());
@@ -583,7 +594,15 @@ final class _Account {
           ? _Fixture.beta
           : _Fixture.expand,
       points = _header(request, 'x-mission-fixture') == 'beta' ? 800 : 5325,
-      coins = _header(request, 'x-mission-fixture') == 'beta' ? 20 : 150;
+      coins = _header(request, 'x-mission-fixture') == 'beta' ? 20 : 150 {
+    if (request.accountUsername case final username?) {
+      accountMenu['username'] = username;
+      accountMenu['displayName'] = username;
+    }
+    if (request.accountContact case final contact?) {
+      accountMenu['contact'] = contact;
+    }
+  }
 
   final String id;
   final _Fixture fixture;
@@ -598,6 +617,9 @@ final class _Account {
     'level': 11,
     'walletMinor': 1200,
     'walletCurrency': 'USD',
+    'savedAddressCount': 2,
+    'activeInventoryCount': 3,
+    'verificationNeeded': true,
     'paymentMethods': [
       {'kind': 'card', 'identifier': '•••• 9393', 'primary': true},
       {'kind': 'mobile', 'identifier': '0935 111 2233'},
@@ -1503,7 +1525,7 @@ final class _Account {
       'state': claimed.contains('reward-wait') ? 'claimed' : 'waiting',
       'rewardId': 'reward-wait',
       'rewardPoints': 30,
-      'progress': .72,
+      'progress': 1,
     });
     if (placement == 'games-all') {
       return [
@@ -1552,10 +1574,48 @@ final class _Account {
     if (placement != 'mission') return null;
     final slider = _slider(media);
     final categories = _categoryModule();
-    final modules = [slider, categories, ready, waiting];
+    final modules = [
+      slider,
+      _sponsoredQuest(media),
+      categories,
+      ready,
+      waiting,
+    ];
     if (fixture == _Fixture.beta) return modules.reversed.toList();
     return modules;
   }
+
+  Map<String, Object?> _sponsoredQuest(String? media) => {
+    'id': 'sponsored',
+    'kind': 'sponsoredQuest',
+    'variant': 'hero',
+    'title': 'Sponsored quest',
+    'gameId': 'eight_ball_pool',
+    'action': {'intent': 'launch', 'targetId': 'eight_ball_pool'},
+    'presentation': {
+      'heading': '8 Ball Pool',
+      'subtitle': 'Miniclip.com',
+      'subtitleMark': '®',
+      'iconUrl': '${media ?? ''}/missions/pool.png',
+      'description': 'Play 3 rounds',
+      'note': '0 of 3',
+      'progress': 0,
+      'panels': [
+        {'title': 'Server confirms each round · reward paid once'},
+      ],
+    },
+    'rewards': [
+      {'kind': 'tokens', 'amount': 5},
+      {'kind': 'tokens', 'amount': 5},
+    ],
+    'explanation': {
+      'title': 'Why this ad?',
+      'reasons': [
+        'This quest is a paid placement from the game publisher.',
+        'The game server confirms progress. Starting the game does not grant a reward.',
+      ],
+    },
+  };
 
   Map<String, Object?> _promo(String placement) {
     final copy = switch (placement) {
@@ -1909,7 +1969,7 @@ final class _Account {
   ];
 
   Map<String, Object?> _slider(String? media) {
-    final count = fixture == _Fixture.beta ? 5 : 1;
+    final count = fixture == _Fixture.beta ? 5 : 3;
     return {
       'id': 'slider',
       'kind': 'slider',
@@ -1935,7 +1995,7 @@ final class _Account {
         'id': 'games',
         'title': 'Games',
         'badge': 4,
-        'progress': .42,
+        'progress': 65 / 155,
         'summary': '12 missions • 2 quest',
         'rewardPoints': 640,
         'rewardTokens': 120,
@@ -1944,7 +2004,7 @@ final class _Account {
         'id': 'apps',
         'title': 'Apps',
         'badge': 0,
-        'progress': .88,
+        'progress': 135 / 155,
         'summary': '11 apps • 4 steps',
         'rewardPoints': 600,
         'rewardTokens': 95,
@@ -1953,7 +2013,7 @@ final class _Account {
         'id': 'platform',
         'title': 'Platform',
         'badge': 0,
-        'progress': .6,
+        'progress': 86 / 346,
         'summary': '32 missions • 8 quest',
         'rewardPoints': 330,
         'rewardTokens': 40,
@@ -1963,7 +2023,7 @@ final class _Account {
         'id': 'qa',
         'title': 'QA Testing',
         'badge': 0,
-        'progress': .33,
+        'progress': 95 / 155,
         'summary': '1 out of 3',
         'completedCount': 1,
         'totalCount': 3,
@@ -1974,7 +2034,7 @@ final class _Account {
         'id': 'surveys',
         'title': 'Surveys',
         'badge': 2,
-        'progress': .19,
+        'progress': 25 / 155,
         'summary': '11 out of 58',
         'completedCount': 11,
         'totalCount': 58,
@@ -1995,6 +2055,11 @@ final class _Account {
       'rewardPoints': points,
       'progress': 1,
       'questId': fixture == _Fixture.beta ? 'beta_quest' : 'clash_royal',
+      if (fixture != _Fixture.beta)
+        'presentation': {
+          'note': 'Completed 2 of 3',
+          'stepRewardFormats': ['gain', 'gain', 'count'],
+        },
     };
   }
 

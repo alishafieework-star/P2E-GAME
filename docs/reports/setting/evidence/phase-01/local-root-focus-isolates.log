@@ -1,0 +1,81 @@
+Waiting for another flutter command to release the startup lock...
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:01 +1: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: absent data remains unknown rather than a Figma sample
+00:01 +2: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: visibility correction waits until the user drag ends
+00:01 +3: /D:/projects/My-Game/test/features/auth/figma_conformance_test.dart: 402 source rects: idle
+00:01 +4: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: loading disables every action and failure creates a toast
+00:01 +5: /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following MissingPluginException was thrown running a test:
+MissingPluginException(No implementation found for method getApplicationCacheDirectory on channel
+plugins.flutter.io/path_provider)
+
+When the exception was thrown, this was the stack:
+#0      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:364:7)
+<asynchronous suspension>
+#1      getApplicationCacheDirectory (package:path_provider/path_provider.dart:134:24)
+<asynchronous suspension>
+#2      openGameDetailsStore.<anonymous closure> (package:mygame_p2e/app/platform/game_details_store.dart:11:5)
+<asynchronous suspension>
+
+The test description was:
+  release boots Auth Entry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +5 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: long scaled label grows without clipping
+00:01 +5 -1: /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry [E]
+  Test failed. See exception logs above.
+  The test description was: release boots Auth Entry
+  
+
+Warning: At least one test in this suite creates an HttpClient. When running a test suite that uses
+TestWidgetsFlutterBinding, all HTTP requests will return status code 400, and no network request
+will actually be made. Any test expecting a real network connection and status code will fail.
+To test code that needs an HttpClient, provide your own HttpClient implementation to the code under
+test, so that your test can consistently provide a testable response to the code under test.
+00:01 +6 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: server zero, false and raw identity text survive decoding
+00:01 +7 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.dark (480.0, 874.0, en, 2.0, false, )
+00:02 +8 -1: /D:/projects/My-Game/test/features/auth/figma_conformance_test.dart: 402 source rects: focusedEmpty
+00:02 +9 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: ready gate opens the Home tab
+00:02 +10 -1: /D:/projects/My-Game/test/app/bootstrap_test.dart: boots fa Brightness.dark with neutral hooks
+00:02 +11 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: activation follows callback and Reduced Motion stays at rest
+00:02 +12 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: decoding a different account cannot retain the previous fields
+00:02 +13 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.dark (540.0, 874.0, fa, 2.0, true, )
+00:03 +14 -1: /D:/projects/My-Game/test/features/auth/figma_conformance_test.dart: 402 source rects: phone
+00:03 +15 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: logical keyboard focus order en
+00:03 +16 -1: /D:/projects/My-Game/test/app/bootstrap_test.dart: boots fa Brightness.light with neutral hooks
+00:03 +17 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: identity excludes supplied account text
+00:03 +18 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: malformed known fields fail without echoing sensitive values
+00:03 +19 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.dark (320.0, 660.0, fa, 1.0, false, )
+00:03 +20 -1: /D:/projects/My-Game/test/features/auth/figma_conformance_test.dart: 402 source rects: email
+00:03 +21 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: logical keyboard focus order fa
+00:03 +22 -1: /D:/projects/My-Game/test/app/bootstrap_test.dart: boots en Brightness.dark with neutral hooks
+00:03 +23 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: one button exposes keyboard and disabled semantics
+00:03 +24 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: future fields do not mutate or invalidate known display data
+00:03 +25 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.dark (402.0, 1020.0, fa, 2.0, false, )
+00:03 +26 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: production fake and unsafe legal URLs reject at config boundary
+00:03 +27 -1: /D:/projects/My-Game/test/app/bootstrap_test.dart: boots en Brightness.light with neutral hooks
+00:03 +28 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: row press changes paint scale while preserving hit geometry
+00:03 +29 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.dark (520.0, 874.0, en, 2.0, true, 09123456789)
+00:03 +30 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: unconfigured legal port is typed and never invokes a system channel
+00:03 +31 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.dark (400.0, 1200.0, fa, 2.0, true, 09123456789)
+00:04 +32 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: display-only reward digits and separators
+00:04 +33 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.dark (520.0, 874.0, en, 2.0, true, user@example.com)
+00:04 +34 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: email and identifier-key logging are redacted
+00:04 +35 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.light (480.0, 874.0, en, 2.0, false, )
+00:04 +36 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: keyboard go routes phone through flow
+00:04 +37 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.light (540.0, 874.0, fa, 2.0, true, )
+00:04 +38 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: keyboard go routes email through flow
+00:04 +39 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.light (320.0, 660.0, fa, 1.0, false, )
+00:04 +40 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: keyboard go routes email through flow
+00:04 +41 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.light (402.0, 1020.0, fa, 2.0, false, )
+00:04 +42 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: restored auth destination with missing flow redirects Entry
+00:04 +43 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.light (520.0, 874.0, en, 2.0, true, 09123456789)
+00:05 +44 -1: /D:/projects/My-Game/test/features/auth/integration_contract_test.dart: checkbox/links/CTA semantics and real OS status style
+00:05 +45 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.light (400.0, 1200.0, fa, 2.0, true, 09123456789)
+00:05 +46 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: complete visible tap envelope Brightness.light (520.0, 874.0, en, 2.0, true, user@example.com)
+00:05 +47 -1: /D:/projects/My-Game/test/features/auth/tap_visibility_test.dart: fully visible reference and fully offscreen target do not pull page
+00:05 +48 -1: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry

@@ -11,4 +11,5 @@ export 'src/data/fake/http_phone_source.dart';
 export 'src/data/fake/http_email_source.dart';
 export 'src/data/fake/dev_otp_sms_format.dart';
 export 'src/data/fake/otp_api.dart';
+export 'src/data/fake/http_session_client.dart';
 export 'src/data/fake/scenario_provider.dart';

@@ -1,0 +1,21 @@
+{
+  "caseId": "en-700-2x",
+  "widget": "AccountMenuItem",
+  "elementId": "account.menu.profile",
+  "locale": "en",
+  "direction": "ltr",
+  "theme": "dark",
+  "skin": "product",
+  "textScale": 2.0,
+  "devicePixelRatio": 1,
+  "width": 700.0,
+  "height": 72.0,
+  "fonts": [
+    "Outfit",
+    "Vazirmatn"
+  ],
+  "sourceNode": "23168:224146",
+  "directSourcePair": false,
+  "visualVerdict": "requires_source_comparison",
+  "capturedAtUtc": "2026-11-29T17:18:14.264161Z"
+}

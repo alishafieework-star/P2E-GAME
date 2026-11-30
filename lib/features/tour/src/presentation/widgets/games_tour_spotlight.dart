@@ -1,8 +1,22 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-/// Games-only Figma focus ring. Home keeps its independent HTML painter.
-enum GamesTourFocusShape { section, compactCard }
+/// Source Tour focus ring. Home keeps its independent HTML painter.
+enum GamesTourFocusShape { section, compactCard, control }
+
+extension on GamesTourFocusShape {
+  double get outerRadius => switch (this) {
+    GamesTourFocusShape.section => GamesComponentMetrics.tourFocusOuterRadius,
+    GamesTourFocusShape.compactCard =>
+      GamesComponentMetrics.tourCardOuterRadius,
+    GamesTourFocusShape.control => MissionTourSources.historyFocusOuterRadius,
+  };
+  double get greyRadius => switch (this) {
+    GamesTourFocusShape.section => GamesComponentMetrics.tourFocusGreyRadius,
+    GamesTourFocusShape.compactCard => GamesComponentMetrics.tourCardGreyRadius,
+    GamesTourFocusShape.control => MissionTourSources.historyFocusGreyRadius,
+  };
+}
 
 class GamesTourSpotlight extends StatelessWidget {
   const GamesTourSpotlight({
@@ -11,6 +25,8 @@ class GamesTourSpotlight extends StatelessWidget {
     this.shape = GamesTourFocusShape.section,
     this.fromShape,
     this.progress = 1,
+    this.elementPrefix = 'tour.games',
+    this.sourceNodeId,
   }) : assert(progress >= 0 && progress <= 1);
 
   /// Outer blue ring bounds, already constrained to the overlay's safe edges.
@@ -18,23 +34,31 @@ class GamesTourSpotlight extends StatelessWidget {
   final GamesTourFocusShape shape;
   final GamesTourFocusShape? fromShape;
   final double progress;
+  final String elementPrefix;
+  final String? sourceNodeId;
 
   @override
   Widget build(BuildContext context) => ElementIdentity(
-    elementId: 'tour.games.focus',
+    elementId: '$elementPrefix.focus',
     runtimeLocator: UiIdentityScope.resolve(context),
     componentId: 'tour.focus-ring',
     structureRef: 'tour.focus-ring',
     fileKey: 'fIJ70UuEUkL93YMFsNeket',
-    variantId: shape == GamesTourFocusShape.compactCard
-        ? '23115:78162'
-        : '23115:85076',
+    variantId:
+        sourceNodeId ??
+        (shape == GamesTourFocusShape.compactCard
+            ? '23115:78162'
+            : '23115:85076'),
     componentSetId: null,
     rawSetName: 'Tour Focus Ring',
     rawVariantName: 'Default',
     variants: {'shape': shape.name},
     declared: {'hole': hole?.toString()},
-    resolved: const {'padding': GamesComponentMetrics.tourFocusPadding},
+    resolved: {
+      'padding': GamesComponentMetrics.tourFocusPadding,
+      'outerRadius': shape.outerRadius,
+      'greyRadius': shape.greyRadius,
+    },
     child: CustomPaint(
       painter: _FocusPainter(
         hole,
@@ -74,18 +98,10 @@ class _FocusPainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final outer = hole;
     final grey = outer?.deflate(GamesComponentMetrics.tourFocusGreyInset);
-    final targetOuter = shape == GamesTourFocusShape.compactCard
-        ? GamesComponentMetrics.tourCardOuterRadius
-        : GamesComponentMetrics.tourFocusOuterRadius;
-    final targetGrey = shape == GamesTourFocusShape.compactCard
-        ? GamesComponentMetrics.tourCardGreyRadius
-        : GamesComponentMetrics.tourFocusGreyRadius;
-    final fromOuter = fromShape == GamesTourFocusShape.compactCard
-        ? GamesComponentMetrics.tourCardOuterRadius
-        : GamesComponentMetrics.tourFocusOuterRadius;
-    final fromGrey = fromShape == GamesTourFocusShape.compactCard
-        ? GamesComponentMetrics.tourCardGreyRadius
-        : GamesComponentMetrics.tourFocusGreyRadius;
+    final targetOuter = shape.outerRadius;
+    final targetGrey = shape.greyRadius;
+    final fromOuter = fromShape.outerRadius;
+    final fromGrey = fromShape.greyRadius;
     final outerRadius = fromOuter + (targetOuter - fromOuter) * progress;
     final greyRadius = fromGrey + (targetGrey - fromGrey) * progress;
     final path = Path()..addRect(Offset.zero & size);

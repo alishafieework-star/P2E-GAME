@@ -229,7 +229,7 @@ class AppButton extends StatefulWidget {
         : spec.hasText && !retainedDisabledFocus
         ? null
         : label;
-    return _ButtonTapExtent(
+    return ButtonHitTarget(
       child: ElementIdentity(
         elementId: elementId,
         runtimeLocator: UiIdentityScope.resolve(
@@ -366,7 +366,22 @@ class RenderButtonHitRegion extends RenderProxyBox {
       }
       if (object is _RenderButtonTapExtent && object.hasSize) {
         final local = object.globalToLocal(point);
-        if (!object.size.contains(local) && object._tapBounds.contains(local)) {
+        // A source control can paint through a non-clipping OverflowBox while
+        // its layout slot stays smaller. Normal parent hit testing then stops
+        // before reaching even the visible part of this native control.
+        var outsideAncestorLayout = false;
+        RenderObject? ancestor = object.parent;
+        while (ancestor != null && ancestor != this) {
+          if (ancestor is RenderBox &&
+              ancestor.hasSize &&
+              !ancestor.size.contains(ancestor.globalToLocal(point))) {
+            outsideAncestorLayout = true;
+            break;
+          }
+          ancestor = ancestor.parent;
+        }
+        if ((!object.size.contains(local) || outsideAncestorLayout) &&
+            object._tapBounds.contains(local)) {
           hit = result.addWithRawTransform(
             transform: Matrix4.inverted(object.getTransformTo(this)),
             position: position,
@@ -391,8 +406,11 @@ class RenderButtonHitRegion extends RenderProxyBox {
   }
 }
 
-class _ButtonTapExtent extends SingleChildRenderObjectWidget {
-  const _ButtonTapExtent({required super.child});
+/// Shared D-059/D-061 layout-neutral48dp envelope for a native control.
+/// Pair with ButtonHitRegion in the host's reserved space. This interaction
+/// infrastructure owns no visual style, action or ElementIdentity.
+class ButtonHitTarget extends SingleChildRenderObjectWidget {
+  const ButtonHitTarget({super.key, required super.child});
   @override
   RenderObject createRenderObject(BuildContext context) =>
       _RenderButtonTapExtent();

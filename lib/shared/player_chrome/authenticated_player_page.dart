@@ -23,6 +23,7 @@ class AuthenticatedPlayerPage extends ConsumerWidget {
     this.walletVisible = true,
     this.terminal = false,
     this.onBack,
+    this.notifications,
   });
   final String elementId;
   final Widget child;
@@ -30,6 +31,7 @@ class AuthenticatedPlayerPage extends ConsumerWidget {
   final bool walletVisible;
   final bool terminal;
   final VoidCallback? onBack;
+  final AppBarAction? notifications;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -55,6 +57,42 @@ class AuthenticatedPlayerPage extends ConsumerWidget {
       }
     }
 
+    final avatar = AppBarAvatar(
+      content: root
+          ? PlayerAvatar(
+              letter: name.isEmpty ? '' : name.characters.first,
+              theme: profile?.avatar.theme ?? 0,
+              character: profile?.avatar.mode == PlayerAvatarMode.character
+                  ? profile!.avatar.character
+                  : null,
+              size: PlayerAvatarSize.compact,
+            )
+          : const AssetAppIcon(AppIconId.arrowLeft, decorative: true),
+    );
+    final walletDisplay = AppBarWallet(
+      points: points,
+      unit: strings.homePointsUnit,
+      coins: coins,
+      pointsSemanticLabel: strings.homePointsLabel(points),
+      coinsSemanticLabel: strings.homeCoinsLabel(coins),
+    );
+    final profileAction = AppBarAction(
+      label: root ? strings.homeProfile : strings.shellBack,
+      onPressed: root ? null : back,
+    );
+    final history = AppBarAction(
+      label: strings.shopHistory,
+      onPressed: () {
+        if (router != null &&
+            router.state.uri.path != AppLocations.shopHistory) {
+          router.push(AppLocations.shopHistory);
+        }
+      },
+    );
+    final addCoins = AppBarAction(
+      label: strings.homeAddCoins,
+      onPressed: () => router?.push(AppLocations.shopCoins),
+    );
     return PlayerPageFrame(
       elementId: elementId,
       root: root,
@@ -72,50 +110,28 @@ class AuthenticatedPlayerPage extends ConsumerWidget {
                       onPressed: null,
                     ),
                   )
-                : HomeAppBar(
-                    avatar: AppBarAvatar(
-                      content: root
-                          ? PlayerAvatar(
-                              letter: name.isEmpty ? '' : name.characters.first,
-                              theme: profile?.avatar.theme ?? 0,
-                              character:
-                                  profile?.avatar.mode ==
-                                      PlayerAvatarMode.character
-                                  ? profile!.avatar.character
-                                  : null,
-                              size: PlayerAvatarSize.compact,
-                            )
-                          : const AssetAppIcon(
-                              AppIconId.arrowLeft,
-                              decorative: true,
-                            ),
+                : root && notifications != null
+                ? MissionAppBar(
+                    avatar: avatar,
+                    wallet: walletDisplay,
+                    profile: profileAction,
+                    addCoins: addCoins,
+                    history: history,
+                    notifications: notifications!,
+                    historyArtwork: const PlayerHistoryArtwork(),
+                    notificationArtwork: const AssetAppIcon(
+                      AppIconId.notifications,
+                      style: AppIconStyle.outline,
                     ),
+                  )
+                : HomeAppBar(
+                    avatar: avatar,
                     leadingArtwork: root ? null : const PlayerBackArtwork(),
                     trailingArtwork: const PlayerHistoryArtwork(),
-                    wallet: AppBarWallet(
-                      points: points,
-                      unit: strings.homePointsUnit,
-                      coins: coins,
-                      pointsSemanticLabel: strings.homePointsLabel(points),
-                      coinsSemanticLabel: strings.homeCoinsLabel(coins),
-                    ),
-                    profile: AppBarAction(
-                      label: root ? strings.homeProfile : strings.shellBack,
-                      onPressed: root ? null : back,
-                    ),
-                    help: AppBarAction(
-                      label: strings.shopHistory,
-                      onPressed: () {
-                        if (router != null &&
-                            router.state.uri.path != AppLocations.shopHistory) {
-                          router.push(AppLocations.shopHistory);
-                        }
-                      },
-                    ),
-                    addCoins: AppBarAction(
-                      label: strings.homeAddCoins,
-                      onPressed: () => router?.push(AppLocations.shopCoins),
-                    ),
+                    wallet: walletDisplay,
+                    profile: profileAction,
+                    help: history,
+                    addCoins: addCoins,
                   )),
       child: child,
     );

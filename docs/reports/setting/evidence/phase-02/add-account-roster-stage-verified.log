@@ -1,0 +1,26 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/dev_add_account_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: validated candidate awaits real shutdown before adopting and rejects rapid duplicate verification
+00:00 +1: /D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: account teardown closes mounted Stage and rejects late events (native stop fails: false)
+00:00 +2: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: roster contains server identities only, with live active identity and detached credential copies
+00:00 +3: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: ordered preparation preserves pending financial records and publishes scope only at commit
+00:00 +4: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: invalid OTP and network failure preserve active identity; retry can succeed
+00:00 +5: /D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: account teardown closes mounted Stage and rejects late events (native stop fails: true)
+00:00 +6: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: network failure retains active credentials and does not run teardown; Retry verifies then adopts
+00:00 +7: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: game failure leaves the scope unpublished and releases preparation
+00:00 +8: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: OTP acknowledgement followed by rejected candidate identity never starts shutdown
+00:00 +9: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: selected credentials partition actual account data and reauthentication keeps the same account namespace
+00:00 +10: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: web failure leaves the scope unpublished and releases preparation
+00:00 +11: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: shutdown failure preserves old account and allows explicit retry
+00:00 +12: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: server-rejected candidate is isolated until the approved authentication transition
+00:00 +13: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: cache failure leaves the scope unpublished and releases preparation
+00:00 +14: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: dispose during awaited shutdown cannot adopt a late candidate
+00:00 +15: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: a late selected-account response cannot restore a logged-out session
+00:00 +16: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: suspend failure leaves the scope unpublished and releases preparation
+00:00 +17: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: logout during awaited shutdown cannot adopt a late candidate
+00:00 +18: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: failed lifecycle preparation retains the current account and prevents adoption
+00:00 +19: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: push network failure records retry then continues; a stale preparation cannot commit
+00:00 +20: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: changing active session after requesting OTP invalidates that flow before verification
+00:00 +21: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: parallel selections are rejected and disposal cancels the pending commit
+00:00 +22: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: prepared lease excludes parallel account changes and abort publishes no new user
+00:00 +23: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: runtime home binding awaits registered game shutdown before credential exchange
+00:00 +24: All tests passed!

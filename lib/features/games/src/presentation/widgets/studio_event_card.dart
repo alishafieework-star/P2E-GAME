@@ -59,6 +59,8 @@ class StudioEventCard extends StatelessWidget {
       type: AppButtonType.tonal,
       onPressed: onAction,
     );
+    final scaledText =
+        MediaQuery.textScalerOf(context).scale(meta.fontSize!) > meta.fontSize!;
     return gamesComponentIdentity(
       context,
       elementId: elementId,
@@ -115,19 +117,31 @@ class StudioEventCard extends StatelessWidget {
                           color: GameDetailsRoles.emphasis.resolve(context),
                         ),
                       ),
-                      Row(
-                        children: [
-                          reward,
-                          const SizedBox(
-                            width: GamesComponentMetrics.searchGap,
-                          ),
-                          Expanded(child: Text(countdown, style: meta)),
-                          const SizedBox(
-                            width: GamesComponentMetrics.searchGap,
-                          ),
-                          action,
-                        ],
-                      ),
+                      if (scaledText)
+                        Wrap(
+                          spacing: GamesComponentMetrics.searchGap,
+                          runSpacing: GamesComponentMetrics.eventContentGap,
+                          crossAxisAlignment: WrapCrossAlignment.center,
+                          children: [
+                            reward,
+                            Text(countdown, style: meta),
+                            action,
+                          ],
+                        )
+                      else
+                        Row(
+                          children: [
+                            reward,
+                            const SizedBox(
+                              width: GamesComponentMetrics.searchGap,
+                            ),
+                            Expanded(child: Text(countdown, style: meta)),
+                            const SizedBox(
+                              width: GamesComponentMetrics.searchGap,
+                            ),
+                            action,
+                          ],
+                        ),
                     ],
                   ),
                 ),

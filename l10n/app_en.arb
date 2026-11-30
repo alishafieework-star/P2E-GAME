@@ -2958,6 +2958,8 @@
     "description": "Launches the selected partner web app inside the app."
   },
   "accountMenuPoints": "Points",
+  "accountMenuLoading": "Loading account",
+  "@accountMenuLoading": {"description": "Accessible loading status for the Account menu server read."},
   "accountMenuCoins": "Coins",
   "accountMenuLevel": "Level",
   "accountMenuManage": "Manage your My Game account",
@@ -2973,8 +2975,28 @@
   "accountMenuHelp": "Help & support",
   "accountMenuSignOut": "Sign out",
   "accountMenuSwitch": "Switch account",
+  "accountMenuSwitchBodyV2": "Pick an account to continue, or add another one.",
+  "@accountMenuSwitchBodyV2": {"description":"Figma Settings v2 Switch Account sheet subtitle, node 23168:224247."},
   "accountMenuTerms": "Terms of Use",
   "accountMenuPrivacy": "Privacy",
+  "accountMenuHelpFaq": "Help & FAQ",
+  "@accountMenuHelpFaq": {"description": "Account v2 Help & FAQ row; temporarily disabled under D-235."},
+  "accountMenuVerification": "Identity verification",
+  "@accountMenuVerification": {"description": "Account v2 identity-verification row label."},
+  "accountMenuAddresses": "Addresses",
+  "@accountMenuAddresses": {"description": "Account v2 address-book row label."},
+  "accountMenuInventory": "Inventory",
+  "@accountMenuInventory": {"description": "Account v2 inventory row label."},
+  "accountMenuVerifyNow": "Verify now",
+  "@accountMenuVerifyNow": {"description": "Account v2 verification action badge when the server requests verification."},
+  "accountMenuSavedCount": "{count} saved",
+  "@accountMenuSavedCount": {"description": "Account v2 saved-address count badge; count is server-owned and already locale-formatted.", "placeholders": {"count": {"type": "String"}}},
+  "accountMenuActiveCount": "{count} active",
+  "@accountMenuActiveCount": {"description": "Account v2 active-inventory count badge; count is server-owned and already locale-formatted.", "placeholders": {"count": {"type": "String"}}},
+  "accountMenuLegalSeparator": "·",
+  "@accountMenuLegalSeparator": {"description": "Decorative separator between Account v2 Terms of Use and Privacy links."},
+  "accountMenuExitBodyV2": "Next time you’ll sign in with your account and your password or a one-time code.",
+  "@accountMenuExitBodyV2": {"description": "Account v2 logout-confirmation explanation from Figma 23168:224627."},
   "accountDetailEdit": "Edit profile",
   "accountDetailDisplay": "Display name",
   "accountDetailUsername": "Username",
@@ -3240,5 +3262,65 @@
   "gamesDownloadsAutoUpdateDescription": "Updates download only on Wi-Fi, so they never use your mobile data.",
   "@gamesDownloadsAutoUpdateDescription": {"description":"Figma helper text below the Downloads Wi-Fi update preference."},
   "accountFlowInviteSummary": "Get {count} coins",
-  "@accountFlowInviteSummary": {"description":"Profile account row summary.","placeholders":{"count":{"type":"String"}}}
+  "@accountFlowInviteSummary": {"description":"Profile account row summary.","placeholders":{"count":{"type":"String"}}},
+  "missionAdLabel": "AD",
+  "@missionAdLabel": {
+    "description": "Mission sponsorship interface label: missionAdLabel."
+  },
+  "missionWhyAd": "Why this ad?",
+  "@missionWhyAd": {
+    "description": "Mission sponsorship interface label: missionWhyAd."
+  },
+  "missionSponsored": "Sponsored",
+  "@missionSponsored": {
+    "description": "Mission sponsorship interface label: missionSponsored."
+  },
+  "missionHubTourStep1Title": "Shop history",
+  "@missionHubTourStep1Title": {
+    "description": "Mission Hub Tour step 1 title; read-only Figma 23115:62222."
+  },
+  "missionHubTourStep1Body": "Your purchases and redemptions, with their status and receipts, in one list.",
+  "@missionHubTourStep1Body": {
+    "description": "Mission Hub Tour step 1 body; read-only Figma 23115:62222."
+  },
+  "missionHubTourStep2Title": "Campaigns",
+  "@missionHubTourStep2Title": {
+    "description": "Mission Hub Tour step 2 title; read-only Figma 23115:62389."
+  },
+  "missionHubTourStep2Body": "Step-by-step campaigns from game studios. Finish every step for the big reward.",
+  "@missionHubTourStep2Body": {
+    "description": "Mission Hub Tour step 2 body; read-only Figma 23115:62389."
+  },
+  "missionHubTourStep3Title": "Sponsored quest",
+  "@missionHubTourStep3Title": {
+    "description": "Mission Hub Tour step 3 title; read-only Figma 23115:62556."
+  },
+  "missionHubTourStep3Body": "A studio pays to show this quest here. It earns points like any other quest.",
+  "@missionHubTourStep3Body": {
+    "description": "Mission Hub Tour step 3 body; read-only Figma 23115:62556."
+  },
+  "missionHubTourStep4Title": "Mission groups",
+  "@missionHubTourStep4Title": {
+    "description": "Mission Hub Tour step 4 title; read-only Figma 23115:62723."
+  },
+  "missionHubTourStep4Body": "Games, partner apps, platform tasks, bug testing and surveys. Each card shows what it can pay; tap one to see its missions.",
+  "@missionHubTourStep4Body": {
+    "description": "Mission Hub Tour step 4 body; read-only Figma 23115:62723."
+  },
+  "missionHubTourStep5Title": "Ready to claim",
+  "@missionHubTourStep5Title": {
+    "description": "Mission Hub Tour step 5 title; read-only Figma 23115:62890."
+  },
+  "missionHubTourStep5Body": "Finished quests wait here. Tap Claim to move the points to your wallet.",
+  "@missionHubTourStep5Body": {
+    "description": "Mission Hub Tour step 5 body; read-only Figma 23115:62890."
+  },
+  "missionHubTourStep6Title": "Waiting for confirmation",
+  "@missionHubTourStep6Title": {
+    "description": "Mission Hub Tour step 6 title; read-only Figma 23115:63057."
+  },
+  "missionHubTourStep6Body": "Done, but a partner still has to check it. Once they confirm, it moves to Ready to claim.",
+  "@missionHubTourStep6Body": {
+    "description": "Mission Hub Tour step 6 body; read-only Figma 23115:63057."
+  }
 }

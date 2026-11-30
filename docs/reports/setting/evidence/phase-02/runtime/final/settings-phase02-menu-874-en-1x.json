@@ -1,0 +1,15 @@
+{
+  "fixture": "isolated Figma source inputs; no server/navigation verdict",
+  "sourceNode": "23168:224050",
+  "locale": "en",
+  "textScale": 1.0,
+  "osInsets": {
+    "top": 54,
+    "bottom": 12
+  },
+  "osChrome": "reserved blank; native OS chrome is excluded from comparison",
+  "width": 402,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

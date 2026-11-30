@@ -63,6 +63,9 @@ Future<HttpServer> bindDevApiServer({
     final body = await utf8.decoder.bind(request).join();
     if (request.uri.path.startsWith('/v1/missions')) {
       final account = _sessionToken(request);
+      final identity = account == null
+          ? null
+          : DevOtpApi.identityForSession(account);
       final response = await DevMissionsApi.handle(
         MissionsApiRequest(
           method: request.method,
@@ -71,7 +74,9 @@ Future<HttpServer> bindDevApiServer({
           headers: _missionHeaders(request),
           body: body,
           mediaBase: mediaBase.replaceAll(RegExp(r'/+$'), ''),
-          accountKey: account,
+          accountKey: identity?['id'],
+          accountUsername: identity?['username'],
+          accountContact: identity?['contact'],
         ),
       );
       if (response.revokeSession && account != null) {
@@ -84,6 +89,7 @@ Future<HttpServer> bindDevApiServer({
       return;
     }
     if (request.uri.path.startsWith('/v1/shop')) {
+      final token = _sessionToken(request);
       final response = DevShopApi.handle(
         ShopApiRequest(
           method: request.method,
@@ -91,14 +97,9 @@ Future<HttpServer> bindDevApiServer({
           query: request.uri.queryParameters,
           mediaBase: mediaBase.replaceAll(RegExp(r'/+$'), ''),
           body: body,
-          accountKey: request.cookies
-              .where(
-                (c) =>
-                    c.name == 'AuthToken' &&
-                    DevOtpApi.isValidSessionToken(c.value),
-              )
-              .firstOrNull
-              ?.value,
+          accountKey: token == null
+              ? null
+              : DevOtpApi.identityForSession(token)?['id'],
         ),
       );
       request.response.statusCode = response.status;
@@ -108,7 +109,12 @@ Future<HttpServer> bindDevApiServer({
       return;
     }
     final response = DevOtpApi.handle(
-      OtpApiRequest(method: request.method, path: request.uri.path, body: body),
+      OtpApiRequest(
+        method: request.method,
+        path: request.uri.path,
+        body: body,
+        authToken: _sessionToken(request),
+      ),
     );
     request.response.statusCode = response.status;
     response.headers.forEach(request.response.headers.set);

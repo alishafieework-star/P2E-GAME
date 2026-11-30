@@ -48,6 +48,40 @@ abstract final class MissionCodec {
         return MissionCategoryModule(id, variant, [
           for (final raw in _list(json['categories'])) category(_map(raw)),
         ]);
+      case 'sponsoredQuest':
+        final launch = action(_map(json['action']));
+        final gameId = _string(json['gameId']);
+        if (launch.intent != MissionIntent.launch ||
+            launch.targetId != gameId) {
+          throw const FormatException('invalid_sponsored_launch');
+        }
+        final explanation = _map(json['explanation']);
+        return MissionSponsoredQuestModule(
+          id,
+          variant,
+          title: _string(json['title']),
+          gameId: gameId,
+          content: cardContent(json),
+          action: launch,
+          rewards: [
+            for (final raw in _list(json['rewards']))
+              MissionReward(
+                kind: _named(
+                  MissionRewardKind.values,
+                  _map(raw)['kind'],
+                  'unsupported_reward',
+                ),
+                amount: _int(_map(raw)['amount']),
+              ),
+          ],
+          explanation: MissionAdExplanation(
+            title: _string(explanation['title']),
+            reasons: [
+              for (final reason in _list(explanation['reasons']))
+                _string(reason),
+            ],
+          ),
+        );
       case 'tasks':
         return MissionTaskModule(id, variant, [
           for (final raw in _list(json['tasks'])) task(_map(raw)),
@@ -132,6 +166,15 @@ abstract final class MissionCodec {
             ),
       pageSubtitle: _copy(data['pageSubtitle']),
       subtitle: _copy(data['subtitle']),
+      subtitleMark: _copy(data['subtitleMark']),
+      stepRewardFormats: [
+        for (final value in _list(data['stepRewardFormats'] ?? const []))
+          _named(
+            MissionRewardAmountFormat.values,
+            value,
+            'unsupported_reward_format',
+          ),
+      ],
       description: _copy(data['description']),
       note: _copy(data['note']),
       heading: _copy(data['heading']),

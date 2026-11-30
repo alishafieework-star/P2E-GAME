@@ -1,0 +1,698 @@
+00:00 +0: loading D:/projects/My-Game/packages/design_system/test/adaptive/page_scaffold_test.dart
+00:00 +0: /D:/projects/My-Game/packages/design_system/test/adaptive/page_scaffold_test.dart: width-only size-class boundaries
+00:02 +1: /D:/projects/My-Game/packages/design_system/test/alignment/entry_alignment_test.dart: all component families requested 2.0 en Brightness.dark
+00:02 +2: /D:/projects/My-Game/packages/design_system/test/app_bars/app_bar_test.dart: Mission history and notification actions are independent TextDirection.rtl
+00:02 +3: /D:/projects/My-Game/packages/design_system/test/badges/app_status_chip_test.dart: AppStatusChip renders label and supports dot indicator
+00:02 +4: /D:/projects/My-Game/packages/design_system/test/chips/app_filter_chip_test.dart: Games recent chip source geometry Brightness.dark rtl=false scale=1.0
+00:02 +5: /D:/projects/My-Game/packages/design_system/test/collections/app_key_value_row_test.dart: AppKeyValueRow renders label and value text
+00:02 +6: /D:/projects/My-Game/packages/design_system/test/collections/collection_primitives_test.dart: standard header places the optional badge in reading order
+00:02 +7: /D:/projects/My-Game/packages/design_system/test/fields/app_search_field_test.dart: query can submit and clear once while retaining focus
+00:02 +8: /D:/projects/My-Game/packages/design_system/test/fields/app_switch_test.dart: Switch geometry, semantics and keyboard Brightness.dark TextDirection.rtl
+00:02 +9: /D:/projects/My-Game/packages/design_system/test/fields/field_system_test.dart: detached field preserves native editing and reports source-sized presentation
+00:02 +10: /D:/projects/My-Game/packages/design_system/test/fields/input_lease_test.dart: swapping controllers and focus nodes never disposes a live object
+00:02 +11: /D:/projects/My-Game/packages/design_system/test/fields/otp_status_test.dart: source tone keeps the neutral success border
+00:02 +12: /D:/projects/My-Game/packages/design_system/test/adaptive/page_scaffold_test.dart: page 390.0 Brightness.dark TextDirection.rtl scale=1.0 safe-area and keyboard focus
+00:02 +13: /D:/projects/My-Game/packages/design_system/test/alignment/entry_alignment_test.dart: all component families requested 2.0 en Brightness.light
+00:03 +14: /D:/projects/My-Game/packages/design_system/test/app_bars/app_bar_test.dart: Mission history and notification actions are independent TextDirection.ltr
+00:03 +15: /D:/projects/My-Game/packages/design_system/test/badges/app_status_chip_test.dart: AppStatusChip renders correctly for status AppStatusType.success
+00:03 +16: /D:/projects/My-Game/packages/design_system/test/chips/app_filter_chip_test.dart: Games recent chip source geometry Brightness.dark rtl=false scale=2.0
+00:03 +17: /D:/projects/My-Game/packages/design_system/test/collections/app_key_value_row_test.dart: AppKeyValueRow renders valueWidget slot
+00:03 +18: /D:/projects/My-Game/packages/design_system/test/collections/collection_primitives_test.dart: Shop header preserves source action padding, height and RTL press
+00:03 +19: /D:/projects/My-Game/packages/design_system/test/fields/app_switch_test.dart: Switch geometry, semantics and keyboard Brightness.dark TextDirection.ltr
+00:03 +20: /D:/projects/My-Game/packages/design_system/test/fields/field_system_test.dart: detached presentation rejects an unsupported Password combination
+00:03 +21: /D:/projects/My-Game/packages/design_system/test/fields/otp_status_test.dart: status success is green and hides the digit
+00:03 +22: /D:/projects/My-Game/packages/design_system/test/adaptive/page_scaffold_test.dart: page 390.0 Brightness.dark TextDirection.rtl scale=2.0 safe-area and keyboard focus
+00:03 +23: /D:/projects/My-Game/packages/design_system/test/alignment/entry_alignment_test.dart: all component families requested 2.0 fa Brightness.dark
+00:04 +24: /D:/projects/My-Game/packages/design_system/test/app_bars/app_bar_test.dart: Games bar exposes wallet actions and a bookmark count
+00:04 +24: loading D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart
+Warning: A tag was used that wasn't specified in dart_test.yaml.
+  golden was used in the test "otp-status-en-dark-1.0-product-402"
+
+00:04 +25: /D:/projects/My-Game/packages/design_system/test/badges/app_status_chip_test.dart: AppStatusChip renders correctly for status AppStatusType.error
+00:04 +26: /D:/projects/My-Game/packages/design_system/test/chips/app_filter_chip_test.dart: Games recent chip source geometry Brightness.dark rtl=true scale=1.0
+00:04 +27: /D:/projects/My-Game/packages/design_system/test/collections/app_key_value_row_test.dart: AppKeyValueRow variant AppKeyValueVariant.regular renders without error
+00:04 +28: /D:/projects/My-Game/packages/design_system/test/collections/collection_primitives_test.dart: Shop header rejects unsourced chevron and split presentations
+00:04 +29: /D:/projects/My-Game/packages/design_system/test/fields/app_switch_test.dart: Switch geometry, semantics and keyboard Brightness.light TextDirection.rtl
+00:05 +30: /D:/projects/My-Game/packages/design_system/test/fields/field_system_test.dart: derived Light follows paired TextField anatomy and preserves source identity
+00:05 +31: /D:/projects/My-Game/packages/design_system/test/fields/otp_status_test.dart: status error is red and shakes within 8dp
+00:05 +32: /D:/projects/My-Game/packages/design_system/test/adaptive/page_scaffold_test.dart: page 390.0 Brightness.dark TextDirection.ltr scale=1.0 safe-area and keyboard focus
+00:05 +33: /D:/projects/My-Game/packages/design_system/test/alignment/entry_alignment_test.dart: all component families requested 2.0 fa Brightness.light
+00:05 +34: /D:/projects/My-Game/packages/design_system/test/fields/reduced_motion_layout_test.dart: field size transitions survive OS changes: dark
+00:05 +35: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +36: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +37: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +38: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +39: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +40: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +41: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +42: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +43: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +44: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +45: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +46: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +47: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +48: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +49: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +50: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +51: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +52: /D:/projects/My-Game/packages/design_system/test/goldens/otp_status_golden_test.dart: otp-status-en-dark-1.0-product-402
+00:05 +53: /D:/projects/My-Game/packages/design_system/test/adaptive/page_scaffold_test.dart: page 390.0 Brightness.light TextDirection.rtl scale=1.0 safe-area and keyboard focus
+00:05 +54: /D:/projects/My-Game/packages/design_system/test/app_bars/app_bar_test.dart: Therme=Home- Light source geometry and dynamic display
+00:05 +55: /D:/projects/My-Game/packages/design_system/test/badges/app_status_chip_test.dart: AppStatusChip renders correctly for status AppStatusType.live
+00:05 +55: loading D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart
+Warning: A tag was used that wasn't specified in dart_test.yaml.
+  golden was used in:
+    the test "D-047 initial Windows references, pending review button-fa-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review button-fa-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review button-en-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review button-en-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review button-fa-dark-2.0-product-402"
+    the test "D-047 initial Windows references, pending review button-en-light-2.0-product-402"
+    the test "D-047 initial Windows references, pending review button-en-light-1.0-test-402"
+    the test "D-047 initial Windows references, pending review badge-fa-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review badge-fa-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review badge-en-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review badge-en-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review badge-fa-dark-2.0-product-402"
+    the test "D-047 initial Windows references, pending review badge-en-light-2.0-product-402"
+    the test "D-047 initial Windows references, pending review badge-en-light-1.0-test-402"
+    the test "D-047 initial Windows references, pending review textfield-fa-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review textfield-fa-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review textfield-en-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review textfield-en-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review textfield-fa-dark-2.0-product-402"
+    the test "D-047 initial Windows references, pending review textfield-en-light-2.0-product-402"
+    the test "D-047 initial Windows references, pending review textfield-en-light-1.0-test-402"
+    the test "D-047 initial Windows references, pending review password-fa-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review password-en-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review password-fa-dark-2.0-product-402"
+    the test "D-047 initial Windows references, pending review otp-fa-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review otp-en-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review otp-fa-dark-2.0-product-402"
+    the test "D-047 initial Windows references, pending review radio-fa-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review radio-fa-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review radio-en-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review radio-en-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review radio-fa-dark-2.0-product-402"
+    the test "D-047 initial Windows references, pending review radio-en-light-2.0-product-402"
+    the test "D-047 initial Windows references, pending review radio-en-light-1.0-test-402"
+    the test "D-047 initial Windows references, pending review appicon-fa-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review appicon-fa-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review appicon-en-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review appicon-en-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review appicon-fa-dark-2.0-product-402"
+    the test "D-047 initial Windows references, pending review appicon-en-light-2.0-product-402"
+    the test "D-047 initial Windows references, pending review appicon-en-light-1.0-test-402"
+    the test "D-047 initial Windows references, pending review appbar-fa-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review appbar-fa-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review appbar-en-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review appbar-en-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review appbar-fa-dark-2.0-product-402"
+    the test "D-047 initial Windows references, pending review appbar-en-light-2.0-product-402"
+    the test "D-047 initial Windows references, pending review appbar-en-light-1.0-test-402"
+    the test "D-047 initial Windows references, pending review navigator-fa-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review navigator-fa-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review navigator-en-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review navigator-en-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review navigator-fa-dark-2.0-product-402"
+    the test "D-047 initial Windows references, pending review navigator-en-light-2.0-product-402"
+    the test "D-047 initial Windows references, pending review navigator-en-light-1.0-test-402"
+    the test "D-047 initial Windows references, pending review pagescaffold-fa-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review pagescaffold-fa-light-1.0-product-700"
+    the test "D-047 initial Windows references, pending review pagescaffold-fa-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review pagescaffold-fa-dark-1.0-product-700"
+    the test "D-047 initial Windows references, pending review pagescaffold-en-light-1.0-product-402"
+    the test "D-047 initial Windows references, pending review pagescaffold-en-light-1.0-product-700"
+    the test "D-047 initial Windows references, pending review pagescaffold-en-dark-1.0-product-402"
+    the test "D-047 initial Windows references, pending review pagescaffold-en-dark-1.0-product-700"
+    the test "D-047 initial Windows references, pending review pagescaffold-fa-dark-2.0-product-402"
+    the test "D-047 initial Windows references, pending review pagescaffold-fa-dark-2.0-product-700"
+    the test "D-047 initial Windows references, pending review pagescaffold-en-light-2.0-product-402"
+    the test "D-047 initial Windows references, pending review pagescaffold-en-light-2.0-product-700"
+    the test "D-047 initial Windows references, pending review pagescaffold-en-light-1.0-test-402"
+    the test "D-047 initial Windows references, pending review pagescaffold-en-light-1.0-test-700"
+
+00:05 +56: /D:/projects/My-Game/packages/design_system/test/chips/app_filter_chip_test.dart: Games recent chip source geometry Brightness.light rtl=false scale=2.0
+00:05 +57: /D:/projects/My-Game/packages/design_system/test/collections/app_key_value_row_test.dart: AppKeyValueRow renders top and bottom dividers when enabled
+00:05 +58: /D:/projects/My-Game/packages/design_system/test/collections/collection_primitives_test.dart: section header action is optional and fires once
+00:05 +59: /D:/projects/My-Game/packages/design_system/test/fields/field_system_test.dart: source coverage and application-owned state/feedback contracts
+00:05 +60: /D:/projects/My-Game/packages/design_system/test/adaptive/page_scaffold_test.dart: page 390.0 Brightness.light TextDirection.rtl scale=2.0 safe-area and keyboard focus
+00:05 +61: /D:/projects/My-Game/packages/design_system/test/app_bars/app_bar_test.dart: Therme=Downloadable Game - Dark source geometry and dynamic display
+00:05 +62: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:06 +63: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +64: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +65: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +66: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +67: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +68: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +69: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +70: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +71: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +72: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +73: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +74: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +75: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +76: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +77: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +78: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +79: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +80: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +81: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +82: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review button-fa-light-1.0-product-402
+00:07 +83: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:07 +84: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:07 +85: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:07 +86: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:07 +87: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +88: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +89: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +90: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +91: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +92: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +93: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +94: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +95: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +96: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +97: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +98: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +99: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +100: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +101: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +102: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +103: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +104: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +105: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +106: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +107: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +108: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +109: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +110: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +111: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +112: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:09 +113: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:10 +114: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:10 +115: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:10 +116: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:10 +117: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:10 +118: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:10 +119: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:10 +120: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:11 +121: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:11 +122: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:11 +123: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:11 +124: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:11 +125: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:11 +126: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:11 +127: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:11 +128: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:13 +129: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:13 +130: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:13 +131: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:13 +132: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:13 +133: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:13 +134: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:13 +135: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:13 +136: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:13 +137: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:15 +138: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:15 +139: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:15 +140: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:15 +141: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:15 +142: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:15 +143: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:15 +144: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:17 +145: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:17 +146: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:17 +147: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:17 +148: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:17 +149: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:17 +150: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:17 +151: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:18 +152: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:18 +153: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:18 +154: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:18 +155: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:18 +156: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:18 +157: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:18 +158: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:18 +159: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:18 +160: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:18 +161: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:19 +162: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:19 +163: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:20 +164: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +165: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +166: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +167: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +168: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +169: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +170: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +171: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +172: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +173: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +174: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:21 +175: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:22 +176: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:22 +177: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:22 +178: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:22 +179: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:22 +180: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:22 +181: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:22 +182: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:22 +183: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:22 +184: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:23 +185: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:24 +186: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:24 +187: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:24 +188: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:24 +189: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:24 +190: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +191: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +192: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +193: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +194: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +195: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +196: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +197: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +198: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +199: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +200: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +201: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:25 +202: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:26 +203: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:26 +204: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:26 +205: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:27 +206: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +207: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +208: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +209: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +210: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +211: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +212: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +213: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +214: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +215: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +216: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +217: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +218: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:29 +219: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:30 +220: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:30 +221: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:30 +222: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:30 +223: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:30 +224: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:31 +225: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:31 +226: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:31 +227: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:31 +228: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:31 +229: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:32 +230: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:32 +231: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:32 +232: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:32 +233: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:32 +234: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:32 +235: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:32 +236: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:32 +237: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:32 +238: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:32 +239: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:33 +240: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:33 +241: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:33 +242: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:33 +243: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +244: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +245: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +246: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +247: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +248: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +249: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +250: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +251: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +252: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +253: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +254: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +255: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:35 +256: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:36 +257: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:36 +258: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:36 +259: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:36 +260: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:36 +261: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:36 +262: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:36 +263: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:36 +264: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:36 +265: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:36 +266: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +267: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +268: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +269: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +270: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +271: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +272: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +273: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +274: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +275: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +276: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:37 +277: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +278: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +279: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +280: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +281: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +282: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +283: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +284: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +285: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +286: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +287: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +288: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +289: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:38 +290: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +291: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +292: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +293: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +294: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +295: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +296: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +297: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +298: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +299: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +300: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:39 +301: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:40 +302: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:40 +303: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:40 +304: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:40 +305: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:40 +306: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:40 +307: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:40 +308: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:40 +309: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +310: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +311: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +312: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +313: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +314: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +315: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +316: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +317: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +318: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +319: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +320: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:41 +321: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:42 +322: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:42 +323: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:42 +324: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:42 +325: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:42 +326: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:42 +327: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:42 +328: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:42 +329: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:42 +330: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +331: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +332: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +333: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +334: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +335: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +336: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +337: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +338: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +339: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +340: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +341: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +342: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +343: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:43 +344: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:44 +345: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:44 +346: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:44 +347: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:44 +348: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:44 +349: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:44 +350: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:44 +351: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:44 +352: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:44 +353: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:45 +354: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:45 +355: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:45 +356: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:45 +357: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:45 +358: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:45 +359: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:45 +360: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:45 +361: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:45 +362: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:45 +363: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:46 +364: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:46 +365: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:46 +366: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:46 +367: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:46 +368: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:46 +369: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:46 +370: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:47 +371: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:47 +372: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:47 +373: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:47 +374: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:47 +375: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:47 +376: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:47 +377: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:47 +378: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:47 +379: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:48 +380: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:48 +381: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:48 +382: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:48 +383: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:48 +384: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:48 +385: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:48 +386: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:48 +387: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:48 +388: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:48 +389: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:49 +390: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:49 +391: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:49 +392: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:49 +393: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:49 +394: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:49 +395: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:49 +396: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:50 +397: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:50 +398: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:50 +399: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:50 +400: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:50 +401: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:50 +402: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:50 +403: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:51 +404: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:51 +405: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:51 +406: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:51 +407: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:51 +408: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:51 +409: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:51 +410: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:51 +411: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:51 +412: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:51 +413: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:52 +414: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:52 +415: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:52 +416: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:52 +417: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:52 +418: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:52 +419: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:52 +420: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:52 +421: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:52 +422: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:53 +423: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:53 +424: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:53 +425: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:53 +426: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:53 +427: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:53 +428: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:53 +429: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:53 +430: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:53 +431: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:53 +432: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:54 +433: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:54 +434: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:54 +435: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:54 +436: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:54 +437: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:54 +438: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:54 +439: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +440: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +441: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +442: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +443: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +444: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +445: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +446: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +447: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +448: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +449: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:55 +450: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:56 +451: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:56 +452: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:56 +453: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:56 +454: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appicon-fa-light-1.0-product-402
+00:56 +455: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appicon-fa-light-1.0-product-402
+00:57 +456: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appicon-fa-light-1.0-product-402
+00:57 +457: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appicon-fa-light-1.0-product-402
+00:57 +458: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appicon-fa-light-1.0-product-402
+00:57 +459: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appicon-fa-light-1.0-product-402
+00:57 +460: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:57 +461: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:57 +462: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:57 +463: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:58 +464: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:58 +465: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:58 +466: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:58 +467: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:58 +468: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:58 +469: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:59 +470: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:59 +471: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:59 +472: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:59 +473: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:59 +474: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+00:59 +475: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:00 +476: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:00 +477: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:01 +478: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:01 +479: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:01 +480: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:01 +481: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:01 +482: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:02 +483: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:02 +484: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:02 +485: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:02 +486: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:02 +487: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:03 +488: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:03 +489: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:03 +490: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:03 +491: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:04 +492: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:04 +493: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:04 +494: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:04 +495: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:04 +496: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +497: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +498: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +499: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +500: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +501: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +502: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +503: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +504: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +505: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +506: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +507: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:05 +508: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:06 +509: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:06 +510: /D:/projects/My-Game/packages/design_system/test/readiness/persian_font_test.dart: bundled Persian glyphs in every text family Brightness.light test
+01:06 +511: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:1921 under light resolves the source twin and exact style
+01:06 +512: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appbar-fa-dark-2.0-product-402
+01:06 +513: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appbar-fa-dark-2.0-product-402
+01:06 +514: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:1927 under light resolves the source twin and exact style
+01:06 +515: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appbar-en-light-2.0-product-402
+01:06 +516: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appbar-en-light-2.0-product-402
+01:06 +517: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appbar-en-light-2.0-product-402
+01:06 +518: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:1938 under dark resolves the source twin and exact style
+01:06 +519: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appbar-en-light-1.0-test-402
+01:06 +520: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review appbar-en-light-1.0-test-402
+01:06 +521: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:1942 under dark resolves the source twin and exact style
+01:06 +522: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-fa-light-1.0-product-402
+01:06 +523: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-fa-light-1.0-product-402
+01:06 +524: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-fa-light-1.0-product-402
+01:06 +525: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:1946 under light resolves the source twin and exact style
+01:06 +526: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-fa-dark-1.0-product-402
+01:06 +527: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-fa-dark-1.0-product-402
+01:06 +528: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:1950 under light resolves the source twin and exact style
+01:06 +529: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-en-light-1.0-product-402
+01:06 +530: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-en-light-1.0-product-402
+01:06 +531: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-en-light-1.0-product-402
+01:06 +532: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:1959 under dark resolves the source twin and exact style
+01:06 +533: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-en-dark-1.0-product-402
+01:06 +534: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-en-dark-1.0-product-402
+01:06 +535: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:1963 under dark resolves the source twin and exact style
+01:06 +536: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-fa-dark-2.0-product-402
+01:06 +537: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-fa-dark-2.0-product-402
+01:06 +538: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-fa-dark-2.0-product-402
+01:06 +539: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:1967 under light resolves the source twin and exact style
+01:07 +540: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-en-light-2.0-product-402
+01:07 +541: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-en-light-2.0-product-402
+01:07 +542: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:1971 under light resolves the source twin and exact style
+01:07 +543: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-en-light-1.0-test-402
+01:07 +544: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-en-light-1.0-test-402
+01:07 +545: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review navigator-en-light-1.0-test-402
+01:07 +546: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2012 under dark resolves the source twin and exact style
+01:07 +547: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-light-1.0-product-402
+01:07 +548: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-light-1.0-product-402
+01:07 +549: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2018 under dark resolves the source twin and exact style
+01:07 +550: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-light-1.0-product-700
+01:07 +551: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-light-1.0-product-700
+01:07 +552: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-light-1.0-product-700
+01:07 +553: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2024 under light resolves the source twin and exact style
+01:07 +554: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-dark-1.0-product-402
+01:07 +555: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-dark-1.0-product-402
+01:07 +556: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-dark-1.0-product-402
+01:07 +557: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2037 under dark resolves the source twin and exact style
+01:07 +558: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-dark-1.0-product-700
+01:07 +559: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-dark-1.0-product-700
+01:07 +560: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2043 under dark resolves the source twin and exact style
+01:07 +561: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-1.0-product-402
+01:07 +562: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-1.0-product-402
+01:07 +563: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-1.0-product-402
+01:07 +564: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2049 under light resolves the source twin and exact style
+01:07 +565: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-1.0-product-700
+01:07 +566: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-1.0-product-700
+01:07 +567: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2055 under light resolves the source twin and exact style
+01:07 +568: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-dark-1.0-product-402
+01:07 +569: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-dark-1.0-product-402
+01:07 +570: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2061 under light resolves the source twin and exact style
+01:07 +571: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-dark-1.0-product-700
+01:07 +572: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-dark-1.0-product-700
+01:07 +573: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-dark-1.0-product-700
+01:07 +574: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2074 under dark resolves the source twin and exact style
+01:07 +575: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-dark-2.0-product-402
+01:07 +576: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-dark-2.0-product-402
+01:07 +577: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2080 under dark resolves the source twin and exact style
+01:07 +578: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-dark-2.0-product-700
+01:07 +579: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-dark-2.0-product-700
+01:07 +580: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-fa-dark-2.0-product-700
+01:07 +581: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2086 under light resolves the source twin and exact style
+01:07 +582: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-2.0-product-402
+01:07 +583: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-2.0-product-402
+01:07 +584: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2092 under light resolves the source twin and exact style
+01:07 +585: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-2.0-product-700
+01:07 +586: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-2.0-product-700
+01:07 +587: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-2.0-product-700
+01:07 +588: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2105 under dark resolves the source twin and exact style
+01:07 +589: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-1.0-test-402
+01:07 +590: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-1.0-test-402
+01:07 +591: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2111 under dark resolves the source twin and exact style
+01:07 +592: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-1.0-test-700
+01:07 +593: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-1.0-test-700
+01:07 +594: /D:/projects/My-Game/packages/design_system/test/goldens/readiness_goldens_test.dart: D-047 initial Windows references, pending review pagescaffold-en-light-1.0-test-700
+01:07 +595: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2117 under light resolves the source twin and exact style
+01:07 +596: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2123 under dark resolves the source twin and exact style
+01:07 +597: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2123 under light resolves the source twin and exact style
+01:07 +598: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2130 under dark resolves the source twin and exact style
+01:07 +599: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2130 under light resolves the source twin and exact style
+01:07 +600: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2134 under dark resolves the source twin and exact style
+01:07 +601: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2134 under light resolves the source twin and exact style
+01:07 +602: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2138 under dark resolves the source twin and exact style
+01:07 +603: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2138 under light resolves the source twin and exact style
+01:07 +604: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2142 under dark resolves the source twin and exact style
+01:07 +605: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2142 under light resolves the source twin and exact style
+01:07 +606: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2146 under dark resolves the source twin and exact style
+01:07 +607: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2146 under light resolves the source twin and exact style
+01:07 +608: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2151 under dark resolves the source twin and exact style
+01:08 +609: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2151 under light resolves the source twin and exact style
+01:08 +610: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2155 under dark resolves the source twin and exact style
+01:08 +611: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2155 under light resolves the source twin and exact style
+01:08 +612: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2159 under dark resolves the source twin and exact style
+01:08 +613: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2159 under light resolves the source twin and exact style
+01:08 +614: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2163 under dark resolves the source twin and exact style
+01:08 +615: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2163 under light resolves the source twin and exact style
+01:08 +616: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2167 under dark resolves the source twin and exact style
+01:08 +617: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: 18437:2167 under light resolves the source twin and exact style
+01:08 +618: /D:/projects/My-Game/packages/design_system/test/ui/components/app_button_test.dart: color parameters override defaults; callbacks and scale/RTL work
+01:08 +619: All tests passed!

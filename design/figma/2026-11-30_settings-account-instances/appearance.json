@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "1.0",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "scope": "Scoped Dark Account badge/avatar/stat, menu and Sheet surface instance recipes; no complete DS snapshot or LATEST update",
+  "nodes": {
+    "badge": "I23168:224148;20246:140052",
+    "menuAvatar": "23168:224122",
+    "switchAvatar": "23168:224251",
+    "stats": [
+      "23168:224134",
+      "23168:224135",
+      "23168:224136"
+    ],
+    "menuControls": [
+      "23168:224116",
+      "23168:224120",
+      "23168:224137",
+      "23168:224141",
+      "23168:224145",
+      "23168:224159"
+    ]
+  },
+  "metrics": {
+    "badgeMinimumHeight": 22,
+    "badgePaddingInline": 8,
+    "badgePaddingBlock": 4,
+    "badgeRadius": 6,
+    "menuAvatarExtent": 48,
+    "switchAvatarExtent": 40,
+    "statRadius": 18,
+    "statPaddingBlock": 10,
+    "statGap": 4,
+    "statPlateExtent": 28,
+    "statIconExtent": 14,
+    "groupRadius": 26,
+    "dividerExtent": 1,
+    "actionManageIconWidth": 30,
+    "actionIconHeight": 24,
+    "topBarPaddingInline": 16,
+    "topBarPaddingBlock": 12,
+    "closeExtent": 40,
+    "identityPadding": 14,
+    "identityGap": 14,
+    "switchExtent": 32,
+    "editBadgeExtent": 22,
+    "editBadgeBorder": 2,
+    "editBadgeStart": 30,
+    "editBadgeTop": 28,
+    "bodyPaddingInline": 14,
+    "bodyPaddingBottom": 24,
+    "groupGap": 24,
+    "accountGap": 10,
+    "legalGap": 6,
+    "legalPaddingTop": 10,
+    "sheetTopRadius": 24,
+    "sheetHandleHeight": 32,
+    "sheetHeaderPaddingInline": 24,
+    "sheetHeaderPaddingBlock": 16,
+    "sheetHeaderGap": 6,
+    "sheetActionPadding": 16,
+    "sheetActionGap": 12,
+    "sheetStayMinimumWidth": 64,
+    "sheetCloseMinimumWidth": 70,
+    "switchBodyPaddingInline": 16,
+    "switchBodyPaddingBottom": 8,
+    "switchCardRadius": 16,
+    "switchRowPadding": 12,
+    "switchRowGap": 12,
+    "switchAddIconRadius": 12,
+    "switchSelectedExtent": 24
+  },
+  "text": {
+    "badge": {
+      "sourceName": "English/Baseline/Status-Large",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "menuAvatar": {
+      "sourceName": "English/Baseline/Title-Large",
+      "size": 22,
+      "lineHeight": 28,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "switchAvatar": {
+      "sourceName": "English/Baseline/Title-Small",
+      "size": 18,
+      "lineHeight": 24,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "statValue": {
+      "sourceName": "English/Baseline/Body-Large",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "statLabel": {
+      "sourceName": "English/Muted/Body-Small",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 400,
+      "trackingPercent": -4
+    },
+    "identityName": {
+      "sourceName": "English/Baseline/Title-Small",
+      "size": 18,
+      "lineHeight": 24,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "identityContact": {
+      "sourceName": "English/Variant/Body-Medium",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "trackingPercent": -4
+    },
+    "sheetTitle": {
+      "sourceName": "English/Baseline/Title-Medium",
+      "size": 20,
+      "lineHeight": 26,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "sheetSubtitle": {
+      "sourceName": "English/Variant/Body-Large",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 500,
+      "trackingPercent": -4
+    },
+    "legal": {
+      "sourceName": "English/Muted/Body-Medium",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 400,
+      "trackingPercent": -4
+    }
+  },
+  "colors": {
+    "onPrimary": {
+      "role": "Palette/On Primary",
+      "hex": "#ffffff"
+    },
+    "primary": {
+      "role": "Palette/Primary",
+      "hex": "#00a6f4"
+    },
+    "primaryContainer": {
+      "role": "Palette/Primary Container",
+      "hex": "#00a6f41a",
+      "alpha": 0.1,
+      "alphaEvidence": "Live design-context rgba(0,166,244,0.1); variable-def hex alpha is rounded"
+    },
+    "avatarContainer": {
+      "role": "Container/Purple",
+      "hex": "#d0c4e8"
+    },
+    "avatarInk": {
+      "role": "On Container/Purple",
+      "hex": "#604598"
+    },
+    "pointsContainer": {
+      "role": "Container/Pink",
+      "hex": "#eeb0c6"
+    },
+    "pointsInk": {
+      "role": "On Container/Pink",
+      "hex": "#83244d"
+    },
+    "coinsContainer": {
+      "role": "Container/Emerald",
+      "hex": "#a1f2dc"
+    },
+    "coinsInk": {
+      "role": "On Container/Emerald",
+      "hex": "#005143"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+import 'dart:convert';
+import 'dart:io';
+import 'dart:ui' as ui;
+
+import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:mygame_p2e/features/missions/missions.dart';
+import 'package:mygame_p2e/features/missions/src/data/missions_api.dart';
+import 'package:mygame_p2e/features/missions/src/data/missions_codec.dart';
+import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/balance/balance.dart';
+import 'package:mygame_p2e/shared/profile/profile.dart';
+import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/features/tour/tour.dart';
+import 'package:mygame_p2e/features/tour/src/presentation/widgets/games_tour_message.dart';
+import 'package:mygame_p2e/features/tour/src/presentation/widgets/games_tour_spotlight.dart';
+import 'package:mygame_p2e/shared/session/session.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+void main() {
+  testWidgets('capture six fresh Mission Hub Tour steps', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final response = await DevMissionsApi.handle(const MissionsApiRequest(method:'GET', path:'/v1/missions/page', accountKey:'capture-hub', mediaBase:'https://media.example'));
+    final wire = jsonDecode(response.body) as Map<String,dynamic>;
+    final page = MissionCodec.page(wire);
+    // Populate the normal NetworkImage cache with the original local media.
+    // This verifies the renderer, not HTTP media delivery or authentication.
+    Future<void> cacheMedia(Object? value) async {
+      if(value is Map) {
+        for(final entry in value.entries) {
+          if((entry.key=='iconUrl'||entry.key=='imageUrl'||entry.key=='icon') && entry.value is String && (entry.value as String).startsWith('https://media.example')) {
+            final url=entry.value as String;
+            final name=Uri.parse(url).pathSegments.last;
+            final candidates=['assets/images/missions/$name','docs/snapshots/2026-10-24_home/assets/$name'];
+            final files=candidates.map(File.new).where((file)=>file.existsSync());
+            if(files.isNotEmpty) {
+              final bytes=files.first.readAsBytesSync();
+              final codec=await ui.instantiateImageCodec(bytes);
+              final frame=await codec.getNextFrame();
+              PaintingBinding.instance.imageCache.putIfAbsent(NetworkImage(url),()=>OneFrameImageStreamCompleter(Future.value(ImageInfo(image:frame.image))));
+            }
+          }
+          await cacheMedia(entry.value);
+        }
+      } else if(value is List) { for(final item in value) { await cacheMedia(item); } }
+    }
+    await tester.runAsync(()=>cacheMedia(wire));
+    final output='docs/reports/Mission/evidence/repair-stage002-tour';
+    for(final height in [874.0]) {
+      final key=GlobalKey();
+      tester.view.physicalSize=Size(402,height);
+      tester.view.devicePixelRatio=1;
+      final container=ProviderContainer(
+        overrides:[
+          gamesTourAccountProvider.overrideWithValue(const AsyncData('mission-tour-capture')),
+          missionPageProvider('mission').overrideWith((ref)async=>page),
+          balanceProvider.overrideWith((ref)async=>Balance(points:page.wallet.points,coins:page.wallet.coins)),
+          profileProvider.overrideWith((ref)async=>const Profile(displayName:'A')),
+        ],
+        );
+      addTearDown(container.dispose);
+      container.read(sessionControllerProvider.notifier).update(SessionStatus.signedIn);
+      await tester.pumpWidget(UncontrolledProviderScope(container:container,
+        child:MaterialApp(
+          theme:AppThemeFactory.build(brightness:Brightness.dark,skin:productSkin),
+          locale:const Locale('en'), localizationsDelegates:AppLocalizations.localizationsDelegates,
+          supportedLocales:AppLocalizations.supportedLocales,
+          home:UiIdentityScope(routeName:'capture.hub',child:Builder(builder:(context){
+            final s=AppLocalizations.of(context);
+            return MediaQuery(
+              data:MediaQuery.of(context).copyWith(padding:const EdgeInsets.only(top:54,bottom:12),viewPadding:const EdgeInsets.only(top:54,bottom:12)),
+              child:RepaintBoundary(key:key,child:MissionHubTour(child:Scaffold(
+                body:const MissionScreen(),
+                bottomNavigationBar:AppNavigationBarHost(bar:AppNavigationBar(
+                  elementId:'capture.navigation',
+                  destinations:[
+                    AppNavigationDestination(id:'home',label:s.navHome,icon:AppIconId.home),
+                    AppNavigationDestination(id:'mission',label:s.navMission,icon:AppIconId.targetCheck),
+                    AppNavigationDestination(id:'games',label:s.navGames,icon:AppIconId.stadiaController),
+                    AppNavigationDestination(id:'leaderboard',label:s.navLeaderboard,icon:AppIconId.socialLeaderboard),
+                    AppNavigationDestination(id:'shop',label:s.navShop,icon:AppIconId.store),
+                  ],selectedDestinationId:'mission',onDestinationSelected:(_){},
+                )),
+              ))),
+            );
+          })),
+        ),
+      ));
+      await tester.pump();
+      for(var i=0;i<8;i++) { await tester.pump(const Duration(seconds:1)); }
+      await tester.runAsync(()async=>Future<void>.delayed(const Duration(milliseconds:100)));
+      await tester.pump(const Duration(seconds:1));
+      expect(tester.takeException(),isNull);
+      final strings=lookupAppLocalizations(const Locale('en'));
+      final stops=missionHubTourStops(strings);
+      final geometry=<Map<String,Object?>>[];
+      List<double> rect(Rect r)=>[r.left,r.top,r.width,r.height];
+      for(var step=0; step<stops.length; step++) {
+      await tester.pumpAndSettle();
+      expect(find.descendant(of:find.byType(GamesTourMessage), matching:find.text(stops[step].$2)),findsOneWidget);
+      final focus=tester.widget<GamesTourSpotlight>(find.byType(GamesTourSpotlight)).hole!;
+      final tip=tester.getRect(find.byType(GamesTourMessage));
+      final source=MissionTourSources.hub[step];
+      expect(focus,source.focus,reason:'Measured source focus geometry for ${source.frameId}');
+      expect(tip,source.tip,reason:'Measured source tooltip geometry for ${source.frameId}');
+      geometry.add({'frame':source.frameId,'focusSource':rect(source.focus),'focusFlutter':rect(focus),'tipSource':rect(source.tip),'tipFlutter':rect(tip),'accepted':false});
+      await tester.runAsync(()async{
+        final image=await(key.currentContext!.findRenderObject() as RenderRepaintBoundary).toImage(pixelRatio:1);
+        final bytes=await image.toByteData(format:ui.ImageByteFormat.png);
+        await File('$output/${MissionTourSources.hub[step].frameId.replaceAll(':','-')}-flutter.png').writeAsBytes(bytes!.buffer.asUint8List());
+        image.dispose();
+      });
+      await tester.tap(find.byWidgetPredicate((w)=>w is AppButton && w.elementId=='tour.missions.next'));
+      await tester.pumpAndSettle();
+      }
+      File('$output/geometry-headless.json').writeAsStringSync(const JsonEncoder.withIndent('  ').convert(geometry));
+    }
+    tester.view.resetPhysicalSize();tester.view.resetDevicePixelRatio();
+  });
+}

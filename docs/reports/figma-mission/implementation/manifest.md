@@ -1,6 +1,34 @@
 # Mission implementation manifest
 
-Authority: D-193–D-198. File `6j6P4U7CuCpb2veyJfXKoW`. HTML reference: `docs/Sample/P2E - v2.0.html`, SHA256 `EC44978BC1EE768610D90DE58C33EB1642215D19FF6EA0968104C8A9F1EF3009`.
+Behavior baseline: D-193–D-198. D-221 supersedes the appearance reference with read-only file `fIJ70UuEUkL93YMFsNeket`.
+The older appearance ids below are historical mappings; current frame evidence and acceptance are tracked in
+`docs/reports/Mission/mission-flutter-audit-ledger.json` and `frame-repair-progress.md`.
+HTML reference: `docs/Sample/P2E - v2.0.html`, SHA256 `EC44978BC1EE768610D90DE58C33EB1642215D19FF6EA0968104C8A9F1EF3009`.
+
+## Sponsored quest temporary contract — D-222
+
+The existing authenticated `GET /v1/missions/page` can include a `kind: sponsoredQuest`, `variant: hero` module at any
+server-selected position. Its fields are `id`, `title`, `gameId`, `presentation`, ordered `rewards`, `action` and `explanation`.
+`presentation` uses the existing card payload (heading, subtitle, iconUrl, description, note, progress and supporting panel copy).
+Each reward is `{kind: tokens|points, amount: int}`. The decoder preserves repeated currencies and order; unknown kinds fail closed.
+The action must be `{intent: launch, targetId: <gameId>}`. A different game target or unsupported presentation fails closed.
+`explanation` supplies `{title: string, reasons: string[]}`; the host uses shared AdExplanationContent inside the existing AppSheet.
+Fixed sponsorship labels and Got it are localized interface copy. Launch resolves the supplied game through the existing
+authenticated launch-target contract; it is not a claim operation. All sample content remains development-only.
+Root sample order is slider/sponsored/categories/ready/waiting and beta reverses it, demonstrating server-owned composition.
+The Mission root header now has independent History and Bell actions. Bell requests only OS permission via the shared port (D-224); it does not write a backend preference or navigate. Runtime/visual acceptance and complete Sponsored/Notification source artwork remain pending.
+
+D-225 approves all18 Mission tours with the Games first-visit/account persistence and D-220 motion; implementation is pending.
+D-226 retains the Ready sample's three green steps and Completed2 of3 label independently. The existing task presentation
+`note` is the backend-owned display label; only an absent label uses the client's localized completed-step fallback.
+
+Card presentation also supports optional `subtitleMark` and typed `badgeKind: apps` for the rendered source header.
+The existing sample Waiting task provides Apps/mark/100% progress through that contract; the client does not infer its
+business completion or award from the full rail. These are display inputs and the state remains waiting/disabled.
+
+Card `stepRewardFormats` can supply automatic/gain/count per step; unknown values fail closed. Missing entries retain
+the existing completed-step formatting. This display selection does not change the authoritative quest reward amounts.
+The reference Ready task supplies gain/gain/count. D-227 makes the Mission Ready rail fill once and settle solid; Home is unchanged.
 
 Discovery ids in the HTML column are analytical names, not Flutter class names. Every implementation row below is **implemented and repaired; final evidence in status.md and phase10; visual acceptance remains open**.
 

@@ -1,0 +1,54 @@
+{
+  "phase": "02",
+  "phaseGate": "IN_PROGRESS",
+  "goalScope": "all ten phases; unchanged",
+  "classification": "progress",
+  "mandatorySources": [
+    "settings-implementation-prd-v2.md",
+    "settings-wireframe-navigation-audit-v2.md",
+    "settings-phase-01-report.md"
+  ],
+  "checks": [
+    {
+      "name": "session-and-account-regressions",
+      "exitCode": 0,
+      "passed": 176,
+      "log": "session-and-account-regression-verified.log"
+    },
+    {
+      "name": "root-analysis-current",
+      "exitCode": 0,
+      "log": "analyze-session-composition-current.log"
+    },
+    {
+      "name": "architecture",
+      "exitCode": 0,
+      "log": "architecture-session-increment.log"
+    },
+    {
+      "name": "format",
+      "exitCode": 0,
+      "formattedFiles": 903,
+      "changedFiles": 0,
+      "log": "format-session-increment.log"
+    },
+    {
+      "name": "agent-sync",
+      "exitCode": 0,
+      "generatedFiles": 36,
+      "log": "agent-sync-session-increment.log"
+    }
+  ],
+  "notPassed": [
+    "actual remembered-account runtime binding and complete candidate authentication journey",
+    "actual game/WebView/push/account-cache/pending-operation teardown hooks",
+    "complete all-provider/account media/cache isolation",
+    "real HTTP socket checks blocked10057",
+    "new full-frame visual residual acceptance and device checks",
+    "completed Phase02 full root gate"
+  ],
+  "report": "settings-phase-02-report.md",
+  "contract": "settings-phase-02-session-contract.md",
+  "figma": "read-only; no new design write",
+  "commitOrPush": false
+}

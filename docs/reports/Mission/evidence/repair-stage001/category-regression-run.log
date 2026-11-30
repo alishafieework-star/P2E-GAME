@@ -1,0 +1,97 @@
+DIRECT_BOOT: bundled assets and normal project font configuration
+PASS sponsorship preserves server reward order, currency and explanation
+PASS sponsorship rejects another game, non-launch action and unknown currency
+PASS wide category rewards align with the summary bottom
+PASS category track spans its complete rail at 0.0
+PASS category track spans its complete rail at 0.42
+PASS category track spans its complete rail at 1.0
+PASS four-row source receipt is190px and values align to the end
+PASS manual task carousel supports server count changes and taller cards
+PASS source category and ready-card dimensions at 402
+PASS category grows without clipping Brightness.dark rtl=false scale=1.0
+PASS category grows without clipping Brightness.dark rtl=false scale=2.0
+PASS category grows without clipping Brightness.dark rtl=true scale=1.0
+PASS category grows without clipping Brightness.dark rtl=true scale=2.0
+PASS category grows without clipping Brightness.light rtl=false scale=1.0
+PASS category grows without clipping Brightness.light rtl=false scale=2.0
+PASS category grows without clipping Brightness.light rtl=true scale=1.0
+PASS category grows without clipping Brightness.light rtl=true scale=2.0
+PASS Sponsored layout Brightness.dark en 1.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.dark en 1.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.dark en 1.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.dark en 1.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.dark en 1.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.dark en 1.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.dark en 2.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.dark en 2.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.dark en 2.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.dark en 2.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.dark en 2.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.dark en 2.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 1.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 1.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 1.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 1.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 1.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 1.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 2.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 2.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 2.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 2.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 2.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 2.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.light en 1.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.light en 1.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.light en 1.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.light en 1.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.light en 1.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.light en 1.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.light en 2.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.light en 2.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.light en 2.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.light en 2.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.light en 2.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.light en 2.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.light fa 1.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.light fa 1.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.light fa 1.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.light fa 1.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.light fa 1.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.light fa 1.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.light fa 2.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.light fa 2.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.light fa 2.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.light fa 2.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.light fa 2.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.light fa 2.0x width=900.0 reduced=true
+PASS Bell only requests system permission and coalesces pending taps
+PASS Sponsored quest launches its server game and explains its placement
+PASS Mission renders server module order
+PASS Mission shows a retry when the read fails
+PASS category and View All open their Mission routes
+PASS a ready quest uses the existing quest card
+PASS Claim Reward asks the server once
+PASS a repeated success does not play the reward again
+PASS a task opens the detail stored for its id in en
+PASS a task opens the detail stored for its id in fa
+PASS Mission history and notification actions are independent TextDirection.rtl
+PASS Mission history and notification actions are independent TextDirection.ltr
+PASS Games bar exposes wallet actions and a bookmark count
+PASS five complete sources, three categories, exact original artwork
+PASS Therme=Home - Dark source geometry and dynamic display
+PASS Therme=Home- Light source geometry and dynamic display
+PASS Therme=Downloadable Game - Dark source geometry and dynamic display
+PASS Therme=Downloadable Game - Light source geometry and dynamic display
+PASS Therme=Back - Dark source geometry and dynamic display
+PASS widths, long values, compact, RTL and scales preserve actions
+PASS dot ignores pointer input; callbacks once, semantics and keyboard
+PASS source tints differ per instance and back mirrors only once
+PASS Scaffold safe area exactly once: 0.0
+PASS Scaffold safe area exactly once: 24.0
+PASS Scaffold safe area exactly once: 55.0
+PASS action motion, focus and reduced motion stay local
+PASS diagnostic source matrix with real fonts; no golden baseline
+PASS renders caller copy and delegates confirmation in RTL at 2×
+PASS capture real-font server Sponsored section
+PASS capture fresh Mission root at reference viewport and Expand
+DIRECT_FLUTTER_TESTS passed=95 failed=0

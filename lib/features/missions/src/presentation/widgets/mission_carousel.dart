@@ -44,6 +44,7 @@ class _MissionCarouselState extends State<MissionCarousel>
     return Column(
       children: [
         SizedBox(
+          key: ValueKey('${widget.elementId}.hero'),
           height:
               MissionMetrics.bannerHeight *
               MediaQuery.textScalerOf(context).scale(1).clamp(1, 2),

@@ -1,5 +1,24 @@
 # App Bar family
 
+## Mission root reconciliation — D-221 / D-224; acceptance pending
+
+Read-only source `fIJ70UuEUkL93YMFsNeket`, instance `23115:58752`, detached Page=Store base `23115:49445`.
+The source content is 402x64 with 16px horizontal padding, a 48px avatar envelope, flexible space,
+the existing two-pill wallet anatomy, then separate 48px History and Notification envelopes.
+The original History glyph is 24px; Notification is a complete 48px source artwork including its indicator.
+This differs from the current one-trailing-action Home configuration. Do not disguise Bell as Help/Search/Bookmark.
+`MissionAppBar` takes avatar, wallet, profile/addCoins/history/notifications actions and history/notification AppIcon inputs.
+It adds category `mission`, reusing the verified Home wallet/action metrics for the matching shared anatomy. Identity points
+to `23115:58752`, raw Page=Store. History retains its 24px icon; Notification has a full 48px artwork slot centered in its
+48px hit envelope. Its consumer-provided original artwork owns any source indicator. No navigation or permission side effect
+lives in the Design System. Long-wallet horizontal overflow and the named 1.3 chrome text cap follow the existing contract.
+History keeps Shop History (D-223). Bell requests OS permission through the shared port, with one pending request (D-224).
+The complete Notification SVG has not been downloaded because DNS is unavailable. The current registry Bell glyph does not
+establish a match for that complete artwork/indicator; final source artwork remains open. Collections Gallery exposes the
+composition in ambient theme/direction, with a localized pending-artwork notice. Non-golden action/identity/48px measurement
+tests cover LTR and RTL at the content2x/chrome1.3 cap. Execution, Inspector review and visual acceptance remain pending.
+Light remains provisional (E-134). No new golden baseline is created by this repair.
+
 DEVELOPMENT, 2026-10-20. Live Figma access was read-only. Scope is set
 `18422:12447` in `7PGTHT5CQzbTsWZQnPIQce`, page `18422:12211`.
 Machine-readable spec: generated `docs/snapshots/2026-10-20_development-app-bars/app_bars.json`.

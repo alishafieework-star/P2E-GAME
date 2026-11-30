@@ -33,10 +33,11 @@ class AppBarContent extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final games = configuration is GamesAppBar;
+    final mission = configuration is MissionAppBar;
     // The detached Games variant borrows the verified wallet and action
     // envelope until its scoped source can be extracted.
     final spec = AppBarSpec.lookup(
-      games ? AppBarCategory.home : configuration.category,
+      games || mission ? AppBarCategory.home : configuration.category,
       Theme.of(context).brightness,
     )?.withSkin(SkinTheme.of(context));
     if (spec == null) {
@@ -88,11 +89,19 @@ class AppBarContent extends StatelessWidget {
             componentId: 'app-bar.container',
             structureRef:
                 'app-bar.${configuration.category.name == 'downloadableGame' ? 'downloadable-game' : configuration.category.name}',
-            fileKey: games ? 'fIJ70UuEUkL93YMFsNeket' : spec.fileKey,
-            variantId: games ? '19191:20303' : spec.id,
-            componentSetId: games ? null : spec.setId,
+            fileKey: games || mission ? 'fIJ70UuEUkL93YMFsNeket' : spec.fileKey,
+            variantId: mission
+                ? '23115:58752'
+                : games
+                ? '19191:20303'
+                : spec.id,
+            componentSetId: games || mission ? null : spec.setId,
             rawSetName: spec.setName,
-            rawVariantName: games ? 'Games' : spec.rawName,
+            rawVariantName: mission
+                ? 'Page=Store'
+                : games
+                ? 'Games'
+                : spec.rawName,
             variants: {
               'category': configuration.category.name,
               'theme': spec.brightness.name,
@@ -545,6 +554,39 @@ class _AppBarPresentation extends StatelessWidget {
     padding: spec.padding('body'),
     child: Row(
       children: switch (configuration) {
+        final MissionAppBar mission => [
+          action('profile', mission.profile, (_, _) => avatar(mission.avatar)),
+          const Spacer(),
+          wallet(context, mission),
+          action(
+            'history',
+            mission.history,
+            (_, _) => SizedBox.square(
+              dimension: spec.iconExtent('help'),
+              child: mission.historyArtwork,
+            ),
+            envelopeRole: 'help',
+          ),
+          action(
+            'notifications',
+            mission.notifications,
+            (_, _) => SizedBox.square(
+              dimension: spec.actionExtent,
+              child: IconTheme.merge(
+                data: IconThemeData(
+                  size: spec.iconExtent('help'),
+                  color: spec.iconColor('help'),
+                ),
+                child: Center(
+                  child: mission.notificationArtwork.forControl(
+                    AppIconStyle.outline,
+                  ),
+                ),
+              ),
+            ),
+            envelopeRole: 'help',
+          ),
+        ],
         final GamesAppBar games => [
           action('profile', games.profile, (_, _) => avatar(games.avatar)),
           const Spacer(),

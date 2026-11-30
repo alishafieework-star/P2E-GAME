@@ -1,12 +1,57 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/app/router/account_transition.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_sheet_host.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
   const body = ValueKey('body');
   const bar = ValueKey('bar');
   const menu = ValueKey('menu');
+  for (final reduced in [false, true]) {
+    testWidgets(
+      'source-specific surface reuses shared Sheet motion reduced=$reduced',
+      (tester) async {
+        final nav = await _mount(tester, reduced: reduced);
+        const content = ValueKey('source-surface');
+        nav.push(
+          PageRouteBuilder<void>(
+            opaque: false,
+            transitionDuration: reduced
+                ? Duration.zero
+                : HtmlJourneyTokens.sheetEnter,
+            reverseTransitionDuration: reduced
+                ? Duration.zero
+                : HtmlJourneyTokens.sheetExit,
+            transitionsBuilder: (context, animation, _, child) =>
+                AppSheet.routeTransition(context, animation, child),
+            pageBuilder: (_, _, _) => const AccountSheetHost(
+              child: SizedBox(height: 214, width: 402, key: content),
+            ),
+          ),
+        );
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 80));
+        final entering = tester.getTopLeft(find.byKey(content));
+        await tester.pumpAndSettle();
+        final settled = tester.getTopLeft(find.byKey(content));
+        expect(entering.dx, settled.dx);
+        expect(entering.dy, reduced ? settled.dy : greaterThan(settled.dy));
+        nav.pop();
+        await tester.pump();
+        if (!reduced) {
+          await tester.pump(const Duration(milliseconds: 120));
+          expect(
+            tester.getTopLeft(find.byKey(content)).dy,
+            greaterThan(settled.dy),
+          );
+        }
+        await tester.pumpAndSettle();
+        expect(find.byKey(content), findsNothing);
+        expect(tester.takeException(), isNull);
+      },
+    );
+  }
   for (final direction in TextDirection.values) {
     testWidgets('Account uses HTML push and Back in $direction', (
       tester,

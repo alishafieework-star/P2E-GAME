@@ -10,13 +10,18 @@ import 'http_game_details_source.dart';
 
 /// Stale-while-revalidate details cache (D-123).
 final class CachedGameDetailsRepository implements GameDetailsRepository {
-  const CachedGameDetailsRepository({
-    required this.source,
-    required this.store,
-  });
+  CachedGameDetailsRepository({required this.source, required this.store});
 
   final HttpGameDetailsSource source;
   final JsonStore store;
+  int _epoch = 0;
+  Future<void> _cacheMutations = Future.value();
+
+  Future<void> _mutate(Future<void> Function() operation) {
+    final result = _cacheMutations.then((_) => operation());
+    _cacheMutations = result.catchError((Object _) {});
+    return result;
+  }
 
   String _key(String languageCode, String id) => 'game/$languageCode/$id';
 
@@ -25,14 +30,21 @@ final class CachedGameDetailsRepository implements GameDetailsRepository {
     String id, {
     required String languageCode,
   }) async {
+    final epoch = _epoch;
     final key = _key(languageCode, id);
     final cached = await _cached(key);
+    if (epoch != _epoch) {
+      return const Failure(UnauthorizedFailure());
+    }
     try {
       final fetch = await source.fetch(
         id,
         languageCode: languageCode,
         etag: cached?.etag,
       );
+      if (epoch != _epoch) {
+        return const Failure(UnauthorizedFailure());
+      }
       if (fetch.status == 304) {
         final details = cached?.parse();
         if (details == null) return const Failure(ServerFailure());
@@ -42,15 +54,27 @@ final class CachedGameDetailsRepository implements GameDetailsRepository {
       if (fetch.status != 200) return const Failure(ServerFailure());
       final details = parseGameDetails(fetch.body);
       if (details.id != id) return const Failure(ServerFailure());
-      await _save(key, fetch.etag, fetch.body);
+      await _save(key, fetch.etag, fetch.body, epoch);
+      if (epoch != _epoch) {
+        return const Failure(UnauthorizedFailure());
+      }
       return Success(GameDetailsSnapshot(details: details, offline: false));
     } on FormatException {
       return const Failure(ServerFailure());
     } on OfflineFailure {
+      if (epoch != _epoch) {
+        return const Failure(UnauthorizedFailure());
+      }
       return _cachedOr(cached, const OfflineFailure());
     } on TimeoutFailure {
+      if (epoch != _epoch) {
+        return const Failure(UnauthorizedFailure());
+      }
       return _cachedOr(cached, const TimeoutFailure());
     } on NetworkFailure {
+      if (epoch != _epoch) {
+        return const Failure(UnauthorizedFailure());
+      }
       return _cachedOr(cached, const NetworkFailure());
     }
   }
@@ -81,9 +105,13 @@ final class CachedGameDetailsRepository implements GameDetailsRepository {
     }
   }
 
-  Future<void> _save(String key, String? etag, String body) async {
+  Future<void> _save(String key, String? etag, String body, int epoch) async {
     try {
-      await store.write(key, jsonEncode({'etag': etag, 'body': body}));
+      await _mutate(() async {
+        if (epoch == _epoch) {
+          await store.write(key, jsonEncode({'etag': etag, 'body': body}));
+        }
+      });
     } catch (_) {
       // A failed write still returns the fresh payload.
     }
@@ -91,9 +119,14 @@ final class CachedGameDetailsRepository implements GameDetailsRepository {
 
   @override
   Future<void> clear() async {
-    for (final key in await store.keys()) {
-      if (key.startsWith('game/')) await store.delete(key);
-    }
+    // Invalidate reads immediately and drain earlier writes before deletion.
+    // Pending financial records are outside this cache prefix.
+    _epoch++;
+    await _mutate(() async {
+      for (final key in await store.keys()) {
+        if (key.startsWith('game/')) await store.delete(key);
+      }
+    });
   }
 }
 

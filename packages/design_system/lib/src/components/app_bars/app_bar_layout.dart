@@ -92,6 +92,7 @@ class AppBarLayout {
     final actionCount = switch (configuration) {
       DownloadableGameAppBar() => 4,
       GamesAppBar() => 3,
+      MissionAppBar() => 3,
       _ => 2,
     };
     final fixed = spec.horizontalPadding * 2 + spec.actionExtent * actionCount;

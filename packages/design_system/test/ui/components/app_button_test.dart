@@ -153,8 +153,12 @@ void main() {
           expect(
             actual.textStyle!.resolve(states),
             text == null
-                ? null
-                : TypographyTokens.byId[text['style']['id']]!.style,
+                ? const TextStyle(inherit: false)
+                // The native interpolation contract changes only inheritance;
+                // every rendered source typography property is still exact.
+                : TypographyTokens.byId[text['style']['id']]!.style.copyWith(
+                    inherit: false,
+                  ),
           );
           final border = actual.side!.resolve(states)!;
           final stroke = expectedPaint(raw['strokes']['raw'] as List);

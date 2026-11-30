@@ -2963,6 +2963,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountMenuPoints => 'امتیاز';
 
   @override
+  String get accountMenuLoading => 'در حال بارگذاری حساب';
+
+  @override
   String get accountMenuCoins => 'سکه';
 
   @override
@@ -3008,10 +3011,46 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountMenuSwitch => 'تعویض حساب';
 
   @override
+  String get accountMenuSwitchBodyV2 =>
+      'حسابت را انتخاب کن یا حساب دیگری اضافه کن.';
+
+  @override
   String get accountMenuTerms => 'شرایط استفاده';
 
   @override
   String get accountMenuPrivacy => 'حریم خصوصی';
+
+  @override
+  String get accountMenuHelpFaq => 'راهنما و پرسش‌های رایج';
+
+  @override
+  String get accountMenuVerification => 'احراز هویت';
+
+  @override
+  String get accountMenuAddresses => 'آدرس‌ها';
+
+  @override
+  String get accountMenuInventory => 'دارایی‌ها';
+
+  @override
+  String get accountMenuVerifyNow => 'همین حالا تأیید کن';
+
+  @override
+  String accountMenuSavedCount(String count) {
+    return '$count ذخیره‌شده';
+  }
+
+  @override
+  String accountMenuActiveCount(String count) {
+    return '$count فعال';
+  }
+
+  @override
+  String get accountMenuLegalSeparator => '·';
+
+  @override
+  String get accountMenuExitBodyV2 =>
+      'دفعهٔ بعد با حساب کاربری و رمز عبور یا کد یک‌بارمصرف وارد می‌شی.';
 
   @override
   String get accountDetailEdit => 'ویرایش پروفایل';
@@ -3609,4 +3648,55 @@ class AppLocalizationsFa extends AppLocalizations {
   String accountFlowInviteSummary(String count) {
     return 'دریافت $count سکه';
   }
+
+  @override
+  String get missionAdLabel => 'تبلیغ';
+
+  @override
+  String get missionWhyAd => 'چرا این تبلیغ؟';
+
+  @override
+  String get missionSponsored => 'حمایت‌شده';
+
+  @override
+  String get missionHubTourStep1Title => 'تاریخچهٔ فروشگاه';
+
+  @override
+  String get missionHubTourStep1Body =>
+      'خریدها و دریافت‌هایت را همراه با وضعیت و رسیدشان در یک فهرست ببین.';
+
+  @override
+  String get missionHubTourStep2Title => 'کمپین‌ها';
+
+  @override
+  String get missionHubTourStep2Body =>
+      'کمپین‌های مرحله‌به‌مرحلهٔ استودیوهای بازی. همهٔ مرحله‌ها را کامل کن تا پاداش بزرگ را بگیری.';
+
+  @override
+  String get missionHubTourStep3Title => 'کوئست حمایت‌شده';
+
+  @override
+  String get missionHubTourStep3Body =>
+      'یک استودیو برای نمایش این کوئست هزینه می‌دهد. مثل هر کوئست دیگری از آن امتیاز می‌گیری.';
+
+  @override
+  String get missionHubTourStep4Title => 'گروه‌های مأموریت';
+
+  @override
+  String get missionHubTourStep4Body =>
+      'بازی‌ها، اپ‌های همکار، کارهای پلتفرم، تست باگ و نظرسنجی‌ها. هر کارت پاداش‌هایش را نشان می‌دهد؛ برای دیدن مأموریت‌ها روی آن بزن.';
+
+  @override
+  String get missionHubTourStep5Title => 'آمادهٔ دریافت';
+
+  @override
+  String get missionHubTourStep5Body =>
+      'کوئست‌های تمام‌شده اینجا منتظرند. روی دریافت بزن تا امتیازها به کیف پولت منتقل شوند.';
+
+  @override
+  String get missionHubTourStep6Title => 'در انتظار تأیید';
+
+  @override
+  String get missionHubTourStep6Body =>
+      'انجام شده، اما همکار هنوز باید بررسی‌اش کند. بعد از تأیید، به آمادهٔ دریافت می‌رود.';
 }

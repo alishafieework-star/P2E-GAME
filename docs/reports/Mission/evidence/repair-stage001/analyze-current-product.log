@@ -1,0 +1,6 @@
+Waiting for another flutter command to release the startup lock...
+Analyzing My-Game...                                            
+
+warning - The operand can't be 'null', so the condition is always 'true'. Remove the condition - lib\features\tour\src\presentation\games_tour.dart:245:53 - unnecessary_null_comparison
+
+1 issue found. (ran in 45.5s)

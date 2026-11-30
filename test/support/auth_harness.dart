@@ -206,6 +206,12 @@ Future<void> pumpAuth(
           const AppConfig(environment: AppEnvironment.stage),
         ),
         appLocaleProvider.overrideWithValue(Locale(locale)),
+        // D-065 fixes the product to Dark. A requested fixture brightness must
+        // still select its real theme explicitly for the Light/Dark checks.
+        if (brightness == Brightness.light)
+          appDarkThemeProvider.overrideWith(
+            (ref) => ref.watch(appLightThemeProvider),
+          ),
         welcomeOfferRepositoryProvider.overrideWith((_) => repos),
         phoneSignInRepositoryProvider.overrideWith((_) => repos),
         emailSignInRepositoryProvider.overrideWith((_) => repos),

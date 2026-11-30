@@ -601,8 +601,9 @@ Finder _coinNumber(String label, String amount) => find.descendant(
   ),
   matching: find.byWidgetPredicate(
     (w) =>
-        w is Text &&
-        (w.data == amount ||
-            (w.textSpan?.toPlainText().startsWith('$amount ') ?? false)),
+        (w is Text &&
+            (w.data == amount ||
+                (w.textSpan?.toPlainText().startsWith('$amount ') ?? false))) ||
+        (w is RichText && w.text.toPlainText().startsWith('$amount ')),
   ),
 );

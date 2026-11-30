@@ -1,0 +1,184 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: badge uses its source palette, typography and minimum geometry
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following ArgumentError was thrown building AccountMenuBadge(dirty, dependencies:
+[Directionality, InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#a955d],
+_RouteIdentity]):
+Invalid argument (nodeId): Invalid v1.1 UI identity syntax: "I23168:224148;20246:140052"
+
+The relevant error-causing widget was:
+  AccountMenuBadge
+  AccountMenuBadge:file:///D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart:65:15
+
+When the exception was thrown, this was the stack:
+#0      UiIdentitySyntax.check (package:p2e_design_system/src/identity/element_identity.dart:15:7)
+#1      new ElementIdentity (package:p2e_design_system/src/identity/element_identity.dart:201:24)
+#2      accountInstanceIdentity (package:mygame_p2e/features/player_profile/src/presentation/widgets/account_instance_identity.dart:13:7)
+#3      AccountMenuBadge.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_badge.dart:23:12)
+#4      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#7      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#8      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+...     Normal element mounting (45 frames)
+#53     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#54     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#55     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (374 frames)
+#429    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#430    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#431    MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (467 frames)
+#898    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#899    Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#900    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#901    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#902    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#903    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#904    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#905    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#906    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#907    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#908    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#909    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#910    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#911    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#912    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#913    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#914    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#915    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#916    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#917    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#918    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#919    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#920    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#921    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#922    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#923    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#924    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#925    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#926    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#927    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#928    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#929    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#930    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#931    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#932    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#933    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#934    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#935    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#936    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#937    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#938    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#939    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#940    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#941    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#942    _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#943    _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#944    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#945    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#946    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#947    StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#948    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#949    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#950    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#951    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#952    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#953    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#954    RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#955    RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#956    RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#957    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#958    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#959    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#960    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#961    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#962    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#963    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#964    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#965    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#968    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#969    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#970    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#973    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#974    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#975    _mount (file:///D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart:30:16)
+#976    main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart:63:13)
+#977    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#978    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <22>
+  Actual: <600.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart:70:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart line 70
+The test description was:
+  badge uses its source palette, typography and minimum geometry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:00 +0 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: badge uses its source palette, typography and minimum geometry [E]
+  Test failed. See exception logs above.
+  The test description was: badge uses its source palette, typography and minimum geometry
+  
+00:00 +1 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: bounded Persian badge wraps at2x without clipping
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: ArgumentError:<Invalid argument (nodeId): Invalid v1.1 UI identity syntax:
+"I23168:224148;20246:140052">
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart:126:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart line 126
+The test description was:
+  bounded Persian badge wraps at2x without clipping
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +1 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: long scaled label grows without clipping
+00:00 +1 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: bounded Persian badge wraps at2x without clipping [E]
+  Test failed. See exception logs above.
+  The test description was: bounded Persian badge wraps at2x without clipping
+  
+00:00 +2 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: avatar AccountMenuAvatarUsage.identityCard preserves the exact source instance at1x
+00:00 +3 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: avatar AccountMenuAvatarUsage.identityCard preserves the exact source instance at1x
+00:00 +4 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: avatar AccountMenuAvatarUsage.identityCard preserves the exact source instance at1x
+00:00 +5 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: avatar AccountMenuAvatarUsage.identityCard preserves the exact source instance at1x
+00:00 +6 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: row press changes paint scale while preserving hit geometry
+00:00 +7 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: avatar AccountMenuAvatarUsage.accountSwitcher preserves the exact source instance at1x
+00:00 +8 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: avatar2x reserves its scaled line and never invents an initial
+00:00 +9 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: pending and failed media preserve the same caller initial
+00:00 +10 -2: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: badge uses its source palette, typography and minimum geometry
+  /D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: bounded Persian badge wraps at2x without clipping

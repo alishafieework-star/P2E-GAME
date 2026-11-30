@@ -66,5 +66,6 @@ class MissionPageFrame extends AuthenticatedPlayerPage {
     super.walletVisible,
     super.terminal,
     super.onBack,
+    super.notifications,
   });
 }

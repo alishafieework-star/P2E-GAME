@@ -1,0 +1,19 @@
+[stdout]
+Changed apps\design_system_viewer\build\isolate_spawning_tester\child_test_isolate_spawner.dart
+Changed apps\design_system_viewer\build\isolate_spawning_tester\root_test_isolate_spawner.dart
+Changed build\figma-account-audit\account_audit_capture.dart
+Changed build\figma-account-audit\account_motion_audit_test.dart
+Changed build\figma-account-audit\legal_audit_capture.dart
+Changed build\figma-code-audit\android_route_probe.dart
+Changed build\figma-code-audit\motion_probe_test.dart
+Changed build\isolate_spawning_tester\child_test_isolate_spawner.dart
+Changed build\isolate_spawning_tester\root_test_isolate_spawner.dart
+Changed packages\design_system\build\isolate_spawning_tester\child_test_isolate_spawner.dart
+Changed packages\design_system\build\isolate_spawning_tester\root_test_isolate_spawner.dart
+Changed packages\design_system\lib\src\components\collections\app_section_header.dart
+Changed test\features\games\game_leaderboard_contract_test.dart
+Changed test\features\home_tour_test.dart
+Formatted 854 files (14 changed) in 4.67 seconds.
+
+[stderr]
+Warning: Couldn't read file "C:\Users\alish\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_lints-6.0.0\lib\flutter.yaml".

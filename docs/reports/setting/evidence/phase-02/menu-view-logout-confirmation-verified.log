@@ -1,0 +1,33 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+00:00 +3: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+00:00 +4: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+00:00 +5: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+00:00 +6: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+00:01 +7: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+00:01 +8: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+00:01 +9: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:01 +10: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: password login and OTP login stay on PlayerLogin
+00:01 +11: /D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: three-row app group has source dividers and rose Sign out
+00:01 +12: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 1.0
+00:01 +13: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 1.0
+00:01 +14: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 1.0
+00:01 +15: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 1.0
+00:01 +16: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 1.0
+00:01 +17: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 1.0
+00:01 +18: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Me restores only userType 4 and maps panel errors
+00:01 +19: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:01 +20: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:01 +21: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: logout posts then clears the transport session
+00:01 +22: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 fa 2.0
+00:01 +23: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:01 +24: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: codeDigits accepts a whole number and login uses the long timeout
+00:01 +25: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: failed SendCode reuses requestId and a later success starts a new one
+00:01 +26: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: canUseOtp false does not call SendPlayerLoginCode
+00:01 +27: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Complete without loginRequired is a failure
+00:01 +28: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: known player error codes are not a generic server fault
+00:01 +29: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Mine returns the player userName and rejects a missing one
+00:01 +30: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: signIn does not keep the password on the client
+00:01 +31: All tests passed!

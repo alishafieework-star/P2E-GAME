@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-11-29",
+  "environment": "Windows; workspace Flutter3.47.7/Dart3.13.5, public offline cache, unmodified SDK",
+  "runner": "supported experimental faster testing (isolate channels)",
+  "phaseAccepted": false,
+  "checks": [
+    {
+      "log": "local-root-analyze-final.log",
+      "exitCode": 0,
+      "name": "root-analyze",
+      "sha256": "91410F8ED64070F589ED6E977ACC0191D419658CA0E3C5F84D7AF45EE9861A74"
+    },
+    {
+      "log": "local-analyze-1.log",
+      "exitCode": 0,
+      "name": "ds-analyze",
+      "sha256": "A661D63DD9880D9E73F591EC82F9AB31DA8575F8BEC8DB400CCD48C19DC2E273"
+    },
+    {
+      "log": "local-analyze-2.log",
+      "exitCode": 0,
+      "name": "viewer-analyze",
+      "sha256": "DA5D080690866AD104A9505880EDC820BF2F665F8C1FF09C2FA29C42740EAA51"
+    },
+    {
+      "log": "local-ds-verified.log",
+      "sha256": "38CAA7EE2DF7DAE2EEB4C4B7F659D2C23D6917B74F8774F2300051FB7B1882D2",
+      "exitCode": 0,
+      "name": "ds-full",
+      "passed": 619
+    },
+    {
+      "log": "local-viewer-isolates.log",
+      "sha256": "DE256A21FA7D945926898309B0F41F1CE32528845301464D9F089260601B656A",
+      "exitCode": 0,
+      "name": "viewer-full",
+      "passed": 38
+    },
+    {
+      "passed": 23,
+      "explicitRegressionCases": 11,
+      "log": "local-settings-verified.log",
+      "exitCode": 0,
+      "fontDiagnostics": 4,
+      "captures": 8,
+      "name": "settings-captures-font",
+      "sha256": "2B5CF38BAA4855B3AD92C17F88999E875DDA2F268E47331833B115D76C5586A9"
+    },
+    {
+      "socketBoundaryFailures": 15,
+      "failed": 20,
+      "name": "root-full-before-last-five-repairs",
+      "result": "NOT_FULLY_VERIFIED",
+      "passed": 1293,
+      "skipped": 10,
+      "sha256": "49FB5CE44C01025BF3C7EBA1328E16E26E11A201361BE0DA842E6D6EA9274ACF",
+      "exitCode": -1073741816,
+      "log": "local-root-full.log",
+      "subsequentlyRepairedAndTargeted": 5
+    },
+    {
+      "log": "local-studio-shop-repair.log",
+      "sha256": "16D5407E5E6EA3B42FF7387D9574589D0A4BF9FAE99AD97A89DB2BC79A5D1413",
+      "exitCode": 0,
+      "name": "studio-shop-after-repairs",
+      "passed": 5
+    },
+    {
+      "log": "local-ds-appicon-verify2.log",
+      "sha256": "1091BD0B8191D15C2AA0BEC646200D967948477BF5EFABEAD34F3DA51D946DB4",
+      "exitCode": 0,
+      "name": "appicon-second-no-update",
+      "passed": 7
+    },
+    {
+      "log": "local-architecture-final.log",
+      "exitCode": 0,
+      "name": "architecture",
+      "sha256": "79109E95480BE678E43004C506D11AF1A72EF5B08868CCFDA3211FE40577270F"
+    },
+    {
+      "log": "local-sync-final.log",
+      "exitCode": 0,
+      "name": "agent-sync",
+      "sha256": "EC766CA6D9EE0ACA720129FC48F16FEBCCF2D323895635E90CFB0672E0846E02"
+    },
+    {
+      "log": "local-content-final.log",
+      "sha256": "2DAC85C4F29F54AD5F992DCF3AC0368F8B0E30A0C3CF743339AAA57CE8806F40",
+      "exitCode": 0,
+      "name": "content-boundary",
+      "passed": 5
+    },
+    {
+      "exitCode": 0,
+      "name": "format",
+      "files": 856,
+      "sha256": "3C1E0EB40EFF512F0481CAE3E0F70636C18600C850F915F25106E81B6A6BE304",
+      "log": "local-format-final.log",
+      "changes": 0
+    },
+    {
+      "exitCode": 0,
+      "name": "token-generation",
+      "log": "local-tokens-final.log",
+      "sha256": "BDB0C2966BF30CF145730F67A0B59080F6D9CAB82220193E3208D1755CE09005"
+    }
+  ],
+  "notes": [
+    "Ordinary full run172348351Z now verifies all HTTP tests,DS619,Viewer38,Settings11 and captures8; root has1312 passes,10 skips and one bootstrap failure, plus14 scoped-provider warnings.",
+    "Final bootstrap/7 Mission test-host repairs pass38 local cases and local root analysis; ordinary -RootGateOnly run requested.",
+    "D-235 resolves required Phase02 behavior and disables Help temporarily; D-236 accepts only the reviewed row low raster residual.",
+    "Canonical generated sync awaits permitted external execution; local .agents write failed without bypass."
+  ],
+  "captures": [
+    {
+      "file": "en-374-1x.png",
+      "sha256": "A9940A5190A15CE8941C1BA43E67C3C455B0CBF38E66A0ADD051E1F316D64BC6"
+    },
+    {
+      "file": "en-374-2x.png",
+      "sha256": "7B495AD02A495BD3B4FF0A2A49066ECC13C3FD0C949F9A2666A0BBE82A402065"
+    },
+    {
+      "file": "en-700-1x.png",
+      "sha256": "7D9478569760A0A53DAA045CC072258600834BAA9CA6B7EDA5ECDDA6B4E864D9"
+    },
+    {
+      "file": "en-700-2x.png",
+      "sha256": "887B887B97562572356010A01650BA7AC927271FBBCA20B3DE92754A344A1409"
+    },
+    {
+      "file": "fa-374-1x.png",
+      "sha256": "6D392E435485EFE0976D462281EF4871DAD6E21249FD9758C2BE9C5A6A2CB912"
+    },
+    {
+      "file": "fa-374-2x.png",
+      "sha256": "C9EAF91081B3ED77E524602E91DBD12AA670292296715CA3867E144BC5B440C5"
+    },
+    {
+      "file": "fa-700-1x.png",
+      "sha256": "C41586EFD02AF667CFC7FE1289986D334562A96EAE3A6562E1172B476663DC7B"
+    },
+    {
+      "file": "fa-700-2x.png",
+      "sha256": "92615FCDFA38E5936808174416CACFDCE60585F735DCD6514E98755403E3B7F4"
+    }
+  ]
+}

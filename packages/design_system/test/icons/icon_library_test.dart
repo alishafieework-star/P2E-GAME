@@ -247,7 +247,7 @@ void main() {
           );
           expect(
             transform.transform.storage[0],
-            closeTo(disabled ? 1 : .98, .001),
+            closeTo(disabled ? 1 : ButtonMotion.pressedScale, .001),
           );
           await gesture.up();
           await tester.pumpAndSettle();

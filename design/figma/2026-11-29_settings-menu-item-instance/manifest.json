@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "fileIsCopy": true,
+  "date": "2026-11-29",
+  "scope": "Account Menu standard item instance geometry and label typography only",
+  "status": "complete-for-declared-instance-scope; not a full Design System snapshot",
+  "sourceNodeIds": ["23168:224146", "23168:224148"],
+  "readOnly": true,
+  "methods": ["get_design_context", "get_metadata", "get_variable_defs"],
+  "rawEvidence": "docs/reports/setting/evidence/phase-01/figma-instance-context.json",
+  "masterNodeId": "23168:180566",
+  "masterProperties": "unavailable through current node-selection tooling",
+  "light": "deferred by owner, D-231",
+  "doesNotUpdateCanonicalLatest": true,
+  "excludes": ["master variant axes", "badge paint", "destructive row", "icons", "all other components"]
+}

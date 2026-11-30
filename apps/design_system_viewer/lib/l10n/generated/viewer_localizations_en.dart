@@ -995,4 +995,17 @@ class ViewerLocalizationsEn extends ViewerLocalizations {
   @override
   String get fieldDetachedNotice =>
       'Engineering layout preview with representative registry artwork. The consuming feature owns its label, feedback, Apply action and product artwork; source catalog counts do not change.';
+
+  @override
+  String get appBarMission => 'Mission';
+
+  @override
+  String get missionHistoryLabel => 'History';
+
+  @override
+  String get missionNotificationLabel => 'Allow notifications';
+
+  @override
+  String get missionHeaderNotice =>
+      'Mission source composition. Complete notification artwork and visual verification are pending.';
 }

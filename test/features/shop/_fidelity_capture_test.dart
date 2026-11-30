@@ -19,8 +19,9 @@ import 'package:mygame_p2e/shared/profile/fake_profile.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-const output = 'C:/Users/alish/.codex/tmp/shop-implementation-20261116';
+const output = 'build/shop-fidelity-capture';
 void main() {
+  setUpAll(() => Directory(output).create(recursive: true));
   testWidgets('temporary Mission audit capture with Figma content', (
     tester,
   ) async {
@@ -43,8 +44,8 @@ void main() {
             child: Scaffold(
               body: QuestCard(
                 elementId: 'audit.mission',
-                icon: MemoryImage(
-                  File('$output/mission-icon.jpg').readAsBytesSync(),
+                icon: const AssetImage(
+                  'docs/snapshots/2026-10-24_home/assets/quest_icon_1.png',
                 ),
                 gameName: 'Clash Royal',
                 creator: 'Supercell',

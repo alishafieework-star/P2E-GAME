@@ -1,0 +1,15 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "nodeId": "23168:224146",
+  "method": "get_screenshot",
+  "readOnly": true,
+  "captureDate": "2026-11-29",
+  "width": 374,
+  "height": 56,
+  "originalWidth": 374,
+  "originalHeight": 56,
+  "localImage": "23168-224146.png",
+  "sha256": "6EAD01A77A9FCCB9298102E7C93CCEB3670D075E8CC54472B5ED651E53C690FC",
+  "includes": "first-row parent top-corner clipping and page background",
+  "visualVerdict": "source_reference_only; no Flutter match established"
+}

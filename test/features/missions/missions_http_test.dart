@@ -69,18 +69,42 @@ void main() {
       final alphaPage = _value(await alpha.page());
       expect(alphaPage.modules.map((module) => module.id), [
         'slider',
+        'sponsored',
         'categories',
         'ready',
         'waiting',
       ]);
       final slides = alphaPage.modules.first as MissionSliderModule;
-      expect(slides.slides, hasLength(1));
-      expect(slides.slides.single.imageUrl.toString(), isEmpty);
-      final categories = alphaPage.modules[1] as MissionCategoryModule;
+      expect(slides.slides, hasLength(3));
+      expect(
+        slides.slides.every((slide) => slide.imageUrl.toString().isEmpty),
+        isTrue,
+      );
+      final categories = alphaPage.modules
+          .whereType<MissionCategoryModule>()
+          .single;
+      final sponsored = alphaPage.modules
+          .whereType<MissionSponsoredQuestModule>()
+          .single;
+      expect(sponsored.action.targetId, sponsored.gameId);
+      expect(sponsored.rewards.map((reward) => reward.kind), [
+        MissionRewardKind.tokens,
+        MissionRewardKind.tokens,
+      ]);
       expect(categories.categories, hasLength(5));
       expect(alpha.accountBalance?.points, 5325);
       expect(alpha.accountQuests?.quests, hasLength(2));
       final readyDetail = _value(await alpha.task('task-ready'));
+      expect(
+        alphaPage.modules
+            .whereType<MissionTaskModule>()
+            .firstWhere((module) => module.id == 'ready')
+            .tasks
+            .first
+            .content
+            .note,
+        'Completed 2 of 3',
+      );
       expect(readyDetail.state, MissionTaskState.ready);
       expect(readyDetail.rows.map((row) => row.label), contains('Progress'));
       final waitingDetail = _value(await alpha.task('task-wait'));
@@ -135,6 +159,7 @@ void main() {
         'waiting',
         'ready',
         'categories',
+        'sponsored',
         'slider',
       ]);
       expect(

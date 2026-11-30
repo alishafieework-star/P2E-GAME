@@ -1,0 +1,32 @@
+[
+  {
+    "runtime": "runtime/settings-v2-avatar-identityCard-en-1x.png",
+    "source": "avatar-menu.png",
+    "differentPixels": 257,
+    "runtimeSize": [
+      48,
+      48
+    ],
+    "parentBackground": "source-matched fixture context, not extra avatar styling",
+    "verdict": "measurement only; no tolerance or visual acceptance inferred",
+    "sourceSize": [
+      48,
+      48
+    ]
+  },
+  {
+    "runtime": "runtime/settings-v2-avatar-accountSwitcher-en-1x.png",
+    "source": "avatar-switch.png",
+    "differentPixels": 193,
+    "runtimeSize": [
+      40,
+      40
+    ],
+    "parentBackground": "source-matched fixture context, not extra avatar styling",
+    "verdict": "measurement only; no tolerance or visual acceptance inferred",
+    "sourceSize": [
+      40,
+      40
+    ]
+  }
+]

@@ -18,34 +18,59 @@ import 'session_cookie_store.dart';
 final class IoJsonTransport implements JsonHttpTransport {
   IoJsonTransport({
     HttpClient? client,
+    HttpClient Function()? clientFactory,
     this._cookies,
     this.onUnauthorized,
     AppLogger? logger,
-  }) : _client = client ?? HttpClient(),
+  }) : _clientFactory = clientFactory ?? HttpClient.new,
+       _client = client ?? (clientFactory ?? HttpClient.new)(),
        _logger = logger ?? AppLogger() {
     _ready = _restore();
   }
 
   HttpClient _client;
+  final HttpClient Function() _clientFactory;
   final SessionCookieStore? _cookies;
   final void Function()? onUnauthorized;
   final AppLogger _logger;
   final Map<String, Map<String, String>> _jar = {};
   int _sessionRevision = 0;
+  int _requestEpoch = 0;
+  final _inFlight = <HttpClientRequest>{};
+  Future<void> _credentialWrites = Future.value();
   late final Future<void> _ready;
 
   /// Completes after durable cookies are back in the jar.
   Future<void> get ready => _ready;
 
-  void close() => _client.close(force: true);
+  /// Stale work guard for the composition root; never authentication authority.
+  int get sessionRevision => _sessionRevision;
+
+  void close() {
+    _requestEpoch++;
+    for (final request in _inFlight.toList()) {
+      request.abort();
+    }
+    _client.close(force: true);
+  }
+
+  /// Architecture10.4 step1. Keep current credentials for subsequent teardown
+  /// requests while aborting/rejecting all work from the previous request epoch.
+  Future<void> cancelInFlight() async {
+    close();
+    _client = _clientFactory();
+    await _credentialWrites;
+  }
 
   /// D-154: forget the in-memory jar and the secure store.
   Future<void> clearSession() async {
     _sessionRevision++;
     _jar.clear();
     _client.close(force: true);
-    _client = HttpClient();
-    await _cookies?.clear();
+    _client = _clientFactory();
+    await _serializeCredentials(() async {
+      await _cookies?.clear();
+    });
   }
 
   /// Install a verified development login after its isolated flow succeeds.
@@ -54,24 +79,55 @@ final class IoJsonTransport implements JsonHttpTransport {
     SessionCookieStore verified, {
     required bool Function() canCommit,
   }) async {
+    final revision = _sessionRevision;
+    final requestEpoch = _requestEpoch;
+    bool current() =>
+        revision == _sessionRevision &&
+        requestEpoch == _requestEpoch &&
+        canCommit();
     await _ready;
     final jar = (await verified.readAll())[base.host];
-    if (!canCommit()) return false;
+    if (!current()) return false;
     if (jar == null || (jar['AuthToken']?.isEmpty ?? true)) {
       throw StateError('No verified development session');
     }
-    _sessionRevision++;
-    _client.close(force: true);
-    _client = HttpClient();
-    _jar
-      ..clear()
-      ..[base.host] = jar;
-    await _cookies?.writeAll(_jar);
-    return true;
+    final next = {base.host: Map<String, String>.of(jar)};
+    return _serializeCredentials(() async {
+      if (!current()) return false;
+      // Persist before exposing new credentials in memory. A failed write must
+      // leave the current account intact. Serialize with logout and absorption.
+      await _cookies?.writeAll(next);
+      if (!current()) {
+        await _cookies?.writeAll(_copyJar());
+        return false;
+      }
+      _sessionRevision++;
+      _client.close(force: true);
+      _client = _clientFactory();
+      _jar
+        ..clear()
+        ..addAll(next);
+      return true;
+    });
+  }
+
+  Map<String, Map<String, String>> _copyJar() => {
+    for (final entry in _jar.entries) entry.key: Map.of(entry.value),
+  };
+
+  Future<T> _serializeCredentials<T>(Future<T> Function() operation) {
+    final result = _credentialWrites.then((_) => operation());
+    _credentialWrites = result.then<void>(
+      (_) {},
+      onError: (Object _, StackTrace _) {},
+    );
+    return result;
   }
 
   Future<void> _restore() async {
+    final revision = _sessionRevision;
     final stored = await _cookies?.readAll() ?? const {};
+    if (revision != _sessionRevision) return;
     for (final host in stored.entries) {
       final kept = {
         for (final name in sessionCookieNames)
@@ -91,8 +147,11 @@ final class IoJsonTransport implements JsonHttpTransport {
     void Function(void Function() abort)? attachAbort,
   }) async {
     final revision = _sessionRevision;
+    final requestEpoch = _requestEpoch;
+    bool current() =>
+        revision == _sessionRevision && requestEpoch == _requestEpoch;
     await _ready;
-    if (revision != _sessionRevision) throw const UnauthorizedFailure();
+    if (!current()) throw const UnauthorizedFailure();
     final limit = timeout ?? const Duration(seconds: 8);
     final deadline = DateTime.now().add(limit);
     Future<T> within<T>(Future<T> step) {
@@ -105,14 +164,17 @@ final class IoJsonTransport implements JsonHttpTransport {
     }
 
     final hadSession = _jar[uri.host]?['AuthToken']?.isNotEmpty ?? false;
+    HttpClientRequest? tracked;
     try {
       final request = await within(
         method == JsonMethod.post ? _client.postUrl(uri) : _client.getUrl(uri),
       );
-      if (revision != _sessionRevision) {
+      if (!current()) {
         request.abort();
         throw const UnauthorizedFailure();
       }
+      tracked = request;
+      _inFlight.add(request);
       headers.forEach(request.headers.set);
       _attachCookies(request, uri.host);
       if (body != null && method == JsonMethod.post) {
@@ -122,10 +184,10 @@ final class IoJsonTransport implements JsonHttpTransport {
       void abort() => request.abort();
       attachAbort?.call(abort);
       final response = await within(request.close());
-      if (revision != _sessionRevision) throw const UnauthorizedFailure();
-      await _absorb(uri.host, response);
+      if (!current()) throw const UnauthorizedFailure();
+      await _absorb(uri.host, response, current);
       final text = await within(utf8.decoder.bind(response).join());
-      if (revision != _sessionRevision) throw const UnauthorizedFailure();
+      if (!current()) throw const UnauthorizedFailure();
       if (response.statusCode == 401 && hadSession) {
         await clearSession();
         onUnauthorized?.call();
@@ -139,18 +201,25 @@ final class IoJsonTransport implements JsonHttpTransport {
         },
       );
     } on TimeoutException {
+      if (!current()) throw const UnauthorizedFailure();
       throw const TimeoutFailure();
     } on SocketException {
+      if (!current()) throw const UnauthorizedFailure();
       throw const OfflineFailure();
     } on HandshakeException {
+      if (!current()) throw const UnauthorizedFailure();
       throw const NetworkFailure();
     } on HttpException {
+      if (!current()) throw const UnauthorizedFailure();
       throw const NetworkFailure();
     } on AppFailure {
       rethrow;
     } on Exception catch (error) {
+      if (!current()) throw const UnauthorizedFailure();
       logTransportFailure(_logger, error);
       throw const NetworkFailure();
+    } finally {
+      if (tracked != null) _inFlight.remove(tracked);
     }
   }
 
@@ -164,8 +233,14 @@ final class IoJsonTransport implements JsonHttpTransport {
     }
   }
 
-  Future<void> _absorb(String host, HttpClientResponse response) async {
-    final jar = _jar.putIfAbsent(host, () => {});
+  Future<void> _absorb(
+    String host,
+    HttpClientResponse response,
+    bool Function() current,
+  ) => _serializeCredentials(() async {
+    if (!current()) return;
+    final snapshot = _copyJar();
+    final jar = snapshot.putIfAbsent(host, () => {});
     var changed = false;
     for (final cookie in response.cookies) {
       if (!sessionCookieNames.contains(cookie.name)) continue;
@@ -181,9 +256,18 @@ final class IoJsonTransport implements JsonHttpTransport {
         changed = true;
       }
     }
-    if (jar.isEmpty) _jar.remove(host);
-    if (changed) await _cookies?.writeAll(_jar);
-  }
+    if (jar.isEmpty) snapshot.remove(host);
+    if (changed) {
+      await _cookies?.writeAll(snapshot);
+      if (!current()) {
+        await _cookies?.writeAll(_copyJar());
+        return;
+      }
+      _jar
+        ..clear()
+        ..addAll(snapshot);
+    }
+  });
 }
 
 /// Failure logs keep the type only. The message may echo a body or a cookie.

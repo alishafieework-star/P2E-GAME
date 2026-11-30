@@ -1,0 +1,191 @@
+DIRECT_BOOT: bundled assets and normal project font configuration
+PASS six source placements reproduce exact EN reference tip bounds
+PASS source tip placement mirrors and stays inside a small viewport
+PASS all six stops complete only Mission account preference
+PASS Skip persists across visits and is isolated by account
+PASS Next is locked during D-220 motion and Skip cancels it
+PASS leaving Mission cancels transition without consuming the tour
+PASS unready or absent targets preserve first visit (false, true)
+PASS unready or absent targets preserve first visit (true, false)
+PASS six Hub tips fit en Brightness.dark 1.0 320.0
+PASS six Hub tips fit en Brightness.dark 1.0 402.0
+PASS six Hub tips fit en Brightness.dark 1.0 700.0
+PASS six Hub tips fit en Brightness.dark 2.0 320.0
+PASS six Hub tips fit en Brightness.dark 2.0 402.0
+PASS six Hub tips fit en Brightness.dark 2.0 700.0
+PASS six Hub tips fit en Brightness.light 1.0 320.0
+PASS six Hub tips fit en Brightness.light 1.0 402.0
+PASS six Hub tips fit en Brightness.light 1.0 700.0
+PASS six Hub tips fit en Brightness.light 2.0 320.0
+PASS six Hub tips fit en Brightness.light 2.0 402.0
+PASS six Hub tips fit en Brightness.light 2.0 700.0
+PASS six Hub tips fit fa Brightness.dark 1.0 320.0
+PASS six Hub tips fit fa Brightness.dark 1.0 402.0
+PASS six Hub tips fit fa Brightness.dark 1.0 700.0
+PASS six Hub tips fit fa Brightness.dark 2.0 320.0
+PASS six Hub tips fit fa Brightness.dark 2.0 402.0
+PASS six Hub tips fit fa Brightness.dark 2.0 700.0
+PASS six Hub tips fit fa Brightness.light 1.0 320.0
+PASS six Hub tips fit fa Brightness.light 1.0 402.0
+PASS six Hub tips fit fa Brightness.light 1.0 700.0
+PASS six Hub tips fit fa Brightness.light 2.0 320.0
+PASS six Hub tips fit fa Brightness.light 2.0 402.0
+PASS six Hub tips fit fa Brightness.light 2.0 700.0
+PASS all seven plans preserve Figma step counts
+PASS skip persists for one account and does not suppress another
+PASS Games tour route cover cancels movement and returns to the same stop
+PASS Games tour disposal cancels outstanding transition callbacks
+PASS Games tour moves and resizes during scroll while each message fades
+PASS Games tour ignores repeated Next and Skip stops the active scroll
+PASS Games tour account switch cancels old motion without completing the new account
+PASS Games tour reduced motion resolves immediately and missing targets do not scan-scroll
+PASS Tour last message fits en Brightness.dark 1.0 at 320.0
+PASS Tour last message fits en Brightness.dark 1.0 at 402.0
+PASS Tour last message fits en Brightness.dark 2.0 at 320.0
+PASS Tour last message fits en Brightness.dark 2.0 at 402.0
+PASS Tour last message fits en Brightness.light 1.0 at 320.0
+PASS Tour last message fits en Brightness.light 1.0 at 402.0
+PASS Tour last message fits en Brightness.light 2.0 at 320.0
+PASS Tour last message fits en Brightness.light 2.0 at 402.0
+PASS Tour last message fits fa Brightness.dark 1.0 at 320.0
+PASS Tour last message fits fa Brightness.dark 1.0 at 402.0
+PASS Tour last message fits fa Brightness.dark 2.0 at 320.0
+PASS Tour last message fits fa Brightness.dark 2.0 at 402.0
+PASS Tour last message fits fa Brightness.light 1.0 at 320.0
+PASS Tour last message fits fa Brightness.light 1.0 at 402.0
+PASS Tour last message fits fa Brightness.light 2.0 at 320.0
+PASS Tour last message fits fa Brightness.light 2.0 at 402.0
+PASS Tour paints both side borders inside the viewport in Brightness.dark
+PASS Tour paints both side borders inside the viewport in Brightness.light
+PASS server selects supported step reward sign formatting without changing amounts
+PASS source card mark and Apps tag remain optional server presentation
+PASS sponsorship preserves server reward order, currency and explanation
+PASS sponsorship rejects another game, non-launch action and unknown currency
+PASS wide category rewards align with the summary bottom
+PASS category track spans its complete rail at 0.0
+PASS category track spans its complete rail at 0.42
+PASS category track spans its complete rail at 1.0
+PASS four-row source receipt is190px and values align to the end
+PASS manual task carousel supports server count changes and taller cards
+PASS source category and ready-card dimensions at 402
+PASS category grows without clipping Brightness.dark rtl=false scale=1.0
+PASS category grows without clipping Brightness.dark rtl=false scale=2.0
+PASS category grows without clipping Brightness.dark rtl=true scale=1.0
+PASS category grows without clipping Brightness.dark rtl=true scale=2.0
+PASS category grows without clipping Brightness.light rtl=false scale=1.0
+PASS category grows without clipping Brightness.light rtl=false scale=2.0
+PASS category grows without clipping Brightness.light rtl=true scale=1.0
+PASS category grows without clipping Brightness.light rtl=true scale=2.0
+PASS gift source slot keeps the complete CTA surface width
+PASS Mission fills once and schedules no recurring animation afterward
+PASS Ready track distribution QuestProgressPresentation.home TextDirection.rtl
+PASS Ready track distribution QuestProgressPresentation.home TextDirection.ltr
+PASS Ready track distribution QuestProgressPresentation.mission TextDirection.rtl
+PASS Ready track distribution QuestProgressPresentation.mission TextDirection.ltr
+PASS renders display-ready content with semantics
+PASS an unstarted card mirrors in RTL
+PASS Sponsored layout Brightness.dark en 1.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.dark en 1.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.dark en 1.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.dark en 1.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.dark en 1.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.dark en 1.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.dark en 2.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.dark en 2.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.dark en 2.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.dark en 2.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.dark en 2.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.dark en 2.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 1.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 1.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 1.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 1.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 1.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 1.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 2.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 2.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 2.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 2.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.dark fa 2.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.dark fa 2.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.light en 1.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.light en 1.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.light en 1.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.light en 1.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.light en 1.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.light en 1.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.light en 2.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.light en 2.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.light en 2.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.light en 2.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.light en 2.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.light en 2.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.light fa 1.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.light fa 1.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.light fa 1.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.light fa 1.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.light fa 1.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.light fa 1.0x width=900.0 reduced=true
+PASS Sponsored layout Brightness.light fa 2.0x width=402.0 reduced=false
+PASS Sponsored layout Brightness.light fa 2.0x width=402.0 reduced=true
+PASS Sponsored layout Brightness.light fa 2.0x width=700.0 reduced=false
+PASS Sponsored layout Brightness.light fa 2.0x width=700.0 reduced=true
+PASS Sponsored layout Brightness.light fa 2.0x width=900.0 reduced=false
+PASS Sponsored layout Brightness.light fa 2.0x width=900.0 reduced=true
+PASS Hub server page scrolls through every module Brightness.dark en 1.0x width=402.0
+PASS Hub server page scrolls through every module Brightness.dark en 1.0x width=700.0
+PASS Hub server page scrolls through every module Brightness.dark en 1.0x width=900.0
+PASS Hub server page scrolls through every module Brightness.dark en 2.0x width=402.0
+PASS Hub server page scrolls through every module Brightness.dark en 2.0x width=700.0
+PASS Hub server page scrolls through every module Brightness.dark en 2.0x width=900.0
+PASS Hub server page scrolls through every module Brightness.dark fa 1.0x width=402.0
+PASS Hub server page scrolls through every module Brightness.dark fa 1.0x width=700.0
+PASS Hub server page scrolls through every module Brightness.dark fa 1.0x width=900.0
+PASS Hub server page scrolls through every module Brightness.dark fa 2.0x width=402.0
+PASS Hub server page scrolls through every module Brightness.dark fa 2.0x width=700.0
+PASS Hub server page scrolls through every module Brightness.dark fa 2.0x width=900.0
+PASS Hub server page scrolls through every module Brightness.light en 1.0x width=402.0
+PASS Hub server page scrolls through every module Brightness.light en 1.0x width=700.0
+PASS Hub server page scrolls through every module Brightness.light en 1.0x width=900.0
+PASS Hub server page scrolls through every module Brightness.light en 2.0x width=402.0
+PASS Hub server page scrolls through every module Brightness.light en 2.0x width=700.0
+PASS Hub server page scrolls through every module Brightness.light en 2.0x width=900.0
+PASS Hub server page scrolls through every module Brightness.light fa 1.0x width=402.0
+PASS Hub server page scrolls through every module Brightness.light fa 1.0x width=700.0
+PASS Hub server page scrolls through every module Brightness.light fa 1.0x width=900.0
+PASS Hub server page scrolls through every module Brightness.light fa 2.0x width=402.0
+PASS Hub server page scrolls through every module Brightness.light fa 2.0x width=700.0
+PASS Hub server page scrolls through every module Brightness.light fa 2.0x width=900.0
+PASS Bell only requests system permission and coalesces pending taps
+PASS Sponsored quest launches its server game and explains its placement
+PASS Mission renders server module order
+PASS Mission shows a retry when the read fails
+PASS category and View All open their Mission routes
+PASS a ready quest uses the existing quest card
+PASS Claim Reward asks the server once
+PASS a repeated success does not play the reward again
+PASS a task opens the detail stored for its id in en
+PASS a task opens the detail stored for its id in fa
+PASS Mission history and notification actions are independent TextDirection.rtl
+PASS Mission history and notification actions are independent TextDirection.ltr
+PASS Games bar exposes wallet actions and a bookmark count
+PASS five complete sources, three categories, exact original artwork
+PASS Therme=Home - Dark source geometry and dynamic display
+PASS Therme=Home- Light source geometry and dynamic display
+PASS Therme=Downloadable Game - Dark source geometry and dynamic display
+PASS Therme=Downloadable Game - Light source geometry and dynamic display
+PASS Therme=Back - Dark source geometry and dynamic display
+PASS widths, long values, compact, RTL and scales preserve actions
+PASS dot ignores pointer input; callbacks once, semantics and keyboard
+PASS source tints differ per instance and back mirrors only once
+PASS Scaffold safe area exactly once: 0.0
+PASS Scaffold safe area exactly once: 24.0
+PASS Scaffold safe area exactly once: 55.0
+PASS action motion, focus and reduced motion stay local
+PASS diagnostic source matrix with real fonts; no golden baseline
+PASS renders caller copy and delegates confirmation in RTL at 2×
+PASS capture original existing Shop gift artwork for source verification
+PASS capture real-font server Sponsored section
+PASS capture fresh Mission root at reference viewport and Expand
+PASS capture six fresh Mission Hub Tour steps
+DIRECT_FLUTTER_TESTS passed=189 failed=0

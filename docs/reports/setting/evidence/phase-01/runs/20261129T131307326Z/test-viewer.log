@@ -1,0 +1,115 @@
+[stdout]
+00:00 +0: loading D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart
+00:00 +0: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:01 +1: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:01 +2: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:01 +3: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:01 +4: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:01 +5: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:02 +6: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:02 +7: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:02 +8: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:02 +9: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:03 +10: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:03 +11: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:03 +12: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:03 +13: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:03 +14: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:04 +14: D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart: en collections catalog shows the primitives
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly 3 matching candidates
+  Actual: _TypeWidgetFinder:<Found 4 widgets with type "AppSectionHeader": [
+            AppSectionHeader(dependencies: [InheritedCupertinoTheme, _InheritedTheme,
+_LocalizationsScope-[GlobalKey#c9270], _RouteIdentity]),
+            AppSectionHeader(dependencies: [InheritedCupertinoTheme, _InheritedTheme,
+_LocalizationsScope-[GlobalKey#c9270], _RouteIdentity]),
+            AppSectionHeader(dependencies: [_RouteIdentity]),
+            AppSectionHeader(dependencies: [InheritedCupertinoTheme, _InheritedTheme,
+_LocalizationsScope-[GlobalKey#c9270], _RouteIdentity]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart:22:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart line 22
+The test description was:
+  en collections catalog shows the primitives
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +14 -1: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:04 +14 -1: D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart: en collections catalog shows the primitives [E]
+  Test failed. See exception logs above.
+  The test description was: en collections catalog shows the primitives
+  
+00:04 +15 -1: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:04 +16 -1: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:05 +17 -1: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:05 +18 -1: D:/projects/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:06 +19 -1: D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:06 +20 -1: D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:06 +20 -1: D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart: fa collections catalog shows the primitives
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly 3 matching candidates
+  Actual: _TypeWidgetFinder:<Found 4 widgets with type "AppSectionHeader": [
+            AppSectionHeader(dependencies: [InheritedCupertinoTheme, _InheritedTheme,
+_LocalizationsScope-[GlobalKey#3a5f5], _RouteIdentity]),
+            AppSectionHeader(dependencies: [InheritedCupertinoTheme, _InheritedTheme,
+_LocalizationsScope-[GlobalKey#3a5f5], _RouteIdentity]),
+            AppSectionHeader(dependencies: [_RouteIdentity]),
+            AppSectionHeader(dependencies: [InheritedCupertinoTheme, _InheritedTheme,
+_LocalizationsScope-[GlobalKey#3a5f5], _RouteIdentity]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart:22:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart line 22
+The test description was:
+  fa collections catalog shows the primitives
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +20 -2: D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:06 +20 -2: D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart: fa collections catalog shows the primitives [E]
+  Test failed. See exception logs above.
+  The test description was: fa collections catalog shows the primitives
+  
+00:06 +21 -2: D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:07 +22 -2: D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:08 +23 -2: D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:08 +24 -2: D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:08 +25 -2: D:/projects/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart: en navigation source counts, controlled live state, host measurements and inspector
+00:08 +26 -2: D:/projects/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart: en navigation source counts, controlled live state, host measurements and inspector
+00:08 +27 -2: D:/projects/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart: en navigation source counts, controlled live state, host measurements and inspector
+00:09 +28 -2: D:/projects/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: Buttons source glyph links, icon-only none and 90 base identities
+00:09 +29 -2: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: combined filters, counts, reset, empty state and selection clearing
+00:11 +30 -2: D:/projects/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart: fa navigation source counts, controlled live state, host measurements and inspector
+00:12 +31 -2: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: all nine tabs isolate field families and keep localized states
+00:13 +32 -2: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: selection survives preview changes and keeps exact inspector data
+00:15 +33 -2: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: none icon, bounded Fill and unstretched Hug use real fonts
+00:15 +34 -2: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: en narrow inspector and long localized 1.3 preview
+00:17 +35 -2: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: fa narrow inspector and long localized 1.3 preview
+00:18 +36 -2: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart: en collections catalog shows the primitives
+  D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart: fa collections catalog shows the primitives
+
+[stderr]

@@ -1,0 +1,263 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: ArgumentError:<Invalid argument (elementId): Invalid v1.1 UI identity syntax:
+"fixture.row.signOut">
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart:195:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart line 195
+The test description was:
+  full source composition 1130.0 en 1.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -1: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry
+00:00 +0 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0 [E]
+  Test failed. See exception logs above.
+  The test description was: full source composition 1130.0 en 1.0
+  
+00:00 +1 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 1.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: ArgumentError:<Invalid argument (elementId): Invalid v1.1 UI identity syntax:
+"fixture.row.signOut">
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart:195:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart line 195
+The test description was:
+  full source composition 874.0 en 1.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +1 -2: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:01 +1 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 1.0 [E]
+  Test failed. See exception logs above.
+  The test description was: full source composition 874.0 en 1.0
+  
+00:01 +2 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 2.0
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following ArgumentError was thrown building AccountMenuItem(dirty, dependencies:
+[Directionality, InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#77e62],
+_RouteIdentity]):
+Invalid argument (elementId): Invalid v1.1 UI identity syntax: "fixture.row.signOut"
+
+The relevant error-causing widget was:
+  AccountMenuItem
+  AccountMenuItem:file:///D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart:53:14
+
+When the exception was thrown, this was the stack:
+#0      UiIdentitySyntax.check (package:p2e_design_system/src/identity/element_identity.dart:15:7)
+#1      UiIdentitySyntax.element (package:p2e_design_system/src/identity/element_identity.dart:23:40)
+#2      new ElementIdentity (package:p2e_design_system/src/identity/element_identity.dart:195:22)
+#3      AccountMenuItem.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_item.dart:66:12)
+#4      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#7      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#8      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#9      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#10     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#11     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (59 frames)
+#70     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#71     Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#72     SliverMultiBoxAdaptorElement.updateChild (package:flutter/src/widgets/sliver.dart:1092:37)
+#73     SliverMultiBoxAdaptorElement.createChild.<anonymous closure> (package:flutter/src/widgets/sliver.dart:1077:20)
+#74     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#75     SliverMultiBoxAdaptorElement.createChild (package:flutter/src/widgets/sliver.dart:1067:12)
+#76     RenderSliverMultiBoxAdaptor._createOrObtainChild.<anonymous closure> (package:flutter/src/rendering/sliver_multi_box_adaptor.dart:368:23)
+#77     RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#78     PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#79     RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#80     RenderSliverMultiBoxAdaptor._createOrObtainChild (package:flutter/src/rendering/sliver_multi_box_adaptor.dart:357:5)
+#81     RenderSliverMultiBoxAdaptor.insertAndLayoutChild (package:flutter/src/rendering/sliver_multi_box_adaptor.dart:517:5)
+#82     RenderSliverList.performLayout.advance (package:flutter/src/rendering/sliver_list.dart:238:19)
+#83     RenderSliverList.performLayout (package:flutter/src/rendering/sliver_list.dart:264:12)
+#84     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#85     RenderSliverEdgeInsetsPadding.performLayout (package:flutter/src/rendering/sliver_padding.dart:133:12)
+#86     RenderSliverPadding.performLayout (package:flutter/src/rendering/sliver_padding.dart:368:11)
+#87     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#88     RenderViewportBase.layoutChildSequence (package:flutter/src/rendering/viewport.dart:821:13)
+#89     RenderViewport._attemptLayout (package:flutter/src/rendering/viewport.dart:1831:12)
+#90     RenderViewport.performLayout (package:flutter/src/rendering/viewport.dart:1724:20)
+#91     RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#92     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#93     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#94     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2434:27)
+#95     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#96     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#97     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#98     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#101    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#102    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#103    WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+#106    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#107    WidgetTester.pumpAndSettle (package:flutter_test/src/widget_tester.dart:712:27)
+#108    main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart:227:20)
+<asynchronous suspension>
+#109    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#110    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart:231:20)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  full source composition 874.0 en 2.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +2 -3: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 2.0 [E]
+  Test failed. See exception logs above.
+  The test description was: full source composition 874.0 en 2.0
+  
+00:01 +2 -3: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:01 +2 -3: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 fa 2.0
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following ArgumentError was thrown building AccountMenuItem(dirty, dependencies:
+[Directionality, InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#45d92],
+_RouteIdentity]):
+Invalid argument (elementId): Invalid v1.1 UI identity syntax: "fixture.row.signOut"
+
+The relevant error-causing widget was:
+  AccountMenuItem
+  AccountMenuItem:file:///D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart:53:14
+
+When the exception was thrown, this was the stack:
+#0      UiIdentitySyntax.check (package:p2e_design_system/src/identity/element_identity.dart:15:7)
+#1      UiIdentitySyntax.element (package:p2e_design_system/src/identity/element_identity.dart:23:40)
+#2      new ElementIdentity (package:p2e_design_system/src/identity/element_identity.dart:195:22)
+#3      AccountMenuItem.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_item.dart:66:12)
+#4      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#7      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#8      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#9      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#10     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#11     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (59 frames)
+#70     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#71     Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#72     SliverMultiBoxAdaptorElement.updateChild (package:flutter/src/widgets/sliver.dart:1092:37)
+#73     SliverMultiBoxAdaptorElement.createChild.<anonymous closure> (package:flutter/src/widgets/sliver.dart:1077:20)
+#74     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#75     SliverMultiBoxAdaptorElement.createChild (package:flutter/src/widgets/sliver.dart:1067:12)
+#76     RenderSliverMultiBoxAdaptor._createOrObtainChild.<anonymous closure> (package:flutter/src/rendering/sliver_multi_box_adaptor.dart:368:23)
+#77     RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#78     PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#79     RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#80     RenderSliverMultiBoxAdaptor._createOrObtainChild (package:flutter/src/rendering/sliver_multi_box_adaptor.dart:357:5)
+#81     RenderSliverMultiBoxAdaptor.insertAndLayoutChild (package:flutter/src/rendering/sliver_multi_box_adaptor.dart:517:5)
+#82     RenderSliverList.performLayout.advance (package:flutter/src/rendering/sliver_list.dart:238:19)
+#83     RenderSliverList.performLayout (package:flutter/src/rendering/sliver_list.dart:264:12)
+#84     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#85     RenderSliverEdgeInsetsPadding.performLayout (package:flutter/src/rendering/sliver_padding.dart:133:12)
+#86     RenderSliverPadding.performLayout (package:flutter/src/rendering/sliver_padding.dart:368:11)
+#87     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#88     RenderViewportBase.layoutChildSequence (package:flutter/src/rendering/viewport.dart:821:13)
+#89     RenderViewport._attemptLayout (package:flutter/src/rendering/viewport.dart:1831:12)
+#90     RenderViewport.performLayout (package:flutter/src/rendering/viewport.dart:1724:20)
+#91     RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#92     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#93     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#94     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2434:27)
+#95     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#96     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#97     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#98     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#101    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#102    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#103    WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+#106    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#107    WidgetTester.pumpAndSettle (package:flutter_test/src/widget_tester.dart:712:27)
+#108    main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart:227:20)
+<asynchronous suspension>
+#109    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#110    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart:231:20)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  full source composition 874.0 fa 2.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +2 -4: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:01 +2 -4: /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 fa 2.0 [E]
+  Test failed. See exception logs above.
+  The test description was: full source composition 874.0 fa 2.0
+  
+00:01 +3 -4: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:01 +4 -4: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:01 +5 -4: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:01 +6 -4: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+  /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 1.0
+  /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 en 2.0
+  /D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 874.0 fa 2.0

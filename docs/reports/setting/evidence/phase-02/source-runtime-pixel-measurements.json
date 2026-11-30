@@ -1,0 +1,82 @@
+{
+  "method": "Exact RGB comparison at native DPR1; no tolerance or acceptance inferred",
+  "excluded": "Native OS chrome for Main; outside rounded top corners for isolated surfaces; old Sheet underlays excluded under D-238",
+  "visualVerdict": "IN_PROGRESS; source/runtime text raster differs; D-236 applies only to its historical row",
+  "results": [
+    {
+      "name": "menu-expand",
+      "source": "23168-224112.png",
+      "runtime": "settings-phase02-menu-1130-en-1x.png",
+      "sourceSha256": "5E8CC576DDF7AB031FD729155D9C2A8411E7DB8F79039133656055302A1B253E",
+      "runtimeSha256": "BDB3D6CDD4A7297CA0721D60243F004C0011AC17278F7390E6B6A7D4636C0D92",
+      "sourceY": 54,
+      "runtimeY": 54,
+      "height": 1064,
+      "comparedPixels": 427728,
+      "changedPixels": 17439,
+      "changedFraction": 0.04077123779598249,
+      "meanAbsoluteChannelDelta": 1.2203495367772665,
+      "maxRgbSumDelta": 612.0
+    },
+    {
+      "name": "menu-viewport",
+      "source": "23168-224050.png",
+      "runtime": "settings-phase02-menu-874-en-1x.png",
+      "sourceSha256": "36012D46CC1BD884992070C6831C4C1A9A79B11FC0AD2BAC47E5D62D3F5469DE",
+      "runtimeSha256": "01129B48F80379557C69103E7037B7FE11AFE6FA705BF4861AF6DCFA3DFF7BD6",
+      "sourceY": 54,
+      "runtimeY": 54,
+      "height": 808,
+      "comparedPixels": 324816,
+      "changedPixels": 15154,
+      "changedFraction": 0.046654105709078374,
+      "meanAbsoluteChannelDelta": 1.2826523323974188,
+      "maxRgbSumDelta": 612.0
+    },
+    {
+      "name": "signout-surface",
+      "source": "23168-224555.png",
+      "runtime": "settings-phase02-signout-surface.png",
+      "sourceSha256": "2A9D9403B0CAD1F9100D50E4C36CB9A13BBDCD8A201A109D527A2CB97BB5775F",
+      "runtimeSha256": "F931A01D5D63A613EE8F816FB63FD01F3607D04A78F10F2FC400174C2AFE4ED5",
+      "sourceY": 660,
+      "runtimeY": 0,
+      "height": 214,
+      "comparedPixels": 85724,
+      "changedPixels": 3682,
+      "changedFraction": 0.04295179879613644,
+      "meanAbsoluteChannelDelta": 1.35415986188232,
+      "maxRgbSumDelta": 513.0
+    },
+    {
+      "name": "help-surface",
+      "source": "23168-224480.png",
+      "runtime": "settings-phase02-help-surface.png",
+      "sourceSha256": "549C748A550FA1F0A2380AE33537EA1FB6AEDDAB6BEC44C180D08759507D3E1E",
+      "runtimeSha256": "91DE75E592F809C94540F5616381C6EAEBF1E23B5DB8932DBF47F77C4587480C",
+      "sourceY": 660,
+      "runtimeY": 0,
+      "height": 214,
+      "comparedPixels": 85724,
+      "changedPixels": 5176,
+      "changedFraction": 0.06037982361998973,
+      "meanAbsoluteChannelDelta": 2.0514752772463565,
+      "maxRgbSumDelta": 570.0
+    },
+    {
+      "name": "switch-surface",
+      "source": "23168-224175.png",
+      "runtime": "settings-phase02-switch-surface.png",
+      "sourceSha256": "8DEE5AEADDE2A5AAC00659765A1DAC8E4FBDD054BC7DF9DB878A8F68AE1DFDD0",
+      "runtimeSha256": "41A8B210683463BFC1B5BE7878DF3B1C8A12F1FCD2FC165E7B5048F19D02D5B3",
+      "sourceY": 543,
+      "runtimeY": 0,
+      "height": 331,
+      "comparedPixels": 132758,
+      "changedPixels": 4873,
+      "changedFraction": 0.03670588589764835,
+      "meanAbsoluteChannelDelta": 1.4875236646128043,
+      "maxRgbSumDelta": 612.0
+    }
+  ]
+}

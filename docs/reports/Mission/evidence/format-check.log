@@ -1,0 +1,30 @@
+Changed apps\design_system_viewer\build\isolate_spawning_tester\child_test_isolate_spawner.dart
+Changed apps\design_system_viewer\build\isolate_spawning_tester\root_test_isolate_spawner.dart
+Changed build\figma-account-audit\account_audit_capture.dart
+Changed build\figma-account-audit\account_motion_audit_test.dart
+Changed build\figma-account-audit\legal_audit_capture.dart
+Changed build\figma-code-audit\android_route_probe.dart
+Changed build\figma-code-audit\motion_probe_test.dart
+Changed build\isolate_spawning_tester\child_test_isolate_spawner.dart
+Changed build\isolate_spawning_tester\root_test_isolate_spawner.dart
+Warning: Couldn't read file "C:\Users\alish\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_lints-6.0.0\lib\flutter.yaml".
+Changed packages\design_system\build\isolate_spawning_tester\child_test_isolate_spawner.dart
+Changed packages\design_system\build\isolate_spawning_tester\root_test_isolate_spawner.dart
+Changed packages\design_system\lib\src\components\collections\app_section_header.dart
+Changed test\features\games\game_leaderboard_contract_test.dart
+Changed test\features\home_tour_test.dart
+Formatted 826 files (14 changed) in 6.68 seconds.
+PathAccessException: Cannot delete file, path = 'C:\Users\PC\AppData\Roaming\.dart-tool\dart-flutter-telemetry.log' (OS Error: Access is denied, errno = 5)
+#0      _Link.throwIfError (dart:io/link.dart:358)
+#1      _File._deleteSync (dart:io/file_impl.dart:364)
+#2      FileSystemEntity.deleteSync (dart:io/file_system_entity.dart:425)
+#3      ForwardingFileSystemEntity.deleteSync (package:file/src/forwarding/forwarding_file_system_entity.dart:71)
+#4      LogHandler.save (package:unified_analytics/src/log_handler.dart:306)
+#5      AnalyticsImpl.send (package:unified_analytics/src/analytics.dart:643)
+#6      DartdevRunner.runCommand (package:dartdev/dartdev.dart:332)
+<asynchronous suspension>
+#7      runDartdev (package:dartdev/dartdev.dart:54)
+<asynchronous suspension>
+#8      main (file:///C:/b/s/w/ir/x/w/sdk/pkg/dartdev/bin/dartdev.dart:13)
+<asynchronous suspension>
+

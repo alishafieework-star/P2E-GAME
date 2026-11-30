@@ -17,7 +17,13 @@ import '../../../../shared/profile/profile.dart';
 import '../../../../shared/widgets/player_avatar.dart';
 import '../../../../shared/widgets/confirmation_toast.dart';
 import '../domain/account_menu_data.dart';
+import '../domain/account_sessions.dart';
 import 'account_menu_providers.dart';
+import 'account_signout_sheet.dart';
+import 'account_help_sheet.dart';
+import 'account_switcher_sheet.dart';
+import 'account_switcher_controller.dart';
+import '../../../../shared/session/session.dart';
 import 'account_reference_pages.dart';
 import '../domain/account_destination_models.dart';
 import 'widgets/account_chrome.dart';
@@ -260,6 +266,31 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (destination == AccountDestination.switchAccount &&
+        Theme.of(context).brightness == Brightness.dark &&
+        ref.watch(accountSessionsProvider) != null) {
+      return AccountSwitcherSheet(
+        onClose: () => _back(force: true),
+        onAddAccount: () => _open(AccountDestination.addAccount),
+        onSelected: (result) {
+          if (result == AccountSelectionResult.switched) {
+            _back(force: true);
+          } else {
+            ref
+                .read(sessionControllerProvider.notifier)
+                .update(SessionStatus.expired);
+          }
+        },
+      );
+    }
+    if (destination == AccountDestination.signout &&
+        Theme.of(context).brightness == Brightness.dark) {
+      return const AccountSignoutSheet();
+    }
+    if (destination == AccountDestination.help &&
+        Theme.of(context).brightness == Brightness.dark) {
+      return const AccountHelpSheet();
+    }
     final state = ref.watch(accountMenuDataProvider);
     final theme = Theme.of(context);
     final roles = SkinTheme.of(context).valuesFor(theme.brightness);

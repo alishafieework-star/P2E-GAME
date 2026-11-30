@@ -1,0 +1,21 @@
+{
+  "sourceFrame": "23115:58887",
+  "sourceCrop": {
+    "x": 144,
+    "y": 1656,
+    "width": 20,
+    "height": 20
+  },
+  "candidate": "assets/images/shop/figma/physical_gift.svg",
+  "result": "rejected: visibly different filled/outline artwork; not an exact asset match",
+  "diagnostic": {
+    "coreWhiteMaskIoU": 0.5833333333333334,
+    "bestIntegerTranslation": [
+      1,
+      0
+    ],
+    "note": "Diagnostic only, not a permitted visual tolerance."
+  },
+  "usedInMission": false,
+  "missingOriginal": "Claim Reward original SVG unavailable: curl DNS failure; read-only Plugin API export requires approval under policy never"
+}

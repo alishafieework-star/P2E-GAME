@@ -1,0 +1,36 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: absent data remains unknown rather than a Figma sample
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: long scaled label grows without clipping
+00:00 +3: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: server zero, false and raw identity text survive decoding
+00:00 +4: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: activation follows callback and Reduced Motion stays at rest
+00:00 +5: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: decoding a different account cannot retain the previous fields
+00:00 +6: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: identity excludes supplied account text
+00:00 +7: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: malformed known fields fail without echoing sensitive values
+00:00 +8: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: one button exposes keyboard and disabled semantics
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+A SemanticsHandle was active at the end of the test.
+All SemanticsHandle instances must be disposed by calling dispose() on the SemanticsHandle.
+
+When the exception was thrown, this was the stack:
+#0      WidgetTester._verifySemanticsHandlesWereDisposed (package:flutter_test/src/widget_tester.dart:1074:7)
+#1      WidgetTester._endOfTestVerifications (package:flutter_test/src/widget_tester.dart:1063:5)
+#2      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1969:22)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  one button exposes keyboard and disabled semantics
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +8 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: future fields do not mutate or invalidate known display data
+00:00 +8 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: one button exposes keyboard and disabled semantics [E]
+  Test failed. See exception logs above.
+  The test description was: one button exposes keyboard and disabled semantics
+  
+00:00 +9 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: row press changes paint scale while preserving hit geometry
+00:00 +10 -1: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: one button exposes keyboard and disabled semantics

@@ -1,0 +1,14 @@
+[stdout]
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: absent data remains unknown rather than a Figma sample
+00:00 +1: D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: server zero, false and raw identity text survive decoding
+00:00 +2: D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: decoding a different account cannot retain the previous fields
+00:00 +3: D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: malformed known fields fail without echoing sensitive values
+00:00 +4: D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: future fields do not mutate or invalidate known display data
+00:00 +5: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:00 +6: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: long scaled label grows without clipping
+00:00 +7: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: activation follows callback and Reduced Motion stays at rest
+00:00 +8: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: identity excludes supplied account text
+00:00 +9: All tests passed!
+
+[stderr]

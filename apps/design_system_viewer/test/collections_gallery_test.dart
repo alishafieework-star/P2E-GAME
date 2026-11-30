@@ -19,7 +19,16 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.byKey(const ValueKey('components-collections')));
       await tester.pumpAndSettle();
-      expect(find.byType(AppSectionHeader), findsNWidgets(3));
+      expect(find.byType(AppSectionHeader), findsNWidgets(4));
+      expect(
+        tester
+            .widgetList<AppSectionHeader>(find.byType(AppSectionHeader))
+            .where(
+              (header) =>
+                  header.presentation == AppSectionHeaderPresentation.shop,
+            ),
+        hasLength(1),
+      );
       expect(find.byType(AppShelf), findsNWidgets(3));
       expect(
         tester

@@ -3011,6 +3011,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get accountMenuPoints => 'Points';
 
   @override
+  String get accountMenuLoading => 'Loading account';
+
+  @override
   String get accountMenuCoins => 'Coins';
 
   @override
@@ -3056,10 +3059,46 @@ class AppLocalizationsEn extends AppLocalizations {
   String get accountMenuSwitch => 'Switch account';
 
   @override
+  String get accountMenuSwitchBodyV2 =>
+      'Pick an account to continue, or add another one.';
+
+  @override
   String get accountMenuTerms => 'Terms of Use';
 
   @override
   String get accountMenuPrivacy => 'Privacy';
+
+  @override
+  String get accountMenuHelpFaq => 'Help & FAQ';
+
+  @override
+  String get accountMenuVerification => 'Identity verification';
+
+  @override
+  String get accountMenuAddresses => 'Addresses';
+
+  @override
+  String get accountMenuInventory => 'Inventory';
+
+  @override
+  String get accountMenuVerifyNow => 'Verify now';
+
+  @override
+  String accountMenuSavedCount(String count) {
+    return '$count saved';
+  }
+
+  @override
+  String accountMenuActiveCount(String count) {
+    return '$count active';
+  }
+
+  @override
+  String get accountMenuLegalSeparator => '·';
+
+  @override
+  String get accountMenuExitBodyV2 =>
+      'Next time you’ll sign in with your account and your password or a one-time code.';
 
   @override
   String get accountDetailEdit => 'Edit profile';
@@ -3663,4 +3702,55 @@ class AppLocalizationsEn extends AppLocalizations {
   String accountFlowInviteSummary(String count) {
     return 'Get $count coins';
   }
+
+  @override
+  String get missionAdLabel => 'AD';
+
+  @override
+  String get missionWhyAd => 'Why this ad?';
+
+  @override
+  String get missionSponsored => 'Sponsored';
+
+  @override
+  String get missionHubTourStep1Title => 'Shop history';
+
+  @override
+  String get missionHubTourStep1Body =>
+      'Your purchases and redemptions, with their status and receipts, in one list.';
+
+  @override
+  String get missionHubTourStep2Title => 'Campaigns';
+
+  @override
+  String get missionHubTourStep2Body =>
+      'Step-by-step campaigns from game studios. Finish every step for the big reward.';
+
+  @override
+  String get missionHubTourStep3Title => 'Sponsored quest';
+
+  @override
+  String get missionHubTourStep3Body =>
+      'A studio pays to show this quest here. It earns points like any other quest.';
+
+  @override
+  String get missionHubTourStep4Title => 'Mission groups';
+
+  @override
+  String get missionHubTourStep4Body =>
+      'Games, partner apps, platform tasks, bug testing and surveys. Each card shows what it can pay; tap one to see its missions.';
+
+  @override
+  String get missionHubTourStep5Title => 'Ready to claim';
+
+  @override
+  String get missionHubTourStep5Body =>
+      'Finished quests wait here. Tap Claim to move the points to your wallet.';
+
+  @override
+  String get missionHubTourStep6Title => 'Waiting for confirmation';
+
+  @override
+  String get missionHubTourStep6Body =>
+      'Done, but a partner still has to check it. Once they confirm, it moves to Ready to claim.';
 }

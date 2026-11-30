@@ -384,19 +384,28 @@ void main() {
         ),
       );
       await mount(t, controlled());
-      Finder transform(String id) => find.descendant(
-        of: key('$id.hit'),
-        matching: find.byKey(const ValueKey('app-button-press-transform')),
+      Finder indicatorScale(String id) => find.ancestor(
+        of: key('$id.indicator'),
+        matching: find.byType(AnimatedScale),
       );
+      double scale(String id) => t
+          .widget<ScaleTransition>(
+            find.descendant(
+              of: indicatorScale(id),
+              matching: find.byType(ScaleTransition),
+            ),
+          )
+          .scale
+          .value;
       final bounds = t.getRect(key('mission.hit'));
       final gesture = await t.startGesture(bounds.center);
       await t.pump(const Duration(milliseconds: 110));
       await t.pump(ButtonMotion.pressDuration);
       expect(
-        t.widget<Transform>(transform('mission')).transform.entry(0, 0),
-        lessThan(1),
+        scale('mission'),
+        closeTo(ButtonMotion.indicatorPressedScale, .001),
       );
-      expect(t.widget<Transform>(transform('home')).transform.entry(0, 0), 1);
+      expect(scale('home'), 1);
       expect(t.getRect(key('mission.hit')), bounds);
       await gesture.up();
       await t.pump(const Duration(milliseconds: 30));
@@ -423,10 +432,7 @@ void main() {
       );
       final reduced = await t.startGesture(t.getCenter(key('mission.hit')));
       await t.pump(const Duration(milliseconds: 200));
-      expect(
-        t.widget<Transform>(transform('mission')).transform.entry(0, 0),
-        1,
-      );
+      expect(scale('mission'), 1);
       await reduced.cancel();
     },
   );

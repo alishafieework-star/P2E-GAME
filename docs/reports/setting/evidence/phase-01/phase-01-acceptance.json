@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "1.0",
+  "phase": "01",
+  "overall": "PASS",
+  "acceptedAtUtc": "2026-11-29T17:39:23.1118235Z",
+  "reviewer": "Codex evidence review plus explicit owner decisions D-235/D-236",
+  "source": "PASS within scoped foundation",
+  "visual": "PASS_WITH_OWNER_ACCEPTED_LOW_DEVIATION_D236",
+  "functional": "PASS within implemented foundation",
+  "motionAccessibility": "PASS within implemented foundation",
+  "automated": "PASS reviewed aggregate, not a fabricated single green full-run JSON",
+  "integrationPlatform": "PASS within zero-final-frame boundary; later native journeys not certified",
+  "allMandatoryChecksPassed": true,
+  "fullEvidenceRun": "20261129T172348351Z",
+  "finalWholeRootRun": "20261129T173448988Z",
+  "root": {
+    "passed": 1313,
+    "skipped": 10,
+    "failed": 0
+  },
+  "designSystem": {
+    "failed": 0,
+    "passed": 619
+  },
+  "viewer": {
+    "failed": 0,
+    "passed": 38
+  },
+  "settings": {
+    "fontDiagnostics": 4,
+    "explicitRegressions": 11,
+    "renderCases": 8
+  },
+  "existingSkips": {
+    "newFailureSkipsIntroduced": 0,
+    "settingsOptInEntrypointsExecutedSeparately": 2,
+    "authHomeOptInScreenshots": 4,
+    "checkoutLightDeferredD175": 4
+  },
+  "sourceCodeStableInBothRuns": true,
+  "currentFinalSourceHashesMatch": true,
+  "checks": [
+    {
+      "exitCode": 0,
+      "name": "content-boundary",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "F64F4F216A2027B20E48D4061E23FD0C5E4D88554449D5E0FEC6E6448D761C68",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\content-boundary.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "mock-http-boundary",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "6CCC9364C881468F7933BEAB749C9252DD545388F67A92B5962C41E87587EBD3",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\mock-http-boundary.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "token-generation",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "2DC3C27C901BA3E07306C087B6ED845D4A39278A10FB69E3AD9864612800785F",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\token-generation.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "row-render-capture",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "233E93296D98D1382BCA467492F201FC563BD15117E643421D1274F96A65C253",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\row-render-capture.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "settings-foundation-tests",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "60E877429C745C2428FAF3DA1BEC5043357E20534A450D7B87635AE9CAB51375",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\settings-foundation-tests.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "font-probe",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "90E40A2B9DC263E5EF19B3A65EB475BC13F8A3A092BA4A35AE0DC61EEE36E909",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\font-probe.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "analyze-ds",
+      "cwd": "D:\\projects\\My-Game\\packages\\design_system",
+      "sha256": "094CD87C5B41C085340DD1CC5BAC54290F71E13BCC54C79B1312DD2186C71961",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\analyze-ds.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "test-ds",
+      "cwd": "D:\\projects\\My-Game\\packages\\design_system",
+      "sha256": "E42CAE9021578FE79FB9566428FA59F4F1552D6B5E4704B88C279390C757FBEC",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\test-ds.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "analyze-viewer",
+      "cwd": "D:\\projects\\My-Game\\apps\\design_system_viewer",
+      "sha256": "1A06C217859541610F7E6CE562D9783A2F83AADB9DCB2E67E2032DE30B3DC183",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\analyze-viewer.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "test-viewer",
+      "cwd": "D:\\projects\\My-Game\\apps\\design_system_viewer",
+      "sha256": "51FD919489F8C1606720773DE90A63BC435A37427CA930DDFD3F9F9B3FB88D34",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\test-viewer.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "dart-version",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "4B833CBBE11438D16362171A683DD386D91B17651A1E94B8016F450A04E1AFF3",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T173448988Z\\dart-version.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "architecture",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "73EC05A96F240457F38D2395744D26819D16A439D801457378109A88885FFDC0",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T173448988Z\\architecture.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "format",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "90E89A6400B153051B975DD4F455FD09D0191EBFB4A704B79E026AA1A17B20BB",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T173448988Z\\format.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "analyze-root",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "0F8F266DC25C9BDC54EBA2BA8E5797B551F8B05DB2CF01D9EAF8934AD215C978",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T173448988Z\\analyze-root.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "test-root",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "76037FEF572C8F2C81E2B31C252E1B6D1D9D8342E90EAB9E28AE089DA23F2FDE",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T173448988Z\\test-root.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "agent-sync-write",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "89EE6462D460A64122BC9B1D170D5E41059C80D853D591309CA34CC94F488756",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T173448988Z\\agent-sync-write.log"
+    },
+    {
+      "exitCode": 0,
+      "name": "agent-sync-check",
+      "cwd": "D:\\projects\\My-Game",
+      "sha256": "634AC3C59E8325E4DB9234CA59F88B52CE5845401679BD929EEAC6F1AF0F3F51",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T173448988Z\\agent-sync-check.log"
+    }
+  ],
+  "sourceDocuments": [
+    {
+      "path": "docs/reports/setting/settings-implementation-prd-v2.md",
+      "sha256": "3A7F55978389E2CF7C0F75A618643E478EB1903E82B63C99F4A2DD7AEC5A81E2"
+    },
+    {
+      "path": "docs/reports/setting/settings-wireframe-navigation-audit-v2.md",
+      "sha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262"
+    }
+  ],
+  "coverage": {
+    "flowRows": 78,
+    "uniqueFlows": 78,
+    "uniqueFrames": 89,
+    "phase01FinalFrames": 0,
+    "phase01FinalFlowsAccepted": 0,
+    "finalFramesAccepted": 0,
+    "frameRows": 89
+  },
+  "readOnlyFigma": true,
+  "visualDecision": "D-236; only the hash-identified standard row pair, no global tolerance",
+  "sourceContinuity": "final-repair-source-continuity.json",
+  "visualEvidence": "visual-acceptance-D236.json",
+  "carryForward": [
+    "Read passed Phase01 report,repair report,PRD and source navigation audit together before Phase02.",
+    "Implement source-specific badge/avatar/sheet/button content contracts before their Phase02 integration; reject old paint/radius/near-size substitutions.",
+    "D-235 keeps Help & FAQ disabled without a Help Center dependency; eventual source target remains planned, not completed.",
+    "D-235 network error keeps account and Sheet with Retry; My Games and Legal destinations approved.",
+    "Help & Support modal entry remains deliberately open,D-233; new Settings Light waits for design,D-231."
+  ],
+  "nextPhase": {
+    "phase": "02",
+    "started": false,
+    "eligible": true
+  },
+  "goalComplete": false,
+  "commitOrPush": false,
+  "report": "docs/reports/setting/settings-phase-01-report.md",
+  "reportSha256": "ACEA6A1A058798776016A8C35E644F4983E5032EC516B08C7E041BF5F120D6A4"
+}

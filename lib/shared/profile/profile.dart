@@ -3,6 +3,8 @@ import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/core/errors/retry_policy.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
+import '../session/session_scope.dart';
+
 part 'profile.g.dart';
 
 /// Which picture a player wears (D-140).
@@ -84,7 +86,11 @@ ProfileRepository profileRepository(Ref ref) =>
 /// Avatar chosen during account setup, before a profile endpoint exists (D-140).
 class ProfileSelection extends Notifier<Profile?> {
   @override
-  Profile? build() => null;
+  Profile? build() {
+    ref.watch(sessionScopeProvider);
+    return null;
+  }
+
   void apply(Profile value) => state = value;
   void clear() => state = null;
 }
@@ -95,6 +101,7 @@ final profileSelectionProvider = NotifierProvider<ProfileSelection, Profile?>(
 
 @Riverpod(retry: retryTransient)
 Future<Profile> profile(Ref ref) async {
+  ref.watch(sessionScopeProvider);
   final selected = ref.watch(profileSelectionProvider);
   if (selected != null) return selected;
   return switch (await ref.watch(profileRepositoryProvider).current()) {

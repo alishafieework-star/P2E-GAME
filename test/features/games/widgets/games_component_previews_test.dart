@@ -211,6 +211,7 @@ Iterable<Widget> _samples() sync* {
       gameIcon: _artwork,
       gameName: 'Game',
       caption: 'Highlight from the game',
+      title: 'A highlight with a long game title',
       viewCount: '24',
     ),
   );

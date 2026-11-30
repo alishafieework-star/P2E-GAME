@@ -1,0 +1,9 @@
+PASS sponsorship preserves server reward order, currency and explanation
+PASS sponsorship rejects another game, non-launch action and unknown currency
+PASS Bell only requests system permission and coalesces pending taps
+PASS Sponsored quest launches its server game and explains its placement
+PASS Mission history and notification actions are independent TextDirection.rtl
+PASS Mission history and notification actions are independent TextDirection.ltr
+PASS renders caller copy and delegates confirmation in RTL at 2×
+PASS capture real-font server Sponsored section
+DIRECT_FLUTTER_TESTS passed=8 failed=0

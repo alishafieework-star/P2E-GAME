@@ -196,7 +196,7 @@ void main() {
   for (final scenario in {
     '09123456789': 'Check Your Inbox',
     'user@example.com': 'Enter Your Password',
-    'new.person@example.com': 'Set a New Password',
+    'new.person@example.com': 'Check Your Inbox',
   }.entries) {
     testWidgets(
       'keyboard go routes ${scenario.key.contains('@') ? 'email' : 'phone'} through flow',

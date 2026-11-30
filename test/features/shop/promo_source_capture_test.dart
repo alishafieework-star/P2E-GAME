@@ -12,6 +12,8 @@ import 'package:mygame_p2e/features/shop/src/presentation/widgets/shop_source_ar
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
+  const output = 'build/shop-source-capture';
+  setUpAll(() => Directory(output).create(recursive: true));
   testWidgets('data pack uses the 180 by 232 source anatomy', (tester) async {
     tester.view.devicePixelRatio = 1;
     tester.view.physicalSize = const Size(180, 232);
@@ -62,7 +64,7 @@ void main() {
                   as RenderRepaintBoundary)
               .toImage();
       final bytes = await picture.toByteData(format: ui.ImageByteFormat.png);
-      File('C:/Users/alish/.codex/tmp/data-pack-current.png')
+      File('$output/data-pack-current.png')
           .writeAsBytesSync(bytes!.buffer.asUint8List());
       picture.dispose();
     });
@@ -117,7 +119,7 @@ void main() {
                   as RenderRepaintBoundary)
               .toImage();
       final bytes = await picture.toByteData(format: ui.ImageByteFormat.png);
-      File('C:/Users/alish/.codex/tmp/prize-iphone-current.png')
+      File('$output/prize-iphone-current.png')
           .writeAsBytesSync(bytes!.buffer.asUint8List());
       picture.dispose();
     });
@@ -178,9 +180,8 @@ void main() {
                   as RenderRepaintBoundary;
           final image = await boundary.toImage();
           final data = await image.toByteData(format: ui.ImageByteFormat.png);
-          File(
-            'C:/Users/alish/.codex/tmp/promo-${prizes ? 'prizes' : 'discount'}-current.png',
-          ).writeAsBytesSync(data!.buffer.asUint8List());
+          File('$output/promo-${prizes ? 'prizes' : 'discount'}-current.png')
+              .writeAsBytesSync(data!.buffer.asUint8List());
           image.dispose();
         });
       },

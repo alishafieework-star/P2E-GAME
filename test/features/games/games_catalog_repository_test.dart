@@ -262,10 +262,10 @@ void main() {
         )),
         isNull,
       );
-      final popular = catalog.charts.first;
+      final topPayload = modules.singleWhere((module) => module['id'] == 'top');
       expect(
         catalog.modules.singleWhere((m) => m.id == 'top').ranks,
-        popular.ranks,
+        topPayload['ranks'],
       );
     },
   );

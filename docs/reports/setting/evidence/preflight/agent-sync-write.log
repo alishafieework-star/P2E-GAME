@@ -1,0 +1,6 @@
+Command: D:/tools/flutter/bin/cache/dart-sdk/bin/dart.exe tool/agents/sync_agent_files.dart
+Working directory: D:/projects/My-Game
+Exit code: 1
+Unhandled exception:
+PathAccessException: Cannot open file, path = '.agents/rules/p2e-features-screens.md' (OS Error: Access is denied, errno = 5)
+No generated copy was edited manually. The write did not reach the first changed output.

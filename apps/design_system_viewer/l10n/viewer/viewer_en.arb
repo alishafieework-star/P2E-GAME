@@ -1047,5 +1047,21 @@
   "testSkin": "Test",
   "fieldPresentation": "Live presentation",
   "fieldPresentationDetached": "Detached Shop field",
-  "fieldDetachedNotice": "Engineering layout preview with representative registry artwork. The consuming feature owns its label, feedback, Apply action and product artwork; source catalog counts do not change."
+  "fieldDetachedNotice": "Engineering layout preview with representative registry artwork. The consuming feature owns its label, feedback, Apply action and product artwork; source catalog counts do not change.",
+  "appBarMission": "Mission",
+  "@appBarMission": {
+    "description": "Mission header Gallery label."
+  },
+  "missionHistoryLabel": "History",
+  "@missionHistoryLabel": {
+    "description": "Mission header Gallery label."
+  },
+  "missionNotificationLabel": "Allow notifications",
+  "@missionNotificationLabel": {
+    "description": "Mission header Gallery label."
+  },
+  "missionHeaderNotice": "Mission source composition. Complete notification artwork and visual verification are pending.",
+  "@missionHeaderNotice": {
+    "description": "Mission header Gallery label."
+  }
 }

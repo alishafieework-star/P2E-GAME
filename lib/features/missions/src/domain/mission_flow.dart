@@ -167,6 +167,42 @@ final class MissionCategoryModule extends MissionModule {
   final List<MissionCategory> categories;
 }
 
+enum MissionRewardKind { tokens, points }
+
+final class MissionReward {
+  const MissionReward({required this.kind, required this.amount});
+
+  final MissionRewardKind kind;
+  final int amount;
+}
+
+final class MissionAdExplanation {
+  const MissionAdExplanation({required this.title, required this.reasons});
+
+  final String title;
+  final List<String> reasons;
+}
+
+/// Server-selected sponsorship. Launch always targets this quest's game (D-222).
+final class MissionSponsoredQuestModule extends MissionModule {
+  const MissionSponsoredQuestModule(
+    super.id,
+    super.variant, {
+    required this.title,
+    required this.gameId,
+    required this.content,
+    required this.action,
+    required this.rewards,
+    required this.explanation,
+  });
+
+  final String title, gameId;
+  final MissionCardContent content;
+  final MissionAction action;
+  final List<MissionReward> rewards;
+  final MissionAdExplanation explanation;
+}
+
 final class MissionTaskModule extends MissionModule {
   const MissionTaskModule(
     super.id,
@@ -506,6 +542,7 @@ final class MissionCardContent {
     this.badgeKind = MissionBadgeKind.timer,
     this.pageSubtitle = '',
     this.subtitle = '',
+    this.subtitleMark = '',
     this.description = '',
     this.note = '',
     this.iconUrl,
@@ -516,8 +553,9 @@ final class MissionCardContent {
     this.heading = '',
     this.rewardPoints = 0,
     this.progress,
+    this.stepRewardFormats = const [],
   });
-  final String subtitle, description, note;
+  final String subtitle, subtitleMark, description, note;
   final String badgeLabel;
   final MissionBadgeKind badgeKind;
   final String pageSubtitle;
@@ -529,7 +567,11 @@ final class MissionCardContent {
   final double? progress;
   final List<MissionPanelContent> panels;
   final List<MissionSectionContent> sections;
+  final List<MissionRewardAmountFormat> stepRewardFormats;
 }
+
+/// Supported display formatting; it never changes the quest reward amount.
+enum MissionRewardAmountFormat { automatic, gain, count }
 
 /// A supported step panel; its state and copy are supplied by the API.
 final class MissionPanelContent {
@@ -575,7 +617,7 @@ enum MissionSectionPresentation {
   receipt,
 }
 
-enum MissionBadgeKind { timer, full, warning, download }
+enum MissionBadgeKind { timer, full, warning, download, apps }
 
 enum MissionInstructionKind {
   time,

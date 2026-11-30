@@ -1,0 +1,13 @@
+{
+  "sourceNode": "23115:58764",
+  "capture": "fresh headless Flutter; real bundled fonts; reference fixture; not Android APK",
+  "width": 402,
+  "height": 354,
+  "fractionDifferent": 0.0597787896674818,
+  "accepted": false,
+  "limitations": [
+    "Original Sponsored glyph is missing",
+    "Complete root and Android motion remain unverified",
+    "Raster/font renderer differences are not waived"
+  ]
+}

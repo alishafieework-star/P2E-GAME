@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-11-29",
+  "scope": "Phase01 foundations required for Phase02; extend before later phases",
+  "light": "new Settings Light deferred, D-231",
+  "components": [
+    {
+      "family": "account.menu-item",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224146",
+        "23168:224148"
+      ],
+      "definition": "23168:180566",
+      "action": "new feature composition using PressAction/AppIcon; generic DS promotion not justified",
+      "contract": "docs/design-system/contracts/settings_menu_item_instance.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/account_menu_item.dart",
+      "tokens": "SettingsMenuItemMetrics/SettingsMenuItemText",
+      "identity": "account.menu-item; provisional; no account text in metadata",
+      "variants": "standard instance only; trailing slot; master axes unavailable; destructive/badge paint pending",
+      "semantics": "single button; decorative icon; nullable callback; row press; RTL; uncapped content",
+      "tests": [
+        "test/features/player_profile/account_menu_item_test.dart"
+      ],
+      "status": "implemented_unwired; six row and five data regressions pass locally and in external full run172348351Z; eight matching raster cases; scoped low residual explicitly accepted by owner D-236, no global tolerance"
+    },
+    {
+      "family": "account.identity-card",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224120"
+      ],
+      "action": "compose shared PlayerAvatar and DS controls; verify avatar22px text/edit badge against existing variants",
+      "contract": null,
+      "status": "measured layout in context; composition not implemented"
+    },
+    {
+      "family": "account.stat-tile",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224134",
+        "23168:224135",
+        "23168:224136"
+      ],
+      "definition": "23168:180559",
+      "action": "new source composition; server-supplied values; verify original glyphs and style roles",
+      "status": "source context retained; old token mismatch recorded"
+    },
+    {
+      "family": "account.menu-groups",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224145",
+        "23168:224159"
+      ],
+      "action": "compose source rows/dividers and grouped surface; do not hard-code business counts",
+      "status": "source context retained; implementation pending"
+    },
+    {
+      "family": "account.menu-action",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224137",
+        "23168:224141"
+      ],
+      "action": "single-owner branded/Plus action compositions; original brand artwork; destinations unresolved",
+      "status": "Temporary destinations approved by D-233; source composition implementation pending"
+    },
+    {
+      "family": "account.menu-close",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224116"
+      ],
+      "action": "reuse DS interaction; source visual40px needs48px interaction envelope without shifting source center",
+      "status": "source context retained; implementation pending"
+    },
+    {
+      "family": "account.switch-sheet",
+      "level": 3,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224175"
+      ],
+      "action": "feature sheet content; AppSheet motion; server roster/validity; caller-owned navigation",
+      "status": "D-232 preserves current account until successful add-account; D-235 network error retains current account and open Sheet with Retry; Phase02 implementation/roster/lifecycle verification pending"
+    },
+    {
+      "family": "account.help-sheet",
+      "level": 3,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224480"
+      ],
+      "action": "feature content in shared sheet host; relation to Help Center needs owner answer",
+      "status": "Modal trigger deliberately remains open under D-233; D-235 disables Help & FAQ for now without building a Help Center dependency"
+    },
+    {
+      "family": "account.signout-sheet",
+      "level": 3,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224555"
+      ],
+      "action": "server/session-teardown orchestration outside content; approved shared motion",
+      "status": "Shared confirmation, host and Authentication return approved by D-232; implementation pending"
+    },
+    {
+      "family": "sheet.host",
+      "level": 1,
+      "owner": "p2e_design_system",
+      "sourceNodes": [],
+      "action": "reuse AppSheet.routeTransition motion independently of surface; v2 source-specific surface belongs to its composition and must not inherit old28 radius",
+      "contract": "docs/design-system/contracts/app_sheet.md",
+      "status": "live source top radius24 differs from existing28; strong scrim0.8 matches; motion reusable, source surface/handle composition not accepted"
+    },
+    {
+      "family": "button.base",
+      "level": 1,
+      "owner": "p2e_design_system",
+      "action": "reuse AppButton after exact variant/paint comparison, no raw-style override",
+      "contract": "docs/design-system/contracts/app_button.md",
+      "status": "native interpolation repair verified in full DS619 PASS, existing Gallery/source and loading coverage retained; new Settings Close/Exit exact paint integration still requires source-specific Phase02 contract"
+    },
+    {
+      "family": "badge.base",
+      "level": 1,
+      "owner": "p2e_design_system",
+      "sourceNodes": [
+        "I23168:224148;20246:140052"
+      ],
+      "definition": "23168:177140",
+      "action": "verify v2 Palette/Primary tonal badge against existing AppBadge; matching geometry alone insufficient",
+      "contract": "docs/design-system/contracts/app_badge.md",
+      "status": "live geometry/type match large tonal, but paint mismatch confirmed: new Palette/Primary versus old Surface Container/Base and On Surface/Emphasis; scoped source presentation required, no substitute wired"
+    },
+    {
+      "family": "icon.artwork",
+      "level": 1,
+      "owner": "p2e_design_system",
+      "definition": "23168:175578",
+      "action": "reuse original SVG registry only after exact asset/source match; controls own semantics",
+      "contract": "docs/design-system/contracts/app_icon.md",
+      "status": "original Figma SVG registry retained; full DS619 passes; source-backed Social Leaderboard pair included in intentional7-sheet refresh, twice verified without updates; latest v2 Person SVG byte equivalence unverified"
+    },
+    {
+      "family": "player.avatar",
+      "level": 2,
+      "owner": "shared",
+      "action": "reuse public PlayerAvatar; source-size/style compatibility and remote cached media remain to verify",
+      "status": "existing multiple-consumer widget unchanged; source48/22 dimensions match medium but line/tracking differ; source40/18 switch avatar has no exact size; reuse not yet accepted"
+    },
+    {
+      "family": "account.read-content",
+      "level": 3,
+      "owner": "player_profile",
+      "action": "typed pure data projection of existing development read fields; no sample defaults or operation authority",
+      "code": "lib/features/player_profile/src/domain/account_menu_content.dart",
+      "tests": [
+        "test/features/player_profile/account_menu_content_test.dart",
+        "tool/settings/check_account_menu_content.dart",
+        "tool/settings/check_account_menu_http.dart"
+      ],
+      "status": "five portable cases and three real HTTP scenario groups pass in external full run172348351Z; provider/UI lifecycle integration pending Phase02"
+    }
+  ],
+  "foundationGate": {
+    "evidence": "evidence/phase-01/phase-01-acceptance.json",
+    "finalFramesAccepted": 0,
+    "nextPhase": "02",
+    "report": "settings-phase-01-report.md",
+    "result": "PASS",
+    "phase": "01"
+  },
+  "phase02Progress": {
+    "report": "settings-phase-02-report.md",
+    "provider": "accountMenuContentProvider",
+    "status": "IN_PROGRESS",
+    "newFeatureCompositions": [
+      "account_menu_badge.dart",
+      "account_menu_avatar.dart",
+      "account_menu_stat.dart",
+      "account_source_artwork.dart",
+      "account_menu_group.dart",
+      "account_menu_action.dart",
+      "account_menu_identity_card.dart",
+      "account_menu_close.dart",
+      "account_menu_legal_links.dart",
+      "account_menu_view.dart",
+      "account_menu_status_view.dart",
+      "account_sheet_surface.dart",
+      "account_sheet_host.dart",
+      "account_switcher_list.dart"
+    ],
+    "finalFramesAccepted": 0,
+    "focusedTests": 176,
+    "currentIntegratedScope": "Dark Main and Sign Out; Light preserved; Help added pending fresh checks; Switch/roster/session lifecycle/final visual gate unfinished",
+    "focusedEvidence": [
+      "evidence/phase-02/session-and-account-regression-verified.log"
+    ],
+    "sessionIncrement": {
+      "contract": "settings-phase-02-session-contract.md",
+      "serverIdentityAndLogout": "implemented; development only",
+      "candidateSelection": "verified isolated adapter; not runtime-bound",
+      "orderedTeardown": "verified required-hook transaction; actual feature/platform hook composition pending",
+      "scope": "Profile/Balance/Menu/profile-selection watches; Mission repository rebuild",
+      "realHttp": "BLOCKED socket10057; evidence/phase-02/account-menu-current-real-http.log",
+      "finalFramesAccepted": 0
+    }
+  }
+}

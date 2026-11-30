@@ -1,0 +1,6 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\app\router\account_v2_sheet_host_test.dart:131:11 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\features\player_profile\account_menu_v2_screen_test.dart:26:7 - curly_braces_in_flow_control_structures
+
+2 issues found. (ran in 79.4s)

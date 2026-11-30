@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "decision": "D-236",
+  "acceptedAtRecordedUtc": "2026-11-29T17:34:49.7209752Z",
+  "ownerDecision": "Accept only the shown standard-row low raster residual, retaining Outfit500/source metrics",
+  "sourceNode": "23168:224146",
+  "sourceFile": "source/current/23168-224146.png",
+  "sourceSha256": "6EAD01A77A9FCCB9298102E7C93CCEB3670D075E8CC54472B5ED651E53C690FC",
+  "runtimeFile": "local-verified-runtime/en-374-1x.png",
+  "runtimeSha256": "A9940A5190A15CE8941C1BA43E67C3C455B0CBF38E66A0ADD051E1F316D64BC6",
+  "viewport": {
+    "theme": "dark",
+    "width": 374,
+    "height": 56,
+    "scale": 1,
+    "locale": "en",
+    "dpr": 1
+  },
+  "severity": "low",
+  "rasterDifferenceCause": "unproven",
+  "globalToleranceAccepted": false,
+  "futureFramesAccepted": false,
+  "newLightAccepted": false,
+  "visualResult": "PASS_WITH_OWNER_ACCEPTED_LOW_DEVIATION",
+  "phaseAccepted": false
+}

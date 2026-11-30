@@ -1,0 +1,7 @@
+Agent files are out of date. Run: dart run tool/agents/sync_agent_files.dart
+  changed: .agents/rules/p2e-features-screens.md
+  changed: .agents/rules/p2e-l10n-rtl.md
+  changed: .claude/rules/p2e-features-screens.md
+  changed: .claude/rules/p2e-l10n-rtl.md
+  changed: .cursor/rules/p2e-features-screens.mdc
+  changed: .cursor/rules/p2e-l10n-rtl.mdc

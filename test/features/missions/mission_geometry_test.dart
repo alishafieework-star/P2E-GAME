@@ -115,8 +115,8 @@ void main() {
       tester.getSize(find.byType(MissionCategoryTile)),
       const Size(179, 182),
     );
-    // The feature card includes the12px inter-card spacing after its296px face.
-    expect(tester.getSize(find.byType(MissionReadyQuestCard)).height, 308);
+    // Mission source is312px; the list variant adds12px inter-card spacing.
+    expect(tester.getSize(find.byType(MissionReadyQuestCard)).height, 324);
     expect(tester.takeException(), isNull);
   });
 

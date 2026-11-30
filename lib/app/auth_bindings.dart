@@ -7,7 +7,9 @@ import '../shared/balance/balance.dart';
 import '../shared/profile/profile.dart';
 import '../shared/session/session.dart';
 import '../core/diagnostics/app_logger.dart';
+import '../core/errors/app_failure.dart';
 import 'config/app_config.dart';
+import 'lifecycle/dev_session_lifecycle.dart';
 import '../shared/platform/external_links.dart';
 import '../shared/platform/one_time_code.dart';
 import 'platform/external_link_adapter.dart';
@@ -33,21 +35,38 @@ List<Override> authBindings(AppConfig config) => [
     final fake = _useFake && config.backendMode == BackendMode.fake;
     if (!remote && !fake) return null;
     return () async {
-      try {
-        if (remote) {
-          await ref.read(usersApiClientProvider(_bind(config))).logout();
-        } else {
-          await ref.read(jsonHttpTransportProvider).clearSession();
+      if (fake) {
+        final coordinated = ref.read(devAccountLogoutProvider);
+        if (coordinated != null) {
+          await coordinated();
+          return;
         }
-      } finally {
-        ref.read(profileSelectionProvider.notifier).clear();
-        ref.invalidate(profileProvider);
-        ref.invalidate(balanceProvider);
-        ref.invalidate(accountMenuDataProvider);
-        ref
-            .read(sessionControllerProvider.notifier)
-            .update(SessionStatus.signedOut);
       }
+      if (remote) {
+        try {
+          await ref.read(usersApiClientProvider(_bind(config))).logout();
+        } on AuthDataException catch (failure) {
+          // Keep feature presentation on shared failures, never auth wire DTOs.
+          throw failure.fault == AuthDataFault.offline
+              ? const OfflineFailure()
+              : const ServerFailure();
+        }
+      } else {
+        final transport = ref.read(jsonHttpTransportProvider);
+        await HttpDevSessionClient(
+          transport,
+          Uri.parse(config.fakeApiBase),
+        ).logout();
+        await transport.clearSession();
+      }
+      // D-237: do not clear account presentation or redirect on request failure.
+      ref.read(profileSelectionProvider.notifier).clear();
+      ref.invalidate(profileProvider);
+      ref.invalidate(balanceProvider);
+      ref.invalidate(accountMenuDataProvider);
+      ref
+          .read(sessionControllerProvider.notifier)
+          .update(SessionStatus.signedOut);
     };
   }),
   if (_useFake && config.backendMode == BackendMode.fake)

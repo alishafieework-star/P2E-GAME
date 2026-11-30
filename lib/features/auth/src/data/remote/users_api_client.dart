@@ -350,16 +350,15 @@ final class UsersApiClient {
   }
 
   Future<void> logout() async {
-    try {
-      await _data(JsonMethod.post, 'general/auth/Logout', null, null);
-    } finally {
-      registrationChallengeId = null;
-      changeTicket = null;
-      identifierExists = null;
-      canUseOtp = null;
-      wireIdentifier = null;
-      await clearSession();
-    }
+    // D-237: an unconfirmed logout must retain the active session for Retry.
+    // Authoritative HTTP401 handling remains in the shared transport.
+    await _data(JsonMethod.post, 'general/auth/Logout', null, null);
+    registrationChallengeId = null;
+    changeTicket = null;
+    identifierExists = null;
+    canUseOtp = null;
+    wireIdentifier = null;
+    await clearSession();
   }
 
   PhoneAccountStatus _rememberIdentifier(

@@ -1,0 +1,299 @@
+import 'dart:convert';
+import 'dart:async';
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:go_router/go_router.dart';
+import 'package:mygame_p2e/app/auth_bindings.dart';
+import 'package:mygame_p2e/app/home_bindings.dart';
+import 'package:mygame_p2e/app/config/app_config.dart';
+import 'package:mygame_p2e/app/platform/game_details_store.dart';
+import 'package:mygame_p2e/app/platform/isolated_session_transport.dart';
+import 'package:mygame_p2e/app/platform/json_http_transport.dart';
+import 'package:mygame_p2e/app/platform/session_cookie_store.dart';
+import 'package:mygame_p2e/app/platform/session_recovery_store.dart';
+import 'package:mygame_p2e/app/platform/transports.dart';
+import 'package:mygame_p2e/app/platform/webview_data_cleanup.dart';
+import 'package:mygame_p2e/core/storage/account_json_store.dart';
+import 'package:mygame_p2e/core/storage/memory_json_store.dart';
+import 'package:mygame_p2e/core/errors/app_failure.dart';
+import 'package:mygame_p2e/features/auth/auth_session_data.dart';
+import 'package:mygame_p2e/features/games/games.dart';
+import 'package:mygame_p2e/features/games/games_data.dart';
+import 'package:mygame_p2e/features/player_profile/player_profile.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/account_switcher_sheet.dart';
+import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/session/session.dart';
+import 'package:p2e_design_system/design_system.dart';
+
+import '../support/dev_session_http_client.dart';
+
+final _base = Uri.parse('https://development.example/');
+const _first = '+989110001111', _second = '+989110002111';
+String _login(String phone) {
+  final response = DevOtpApi.handle(
+    OtpApiRequest(
+      method: 'POST',
+      path: '/auth/phone/password',
+      body: jsonEncode({'phone': phone, 'password': DevOtpApi.phonePassword}),
+    ),
+  );
+  return Cookie.fromSetCookieValue(response.headers['set-cookie']!).value;
+}
+
+final class _WebCleanup implements WebViewDataCleanup {
+  _WebCleanup(this.events);
+  final List<String> events;
+  @override
+  Future<void> clear() async => events.add('web');
+}
+
+final class _Host {
+  final backend = DevSessionHttpBackend();
+  final cookies = MemorySessionCookieStore();
+  final cache = MemoryJsonStore(), recovery = MemoryJsonStore();
+  final events = <String>[];
+  final clients = <DevSessionHttpClient>[];
+  late final ProviderContainer container;
+  late final IoJsonTransport active;
+  late final DevSessionIdentity first;
+  IoJsonTransport transport(SessionCookieStore store) => IoJsonTransport(
+    cookies: store,
+    clientFactory: () {
+      final client = DevSessionHttpClient(backend);
+      clients.add(client);
+      return client;
+    },
+  );
+  Future<void> initialize() async {
+    await cookies.writeAll({
+      _base.host: {'AuthToken': _login(_first)},
+    });
+    active = transport(cookies);
+    first = await HttpDevSessionClient(active, _base).current();
+    final config = AppConfig(
+      environment: AppEnvironment.dev,
+      fakeApiBase: _base.toString(),
+    );
+    final overrides = [
+      ...authBindings(config),
+      ...homeBindings(config),
+      jsonHttpTransportProvider.overrideWithValue(active),
+      sessionCookieStoreProvider.overrideWithValue(cookies),
+      isolatedSessionTransportProvider.overrideWithValue(transport),
+      gameDetailsCacheStoreProvider.overrideWithValue(cache),
+      sessionRecoveryStoreProvider.overrideWithValue(recovery),
+      gameBookmarkStoreProvider.overrideWithValue(
+        JsonGameBookmarkStore(MemoryJsonStore()),
+      ),
+      webViewDataCleanupProvider.overrideWithValue(_WebCleanup(events)),
+    ];
+    container = ProviderContainer(
+      overrides: {for (final override in overrides) override.origin: override}
+          .values
+          .toList(),
+    );
+    container
+        .read(sessionControllerProvider.notifier)
+        .update(SessionStatus.signedIn);
+    container.read(activeGameSessionsProvider).register(() async {
+      expect(clients.first.closed, isTrue);
+      events.add('game');
+    });
+    backend.beforeResponse = (_, uri) async {
+      if (uri.path.endsWith('/push/unbind')) events.add('push');
+      if (uri.path.endsWith('/pending/reconcile')) events.add('pending');
+    };
+  }
+
+  Future<AccountRoster> load() =>
+      container.read(accountSessionsProvider)!.load();
+  Future<void> addSecond() async {
+    final addition = container.read(addAccountSessionProvider)!;
+    final keep = container.listen(addAccountSessionProvider, (_, _) {});
+    try {
+      await addition.requestCode(_second);
+      await addition.verifyAndSwitch(DevOtpApi.acceptedCode);
+    } finally {
+      keep.close();
+    }
+  }
+
+  void close() {
+    container.dispose();
+    active.close();
+  }
+}
+
+void main() {
+  setUp(DevOtpApi.debugReset);
+  Future<_Host> host() async {
+    final h = _Host();
+    await h.initialize();
+    addTearDown(h.close);
+    return h;
+  }
+
+  test('actual composition switches both ways, purges only old cache and restores only owning pending references', () async {
+    DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
+    DevOtpApi.debugPendingReferences[_second] = {'payment-two': true};
+    final h = await host();
+    await h.load();
+    final oldCache = AccountJsonStore(h.cache, h.first.id);
+    await oldCache.write('game/en/private', 'old-user-data');
+    await h.addSecond();
+    final roster = await h.load();
+    final secondId = roster.activeId;
+    expect(secondId, isNot(h.first.id));
+    expect(roster.accounts.length, 2);
+    expect(await oldCache.read('game/en/private'), isNull);
+    final journal = h.container.read(pendingOperationJournalProvider);
+    expect(await journal.references(h.first.id), ['payment-one']);
+    expect(await journal.visible(h.first.id), isEmpty);
+    expect(await journal.visible(secondId), ['payment-two']);
+    final gameIndex = h.events.indexOf('game');
+    expect(h.events.sublist(gameIndex, gameIndex + 3), ['game', 'web', 'push']);
+    expect(h.events.indexOf('pending', gameIndex), greaterThan(gameIndex + 2));
+    final secondCache = AccountJsonStore(h.cache, secondId);
+    await secondCache.write('game/en/private', 'second-user-data');
+    expect(
+      await h.container.read(accountSessionsProvider)!.select(h.first.id),
+      AccountSelectionResult.switched,
+    );
+    expect(h.container.read(sessionScopeProvider).userId, h.first.id);
+    expect(await journal.visible(h.first.id), ['payment-one']);
+    expect(await journal.visible(secondId), isEmpty);
+    expect(await journal.references(secondId), ['payment-two']);
+    expect(await secondCache.read('game/en/private'), isNull);
+  });
+
+  test('push failure is durable and retried using that account credentials on activation', () async {
+    final h = await host();
+    await h.load();
+    DevOtpApi.debugPushBoundAccounts.add(_first);
+    DevOtpApi.debugPushUnbindFailures.add(_first);
+    await h.addSecond();
+    final retries = h.container.read(pushUnbindRetryProvider);
+    expect(await retries.contains(h.first.id), isTrue);
+    expect(DevOtpApi.debugPushBoundAccounts, contains(_first));
+    DevOtpApi.debugPushUnbindFailures.remove(_first);
+    await h.container.read(accountSessionsProvider)!.select(h.first.id);
+    expect(await retries.contains(h.first.id), isFalse);
+    expect(DevOtpApi.debugPushBoundAccounts, isNot(contains(_first)));
+  });
+
+  test('logout preserves pending journal; next verified sign-in removes only server-confirmed resolved references', () async {
+    DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
+    final h = await host();
+    await h.load();
+    await h.container.read(accountMenuLogoutProvider)!();
+    final journal = h.container.read(pendingOperationJournalProvider);
+    expect(await journal.references(h.first.id), ['payment-one']);
+    expect(await journal.visible(h.first.id), isEmpty);
+    expect(
+      h.container.read(sessionControllerProvider),
+      SessionStatus.signedOut,
+    );
+    expect(h.container.read(sessionScopeProvider).userId, isNull);
+    final next = MemorySessionCookieStore();
+    await next.writeAll({
+      _base.host: {'AuthToken': _login(_first)},
+    });
+    DevOtpApi.debugPendingReferences[_first]!['payment-one'] = false;
+    await h.active.adoptDevelopmentSession(_base, next, canCommit: () => true);
+    h.container
+        .read(sessionControllerProvider.notifier)
+        .update(SessionStatus.signedIn);
+    await h.load();
+    expect(await journal.references(h.first.id), isEmpty);
+  });
+
+  test('failed server logout retains verified identity, scope and pending visibility until Retry', () async {
+    DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
+    final h = await host();
+    await h.load();
+    final before = h.container.read(sessionScopeProvider);
+    final oldCache = AccountJsonStore(h.cache, h.first.id);
+    await oldCache.write('game/en/private', 'retain-until-confirmed');
+    h.events.clear();
+    var fail = true;
+    h.backend.beforeResponse = (_, uri) async {
+      if (fail && uri.path == '/auth/session/logout') {
+        throw const SocketException('Controlled logout offline');
+      }
+    };
+    final logout = h.container.read(accountMenuLogoutProvider)!;
+    await expectLater(logout(), throwsA(isA<OfflineFailure>()));
+    expect(h.events, isEmpty);
+    expect(await oldCache.read('game/en/private'), 'retain-until-confirmed');
+    expect(h.container.read(sessionControllerProvider), SessionStatus.signedIn);
+    expect(h.container.read(sessionScopeProvider), before);
+    expect(
+      (await HttpDevSessionClient(h.active, _base).current()).id,
+      h.first.id,
+    );
+    final journal = h.container.read(pendingOperationJournalProvider);
+    expect(await journal.visible(h.first.id), ['payment-one']);
+    fail = false;
+    await logout();
+    expect(
+      h.container.read(sessionControllerProvider),
+      SessionStatus.signedOut,
+    );
+    expect(await journal.visible(h.first.id), isEmpty);
+    expect(await journal.references(h.first.id), ['payment-one']);
+  });
+
+  testWidgets(
+    'actual destination closes Switch Sheet exactly once after its own scope commit',
+    (tester) async {
+      final h = await host();
+      await h.load();
+      await h.addSecond();
+      final roster = await h.load();
+      final firstContact = roster.accounts
+          .firstWhere((account) => account.id == h.first.id)
+          .contact;
+      final router = GoRouter(
+        initialLocation: '/account',
+        routes: [
+          GoRoute(path: '/account', builder: (_, _) => const SizedBox.expand()),
+          GoRoute(
+            path: '/account/switch',
+            builder: (_, _) => const AccountDestinationScreen(
+              AccountDestination.switchAccount,
+            ),
+          ),
+        ],
+      );
+      addTearDown(router.dispose);
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: h.container,
+          child: MaterialApp.router(
+            routerConfig: router,
+            theme: AppThemeFactory.build(
+              brightness: Brightness.dark,
+              skin: productSkin,
+            ),
+            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            supportedLocales: AppLocalizations.supportedLocales,
+            builder: (_, child) =>
+                UiIdentityScope(routeName: 'account.fixture', child: child!),
+          ),
+        ),
+      );
+      unawaited(router.push<void>('/account/switch'));
+      await tester.pumpAndSettle();
+      expect(find.byType(AccountSwitcherSheet), findsOneWidget);
+      await tester.tap(find.text(firstContact));
+      await tester.pumpAndSettle();
+      expect(h.container.read(sessionScopeProvider).userId, h.first.id);
+      expect(router.routeInformationProvider.value.uri.path, '/account');
+      expect(find.byType(AccountSwitcherSheet), findsNothing);
+      expect(tester.takeException(), isNull);
+    },
+  );
+}

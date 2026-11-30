@@ -1,0 +1,27 @@
+package:mygame_p2e has `uses-material-design: true` set but the primary pubspec contains `uses-material-design: false`. If the application needs material icons, then `uses-material-design`  must be set to true.
+00:00 +0: loading D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 59558
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///D:/projects/My-Game/.dart_tool/mission-repair/temp/flutter_tools.3e48ef68/flutter_test_listener.4f285ab8/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -1: loading D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart": Connection closed before test suite loaded.
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: loading D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart

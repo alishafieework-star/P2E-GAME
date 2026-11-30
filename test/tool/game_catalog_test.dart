@@ -98,11 +98,12 @@ void main() {
         final url = item.image?.url ?? item.thumbnail!.url;
         expect(url.host, 'example.test');
         final name = url.pathSegments.last;
-        expect(
-          File('docs/snapshots/2026-10-24_home/assets/$name').existsSync(),
-          isTrue,
-          reason: name,
-        );
+        final asset = switch (url.pathSegments.first) {
+          'home' => 'docs/snapshots/2026-10-24_home/assets/$name',
+          'games' => 'docs/snapshots/2026-10-25_game-details/assets/$name',
+          _ => throw StateError('Unknown fixture media root: ${url.path}'),
+        };
+        expect(File(asset).existsSync(), isTrue, reason: name);
       }
     }
   });

@@ -1,0 +1,20 @@
+{
+  "expand": {
+    "slides": 3,
+    "moduleOrder": [
+      "slider",
+      "categories",
+      "ready",
+      "waiting"
+    ]
+  },
+  "beta": {
+    "slides": 5,
+    "moduleOrder": [
+      "waiting",
+      "ready",
+      "categories",
+      "slider"
+    ]
+  }
+}

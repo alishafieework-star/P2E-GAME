@@ -1,0 +1,21 @@
+[stdout]
+Analyzing My-Game...                                            
+
+warning - Scoped providers must specify a list of dependencies - test\features\missions\apps_screen_test.dart:96:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\apps_screen_test.dart:96:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\campaign_screen_test.dart:258:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\campaign_screen_test.dart:258:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\games_screen_test.dart:123:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\games_screen_test.dart:123:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\mission_screen_test.dart:464:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\mission_screen_test.dart:464:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\platform_screen_test.dart:121:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\platform_screen_test.dart:121:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\quest_screen_test.dart:151:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\quest_screen_test.dart:151:7 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\study_screen_test.dart:173:17 - scoped_providers_should_specify_dependencies
+warning - Scoped providers must specify a list of dependencies - test\features\missions\study_screen_test.dart:173:17 - scoped_providers_should_specify_dependencies
+
+
+[stderr]
+14 issues found. (ran in 38.0s)

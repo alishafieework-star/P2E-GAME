@@ -1,0 +1,98 @@
+[
+  {
+    "frame": "23115-62222",
+    "width": 402,
+    "height": 874,
+    "capture": "Actual MissionScreen and six-step MissionHubTour; original local media, source-aligned insets and approved Shop wording override; headless Flutter",
+    "fractionDifferent": 0.10654109316119631,
+    "comparison": "23115-62222-headless-comparison.png",
+    "accepted": false,
+    "limitations": [
+      "Native system glyphs/gesture line are not drawn",
+      "Capture host does not inject Navigation badge data",
+      "Complete Sponsored/Notification source artwork is pending",
+      "Source pointer artwork and reference shelf counts remain different",
+      "Android APK/Profile interaction and motion are unverified"
+    ]
+  },
+  {
+    "frame": "23115-62389",
+    "width": 402,
+    "height": 874,
+    "capture": "Actual MissionScreen and six-step MissionHubTour; original local media, source-aligned insets and approved Shop wording override; headless Flutter",
+    "fractionDifferent": 0.10273005680977265,
+    "comparison": "23115-62389-headless-comparison.png",
+    "accepted": false,
+    "limitations": [
+      "Native system glyphs/gesture line are not drawn",
+      "Capture host does not inject Navigation badge data",
+      "Complete Sponsored/Notification source artwork is pending",
+      "Source pointer artwork and reference shelf counts remain different",
+      "Android APK/Profile interaction and motion are unverified"
+    ]
+  },
+  {
+    "frame": "23115-62556",
+    "width": 402,
+    "height": 874,
+    "capture": "Actual MissionScreen and six-step MissionHubTour; original local media, source-aligned insets and approved Shop wording override; headless Flutter",
+    "fractionDifferent": 0.07844644056604848,
+    "comparison": "23115-62556-headless-comparison.png",
+    "accepted": false,
+    "limitations": [
+      "Native system glyphs/gesture line are not drawn",
+      "Capture host does not inject Navigation badge data",
+      "Complete Sponsored/Notification source artwork is pending",
+      "Source pointer artwork and reference shelf counts remain different",
+      "Android APK/Profile interaction and motion are unverified"
+    ]
+  },
+  {
+    "frame": "23115-62723",
+    "width": 402,
+    "height": 874,
+    "capture": "Actual MissionScreen and six-step MissionHubTour; original local media, source-aligned insets and approved Shop wording override; headless Flutter",
+    "fractionDifferent": 0.12172262258501543,
+    "comparison": "23115-62723-headless-comparison.png",
+    "accepted": false,
+    "limitations": [
+      "Native system glyphs/gesture line are not drawn",
+      "Capture host does not inject Navigation badge data",
+      "Complete Sponsored/Notification source artwork is pending",
+      "Source pointer artwork and reference shelf counts remain different",
+      "Android APK/Profile interaction and motion are unverified"
+    ]
+  },
+  {
+    "frame": "23115-62890",
+    "width": 402,
+    "height": 874,
+    "capture": "Actual MissionScreen and six-step MissionHubTour; original local media, source-aligned insets and approved Shop wording override; headless Flutter",
+    "fractionDifferent": 0.12408495281031912,
+    "comparison": "23115-62890-headless-comparison.png",
+    "accepted": false,
+    "limitations": [
+      "Native system glyphs/gesture line are not drawn",
+      "Capture host does not inject Navigation badge data",
+      "Complete Sponsored/Notification source artwork is pending",
+      "Source pointer artwork and reference shelf counts remain different",
+      "Android APK/Profile interaction and motion are unverified"
+    ]
+  },
+  {
+    "frame": "23115-63057",
+    "width": 402,
+    "height": 874,
+    "capture": "Actual MissionScreen and six-step MissionHubTour; original local media, source-aligned insets and approved Shop wording override; headless Flutter",
+    "fractionDifferent": 0.10763687284401789,
+    "comparison": "23115-63057-headless-comparison.png",
+    "accepted": false,
+    "limitations": [
+      "Native system glyphs/gesture line are not drawn",
+      "Capture host does not inject Navigation badge data",
+      "Complete Sponsored/Notification source artwork is pending",
+      "Source pointer artwork and reference shelf counts remain different",
+      "Android APK/Profile interaction and motion are unverified"
+    ]
+  }
+]

@@ -1,0 +1,304 @@
+Waiting for another flutter command to release the startup lock...
+00:00 +0: loading D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52483
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.bb926d0a/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -1: loading D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52485
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.261ed6c7/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -2: loading D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52488
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.7561f3f2/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -3: loading D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52491
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.5467d24d/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -4: loading D:/projects/My-Game/apps/design_system_viewer/test/games_gallery_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/games_gallery_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52494
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.5fece2a7/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -5: loading D:/projects/My-Game/apps/design_system_viewer/test/icon_browser_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/icon_browser_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52496
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.3ac078c9/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -6: loading D:/projects/My-Game/apps/design_system_viewer/test/identity_wiring_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/identity_wiring_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52498
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.e2250dcb/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -7: loading D:/projects/My-Game/apps/design_system_viewer/test/inspector_copy_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/inspector_copy_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52500
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.cbbcab7f/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -8: loading D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52502
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.68163ab7/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -9: loading D:/projects/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52504
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.571c8c1c/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -10: loading D:/projects/My-Game/apps/design_system_viewer/test/page_scaffold_gallery_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/page_scaffold_gallery_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52505
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.4236d48b/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -11: loading D:/projects/My-Game/apps/design_system_viewer/test/persian_font_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/persian_font_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52509
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.63c24ca/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -12: loading D:/projects/My-Game/apps/design_system_viewer/test/readiness_controls_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/readiness_controls_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52510
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.fbf0ff4a/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -13: loading D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart": Connection closed before test suite loaded.
+Shell: [ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Shell: Exception: SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 52511
+Shell: Stack trace: #0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+Shell: #1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+Shell: #2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+Shell: #3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+Shell: #4      Socket.startConnect (dart:io/socket.dart:918:21)
+Shell: #5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+Shell: #6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+Shell: #7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+Shell: #8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+Shell: #9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+Shell: #10     _WebSocketImpl.connect (dart:_http/websocket_impl.dart:1346:10)
+Shell: #11     WebSocket.connect (dart:_http/websocket.dart:348:24)
+Shell: #12     main (file:///C:/Users/PC/AppData/Local/Packages/openai.codex_2p2nqsd0c76g0/AC/%23!sandbox.%7B46fb6e28-fbde-4657-a990-014f6a94bdd2%7D/Temp/flutter_tools.1c5dda2f/flutter_test_listener.fac45951/listener.dart:52:13)
+Shell: #13     _runMain.<anonymous closure> (dart:ui/hooks.dart:430:23)
+Shell: #14     _delayEntrypointInvocation.<anonymous closure> (dart:isolate-patch/isolate_patch.dart:313:19)
+Shell: #15     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:192:12)
+Shell: 
+00:00 +0 -14: loading D:/projects/My-Game/apps/design_system_viewer/test/window_minimum_test.dart [E]
+  Failed to load "D:/projects/My-Game/apps/design_system_viewer/test/window_minimum_test.dart": Connection closed before test suite loaded.
+00:00 +0 -14: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: loading D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart
+  D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart: loading D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart
+  D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart: loading D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart
+  D:/projects/My-Game/apps/design_system_viewer/test/games_gallery_test.dart: loading D:/projects/My-Game/apps/design_system_viewer/test/games_gallery_test.dart
+  ... and 10 more

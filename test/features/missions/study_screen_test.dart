@@ -169,8 +169,12 @@ void main() {
 }
 
 Widget _host(GoRouter router, MissionsRepository repository) {
-  return ProviderScope(
+  final container = ProviderContainer(
     overrides: [missionsRepositoryProvider.overrideWithValue(repository)],
+  );
+  addTearDown(container.dispose);
+  return UncontrolledProviderScope(
+    container: container,
     child: MaterialApp.router(
       theme: AppThemeFactory.build(
         brightness: Brightness.dark,

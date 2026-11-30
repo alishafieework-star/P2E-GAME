@@ -136,6 +136,7 @@ class MissionCategoryTile extends StatelessWidget {
                   const SizedBox(height: MissionMetrics.gap),
                   if (wide)
                     Row(
+                      crossAxisAlignment: CrossAxisAlignment.end,
                       children: [
                         Expanded(
                           child: Column(

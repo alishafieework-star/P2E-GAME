@@ -1,0 +1,295 @@
+{
+  "source": {
+    "fileKey": "fIJ70UuEUkL93YMFsNeket",
+    "readOnly": true,
+    "date": "2026-11-29",
+    "scope": "Mission Hub six-step Tour only; remaining17 tours stay in the master audit ledger",
+    "metadata": "docs/reports/Mission/evidence/live-metadata-20261129.json",
+    "copyEvidence": "docs/reports/Mission/evidence/repair-stage002-tour",
+    "behaviorDecision": "D-225"
+  },
+  "viewport": {
+    "width": 402,
+    "height": 874,
+    "statusInset": 54,
+    "headerHeight": 64,
+    "navigatorHeight": 80
+  },
+  "steps": [
+    {
+      "frameId": "23115:62222",
+      "target": "missions.page.app-bar.history",
+      "focusShape": "control",
+      "title": "Quest history",
+      "body": "Every quest you finished and every point you claimed, in one list.",
+      "nextLabel": "Next",
+      "geometry": [
+        {
+          "part": "focusRing",
+          "id": "23115:62227",
+          "bounds": [
+            281.5,
+            53.5,
+            65,
+            65
+          ]
+        },
+        {
+          "part": "tip",
+          "id": "23115:62228",
+          "bounds": [
+            86,
+            136,
+            300,
+            136
+          ]
+        },
+        {
+          "part": "arrow",
+          "id": "23115:62252",
+          "bounds": [
+            220,
+            -10,
+            16,
+            20
+          ]
+        }
+      ],
+      "runtimeCopyOverride": {
+        "decision": "D-228",
+        "en": {
+          "title": "Shop history",
+          "body": "Your purchases and redemptions, with their status and receipts, in one list."
+        },
+        "fa": {
+          "title": "تاریخچهٔ فروشگاه",
+          "body": "خریدها و دریافت‌هایت را همراه با وضعیت و رسیدشان در یک فهرست ببین."
+        }
+      }
+    },
+    {
+      "frameId": "23115:62389",
+      "target": "missions.slider.hero",
+      "focusShape": "section",
+      "title": "Campaigns",
+      "body": "Step-by-step campaigns from game studios. Finish every step for the big reward.",
+      "nextLabel": "Next",
+      "geometry": [
+        {
+          "part": "focusRing",
+          "id": "23115:62394",
+          "bounds": [
+            7.5,
+            171.5,
+            387,
+            197
+          ]
+        },
+        {
+          "part": "tip",
+          "id": "23115:62395",
+          "bounds": [
+            52,
+            386,
+            300,
+            136
+          ]
+        },
+        {
+          "part": "arrow",
+          "id": "23115:62419",
+          "bounds": [
+            141,
+            -10,
+            16,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "frameId": "23115:62556",
+      "target": "missions.sponsored.card",
+      "focusShape": "section",
+      "title": "Sponsored quest",
+      "body": "A studio pays to show this quest here. It earns points like any other quest.",
+      "nextLabel": "Next",
+      "geometry": [
+        {
+          "part": "focusRing",
+          "id": "23115:62561",
+          "bounds": [
+            7.5,
+            453,
+            387,
+            291
+          ]
+        },
+        {
+          "part": "tip",
+          "id": "23115:62562",
+          "bounds": [
+            52,
+            300,
+            300,
+            136
+          ]
+        },
+        {
+          "part": "arrow",
+          "id": "23115:62586",
+          "bounds": [
+            141,
+            126,
+            16,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "frameId": "23115:62723",
+      "target": "missions.categories",
+      "focusShape": "section",
+      "title": "Mission groups",
+      "body": "Games, partner apps, platform tasks, bug testing and surveys. Each card shows what it can pay; tap one to see its missions.",
+      "nextLabel": "Next",
+      "geometry": [
+        {
+          "part": "focusRing",
+          "id": "23115:62728",
+          "bounds": [
+            7.5,
+            229,
+            387,
+            557
+          ]
+        },
+        {
+          "part": "tip",
+          "id": "23115:62729",
+          "bounds": [
+            52,
+            58,
+            300,
+            154
+          ]
+        },
+        {
+          "part": "arrow",
+          "id": "23115:62753",
+          "bounds": [
+            141,
+            144,
+            16,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "frameId": "23115:62890",
+      "target": "missions.ready.card:*",
+      "focusShape": "section",
+      "title": "Ready to claim",
+      "body": "Finished quests wait here. Tap Claim to move the points to your wallet.",
+      "nextLabel": "Next",
+      "geometry": [
+        {
+          "part": "focusRing",
+          "id": "23115:62895",
+          "bounds": [
+            7.5,
+            173,
+            387,
+            329
+          ]
+        },
+        {
+          "part": "tip",
+          "id": "23115:62896",
+          "bounds": [
+            52,
+            518,
+            300,
+            136
+          ]
+        },
+        {
+          "part": "arrow",
+          "id": "23115:62920",
+          "bounds": [
+            141,
+            -10,
+            16,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "frameId": "23115:63057",
+      "target": "missions.waiting.card:*",
+      "focusShape": "section",
+      "title": "Waiting for confirmation",
+      "body": "Done, but a partner still has to check it. Once they confirm, it moves to Ready to claim.",
+      "nextLabel": "Got it",
+      "geometry": [
+        {
+          "part": "focusRing",
+          "id": "23115:63062",
+          "bounds": [
+            7.5,
+            476,
+            387,
+            291
+          ]
+        },
+        {
+          "part": "tip",
+          "id": "23115:63063",
+          "bounds": [
+            52,
+            324,
+            300,
+            136
+          ]
+        },
+        {
+          "part": "arrow",
+          "id": "23115:63087",
+          "bounds": [
+            141,
+            126,
+            16,
+            20
+          ]
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "pointer": {
+      "nodeId": "23115:62252",
+      "evidence": "docs/reports/Mission/evidence/repair-stage002-tour/pointer-source.png",
+      "format": "composited read-only get_screenshot PNG",
+      "naturalSize": [
+        16,
+        20
+      ],
+      "alpha": "all pixels opaque; includes screenshot background",
+      "productionAccepted": false,
+      "reason": "Rejected as runtime artwork; original SVG download remains pending"
+    },
+    "dotPaintOutset": 2,
+    "evidence": "TourStepDot image inset -2px beyond20/16px layout slots in live tip contexts"
+  },
+  "focusRings": {
+    "history": {
+      "sourceNodeId": "23115:62227",
+      "outerRadius": 20.5,
+      "greyRadius": 17.5,
+      "targetRadius": 12
+    }
+  }
+}

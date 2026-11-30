@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0",
+  "run": "20261129T122748604Z",
+  "head": "1b80a3ad6f3cf139696a5dacd61b8e473f9a0e69",
+  "method": "Read retained runtime logs, inspect current test/token sources and compare selected files with HEAD. No baseline execution or gate exception.",
+  "counts": {
+    "root": 54,
+    "ds": 11
+  },
+  "rootGroupsByTestPath": {
+    "golden": 22,
+    "authNonGolden": 11,
+    "tour": 9,
+    "shop": 8,
+    "other": 4
+  },
+  "dsGroups": {
+    "loading": 2,
+    "navigationPress": 1,
+    "obsoleteScaleExpectation": 1,
+    "appIconGoldenDimensions": 7
+  },
+  "findings": [
+    {
+      "id": "DS-SCALE",
+      "evidence": "test-ds.log:1487-1488; icon_library_test.dart expects0.98 while generated ButtonMotion.pressedScale is0.97 under D-136",
+      "certainty": "source mismatch exists unchanged in HEAD",
+      "resolution": "Review stale test expectation against approved motion; do not revert production motion to satisfy it."
+    },
+    {
+      "id": "DS-APPICON-GOLDENS",
+      "evidence": "test-ds.log:1829 and corresponding six other cases; master800x3120, runtime800x3240",
+      "certainty": "observed dimension mismatch; cause of added height not established",
+      "resolution": "Inspect Gallery/source/baseline review; no automatic golden regeneration."
+    },
+    {
+      "id": "DS-LOADING",
+      "evidence": "test-ds.log:255-270; TextStyle interpolation between inherit:true Outfit and inherit:false default Roboto; later cascade errors",
+      "certainty": "initial assertion identified; repair not verified",
+      "resolution": "Inspect style/theme transition in button loading harness/component without changing source typography."
+    },
+    {
+      "id": "DS-NAVIGATION",
+      "evidence": "test-ds.log:1432-1433; expected press scale less than1, actual1",
+      "certainty": "observed assertion; gesture timing/component cause unresolved",
+      "resolution": "Inspect delayed gesture recognition and approved press duration before any implementation change."
+    },
+    {
+      "id": "ROOT",
+      "evidence": "full-suite-failure-inventory.json and original test-root.log",
+      "certainty": "54 observed failures, not all causally established as pre-existing",
+      "resolution": "Await scope decision; do not waive failures or mutate unrelated Mission/Auth/Shop work."
+    }
+  ],
+  "selectedSourceFilesUnchangedFromHead": [
+    {
+      "path": "packages/design_system/test/icons/icon_library_test.dart",
+      "sha256": "45A078CFCADC4E1F0662ED26B1062490C7AE25D99C3D6F7E95AFF26B04EDB18D"
+    },
+    {
+      "path": "packages/design_system/lib/src/tokens/generated/button_motion.g.dart",
+      "sha256": "36C7D7F7EFA0214E3F3BC0CDA2BBB777D13BC88E3F3879DF1A195A07746F9997"
+    },
+    {
+      "path": "design/engineering/button_motion.json",
+      "sha256": "9F5926E6ECFEC0BF282310CA9115183962E246F4CCBA8691C62499C73CE6C733"
+    },
+    {
+      "path": "packages/design_system/test/goldens/readiness_goldens_test.dart",
+      "sha256": "3B2CC3527DB43347A5BABBECE18D79A2F5C6C16C500E5FCE6B30D16FA39727F3"
+    },
+    {
+      "path": "packages/design_system/test/readiness/button_loading_test.dart",
+      "sha256": "6F5B563ACB0E1F649A8F43506BF096E49F93D442499292BEC9831E5880284C44"
+    },
+    {
+      "path": "packages/design_system/test/navigation/navigation_bar_test.dart",
+      "sha256": "989F237F222FD940C13297C252057F889B47CB798DB22AE15C19F7402B6E494E"
+    }
+  ],
+  "blanketPreexistingClaim": false,
+  "gateExceptionApproved": false
+}

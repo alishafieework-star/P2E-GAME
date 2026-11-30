@@ -1,0 +1,31 @@
+{
+  "expand": {
+    "moduleOrder": [
+      "slider",
+      "sponsored",
+      "categories",
+      "ready",
+      "waiting"
+    ],
+    "slides": 3,
+    "launchTarget": "eight_ball_pool",
+    "sampleRewardCount": 2,
+    "variableRewards": "passed",
+    "invalidPayloadsRejected": 4
+  },
+  "beta": {
+    "moduleOrder": [
+      "waiting",
+      "ready",
+      "categories",
+      "sponsored",
+      "slider"
+    ],
+    "slides": 5,
+    "launchTarget": "eight_ball_pool",
+    "sampleRewardCount": 2,
+    "variableRewards": "passed",
+    "invalidPayloadsRejected": 4
+  },
+  "unauthenticatedStatus": 401
+}

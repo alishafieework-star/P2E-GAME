@@ -1,0 +1,86 @@
+{
+  "readOnly": true,
+  "interpretation": "Bundled static faces declare the intended weights. This does not establish the cause or acceptance of source/runtime raster differences.",
+  "faces": [
+    {
+      "weight": 400,
+      "fileWeight": 400,
+      "fsSelection": 192,
+      "macStyle": 0,
+      "names": [
+        {
+          "id": 1,
+          "value": "Outfit"
+        },
+        {
+          "id": 2,
+          "value": "Regular"
+        }
+      ]
+    },
+    {
+      "weight": 500,
+      "fileWeight": 500,
+      "fsSelection": 192,
+      "macStyle": 0,
+      "names": [
+        {
+          "id": 1,
+          "value": "Outfit Medium"
+        },
+        {
+          "id": 2,
+          "value": "Regular"
+        },
+        {
+          "id": 16,
+          "value": "Outfit"
+        },
+        {
+          "id": 17,
+          "value": "Medium"
+        }
+      ]
+    },
+    {
+      "weight": 600,
+      "fileWeight": 600,
+      "fsSelection": 192,
+      "macStyle": 0,
+      "names": [
+        {
+          "id": 1,
+          "value": "Outfit SemiBold"
+        },
+        {
+          "id": 2,
+          "value": "Regular"
+        },
+        {
+          "id": 16,
+          "value": "Outfit"
+        },
+        {
+          "id": 17,
+          "value": "SemiBold"
+        }
+      ]
+    },
+    {
+      "weight": 700,
+      "fileWeight": 700,
+      "fsSelection": 160,
+      "macStyle": 1,
+      "names": [
+        {
+          "id": 1,
+          "value": "Outfit"
+        },
+        {
+          "id": 2,
+          "value": "Bold"
+        }
+      ]
+    }
+  ]
+}

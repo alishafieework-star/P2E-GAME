@@ -1,0 +1,1288 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-11-29",
+  "sourceDocuments": [
+    "settings-implementation-prd-v2.md",
+    "settings-wireframe-navigation-audit-v2.md"
+  ],
+  "scope": "source-to-existing-family migration inventory; no runtime navigation changes",
+  "frames": [
+    {
+      "phase": "02",
+      "nodeId": "23168:224050",
+      "representation": "Page / frame",
+      "family": "account.menu",
+      "currentPublicRoute": "/account",
+      "migration": "replace composition; retain public entry",
+      "openItems": [],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "02",
+      "nodeId": "23168:224112",
+      "representation": "Expand",
+      "family": "account.menu",
+      "currentPublicRoute": "/account",
+      "migration": "replace composition; retain public entry",
+      "openItems": [],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "02",
+      "nodeId": "23168:224175",
+      "representation": "Modal / Sheet",
+      "family": "account.switch",
+      "currentPublicRoute": "/account/switch",
+      "migration": "retain host sheet; replace data/selection",
+      "openItems": [
+        "OPEN-05"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:224267",
+      "representation": "Page / frame",
+      "family": "profile",
+      "currentPublicRoute": "/profile",
+      "migration": "replace composition; retain Account/Mission entry",
+      "openItems": [],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:224346",
+      "representation": "Expand",
+      "family": "profile",
+      "currentPublicRoute": "/profile",
+      "migration": "replace composition; retain Account/Mission entry",
+      "openItems": [],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "02",
+      "nodeId": "23168:224480",
+      "representation": "Modal / Sheet",
+      "family": "account.help",
+      "currentPublicRoute": "/account/help",
+      "migration": "Help & FAQ opens Help Center directly; this modal entry trigger deliberately remains open under D-232/D-233",
+      "openItems": [
+        "OPEN-01"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "02",
+      "nodeId": "23168:224555",
+      "representation": "Modal / Sheet",
+      "family": "account.signout",
+      "currentPublicRoute": "/account/signout",
+      "migration": "retain confirmation; completion pending",
+      "openItems": [
+        "OPEN-17"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:224630",
+      "representation": "Page / frame",
+      "family": "account.edit",
+      "currentPublicRoute": "/account/edit",
+      "migration": "replace composition; preserve profile save contract",
+      "openItems": [
+        "OPEN-08",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:224692",
+      "representation": "Keyboard",
+      "family": "account.edit",
+      "currentPublicRoute": "/account/edit",
+      "migration": "replace composition; preserve profile save contract",
+      "openItems": [
+        "OPEN-08",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:224754",
+      "representation": "Expand",
+      "family": "account.edit",
+      "currentPublicRoute": "/account/edit",
+      "migration": "replace composition; preserve profile save contract",
+      "openItems": [
+        "OPEN-08",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:224817",
+      "representation": "Page / frame",
+      "family": "account.achievements",
+      "currentPublicRoute": "/account/achievements",
+      "migration": "replace composition; retain destination",
+      "openItems": [],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:224886",
+      "representation": "Expand",
+      "family": "account.achievements",
+      "currentPublicRoute": "/account/achievements",
+      "migration": "replace composition; retain destination",
+      "openItems": [],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:224956",
+      "representation": "Page / frame",
+      "family": "account.games",
+      "currentPublicRoute": "/account/games",
+      "migration": "replace composition; preserve public games callbacks",
+      "openItems": [],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:224992",
+      "representation": "Expand",
+      "family": "account.invite",
+      "currentPublicRoute": "/account/invite",
+      "migration": "replace composition; QR is a hosted sheet",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:225306",
+      "representation": "Page / frame",
+      "family": "account.invite",
+      "currentPublicRoute": "/account/invite",
+      "migration": "replace composition; QR is a hosted sheet",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "03",
+      "nodeId": "23168:225620",
+      "representation": "Modal / Sheet",
+      "family": "account.invite",
+      "currentPublicRoute": "/account/invite",
+      "migration": "replace composition; QR is a hosted sheet",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:226183",
+      "representation": "Page / frame",
+      "family": "account.security",
+      "currentPublicRoute": "/account/security",
+      "migration": "replace composition; preserve callers",
+      "openItems": [],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:226214",
+      "representation": "Page / frame",
+      "family": "account.linked",
+      "currentPublicRoute": "/account/linked-accounts",
+      "migration": "replace family; browser/toast are states",
+      "openItems": [
+        "OPEN-19"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:226241",
+      "representation": "Modal / Sheet",
+      "family": "account.linked",
+      "currentPublicRoute": "/account/linked-accounts",
+      "migration": "replace family; browser/toast are states",
+      "openItems": [
+        "OPEN-19"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:226283",
+      "representation": "Browser Sheet",
+      "family": "account.linked",
+      "currentPublicRoute": "/account/linked-accounts",
+      "migration": "replace family; browser/toast are states",
+      "openItems": [
+        "OPEN-19"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:226335",
+      "representation": "State + Toast",
+      "family": "account.linked",
+      "currentPublicRoute": "/account/linked-accounts",
+      "migration": "replace family; browser/toast are states",
+      "openItems": [
+        "OPEN-19"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:226364",
+      "representation": "Modal / Sheet",
+      "family": "account.linked",
+      "currentPublicRoute": "/account/linked-accounts",
+      "migration": "replace family; browser/toast are states",
+      "openItems": [
+        "OPEN-19"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:226404",
+      "representation": "Keyboard",
+      "family": "account.linked",
+      "currentPublicRoute": "/account/linked-accounts",
+      "migration": "replace family; browser/toast are states",
+      "openItems": [
+        "OPEN-19"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:226457",
+      "representation": "Page / frame",
+      "family": "legal",
+      "currentPublicRoute": "/legal/:doc",
+      "migration": "reuse public legal family; initial tab/caller pending",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:226598",
+      "representation": "Expand",
+      "family": "legal",
+      "currentPublicRoute": "/legal/:doc",
+      "migration": "reuse public legal family; initial tab/caller pending",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:226739",
+      "representation": "Tab state",
+      "family": "legal",
+      "currentPublicRoute": "/legal/:doc",
+      "migration": "reuse public legal family; initial tab/caller pending",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:226869",
+      "representation": "Expand",
+      "family": "legal",
+      "currentPublicRoute": "/legal/:doc",
+      "migration": "reuse public legal family; initial tab/caller pending",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227000",
+      "representation": "Page / frame",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "new step family; preserve Shop/Account caller context",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227053",
+      "representation": "Page / frame",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "new step family; preserve Shop/Account caller context",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227083",
+      "representation": "Page / frame",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "new step family; preserve Shop/Account caller context",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227129",
+      "representation": "Camera",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "new step family; preserve Shop/Account caller context",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227131",
+      "representation": "Page / frame",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "new step family; preserve Shop/Account caller context",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227179",
+      "representation": "Camera",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "same KYC family; step and keyboard states",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227181",
+      "representation": "Page / frame",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "same KYC family; step and keyboard states",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227240",
+      "representation": "Camera",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "same KYC family; step and keyboard states",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227242",
+      "representation": "Page / frame",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "same KYC family; step and keyboard states",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227259",
+      "representation": "Page / frame",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "same KYC family; step and keyboard states",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227276",
+      "representation": "Keyboard",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "same KYC family; step and keyboard states",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227295",
+      "representation": "Keyboard",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "same KYC family; step and keyboard states",
+      "openItems": [
+        "OPEN-03",
+        "OPEN-16"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "07",
+      "nodeId": "23168:227315",
+      "representation": "Page / frame",
+      "family": "account.addresses",
+      "currentPublicRoute": null,
+      "migration": "new family; Shop enters map directly",
+      "openItems": [
+        "OPEN-04",
+        "OPEN-12"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "07",
+      "nodeId": "23168:227330",
+      "representation": "Page / frame",
+      "family": "account.addresses",
+      "currentPublicRoute": null,
+      "migration": "new family; Shop enters map directly",
+      "openItems": [
+        "OPEN-04",
+        "OPEN-12"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "07",
+      "nodeId": "23168:227356",
+      "representation": "Page / frame",
+      "family": "account.addresses",
+      "currentPublicRoute": null,
+      "migration": "new family; Shop enters map directly",
+      "openItems": [
+        "OPEN-04",
+        "OPEN-12"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "07",
+      "nodeId": "23168:227388",
+      "representation": "Page / frame",
+      "family": "account.addresses",
+      "currentPublicRoute": null,
+      "migration": "new family; Shop enters map directly",
+      "openItems": [
+        "OPEN-04",
+        "OPEN-12"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "07",
+      "nodeId": "23168:227413",
+      "representation": "Keyboard",
+      "family": "account.addresses",
+      "currentPublicRoute": null,
+      "migration": "new family; Shop enters map directly",
+      "openItems": [
+        "OPEN-04",
+        "OPEN-12"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "07",
+      "nodeId": "23168:227447",
+      "representation": "Keyboard",
+      "family": "account.addresses",
+      "currentPublicRoute": null,
+      "migration": "new family; Shop enters map directly",
+      "openItems": [
+        "OPEN-04",
+        "OPEN-12"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227475",
+      "representation": "State",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "alternative results of one flow; no timed success",
+      "openItems": [
+        "OPEN-03"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227524",
+      "representation": "State",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "alternative results of one flow; no timed success",
+      "openItems": [
+        "OPEN-03"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227575",
+      "representation": "State",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "alternative results of one flow; no timed success",
+      "openItems": [
+        "OPEN-03"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:227624",
+      "representation": "State",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "alternative results of one flow; no timed success",
+      "openItems": [
+        "OPEN-03"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "04",
+      "nodeId": "23168:227674",
+      "representation": "Expand",
+      "family": "account.settings",
+      "currentPublicRoute": "/account/settings",
+      "migration": "replace composition; retain callers",
+      "openItems": [
+        "OPEN-17",
+        "OPEN-18"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "04",
+      "nodeId": "23168:227738",
+      "representation": "Page / frame",
+      "family": "account.settings",
+      "currentPublicRoute": "/account/settings",
+      "migration": "replace composition; retain callers",
+      "openItems": [
+        "OPEN-17",
+        "OPEN-18"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "04",
+      "nodeId": "23168:227803",
+      "representation": "Expand",
+      "family": "account.sound",
+      "currentPublicRoute": null,
+      "migration": "new preference family; HTML5 effects need contract",
+      "openItems": [
+        "OPEN-13"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "04",
+      "nodeId": "23168:227906",
+      "representation": "Page / frame",
+      "family": "account.sound",
+      "currentPublicRoute": null,
+      "migration": "new preference family; HTML5 effects need contract",
+      "openItems": [
+        "OPEN-13"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "09",
+      "nodeId": "23168:228010",
+      "representation": "Expand",
+      "family": "account.storage",
+      "currentPublicRoute": null,
+      "migration": "new storage/cache family",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "09",
+      "nodeId": "23168:228054",
+      "representation": "Page / frame",
+      "family": "account.storage",
+      "currentPublicRoute": null,
+      "migration": "new storage/cache family",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "09",
+      "nodeId": "23168:228098",
+      "representation": "Expand",
+      "family": "account.storage",
+      "currentPublicRoute": null,
+      "migration": "new storage/cache family",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "09",
+      "nodeId": "23168:228178",
+      "representation": "Page / frame",
+      "family": "account.storage",
+      "currentPublicRoute": null,
+      "migration": "new storage/cache family",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:228259",
+      "representation": "Expand",
+      "family": "account.devices",
+      "currentPublicRoute": "/account/other-devices",
+      "migration": "replace legacy sheet with page and child sign-out sheet",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:228297",
+      "representation": "Page / frame",
+      "family": "account.devices",
+      "currentPublicRoute": "/account/other-devices",
+      "migration": "replace legacy sheet with page and child sign-out sheet",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:228335",
+      "representation": "Modal / Sheet",
+      "family": "account.devices",
+      "currentPublicRoute": "/account/other-devices",
+      "migration": "replace legacy sheet with page and child sign-out sheet",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:228387",
+      "representation": "Page / frame",
+      "family": "account.two-step",
+      "currentPublicRoute": null,
+      "migration": "new family; independent from account password",
+      "openItems": [
+        "OPEN-19"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:228419",
+      "representation": "Modal / Sheet",
+      "family": "account.two-step",
+      "currentPublicRoute": null,
+      "migration": "new family; independent from account password",
+      "openItems": [
+        "OPEN-19"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:228464",
+      "representation": "Modal / Sheet",
+      "family": "account.two-step",
+      "currentPublicRoute": null,
+      "migration": "new family; independent from account password",
+      "openItems": [
+        "OPEN-19"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:228515",
+      "representation": "Keyboard",
+      "family": "account.two-step",
+      "currentPublicRoute": null,
+      "migration": "new family; independent from account password",
+      "openItems": [
+        "OPEN-19"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:228568",
+      "representation": "Expand",
+      "family": "account.privacy",
+      "currentPublicRoute": null,
+      "migration": "new shared-caller family with Points & level sheet",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:228612",
+      "representation": "Page / frame",
+      "family": "account.privacy",
+      "currentPublicRoute": null,
+      "migration": "new shared-caller family with Points & level sheet",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "06",
+      "nodeId": "23168:228656",
+      "representation": "Modal / Sheet",
+      "family": "account.privacy",
+      "currentPublicRoute": null,
+      "migration": "new shared-caller family with Points & level sheet",
+      "openItems": [
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "09",
+      "nodeId": "23168:228720",
+      "representation": "Expand",
+      "family": "account.responsible",
+      "currentPublicRoute": "/account/responsible-play",
+      "migration": "replace composition and capability binding",
+      "openItems": [
+        "OPEN-14"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "09",
+      "nodeId": "23168:228799",
+      "representation": "Page / frame",
+      "family": "account.responsible",
+      "currentPublicRoute": "/account/responsible-play",
+      "migration": "replace composition and capability binding",
+      "openItems": [
+        "OPEN-14"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "09",
+      "nodeId": "23168:228878",
+      "representation": "Modal / Sheet",
+      "family": "account.responsible",
+      "currentPublicRoute": "/account/responsible-play",
+      "migration": "replace composition and capability binding",
+      "openItems": [
+        "OPEN-14"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "09",
+      "nodeId": "23168:228996",
+      "representation": "Modal / Sheet",
+      "family": "account.responsible",
+      "currentPublicRoute": "/account/responsible-play",
+      "migration": "replace composition and capability binding",
+      "openItems": [
+        "OPEN-14"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "09",
+      "nodeId": "23168:229090",
+      "representation": "Modal / Sheet",
+      "family": "account.responsible",
+      "currentPublicRoute": "/account/responsible-play",
+      "migration": "replace composition and capability binding",
+      "openItems": [
+        "OPEN-14"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "10",
+      "nodeId": "23168:229193",
+      "representation": "Page / frame",
+      "family": "account.delete",
+      "currentPublicRoute": "/account/delete-account",
+      "migration": "expand initiation sheet into confirmed multi-step flow",
+      "openItems": [
+        "OPEN-02",
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "10",
+      "nodeId": "23168:229225",
+      "representation": "Page / frame",
+      "family": "account.delete",
+      "currentPublicRoute": "/account/delete-account",
+      "migration": "expand initiation sheet into confirmed multi-step flow",
+      "openItems": [
+        "OPEN-02",
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "10",
+      "nodeId": "23168:229247",
+      "representation": "State",
+      "family": "account.delete",
+      "currentPublicRoute": "/account/delete-account",
+      "migration": "expand initiation sheet into confirmed multi-step flow",
+      "openItems": [
+        "OPEN-02",
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "10",
+      "nodeId": "23168:229273",
+      "representation": "State",
+      "family": "account.delete",
+      "currentPublicRoute": "/account/delete-account",
+      "migration": "expand initiation sheet into confirmed multi-step flow",
+      "openItems": [
+        "OPEN-02",
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "10",
+      "nodeId": "23168:229299",
+      "representation": "State",
+      "family": "account.delete",
+      "currentPublicRoute": "/account/delete-account",
+      "migration": "expand initiation sheet into confirmed multi-step flow",
+      "openItems": [
+        "OPEN-02",
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "10",
+      "nodeId": "23168:229325",
+      "representation": "State",
+      "family": "account.delete",
+      "currentPublicRoute": "/account/delete-account",
+      "migration": "expand initiation sheet into confirmed multi-step flow",
+      "openItems": [
+        "OPEN-02",
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "10",
+      "nodeId": "23168:229349",
+      "representation": "Modal / Sheet",
+      "family": "account.delete",
+      "currentPublicRoute": "/account/delete-account",
+      "migration": "expand initiation sheet into confirmed multi-step flow",
+      "openItems": [
+        "OPEN-02",
+        "OPEN-08"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "04",
+      "nodeId": "23168:229424",
+      "representation": "Page / frame",
+      "family": "account.appearance",
+      "currentPublicRoute": null,
+      "migration": "new Dark reference; Light activation deferred",
+      "openItems": [
+        "D-231"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "04",
+      "nodeId": "23168:229452",
+      "representation": "Page / frame",
+      "family": "account.language",
+      "currentPublicRoute": null,
+      "migration": "new preference route; release activation policy retained",
+      "openItems": [
+        "D-206",
+        "D-207"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "08",
+      "nodeId": "23168:229477",
+      "representation": "Modal / Sheet",
+      "family": "account.identity",
+      "currentPublicRoute": null,
+      "migration": "hosted sheet on ID details, not independent step",
+      "openItems": [
+        "OPEN-03"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:229543",
+      "representation": "Modal / Sheet",
+      "family": "account.password",
+      "currentPublicRoute": "/account/change-password",
+      "migration": "expand modal into reset-channel/verification/new-password family",
+      "openItems": [
+        "OPEN-15"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:229592",
+      "representation": "Keyboard",
+      "family": "account.password",
+      "currentPublicRoute": "/account/change-password",
+      "migration": "expand modal into reset-channel/verification/new-password family",
+      "openItems": [
+        "OPEN-15"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:229642",
+      "representation": "Modal / Sheet",
+      "family": "account.password",
+      "currentPublicRoute": "/account/change-password",
+      "migration": "expand modal into reset-channel/verification/new-password family",
+      "openItems": [
+        "OPEN-15"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:229685",
+      "representation": "Page / frame",
+      "family": "account.password",
+      "currentPublicRoute": "/account/change-password",
+      "migration": "expand modal into reset-channel/verification/new-password family",
+      "openItems": [
+        "OPEN-15"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:229711",
+      "representation": "Page / frame",
+      "family": "account.password",
+      "currentPublicRoute": "/account/change-password",
+      "migration": "expand modal into reset-channel/verification/new-password family",
+      "openItems": [
+        "OPEN-15"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:229737",
+      "representation": "Page / frame",
+      "family": "account.password",
+      "currentPublicRoute": "/account/change-password",
+      "migration": "expand modal into reset-channel/verification/new-password family",
+      "openItems": [
+        "OPEN-15"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    },
+    {
+      "phase": "05",
+      "nodeId": "23168:229791",
+      "representation": "Toast",
+      "family": "account.password",
+      "currentPublicRoute": "/account/change-password",
+      "migration": "expand modal into reset-channel/verification/new-password family",
+      "openItems": [
+        "OPEN-15"
+      ],
+      "implementation": "not_migrated",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+    }
+  ],
+  "legacyOnlyDestinations": [
+    {
+      "route": "/account/plus",
+      "disposition": "Approved temporary Plus destination (D-233); no v2 appearance acceptance implied",
+      "openItem": "OPEN-07"
+    },
+    {
+      "route": "/account/wallet",
+      "disposition": "external Wallet target/source requires reconciliation; do not certify old USD view as new Rial target"
+    },
+    {
+      "route": "/account/add-account",
+      "disposition": "Approved sign-in/registration preserving the current account until new authentication succeeds (D-232)",
+      "openItem": "OPEN-05"
+    },
+    {
+      "route": "/account/top-up",
+      "disposition": "outside new Settings frame partition; retain existing callers"
+    },
+    {
+      "route": "/account/take-a-break",
+      "disposition": "map to responsible-play hosted sheet after confirming callers"
+    },
+    {
+      "route": "/account/support-chat",
+      "disposition": "do not substitute for external Help Center without approval",
+      "openItem": "OPEN-01"
+    }
+  ],
+  "externalExistingCandidates": [
+    {
+      "sourceIntent": "Inventory",
+      "route": "/shop/physical/inventory",
+      "status": "Approved temporary equivalence by owner, D-233",
+      "openItem": "OPEN-07"
+    }
+  ],
+  "decisions": [
+    "D-229",
+    "D-230",
+    "D-231",
+    "D-232",
+    "D-233",
+    "D-234",
+    "D-235",
+    "D-236"
+  ],
+  "approvedActions": [
+    {
+      "decision": "D-232/D-235",
+      "action": "Disabled for now by owner; eventual direct Help Center destination retained; no Phase02 Help Center dependency",
+      "control": "Help & FAQ"
+    },
+    {
+      "route": "/account/edit",
+      "temporary": true,
+      "decision": "D-233",
+      "control": "Manage your My Game account"
+    },
+    {
+      "route": "/account/plus",
+      "temporary": true,
+      "decision": "D-233",
+      "control": "Get My Game Plus"
+    },
+    {
+      "route": "/shop/physical/inventory",
+      "temporary": true,
+      "decision": "D-233",
+      "control": "Inventory"
+    },
+    {
+      "decision": "D-232",
+      "action": "Sign-in/registration; preserve current account until successful new authentication",
+      "control": "Add another account"
+    },
+    {
+      "decision": "D-232",
+      "action": "Shared confirmation on respective hosts; SessionTeardown then main Authentication",
+      "control": "Account Menu Sign Out / Settings Log Out"
+    },
+    {
+      "decision": "D-235",
+      "control": "Switch Account network failure",
+      "action": "Preserve active account; keep Sheet open with Retry; never infer invalid token"
+    },
+    {
+      "decision": "D-235",
+      "control": "My games",
+      "action": "Open My Games family"
+    },
+    {
+      "decision": "D-235",
+      "control": "Terms of Use / Privacy",
+      "action": "Open corresponding tab of shared Legal family"
+    }
+  ],
+  "foundationGate": {
+    "evidence": "evidence/phase-01/phase-01-acceptance.json",
+    "finalFramesAccepted": 0,
+    "nextPhase": "02",
+    "report": "settings-phase-01-report.md",
+    "result": "PASS",
+    "phase": "01"
+  }
+}

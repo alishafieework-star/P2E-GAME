@@ -1,0 +1,28 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/session_adoption_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: failed durable adoption never publishes candidate credentials in memory
+00:00 +1: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: ordered preparation preserves pending financial records and publishes scope only at commit
+00:00 +2: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: roster contains server identities only, with live active identity and detached credential copies
+00:00 +3: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: development logout binding requires server confirmation before local cleanup
+00:00 +4: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: in-flight adoption cannot survive a revoked transition lease
+00:00 +5: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: game failure leaves the scope unpublished and releases preparation
+00:00 +6: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: network failure retains active credentials and does not run teardown; Retry verifies then adopts
+00:00 +7: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: existing confirmation retains route/account on failure and allows Retry
+00:00 +8: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: in-flight adoption cannot survive logout
+00:00 +9: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: web failure leaves the scope unpublished and releases preparation
+00:00 +10: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: selected credentials partition actual account data and reauthentication keeps the same account namespace
+00:00 +11: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry
+00:00 +12: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:00 +13: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:00 +14: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:00 +15: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:00 +16: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: suspend failure leaves the scope unpublished and releases preparation
+00:00 +17: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: a late selected-account response cannot restore a logged-out session
+00:00 +18: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:00 +19: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: push network failure records retry then continues; a stale preparation cannot commit
+00:00 +20: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: push network failure records retry then continues; a stale preparation cannot commit
+00:00 +21: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:00 +22: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:00 +23: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: prepared lease excludes parallel account changes and abort publishes no new user
+00:00 +24: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:00 +25: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:00 +26: All tests passed!

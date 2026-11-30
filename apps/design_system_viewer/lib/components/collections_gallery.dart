@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/player_header_artwork.dart';
 
 import '../l10n/generated/viewer_localizations.dart';
 
@@ -35,6 +36,45 @@ class _CollectionsGalleryState extends State<CollectionsGallery> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              Text(strings.appBarMission),
+              Text(strings.missionHeaderNotice),
+              AppBarContent(
+                elementId: 'gallery.collections.mission-bar',
+                configuration: MissionAppBar(
+                  avatar: const AppBarAvatar(text: 'A'),
+                  wallet: AppBarWallet(
+                    points: '5,325',
+                    unit: strings.appBarUnitSample,
+                    coins: '150',
+                    pointsSemanticLabel: strings.appBarPointsMeaning(
+                      '5,325',
+                      strings.appBarUnitSample,
+                    ),
+                    coinsSemanticLabel: strings.appBarCoinsMeaning('150'),
+                  ),
+                  profile: AppBarAction(
+                    label: strings.appBarProfile,
+                    onPressed: null,
+                  ),
+                  addCoins: AppBarAction(
+                    label: strings.appBarAddCoins,
+                    onPressed: () {},
+                  ),
+                  history: AppBarAction(
+                    label: strings.missionHistoryLabel,
+                    onPressed: () {},
+                  ),
+                  notifications: AppBarAction(
+                    label: strings.missionNotificationLabel,
+                    onPressed: () {},
+                  ),
+                  historyArtwork: const PlayerHistoryArtwork(),
+                  notificationArtwork: const AssetAppIcon(
+                    AppIconId.notifications,
+                    style: AppIconStyle.outline,
+                  ),
+                ),
+              ),
               AppBarContent(
                 elementId: 'gallery.collections.games-bar',
                 configuration: GamesAppBar(

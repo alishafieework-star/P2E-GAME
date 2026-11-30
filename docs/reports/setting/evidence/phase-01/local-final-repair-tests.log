@@ -1,0 +1,40 @@
+00:00 +0: loading D:/projects/My-Game/test/app/bootstrap_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:01 +1: /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:01 +2: /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +3: /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +4: /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +5: /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +6: /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +7: /D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +8: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 2.0×
+00:02 +9: /D:/projects/My-Game/test/features/missions/games_screen_test.dart: Games tabs stay on one route and keep their scroll
+00:03 +10: /D:/projects/My-Game/test/features/missions/mission_screen_test.dart: Sponsored quest launches its server game and explains its placement
+00:03 +11: /D:/projects/My-Game/test/features/missions/platform_screen_test.dart: the platform filter uses only its own options
+00:03 +12: /D:/projects/My-Game/test/features/missions/quest_screen_test.dart: a completed quest claims only from its button
+00:03 +13: /D:/projects/My-Game/test/features/missions/study_screen_test.dart: a survey keeps its answer and does not leave on Back
+00:03 +14: /D:/projects/My-Game/test/app/bootstrap_test.dart: boots fa Brightness.dark with neutral hooks
+00:03 +15: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en light 1.0×
+00:03 +16: /D:/projects/My-Game/test/features/missions/games_screen_test.dart: a game filter applies only from the server result
+00:03 +17: /D:/projects/My-Game/test/features/missions/mission_screen_test.dart: Mission renders server module order
+00:03 +18: /D:/projects/My-Game/test/features/missions/quest_screen_test.dart: Claim Reward on a completed quest asks the server
+00:03 +19: /D:/projects/My-Game/test/app/bootstrap_test.dart: boots fa Brightness.light with neutral hooks
+00:03 +20: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en light 2.0×
+00:04 +21: /D:/projects/My-Game/test/features/missions/mission_screen_test.dart: Mission shows a retry when the read fails
+00:04 +22: /D:/projects/My-Game/test/app/bootstrap_test.dart: boots en Brightness.dark with neutral hooks
+00:04 +23: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns fa dark 1.0×
+00:04 +24: /D:/projects/My-Game/test/features/missions/mission_screen_test.dart: category and View All open their Mission routes
+00:04 +25: /D:/projects/My-Game/test/app/bootstrap_test.dart: boots en Brightness.light with neutral hooks
+00:04 +26: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns fa dark 2.0×
+00:04 +27: /D:/projects/My-Game/test/features/missions/mission_screen_test.dart: a ready quest uses the existing quest card
+00:04 +28: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns fa light 1.0×
+00:04 +29: /D:/projects/My-Game/test/features/missions/mission_screen_test.dart: Claim Reward asks the server once
+00:04 +30: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns fa light 2.0×
+00:04 +31: /D:/projects/My-Game/test/features/missions/mission_screen_test.dart: a repeated success does not play the reward again
+00:04 +32: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Join becomes a full-width Continue that launches the game
+00:04 +33: /D:/projects/My-Game/test/features/missions/mission_screen_test.dart: a task opens the detail stored for its id in en
+00:04 +34: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: an already joined campaign does not play the join again
+00:05 +35: /D:/projects/My-Game/test/features/missions/mission_screen_test.dart: a task opens the detail stored for its id in fa
+00:05 +36: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: a rejected campaign join keeps the action available for retry
+00:05 +37: /D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Campaign steps and the receipt render both server rewards
+00:05 +38: All tests passed!

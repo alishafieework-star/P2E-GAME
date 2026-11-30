@@ -1,0 +1,13 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart: installed Android storage implementation dispatches deleteAllData
+00:00 +1: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: validated candidate awaits real shutdown before adopting and rejects rapid duplicate verification
+00:00 +2: /D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart: installed iOS implementation requires typed removeDataModifiedSince
+00:00 +3: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: invalid OTP and network failure preserve active identity; retry can succeed
+00:00 +4: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: OTP acknowledgement followed by rejected candidate identity never starts shutdown
+00:00 +5: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: shutdown failure preserves old account and allows explicit retry
+00:00 +6: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: dispose during awaited shutdown cannot adopt a late candidate
+00:00 +7: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: logout during awaited shutdown cannot adopt a late candidate
+00:00 +8: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: changing active session after requesting OTP invalidates that flow before verification
+00:00 +9: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: runtime home binding awaits registered game shutdown before credential exchange
+00:00 +10: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: remembered-account cache failure cannot publish new credentials or start game teardown
+00:00 +11: All tests passed!

@@ -33,6 +33,13 @@ void main() {
     testWidgets(
       'Tour reaches every populated ${page.name} section in $locale ${brightness.name} $scale×',
       (tester) async {
+        final originalErrorHandler = FlutterError.onError;
+        final renderingErrors = <String>[];
+        FlutterError.onError = (details) {
+          renderingErrors.add(details.toString());
+          originalErrorHandler?.call(details);
+        };
+        addTearDown(() => FlutterError.onError = originalErrorHandler);
         tester.view.devicePixelRatio = 1;
         tester.view.physicalSize = const Size(402, 874);
         addTearDown(tester.view.reset);
@@ -284,7 +291,12 @@ void main() {
           await tester.pumpAndSettle();
         }
         expect(next, findsNothing);
-        expect(tester.takeException(), isNull);
+        FlutterError.onError = originalErrorHandler;
+        expect(
+          tester.takeException(),
+          isNull,
+          reason: renderingErrors.join('\n'),
+        );
       },
     );
   }

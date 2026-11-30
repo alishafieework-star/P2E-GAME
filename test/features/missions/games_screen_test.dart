@@ -116,13 +116,16 @@ Widget _host(
   MissionsRepository repository,
   MissionLaunchPort launch,
 ) {
-  return ProviderScope(
+  // This helper owns a root container, not a nested product ProviderScope.
+  final container = ProviderContainer(
     overrides: [
-      // Test-root override in a host helper; not a nested product scope.
-      // ignore: scoped_providers_should_specify_dependencies
       missionsRepositoryProvider.overrideWithValue(repository),
       missionLaunchPortProvider.overrideWithValue(launch),
     ],
+  );
+  addTearDown(container.dispose);
+  return UncontrolledProviderScope(
+    container: container,
     child: MaterialApp.router(
       theme: AppThemeFactory.build(
         brightness: Brightness.dark,

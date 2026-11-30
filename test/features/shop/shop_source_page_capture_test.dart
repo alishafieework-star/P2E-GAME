@@ -70,7 +70,9 @@ void main() {
           key.currentContext!.findRenderObject()! as RenderRepaintBoundary;
       final picture = await boundary.toImage();
       final bytes = await picture.toByteData(format: ui.ImageByteFormat.png);
-      File('C:/Users/alish/.codex/tmp/$name.png')
+      final output = Directory('build/shop-source-page-capture')
+        ..createSync(recursive: true);
+      File('${output.path}/$name.png')
           .writeAsBytesSync(bytes!.buffer.asUint8List());
       picture.dispose();
       final boxes = [
@@ -86,8 +88,7 @@ void main() {
               'height': (e.renderObject! as RenderBox).size.height,
             },
       ];
-      File('C:/Users/alish/.codex/tmp/$name.json')
-          .writeAsStringSync(jsonEncode(boxes));
+      File('${output.path}/$name.json').writeAsStringSync(jsonEncode(boxes));
     });
     await capture('shop-source-viewport-current');
     await tester.drag(
@@ -118,7 +119,7 @@ void main() {
       expect(
         tester.getSize(find.byWidget(card)),
         card.kind == ShopPackKind.coin
-            ? Size(180, card.coinText!.amount == '6,000' ? 296 : 278)
+            ? const Size(180, 278)
             : const Size(180, 256),
       );
     }
@@ -143,11 +144,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
     for (final e in find.byType(ShopPackCard).evaluate()) {
-      final card = e.widget as ShopPackCard;
-      expect(
-        tester.getSize(find.byWidget(e.widget)),
-        Size(180, card.coinText!.amount == '6,000' ? 296 : 278),
-      );
+      expect(tester.getSize(find.byWidget(e.widget)), const Size(180, 278));
     }
     expect(tester.getTopLeft(find.text('Coin Packs')).dy, 126);
     expect(
@@ -157,7 +154,9 @@ void main() {
     await capture('coin-packs-source-viewport-current');
     tester.view.physicalSize = const Size(402, 1204);
     await tester.pumpAndSettle();
-    expect(tester.getTopLeft(find.byType(ShopPaymentNote)).dy, 1120);
+    // D-217 fits the long coin amount into one source-height line, removing
+    // the old18px accidental wrap from the preceding card row.
+    expect(tester.getTopLeft(find.byType(ShopPaymentNote)).dy, 1102);
     expect(tester.getSize(find.byType(ShopPaymentNote)), const Size(370, 56));
     await capture('coin-packs-source-expand-current');
     container.read(appRouterProvider).pop();

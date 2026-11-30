@@ -1,0 +1,77 @@
+import 'dart:ui' as ui;
+
+import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_source_artwork.dart';
+import 'package:p2e_design_system/design_system.dart';
+
+void main() {
+  testWidgets(
+    'every original Account SVG loads nonempty at its native geometry',
+    (tester) async {
+      tester.view.physicalSize = const Size(700, 600);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      for (final artwork in SettingsAccountArtwork.values) {
+        final boundary = GlobalKey();
+        final icon = AccountSourceArtwork(artwork);
+        expect(identical(icon.forControl(AppIconStyle.fill), icon), isTrue);
+        expect(identical(icon.forControl(AppIconStyle.outline), icon), isTrue);
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: AppThemeFactory.build(
+              brightness: Brightness.dark,
+              skin: productSkin,
+            ),
+            home: Scaffold(
+              body: Align(
+                alignment: AlignmentDirectional.topStart,
+                child: RepaintBoundary(
+                  key: boundary,
+                  child: SizedBox(
+                    width: artwork.width,
+                    height: artwork.height,
+                    child: icon,
+                  ),
+                ),
+              ),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+        expect(
+          tester.getSize(find.byType(AccountSourceArtwork)),
+          Size(artwork.width, artwork.height),
+        );
+        final pixels = await tester.runAsync(() async {
+          final image =
+              await (boundary.currentContext!.findRenderObject()!
+                      as RenderRepaintBoundary)
+                  .toImage();
+          try {
+            final bytes = await image.toByteData(
+              format: ui.ImageByteFormat.rawRgba,
+            );
+            return bytes!.buffer.asUint8List(
+              bytes.offsetInBytes,
+              bytes.lengthInBytes,
+            );
+          } finally {
+            image.dispose();
+          }
+        });
+        var ink = 0;
+        for (var alpha = 3; alpha < pixels!.length; alpha += 4) {
+          if (pixels[alpha] > 0) ink++;
+        }
+        expect(
+          ink,
+          greaterThan(0),
+          reason: 'Original ${artwork.name} must render actual pixels',
+        );
+        expect(tester.takeException(), isNull, reason: artwork.name);
+      }
+    },
+  );
+}

@@ -150,6 +150,9 @@ void main() {
         await tester.pumpWidget(
           ProviderScope(
             overrides: [
+              accountMenuDataProvider.overrideWith(
+                (_) async => const {'username': 'long_player_account_name'},
+              ),
               profileProvider.overrideWith(
                 (_) async => const Profile(
                   displayName: 'Player',

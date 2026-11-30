@@ -87,4 +87,4 @@ final class ProfileProvider
   }
 }
 
-String _$profileHash() => r'dcbe7da6694d29dca6251ea13d93cc8256f856d4';
+String _$profileHash() => r'e7752676a46cd5dd74093a4bce7855608b3a50f9';

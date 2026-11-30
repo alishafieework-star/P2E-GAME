@@ -1,0 +1,18 @@
+00:00 +0: loading D:/projects/My-Game/test/features/games/active_game_sessions_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/games/active_game_sessions_test.dart: registered game shutdown is awaited and concurrent teardown is single-flight
+00:00 +1: /D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: account teardown closes mounted Stage and rejects late events (native stop fails: false)
+00:00 +1 -1: /D:/projects/My-Game/test/features/games/html5_game_stage_test.dart: Html5GameRegistry returns null for unregistered games
+00:00 +1 -1: /D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: account teardown closes mounted Stage and rejects late events (native stop fails: false) [E]
+  Assertion failed: "Platform interfaces can only be set to a non-null instance"
+  package:flutter_inappwebview_platform_interface/src/inappwebview_platform.dart 45:7  InAppWebViewPlatform.instance=
+  test\features\games\active_game_stage_teardown_test.dart 58:46                       main.<fn>.<fn>
+  
+00:00 +2 -1: /D:/projects/My-Game/test/features/games/active_game_sessions_test.dart: disposed Stage is removed and a failed live shutdown is retryable
+00:00 +3 -1: /D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: account teardown closes mounted Stage and rejects late events (native stop fails: true)
+00:00 +4 -1: /D:/projects/My-Game/test/features/games/html5_game_stage_test.dart: Html5GameRegistry registers and unregisters games dynamically
+00:00 +5 -1: /D:/projects/My-Game/test/features/games/html5_game_stage_test.dart: GameBridgeController manages game session state transitions cleanly
+00:00 +6 -1: /D:/projects/My-Game/test/features/games/html5_game_stage_test.dart: StageHud Widget renders score and responds to actions
+00:00 +7 -1: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: account teardown closes mounted Stage and rejects late events (native stop fails: false)

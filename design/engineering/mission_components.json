@@ -1,5 +1,5 @@
 {
-  "source": "Figma 6j6P4U7CuCpb2veyJfXKoW 19007:31414, read-only 2026-11-21; status badge19164:17555 and group headings19164:17471 read-only",
+  "source": "Figma 6j6P4U7CuCpb2veyJfXKoW 19007:31414, read-only 2026-11-21; status badge19164:17555 and group headings19164:17471; Sponsored quest fIJ70UuEUkL93YMFsNeket 23115:58764 read-only 2026-11-29 (D-221/D-222)",
   "metrics": {
     "pageInset": 16,
     "gap": 12,
@@ -35,7 +35,11 @@
     "resultIcon": 52,
     "ticketNotch": 8,
     "stepIcon": 42,
-    "readyCardHeight": 296,
+    "readyCardHeight": 312,
+    "readyTrackInsetTop": 22,
+    "readyTrackInsetBottom": 24,
+    "rewardCtaIcon": 20,
+    "rewardCtaIconGap": 8,
     "waitingCardHeight": 274,
     "rootHeadingHeight": 32,
     "statusOpacity": 0.1,
@@ -45,9 +49,33 @@
     "resultFooterBottom": 4,
     "receiptRowGap": 10,
     "receiptFooterVertical": 12,
-    "receiptFooterHeight": 24
+    "receiptFooterHeight": 24,
+    "sponsoredIconRadius": 10,
+    "sponsoredBadgeRadius": 6,
+    "sponsoredBadgeIcon": 10,
+    "sponsoredRewardRadius": 12,
+    "sponsoredRewardEndInset": 6,
+    "sponsoredRewardUnitGap": 2
   },
   "text": {
+    "sponsoredDescription": {
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "letterSpacing": -0.56
+    },
+    "sponsoredBadge": {
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 600,
+      "letterSpacing": -0.48
+    },
+    "sponsoredNote": {
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 500,
+      "letterSpacing": -0.48
+    },
     "subtitle": {
       "size": 14,
       "lineHeight": 20,

@@ -1,0 +1,27 @@
+Waiting for another flutter command to release the startup lock...
+00:00 +0: loading D:/projects/My-Game/packages/design_system/test/readiness/button_loading_test.dart
+00:00 +0: /D:/projects/My-Game/packages/design_system/test/readiness/button_loading_test.dart: all90 variants keep visual and hit dimensions while loading
+00:01 +1: /D:/projects/My-Game/packages/design_system/test/navigation/navigation_bar_test.dart: two bars, four item states, exact paired original artwork and unlinked typography
+00:01 +2: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: registry reconciles source inventory, source links and missing styles
+00:01 +3: /D:/projects/My-Game/packages/design_system/test/readiness/button_loading_test.dart: loading blocks pointer/keyboard/semantic activation and retains focus
+00:01 +4: /D:/projects/My-Game/packages/design_system/test/navigation/navigation_bar_test.dart: invalid counts, IDs and selection fail beyond assertions
+00:01 +5: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:02 +6: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:02 +7: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:02 +8: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:02 +9: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:02 +10: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:02 +11: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:02 +12: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:02 +13: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:02 +14: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:03 +15: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:03 +16: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:03 +17: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:03 +18: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:03 +19: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:03 +20: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:03 +21: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: every original SVG compiles, paints nonempty pixels and uses the shared renderer
+00:03 +22: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: original color, explicit tint, size, RTL and semantics remain independent
+00:03 +23: /D:/projects/My-Game/packages/design_system/test/icons/icon_library_test.dart: icon-only controls use Crown, one label and unchanged disabled/callback behavior
+00:03 +24: All tests passed!

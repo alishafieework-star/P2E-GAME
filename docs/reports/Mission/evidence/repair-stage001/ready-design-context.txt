@@ -1,0 +1,227 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/f2e2b9aa-3853-49d7-a7c9-487a6f8adc4e";
+const imgThumbnail = `${assetPathPrefix}/b13c2.png`;
+const imgFill = `${assetPathPrefix}/4769e.svg`;
+const imgFill1 = `${assetPathPrefix}/47aad.svg`;
+const imgFill2 = `${assetPathPrefix}/33982.svg`;
+const imgFill3 = `${assetPathPrefix}/a2fc5.svg`;
+const imgFill4 = `${assetPathPrefix}/25a03.svg`;
+
+type QuestSegmentProps = {
+  className?: string;
+  state?: "Done";
+};
+
+function QuestSegment({ className, state = "Done" }: QuestSegmentProps) {
+  return <div className={className || "bg-[var(--green\\/500,#00c951)] h-[12px] relative w-[50px]"} data-node-id="23115:50537" />;
+}
+
+export default function GameCard() {
+  return (
+    <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[20px] size-full" data-node-id="23115:58868" data-name="Game Card">
+      <div className="content-stretch flex gap-[12px] items-center justify-center p-[16px] relative shrink-0 w-full" data-node-id="I23115:58868;19893:54077" data-name="Header">
+        <div className="overflow-clip relative rounded-[10px] shrink-0 size-[46px]" data-node-id="I23115:58868;20119:705" data-name="Thumbnail">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgThumbnail} />
+        </div>
+        <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start justify-center min-w-px overflow-clip relative" data-node-id="I23115:58868;19893:54080" data-name="Game Information">
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58868;19893:54081" data-name="Game Name">
+            <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[20px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.8px] whitespace-nowrap" data-node-id="I23115:58868;19893:54082">
+              <p className="leading-[26px]">Clash Royal</p>
+            </div>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex font-['Outfit:SemiBold'] font-semibold gap-[2px] items-center justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:58868;19893:54083" data-name="Game Creator">
+            <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23115:58868;19893:54084">
+              <p className="leading-[18px]">Supercell</p>
+            </div>
+            <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23115:58868;19893:54085">
+              <p className="leading-[18px]">®</p>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[4px] h-[22px] items-end justify-center relative shrink-0 w-[63px]" data-node-id="I23115:58868;19893:54086" data-name="CTA Section" />
+      </div>
+      <div className="content-stretch flex flex-col gap-[10px] items-center justify-center px-[16px] relative shrink-0 w-full" data-node-id="I23115:58868;19893:54092" data-name="Body">
+        <div className="bg-[var(--surface-container\/high,#262626)] content-stretch flex flex-col h-[166px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 w-full" data-node-id="I23115:58868;19893:54182" data-name="Mission 1">
+          <div className="border-[var(--outline\/base,#404040)] border-b-[1.5px] border-solid content-stretch flex flex-col items-center justify-center pb-[24px] pt-[56px] px-[16px] relative shrink-0 w-full" data-node-id="I23115:58868;19893:54182;19882:150" data-name="Header">
+            <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="I23115:58868;19893:54182;19882:205" data-name="Quest Track">
+              <div className="content-stretch flex flex-col items-center justify-end relative shrink-0 size-[28px]" data-node-id="I23115:58868;19893:54182;19882:206" data-name="Step 1">
+                <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex flex-col items-center justify-center overflow-clip p-[4px] relative rounded-[8px] shrink-0" data-node-id="I23115:58868;19893:54182;19882:206;19882:85" data-name="Mission Status">
+                  <div className="relative shrink-0 size-[20px]" data-node-id="I23115:58868;19893:54182;19882:206;19882:86" data-name="Fill">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+                  </div>
+                </div>
+              </div>
+              <QuestSegment className="bg-[var(--green\/500,#00c951)] flex-[1_0_0] h-[12px] min-w-px relative" />
+              <div className="content-stretch flex flex-col gap-[12px] items-center justify-end relative shrink-0 size-[28px]" data-node-id="I23115:58868;19893:54182;19882:213" data-name="Step 2">
+                <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex items-center justify-center overflow-clip px-[6px] py-[2px] relative rounded-[16px] shrink-0" data-node-id="I23115:58868;19893:54182;19882:213;19882:89" data-name="Reward">
+                  <div className="flex flex-row items-center self-stretch" data-node-id="I23115:58868;19893:54182;19882:213;19882:90">
+                    <div className="[word-break:break-word] content-stretch flex gap-[2px] h-full items-center justify-center leading-[0] overflow-clip relative rounded-[16px] shrink-0 text-center whitespace-nowrap" data-name="Points Amount">
+                      <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[12px] text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23115:58868;19893:54182;19882:213;19882:91">
+                        <p className="leading-[14px]">+250</p>
+                      </div>
+                      <div className="flex flex-col font-['Outfit:Regular'] font-normal justify-center relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.56px]" data-node-id="I23115:58868;19893:54182;19882:213;19882:92">
+                        <p className="leading-[18px]">pts</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex flex-col items-center justify-center overflow-clip p-[4px] relative rounded-[8px] shrink-0" data-node-id="I23115:58868;19893:54182;19882:213;19882:93" data-name="Mission Status">
+                  <div className="relative shrink-0 size-[20px]" data-node-id="I23115:58868;19893:54182;19882:213;19882:94" data-name="Fill">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+                  </div>
+                </div>
+              </div>
+              <QuestSegment className="bg-[var(--green\/500,#00c951)] flex-[1_0_0] h-[12px] min-w-px relative" />
+              <div className="content-stretch flex flex-col gap-[12px] items-center justify-end relative shrink-0 size-[28px]" data-node-id="I23115:58868;19893:54182;19882:223" data-name="Step 3">
+                <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex items-center justify-center overflow-clip px-[6px] py-[2px] relative rounded-[16px] shrink-0" data-node-id="I23115:58868;19893:54182;19882:223;19882:89" data-name="Reward">
+                  <div className="flex flex-row items-center self-stretch" data-node-id="I23115:58868;19893:54182;19882:223;19882:90">
+                    <div className="[word-break:break-word] content-stretch flex gap-[2px] h-full items-center justify-center leading-[0] overflow-clip relative rounded-[16px] shrink-0 text-center whitespace-nowrap" data-name="Points Amount">
+                      <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[12px] text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23115:58868;19893:54182;19882:223;19882:91">
+                        <p className="leading-[14px]">+500</p>
+                      </div>
+                      <div className="flex flex-col font-['Outfit:Regular'] font-normal justify-center relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.56px]" data-node-id="I23115:58868;19893:54182;19882:223;19882:92">
+                        <p className="leading-[18px]">pts</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex flex-col items-center justify-center overflow-clip p-[4px] relative rounded-[8px] shrink-0" data-node-id="I23115:58868;19893:54182;19882:223;19882:93" data-name="Mission Status">
+                  <div className="relative shrink-0 size-[20px]" data-node-id="I23115:58868;19893:54182;19882:223;19882:94" data-name="Fill">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-[var(--green\/500,#00c951)] flex-[1_0_0] h-[12px] min-w-px relative" data-node-id="I23115:58868;19893:54182;19882:232" />
+              <div className="content-stretch flex flex-col gap-[12px] items-center justify-end relative shrink-0 size-[28px]" data-node-id="I23115:58868;19893:54182;19882:233" data-name="Step 4">
+                <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex items-center justify-center overflow-clip px-[6px] py-[2px] relative rounded-[16px] shrink-0" data-node-id="I23115:58868;19893:54182;19882:233;19882:89" data-name="Reward">
+                  <div className="flex flex-row items-center self-stretch" data-node-id="I23115:58868;19893:54182;19882:233;19882:90">
+                    <div className="[word-break:break-word] content-stretch flex gap-[2px] h-full items-center justify-center leading-[0] overflow-clip relative rounded-[16px] shrink-0 text-center whitespace-nowrap" data-name="Points Amount">
+                      <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[12px] text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23115:58868;19893:54182;19882:233;19882:91">
+                        <p className="leading-[14px]">1,000</p>
+                      </div>
+                      <div className="flex flex-col font-['Outfit:Regular'] font-normal justify-center relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.56px]" data-node-id="I23115:58868;19893:54182;19882:233;19882:92">
+                        <p className="leading-[18px]">pts</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex flex-col items-center justify-center overflow-clip p-[4px] relative rounded-[8px] shrink-0" data-node-id="I23115:58868;19893:54182;19882:233;19882:93" data-name="Mission Status">
+                  <div className="relative shrink-0 size-[20px]" data-node-id="I23115:58868;19893:54182;19882:233;19882:94" data-name="Fill">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill2} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center justify-between p-[16px] relative shrink-0 w-full" data-node-id="I23115:58868;19893:54182;19882:179" data-name="Details">
+            <div className="content-stretch flex gap-[2px] items-center justify-center relative shrink-0" data-node-id="I23115:58868;19893:54182;19882:180" data-name="Quest Step">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58868;19893:54182;19882:181" data-name="Text Label">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:58868;19893:54182;19882:182">
+                  <p className="leading-[18px]">Completed</p>
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58868;19893:54182;19882:183" data-name="Step">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center whitespace-nowrap" data-node-id="I23115:58868;19893:54182;19882:184">
+                  <p className="leading-[18px]">2</p>
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58868;19893:54182;19882:185" data-name="Text Label">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:58868;19893:54182;19882:186">
+                  <p className="leading-[18px]">of</p>
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58868;19893:54182;19882:187" data-name="Step">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center whitespace-nowrap" data-node-id="I23115:58868;19893:54182;19882:188">
+                  <p className="leading-[18px]">3</p>
+                </div>
+              </div>
+            </div>
+            <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] h-[26px] items-center justify-center overflow-clip pl-[4px] pr-[8px] py-[4px] relative rounded-[16px] shrink-0" data-node-id="I23115:58868;19893:54182;19882:189" data-name="Reward">
+              <div className="aspect-[18/18] bg-[var(--container\/pink,#eeb0c6)] h-full relative rounded-[1000px] shrink-0" data-node-id="I23115:58868;19893:54182;20079:979" data-name="Icon">
+                <div className="absolute inset-[6.25%]" data-node-id="I23115:58868;19893:54182;20079:979;20078:303" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill3} />
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[4px] h-full items-center justify-center overflow-clip relative shrink-0" data-node-id="I23115:58868;19893:54182;19882:192" data-name="Points Amount">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58868;19893:54182;19882:193" data-name="Total">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="I23115:58868;19893:54182;19882:194">
+                    <p className="leading-[18px]">1,750</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58868;19893:54182;19882:195" data-name="Divider">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:58868;19893:54182;19882:196">
+                    <p className="leading-[18px]">/</p>
+                  </div>
+                </div>
+                <div className="[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] relative shrink-0 text-[14px] text-center whitespace-nowrap" data-node-id="I23115:58868;19893:54182;19882:197" data-name="Total">
+                  <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23115:58868;19893:54182;19882:198">
+                    <p className="leading-[18px]">1,750</p>
+                  </div>
+                  <div className="flex flex-col font-['Outfit:Regular'] font-normal justify-center relative shrink-0 text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.56px]" data-node-id="I23115:58868;19893:54182;19882:199">
+                    <p className="leading-[18px]">pts</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex items-center justify-center p-[16px] relative shrink-0 w-full" data-node-id="I23115:58868;19893:54096" data-name="CTA Section">
+        <div className="bg-gradient-to-r content-stretch flex flex-[1_0_0] from-[#00a6f4] gap-[8px] h-[36px] items-center justify-center min-w-px overflow-clip p-[12px] relative rounded-[10px] to-[#ff2056] via-1/2 via-[#8a38f5]" data-node-id="I23115:58868;19893:54097" data-name="CTA Button">
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58868;19893:54097;19889:53882" data-name="Icon (Optional)">
+            <div className="relative shrink-0 size-[20px]" data-node-id="I23115:58868;19893:54097;19889:53883" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill4} />
+            </div>
+          </div>
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58868;19893:54097;19889:53885" data-name="Text Label">
+            <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--alpha\/white,white)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:58868;19893:54097;19889:53886">
+              <p className="leading-[18px]" dir="auto">
+                Claim Reward
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: English/Baseline/Title-Medium: Font(family: "Outfit", style: SemiBold, size: 20, weight: 600, lineHeight: 26, letterSpacing: -4), English/Baseline/Label-Small: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: -4), English/Baseline/Number-Small: Font(family: "Outfit", style: SemiBold, size: 12, weight: 600, lineHeight: 14, letterSpacing: 0), English/Muted/Label-Small: Font(family: "Outfit", style: Regular, size: 14, weight: 400, lineHeight: 18, letterSpacing: -4), English/Muted/Number-Medium: Font(family: "Outfit", style: Regular, size: 14, weight: 400, lineHeight: 18, letterSpacing: 0), English/Baseline/Number-Medium: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: 0), English/Baseline/Button-Small: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: -4), Gradient/Brand: .
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Mission Card
+**Node ID:** 23115:50632
+
+Group card on the Mission tab. Source picks the look (Game / App / QA use the image icon, Platform / Survey the icon tile). Up to 4 nested Mission Items (each Progress or Quest), a Status Badge and a CTA button — all instances, so editing Mission Item, Progress Bar, Price Tag, Status Badge or Button updates every card.
+
+## Type=Quest
+**Node ID:** 23115:50554
+
+Multi-step quest with day counter, details and reward.
+
+## Mission Item
+**Node ID:** 23115:50540
+
+One mission inside a Mission Card. Progress = bar + rewards, Quest = step track. Built from Progress Bar, Price Tag, Quest Node, Quest Segment.
+
+## Quest Node
+**Node ID:** 23115:50518
+
+One step on a quest track. Start / Done / Upcoming, reward pill above.
+
+## Quest Segment
+**Node ID:** 23115:50536
+
+Line between two Quest Nodes.
+
+## Price Tag / Icon
+**Node ID:** 23115:48768
+
+Currency / level icon on its Supporting Colors pair: Container/<hue> circle + On Container/<hue> icon. Crown = Pink (points), Poker Chip = Emerald (coins), Token = Cyan (tokens), Military Tech = Purple (level). Always round: keep the instance square (aspect locked).
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

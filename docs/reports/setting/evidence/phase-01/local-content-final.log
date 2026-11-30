@@ -1,0 +1,6 @@
+PASS: absent data remains unknown rather than a Figma sample
+PASS: server zero, false and raw identity text survive decoding
+PASS: decoding a different account cannot retain the previous fields
+PASS: malformed known fields fail without echoing sensitive values
+PASS: future fields do not mutate or invalidate known display data
+Account content boundary: 5 cases passed; Flutter checks separate.

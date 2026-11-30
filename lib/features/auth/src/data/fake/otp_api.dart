@@ -10,8 +10,12 @@ final class OtpApiRequest {
     required this.method,
     required this.path,
     required this.body,
+    this.authToken,
   });
   final String method, path, body;
+
+  /// Supplied only by the HTTP host's Cookie parser, never by a JSON body.
+  final String? authToken;
 }
 
 final class OtpApiResponse {
@@ -37,10 +41,38 @@ abstract final class DevOtpApi {
   static final _sessionTokens = <String>{};
   static final _sessionAccounts = <String, String>{};
   static final _accountUsernames = <String, String>{};
+  static final _accountIds = <String, String>{};
+  static final _challengeAccounts = <String, String>{};
+
+  static String _opaqueId(String prefix) {
+    final rng = Random.secure();
+    return '$prefix${base64UrlEncode(List.generate(24, (_) => rng.nextInt(256)))}';
+  }
+
+  static String _issueChallenge(String account) {
+    final id = _opaqueId('dev-challenge-');
+    _challengeAccounts[id] = account.trim().toLowerCase();
+    return id;
+  }
+
   static String usernameForAccount(String account) => _accountUsernames
       .putIfAbsent(account, () => 'player_${_accountUsernames.length + 1}');
   static String? accountForSession(String token) =>
       isValidSessionToken(token) ? _sessionAccounts[token] : null;
+
+  /// Trusted mock-host metadata. Never returns the credential or its hash.
+  static Map<String, String>? identityForSession(String token) {
+    final account = accountForSession(token);
+    if (account == null) return null;
+    return Map.unmodifiable({
+      'id': _accountIds.putIfAbsent(account, () => _opaqueId('dev-account-')),
+      'username': usernameForAccount(account),
+      'contact': account.startsWith('+') || account.contains('@')
+          ? account
+          : '',
+    });
+  }
+
   static bool isValidSessionToken(String token) =>
       _sessionTokens.contains(token);
   static void revokeSession(String token) {
@@ -109,8 +141,14 @@ abstract final class DevOtpApi {
   }
 
   static void debugReset() {
+    debugPendingReferences.clear();
+    debugPushUnbindFailures.clear();
+    debugPushBoundAccounts.clear();
     _sessionTokens.clear();
     _sessionAccounts.clear();
+    _accountIds.clear();
+    _challengeAccounts.clear();
+    _accountUsernames.clear();
     passwords.clear();
     _attempts.clear();
     _lockedUntil.clear();
@@ -140,6 +178,11 @@ abstract final class DevOtpApi {
     OtpApiRequest request, {
     DateTime Function()? clock,
   }) {
+    if (request.path.startsWith('/auth/session/') ||
+        request.path == '/auth/session' ||
+        request.path == '/auth/session/logout') {
+      return _session(request);
+    }
     final response = _handle(request, clock: clock);
     final data = _decode(response.body);
     if (response.status != 200 ||
@@ -153,7 +196,10 @@ abstract final class DevOtpApi {
     final token = base64UrlEncode(List.generate(32, (_) => rng.nextInt(256)));
     _sessionTokens.add(token);
     final credentials = _decode(request.body);
-    final account = credentials?['phone'] ?? credentials?['email'];
+    final account =
+        credentials?['phone'] ??
+        credentials?['email'] ??
+        _challengeAccounts[credentials?['challengeId']];
     _sessionAccounts[token] = account is String && account.isNotEmpty
         ? account.trim().toLowerCase()
         : token;
@@ -165,6 +211,88 @@ abstract final class DevOtpApi {
       },
     );
   }
+
+  /// Phase02 development-only authenticated session contract. The server owns
+  /// validity and opaque account identity; credentials never enter JSON output.
+  static OtpApiResponse _session(OtpApiRequest request) {
+    final method = request.path == '/auth/session' ? 'GET' : 'POST';
+    if (request.method != method) {
+      return const OtpApiResponse(405, '{"error":"method"}');
+    }
+    final token = request.authToken;
+    final account = token == null ? null : accountForSession(token);
+    if (account == null) {
+      return const OtpApiResponse(401, '{"error":"unauthorized"}');
+    }
+    if (request.path == '/auth/session/push/unbind') {
+      if (debugPushUnbindFailures.contains(account)) {
+        return const OtpApiResponse(503, '{"error":"push_unavailable"}');
+      }
+      debugPushBoundAccounts.remove(account);
+      return const OtpApiResponse(200, '{"unbound":true}');
+    }
+    if (request.path == '/auth/session/pending/reconcile') {
+      final references = _decode(request.body)?['references'];
+      if (references is! List ||
+          references.any((id) => id is! String || id.isEmpty)) {
+        return const OtpApiResponse(400, '{"error":"references"}');
+      }
+      final records = debugPendingReferences[account] ?? const <String, bool>{};
+      return OtpApiResponse(
+        200,
+        jsonEncode({
+          'pending': [
+            for (final entry in records.entries)
+              if (entry.value) entry.key,
+          ],
+          // Explicit server confirmation: each requested reference is either
+          // terminal or no longer known, never inferred by the client from absence.
+          'resolved': [
+            for (final id in references)
+              if (records[id] != true) id,
+          ],
+        }),
+      );
+    }
+    if (request.path == '/auth/session/logout') {
+      final known = _decode(request.body)?['references'];
+      final refs = known is List
+          ? known.whereType<String>().toList()
+          : const <String>[];
+      final records = debugPendingReferences[account] ?? const <String, bool>{};
+      final pushUnbound = !debugPushUnbindFailures.contains(account);
+      if (pushUnbound) debugPushBoundAccounts.remove(account);
+      revokeSession(token!);
+      return OtpApiResponse(
+        200,
+        jsonEncode({
+          'loggedOut': true,
+          'pushUnbound': pushUnbound,
+          'pending': [
+            for (final entry in records.entries)
+              if (entry.value) entry.key,
+          ],
+          'resolved': [
+            for (final id in refs)
+              if (records[id] != true) id,
+          ],
+        }),
+        headers: const {
+          'set-cookie': 'AuthToken=; Path=/; HttpOnly; SameSite=Lax; Max-Age=0',
+        },
+      );
+    }
+    if (request.path != '/auth/session') {
+      return const OtpApiResponse(404, '{"error":"route"}');
+    }
+    return OtpApiResponse(200, jsonEncode(identityForSession(token!)));
+  }
+
+  /// Development-server fixtures only, keyed by canonical account identity.
+  /// true means pending; false means terminal. These never enter UI defaults.
+  static final debugPendingReferences = <String, Map<String, bool>>{};
+  static final debugPushBoundAccounts = <String>{};
+  static final debugPushUnbindFailures = <String>{};
 
   static OtpApiResponse _handle(
     OtpApiRequest request, {
@@ -194,7 +322,7 @@ abstract final class DevOtpApi {
         return OtpApiResponse(
           200,
           jsonEncode({
-            'challengeId': 'dev-challenge-1',
+            'challengeId': _issueChallenge(destination),
             'length': 6,
             'resendSeconds': resendSeconds,
             'expiresAt': now
@@ -255,7 +383,7 @@ abstract final class DevOtpApi {
         return OtpApiResponse(
           200,
           jsonEncode({
-            'challengeId': 'dev-challenge-1',
+            'challengeId': _issueChallenge(phoneDestination),
             'length': 6,
             'resendSeconds': resendSeconds,
             'expiresAt': now
@@ -273,7 +401,7 @@ abstract final class DevOtpApi {
         return OtpApiResponse(
           200,
           jsonEncode({
-            'challengeId': 'dev-challenge-1',
+            'challengeId': _issueChallenge(verifyEmail),
             'length': 6,
             'resendSeconds': resendSeconds,
             'expiresAt': now

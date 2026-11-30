@@ -1,0 +1,56 @@
+{
+  "readOnly": true,
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "observedAt": "2026-11-30",
+  "sourceTool": "Figma get_metadata, correlated with get_design_context and screenshot",
+  "nodes": [
+    {
+      "nodeId": "23168:224628",
+      "name": "CTA Section",
+      "x": 0,
+      "y": 136,
+      "width": 402,
+      "height": 78,
+      "children": [
+        {
+          "nodeId": "I23168:224628;19856:37749",
+          "x": 16,
+          "y": 16,
+          "width": 64,
+          "height": 46
+        },
+        {
+          "nodeId": "I23168:224628;19856:37750",
+          "x": 92,
+          "y": 16,
+          "width": 294,
+          "height": 46
+        }
+      ]
+    },
+    {
+      "nodeId": "23168:224553",
+      "name": "CTA Section",
+      "x": 0,
+      "y": 136,
+      "width": 402,
+      "height": 78,
+      "children": [
+        {
+          "nodeId": "I23168:224553;19856:37749",
+          "x": 16,
+          "y": 16,
+          "width": 70,
+          "height": 46
+        },
+        {
+          "nodeId": "I23168:224553;19856:37750",
+          "x": 98,
+          "y": 16,
+          "width": 288,
+          "height": 46
+        }
+      ]
+    }
+  ]
+}

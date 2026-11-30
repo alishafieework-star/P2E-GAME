@@ -80,7 +80,8 @@ class ReelTile extends StatelessWidget {
         alignment: AlignmentDirectional.topStart,
         child: SizedBox(
           width: GamesComponentMetrics.reelTileWidth,
-          height: GamesComponentMetrics.reelTileHeight,
+          // The source height is the minimum below. Let scaled/localized
+          // content grow the non-positioned column instead of clipping it.
           child: ClipRRect(
             borderRadius: const BorderRadiusDirectional.all(
               Radius.circular(GameDetailsTokens.cardRadius),

@@ -1,0 +1,47 @@
+
+Welcome to Gradle 9.3.1!
+
+Here are the highlights of this release:
+ - Test reporting improvements
+ - Error and warning improvements
+ - Build authoring improvements
+
+For more details see https://docs.gradle.org/9.3.1/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Could not connect to the Gradle daemon.
+Daemon uid: 1f2d6fbf-98a7-4891-b505-3a29cd84eded with diagnostics:
+Daemon pid: 21060
+  log file: D:\projects\My-Game\.dart_tool\mission-repair\gradle\daemon\9.3.1\daemon-21060.out.log
+----- Last 20 lines from daemon log file - daemon-21060.out.log -----
+2026-11-29T07:52:49.439+0100 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Windscribe IKEv2
+2026-11-29T07:52:49.440+0100 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2026-11-29T07:52:49.440+0100 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /10.183.75.58
+2026-11-29T07:52:49.462+0100 [INFO] [org.gradle.launcher.daemon.server.Daemon] start() called on daemon - DefaultDaemonContext[uid=1f2d6fbf-98a7-4891-b505-3a29cd84eded,javaHome=D:\Android\jdk-17,javaVersion=17,javaVendor=Microsoft,daemonRegistryDir=D:\projects\My-Game\.dart_tool\mission-repair\gradle\daemon,pid=21060,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=windows-1252,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-11-29T07:52:49.492+0100 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Listening on [71f97cfd-d72e-49fc-8b07-9476e3c7e932 port:51646, addresses:[localhost/127.0.0.1]].
+2026-11-29T07:52:49.502+0100 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] Daemon starting at: Sun Nov 29 07:52:49 CET 2026, with address: [71f97cfd-d72e-49fc-8b07-9476e3c7e932 port:51646, addresses:[localhost/127.0.0.1]]
+2026-11-29T07:52:49.502+0100 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertising the daemon address to the clients: [71f97cfd-d72e-49fc-8b07-9476e3c7e932 port:51646, addresses:[localhost/127.0.0.1]]
+2026-11-29T07:52:49.502+0100 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertised daemon context: DefaultDaemonContext[uid=1f2d6fbf-98a7-4891-b505-3a29cd84eded,javaHome=D:\Android\jdk-17,javaVersion=17,javaVendor=Microsoft,daemonRegistryDir=D:\projects\My-Game\.dart_tool\mission-repair\gradle\daemon,pid=21060,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=windows-1252,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-11-29T07:52:49.503+0100 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon address: [71f97cfd-d72e-49fc-8b07-9476e3c7e932 port:51646, addresses:[localhost/127.0.0.1]], context: DefaultDaemonContext[uid=1f2d6fbf-98a7-4891-b505-3a29cd84eded,javaHome=D:\Android\jdk-17,javaVersion=17,javaVendor=Microsoft,daemonRegistryDir=D:\projects\My-Game\.dart_tool\mission-repair\gradle\daemon,pid=21060,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=windows-1252,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2026-11-29T07:52:49.508+0100 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-11-29T07:52:49.510+0100 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-11-29T07:52:49.510+0100 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-11-29T07:52:49.515+0100 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-11-29T07:52:49.516+0100 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-11-29T07:52:49.517+0100 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-11-29T07:52:49.518+0100 [LIFECYCLE] [org.gradle.launcher.daemon.server.Daemon] Daemon server started.
+2026-11-29T07:52:49.518+0100 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonStartupCommunication] Completed writing the daemon greeting. Closing streams...
+2026-11-29T07:52:49.523+0100 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stopOnExpiration() called on daemon
+2026-11-29T07:52:49.523+0100 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] awaitExpiration() called on daemon
+2026-11-29T07:52:49.524+0100 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.----- End of the daemon log -----
+
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.

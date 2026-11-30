@@ -5,6 +5,8 @@ enum MissionCardBodyPresentation { panel, precomposed }
 
 enum MissionCardSpacing { list, carousel }
 
+enum MissionCardHeaderPresentation { standard, sourceCard }
+
 /// Common source card anatomy. Slots are display-ready and cannot perform I/O.
 class MissionSurfaceCard extends StatelessWidget {
   const MissionSurfaceCard({
@@ -12,6 +14,7 @@ class MissionSurfaceCard extends StatelessWidget {
     required this.title,
     required this.body,
     this.subtitle = '',
+    this.subtitleMark = '',
     this.icon,
     this.leading,
     this.trailing,
@@ -19,8 +22,9 @@ class MissionSurfaceCard extends StatelessWidget {
     this.actions = const [],
     this.bodyPresentation = MissionCardBodyPresentation.panel,
     this.spacing = MissionCardSpacing.list,
+    this.headerPresentation = MissionCardHeaderPresentation.standard,
   });
-  final String title, subtitle;
+  final String title, subtitle, subtitleMark;
   final ImageProvider? icon;
   final Widget? leading;
   final Widget? trailing;
@@ -29,6 +33,7 @@ class MissionSurfaceCard extends StatelessWidget {
   final List<Widget> actions;
   final MissionCardBodyPresentation bodyPresentation;
   final MissionCardSpacing spacing;
+  final MissionCardHeaderPresentation headerPresentation;
   @override
   Widget build(BuildContext context) {
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
@@ -64,7 +69,10 @@ class MissionSurfaceCard extends StatelessWidget {
                     ] else if (icon != null) ...[
                       ClipRRect(
                         borderRadius: BorderRadiusDirectional.circular(
-                          MissionMetrics.categoryIconRadius,
+                          headerPresentation ==
+                                  MissionCardHeaderPresentation.sourceCard
+                              ? MissionMetrics.sponsoredIconRadius
+                              : MissionMetrics.categoryIconRadius,
                         ),
                         child: Image(
                           image: icon!,
@@ -90,11 +98,24 @@ class MissionSurfaceCard extends StatelessWidget {
                           ),
                           if (subtitle.isNotEmpty) ...[
                             const SizedBox(height: HomeTokens.infoQuestTextGap),
-                            Text(
-                              subtitle,
-                              style: ShopText.bodyStrong.copyWith(
-                                color: roles.color('On Surface/Base'),
-                              ),
+                            Wrap(
+                              spacing: HomeTokens.infoQuestTextGap,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              children: [
+                                Text(
+                                  subtitle,
+                                  style: ShopText.bodyStrong.copyWith(
+                                    color: roles.color('On Surface/Base'),
+                                  ),
+                                ),
+                                if (subtitleMark.isNotEmpty)
+                                  Text(
+                                    subtitleMark,
+                                    style: ShopText.bodyStrong.copyWith(
+                                      color: roles.color('On Surface/Base'),
+                                    ),
+                                  ),
+                              ],
                             ),
                           ],
                         ],

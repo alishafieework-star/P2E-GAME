@@ -8,6 +8,7 @@ import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'game_bridge_controller.dart';
+import 'active_game_sessions.dart';
 import 'stage_hud.dart';
 
 /// Fullscreen HTML5 Game Stage.
@@ -77,10 +78,15 @@ class Html5GameStage extends ConsumerStatefulWidget {
 class _Html5GameStageState extends ConsumerState<Html5GameStage> {
   InAppWebViewController? _controller;
   bool _hudVisible = true;
+  bool _endingForAccountChange = false;
+  late final void Function() _unregisterSession;
 
   @override
   void initState() {
     super.initState();
+    _unregisterSession = ref
+        .read(activeGameSessionsProvider)
+        .register(_endForAccountChange);
     // Request fullscreen immersion and lock portrait orientation during gameplay.
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
     SystemChrome.setPreferredOrientations([
@@ -91,16 +97,36 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
 
   @override
   void dispose() {
+    _endingForAccountChange = true;
+    _unregisterSession();
     // Restore system chrome and orientation when leaving the stage.
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
     SystemChrome.setPreferredOrientations(DeviceOrientation.values);
     super.dispose();
   }
 
+  Future<void> _endForAccountChange() async {
+    if (!mounted || _endingForAccountChange) return;
+    _endingForAccountChange = true;
+    ref.read(gameBridgeProvider.notifier).reset();
+    final route = ModalRoute.of(context);
+    final navigator = Navigator.of(context);
+    try {
+      await _controller?.stopLoading();
+    } finally {
+      if (mounted && route != null && route.isActive) {
+        navigator.removeRoute(route);
+      }
+    }
+  }
+
+  bool get _acceptGameEvents => mounted && !_endingForAccountChange;
+
   void _setupBridgeHandlers(InAppWebViewController controller) {
     controller.addJavaScriptHandler(
       handlerName: 'onGameReady',
       callback: (_) {
+        if (!_acceptGameEvents) return;
         ref.read(gameBridgeProvider.notifier).markReady();
       },
     );
@@ -108,6 +134,7 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
     controller.addJavaScriptHandler(
       handlerName: 'onScore',
       callback: (args) {
+        if (!_acceptGameEvents) return;
         if (args.isNotEmpty && args[0] is num) {
           final score = (args[0] as num).toInt();
           ref.read(gameBridgeProvider.notifier).updateScore(score);
@@ -118,6 +145,7 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
     controller.addJavaScriptHandler(
       handlerName: 'onReward',
       callback: (args) {
+        if (!_acceptGameEvents) return;
         if (args.isNotEmpty && args[0] is num) {
           final pts = (args[0] as num).toInt();
           ref.read(gameBridgeProvider.notifier).addReward(pts);
@@ -128,12 +156,14 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
     controller.addJavaScriptHandler(
       handlerName: 'onGameOver',
       callback: (_) {
+        if (!_acceptGameEvents) return;
         ref.read(gameBridgeProvider.notifier).setGameOver();
       },
     );
   }
 
   void _togglePause() {
+    if (!_acceptGameEvents) return;
     final notifier = ref.read(gameBridgeProvider.notifier);
     final isPaused = ref.read(gameBridgeProvider).isPaused;
     if (isPaused) {
@@ -188,10 +218,12 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
               return NavigationActionPolicy.ALLOW;
             },
             onWebViewCreated: (controller) {
+              if (!_acceptGameEvents) return;
               _controller = controller;
               _setupBridgeHandlers(controller);
             },
             onLoadStop: (controller, url) {
+              if (!_acceptGameEvents) return;
               ref.read(gameBridgeProvider.notifier).markReady();
               // Inject CSS reset to prevent layout jitter, zooming or text selection
               controller.evaluateJavascript(
@@ -214,6 +246,7 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
               );
             },
             onReceivedError: (_, request, _) {
+              if (!_acceptGameEvents) return;
               if (request.isForMainFrame ?? false) {
                 ref.read(gameBridgeProvider.notifier).markLoadFailed();
               }

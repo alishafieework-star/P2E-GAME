@@ -1,4 +1,7 @@
 import 'dart:convert';
+import 'dart:async';
+
+import 'package:mygame_p2e/core/storage/json_store.dart';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
@@ -8,6 +11,73 @@ import 'package:mygame_p2e/features/games/games_data.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 
 void main() {
+  test('offline completion after clear cannot return a previously read private cache', () async {
+    final store = MemoryJsonStore();
+    await store.write(
+      'game/en/sample',
+      jsonEncode({'body': _body, 'etag': 'old'}),
+    );
+    final transport = _PendingTransport();
+    final repository = CachedGameDetailsRepository(
+      source: HttpGameDetailsSource(
+        transport: transport,
+        base: Uri.parse('https://example.test/'),
+      ),
+      store: store,
+    );
+    final read = repository.details('sample', languageCode: 'en');
+    await transport.entered.future;
+    await repository.clear();
+    transport.response.completeError(const OfflineFailure());
+    expect((await read as Failure).error, isA<UnauthorizedFailure>());
+    expect(await store.keys(), isEmpty);
+  });
+  test(
+    'clear rejects a late old-account response and never saves it',
+    () async {
+      final store = MemoryJsonStore();
+      final transport = _PendingTransport();
+      final repository = CachedGameDetailsRepository(
+        source: HttpGameDetailsSource(
+          transport: transport,
+          base: Uri.parse('https://example.test/'),
+        ),
+        store: store,
+      );
+      final read = repository.details('sample', languageCode: 'en');
+      await transport.entered.future;
+      await repository.clear();
+      transport.response.complete(
+        const JsonHttpResponse(status: 200, body: _body),
+      );
+      expect((await read as Failure).error, isA<UnauthorizedFailure>());
+      expect(await store.keys(), isEmpty);
+    },
+  );
+  test('clear drains an in-flight cache write before deleting, retaining pending records', () async {
+    final store = _DelayedStore();
+    await store.memory.write('pending/payment-a', 'server-reference');
+    final transport = _ScriptedTransport()
+      ..enqueue(const JsonHttpResponse(status: 200, body: _body));
+    final repository = CachedGameDetailsRepository(
+      source: HttpGameDetailsSource(
+        transport: transport,
+        base: Uri.parse('https://example.test/'),
+      ),
+      store: store,
+    );
+    final read = repository.details('sample', languageCode: 'en');
+    await store.entered.future;
+    var cleared = false;
+    final clearing = repository.clear().then((_) => cleared = true);
+    await Future<void>.delayed(Duration.zero);
+    expect(cleared, isFalse);
+    store.release.complete();
+    await clearing;
+    expect((await read as Failure).error, isA<UnauthorizedFailure>());
+    expect(await store.keys(), ['pending/payment-a']);
+    expect(await store.read('pending/payment-a'), 'server-reference');
+  });
   test('parser rejects a bad version and a missing field', () {
     expect(
       () => parseGameDetails('{"schemaVersion":2}'),
@@ -93,6 +163,41 @@ void main() {
     expect((missing as Failure).error, isA<NotFoundFailure>());
     expect(body, isNotEmpty);
   });
+}
+
+class _DelayedStore implements JsonStore {
+  final memory = MemoryJsonStore();
+  final entered = Completer<void>(), release = Completer<void>();
+  @override
+  Future<void> write(String key, String value) async {
+    entered.complete();
+    await release.future;
+    await memory.write(key, value);
+  }
+
+  @override
+  Future<String?> read(String key) => memory.read(key);
+  @override
+  Future<void> delete(String key) => memory.delete(key);
+  @override
+  Future<List<String>> keys() => memory.keys();
+}
+
+class _PendingTransport implements JsonHttpTransport {
+  final entered = Completer<void>();
+  final response = Completer<JsonHttpResponse>();
+  @override
+  Future<JsonHttpResponse> send({
+    required Uri uri,
+    required JsonMethod method,
+    Map<String, String> headers = const {},
+    Object? body,
+    Duration? timeout,
+    void Function(void Function() abort)? attachAbort,
+  }) {
+    entered.complete();
+    return response.future;
+  }
 }
 
 const _body = '''

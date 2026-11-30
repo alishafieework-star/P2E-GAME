@@ -1,0 +1,72 @@
+{
+  "recordedDate": "2026-11-28",
+  "analyzedDate": "2026-11-29",
+  "source": "emulator-surface-present.json",
+  "method": "SurfaceFlinger actual presentation timestamp differences for the Flutter SurfaceView. One observation followed by five repeats. The application was already running.",
+  "refreshRateHz": 60,
+  "heuristicGapThresholdMs": 25,
+  "observations": 36,
+  "acceptance": "unverified",
+  "limitations": [
+    "No verified profile build or build-to-source identity for the preinstalled APK.",
+    "No Flutter FrameTiming Build/Raster breakdown, touch timestamp, recording, exact duration validation, cold-start sample or Reduced Motion sample.",
+    "Presentation gaps are investigation signals. They do not identify app-thread work, OS scheduling or emulator contention.",
+    "No gap above the heuristic threshold does not establish the approved 16.67 ms frame budget or zero input latency."
+  ],
+  "scenarios": [
+    {
+      "scenario": "Home to Mission",
+      "observations": 6,
+      "runsWithGapOver25ms": 5,
+      "gapsOver25ms": 5,
+      "maximumGapMs": 35.819,
+      "firstObservedRunMaximumGapMs": 35.819,
+      "repeatRunsWithGapOver25ms": 4
+    },
+    {
+      "scenario": "Mission to Games",
+      "observations": 6,
+      "runsWithGapOver25ms": 0,
+      "gapsOver25ms": 0,
+      "maximumGapMs": 21.521,
+      "firstObservedRunMaximumGapMs": 20.357,
+      "repeatRunsWithGapOver25ms": 0
+    },
+    {
+      "scenario": "Open Games Filter",
+      "observations": 6,
+      "runsWithGapOver25ms": 0,
+      "gapsOver25ms": 0,
+      "maximumGapMs": 21.471,
+      "firstObservedRunMaximumGapMs": 18.492,
+      "repeatRunsWithGapOver25ms": 0
+    },
+    {
+      "scenario": "Close Games Filter",
+      "observations": 6,
+      "runsWithGapOver25ms": 0,
+      "gapsOver25ms": 0,
+      "maximumGapMs": 19.299,
+      "firstObservedRunMaximumGapMs": 18.425,
+      "repeatRunsWithGapOver25ms": 0
+    },
+    {
+      "scenario": "Back from Games",
+      "observations": 6,
+      "runsWithGapOver25ms": 0,
+      "gapsOver25ms": 0,
+      "maximumGapMs": 19.151,
+      "firstObservedRunMaximumGapMs": 18.345,
+      "repeatRunsWithGapOver25ms": 0
+    },
+    {
+      "scenario": "Mission to Home",
+      "observations": 6,
+      "runsWithGapOver25ms": 6,
+      "gapsOver25ms": 6,
+      "maximumGapMs": 51.44,
+      "firstObservedRunMaximumGapMs": 51.324,
+      "repeatRunsWithGapOver25ms": 5
+    }
+  ]
+}

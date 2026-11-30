@@ -13,11 +13,23 @@ import '../../../../shared/profile/profile.dart';
 import '../../../../shared/widgets/player_avatar.dart';
 import 'account_destinations.dart';
 import 'account_menu_providers.dart';
+import 'account_menu_v2_screen.dart';
 
 typedef _Tokens = AccountMenuTokens;
 
-class AccountMenuScreen extends ConsumerWidget {
+class AccountMenuScreen extends StatelessWidget {
   const AccountMenuScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) =>
+      Theme.of(context).brightness == Brightness.dark
+      ? const AccountMenuV2Screen()
+      : const _LegacyAccountMenuScreen();
+}
+
+/// D-231: retain existing Light until the matching v2 source is supplied.
+class _LegacyAccountMenuScreen extends ConsumerWidget {
+  const _LegacyAccountMenuScreen();
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {

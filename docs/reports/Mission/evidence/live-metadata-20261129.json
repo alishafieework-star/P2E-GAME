@@ -1,0 +1,4322 @@
+[
+  {
+    "id": "23115:58748",
+    "name": "Mission Page",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:58887",
+    "name": "Mission Page (Expand)",
+    "width": 402.0,
+    "height": 2188.5,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59027",
+    "name": "Mission Page - Surveys",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59068",
+    "name": "Mission Page - Surveys (Expand)",
+    "width": 402.0,
+    "height": 2267.5,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60478",
+    "name": "Mission Page - Survey Intro",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60562",
+    "name": "Mission Page - Survey Question",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60780",
+    "name": "Mission Page - Survey Completed",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60859",
+    "name": "Mission Page - Survey Screened Out",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59110",
+    "name": "Mission Page - Apps",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59151",
+    "name": "Mission Page - Apps (Expand)",
+    "width": 402.0,
+    "height": 2375.5,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60899",
+    "name": "Mission Page - App Details",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61081",
+    "name": "Mission Page - App Details (Expand)",
+    "width": 402.0,
+    "height": 1324.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60990",
+    "name": "Mission Page - App Details - Downloading",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61172",
+    "name": "Mission Page - App Details - Downloading (Expand)",
+    "width": 402.0,
+    "height": 1324.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59260",
+    "name": "Mission Page - QA Testing",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59295",
+    "name": "Mission Page - QA Testing (Expand)",
+    "width": 402.0,
+    "height": 1759.5,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61266",
+    "name": "Mission Page - QA Test Details",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61501",
+    "name": "Mission Page - QA Test Details (Expand)",
+    "width": 402.0,
+    "height": 1170.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61380",
+    "name": "Mission Page - QA Test Details - Full",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61418",
+    "name": "Mission Page - QA Test - Joined",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61619",
+    "name": "Mission Page - QA - Report a Bug",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:62032",
+    "name": "Mission Page - QA - Report a Bug (Expand)",
+    "width": 402.0,
+    "height": 1166.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61683",
+    "name": "Mission Page - QA - Report a Bug · Keyboard",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61960",
+    "name": "Mission Page - QA - Known Issues",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61747",
+    "name": "Mission Page - QA - Report Sent",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61826",
+    "name": "Mission Page - QA - My Reports",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61864",
+    "name": "Mission Page - QA - Report Details",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:61912",
+    "name": "Mission Page - QA - Report Details · Keyboard",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:62009",
+    "name": "Mission Page - QA - Past Tests",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59331",
+    "name": "Mission Page - Games",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59369",
+    "name": "Mission Page - Games (Expand)",
+    "width": 402.0,
+    "height": 2317.5,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59407",
+    "name": "Mission Page - Games - All Games",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:62102",
+    "name": "Mission Page - Quest",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:62140",
+    "name": "Mission Page - Quest Completed",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60260",
+    "name": "Mission Page - Platform",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60302",
+    "name": "Mission Page - Platform (Expand)",
+    "width": 402.0,
+    "height": 2723.5,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60093",
+    "name": "Mission Page - History",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59939",
+    "name": "Mission Page - Reward Claimed",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60018",
+    "name": "Mission Page - Claim Failed",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60052",
+    "name": "Mission Page - Claim All Result",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59539",
+    "name": "Mission Page - Mission Details Modal",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59745",
+    "name": "Mission Page - Waiting for Confirmation Modal",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59192",
+    "name": "Mission Page - Apps - Not Confirmed Modal",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:59444",
+    "name": "Mission Page - Games - Filter Modal",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60146",
+    "name": "Mission Page - History - Filter Modal",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60344",
+    "name": "Mission Page - Platform - Invite Friends Modal",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60407",
+    "name": "Mission Page - Platform - How It Works Modal",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:60646",
+    "name": "Mission Page - Survey - Leave Modal",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [],
+    "geometry": []
+  },
+  {
+    "id": "23115:62222",
+    "name": "Mission Page - Tour Guide 1/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:62231",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:62233",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:62227",
+        "bounds": [
+          281.5,
+          53.5,
+          65.0,
+          65.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:62228",
+        "bounds": [
+          86.0,
+          136.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:62252",
+        "bounds": [
+          220.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:62389",
+    "name": "Mission Page - Tour Guide 2/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:62398",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:62400",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:62394",
+        "bounds": [
+          7.5,
+          171.5,
+          387.0,
+          197.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:62395",
+        "bounds": [
+          52.0,
+          386.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:62419",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:62556",
+    "name": "Mission Page - Tour Guide 3/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:62565",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:62567",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:62561",
+        "bounds": [
+          7.5,
+          453.0,
+          387.0,
+          291.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:62562",
+        "bounds": [
+          52.0,
+          300.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:62586",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:62723",
+    "name": "Mission Page - Tour Guide 4/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:62732",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:62734",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:62728",
+        "bounds": [
+          7.5,
+          229.0,
+          387.0,
+          557.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:62729",
+        "bounds": [
+          52.0,
+          58.0,
+          300.0,
+          154.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:62753",
+        "bounds": [
+          141.0,
+          144.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:62890",
+    "name": "Mission Page - Tour Guide 5/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:62899",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:62901",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:62895",
+        "bounds": [
+          7.5,
+          173.0,
+          387.0,
+          329.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:62896",
+        "bounds": [
+          52.0,
+          518.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:62920",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63057",
+    "name": "Mission Page - Tour Guide 6/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63066",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63068",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63062",
+        "bounds": [
+          7.5,
+          476.0,
+          387.0,
+          291.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63063",
+        "bounds": [
+          52.0,
+          324.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63087",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63225",
+    "name": "Mission Page - History - Tour Guide 1/4",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63234",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63236",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63230",
+        "bounds": [
+          301.5,
+          117.5,
+          93.0,
+          51.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63231",
+        "bounds": [
+          86.0,
+          186.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63255",
+        "bounds": [
+          254.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63306",
+    "name": "Mission Page - History - Tour Guide 2/4",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63315",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63317",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63311",
+        "bounds": [
+          7.5,
+          165.5,
+          240.0,
+          53.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63312",
+        "bounds": [
+          16.0,
+          236.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63336",
+        "bounds": [
+          104.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63387",
+    "name": "Mission Page - History - Tour Guide 3/4",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63396",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63398",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63392",
+        "bounds": [
+          7.5,
+          245.5,
+          387.0,
+          179.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63393",
+        "bounds": [
+          52.0,
+          442.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63417",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63468",
+    "name": "Mission Page - History - Tour Guide 4/4",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63477",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63479",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63473",
+        "bounds": [
+          7.5,
+          453.5,
+          387.0,
+          351.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63474",
+        "bounds": [
+          52.0,
+          318.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63498",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63550",
+    "name": "Mission Page - Games - All Games - Tour Guide 1/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63559",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63561",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63555",
+        "bounds": [
+          301.5,
+          126.5,
+          93.0,
+          51.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63556",
+        "bounds": [
+          86.0,
+          194.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63580",
+        "bounds": [
+          254.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63615",
+    "name": "Mission Page - Games - All Games - Tour Guide 2/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63624",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63626",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63620",
+        "bounds": [
+          7.5,
+          177.5,
+          387.0,
+          61.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63621",
+        "bounds": [
+          52.0,
+          256.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63645",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63680",
+    "name": "Mission Page - Games - All Games - Tour Guide 3/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63689",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63691",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63685",
+        "bounds": [
+          7.5,
+          259.5,
+          387.0,
+          545.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63686",
+        "bounds": [
+          52.0,
+          106.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63710",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63745",
+    "name": "Mission Page - Games - Tour Guide 1/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63754",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63756",
+        "name": "Narrow the missions down."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63750",
+        "bounds": [
+          301.5,
+          126.5,
+          93.0,
+          51.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63751",
+        "bounds": [
+          16.0,
+          194.0,
+          370.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63775",
+        "bounds": [
+          324.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63811",
+    "name": "Mission Page - Games - Tour Guide 2/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63820",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63822",
+        "name": "Limited-time campaigns for this group. Each one boosts the points you earn here."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63816",
+        "bounds": [
+          7.5,
+          193.5,
+          387.0,
+          197.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63817",
+        "bounds": [
+          16.0,
+          408.0,
+          370.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63841",
+        "bounds": [
+          177.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63877",
+    "name": "Mission Page - Games - Tour Guide 3/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63886",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63888",
+        "name": "Missions picked for you, or all of them."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63882",
+        "bounds": [
+          7.5,
+          411.0,
+          387.0,
+          61.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63883",
+        "bounds": [
+          16.0,
+          276.0,
+          370.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63907",
+        "bounds": [
+          177.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:63943",
+    "name": "Mission Page - Games - Tour Guide 4/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:63952",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:63954",
+        "name": "Missions in games you already play, with how far you got."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:63948",
+        "bounds": [
+          7.5,
+          125.0,
+          387.0,
+          567.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:63949",
+        "bounds": [
+          16.0,
+          708.0,
+          370.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:63973",
+        "bounds": [
+          177.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64009",
+    "name": "Mission Page - Games - Tour Guide 5/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64018",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64020",
+        "name": "New missions in games like the ones you play."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64014",
+        "bounds": [
+          7.5,
+          277.5,
+          387.0,
+          291.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64015",
+        "bounds": [
+          16.0,
+          586.0,
+          370.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64039",
+        "bounds": [
+          177.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64075",
+    "name": "Mission Page - Games - Tour Guide 6/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64084",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64086",
+        "name": "A chain of steps with one big reward. How it works explains the rules."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64080",
+        "bounds": [
+          23.5,
+          597.0,
+          355.0,
+          145.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64081",
+        "bounds": [
+          16.0,
+          444.0,
+          370.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64105",
+        "bounds": [
+          177.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64141",
+    "name": "Mission Page - Games - Tour Guide 7/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64150",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64152",
+        "name": "They reset every day; the heading shows when."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64146",
+        "bounds": [
+          23.5,
+          173.0,
+          355.0,
+          145.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64147",
+        "bounds": [
+          16.0,
+          334.0,
+          370.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64171",
+        "bounds": [
+          177.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64207",
+    "name": "Mission Page - Games - Tour Guide 8/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64216",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64218",
+        "name": "They reset every Monday."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64212",
+        "bounds": [
+          23.5,
+          173.0,
+          355.0,
+          145.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64213",
+        "bounds": [
+          16.0,
+          334.0,
+          370.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64237",
+        "bounds": [
+          177.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64274",
+    "name": "Mission Page - Quest - Tour Guide 1/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64283",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64285",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64279",
+        "bounds": [
+          7.5,
+          111.5,
+          387.0,
+          79.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64280",
+        "bounds": [
+          52.0,
+          208.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64304",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64340",
+    "name": "Mission Page - Quest - Tour Guide 2/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64349",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64351",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64345",
+        "bounds": [
+          7.5,
+          175.5,
+          387.0,
+          329.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64346",
+        "bounds": [
+          52.0,
+          522.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64370",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64406",
+    "name": "Mission Page - Quest - Tour Guide 3/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64415",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64417",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64411",
+        "bounds": [
+          7.5,
+          515.5,
+          387.0,
+          347.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64412",
+        "bounds": [
+          52.0,
+          362.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64436",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64473",
+    "name": "Mission Page - App Details - Tour Guide 1/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64482",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64484",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64478",
+        "bounds": [
+          7.5,
+          175.5,
+          387.0,
+          361.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64479",
+        "bounds": [
+          52.0,
+          554.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64503",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64592",
+    "name": "Mission Page - App Details - Tour Guide 2/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64601",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64603",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64597",
+        "bounds": [
+          7.5,
+          459.5,
+          387.0,
+          159.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64598",
+        "bounds": [
+          52.0,
+          324.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64622",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64711",
+    "name": "Mission Page - App Details - Tour Guide 3/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64720",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64722",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64716",
+        "bounds": [
+          7.5,
+          647.5,
+          387.0,
+          215.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64717",
+        "bounds": [
+          52.0,
+          494.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64741",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64831",
+    "name": "Mission Page - Survey Intro - Tour Guide 1/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64840",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64842",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64836",
+        "bounds": [
+          7.5,
+          175.5,
+          387.0,
+          207.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64837",
+        "bounds": [
+          52.0,
+          400.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64861",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:64943",
+    "name": "Mission Page - Survey Intro - Tour Guide 2/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:64952",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:64954",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:64948",
+        "bounds": [
+          7.5,
+          411.5,
+          387.0,
+          215.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:64949",
+        "bounds": [
+          52.0,
+          258.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:64973",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65055",
+    "name": "Mission Page - Survey Intro - Tour Guide 3/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65064",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65066",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65060",
+        "bounds": [
+          11.5,
+          803.5,
+          379.0,
+          63.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65061",
+        "bounds": [
+          52.0,
+          668.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65085",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65168",
+    "name": "Mission Page - Surveys - Tour Guide 1/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65177",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65179",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65173",
+        "bounds": [
+          301.5,
+          126.5,
+          93.0,
+          51.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65174",
+        "bounds": [
+          86.0,
+          194.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65191",
+        "bounds": [
+          254.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65230",
+    "name": "Mission Page - Surveys - Tour Guide 2/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65239",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65241",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65235",
+        "bounds": [
+          7.5,
+          193.5,
+          387.0,
+          197.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65236",
+        "bounds": [
+          52.0,
+          408.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65253",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65292",
+    "name": "Mission Page - Surveys - Tour Guide 3/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65301",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65303",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65297",
+        "bounds": [
+          7.5,
+          475.0,
+          387.0,
+          291.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65298",
+        "bounds": [
+          52.0,
+          322.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65315",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65354",
+    "name": "Mission Page - Surveys - Tour Guide 4/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65363",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65365",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65359",
+        "bounds": [
+          7.5,
+          173.0,
+          387.0,
+          291.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65360",
+        "bounds": [
+          52.0,
+          480.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65377",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65416",
+    "name": "Mission Page - Surveys - Tour Guide 5/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65425",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65427",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65421",
+        "bounds": [
+          7.5,
+          173.0,
+          387.0,
+          291.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65422",
+        "bounds": [
+          52.0,
+          480.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65439",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65478",
+    "name": "Mission Page - Surveys - Tour Guide 6/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65487",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65489",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65483",
+        "bounds": [
+          7.5,
+          693.5,
+          387.0,
+          161.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65484",
+        "bounds": [
+          52.0,
+          540.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65501",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65541",
+    "name": "Mission Page - Apps - Tour Guide 1/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65550",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65552",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65546",
+        "bounds": [
+          301.5,
+          126.5,
+          93.0,
+          51.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65547",
+        "bounds": [
+          86.0,
+          194.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65571",
+        "bounds": [
+          254.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65610",
+    "name": "Mission Page - Apps - Tour Guide 2/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65619",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65621",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65615",
+        "bounds": [
+          7.5,
+          193.5,
+          387.0,
+          197.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65616",
+        "bounds": [
+          52.0,
+          408.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65640",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65679",
+    "name": "Mission Page - Apps - Tour Guide 3/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65688",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65690",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65684",
+        "bounds": [
+          7.5,
+          475.0,
+          387.0,
+          291.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65685",
+        "bounds": [
+          52.0,
+          322.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65709",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65748",
+    "name": "Mission Page - Apps - Tour Guide 4/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65757",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65759",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65753",
+        "bounds": [
+          7.5,
+          173.0,
+          387.0,
+          291.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65754",
+        "bounds": [
+          52.0,
+          480.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65778",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65817",
+    "name": "Mission Page - Apps - Tour Guide 5/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65826",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65828",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65822",
+        "bounds": [
+          7.5,
+          173.0,
+          387.0,
+          291.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65823",
+        "bounds": [
+          52.0,
+          480.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65847",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65886",
+    "name": "Mission Page - Apps - Tour Guide 6/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65895",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65897",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65891",
+        "bounds": [
+          7.5,
+          585.5,
+          387.0,
+          269.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65892",
+        "bounds": [
+          52.0,
+          432.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65916",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:65956",
+    "name": "Mission Page - QA Testing - Tour Guide 1/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:65965",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:65967",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:65961",
+        "bounds": [
+          301.5,
+          126.5,
+          93.0,
+          51.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:65962",
+        "bounds": [
+          86.0,
+          194.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:65986",
+        "bounds": [
+          254.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66019",
+    "name": "Mission Page - QA Testing - Tour Guide 2/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66028",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66030",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66024",
+        "bounds": [
+          7.5,
+          193.5,
+          387.0,
+          197.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66025",
+        "bounds": [
+          52.0,
+          408.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66049",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66082",
+    "name": "Mission Page - QA Testing - Tour Guide 3/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66091",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66093",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66087",
+        "bounds": [
+          7.5,
+          173.0,
+          387.0,
+          429.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66088",
+        "bounds": [
+          52.0,
+          618.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66112",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66145",
+    "name": "Mission Page - QA Testing - Tour Guide 4/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66154",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66156",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66150",
+        "bounds": [
+          7.5,
+          631.5,
+          387.0,
+          223.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66151",
+        "bounds": [
+          52.0,
+          478.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66175",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66208",
+    "name": "Mission Page - QA Testing - Tour Guide 5/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66217",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66219",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66213",
+        "bounds": [
+          7.5,
+          299.5,
+          387.0,
+          269.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66214",
+        "bounds": [
+          52.0,
+          586.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66238",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66272",
+    "name": "Mission Page - Platform - Tour Guide 1/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66281",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66283",
+        "name": "Narrow the missions down."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66277",
+        "bounds": [
+          301.5,
+          126.5,
+          93.0,
+          51.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66278",
+        "bounds": [
+          16.0,
+          194.0,
+          370.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66302",
+        "bounds": [
+          324.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66342",
+    "name": "Mission Page - Platform - Tour Guide 2/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66351",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66353",
+        "name": "Limited-time campaigns for this group. Each one boosts the points you earn here."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66347",
+        "bounds": [
+          7.5,
+          193.5,
+          387.0,
+          197.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66348",
+        "bounds": [
+          16.0,
+          408.0,
+          370.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66372",
+        "bounds": [
+          177.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66412",
+    "name": "Mission Page - Platform - Tour Guide 3/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66421",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66423",
+        "name": "Steps the partner confirmed. Claim moves the points to your wallet."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66417",
+        "bounds": [
+          23.5,
+          173.0,
+          355.0,
+          145.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66418",
+        "bounds": [
+          16.0,
+          334.0,
+          370.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66442",
+        "bounds": [
+          177.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66482",
+    "name": "Mission Page - Platform - Tour Guide 4/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66491",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66493",
+        "name": "A chain of steps with one big reward. How it works explains the rules."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66487",
+        "bounds": [
+          7.5,
+          475.0,
+          387.0,
+          329.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66488",
+        "bounds": [
+          16.0,
+          322.0,
+          370.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66512",
+        "bounds": [
+          177.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66552",
+    "name": "Mission Page - Platform - Tour Guide 5/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66561",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66563",
+        "name": "They reset every day; the heading shows when."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66557",
+        "bounds": [
+          7.5,
+          125.0,
+          387.0,
+          567.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66558",
+        "bounds": [
+          16.0,
+          708.0,
+          370.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66582",
+        "bounds": [
+          177.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66622",
+    "name": "Mission Page - Platform - Tour Guide 6/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66631",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66633",
+        "name": "They reset every Monday."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66627",
+        "bounds": [
+          7.5,
+          173.0,
+          387.0,
+          291.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66628",
+        "bounds": [
+          16.0,
+          480.0,
+          370.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66652",
+        "bounds": [
+          177.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66692",
+    "name": "Mission Page - Platform - Tour Guide 7/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66701",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66703",
+        "name": "Things you do once, like inviting friends."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66697",
+        "bounds": [
+          7.5,
+          125.0,
+          387.0,
+          567.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66698",
+        "bounds": [
+          16.0,
+          708.0,
+          370.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66722",
+        "bounds": [
+          177.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66762",
+    "name": "Mission Page - Platform - Tour Guide 8/8",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66771",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66773",
+        "name": "Missions you already claimed. They come back after the daily reset."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66767",
+        "bounds": [
+          7.5,
+          631.5,
+          387.0,
+          223.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66768",
+        "bounds": [
+          16.0,
+          478.0,
+          370.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66792",
+        "bounds": [
+          177.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66833",
+    "name": "Mission Page - QA Test Details - Tour Guide 1/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66842",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66844",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66838",
+        "bounds": [
+          7.5,
+          205.5,
+          387.0,
+          235.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66839",
+        "bounds": [
+          52.0,
+          458.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:66863",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:66975",
+    "name": "Mission Page - QA Test Details - Tour Guide 2/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:66984",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:66986",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:66980",
+        "bounds": [
+          7.5,
+          469.5,
+          387.0,
+          215.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:66981",
+        "bounds": [
+          52.0,
+          334.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:67005",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:67117",
+    "name": "Mission Page - QA Test Details - Tour Guide 3/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:67126",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:67128",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:67122",
+        "bounds": [
+          7.5,
+          417.5,
+          387.0,
+          215.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:67123",
+        "bounds": [
+          52.0,
+          282.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:67147",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:67259",
+    "name": "Mission Page - QA Test Details - Tour Guide 4/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:67268",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:67270",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:67264",
+        "bounds": [
+          7.5,
+          661.5,
+          387.0,
+          131.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:67265",
+        "bounds": [
+          52.0,
+          526.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:67289",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:67401",
+    "name": "Mission Page - QA Test Details - Tour Guide 5/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:67410",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:67412",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:67406",
+        "bounds": [
+          11.5,
+          803.5,
+          379.0,
+          63.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:67407",
+        "bounds": [
+          52.0,
+          668.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:67431",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:67543",
+    "name": "Mission Page - QA Test - Joined - Tour Guide 1/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:67552",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:67554",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:67548",
+        "bounds": [
+          7.5,
+          111.5,
+          387.0,
+          79.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:67549",
+        "bounds": [
+          52.0,
+          208.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:67573",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:67654",
+    "name": "Mission Page - QA Test - Joined - Tour Guide 2/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:67663",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:67665",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:67659",
+        "bounds": [
+          7.5,
+          205.5,
+          387.0,
+          207.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:67660",
+        "bounds": [
+          52.0,
+          430.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:67684",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:67765",
+    "name": "Mission Page - QA Test - Joined - Tour Guide 3/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:67774",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:67776",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:67770",
+        "bounds": [
+          23.5,
+          423.5,
+          355.0,
+          53.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:67771",
+        "bounds": [
+          52.0,
+          288.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:67795",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:67876",
+    "name": "Mission Page - QA Test - Joined - Tour Guide 4/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:67885",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:67887",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:67881",
+        "bounds": [
+          7.5,
+          499.5,
+          387.0,
+          63.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:67882",
+        "bounds": [
+          52.0,
+          364.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:67906",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:67987",
+    "name": "Mission Page - QA Test - Joined - Tour Guide 5/5",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:67996",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:67998",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:67992",
+        "bounds": [
+          7.5,
+          599.5,
+          387.0,
+          163.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:67993",
+        "bounds": [
+          52.0,
+          446.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68017",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68099",
+    "name": "Mission Page - QA - Report a Bug - Tour Guide 1/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68108",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68110",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68104",
+        "bounds": [
+          7.5,
+          183.5,
+          387.0,
+          197.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68105",
+        "bounds": [
+          52.0,
+          398.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68129",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68191",
+    "name": "Mission Page - QA - Report a Bug - Tour Guide 2/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68200",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68202",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68196",
+        "bounds": [
+          7.5,
+          401.5,
+          387.0,
+          95.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68197",
+        "bounds": [
+          52.0,
+          266.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68221",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68283",
+    "name": "Mission Page - QA - Report a Bug - Tour Guide 3/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68292",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68294",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68288",
+        "bounds": [
+          7.5,
+          487.5,
+          387.0,
+          151.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68289",
+        "bounds": [
+          52.0,
+          334.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68313",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68375",
+    "name": "Mission Page - QA - Report a Bug - Tour Guide 4/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68384",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68386",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68380",
+        "bounds": [
+          7.5,
+          533.5,
+          387.0,
+          99.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68381",
+        "bounds": [
+          52.0,
+          380.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68405",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68467",
+    "name": "Mission Page - QA - Report a Bug - Tour Guide 5/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68476",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68478",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68472",
+        "bounds": [
+          7.5,
+          661.5,
+          387.0,
+          131.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68473",
+        "bounds": [
+          52.0,
+          526.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68497",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68559",
+    "name": "Mission Page - QA - Report a Bug - Tour Guide 6/6",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68568",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68570",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68564",
+        "bounds": [
+          11.5,
+          803.5,
+          379.0,
+          63.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68565",
+        "bounds": [
+          52.0,
+          668.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68589",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68651",
+    "name": "Mission Page - QA - My Reports - Tour Guide 1/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68660",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68662",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68656",
+        "bounds": [
+          301.5,
+          126.5,
+          93.0,
+          51.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68657",
+        "bounds": [
+          86.0,
+          194.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68681",
+        "bounds": [
+          254.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68717",
+    "name": "Mission Page - QA - My Reports - Tour Guide 2/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68726",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68728",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68722",
+        "bounds": [
+          7.5,
+          183.5,
+          372.0,
+          53.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68723",
+        "bounds": [
+          44.0,
+          254.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68747",
+        "bounds": [
+          142.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68783",
+    "name": "Mission Page - QA - My Reports - Tour Guide 3/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68792",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68794",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68788",
+        "bounds": [
+          7.5,
+          225.5,
+          387.0,
+          85.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68789",
+        "bounds": [
+          52.0,
+          328.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68813",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68849",
+    "name": "Mission Page - QA - Report Details - Tour Guide 1/4",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68858",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68860",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68854",
+        "bounds": [
+          7.5,
+          175.5,
+          387.0,
+          131.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68855",
+        "bounds": [
+          52.0,
+          324.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68879",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:68925",
+    "name": "Mission Page - QA - Report Details - Tour Guide 2/4",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:68934",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:68936",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:68930",
+        "bounds": [
+          7.5,
+          335.5,
+          387.0,
+          281.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:68931",
+        "bounds": [
+          52.0,
+          200.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:68955",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:69001",
+    "name": "Mission Page - QA - Report Details - Tour Guide 3/4",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:69010",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:69012",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:69006",
+        "bounds": [
+          7.5,
+          674.5,
+          387.0,
+          99.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:69007",
+        "bounds": [
+          52.0,
+          522.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:69031",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:69077",
+    "name": "Mission Page - QA - Report Details - Tour Guide 4/4",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:69086",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:69088",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:69082",
+        "bounds": [
+          -68.5,
+          789.5,
+          539.0,
+          153.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:69083",
+        "bounds": [
+          52.0,
+          654.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:69107",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:69153",
+    "name": "Mission Page - QA - Known Issues - Tour Guide 1/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:69162",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:69164",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:69158",
+        "bounds": [
+          7.5,
+          175.5,
+          387.0,
+          69.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:69159",
+        "bounds": [
+          52.0,
+          262.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:69183",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:69230",
+    "name": "Mission Page - QA - Known Issues - Tour Guide 2/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:69239",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:69241",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:69235",
+        "bounds": [
+          7.5,
+          273.5,
+          387.0,
+          347.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:69236",
+        "bounds": [
+          52.0,
+          120.0,
+          300.0,
+          136.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:69260",
+        "bounds": [
+          141.0,
+          126.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:69307",
+    "name": "Mission Page - QA - Known Issues - Tour Guide 3/3",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:69316",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:69318",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:69312",
+        "bounds": [
+          11.5,
+          665.5,
+          379.0,
+          63.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:69313",
+        "bounds": [
+          52.0,
+          530.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:69337",
+        "bounds": [
+          141.0,
+          108.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23115:69384",
+    "name": "Mission Page - QA - Past Tests - Tour Guide 1/1",
+    "width": 402.0,
+    "height": 874.0,
+    "textLayerNames": [
+      {
+        "id": "23115:69393",
+        "name": "Your wallet"
+      },
+      {
+        "id": "23115:69395",
+        "name": "Points you earn from games and quests show up here. Coins unlock extras, tap + to top up."
+      }
+    ],
+    "geometry": [
+      {
+        "part": "focusRing",
+        "id": "23115:69389",
+        "bounds": [
+          7.5,
+          155.5,
+          387.0,
+          229.0
+        ]
+      },
+      {
+        "part": "tip",
+        "id": "23115:69390",
+        "bounds": [
+          52.0,
+          402.0,
+          300.0,
+          118.0
+        ]
+      },
+      {
+        "part": "arrow",
+        "id": "23115:69414",
+        "bounds": [
+          141.0,
+          -10.0,
+          16.0,
+          20.0
+        ]
+      }
+    ]
+  }
+]

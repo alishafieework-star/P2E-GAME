@@ -141,9 +141,9 @@ void main() {
         );
         measure(
           'rememberVisual',
-          tester.getRect(find.byType(AppRadioPresentation)),
+          tester.getRect(find.byType(AppCheckbox)),
           source('Radio Button - Dark Mode'),
-          deviation: 'Visual remains36; independent hit target is48.',
+          deviation: 'D-144 replaces the old radio remember control with the current checkbox; source slot retained, independent hit target is48.',
         );
         measure(
           'divider',

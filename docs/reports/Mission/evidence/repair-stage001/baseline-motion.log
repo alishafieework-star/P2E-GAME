@@ -1,0 +1,28 @@
+DIRECT_BOOT: bundled assets and normal project font configuration
+PASS Games tour route cover cancels movement and returns to the same stop
+PASS Games tour disposal cancels outstanding transition callbacks
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: (a value greater than <0> and a value less than <1>)
+  Actual: <0.0>
+   Which: is not a value greater than <0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/.dart_tool/mission-repair/baseline_motion_test.dart:217:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1707:12)
+<asynchronous suspension>
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/.dart_tool/mission-repair/baseline_motion_test.dart line 217
+The test description was:
+  Games tour moves and resizes during scroll while each message fades
+════════════════════════════════════════════════════════════════════════════════════════════════════
+[ERROR:flutter/shell/testing/tester_main.cc(622)] Unhandled exception
+Exception: Test failed. See exception logs above.
+The test description was: Games tour moves and resizes during scroll while each message fades
+Stack trace: 

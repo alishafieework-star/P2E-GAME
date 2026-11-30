@@ -1,0 +1,35 @@
+test/app/platform/web_storage_capability_test.dart:31:23: Error: 'AndroidWebStorageManager' is imported from both 'package:flutter_inappwebview/src/web_storage/android/web_storage_manager.dart' and 'package:flutter_inappwebview_android/src/web_storage/web_storage_manager.dart'.
+      final storage = AndroidWebStorageManager(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/platform/web_storage_capability_test.dart:50:23: Error: 'IOSWebStorageManager' is imported from both 'package:flutter_inappwebview/src/web_storage/ios/web_storage_manager.dart' and 'package:flutter_inappwebview_ios/src/web_storage/web_storage_manager.dart'.
+      final storage = IOSWebStorageManager(
+                      ^^^^^^^^^^^^^^^^^^^^
+00:00 +0: loading D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart: installed Android storage implementation dispatches deleteAllData
+00:00 +0 -1: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: validated candidate awaits real shutdown before adopting and rejects rapid duplicate verification
+00:00 +0 -1: /D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart: installed Android storage implementation dispatches deleteAllData [E]
+  'file:///D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart': error: test/app/platform/web_storage_capability_test.dart:31:23: Error: 'AndroidWebStorageManager' is imported from both 'package:flutter_inappwebview/src/web_storage/android/web_storage_manager.dart' and 'package:flutter_inappwebview_android/src/web_storage/web_storage_manager.dart'.
+        final storage = AndroidWebStorageManager(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  dart:isolate  _RawReceivePort._handleMessage
+  
+00:00 +1 -1: /D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart: installed iOS implementation requires typed removeDataModifiedSince
+00:00 +1 -2: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: invalid OTP and network failure preserve active identity; retry can succeed
+00:00 +1 -2: /D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart: installed iOS implementation requires typed removeDataModifiedSince [E]
+  'file:///D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart': error: test/app/platform/web_storage_capability_test.dart:50:23: Error: 'IOSWebStorageManager' is imported from both 'package:flutter_inappwebview/src/web_storage/ios/web_storage_manager.dart' and 'package:flutter_inappwebview_ios/src/web_storage/web_storage_manager.dart'.
+        final storage = IOSWebStorageManager(
+                        ^^^^^^^^^^^^^^^^^^^^
+  dart:isolate  _RawReceivePort._handleMessage
+  
+00:00 +2 -2: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: OTP acknowledgement followed by rejected candidate identity never starts shutdown
+00:00 +3 -2: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: shutdown failure preserves old account and allows explicit retry
+00:00 +4 -2: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: dispose during awaited shutdown cannot adopt a late candidate
+00:00 +5 -2: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: logout during awaited shutdown cannot adopt a late candidate
+00:00 +6 -2: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: changing active session after requesting OTP invalidates that flow before verification
+00:00 +7 -2: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: runtime home binding awaits registered game shutdown before credential exchange
+00:00 +8 -2: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: remembered-account cache failure cannot publish new credentials or start game teardown
+00:00 +9 -2: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart: installed Android storage implementation dispatches deleteAllData
+  /D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart: installed iOS implementation requires typed removeDataModifiedSince

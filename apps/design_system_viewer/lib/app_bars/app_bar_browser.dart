@@ -13,6 +13,7 @@ String appBarCategoryName(ViewerLocalizations l, AppBarCategory category) =>
       AppBarCategory.downloadableGame => l.appBarGame,
       AppBarCategory.back => l.appBarBack,
       AppBarCategory.games => l.appBarGame,
+      AppBarCategory.mission => l.appBarMission,
     };
 
 class AppBarBrowser extends StatefulWidget {
@@ -164,6 +165,9 @@ class _AppBarBrowserState extends State<AppBarBrowser> {
       ),
       AppBarCategory.games => throw StateError(
         'Games has a provisional composition in Collections Gallery.',
+      ),
+      AppBarCategory.mission => throw StateError(
+        'Mission has a provisional composition in Collections Gallery.',
       ),
     };
   }

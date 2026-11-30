@@ -1,0 +1,1365 @@
+[stdout]
+00:00 +0: loading D:/projects/My-Game/test/app/bootstrap_test.dart
+00:00 +0: D:/projects/My-Game/test/app/design_system_dependency_test.dart: product consumes the shared package and bundled package fonts
+00:00 +1: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:00 +2: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:00 +3: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:00 +4: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:00 +5: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:00 +6: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:00 +7: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:00 +8: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/bootstrap_test.dart:37:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/app/bootstrap_test.dart line 37
+The test description was:
+  release boots Auth Entry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +8 -1: D:/projects/My-Game/test/app/game_detail_transition_test.dart: game details squeezes the page below, then slides in from the end
+00:00 +8 -1: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry [E]
+  Test failed. See exception logs above.
+  The test description was: release boots Auth Entry
+  
+00:00 +9 -1: D:/projects/My-Game/test/app/game_detail_transition_test.dart: game details squeezes the page below, then slides in from the end
+00:00 +10 -1: D:/projects/My-Game/test/app/game_detail_transition_test.dart: game details squeezes the page below, then slides in from the end
+00:00 +11 -1: D:/projects/My-Game/test/app/game_detail_transition_test.dart: game details squeezes the page below, then slides in from the end
+00:00 +12 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:00 +13 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:00 +14 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +15 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +16 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +17 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +18 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +19 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +20 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +21 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +22 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +23 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +24 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +25 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +26 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +27 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +28 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +29 -1: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:02 +30 -1: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:02 +31 -1: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:02 +32 -1: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:02 +33 -1: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:02 +34 -1: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:02 +35 -1: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:02 +36 -1: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:02 +37 -1: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:02 +38 -1: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:02 +39 -1: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:02 +40 -1: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:03 +41 -1: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:03 +42 -1: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:03 +43 -1: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:03 +44 -1: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:03 +45 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +46 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +47 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +48 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +49 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +50 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +51 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +52 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +53 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +54 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +55 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +56 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +57 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +58 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +59 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +60 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +61 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +62 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +63 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +64 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +65 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +66 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +67 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +68 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +69 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +70 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +71 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +72 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +73 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +74 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +75 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +76 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +77 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +78 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +79 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +80 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +81 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +82 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +83 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +84 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +85 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +86 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +87 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +88 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +89 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +90 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +91 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +92 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +93 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +94 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +95 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +96 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +97 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +98 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +99 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +100 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +101 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +102 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +103 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +104 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +105 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +106 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +107 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +108 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +109 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +110 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +111 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +112 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +113 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +114 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +115 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +116 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +117 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +118 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +119 -1: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:04 +120 -1: D:/projects/My-Game/test/features/auth/figma_conformance_test.dart: 402 source rects: idle
+00:04 +121 -1: D:/projects/My-Game/test/features/auth/figma_conformance_test.dart: 402 source rects: idle
+00:04 +122 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +123 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +124 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +125 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +126 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +127 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+Shell: dev-otp POST /auth/otp/request 200
+Shell: dev-otp POST /auth/otp/verify 422
+00:05 +128 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+Shell: dev-otp POST /auth/otp/verify 200
+Shell: dev-otp POST /auth/otp/resend 200
+00:05 +129 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +130 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +131 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +132 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +133 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +134 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +135 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +136 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +137 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +138 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +139 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +140 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +141 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +142 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +143 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:05 +144 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:06 +145 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:06 +146 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:06 +147 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:06 +148 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:06 +149 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:06 +150 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:06 +151 -1: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:06 +152 -1: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:06 +153 -1: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:06 +154 -1: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:06 +155 -1: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:06 +156 -1: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:06 +157 -1: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:06 +158 -1: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:07 +159 -1: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:07 +160 -1: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:07 +161 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +162 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +163 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +164 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +165 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +166 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +167 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +168 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +169 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +170 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +171 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +172 -1: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:07 +173 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +174 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +175 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +176 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +177 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +178 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +179 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +180 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +181 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +182 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +183 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +184 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +185 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +186 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +187 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +188 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +188 ~1 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +188 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +189 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +190 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +191 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +192 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +193 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +194 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +195 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +196 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +197 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:07 +198 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +199 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +200 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +201 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +202 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +203 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +204 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +205 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +206 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +207 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +208 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +209 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +210 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +211 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +212 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +213 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +214 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +215 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:08 +216 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:08 +217 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:08 +218 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:08 +219 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:08 +220 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:08 +221 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:08 +222 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +223 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +224 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +225 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +226 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +227 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +228 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +229 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +230 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +231 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +232 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +233 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +234 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +235 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +236 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +237 ~2 -1: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:09 +238 ~2 -1: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:09 +239 ~2 -1: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:09 +240 ~2 -1: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:09 +241 ~2 -1: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:09 +242 ~2 -1: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:09 +243 ~2 -1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in fa
+00:09 +244 ~2 -1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in fa
+00:09 +245 ~2 -1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in fa
+00:09 +246 ~2 -1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in fa
+00:09 +247 ~2 -1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in fa
+00:09 +248 ~2 -1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in fa
+00:09 +249 ~2 -1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in fa
+00:09 +250 ~2 -1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in fa
+00:09 +251 ~2 -1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in fa
+00:09 +252 ~2 -1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in fa
+00:10 +253 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: allSet shows its localized heading in en
+00:10 +254 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: allSet shows its localized heading in en
+00:10 +255 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: allSet shows its localized heading in en
+00:10 +256 ~2 -1: D:/projects/My-Game/test/features/auth/screen_test.dart: allSet shows its localized heading in en
+00:10 +257 ~2 -1: D:/projects/My-Game/test/features/auth/keyboard_focus_test.dart: keyboard retains editor en Brightness.light 1.0 user@example.com
+00:10 +258 ~2 -1: D:/projects/My-Game/test/features/auth/keyboard_focus_test.dart: keyboard retains editor en Brightness.light 1.0 user@example.com
+00:10 +259 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: SocialSignInRepository contract: fake SocialProvider.google returns a Result without leaking source exceptions
+00:10 +260 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: SocialSignInRepository contract: fake SocialProvider.google returns a Result without leaking source exceptions
+00:10 +261 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: SocialSignInRepository contract: fake SocialProvider.google returns a Result without leaking source exceptions
+00:10 +262 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: SocialSignInRepository contract: fake SocialProvider.google returns a Result without leaking source exceptions
+00:10 +263 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: SocialSignInRepository contract: fake SocialProvider.google returns a Result without leaking source exceptions
+00:10 +264 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: SocialSignInRepository contract: fake SocialProvider.google returns a Result without leaking source exceptions
+00:10 +265 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: SocialSignInRepository contract: fake SocialProvider.google returns a Result without leaking source exceptions
+00:10 +266 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: SocialSignInRepository contract: fake SocialProvider.google returns a Result without leaking source exceptions
+00:10 +267 ~2 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa 09123456789 keyboard=true
+00:10 +268 ~2 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa 09123456789 keyboard=true
+00:10 +269 ~2 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa 09123456789 keyboard=true
+00:10 +270 ~2 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa 09123456789 keyboard=true
+00:10 +271 ~2 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa 09123456789 keyboard=true
+00:10 +272 ~2 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa 09123456789 keyboard=true
+00:10 +273 ~2 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa 09123456789 keyboard=true
+00:10 +274 ~2 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa 09123456789 keyboard=true
+00:10 +275 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:10 +276 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:10 +277 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:10 +278 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:10 +279 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:10 +280 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:10 +281 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:10 +282 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:10 +283 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +284 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +285 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +286 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +287 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +288 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +289 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +290 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +291 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +292 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +293 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +294 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +295 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +296 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +297 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +298 ~2 -1: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:11 +299 ~2 -1: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:11 +300 ~2 -1: D:/projects/My-Game/test/features/games/game_about_page_test.dart: About exposes all four Tour targets and grows at 2× in RTL
+00:11 +301 ~2 -1: D:/projects/My-Game/test/features/games/game_about_page_test.dart: About exposes all four Tour targets and grows at 2× in RTL
+00:11 +302 ~2 -1: D:/projects/My-Game/test/features/games/game_about_page_test.dart: About exposes all four Tour targets and grows at 2× in RTL
+00:11 +303 ~2 -1: D:/projects/My-Game/test/app/shell_test.dart: View More opens the owning tab; Home returns
+00:11 +304 ~2 -1: D:/projects/My-Game/test/app/shell_test.dart: View More opens the owning tab; Home returns
+00:11 +305 ~2 -1: D:/projects/My-Game/test/app/shell_test.dart: View More opens the owning tab; Home returns
+00:11 +306 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:11 +307 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:11 +308 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:11 +309 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:11 +310 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:11 +311 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:11 +312 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:11 +313 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +314 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +315 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +316 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +317 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +318 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +319 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +320 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +321 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +322 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +323 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +324 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +325 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +326 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +327 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +328 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +329 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +330 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +331 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:12 +332 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +333 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +334 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +335 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +336 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +337 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +338 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +339 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +340 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +341 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +342 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +343 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +344 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +345 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +346 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +347 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +348 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +349 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +350 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +351 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +352 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +353 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +354 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:13 +355 ~2 -1: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:14 +356 ~2 -1: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level en dark 1.0×
+00:14 +357 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +358 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +359 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +360 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +361 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +362 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +363 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +364 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +365 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +366 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +367 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +368 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +369 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +370 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +371 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +372 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +373 ~2 -1: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:14 +374 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:14 +375 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:14 +376 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:14 +377 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:14 +378 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:14 +379 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:14 +380 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +381 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +382 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +383 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +384 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +385 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +386 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +387 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +388 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +389 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +390 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +391 ~2 -1: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:15 +392 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +393 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +394 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +395 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +396 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +397 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +398 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +399 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +400 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +401 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +402 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +403 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +404 ~2 -1: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:15 +405 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:15 +406 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +407 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +408 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +409 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +410 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +411 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +412 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +413 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +414 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +415 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +416 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +417 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +418 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +419 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +420 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +421 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +422 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:16 +423 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +423 ~2 -1: D:/projects/My-Game/test/features/html_journey_motion_test.dart: Onboarding advances through all three slides in en
+unhandled element <filter/>; Picture key: Svg loader
+00:17 +424 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +425 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +426 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +427 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +428 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +429 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +430 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +431 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +432 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +433 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +434 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +435 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +436 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +437 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +438 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +439 ~2 -1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:17 +440 ~2 -1: D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 1.0×
+00:17 +441 ~2 -1: D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 1.0×
+00:17 +442 ~2 -1: D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 1.0×
+00:17 +443 ~2 -1: D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 1.0×
+00:17 +444 ~2 -1: D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 1.0×
+00:17 +445 ~2 -1: D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 1.0×
+00:17 +446 ~2 -1: D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 1.0×
+00:17 +447 ~2 -1: D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 1.0×
+00:17 +448 ~2 -1: D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 1.0×
+00:17 +449 ~2 -1: D:/projects/My-Game/test/features/missions/campaign_screen_test.dart: Game event opens Campaign and returns en dark 1.0×
+00:17 +450 ~2 -1: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark ltr
+00:17 +451 ~2 -1: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark ltr
+00:18 +452 ~2 -1: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark ltr
+00:18 +453 ~2 -1: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark ltr
+00:18 +454 ~2 -1: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark ltr
+00:18 +455 ~2 -1: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark ltr
+00:18 +456 ~2 -1: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark ltr
+00:18 +457 ~2 -1: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark ltr
+00:18 +458 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +459 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +460 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +461 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +462 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +463 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +464 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +465 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +466 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +467 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +468 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +469 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +470 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +471 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +472 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +473 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +474 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +475 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +476 ~2 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +476 ~3 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +476 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +477 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +478 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +479 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +480 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +481 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:18 +482 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +483 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +484 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +485 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +486 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +487 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +488 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +489 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +490 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +491 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +492 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +493 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +494 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +495 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +496 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +497 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +498 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +499 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +500 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +501 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +502 ~4 -1: D:/projects/My-Game/test/features/missions/games_screen_test.dart: rapid tab changes keep one scroll controller per fading list
+00:19 +503 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:19 +504 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:19 +505 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:19 +506 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:19 +507 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +508 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +509 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +510 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +511 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +512 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +513 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +514 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +515 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +516 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +517 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +518 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +519 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +520 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +521 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +522 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +523 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +524 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +525 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +526 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +527 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +528 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +529 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +530 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +531 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +532 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +533 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +534 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +535 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +536 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +537 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +538 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +539 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +540 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +541 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +542 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +543 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +544 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +545 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +546 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +547 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:20 +548 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +549 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +550 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +551 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +552 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +553 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +554 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +555 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +556 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +557 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +558 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +559 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +560 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +561 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +562 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +563 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +564 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +565 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +566 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +567 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +568 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +569 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +570 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +571 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +572 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +573 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +574 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +575 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +576 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:21 +577 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +578 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +579 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +580 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +581 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +582 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +583 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +584 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +585 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +586 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +587 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +588 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +589 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +590 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +591 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +592 ~4 -1: D:/projects/My-Game/test/features/missions/missions_http_test.dart: missions mock auth, claim, idempotency, state and two accounts
+00:22 +593 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +594 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +595 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +596 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +597 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +598 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +599 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +600 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +601 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +602 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +603 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +604 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +605 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +606 ~4 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:22 +606 ~4 -1: D:/projects/My-Game/test/features/player_profile/account_menu_font_probe_test.dart: Settings font probe is opt-in
+  Skip: Capture output required.
+00:22 +606 ~5 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +607 ~5 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +608 ~5 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +609 ~5 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +610 ~5 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +610 ~5 -1: D:/projects/My-Game/test/features/player_profile/account_menu_item_capture_test.dart: Settings row image capture is opt-in
+  Skip: Run tool/settings/run_phase01_checks.ps1 to capture evidence.
+00:23 +610 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +611 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +612 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +613 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +614 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +615 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +616 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +617 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +618 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +619 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +620 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +621 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +622 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +623 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +624 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +625 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +626 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +627 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +628 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +629 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +630 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +631 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +632 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +633 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:23 +634 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +635 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +636 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +637 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +638 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +639 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +640 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +641 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +642 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +643 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +644 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +645 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +646 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +647 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +648 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +649 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +650 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +651 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +652 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +653 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +654 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +655 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +656 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +657 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +658 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=1.0
+00:24 +659 ~6 -1: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:24 +660 ~6 -1: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:24 +661 ~6 -1: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:24 +662 ~6 -1: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:24 +663 ~6 -1: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:24 +664 ~6 -1: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:24 +665 ~6 -1: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:24 +666 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:24 +667 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:24 +668 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:24 +669 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:24 +670 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:24 +671 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:24 +672 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:24 +673 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:24 +674 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:24 +675 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +676 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +677 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +678 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +679 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +680 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +681 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +682 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +683 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +684 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +685 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +686 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +687 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +688 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +689 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +690 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +691 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +692 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +693 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +694 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +695 ~6 -1: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +696 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +697 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +698 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +699 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +700 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +701 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +702 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +703 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +704 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +705 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +706 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +707 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +708 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +709 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +710 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +711 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +712 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +713 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +714 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +715 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +716 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +717 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +718 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +719 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:25 +720 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +721 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +722 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +723 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +724 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +725 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +726 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +727 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +728 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +729 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +730 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +731 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +732 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +733 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +734 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +735 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +736 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +737 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +738 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +739 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +740 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +741 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +742 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +743 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +744 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +745 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +746 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +747 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +748 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +749 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +750 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +751 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +752 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +753 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +754 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +755 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +756 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +757 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +758 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +759 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:26 +760 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +761 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +762 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +763 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +764 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +765 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +766 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +767 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +768 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +769 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +770 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +771 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +772 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +773 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +774 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +775 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +776 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +777 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +778 ~6 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=false scale=2.0
+00:27 +779 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +780 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +781 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +782 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +783 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +784 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +785 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +786 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +787 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +788 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +789 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +790 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +791 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +792 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +793 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +794 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +795 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +796 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +797 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +798 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +799 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +800 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +801 ~6 -1: D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart: checkout en 1.0 Brightness.dark scrolls without clipping
+00:27 +802 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:27 +803 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:27 +804 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:27 +805 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:27 +806 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:27 +807 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +808 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +809 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +810 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +811 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +812 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +813 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +814 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +815 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +816 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +817 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +818 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +819 ~6 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +819 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +820 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +821 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +822 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +823 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +824 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +825 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +826 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +827 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +828 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +829 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +830 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +831 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +832 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +833 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +834 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +835 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +836 ~7 -1: D:/projects/My-Game/test/features/shop/shop_catalog_accessibility_test.dart: shop en 1.0 dark catalog remains scrollable
+00:28 +837 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:28 +838 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:28 +839 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:28 +840 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +841 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +842 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +843 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +844 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +845 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +846 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +847 ~7 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +847 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +848 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +849 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +850 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +851 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +852 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +853 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +854 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +855 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +856 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +857 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +858 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +859 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +860 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +861 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +862 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +863 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +864 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +865 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +866 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +867 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +868 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +869 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +870 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +871 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +872 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +873 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +874 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +875 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +876 ~8 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +876 ~9 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.dark rtl=true scale=1.0
+00:29 +877 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:29 +878 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:29 +879 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:29 +880 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:29 +881 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +882 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +883 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +884 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +885 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +886 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +887 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +888 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +889 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +890 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +891 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +892 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +893 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +894 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +895 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +896 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +897 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +898 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +899 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +900 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +901 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +902 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +903 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +904 ~9 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +904 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +905 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +906 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +907 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +908 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +909 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +910 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +911 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +912 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +913 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +914 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +915 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +916 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:30 +917 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +918 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +919 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +920 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +921 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +922 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +923 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +924 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +925 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +926 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +927 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +928 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +929 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +930 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +931 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +932 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +933 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +934 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +935 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +936 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +937 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +938 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +939 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +940 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +941 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +942 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +943 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +944 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +945 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:31 +946 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +947 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +948 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +949 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +950 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +951 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +952 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +953 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +954 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +955 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +956 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +957 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +958 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +959 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +960 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +961 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +962 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +963 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +964 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +965 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +966 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +967 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +968 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +969 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +970 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +971 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +972 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +973 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +974 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +975 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +976 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +977 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +978 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +979 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +980 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +981 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +982 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +983 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +984 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +985 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +986 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +987 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +988 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:32 +989 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:33 +990 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:33 +991 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:33 +992 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:33 +993 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:33 +994 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:33 +995 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:33 +996 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:33 +997 ~10 -1: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:33 +998 ~10 -1: D:/projects/My-Game/test/features/shop/shop_source_page_capture_test.dart: actual Shop shell source viewport capture
+00:33 +999 ~10 -1: D:/projects/My-Game/test/features/shop/shop_source_page_capture_test.dart: actual Shop shell source viewport capture
+00:33 +1000 ~10 -1: D:/projects/My-Game/test/features/shop/shop_source_page_capture_test.dart: actual Shop shell source viewport capture
+00:33 +1001 ~10 -1: D:/projects/My-Game/test/features/shop/shop_source_page_capture_test.dart: actual Shop shell source viewport capture
+00:33 +1002 ~10 -1: D:/projects/My-Game/test/features/shop/shop_source_page_capture_test.dart: actual Shop shell source viewport capture
+00:33 +1003 ~10 -1: D:/projects/My-Game/test/features/shop/shop_source_page_capture_test.dart: actual Shop shell source viewport capture
+00:33 +1004 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:33 +1005 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:33 +1006 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:33 +1007 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:33 +1008 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:33 +1009 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:33 +1010 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:33 +1011 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:33 +1012 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:33 +1013 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:33 +1014 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1015 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1016 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1017 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1018 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1019 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1020 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1021 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1022 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1023 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1024 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1025 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1026 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1027 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1028 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1029 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1030 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1031 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1032 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1033 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1034 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1035 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1036 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1037 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:34 +1038 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1039 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1040 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1041 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1042 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1043 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1044 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1045 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1046 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1047 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1048 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1049 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1050 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1051 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1052 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1053 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1054 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1055 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1056 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1057 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1058 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1059 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:35 +1060 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1061 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1062 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1063 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1064 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1065 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1066 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1067 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1068 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1069 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1070 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1071 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1072 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1073 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1074 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1075 ~10 -1: D:/projects/My-Game/test/features/shop/_fidelity_capture_test.dart: temporary audit captures actual Shop UI without baselines
+00:36 +1076 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=false scale=2.0
+00:36 +1077 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=false scale=2.0
+00:36 +1078 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=false scale=2.0
+00:36 +1079 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in en light 1.0×
+00:36 +1080 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in en light 1.0×
+00:36 +1081 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in en light 1.0×
+00:36 +1082 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in en light 1.0×
+00:36 +1083 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in en light 1.0×
+00:36 +1084 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in en light 1.0×
+00:36 +1085 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1086 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1087 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1088 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1089 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1090 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1091 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1092 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1093 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1094 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1095 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1096 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1097 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1098 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1099 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1100 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1101 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1102 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1103 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1104 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: all physical frames scroll at fa dark 1.0x
+00:36 +1105 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:36 +1106 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1107 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1108 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1109 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1110 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1111 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1112 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1113 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1114 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1115 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1116 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1117 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1118 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1119 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1120 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1121 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1122 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1123 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1124 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1125 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1126 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1127 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1128 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1129 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1130 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1131 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1132 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1133 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1134 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1135 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1136 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1137 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1138 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1139 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1140 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1141 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1142 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1143 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1144 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1145 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1146 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1147 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1148 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1149 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1150 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1151 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1152 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1153 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1154 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1155 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1156 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1157 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1158 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1159 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1160 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1161 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1162 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1163 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1164 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1165 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1166 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1167 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1168 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1169 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1170 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1171 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1172 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1173 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1174 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1175 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1176 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1177 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1178 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1179 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:37 +1180 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1181 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1182 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1183 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1184 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1185 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1186 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1187 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1188 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1189 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1190 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1191 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1192 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1193 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1194 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1195 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1196 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1197 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1198 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1199 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1200 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1201 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1202 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1203 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1204 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1205 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1206 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1207 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=1.0
+00:38 +1208 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1209 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1210 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1211 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1212 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1213 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1214 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1215 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1216 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1217 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1218 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1219 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1220 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1221 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1222 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1223 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1224 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1225 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1226 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1227 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1228 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1229 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1230 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1231 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1232 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1233 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1234 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1235 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1236 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1237 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1238 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1239 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1240 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1241 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa dark 1.0×
+00:38 +1242 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:38 +1243 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:38 +1244 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:39 +1245 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:39 +1246 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:39 +1247 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:39 +1248 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:39 +1249 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:39 +1250 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:39 +1251 ~10 -1: D:/projects/My-Game/test/features/missions/mission_layout_matrix_test.dart: Mission source payloads at320 Brightness.light rtl=true scale=2.0
+00:39 +1252 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:39 +1253 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:39 +1254 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:39 +1255 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:39 +1256 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:39 +1257 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:39 +1258 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:39 +1259 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:39 +1260 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:39 +1261 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:40 +1262 ~10 -1: D:/projects/My-Game/test/features/shop/shop_physical_screens_test.dart: real route actions submit identity, poll, review address and redeem
+00:40 +1263 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated games section in fa light 2.0×
+00:40 +1264 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated downloads section in en dark 1.0×
+00:40 +1265 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated downloads section in en dark 2.0×
+00:41 +1266 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated downloads section in en light 1.0×
+00:41 +1267 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated downloads section in en light 2.0×
+00:41 +1268 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated downloads section in fa dark 1.0×
+00:41 +1269 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated downloads section in fa dark 2.0×
+00:41 +1270 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated downloads section in fa light 1.0×
+00:41 +1271 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated downloads section in fa light 2.0×
+00:41 +1272 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated about section in en dark 1.0×
+00:42 +1273 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated about section in en dark 2.0×
+00:42 +1274 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated about section in en light 1.0×
+00:42 +1275 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated about section in en light 2.0×
+00:42 +1276 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated about section in fa dark 1.0×
+00:42 +1277 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated about section in fa dark 2.0×
+00:42 +1278 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated about section in fa light 1.0×
+00:42 +1279 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated about section in fa light 2.0×
+00:42 +1280 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated reviews section in en dark 1.0×
+00:42 +1281 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated reviews section in en dark 2.0×
+00:42 +1282 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated reviews section in en light 1.0×
+00:43 +1283 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated reviews section in en light 2.0×
+00:43 +1284 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated reviews section in fa dark 1.0×
+00:43 +1285 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated reviews section in fa dark 2.0×
+00:43 +1286 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated reviews section in fa light 1.0×
+00:43 +1287 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated reviews section in fa light 2.0×
+00:43 +1288 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated studio section in en dark 1.0×
+00:43 +1289 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated studio section in en dark 2.0×
+00:43 +1290 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated studio section in en light 1.0×
+00:44 +1291 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated studio section in en light 2.0×
+00:44 +1292 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated studio section in fa dark 1.0×
+00:44 +1293 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated studio section in fa dark 2.0×
+00:44 +1294 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated studio section in fa light 1.0×
+00:44 +1295 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated studio section in fa light 2.0×
+00:45 +1296 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated campaign section in en dark 1.0×
+00:45 +1297 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated campaign section in en dark 2.0×
+00:45 +1298 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated campaign section in en light 1.0×
+00:45 +1299 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated campaign section in en light 2.0×
+00:45 +1300 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated campaign section in fa dark 1.0×
+00:45 +1301 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated campaign section in fa dark 2.0×
+00:45 +1302 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated campaign section in fa light 1.0×
+00:45 +1303 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated campaign section in fa light 2.0×
+00:45 +1304 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated missions section in en dark 1.0×
+00:45 +1305 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated missions section in en dark 2.0×
+00:45 +1306 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated missions section in en light 1.0×
+00:45 +1307 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated missions section in en light 2.0×
+00:46 +1308 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated missions section in fa dark 1.0×
+00:46 +1309 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated missions section in fa dark 2.0×
+00:46 +1310 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated missions section in fa light 1.0×
+00:46 +1311 ~10 -1: D:/projects/My-Game/test/features/tour/games_tour_catalog_test.dart: Tour reaches every populated missions section in fa light 2.0×
+00:46 +1312 ~10 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+
+[stderr]

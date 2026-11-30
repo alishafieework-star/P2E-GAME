@@ -41,10 +41,7 @@ class _Page extends StatelessWidget {
           ],
         ),
         if (allStops)
-          Align(
-            alignment: Alignment.bottomCenter,
-            child: box('navigator', 56),
-          ),
+          Align(alignment: Alignment.bottomCenter, child: box('navigator', 56)),
         const HomeTour(),
       ],
     );
@@ -162,7 +159,8 @@ void main() {
       locale: const Locale('fa'),
     );
     await _settle(tester);
-    for (final stop in tourStops) {
+    // This fixture has no AppBarAnchors.wallet; Home correctly skips that stop.
+    for (final stop in tourStops.where((stop) => stop.id != 'wallet')) {
       expect(_hole(tester).overlaps(_slot(tester, stop.id)), isTrue);
       await tester.tap(find.byKey(const ValueKey('tour.next')));
       await _settle(tester);

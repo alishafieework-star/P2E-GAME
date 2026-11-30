@@ -1,0 +1,15 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_switcher_controller_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_switcher_controller_test.dart: unconfigured adapter has no fabricated roster or selection success
+00:00 +1: /D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart: installed Android storage implementation dispatches deleteAllData
+00:00 +2: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: roster contains server identities only, with live active identity and detached credential copies
+00:00 +3: /D:/projects/My-Game/test/features/player_profile/account_switcher_controller_test.dart: network error preserves selected identity and roster with Retry then commits only confirmed success
+00:00 +4: /D:/projects/My-Game/test/app/platform/web_storage_capability_test.dart: installed iOS implementation requires typed removeDataModifiedSince
+00:00 +5: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: network failure retains active credentials and does not run teardown; Retry verifies then adopts
+00:00 +6: /D:/projects/My-Game/test/features/player_profile/account_switcher_controller_test.dart: pending verification blocks duplicates and preserves selection until outcome
+00:00 +7: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: selected credentials partition actual account data and reauthentication keeps the same account namespace
+00:00 +8: /D:/projects/My-Game/test/features/player_profile/account_switcher_controller_test.dart: account epoch change discards late selection and emits no navigation outcome
+00:00 +9: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: server-rejected candidate is isolated until the approved authentication transition
+00:00 +10: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: a late selected-account response cannot restore a logged-out session
+00:00 +11: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: failed lifecycle preparation retains the current account and prevents adoption
+00:00 +12: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: parallel selections are rejected and disposal cancels the pending commit
+00:00 +13: All tests passed!

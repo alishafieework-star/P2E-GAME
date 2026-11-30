@@ -1,0 +1,7 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\app\account_logout_binding_test.dart:100:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\app\lifecycle\session_teardown_test.dart:69:13 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\app\platform\dev_account_sessions_test.dart:130:9 - curly_braces_in_flow_control_structures
+
+3 issues found. (ran in 48.1s)

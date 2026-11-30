@@ -1,0 +1,5 @@
+Analyzing My-Game...                                            
+
+   info - Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?' - lib\features\player_profile\src\presentation\widgets\account_instance_identity.dart:28:5 - use_null_aware_elements
+
+1 issue found. (ran in 71.0s)

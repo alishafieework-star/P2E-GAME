@@ -34,6 +34,10 @@ class AppSheet extends StatelessWidget {
       ? child
       : _SheetMotion(animation: animation, applyRouteCurve: true, child: child);
 
+  /// Reuse the approved route motion with a source-specific feature surface.
+  /// The caller owns paint/layout/identity; the route owns scrim and dismissal.
+  static Widget surfaceTransition(Widget child) => _SheetSlide(child: child);
+
   static Future<T?> show<T>({
     required BuildContext context,
     required String elementId,

@@ -1,0 +1,89 @@
+<frame id="23168:224112" name="Account Menu (Expand)" x="482" y="60" width="402" height="1130">
+  <frame id="23168:224113" name="Phone Components" x="0" y="0" width="402" height="54">
+    <instance id="23168:224114" name="iPhone - Status Bar" x="0" y="0" width="402" height="54" />
+  </frame>
+  <frame id="23168:224115" name="Top Bar" x="0" y="54" width="402" height="64">
+    <frame id="23168:224116" name="Close Button" x="16" y="12" width="40" height="40">
+      <instance id="23168:224117" name="Close" x="10" y="10" width="20" height="20" />
+    </frame>
+  </frame>
+  <frame id="23168:224118" name="Body" x="0" y="118" width="402" height="1000">
+    <frame id="23168:224119" name="Account" x="14" y="0" width="374" height="308">
+      <frame id="23168:224120" name="Account Card" x="0" y="0" width="374" height="76">
+        <frame id="23168:224121" name="Avatar" x="14" y="14" width="48" height="48">
+          <frame id="23168:224122" name="Avatar Circle" x="0" y="0" width="48" height="48">
+            <text id="23168:224123" name="A" x="16" y="10" width="16" height="28" />
+          </frame>
+          <frame id="23168:224124" name="Edit Badge" x="30" y="28" width="22" height="22">
+            <instance id="23168:224125" name="Edit" x="4" y="4" width="14" height="14" />
+          </frame>
+        </frame>
+        <frame id="23168:224126" name="Identity" x="76" y="17" width="238" height="42">
+          <frame id="23168:224127" name="Text Label" x="0" y="0" width="79" height="24">
+            <text id="23168:224128" name="ardeshir_r" x="0" y="0" width="79" height="24" />
+          </frame>
+          <frame id="23168:224129" name="Text Label" x="0" y="24" width="98" height="18">
+            <text id="23168:224130" name="+98 912 827 9503" x="0" y="0" width="98" height="18" />
+          </frame>
+        </frame>
+        <frame id="23168:224131" name="Switch Account Button" x="328" y="22" width="32" height="32">
+          <instance id="23168:224132" name="Chevron Down" x="8" y="8" width="16" height="16" />
+        </frame>
+      </frame>
+      <frame id="23168:224133" name="Stats" x="0" y="86" width="374" height="90">
+        <instance id="23168:224134" name="Stat · Points" x="0" y="0" width="118" height="90" />
+        <instance id="23168:224135" name="Stat · Coins" x="128" y="0" width="118" height="90" />
+        <instance id="23168:224136" name="Stat · Level" x="256" y="0" width="118" height="90" />
+      </frame>
+      <frame id="23168:224137" name="Manage your My Game account" x="0" y="186" width="374" height="56">
+        <instance id="23168:224138" name="My Game Mark" x="18" y="16" width="30" height="24" />
+        <frame id="23168:224139" name="Text Label" x="62" y="18" width="210" height="20">
+          <text id="23168:224140" name="Manage your My Game account" x="0" y="0" width="210" height="20" />
+        </frame>
+      </frame>
+      <frame id="23168:224141" name="Get My Game Plus" x="0" y="252" width="374" height="56">
+        <instance id="23168:224142" name="Auto Awesome" x="18" y="16" width="24" height="24" />
+        <frame id="23168:224143" name="Text Label" x="56" y="18" width="122" height="20">
+          <text id="23168:224144" name="Get My Game Plus" x="0" y="0" width="122" height="20" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="23168:224145" name="Account Links" x="14" y="332" width="374" height="398">
+      <instance id="23168:224146" name="Item · Your profile" x="0" y="0" width="374" height="56" />
+      <instance id="23168:224147" name="Divider" x="0" y="56" width="374" height="1" />
+      <instance id="23168:224148" name="Item · Identity verification" x="0" y="57" width="374" height="56" />
+      <instance id="23168:224149" name="Divider" x="0" y="113" width="374" height="1" />
+      <instance id="23168:224150" name="Item · Addresses" x="0" y="114" width="374" height="56" />
+      <instance id="23168:224151" name="Divider" x="0" y="170" width="374" height="1" />
+      <instance id="23168:224152" name="Item · Wallet" x="0" y="171" width="374" height="56" />
+      <instance id="23168:224153" name="Divider" x="0" y="227" width="374" height="1" />
+      <instance id="23168:224154" name="Item · Inventory" x="0" y="228" width="374" height="56" />
+      <instance id="23168:224155" name="Divider" x="0" y="284" width="374" height="1" />
+      <instance id="23168:224156" name="Item · My games" x="0" y="285" width="374" height="56" />
+      <instance id="23168:224157" name="Divider" x="0" y="341" width="374" height="1" />
+      <instance id="23168:224158" name="Item · Invite friends" x="0" y="342" width="374" height="56" />
+    </frame>
+    <frame id="23168:224159" name="App Links" x="14" y="754" width="374" height="170">
+      <instance id="23168:224160" name="Item · Settings" x="0" y="0" width="374" height="56" />
+      <instance id="23168:224161" name="Divider" x="0" y="56" width="374" height="1" />
+      <instance id="23168:224162" name="Item · Help &amp; FAQ" x="0" y="57" width="374" height="56" />
+      <instance id="23168:224163" name="Divider" x="0" y="113" width="374" height="1" />
+      <instance id="23168:224164" name="Item · Sign out" x="0" y="114" width="374" height="56" />
+    </frame>
+    <frame id="23168:224165" name="Legal" x="14" y="948" width="374" height="28">
+      <frame id="23168:224166" name="Text Label" x="121" y="10" width="75" height="18">
+        <text id="23168:224167" name="Terms of Use" x="0" y="0" width="75" height="18" />
+      </frame>
+      <frame id="23168:224168" name="Divider" x="202" y="10" width="2" height="18">
+        <text id="23168:224169" name="·" x="0" y="0" width="2" height="18" />
+      </frame>
+      <frame id="23168:224170" name="Text Label" x="210" y="10" width="43" height="18">
+        <text id="23168:224171" name="Privacy" x="0" y="0" width="43" height="18" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="23168:224172" name="Home Slider" x="0" y="1118" width="402" height="12">
+    <vector id="23168:224173" name="Home Bar" x="150" y="6" width="102" height="0" />
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

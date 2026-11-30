@@ -10,12 +10,21 @@ Future<HttpServer> bindDevOtpServer({int port = DevOtpApi.port}) async {
   server.listen((request) async {
     final body = await utf8.decoder.bind(request).join();
     final response = DevOtpApi.handle(
-      OtpApiRequest(method: request.method, path: request.uri.path, body: body),
+      OtpApiRequest(
+        method: request.method,
+        path: request.uri.path,
+        body: body,
+        authToken: request.cookies
+            .where((cookie) => cookie.name == 'AuthToken')
+            .firstOrNull
+            ?.value,
+      ),
     );
     stdout.writeln(
       'dev-otp ${request.method} ${request.uri.path} ${response.status}',
     );
     request.response.statusCode = response.status;
+    response.headers.forEach(request.response.headers.set);
     request.response.headers.contentType = ContentType.json;
     request.response.write(response.body);
     await request.response.close();

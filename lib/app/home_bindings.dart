@@ -1,9 +1,10 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart'
-    show AsyncValueExtensions;
+    show AsyncValueExtensions, Provider;
 import 'package:share_plus/share_plus.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart' show Override;
 
-import '../core/storage/json_store.dart';
+import '../core/storage/account_json_store.dart';
+import '../core/storage/memory_json_store.dart';
 import '../core/time/clock.dart';
 import '../features/games/games.dart';
 import '../features/games/games_data.dart';
@@ -23,6 +24,10 @@ import '../shared/session/session.dart';
 import 'config/app_config.dart';
 import 'platform/game_details_store.dart';
 import 'platform/dev_add_account.dart';
+import 'platform/dev_account_sessions.dart';
+import 'lifecycle/dev_session_lifecycle.dart';
+import 'platform/isolated_session_transport.dart';
+import 'platform/remembered_account_sessions.dart';
 import 'platform/mission_launch_adapter.dart';
 import 'platform/transports.dart';
 
@@ -41,11 +46,17 @@ const _useFake =
 const _devCatalog =
     String.fromEnvironment('APP_ENV', defaultValue: 'dev') == 'dev';
 
+// Fake credentials have a process-local lifetime. This roster has the same
+// lifetime; it is not production storage or a cached authorization decision.
+final _devRememberedAccountSessionsProvider =
+    Provider<RememberedAccountSessionStore>(
+      (_) => MemoryRememberedAccountSessionStore(),
+    );
+
 /// Home read models. Fake data is in-process; sample artwork comes from the
 /// development media origin and is never bundled (D-102).
 List<Override> homeBindings(AppConfig config) {
-  final store = openGameDetailsStore();
-  if (_devCatalog) return _sampleHome(config, store);
+  if (_devCatalog) return _sampleHome(config);
   final fake = _useFake && config.backendMode == BackendMode.fake;
   return [
     _launchBinding(config, http: fake),
@@ -71,17 +82,21 @@ List<Override> homeBindings(AppConfig config) {
           ? const FakeProfileRepository()
           : const RemoteProfileRepository(),
     ),
-    gameDetailsRepositoryProvider.overrideWith(
-      (ref) => fake
+    gameDetailsRepositoryProvider.overrideWith((ref) {
+      final store = ref.watch(gameDetailsCacheStoreProvider);
+      final scope = ref.watch(sessionScopeProvider);
+      return fake
           ? CachedGameDetailsRepository(
               source: HttpGameDetailsSource(
                 transport: ref.read(jsonHttpTransportProvider),
                 base: Uri.parse(config.fakeApiBase),
               ),
-              store: store,
+              store: scope.userId == null
+                  ? MemoryJsonStore()
+                  : AccountJsonStore(store, scope.userId!),
             )
-          : const RemoteGameDetailsRepository(),
-    ),
+          : const RemoteGameDetailsRepository();
+    }),
     gameBookmarkStoreProvider.overrideWithValue(
       const UnconfiguredGameBookmarks(),
     ),
@@ -96,7 +111,7 @@ List<Override> homeBindings(AppConfig config) {
   ];
 }
 
-List<Override> _sampleHome(AppConfig config, JsonStore store) {
+List<Override> _sampleHome(AppConfig config) {
   final media = Uri.parse(config.fakeMediaBase);
   return [
     _launchBinding(config, http: true),
@@ -116,15 +131,19 @@ List<Override> _sampleHome(AppConfig config, JsonStore store) {
       );
       return account.tourAccountId();
     }),
-    gameDetailsRepositoryProvider.overrideWith(
-      (ref) => CachedGameDetailsRepository(
+    gameDetailsRepositoryProvider.overrideWith((ref) {
+      final store = ref.watch(gameDetailsCacheStoreProvider);
+      final scope = ref.watch(sessionScopeProvider);
+      return CachedGameDetailsRepository(
         source: HttpGameDetailsSource(
           transport: ref.read(jsonHttpTransportProvider),
           base: Uri.parse(config.fakeApiBase),
         ),
-        store: store,
-      ),
-    ),
+        store: scope.userId == null
+            ? MemoryJsonStore()
+            : AccountJsonStore(store, scope.userId!),
+      );
+    }),
     gamesCatalogRepositoryProvider.overrideWith(
       (ref) => HttpGamesCatalogRepository(
         ref.watch(jsonHttpTransportProvider),
@@ -216,20 +235,49 @@ List<Override> _missions(AppConfig config, {required bool http}) {
     if (_useFake && config.backendMode == BackendMode.fake)
       accountAdditionAvailableProvider.overrideWithValue(true),
     if (_useFake && config.backendMode == BackendMode.fake)
+      accountSessionsProvider.overrideWith((ref) {
+        final base = Uri.parse(config.fakeApiBase);
+        final lifecycle = ref.watch(devSessionLifecycleProvider(base));
+        final remembered = ref.watch(_devRememberedAccountSessionsProvider);
+        final sessions = DevAccountSessions(
+          base: base,
+          active: ref.watch(jsonHttpTransportProvider),
+          activeCookies: ref.watch(sessionCookieStoreProvider),
+          candidateTransport: ref.watch(isolatedSessionTransportProvider),
+          remembered: remembered,
+          onActive: lifecycle.restore,
+          beforeChange: (next) =>
+              lifecycle.prepare(next: next, remembered: remembered),
+          onChanged: (next) async => lifecycle.commit(next),
+          onFinished: lifecycle.abort,
+          canCommit: () => lifecycle.current,
+        );
+        ref.onDispose(sessions.dispose);
+        return sessions;
+      }),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      devAccountLogoutProvider.overrideWith((ref) {
+        final lifecycle = ref.watch(
+          devSessionLifecycleProvider(Uri.parse(config.fakeApiBase)),
+        );
+        return lifecycle.logout;
+      }),
+    if (_useFake && config.backendMode == BackendMode.fake)
       addAccountSessionProvider.overrideWith((ref) {
+        final lifecycle = ref.watch(
+          devSessionLifecycleProvider(Uri.parse(config.fakeApiBase)),
+        );
+        final remembered = ref.watch(_devRememberedAccountSessionsProvider);
         final session = DevAddAccount(
           Uri.parse(config.fakeApiBase),
           ref.watch(jsonHttpTransportProvider),
-          () {
-            ref.read(gamesAccountEpochProvider.notifier).advance();
-            ref.read(profileSelectionProvider.notifier).clear();
-            ref.invalidate(profileProvider);
-            ref.invalidate(balanceProvider);
-            ref.invalidate(accountMenuDataProvider);
-            ref.invalidate(missionsRepositoryProvider);
-            ref.invalidate(questsRepositoryProvider);
-            ref.invalidate(shopRepositoryProvider);
-          },
+          lifecycle.commit,
+          beforeSwitch: (next) =>
+              lifecycle.prepare(next: next, remembered: remembered),
+          onFinished: lifecycle.abort,
+          candidateTransport: ref.watch(isolatedSessionTransportProvider),
+          activeCookies: ref.watch(sessionCookieStoreProvider),
+          remembered: remembered,
         );
         ref.onDispose(session.dispose);
         return session;
@@ -288,6 +336,7 @@ List<Override> _missions(AppConfig config, {required bool http}) {
               .launch(targetId: id, kind: 'native'),
     ),
     missionsRepositoryProvider.overrideWith((ref) {
+      ref.watch(sessionScopeProvider);
       final repo = HttpMissionsRepository(
         transport: ref.watch(jsonHttpTransportProvider),
         base: Uri.parse(config.fakeApiBase),

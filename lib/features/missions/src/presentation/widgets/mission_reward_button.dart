@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+enum MissionRewardButtonAdornment { none, gift }
+
 /// Detached Mission gradient CTA, source19007:33691. Shared button press
 /// physics apply to the complete surface, and long labels grow at2.0x.
 class MissionRewardButton extends StatelessWidget {
@@ -10,10 +12,14 @@ class MissionRewardButton extends StatelessWidget {
     required this.label,
     this.onPressed,
     this.claimed = false,
+    this.adornment = MissionRewardButtonAdornment.none,
+    this.artwork,
   });
   final String elementId, label;
   final VoidCallback? onPressed;
   final bool claimed;
+  final MissionRewardButtonAdornment adornment;
+  final AppIcon? artwork;
   @override
   Widget build(BuildContext context) {
     if (onPressed == null) {
@@ -29,7 +35,7 @@ class MissionRewardButton extends StatelessWidget {
       componentSetId: null,
       rawSetName: 'Small Fill Button - Dark Mode',
       rawVariantName: 'Reward',
-      variants: const {'presentation': 'reward'},
+      variants: {'presentation': 'reward', 'adornment': adornment.name},
       resolved: const {},
       declared: const {},
       child: PressAction(
@@ -68,16 +74,30 @@ class MissionRewardButton extends StatelessWidget {
                 horizontal: MissionMetrics.gap,
                 vertical: MissionMetrics.innerGap,
               ),
-              child: Center(
-                child: Text(
-                  label,
-                  textAlign: TextAlign.center,
-                  style: ShopText.bodyStrong.copyWith(
-                    color: SkinTheme.of(context)
-                        .valuesFor(Theme.of(context).brightness)
-                        .color('On Surface/Emphasis'),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                mainAxisSize: MainAxisSize.max,
+                children: [
+                  if (adornment == MissionRewardButtonAdornment.gift) ...[
+                    // Keep the source slot; original gift SVG is still pending.
+                    SizedBox.square(
+                      dimension: MissionMetrics.rewardCtaIcon,
+                      child: artwork,
+                    ),
+                    const SizedBox(width: MissionMetrics.rewardCtaIconGap),
+                  ],
+                  Flexible(
+                    child: Text(
+                      label,
+                      textAlign: TextAlign.center,
+                      style: ShopText.bodyStrong.copyWith(
+                        color: SkinTheme.of(context)
+                            .valuesFor(Theme.of(context).brightness)
+                            .color('On Surface/Emphasis'),
+                      ),
+                    ),
                   ),
-                ),
+                ],
               ),
             ),
           ),

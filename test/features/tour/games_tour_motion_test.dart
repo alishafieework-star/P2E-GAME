@@ -210,7 +210,9 @@ void main() {
         stableBuilds,
         reason: 'Animation must not rebuild page content',
       );
-      await tester.pump(const Duration(milliseconds: 225));
+      // Cross the native-scroll completion boundary explicitly. Rounding at
+      // exactly450ms can defer its completion to the next test frame.
+      await tester.pump(const Duration(milliseconds: 225, microseconds: 1));
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 80));
       expect(getOpacity(tester), allOf(greaterThan(0), lessThan(1)));

@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-29",
+  "freshApk": null,
+  "visualAccepted": false,
+  "profileMotionAccepted": false,
+  "contractProbe": "passed: two accounts, reversed composition, variable rewards, same-game launch, invalid payloads rejected, unauthenticated 401",
+  "architecture": "current passed",
+  "tokenGenerator": "current --check passed",
+  "analysis": {
+    "product": "current: one pre-existing unnecessary_null_comparison warning in games_tour.dart:245",
+    "designSystem": "current passed",
+    "viewer": "current passed"
+  },
+  "flutterTests": {
+    "product": "four suites failed before loading: localhost SocketException errno10057",
+    "designSystem": "stopped after 40 suite-load failures with the same socket blocker; no tests passed",
+    "viewer": "suite loading blocked by the same socket error"
+  },
+  "format": {
+    "all": "not clean: 14 existing build/source paths; output=none made no changes",
+    "modifiedDart": "current scoped formatter check passed; see format-current.log"
+  },
+  "agentSync": "blocked writing read-only .agents/rules; --check reports six stale copies, including pre-existing l10n copies",
+  "build": "normal wrapper denied external Gradle lock; direct installed Gradle with local writable cache could not connect to daemon; later in-process attempt ended with missing tool handle and no completion or APK evidence",
+  "adb": "cannot start/connect to daemon",
+  "sourceAssets": "original Sponsored SVG unavailable due DNS; complete Bell artwork pending",
+  "header": {
+    "implementation": "typed MissionAppBar and system-permission-only action",
+    "testExecution": "Headless behavior/identity/geometry cases passed; normal CLI remains blocked by localhost",
+    "visualAcceptance": "pending original complete artwork, fresh build and screenshots"
+  },
+  "headlessTests": {
+    "passed": 119,
+    "failed": 0,
+    "evidence": "headless-current.log",
+    "reproducer": "run_headless_repair.ps1",
+    "coverage": "Mission/geometry/codec, 48 Sponsored matrix cases, 24 full Hub scroll cases, non-golden App Bar, shared explanation, 2 capture cases",
+    "limitations": "not Android APK, OS permission, HTTP or Profile evidence",
+    "lastRun": "119 passed, 0 failed after D-226 label and final source changes"
+  },
+  "figma": "New read-only context request rejected: connection requires reauthentication. Existing130 PNGs/metadata remain available.",
+  "repairReport": 8
+}

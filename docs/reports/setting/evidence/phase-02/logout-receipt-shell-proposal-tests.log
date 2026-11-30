@@ -1,0 +1,25 @@
+00:00 +0: loading D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual composition switches both ways, purges only old cache and restores only owning pending references
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: pending payment notice proposal uses existing source subtitle layout
+00:01 +2: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: pending payment notice proposal uses existing source subtitle layout
+00:01 +3: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: pending payment notice proposal uses existing source subtitle layout
+00:02 +4: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: pending payment notice proposal uses existing source subtitle layout
+00:02 +5: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: pending payment notice proposal uses existing source subtitle layout
+00:02 +6: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: pending payment notice proposal uses existing source subtitle layout
+00:02 +7: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: failed server logout retains verified identity, scope and pending visibility until Retry
+00:02 +8: /D:/projects/My-Game/test/app/shell_test.dart: game details open over the Mission games list and return
+00:03 +9: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: AccountSheetUsage.signOut matches source surface, CTA geometry and semantics
+00:03 +10: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: AccountSheetUsage.signOut matches source surface, CTA geometry and semantics
+00:04 +11: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: AccountSheetUsage.signOut matches source surface, CTA geometry and semantics
+00:04 +12: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: AccountSheetUsage.signOut matches source surface, CTA geometry and semantics
+00:04 +13: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in fa
+00:04 +14: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: AccountSheetUsage.help matches source surface, CTA geometry and semantics
+00:04 +15: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: AccountSheetUsage.help matches source surface, CTA geometry and semantics
+00:05 +16: /D:/projects/My-Game/test/features/player_profile/account_sheet_surface_test.dart: AccountSheetUsage.help matches source surface, CTA geometry and semantics
+00:05 +17: /D:/projects/My-Game/test/app/shell_test.dart: Games header and search results open registered screens
+00:05 +18: /D:/projects/My-Game/test/app/shell_test.dart: Games header and search results open registered screens
+00:05 +19: /D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back
+00:06 +20: /D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:06 +21: /D:/projects/My-Game/test/app/shell_test.dart: a game card opens details inside the same tab
+00:06 +22: /D:/projects/My-Game/test/app/shell_test.dart: signing out from a tab returns to Entry
+00:07 +23: All tests passed!

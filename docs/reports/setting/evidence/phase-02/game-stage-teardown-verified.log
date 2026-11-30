@@ -1,0 +1,17 @@
+00:00 +0: loading D:/projects/My-Game/test/features/games/active_game_sessions_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/games/active_game_sessions_test.dart: registered game shutdown is awaited and concurrent teardown is single-flight
+00:00 +1: /D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: account teardown closes mounted Stage and rejects late events (native stop fails: false)
+00:00 +2: /D:/projects/My-Game/test/features/games/html5_game_stage_test.dart: Html5GameRegistry returns null for unregistered games
+00:00 +3: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: ordered preparation preserves pending financial records and publishes scope only at commit
+00:00 +4: /D:/projects/My-Game/test/features/games/active_game_sessions_test.dart: disposed Stage is removed and a failed live shutdown is retryable
+00:00 +5: /D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: account teardown closes mounted Stage and rejects late events (native stop fails: true)
+00:00 +6: /D:/projects/My-Game/test/features/games/html5_game_stage_test.dart: Html5GameRegistry registers and unregisters games dynamically
+00:00 +7: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: game failure leaves the scope unpublished and releases preparation
+00:00 +8: /D:/projects/My-Game/test/features/games/html5_game_stage_test.dart: GameBridgeController manages game session state transitions cleanly
+00:00 +9: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: web failure leaves the scope unpublished and releases preparation
+00:00 +10: /D:/projects/My-Game/test/features/games/html5_game_stage_test.dart: StageHud Widget renders score and responds to actions
+00:00 +11: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: cache failure leaves the scope unpublished and releases preparation
+00:00 +12: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: suspend failure leaves the scope unpublished and releases preparation
+00:00 +13: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: push network failure records retry then continues; a stale preparation cannot commit
+00:00 +14: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: prepared lease excludes parallel account changes and abort publishes no new user
+00:00 +15: All tests passed!

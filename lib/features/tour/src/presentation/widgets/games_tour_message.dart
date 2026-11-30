@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-enum GamesTourProgressSize { compact, regular }
+enum GamesTourProgressSize { compact, regular, mission }
 
 /// Display-ready Tour-Tip content. The tour coordinator owns copy and motion.
 class GamesTourMessage extends StatelessWidget {
@@ -16,6 +16,8 @@ class GamesTourMessage extends StatelessWidget {
     required this.nextLabel,
     required this.onSkip,
     required this.onNext,
+    this.elementPrefix = 'tour.games',
+    this.sourceNodeId,
   });
 
   final String title, body, skipLabel, nextLabel;
@@ -23,6 +25,8 @@ class GamesTourMessage extends StatelessWidget {
   final GamesTourProgressSize progressSize;
   final VoidCallback onSkip;
   final VoidCallback? onNext;
+  final String elementPrefix;
+  final String? sourceNodeId;
 
   @override
   Widget build(BuildContext context) {
@@ -36,12 +40,12 @@ class GamesTourMessage extends StatelessWidget {
       child: button,
     );
     return ElementIdentity(
-      elementId: 'tour.games.message',
+      elementId: '$elementPrefix.message',
       runtimeLocator: UiIdentityScope.resolve(context),
       componentId: 'tour.message',
       structureRef: 'tour.message',
       fileKey: 'fIJ70UuEUkL93YMFsNeket',
-      variantId: compactDots ? '23115:80785' : '23115:85077',
+      variantId: sourceNodeId ?? (compactDots ? '23115:80785' : '23115:85077'),
       componentSetId: null,
       rawSetName: 'Tour-Tip',
       rawVariantName: compactDots ? 'Games' : 'Game',
@@ -82,7 +86,7 @@ class GamesTourMessage extends StatelessWidget {
               const SizedBox(height: GamesComponentMetrics.tourFooterGap),
               LayoutBuilder(
                 builder: (context, constraints) => Row(
-                  key: const ValueKey('tour.games.footer'),
+                  key: ValueKey('$elementPrefix.footer'),
                   children: [
                     Expanded(
                       child: ExcludeSemantics(
@@ -92,7 +96,7 @@ class GamesTourMessage extends StatelessWidget {
                             fit: BoxFit.scaleDown,
                             alignment: AlignmentDirectional.centerStart,
                             child: Row(
-                              key: const ValueKey('tour.games.progress'),
+                              key: ValueKey('$elementPrefix.progress'),
                               mainAxisSize: MainAxisSize.min,
                               spacing: GamesComponentMetrics.tourDotGap,
                               children: [
@@ -104,17 +108,18 @@ class GamesTourMessage extends StatelessWidget {
                                         ? GamesComponentMetrics.tourDotCompact
                                         : GamesComponentMetrics.tourDotRegular,
                                     height: GamesComponentMetrics.tourDotHeight,
-                                    child: DecoratedBox(
-                                      decoration: BoxDecoration(
-                                        borderRadius:
-                                            BorderRadiusDirectional.circular(
-                                              GamesComponentMetrics
-                                                  .tourDotHeight,
-                                            ),
+                                    child: CustomPaint(
+                                      painter: _ProgressPaint(
                                         color: index <= step
                                             ? roles.actionAccent
                                             : roles.surfaceContainerHigh,
+                                        outset:
+                                            progressSize ==
+                                                GamesTourProgressSize.mission
+                                            ? MissionTourSources.dotPaintOutset
+                                            : 0,
                                       ),
+                                      child: const SizedBox.expand(),
                                     ),
                                   ),
                               ],
@@ -132,14 +137,14 @@ class GamesTourMessage extends StatelessWidget {
                             GamesComponentMetrics.tourDotGap,
                       ),
                       child: Wrap(
-                        key: const ValueKey('tour.games.actions'),
+                        key: ValueKey('$elementPrefix.actions'),
                         alignment: WrapAlignment.end,
                         spacing: GamesComponentMetrics.tourDotGap,
                         runSpacing: GamesComponentMetrics.tourDotGap,
                         children: [
                           action(
                             AppButton(
-                              elementId: 'tour.games.skip',
+                              elementId: '$elementPrefix.skip',
                               label: skipLabel,
                               size: AppButtonSize.small,
                               backgroundColor: roles.surfaceContainerLow,
@@ -149,7 +154,7 @@ class GamesTourMessage extends StatelessWidget {
                           ),
                           action(
                             AppButton(
-                              elementId: 'tour.games.next',
+                              elementId: '$elementPrefix.next',
                               label: nextLabel,
                               size: AppButtonSize.small,
                               tone: AppButtonTone.accent,
@@ -168,4 +173,27 @@ class GamesTourMessage extends StatelessWidget {
       ),
     );
   }
+}
+
+class _ProgressPaint extends CustomPainter {
+  const _ProgressPaint({required this.color, required this.outset});
+  final Color color;
+  final double outset;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    // Source strokes extend horizontally beyond their auto-layout slots.
+    final bounds = Rect.fromLTRB(-outset, 0, size.width + outset, size.height);
+    canvas.drawRRect(
+      RRect.fromRectAndRadius(
+        bounds,
+        Radius.circular(GamesComponentMetrics.tourDotHeight / 2),
+      ),
+      Paint()..color = color,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_ProgressPaint oldDelegate) =>
+      oldDelegate.color != color || oldDelegate.outset != outset;
 }

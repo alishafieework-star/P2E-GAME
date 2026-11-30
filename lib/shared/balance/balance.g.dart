@@ -87,4 +87,4 @@ final class BalanceProvider
   }
 }
 
-String _$balanceHash() => r'2328c9ba87c7902f9d10d12bbf43d814d42da38d';
+String _$balanceHash() => r'c159e486ef63ec9b02bea03e803f9d1d33b35bf8';

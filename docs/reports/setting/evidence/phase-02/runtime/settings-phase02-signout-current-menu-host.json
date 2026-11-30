@@ -1,0 +1,11 @@
+{
+  "sourceNode": "23168:224555",
+  "hostReconciliation": "D-238 new Main/current scroll",
+  "fixture": "real app router with explicit server read inputs; no HTTP/teardown verdict",
+  "locale": "en",
+  "textScale": 1,
+  "width": 402,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

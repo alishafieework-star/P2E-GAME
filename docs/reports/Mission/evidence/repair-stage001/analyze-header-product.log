@@ -1,0 +1,11 @@
+Waiting for another flutter command to release the startup lock...
+Analyzing My-Game...                                            
+
+   info - The file name 'sponsored-contract-probe.dart' isn't a lower_case_with_underscores identifier. Try changing the name to follow the lower_case_with_underscores style - docs\reports\Mission\evidence\repair-stage001\sponsored-contract-probe.dart:1:1 - file_names
+   info - Can't use a relative path to import a library in 'lib'. Try fixing the relative path or changing the import to a 'package:' import - docs\reports\Mission\evidence\repair-stage001\sponsored-contract-probe.dart:3:8 - avoid_relative_lib_imports
+   info - Can't use a relative path to import a library in 'lib'. Try fixing the relative path or changing the import to a 'package:' import - docs\reports\Mission\evidence\repair-stage001\sponsored-contract-probe.dart:4:8 - avoid_relative_lib_imports
+   info - Can't use a relative path to import a library in 'lib'. Try fixing the relative path or changing the import to a 'package:' import - docs\reports\Mission\evidence\repair-stage001\sponsored-contract-probe.dart:5:8 - avoid_relative_lib_imports
+   info - Don't invoke 'print' in production code. Try using a logging framework - docs\reports\Mission\evidence\repair-stage001\sponsored-contract-probe.dart:109:3 - avoid_print
+warning - The operand can't be 'null', so the condition is always 'true'. Remove the condition - lib\features\tour\src\presentation\games_tour.dart:245:53 - unnecessary_null_comparison
+
+6 issues found. (ran in 45.4s)

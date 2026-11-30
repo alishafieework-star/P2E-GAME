@@ -992,4 +992,17 @@ class ViewerLocalizationsFa extends ViewerLocalizations {
   @override
   String get fieldDetachedNotice =>
       'پیش‌نمایش چیدمان مهندسی با آیکون نمونه از رجیستری. عنوان، بازخورد، دکمه اعمال و تصویر محصول در اختیار بخش مصرف‌کننده است؛ تعداد نمونه‌های منبع تغییر نمی‌کند.';
+
+  @override
+  String get appBarMission => 'میشن';
+
+  @override
+  String get missionHistoryLabel => 'تاریخچه';
+
+  @override
+  String get missionNotificationLabel => 'اجازهٔ اعلان‌ها';
+
+  @override
+  String get missionHeaderNotice =>
+      'ترکیب هدر میشن بر اساس مرجع. تصویر کامل اعلان و تأیید ظاهری هنوز آماده نیست.';
 }

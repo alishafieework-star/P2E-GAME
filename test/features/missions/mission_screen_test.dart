@@ -1,13 +1,104 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
+import 'package:mygame_p2e/features/missions/src/presentation/widgets/mission_ready_card.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/platform/notification_permission.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
+  testWidgets(
+    'Bell only requests system permission and coalesces pending taps',
+    (tester) async {
+      final permission = _PendingNotificationPermission();
+      final repository = _ScriptedMissions(
+        const Success(
+          MissionPage(
+            accountId: 'acc',
+            placement: 'mission',
+            wallet: MissionWallet(points: 1, coins: 2),
+            modules: [],
+          ),
+        ),
+      );
+      await tester.pumpWidget(
+        _host(repository, notifications: permission, nestedNavigator: true),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.byTooltip('Allow Notifications'));
+      await tester.pump();
+      await tester.tap(find.byTooltip('Allow Notifications'));
+      expect(permission.calls, 1);
+      permission.result.complete(NotificationPermissionStatus.denied);
+      await tester.pumpAndSettle();
+      expect(find.byType(MissionScreen), findsOneWidget);
+      expect(repository.claims, 0);
+      expect(tester.takeException(), isNull);
+    },
+  );
+  testWidgets(
+    'Sponsored quest launches its server game and explains its placement',
+    (tester) async {
+      final launch = _SponsoredLaunch();
+      await tester.pumpWidget(
+        _host(
+          _ScriptedMissions(
+            const Success(
+              MissionPage(
+                accountId: 'acc',
+                placement: 'mission',
+                wallet: MissionWallet(points: 1, coins: 2),
+                modules: [
+                  MissionSponsoredQuestModule(
+                    'server-sponsor',
+                    'hero',
+                    title: 'Server sponsorship',
+                    gameId: 'server-game',
+                    content: MissionCardContent(
+                      heading: 'Server game',
+                      description: 'Play a round',
+                    ),
+                    action: MissionAction(
+                      intent: MissionIntent.launch,
+                      targetId: 'server-game',
+                    ),
+                    rewards: [
+                      MissionReward(kind: MissionRewardKind.points, amount: 80),
+                    ],
+                    explanation: MissionAdExplanation(
+                      title: 'Server explanation',
+                      reasons: ['Server reason'],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          launch: launch,
+          nestedNavigator: true,
+        ),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Start Quest'));
+      await tester.pumpAndSettle();
+      expect(launch.targets, ['server-game']);
+      await tester.tap(find.text('Why this ad?'));
+      await tester.pumpAndSettle();
+      expect(find.text('Server explanation'), findsOneWidget);
+      expect(find.text('Server reason'), findsOneWidget);
+      await tester.tap(find.text('Got it'));
+      await tester.pumpAndSettle();
+      expect(find.text('Server explanation'), findsNothing);
+      expect(find.text('Server game'), findsOneWidget);
+      expect(launch.targets, ['server-game']);
+      expect(tester.takeException(), isNull);
+    },
+  );
   testWidgets('Mission renders server module order', (tester) async {
     await tester.pumpWidget(
       _host(
@@ -171,6 +262,7 @@ void main() {
                     rewardPoints: 1000,
                     progress: 1,
                     questId: 'clash_royal',
+                    content: MissionCardContent(note: 'Completed 2 of 3'),
                   ),
                 ]),
               ],
@@ -182,6 +274,11 @@ void main() {
     await tester.pump();
     expect(find.text('Clash Royal'), findsOneWidget);
     expect(find.text('Claim Reward'), findsOneWidget);
+    final readyCard = tester.widget<MissionReadyQuestCard>(
+      find.byType(MissionReadyQuestCard),
+    );
+    expect(readyCard.status, 'Completed 2 of 3');
+    expect(readyCard.completed, 0);
   });
 
   testWidgets('Claim Reward asks the server once', (tester) async {
@@ -358,9 +455,22 @@ void main() {
 Widget _host(
   MissionsRepository repository, {
   Locale locale = const Locale('en'),
+  MissionLaunchPort? launch,
+  bool nestedNavigator = false,
+  NotificationPermissionPort? notifications,
 }) {
-  return ProviderScope(
-    overrides: [missionsRepositoryProvider.overrideWithValue(repository)],
+  // This helper owns a root container, not a nested product ProviderScope.
+  final container = ProviderContainer(
+    overrides: [
+      missionsRepositoryProvider.overrideWithValue(repository),
+      if (launch != null) missionLaunchPortProvider.overrideWithValue(launch),
+      if (notifications != null)
+        notificationPermissionPortProvider.overrideWithValue(notifications),
+    ],
+  );
+  addTearDown(container.dispose);
+  return UncontrolledProviderScope(
+    container: container,
     child: MaterialApp(
       theme: AppThemeFactory.build(
         brightness: Brightness.dark,
@@ -369,9 +479,39 @@ Widget _host(
       locale: locale,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
-      home: const UiIdentityScope(routeName: 'mission', child: MissionScreen()),
+      home: nestedNavigator
+          ? Navigator(
+              onGenerateRoute: (_) => MaterialPageRoute<void>(
+                builder: (_) => const UiIdentityScope(
+                  routeName: 'mission',
+                  child: MissionScreen(),
+                ),
+              ),
+            )
+          : const UiIdentityScope(routeName: 'mission', child: MissionScreen()),
     ),
   );
+}
+
+final class _SponsoredLaunch implements MissionLaunchPort {
+  final targets = <String>[];
+
+  @override
+  Future<void> launch({required String targetId, required String kind}) async {
+    targets.add(targetId);
+  }
+}
+
+final class _PendingNotificationPermission
+    implements NotificationPermissionPort {
+  final result = Completer<NotificationPermissionStatus>();
+  var calls = 0;
+
+  @override
+  Future<NotificationPermissionStatus> request() {
+    calls++;
+    return result.future;
+  }
 }
 
 final class _ScriptedMissions implements MissionsRepository {

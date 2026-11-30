@@ -1,0 +1,178 @@
+00:00 +0: loading D:/projects/My-Game/test/shared/session_scope_read_models_test.dart
+00:00 +0: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +1: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +2: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +3: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +4: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +5: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +6: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +7: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +8: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +9: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +10: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +11: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +12: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: in-flight adoption cannot survive a revoked transition lease
+00:01 +13: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: game failure leaves the scope unpublished and releases preparation
+00:01 +14: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: network failure retains active credentials and does not run teardown; Retry verifies then adopts
+00:01 +15: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: existing confirmation retains route/account on failure and allows Retry
+00:01 +16: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: two accounts are distinct and the same account retains identity across new sessions
+00:01 +17: /D:/projects/My-Game/test/features/player_profile/account_menu_mock_badges_test.dart: client cannot set badge counts or verification outcome through profile save
+00:01 +18: /D:/projects/My-Game/test/features/player_profile/account_menu_content_provider_test.dart: typed and legacy consumers share exactly one server read
+00:01 +19: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +20: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +21: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +22: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +23: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +24: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +25: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +26: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +27: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +28: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +29: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +30: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +31: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +32: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +33: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +34: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +35: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +36: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +37: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +38: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +39: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +40: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:02 +41: /D:/projects/My-Game/test/features/player_profile/account_menu_content_provider_test.dart: replacement request wins when the old account responds last
+00:02 +42: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: suspend failure leaves the scope unpublished and releases preparation
+00:02 +43: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: a late selected-account response cannot restore a logged-out session
+00:02 +44: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: session endpoints reject wrong methods and JSON cannot impersonate another token
+00:02 +45: /D:/projects/My-Game/test/app/router/account_transition_test.dart: Account navigation is immediate in Reduced Motion
+00:02 +46: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits en Brightness.dark at 402.0px and 1.0x
+00:02 +47: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: registration uses SendCode, full OTP and Complete password only
+00:02 +48: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:02 +49: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:02 +50: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: push network failure records retry then continues; a stale preparation cannot commit
+00:02 +51: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: push network failure records retry then continues; a stale preparation cannot commit
+00:02 +52: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: push network failure records retry then continues; a stale preparation cannot commit
+00:02 +53: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: push network failure records retry then continues; a stale preparation cannot commit
+00:02 +54: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: push network failure records retry then continues; a stale preparation cannot commit
+00:02 +55: /D:/projects/My-Game/test/features/player_profile/account_menu_content_provider_test.dart: replacement loading/error never carries the previous account value
+00:02 +56: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:02 +57: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: parallel selections are rejected and disposal cancels the pending commit
+00:02 +58: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits en Brightness.dark at 402.0px and 1.0x
+00:02 +59: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: password login and OTP login stay on PlayerLogin
+00:02 +60: /D:/projects/My-Game/test/app/lifecycle/session_teardown_test.dart: prepared lease excludes parallel account changes and abort publishes no new user
+00:02 +61: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:02 +62: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits en Brightness.dark at 402.0px and 1.0x
+00:02 +63: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: player SMS verify sends prefix plus five digits once
+00:02 +64: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:02 +65: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:02 +66: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:02 +67: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits en Brightness.dark at 402.0px and 1.0x
+00:02 +68: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Me restores only userType 4 and maps panel errors
+00:02 +69: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits en Brightness.dark at 402.0px and 1.0x
+00:02 +70: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: logout posts then clears the transport session
+00:02 +71: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.dark at 402.0px and 1.0x
+00:02 +72: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: codeDigits accepts a whole number and login uses the long timeout
+00:02 +73: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits en Brightness.dark at 402.0px and 1.0x
+00:02 +74: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: failed SendCode reuses requestId and a later success starts a new one
+00:02 +75: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits en Brightness.dark at 402.0px and 1.0x
+00:02 +76: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: canUseOtp false does not call SendPlayerLoginCode
+00:02 +77: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits en Brightness.dark at 402.0px and 1.0x
+00:02 +78: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Complete without loginRequired is a failure
+00:02 +79: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits en Brightness.dark at 402.0px and 1.0x
+00:02 +80: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: known player error codes are not a generic server fault
+00:02 +81: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits en Brightness.dark at 402.0px and 1.0x
+00:02 +82: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Mine returns the player userName and rejects a missing one
+00:02 +83: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits en Brightness.dark at 402.0px and 1.0x
+00:02 +84: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: signIn does not keep the password on the client
+00:02 +85: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits en Brightness.dark at 402.0px and 1.0x
+00:02 +86: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits en Brightness.dark at 402.0px and 1.0x
+00:03 +87: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits en Brightness.dark at 402.0px and 1.0x
+00:03 +88: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +89: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +90: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +91: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +92: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +93: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +94: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +95: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +96: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +97: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +98: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +99: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +100: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +101: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +102: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +103: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +104: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +105: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +106: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +107: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +108: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.dark at 402.0px and 1.0x
+00:03 +109: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +110: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +111: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +112: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +113: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +114: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +115: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +116: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +117: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +118: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +119: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +120: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +121: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +122: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +123: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.dark at 320.0px and 2.0x
+00:04 +124: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.dark at 320.0px and 2.0x
+00:04 +125: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.dark at 320.0px and 2.0x
+00:04 +126: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.dark at 320.0px and 2.0x
+00:04 +127: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.dark at 320.0px and 2.0x
+00:04 +128: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.dark at 320.0px and 2.0x
+00:04 +129: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.dark at 320.0px and 2.0x
+00:04 +130: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.light at 320.0px and 2.0x
+00:04 +131: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.light at 320.0px and 2.0x
+00:04 +132: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.light at 320.0px and 2.0x
+00:04 +133: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.light at 320.0px and 2.0x
+00:04 +134: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.light at 320.0px and 2.0x
+00:04 +135: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.light at 320.0px and 2.0x
+00:04 +136: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.light at 320.0px and 2.0x
+00:04 +137: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.light at 320.0px and 2.0x
+00:04 +138: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.light at 320.0px and 2.0x
+00:04 +139: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.light at 320.0px and 2.0x
+00:04 +140: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.light at 320.0px and 2.0x
+00:04 +141: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.light at 320.0px and 2.0x
+00:04 +142: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.light at 320.0px and 2.0x
+00:04 +143: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.light at 320.0px and 2.0x
+00:04 +144: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.light at 320.0px and 2.0x
+00:04 +145: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.light at 320.0px and 2.0x
+00:04 +146: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.light at 320.0px and 2.0x
+00:04 +147: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.light at 320.0px and 2.0x
+00:04 +148: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.light at 320.0px and 2.0x
+00:04 +149: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.light at 320.0px and 2.0x
+00:04 +150: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.light at 320.0px and 2.0x
+00:04 +151: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.light at 744.0px and 1.0x
+00:04 +152: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits en Brightness.light at 744.0px and 1.0x
+00:04 +153: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits en Brightness.light at 744.0px and 1.0x
+00:04 +154: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits en Brightness.light at 744.0px and 1.0x
+00:04 +155: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits en Brightness.light at 744.0px and 1.0x
+00:04 +156: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits en Brightness.light at 744.0px and 1.0x
+00:04 +157: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits en Brightness.light at 744.0px and 1.0x
+00:04 +158: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits en Brightness.light at 744.0px and 1.0x
+00:04 +159: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits en Brightness.light at 744.0px and 1.0x
+00:04 +160: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits en Brightness.light at 744.0px and 1.0x
+00:04 +161: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits en Brightness.light at 744.0px and 1.0x
+00:04 +162: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.light at 744.0px and 1.0x
+00:04 +163: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits en Brightness.light at 744.0px and 1.0x
+00:04 +164: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits en Brightness.light at 744.0px and 1.0x
+00:04 +165: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits en Brightness.light at 744.0px and 1.0x
+00:04 +166: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits en Brightness.light at 744.0px and 1.0x
+00:04 +167: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits en Brightness.light at 744.0px and 1.0x
+00:05 +168: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits en Brightness.light at 744.0px and 1.0x
+00:05 +169: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits en Brightness.light at 744.0px and 1.0x
+00:05 +170: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits en Brightness.light at 744.0px and 1.0x
+00:05 +171: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits en Brightness.light at 744.0px and 1.0x
+00:05 +172: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in en Brightness.dark
+00:05 +173: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in en Brightness.light
+00:05 +174: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in fa Brightness.dark
+00:05 +175: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in fa Brightness.light
+00:05 +176: All tests passed!

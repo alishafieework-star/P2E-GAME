@@ -266,10 +266,7 @@ class _SectionAction extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Text(
-            label,
-            style: CollectionText.sectionAction.copyWith(color: ink),
-          ),
+          Text(label, style: CollectionText.sectionAction.copyWith(color: ink)),
           if (showChevron) ...[
             const SizedBox(width: CollectionTokens.sectionActionGap),
             AssetAppIcon(

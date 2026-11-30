@@ -1,0 +1,15 @@
+Unhandled exception:
+SocketException: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied (OS Error: A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using a sendto call) no address was supplied, errno = 10057), address = 127.0.0.1, port = 59994
+#0      _NativeSocket.startConnect (dart:io-patch/socket_patch.dart:849:35)
+#1      _RawSocket.startConnect (dart:io-patch/socket_patch.dart:2313:26)
+#2      RawSocket.startConnect (dart:io-patch/socket_patch.dart:41:23)
+#3      Socket._startConnect (dart:io-patch/socket_patch.dart:2574:22)
+#4      Socket.startConnect (dart:io/socket.dart:918:21)
+#5      _ConnectionTarget.connect (dart:_http/http_impl.dart:2701:20)
+#6      _HttpClient._getConnection.connect (dart:_http/http_impl.dart:3200:12)
+#7      _HttpClient._getConnection (dart:_http/http_impl.dart:3205:12)
+#8      _HttpClient._openUrl (dart:_http/http_impl.dart:3026:12)
+#9      _HttpClient.openUrl (dart:_http/http_impl.dart:2868:7)
+#10     _ProbeTransport.send (file:///D:/projects/My-Game/tool/settings/check_account_menu_http.dart:168:34)
+#11     main (file:///D:/projects/My-Game/tool/settings/check_account_menu_http.dart:76:24)
+<asynchronous suspension>

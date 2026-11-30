@@ -1,5 +1,7 @@
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
+export 'session_scope.dart';
+
 part 'session.g.dart';
 
 /// Frontend read model only. Token acquisition/storage belongs to future work.

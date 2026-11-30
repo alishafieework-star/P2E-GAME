@@ -17,12 +17,15 @@ class MissionTaskCard extends StatelessWidget {
     this.onAction,
     this.onOpen,
     this.subtitle = '',
+    this.subtitleMark = '',
     this.description = '',
     this.note = '',
     this.icon,
     this.supportingText = '',
     this.tokens = '',
     this.body,
+    this.trailing,
+    this.headerPresentation = MissionCardHeaderPresentation.standard,
     this.rewardAction = false,
     this.spacing = MissionCardSpacing.list,
   });
@@ -31,13 +34,15 @@ class MissionTaskCard extends StatelessWidget {
       detail,
       actionLabel,
       subtitle,
+      subtitleMark,
       description,
       note;
   final String supportingText, tokens;
   final ImageProvider? icon;
   final double progress;
   final VoidCallback? onAction, onOpen;
-  final Widget? body;
+  final Widget? body, trailing;
+  final MissionCardHeaderPresentation headerPresentation;
   final bool rewardAction;
   final MissionCardSpacing spacing;
   @override
@@ -46,6 +51,9 @@ class MissionTaskCard extends StatelessWidget {
       title: title,
       spacing: spacing,
       subtitle: subtitle,
+      subtitleMark: subtitleMark,
+      trailing: trailing,
+      headerPresentation: headerPresentation,
       icon: icon,
       onHeader: onOpen,
       bodyPresentation: body == null

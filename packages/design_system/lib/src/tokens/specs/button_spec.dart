@@ -248,7 +248,13 @@ class ResolvedButtonStyle {
           : background,
     ),
     foregroundColor: WidgetStatePropertyAll(foreground),
-    textStyle: WidgetStatePropertyAll(spec.textStyle),
+    // Keep native style interpolation compatible when a mounted button changes
+    // between text and icon-only variants. Source metrics remain unchanged;
+    // an icon-only control has no rendered text to inherit Material defaults.
+    textStyle: WidgetStatePropertyAll(
+      spec.textStyle?.copyWith(inherit: false) ??
+          const TextStyle(inherit: false),
+    ),
     minimumSize: WidgetStatePropertyAll(
       Size(
         spec.family == AppButtonFamily.icon ? spec.width : 0,

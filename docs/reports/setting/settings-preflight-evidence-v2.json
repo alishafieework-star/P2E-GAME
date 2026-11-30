@@ -1,0 +1,613 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-11-29",
+  "scope": "Settings v2 PRD preflight; not visual or implementation acceptance",
+  "figma": {
+    "fileKey": "fIJ70UuEUkL93YMFsNeket",
+    "pageId": "23168:173667",
+    "sectionId": "23168:224048",
+    "readOnly": true,
+    "sessionId": "684d1c8b-6745-4e08-b780-b0b6a621092f",
+    "namedVersion": "not_exposed_by_tool",
+    "readMethods": [
+      "get_metadata",
+      "get_design_context",
+      "get_motion_context"
+    ],
+    "sourceAudit": "settings-wireframe-navigation-audit-v2.md",
+    "rawMetadataPolicy": "scoped discovery; not a complete token/component snapshot"
+  },
+  "inventory": {
+    "auditFrames": 89,
+    "liveDirectFrames": 89,
+    "subsections": 28,
+    "idNameDimensionMatches": 89,
+    "mismatches": [],
+    "expandRepresentations": 14,
+    "keyboardRepresentations": 8,
+    "auditModalCompositions": 17,
+    "auditInternalArrows": 69,
+    "auditExternalArrows": 9,
+    "liveArrowGeometryRevalidated": false
+  },
+  "motion": [
+    {
+      "nodeId": "23168:227006",
+      "name": "Intro Hero",
+      "designContextRead": true,
+      "renderInspected": true,
+      "recursive": true,
+      "exposedAnimatedNodes": []
+    },
+    {
+      "nodeId": "23168:227241",
+      "name": "Camera View instance in Face camera",
+      "guideNodeId": "I23168:227241;20740:411",
+      "designContextRead": true,
+      "renderInspected": true,
+      "recursive": true,
+      "exposedAnimatedNodes": []
+    }
+  ],
+  "limitations": [
+    "Empty keyframe output does not establish absence of Prototype Smart Animate or intended animation.",
+    "Targeted read-only use_figma reaction/master-link inspection was rejected by automatic tool approval; approval policy never.",
+    "No pixel audit of all 89 frames performed.",
+    "No complete new canonical Figma snapshot, token regeneration or original-asset download performed.",
+    "No Flutter implementation phase has passed in this preflight."
+  ],
+  "ownerAnswers": {
+    "reportDirectory": "docs/reports/setting",
+    "sharedMotion": "Retain D-205/D-212 and shared AppSheet (D-230).",
+    "light": "Wait for matching Figma designs; new Settings Light not synthesized (D-231).",
+    "dedicatedKycMotion": "Ask on reaching implementation if no usable source motion exists."
+  },
+  "phaseCounts": {
+    "10": 7,
+    "01": 0,
+    "02": 5,
+    "03": 11,
+    "04": 6,
+    "05": 15,
+    "06": 13,
+    "07": 6,
+    "08": 17,
+    "09": 9
+  },
+  "liveFrames": [
+    {
+      "id": "23168:224050",
+      "name": "Account Menu",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:224112",
+      "name": "Account Menu (Expand)",
+      "width": 402,
+      "height": 1130
+    },
+    {
+      "id": "23168:224175",
+      "name": "Account Menu - Switch Account",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:224267",
+      "name": "Profile Page",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:224346",
+      "name": "Profile Page (Expand)",
+      "width": 402,
+      "height": 1623
+    },
+    {
+      "id": "23168:224480",
+      "name": "Account Menu - Help & Support",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:224555",
+      "name": "Account Menu - Sign Out",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:224630",
+      "name": "Profile - Edit Profile",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:224692",
+      "name": "Profile - Edit Profile · Keyboard",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:224754",
+      "name": "Profile - Edit Profile (Expand)",
+      "width": 402,
+      "height": 1148
+    },
+    {
+      "id": "23168:224817",
+      "name": "Profile - Achievements",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:224886",
+      "name": "Profile - Achievements (Expand)",
+      "width": 402,
+      "height": 920
+    },
+    {
+      "id": "23168:224956",
+      "name": "Profile - My Games",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:224992",
+      "name": "Profile - Invite Friends (Expand)",
+      "width": 402,
+      "height": 1645
+    },
+    {
+      "id": "23168:225306",
+      "name": "Profile - Invite Friends",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:225620",
+      "name": "Profile - Invite Friends · QR",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:226183",
+      "name": "Password & security",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:226214",
+      "name": "Profile - Linked Accounts",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:226241",
+      "name": "Profile - Linked Accounts · Link Account",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:226283",
+      "name": "Profile - Linked Accounts · Sign In",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:226335",
+      "name": "Profile - Linked Accounts · Linked",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:226364",
+      "name": "Profile - Linked Accounts · Disconnect",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:226404",
+      "name": "Profile - Linked Accounts · Sign In · Keyboard",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:226457",
+      "name": "Profile - Terms & Privacy",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:226598",
+      "name": "Profile - Terms & Privacy (Expand)",
+      "width": 402,
+      "height": 2430
+    },
+    {
+      "id": "23168:226739",
+      "name": "Profile - Terms & Privacy · Privacy Policy",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:226869",
+      "name": "Profile - Terms & Privacy · Privacy Policy (Expand)",
+      "width": 402,
+      "height": 2172
+    },
+    {
+      "id": "23168:227000",
+      "name": "Profile - Identity verification · Intro",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227053",
+      "name": "Profile - Identity verification · Document",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227083",
+      "name": "Profile - Identity verification · Front tips",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227129",
+      "name": "Profile - Identity verification · Camera · Front",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227131",
+      "name": "Profile - Identity verification · Check front",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227179",
+      "name": "Profile - Identity verification · Camera · Back",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227181",
+      "name": "Profile - Identity verification · Selfie tips",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227240",
+      "name": "Profile - Identity verification · Camera · Face",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227242",
+      "name": "Profile - Identity verification · Your name",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227259",
+      "name": "Profile - Identity verification · ID details",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227276",
+      "name": "Profile - Identity verification · Your name · Keyboard",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227295",
+      "name": "Profile - Identity verification · ID details · Keyboard",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227315",
+      "name": "Profile - Addresses",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227330",
+      "name": "Profile - Addresses · Pick on map",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227356",
+      "name": "Profile - Addresses · Details",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227388",
+      "name": "Profile - Addresses · Manual",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227413",
+      "name": "Profile - Addresses · Details · Keyboard",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227447",
+      "name": "Profile - Addresses · Manual · Keyboard",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227475",
+      "name": "Profile - Identity verification · Checking",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227524",
+      "name": "Profile - Identity verification · Verified",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227575",
+      "name": "Profile - Identity verification · In review",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227624",
+      "name": "Profile - Identity verification · Rejected",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227674",
+      "name": "Settings (Expand)",
+      "width": 402,
+      "height": 1468
+    },
+    {
+      "id": "23168:227738",
+      "name": "Settings",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:227803",
+      "name": "Sound & haptics (Expand)",
+      "width": 402,
+      "height": 1748
+    },
+    {
+      "id": "23168:227906",
+      "name": "Sound & haptics",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228010",
+      "name": "Data & storage (Expand)",
+      "width": 402,
+      "height": 1103
+    },
+    {
+      "id": "23168:228054",
+      "name": "Data & storage",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228098",
+      "name": "Storage usage (Expand)",
+      "width": 402,
+      "height": 1096
+    },
+    {
+      "id": "23168:228178",
+      "name": "Storage usage",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228259",
+      "name": "Devices (Expand)",
+      "width": 402,
+      "height": 958
+    },
+    {
+      "id": "23168:228297",
+      "name": "Devices",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228335",
+      "name": "Devices · Sign out session",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228387",
+      "name": "Two-step verification",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228419",
+      "name": "Two-step verification · Turn off",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228464",
+      "name": "Two-step verification · Change password",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228515",
+      "name": "Two-step verification · Change password · Keyboard",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228568",
+      "name": "Profile privacy (Expand)",
+      "width": 402,
+      "height": 1052
+    },
+    {
+      "id": "23168:228612",
+      "name": "Profile privacy",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228656",
+      "name": "Profile privacy · Points & level",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228720",
+      "name": "Responsible play (Expand)",
+      "width": 402,
+      "height": 1482
+    },
+    {
+      "id": "23168:228799",
+      "name": "Responsible play",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228878",
+      "name": "Responsible play · Daily limit",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:228996",
+      "name": "Responsible play · Limit reached",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229090",
+      "name": "Responsible play · Take a break",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229193",
+      "name": "Settings · Delete account · Reason",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229225",
+      "name": "Settings · Delete account · Confirm it’s you",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229247",
+      "name": "Settings · Delete account · Code · Empty",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229273",
+      "name": "Settings · Delete account · Code · Filled",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229299",
+      "name": "Settings · Delete account · Code · Error",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229325",
+      "name": "Settings · Delete account · Deleted",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229349",
+      "name": "Settings · Delete account",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229424",
+      "name": "Settings · Appearance",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229452",
+      "name": "Settings · Language",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229477",
+      "name": "Profile - Identity verification · ID details · Date of birth · Sheet",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229543",
+      "name": "Profile - Password & Security · Change Password",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229592",
+      "name": "Profile - Password & Security · Change Password · Keyboard",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229642",
+      "name": "Profile - Password & Security · Reset Password",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229685",
+      "name": "Profile - Password & Security · Verify Email",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229711",
+      "name": "Profile - Password & Security · Verify Phone",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229737",
+      "name": "Profile - Password & Security · Set New Password",
+      "width": 402,
+      "height": 874
+    },
+    {
+      "id": "23168:229791",
+      "name": "Profile - Password & Security · Toast · Password Changed",
+      "width": 402,
+      "height": 874
+    }
+  ]
+}

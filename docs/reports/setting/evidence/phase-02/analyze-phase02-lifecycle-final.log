@@ -1,0 +1,7 @@
+Analyzing My-Game...                                            
+
+warning - Unused import: '../core/storage/json_store.dart'. Try removing the import directive - lib\app\home_bindings.dart:6:8 - unused_import
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\lifecycle\dev_session_lifecycle.dart:105:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\shop\src\domain\pending_operation_journal.dart:19:7 - curly_braces_in_flow_control_structures
+
+3 issues found. (ran in 54.6s)

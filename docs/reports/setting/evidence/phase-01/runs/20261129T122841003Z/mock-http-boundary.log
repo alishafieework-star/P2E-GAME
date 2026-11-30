@@ -1,0 +1,4 @@
+PASS: missing and unknown authentication are rejected over HTTP
+PASS: gateway reads/writes carry server cookies and isolate accounts
+PASS: revocation rejects one session while the other remains usable
+Settings mock HTTP boundary passed; Flutter/UI checks remain separate.

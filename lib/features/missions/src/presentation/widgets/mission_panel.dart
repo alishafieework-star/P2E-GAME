@@ -35,20 +35,22 @@ class _RewardPill extends StatelessWidget {
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final split = text.lastIndexOf(' ');
     final amount = split < 0 ? text : text.substring(0, split);
-    final unit = split < 0 ? '' : text.substring(split);
+    final unit = split < 0 ? '' : text.substring(split + 1);
     return DecoratedBox(
       decoration: BoxDecoration(
         color: roles.color('Surface Container/Highest'),
         borderRadius: BorderRadiusDirectional.circular(
-          MissionMetrics.panelRadius,
+          MissionMetrics.sponsoredRewardRadius,
         ),
       ),
       child: Padding(
-        padding: EdgeInsetsDirectional.symmetric(
-          horizontal: campaign
+        padding: EdgeInsetsDirectional.fromSTEB(
+          campaign ? MissionMetrics.innerGap : MissionMetrics.rewardPadding,
+          MissionMetrics.rewardPadding,
+          campaign
               ? MissionMetrics.innerGap
-              : MissionMetrics.rewardPadding,
-          vertical: MissionMetrics.rewardPadding,
+              : MissionMetrics.sponsoredRewardEndInset,
+          MissionMetrics.rewardPadding,
         ),
         child: Row(
           mainAxisSize: MainAxisSize.min,
@@ -59,23 +61,23 @@ class _RewardPill extends StatelessWidget {
             ),
             const SizedBox(width: MissionMetrics.rewardPadding),
             Flexible(
-              child: Text.rich(
-                TextSpan(
-                  text: amount,
-                  style: HomeText.rewardAmount.copyWith(
-                    color: roles.color('On Surface/Emphasis'),
-                  ),
-                  children: [
-                    TextSpan(
-                      text: unit,
-                      style: MissionText.rewardUnit.copyWith(
-                        color: roles.color('On Surface/Base'),
-                      ),
-                    ),
-                  ],
+              child: Text(
+                amount,
+                textDirection: TextDirection.ltr,
+                style: HomeText.rewardAmount.copyWith(
+                  color: roles.color('On Surface/Emphasis'),
                 ),
               ),
             ),
+            if (unit.isNotEmpty) ...[
+              const SizedBox(width: MissionMetrics.sponsoredRewardUnitGap),
+              Text(
+                unit,
+                style: MissionText.rewardUnit.copyWith(
+                  color: roles.color('On Surface/Base'),
+                ),
+              ),
+            ],
           ],
         ),
       ),
@@ -106,6 +108,7 @@ class MissionProgressLine extends StatelessWidget {
           MissionMetrics.trackHeight,
         ),
         child: SizedBox(
+          width: double.infinity,
           height: MissionMetrics.trackHeight,
           child: Stack(
             children: [

@@ -28,6 +28,7 @@ import 'onboarding_transition.dart';
 import 'game_detail_transition.dart';
 import 'game_missions_destination.dart';
 import 'games_tour_destination.dart';
+import 'mission_tour_destination.dart';
 import 'shop_transition.dart';
 part 'app_router.g.dart';
 
@@ -210,7 +211,7 @@ GoRouter appRouter(Ref ref) {
           wholePage: true,
           child: UiIdentityScope(
             routeName: 'shell',
-            child: AppShell(shell: shell),
+            child: MissionTourDestination(child: AppShell(shell: shell)),
           ),
         ),
         branches: [

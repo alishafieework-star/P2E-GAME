@@ -188,6 +188,7 @@ class QuestPanel extends StatelessWidget {
     required this.progressLabel,
     required this.status,
     required this.total,
+    this.presentation = QuestProgressPresentation.home,
   });
   final String elementId, progressLabel;
   final List<QuestStepReward> rewards;
@@ -195,6 +196,7 @@ class QuestPanel extends StatelessWidget {
   final bool started;
   final List<QuestStatusPart> status;
   final QuestTotal total;
+  final QuestProgressPresentation presentation;
   @override
   Widget build(BuildContext context) {
     final statusColor = HomeRoles.questStatus.resolve(context);
@@ -213,11 +215,15 @@ class QuestPanel extends StatelessWidget {
                 HomeRoles.questDivider.resolve(context),
               ),
               child: Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(
+                padding: EdgeInsetsDirectional.fromSTEB(
                   HomeTokens.questTrackPadHorizontal,
-                  HomeTokens.questTrackInsetTop,
+                  presentation == QuestProgressPresentation.mission
+                      ? MissionMetrics.readyTrackInsetTop
+                      : HomeTokens.questTrackInsetTop,
                   HomeTokens.questTrackPadHorizontal,
-                  HomeTokens.questTrackInsetBottom,
+                  presentation == QuestProgressPresentation.mission
+                      ? MissionMetrics.readyTrackInsetBottom
+                      : HomeTokens.questTrackInsetBottom,
                 ),
                 child: QuestProgress(
                   elementId: '$elementId.progress',
@@ -225,6 +231,7 @@ class QuestPanel extends StatelessWidget {
                   completed: completed,
                   started: started,
                   semanticLabel: progressLabel,
+                  presentation: presentation,
                 ),
               ),
             ),

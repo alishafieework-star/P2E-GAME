@@ -58,10 +58,11 @@ void main() {
         }
 
         final roles = productSkin.valuesFor(brightness);
-        expect(sample(6, 150), roles.actionAccent);
-        expect(sample(395, 150), roles.actionAccent);
-        expect(sample(9, 150), roles.outlineBase);
-        expect(sample(392, 150), roles.outlineBase);
+        // Raster evidence is8-bit; compare exact ARGB bytes, not source floats.
+        expect(sample(6, 150).toARGB32(), roles.actionAccent.toARGB32());
+        expect(sample(395, 150).toARGB32(), roles.actionAccent.toARGB32());
+        expect(sample(9, 150).toARGB32(), roles.outlineBase.toARGB32());
+        expect(sample(392, 150).toARGB32(), roles.outlineBase.toARGB32());
         expect(tester.takeException(), isNull);
       },
     );

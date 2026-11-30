@@ -1,0 +1,285 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "scope": "Complete declared fixed Account artwork instances only; no invented Fill/Outline pairs or global icon concepts",
+  "readOnly": true,
+  "artworks": [
+    {
+      "id": "close",
+      "file": "14654.svg",
+      "nodeId": "23168:224117",
+      "sha256": "3F1AD07FED318A9C633C4E9C8A589F6520F6F228E1E16D99C6B5C2AB13EC7325",
+      "width": 20,
+      "height": 20,
+      "viewBox": "0 0 20 20",
+      "rawCodeNames": [
+        "imgClose"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "edit",
+      "file": "93ae7.svg",
+      "nodeId": "23168:224125",
+      "sha256": "D595E3E3E436FC8963CBA1DB8DDD5229DDDACB5F4482E446B262F2512FD6D22B",
+      "width": 14,
+      "height": 14,
+      "viewBox": "0 0 14 14",
+      "rawCodeNames": [
+        "imgEdit"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "expand",
+      "file": "5950c.svg",
+      "nodeId": "23168:224132",
+      "sha256": "C152F9AFBB8A2B16E57E78261FC3192904C4CB0F27E9555CFF30A1D7467360B2",
+      "width": 16,
+      "height": 16,
+      "viewBox": "0 0 16 16",
+      "rawCodeNames": [
+        "imgChevronDown"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "points",
+      "file": "5489f.svg",
+      "nodeId": "I23168:224134;19866:53969",
+      "sha256": "E3F44AE8620F31CE866D27E2052F313527A0F3BEBA406E5599D73AD320015F37",
+      "width": 14,
+      "height": 14,
+      "viewBox": "0 0 14 14",
+      "rawCodeNames": [
+        "imgCrown"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "coins",
+      "file": "96f25.svg",
+      "nodeId": "I23168:224135;19866:53969",
+      "sha256": "26DFDD5F7C50352ABFD092E492BD7E15B80B2EDA8BE023E19998D8A53D29B554",
+      "width": 14,
+      "height": 14,
+      "viewBox": "0 0 14 14",
+      "rawCodeNames": [
+        "imgCrown1"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "level",
+      "file": "da1f8.svg",
+      "nodeId": "I23168:224136;19866:53969",
+      "sha256": "637674C6C8E5E09FD1FE8E5A9EA5E718B1E6588D5AFF6A3C0A291655172D8A9D",
+      "width": 14,
+      "height": 14,
+      "viewBox": "0 0 14 14",
+      "rawCodeNames": [
+        "imgCrown2"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "brand",
+      "file": "8165f.svg",
+      "nodeId": "I23168:224138;19888:53552",
+      "sha256": "5FC14399730BABEDCD475D5F4F6B97146828708BCBB925B62516B13EBCA9DAE7",
+      "width": 30,
+      "height": 20,
+      "viewBox": "0 0 30 20",
+      "rawCodeNames": [
+        "imgLogo"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "plus",
+      "file": "b44d9.svg",
+      "nodeId": "23168:224142",
+      "sha256": "85D3D1C4EDA6542E9FD618EBA481E30297078223406AC9AA40CC16C257557A93",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgAutoAwesome"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "profile",
+      "file": "588d8.svg",
+      "nodeId": "I23168:224146;19859:43451",
+      "sha256": "961A0B3A19F3A66D83A46BC206702F108291AC0E82F0F6B76AAC8367ADA0AA2B",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgOutline"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "verification",
+      "file": "64fe8.svg",
+      "nodeId": "I23168:224148;19859:43451",
+      "sha256": "BF846E7138A9D384107BA60FEF238F59869E5C10C9D6BDB7B63D4FEC93A1EB17",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgPerson"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addresses",
+      "file": "e87aa.svg",
+      "nodeId": "I23168:224150;19859:43451",
+      "sha256": "C7DC6056C5F1007600498E5CFD4270BB1647DE80C3FFF488A20B274E89B76535",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgPerson1"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "wallet",
+      "file": "55181.svg",
+      "nodeId": "I23168:224152;19859:43451",
+      "sha256": "51BF18D0AAB17E21447D2EE103E0D03FF7FA88224160E78180C2599C477C1DA1",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgPerson2"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "inventory",
+      "file": "5d43c.svg",
+      "nodeId": "I23168:224154;19859:43451",
+      "sha256": "701A24B883A614466E3049924143D31CF973699F982FB18DF2E1B14B98C3CBDD",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgPerson3"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "games",
+      "file": "da2a7.svg",
+      "nodeId": "I23168:224156;19859:43451",
+      "sha256": "3001BEB156D07A4363F984FF4325B2CC89F82E148B8E95452FD80304C16EC15E",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgPerson4",
+        "imgPerson3"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "invite",
+      "file": "e5fdf.svg",
+      "nodeId": "I23168:224158;19859:43451",
+      "sha256": "393C768BC8E99465BD065B6AD13A7CD7486A8192B356597579745C8675A35819",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgPerson5",
+        "imgPerson4"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "settings",
+      "file": "7b8bb.svg",
+      "nodeId": "I23168:224160;19859:43451",
+      "sha256": "CF0FF3B6EC961B43BC914F7DA8A550C86A65B4502A29DFCA19CB13F34D9A6AAB",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgPerson6",
+        "imgPerson7"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "help",
+      "file": "ef7fc.svg",
+      "nodeId": "I23168:224162;19859:43451",
+      "sha256": "425AB845F982EACB36DD246EF59DAF22C207E6DC3A42B1F9753A3BBE23C8138C",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgPerson7",
+        "imgPerson8"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "signOut",
+      "file": "73071.svg",
+      "nodeId": "I23168:224164;19859:43451",
+      "sha256": "E1F08F73DC75468520EB02FDA34125C5FA767D9A2FC90B23DBD9E05BA808B1BC",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgPerson8",
+        "imgPerson9"
+      ],
+      "mirrorInRtl": true
+    },
+    {
+      "id": "modalHandle",
+      "file": "48aed.svg",
+      "nodeId": "23168:224241",
+      "sha256": "34D06CBB029B92C6BDF927C4A23654122B85C7BAB75D044BBF0BBBEE41F165E3",
+      "width": 402,
+      "height": 32,
+      "viewBox": "0 0 402 32",
+      "rawCodeNames": [
+        "imgModalSlider"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "selected",
+      "file": "47c30.svg",
+      "nodeId": "23168:224258",
+      "sha256": "5E4E8C2E4F5A156B92291893D5888908F7265ADB4A791EF44D08D36A9B542793",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "rawCodeNames": [
+        "imgCheckCircle"
+      ],
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addAccount",
+      "file": "2057b.svg",
+      "nodeId": "23168:224261",
+      "sha256": "16E30A2C680E5739A1FCE7612E766EA88D0FC0EA322903D5FF52BD37CC3F2F10",
+      "width": 20,
+      "height": 20,
+      "viewBox": "0 0 20 20",
+      "rawCodeNames": [
+        "imgPersonAdd"
+      ],
+      "mirrorInRtl": false
+    }
+  ]
+}

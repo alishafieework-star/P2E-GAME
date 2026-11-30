@@ -1580,6 +1580,30 @@ abstract class ViewerLocalizations {
   /// In en, this message translates to:
   /// **'Engineering layout preview with representative registry artwork. The consuming feature owns its label, feedback, Apply action and product artwork; source catalog counts do not change.'**
   String get fieldDetachedNotice;
+
+  /// Mission header Gallery label.
+  ///
+  /// In en, this message translates to:
+  /// **'Mission'**
+  String get appBarMission;
+
+  /// Mission header Gallery label.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get missionHistoryLabel;
+
+  /// Mission header Gallery label.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow notifications'**
+  String get missionNotificationLabel;
+
+  /// Mission header Gallery label.
+  ///
+  /// In en, this message translates to:
+  /// **'Mission source composition. Complete notification artwork and visual verification are pending.'**
+  String get missionHeaderNotice;
 }
 
 class _ViewerLocalizationsDelegate

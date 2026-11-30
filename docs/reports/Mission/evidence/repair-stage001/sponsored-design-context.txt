@@ -1,0 +1,234 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/c135b837-529e-4f4b-bcbe-eb7ed02a1090";
+const imgFill = `${assetPathPrefix}/708e4.svg`;
+const imgFill1 = `${assetPathPrefix}/41162.svg`;
+const imgFill2 = `${assetPathPrefix}/d57f6.svg`;
+const imgOutline = `${assetPathPrefix}/5d279.svg`;
+const imgThumbnail = `${assetPathPrefix}/48322.png`;
+const imgFill3 = `${assetPathPrefix}/42697.svg`;
+
+type PriceTagPointsProps = {
+  className?: string;
+  amount?: string;
+  type?: "Token" | "Points";
+};
+
+function PriceTagPoints({ className, amount = "+1,000", type = "Points" }: PriceTagPointsProps) {
+  const isToken = type === "Token";
+  return (
+    <div className={className || "bg-[var(--surface-container\\/highest,#404040)] content-stretch flex gap-[4px] h-[24px] items-center justify-center overflow-clip pl-[4px] pr-[6px] py-[4px] relative rounded-[12px]"} id={isToken ? "node-23115_49356" : "node-23115_49346"}>
+      <div className={`relative rounded-[1000px] shrink-0 size-[16px] ${isToken ? String.raw`bg-[var(--container\/cyan,#c0f0ff)]` : String.raw`bg-[var(--container\/pink,#eeb0c6)]`}`} id={isToken ? "node-23115_49357" : "node-23115_49347"} data-name="Icon">
+        <div className="absolute inset-[6.25%]" id={isToken ? "node-I23115_49357-20078_309" : "node-I23115_49347-20078_303"} data-name="Fill">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={isToken ? imgFill1 : imgFill} />
+        </div>
+      </div>
+      <div className="[word-break:break-word] content-stretch flex gap-[2px] h-full items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[12px] text-center whitespace-nowrap" id={isToken ? "node-23115_49358" : "node-23115_49348"} data-name="Points Amount">
+        <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="23115:49349">
+          <p className="leading-[14px]">{amount}</p>
+        </div>
+        <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" id={isToken ? "node-23115_49360" : "node-23115_49350"}>
+          <p className="leading-[14px]">{isToken ? "T" : "pts"}</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+type SmallBadgeBaseProps = {
+  className?: string;
+  button?: "Tonal";
+  fillIcon?: boolean;
+  icon?: boolean;
+  label?: string;
+  outlineIcon?: boolean;
+};
+
+function SmallBadgeBase({ className, button = "Tonal", fillIcon = true, icon = true, label = "Text Label", outlineIcon = false }: SmallBadgeBaseProps) {
+  return (
+    <div className={className || "bg-[var(--surface-container\\/base,#171717)] content-stretch flex gap-[4px] items-center justify-center overflow-clip px-[8px] py-[4px] relative rounded-[6px]"} data-node-id="23115:50290">
+      {icon && (
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23115:50291" data-name="Icon (Optional)">
+          {fillIcon && (
+            <div className="relative shrink-0 size-[10px]" data-node-id="23115:50292" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill2} />
+            </div>
+          )}
+          {outlineIcon && (
+            <div className="relative shrink-0 size-[10px]" data-node-id="23115:50293" data-name="Outline">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline} />
+            </div>
+          )}
+        </div>
+      )}
+      <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23115:50294" data-name="Text Label">
+        <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[8px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.32px] whitespace-nowrap" data-node-id="23115:50295">
+          <p className="leading-[10px]" dir="auto">
+            {label}
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function SponsoredQuestAd() {
+  return (
+    <div className="content-stretch flex flex-col gap-[12px] items-center justify-center p-[16px] relative size-full" data-node-id="23115:58764" data-name="Sponsored quest · AD">
+      <div className="content-stretch flex h-[36px] items-center justify-between relative shrink-0 w-full" data-node-id="23115:58765" data-name="Section Header">
+        <div className="content-stretch flex items-center justify-center px-[12px] relative shrink-0" data-node-id="23115:58766" data-name="Section Title">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[0px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.72px] whitespace-nowrap" data-node-id="23115:58767">
+            <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
+              <span className="leading-[24px] text-[18px]">Sponsored quest</span>
+            </li>
+          </div>
+          <SmallBadgeBase className="bg-[var(--surface-container\/base,#171717)] content-stretch flex gap-[4px] items-center justify-center overflow-clip px-[8px] py-[4px] relative rounded-[6px] shrink-0" icon={false} label="AD" />
+        </div>
+        <div className="content-stretch flex h-full items-center justify-center overflow-clip p-[8px] relative rounded-[10px] shrink-0" data-node-id="23115:58769" data-name="Text Button">
+          <a className="content-stretch cursor-pointer flex items-center justify-center relative shrink-0" data-node-id="23115:58770" data-name="Text Label">
+            <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--sky\/500,#00a6f4)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="23115:58771">
+              <p className="leading-[18px]" dir="auto">
+                Why this ad?
+              </p>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-col h-[274px] items-center justify-center overflow-clip relative rounded-[20px] shrink-0 w-full" data-node-id="23115:58772" data-name="8 Ball Pool">
+        <div className="content-stretch flex gap-[12px] items-center justify-center p-[16px] relative shrink-0 w-full" data-node-id="I23115:58772;19893:54077" data-name="Header">
+          <div className="overflow-clip relative rounded-[10px] shrink-0 size-[46px]" data-node-id="I23115:58772;20119:705" data-name="Thumbnail">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgThumbnail} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start justify-center min-w-px overflow-clip relative" data-node-id="I23115:58772;19893:54080" data-name="Game Information">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58772;19893:54081" data-name="Game Name">
+              <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[20px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.8px] whitespace-nowrap" data-node-id="I23115:58772;19893:54082">
+                <p className="leading-[26px]">8 Ball Pool</p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] content-stretch flex font-['Outfit:SemiBold'] font-semibold gap-[2px] items-center justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:58772;19893:54083" data-name="Game Creator">
+              <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23115:58772;19893:54084">
+                <p className="leading-[18px]">Miniclip.com</p>
+              </div>
+              <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23115:58772;19893:54085">
+                <p className="leading-[18px]">®</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col gap-[4px] items-end justify-center relative shrink-0" data-node-id="I23115:58772;19893:54086" data-name="CTA Section">
+            <div className="bg-[var(--container\/cyan,#c0f0ff)] content-stretch flex gap-[4px] items-center justify-center overflow-clip px-[8px] py-[4px] relative rounded-[6px] shrink-0" data-node-id="I23115:58772;20119:741" data-name="Badge">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58772;20119:741;18437:2283" data-name="Icon (Optional)">
+                <div className="relative shrink-0 size-[10px]" data-node-id="I23115:58772;20119:741;18437:2284" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill3} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58772;20119:741;18437:2286" data-name="Text Label">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--on-container\/cyan,#004a74)] text-center tracking-[-0.48px] whitespace-nowrap" data-node-id="I23115:58772;20119:741;18437:2287">
+                  <p className="leading-[14px]" dir="auto">
+                    Sponsored
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[10px] items-center justify-center px-[16px] relative shrink-0 w-full" data-node-id="I23115:58772;19893:54092" data-name="Body">
+          <div className="bg-[var(--surface-container\/high,#262626)] content-stretch flex flex-col gap-[16px] h-[128px] items-center justify-center overflow-clip px-[16px] py-[12px] relative rounded-[16px] shrink-0 w-full" data-node-id="I23115:58772;19893:54182" data-name="Mission 1">
+            <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-full" data-node-id="I23115:58772;19893:54182;19882:120" data-name="Quest">
+              <div className="content-stretch flex h-[24px] items-center justify-center relative shrink-0" data-node-id="I23115:58772;19893:54182;19882:121" data-name="Title">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="I23115:58772;19893:54182;19882:122">
+                  <p className="leading-[20px]">Play 3 rounds</p>
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58772;19893:54182;19882:123" data-name="Subtitle">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:58772;19893:54182;19882:124">
+                  <p className="leading-[18px]">Server confirms each round · reward paid once</p>
+                </div>
+              </div>
+            </div>
+            <div className="bg-[var(--surface-container\/highest,#404040)] h-[6px] overflow-clip relative rounded-[6px] shrink-0 w-full" data-node-id="I23115:58772;19893:54182;19882:147" data-name="Progress" />
+            <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="I23115:58772;19893:54182;19882:127" data-name="Footer">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58772;19893:54182;19882:128" data-name="Text Label">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--on-surface\/variant,#737373)] text-center tracking-[-0.48px] whitespace-nowrap" data-node-id="I23115:58772;19893:54182;19882:129">
+                  <p className="leading-[14px]">0 of 3</p>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[6px] items-center justify-center relative shrink-0" data-node-id="I23115:58772;19893:54182;19882:130" data-name="Reward">
+                <PriceTagPoints amount="+5" className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] h-[24px] items-center justify-center overflow-clip pl-[4px] pr-[6px] py-[4px] relative rounded-[12px] shrink-0" type="Token" />
+                <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] h-[24px] items-center justify-center overflow-clip pl-[4px] pr-[6px] py-[4px] relative rounded-[12px] shrink-0" data-node-id="I23115:58772;19893:54182;19882:132" data-name="Reward Points">
+                  <div className="bg-[var(--container\/cyan,#c0f0ff)] relative rounded-[1000px] shrink-0 size-[16px]" data-node-id="I23115:58772;19893:54182;19882:132;20078:363" data-name="Icon">
+                    <div className="absolute inset-[6.25%]" data-node-id="I23115:58772;19893:54182;19882:132;20078:363;20078:309" data-name="Fill">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+                    </div>
+                  </div>
+                  <div className="[word-break:break-word] content-stretch flex gap-[2px] h-full items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[12px] text-center whitespace-nowrap" data-node-id="I23115:58772;19893:54182;19882:132;19859:37701" data-name="Points Amount">
+                    <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23115:58772;19893:54182;19882:132;19859:37702">
+                      <p className="leading-[14px]">+5</p>
+                    </div>
+                    <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23115:58772;19893:54182;19882:132;19859:37703">
+                      <p className="leading-[14px]">T</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex items-center justify-center p-[16px] relative shrink-0 w-full" data-node-id="I23115:58772;19893:54096" data-name="CTA Section">
+          <div className="bg-[var(--palette\/primary,#00a6f4)] content-stretch flex flex-[1_0_0] gap-[8px] h-[36px] items-center justify-center min-w-px overflow-clip p-[12px] relative rounded-[10px]" data-node-id="I23115:58772;19893:54097" data-name="CTA Button">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23115:58772;19893:54097;18436:1616" data-name="Text Label">
+              <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--palette\/on-primary,white)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23115:58772;19893:54097;18436:1617">
+                <p className="leading-[18px]" dir="auto">
+                  Start Quest
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: English/Baseline/Title-Small: Font(family: "Outfit", style: SemiBold, size: 18, weight: 600, lineHeight: 24, letterSpacing: -4), English/Baseline/Status-Small: Font(family: "Outfit", style: SemiBold, size: 8, weight: 600, lineHeight: 10, letterSpacing: -4), English/Baseline/Button-Small: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: -4), English/Baseline/Title-Medium: Font(family: "Outfit", style: SemiBold, size: 20, weight: 600, lineHeight: 26, letterSpacing: -4), English/Baseline/Label-Small: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: -4), English/Baseline/Status-Large: Font(family: "Outfit", style: SemiBold, size: 12, weight: 600, lineHeight: 14, letterSpacing: -4), English/Baseline/Label-Medium: Font(family: "Outfit", style: SemiBold, size: 16, weight: 600, lineHeight: 20, letterSpacing: -4), English/Variant/Label-Small: Font(family: "Outfit", style: Medium, size: 14, weight: 500, lineHeight: 18, letterSpacing: -4), English/Variant/Body-Small: Font(family: "Outfit", style: Medium, size: 12, weight: 500, lineHeight: 14, letterSpacing: -4), English/Baseline/Number-Small: Font(family: "Outfit", style: SemiBold, size: 12, weight: 600, lineHeight: 14, letterSpacing: 0), English/Variant/Number-Small: Font(family: "Outfit", style: Medium, size: 12, weight: 500, lineHeight: 14, letterSpacing: 0).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Mission Card
+**Node ID:** 23115:50632
+
+Group card on the Mission tab. Source picks the look (Game / App / QA use the image icon, Platform / Survey the icon tile). Up to 4 nested Mission Items (each Progress or Quest), a Status Badge and a CTA button — all instances, so editing Mission Item, Progress Bar, Price Tag, Status Badge or Button updates every card.
+
+## Type=Progress
+**Node ID:** 23115:50541
+
+A mission or quest step: title, subtitle, progress and its reward.
+
+## Mission Item
+**Node ID:** 23115:50540
+
+One mission inside a Mission Card. Progress = bar + rewards, Quest = step track. Built from Progress Bar, Price Tag, Quest Node, Quest Segment.
+
+## Progress Bar
+**Node ID:** 23115:50474
+
+Linear progress, 5% steps. Fill scales with the bar width.
+
+## Type=Token
+**Node ID:** 23115:49356
+
+Icon + amount + unit pill for points, coins and tokens.
+
+## Price Tag / Points
+**Node ID:** 23115:49345
+
+Icon + amount + unit pill. Type picks the currency: Points (Crown, pts), Coins (Poker Chip, coins), Token (Token, T). The icon comes from Price Tag / Icon.
+
+## Price Tag / Icon
+**Node ID:** 23115:48768
+
+Currency / level icon on its Supporting Colors pair: Container/<hue> circle + On Container/<hue> icon. Crown = Pink (points), Poker Chip = Emerald (coins), Token = Cyan (tokens), Military Tech = Purple (level). Always round: keep the instance square (aspect locked).
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

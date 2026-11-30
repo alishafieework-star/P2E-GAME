@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0",
+  "reviewedAtUtc": "2026-11-29T12:55:22.6732170Z",
+  "runId": "20261129T124246495Z",
+  "reviewKind": "manual image inspection plus existing geometry tests; not golden approval",
+  "source": "source/23168-224146.png",
+  "directReference": "en-374-1x.png",
+  "runtimeDependenciesUnchangedSinceRun": true,
+  "testDefinitionChangedSinceRun": "test/features/player_profile/account_menu_item_test.dart (two added tests not executed)",
+  "observations": [
+    "All eight rendered images inspected; labels and original local icons are visible without clipping.",
+    "LTR and RTL ordering follows locale; 2x rows grow vertically.",
+    "Only en-374-1x has a matching Figma image; other captures establish layout robustness only.",
+    "Direct pair retains a visible text raster difference; geometry tests and source-declared text properties pass.",
+    "Exact latest source-icon byte equivalence and residual raster tolerance remain unaccepted."
+  ],
+  "captures": [
+    {
+      "file": "en-374-1x.png",
+      "sha256": "A9940A5190A15CE8941C1BA43E67C3C455B0CBF38E66A0ADD051E1F316D64BC6",
+      "inspection": "visible content without clipping",
+      "sourceMatch": "unaccepted residual raster difference"
+    },
+    {
+      "file": "en-374-2x.png",
+      "sha256": "7B495AD02A495BD3B4FF0A2A49066ECC13C3FD0C949F9A2666A0BBE82A402065",
+      "inspection": "visible content without clipping",
+      "sourceMatch": "no matching Figma variant; robustness only"
+    },
+    {
+      "file": "en-700-1x.png",
+      "sha256": "7D9478569760A0A53DAA045CC072258600834BAA9CA6B7EDA5ECDDA6B4E864D9",
+      "inspection": "visible content without clipping",
+      "sourceMatch": "no matching Figma variant; robustness only"
+    },
+    {
+      "file": "en-700-2x.png",
+      "sha256": "887B887B97562572356010A01650BA7AC927271FBBCA20B3DE92754A344A1409",
+      "inspection": "visible content without clipping",
+      "sourceMatch": "no matching Figma variant; robustness only"
+    },
+    {
+      "file": "fa-374-1x.png",
+      "sha256": "6D392E435485EFE0976D462281EF4871DAD6E21249FD9758C2BE9C5A6A2CB912",
+      "inspection": "visible content without clipping",
+      "sourceMatch": "no matching Figma variant; robustness only"
+    },
+    {
+      "file": "fa-374-2x.png",
+      "sha256": "C9EAF91081B3ED77E524602E91DBD12AA670292296715CA3867E144BC5B440C5",
+      "inspection": "visible content without clipping",
+      "sourceMatch": "no matching Figma variant; robustness only"
+    },
+    {
+      "file": "fa-700-1x.png",
+      "sha256": "C41586EFD02AF667CFC7FE1289986D334562A96EAE3A6562E1172B476663DC7B",
+      "inspection": "visible content without clipping",
+      "sourceMatch": "no matching Figma variant; robustness only"
+    },
+    {
+      "file": "fa-700-2x.png",
+      "sha256": "92615FCDFA38E5936808174416CACFDCE60585F735DCD6514E98755403E3B7F4",
+      "inspection": "visible content without clipping",
+      "sourceMatch": "no matching Figma variant; robustness only"
+    }
+  ],
+  "result": "IN_PROGRESS",
+  "phaseAccepted": false
+}

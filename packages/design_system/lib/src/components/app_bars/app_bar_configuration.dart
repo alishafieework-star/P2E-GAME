@@ -132,6 +132,40 @@ class GamesAppBar extends WalletAppBarConfiguration {
   };
 }
 
+/// Detached Page=Store composition used by Mission (23115:58752).
+/// Artwork and actions belong to the consumer; this widget requests no permission.
+class MissionAppBar extends WalletAppBarConfiguration {
+  const MissionAppBar({
+    required this.avatar,
+    required this.wallet,
+    required this.profile,
+    required this.addCoins,
+    required this.history,
+    required this.notifications,
+    required this.historyArtwork,
+    required this.notificationArtwork,
+  });
+
+  @override
+  final AppBarAvatar avatar;
+  @override
+  final AppBarWallet wallet;
+  @override
+  final AppBarAction profile, addCoins;
+  final AppBarAction history, notifications;
+  final AppIcon historyArtwork, notificationArtwork;
+
+  @override
+  AppBarCategory get category => AppBarCategory.mission;
+  @override
+  Map<String, AppBarAction> get actions => {
+    'profile': profile,
+    'addCoins': addCoins,
+    'history': history,
+    'notifications': notifications,
+  };
+}
+
 class DownloadableGameAppBar extends AppBarConfiguration {
   const DownloadableGameAppBar({
     required this.avatar,

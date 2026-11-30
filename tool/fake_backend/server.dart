@@ -91,6 +91,9 @@ Future<void> main() async {
           )
           .firstOrNull
           ?.value;
+      final identity = account == null
+          ? null
+          : DevOtpApi.identityForSession(account);
       final response = await DevMissionsApi.handle(
         MissionsApiRequest(
           method: request.method,
@@ -111,7 +114,9 @@ Future<void> main() async {
             request.headers.value(HttpHeaders.hostHeader),
             port: mediaPort,
           ),
-          accountKey: account,
+          accountKey: identity?['id'],
+          accountUsername: identity?['username'],
+          accountContact: identity?['contact'],
         ),
       );
       if (response.revokeSession && account != null) {
@@ -127,19 +132,18 @@ Future<void> main() async {
       continue;
     }
     if (request.uri.path.startsWith('/v1/shop')) {
+      final token = request.cookies
+          .where((cookie) => cookie.name == 'AuthToken')
+          .firstOrNull
+          ?.value;
       final response = DevShopApi.handle(
         ShopApiRequest(
           method: request.method,
           path: request.uri.path,
           query: request.uri.queryParameters,
-          accountKey: request.cookies
-              .where(
-                (c) =>
-                    c.name == 'AuthToken' &&
-                    DevOtpApi.isValidSessionToken(c.value),
-              )
-              .firstOrNull
-              ?.value,
+          accountKey: token == null
+              ? null
+              : DevOtpApi.identityForSession(token)?['id'],
           mediaBase: mediaBaseForHost(
             request.headers.value(HttpHeaders.hostHeader),
             port: mediaPort,
@@ -157,7 +161,15 @@ Future<void> main() async {
       continue;
     }
     final response = DevOtpApi.handle(
-      OtpApiRequest(method: request.method, path: request.uri.path, body: body),
+      OtpApiRequest(
+        method: request.method,
+        path: request.uri.path,
+        body: body,
+        authToken: request.cookies
+            .where((cookie) => cookie.name == 'AuthToken')
+            .firstOrNull
+            ?.value,
+      ),
     );
     stdout.writeln(
       'dev-otp ${request.method} ${request.uri.path} ${response.status}',

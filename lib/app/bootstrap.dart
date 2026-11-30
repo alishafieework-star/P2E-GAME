@@ -70,7 +70,7 @@ void bootstrap({
   WidgetsFlutterBinding.ensureInitialized();
   final config = AppConfig.fromEnvironment();
   if (_devCatalog || (_useFake && config.backendMode == BackendMode.fake)) {
-    unawaited(_startDevFakeStack(config));
+    unawaited(startDevFakeStack(config));
   }
   AppLogger().log(
     LogLevel.info,
@@ -103,7 +103,23 @@ void bootstrap({
 /// D-150: loopback fake API and media origin inside the app process. A bind
 /// failure (for example `adb reverse` already owning the port) falls back to
 /// whatever already serves that port instead of blocking startup.
-Future<void> startDevFakeStack(AppConfig config) => _startDevFakeStack(config);
+Future<void>? _devStackStartup;
+final _devStackDisposers = <Future<void> Function()>[];
+
+Future<void> startDevFakeStack(AppConfig config) =>
+    _devStackStartup ??= _startDevFakeStack(config);
+
+/// Close embedded development listeners when their host is disposed. A normal
+/// application owns them for its process lifetime; tests and removable hosts
+/// can await startup and release them deterministically.
+Future<void> stopDevFakeStack() async {
+  await _devStackStartup;
+  for (final close in _devStackDisposers.reversed) {
+    await close();
+  }
+  _devStackDisposers.clear();
+  _devStackStartup = null;
+}
 
 Future<void> _startDevFakeStack(AppConfig config) async {
   // D-219: external emulator origins are served by the host process.
@@ -124,6 +140,9 @@ Future<void> _startDevFakeStack(AppConfig config) async {
         loadAsset: loadAsset,
         mediaBase: config.fakeMediaBase,
       );
+      _devStackDisposers.add(() async {
+        await api.close(force: true);
+      });
       AppLogger().log(
         LogLevel.info,
         'Dev fake API listening',
@@ -140,6 +159,9 @@ Future<void> _startDevFakeStack(AppConfig config) async {
   try {
     if (embedded(config.fakeMediaBase)) {
       final media = await bindDevMediaServer(loadAsset: loadAsset);
+      _devStackDisposers.add(() async {
+        await media.close(force: true);
+      });
       AppLogger().log(
         LogLevel.info,
         'Dev fake media listening',

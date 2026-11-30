@@ -19,6 +19,8 @@ import 'package:mygame_p2e/features/games/games_data.dart';
 import 'package:mygame_p2e/features/games/games_widgets.dart';
 import 'package:mygame_p2e/features/shop/shop.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
+import 'package:mygame_p2e/features/player_profile/player_profile.dart';
+import 'package:mygame_p2e/features/player_profile/src/domain/account_menu_content.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/navigation/push_once.dart';
@@ -89,6 +91,13 @@ Future<ProviderContainer> _signIn(
         clockProvider.overrideWithValue(_FixedClock(_now)),
         secondTickerProvider.overrideWith((_) => Stream.value(_now)),
         shopCatalogProvider.overrideWithValue(ShopCatalog.sample),
+        // Navigation harness: explicit loaded data; HTTP errors/isolation have
+        // their own integration coverage. This is never a product fallback.
+        accountMenuContentProvider.overrideWith(
+          (_) => const AsyncData(
+            AccountMenuContent(username: 'navigation_fixture'),
+          ),
+        ),
         if (games != null)
           gamesCatalogRepositoryProvider.overrideWithValue(games),
       ],
@@ -250,7 +259,11 @@ void main() {
     );
     await renderRoute();
     expect(tester.takeException(), isNull);
-    expect(find.byType(GameRoutePlaceholder), findsOneWidget);
+    final reviews = tester.widget<GameFollowUpScreen>(
+      find.byType(GameFollowUpScreen),
+    );
+    expect(reviews.id, 'sifu');
+    expect(reviews.page, GameFollowUpPage.reviews);
     router.pop();
     await renderRoute();
     expect(find.byType(GameDetailsScreen), findsOneWidget);

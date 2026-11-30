@@ -1,0 +1,48 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel aborts old response without logging out; next authenticated request uses preserved identity
+00:00 +1: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: failed durable adoption never publishes candidate credentials in memory
+00:00 +2: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: validated candidate awaits real shutdown before adopting and rejects rapid duplicate verification
+00:00 +3: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: roster contains server identities only, with live active identity and detached credential copies
+00:00 +4: /D:/projects/My-Game/test/app/platform/webview_data_cleanup_test.dart: TargetPlatform.android awaits cookies then storage and disk cache
+00:00 +5: /D:/projects/My-Game/test/app/platform/webview_data_cleanup_test.dart: TargetPlatform.android awaits cookies then storage and disk cache
+00:00 +6: /D:/projects/My-Game/test/app/platform/webview_data_cleanup_test.dart: TargetPlatform.android awaits cookies then storage and disk cache
+00:00 +7: /D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel drains an in-flight durable cookie write and restores previous jar before returning
+00:00 +8: /D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel drains an in-flight durable cookie write and restores previous jar before returning
+00:00 +9: /D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel drains an in-flight durable cookie write and restores previous jar before returning
+00:00 +10: /D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel drains an in-flight durable cookie write and restores previous jar before returning
+00:00 +11: /D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel drains an in-flight durable cookie write and restores previous jar before returning
+00:00 +12: /D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel drains an in-flight durable cookie write and restores previous jar before returning
+00:00 +13: /D:/projects/My-Game/test/app/platform/webview_data_cleanup_test.dart: TargetPlatform.android propagates cookies failure and permits Retry
+00:00 +14: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: in-flight adoption cannot survive logout
+00:00 +15: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: OTP acknowledgement followed by rejected candidate identity never starts shutdown
+00:00 +16: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: selected credentials partition actual account data and reauthentication keeps the same account namespace
+00:00 +17: /D:/projects/My-Game/test/features/player_profile/account_switcher_controller_test.dart: pending verification blocks duplicates and preserves selection until outcome
+00:00 +18: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry
+00:00 +19: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry
+00:00 +20: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry
+00:00 +21: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:00 +22: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:00 +23: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:00 +24: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:00 +25: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:00 +26: /D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:00 +27: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:00 +28: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: dispose during awaited shutdown cannot adopt a late candidate
+00:00 +29: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: a late selected-account response cannot restore a logged-out session
+00:00 +30: /D:/projects/My-Game/test/features/player_profile/account_switcher_controller_test.dart: logout hides roster and suppresses a late successful selection
+00:00 +31: /D:/projects/My-Game/test/app/platform/webview_data_cleanup_test.dart: TargetPlatform.iOS awaits cookies then storage and disk cache
+00:00 +32: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:00 +33: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: logout during awaited shutdown cannot adopt a late candidate
+00:00 +34: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: failed lifecycle preparation retains the current account and prevents adoption
+00:00 +35: /D:/projects/My-Game/test/app/platform/webview_data_cleanup_test.dart: TargetPlatform.iOS propagates cookies failure and permits Retry
+00:00 +36: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:00 +37: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: changing active session after requesting OTP invalidates that flow before verification
+00:00 +38: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: parallel selections are rejected and disposal cancels the pending commit
+00:00 +39: /D:/projects/My-Game/test/app/platform/webview_data_cleanup_test.dart: TargetPlatform.iOS propagates ios-storage failure and permits Retry
+00:00 +40: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:00 +41: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:00 +42: /D:/projects/My-Game/test/app/platform/webview_data_cleanup_test.dart: TargetPlatform.iOS propagates cache failure and permits Retry
+00:00 +43: /D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: remembered-account cache failure cannot publish new credentials or start game teardown
+00:00 +44: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:00 +45: /D:/projects/My-Game/test/app/platform/webview_data_cleanup_test.dart: unsupported host does not fake cleanup or invoke native deletion
+00:00 +46: All tests passed!

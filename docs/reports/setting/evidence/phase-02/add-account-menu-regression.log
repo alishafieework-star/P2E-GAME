@@ -1,0 +1,28 @@
+00:00 +0: loading D:/projects/My-Game/test/app/account_logout_binding_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: development logout binding requires server confirmation before local cleanup
+00:00 +1: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:01 +3: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: profile requires an authenticated account and reviews are isolated
+00:01 +4: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +5: /D:/projects/My-Game/test/shared/session_scope_read_models_test.dart: epoch rebuilds profile, balance and account read while late old responses cannot win
+00:01 +6: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +7: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +8: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +9: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +10: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +11: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +12: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:02 +13: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=true scale=1.0
+00:02 +14: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:02 +15: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=true scale=2.0
+00:02 +16: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:02 +17: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=false scale=1.0
+00:02 +18: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:02 +19: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:02 +20: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=true scale=1.0
+00:02 +21: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:02 +22: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=true scale=2.0
+00:02 +23: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:02 +24: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: Profile Playtime opens and closes at 320px and 2x, RTL=false
+00:03 +25: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: Profile Playtime opens and closes at 320px and 2x, RTL=true
+00:03 +26: All tests passed!

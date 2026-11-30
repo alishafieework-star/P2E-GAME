@@ -1,0 +1,34 @@
+[
+  {
+    "frame": "23115-58748",
+    "width": 402,
+    "height": 874,
+    "capture": "Current MissionScreen with decoded development response, local media and source-aligned insets; headless Flutter",
+    "fractionDifferent": 0.05112025683937293,
+    "comparison": "23115-58748-headless-comparison.png",
+    "accepted": false,
+    "limitations": [
+      "Native system glyphs/gesture line are not drawn",
+      "Capture host does not inject Navigation badge data",
+      "Complete Sponsored/Notification source artwork is pending",
+      "Ready/Waiting appearance and sample shelf counts remain different",
+      "Android APK/Profile interaction and motion are unverified"
+    ]
+  },
+  {
+    "frame": "23115-58887",
+    "width": 402,
+    "height": 2189,
+    "capture": "Current MissionScreen with decoded development response, local media and source-aligned insets; headless Flutter",
+    "fractionDifferent": 0.08240433283559362,
+    "comparison": "23115-58887-headless-comparison.png",
+    "accepted": false,
+    "limitations": [
+      "Native system glyphs/gesture line are not drawn",
+      "Capture host does not inject Navigation badge data",
+      "Complete Sponsored/Notification source artwork is pending",
+      "Ready/Waiting appearance and sample shelf counts remain different",
+      "Android APK/Profile interaction and motion are unverified"
+    ]
+  }
+]

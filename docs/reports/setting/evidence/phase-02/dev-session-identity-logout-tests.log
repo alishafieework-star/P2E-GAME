@@ -1,0 +1,29 @@
+00:00 +0: loading D:/projects/My-Game/test/features/auth/dev_session_client_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: session identity requires a server-recognized token and never echoes credentials
+00:00 +1: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: remote base is validated and does not select fake
+00:00 +2: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: existing confirmation retains route/account on failure and allows Retry
+00:00 +3: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: two accounts are distinct and the same account retains identity across new sessions
+00:00 +4: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: registration uses SendCode, full OTP and Complete password only
+00:00 +5: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry
+00:00 +6: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: concurrent issued OTP challenges resolve their own account, not the latest candidate
+00:00 +7: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: failed PlayerLogin after Complete does not authenticate
+00:00 +8: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:00 +9: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:00 +10: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:00 +11: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: session endpoints reject wrong methods and JSON cannot impersonate another token
+00:00 +12: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: player SMS verify sends prefix plus five digits once
+00:00 +13: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:00 +14: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: reset stays not configured and forced password change does not sign in
+00:00 +15: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:00 +16: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Me restores only userType 4 and maps panel errors
+00:00 +17: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:00 +18: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: logout posts then clears the transport session
+00:00 +19: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:00 +20: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:00 +21: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: failed SendCode reuses requestId and a later success starts a new one
+00:00 +22: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: canUseOtp false does not call SendPlayerLoginCode
+00:00 +23: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Complete without loginRequired is a failure
+00:00 +24: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: known player error codes are not a generic server fault
+00:00 +25: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Mine returns the player userName and rejects a missing one
+00:00 +26: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: signIn does not keep the password on the client
+00:00 +27: All tests passed!

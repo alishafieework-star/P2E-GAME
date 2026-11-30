@@ -17,6 +17,7 @@ class MissionReadyQuestCard extends StatelessWidget {
     this.leading,
     required this.gameName,
     required this.creator,
+    this.creatorMark = '',
     required this.rewards,
     required this.completed,
     required this.started,
@@ -32,6 +33,7 @@ class MissionReadyQuestCard extends StatelessWidget {
   final String elementId,
       gameName,
       creator,
+      creatorMark,
       status,
       earned,
       possible,
@@ -50,12 +52,15 @@ class MissionReadyQuestCard extends StatelessWidget {
     title: gameName,
     spacing: spacing,
     subtitle: creator,
+    subtitleMark: creatorMark,
+    headerPresentation: MissionCardHeaderPresentation.sourceCard,
     icon: icon,
     leading: leading,
     bodyPresentation: MissionCardBodyPresentation.precomposed,
     body: QuestVisibility(
       child: RepaintBoundary(
         child: QuestPanel(
+          presentation: QuestProgressPresentation.mission,
           elementId: elementId,
           rewards: rewards,
           completed: completed,
@@ -68,6 +73,7 @@ class MissionReadyQuestCard extends StatelessWidget {
     ),
     actions: [
       MissionRewardButton(
+        adornment: MissionRewardButtonAdornment.gift,
         elementId: '$elementId.action',
         label: actionLabel,
         claimed: claimed,

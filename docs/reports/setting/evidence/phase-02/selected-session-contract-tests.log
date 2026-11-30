@@ -1,0 +1,13 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: roster contains server identities only, with live active identity and detached credential copies
+00:00 +1: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: session identity requires a server-recognized token and never echoes credentials
+00:00 +2: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: network failure retains active credentials and does not run teardown; Retry verifies then adopts
+00:00 +3: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: two accounts are distinct and the same account retains identity across new sessions
+00:00 +4: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: server-rejected candidate is isolated until the approved authentication transition
+00:00 +5: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: concurrent issued OTP challenges resolve their own account, not the latest candidate
+00:00 +6: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: a late selected-account response cannot restore a logged-out session
+00:00 +7: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: failed logout preserves validity; confirmed logout revokes only that session
+00:00 +8: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: failed lifecycle preparation retains the current account and prevents adoption
+00:00 +9: /D:/projects/My-Game/test/features/auth/dev_session_client_test.dart: session endpoints reject wrong methods and JSON cannot impersonate another token
+00:00 +10: /D:/projects/My-Game/test/app/platform/dev_account_sessions_test.dart: parallel selections are rejected and disposal cancels the pending commit
+00:00 +11: All tests passed!

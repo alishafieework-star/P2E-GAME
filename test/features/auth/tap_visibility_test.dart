@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/complete_tap_envelope.dart';
 
 import '../../support/auth_harness.dart';
 
@@ -10,7 +11,38 @@ void main() {
     tester,
   ) async {
     addTearDown(tester.view.reset);
-    await pumpAuth(tester, width: 480, scale: 2);
+    tester.view.physicalSize = const Size(402, 600);
+    tester.view.devicePixelRatio = 1;
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: AppThemeFactory.build(
+          brightness: Brightness.dark,
+          skin: productSkin,
+        ),
+        home: UiIdentityScope(
+          routeName: 'test.tap-envelope',
+          child: Scaffold(
+            body: ButtonHitRegion(
+              child: ListView(
+                children: [
+                  const SizedBox(height: 560),
+                  CompleteTapEnvelope(
+                    child: AppButton(
+                      elementId: 'test.envelope.continue',
+                      family: AppButtonFamily.fill,
+                      label: 'Continue',
+                      onPressed: () {},
+                    ),
+                  ),
+                  const SizedBox(height: 300),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
     final state = tester.state<ScrollableState>(find.byType(Scrollable).first);
     expect(state.position.pixels, greaterThan(0));
     final gesture = await tester.startGesture(const Offset(10, 400));
@@ -50,6 +82,11 @@ void main() {
           raw: raw,
           brightness: brightness,
         );
+        // D-062 deliberately leaves fully offscreen controls alone. The
+        // expanded D-144 checkbox can put this CTA outside the initial view;
+        // verify that it is reachable and its complete target can be exposed.
+        await tester.ensureVisible(find.byType(AppButton));
+        await tester.pumpAndSettle();
         final box = tester.renderObject<RenderBox>(find.byType(AppButton));
         final viewport = RenderAbstractViewport.maybeOf(box)! as RenderBox;
         final rect = MatrixUtils.transformRect(

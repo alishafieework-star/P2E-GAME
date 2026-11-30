@@ -1,0 +1,86 @@
+{
+  "readOnly": true,
+  "severity": "medium",
+  "examples": [
+    {
+      "nodeId": "23168:224112",
+      "topBar": {
+        "nodeId": "23168:224115",
+        "layout": "content-stretch flex items-center overflow-clip px-[16px] py-[12px] relative shrink-0 w-full"
+      },
+      "rows": [
+        "Your profile",
+        "Identity verification",
+        "Addresses",
+        "Wallet",
+        "Inventory",
+        "My games",
+        "Invite friends",
+        "Settings",
+        "Help & FAQ",
+        "Sign out"
+      ]
+    },
+    {
+      "nodeId": "23168:224175",
+      "topBar": {
+        "nodeId": "23168:224178",
+        "layout": "content-stretch flex items-center overflow-clip px-[12px] py-[4px] relative shrink-0 w-full"
+      },
+      "rows": [
+        "Your profile",
+        "Identity verification",
+        "Addresses",
+        "Wallet",
+        "My games",
+        "Invite friends",
+        "Purchase history",
+        "Language",
+        "Settings",
+        "Help & support",
+        "Sign out"
+      ]
+    },
+    {
+      "nodeId": "23168:224480",
+      "topBar": {
+        "nodeId": "23168:224483",
+        "layout": "content-stretch flex items-center overflow-clip px-[12px] py-[4px] relative shrink-0 w-full"
+      },
+      "rows": [
+        "Your profile",
+        "Identity verification",
+        "Addresses",
+        "Wallet",
+        "My games",
+        "Invite friends",
+        "Purchase history",
+        "Language",
+        "Settings",
+        "Help & support",
+        "Sign out"
+      ]
+    },
+    {
+      "nodeId": "23168:224555",
+      "topBar": {
+        "nodeId": "23168:224558",
+        "layout": "content-stretch flex items-center overflow-clip px-[12px] py-[4px] relative shrink-0 w-full"
+      },
+      "rows": [
+        "Your profile",
+        "Identity verification",
+        "Addresses",
+        "Wallet",
+        "My games",
+        "Invite friends",
+        "Purchase history",
+        "Language",
+        "Settings",
+        "Help & support",
+        "Sign out"
+      ]
+    }
+  ],
+  "proposal": "Preserve actual v2 Main menu and current scroll underneath all three sheets; do not swap to legacy underlay"
+}

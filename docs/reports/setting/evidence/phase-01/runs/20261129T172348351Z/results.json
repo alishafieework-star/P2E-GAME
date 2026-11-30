@@ -1,0 +1,636 @@
+﻿{
+    "schemaVersion":  "1.0",
+    "runId":  "20261129T172348351Z",
+    "mode":  "full-required-checks",
+    "sourceDocuments":  [
+                            {
+                                "sha256":  "301F893D648E2C45DE1F4289F634AEDACB8BCEE884FB77A098DE3C95DD7B4B6B",
+                                "path":  "docs/reports/setting/settings-implementation-prd-v2.md"
+                            },
+                            {
+                                "sha256":  "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+                                "path":  "docs/reports/setting/settings-wireframe-navigation-audit-v2.md"
+                            },
+                            {
+                                "sha256":  "89F387B59152633C9DA969E11E9B7ACE655903FFD22B51D914A5A0490B6BE667",
+                                "path":  "docs/reports/setting/settings-phase-01-report.md"
+                            }
+                        ],
+    "sourceCodeBefore":  [
+                             {
+                                 "sha256":  "686E08CF2A186B64CA2DEAFE33C588829048FAA26636EF3AB871B1B79485CBC8",
+                                 "path":  "lib/features/player_profile/src/presentation/widgets/account_menu_item.dart"
+                             },
+                             {
+                                 "sha256":  "CB9B57E18E21C9BF1B44C11C7E98FF0C6B0545575EC172D31167B746A5E213CF",
+                                 "path":  "packages/design_system/lib/src/tokens/generated/settings_menu_item.g.dart"
+                             },
+                             {
+                                 "sha256":  "3A900E65B38C959B5BE6B7B94E2D85C9EF779F666CCDC4ECF6A417876BEEE9E2",
+                                 "path":  "packages/design_system/lib/src/tokens/generated/product_skin.g.dart"
+                             },
+                             {
+                                 "sha256":  "0F9B8DB92405E4F3CCF5EBC16FDEB9233593F8F0202414F2E13A23C1C45CB908",
+                                 "path":  "packages/design_system/lib/src/interaction/press_action.dart"
+                             },
+                             {
+                                 "sha256":  "36C7D7F7EFA0214E3F3BC0CDA2BBB777D13BC88E3F3879DF1A195A07746F9997",
+                                 "path":  "packages/design_system/lib/src/tokens/generated/button_motion.g.dart"
+                             },
+                             {
+                                 "sha256":  "56C5F668EBBA1F8D958AA9069CEA769C9F9F1C0870378574907C2149485C25E0",
+                                 "path":  "packages/design_system/lib/src/icons/app_icon.dart"
+                             },
+                             {
+                                 "sha256":  "16651872D5127FCC24A54E99EDD6491FD991C26593E8CF07DFC56EED02A8D299",
+                                 "path":  "packages/design_system/assets/icons/system/outline/person.svg"
+                             },
+                             {
+                                 "sha256":  "C4CD57C27FB8725338620654BD83E1813E78B3B7DB7A8210E2C51D0F663C7FD9",
+                                 "path":  "packages/design_system/lib/src/theme/bundled_typography.dart"
+                             },
+                             {
+                                 "sha256":  "8C6FFA715B80F577058973FBF7DDB9F8AD58A037CE7FDAEE3EBCDEE8699204C5",
+                                 "path":  "test/flutter_test_config.dart"
+                             },
+                             {
+                                 "sha256":  "56E137604721B41252AFBFB2192D2630D8D1257B6135FA91B46EED8A0788B111",
+                                 "path":  "test/features/player_profile/account_menu_item_test.dart"
+                             },
+                             {
+                                 "sha256":  "FA788DDDC42F5956F4C25B338FCA37F01E4EC76B68920A395EF545E04F0B3AB0",
+                                 "path":  "test/features/player_profile/account_menu_item_capture_test.dart"
+                             },
+                             {
+                                 "sha256":  "B3D8732A196F4ED4868A754FE040BB602A899138CB02D34EC3A6D922A1DEA6C2",
+                                 "path":  "test/features/player_profile/account_menu_font_probe_test.dart"
+                             },
+                             {
+                                 "sha256":  "F4BD63AFD87083939366C1D81C72F6FAB01E2EA9E4C520DCE1F6C5D23045C1A0",
+                                 "path":  "apps/design_system_viewer/pubspec.yaml"
+                             },
+                             {
+                                 "sha256":  "A35222AA4F8E0E2DC5BD01B35A94685AE3FD77BDA1B1D7616CED69B0DC579AEE",
+                                 "path":  "lib/app/bootstrap.dart"
+                             },
+                             {
+                                 "sha256":  "2727F99ACEC548B5A40F91D293C1E3C2565576758FEB29466D750DE94250E492",
+                                 "path":  "lib/features/games/src/presentation/widgets/reel_tile.dart"
+                             },
+                             {
+                                 "sha256":  "0F12DDE228625FF84E0E2DC5754BA4C858FE6B590526FBAA779F284CC7F6A591",
+                                 "path":  "lib/features/games/src/presentation/widgets/studio_event_card.dart"
+                             },
+                             {
+                                 "sha256":  "1124C77DDB48FAE85F8ADB6267C4D8B5B2410F1807D5C4A9C1E0FF3F3D306280",
+                                 "path":  "packages/design_system/lib/src/tokens/specs/button_spec.dart"
+                             },
+                             {
+                                 "sha256":  "AE5D3C96F4B16178004C98F060C218B9E8DDD06C7F409614F0605F4D7692A145",
+                                 "path":  "test/support/auth_harness.dart"
+                             },
+                             {
+                                 "sha256":  "6A58B0272279830BDF909EEB1FD4635BC6E3AC4F832CB97068EA3A93A6D576E2",
+                                 "path":  "test/support/product_capture.dart"
+                             },
+                             {
+                                 "sha256":  "CB6F402C61803FBBD9D32BB6EFFCA2CBDCC5F6451BB5393BF0E7DB9B2B54AD29",
+                                 "path":  "test/app/bootstrap_test.dart"
+                             },
+                             {
+                                 "sha256":  "C1E75C40855404FB3FDFDF0616FDC35328671F6824650ACDCE838828AF42C007",
+                                 "path":  "test/app/shell_test.dart"
+                             },
+                             {
+                                 "sha256":  "2A902A7816D04365D58B2775A7DF2F545BB2C1DC0135F3F910397A6419C437FE",
+                                 "path":  "test/features/auth/figma_conformance_test.dart"
+                             },
+                             {
+                                 "sha256":  "C4DFA8DBD4B639767A89AF02BC65489EC94A081C747A93CA0CF838CFFF3E66C4",
+                                 "path":  "test/features/auth/integration_contract_test.dart"
+                             },
+                             {
+                                 "sha256":  "FB1707BA607E9A1BD285259107D52CBAA7DD2DBF96607EFCB5A6EB393BBC2A04",
+                                 "path":  "test/features/auth/tap_visibility_test.dart"
+                             },
+                             {
+                                 "sha256":  "E32702765BDE1B799ABA94D531A7D637FC14B75C77CCE1F4709181B1ED244B14",
+                                 "path":  "test/features/auth/goldens/auth_primitives_goldens_test.dart"
+                             },
+                             {
+                                 "sha256":  "D7FC064937A79F805E0FF6096910BF34FC8107BED966C384895632CE0D0C10C6",
+                                 "path":  "test/goldens/auth_entry_goldens_test.dart"
+                             },
+                             {
+                                 "sha256":  "DDB6ACA4E76C1A2FFBE8F36C60B94F97E406C70E4D90F1E790FAFD543AE04452",
+                                 "path":  "test/features/home_tour_test.dart"
+                             },
+                             {
+                                 "sha256":  "7890F8414151B961BA310C72BF1011256082F648E845547C1AE58FB23CC4674C",
+                                 "path":  "test/features/tour/games_tour_catalog_test.dart"
+                             },
+                             {
+                                 "sha256":  "4C039AAD4253FB0BFED8141D082CD7282401C7DF5425E93C9030585E90B31179",
+                                 "path":  "test/features/games/games_catalog_repository_test.dart"
+                             },
+                             {
+                                 "sha256":  "FFDDF30C83F07B80A7DCD2AF1E249C8C0D22251C8FAC708F0BA4BE625D9CCAD2",
+                                 "path":  "test/features/games/widgets/games_component_previews_test.dart"
+                             },
+                             {
+                                 "sha256":  "4DEF515F5F270F073A41798FB5BCE50F76B0E897306D530A303A6CCBA28AF84C",
+                                 "path":  "test/tool/game_catalog_test.dart"
+                             },
+                             {
+                                 "sha256":  "DAD571C3A8839B1F312235867E73B3A3BAC9903B7195AEBE64F0B0014BD77992",
+                                 "path":  "test/features/shop/promo_source_capture_test.dart"
+                             },
+                             {
+                                 "sha256":  "7492AD0502C38F9F82A3DCB2C36F36A77698C4EB4FEC6E6EEECF005B9F21F27C",
+                                 "path":  "test/features/shop/_fidelity_capture_test.dart"
+                             },
+                             {
+                                 "sha256":  "55555BF6C2AF8E04B3C4D1898E69F115D07190C55CD7304E3D0F7E2489A01014",
+                                 "path":  "test/features/shop/shop_source_page_capture_test.dart"
+                             },
+                             {
+                                 "sha256":  "7ED06C00ABE207B258B3CBB270A677732C54C80E71388FB0C4D1EBE086A8CD28",
+                                 "path":  "test/features/shop/shop_screen_test.dart"
+                             },
+                             {
+                                 "sha256":  "C4EAF97BA23118C3E1EB2EE7149FA8EDB45A9369FE4E24BEDE5C7CF8DD5CE52B",
+                                 "path":  "packages/design_system/test/icons/icon_library_test.dart"
+                             },
+                             {
+                                 "sha256":  "747A73D0FAA8DEC168E31CA41DD3383C0D6CC3C87477B63BEDEA40C2ED0C1EC1",
+                                 "path":  "packages/design_system/test/navigation/navigation_bar_test.dart"
+                             },
+                             {
+                                 "sha256":  "3DB10ADCBD08FF18795239888D958C5157F58589A6C84B1053EBEE8A287D0D08",
+                                 "path":  "packages/design_system/test/ui/components/app_button_test.dart"
+                             },
+                             {
+                                 "sha256":  "2FFDB80AD81F792C158175EDD19BD7C41BA7D0897AD6F9AD72412AB5427DCC0E",
+                                 "path":  "tool/settings/normalize_local_package_paths.dart"
+                             },
+                             {
+                                 "sha256":  "C6CE871D101A895EAAD8EA31CA71C76CFBFFD51F1F33040A92C1B19C88866CB7",
+                                 "path":  "apps/design_system_viewer/test/collections_gallery_test.dart"
+                             }
+                         ],
+    "sourceCodeAfter":  [
+                            {
+                                "sha256":  "686E08CF2A186B64CA2DEAFE33C588829048FAA26636EF3AB871B1B79485CBC8",
+                                "path":  "lib/features/player_profile/src/presentation/widgets/account_menu_item.dart"
+                            },
+                            {
+                                "sha256":  "CB9B57E18E21C9BF1B44C11C7E98FF0C6B0545575EC172D31167B746A5E213CF",
+                                "path":  "packages/design_system/lib/src/tokens/generated/settings_menu_item.g.dart"
+                            },
+                            {
+                                "sha256":  "3A900E65B38C959B5BE6B7B94E2D85C9EF779F666CCDC4ECF6A417876BEEE9E2",
+                                "path":  "packages/design_system/lib/src/tokens/generated/product_skin.g.dart"
+                            },
+                            {
+                                "sha256":  "0F9B8DB92405E4F3CCF5EBC16FDEB9233593F8F0202414F2E13A23C1C45CB908",
+                                "path":  "packages/design_system/lib/src/interaction/press_action.dart"
+                            },
+                            {
+                                "sha256":  "36C7D7F7EFA0214E3F3BC0CDA2BBB777D13BC88E3F3879DF1A195A07746F9997",
+                                "path":  "packages/design_system/lib/src/tokens/generated/button_motion.g.dart"
+                            },
+                            {
+                                "sha256":  "56C5F668EBBA1F8D958AA9069CEA769C9F9F1C0870378574907C2149485C25E0",
+                                "path":  "packages/design_system/lib/src/icons/app_icon.dart"
+                            },
+                            {
+                                "sha256":  "16651872D5127FCC24A54E99EDD6491FD991C26593E8CF07DFC56EED02A8D299",
+                                "path":  "packages/design_system/assets/icons/system/outline/person.svg"
+                            },
+                            {
+                                "sha256":  "C4CD57C27FB8725338620654BD83E1813E78B3B7DB7A8210E2C51D0F663C7FD9",
+                                "path":  "packages/design_system/lib/src/theme/bundled_typography.dart"
+                            },
+                            {
+                                "sha256":  "8C6FFA715B80F577058973FBF7DDB9F8AD58A037CE7FDAEE3EBCDEE8699204C5",
+                                "path":  "test/flutter_test_config.dart"
+                            },
+                            {
+                                "sha256":  "56E137604721B41252AFBFB2192D2630D8D1257B6135FA91B46EED8A0788B111",
+                                "path":  "test/features/player_profile/account_menu_item_test.dart"
+                            },
+                            {
+                                "sha256":  "FA788DDDC42F5956F4C25B338FCA37F01E4EC76B68920A395EF545E04F0B3AB0",
+                                "path":  "test/features/player_profile/account_menu_item_capture_test.dart"
+                            },
+                            {
+                                "sha256":  "B3D8732A196F4ED4868A754FE040BB602A899138CB02D34EC3A6D922A1DEA6C2",
+                                "path":  "test/features/player_profile/account_menu_font_probe_test.dart"
+                            },
+                            {
+                                "sha256":  "F4BD63AFD87083939366C1D81C72F6FAB01E2EA9E4C520DCE1F6C5D23045C1A0",
+                                "path":  "apps/design_system_viewer/pubspec.yaml"
+                            },
+                            {
+                                "sha256":  "A35222AA4F8E0E2DC5BD01B35A94685AE3FD77BDA1B1D7616CED69B0DC579AEE",
+                                "path":  "lib/app/bootstrap.dart"
+                            },
+                            {
+                                "sha256":  "2727F99ACEC548B5A40F91D293C1E3C2565576758FEB29466D750DE94250E492",
+                                "path":  "lib/features/games/src/presentation/widgets/reel_tile.dart"
+                            },
+                            {
+                                "sha256":  "0F12DDE228625FF84E0E2DC5754BA4C858FE6B590526FBAA779F284CC7F6A591",
+                                "path":  "lib/features/games/src/presentation/widgets/studio_event_card.dart"
+                            },
+                            {
+                                "sha256":  "1124C77DDB48FAE85F8ADB6267C4D8B5B2410F1807D5C4A9C1E0FF3F3D306280",
+                                "path":  "packages/design_system/lib/src/tokens/specs/button_spec.dart"
+                            },
+                            {
+                                "sha256":  "AE5D3C96F4B16178004C98F060C218B9E8DDD06C7F409614F0605F4D7692A145",
+                                "path":  "test/support/auth_harness.dart"
+                            },
+                            {
+                                "sha256":  "6A58B0272279830BDF909EEB1FD4635BC6E3AC4F832CB97068EA3A93A6D576E2",
+                                "path":  "test/support/product_capture.dart"
+                            },
+                            {
+                                "sha256":  "CB6F402C61803FBBD9D32BB6EFFCA2CBDCC5F6451BB5393BF0E7DB9B2B54AD29",
+                                "path":  "test/app/bootstrap_test.dart"
+                            },
+                            {
+                                "sha256":  "C1E75C40855404FB3FDFDF0616FDC35328671F6824650ACDCE838828AF42C007",
+                                "path":  "test/app/shell_test.dart"
+                            },
+                            {
+                                "sha256":  "2A902A7816D04365D58B2775A7DF2F545BB2C1DC0135F3F910397A6419C437FE",
+                                "path":  "test/features/auth/figma_conformance_test.dart"
+                            },
+                            {
+                                "sha256":  "C4DFA8DBD4B639767A89AF02BC65489EC94A081C747A93CA0CF838CFFF3E66C4",
+                                "path":  "test/features/auth/integration_contract_test.dart"
+                            },
+                            {
+                                "sha256":  "FB1707BA607E9A1BD285259107D52CBAA7DD2DBF96607EFCB5A6EB393BBC2A04",
+                                "path":  "test/features/auth/tap_visibility_test.dart"
+                            },
+                            {
+                                "sha256":  "E32702765BDE1B799ABA94D531A7D637FC14B75C77CCE1F4709181B1ED244B14",
+                                "path":  "test/features/auth/goldens/auth_primitives_goldens_test.dart"
+                            },
+                            {
+                                "sha256":  "D7FC064937A79F805E0FF6096910BF34FC8107BED966C384895632CE0D0C10C6",
+                                "path":  "test/goldens/auth_entry_goldens_test.dart"
+                            },
+                            {
+                                "sha256":  "DDB6ACA4E76C1A2FFBE8F36C60B94F97E406C70E4D90F1E790FAFD543AE04452",
+                                "path":  "test/features/home_tour_test.dart"
+                            },
+                            {
+                                "sha256":  "7890F8414151B961BA310C72BF1011256082F648E845547C1AE58FB23CC4674C",
+                                "path":  "test/features/tour/games_tour_catalog_test.dart"
+                            },
+                            {
+                                "sha256":  "4C039AAD4253FB0BFED8141D082CD7282401C7DF5425E93C9030585E90B31179",
+                                "path":  "test/features/games/games_catalog_repository_test.dart"
+                            },
+                            {
+                                "sha256":  "FFDDF30C83F07B80A7DCD2AF1E249C8C0D22251C8FAC708F0BA4BE625D9CCAD2",
+                                "path":  "test/features/games/widgets/games_component_previews_test.dart"
+                            },
+                            {
+                                "sha256":  "4DEF515F5F270F073A41798FB5BCE50F76B0E897306D530A303A6CCBA28AF84C",
+                                "path":  "test/tool/game_catalog_test.dart"
+                            },
+                            {
+                                "sha256":  "DAD571C3A8839B1F312235867E73B3A3BAC9903B7195AEBE64F0B0014BD77992",
+                                "path":  "test/features/shop/promo_source_capture_test.dart"
+                            },
+                            {
+                                "sha256":  "7492AD0502C38F9F82A3DCB2C36F36A77698C4EB4FEC6E6EEECF005B9F21F27C",
+                                "path":  "test/features/shop/_fidelity_capture_test.dart"
+                            },
+                            {
+                                "sha256":  "55555BF6C2AF8E04B3C4D1898E69F115D07190C55CD7304E3D0F7E2489A01014",
+                                "path":  "test/features/shop/shop_source_page_capture_test.dart"
+                            },
+                            {
+                                "sha256":  "7ED06C00ABE207B258B3CBB270A677732C54C80E71388FB0C4D1EBE086A8CD28",
+                                "path":  "test/features/shop/shop_screen_test.dart"
+                            },
+                            {
+                                "sha256":  "C4EAF97BA23118C3E1EB2EE7149FA8EDB45A9369FE4E24BEDE5C7CF8DD5CE52B",
+                                "path":  "packages/design_system/test/icons/icon_library_test.dart"
+                            },
+                            {
+                                "sha256":  "747A73D0FAA8DEC168E31CA41DD3383C0D6CC3C87477B63BEDEA40C2ED0C1EC1",
+                                "path":  "packages/design_system/test/navigation/navigation_bar_test.dart"
+                            },
+                            {
+                                "sha256":  "3DB10ADCBD08FF18795239888D958C5157F58589A6C84B1053EBEE8A287D0D08",
+                                "path":  "packages/design_system/test/ui/components/app_button_test.dart"
+                            },
+                            {
+                                "sha256":  "2FFDB80AD81F792C158175EDD19BD7C41BA7D0897AD6F9AD72412AB5427DCC0E",
+                                "path":  "tool/settings/normalize_local_package_paths.dart"
+                            },
+                            {
+                                "sha256":  "C6CE871D101A895EAAD8EA31CA71C76CFBFFD51F1F33040A92C1B19C88866CB7",
+                                "path":  "apps/design_system_viewer/test/collections_gallery_test.dart"
+                            }
+                        ],
+    "sourceCodeStable":  true,
+    "checks":  [
+                   {
+                       "name":  "dart-version",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "--version"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\dart-version.log",
+                       "startedAtUtc":  "2026-11-29T17:23:48.4232762Z",
+                       "finishedAtUtc":  "2026-11-29T17:23:48.4738359Z"
+                   },
+                   {
+                       "name":  "content-boundary",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "tool/settings/check_account_menu_content.dart"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\content-boundary.log",
+                       "startedAtUtc":  "2026-11-29T17:23:48.4738359Z",
+                       "finishedAtUtc":  "2026-11-29T17:23:48.6565650Z"
+                   },
+                   {
+                       "name":  "mock-http-boundary",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "tool/settings/check_account_menu_http.dart"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\mock-http-boundary.log",
+                       "startedAtUtc":  "2026-11-29T17:23:48.6565650Z",
+                       "finishedAtUtc":  "2026-11-29T17:23:48.9796457Z"
+                   },
+                   {
+                       "name":  "token-generation",
+                       "executable":  "node",
+                       "arguments":  [
+                                         "tool/tokens/generate_settings_menu_item.cjs",
+                                         "--check"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\token-generation.log",
+                       "startedAtUtc":  "2026-11-29T17:23:48.9796457Z",
+                       "finishedAtUtc":  "2026-11-29T17:23:49.1210916Z"
+                   },
+                   {
+                       "name":  "architecture",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "tool/check_architecture.dart"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\architecture.log",
+                       "startedAtUtc":  "2026-11-29T17:23:49.1210916Z",
+                       "finishedAtUtc":  "2026-11-29T17:23:49.8021072Z"
+                   },
+                   {
+                       "name":  "format",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "format",
+                                         "--output=none",
+                                         "--set-exit-if-changed",
+                                         "."
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\format.log",
+                       "startedAtUtc":  "2026-11-29T17:23:49.8021072Z",
+                       "finishedAtUtc":  "2026-11-29T17:23:55.5830648Z"
+                   },
+                   {
+                       "name":  "row-render-capture",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "D:\\tools\\flutter\\bin\\cache\\flutter_tools.snapshot",
+                                         "--no-version-check",
+                                         "--suppress-analytics",
+                                         "test",
+                                         "--no-pub",
+                                         "test/features/player_profile/account_menu_item_capture_test.dart"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\row-render-capture.log",
+                       "startedAtUtc":  "2026-11-29T17:23:55.5848049Z",
+                       "finishedAtUtc":  "2026-11-29T17:23:59.0559087Z"
+                   },
+                   {
+                       "name":  "settings-foundation-tests",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "D:\\tools\\flutter\\bin\\cache\\flutter_tools.snapshot",
+                                         "--no-version-check",
+                                         "--suppress-analytics",
+                                         "test",
+                                         "--no-pub",
+                                         "test/features/player_profile/account_menu_content_test.dart",
+                                         "test/features/player_profile/account_menu_item_test.dart"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\settings-foundation-tests.log",
+                       "startedAtUtc":  "2026-11-29T17:23:59.0559087Z",
+                       "finishedAtUtc":  "2026-11-29T17:24:01.2775419Z"
+                   },
+                   {
+                       "name":  "font-probe",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "D:\\tools\\flutter\\bin\\cache\\flutter_tools.snapshot",
+                                         "--no-version-check",
+                                         "--suppress-analytics",
+                                         "test",
+                                         "--no-pub",
+                                         "test/features/player_profile/account_menu_font_probe_test.dart"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\font-probe.log",
+                       "startedAtUtc":  "2026-11-29T17:24:01.2792868Z",
+                       "finishedAtUtc":  "2026-11-29T17:24:03.1264458Z"
+                   },
+                   {
+                       "name":  "analyze-root",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "D:\\tools\\flutter\\bin\\cache\\flutter_tools.snapshot",
+                                         "--no-version-check",
+                                         "--suppress-analytics",
+                                         "analyze",
+                                         "--no-pub"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  1,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\analyze-root.log",
+                       "startedAtUtc":  "2026-11-29T17:24:03.1289872Z",
+                       "finishedAtUtc":  "2026-11-29T17:24:41.5849458Z"
+                   },
+                   {
+                       "name":  "test-root",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "D:\\tools\\flutter\\bin\\cache\\flutter_tools.snapshot",
+                                         "--no-version-check",
+                                         "--suppress-analytics",
+                                         "test",
+                                         "--no-pub"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  1,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\test-root.log",
+                       "startedAtUtc":  "2026-11-29T17:24:41.5849458Z",
+                       "finishedAtUtc":  "2026-11-29T17:25:35.1198754Z"
+                   },
+                   {
+                       "name":  "analyze-ds",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "D:\\tools\\flutter\\bin\\cache\\flutter_tools.snapshot",
+                                         "--no-version-check",
+                                         "--suppress-analytics",
+                                         "analyze",
+                                         "--no-pub"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game\\packages\\design_system",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\analyze-ds.log",
+                       "startedAtUtc":  "2026-11-29T17:25:35.1206310Z",
+                       "finishedAtUtc":  "2026-11-29T17:25:41.4665658Z"
+                   },
+                   {
+                       "name":  "test-ds",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "D:\\tools\\flutter\\bin\\cache\\flutter_tools.snapshot",
+                                         "--no-version-check",
+                                         "--suppress-analytics",
+                                         "test",
+                                         "--no-pub"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game\\packages\\design_system",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\test-ds.log",
+                       "startedAtUtc":  "2026-11-29T17:25:41.4665658Z",
+                       "finishedAtUtc":  "2026-11-29T17:26:12.9599238Z"
+                   },
+                   {
+                       "name":  "analyze-viewer",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "D:\\tools\\flutter\\bin\\cache\\flutter_tools.snapshot",
+                                         "--no-version-check",
+                                         "--suppress-analytics",
+                                         "analyze",
+                                         "--no-pub"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game\\apps\\design_system_viewer",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\analyze-viewer.log",
+                       "startedAtUtc":  "2026-11-29T17:26:12.9599238Z",
+                       "finishedAtUtc":  "2026-11-29T17:26:18.3100596Z"
+                   },
+                   {
+                       "name":  "test-viewer",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "D:\\tools\\flutter\\bin\\cache\\flutter_tools.snapshot",
+                                         "--no-version-check",
+                                         "--suppress-analytics",
+                                         "test",
+                                         "--no-pub"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game\\apps\\design_system_viewer",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\test-viewer.log",
+                       "startedAtUtc":  "2026-11-29T17:26:18.3100596Z",
+                       "finishedAtUtc":  "2026-11-29T17:26:38.8904561Z"
+                   },
+                   {
+                       "name":  "agent-sync-write",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "tool/agents/sync_agent_files.dart"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\agent-sync-write.log",
+                       "startedAtUtc":  "2026-11-29T17:26:38.8904561Z",
+                       "finishedAtUtc":  "2026-11-29T17:26:39.1020968Z"
+                   },
+                   {
+                       "name":  "agent-sync-check",
+                       "executable":  "D:\\tools\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+                       "arguments":  [
+                                         "tool/agents/sync_agent_files.dart",
+                                         "--check"
+                                     ],
+                       "directory":  "D:\\projects\\My-Game",
+                       "exitCode":  0,
+                       "log":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\agent-sync-check.log",
+                       "startedAtUtc":  "2026-11-29T17:26:39.1020968Z",
+                       "finishedAtUtc":  "2026-11-29T17:26:39.3530993Z"
+                   }
+               ],
+    "captures":  [
+                     {
+                         "sha256":  "A9940A5190A15CE8941C1BA43E67C3C455B0CBF38E66A0ADD051E1F316D64BC6",
+                         "path":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\runtime\\en-374-1x.png"
+                     },
+                     {
+                         "sha256":  "7B495AD02A495BD3B4FF0A2A49066ECC13C3FD0C949F9A2666A0BBE82A402065",
+                         "path":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\runtime\\en-374-2x.png"
+                     },
+                     {
+                         "sha256":  "7D9478569760A0A53DAA045CC072258600834BAA9CA6B7EDA5ECDDA6B4E864D9",
+                         "path":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\runtime\\en-700-1x.png"
+                     },
+                     {
+                         "sha256":  "887B887B97562572356010A01650BA7AC927271FBBCA20B3DE92754A344A1409",
+                         "path":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\runtime\\en-700-2x.png"
+                     },
+                     {
+                         "sha256":  "6D392E435485EFE0976D462281EF4871DAD6E21249FD9758C2BE9C5A6A2CB912",
+                         "path":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\runtime\\fa-374-1x.png"
+                     },
+                     {
+                         "sha256":  "C9EAF91081B3ED77E524602E91DBD12AA670292296715CA3867E144BC5B440C5",
+                         "path":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\runtime\\fa-374-2x.png"
+                     },
+                     {
+                         "sha256":  "C41586EFD02AF667CFC7FE1289986D334562A96EAE3A6562E1172B476663DC7B",
+                         "path":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\runtime\\fa-700-1x.png"
+                     },
+                     {
+                         "sha256":  "92615FCDFA38E5936808174416CACFDCE60585F735DCD6514E98755403E3B7F4",
+                         "path":  "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-01\\runs\\20261129T172348351Z\\runtime\\fa-700-2x.png"
+                     }
+                 ],
+    "expectedCaptureCount":  8,
+    "allRequiredCommandsPassed":  false,
+    "selectedCommandsPassed":  false,
+    "captureSetComplete":  true,
+    "result":  "CHECKS_INCOMPLETE",
+    "phaseAccepted":  false,
+    "note":  "Command exits and PNG existence do not prove Figma fidelity, platform behavior or phase completion."
+}

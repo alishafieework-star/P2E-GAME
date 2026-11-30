@@ -1,0 +1,95 @@
+test/app/account_logout_binding_test.dart:20:28: Error: Not a constant expression.
+const _bind = UsersApiBind(_config.remoteApiBase, _config.remoteApiOrigin);
+                           ^^^^^^^
+test/app/account_logout_binding_test.dart:20:51: Error: Not a constant expression.
+const _bind = UsersApiBind(_config.remoteApiBase, _config.remoteApiOrigin);
+                                                  ^^^^^^^
+test/app/account_logout_binding_test.dart:20:15: Error: Constant evaluation error:
+const _bind = UsersApiBind(_config.remoteApiBase, _config.remoteApiOrigin);
+              ^
+test/app/account_logout_binding_test.dart:20:36: Context: The property 'remoteApiBase' can't be accessed on 'AppConfig {environment: AppEnvironment {}, backendMode: BackendMode {}, termsUrl: "", privacyUrl: "", fakeApiBase: "http://127.0.0.1:8787", fakeMediaBase: "http://127.0.0.1:8788", remoteApiBase: "https://player.example/api/users", remoteApiOrigin: "https://player.example"}' in a constant expression.
+ - 'AppConfig' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+ - 'AppEnvironment' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+ - 'BackendMode' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+const _bind = UsersApiBind(_config.remoteApiBase, _config.remoteApiOrigin);
+                                   ^
+test/app/account_logout_binding_test.dart:20:7: Context: While analyzing:
+const _bind = UsersApiBind(_config.remoteApiBase, _config.remoteApiOrigin);
+      ^
+00:00 +0: loading D:/projects/My-Game/test/app/account_logout_binding_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry
+00:00 +0 -1: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: remote base is validated and does not select fake
+00:00 +0 -1: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry [E]
+  'file:///D:/projects/My-Game/test/app/account_logout_binding_test.dart': error: The property 'remoteApiBase' can't be accessed on 'AppConfig {environment: AppEnvironment {}, backendMode: BackendMode {}, termsUrl: "", privacyUrl: "", fakeApiBase: "http://127.0.0.1:8787", fakeMediaBase: "http://127.0.0.1:8788", remoteApiBase: "https://player.example/api/users", remoteApiOrigin: "https://player.example"}' in a constant expression.
+   - 'AppConfig' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'AppEnvironment' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'BackendMode' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+  dart:isolate  _RawReceivePort._handleMessage
+  
+00:00 +1 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: identity preserves source geometry and both expanded hit controls
+00:00 +2 -1: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:00 +2 -2: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: registration uses SendCode, full OTP and Complete password only
+00:00 +2 -2: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry [E]
+  'file:///D:/projects/My-Game/test/app/account_logout_binding_test.dart': error: The property 'remoteApiBase' can't be accessed on 'AppConfig {environment: AppEnvironment {}, backendMode: BackendMode {}, termsUrl: "", privacyUrl: "", fakeApiBase: "http://127.0.0.1:8787", fakeMediaBase: "http://127.0.0.1:8788", remoteApiBase: "https://player.example/api/users", remoteApiOrigin: "https://player.example"}' in a constant expression.
+   - 'AppConfig' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'AppEnvironment' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'BackendMode' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+  dart:isolate  _RawReceivePort._handleMessage
+  
+00:00 +3 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: long RTL identity2x grows and preserves LTR contact
+00:00 +4 -2: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:00 +4 -3: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: failed PlayerLogin after Complete does not authenticate
+00:00 +4 -3: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry [E]
+  'file:///D:/projects/My-Game/test/app/account_logout_binding_test.dart': error: The property 'remoteApiBase' can't be accessed on 'AppConfig {environment: AppEnvironment {}, backendMode: BackendMode {}, termsUrl: "", privacyUrl: "", fakeApiBase: "http://127.0.0.1:8787", fakeMediaBase: "http://127.0.0.1:8788", remoteApiBase: "https://player.example/api/users", remoteApiOrigin: "https://player.example"}' in a constant expression.
+   - 'AppConfig' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'AppEnvironment' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'BackendMode' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+  dart:isolate  _RawReceivePort._handleMessage
+  
+00:00 +5 -3: /D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: both standalone actions keep source geometry and original art
+00:00 +6 -3: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:00 +6 -4: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: password login and OTP login stay on PlayerLogin
+00:00 +6 -4: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry [E]
+  'file:///D:/projects/My-Game/test/app/account_logout_binding_test.dart': error: The property 'remoteApiBase' can't be accessed on 'AppConfig {environment: AppEnvironment {}, backendMode: BackendMode {}, termsUrl: "", privacyUrl: "", fakeApiBase: "http://127.0.0.1:8787", fakeMediaBase: "http://127.0.0.1:8788", remoteApiBase: "https://player.example/api/users", remoteApiOrigin: "https://player.example"}' in a constant expression.
+   - 'AppConfig' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'AppEnvironment' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'BackendMode' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+  dart:isolate  _RawReceivePort._handleMessage
+  
+00:00 +7 -4: /D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: three-row app group has source dividers and rose Sign out
+00:00 +8 -4: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:00 +8 -5: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: player SMS verify sends prefix plus five digits once
+00:00 +8 -5: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry [E]
+  'file:///D:/projects/My-Game/test/app/account_logout_binding_test.dart': error: The property 'remoteApiBase' can't be accessed on 'AppConfig {environment: AppEnvironment {}, backendMode: BackendMode {}, termsUrl: "", privacyUrl: "", fakeApiBase: "http://127.0.0.1:8787", fakeMediaBase: "http://127.0.0.1:8788", remoteApiBase: "https://player.example/api/users", remoteApiOrigin: "https://player.example"}' in a constant expression.
+   - 'AppConfig' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'AppEnvironment' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'BackendMode' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+  dart:isolate  _RawReceivePort._handleMessage
+  
+00:00 +9 -5: /D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: Close40px paint retains a48px target in its source top bar
+00:00 +10 -5: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:00 +10 -6: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: reset stays not configured and forced password change does not sign in
+00:00 +10 -6: /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry [E]
+  'file:///D:/projects/My-Game/test/app/account_logout_binding_test.dart': error: The property 'remoteApiBase' can't be accessed on 'AppConfig {environment: AppEnvironment {}, backendMode: BackendMode {}, termsUrl: "", privacyUrl: "", fakeApiBase: "http://127.0.0.1:8787", fakeMediaBase: "http://127.0.0.1:8788", remoteApiBase: "https://player.example/api/users", remoteApiOrigin: "https://player.example"}' in a constant expression.
+   - 'AppConfig' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'AppEnvironment' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+   - 'BackendMode' is from 'package:mygame_p2e/app/config/app_config.dart' ('lib/app/config/app_config.dart').
+  dart:isolate  _RawReceivePort._handleMessage
+  
+00:00 +11 -6: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Me restores only userType 4 and maps panel errors
+00:00 +12 -6: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: logout posts then clears the transport session
+00:00 +13 -6: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: codeDigits accepts a whole number and login uses the long timeout
+00:00 +14 -6: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: failed SendCode reuses requestId and a later success starts a new one
+00:00 +15 -6: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: canUseOtp false does not call SendPlayerLoginCode
+00:00 +16 -6: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Complete without loginRequired is a failure
+00:00 +17 -6: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: known player error codes are not a generic server fault
+00:00 +18 -6: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: Mine returns the player userName and rejects a missing one
+00:00 +19 -6: /D:/projects/My-Game/test/features/auth/users_api_client_test.dart: signIn does not keep the password on the client
+00:00 +20 -6: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+  /D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+  /D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry
+  /D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+  ... and 2 more

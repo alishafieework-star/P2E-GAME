@@ -1,0 +1,71 @@
+[stdout]
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: absent data remains unknown rather than a Figma sample
+00:00 +1: D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: server zero, false and raw identity text survive decoding
+00:00 +2: D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: decoding a different account cannot retain the previous fields
+00:00 +3: D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: malformed known fields fail without echoing sensitive values
+00:00 +4: D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: future fields do not mutate or invalidate known display data
+00:00 +5: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:00 +6: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: long scaled label grows without clipping
+00:00 +7: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: activation follows callback and Reduced Motion stays at rest
+00:00 +8: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: identity excludes supplied account text
+00:00 +9: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: one button exposes keyboard and disabled semantics
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: 'Your profile'
+  Actual: ''
+   Which: is different. Both strings start the same, but the actual value is missing the following
+trailing characters: Your profi ...
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart:137:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart line 137
+The test description was:
+  one button exposes keyboard and disabled semantics
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +9 -1: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: one button exposes keyboard and disabled semantics [E]
+  Test failed. See exception logs above.
+  The test description was: one button exposes keyboard and disabled semantics
+  
+00:00 +9 -1: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: row press changes paint scale while preserving hit geometry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a numeric value within <0.0001> of <0.985>
+  Actual: <1.0>
+   Which:  differs by <0.015000000000000013>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart:169:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart line 169
+The test description was:
+  row press changes paint scale while preserving hit geometry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +9 -2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: row press changes paint scale while preserving hit geometry [E]
+  Test failed. See exception logs above.
+  The test description was: row press changes paint scale while preserving hit geometry
+  
+00:00 +9 -2: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: one button exposes keyboard and disabled semantics
+  D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: row press changes paint scale while preserving hit geometry
+
+[stderr]

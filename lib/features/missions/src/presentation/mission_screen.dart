@@ -7,12 +7,17 @@ import 'package:p2e_design_system/design_system.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/balance/balance.dart';
 import '../../../../shared/formatting/numbers.dart';
+import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/navigation/app_locations.dart';
+import '../../../../shared/platform/notification_permission.dart';
+import '../../../../shared/tour/tour_layout_scope.dart';
 import '../../../../shared/widgets/mission_reward_feedback.dart';
+import '../../../../shared/widgets/ad_explanation_content.dart';
 import '../domain/mission_flow.dart';
 import '../domain/models.dart';
 import 'providers.dart';
 import 'mission_commands.dart';
+import 'mission_actions.dart';
 import 'mission_page.dart';
 import 'widgets/mission_carousel.dart';
 import 'widgets/mission_campaign_banner.dart';
@@ -22,6 +27,10 @@ import 'widgets/mission_task_card.dart';
 import 'widgets/mission_task_sheet.dart';
 import 'widgets/mission_surface_card.dart';
 import 'widgets/mission_task_carousel.dart';
+import 'widgets/mission_sponsored_quest.dart';
+import 'widgets/mission_source_tag.dart';
+import 'widgets/mission_progress_panel.dart';
+import 'widgets/mission_panel.dart';
 
 /// Mission tab and its drill-down placements.
 ///
@@ -37,6 +46,17 @@ class MissionScreen extends ConsumerStatefulWidget {
 
 class _MissionScreenState extends ConsumerState<MissionScreen> {
   var _opening = false;
+  var _requestingNotifications = false;
+
+  Future<void> _requestNotifications() async {
+    if (_requestingNotifications) return;
+    setState(() => _requestingNotifications = true);
+    try {
+      await ref.read(notificationPermissionPortProvider).request();
+    } finally {
+      if (mounted) setState(() => _requestingNotifications = false);
+    }
+  }
 
   void _celebrate(int points) {
     final strings = AppLocalizations.of(context);
@@ -75,6 +95,47 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
     }
   }
 
+  Future<void> _startSponsored(MissionSponsoredQuestModule module) async {
+    if (_opening) return;
+    setState(() => _opening = true);
+    try {
+      await launchMissionTarget(
+        context,
+        ref,
+        targetId: module.action.targetId,
+        kind: 'html5',
+      );
+    } finally {
+      if (mounted) setState(() => _opening = false);
+    }
+  }
+
+  Future<void> _explainSponsored(MissionSponsoredQuestModule module) async {
+    if (_opening) return;
+    setState(() => _opening = true);
+    try {
+      await AppSheet.show<void>(
+        context: context,
+        elementId: 'missions.${module.id}.why-ad',
+        child: AdExplanationContent(
+          elementId: 'missions.${module.id}.why-ad.content',
+          title: module.explanation.title,
+          rows: [
+            for (final reason in module.explanation.reasons)
+              AdExplanationRow(
+                icon: const AssetAppIcon(AppIconId.help),
+                text: reason,
+              ),
+          ],
+          confirmLabel: AppLocalizations.of(context).missionGotIt,
+          onConfirm: () => Navigator.of(context).pop(),
+        ),
+      );
+    } finally {
+      if (mounted) setState(() => _opening = false);
+    }
+  }
+
   Future<void> _claim(MissionTask task) async {
     if (_opening) return;
     setState(() => _opening = true);
@@ -93,6 +154,14 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
     return MissionPageFrame(
       elementId: 'missions.page',
       root: root,
+      notifications: root
+          ? AppBarAction(
+              label: strings.authNotifyAllow,
+              onPressed: _requestingNotifications
+                  ? null
+                  : _requestNotifications,
+            )
+          : null,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -110,6 +179,7 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
                   return _MissionMessage(message: strings.missionEmpty);
                 }
                 return ListView.builder(
+                  scrollCacheExtent: TourLayoutScope.cacheExtentOf(context),
                   key: PageStorageKey('missions.${widget.placement}'),
                   padding: const EdgeInsetsDirectional.all(
                     MissionMetrics.pageInset,
@@ -181,27 +251,49 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
         (task.state == MissionTaskState.ready ||
             task.state == MissionTaskState.claimed)) {
       return MissionReadyQuestCard(
+        key: ValueKey(
+          'missions.${page.modules[moduleIndex].id}.card:${task.id}',
+        ),
         claimed: task.state == MissionTaskState.claimed,
         spacing: spacing,
         elementId: 'missions.ready.quest:${quest.id}',
         icon: NetworkImage(quest.game.icon.toString()),
         gameName: quest.game.name,
         creator: quest.game.creator,
+        creatorMark: quest.game.registeredMark
+            ? strings.onboardingRegisteredMark
+            : '',
         rewards: [
-          for (final step in quest.steps)
+          for (final (i, step) in quest.steps.indexed)
             QuestStepReward(
-              amount: step.completed
-                  ? formatGain(step.rewardPoints, languageCode: language)
-                  : formatCount(step.rewardPoints, languageCode: language),
+              amount: switch (task.content.stepRewardFormats.elementAtOrNull(
+                    i,
+                  ) ??
+                  MissionRewardAmountFormat.automatic) {
+                MissionRewardAmountFormat.gain => formatGain(
+                  step.rewardPoints,
+                  languageCode: language,
+                ),
+                MissionRewardAmountFormat.count => formatCount(
+                  step.rewardPoints,
+                  languageCode: language,
+                ),
+                MissionRewardAmountFormat.automatic =>
+                  step.completed
+                      ? formatGain(step.rewardPoints, languageCode: language)
+                      : formatCount(step.rewardPoints, languageCode: language),
+              },
               unit: strings.homePointsUnit,
             ),
         ],
         completed: quest.completedSteps,
         started: quest.started,
-        status: strings.missionQuestProgress(
-          formatCount(quest.completedSteps, languageCode: language),
-          formatCount(quest.steps.length, languageCode: language),
-        ),
+        status: task.content.note.isNotEmpty
+            ? localizedDigits(task.content.note, languageCode: language)
+            : strings.missionQuestProgress(
+                formatCount(quest.completedSteps, languageCode: language),
+                formatCount(quest.steps.length, languageCode: language),
+              ),
         earned: formatCount(quest.earnedPoints, languageCode: language),
         possible: formatCount(quest.possiblePoints, languageCode: language),
         unit: strings.homePointsUnit,
@@ -214,10 +306,37 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
       );
     }
     return MissionTaskCard(
+      key: ValueKey('missions.${page.modules[moduleIndex].id}.card:${task.id}'),
       spacing: spacing,
       elementId: 'missions.task.row:$moduleIndex-$taskIndex',
       title: task.content.heading.isEmpty ? task.title : task.content.heading,
       subtitle: task.content.subtitle,
+      subtitleMark: task.content.subtitleMark,
+      headerPresentation: task.content.badgeKind == MissionBadgeKind.apps
+          ? MissionCardHeaderPresentation.sourceCard
+          : MissionCardHeaderPresentation.standard,
+      trailing:
+          task.content.badgeKind == MissionBadgeKind.apps &&
+              task.content.badgeLabel.isNotEmpty
+          ? MissionSourceTag(label: task.content.badgeLabel)
+          : null,
+      body: task.content.badgeKind == MissionBadgeKind.apps
+          ? MissionProgressPanel(
+              title: task.content.description,
+              description: task.content.panels.isEmpty
+                  ? ''
+                  : task.content.panels.first.description,
+              note: localizedDigits(task.content.note, languageCode: language),
+              progress: task.progress,
+              rewards: MissionRewardRow(
+                points:
+                    '${formatGain(task.rewardPoints, languageCode: language)} ${strings.homePointsUnit}',
+                tokens: task.content.rewardTokens == 0
+                    ? ''
+                    : '${formatGain(task.content.rewardTokens, languageCode: language)} ${strings.missionTokenUnit}',
+              ),
+            )
+          : null,
       description: task.content.description,
       note: task.content.note,
       icon: task.content.iconUrl == null
@@ -252,6 +371,41 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
   ) {
     final language = Localizations.localeOf(context).languageCode;
     return switch (module) {
+      MissionSponsoredQuestModule() => MissionSponsoredQuest(
+        elementId: 'missions.${module.id}',
+        sectionTitle: module.title,
+        adLabel: strings.missionAdLabel,
+        whyLabel: strings.missionWhyAd,
+        sponsoredLabel: strings.missionSponsored,
+        title: module.content.heading,
+        subtitle: module.content.subtitle,
+        subtitleMark: module.content.subtitleMark,
+        icon: module.content.iconUrl == null
+            ? null
+            : NetworkImage(module.content.iconUrl.toString()),
+        stepTitle: localizedDigits(
+          module.content.description,
+          languageCode: language,
+        ),
+        description: module.content.panels.isEmpty
+            ? ''
+            : module.content.panels.first.title,
+        progress: module.content.progress ?? 0,
+        note: localizedDigits(module.content.note, languageCode: language),
+        rewards: [
+          for (final reward in module.rewards)
+            SponsoredQuestReward(
+              amount: formatGain(reward.amount, languageCode: language),
+              unit: reward.kind == MissionRewardKind.tokens
+                  ? strings.missionTokenUnit
+                  : strings.homePointsUnit,
+              token: reward.kind == MissionRewardKind.tokens,
+            ),
+        ],
+        startLabel: strings.homeQuestStart,
+        onStart: _opening ? null : () => _startSponsored(module),
+        onWhy: _opening ? null : () => _explainSponsored(module),
+      ),
       MissionSliderModule(:final slides) => MissionCarousel(
         elementId: 'missions.${module.id}',
         children: [
@@ -273,6 +427,7 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
         ],
       ),
       MissionCategoryModule(:final categories) => LayoutBuilder(
+        key: ValueKey('missions.${module.id}'),
         builder: (context, constraints) => Wrap(
           spacing: MissionMetrics.gap,
           runSpacing: MissionMetrics.gap,
