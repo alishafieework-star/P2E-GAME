@@ -274,6 +274,13 @@ const parallaxMax = engineering.heroParallaxMax;
 if (typeof parallaxMax !== 'number' || parallaxMax <= 0) {
   throw new Error('heroParallaxMax must be positive');
 }
+function engineeringNumber(name) {
+  const value = engineering[name];
+  if (typeof value !== 'number' || !Number.isFinite(value) || value < 0) {
+    throw new Error(`${name} must be a non-negative number`);
+  }
+  return value;
+}
 
 const collectionOutput = `// GENERATED from docs/snapshots/2026-10-24_home/evidence and
 // design/engineering/home.json by tool/tokens/generate_home.cjs. Do not edit.
@@ -705,6 +712,70 @@ ${numbers([
   ['heroRowTop', positions.heroRow.y],
   ['heroRowInset', (positions.heroBanner.w - featuredRow.w) / 2],
   ['heroCardHeight', positions.heroCard.h],
+  ...[
+    'v2StoryWidth',
+    'v2StoryHeight',
+    'v2StoryGap',
+    'v2StorySectionHeight',
+    'v2EventSlideWidth',
+    'v2EventSlideHeight',
+    'v2EventSectionHeight',
+    'v2SponsoredWidth',
+    'v2SponsoredHeight',
+    'v2SponsoredGap',
+    'v2SponsoredSectionHeight',
+    'v2ReelWidth',
+    'v2ReelHeight',
+    'v2ReelGap',
+    'v2ReelSectionHeight',
+    'v2StreakHeight',
+    'v2PageInset',
+    'v2StoryRing',
+    'v2StoryImage',
+    'v2StoryLabelGap',
+    'v2StoryRingStroke',
+    'v2StoryRingGap',
+    'v2StoryLiveRadius',
+    'v2StoryLivePadH',
+    'v2StoryLivePadV',
+    'v2StoryLiveBorder',
+    'v2SponsoredImage',
+    'v2SponsoredPad',
+    'v2SponsoredInnerGap',
+    'v2SponsoredInfoGap',
+    'v2SponsoredStar',
+    'v2SponsoredImageRadius',
+    'v2ReelShadeStart',
+    'v2ReelShadeOpacity',
+    'v2ReelInset',
+    'v2ReelCaptionTop',
+    'v2ReelCaptionPadH',
+    'v2ReelCaptionPadBottom',
+    'v2ReelCaptionGap',
+    'v2ReelGameIcon',
+    'v2ReelGameRadius',
+    'v2ReelViewsGap',
+    'v2ReelViewsPadStart',
+    'v2ReelViewsPadEnd',
+    'v2ReelViewsPadV',
+    'v2ReelViewsRadius',
+    'v2ReelIcon',
+    'v2StreakRadius',
+    'v2StreakPad',
+    'v2StreakGap',
+    'v2StreakBodyRadius',
+    'v2StreakBodyPadTop',
+    'v2StreakBodyPadBottom',
+    'v2StreakBodyPadH',
+    'v2StreakIcon',
+    'v2StreakIconRadius',
+    'v2StreakBarHeight',
+    'v2StreakBarRadius',
+    'v2StreakMuted',
+    'v2StreakCtaGap',
+    'v2StreakPillRadius',
+    'v2StreakCoin',
+  ].map((name) => [name, engineeringNumber(name)]),
 ])}}
 
 abstract final class HomeRoles {

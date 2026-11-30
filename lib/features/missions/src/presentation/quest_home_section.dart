@@ -39,7 +39,9 @@ class _QuestHomeSectionState extends ConsumerState<QuestHomeSection> {
       elementId: '$id.header',
       title: strings.homeSectionQuests,
       actionLabel: strings.homeViewAllMissions,
-      onAction: () => context.go(AppLocations.missions),
+      actionChevron: false,
+      // D-240: View All Missions is not the bottom Mission tab.
+      onAction: () {},
     );
     final quests = board.value?.quests;
     if (quests == null || quests.isEmpty) {

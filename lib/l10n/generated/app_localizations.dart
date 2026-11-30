@@ -1539,17 +1539,191 @@ abstract class AppLocalizations {
   /// **'Mission and Quest'**
   String get homeSectionQuests;
 
-  /// Section action that opens the Games tab.
+  /// Section action with no approved destination yet (D-240).
   ///
   /// In en, this message translates to:
   /// **'View More'**
   String get homeViewMore;
 
-  /// Section action that opens the Mission tab.
+  /// Mission header action. It is not the bottom Mission tab (D-240).
   ///
   /// In en, this message translates to:
   /// **'View All Missions'**
   String get homeViewAllMissions;
+
+  /// Home sponsored-games section title.
+  ///
+  /// In en, this message translates to:
+  /// **'Discover games'**
+  String get homeDiscoverTitle;
+
+  /// Badge on a Discover games sponsored card.
+  ///
+  /// In en, this message translates to:
+  /// **'Sponsored'**
+  String get homeSponsoredBadge;
+
+  /// Badge beside the Discover games title.
+  ///
+  /// In en, this message translates to:
+  /// **'AD'**
+  String get homeAdBadge;
+
+  /// Action that opens the advertising disclosure sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Why this ad?'**
+  String get homeWhyThisAd;
+
+  /// Fallback title when the Stories row fails to load.
+  ///
+  /// In en, this message translates to:
+  /// **'Stories'**
+  String get homeStoriesTitle;
+
+  /// Fallback title when the Event Banner fails to load.
+  ///
+  /// In en, this message translates to:
+  /// **'Live events'**
+  String get homeEventsTitle;
+
+  /// Home event-reels section title.
+  ///
+  /// In en, this message translates to:
+  /// **'Event reels'**
+  String get homeReelsTitle;
+
+  /// Event reels header action with no approved destination yet.
+  ///
+  /// In en, this message translates to:
+  /// **'View All'**
+  String get homeViewAll;
+
+  /// Home daily-streak section and sheet title.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily Streak'**
+  String get homeStreakTitle;
+
+  /// Action that opens the seven-day streak sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Streak details'**
+  String get homeStreakDetails;
+
+  /// Unit on the Daily Streak reward tag.
+  ///
+  /// In en, this message translates to:
+  /// **'coins'**
+  String get homeStreakCoinUnit;
+
+  /// Daily streak claim control. It does not change a balance locally.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim Reward'**
+  String get homeClaimReward;
+
+  /// Shown when a story or reel id is missing from the current feed.
+  ///
+  /// In en, this message translates to:
+  /// **'This item is not available.'**
+  String get homeItemMissing;
+
+  /// Home tour step 1 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account'**
+  String get homeTourAccountTitle;
+
+  /// Home tour step 1 body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your profile, wallet, settings and the ticket center open from here.'**
+  String get homeTourAccountBody;
+
+  /// Home tour step 3 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Help on every page'**
+  String get homeTourHelpTitle;
+
+  /// Home tour step 3 body.
+  ///
+  /// In en, this message translates to:
+  /// **'Lost on a page? Tap ? and you get a short tour of that page.'**
+  String get homeTourHelpBody;
+
+  /// Home tour step 4 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Stories'**
+  String get homeTourStoriesTitle;
+
+  /// Home tour step 4 body.
+  ///
+  /// In en, this message translates to:
+  /// **'News from games and events. Tap the sides to move through a story, drag sideways for the next one.'**
+  String get homeTourStoriesBody;
+
+  /// Home tour step 5 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Live events'**
+  String get homeTourEventsTitle;
+
+  /// Home tour step 5 body.
+  ///
+  /// In en, this message translates to:
+  /// **'Tournaments and events turn over on their own. Drag to flip through them, tap one to join.'**
+  String get homeTourEventsBody;
+
+  /// Home tour step 6 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Sponsored games'**
+  String get homeTourSponsoredTitle;
+
+  /// Home tour step 6 body.
+  ///
+  /// In en, this message translates to:
+  /// **'Studios pay to show these games here. \"Why this ad?\" tells you why you see them.'**
+  String get homeTourSponsoredBody;
+
+  /// Home tour step 8 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Event reels'**
+  String get homeTourReelsTitle;
+
+  /// Home tour step 8 body.
+  ///
+  /// In en, this message translates to:
+  /// **'Short clips from tournaments and events. Tap one to watch, View All opens the full feed.'**
+  String get homeTourReelsBody;
+
+  /// Home tour step 10 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Competition games'**
+  String get homeTourCompetitionTitle;
+
+  /// Home tour step 10 body.
+  ///
+  /// In en, this message translates to:
+  /// **'Ranked games. Every win moves you up that game\'s leaderboard.'**
+  String get homeTourCompetitionBody;
+
+  /// Home tour step 11 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily streak'**
+  String get homeTourStreakTitle;
+
+  /// Home tour step 11 body.
+  ///
+  /// In en, this message translates to:
+  /// **'Check in once a day to collect coins. After you check in, the button counts down to the next one.'**
+  String get homeTourStreakBody;
 
   /// Primary game action on Home cards.
   ///

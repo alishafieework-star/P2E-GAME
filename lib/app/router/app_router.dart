@@ -234,6 +234,34 @@ GoRouter appRouter(Ref ref) {
                     },
                   ),
                   routes: [
+                    if (i == 0) ...[
+                      GoRoute(
+                        path: 'story/:id',
+                        parentNavigatorKey: rootNavigatorKey,
+                        pageBuilder: (_, state) => ShopTransitionPage(
+                          key: state.pageKey,
+                          child: UiIdentityScope(
+                            routeName: 'home.story',
+                            child: HomeStoryScreen(
+                              id: state.pathParameters['id']!,
+                            ),
+                          ),
+                        ),
+                      ),
+                      GoRoute(
+                        path: 'reel/:id',
+                        parentNavigatorKey: rootNavigatorKey,
+                        pageBuilder: (_, state) => ShopTransitionPage(
+                          key: state.pageKey,
+                          child: UiIdentityScope(
+                            routeName: 'home.reel',
+                            child: HomeReelScreen(
+                              id: state.pathParameters['id']!,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
                     if (i == 2) ...[
                       _gamesDestination(
                         rootNavigatorKey,

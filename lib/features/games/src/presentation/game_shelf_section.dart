@@ -50,7 +50,9 @@ class _GameShelfSectionState extends ConsumerState<GameShelfSection> {
         GameShelfKind.competition => strings.homeSectionCompetition,
       },
       actionLabel: strings.homeViewMore,
-      onAction: () => context.go(AppLocations.games),
+      actionChevron: false,
+      // D-240: this header has no approved destination.
+      onAction: () {},
     );
     final shelf = feed.value?.shelf(widget.kind);
     if (shelf == null || shelf.games.isEmpty) {
@@ -166,7 +168,12 @@ class _GameShelfSectionState extends ConsumerState<GameShelfSection> {
 
 /// The first Recommended card is the tour's "points" slot (D-146). The slot is
 /// a layout position, so a different game in it does not move the spotlight.
-Widget _tourSlot(GameShelfKind kind, int index, Widget card) =>
-    kind == GameShelfKind.recommended && index == 0
-    ? TourTarget(id: 'score', child: card)
-    : card;
+Widget _tourSlot(GameShelfKind kind, int index, Widget card) {
+  final id = switch ((kind, index)) {
+    (GameShelfKind.recommended, 0) => 'score',
+    (GameShelfKind.multiplayer, 0) => 'featured',
+    (GameShelfKind.competition, 0) => 'competition',
+    _ => null,
+  };
+  return id == null ? card : TourTarget(id: id, child: card);
+}

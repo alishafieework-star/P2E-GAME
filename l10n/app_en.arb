@@ -561,12 +561,96 @@
   },
   "homeViewMore": "View More",
   "@homeViewMore": {
-    "description": "Section action that opens the Games tab."
+    "description": "Section action with no approved destination yet (D-240)."
   },
   "homeViewAllMissions": "View All Missions",
   "@homeViewAllMissions": {
-    "description": "Section action that opens the Mission tab."
+    "description": "Mission header action. It is not the bottom Mission tab (D-240)."
   },
+  "homeDiscoverTitle": "Discover games",
+  "@homeDiscoverTitle": {
+    "description": "Home sponsored-games section title."
+  },
+  "homeSponsoredBadge": "Sponsored",
+  "@homeSponsoredBadge": {
+    "description": "Badge on a Discover games sponsored card."
+  },
+  "homeAdBadge": "AD",
+  "@homeAdBadge": {
+    "description": "Badge beside the Discover games title."
+  },
+  "homeWhyThisAd": "Why this ad?",
+  "@homeWhyThisAd": {
+    "description": "Action that opens the advertising disclosure sheet."
+  },
+  "homeStoriesTitle": "Stories",
+  "@homeStoriesTitle": {
+    "description": "Fallback title when the Stories row fails to load."
+  },
+  "homeEventsTitle": "Live events",
+  "@homeEventsTitle": {
+    "description": "Fallback title when the Event Banner fails to load."
+  },
+  "homeReelsTitle": "Event reels",
+  "@homeReelsTitle": {
+    "description": "Home event-reels section title."
+  },
+  "homeViewAll": "View All",
+  "@homeViewAll": {
+    "description": "Event reels header action with no approved destination yet."
+  },
+  "homeStreakTitle": "Daily Streak",
+  "@homeStreakTitle": {
+    "description": "Home daily-streak section and sheet title."
+  },
+  "homeStreakDetails": "Streak details",
+  "@homeStreakDetails": {
+    "description": "Action that opens the seven-day streak sheet."
+  },
+  "homeStreakCoinUnit": "coins",
+  "@homeStreakCoinUnit": {
+    "description": "Unit on the Daily Streak reward tag."
+  },
+  "homeClaimReward": "Claim Reward",
+  "@homeClaimReward": {
+    "description": "Daily streak claim control. It does not change a balance locally."
+  },
+  "homeItemMissing": "This item is not available.",
+  "@homeItemMissing": {
+    "description": "Shown when a story or reel id is missing from the current feed."
+  },
+  "homeTourAccountTitle": "Your account",
+  "@homeTourAccountTitle": {"description": "Home tour step 1 title."},
+  "homeTourAccountBody": "Your profile, wallet, settings and the ticket center open from here.",
+  "@homeTourAccountBody": {"description": "Home tour step 1 body."},
+  "homeTourHelpTitle": "Help on every page",
+  "@homeTourHelpTitle": {"description": "Home tour step 3 title."},
+  "homeTourHelpBody": "Lost on a page? Tap ? and you get a short tour of that page.",
+  "@homeTourHelpBody": {"description": "Home tour step 3 body."},
+  "homeTourStoriesTitle": "Stories",
+  "@homeTourStoriesTitle": {"description": "Home tour step 4 title."},
+  "homeTourStoriesBody": "News from games and events. Tap the sides to move through a story, drag sideways for the next one.",
+  "@homeTourStoriesBody": {"description": "Home tour step 4 body."},
+  "homeTourEventsTitle": "Live events",
+  "@homeTourEventsTitle": {"description": "Home tour step 5 title."},
+  "homeTourEventsBody": "Tournaments and events turn over on their own. Drag to flip through them, tap one to join.",
+  "@homeTourEventsBody": {"description": "Home tour step 5 body."},
+  "homeTourSponsoredTitle": "Sponsored games",
+  "@homeTourSponsoredTitle": {"description": "Home tour step 6 title."},
+  "homeTourSponsoredBody": "Studios pay to show these games here. \"Why this ad?\" tells you why you see them.",
+  "@homeTourSponsoredBody": {"description": "Home tour step 6 body."},
+  "homeTourReelsTitle": "Event reels",
+  "@homeTourReelsTitle": {"description": "Home tour step 8 title."},
+  "homeTourReelsBody": "Short clips from tournaments and events. Tap one to watch, View All opens the full feed.",
+  "@homeTourReelsBody": {"description": "Home tour step 8 body."},
+  "homeTourCompetitionTitle": "Competition games",
+  "@homeTourCompetitionTitle": {"description": "Home tour step 10 title."},
+  "homeTourCompetitionBody": "Ranked games. Every win moves you up that game's leaderboard.",
+  "@homeTourCompetitionBody": {"description": "Home tour step 10 body."},
+  "homeTourStreakTitle": "Daily streak",
+  "@homeTourStreakTitle": {"description": "Home tour step 11 title."},
+  "homeTourStreakBody": "Check in once a day to collect coins. After you check in, the button counts down to the next one.",
+  "@homeTourStreakBody": {"description": "Home tour step 11 body."},
   "homePlayNow": "Play Now",
   "@homePlayNow": {
     "description": "Primary game action on Home cards."

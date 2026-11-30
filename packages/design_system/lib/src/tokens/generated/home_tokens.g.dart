@@ -93,137 +93,103 @@ abstract final class HomeTokens {
   static const double heroRowTop = 224;
   static const double heroRowInset = 16;
   static const double heroCardHeight = 302;
+  static const double v2StoryWidth = 76;
+  static const double v2StoryHeight = 92;
+  static const double v2StoryGap = 10;
+  static const double v2StorySectionHeight = 124;
+  static const double v2EventSlideWidth = 370;
+  static const double v2EventSlideHeight = 248;
+  static const double v2EventSectionHeight = 296;
+  static const double v2SponsoredWidth = 276;
+  static const double v2SponsoredHeight = 104;
+  static const double v2SponsoredGap = 12;
+  static const double v2SponsoredSectionHeight = 182;
+  static const double v2ReelWidth = 140;
+  static const double v2ReelHeight = 248;
+  static const double v2ReelGap = 12;
+  static const double v2ReelSectionHeight = 326;
+  static const double v2StreakHeight = 270;
+  static const double v2PageInset = 16;
+  static const double v2StoryRing = 72;
+  static const double v2StoryImage = 62;
+  static const double v2StoryLabelGap = 6;
+  static const double v2StoryRingStroke = 3;
+  static const double v2StoryRingGap = 18;
+  static const double v2StoryLiveRadius = 5;
+  static const double v2StoryLivePadH = 6;
+  static const double v2StoryLivePadV = 2;
+  static const double v2StoryLiveBorder = 2;
+  static const double v2SponsoredImage = 80;
+  static const double v2SponsoredPad = 12;
+  static const double v2SponsoredInnerGap = 12;
+  static const double v2SponsoredInfoGap = 4;
+  static const double v2SponsoredStar = 14;
+  static const double v2SponsoredImageRadius = 12;
+  static const double v2ReelShadeStart = 0.35;
+  static const double v2ReelShadeOpacity = 0.85;
+  static const double v2ReelInset = 8;
+  static const double v2ReelCaptionTop = 170;
+  static const double v2ReelCaptionPadH = 10;
+  static const double v2ReelCaptionPadBottom = 10;
+  static const double v2ReelCaptionGap = 6;
+  static const double v2ReelGameIcon = 18;
+  static const double v2ReelGameRadius = 5;
+  static const double v2ReelViewsGap = 2;
+  static const double v2ReelViewsPadStart = 6;
+  static const double v2ReelViewsPadEnd = 8;
+  static const double v2ReelViewsPadV = 4;
+  static const double v2ReelViewsRadius = 6;
+  static const double v2ReelIcon = 14;
+  static const double v2StreakRadius = 18;
+  static const double v2StreakPad = 12;
+  static const double v2StreakGap = 12;
+  static const double v2StreakBodyRadius = 12;
+  static const double v2StreakBodyPadTop = 76;
+  static const double v2StreakBodyPadBottom = 24;
+  static const double v2StreakBodyPadH = 12;
+  static const double v2StreakIcon = 28;
+  static const double v2StreakIconRadius = 8;
+  static const double v2StreakBarHeight = 8;
+  static const double v2StreakBarRadius = 4;
+  static const double v2StreakMuted = 0.3;
+  static const double v2StreakCtaGap = 8;
+  static const double v2StreakPillRadius = 14;
+  static const double v2StreakCoin = 20;
 }
 
 abstract final class HomeRoles {
-  static const featuredSurface = ThemedRole(
-    dark: 'Surface Container/Base',
-    light: 'Surface Container/Lowest',
-  );
-  static const featuredName = ThemedRole(
-    dark: 'On Surface/Emphasis',
-    light: 'On Surface/Emphasis',
-  );
-  static const cardName = ThemedRole(
-    dark: 'On Surface/Emphasis',
-    light: 'On Surface/Base',
-  );
-  static const questName = ThemedRole(
-    dark: 'On Surface/Emphasis',
-    light: 'On Surface/Base',
-  );
-  static const infoSupporting = ThemedRole(
-    dark: 'On Surface/Base',
-    light: 'On Surface/Muted',
-  );
-  static const overlayPlate = ThemedRole(
-    dark: 'Countainer/Pink',
-    light: 'Primary/Pink',
-  );
-  static const overlayArtwork = ThemedRole(
-    dark: 'Primary/Pink',
-    light: 'Countainer/Pink',
-  );
-  static const overlayAmount = ThemedRole(
-    dark: 'On Surface/Emphasis',
-    light: 'On Surface/Emphasis',
-  );
-  static const overlayUnit = ThemedRole(
-    dark: 'On Surface/Base',
-    light: 'On Surface/Variant',
-  );
-  static const stepSurface = ThemedRole(
-    dark: 'Surface Container/Highest',
-    light: 'Surface Container/Lowest',
-  );
-  static const stepAmountActive = ThemedRole(
-    dark: 'On Surface/Emphasis',
-    light: 'On Surface/Variant',
-  );
-  static const stepAmountUpcoming = ThemedRole(
-    dark: 'On Surface/Variant',
-    light: 'On Surface/Muted',
-  );
-  static const stepUnit = ThemedRole(
-    dark: 'On Surface/Variant',
-    light: 'On Surface/Muted',
-  );
-  static const totalSurface = ThemedRole(
-    dark: 'Surface Container/Highest',
-    light: 'Surface Container/Lowest',
-  );
-  static const totalPlate = ThemedRole(
-    dark: 'Countainer/Pink',
-    light: 'Countainer/Pink',
-  );
-  static const totalArtwork = ThemedRole(
-    dark: 'Primary/Pink',
-    light: 'Primary/Pink',
-  );
-  static const totalAmount = ThemedRole(
-    dark: 'On Surface/Emphasis',
-    light: 'On Surface/Base',
-  );
-  static const totalSlash = ThemedRole(
-    dark: 'On Surface/Variant',
-    light: 'On Surface/Muted',
-  );
-  static const totalSecondary = ThemedRole(
-    dark: 'On Surface/Base',
-    light: 'On Surface/Variant',
-  );
-  static const totalUnit = ThemedRole(
-    dark: 'On Surface/Variant',
-    light: 'On Surface/Muted',
-  );
-  static const ratingDetailedSurface = ThemedRole(
-    dark: 'Surface Container/Base',
-    light: 'Surface Container/High',
-  );
-  static const ratingDetailedValue = ThemedRole(
-    dark: 'On Surface/Emphasis',
-    light: 'On Surface/Variant',
-  );
-  static const ratingSimpleSurface = ThemedRole(
-    dark: 'Surface Container/High',
-    light: 'Surface Container/Lowest',
-  );
-  static const ratingSimpleValue = ThemedRole(
-    dark: 'On Surface/Emphasis',
-    light: 'On Surface/Base',
-  );
-  static const expandSurface = ThemedRole(
-    dark: 'Surface Container/Base',
-    light: 'Surface Container/Lowest',
-  );
-  static const questActionSurface = ThemedRole(
-    dark: 'Surface Container/Low',
-    light: 'Surface Container/High',
-  );
-  static const questSurface = ThemedRole(
-    dark: 'Surface Container/Base',
-    light: 'Surface Container/Lowest',
-  );
-  static const questPanel = ThemedRole(
-    dark: 'Surface Container/High',
-    light: 'Surface Container/High',
-  );
-  static const questDivider = ThemedRole(
-    dark: 'Outline/Base',
-    light: 'Outline/Base',
-  );
-  static const questStatus = ThemedRole(
-    dark: 'On Surface/Base',
-    light: 'On Surface/Muted',
-  );
-  static const countdownSurface = ThemedRole(
-    dark: 'Surface Container/High',
-    light: 'Surface Container/High',
-  );
-  static const countdownValue = ThemedRole(
-    dark: 'On Surface/Emphasis',
-    light: 'On Surface/Variant',
-  );
+  static const featuredSurface = ThemedRole(dark: 'Surface Container/Base', light: 'Surface Container/Lowest');
+  static const featuredName = ThemedRole(dark: 'On Surface/Emphasis', light: 'On Surface/Emphasis');
+  static const cardName = ThemedRole(dark: 'On Surface/Emphasis', light: 'On Surface/Base');
+  static const questName = ThemedRole(dark: 'On Surface/Emphasis', light: 'On Surface/Base');
+  static const infoSupporting = ThemedRole(dark: 'On Surface/Base', light: 'On Surface/Muted');
+  static const overlayPlate = ThemedRole(dark: 'Countainer/Pink', light: 'Primary/Pink');
+  static const overlayArtwork = ThemedRole(dark: 'Primary/Pink', light: 'Countainer/Pink');
+  static const overlayAmount = ThemedRole(dark: 'On Surface/Emphasis', light: 'On Surface/Emphasis');
+  static const overlayUnit = ThemedRole(dark: 'On Surface/Base', light: 'On Surface/Variant');
+  static const stepSurface = ThemedRole(dark: 'Surface Container/Highest', light: 'Surface Container/Lowest');
+  static const stepAmountActive = ThemedRole(dark: 'On Surface/Emphasis', light: 'On Surface/Variant');
+  static const stepAmountUpcoming = ThemedRole(dark: 'On Surface/Variant', light: 'On Surface/Muted');
+  static const stepUnit = ThemedRole(dark: 'On Surface/Variant', light: 'On Surface/Muted');
+  static const totalSurface = ThemedRole(dark: 'Surface Container/Highest', light: 'Surface Container/Lowest');
+  static const totalPlate = ThemedRole(dark: 'Countainer/Pink', light: 'Countainer/Pink');
+  static const totalArtwork = ThemedRole(dark: 'Primary/Pink', light: 'Primary/Pink');
+  static const totalAmount = ThemedRole(dark: 'On Surface/Emphasis', light: 'On Surface/Base');
+  static const totalSlash = ThemedRole(dark: 'On Surface/Variant', light: 'On Surface/Muted');
+  static const totalSecondary = ThemedRole(dark: 'On Surface/Base', light: 'On Surface/Variant');
+  static const totalUnit = ThemedRole(dark: 'On Surface/Variant', light: 'On Surface/Muted');
+  static const ratingDetailedSurface = ThemedRole(dark: 'Surface Container/Base', light: 'Surface Container/High');
+  static const ratingDetailedValue = ThemedRole(dark: 'On Surface/Emphasis', light: 'On Surface/Variant');
+  static const ratingSimpleSurface = ThemedRole(dark: 'Surface Container/High', light: 'Surface Container/Lowest');
+  static const ratingSimpleValue = ThemedRole(dark: 'On Surface/Emphasis', light: 'On Surface/Base');
+  static const expandSurface = ThemedRole(dark: 'Surface Container/Base', light: 'Surface Container/Lowest');
+  static const questActionSurface = ThemedRole(dark: 'Surface Container/Low', light: 'Surface Container/High');
+  static const questSurface = ThemedRole(dark: 'Surface Container/Base', light: 'Surface Container/Lowest');
+  static const questPanel = ThemedRole(dark: 'Surface Container/High', light: 'Surface Container/High');
+  static const questDivider = ThemedRole(dark: 'Outline/Base', light: 'Outline/Base');
+  static const questStatus = ThemedRole(dark: 'On Surface/Base', light: 'On Surface/Muted');
+  static const countdownSurface = ThemedRole(dark: 'Surface Container/High', light: 'Surface Container/High');
+  static const countdownValue = ThemedRole(dark: 'On Surface/Emphasis', light: 'On Surface/Variant');
 }
 
 /// Source paints that may be unbound in one theme (E-103, E-105, E-109).
@@ -284,173 +250,148 @@ abstract final class HomeStrokes {
 abstract final class HomeShadows {
   static const featured = ThemedShadows(
     dark: [],
-    light: [
-      BoxShadow(
-        color: Color(0x33000000),
-        blurRadius: 10,
-        spreadRadius: 0,
-        offset: Offset(0, 0),
-      ),
-    ],
+    light: [BoxShadow(color: Color(0x33000000), blurRadius: 10, spreadRadius: 0, offset: Offset(0, 0))],
   );
 
   /// E-108: raw vignette colors; fallback roles are engineering choices.
   static const heroVignette = ThemedInnerShadows(
-    dark: [
-      SourceInnerShadow(
-        RawPaint(Color(0xFF0A0A0A), fallbackRole: 'Surface/Base'),
-        50,
-      ),
-      SourceInnerShadow(
-        RawPaint(Color(0xFF0A0A0A), fallbackRole: 'Surface/Base'),
-        120,
-      ),
-    ],
-    light: [
-      SourceInnerShadow(
-        RawPaint(Color(0xFFFFFFFF), fallbackRole: 'Alpha/White'),
-        40,
-      ),
-      SourceInnerShadow(
-        RawPaint(Color(0xFF03A7E2), fallbackRole: 'Outline/Variant'),
-        90,
-      ),
-    ],
+    dark: [SourceInnerShadow(RawPaint(Color(0xFF0A0A0A), fallbackRole: 'Surface/Base'), 50), SourceInnerShadow(RawPaint(Color(0xFF0A0A0A), fallbackRole: 'Surface/Base'), 120)],
+    light: [SourceInnerShadow(RawPaint(Color(0xFFFFFFFF), fallbackRole: 'Alpha/White'), 40), SourceInnerShadow(RawPaint(Color(0xFF03A7E2), fallbackRole: 'Outline/Variant'), 90)],
   );
 }
 
 abstract final class HomeText {
   static final featuredName = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 20,
-      fontWeight: FontWeight.w600,
-      height: 26 / 20,
-      letterSpacing: -0.8,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 20,
+        fontWeight: FontWeight.w600,
+        height: 26 / 20,
+        letterSpacing: -0.8,
+      ),
+    );
   static final cardName = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 18,
-      fontWeight: FontWeight.w600,
-      height: 24 / 18,
-      letterSpacing: -0.72,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 18,
+        fontWeight: FontWeight.w600,
+        height: 24 / 18,
+        letterSpacing: -0.72,
+      ),
+    );
   static final questName = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 20,
-      fontWeight: FontWeight.w600,
-      height: 26 / 20,
-      letterSpacing: -0.8,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 20,
+        fontWeight: FontWeight.w600,
+        height: 26 / 20,
+        letterSpacing: -0.8,
+      ),
+    );
   static final creator = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 14,
-      fontWeight: FontWeight.w600,
-      height: 18 / 14,
-      letterSpacing: -0.56,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 14,
+        fontWeight: FontWeight.w600,
+        height: 18 / 14,
+        letterSpacing: -0.56,
+      ),
+    );
   static final rewardAmount = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 12,
-      fontWeight: FontWeight.w600,
-      height: 14 / 12,
-      letterSpacing: 0,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 12,
+        fontWeight: FontWeight.w600,
+        height: 14 / 12,
+        letterSpacing: 0,
+      ),
+    );
   static final rewardUnit = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 14,
-      fontWeight: FontWeight.w400,
-      height: 18 / 14,
-      letterSpacing: -0.56,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 14,
+        fontWeight: FontWeight.w400,
+        height: 18 / 14,
+        letterSpacing: -0.56,
+      ),
+    );
   static final rewardTotal = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 14,
-      fontWeight: FontWeight.w600,
-      height: 18 / 14,
-      letterSpacing: 0,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 14,
+        fontWeight: FontWeight.w600,
+        height: 18 / 14,
+        letterSpacing: 0,
+      ),
+    );
   static final rating = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 14,
-      fontWeight: FontWeight.w600,
-      height: 18 / 14,
-      letterSpacing: 0,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 14,
+        fontWeight: FontWeight.w600,
+        height: 18 / 14,
+        letterSpacing: 0,
+      ),
+    );
   static final questStatus = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 14,
-      fontWeight: FontWeight.w600,
-      height: 18 / 14,
-      letterSpacing: -0.56,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 14,
+        fontWeight: FontWeight.w600,
+        height: 18 / 14,
+        letterSpacing: -0.56,
+      ),
+    );
   static final questStatusNumber = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 14,
-      fontWeight: FontWeight.w400,
-      height: 18 / 14,
-      letterSpacing: 0,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 14,
+        fontWeight: FontWeight.w400,
+        height: 18 / 14,
+        letterSpacing: 0,
+      ),
+    );
   static final countdownDigit = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 16,
-      fontWeight: FontWeight.w600,
-      height: 20 / 16,
-      letterSpacing: 0,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 16,
+        fontWeight: FontWeight.w600,
+        height: 20 / 16,
+        letterSpacing: 0,
+      ),
+    );
   static final countdownLabel = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 10,
-      fontWeight: FontWeight.w600,
-      height: 12 / 10,
-      letterSpacing: -0.4,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 10,
+        fontWeight: FontWeight.w600,
+        height: 12 / 10,
+        letterSpacing: -0.4,
+      ),
+    );
 
   /// E-102: the source caption has no text style; measured from node 18457:13109.
   /// Its AUTO line height is the measured caption box height.
   static final caption = BundledTypography.resolve(
-    const TextStyle(
-      fontFamily: 'Outfit',
-      package: 'p2e_design_system',
-      fontSize: 10,
-      fontWeight: FontWeight.w600,
-      height: 13 / 10,
-      letterSpacing: -0.4,
-    ),
-  );
+      const TextStyle(
+        fontFamily: 'Outfit',
+        package: 'p2e_design_system',
+        fontSize: 10,
+        fontWeight: FontWeight.w600,
+        height: 13 / 10,
+        letterSpacing: -0.4,
+      ),
+    );
 }

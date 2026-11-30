@@ -30,7 +30,42 @@ class TourStop {
 
 const tourStops = <TourStop>[
   TourStop(
+    id: 'account',
+    pad: HtmlJourneyTokens.trPad,
+    radius: HtmlJourneyTokens.trRadius,
+  ),
+  TourStop(
     id: 'wallet',
+    pad: HtmlJourneyTokens.trPad,
+    radius: HtmlJourneyTokens.trRadius,
+  ),
+  TourStop(
+    id: 'help',
+    pad: HtmlJourneyTokens.trPad,
+    radius: HtmlJourneyTokens.trRadius,
+  ),
+  TourStop(
+    id: 'stories',
+    pad: HtmlJourneyTokens.trPad,
+    radius: HtmlJourneyTokens.trRadius,
+  ),
+  TourStop(
+    id: 'events',
+    pad: HtmlJourneyTokens.trPad,
+    radius: HtmlJourneyTokens.trRadius,
+  ),
+  TourStop(
+    id: 'sponsored',
+    pad: HtmlJourneyTokens.trPad,
+    radius: HtmlJourneyTokens.trRadius,
+  ),
+  TourStop(
+    id: 'score',
+    pad: HtmlJourneyTokens.trPadCard,
+    radius: HtmlJourneyTokens.trRadiusCard,
+  ),
+  TourStop(
+    id: 'reels',
     pad: HtmlJourneyTokens.trPad,
     radius: HtmlJourneyTokens.trRadius,
   ),
@@ -40,9 +75,14 @@ const tourStops = <TourStop>[
     radius: HtmlJourneyTokens.trRadius,
   ),
   TourStop(
-    id: 'score',
-    pad: HtmlJourneyTokens.trPadCard,
-    radius: HtmlJourneyTokens.trRadiusCard,
+    id: 'competition',
+    pad: HtmlJourneyTokens.trPad,
+    radius: HtmlJourneyTokens.trRadius,
+  ),
+  TourStop(
+    id: 'streak',
+    pad: HtmlJourneyTokens.trPad,
+    radius: HtmlJourneyTokens.trRadius,
   ),
   TourStop(
     id: 'quests',
@@ -140,9 +180,12 @@ class _HomeTourState extends ConsumerState<HomeTour>
   bool get reduced => MediaQuery.disableAnimationsOf(context);
 
   BuildContext? slot(TourStop stop) {
-    final target = stop.id == 'wallet'
-        ? AppBarAnchors.wallet.currentContext
-        : TourTarget.contextFor(stop.id);
+    final target = switch (stop.id) {
+      'account' => AppBarAnchors.profile.currentContext,
+      'wallet' => AppBarAnchors.wallet.currentContext,
+      'help' => AppBarAnchors.help.currentContext,
+      _ => TourTarget.contextFor(stop.id),
+    };
     return target != null && target.mounted ? target : null;
   }
 
@@ -304,10 +347,6 @@ class _HomeTourState extends ConsumerState<HomeTour>
 
   Future<void> close() async {
     if (closing) return;
-    final home = TourTarget.contextFor('featured');
-    final homePosition = home == null
-        ? null
-        : Scrollable.maybeOf(home, axis: Axis.vertical)?.position;
     setState(() => closing = true);
     if (!reduced) await fade.forward();
     if (!mounted) return;
@@ -319,13 +358,6 @@ class _HomeTourState extends ConsumerState<HomeTour>
     pulseTimer?.cancel();
     pulse.stop();
     if (ticker.isActive) ticker.stop();
-    if (homePosition != null && homePosition.hasPixels && !reduced) {
-      await homePosition.animateTo(
-        0,
-        duration: HtmlJourneyTokens.tourMove,
-        curve: HtmlJourneyTokens.ease,
-      );
-    }
   }
 
   @override
@@ -340,9 +372,17 @@ class _HomeTourState extends ConsumerState<HomeTour>
     }
     final strings = AppLocalizations.of(context);
     final copy = [
+      (strings.homeTourAccountTitle, strings.homeTourAccountBody),
       (strings.tourWalletTitle, strings.tourWalletBody),
-      (strings.tourFeaturedTitle, strings.tourFeaturedBody),
+      (strings.homeTourHelpTitle, strings.homeTourHelpBody),
+      (strings.homeTourStoriesTitle, strings.homeTourStoriesBody),
+      (strings.homeTourEventsTitle, strings.homeTourEventsBody),
+      (strings.homeTourSponsoredTitle, strings.homeTourSponsoredBody),
       (strings.tourScoreTitle, strings.tourScoreBody),
+      (strings.homeTourReelsTitle, strings.homeTourReelsBody),
+      (strings.tourFeaturedTitle, strings.tourFeaturedBody),
+      (strings.homeTourCompetitionTitle, strings.homeTourCompetitionBody),
+      (strings.homeTourStreakTitle, strings.homeTourStreakBody),
       (strings.tourQuestsTitle, strings.tourQuestsBody),
       (strings.tourNavTitle, strings.tourNavBody),
     ];
@@ -585,9 +625,9 @@ class _Progress extends StatelessWidget {
     return Semantics(
       label: progress,
       excludeSemantics: true,
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
+      child: Wrap(
         spacing: HtmlJourneyTokens.trPillGap,
+        runSpacing: HtmlJourneyTokens.trPillGap,
         children: [
           for (var i = 0; i < count; i++)
             AnimatedContainer(

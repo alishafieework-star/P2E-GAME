@@ -798,6 +798,101 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeViewAllMissions => 'همه مأموریت‌ها';
 
   @override
+  String get homeDiscoverTitle => 'بازی‌ها را کشف کن';
+
+  @override
+  String get homeSponsoredBadge => 'حمایت‌شده';
+
+  @override
+  String get homeAdBadge => 'آگهی';
+
+  @override
+  String get homeWhyThisAd => 'چرا این آگهی؟';
+
+  @override
+  String get homeStoriesTitle => 'استوری‌ها';
+
+  @override
+  String get homeEventsTitle => 'رویدادهای زنده';
+
+  @override
+  String get homeReelsTitle => 'ریل رویدادها';
+
+  @override
+  String get homeViewAll => 'دیدن همه';
+
+  @override
+  String get homeStreakTitle => 'روند روزانه';
+
+  @override
+  String get homeStreakDetails => 'جزئیات روند';
+
+  @override
+  String get homeStreakCoinUnit => 'سکه';
+
+  @override
+  String get homeClaimReward => 'دریافت جایزه';
+
+  @override
+  String get homeItemMissing => 'این مورد در دسترس نیست.';
+
+  @override
+  String get homeTourAccountTitle => 'حساب تو';
+
+  @override
+  String get homeTourAccountBody =>
+      'پروفایل، کیف، تنظیمات و مرکز تیکت از اینجا باز می‌شود.';
+
+  @override
+  String get homeTourHelpTitle => 'راهنما در هر صفحه';
+
+  @override
+  String get homeTourHelpBody =>
+      'اگر در صفحه‌ای گیج شدی، روی ؟ بزن تا تور کوتاه همان صفحه را ببینی.';
+
+  @override
+  String get homeTourStoriesTitle => 'استوری‌ها';
+
+  @override
+  String get homeTourStoriesBody =>
+      'خبر بازی‌ها و رویدادها. دو طرف را لمس کن تا داخل استوری بروی و به پهلو بکش تا استوری بعدی بیاید.';
+
+  @override
+  String get homeTourEventsTitle => 'رویدادهای زنده';
+
+  @override
+  String get homeTourEventsBody =>
+      'تورنمنت‌ها و رویدادها خودشان عوض می‌شوند. بکش تا ورق بزنی و یکی را لمس کن تا وارد شوی.';
+
+  @override
+  String get homeTourSponsoredTitle => 'بازی‌های اسپانسر';
+
+  @override
+  String get homeTourSponsoredBody =>
+      'استودیوها برای نمایش بازی‌شان اینجا هزینه می‌کنند. «چرا این آگهی؟» دلیل دیدنش را می‌گوید.';
+
+  @override
+  String get homeTourReelsTitle => 'ریل رویدادها';
+
+  @override
+  String get homeTourReelsBody =>
+      'کلیپ کوتاه تورنمنت‌ها و رویدادها. یکی را لمس کن تا ببینی. دیدن همه فید کامل را باز می‌کند.';
+
+  @override
+  String get homeTourCompetitionTitle => 'بازی‌های رقابتی';
+
+  @override
+  String get homeTourCompetitionBody =>
+      'بازی‌های رتبه‌ای. هر برد تو را در جدول همان بازی بالاتر می‌برد.';
+
+  @override
+  String get homeTourStreakTitle => 'روند روزانه';
+
+  @override
+  String get homeTourStreakBody =>
+      'روزی یک بار چک‌این کن و سکه بگیر. بعد از چک‌این، دکمه تا نوبت بعدی شمارش معکوس می‌کند.';
+
+  @override
   String get homePlayNow => 'بازی کن';
 
   @override

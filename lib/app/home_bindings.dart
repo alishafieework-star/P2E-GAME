@@ -8,6 +8,7 @@ import '../core/storage/memory_json_store.dart';
 import '../core/time/clock.dart';
 import '../features/games/games.dart';
 import '../features/games/games_data.dart';
+import '../features/home/home_data.dart';
 import '../features/missions/missions.dart';
 import '../features/player_profile/player_profile.dart';
 import '../features/player_profile/player_profile_data.dart';
@@ -65,6 +66,11 @@ List<Override> homeBindings(AppConfig config) {
           ? FakeGamesRepository(Uri.parse(config.fakeMediaBase))
           : const RemoteGamesRepository(),
     ),
+    homeExtrasRepositoryProvider.overrideWith(
+      (_) => _useFake && config.backendMode == BackendMode.fake
+          ? FakeHomeExtrasRepository(Uri.parse(config.fakeMediaBase))
+          : const RemoteHomeExtrasRepository(),
+    ),
     ..._missions(
       config,
       http: _useFake && config.backendMode == BackendMode.fake,
@@ -116,6 +122,9 @@ List<Override> _sampleHome(AppConfig config) {
   return [
     _launchBinding(config, http: true),
     gamesRepositoryProvider.overrideWith((_) => FakeGamesRepository(media)),
+    homeExtrasRepositoryProvider.overrideWith(
+      (_) => FakeHomeExtrasRepository(media),
+    ),
     ..._missions(config, http: true),
     profileRepositoryProvider.overrideWith(
       (_) => const FakeProfileRepository(),

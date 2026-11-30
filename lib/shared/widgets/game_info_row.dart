@@ -73,6 +73,7 @@ class GameInfoRow extends StatelessWidget {
       ),
     };
     final supporting = HomeRoles.infoSupporting.resolve(context);
+    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final direction = Directionality.of(context);
     final nameDirection = contentTextDirection(name, direction);
     final creatorDirection = contentTextDirection(creator, direction);
@@ -135,9 +136,16 @@ class GameInfoRow extends StatelessWidget {
               family: AppButtonFamily.hug,
               size: AppButtonSize.small,
               type: AppButtonType.tonal,
-              backgroundColor: layout == GameInfoLayout.quest
-                  ? HomeRoles.questActionSurface.resolve(context)
-                  : null,
+              backgroundColor: switch (layout) {
+                // v2 Games Expand Card Play Now is Surface Container/Low.
+                GameInfoLayout.card => roles.color('Surface Container/Low'),
+                // v2 Mission Card Continue is Surface Container/High.
+                GameInfoLayout.quest => roles.color('Surface Container/High'),
+                GameInfoLayout.featured => null,
+              },
+              foregroundColor: layout == GameInfoLayout.featured
+                  ? null
+                  : roles.color('On Surface/Emphasis'),
               feedback: layout == GameInfoLayout.quest
                   ? AppButtonFeedback.standard
                   : AppButtonFeedback.playNow,

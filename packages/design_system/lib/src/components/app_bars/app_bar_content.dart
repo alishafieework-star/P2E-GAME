@@ -16,7 +16,9 @@ import 'app_bar_layout.dart';
 /// Transparent 64-high content, with no system inset or product side effects.
 /// Public anchor for the Home wallet. The bar does not know about the tour.
 final class AppBarAnchors {
+  static final profile = GlobalKey(debugLabel: 'appBar.profile');
   static final wallet = GlobalKey(debugLabel: 'appBar.wallet');
+  static final help = GlobalKey(debugLabel: 'appBar.help');
 }
 
 class AppBarContent extends StatelessWidget {
@@ -660,24 +662,30 @@ class _AppBarPresentation extends StatelessWidget {
             SizedBox.square(dimension: spec.actionExtent),
         ],
         final HomeAppBar home => [
-          action(
-            'profile',
-            home.profile,
-            (_, hovered) => home.leadingArtwork == null
-                ? avatar(home.avatar)
-                : _detachedBack(context, home.leadingArtwork!, hovered),
+          KeyedSubtree(
+            key: AppBarAnchors.profile,
+            child: action(
+              'profile',
+              home.profile,
+              (_, hovered) => home.leadingArtwork == null
+                  ? avatar(home.avatar)
+                  : _detachedBack(context, home.leadingArtwork!, hovered),
+            ),
           ),
           const Spacer(),
           wallet(context, home),
-          action(
-            'help',
-            home.help,
-            (_, _) => home.trailingArtwork == null
-                ? icon('help')
-                : SizedBox.square(
-                    dimension: spec.iconExtent('help'),
-                    child: home.trailingArtwork,
-                  ),
+          KeyedSubtree(
+            key: AppBarAnchors.help,
+            child: action(
+              'help',
+              home.help,
+              (_, _) => home.trailingArtwork == null
+                  ? icon('help')
+                  : SizedBox.square(
+                      dimension: spec.iconExtent('help'),
+                      child: home.trailingArtwork,
+                    ),
+            ),
           ),
         ],
         final DownloadableGameAppBar game => [

@@ -1,0 +1,160 @@
+import 'dart:math' as math;
+
+import 'package:flutter/material.dart';
+import 'package:p2e_design_system/design_system.dart';
+
+import 'package:mygame_p2e/shared/widgets/cover_image.dart';
+
+/// Cancels the TextButton padding so the token box is the hit target.
+const homeTightPress = ButtonStyle(
+  padding: WidgetStatePropertyAll(EdgeInsets.zero),
+  minimumSize: WidgetStatePropertyAll(Size.zero),
+  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+);
+
+class HomeStoryTile extends StatelessWidget {
+  const HomeStoryTile({
+    super.key,
+    required this.elementId,
+    required this.title,
+    required this.artwork,
+    required this.ringSegments,
+    required this.onPressed,
+    this.liveLabel,
+  });
+
+  final String elementId, title;
+  final ImageProvider artwork;
+  final int ringSegments;
+  final String? liveLabel;
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) {
+    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
+    final ink = roles.color('On Surface/Emphasis');
+    final live = liveLabel;
+    return PressAction(
+      onPressed: onPressed,
+      style: homeTightPress,
+      child: SizedBox(
+        width: HomeTokens.v2StoryWidth,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            SizedBox.square(
+              dimension: HomeTokens.v2StoryRing,
+              child: Stack(
+                alignment: Alignment.center,
+                children: [
+                  CustomPaint(
+                    size: const Size.square(HomeTokens.v2StoryRing),
+                    painter: _StoryRingPainter(
+                      color: roles.color('Rose/500'),
+                      segments: ringSegments,
+                    ),
+                  ),
+                  ClipOval(
+                    child: Image(
+                      image: resizedCover(
+                        context,
+                        artwork,
+                        HomeTokens.v2StoryImage,
+                      ),
+                      fit: BoxFit.cover,
+                      width: HomeTokens.v2StoryImage,
+                      height: HomeTokens.v2StoryImage,
+                      semanticLabel: title,
+                      errorBuilder: (_, _, _) => const SizedBox.expand(),
+                    ),
+                  ),
+                  if (live != null)
+                    Align(
+                      alignment: Alignment.bottomCenter,
+                      child: _LiveTag(label: live, roles: roles),
+                    ),
+                ],
+              ),
+            ),
+            const SizedBox(height: HomeTokens.v2StoryLabelGap),
+            Text(
+              title,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              textAlign: TextAlign.center,
+              style: HomeText.rewardAmount.copyWith(color: ink),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _LiveTag extends StatelessWidget {
+  const _LiveTag({required this.label, required this.roles});
+
+  final String label;
+  final SkinRoleValues roles;
+
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: roles.color('Rose/500'),
+        borderRadius: const BorderRadiusDirectional.all(
+          Radius.circular(HomeTokens.v2StoryLiveRadius),
+        ),
+        border: Border.all(
+          color: roles.color('Surface/Base'),
+          width: HomeTokens.v2StoryLiveBorder,
+        ),
+      ),
+      child: Padding(
+        padding: const EdgeInsetsDirectional.symmetric(
+          horizontal: HomeTokens.v2StoryLivePadH,
+          vertical: HomeTokens.v2StoryLivePadV,
+        ),
+        child: Text(
+          label,
+          style: HomeText.countdownLabel.copyWith(
+            color: roles.color('On Surface/Emphasis'),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _StoryRingPainter extends CustomPainter {
+  const _StoryRingPainter({required this.color, required this.segments});
+
+  final Color color;
+  final int segments;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final stroke = HomeTokens.v2StoryRingStroke;
+    final rect = (Offset.zero & size).deflate(stroke / 2);
+    final paint = Paint()
+      ..color = color
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = stroke
+      ..strokeCap = StrokeCap.round;
+    final count = segments < 1 ? 1 : segments;
+    if (count == 1) {
+      canvas.drawArc(rect, 0, math.pi * 2, false, paint);
+      return;
+    }
+    final gap = HomeTokens.v2StoryRingGap * math.pi / 180;
+    final sweep = (math.pi * 2 - gap * count) / count;
+    const start = -math.pi / 2;
+    for (var index = 0; index < count; index++) {
+      canvas.drawArc(rect, start + index * (sweep + gap), sweep, false, paint);
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant _StoryRingPainter oldDelegate) =>
+      oldDelegate.color != color || oldDelegate.segments != segments;
+}

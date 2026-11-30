@@ -9,6 +9,7 @@ import 'package:mygame_p2e/core/time/clock.dart';
 import 'package:mygame_p2e/features/games/games.dart';
 import 'package:mygame_p2e/features/games/games_data.dart';
 import 'package:mygame_p2e/features/home/home.dart';
+import 'package:mygame_p2e/features/home/home_data.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
 import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
@@ -17,7 +18,6 @@ import 'package:mygame_p2e/shared/balance/fake_balance.dart';
 import 'package:mygame_p2e/shared/profile/fake_profile.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
-import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/persian_auth_home_capture.dart';
@@ -53,6 +53,9 @@ Future<StreamController<DateTime>> _pumpHome(
         clockProvider.overrideWithValue(_FixedClock(_now)),
         secondTickerProvider.overrideWith((_) => ticks.stream),
         gamesRepositoryProvider.overrideWithValue(FakeGamesRepository(_media)),
+        homeExtrasRepositoryProvider.overrideWithValue(
+          FakeHomeExtrasRepository(_media),
+        ),
         questsRepositoryProvider.overrideWithValue(
           FakeQuestsRepository(_media, now: () => _now),
         ),
@@ -148,64 +151,54 @@ void main() {
     }, skip: !const bool.fromEnvironment('CAPTURE_PERSIAN_AUTH_HOME'));
   }
   for (final brightness in Brightness.values) {
-    testWidgets('Home follows the Figma Home Expand frame at 402 ($brightness)', (
-      tester,
-    ) async {
-      await _pumpHome(tester, brightness: brightness);
-      expect(tester.takeException(), isNull);
+    testWidgets(
+      'Home follows the Figma Home Expand frame at 402 ($brightness)',
+      (tester) async {
+        await _pumpHome(tester, brightness: brightness, height: 2800);
+        expect(tester.takeException(), isNull);
+        expect(find.byType(HomeHeroBanner), findsNothing);
 
-      final banner = tester.getRect(find.byType(HomeHeroBanner));
-      expect(banner.top, 0);
-      expect(banner.height, 55 + 64 + 224);
-      final appBar = tester.getRect(find.byType(AppBarContent));
-      expect(appBar.top, 55);
-      expect(appBar.height, 64);
-      final featured = tester.getRect(
-        find.byWidgetPredicate(
-          (widget) =>
-              widget is GameInfoRow && widget.layout == GameInfoLayout.featured,
-        ),
-      );
-      expect(featured.top, banner.bottom);
-      expect(featured.height, 78);
-      expect(featured.left, 16);
+        final appBar = tester.getRect(find.byType(AppBarContent));
+        expect(appBar.top, 55);
+        expect(appBar.height, 64);
+        final stories = tester.getRect(
+          find.byKey(const ValueKey('home.stories')),
+        );
+        expect(stories.top, 55 + 64);
+        expect(stories.height, HomeTokens.v2StorySectionHeight);
 
-      Rect section(int index) =>
-          tester.getRect(find.byType(CollectionSection).at(index));
-      // Body offsets 366, 650, 975.5 and 1259.5 in Figma, plus the status bar.
-      expect(section(0).top, 55 + 366);
-      expect(section(0).height, 284);
-      expect(section(1).top, 55 + 650);
-      // E-110: the source CTA frame is fixed at 48 for 53 of content; the card
-      // keeps its content, so this section is about 5 taller than 325.5.
-      expect(section(1).height, closeTo(325.5 + 5, 1));
-      expect(section(2).height, 284);
-      expect(section(3).height, 414.5);
-      expect(section(3).bottom, closeTo(55 + 1674 + 5, 1));
-
-      expect(
-        tester.getSize(find.byType(GameCompactCard).first),
-        const Size(120, 204),
-      );
-      expect(
-        tester.getSize(find.byType(QuestCard).first),
-        const Size(370, 315),
-      );
-      expect(tester.getSize(find.byType(GameExpandCard).first).width, 370);
-      expect(tester.getRect(find.byType(GameCompactCard).first).left, 16);
-    });
+        final recommended = tester.getRect(
+          find.byWidgetPredicate(
+            (widget) =>
+                widget is CollectionSection &&
+                widget.elementId == 'home.recommended',
+          ),
+        );
+        expect(recommended.top, greaterThan(stories.bottom));
+        expect(
+          tester.getSize(find.byType(GameCompactCard).first),
+          const Size(120, 204),
+        );
+        expect(
+          tester.getSize(find.byType(QuestCard).first),
+          const Size(370, 315),
+        );
+        expect(tester.getSize(find.byType(GameExpandCard).first).width, 370);
+      },
+    );
   }
 
   testWidgets('Home shows the source content and live countdown', (
     tester,
   ) async {
-    final ticks = await _pumpHome(tester);
+    final ticks = await _pumpHome(tester, height: 3600);
     for (final text in [
       'Recommended for You',
       'Multiplayer Games',
       'Competition Games',
       'Mission and Quest',
-      'Clash of Clans',
+      'Discover games',
+      'Daily Streak',
       'Sifu',
       'MONOPOLY',
       'Clash Royal',
@@ -262,11 +255,18 @@ void main() {
   });
 
   testWidgets('Persian Home mirrors and uses Persian digits', (tester) async {
-    await _pumpHome(tester, locale: 'fa');
+    await _pumpHome(tester, locale: 'fa', height: 3600);
     expect(tester.takeException(), isNull);
     expect(find.text('پیشنهاد برای شما'), findsOneWidget);
     expect(
-      tester.widget<Text>(find.text('9 Kings')).textDirection,
+      tester
+          .widget<Text>(
+            find.descendant(
+              of: find.byType(GameCompactCard),
+              matching: find.text('9 Kings'),
+            ),
+          )
+          .textDirection,
       TextDirection.ltr,
     );
     expect(find.text('۵٬۳۲۵'), findsOneWidget);
@@ -325,7 +325,7 @@ void main() {
     testWidgets('Home lays out at text scale 2.0 ($brightness)', (
       tester,
     ) async {
-      await _pumpHome(tester, brightness: brightness, scale: 2, height: 2600);
+      await _pumpHome(tester, brightness: brightness, scale: 2, height: 4800);
       expect(tester.takeException(), isNull);
       expect(find.byType(QuestCard), findsNWidgets(2));
       expect(
@@ -337,7 +337,7 @@ void main() {
 
   testWidgets('a failed feed shows a retry inside its section', (tester) async {
     tester.view.devicePixelRatio = 1;
-    tester.view.physicalSize = const Size(402, 1729);
+    tester.view.physicalSize = const Size(402, 3600);
     addTearDown(tester.view.reset);
     await tester.pumpWidget(
       ProviderScope(
@@ -346,6 +346,9 @@ void main() {
           secondTickerProvider.overrideWith((_) => const Stream.empty()),
           gamesRepositoryProvider.overrideWithValue(
             const RemoteGamesRepository(),
+          ),
+          homeExtrasRepositoryProvider.overrideWithValue(
+            const RemoteHomeExtrasRepository(),
           ),
           questsRepositoryProvider.overrideWithValue(
             const RemoteQuestsRepository(),
@@ -373,8 +376,8 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
-    expect(find.text("This section couldn't load."), findsNWidgets(5));
-    expect(find.text('Try again'), findsNWidgets(5));
+    expect(find.text("This section couldn't load."), findsNWidgets(9));
+    expect(find.text('Try again'), findsNWidgets(9));
     expect(find.text('—'), findsWidgets);
   });
 

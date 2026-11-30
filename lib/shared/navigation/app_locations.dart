@@ -1,6 +1,8 @@
 /// Product locations shared by features and the app shell.
 abstract final class AppLocations {
   static const home = '/home';
+  static String homeStory(String id) => '$home/story/$id';
+  static String homeReel(String id) => '$home/reel/$id';
   static const missions = '/missions';
   static const profile = '/profile';
   static const accountMenu = '/account';

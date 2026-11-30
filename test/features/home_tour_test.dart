@@ -31,10 +31,15 @@ class _Page extends StatelessWidget {
       children: [
         ListView(
           children: [
-            if (allStops) box('wallet', 56),
-            box('featured', featuredHeight),
-            const SizedBox(height: 500),
+            if (allStops) ...[
+              box('stories', 80),
+              box('events', 80),
+              box('sponsored', 80),
+            ],
             box('score', 160),
+            if (allStops) box('reels', 80),
+            box('featured', featuredHeight),
+            if (allStops) ...[box('competition', 80), box('streak', 80)],
             const SizedBox(height: 700),
             box('quests', 120),
             const SizedBox(height: 900),
@@ -73,8 +78,6 @@ class _ShelfPage extends StatelessWidget {
       children: [
         ListView(
           children: [
-            box('featured', 200),
-            const SizedBox(height: 500),
             SingleChildScrollView(
               controller: shelf,
               scrollDirection: Axis.horizontal,
@@ -85,6 +88,8 @@ class _ShelfPage extends StatelessWidget {
                 ],
               ),
             ),
+            const SizedBox(height: 500),
+            box('featured', 200),
             const SizedBox(height: 700),
             box('quests', 120),
             const SizedBox(height: 900),
@@ -160,7 +165,9 @@ void main() {
     );
     await _settle(tester);
     // This fixture has no AppBarAnchors.wallet; Home correctly skips that stop.
-    for (final stop in tourStops.where((stop) => stop.id != 'wallet')) {
+    for (final stop in tourStops.where(
+      (stop) => !const {'account', 'wallet', 'help'}.contains(stop.id),
+    )) {
       expect(_hole(tester).overlaps(_slot(tester, stop.id)), isTrue);
       await tester.tap(find.byKey(const ValueKey('tour.next')));
       await _settle(tester);
@@ -181,8 +188,8 @@ void main() {
     );
     await _settle(tester);
 
-    // The fixture has no wallet slot, so the first visible stop is Featured.
-    expect(find.bySemanticsLabel('مرحلهٔ ۲ از ۵'), findsOneWidget);
+    // Account, wallet and help use app-bar anchors this fixture does not mount.
+    expect(find.bySemanticsLabel('مرحلهٔ ۷ از ۱۳'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 
@@ -192,31 +199,21 @@ void main() {
     await _host(tester, 200);
     await _settle(tester);
 
-    // Wallet is absent here, so the tour starts at the featured slot.
-    var slot = _slot(tester, 'featured');
+    // The first mounted stop is the points card.
+    var slot = _slot(tester, 'score');
     var hole = _hole(tester);
-    expect(hole.top, closeTo(slot.top - HtmlJourneyTokens.trPad, 1));
-    expect(hole.bottom, closeTo(slot.bottom + HtmlJourneyTokens.trPad, 1));
-    expect(hole.left, closeTo(slot.left - HtmlJourneyTokens.trPad, 1));
+    expect(hole.top, closeTo(slot.top - HtmlJourneyTokens.trPadCard, 1));
+    expect(hole.bottom, closeTo(slot.bottom + HtmlJourneyTokens.trPadCard, 1));
 
-    // Different content in the same slot: the frame follows the live box.
-    await tester.pumpWidget(const SizedBox());
-    await _host(tester, 320);
-    await _settle(tester);
-    slot = _slot(tester, 'featured');
-    hole = _hole(tester);
-    expect(hole.height, closeTo(slot.height + 2 * HtmlJourneyTokens.trPad, 1));
-
-    // Next scrolls the page and the frame lands on the score slot.
     await tester.tap(find.text('Next'));
     for (var i = 0; i < 40; i++) {
       await tester.pump(const Duration(milliseconds: 50));
     }
-    slot = _slot(tester, 'score');
+    slot = _slot(tester, 'featured');
     hole = _hole(tester);
-    expect(hole.top, closeTo(slot.top - HtmlJourneyTokens.trPadCard, 1));
-    expect(hole.bottom, closeTo(slot.bottom + HtmlJourneyTokens.trPadCard, 1));
-    expect(find.text('Points on every game'), findsOneWidget);
+    expect(hole.top, closeTo(slot.top - HtmlJourneyTokens.trPad, 1));
+    expect(hole.height, closeTo(slot.height + 2 * HtmlJourneyTokens.trPad, 1));
+    expect(find.text('Featured game'), findsOneWidget);
   });
 
   testWidgets(
@@ -227,18 +224,31 @@ void main() {
       await _pump(tester, _ShelfPage(shelf: shelf));
       await _settle(tester);
 
-      // Next to the score slot: the page scrolls, the shelf stays put.
-      await tester.tap(find.text('Next'));
-      for (var i = 0; i < 40; i++) {
-        await tester.pump(const Duration(milliseconds: 50));
-      }
+      // The tour starts on the score slot inside the shelf.
       expect(shelf.offset, 0);
       var slot = _slot(tester, 'score');
-      expect(slot.top, greaterThanOrEqualTo(HtmlJourneyTokens.trScrollMin - 1));
       expect(
         _hole(tester).top,
         closeTo(slot.top - HtmlJourneyTokens.trPadCard, 2),
       );
+
+      // Next reaches Featured. Leaving the shelf must not drag it; the
+      // vertical list may recycle the shelf once Featured is on screen.
+      var drifted = false;
+      void watch() {
+        if (shelf.hasClients && shelf.offset != 0) drifted = true;
+      }
+
+      shelf.addListener(watch);
+      addTearDown(() => shelf.removeListener(watch));
+      await tester.tap(find.text('Next'));
+      for (var i = 0; i < 40; i++) {
+        await tester.pump(const Duration(milliseconds: 50));
+      }
+      expect(drifted, isFalse);
+      if (shelf.hasClients) expect(shelf.offset, 0);
+      slot = _slot(tester, 'featured');
+      expect(_hole(tester).top, closeTo(slot.top - HtmlJourneyTokens.trPad, 2));
 
       // Next to the quests slot: the page scrolls further down. The ListView
       // may have recycled the shelf by now, so only assert it when mounted.

@@ -817,6 +817,101 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeViewAllMissions => 'View All Missions';
 
   @override
+  String get homeDiscoverTitle => 'Discover games';
+
+  @override
+  String get homeSponsoredBadge => 'Sponsored';
+
+  @override
+  String get homeAdBadge => 'AD';
+
+  @override
+  String get homeWhyThisAd => 'Why this ad?';
+
+  @override
+  String get homeStoriesTitle => 'Stories';
+
+  @override
+  String get homeEventsTitle => 'Live events';
+
+  @override
+  String get homeReelsTitle => 'Event reels';
+
+  @override
+  String get homeViewAll => 'View All';
+
+  @override
+  String get homeStreakTitle => 'Daily Streak';
+
+  @override
+  String get homeStreakDetails => 'Streak details';
+
+  @override
+  String get homeStreakCoinUnit => 'coins';
+
+  @override
+  String get homeClaimReward => 'Claim Reward';
+
+  @override
+  String get homeItemMissing => 'This item is not available.';
+
+  @override
+  String get homeTourAccountTitle => 'Your account';
+
+  @override
+  String get homeTourAccountBody =>
+      'Your profile, wallet, settings and the ticket center open from here.';
+
+  @override
+  String get homeTourHelpTitle => 'Help on every page';
+
+  @override
+  String get homeTourHelpBody =>
+      'Lost on a page? Tap ? and you get a short tour of that page.';
+
+  @override
+  String get homeTourStoriesTitle => 'Stories';
+
+  @override
+  String get homeTourStoriesBody =>
+      'News from games and events. Tap the sides to move through a story, drag sideways for the next one.';
+
+  @override
+  String get homeTourEventsTitle => 'Live events';
+
+  @override
+  String get homeTourEventsBody =>
+      'Tournaments and events turn over on their own. Drag to flip through them, tap one to join.';
+
+  @override
+  String get homeTourSponsoredTitle => 'Sponsored games';
+
+  @override
+  String get homeTourSponsoredBody =>
+      'Studios pay to show these games here. \"Why this ad?\" tells you why you see them.';
+
+  @override
+  String get homeTourReelsTitle => 'Event reels';
+
+  @override
+  String get homeTourReelsBody =>
+      'Short clips from tournaments and events. Tap one to watch, View All opens the full feed.';
+
+  @override
+  String get homeTourCompetitionTitle => 'Competition games';
+
+  @override
+  String get homeTourCompetitionBody =>
+      'Ranked games. Every win moves you up that game\'s leaderboard.';
+
+  @override
+  String get homeTourStreakTitle => 'Daily streak';
+
+  @override
+  String get homeTourStreakBody =>
+      'Check in once a day to collect coins. After you check in, the button counts down to the next one.';
+
+  @override
   String get homePlayNow => 'Play Now';
 
   @override
