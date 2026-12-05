@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04T07:25:00.4388498Z",
+  "frames": 89,
+  "uniqueFrames": 89,
+  "flows": 78,
+  "uniqueFlows": 78,
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "verification": {
+    "decisions": [
+      "D-246",
+      "D-305",
+      "D-306"
+    ],
+    "platformException": "PE-009",
+    "status": "ACTUAL_API28_DENY_RETRY_ALLOW_EXACT_SERVER_PNG_AND_CLEANUP_VERIFIED",
+    "runId": "931d3d8153c7492a934d3fc8b8b10c5c",
+    "verdict": "evidence/phase-03/phase03-legacy-gallery-verdict.json",
+    "scenarios": 1,
+    "nativeChoices": 2,
+    "opensWithoutPrompt": true,
+    "denialCreatesNoImage": true,
+    "savedPngMatchesAuthenticatedServer": true,
+    "ownMediaAndPermissionStateRestored": true,
+    "ordinaryApkRestored": true,
+    "runtimeChanged": false,
+    "cameraQrDecodeVerified": false,
+    "api26Executed": false,
+    "iosVerified": false,
+    "finalSourceAccepted": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "retainedFullChecks": "D-300/D-301 unchanged product: root1836/10 skips, DS625, Viewer38",
+  "phaseGate": "IN_PROGRESS"
+}

@@ -1,0 +1,4 @@
+android\app\src\main\kotlin\ir\mci\mygame\p2e\SmsRetrieverStreamHandler.kt:30:37: warning: 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+                val status = extras.get(SmsRetriever.EXTRA_STATUS) as? Status ?: return
+                                    ^^^
+Kotlin 2.4.0 source compilation passed against Android 36 and the local Flutter embedding.

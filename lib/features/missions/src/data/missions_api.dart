@@ -1,8 +1,15 @@
 import 'dart:convert';
 
+import '../../../../shared/backend/profile_avatar_media.dart';
 import 'mission_fixture_content.dart';
 import 'player_profile_fixture.dart';
 import 'app_fixture_content.dart';
+import 'invite_fixture.dart';
+import 'profile_play_stats_fixture.dart';
+import 'settings_privacy_address_fixture.dart';
+import 'address_fixture_actions.dart';
+import 'linked_authorization_fixture.dart';
+import 'address_raster_fixture.dart';
 
 /// Temporary development contract for `/v1/missions/*` (D-197).
 ///
@@ -20,6 +27,8 @@ final class MissionsApiRequest {
     this.accountKey,
     this.accountUsername,
     this.accountContact,
+    this.accountPasswordChangedAt,
+    this.apiBase,
   });
 
   final String method;
@@ -32,6 +41,8 @@ final class MissionsApiRequest {
 
   /// Trusted host metadata after authentication, never accepted from JSON.
   final String? accountUsername, accountContact;
+  final String? accountPasswordChangedAt;
+  final Uri? apiBase;
 }
 
 final class MissionsApiResponse {
@@ -39,11 +50,13 @@ final class MissionsApiResponse {
     this.status,
     this.body, {
     this.revokeSession = false,
+    this.headers = const {},
   });
 
   final int status;
   final String body;
   final bool revokeSession;
+  final Map<String, String> headers;
 }
 
 abstract final class DevMissionsApi {
@@ -52,14 +65,82 @@ abstract final class DevMissionsApi {
   static int claimPosts = 0;
   static int appliedClaims = 0;
 
+  /// Trusted mock-host side effect after a verified deletion ACK, never an HTTP
+  /// operation that accepts a caller-supplied account id.
+  static void eraseDeletedAccount(String accountId) =>
+      _accounts.remove(accountId);
+
+  /// Trusted development-host bridge. Never exposed as a client-supplied body.
+  static Map<String, String>? deliveryAddress(String account, String id) {
+    final actor = _accounts[account];
+    if (actor == null || actor.deleted) return null;
+    final rows = actor.accountMenu['addresses'];
+    if (rows is! List) return null;
+    final matches = rows.where((row) => row is Map && row['id'] == id).toList();
+    if (matches.length != 1) return null;
+    final row = matches.single as Map;
+    if (['address', 'plaque', 'unit', 'postalCode'].any(
+      (key) => row[key] is! String || (row[key] as String).trim().isEmpty,
+    )) {
+      return null;
+    }
+    return {
+      'addressId': id,
+      'address': row['address'] as String,
+      'plaque': row['plaque'] as String,
+      'unit': row['unit'] as String,
+      'postalCode': row['postalCode'] as String,
+      if (row['phone'] is String) 'phone': row['phone'] as String,
+    };
+  }
+
+  /// Trusted fixture configuration, never an HTTP operation or client input.
+  static void configureDeviceInactivityFixture(
+    String account, {
+    required int months,
+    required List<int> allowedMonths,
+    bool writable = true,
+  }) {
+    final actor = _accounts[account];
+    if (actor == null ||
+        actor.deleted ||
+        months <= 0 ||
+        allowedMonths.isEmpty ||
+        allowedMonths.any((value) => value <= 0) ||
+        allowedMonths.toSet().length != allowedMonths.length ||
+        !allowedMonths.contains(months)) {
+      throw const FormatException('Invalid trusted inactivity fixture');
+    }
+    actor.accountMenu['inactivitySignOutMonths'] = months;
+    actor.accountMenu['inactivitySignOutPolicy'] = {
+      'variant': 'month_options_v1',
+      'writable': writable,
+      'allowedMonths': List<int>.of(allowedMonths),
+    };
+  }
+
   static void debugReset() {
     _accounts.clear();
+    DevLinkedAuthorization.reset();
+    DevAddressRasterFixture.reset();
     pageReads = 0;
     claimPosts = 0;
     appliedClaims = 0;
   }
 
   static Future<MissionsApiResponse> handle(MissionsApiRequest request) async {
+    if (request.path == '/v1/missions/account-link/browser') {
+      final result = DevLinkedAuthorization.browser(
+        request.method,
+        request.query,
+        request.body,
+      );
+      return MissionsApiResponse(
+        result.status,
+        result.body,
+        headers: result.headers,
+      );
+    }
     final token = request.accountKey;
     if (token == null || token.isEmpty) {
       return const MissionsApiResponse(401, '{"code":"unauthorized"}');
@@ -68,19 +149,104 @@ abstract final class DevMissionsApi {
     if (account.deleted) {
       return const MissionsApiResponse(401, '{"code":"unauthorized"}');
     }
+    if (request.path.startsWith('/v1/missions/account-link/')) {
+      final result = DevLinkedAuthorization.authenticated(
+        account: token,
+        menu: account.accountMenu,
+        method: request.method,
+        path: request.path,
+        body: request.body,
+        apiBase: request.apiBase ?? Uri.parse('http://127.0.0.1:8787/'),
+      );
+      return MissionsApiResponse(
+        result.status,
+        result.body,
+        headers: result.headers,
+      );
+    }
     account.mediaBase = request.mediaBase;
+    if (request.accountPasswordChangedAt case final changed?) {
+      account.accountMenu['passwordChangedAt'] = changed;
+    }
     if (request.accountUsername case final username?) {
       account.accountMenu['username'] = username;
     }
     if (request.accountContact case final contact?) {
       account.accountMenu['contact'] = contact;
     }
+    if (request.path.startsWith('/v1/missions/address-map/')) {
+      if (request.method != 'POST') {
+        return const MissionsApiResponse(405, '{"code":"method"}');
+      }
+      Object? body;
+      try {
+        body = jsonDecode(request.body);
+      } on FormatException {
+        return const MissionsApiResponse(400, '{"code":"map_input"}');
+      }
+      if (body is! Map) {
+        return const MissionsApiResponse(400, '{"code":"map_input"}');
+      }
+      final selections = account.accountMenu['addressSelections'] as List;
+      if (request.path.endsWith('/tile')) {
+        final tile = await DevAddressRasterFixture.tile(token, body);
+        return MissionsApiResponse(tile.status, tile.body);
+      }
+      // Explicit fixture lookup only: arbitrary coordinates never get invented addresses.
+      if (request.path.endsWith('/resolve')) {
+        final lat = body['latitude'], lon = body['longitude'];
+        if (body.length != 2 ||
+            lat is! num ||
+            lon is! num ||
+            !lat.isFinite ||
+            !lon.isFinite ||
+            lat < -90 ||
+            lat > 90 ||
+            lon < -180 ||
+            lon > 180) {
+          return const MissionsApiResponse(400, '{"code":"map_input"}');
+        }
+        final matches = selections
+            .where(
+              (row) =>
+                  (row as Map)['coordinate']['latitude'] == lat &&
+                  row['coordinate']['longitude'] == lon,
+            )
+            .toList();
+        return _ok({'selection': matches.isEmpty ? null : matches.single});
+      }
+      if (request.path.endsWith('/search')) {
+        final query = body['query'];
+        if (body.length != 1 ||
+            query is! String ||
+            query.trim().isEmpty ||
+            query.length > 200) {
+          return const MissionsApiResponse(400, '{"code":"map_input"}');
+        }
+        return _ok({
+          'results': selections
+              .where(
+                (row) => (row as Map)['address']
+                    .toString()
+                    .toLowerCase()
+                    .contains(query.trim().toLowerCase()),
+              )
+              .toList(),
+        });
+      }
+      return const MissionsApiResponse(404, '{"code":"not_found"}');
+    }
     if (request.path == '/v1/missions/account-actions' &&
         request.method == 'POST') {
       return account.accountAction(request.body, DateTime.now());
     }
     if (request.path == '/v1/missions/account-menu') {
-      if (request.method == 'GET') return _ok(account.accountMenu);
+      if (request.method == 'GET') {
+        return _ok({
+          ...account.accountMenuPayload,
+          'addressMapRendering': DevAddressRasterFixture.capability(token),
+        });
+      }
       if (request.method != 'POST') {
         return const MissionsApiResponse(405, '{"code":"method"}');
       }
@@ -595,6 +761,9 @@ final class _Account {
           : _Fixture.expand,
       points = _header(request, 'x-mission-fixture') == 'beta' ? 800 : 5325,
       coins = _header(request, 'x-mission-fixture') == 'beta' ? 20 : 150 {
+    for (final device in accountMenu['devices'] as List<Map<String, Object?>>) {
+      device['id'] = '$id.device.${device['kind']}';
+    }
     if (request.accountUsername case final username?) {
       accountMenu['username'] = username;
       accountMenu['displayName'] = username;
@@ -602,11 +771,81 @@ final class _Account {
     if (request.accountContact case final contact?) {
       accountMenu['contact'] = contact;
     }
+    if (_header(request, 'x-mission-fixture') == 'settings-edit-reference') {
+      accountMenu['displayName'] = 'Ardeshir Rashidi';
+      accountMenu['favouriteOptions'] = [
+        '8 Ball Pool',
+        'Chess',
+        'Clash Royale',
+        'Hokm',
+        'Clash of Clans',
+        'Backgammon',
+      ];
+      accountMenu['favourites'] = ['8 Ball Pool'];
+    }
   }
 
   final String id;
   final _Fixture fixture;
+  static int _inviteSerial = 0;
+  late final Map<String, Object?> invite = inviteFixture(
+    'MG-${(++_inviteSerial).toRadixString(36).padLeft(6, '0')}',
+    alternate: fixture == _Fixture.beta,
+  );
+  Map<String, Object?> get accountMenuPayload => {
+    ...accountMenu,
+    ...invite,
+    'activeDeviceCount': (accountMenu['devices'] as List).length,
+    'savedAddressCount': (accountMenu['addresses'] as List).length,
+    'linkedAccountCount': (accountMenu['linkedAccounts'] as List)
+        .where((value) => value['connected'] == true)
+        .length,
+    'profilePlayStats': profilePlayStatsFixture(
+      alternate: fixture == _Fixture.beta,
+    ),
+  };
   final accountMenu = <String, Object?>{
+    ...settingsPrivacyAddressFixture(),
+    'settingsSections': const [
+      {
+        'kind': 'preferences',
+        'rows': ['notifications', 'sound', 'appearance', 'language'],
+      },
+      {
+        'kind': 'play',
+        'rows': ['responsiblePlay', 'tours'],
+      },
+      {
+        'kind': 'privacyAndSecurity',
+        'rows': ['security', 'twoStep', 'devices', 'privacy', 'linkedAccounts'],
+      },
+      {
+        'kind': 'data',
+        'rows': ['storage'],
+      },
+      {
+        'kind': 'about',
+        'rows': ['support', 'legal', 'about'],
+      },
+    ],
+    'securitySections': const [
+      {
+        'kind': 'password',
+        'rows': ['changePassword'],
+      },
+      {
+        'kind': 'protection',
+        'rows': ['twoStep', 'signInAlerts'],
+      },
+      {
+        'kind': 'sessions',
+        'rows': ['devices'],
+      },
+    ],
+    'notificationsEnabled': true,
+    'soundPreset': 'custom',
+    'settingsVersion': '2.0.0',
+    'supportHours': {'start': '9:00', 'end': '21:00'},
     'displayName': 'Ardeshir Rashidi',
     'username': 'ardeshir_r2',
     'contact': '+98 935 111 2233',
@@ -625,13 +864,12 @@ final class _Account {
       {'kind': 'mobile', 'identifier': '0935 111 2233'},
     ],
     'walletActivity': _walletActivity(),
-    'inviteCode': 'MG-ARDE-7Q',
-    'inviteLink': 'https://example.com/invite/MG-ARDE-7Q',
     'inviteJoined': 4,
     'invited': 7,
     'invitePlayed': 2,
     'inviteEarned': 1000,
     'inviteRewardCoins': 500,
+    'librarySections': ['installed', 'bookmarked'],
     'installed': [
       {
         'id': 'clash_of_clans',
@@ -695,96 +933,210 @@ final class _Account {
     'discoverableByUsername': true,
     'usernameVerified': true,
     'memberSince': '2026-10-01',
+    'profileAchievementRows': ['earned', 'next'],
+    'profileAccountRows': ['games', 'wallet', 'privacy', 'settings'],
+    'installedGameCount': 1,
     'profileSections': [
       'identity',
       'stats',
+      'edit',
       'recent',
+      'playStats',
       'achievements',
       'account',
     ],
     'recentlyPlayed': [
       {
-        'id': 'clash_of_clans',
-        'title': 'Clash of Clans',
-        'artwork': 'assets/images/account_menu/clash_of_clans.jpeg',
-        'creator': 'Supercell',
-        'rating': 4.5,
-        'rewardPoints': 75,
-      },
-      {
-        'id': 'chess',
-        'title': 'Chess',
-        'artwork': 'assets/images/missions/chess.png',
-        'creator': 'My Game',
-        'rating': 4.6,
-        'rewardPoints': 120,
-      },
-      {
         'id': 'monopoly',
         'title': 'MONOPOLY',
         'artwork': 'assets/images/account_menu/monopoly.jpeg',
         'creator': 'Marmalade Game',
-        'rating': 4.7,
-        'rewardPoints': 150,
+        'rating': 4.2,
+        'rewardPoints': 250,
       },
       {
         'id': 'eight_ball_pool',
         'title': '8 Ball Pool',
         'artwork': 'assets/images/missions/pool.png',
-        'creator': 'Miniclip',
+        'creator': 'Miniclip.com',
         'rating': 4.6,
-        'rewardPoints': 200,
+        'rewardPoints': 250,
+      },
+      {
+        'id': 'chess',
+        'title': 'Chess',
+        'artwork': 'assets/images/missions/chess.png',
+        'creator': 'Chess.com',
+        'rating': 4.9,
+        'rewardPoints': 250,
+      },
+      {
+        'id': 'clash_royal',
+        'title': 'Clash Royale',
+        'artwork': 'assets/images/account_menu/clash_royale.jpeg',
+        'creator': 'Supercell',
+        'rating': 4.7,
+        'rewardPoints': 250,
       },
     ],
     'achievementGame': '8 Ball Pool',
+    'hasUnreadNotifications': true,
     'achievementCount': 11,
     'achievementTotal': 44,
+    'achievementLockedCount': 33,
+    'achievementSections': ['progress', 'earned', 'locked'],
+    'achievementProgress': 11 / 44,
     'nextAchievement': 'Score 2000 in 8 Ball Pool',
     'achievementItems': [
       {
-        'title': 'Score 1000',
+        'id': 'score-1000',
+        'title': 'Score 1,000',
+        'points': 2000,
+        'earnedDateLabel': 'Nov 12',
+        'earnedTimeLabel': '22:05',
         'detail': 'Score at least 1000 points',
         'earned': true,
         'rarity': 'Uncommon',
       },
       {
         'title': 'Leap 100m',
+        'id': 'leap-100',
+        'points': 2000,
+        'earnedDateLabel': 'Nov 12',
+        'earnedTimeLabel': '22:05',
         'detail': 'Leap at least 100m',
         'earned': true,
         'rarity': 'Rare',
       },
       {
         'title': 'Score 750',
+        'id': 'score-750',
+        'points': 2000,
+        'earnedDateLabel': 'Nov 12',
+        'earnedTimeLabel': '22:05',
         'detail': 'Score at least 750 points',
         'earned': true,
         'rarity': 'Uncommon',
       },
       {
         'title': 'Phase 5',
+        'id': 'phase-5',
+        'points': 2000,
+        'earnedDateLabel': 'Nov 12',
+        'earnedTimeLabel': '22:05',
         'detail': 'Reach Phase 5',
         'earned': true,
         'rarity': 'Uncommon',
       },
       {
         'title': 'Score 2000',
+        'id': 'score-2000',
+        'points': 2000,
+        'current': 1200,
+        'target': 2000,
+        'progress': 1200 / 2000,
         'detail': 'Score 2000 points in one run',
         'earned': false,
       },
-      {'title': 'Leap 200m', 'detail': 'Leap at least 200m', 'earned': false},
+      {
+        'id': 'leap-200',
+        'progressUnit': 'm',
+        'title': 'Leap 200m',
+        'detail': 'Leap at least 200m',
+        'earned': false,
+        'points': 2000,
+        'current': 120,
+        'target': 200,
+        'progress': 120 / 200,
+      },
     ],
     'topUpAmounts': [1000, 2000, 5000, 10000],
     'devices': [
-      {'label': 'Galaxy S23 · Android 14', 'current': true},
-      {'label': 'Chrome · Windows', 'detail': 'Tehran · 2 days ago'},
-      {'label': 'iPad · iPadOS 18', 'detail': 'Shiraz · 3 weeks ago'},
+      <String, Object?>{
+        'label': 'Galaxy A71',
+        'kind': 'phone',
+        'detail': 'My Game Android 2.0.0 · Stockholm',
+        'current': true,
+      },
+      <String, Object?>{
+        'label': 'Chrome on Windows',
+        'kind': 'desktop',
+        'detail': 'Web 2.3 · Tehran · today 13:06',
+      },
+      <String, Object?>{
+        'label': 'iPad Air',
+        'kind': 'tablet',
+        'detail': 'My Game iOS 2.0.0 · Isfahan · yesterday',
+      },
     ],
+    'inactivitySignOutMonths': 6,
+    'inactivitySignOutPolicy': {
+      'variant': 'month_options_v1',
+      'writable': true,
+      'allowedMonths': [1, 3, 6, 12],
+    },
     'linkedAccounts': [
-      {'id': 'google', 'name': 'Google', 'connected': true},
-      {'id': 'xbox', 'name': 'Xbox', 'connected': false},
-      {'id': 'playstation', 'name': 'PlayStation', 'connected': false},
+      {
+        'id': 'google',
+        'name': 'Google',
+        'connected': true,
+        'artwork': 'link',
+        'accountLabel': 'a••••@gmail.com',
+        'detail': '',
+      },
+      {
+        'id': 'xbox',
+        'name': 'Xbox',
+        'connected': true,
+        'artwork': 'xbox',
+        'accountLabel': 'ardeshir_r',
+        'detail': '',
+      },
+      {
+        'id': 'playstation',
+        'name': 'PlayStation',
+        'connected': true,
+        'artwork': 'controller',
+        'accountLabel': 'ardeshir_r',
+        'detail': '',
+      },
+      {
+        'id': 'steam',
+        'name': 'Steam',
+        'connected': false,
+        'artwork': 'controller',
+        'accountLabel': '',
+        'detail': 'Library, playtime and friends',
+      },
+      {
+        'id': 'epic',
+        'name': 'Epic Games',
+        'connected': false,
+        'artwork': 'controller',
+        'accountLabel': '',
+        'detail': 'Library and achievements',
+      },
+      {
+        'id': 'discord',
+        'name': 'Discord',
+        'connected': false,
+        'artwork': 'controller',
+        'accountLabel': '',
+        'detail': 'Friends and voice status',
+      },
+      {
+        'id': 'battlenet',
+        'name': 'Battle.net',
+        'connected': false,
+        'artwork': 'controller',
+        'accountLabel': '',
+        'detail': 'Progress in Blizzard games',
+      },
     ],
     'signInAlerts': true,
     'twoStepVerification': true,
+    'twoStepRecoveryEmailDisplay': 'a•••r@gmail.com',
+    'twoStepHasHint': true,
     'playLimits': [0, 1, 2, 4],
     'spendingLimits': [0, 100000, 250000, 500000],
     'breakDurations': [1, 7, 30],
@@ -804,6 +1156,7 @@ final class _Account {
       'displayName',
       'bio',
       'avatarTheme',
+      'avatarPhoto',
       'favourites',
       'leaderboard',
       'online',
@@ -829,6 +1182,7 @@ final class _Account {
                         value.length > 80,
                   'bio' => value is! String || value.length > 120,
                   'avatarTheme' => value is! int || value < 0 || value > 4,
+                  'avatarPhoto' => !_validProfileAvatar(value),
                   'favourites' =>
                     value is! List ||
                         value.any(
@@ -844,13 +1198,15 @@ final class _Account {
         );
       }
       accountMenu.addAll(values);
-      return _ok(accountMenu);
+      return _ok(accountMenuPayload);
     } on FormatException {
       return const MissionsApiResponse(400, '{"code":"invalid_account_menu"}');
     }
   }
 
   bool deleted = false;
+  final _revokedDeviceIds = <String>{};
+  final _addressActions = AddressFixtureActions();
 
   MissionsApiResponse accountAction(String body, DateTime now) {
     const invalid = MissionsApiResponse(
@@ -896,15 +1252,82 @@ final class _Account {
         }
         accountMenu['passwordChangedAt'] = now.toIso8601String();
       case 'signOutOtherDevices':
-        (accountMenu['devices'] as List).removeWhere(
-          (device) => device['current'] != true,
-        );
+        (accountMenu['devices'] as List<Map<String, Object?>>).removeWhere((
+          device,
+        ) {
+          if (device['current'] == true) return false;
+          _revokedDeviceIds.add(device['id'] as String);
+          return true;
+        });
+      case 'signOutDevice':
+        final id = values['id'];
+        if (id is! String || id.isEmpty) return invalid;
+        if (!_revokedDeviceIds.contains(id)) {
+          final devices = accountMenu['devices'] as List<Map<String, Object?>>;
+          final index = devices.indexWhere(
+            (device) => device['id'] == id && device['current'] != true,
+          );
+          if (index < 0) return invalid;
+          devices.removeAt(index);
+          _revokedDeviceIds.add(id);
+        }
+      case 'setDeviceInactivity':
+        final policy = accountMenu['inactivitySignOutPolicy'];
+        final months = values['months'];
+        if (values.length != 1 ||
+            months is! int ||
+            months <= 0 ||
+            policy is! Map ||
+            policy['variant'] != 'month_options_v1' ||
+            policy['writable'] != true ||
+            policy['allowedMonths'] is! List ||
+            !(policy['allowedMonths'] as List).contains(months)) {
+          return invalid;
+        }
+        accountMenu['inactivitySignOutMonths'] = months;
+      case 'disableTwoStep':
+        if (values.isNotEmpty) return invalid;
+        accountMenu['twoStepVerification'] = false;
+      case 'updatePrivacy':
+        if (values.length != 2) return invalid;
+        final field = values['field'];
+        final value = values['value'];
+        const audiences = {
+          'photo',
+          'points',
+          'activity',
+          'online',
+          'clan',
+          'friendRequests',
+          'challenges',
+          'clanInvites',
+        };
+        const toggles = {'publicLeaderboards', 'realName', 'clanRank'};
+        final valid = audiences.contains(field)
+            ? {
+                'everybody',
+                'friends',
+                'nobody',
+                if (field == 'clanInvites') 'friendsOfFriends',
+              }.contains(value)
+            : toggles.contains(field) && value is bool;
+        if (!valid) return invalid;
+        (accountMenu['profilePrivacy'] as Map<String, Object?>)[field
+                as String] =
+            value;
+      case 'saveAddress':
+        if (values.length != 2 || !_addressActions.save(accountMenu, values)) {
+          return invalid;
+        }
       case 'linkedAccount':
+        // D-274: legacy implicit connection toggles are no longer accepted.
+        return invalid;
+      case 'disconnectLinkedAccount':
         final accounts = accountMenu['linkedAccounts'] as List;
         final index = accounts.indexWhere((row) => row['id'] == values['id']);
-        if (index < 0) return invalid;
+        if (values.length != 1 || index < 0) return invalid;
         final row = accounts[index] as Map<String, Object?>;
-        row['connected'] = row['connected'] != true;
+        row['connected'] = false;
       case 'responsiblePlay':
         final key = values['key'];
         final value = values['value'];
@@ -928,12 +1351,9 @@ final class _Account {
             .add(Duration(days: days))
             .toIso8601String();
       case 'deleteAccount':
-        deleted = true;
-        accountMenu.clear();
         return const MissionsApiResponse(
-          200,
-          '{"confirmed":true}',
-          revokeSession: true,
+          409,
+          '{"code":"verification_required"}',
         );
       case 'supportMessage':
         final message = values['message'];
@@ -2169,6 +2589,14 @@ final class _Account {
       {'id': 'b', 'title': 'Rarely'},
     ],
   };
+}
+
+bool _validProfileAvatar(Object? value) {
+  try {
+    return ProfileAvatarMedia.fromJson(value).isSingleImage();
+  } on Object {
+    return false;
+  }
 }
 
 Map<String, dynamic>? _json(String raw) {

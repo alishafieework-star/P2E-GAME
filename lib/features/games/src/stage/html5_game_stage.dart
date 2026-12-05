@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:collection';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -7,6 +8,15 @@ import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import '../../../../shared/preferences/device_audio_preferences.dart';
+import '../../../../shared/preferences/device_audio_processing.dart';
+import '../../../../shared/preferences/device_audio_playback.dart';
+import '../../../../shared/preferences/device_game_audio.dart';
+import '../../../../shared/platform/game_audio_policy.dart';
+import '../../../../shared/platform/app_haptics.dart';
+import '../../../../shared/preferences/device_haptic_preferences.dart';
+import 'game_audio_bridge.dart';
+import 'game_audio_host.dart';
 import 'game_bridge_controller.dart';
 import 'active_game_sessions.dart';
 import 'stage_hud.dart';
@@ -75,15 +85,46 @@ class Html5GameStage extends ConsumerStatefulWidget {
   ConsumerState<Html5GameStage> createState() => _Html5GameStageState();
 }
 
-class _Html5GameStageState extends ConsumerState<Html5GameStage> {
+class _Html5GameStageState extends ConsumerState<Html5GameStage>
+    with WidgetsBindingObserver {
+  static int _nextPolicy = 0;
+  late final String _policyId;
+  late final GameAudioPolicyPort _policyPort;
+  StreamSubscription<bool>? _silentSubscription;
+  Future<void> _policyWrites = Future.value();
+  DeviceAudioPlayback? _playback;
+  bool _policyQueued = false;
+  bool _phoneSilent = false;
+  int _silentRevision = 0;
+  late AppLifecycleState _lifecycle;
   InAppWebViewController? _controller;
   bool _hudVisible = true;
   bool _endingForAccountChange = false;
+  bool _audioDocumentReady = false;
+  int _audioRevision = 0;
   late final void Function() _unregisterSession;
 
   @override
   void initState() {
     super.initState();
+    _policyId = 'stage-${++_nextPolicy}';
+    _policyPort = ref.read(gameAudioPolicyPortProvider);
+    _lifecycle =
+        WidgetsBinding.instance.lifecycleState ?? AppLifecycleState.resumed;
+    WidgetsBinding.instance.addObserver(this);
+    _silentSubscription = _policyPort.silentChanges.listen(
+      (silent) {
+        if (!_acceptGameEvents) return;
+        _silentRevision++;
+        _phoneSilent = silent;
+        unawaited(
+          _applyAudio(ref.read(gameAudioLevelsProvider(widget.gameId)).value),
+        );
+      },
+      onError: (Object _, StackTrace _) {
+        if (_acceptGameEvents) _failAudioHost();
+      },
+    );
     _unregisterSession = ref
         .read(activeGameSessionsProvider)
         .register(_endForAccountChange);
@@ -98,6 +139,13 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
   @override
   void dispose() {
     _endingForAccountChange = true;
+    WidgetsBinding.instance.removeObserver(this);
+    unawaited(_silentSubscription?.cancel());
+    unawaited(
+      _policyWrites
+          .then((_) => _policyPort.release(_policyId))
+          .catchError((Object _) {}),
+    );
     _unregisterSession();
     // Restore system chrome and orientation when leaving the stage.
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
@@ -122,12 +170,161 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
 
   bool get _acceptGameEvents => mounted && !_endingForAccountChange;
 
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    _lifecycle = state;
+    if (_acceptGameEvents) {
+      unawaited(
+        _applyAudio(ref.read(gameAudioLevelsProvider(widget.gameId)).value),
+      );
+    }
+  }
+
+  int _effectiveMaster(int requested) =>
+      _lifecycle == AppLifecycleState.detached
+      ? 0
+      : _playback?.master(
+              requested,
+              foreground: _lifecycle == AppLifecycleState.resumed,
+              silent: _phoneSilent,
+            ) ??
+            0;
+
+  void _configurePlayback(DeviceAudioPlayback? settings) {
+    if (settings == null || !_acceptGameEvents) return;
+    _policyQueued = true;
+    _policyWrites = _policyWrites.then((_) async {
+      if (!_acceptGameEvents) return;
+      try {
+        final silentRevision = _silentRevision;
+        final silent = await _policyPort.configure(
+          _policyId,
+          muteWhenSilent: settings.muteWhenSilent,
+        );
+        if (!_acceptGameEvents) return;
+        final applied = settings.copyWith(
+          background: settings.background && _policyPort.supportsBackground,
+        );
+        if (silentRevision == _silentRevision) _phoneSilent = silent;
+        setState(() => _playback = applied);
+        await _controller?.setSettings(
+          settings: InAppWebViewSettings(
+            allowBackgroundAudioPlaying: applied.background,
+          ),
+        );
+        if (_acceptGameEvents) {
+          await _applyAudio(
+            ref.read(gameAudioLevelsProvider(widget.gameId)).value,
+          );
+        }
+      } on Object {
+        if (_acceptGameEvents) _failAudioHost();
+      } finally {
+        _policyQueued = false;
+      }
+    });
+  }
+
+  Future<void> _applyAudio(DeviceAudioLevels? levels) async {
+    final controller = _controller;
+    final processing = ref.read(deviceAudioProcessingProvider).value;
+    if (!_acceptGameEvents ||
+        !_audioDocumentReady ||
+        controller == null ||
+        levels == null ||
+        _playback == null ||
+        processing == null) {
+      return;
+    }
+    final revision = ++_audioRevision;
+    final master = _effectiveMaster(levels[AudioVolume.master]);
+    var hostAcknowledged = false;
+    try {
+      final host = await GameAudioHost.apply(
+        master,
+        (source) => controller.evaluateJavascript(source: source),
+        mono: processing.mono,
+        background: _playback!.background,
+      );
+      if (!_acceptGameEvents || revision != _audioRevision) return;
+      if (host == null) {
+        _failAudioHost();
+        return;
+      }
+      hostAcknowledged = true;
+      var processingApplied = const <GameAudioProcessingFeature>{};
+      try {
+        processingApplied = await GameAudioBridge.configureProcessing(
+          processing,
+          (source) => controller.evaluateJavascript(source: source),
+        );
+      } on Exception {
+        // Optional processing support must not prevent ordinary channel levels.
+      }
+      if (!_acceptGameEvents || revision != _audioRevision) return;
+      final applied = await GameAudioBridge.apply(
+        // D-264: host owns Master once; optional SDK owns its separate channels.
+        levels.withLevel(AudioVolume.master, 100),
+        (source) => controller.evaluateJavascript(source: source),
+      );
+      if (!_acceptGameEvents || revision != _audioRevision) return;
+      assert(() {
+        final hostStatus =
+            (host['limitedMedia'] as int? ?? 0) > 0 ||
+                (host['limitedMonoMedia'] as int? ?? 0) > 0
+            ? 'partial'
+            : 'applied';
+        debugPrint(
+          'Host game audio $hostStatus: master=$master, mono=${host['mono']}, monoContexts=${host['monoContexts']}, limitedMonoMedia=${host['limitedMonoMedia']}, media=${host['media']}, contexts=${host['contexts']}, limitedMedia=${host['limitedMedia']}, background=${host['background']}, effectiveMaster=${host['effectiveMaster']}',
+        );
+        debugPrint(
+          'Game audio processing applied: ${processingApplied.map((feature) => '${feature.name}=${processing.spatial}').join(', ')}',
+        );
+        debugPrint(
+          'Game audio applied: ${applied.map((channel) => '${channel.name}=${channel == AudioVolume.master ? 100 : levels[channel]}').join(', ')}',
+        );
+        return true;
+      }());
+    } on Exception {
+      if (_acceptGameEvents &&
+          revision == _audioRevision &&
+          !hostAcknowledged) {
+        _failAudioHost();
+      }
+      // A channel SDK failure does not remove the already-applied host Master.
+    }
+  }
+
+  void _failAudioHost() {
+    _playback = null;
+    _audioDocumentReady = false;
+    _controller = null;
+    // Dispose the WebView instead of leaving uncontrolled audio behind an error.
+    ref.read(gameBridgeProvider.notifier).markLoadFailed();
+  }
+
   void _setupBridgeHandlers(InAppWebViewController controller) {
+    controller.addJavaScriptHandler(
+      handlerName: 'onHaptic',
+      callback: (args) async {
+        if (!_acceptGameEvents ||
+            args.length != 1 ||
+            args.first is! Map ||
+            args.first['version'] != 1 ||
+            args.first['event'] != 'impact') {
+          return;
+        }
+        await ref.read(appHapticsProvider).emit(HapticEvent.game);
+      },
+    );
     controller.addJavaScriptHandler(
       handlerName: 'onGameReady',
       callback: (_) {
         if (!_acceptGameEvents) return;
         ref.read(gameBridgeProvider.notifier).markReady();
+        unawaited(
+          _applyAudio(ref.read(gameAudioLevelsProvider(widget.gameId)).value),
+        );
       },
     );
 
@@ -184,8 +381,48 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
 
   @override
   Widget build(BuildContext context) {
+    ref.watch(deviceHapticSettingsProvider);
+    ref.listen(gameAudioLevelsProvider(widget.gameId), (_, next) {
+      unawaited(_applyAudio(next.value));
+    });
+    ref.listen(deviceAudioProcessingProvider, (_, next) {
+      unawaited(
+        _applyAudio(ref.read(gameAudioLevelsProvider(widget.gameId)).value),
+      );
+    });
+    ref.listen(
+      deviceAudioPlaybackProvider,
+      (_, next) => _configurePlayback(next.value),
+    );
     final strings = AppLocalizations.of(context);
     final session = ref.watch(gameBridgeProvider);
+    final audioSupport = ref.watch(gameAudioDocumentStartProvider);
+    final processing = ref.watch(deviceAudioProcessingProvider);
+    final playback = ref.watch(deviceAudioPlaybackProvider);
+    final gameLevels = ref.watch(gameAudioLevelsProvider(widget.gameId));
+    if (_playback == null &&
+        !_policyQueued &&
+        !session.loadFailed &&
+        playback.value != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (_playback == null && !_policyQueued && _acceptGameEvents) {
+          _configurePlayback(playback.value);
+        }
+      });
+    }
+    if (!session.loadFailed &&
+        !audioSupport.isLoading &&
+        (audioSupport.hasError ||
+            audioSupport.value == false ||
+            processing.hasError ||
+            gameLevels.hasError ||
+            playback.hasError)) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (_acceptGameEvents && !ref.read(gameBridgeProvider).loadFailed) {
+          _failAudioHost();
+        }
+      });
+    }
     final pageBg = GameDetailsRoles.page.resolve(context);
     final emphasisColor = GameDetailsRoles.emphasis.resolve(context);
 
@@ -195,39 +432,78 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
         fit: StackFit.expand,
         children: [
           // ── WebView ────────────────────────────────────────────────────────
-          InAppWebView(
-            initialFile: widget.url.scheme == 'asset' ? widget.url.path : null,
-            initialUrlRequest: widget.url.scheme != 'asset'
-                ? URLRequest(url: WebUri.uri(widget.url))
-                : null,
-            initialSettings: InAppWebViewSettings(
-              javaScriptEnabled: true,
-              mediaPlaybackRequiresUserGesture: false,
-              allowsInlineMediaPlayback: true,
-              transparentBackground: true,
-              useHybridComposition: true,
-              supportZoom: false,
-              disableContextMenu: true,
-              hardwareAcceleration: true,
-              domStorageEnabled: true,
-              databaseEnabled: true,
-              mixedContentMode: MixedContentMode.MIXED_CONTENT_ALWAYS_ALLOW,
-              javaScriptCanOpenWindowsAutomatically: false,
-            ),
-            shouldOverrideUrlLoading: (controller, navigationAction) async {
-              return NavigationActionPolicy.ALLOW;
-            },
-            onWebViewCreated: (controller) {
-              if (!_acceptGameEvents) return;
-              _controller = controller;
-              _setupBridgeHandlers(controller);
-            },
-            onLoadStop: (controller, url) {
-              if (!_acceptGameEvents) return;
-              ref.read(gameBridgeProvider.notifier).markReady();
-              // Inject CSS reset to prevent layout jitter, zooming or text selection
-              controller.evaluateJavascript(
-                source: '''
+          if (!session.loadFailed &&
+              _playback != null &&
+              !audioSupport.isLoading &&
+              !audioSupport.hasError &&
+              audioSupport.value == true)
+            InAppWebView(
+              initialUserScripts: UnmodifiableListView([
+                UserScript(
+                  groupName: 'mygame.host-audio',
+                  source: GameAudioHost.install(
+                    processing.value == null
+                        ? 0
+                        : _effectiveMaster(
+                            ref
+                                    .read(
+                                      gameAudioLevelsProvider(widget.gameId),
+                                    )
+                                    .value?[AudioVolume.master] ??
+                                0,
+                          ),
+                    mono: processing.value?.mono ?? false,
+                    background: _playback?.background ?? false,
+                  ),
+                  injectionTime: UserScriptInjectionTime.AT_DOCUMENT_START,
+                  forMainFrameOnly: false,
+                ),
+              ]),
+              initialFile: widget.url.scheme == 'asset'
+                  ? widget.url.path
+                  : null,
+              initialUrlRequest: widget.url.scheme != 'asset'
+                  ? URLRequest(url: WebUri.uri(widget.url))
+                  : null,
+              initialSettings: InAppWebViewSettings(
+                javaScriptEnabled: true,
+                mediaPlaybackRequiresUserGesture: false,
+                allowsInlineMediaPlayback: true,
+                allowBackgroundAudioPlaying: _playback?.background ?? false,
+                transparentBackground: true,
+                useHybridComposition: true,
+                supportZoom: false,
+                disableContextMenu: true,
+                hardwareAcceleration: true,
+                domStorageEnabled: true,
+                databaseEnabled: true,
+                mixedContentMode: MixedContentMode.MIXED_CONTENT_ALWAYS_ALLOW,
+                javaScriptCanOpenWindowsAutomatically: false,
+              ),
+              shouldOverrideUrlLoading: (controller, navigationAction) async {
+                return NavigationActionPolicy.ALLOW;
+              },
+              onWebViewCreated: (controller) {
+                if (!_acceptGameEvents) return;
+                _controller = controller;
+                _setupBridgeHandlers(controller);
+              },
+              onLoadStart: (_, _) {
+                _audioDocumentReady = false;
+                _audioRevision++;
+              },
+              onLoadStop: (controller, url) {
+                if (!_acceptGameEvents) return;
+                _audioDocumentReady = true;
+                unawaited(
+                  _applyAudio(
+                    ref.read(gameAudioLevelsProvider(widget.gameId)).value,
+                  ),
+                );
+                ref.read(gameBridgeProvider.notifier).markReady();
+                // Inject CSS reset to prevent layout jitter, zooming or text selection
+                controller.evaluateJavascript(
+                  source: '''
                 (function() {
                   var style = document.createElement('style');
                   style.textContent = [
@@ -243,20 +519,20 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
                   document.head.appendChild(style);
                 })();
               ''',
-              );
-            },
-            onReceivedError: (_, request, _) {
-              if (!_acceptGameEvents) return;
-              if (request.isForMainFrame ?? false) {
-                ref.read(gameBridgeProvider.notifier).markLoadFailed();
-              }
-            },
-            onConsoleMessage: (controller, consoleMessage) {
-              debugPrint(
-                'GameJS: [${consoleMessage.messageLevel}] ${consoleMessage.message}',
-              );
-            },
-          ),
+                );
+              },
+              onReceivedError: (_, request, _) {
+                if (!_acceptGameEvents) return;
+                if (request.isForMainFrame ?? false) {
+                  ref.read(gameBridgeProvider.notifier).markLoadFailed();
+                }
+              },
+              onConsoleMessage: (controller, consoleMessage) {
+                debugPrint(
+                  'GameJS: [${consoleMessage.messageLevel}] ${consoleMessage.message}',
+                );
+              },
+            ),
 
           // ── HUD Overlay ────────────────────────────────────────────────────
           if (_hudVisible)
@@ -347,6 +623,26 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage> {
                         size: AppButtonSize.medium,
                         type: AppButtonType.tonal,
                         onPressed: () {
+                          ref.invalidate(gameAudioDocumentStartProvider);
+                          if (ref
+                              .read(deviceGameAudioOverridesProvider)
+                              .hasError) {
+                            ref.invalidate(deviceGameAudioOverridesProvider);
+                          }
+                          if (ref.read(deviceAudioLevelsProvider).hasError) {
+                            ref.invalidate(deviceAudioLevelsProvider);
+                          }
+                          if (ref
+                              .read(deviceAudioProcessingProvider)
+                              .hasError) {
+                            ref.invalidate(deviceAudioProcessingProvider);
+                          }
+                          if (ref.read(deviceAudioPlaybackProvider).hasError) {
+                            ref.invalidate(deviceAudioPlaybackProvider);
+                          }
+                          _configurePlayback(
+                            ref.read(deviceAudioPlaybackProvider).value,
+                          );
                           ref.read(gameBridgeProvider.notifier).reset();
                           _controller?.reload();
                         },

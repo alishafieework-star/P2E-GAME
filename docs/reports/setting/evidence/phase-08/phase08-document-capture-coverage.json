@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-05",
+  "decisions": [
+    "D-315",
+    "D-320",
+    "D-321",
+    "D-322",
+    "PE-017",
+    "E-147"
+  ],
+  "status": "IN_PROGRESS_FIVE_SOURCE_COMPOSITIONS_AND_NATIVE_DOCUMENT_HTTP_CONTROLLER",
+  "phasePassClaimed": false,
+  "sourceFrames": 89,
+  "sourceFlows": 78,
+  "phase08RequiredFrames": 17,
+  "compositionsImplemented": [
+    "23168:227000",
+    "23168:227053",
+    "23168:227083",
+    "23168:227131",
+    "23168:227181"
+  ],
+  "liveEntryEnabled": false,
+  "newSourceAssets": 7,
+  "originalAccountArtworksVerified": 175,
+  "retainedCameraControlsNotIntegrated": 4,
+  "sourceOverlayPending": "Camera guide/scrim sublayer export requires Figma reauthentication; four exact controls downloaded from retained source URLs; no sample card or invented overlay substituted",
+  "functional": [
+    "Front capture/selection stays local until Yes continue",
+    "Server-supplied JPEG/PNG and max bytes, canceled/invalid/oversize preservation",
+    "Immutable lost-upload response Retry and ACK-only front/back progression",
+    "Late actor/permission/picker/retake guards",
+    "Background stops preview, preserves reviewed photo, blocks new capture/upload until authoritative resume",
+    "Exact MemoryImage evicted from shared cache on replacement/disposal",
+    "SDK operation retirement drains pending start/capture/finish and owned temporary result before disposal",
+    "Native actual rear camera/source Review/HTTP front+back ACK reaches Selfie tips, no KYC result granted"
+  ],
+  "checks": {
+    "documentLifecycleAndSurfacePassed": 25,
+    "sdkOwnershipTests": 3,
+    "rootPassed": 1982,
+    "rootExistingSkips": 10,
+    "designSystemPassed": 625,
+    "viewerPassed": 38,
+    "analysesClean": 3,
+    "architecturePassed": true,
+    "formatSourceFiles": 1156,
+    "formatChanges": 0,
+    "agentFilesChecked": 36,
+    "tokenGeneratorsVerified": true,
+    "nativeCasesPassed": 2,
+    "native": "phase08-document-camera-native-verdict.json"
+  },
+  "visual": {
+    "frontTips": "runtime/phase08-front-tips.png",
+    "frontReview": "runtime/phase08-front-review.png",
+    "selfieTips": "runtime/phase08-selfie-tips.png",
+    "source": "source/23168-227083.png;23168-227131.png;23168-227181.png",
+    "status": "source geometry/actions tested and captures inspected; not final native/source acceptance",
+    "reviewMedia": "explicit display-only synthetic JPEG in widget evidence; actual native JPEG used separately in native HTTP probe",
+    "confirmedGeometry": "source wizard heights16.01/28.01; front hero134.01/200; selfie146.01/210; photo42,158.01,318x200; primary width370 and y796/850;320px2x EN/RTL scroll checked",
+    "residual": "low heavier font raster still unaccepted; no phase-wide D236 tolerance"
+  },
+  "remaining": [
+    "Actual complete route/transition coordinator and Account/Shop activation",
+    "Camera guide/scrim/control source integration and explanation/error/Retry/settings UI",
+    "Actual route lifecycle hooks, Deny/revocation/native Profile Photo regression",
+    "Front-camera hardware capture and physical centre-left-right calibration",
+    "Face stream/quality/ring/head motion, server recording and clip ACK",
+    "Split first/last name source form, ID details keyboard and Solar Hijri date sheet",
+    "Checking and all server-selected results, backend Account/Shop projections, real caller return",
+    "Automatic document-quality detection is not implemented by manual capture/mock envelopes",
+    "Intro motion, iOS, production contract and final visual/flow gates",
+    "Earlier incomplete phase obligations remain unchanged"
+  ],
+  "auditSha256": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262",
+  "prdSha256": "a5ee9f1639daffc59595c1212bf6e5677bf16f0e42bb10b1d39385b773b407db",
+  "checkedAt": "2026-12-05T05:45:50.234Z"
+}

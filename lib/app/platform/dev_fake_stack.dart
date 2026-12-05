@@ -75,8 +75,16 @@ Future<HttpServer> bindDevApiServer({
           body: body,
           mediaBase: mediaBase.replaceAll(RegExp(r'/+$'), ''),
           accountKey: identity?['id'],
+          apiBase: request.requestedUri.replace(
+            path: '/',
+            query: '',
+            fragment: '',
+          ),
           accountUsername: identity?['username'],
           accountContact: identity?['contact'],
+          accountPasswordChangedAt: account == null
+              ? null
+              : DevOtpApi.passwordChangedAtForSession(account),
         ),
       );
       if (response.revokeSession && account != null) {
@@ -84,12 +92,16 @@ Future<HttpServer> bindDevApiServer({
       }
       request.response.statusCode = response.status;
       request.response.headers.contentType = ContentType.json;
+      response.headers.forEach(request.response.headers.set);
       request.response.write(response.body);
       await request.response.close();
       return;
     }
     if (request.uri.path.startsWith('/v1/shop')) {
       final token = _sessionToken(request);
+      final accountId = token == null
+          ? null
+          : DevOtpApi.identityForSession(token)?['id'];
       final response = DevShopApi.handle(
         ShopApiRequest(
           method: request.method,
@@ -97,9 +109,10 @@ Future<HttpServer> bindDevApiServer({
           query: request.uri.queryParameters,
           mediaBase: mediaBase.replaceAll(RegExp(r'/+$'), ''),
           body: body,
-          accountKey: token == null
+          accountKey: accountId,
+          resolveDeliveryAddress: accountId == null
               ? null
-              : DevOtpApi.identityForSession(token)?['id'],
+              : (id) => DevMissionsApi.deliveryAddress(accountId, id),
         ),
       );
       request.response.statusCode = response.status;
@@ -116,6 +129,9 @@ Future<HttpServer> bindDevApiServer({
         authToken: _sessionToken(request),
       ),
     );
+    if (response.deletedAccountId case final deleted?) {
+      DevMissionsApi.eraseDeletedAccount(deleted);
+    }
     request.response.statusCode = response.status;
     response.headers.forEach(request.response.headers.set);
     request.response.headers.contentType = ContentType.json;

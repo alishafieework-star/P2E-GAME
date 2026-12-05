@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "figmaAccess": "read-only",
+  "nativeKeyboard": "excluded from app pixel comparison; actual Android execution recorded separately",
+  "records": [
+    {
+      "nodeId": "23168:226214",
+      "source": "source/226214.png",
+      "runtime": "runtime/phase06-linked-accounts.png",
+      "comparison": "runtime/phase06-linked-accounts-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:226241",
+      "source": "source/226241.png",
+      "runtime": "runtime/phase06-linked-choose.png",
+      "comparison": "runtime/phase06-linked-choose-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:226364",
+      "source": "source/226364.png",
+      "runtime": "runtime/phase06-linked-disconnect.png",
+      "comparison": "runtime/phase06-linked-disconnect-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:226335",
+      "source": "source/226335.png",
+      "runtime": "runtime/phase06-linked-success.png",
+      "comparison": "runtime/phase06-linked-success-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    }
+  ]
+}

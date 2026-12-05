@@ -2,6 +2,8 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:crypto/crypto.dart';
+
 import '../../core/diagnostics/app_logger.dart';
 import '../../core/errors/app_failure.dart';
 import '../../shared/backend/json_transport.dart';
@@ -45,6 +47,55 @@ final class IoJsonTransport implements JsonHttpTransport {
 
   /// Stale work guard for the composition root; never authentication authority.
   int get sessionRevision => _sessionRevision;
+
+  /// D-311: an opaque local fence, never authentication proof. No token leaves
+  /// this transport or is written into the cleanup receipt.
+  String _credentialFingerprint() {
+    final hosts = _jar.keys.toList()..sort();
+    return sha256
+        .convert(
+          utf8.encode(
+            jsonEncode({
+              for (final host in hosts)
+                host: {
+                  for (final name in sessionCookieNames)
+                    if (_jar[host]![name] != null) name: _jar[host]![name],
+                },
+            }),
+          ),
+        )
+        .toString();
+  }
+
+  static final emptyCredentialFingerprint = sha256
+      .convert(utf8.encode('{}'))
+      .toString();
+
+  Future<String> credentialFingerprint() async {
+    await _ready;
+    await _credentialWrites;
+    return _credentialFingerprint();
+  }
+
+  /// Compare and clear in the same credential-write queue. A newer adoption
+  /// cannot be erased after an asynchronous fingerprint precheck.
+  Future<bool> clearSessionIfFingerprint(
+    Set<String> accepted, {
+    required bool Function() canCommit,
+  }) async {
+    await _ready;
+    return _serializeCredentials(() async {
+      if (!canCommit() || !accepted.contains(_credentialFingerprint())) {
+        return false;
+      }
+      _sessionRevision++;
+      _jar.clear();
+      _client.close(force: true);
+      _client = _clientFactory();
+      await _cookies?.clear();
+      return true;
+    });
+  }
 
   void close() {
     _requestEpoch++;

@@ -1,4 +1,5 @@
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 typedef PageTourStop = (String target, String title, String body);
@@ -9,6 +10,7 @@ class PageTourPlan {
     required this.id,
     required this.preferenceNamespace,
     required this.elementPrefix,
+    required this.replayPage,
     required this.stops,
     this.routePath,
     this.wide = false,
@@ -18,6 +20,7 @@ class PageTourPlan {
   });
 
   final String id, preferenceNamespace, elementPrefix;
+  final ReplayTourPage replayPage;
   final String? routePath;
   final bool wide, compactProgress;
   final int? compactFocusStep;

@@ -198,15 +198,50 @@ void main() {
             ? productSkin.dark.surfaceContainerHigh
             : null,
       );
-      final menu = usage == AccountMenuAvatarUsage.identityCard;
+      final (
+        extent,
+        fontSize,
+        lineHeight,
+        tracking,
+        sourceNode,
+      ) = switch (usage) {
+        AccountMenuAvatarUsage.identityCard => (
+          48.0,
+          22.0,
+          28.0,
+          -.88,
+          '23168:224122',
+        ),
+        AccountMenuAvatarUsage.accountSwitcher => (
+          40.0,
+          18.0,
+          24.0,
+          -.72,
+          '23168:224251',
+        ),
+        AccountMenuAvatarUsage.profile => (
+          96.0,
+          24.0,
+          30.0,
+          -.96,
+          '23168:224353',
+        ),
+        AccountMenuAvatarUsage.editProfile => (
+          96.0,
+          24.0,
+          30.0,
+          -.96,
+          '23168:224762',
+        ),
+      };
       expect(
         tester.getSize(find.byType(AccountMenuAvatar)),
-        Size.square(menu ? 48 : 40),
+        Size.square(extent),
       );
       final text = tester.widget<Text>(find.text('A'));
-      expect(text.style!.fontSize, menu ? 22 : 18);
-      expect(text.style!.height, menu ? 28 / 22 : 24 / 18);
-      expect(text.style!.letterSpacing, menu ? -.88 : -.72);
+      expect(text.style!.fontSize, fontSize);
+      expect(text.style!.height, lineHeight / fontSize);
+      expect(text.style!.letterSpacing, tracking);
       final identity = tester.widget<ElementIdentity>(
         find.byType(ElementIdentity),
       );
@@ -217,7 +252,7 @@ void main() {
         find.byKey(const ValueKey('instances.capture')),
         'settings-v2-avatar-${usage.name}-en-1x',
         configuration: {
-          'sourceNode': menu ? '23168:224122' : '23168:224251',
+          'sourceNode': sourceNode,
           'theme': 'dark',
           'locale': 'en',
           'scale': 1,

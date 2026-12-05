@@ -1,0 +1,11 @@
+00:00 +0: loading D:/projects/My-Game/test/shared/preferences/device_game_audio_test.dart
+00:00 +0: D:/projects/My-Game/test/shared/preferences/device_game_audio_test.dart: per-game gain never bypasses global mute or changes Menu
+00:00 +1: D:/projects/My-Game/test/shared/preferences/device_game_audio_test.dart: serialized updates persist separately and use-global removes only selected game
+00:00 +2: D:/projects/My-Game/test/shared/preferences/device_game_audio_test.dart: write failure retains confirmed state and unchanged Retry works
+00:00 +3: D:/projects/My-Game/test/shared/preferences/device_game_audio_test.dart: corrupt saved entries are rejected without corrupting valid game settings
+00:00 +4: D:/projects/My-Game/test/shared/preferences/device_game_audio_test.dart: effective output waits for restoration, updates only selected ID and stays device-local
+00:00 +5: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game editor Cancel Retry Save reset and2x layout rtl=false
+00:00 +6: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game editor Cancel Retry Save reset and2x layout rtl=false
+00:00 +7: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game editor Cancel Retry Save reset and2x layout rtl=false
+00:01 +8: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game editor Cancel Retry Save reset and2x layout rtl=true
+00:01 +9: All tests passed!

@@ -1,0 +1,49 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-402-1x
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-402-1x
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-2x
+00:01 +3: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-402-2x
+00:01 +4: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-fa-402-1x
+00:01 +5: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-fa-402-1x
+00:01 +6: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-fa-402-2x
+00:01 +7: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-fa-402-2x
+00:01 +8: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-320-1x
+00:01 +9: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-320-1x
+00:01 +10: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-320-2x
+00:01 +11: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-320-2x
+00:01 +12: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-fa-320-1x
+00:01 +13: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-fa-320-1x
+00:01 +14: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-fa-320-2x
+00:01 +15: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-fa-320-2x
+00:01 +16: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: server order, omission and variable game count
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      Iterable.single (dart:core/iterable.dart:694:13)
+#4      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#5      _open (file:///D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart:96:28)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart:186:5)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  server order, omission and variable game count
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +16 -1: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: server order, omission and variable game count [E]
+  Test failed. See exception logs above.
+  The test description was: server order, omission and variable game count
+  
+00:02 +16 -1: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: server order, omission and variable game count

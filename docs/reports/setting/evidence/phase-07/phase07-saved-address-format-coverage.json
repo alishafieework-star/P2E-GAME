@@ -1,0 +1,113 @@
+{
+  "checkedAt": "2026-12-04T15:48:11.0374834Z",
+  "verification": {
+    "decision": "D-312",
+    "date": "2026-12-04",
+    "status": "SOURCE_SAVED_ADDRESS_DISPLAY_GROUPING_AND_RAW_WIRE_PRESERVATION_VERIFIED",
+    "sourceNode": "23168:227315",
+    "sourceChildren": [
+      "I23168:227323;20604:215",
+      "I23168:227323;20604:217"
+    ],
+    "figmaAccess": "READ_ONLY",
+    "sourceScreenshotByteIdentical": true,
+    "sourcePostalGrouping": "5/5",
+    "sourceLocalMobileGrouping": "4/3/4",
+    "unsupportedPhoneStructuresPreserved": true,
+    "localeDigitConversion": "existing shared digits contract",
+    "modelCacheAndWireUnchanged": true,
+    "sharedCardStyledOrChanged": false,
+    "layer": "shared pure formatter and feature display caller; existing layer2 card unchanged",
+    "newDsWidgets": 0,
+    "newTokens": 0,
+    "newArtwork": 0,
+    "fontWeightOrAssetsChanged": false,
+    "focusedRouteAndFormatterCases": 90,
+    "finalScrolled2xCases": 2,
+    "caseCountsOverlap": true,
+    "rootTests": 1852,
+    "rootExistingSkips": 10,
+    "dsTests": 625,
+    "viewerTests": 38,
+    "analysesClean": true,
+    "formattedSourceFiles": 1115,
+    "formatChanges": 0,
+    "architecturePassed": true,
+    "agentFilesChecked": 36,
+    "diagnosticCapturesInspected": 5,
+    "comparisonInspected": true,
+    "rasterResidualSeverity": "low, not accepted",
+    "nativeFormattedCardScenarioRun": false,
+    "currentOrdinaryApkSha256": "75e502695d64ce5d59b3819f601ca695f4dd88ce3b4818b1334b9b94ecf82cce",
+    "ordinaryBuildAndInstallVerified": true,
+    "permissionsUnchanged": true,
+    "applicationDataCleared": false,
+    "persianReleased": false,
+    "newLightCreated": false,
+    "iosVerified": false,
+    "sourceVisualAccepted": false,
+    "phaseStatus": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-07/phase07-saved-address-format-coverage.json",
+      "evidence/phase-07/runtime/phase07-addresses-d312-comparison.png",
+      "evidence/phase-07/phase07-saved-address-format-focused.log",
+      "evidence/phase-07/phase07-saved-address-format-scrolled-2x.log",
+      "evidence/phase-07/phase07-saved-address-format-ordinary-apk.json"
+    ]
+  },
+  "sourceSha256": {
+    "previousPhaseReport": "75E3675F69628BFD6E00F089992851ED12D0E26AC9346A38981E54EBE04B6F50",
+    "retainedSourcePng": "7A5936854871586B7F92F204F874A1D59FD02F566E305E2A6220E83E10C62308",
+    "prd": "A65F4856C5135E80B4859335AEC2E388C64DCFFACF2CDF04428C1D28526445F9",
+    "sourcePng": "7A5936854871586B7F92F204F874A1D59FD02F566E305E2A6220E83E10C62308",
+    "audit": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262"
+  },
+  "checks": {
+    "architecture": "phase07-saved-address-format-architecture.log",
+    "build": "phase07-saved-address-format-build.log",
+    "focused": "phase07-saved-address-format-focused.log",
+    "agents": "phase07-saved-address-format-agent-sync.log",
+    "viewer": "phase07-saved-address-format-viewer-tests.log",
+    "format": "phase07-saved-address-format-format.log",
+    "finalScrolledCases": "phase07-saved-address-format-scrolled-2x.log",
+    "root": "phase07-saved-address-format-root-tests.log",
+    "analysis": [
+      "phase07-saved-address-format-analysis.log",
+      "phase07-saved-address-format-ds-analysis.log",
+      "phase07-saved-address-format-viewer-analysis.log",
+      "phase07-saved-address-format-final-test-analysis.log"
+    ],
+    "ds": "phase07-saved-address-format-ds-tests.log"
+  },
+  "comparison": {
+    "right": "Flutter",
+    "left": "Figma",
+    "runtime": "runtime/phase07-addresses-d312.png",
+    "reason": "Display grouping aligned; existing low font raster and whole-phase/provider/iOS acceptance remain open",
+    "source": "source/address-list-227315-2026-12-04.png",
+    "sourceCrop": [
+      0,
+      54,
+      402,
+      808
+    ],
+    "accepted": false,
+    "comparison": "runtime/phase07-addresses-d312-comparison.png"
+  },
+  "finalTestChange": "Only bounded recipient-scroll assertions/captures added after the complete run; both affected existing cases pass and final scoped analysis is clean. Product runtime was unchanged after complete checks.",
+  "phasePassClaimed": false,
+  "phase08Started": false,
+  "goldenBaselinesChanged": false,
+  "commitOrPush": false,
+  "finalChecks": {
+    "phaseGate": "IN_PROGRESS",
+    "scrolledENAndRTLImagesInspected": true,
+    "sourceFlows": 78,
+    "finalFourSourceFilesFormatChanges": 0,
+    "auditUnchanged": true,
+    "allTestRunnerExits": 0,
+    "sourceFrames": 89,
+    "checkedAt": "2026-12-04T15:49:02.8919557Z",
+    "visualAccepted": false
+  }
+}

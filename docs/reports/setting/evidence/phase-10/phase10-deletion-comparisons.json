@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-04",
+  "figmaAccess": "read-only",
+  "left": "Figma",
+  "right": "Flutter",
+  "nativeKeyboard": "not drawn; app area only",
+  "records": [
+    {
+      "sourceNode": "23168:229349",
+      "source": "source/23168-229349.png",
+      "runtime": "runtime/phase10-deletion-intro.png",
+      "comparison": "runtime/phase10-deletion-intro-comparison.png",
+      "sourceSha256": "f76722fc9dd39f16016cb0c83bc921af55be3f426ac324808362f03623078ab0",
+      "runtimeSha256": "9470486b95f41047609642eb762e2a92f4cedeb38cf078a4cc01018414ddcc9c",
+      "appCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "verdict": "Requires final acceptance; dynamic payload/cooldown and E-146 copy may differ. Fixture gateway and insets do not prove native or full-stack deletion."
+    },
+    {
+      "sourceNode": "23168:229193",
+      "source": "source/23168-229193.png",
+      "runtime": "runtime/phase10-deletion-reason-route.png",
+      "comparison": "runtime/phase10-deletion-reason-route-comparison.png",
+      "sourceSha256": "bf001d79868d3574ae3aee3064458a22308d3eb3f0aef4c2295ae327bf1549f6",
+      "runtimeSha256": "cafb4a5b05e59130b83e7e77363f5a3e0ef1adb96bc7a24af1bffa1281cd9819",
+      "appCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "verdict": "Requires final acceptance; dynamic payload/cooldown and E-146 copy may differ. Fixture gateway and insets do not prove native or full-stack deletion."
+    },
+    {
+      "sourceNode": "23168:229225",
+      "source": "source/23168-229225.png",
+      "runtime": "runtime/phase10-deletion-confirm.png",
+      "comparison": "runtime/phase10-deletion-confirm-comparison.png",
+      "sourceSha256": "658406c1fc8537b861c508adfdd0b35e84fb3081048167f54678c4328e9fe666",
+      "runtimeSha256": "b39795391ff01b6089679f58ea1e3f7a0a36a4f59877c2328b695b015c9cf60d",
+      "appCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "verdict": "Requires final acceptance; dynamic payload/cooldown and E-146 copy may differ. Fixture gateway and insets do not prove native or full-stack deletion."
+    },
+    {
+      "sourceNode": "23168:229247",
+      "source": "source/23168-229247.png",
+      "runtime": "runtime/phase10-deletion-code-empty.png",
+      "comparison": "runtime/phase10-deletion-code-empty-comparison.png",
+      "sourceSha256": "751894bb3a6368badbe998b5216a373ef82936487aded5ef4408ca3547a8419e",
+      "runtimeSha256": "1def901570b0055d5e849703e6914d2b18a7085cf1bb17e137b294b2592e93db",
+      "appCrop": [
+        0,
+        54,
+        402,
+        489
+      ],
+      "verdict": "Requires final acceptance; dynamic payload/cooldown and E-146 copy may differ. Fixture gateway and insets do not prove native or full-stack deletion."
+    },
+    {
+      "sourceNode": "23168:229273",
+      "source": "source/23168-229273.png",
+      "runtime": "runtime/phase10-deletion-code-filled.png",
+      "comparison": "runtime/phase10-deletion-code-filled-comparison.png",
+      "sourceSha256": "5bc34030e9263f411ad41806696867e609f7770ad25e9f4d905201c50f9d58f3",
+      "runtimeSha256": "548f579780a2f70607865443314413dcd5fa0b4c79bfb9b82619c852722d186a",
+      "appCrop": [
+        0,
+        54,
+        402,
+        489
+      ],
+      "verdict": "Requires final acceptance; dynamic payload/cooldown and E-146 copy may differ. Fixture gateway and insets do not prove native or full-stack deletion."
+    },
+    {
+      "sourceNode": "23168:229299",
+      "source": "source/23168-229299.png",
+      "runtime": "runtime/phase10-deletion-code-error.png",
+      "comparison": "runtime/phase10-deletion-code-error-comparison.png",
+      "sourceSha256": "438a0e59411772c2a71d19cdc06b52fcce3c0369016d41802e0d325beb82e66f",
+      "runtimeSha256": "00f8ae0eeec65b0a713559802ffdbf2449f92eb854934bf9bbff265d57690d44",
+      "appCrop": [
+        0,
+        54,
+        402,
+        489
+      ],
+      "verdict": "Requires final acceptance; dynamic payload/cooldown and E-146 copy may differ. Fixture gateway and insets do not prove native or full-stack deletion."
+    },
+    {
+      "sourceNode": "23168:229325",
+      "source": "source/23168-229325.png",
+      "runtime": "runtime/phase10-deletion-deleted.png",
+      "comparison": "runtime/phase10-deletion-deleted-comparison.png",
+      "sourceSha256": "f11ca2e52dccb9ed8ecb8cc5339b18d3188e99159f6c436bbdd75ed8eaf48ae4",
+      "runtimeSha256": "6c36f48b42e1c8b392131cd3101b3fa03b39f560e2c561d88a33c9660e1406d7",
+      "appCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "verdict": "Requires final acceptance; dynamic payload/cooldown and E-146 copy may differ. Fixture gateway and insets do not prove native or full-stack deletion."
+    }
+  ]
+}

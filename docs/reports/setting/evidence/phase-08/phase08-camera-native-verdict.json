@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-05",
+  "device": "emulator-5554",
+  "api": 36,
+  "status": "PASS_BOUNDED_REAR_SDK_PROBE",
+  "scope": "Actual OS camera Allow, native rear still/preview, silent video with concurrent live JPEG samples and disposal. Not an integrated KYC route/backend/pose/liveness result.",
+  "rearJpegBytes": 10309,
+  "rearWidth": 480,
+  "rearHeight": 640,
+  "videoFacing": "rear",
+  "frontCameraAvailable": false,
+  "frontCameraVerified": false,
+  "silentMp4Bytes": 440416,
+  "liveSamples": 11,
+  "sampleWidth": 640,
+  "sampleHeight": 480,
+  "sensorOrientation": 90,
+  "physicalMirroringVerified": false,
+  "denialAndRevocationVerified": false,
+  "iOSVerified": false,
+  "log": "phase08-camera-native-android.log",
+  "priorFailuresRetained": [
+    "phase08-camera-native-front-unavailable.log",
+    "phase08-camera-native-permission-observation-timeout.log"
+  ],
+  "ordinaryBuild": "phase08-identity-ordinary-apk.json"
+}

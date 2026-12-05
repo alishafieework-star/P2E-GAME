@@ -30,6 +30,13 @@ SVG receipt is complete:23 originals verified,21 fixed instances bundled unchang
 
 ## Sheet surface — Phase02 extension
 
+D-241 adds controller-owned logout preflight/pending-payment copy and recovery
+states without changing the source success surface. Server checking disables
+Exit; errors use the existing SectionError pattern with explicit Retry. After
+confirmed logout, local cleanup failure retains the same host, blocks Stay/Back
+and barrier dismissal, and retries cleanup only. Exact approved copy is in ARB.
+No new source visual state or raster acceptance is implied.
+
 AccountSheetSurface is a Level2 feature composition, not a new public DS component. Typed usage selects Switch224240, Help224545 or SignOut224620 surface identity. It paints Surface Container/Base with top radius24 and the original32px handle export. Header padding24 inline/16 block, gap6, title English/Baseline/Title-Medium60020/26 and subtitle English/Variant/Body-Large50016/20, source On Surface/Emphasis and On Surface/Base. Inherited2x/RTL, no truncation or new motion timing. The screen host owns route barrier, shared AppSheet transition, maximum height, keyboard avoidance and scrolling; this widget alone does not certify those behaviors.
 
 CTA padding16/gap12. Reuse actual AppButton medium filled hug/fill: its verified source height46, radius12, inline padding16 and English/Baseline/Button-Medium60016/20 match these source instances under D-059. The consuming feature selects only exact semantic paints through the already owner-authorized AppButton color parameters: neutral high/emphasis; Help primary/on-primary; SignOut Rose500/on-primary. These parameters do not introduce raw values or a global Button restyle. A source-instance outer identity retains the selected Sheet action parent while AppButton keeps its own DS identity/spec/semantics/loading/press implementation. Secondary is hug and primary fills remaining width; Switch has only neutral full-width Close. Source minima grow for wrapped/scaled content. Arbitrary colors/styles/sizes are not exposed by this feature API.

@@ -7,6 +7,7 @@ import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/balance/fake_balance.dart';
 import 'package:mygame_p2e/shared/profile/fake_profile.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
+import 'package:mygame_p2e/shared/preferences/home_balance_visibility.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
@@ -71,5 +72,28 @@ void main() {
     await gesture.up();
     await tester.pumpAndSettle();
     expect(Navigator.of(bar).canPop(), isFalse);
+
+    final container = ProviderScope.containerOf(bar);
+    final originalBalance = await container.read(balanceProvider.future);
+    final previous =
+        tester.widget<AppBarContent>(find.byType(AppBarContent)).configuration
+            as HomeAppBar;
+    expect(previous.wallet.points, isNot('••••'));
+    await container.read(homeBalanceVisibleProvider.notifier).setVisible(false);
+    await tester.pumpAndSettle();
+    final hidden =
+        tester.widget<AppBarContent>(find.byType(AppBarContent)).configuration
+            as HomeAppBar;
+    expect(find.text('••••'), findsNWidgets(2));
+    expect(hidden.wallet.pointsSemanticLabel, 'Balance hidden');
+    expect(hidden.wallet.coinsSemanticLabel, 'Balance hidden');
+    expect(await container.read(balanceProvider.future), same(originalBalance));
+    await container.read(homeBalanceVisibleProvider.notifier).setVisible(true);
+    await tester.pumpAndSettle();
+    final restored =
+        tester.widget<AppBarContent>(find.byType(AppBarContent)).configuration
+            as HomeAppBar;
+    expect(restored.wallet.points, previous.wallet.points);
+    expect(restored.wallet.coins, previous.wallet.coins);
   });
 }

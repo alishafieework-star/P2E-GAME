@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "decision": "D-292",
+  "frames": 89,
+  "uniqueFrames": 89,
+  "flows": 78,
+  "uniqueFlows": 78,
+  "navigationAuditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "rootPassed": 1836,
+  "rootSkipped": 10,
+  "newFunctionalCases": 6,
+  "newRouterCases": 10,
+  "dsPassed": 625,
+  "viewerPassed": 38,
+  "nativeScenarioPassed": true,
+  "nativeVerdict": "phase05-inactivity-native-verdict.json",
+  "privacyCaptureBytePreservation": true,
+  "selectorDesign": "provisional R-125",
+  "phaseGate": "IN_PROGRESS",
+  "productionSessionExpiryCertified": false
+}

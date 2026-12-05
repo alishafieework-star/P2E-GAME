@@ -1,0 +1,10 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart
+00:00 +0: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:00 +1: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:01 +2: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:01 +3: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:01 +4: real overview route opens Storage; Back preserves overview position
+00:01 +5: Data overview remains reachable at narrow2x without unknown policy defaults
+00:01 +6: partial real-port inventory does not draw a fake complete ring
+00:01 +7: partial clear shows actual remaining sizes and explicit Retry
+00:01 +8: All tests passed!

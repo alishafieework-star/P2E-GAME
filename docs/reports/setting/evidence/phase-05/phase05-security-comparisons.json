@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-03",
+  "figmaAccess": "read-only",
+  "nativeKeyboard": "excluded from app pixel comparison; actual Android execution recorded separately",
+  "records": [
+    {
+      "nodeId": "23168:228297",
+      "source": "source/228297.png",
+      "runtime": "runtime/phase05-devices.png",
+      "comparison": "runtime/phase05-devices-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:228259",
+      "source": "source/228259.png",
+      "runtime": "runtime/phase05-devices-expand.png",
+      "comparison": "runtime/phase05-devices-expand-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        892
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:228335",
+      "source": "source/228335.png",
+      "runtime": "runtime/phase05-devices-sign-out-session.png",
+      "comparison": "runtime/phase05-devices-sign-out-session-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:228387",
+      "source": "source/228387.png",
+      "runtime": "runtime/phase05-two-step.png",
+      "comparison": "runtime/phase05-two-step-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:228419",
+      "source": "source/228419.png",
+      "runtime": "runtime/phase05-two-step-turn-off.png",
+      "comparison": "runtime/phase05-two-step-turn-off-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:228464",
+      "source": "source/228464.png",
+      "runtime": "runtime/phase05-two-step-password.png",
+      "comparison": "runtime/phase05-two-step-password-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:228515",
+      "source": "source/228515.png",
+      "runtime": "runtime/phase05-two-step-password-keyboard.png",
+      "comparison": "runtime/phase05-two-step-password-keyboard-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        489
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    }
+  ]
+}

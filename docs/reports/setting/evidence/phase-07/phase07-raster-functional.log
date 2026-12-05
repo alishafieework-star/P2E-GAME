@@ -1,0 +1,58 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart
+00:00 +0: Backend raster capability rejects unsupported provider and zoom/pixel values
+00:00 +1: Ready requires every visible decoded tile, then disposal retires the source
+00:00 +2: Gesture clears old selection before reporting a covered center; RTL keeps geography
+00:00 +3: Animated move waits for target coverage; reduced zoom clamps at backend bounds
+00:00 +4: Malformed tile dimensions fail instead of certifying a map
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+00:00 +5: Late tiles from a retired account cannot make a new map ready
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+00:00 +6: All tests passed!

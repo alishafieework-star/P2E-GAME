@@ -1,0 +1,523 @@
+warning: classpath entry points to a non-existent location: D:Androidsdkplatformsandroid-36android.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecachesmodules-2files-2.1io.flutterflutter_embedding_debug1.0.0-deb287481e3ce9468f3434937ced4240a70539ca2820d8d41717cfbffa60d2fc734a43ab0a8b8580flutter_embedding_debug-1.0.0-deb287481e3ce9468f3434937ced4240a70539ca.jar
+warning: classpath entry points to a non-existent location: D:projectsMy-Gamebuildapptmpkotlin-classesdebug
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecachesmodules-2files-2.1org.jetbrains.kotlinxkotlinx-coroutines-core-jvm1.11.03d57dc678bd8d72a60e7adf0eca5c54e3f4f4b79kotlinx-coroutines-core-jvm-1.11.0.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecachesmodules-2files-2.1org.jetbrains.kotlinkotlin-compiler-embeddable2.4.0f1a24af8bd111a83950236b1aec7a6d72a97e92ckotlin-compiler-embeddable-2.4.0.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecachesmodules-2files-2.1org.jetbrainsannotations13.0919f0dfe192fb4e063e7dacadee7f8bb9a2672a9annotations-13.0.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecachesmodules-2files-2.1org.jetbrains.kotlinkotlin-stdlib2.4.04e9f4b531dce5c7dee58ed2de9a8b9a763c8dc6ckotlin-stdlib-2.4.0.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms0414b4107b329aa6a3f0ac1999b0bac8workspacetransformedactivity-ktx-1.8.1jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms047ab22f8c2784e2b9872c5af9fcf706workspacetransformedlifecycle-viewmodeljarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms06aa87040e4b39ed5d8d478686f22d34workspacetransformedlifecycle-process-2.10.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms072adc96444a9b75a263d8a6573eff21workspacetransformedsavedstate-ktx-1.4.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms099fa84de9a3b9c91d7f9d4a61afe2f1workspacetransformedlifecycle-viewmodel-savedstate-2.7.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms11d03124ba77c8321825555efd109a17workspacetransformedcore-1.16.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms13fe1f53ec9f73bcb89d12befbf6d68aworkspacetransformedactivity-ktx-1.9.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms15d4833e7c016fbb62c87ceab117cc4aworkspacetransformedlifecycle-livedata-2.10.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms1cb9fa298f2892e5c8bff352cb1bc5e1workspacetransformedcore-ktx-1.18.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms1f075e62ff8a345a8bdb0e45f5073b10workspacetransformedlifecycle-livedata-core-2.10.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms21147ec51953fdf1826caf13610476e6workspacetransformedlifecycle-runtime-2.7.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms203c0d07577b60d082a9ae8a04586b3fworkspacetransformedlifecycle-runtimejarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms1ff99216ea621199391367349185a5c0workspacetransformedlifecycle-livedata-2.7.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms24758a678aa8332920bcf354b2fc92edworkspacetransformedsavedstate-1.2.1jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms2e47d588e718bd98000f987a2a89fba1workspacetransformedlifecycle-runtime-ktxjarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms31d81b40bb5a8f55f33df960175c4d93workspacetransformedlifecycle-viewmodel-ktx-2.10.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms3426c2155b5573e7f9d7789e3d58fffaworkspacetransformedlifecycle-livedata-core-2.7.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms351270bffe273cd281381403a975b48cworkspacetransformedcore-1.0.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms36b2cade356a97d2665ce9d4675dfa9bworkspacetransformedcore-1.13.1jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformsfa680d2c652d4a5fee36a8142f0bc47fworkspacetransformedlifecycle-viewmodel-ktx-2.7.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformsf94177dd763c96e4583ec4f1fb6402adworkspacetransformedactivity-1.9.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms42f0716bc5eb5cfd74a36d49e6ecb34dworkspacetransformedannotation-experimental-1.4.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms516b6a68a64c500f5e831b94e32b4b7cworkspacetransformedlifecycle-viewmodel-2.7.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms5bf42ee1243bc8553b0b0f5e9217a5e8workspacetransformedlifecycle-livedata-core-ktx-2.7.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms676a00389ce276119408c3f879732fa3workspacetransformedcore-runtime-2.2.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms670c42120b4e285772fcf22135293e72workspacetransformedactivity-1.8.1jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms7edd38f723358a62aa3540b814460dacworkspacetransformedcore-ktx-1.16.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms87fc5e4fc92461a94440f9843cba1254workspacetransformedsavedstate-ktx-1.2.1jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms8ac3dbed3f0f19926fe4f749027dae3fworkspacetransformedannotation-experimental-1.4.1jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transforms9588b15be6b376f6fe668218c45df4aeworkspacetransformedlifecycle-viewmodel-2.10.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformsa2f4853fef332ce5d6aa4d3375e1ad8aworkspacetransformedlifecycle-viewmodel-savedstatejarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformsa3de873eaa28f37d5d7edb46f82942a3workspacetransformedlifecycle-process-2.7.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformsa43546c48c53a32da39ad0ea3035f870workspacetransformedcore-ktx-1.13.1jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformsae19debad4a86697d2c8cad0824844daworkspacetransformedcore-ktx-1.2.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformsb556b8bf983e35e9c85f00e34052e117workspacetransformedlifecycle-livedata-core-ktx-2.10.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformsbcc68d1ab496af16533338b8f60a5b3cworkspacetransformedlifecycle-runtime-ktx-2.7.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformsd093bb2eca2532b7d20813ec3c4a0c68workspacetransformedcore-1.18.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformse7d823684d6aba311f2fa2327812a00fworkspacetransformedsavedstatejarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformse88109e5aaf5c56a65e186df0308a403workspacetransformedcore-ktx-1.17.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformse81d5eeb13a3223f331ec31d266f9dbbworkspacetransformedcore-viewtree-1.0.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformse88d71c579bf013526ea75e4d76b2b78workspacetransformedcore-ktx-1.9.0jarsclasses.jar
+warning: classpath entry points to a non-existent location: C:UsersPC.gradlecaches9.3.1transformse7c3cca8909da9db223cc6f0276ae313workspacetransformedcore-1.17.0jarsclasses.jar
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:3:8: error: unresolved reference 'android'.
+import android.Manifest
+       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:4:8: error: unresolved reference 'android'.
+import android.content.ContentValues
+       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:5:8: error: unresolved reference 'android'.
+import android.content.pm.PackageManager
+       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:6:8: error: unresolved reference 'android'.
+import android.media.MediaScannerConnection
+       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:7:8: error: unresolved reference 'android'.
+import android.os.Build
+       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:8:8: error: unresolved reference 'android'.
+import android.os.Environment
+       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:9:8: error: unresolved reference 'android'.
+import android.provider.MediaStore
+       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:10:8: error: unresolved reference 'io'.
+import io.flutter.plugin.common.MethodCall
+       ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:11:8: error: unresolved reference 'io'.
+import io.flutter.plugin.common.MethodChannel
+       ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:17:36: error: cannot access built-in declaration 'kotlin.Any'. Ensure that you have a dependency on the Kotlin standard library.
+internal class InviteGalleryHandler(private val activity: MainActivity) : MethodChannel.MethodCallHandler {
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:17:75: error: unresolved reference 'MethodChannel'.
+internal class InviteGalleryHandler(private val activity: MainActivity) : MethodChannel.MethodCallHandler {
+                                                                          ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:18:5: error: cannot access built-in declaration 'kotlin.Any'. Ensure that you have a dependency on the Kotlin standard library.
+    companion object {
+    ^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:23:32: error: unresolved reference 'MethodChannel'.
+    private var pendingAccess: MethodChannel.Result? = null
+                               ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:25:37: error: unresolved reference 'MethodCall'.
+    override fun onMethodCall(call: MethodCall, result: MethodChannel.Result) {
+                                    ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:25:57: error: unresolved reference 'MethodChannel'.
+    override fun onMethodCall(call: MethodCall, result: MethodChannel.Result) {
+                                                        ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:26:20: error: unresolved reference 'method'.
+        when (call.method) {
+                   ^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:27:31: error: cannot access built-in declaration 'kotlin.Unit'. Ensure that you have a dependency on the Kotlin standard library.
+            "ensureAccess" -> ensureAccess(result)
+                              ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:29:34: error: unresolved reference 'arguments'.
+                val bytes = call.arguments as? ByteArray
+                                 ^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:30:21: error: cannot access built-in declaration 'kotlin.ByteArray'. Ensure that you have a dependency on the Kotlin standard library.
+                if (bytes == null || bytes.isEmpty()) {
+                    ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:30:38: error: cannot access built-in declaration 'kotlin.ByteArray'. Ensure that you have a dependency on the Kotlin standard library.
+                if (bytes == null || bytes.isEmpty()) {
+                                     ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:30:44: error: unresolved reference 'isEmpty'.
+                if (bytes == null || bytes.isEmpty()) {
+                                           ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:31:28: error: unresolved reference 'error'.
+                    result.error("invalid_image", null, null)
+                           ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:34:21: error: cannot access built-in declaration 'kotlin.Boolean'. Ensure that you have a dependency on the Kotlin standard library.
+                if (!hasAccess()) {
+                    ^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:34:22: error: cannot access built-in declaration 'kotlin.Boolean'. Ensure that you have a dependency on the Kotlin standard library.
+                if (!hasAccess()) {
+                     ^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:35:28: error: unresolved reference 'error'.
+                    result.error("gallery_access_denied", null, null)
+                           ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:38:24: error: cannot access built-in declaration 'kotlin.Unit'. Ensure that you have a dependency on the Kotlin standard library.
+                writer.execute {
+                       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:40:29: error: unresolved reference 'Build'.
+                        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                            ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:40:54: error: unresolved reference 'Build'.
+                        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                                                     ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:41:29: error: cannot access built-in declaration 'kotlin.Unit'. Ensure that you have a dependency on the Kotlin standard library.
+                            saveModern(bytes)
+                            ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:41:40: error: cannot access built-in declaration 'kotlin.ByteArray'. Ensure that you have a dependency on the Kotlin standard library.
+                            saveModern(bytes)
+                                       ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:42:38: error: unresolved reference 'runOnUiThread'.
+                            activity.runOnUiThread { result.success(null) }
+                                     ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:42:61: error: unresolved reference 'success'.
+                            activity.runOnUiThread { result.success(null) }
+                                                            ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:44:29: error: cannot access built-in declaration 'kotlin.Unit'. Ensure that you have a dependency on the Kotlin standard library.
+                            saveLegacy(bytes, result)
+                            ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:44:40: error: cannot access built-in declaration 'kotlin.ByteArray'. Ensure that you have a dependency on the Kotlin standard library.
+                            saveLegacy(bytes, result)
+                                       ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:47:34: error: unresolved reference 'runOnUiThread'.
+                        activity.runOnUiThread { result.error("gallery_write_failed", null, null) }
+                                 ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:47:57: error: unresolved reference 'error'.
+                        activity.runOnUiThread { result.error("gallery_write_failed", null, null) }
+                                                        ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:51:28: error: unresolved reference 'notImplemented'.
+            else -> result.notImplemented()
+                           ^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:55:40: error: unresolved reference 'Build'.
+    private fun hasAccess(): Boolean = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q ||
+                                       ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:55:65: error: unresolved reference 'Build'.
+    private fun hasAccess(): Boolean = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q ||
+                                                                ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:56:18: error: unresolved reference 'checkSelfPermission'.
+        activity.checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE) == PackageManager.PERMISSION_GRANTED
+                 ^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:56:38: error: unresolved reference 'Manifest'.
+        activity.checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE) == PackageManager.PERMISSION_GRANTED
+                                     ^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:56:82: error: cannot access built-in declaration 'kotlin.Boolean'. Ensure that you have a dependency on the Kotlin standard library.
+        activity.checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE) == PackageManager.PERMISSION_GRANTED
+                                                                                 ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:56:85: error: unresolved reference 'PackageManager'.
+        activity.checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE) == PackageManager.PERMISSION_GRANTED
+                                                                                    ^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:58:38: error: unresolved reference 'MethodChannel'.
+    private fun ensureAccess(result: MethodChannel.Result) {
+                                     ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:59:13: error: cannot access built-in declaration 'kotlin.Boolean'. Ensure that you have a dependency on the Kotlin standard library.
+        if (hasAccess()) {
+            ^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:60:20: error: unresolved reference 'success'.
+            result.success(true)
+                   ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:62:20: error: unresolved reference 'error'.
+            result.error("gallery_permission_pending", null, null)
+                   ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:65:22: error: unresolved reference 'requestPermissions'.
+            activity.requestPermissions(arrayOf(Manifest.permission.WRITE_EXTERNAL_STORAGE), WRITE_REQUEST)
+                     ^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:65:41: error: cannot infer type for type parameter 'T'. Specify it explicitly.
+            activity.requestPermissions(arrayOf(Manifest.permission.WRITE_EXTERNAL_STORAGE), WRITE_REQUEST)
+                                        ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:65:41: error: cannot access built-in declaration 'kotlin.Array'. Ensure that you have a dependency on the Kotlin standard library.
+            activity.requestPermissions(arrayOf(Manifest.permission.WRITE_EXTERNAL_STORAGE), WRITE_REQUEST)
+                                        ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:65:49: error: unresolved reference 'Manifest'.
+            activity.requestPermissions(arrayOf(Manifest.permission.WRITE_EXTERNAL_STORAGE), WRITE_REQUEST)
+                                                ^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:65:94: error: cannot access built-in declaration 'kotlin.Int'. Ensure that you have a dependency on the Kotlin standard library.
+            activity.requestPermissions(arrayOf(Manifest.permission.WRITE_EXTERNAL_STORAGE), WRITE_REQUEST)
+                                                                                             ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:72:17: error: unresolved reference 'success'.
+        result?.success(granted)
+                ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:72:25: error: cannot access built-in declaration 'kotlin.Boolean'. Ensure that you have a dependency on the Kotlin standard library.
+        result?.success(granted)
+                        ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:75:6: error: cannot access built-in declaration 'kotlin.Suppress'. Ensure that you have a dependency on the Kotlin standard library.
+    @Suppress("DEPRECATION")
+     ^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:76:54: error: unresolved reference 'MethodChannel'.
+    private fun saveLegacy(bytes: ByteArray, result: MethodChannel.Result) {
+                                                     ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:77:24: error: unresolved reference 'Environment'.
+        val pictures = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES)
+                       ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:77:70: error: unresolved reference 'Environment'.
+        val pictures = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES)
+                                                                     ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:79:35: error: cannot access built-in declaration 'kotlin.String'. Ensure that you have a dependency on the Kotlin standard library.
+        val file = File(pictures, fileName())
+                                  ^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:81:18: error: unresolved reference 'writeBytes'.
+            file.writeBytes(bytes)
+                 ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:81:29: error: cannot access built-in declaration 'kotlin.ByteArray'. Ensure that you have a dependency on the Kotlin standard library.
+            file.writeBytes(bytes)
+                            ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:82:13: error: unresolved reference 'MediaScannerConnection'.
+            MediaScannerConnection.scanFile(activity.applicationContext, arrayOf(file.path), arrayOf("image/png")) { _, uri ->
+            ^^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:82:54: error: unresolved reference 'applicationContext'.
+            MediaScannerConnection.scanFile(activity.applicationContext, arrayOf(file.path), arrayOf("image/png")) { _, uri ->
+                                                     ^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:82:74: error: cannot infer type for type parameter 'T'. Specify it explicitly.
+            MediaScannerConnection.scanFile(activity.applicationContext, arrayOf(file.path), arrayOf("image/png")) { _, uri ->
+                                                                         ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:82:74: error: cannot access built-in declaration 'kotlin.Array'. Ensure that you have a dependency on the Kotlin standard library.
+            MediaScannerConnection.scanFile(activity.applicationContext, arrayOf(file.path), arrayOf("image/png")) { _, uri ->
+                                                                         ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:82:87: error: unresolved reference 'path'.
+            MediaScannerConnection.scanFile(activity.applicationContext, arrayOf(file.path), arrayOf("image/png")) { _, uri ->
+                                                                                      ^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:82:94: error: cannot access built-in declaration 'kotlin.Array'. Ensure that you have a dependency on the Kotlin standard library.
+            MediaScannerConnection.scanFile(activity.applicationContext, arrayOf(file.path), arrayOf("image/png")) { _, uri ->
+                                                                                             ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:82:118: error: cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+            MediaScannerConnection.scanFile(activity.applicationContext, arrayOf(file.path), arrayOf("image/png")) { _, uri ->
+                                                                                                                     ^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:82:121: error: cannot infer type for value parameter 'uri'. Specify it explicitly.
+            MediaScannerConnection.scanFile(activity.applicationContext, arrayOf(file.path), arrayOf("image/png")) { _, uri ->
+                                                                                                                        ^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:83:39: error: unresolved reference 'delete'.
+                if (uri == null) file.delete()
+                                      ^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:84:26: error: unresolved reference 'runOnUiThread'.
+                activity.runOnUiThread {
+                         ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:85:45: error: unresolved reference 'error'.
+                    if (uri == null) result.error("gallery_index_failed", null, null)
+                                            ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:86:33: error: unresolved reference 'success'.
+                    else result.success(null)
+                                ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:90:18: error: unresolved reference 'delete'.
+            file.delete()
+                 ^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:95:6: error: unresolved reference 'android'.
+    @android.annotation.TargetApi(Build.VERSION_CODES.Q)
+     ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:95:35: error: unresolved reference 'Build'.
+    @android.annotation.TargetApi(Build.VERSION_CODES.Q)
+                                  ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:97:33: error: unresolved reference 'applicationContext'.
+        val resolver = activity.applicationContext.contentResolver
+                                ^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:98:22: error: unresolved reference 'ContentValues'.
+        val values = ContentValues().apply {
+                     ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:99:13: error: unresolved reference 'put'.
+            put(MediaStore.Images.Media.DISPLAY_NAME, fileName())
+            ^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:99:17: error: unresolved reference 'MediaStore'.
+            put(MediaStore.Images.Media.DISPLAY_NAME, fileName())
+                ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:99:55: error: cannot access built-in declaration 'kotlin.String'. Ensure that you have a dependency on the Kotlin standard library.
+            put(MediaStore.Images.Media.DISPLAY_NAME, fileName())
+                                                      ^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:100:13: error: unresolved reference 'put'.
+            put(MediaStore.Images.Media.MIME_TYPE, "image/png")
+            ^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:100:17: error: unresolved reference 'MediaStore'.
+            put(MediaStore.Images.Media.MIME_TYPE, "image/png")
+                ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:101:13: error: unresolved reference 'put'.
+            put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES)
+            ^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:101:17: error: unresolved reference 'MediaStore'.
+            put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES)
+                ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:101:56: error: unresolved reference 'Environment'.
+            put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES)
+                                                       ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:102:13: error: unresolved reference 'put'.
+            put(MediaStore.Images.Media.IS_PENDING, 1)
+            ^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:102:17: error: unresolved reference 'MediaStore'.
+            put(MediaStore.Images.Media.IS_PENDING, 1)
+                ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:104:26: error: unresolved reference 'MediaStore'.
+        val collection = MediaStore.Images.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
+                         ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:104:64: error: unresolved reference 'MediaStore'.
+        val collection = MediaStore.Images.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
+                                                               ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:107:52: error: unresolved reference 'it'.
+            resolver.openOutputStream(item)?.use { it.write(bytes) }
+                                                   ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:107:61: error: cannot access built-in declaration 'kotlin.ByteArray'. Ensure that you have a dependency on the Kotlin standard library.
+            resolver.openOutputStream(item)?.use { it.write(bytes) }
+                                                            ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:109:29: error: unresolved reference 'ContentValues'.
+            val published = ContentValues().apply { put(MediaStore.Images.Media.IS_PENDING, 0) }
+                            ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:109:53: error: unresolved reference 'put'.
+            val published = ContentValues().apply { put(MediaStore.Images.Media.IS_PENDING, 0) }
+                                                    ^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:109:57: error: unresolved reference 'MediaStore'.
+            val published = ContentValues().apply { put(MediaStore.Images.Media.IS_PENDING, 0) }
+                                                        ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:110:62: error: cannot access built-in declaration 'kotlin.Boolean'. Ensure that you have a dependency on the Kotlin standard library.
+            if (resolver.update(item, published, null, null) != 1) {
+                                                             ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:122:9: error: cannot access built-in declaration 'kotlin.Unit'. Ensure that you have a dependency on the Kotlin standard library.
+        onStoragePermission(false)
+        ^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:123:16: error: cannot access built-in declaration 'kotlin.Unit'. Ensure that you have a dependency on the Kotlin standard library.
+        writer.shutdown()
+               ^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:3:8: error: unresolved reference 'android'.
+import android.content.Intent
+       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:4:8: error: unresolved reference 'io'.
+import io.flutter.embedding.android.FlutterActivity
+       ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:5:8: error: unresolved reference 'io'.
+import io.flutter.embedding.engine.FlutterEngine
+       ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:6:8: error: unresolved reference 'io'.
+import io.flutter.plugin.common.EventChannel
+       ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:7:8: error: unresolved reference 'io'.
+import io.flutter.plugin.common.MethodChannel
+       ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:9:22: error: unresolved reference 'FlutterActivity'.
+class MainActivity : FlutterActivity() {
+                     ^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:10:22: error: unresolved reference 'SmsUserConsentHandler'.
+    private var sms: SmsUserConsentHandler? = null
+                     ^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:11:27: error: unresolved reference 'AndroidGameInstallHandler'.
+    private var installs: AndroidGameInstallHandler? = null
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:14:56: error: unresolved reference 'FlutterEngine'.
+    override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
+                                                       ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:15:9: error: unresolved reference 'FlutterActivity'.
+        super.configureFlutterEngine(flutterEngine)
+        ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:15:15: error: unresolved reference 'configureFlutterEngine'.
+        super.configureFlutterEngine(flutterEngine)
+              ^^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:18:9: error: unresolved reference 'MethodChannel'.
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/invite_gallery")
+        ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:18:37: error: unresolved reference 'dartExecutor'.
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/invite_gallery")
+                                    ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:20:30: error: unresolved reference 'AndroidGameInstallHandler'.
+        val installHandler = AndroidGameInstallHandler(this)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:23:9: error: unresolved reference 'MethodChannel'.
+        MethodChannel(
+        ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:24:27: error: unresolved reference 'dartExecutor'.
+            flutterEngine.dartExecutor.binaryMessenger,
+                          ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:27:23: error: unresolved reference 'SmsUserConsentHandler'.
+        val handler = SmsUserConsentHandler(this)
+                      ^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:29:9: error: unresolved reference 'EventChannel'.
+        EventChannel(
+        ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:30:27: error: unresolved reference 'dartExecutor'.
+            flutterEngine.dartExecutor.binaryMessenger,
+                          ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:33:9: error: unresolved reference 'MethodChannel'.
+        MethodChannel(
+        ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:34:27: error: unresolved reference 'dartExecutor'.
+            flutterEngine.dartExecutor.binaryMessenger,
+                          ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:36:34: error: cannot infer type for value parameter 'call'. Specify it explicitly.
+        ).setMethodCallHandler { call, result ->
+                                 ^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:36:40: error: cannot infer type for value parameter 'result'. Specify it explicitly.
+        ).setMethodCallHandler { call, result ->
+                                       ^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:38:22: error: unresolved reference 'method'.
+            if (call.method == "ensure" || call.method == "status") {
+                     ^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:38:49: error: unresolved reference 'method'.
+            if (call.method == "ensure" || call.method == "status") {
+                                                ^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:39:24: error: unresolved reference 'success'.
+                result.success(true)
+                       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:41:24: error: unresolved reference 'notImplemented'.
+                result.notImplemented()
+                       ^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:51:13: error: cannot access built-in declaration 'kotlin.Int'. Ensure that you have a dependency on the Kotlin standard library.
+        if (requestCode == AndroidGameInstallHandler.NOTIFICATION_REQUEST) {
+            ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:51:25: error: cannot access built-in declaration 'kotlin.Boolean'. Ensure that you have a dependency on the Kotlin standard library.
+        if (requestCode == AndroidGameInstallHandler.NOTIFICATION_REQUEST) {
+                        ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:51:28: error: unresolved reference 'AndroidGameInstallHandler'.
+        if (requestCode == AndroidGameInstallHandler.NOTIFICATION_REQUEST) {
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:52:23: error: unresolved reference 'onNotificationPermission'.
+            installs?.onNotificationPermission(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:53:17: error: cannot access built-in declaration 'kotlin.IntArray'. Ensure that you have a dependency on the Kotlin standard library.
+                grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
+                ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:53:30: error: unresolved reference 'firstOrNull'.
+                grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
+                             ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:53:44: error: cannot access built-in declaration 'kotlin.Boolean'. Ensure that you have a dependency on the Kotlin standard library.
+                grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
+                                           ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:53:47: error: unresolved reference 'android'.
+                grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
+                                              ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:57:13: error: cannot access built-in declaration 'kotlin.Int'. Ensure that you have a dependency on the Kotlin standard library.
+        if (requestCode == InviteGalleryHandler.WRITE_REQUEST) {
+            ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:57:49: error: cannot access built-in declaration 'kotlin.Int'. Ensure that you have a dependency on the Kotlin standard library.
+        if (requestCode == InviteGalleryHandler.WRITE_REQUEST) {
+                                                ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:58:28: error: cannot access built-in declaration 'kotlin.Unit'. Ensure that you have a dependency on the Kotlin standard library.
+            inviteGallery?.onStoragePermission(
+                           ^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:59:17: error: cannot access built-in declaration 'kotlin.IntArray'. Ensure that you have a dependency on the Kotlin standard library.
+                grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
+                ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:59:30: error: unresolved reference 'firstOrNull'.
+                grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
+                             ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:59:44: error: cannot access built-in declaration 'kotlin.Boolean'. Ensure that you have a dependency on the Kotlin standard library.
+                grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
+                                           ^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:59:47: error: unresolved reference 'android'.
+                grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
+                                              ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:63:9: error: unresolved reference 'FlutterActivity'.
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:63:15: error: unresolved reference 'onRequestPermissionsResult'.
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:63:42: error: cannot access built-in declaration 'kotlin.Int'. Ensure that you have a dependency on the Kotlin standard library.
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+                                         ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:63:55: error: cannot access built-in declaration 'kotlin.Array'. Ensure that you have a dependency on the Kotlin standard library.
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+                                                      ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:63:68: error: cannot access built-in declaration 'kotlin.IntArray'. Ensure that you have a dependency on the Kotlin standard library.
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+                                                                   ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:67:24: error: cannot access built-in declaration 'kotlin.Unit'. Ensure that you have a dependency on the Kotlin standard library.
+        inviteGallery?.dispose()
+                       ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:69:19: error: unresolved reference 'dispose'.
+        installs?.dispose()
+                  ^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:71:9: error: unresolved reference 'FlutterActivity'.
+        super.onDestroy()
+        ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:71:15: error: unresolved reference 'onDestroy'.
+        super.onDestroy()
+              ^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:74:6: error: cannot access built-in declaration 'kotlin.Deprecated'. Ensure that you have a dependency on the Kotlin standard library.
+    @Deprecated("FlutterActivity still delivers the consent result here.")
+     ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:75:76: error: unresolved reference 'Intent'.
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+                                                                           ^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:76:18: error: unresolved reference 'onActivityResult'.
+        if (sms?.onActivityResult(requestCode, resultCode, data) == true) return
+                 ^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:76:35: error: cannot access built-in declaration 'kotlin.Int'. Ensure that you have a dependency on the Kotlin standard library.
+        if (sms?.onActivityResult(requestCode, resultCode, data) == true) return
+                                  ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:76:48: error: cannot access built-in declaration 'kotlin.Int'. Ensure that you have a dependency on the Kotlin standard library.
+        if (sms?.onActivityResult(requestCode, resultCode, data) == true) return
+                                               ^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:77:9: error: unresolved reference 'FlutterActivity'.
+        super.onActivityResult(requestCode, resultCode, data)
+        ^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:77:15: error: unresolved reference 'onActivityResult'.
+        super.onActivityResult(requestCode, resultCode, data)
+              ^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:77:32: error: cannot access built-in declaration 'kotlin.Int'. Ensure that you have a dependency on the Kotlin standard library.
+        super.onActivityResult(requestCode, resultCode, data)
+                               ^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:77:45: error: cannot access built-in declaration 'kotlin.Int'. Ensure that you have a dependency on the Kotlin standard library.
+        super.onActivityResult(requestCode, resultCode, data)
+                                            ^^^^^^^^^^

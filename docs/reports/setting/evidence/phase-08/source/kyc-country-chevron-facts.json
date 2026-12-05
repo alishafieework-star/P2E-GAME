@@ -1,0 +1,39 @@
+{
+  "id": "23168:227070",
+  "type": "INSTANCE",
+  "name": "Chevron Right",
+  "width": 20,
+  "height": 20,
+  "master": {
+    "id": "23168:175681",
+    "name": "Icon=⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠‌Chevron Right",
+    "parent": "23168:175578"
+  },
+  "children": [
+    {
+      "id": "I23168:227070;14466:1069",
+      "name": "Vector",
+      "type": "VECTOR",
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.45098039507865906,
+            "g": 0.45098039507865906,
+            "b": 0.45098039507865906
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:fe1e0b3563d6d1e5a29fc071bea65fceb3de68dd/19475:274"
+            }
+          }
+        }
+      ],
+      "strokes": []
+    }
+  ]
+}

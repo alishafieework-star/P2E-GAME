@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "target": "lib/main.dart",
+  "backend": "fake",
+  "device": "emulator-5554",
+  "package": "ir.mci.mygame.p2e",
+  "hostSha256": "ef61ac2e39b181f1d9d3785dc93bb170c645ff1b1f74fd83dca913d3a29501fb",
+  "deviceSha256": "ef61ac2e39b181f1d9d3785dc93bb170c645ff1b1f74fd83dca913d3a29501fb",
+  "match": true,
+  "integrationHost": false,
+  "foregroundForced": false
+}

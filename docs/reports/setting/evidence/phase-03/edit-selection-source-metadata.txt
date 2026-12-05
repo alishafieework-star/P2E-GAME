@@ -1,0 +1,58 @@
+<instance id="23168:224778" name="Text Field · Display name" x="16" y="16" width="370" height="112">
+  <frame id="I23168:224778;18994:23754" name="Label" x="0" y="0" width="370" height="18">
+    <frame id="I23168:224778;18994:23755" name="Label Text" x="8" y="0" width="80" height="18">
+      <text id="I23168:224778;18994:23756" name="Text Field Label" x="0" y="0" width="80" height="18" />
+    </frame>
+    <frame id="I23168:224778;18994:23757" name="Indicator" x="94" y="0" width="117" height="18">
+      <frame id="I23168:224778;18994:23758" name="Required" x="0" y="0" width="59" height="18" hidden="true" />
+      <frame id="I23168:224778;18994:23760" name="Optional" x="59" y="0" width="58" height="18" hidden="true" />
+    </frame>
+  </frame>
+  <frame id="I23168:224778;18994:23762" name="Text Input" x="0" y="30" width="370" height="52">
+    <frame id="I23168:224778;18994:23763" name="Input Container" x="0" y="0" width="370" height="52">
+      <instance id="I23168:224778;18994:23903" name="Outline" x="14" y="14" width="24" height="24" />
+      <frame id="I23168:224778;18994:23767" name="Text Field" x="50" y="14" width="306" height="24">
+        <frame id="I23168:224778;18994:23768" name="Input Text" x="0" y="0" width="110" height="20">
+          <text id="I23168:224778;18994:23769" name="Written Text" x="0" y="0" width="110" height="20" />
+        </frame>
+        <frame id="I23168:224778;18994:23770" name="Caret" x="82" y="0" width="0" height="20" hidden="true" />
+      </frame>
+      <frame id="I23168:224778;19480:27363" name="Multiline Height" x="355" y="14" width="1" height="76" hidden="true" />
+    </frame>
+    <frame id="I23168:224778;18994:23772" name="Validation Indicator Container" x="273" y="0" width="97" height="56" hidden="true" />
+  </frame>
+  <frame id="I23168:224778;18994:23777" name="Supporting Text (Optional)" x="0" y="94" width="370" height="18">
+    <frame id="I23168:224778;18994:23778" name="Icon (Required)" x="8" y="1" width="16" height="16" hidden="true" />
+    <frame id="I23168:224778;18994:23780" name="Container" x="8" y="0" width="227" height="18">
+      <text id="I23168:224778;18994:23781" name="Supporting text." x="0" y="0" width="227" height="18" />
+    </frame>
+  </frame>
+</instance>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+
+<instance id="23168:224807" name="Show me on leaderboards" x="0" y="0" width="370" height="60">
+  <instance id="I23168:224807;20686:198706" name="Icon" x="18" y="18" width="24" height="24" />
+  <frame id="I23168:224807;20686:198708" name="Meta" x="56" y="20" width="234" height="20">
+    <frame id="I23168:224807;20686:198709" name="Text Label" x="0" y="0" width="234" height="20">
+      <text id="I23168:224807;20686:198710" name="Label" x="0" y="0" width="234" height="20" />
+    </frame>
+    <frame id="I23168:224807;20686:198711" name="Detail" x="0" y="22" width="238" height="15" hidden="true" />
+  </frame>
+  <frame id="I23168:224807;20686:198713" name="Trailing" x="304" y="16" width="48" height="28">
+    <instance id="I23168:224807;20686:198714" name="Switch" x="0" y="0" width="48" height="28" />
+  </frame>
+</instance>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+
+<instance id="23168:224791" name="Chip · 8 Ball Pool" x="0" y="0" width="89" height="36">
+  <frame id="I23168:224791;19858:37006" name="Icon" x="12" y="8" width="20" height="20" hidden="true" />
+  <frame id="I23168:224791;19858:37008" name="Text Label" x="12" y="9" width="63" height="18">
+    <frame id="I23168:224791;20255:206997" name="Meta" x="2" y="0" width="59" height="18">
+      <frame id="I23168:224791;20255:206998" name="Label" x="0" y="0" width="59" height="18">
+        <text id="I23168:224791;19858:37009" name="Label" x="0" y="0" width="59" height="18" />
+      </frame>
+      <frame id="I23168:224791;20255:207001" name="Count" x="36" y="0" width="43" height="18" hidden="true" />
+    </frame>
+  </frame>
+</instance>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

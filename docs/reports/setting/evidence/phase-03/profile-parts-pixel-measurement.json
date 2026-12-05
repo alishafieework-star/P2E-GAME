@@ -1,0 +1,23 @@
+{
+  "runtime": "runtime/parts/profile-parts-en-402-1x.png",
+  "runtimeY": 0,
+  "source": "source/224346-native.png",
+  "acceptance": "NOT_ACCEPTED: raw comparison only; no tolerance or font substitution authorized",
+  "height": 266,
+  "width": 402,
+  "regions": [
+    {
+      "region": "identity",
+      "changed": 1755,
+      "compared": 65928,
+      "meanAbsoluteChannelDifference": 1.1118037859483072
+    },
+    {
+      "region": "stats-with-padding",
+      "changed": 1291,
+      "compared": 41004,
+      "meanAbsoluteChannelDifference": 1.1301092576334015
+    }
+  ],
+  "sourceY": 118
+}

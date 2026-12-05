@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-03T14:17:33.0573217Z",
+  "runId": "5da7d64db60440dcb3a874da4e3c6ee1",
+  "nativeRevocationScenarioPassed": true,
+  "beforeCheckpoint": {
+    "runId": "5da7d64db60440dcb3a874da4e3c6ee1",
+    "stage": "before",
+    "nativeMeCheckpoint": true,
+    "originalPid": "12767",
+    "originalPidTerminated": true,
+    "bothPermissionsRevoked": true,
+    "nativeDenyRadioConfirmed": true,
+    "forceStopUsedForRevocation": false,
+    "passingFlutterTestClaimed": false,
+    "testApkSha256": "aa4bd96d6f0eccac0e399bf52eaff1f7560405917381bb848b2499f93fd07741",
+    "continuationMarkerWritten": true,
+    "time": "2026-12-03T14:17:08.5091634Z"
+  },
+  "beforeStageExitCode": 1,
+  "beforeStagePassingTest": false,
+  "afterStage": {
+    "runId": "5da7d64db60440dcb3a874da4e3c6ee1",
+    "stage": "after",
+    "newPid": "13026",
+    "freshMapForeground": true,
+    "bothPermissionsDenied": true,
+    "implicitPermissionUiObserved": false,
+    "fixtureReauthenticates": true,
+    "productionSessionPersistenceClaimed": false,
+    "testApkSha256": "aa4bd96d6f0eccac0e399bf52eaff1f7560405917381bb848b2499f93fd07741",
+    "sameInstalledTestApk": true,
+    "appCacheContinuationRetained": true
+  },
+  "afterStagePassingTests": 1,
+  "before": {
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "afterTest": {
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_FIXED|USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED|USER_SET"
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_FIXED|USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED|USER_SET"
+    }
+  },
+  "restored": {
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "originalPermissionsAndFlagsRestored": true,
+  "hostSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "productionSessionOrDraftPersistenceCertified": false,
+  "providerDataCertified": false,
+  "iosVerified": false,
+  "phaseGate": "IN_PROGRESS"
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "decision": "D-291",
+  "frames": 89,
+  "flows": 78,
+  "navigationAuditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "nativeScenarioPassed": true,
+  "scope": "Actual services-disabled native error/Retry and authenticated manual Save/typed return",
+  "stateVerdict": "phase07-location-off-state-verdict.json",
+  "providerDataCertified": false,
+  "phaseGate": "IN_PROGRESS"
+}

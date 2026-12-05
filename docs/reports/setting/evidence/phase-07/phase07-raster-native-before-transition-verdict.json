@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "nativeRasterScenarioPassed": false,
+  "hostSha256": "8d3267395dc66bc56e226864d2fda1baf11a6df1e77caf754b96753ad7bcb520",
+  "installedSha256": "8d3267395dc66bc56e226864d2fda1baf11a6df1e77caf754b96753ad7bcb520",
+  "integrationHostRetained": false,
+  "foregroundStartedAfterRestore": false,
+  "tileSource": "explicit generated test-only geometry grid",
+  "addressGateway": "real authenticated loopback HTTP mock",
+  "providerDataCertified": false,
+  "nativePermissionInteraction": "NONE",
+  "phaseGate": "IN_PROGRESS"
+}

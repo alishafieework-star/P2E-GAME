@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-05",
+  "device": "emulator-5554",
+  "platform": "Android API36",
+  "result": "PASS_BOUNDED_ACTUAL_HTTP_ROOT_ROUTER_NATIVE_EDITOR_AND_NATIVE_CLEANUP",
+  "test": "integration_test/settings_phase10_deletion_test.dart",
+  "log": "phase10-deletion-native-android-verified.log",
+  "testApkSha256": "53dee447b204966cf3fb5c985f9ee4081e6b17629d2ae4b23e1e3dd7e1dcaf1f",
+  "verified": [
+    "real in-app bindDevApiServer and shared authenticated IoJsonTransport",
+    "actual authBindings/homeBindings and DevSessionLifecycle",
+    "actual Settings trigger/reason/contact/code/result routes",
+    "real FlutterView native IME inset and footer above it",
+    "wrong code remains signed in without teardown",
+    "server-confirmed deletion before actual NativeWebViewDataCleanup",
+    "cleanup completes before Back to start is enabled",
+    "actual Authentication route and server rejection of old account password"
+  ],
+  "scopeLimits": [
+    "verified startup-entry precondition supplied, not cold-start startup/restart acceptance",
+    "disposable Memory stores isolate device instrumentation; durable root record tests are separate",
+    "manual test input, not native SMS autofill/delivery",
+    "native cleanup calls real plugin; this test does not seed a running game or native WebView private data",
+    "no native per-frame screenshot/raster acceptance or iOS/API26-28 proof"
+  ],
+  "phasePass": false
+}

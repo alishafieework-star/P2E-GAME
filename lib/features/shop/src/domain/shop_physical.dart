@@ -41,6 +41,32 @@ enum ShopPhysicalAction {
   uploadIdentityPhoto,
 }
 
+/// A saved backend-owned address reference, not a client-authored delivery draft.
+final class ShopDeliveryAddressReference {
+  const ShopDeliveryAddressReference(this.id);
+  final String id;
+}
+
+final class ShopDeliveryAddress {
+  const ShopDeliveryAddress({
+    required this.id,
+    required this.kind,
+    required this.address,
+    required this.plaque,
+    required this.unit,
+    required this.postalCode,
+    required this.isDefault,
+  });
+  final String id, kind, address, plaque, unit, postalCode;
+  final bool isDefault;
+}
+
+final class ShopDeliveryBook {
+  const ShopDeliveryBook({required this.addresses, required this.hasUnread});
+  final List<ShopDeliveryAddress> addresses;
+  final bool hasUnread;
+}
+
 final class ShopPhysicalPhoto {
   const ShopPhysicalPhoto({required this.reference, required this.name});
   final String reference, name;

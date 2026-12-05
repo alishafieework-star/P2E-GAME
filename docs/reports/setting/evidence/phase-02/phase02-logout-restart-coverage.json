@@ -1,0 +1,91 @@
+{
+  "checkedAt": "2026-12-04T15:31:44.0984723Z",
+  "verification": {
+    "decision": "D-311",
+    "date": "2026-12-04",
+    "status": "ACTUAL_API36_TWO_PROCESS_CONFIRMED_LOGOUT_REPLAY_AND_STARTUP_RETRY_VERIFIED",
+    "run": "2a60e553d1cb44949da4f31351e844da",
+    "device": "emulator-5554",
+    "api": 36,
+    "nativeScenarios": 1,
+    "beforeCheckpointPassingTest": false,
+    "originalPid": 25908,
+    "freshPid": 26036,
+    "sameSavedApkVerified": true,
+    "testApkSha256": "72d12e555d23590d9e95845c0380f2010235b69c19d43bfd9b7542acfb9573b6",
+    "receiptWrittenByActualHttpLogout": true,
+    "confirmedLogoutRequests": 1,
+    "recoveryRequests": 0,
+    "actualStartupFailureRetryVerified": true,
+    "oldAccountCacheRemoved": true,
+    "otherAccountCachePreserved": true,
+    "pendingAndPushRetryPreserved": true,
+    "oldAccountNotAuthenticated": true,
+    "receiptRemovedAfterSuccess": true,
+    "productionCookiePersistenceVerified": false,
+    "nativeWebViewAdapterVerifiedInThisScenario": false,
+    "backendAckToLocalWriteGapResolved": false,
+    "iosVerified": false,
+    "captureInspected": true,
+    "captureRequest": "R-128 provisional; no Figma visual acceptance",
+    "cleanupGuardCases": 9,
+    "ordinaryApkRestored": true,
+    "permissionGrantsAndFlagsUnchanged": true,
+    "applicationDataCleared": false,
+    "exactOwnedFixtureRemoved": true,
+    "productRuntimeChanged": false,
+    "phaseStatus": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+    "evidence": [
+      "evidence/phase-02/phase02-logout-restart-execution.json",
+      "evidence/phase-02/phase02-logout-restart-kill-observer.json",
+      "evidence/phase-02/phase02-logout-restart-verdict.json",
+      "evidence/phase-02/phase02-logout-restart-cleanup-guards.json",
+      "evidence/phase-02/runtime/phase02-logout-restart-native-retry.png"
+    ]
+  },
+  "mandatorySourceSha256": {
+    "audit": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+    "predecessor": "ACEA6A1A058798776016A8C35E644F4983E5032EC516B08C7E041BF5F120D6A4",
+    "prd": "EB08CB7FBA6E52F146C23C924BD3D54123766B048E4B0112F3011A153D67AFEA"
+  },
+  "retainedProductChecks": {
+    "ds": 625,
+    "root": 1852,
+    "viewer": 38,
+    "evidence": "phase02-durable-logout-coverage.json",
+    "basis": "No product runtime/DS/Viewer code changed in this native-test-only increment; new root analysis is clean",
+    "rootExistingSkips": 10
+  },
+  "currentChecks": {
+    "architecture": "phase02-logout-restart-architecture.log",
+    "scopedAnalysis": "phase02-logout-restart-analysis.log",
+    "agents": "phase02-logout-restart-agent-sync.log",
+    "rootAnalysis": "phase02-logout-restart-root-analysis.log",
+    "cleanupGuardCases": 9
+  },
+  "history": {
+    "initialActualFailure": "EphemeralDevicePreferences fixture had onboardingSeen=true; eventual checkpoint/kill succeeded, not a terminal Driver-extension failure",
+    "initialRun": "43bb3a9283d14538bc3580d8bb05ea9f",
+    "secondRun": "4bd8c43642654617ab55f7d7d9e561b7",
+    "finalRun": "2a60e553d1cb44949da4f31351e844da",
+    "secondActualFailure": "test waits for deliberately infinite existing onboarding motion; exact nonce-owned after runner stopped, complete restoration verified",
+    "noHistoricalFailureWaived": true
+  },
+  "phasePassClaimed": false,
+  "phase08Started": false,
+  "commitOrPush": false,
+  "finalChecks": {
+    "installedOrdinaryHash": "d50a1144a71e180fd540d4decf030e9dc5c30d65648f97429f5a0e062d3f0869",
+    "sourceFlows": 78,
+    "agentFilesChecked": 36,
+    "phasePassClaimed": false,
+    "nativeAndRunnerExit": 0,
+    "sourceFrames": 89,
+    "auditUnchanged": true,
+    "nativeCaptureInspected": true,
+    "checkedAt": "2026-12-04T15:32:23.9915120Z",
+    "newTestSourceFormatChanges": 0,
+    "rootRuntimeChanged": false,
+    "ownedFixtureConfirmedAbsent": true
+  }
+}

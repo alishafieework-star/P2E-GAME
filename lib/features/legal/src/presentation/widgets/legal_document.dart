@@ -4,22 +4,7 @@ import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'legal_type.dart';
-
-/// Copy for one legal document, already localized.
-class LegalCopy {
-  const LegalCopy({
-    required this.updated,
-    required this.read,
-    required this.summary,
-    required this.points,
-    required this.sections,
-    required this.ending,
-  });
-
-  final String updated, read, summary, ending;
-  final List<String> points;
-  final List<(String, String)> sections;
-}
+import '../legal_document_copy.dart';
 
 /// One document body: meta line, TL;DR card, contents, sections and the end
 /// note (HTML `.lg-doc`). [slide] is -1 or 1 when it arrives from a swipe or

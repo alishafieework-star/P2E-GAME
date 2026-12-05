@@ -1,0 +1,84 @@
+Running Gradle task 'assembleDebug'...                          
+"fa": 207 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             22.8s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...        2,635ms
+D/nativeloader(21450): Load /data/app/~~66NuzjPCT5feRyL2C_5YpQ==/ir.mci.mygame.p2e-hKRggmZoi5GVIS3J6v69bw==/base.apk!/lib/x86_64/libdartjni.so using class loader ns clns-9 (caller=/data/app/~~66NuzjPCT5feRyL2C_5YpQ==/ir.mci.mygame.p2e-hKRggmZoi5GVIS3J6v69bw==/base.apk!classes9.dex): ok
+W/.mci.mygame.p2e(21450): JNI critical lock held for 16.187ms on Thread[1,tid=21450,Runnable,Thread*=0x72f0f1dcb7b0,peer=0x73d80f98,"main"]
+I/.mci.mygame.p2e(21450): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(21450): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(21450): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(21450): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+D/AccessibilityBridge(21450): Setting not found: accessibility_display_inversion_enabled, using default: 0
+D/FlutterRenderer(21450): Width is zero. 0,0
+D/CompatChangeReporter(21450): Compat change id reported: 377864165; UID 10302; state: ENABLED
+W/HWUI    (21450): Unknown dataspace 0
+W/.mci.mygame.p2e(21450): JNI critical lock held for 38.434ms on Thread[1,tid=21450,Runnable,Thread*=0x72f0f1dcb7b0,peer=0x73d80f98,"main"]
+I/WindowExtensionsImpl(21450): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+D/FlutterRenderer(21450): Width is zero. 0,0
+D/FlutterJNI(21450): Sending viewport metrics to the engine.
+D/WindowLayoutComponentImpl(21450): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@c464e48, of which baseContext=android.app.ContextImpl@99f6aa1
+D/FlutterJNI(21450): Sending viewport metrics to the engine.
+D/ProfileInstaller(21450): Installing profile for ir.mci.mygame.p2e
+I/.mci.mygame.p2e(21450): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+I/flutter (21450): 00:00 +0: Android pre-auth Legal links retain guest draft and caller
+I/flutter (21450): ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+I/flutter (21450): The following assertion was thrown running a test:
+I/flutter (21450): Assertion failed: "Tried to override a provider twice within the same container:
+I/flutter (21450): Provider<SessionCookieStore>#d1ce2"
+I/flutter (21450): 
+I/flutter (21450): When the exception was thrown, this was the stack:
+I/flutter (21450): #0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+I/flutter (21450): #1      main.<anonymous closure> (file:///D:/projects/My-Game/integration_test/settings_phase06_legal_preauth_test.dart:50:23)
+I/flutter (21450): <asynchronous suspension>
+I/flutter (21450): #2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+I/flutter (21450): <asynchronous suspension>
+I/flutter (21450): #3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+I/flutter (21450): <asynchronous suspension>
+I/flutter (21450): #4      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1707:12)
+I/flutter (21450): <asynchronous suspension>
+I/flutter (21450): 
+I/flutter (21450): The test description was:
+I/flutter (21450):   Android pre-auth Legal links retain guest draft and caller
+I/flutter (21450): ════════════════════════════════════════════════════════════════════════════════════════════════════
+I/flutter (21450): 00:00 +0: Android pre-auth Legal links retain guest draft and caller [E]
+I/flutter (21450):   Test failed. See exception logs above.
+I/flutter (21450):   The test description was: Android pre-auth Legal links retain guest draft and caller
+I/flutter (21450):   
+I/flutter (21450): 00:00 +0 -1: (tearDownAll)
+I/Choreographer(21450): Skipped 45 frames!  The application may be doing too much work on its main thread.
+Failure Details:
+Failure in method: Android pre-auth Legal links retain guest draft and caller
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞═════════════════
+The following assertion was thrown running a test:
+Assertion failed: "Tried to override a provider twice within the
+same container: Provider<SessionCookieStore>#d1ce2"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      main.<anonymous closure> (file:///D:/projects/My-Game/integration_test/settings_phase06_legal_preauth_test.dart:50:23)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1707:12)
+<asynchronous suspension>
+
+The test description was:
+  Android pre-auth Legal links retain guest draft and caller
+═════════════════════════════════════════════════════════════════
+
+end of failure 1
+
+
+
+Leaving the application running.

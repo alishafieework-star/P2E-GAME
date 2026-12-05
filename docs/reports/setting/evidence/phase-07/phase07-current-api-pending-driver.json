@@ -1,0 +1,13 @@
+{
+  "observedPrompt": true,
+  "activity": "GrantPermissionsActivity",
+  "action": "KEYCODE_HOME_THEN_RESUME_OWN_TEST",
+  "ownedTaskForeground": true,
+  "resumedTaskId": "154",
+  "resumeMethod": "focus observed task; no new MainActivity",
+  "flutterResumedClaimed": false,
+  "ackNonce": "14997cda35ca77b312726360097f7b35",
+  "permissionChoiceAction": "NONE",
+  "locationFixSupplied": false,
+  "time": "2026-12-03T09:29:46.1725178Z"
+}

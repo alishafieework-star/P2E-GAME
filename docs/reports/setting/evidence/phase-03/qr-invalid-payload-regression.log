@@ -1,0 +1,43 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: mock PNG encodes the exact account link with a quiet zone
+00:00 +1: /D:/projects/My-Game/test/app/platform/invite_media_adapter_test.dart: direct QR save sends original PNG bytes only to the system gallery channel
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo save is authenticated, validated atomically and isolated by account
+00:02 +3: /D:/projects/My-Game/test/app/platform/profile_photo_adapter_test.dart: passes only the selected source and returns the system JPEG
+00:02 +4: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:02 +5: /D:/projects/My-Game/test/features/player_profile/account_menu_content_provider_test.dart: signed-out projection never starts an authenticated read
+00:02 +6: /D:/projects/My-Game/test/features/player_profile/account_menu_content_test.dart: absent data remains unknown rather than a Figma sample
+00:02 +7: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: unsupported composition, unsafe link and malformed QR are rejected
+00:03 +8: /D:/projects/My-Game/test/app/platform/invite_media_adapter_test.dart: native write failure is observable by the QR sheet
+00:03 +9: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:03 +10: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:03 +11: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:03 +12: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:03 +13: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:03 +14: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:03 +15: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:03 +16: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:03 +17: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:03 +18: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:03 +19: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:03 +20: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:03 +21: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:03 +22: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:03 +23: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:04 +24: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:04 +25: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:04 +26: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-fa-320-2x
+00:04 +27: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-expand-en-402-1x
+00:04 +28: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: focused name remains editable above the simulated keyboard
+00:04 +29: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-320-2x
+00:04 +30: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-320-2x
+00:04 +31: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:05 +32: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:05 +33: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:05 +34: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:05 +35: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:05 +36: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:05 +37: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:05 +38: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo Save waits for confirmation and retains a failed draft for retry
+00:06 +39: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: late selection cannot attach the prior account photo to replacement
+00:06 +40: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: old photo confirmation cannot exit or change the replacement account
+00:06 +41: All tests passed!

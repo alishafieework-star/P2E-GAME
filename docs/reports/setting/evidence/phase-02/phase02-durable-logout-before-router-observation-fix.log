@@ -1,0 +1,112 @@
+00:00 +0: loading D:/projects/My-Game/test/app/startup_logout_recovery_test.dart
+00:00 +0: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:00 +1: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:00 +1 -1: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:00 +1 -1: D:/projects/My-Game/test/app/foundation_test.dart: startup reopens session gate on sign-in, expiry and sign-out [E]
+  Expected: [
+              StartupState:StartupState.initializing,
+              StartupState:StartupState.sessionCheck,
+              StartupState:StartupState.entry
+            ]
+    Actual: [StartupState:StartupState.initializing, StartupState:StartupState.sessionCheck]
+     Which: at location [2] is [StartupState:StartupState.initializing, StartupState:StartupState.sessionCheck] which shorter than expected
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\app\foundation_test.dart 42:7                  main.<fn>
+  
+00:00 +2 -1: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:00 +3 -1: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:00 +4 -1: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:00 +5 -1: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      _Array.last (dart:core-patch/array.dart:57:5)
+#1      RouteMatchList.last (package:go_router/src/match.dart:833:17)
+#2      GoRouterDelegate.state (package:go_router/src/delegate.dart:204:51)
+#3      GoRouter.state (package:go_router/src/router.dart:334:45)
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/startup_logout_recovery_test.dart:84:36)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  startup cleanup blocks entry, fails visibly and retries rtl=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +5 -2: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:00 +5 -2: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false [E]
+  Test failed. See exception logs above.
+  The test description was: startup cleanup blocks entry, fails visibly and retries rtl=false
+  
+00:00 +5 -2: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      _Array.last (dart:core-patch/array.dart:57:5)
+#1      RouteMatchList.last (package:go_router/src/match.dart:833:17)
+#2      GoRouterDelegate.state (package:go_router/src/delegate.dart:204:51)
+#3      GoRouter.state (package:go_router/src/router.dart:334:45)
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/startup_logout_recovery_test.dart:84:36)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  startup cleanup blocks entry, fails visibly and retries rtl=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +5 -3: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:00 +5 -3: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=true [E]
+  Test failed. See exception logs above.
+  The test description was: startup cleanup blocks entry, fails visibly and retries rtl=true
+  
+00:00 +5 -3: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: even an existing signed-in read model cannot bypass pending cleanup
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      _Array.last (dart:core-patch/array.dart:57:5)
+#1      RouteMatchList.last (package:go_router/src/match.dart:833:17)
+#2      GoRouterDelegate.state (package:go_router/src/delegate.dart:204:51)
+#3      GoRouter.state (package:go_router/src/router.dart:334:45)
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/startup_logout_recovery_test.dart:174:25)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  even an existing signed-in read model cannot bypass pending cleanup
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +5 -4: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:00 +5 -4: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: even an existing signed-in read model cannot bypass pending cleanup [E]
+  Test failed. See exception logs above.
+  The test description was: even an existing signed-in read model cannot bypass pending cleanup
+  
+00:01 +6 -4: D:/projects/My-Game/test/app/bootstrap_test.dart: boots fa Brightness.dark with neutral hooks
+00:01 +7 -4: D:/projects/My-Game/test/app/bootstrap_test.dart: boots fa Brightness.light with neutral hooks
+00:01 +8 -4: D:/projects/My-Game/test/app/bootstrap_test.dart: boots en Brightness.dark with neutral hooks
+00:01 +9 -4: D:/projects/My-Game/test/app/bootstrap_test.dart: boots en Brightness.light with neutral hooks
+00:01 +10 -4: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/foundation_test.dart: startup reopens session gate on sign-in, expiry and sign-out
+  D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: even an existing signed-in read model cannot bypass pending cleanup
+  D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+  D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=true

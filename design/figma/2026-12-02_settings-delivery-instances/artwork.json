@@ -1,0 +1,42 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-07/source/delivery-original-exports.json",
+  "artworks": [
+    {
+      "id": "deliverySteps",
+      "file": "deliverysteps.svg",
+      "nodeId": "23168:218193",
+      "width": 402,
+      "height": 17,
+      "sha256": "b6a7f8e3c4b824387118c9e15b3e35fb275e0f6605070cf85295e3000a4ebd6e",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "deliveryMe",
+      "file": "deliveryme.svg",
+      "nodeId": "I23168:218201;20604:158",
+      "width": 24,
+      "height": 24,
+      "sha256": "16651872d5127fcc24a54e99edd6491fd991c26593e8cf07dfc56eed02a8d299",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "deliveryOther",
+      "file": "deliveryother.svg",
+      "nodeId": "I23168:218202;20604:137",
+      "width": 24,
+      "height": 24,
+      "sha256": "a9f903134aaaffd1c2309b06938f5cb19a221de86100f49a53b7b0c309c7b928",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "deliveryAdd",
+      "file": "deliveryadd.svg",
+      "nodeId": "I23168:218208;18437:1817",
+      "width": 20,
+      "height": 20,
+      "sha256": "9301b07275d5cc059b091b774130fd9bbecf6f957735dda8f97e17f6838b8f0e",
+      "mirrorInRtl": false
+    }
+  ]
+}

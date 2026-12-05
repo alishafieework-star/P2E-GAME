@@ -39,6 +39,13 @@
           window.flutter_inappwebview.callHandler('onReward', pts);
         }
       },
+      haptic: () => {
+        if (window.flutter_inappwebview) {
+          window.flutter_inappwebview.callHandler('onHaptic', {
+            version: 1, event: 'impact'
+          });
+        }
+      },
       gameOver: () => {
         if (window.flutter_inappwebview) {
           window.flutter_inappwebview.callHandler('onGameOver');
@@ -49,6 +56,87 @@
     // ── Game Canvas ──────────────────────────────────────────────────────────
     const canvas = document.getElementById('stage');
     const ctx = canvas.getContext('2d');
+
+    // The sample game applies the same versioned contract as a supported game.
+    let audio;
+    let audioBuses;
+    let effectsPanner;
+    let spatialEnabled = false;
+    let musicStep = 0;
+    function prepareAudio() {
+      if (audio) return true;
+      const AudioContext = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContext) return false;
+      audio = new AudioContext();
+      const master = audio.createGain();
+      const music = audio.createGain();
+      const effects = audio.createGain();
+      master.gain.value = 0;
+      music.gain.value = 0;
+      effects.gain.value = 0;
+      music.connect(master);
+      effects.connect(master);
+      master.connect(audio.destination);
+      audioBuses = {master, music, effects};
+      return true;
+    }
+
+    window.MyGameAudio = {
+      configureProcessing(request) {
+        if (request.version !== 1 || typeof request.spatial !== 'boolean' || !prepareAudio()) return null;
+        if (request.spatial && !effectsPanner) {
+          if (typeof audio.createPanner !== 'function') return null;
+          effectsPanner = audio.createPanner();
+          effectsPanner.panningModel = 'HRTF';
+          effectsPanner.positionZ.value = -1;
+        }
+        audioBuses.effects.disconnect();
+        if (request.spatial) {
+          effectsPanner.disconnect();
+          audioBuses.effects.connect(effectsPanner);
+          effectsPanner.connect(audioBuses.master);
+        } else {
+          audioBuses.effects.connect(audioBuses.master);
+          if (effectsPanner) effectsPanner.disconnect();
+        }
+        spatialEnabled = request.spatial;
+        return {version:1, applied:{spatial:spatialEnabled && effectsPanner.panningModel === 'HRTF'}};
+      },
+      apply(request) {
+        if (request.version !== 1 || !prepareAudio()) return null;
+        const applied = {};
+        for (const [channel, bus] of Object.entries(audioBuses)) {
+          const level = request.levels[channel];
+          if (!Number.isInteger(level) || level < 0 || level > 100) continue;
+          bus.gain.value = level / 100;
+          applied[channel] = Math.round(bus.gain.value * 100);
+        }
+        return {version: 1, applied};
+      }
+    };
+    canvas.addEventListener('pointerdown', () => {
+      if (prepareAudio()) audio.resume().catch(() => {});
+    });
+    function playTone(channel, frequency, length, amplitude) {
+      if (!audio || audio.state !== 'running' || paused || document.hidden) return;
+      const now = audio.currentTime;
+      if (channel === 'effects' && spatialEnabled && effectsPanner) {
+        effectsPanner.positionX.value = (playerX / W) * 2 - 1;
+      }
+      const oscillator = audio.createOscillator();
+      const envelope = audio.createGain();
+      oscillator.frequency.value = frequency;
+      envelope.gain.setValueAtTime(amplitude, now);
+      envelope.gain.exponentialRampToValueAtTime(0.001, now + length);
+      oscillator.connect(envelope);
+      envelope.connect(audioBuses[channel]);
+      oscillator.start(now);
+      oscillator.stop(now + length);
+    }
+    const melody = [261.63, 329.63, 392, 329.63];
+    setInterval(() => {
+      playTone('music', melody[musicStep++ % melody.length], 0.35, 0.045);
+    }, 650);
 
     let W, H;
     function resize() {
@@ -133,6 +221,8 @@
         if (Math.abs(c.x - playerX) < (pw / 2 + c.r) &&
             Math.abs(c.y - py) < (ph / 2 + c.r)) {
           score += 10;
+          Bridge.haptic();
+          playTone('effects', 660, 0.12, 0.18);
           Bridge.sendScore(score);
           if (score % 50 === 0) {
             Bridge.reward(25);

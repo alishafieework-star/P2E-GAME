@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "decision": "D-290",
+  "observedDevice": "owned API36 emulator",
+  "beforeFix": "Coarse true/Fine false,35 samples; acquisition unavailable; original grants/flags/APK restored",
+  "platformObservation": "Network provider disabled; fused and GPS enabled. No provider/settings change performed.",
+  "apiReference": "https://developer.android.com/reference/android/location/LocationManager",
+  "aospRegistration": "https://android.googlesource.com/platform/frameworks/base/+/refs/heads/android16-release/services/core/java/com/android/server/location/LocationManagerService.java",
+  "aospDelivery": "https://android.googlesource.com/platform/frameworks/base/+/refs/heads/android16-release/services/core/java/com/android/server/location/provider/LocationProviderManager.java",
+  "sourceFindings": [
+    "registerLocationListener obtains current location permission level and enforces at least coarse",
+    "getPermittedLocation applies OS coarse reduction for a coarse-only caller"
+  ],
+  "clientChange": "Remove additional GPS/Fine filter; retain OS authorization and existing SecurityException handling",
+  "noAppOps": true,
+  "noTestProvider": true,
+  "noLocationSwitchChange": true
+}

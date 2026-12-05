@@ -1,0 +1,13 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart
+00:00 +0: mock PNG encodes the exact account link with a quiet zone
+00:00 +1: unsupported composition, unsafe link and malformed QR are rejected
+00:00 +2: render and QR sheet invite-en-402-1x
+00:01 +3: render and QR sheet invite-expand-en-402-1x
+00:01 +4: render and QR sheet invite-en-320-2x
+00:01 +5: render and QR sheet invite-fa-320-2x
+00:01 +6: copy and both share actions use server values; See all stays inactive
+00:02 +7: missing link and image disables actions without fake media
+00:02 +8: a truncated server QR stays unavailable until a successful retry
+00:02 +9: gallery denial keeps QR open and a retry saves only the server PNG
+00:02 +10: permission completing after account switch cannot export previous PNG
+00:02 +11: All tests passed!

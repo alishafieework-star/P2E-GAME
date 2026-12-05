@@ -1,0 +1,25 @@
+--experimental-faster-testing was parsed but will be ignored. This option should not be used when running a single test file.
+00:00 +0: loading D:/projects/My-Game/test/app/shell_test.dart
+test/app/shell_test.dart:102:18: Error: The argument type 'DateTime' can't be assigned to the parameter type 'DateTime Function()'.
+ - 'DateTime' is from 'dart:core'.
+            now: _now,
+                 ^
+test/app/shell_test.dart:445:20: Error: The argument type 'DateTime' can't be assigned to the parameter type 'DateTime Function()'.
+ - 'DateTime' is from 'dart:core'.
+              now: _now,
+                   ^
+00:00 +0 -1: loading D:/projects/My-Game/test/app/shell_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/app/shell_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/app/shell_test.dart: test/app/shell_test.dart:102:18: Error: The argument type 'DateTime' can't be assigned to the parameter type 'DateTime Function()'.
+   - 'DateTime' is from 'dart:core'.
+              now: _now,
+                   ^
+  test/app/shell_test.dart:445:20: Error: The argument type 'DateTime' can't be assigned to the parameter type 'DateTime Function()'.
+   - 'DateTime' is from 'dart:core'.
+                now: _now,
+                     ^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/shell_test.dart: loading D:/projects/My-Game/test/app/shell_test.dart

@@ -1,0 +1,688 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/d06c7585-8b2f-4489-a543-2372a0f44e35";
+const imgGlobe = `${assetPathPrefix}/ae345.svg`;
+const imgMic = `${assetPathPrefix}/72d83.svg`;
+const imgDivider = `${assetPathPrefix}/58c12.svg`;
+const imgEmojiKey = `${assetPathPrefix}/9fea7.svg`;
+const imgHomeSlider = `${assetPathPrefix}/2bf1b.svg`;
+const imgFill = `${assetPathPrefix}/1471c.svg`;
+const imgOutline = `${assetPathPrefix}/63885.svg`;
+const imgStateActiveSizeRegular = `${assetPathPrefix}/eebd6.svg`;
+const imgStateDoneSizeRegular = `${assetPathPrefix}/fa223.svg`;
+const imgFill1 = `${assetPathPrefix}/3e872.svg`;
+const imgTrailingIconNotifications = `${assetPathPrefix}/03399.svg`;
+const imgCellularConnection = `${assetPathPrefix}/d29d8.svg`;
+const imgWifi = `${assetPathPrefix}/c540a.svg`;
+const imgVector = `${assetPathPrefix}/96959.svg`;
+const imgLeadingIcon = `${assetPathPrefix}/6834e.svg`;
+const imgCaret = `${assetPathPrefix}/5e057.svg`;
+const imgFill2 = `${assetPathPrefix}/9a20a.svg`;
+const imgLeadingIcon1 = `${assetPathPrefix}/92479.svg`;
+
+type IPhoneKeyboardBottomBarDarkProps = {
+  className?: string;
+  property1?: "Default";
+};
+
+function IPhoneKeyboardBottomBarDark({ className, property1 = "Default" }: IPhoneKeyboardBottomBarDarkProps) {
+  return (
+    <div className={className || "content-stretch flex items-center justify-between px-[40px] py-[10px] relative w-[410px]"} data-node-id="23168:174007">
+      <div className="relative shrink-0 size-[25px]" data-node-id="23168:174008" data-name="Globe">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGlobe} />
+      </div>
+      <div className="h-[25px] relative shrink-0 w-[17.5px]" data-node-id="23168:174011" data-name="Mic">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMic} />
+      </div>
+    </div>
+  );
+}
+
+type IPhoneAccessoryBarDarkProps = {
+  className?: string;
+  type?: "EN";
+};
+
+function IPhoneAccessoryBarDark({ className, type = "EN" }: IPhoneAccessoryBarDarkProps) {
+  return (
+    <div className={className || "content-stretch flex flex-col items-center justify-center relative w-[410px]"} data-node-id="23168:173701">
+      <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0 w-full" data-node-id="23168:173702" data-name="Words">
+        <div className="content-stretch flex flex-[1_0_0] flex-col h-[45px] items-center justify-center min-w-px relative rounded-[7.5px]" data-node-id="23168:173703" data-name="Key">
+          <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[17px] text-[color:var(--alpha\/white,white)] text-center tracking-[-0.5px] whitespace-nowrap" data-node-id="23168:173704" style={{ fontVariationSettings: '"wdth" 100' }}>
+            <p className="leading-[22px]">The</p>
+          </div>
+        </div>
+        <div className="flex flex-row items-center self-stretch" data-node-id="23168:173705">
+          <div className="content-stretch flex h-full items-center justify-end py-[10px] relative shrink-0 w-[1.5px]" data-name="Divider">
+            <div className="flex flex-[1_0_0] h-full items-center justify-center min-w-px relative" data-node-id="23168:173706" style={{ containerType: "size" }}>
+              <div className="-rotate-90 flex-none h-[100cqw] w-[100cqh]">
+                <div className="relative size-full" data-name="Divider">
+                  <div className="absolute inset-[-0.75px_-3%]">
+                    <img alt="" className="block max-w-none size-full" src={imgDivider} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-[1_0_0] flex-col h-[45px] items-center justify-center min-w-px relative rounded-[7.5px]" data-node-id="23168:173707" data-name="Key">
+          <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[17px] text-[color:var(--alpha\/white,white)] text-center tracking-[-0.5px] whitespace-nowrap" data-node-id="23168:173708" style={{ fontVariationSettings: '"wdth" 100' }}>
+            <p className="leading-[22px]">the</p>
+          </div>
+        </div>
+        <div className="flex flex-row items-center self-stretch" data-node-id="23168:173709">
+          <div className="content-stretch flex h-full items-center justify-end py-[10px] relative shrink-0 w-[1.5px]" data-name="Divider">
+            <div className="flex flex-[1_0_0] h-full items-center justify-center min-w-px relative" data-node-id="23168:173710" style={{ containerType: "size" }}>
+              <div className="-rotate-90 flex-none h-[100cqw] w-[100cqh]">
+                <div className="relative size-full" data-name="Divider">
+                  <div className="absolute inset-[-0.75px_-3%]">
+                    <img alt="" className="block max-w-none size-full" src={imgDivider} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-[1_0_0] flex-col h-[45px] items-center justify-center min-w-px relative rounded-[7.5px]" data-node-id="23168:173711" data-name="Key">
+          <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[17px] text-[color:var(--alpha\/white,white)] text-center tracking-[-0.5px] whitespace-nowrap" data-node-id="23168:173712" style={{ fontVariationSettings: '"wdth" 100' }}>
+            <p className="leading-[22px]">to</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+type IosKeyboardBasicProps = {
+  className?: string;
+  accessoryBar?: boolean;
+  enKeyboardLayouts?: boolean;
+  keyboardBottomBar?: boolean;
+  theme?: "EN - Dark";
+};
+
+function IosKeyboardBasic({ className, accessoryBar = true, enKeyboardLayouts = true, keyboardBottomBar = true, theme = "EN - Dark" }: IosKeyboardBasicProps) {
+  return (
+    <div className={className || "bg-[var(--neutral\\/900,#171717)] content-stretch flex flex-col gap-[10px] items-center justify-center p-[10px] relative w-[410px]"} data-node-id="23168:174795">
+      {accessoryBar && <IPhoneAccessoryBarDark className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full" />}
+      {enKeyboardLayouts && (
+        <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full" data-node-id="23168:174797" data-name="iPhone - EN Keyboard - Dark">
+          <div className="content-stretch flex flex-col gap-[10px] items-center justify-center relative shrink-0 w-full" data-node-id="I23168:174797;14433:794" data-name="Keyboard">
+            <div className="content-stretch flex gap-[5px] items-center justify-center relative shrink-0 w-full" data-node-id="I23168:174797;14433:795" data-name="Row">
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:796" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:797" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">q</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:798" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:799" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">w</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:800" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:801" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">e</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:802" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:803" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">r</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:804" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:805" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">t</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:806" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:807" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">y</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:808" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:809" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">u</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:810" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:811" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">i</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:812" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:813" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">o</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:814" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:815" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">p</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[5px] items-center justify-center px-[20.75px] relative shrink-0 w-full" data-node-id="I23168:174797;14433:816" data-name="Row">
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:817" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:818" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">a</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:819" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:820" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">s</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:821" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:822" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">d</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:823" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:824" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">f</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:825" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:826" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">g</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:827" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:828" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">h</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:829" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:830" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">j</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:831" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:832" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">k</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:833" data-name="Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:834" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">l</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[17.25px] items-center justify-center relative shrink-0 w-full" data-node-id="I23168:174797;14433:835" data-name="Row">
+              <div className="bg-[var(--neutral\/800,#262626)] content-stretch flex flex-col h-[43px] items-center justify-center relative rounded-[7.5px] shrink-0 w-[45px]" data-node-id="I23168:174797;14433:836" data-name="Shift Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[20px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:837" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <SFSymbol>{`Image(systemName: "shift")`}</SFSymbol>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[5px] items-center min-w-px relative rounded-[7.5px]" data-node-id="I23168:174797;14433:838" data-name="Keys">
+                <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:839" data-name="Key">
+                  <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:840" style={{ fontVariationSettings: '"wdth" 100' }}>
+                    <p className="leading-[28px]">z</p>
+                  </div>
+                </div>
+                <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:841" data-name="Key">
+                  <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:842" style={{ fontVariationSettings: '"wdth" 100' }}>
+                    <p className="leading-[28px]">x</p>
+                  </div>
+                </div>
+                <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:843" data-name="Key">
+                  <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:844" style={{ fontVariationSettings: '"wdth" 100' }}>
+                    <p className="leading-[28px]">c</p>
+                  </div>
+                </div>
+                <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:845" data-name="Key">
+                  <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:846" style={{ fontVariationSettings: '"wdth" 100' }}>
+                    <p className="leading-[28px]">v</p>
+                  </div>
+                </div>
+                <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:847" data-name="Key">
+                  <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:848" style={{ fontVariationSettings: '"wdth" 100' }}>
+                    <p className="leading-[28px]">b</p>
+                  </div>
+                </div>
+                <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:849" data-name="Key">
+                  <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:850" style={{ fontVariationSettings: '"wdth" 100' }}>
+                    <p className="leading-[28px]">n</p>
+                  </div>
+                </div>
+                <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center min-w-px py-[4px] relative rounded-[7.5px]" data-node-id="I23168:174797;14433:851" data-name="Key">
+                  <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[25px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:852" style={{ fontVariationSettings: '"wdth" 100' }}>
+                    <p className="leading-[28px]">m</p>
+                  </div>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/800,#262626)] content-stretch flex flex-col h-[43px] items-center justify-center relative rounded-[7.5px] shrink-0 w-[45px]" data-node-id="I23168:174797;14433:853" data-name="Delete Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[20px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:854" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <SFSymbol>{`Image(systemName: "delete.left")`}</SFSymbol>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[7.5px] items-center justify-center relative shrink-0 w-full" data-node-id="I23168:174797;14433:855" data-name="Row">
+              <div className="bg-[var(--neutral\/800,#262626)] content-stretch flex flex-col h-[43px] items-center justify-center relative rounded-[7.5px] shrink-0 w-[43.75px]" data-node-id="I23168:174797;14433:856" data-name="Switch Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--alpha\/white,white)] text-center tracking-[-0.3px] whitespace-nowrap" data-node-id="I23168:174797;14433:857" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">123</p>
+                </div>
+              </div>
+              <div className="h-[43px] relative shrink-0 w-[43.75px]" data-node-id="I23168:174797;14433:858" data-name="Emoji Key">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEmojiKey} />
+              </div>
+              <div className="bg-[var(--neutral\/700,#404040)] content-stretch flex flex-[1_0_0] flex-col h-[42.5px] items-center justify-center min-w-px relative rounded-[7.5px]" data-node-id="I23168:174797;14433:860" data-name="Space">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--alpha\/white,white)] text-center whitespace-nowrap" data-node-id="I23168:174797;14433:861" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">space</p>
+                </div>
+              </div>
+              <div className="bg-[var(--neutral\/800,#262626)] content-stretch flex flex-col h-[43px] items-center justify-center relative rounded-[7.5px] shrink-0 w-[95px]" data-node-id="I23168:174797;14433:862" data-name="Return Key">
+                <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--alpha\/white,white)] text-center tracking-[-0.3px] whitespace-nowrap" data-node-id="I23168:174797;14433:863" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <p className="leading-[28px]">return</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+      {keyboardBottomBar && <IPhoneKeyboardBottomBarDark className="content-stretch flex items-center justify-between px-[40px] py-[10px] relative shrink-0 w-full" />}
+      <div className="-translate-x-1/2 absolute bottom-[11px] h-[10px] left-1/2 w-[390px]" data-node-id="23168:174799" data-name="Home Slider">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHomeSlider} />
+      </div>
+    </div>
+  );
+}
+
+type MediumFillButtonProps = {
+  className?: string;
+  button?: "Filled";
+  fillIcon?: boolean;
+  icon?: boolean;
+  label?: string;
+  outlineIcon?: boolean;
+};
+
+function MediumFillButton({ className, button = "Filled", fillIcon = true, icon = true, label = "Text Label", outlineIcon = true }: MediumFillButtonProps) {
+  return (
+    <div className={className || "bg-[var(--palette\\/primary,#00a6f4)] content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] w-[330px]"} data-node-id="23168:176146">
+      {icon && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="23168:176147" data-name="Icon (Optional)">
+          {fillIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176148" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+            </div>
+          )}
+          {outlineIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176149" data-name="Outline">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline} />
+            </div>
+          )}
+        </div>
+      )}
+      <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:176150" data-name="Text Label">
+        <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--palette\/on-primary,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176151">
+          <p className="leading-[20px]" dir="auto">
+            {label}
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+type PageHeaderProps = {
+  className?: string;
+  showSubtitle?: boolean;
+  showSubtitleNote?: boolean;
+  showSubtitleStatus?: boolean;
+  showTitleNote?: boolean;
+  subtitle?: string;
+  subtitleNote?: string;
+  subtitleStatus?: string;
+  title?: string;
+  titleNote?: string;
+};
+
+function PageHeader({ className, showSubtitle = true, showSubtitleNote = true, showSubtitleStatus = true, showTitleNote = true, subtitle = "Enter your password to jump back into the game.", subtitleNote = "Subtitle Note", subtitleStatus = "Subtitle Status", title = "Enter Your Password", titleNote = "Title Note" }: PageHeaderProps) {
+  return (
+    <div className={className || "content-stretch flex flex-col items-start justify-center overflow-clip px-[24px] py-[16px] relative w-[402px]"} data-node-id="23168:176380" data-name="Page Header">
+      <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:176381" data-name="Title">
+        <div className="content-stretch flex gap-[4px] items-center justify-center relative shrink-0 w-[318px]" data-node-id="23168:176382" data-name="Meta">
+          <div className="content-stretch flex flex-[1_0_0] items-center min-w-px relative" data-node-id="23168:176383" data-name="Title">
+            <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[24px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.96px]" data-node-id="23168:176384">
+              <p className="leading-[30px]">{title}</p>
+            </div>
+          </div>
+          {showTitleNote && (
+            <div className="content-stretch flex gap-[4px] items-center relative shrink-0" data-node-id="23168:176385" data-name="Title Note">
+              <div className="content-stretch flex items-center relative shrink-0" data-node-id="23168:176386" data-name="Divider">
+                <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[30px] relative shrink-0 text-[24px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.96px] whitespace-nowrap" data-node-id="23168:176387">
+                  ·
+                </p>
+              </div>
+              <div className="content-stretch flex items-center relative shrink-0" data-node-id="23168:176388" data-name="Text Label">
+                <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[30px] relative shrink-0 text-[24px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.96px] whitespace-nowrap" data-node-id="23168:176389">
+                  {titleNote}
+                </p>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+      {showSubtitle && (
+        <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="23168:176390" data-name="Subtitle">
+          <div className="content-stretch flex flex-[1_0_0] gap-[4px] items-center min-w-px relative" data-node-id="23168:176391" data-name="Meta">
+            <div className="content-stretch flex flex-[1_0_0] items-center min-w-px relative" data-node-id="23168:176392" data-name="Subtitle">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.64px]" data-node-id="23168:176393">
+                <p className="leading-[20px]">{subtitle}</p>
+              </div>
+            </div>
+            {showSubtitleNote && (
+              <div className="content-stretch flex gap-[4px] items-center relative shrink-0" data-node-id="23168:176394" data-name="Subtitle Note">
+                <div className="content-stretch flex items-center relative shrink-0" data-node-id="23168:176395" data-name="Divider">
+                  <p className="[word-break:break-word] font-['Outfit:Medium'] font-medium leading-[20px] relative shrink-0 text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176396">
+                    ·
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center relative shrink-0" data-node-id="23168:176397" data-name="Text Label">
+                  <p className="[word-break:break-word] font-['Outfit:Medium'] font-medium leading-[20px] relative shrink-0 text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176398">
+                    {subtitleNote}
+                  </p>
+                </div>
+              </div>
+            )}
+            {showSubtitleStatus && (
+              <div className="content-stretch flex flex-[1_0_0] gap-[4px] items-center min-w-px relative" data-node-id="23168:176399" data-name="Subtitle Status">
+                <div className="content-stretch flex items-center relative shrink-0" data-node-id="23168:176400" data-name="Divider">
+                  <p className="[word-break:break-word] font-['Outfit:Medium'] font-medium leading-[20px] relative shrink-0 text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176401">
+                    ·
+                  </p>
+                </div>
+                <div className="content-stretch flex flex-[1_0_0] items-center min-w-px relative" data-node-id="23168:176402" data-name="Text Label">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[20px] min-w-px overflow-hidden relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)] text-ellipsis tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176403">
+                    {subtitleStatus}
+                  </p>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+type TourStepDotProps = {
+  className?: string;
+  size?: "Regular";
+  state?: "Active" | "Done";
+};
+
+function TourStepDot({ className, size = "Regular", state = "Active" }: TourStepDotProps) {
+  const isDoneAndRegular = state === "Done" && size === "Regular";
+  return (
+    <div className={className || `h-[0.01px] relative ${isDoneAndRegular ? "w-[16px]" : "w-[20px]"}`} id={isDoneAndRegular ? "node-23168_177605" : "node-23168_177601"}>
+      <div className={`absolute ${isDoneAndRegular ? "inset-[-2px_-12.5%_-1.99px_-12.5%]" : "inset-[-2px_-10%_-1.99px_-10%]"}`}>
+        <img alt="" className="block max-w-none size-full" src={isDoneAndRegular ? imgStateDoneSizeRegular : imgStateActiveSizeRegular} />
+      </div>
+    </div>
+  );
+}
+
+type StepWizardProps = {
+  className?: string;
+  current?: "5";
+  steps?: "5";
+};
+
+function StepWizard({ className, current = "5", steps = "5" }: StepWizardProps) {
+  return (
+    <div className={className || "content-stretch flex gap-[6px] items-center py-[2px] relative w-[354px]"} data-node-id="23168:180441">
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" state="Done" />
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" state="Done" />
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" state="Done" />
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" state="Done" />
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" />
+    </div>
+  );
+}
+
+type AppBarContainerProps = {
+  className?: string;
+  page?: "Back";
+};
+
+function AppBarContainer({ className, page = "Back" }: AppBarContainerProps) {
+  return (
+    <div className={className || "content-stretch flex h-[64px] items-center justify-center overflow-clip px-[16px] relative w-[402px]"} data-node-id="23168:176345">
+      <div className="content-stretch flex items-center justify-center overflow-clip relative shrink-0 size-[48px]" data-node-id="23168:176346" data-name="Trailing Icon">
+        <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex items-center justify-center relative rounded-[10px] shrink-0 size-[32px]" data-node-id="23168:176347" data-name="Icon">
+          <div className="relative shrink-0 size-[16px]" data-node-id="23168:176348" data-name="Fill">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+          </div>
+        </div>
+      </div>
+      <div className="flex-[1_0_0] h-[48px] min-w-px relative" data-node-id="23168:176349" data-name="Empty Space" />
+      <div className="relative shrink-0 size-[48px]" data-node-id="23168:176350" data-name="Trailing Icon · Notifications">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgTrailingIconNotifications} />
+      </div>
+    </div>
+  );
+}
+
+type IPhoneStatusBarProps = {
+  className?: string;
+  theme?: "Dark";
+};
+
+function IPhoneStatusBar({ className, theme = "Dark" }: IPhoneStatusBarProps) {
+  return (
+    <div className={className || "content-stretch flex flex-col h-[54px] items-center justify-center pt-[10px] relative w-[410px]"} data-node-id="23168:173669">
+      <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="23168:173670" data-name="Status Bar Frame">
+        <div className="content-stretch flex flex-[1_0_0] items-center min-w-px pl-[40px] pr-[6px] relative" data-node-id="23168:173671" data-name="Time">
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[17px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="23168:173672" style={{ fontVariationSettings: '"wdth" 100' }}>
+            9:41
+          </p>
+        </div>
+        <div className="h-[10px] relative shrink-0 w-[125px]" data-node-id="23168:173673" data-name="Dynamic Island Spacer" />
+        <div className="content-stretch flex flex-[1_0_0] gap-[10px] items-center justify-center min-w-px pl-[6px] pr-[16px] relative" data-node-id="23168:173674" data-name="Levels">
+          <div className="h-[12.226px] relative shrink-0 w-[19.2px]" data-node-id="23168:173675" data-name="Cellular Connection">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCellularConnection} />
+          </div>
+          <div className="h-[12.328px] relative shrink-0 w-[17.142px]" data-node-id="23168:173677" data-name="Wifi">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWifi} />
+          </div>
+          <div className="content-stretch flex flex-col items-center justify-center relative shrink-0" data-node-id="23168:173679" data-name="Battery">
+            <div className="h-[13px] relative shrink-0 w-[27.328px]" data-node-id="23168:173680" data-name="Vector">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function ProfileIdentityVerificationIdDetailsKeyboard() {
+  return (
+    <div className="bg-[var(--surface\/base,#0a0a0a)] content-stretch flex flex-col items-start relative size-full" data-node-id="23168:227295" data-name="Profile - Identity verification · ID details · Keyboard">
+      <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-full" data-node-id="23168:227296" data-name="Phone Components">
+        <IPhoneStatusBar className="content-stretch flex flex-col h-[54px] items-center justify-center pt-[10px] relative shrink-0 w-full" />
+      </div>
+      <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-full" data-node-id="23168:227298" data-name="Header">
+        <AppBarContainer className="content-stretch flex h-[64px] items-center justify-center overflow-x-clip overflow-y-auto px-[16px] relative shrink-0 w-full" />
+        <div className="content-stretch flex items-start overflow-clip pb-[12px] px-[24px] relative shrink-0 w-full" data-node-id="23168:227300" data-name="Step Wizard">
+          <StepWizard className="content-stretch flex flex-[1_0_0] gap-[6px] items-center min-w-px py-[2px] relative" />
+        </div>
+      </div>
+      <div className="content-stretch flex flex-[1_0_0] flex-col items-center min-h-px overflow-clip pb-[24px] relative w-full" data-node-id="23168:227302" data-name="Body">
+        <PageHeader className="content-stretch flex flex-col items-start justify-center overflow-clip px-[24px] py-[16px] relative shrink-0 w-full" showSubtitleNote={false} showSubtitleStatus={false} showTitleNote={false} subtitle="Your national ID and birth date must match your card." title="Check your ID details" />
+        <div className="content-stretch flex flex-col gap-[16px] items-start overflow-clip pb-[16px] pt-[8px] px-[16px] relative shrink-0 w-full" data-node-id="23168:227304" data-name="Fields">
+          <div className="content-stretch flex flex-col gap-[12px] items-center justify-center relative shrink-0 w-full" data-node-id="23168:227305" data-name="Field · National ID">
+            <div className="content-stretch flex gap-[6px] items-center overflow-clip px-[8px] relative shrink-0 w-full" data-node-id="I23168:227305;18994:23754" data-name="Label">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227305;18994:23755" data-name="Label Text">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23168:227305;18994:23756">
+                  <p className="leading-[18px]">National ID</p>
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227305;18994:23757" data-name="Indicator">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227305;18994:23758" data-name="Required">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/muted,#525252)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23168:227305;18994:23759">
+                    <p className="leading-[18px]">(Required)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0 w-full" data-node-id="I23168:227305;18994:23762" data-name="Text Input">
+              <div className="bg-[var(--surface-container\/base,#171717)] border-[1.5px] border-[var(--palette\/primary,#00a6f4)] border-solid content-stretch flex flex-[1_0_0] gap-[12px] items-start justify-center min-w-px overflow-clip p-[14px] relative rounded-[16px]" data-node-id="I23168:227305;18994:23763" data-name="Input Container">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I23168:227305;18994:23903" data-name="Leading Icon">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLeadingIcon} />
+                </div>
+                <div className="content-stretch flex flex-[1_0_0] items-start min-w-px relative self-stretch" data-node-id="I23168:227305;18994:23767" data-name="Text Field">
+                  <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227305;18994:23768" data-name="Input Text">
+                    <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="I23168:227305;18994:23769">
+                      <p className="leading-[20px]">0012345678</p>
+                    </div>
+                  </div>
+                  <div className="h-[20px] relative shrink-0 w-0" data-node-id="I23168:227305;18994:23770" data-name="Caret">
+                    <div className="absolute inset-[-5%_-1px]">
+                      <img alt="" className="block max-w-none size-full" src={imgCaret} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[4px] items-center px-[8px] relative shrink-0 w-full" data-node-id="I23168:227305;18994:23777" data-name="Supporting Text (Optional)">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227305;18994:23778" data-name="Icon (Required)">
+                <div className="relative shrink-0 size-[16px]" data-node-id="I23168:227305;18994:23779" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill2} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227305;18994:23780" data-name="Container">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23168:227305;18994:23781">
+                  <p className="leading-[18px]">10 digits, no dashes</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col gap-[12px] items-center justify-center relative shrink-0 w-full" data-node-id="23168:227306" data-name="Field · Date of birth">
+            <div className="content-stretch flex gap-[6px] items-center overflow-clip px-[8px] relative shrink-0 w-full" data-node-id="I23168:227306;18994:23754" data-name="Label">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227306;18994:23755" data-name="Label Text">
+                <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23168:227306;18994:23756">
+                  <p className="leading-[18px]">Date of birth</p>
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227306;18994:23757" data-name="Indicator">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227306;18994:23758" data-name="Required">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/muted,#525252)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23168:227306;18994:23759">
+                    <p className="leading-[18px]">(Required)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0 w-full" data-node-id="I23168:227306;18994:23762" data-name="Text Input">
+              <div className="bg-[var(--surface-container\/base,#171717)] border-[1.5px] border-[var(--outline\/base,#404040)] border-solid content-stretch flex flex-[1_0_0] gap-[12px] items-start justify-center min-w-px overflow-clip p-[14px] relative rounded-[16px]" data-node-id="I23168:227306;18994:23763" data-name="Input Container">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I23168:227306;18994:23903" data-name="Leading Icon">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLeadingIcon1} />
+                </div>
+                <div className="content-stretch flex flex-[1_0_0] items-start min-w-px relative self-stretch" data-node-id="I23168:227306;18994:23767" data-name="Text Field">
+                  <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227306;18994:23768" data-name="Input Text">
+                    <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="I23168:227306;18994:23769">
+                      <p className="leading-[20px]">1374/06/21</p>
+                    </div>
+                  </div>
+                  <div className="h-[20px] relative shrink-0 w-0" data-node-id="I23168:227306;18994:23770" data-name="Caret">
+                    <div className="absolute inset-[-5%_-1px]">
+                      <img alt="" className="block max-w-none size-full" src={imgCaret} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full" data-node-id="23168:227307" data-name="Footer">
+        <div className="content-stretch flex flex-col items-center justify-center px-[16px] py-[12px] relative shrink-0 w-full" data-node-id="23168:227308" data-name="CTA">
+          <MediumFillButton className="bg-[var(--palette\/primary,#00a6f4)] content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] shrink-0 w-full" icon={false} label="Submit" />
+        </div>
+        <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full" data-node-id="23168:227312" data-name="Keyboard">
+          <IosKeyboardBasic className="bg-[var(--neutral\/900,#171717)] content-stretch flex flex-col gap-[10px] items-center justify-center p-[10px] relative shrink-0 w-full" />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: English/Baseline/Headline-Small: Font(family: "Outfit", style: SemiBold, size: 24, weight: 600, lineHeight: 30, letterSpacing: -4), English/Variant/Body-Large: Font(family: "Outfit", style: Medium, size: 16, weight: 500, lineHeight: 20, letterSpacing: -4), English/Baseline/Label-Small: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: -4), English/Muted/Label-Small: Font(family: "Outfit", style: Regular, size: 14, weight: 400, lineHeight: 18, letterSpacing: -4), English/Baseline/Body-Large: Font(family: "Outfit", style: SemiBold, size: 16, weight: 600, lineHeight: 20, letterSpacing: -4), English/Variant/Body-Medium: Font(family: "Outfit", style: Medium, size: 14, weight: 500, lineHeight: 18, letterSpacing: -4), English/Baseline/Button-Medium: Font(family: "Outfit", style: SemiBold, size: 16, weight: 600, lineHeight: 20, letterSpacing: -4).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## iPhone - Status Bar
+**Node ID:** 23168:173668
+
+iOS status bar (time, signal, Wi-Fi, battery) in Dark and Light themes. Sits at the very top of every screen.
+
+## App Bar Container
+**Node ID:** 23168:176246
+
+Top app bar under the status bar. Page selects the layout: main tabs (Home, Mission, Games, Store) show balances; Back shows a back button and actions.
+
+## Fill
+**Node ID:** 23168:174819
+
+Filled icon set (Material Symbols, fill style). Pick the glyph with the Icon variant. Use for active, selected and emphasized states.
+
+## Outline
+**Node ID:** 23168:175578
+
+Outline icon set (Material Symbols, outline style). Pick the glyph with the Icon variant. Use for inactive, secondary and on-surface icons; pair with the Fill set for active states.
+
+## Step Wizard
+**Node ID:** 23168:180378
+
+Progress for multi-step flows (identity verification, physical card, delivery). Same segments as the tour tip step wizard: done and current in primary, next in grey. Place under the app bar, 24px side padding.
+
+## Tour Step Dot
+**Node ID:** 23168:177600
+
+One step marker inside Tour-Tip Show: Done and Active use Primary, Next uses Surface Container/High.
+
+## Page Header
+**Node ID:** 23168:176380
+
+Page title with an optional subtitle, under the app bar.
+
+## Base Label Text Field
+**Node ID:** 23168:178099
+
+Labelled text field. Label (boolean) hides the label row; Leading Icon (boolean) + Icon Swap pick any -> Icons outline/fill icon; Multiline grows the input to 104px for bios, posts and messages. Required/Optional show the indicator. States: Default, Focused, Written, Success, Warning, Error.
+
+## Medium Fill Button
+**Node ID:** 23168:176145
+
+Medium full-width button (46 px tall). The default primary CTA at the bottom of screens and sheets. Style with Button; toggle Icon and choose Fill or Outline icon.
+
+## ios Keyboard Basic
+**Node ID:** 23168:174794
+
+Complete iOS keyboard (accessory bar, layout and bottom bar) for text input screens. Choose language and theme with Theme.
+
+## iPhone - Accessory Bar - Dark
+**Node ID:** 23168:173700
+
+iOS keyboard suggestion bar, dark theme, English or Persian.
+
+## iPhone - EN Keyboard - Dark
+**Node ID:** 23168:173725
+
+English iOS key layout, dark theme: lowercase, uppercase, numbers and characters.
+
+## iPhone - Keyboard Bottom Bar - Dark
+**Node ID:** 23168:174006
+
+iOS keyboard bottom row (globe and microphone), dark theme.
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

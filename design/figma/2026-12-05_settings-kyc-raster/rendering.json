@@ -1,0 +1,31 @@
+{
+  "decision": "D-321",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-08/phase08-identity-entry-before-runtime-fix.log; original live23168:227007 PNG exports",
+  "assets": [
+    {
+      "artwork": "kycIntroCard",
+      "sourceNode": "23168:227007",
+      "svgSha256": "bc596e9d5f45032c58827f7af5836a191997395c954f0f46916f8cb596558363",
+      "logicalWidth": 226.92,
+      "logicalHeight": 153.76,
+      "variants": [
+        {
+          "scale": 1,
+          "file": "kycintrocard.png",
+          "width": 227,
+          "height": 154,
+          "sha256": "e8b86d2a33aaa8809b58d43a7b4e49ce6c15faa9d1bbfc8ae3f1395e0334cb6f"
+        },
+        {
+          "scale": 3,
+          "file": "3.0x/kycintrocard.png",
+          "width": 681,
+          "height": 462,
+          "sha256": "9efa68c326f38a127692649848c3e30887959c8de304a32f1a40990c3aa4f8ef"
+        }
+      ]
+    }
+  ]
+}

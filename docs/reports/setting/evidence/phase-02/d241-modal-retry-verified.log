@@ -1,0 +1,13 @@
+00:00 +0: loading D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual composition switches both ways, purges only old cache and restores only owning pending references
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: failed pending check requires explicit Retry before Exit
+00:00 +2: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:01 +3: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: push failure is durable and retried using that account credentials on activation
+00:01 +4: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: server preflight pending=false gates Exit and local cleanup locks Stay/Back
+00:01 +5: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +6: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +7: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +8: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +9: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: confirmed logout retries only local cleanup and does not resend revoked-session logout
+00:01 +10: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination closes Switch Sheet exactly once after its own scope commit
+00:01 +11: All tests passed!

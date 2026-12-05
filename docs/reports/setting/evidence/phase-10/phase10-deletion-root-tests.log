@@ -1,0 +1,45 @@
+00:00 +0: loading D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart
+00:00 +0: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: deletion ACK adopts durable cleanup; WebView Retry sends no further delete or logout
+00:00 +1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: lost deletion ACK retains one operation; another operation cannot release its lock
+00:00 +1 -1: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +1 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: lost deletion ACK retains one operation; another operation cannot release its lock [E]
+  Expected: throws <Instance of 'SocketException'>
+    Actual: <Instance of 'Future<AccountDeletionReceipt>'>
+     Which: threw <Instance of 'OfflineFailure'>
+            stack package:mygame_p2e/app/platform/json_http_transport.dart 259:7  IoJsonTransport.send
+                  ===== asynchronous gap ===========================
+                  package:matcher                                                 expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8               expectLater
+                  test\app\lifecycle\confirmed_logout_recovery_test.dart 235:11   main.<fn>
+                  ===== asynchronous gap ===========================
+                  dart:async                                                      _CustomZone.registerUnaryCallback
+                  test\app\lifecycle\confirmed_logout_recovery_test.dart 213:5    main.<fn>
+                  
+            which is not an instance of 'SocketException'
+  
+  package:matcher                                                expectLater
+  package:flutter_test/src/widget_tester.dart 507:8              expectLater
+  test\app\lifecycle\confirmed_logout_recovery_test.dart 235:11  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                     _CustomZone.registerUnaryCallback
+  test\app\lifecycle\confirmed_logout_recovery_test.dart 213:5   main.<fn>
+  
+00:00 +2 -1: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +3 -1: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +4 -1: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +5 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new verified login to the same user keeps its fresh cache and active financial projection
+00:00 +6 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new verified login to the same user keeps its fresh cache and active financial projection
+00:00 +7 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new verified login to the same user keeps its fresh cache and active financial projection
+00:00 +8 -1: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: pending and unknown financial references block deletion; explicit terminal references survive in ACK
+00:00 +9 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new same-user credentials adopted during cleanup preserve fresh unpublished data
+00:00 +10 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new same-user credentials adopted during cleanup preserve fresh unpublished data
+00:00 +11 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new same-user credentials adopted during cleanup preserve fresh unpublished data
+00:00 +12 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt write failure stops teardown; same-lifecycle Retry never logs out twice
+00:00 +13 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt removal failure after clear remains locally retryable
+00:00 +14 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=false
+00:00 +15 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=true
+00:00 +16 -1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: strict record parsing and write-once retries reject conflicting metadata
+00:00 +17 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: lost deletion ACK retains one operation; another operation cannot release its lock

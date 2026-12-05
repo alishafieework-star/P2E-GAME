@@ -115,8 +115,16 @@ Future<void> main() async {
             port: mediaPort,
           ),
           accountKey: identity?['id'],
+          apiBase: request.requestedUri.replace(
+            path: '/',
+            query: '',
+            fragment: '',
+          ),
           accountUsername: identity?['username'],
           accountContact: identity?['contact'],
+          accountPasswordChangedAt: account == null
+              ? null
+              : DevOtpApi.passwordChangedAtForSession(account),
         ),
       );
       if (response.revokeSession && account != null) {
@@ -127,6 +135,7 @@ Future<void> main() async {
       );
       request.response.statusCode = response.status;
       request.response.headers.contentType = ContentType.json;
+      response.headers.forEach(request.response.headers.set);
       request.response.write(response.body);
       await request.response.close();
       continue;
@@ -136,14 +145,18 @@ Future<void> main() async {
           .where((cookie) => cookie.name == 'AuthToken')
           .firstOrNull
           ?.value;
+      final accountId = token == null
+          ? null
+          : DevOtpApi.identityForSession(token)?['id'];
       final response = DevShopApi.handle(
         ShopApiRequest(
           method: request.method,
           path: request.uri.path,
           query: request.uri.queryParameters,
-          accountKey: token == null
+          accountKey: accountId,
+          resolveDeliveryAddress: accountId == null
               ? null
-              : DevOtpApi.identityForSession(token)?['id'],
+              : (id) => DevMissionsApi.deliveryAddress(accountId, id),
           mediaBase: mediaBaseForHost(
             request.headers.value(HttpHeaders.hostHeader),
             port: mediaPort,
@@ -171,6 +184,9 @@ Future<void> main() async {
             ?.value,
       ),
     );
+    if (response.deletedAccountId case final deleted?) {
+      DevMissionsApi.eraseDeletedAccount(deleted);
+    }
     stdout.writeln(
       'dev-otp ${request.method} ${request.uri.path} ${response.status}',
     );

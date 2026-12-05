@@ -1,0 +1,40 @@
+{
+  "device": "emulator-5554",
+  "afterExit": -1,
+  "ordinaryRestored": true,
+  "phasePassClaimed": false,
+  "nativeScenarioPassed": false,
+  "permissionsUnchanged": true,
+  "beforeCheckpoint": {
+    "plannedForceStop": true,
+    "passingTestClaimed": false,
+    "testApkSha256": "5afecaba45d5f6cd4ac8acfb14b465ee4443fac554ed825236fd1048ace48987",
+    "run": "4bd8c43642654617ab55f7d7d9e561b7",
+    "checkpoint": {
+      "run": "4bd8c43642654617ab55f7d7d9e561b7",
+      "port": 36191,
+      "user": "dev-account-dc0b750a6cb1dfab66328d32c765ea7a5a640506f0e76983879fc535fef2bf8a",
+      "originalPid": 25554,
+      "logoutRequests": 1,
+      "requestCount": 5,
+      "receiptWrittenByActualLogout": true
+    },
+    "originalPidTerminated": true,
+    "originalPid": "25554"
+  },
+  "applicationDataCleared": false,
+  "afterProcess": null,
+  "api": 36,
+  "ownedFixtureRemoved": true,
+  "productionCookiePersistenceClaimed": false,
+  "run": "4bd8c43642654617ab55f7d7d9e561b7",
+  "beforeExit": 1,
+  "iosVerified": false,
+  "cleanupFailure": null,
+  "execution": null,
+  "captureExported": false,
+  "beforePassingTest": false,
+  "failure": "Fresh process did not produce a passing current result",
+  "realNativeWebViewCleanupClaimed": false,
+  "ordinarySha256": "d50a1144a71e180fd540d4decf030e9dc5c30d65648f97429f5a0e062d3f0869"
+}

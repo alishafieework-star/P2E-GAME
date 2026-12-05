@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-03T16:55:32.8850369Z",
+  "source": "tool/settings/run_phase07_permission_denial_test.ps1 AssertLegacyDisposableData",
+  "checks": [
+    {
+      "case": "allowed empty engine data",
+      "rejected": false,
+      "message": ""
+    },
+    {
+      "case": "preferences",
+      "rejected": true,
+      "message": "Configured app data; legacy package cleanup refused."
+    },
+    {
+      "case": "user document",
+      "rejected": true,
+      "message": "User files present; legacy cleanup refused."
+    },
+    {
+      "case": "unknown Flutter data",
+      "rejected": true,
+      "message": "Unknown Flutter data; legacy cleanup refused."
+    },
+    {
+      "case": "nonempty cache",
+      "rejected": true,
+      "message": "Nonempty cache; legacy cleanup refused."
+    }
+  ],
+  "casesPassed": 5,
+  "deviceStateMutated": false,
+  "scope": "actual guard function with controlled read-only native-directory responses; no uninstall or file mutation"
+}

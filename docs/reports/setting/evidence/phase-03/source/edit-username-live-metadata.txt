@@ -1,0 +1,37 @@
+<instance id="23168:224779" name="Text Field · Username" x="16" y="144" width="370" height="112">
+  <frame id="I23168:224779;18994:23783" name="Label" x="0" y="0" width="370" height="18">
+    <frame id="I23168:224779;18994:23784" name="Label Text" x="8" y="0" width="62" height="18">
+      <text id="I23168:224779;18994:23785" name="Text Field Label" x="0" y="0" width="62" height="18" />
+    </frame>
+    <frame id="I23168:224779;18994:23786" name="Indicator" x="76" y="0" width="117" height="18">
+      <frame id="I23168:224779;18994:23787" name="Required" x="0" y="0" width="59" height="18" hidden="true" />
+      <frame id="I23168:224779;18994:23789" name="Optional" x="59" y="0" width="58" height="18" hidden="true" />
+    </frame>
+  </frame>
+  <frame id="I23168:224779;18994:23791" name="Text Input" x="0" y="30" width="370" height="52">
+    <frame id="I23168:224779;18994:23792" name="Input Container" x="0" y="0" width="255" height="52">
+      <instance id="I23168:224779;18994:23906" name="Leading Icon" x="14" y="14" width="24" height="24" />
+      <frame id="I23168:224779;18994:23796" name="Text Field" x="50" y="14" width="191" height="24">
+        <frame id="I23168:224779;18994:23797" name="Input Text" x="0" y="0" width="70" height="20">
+          <text id="I23168:224779;18994:23798" name="Written Text" x="0" y="0" width="70" height="20" />
+        </frame>
+        <frame id="I23168:224779;18994:23799" name="Caret" x="78" y="2" width="0" height="20" hidden="true" />
+      </frame>
+      <frame id="I23168:224779;19480:27364" name="Multiline Height" x="247" y="14" width="1" height="76" hidden="true" />
+    </frame>
+    <frame id="I23168:224779;18994:23801" name="Validation Indicator Container" x="265" y="0" width="105" height="52">
+      <frame id="I23168:224779;18994:23802" name="Icon (Required)" x="14" y="16" width="20" height="20">
+        <instance id="I23168:224779;18994:23803" name="Fill" x="0" y="0" width="20" height="20" />
+      </frame>
+      <frame id="I23168:224779;18994:23804" name="Label Text" x="38" y="17" width="53" height="18">
+        <text id="I23168:224779;18994:23805" name="Verified" x="0" y="0" width="53" height="18" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="I23168:224779;18994:23806" name="Supporting Text (Optional)" x="0" y="94" width="370" height="18">
+    <frame id="I23168:224779;18994:23807" name="Icon (Required)" x="8" y="1" width="16" height="16" hidden="true" />
+    <frame id="I23168:224779;18994:23809" name="Container" x="8" y="0" width="224" height="18">
+      <text id="I23168:224779;18994:23810" name="Supporting text." x="0" y="0" width="224" height="18" />
+    </frame>
+  </frame>
+</instance>

@@ -1,9 +1,611 @@
 {
   "schemaVersion": "1.0",
-  "date": "2026-11-29",
-  "scope": "Phase01 foundations required for Phase02; extend before later phases",
+  "date": "2026-12-05",
+  "rasterRendererPhase07": {
+    "decision": "D-286",
+    "status": "REAL_FLUTTER_RENDERER_AND_ANDROID_HTTP_FIXTURE_VERIFIED_BACKEND_AND_SOURCE_GATES_PENDING",
+    "contract": "docs/design-system/contracts/settings_address_raster_renderer.md",
+    "layer": "shared pure raster source contract; app/platform renderer and app root binding; existing feature Map/Preview composition",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "dependencies": [
+      "flutter_map 8.4.0",
+      "latlong2 0.9.1"
+    ],
+    "evidence": [
+      "evidence/phase-07/phase07-raster-final-regression.log",
+      "evidence/phase-07/phase07-raster-final-root-tests.log",
+      "evidence/phase-07/phase07-raster-native-verdict.json",
+      "evidence/phase-07/runtime/phase07-raster-map-diagnostic.png",
+      "evidence/phase-07/runtime/phase07-raster-preview-diagnostic.png"
+    ],
+    "remaining": [
+      "Actual Neshan/Google backend source binding, delivery contract and attribution",
+      "Public activation, provider/iOS/native source-frame visual acceptance"
+    ],
+    "phaseGate": "IN_PROGRESS",
+    "geometryResolvedBy": "D-287",
+    "bindingIncrement": "D-288 temporary authenticated BFF capability; ordinary default remains unavailable; real provider integration pending"
+  },
+  "locationPendingLifecyclePhase07": {
+    "decision": "D-285",
+    "status": "ANDROID_PENDING_PERMISSION_BACKGROUND_CANCELLATION_VERIFIED_IOS_PENDING",
+    "layer": "app/platform and native adapters; no new UI component",
+    "source": "23168:227330",
+    "evidence": "evidence/phase-07/phase07-permission-pending-verdict.json",
+    "phaseGate": "IN_PROGRESS",
+    "remaining": "Prompt acceptance/denial/revocation, coarse-only/services-off, real map renderer and iOS execution"
+  },
+  "scope": "Settings phase foundations and scoped Phase03–07 source implementations; final phase acceptance remains open",
+  "phase03SourceMapping": {
+    "report": "settings-phase-03-source-component-map.md",
+    "acceptedPlan": "settings-phase-03-implementation-plan.md",
+    "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+    "representations": 11,
+    "runtimeAppearanceAccepted": 0,
+    "lifecycleDecision": "D-243",
+    "status": "Profile identity/stats/recent/play activity/summary, Edit form increment, My Games/Achievements, shared Back bar and Invite/QR migrated; source artwork, Edit media and final acceptance remain open"
+  },
   "light": "new Settings Light deferred, D-231",
+  "openItems": "settings-phase-03-open-items.json; P03-SVG-01–07 resolved in implementation; native capability and final visual acceptance remain tracked",
   "components": [
+    {
+      "family": "control-feedback",
+      "level": 1,
+      "owner": "design_system",
+      "sourceNodes": [],
+      "contract": "docs/design-system/contracts/control_feedback.md",
+      "code": "packages/design_system/lib/src/interaction/control_feedback.dart",
+      "tests": [
+        "packages/design_system/test/interaction/control_feedback_test.dart",
+        "integration_test/settings_phase04_haptics_test.dart"
+      ],
+      "status": "Optional interaction event contract under D-260; no visual widget or new source variant. Native Android impact requests verified."
+    },
+    {
+      "family": "account.haptic-strength-choices",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:227888"
+      ],
+      "contract": "settings-phase-04-report.md#haptic-controls-and-native-requests",
+      "code": "lib/features/player_profile/src/presentation/widgets/haptic_strength_choices.dart",
+      "tests": [
+        "test/app/router/settings_phase03_routes_test.dart",
+        "integration_test/settings_phase04_haptics_test.dart"
+      ],
+      "status": "D-260 provisional Low/Medium/High sheet composed from existing AppRadio and AppSheet. Device persistence, dismissal and Reset verified. Source defines the entry row only."
+    },
+    {
+      "family": "account.settings-theme-picker",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:229434",
+        "23168:181303",
+        "23168:181323",
+        "23168:181359"
+      ],
+      "contract": "settings-phase-04-report.md#appearance",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_theme_picker.dart",
+      "tests": [
+        "test/app/router/settings_phase03_routes_test.dart"
+      ],
+      "status": "EN/Dark picker renders source miniatures. Theme switching follows D-231."
+    },
+    {
+      "family": "account.settings-two-step-status",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:228395"
+      ],
+      "contract": "docs/design-system/contracts/settings_security_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_two_step_status.dart",
+      "tests": [
+        "test/app/router/settings_phase03_routes_test.dart"
+      ],
+      "status": "Original source status glyph integrated. Server-derived On and D-254 Off; Android real HTTP turn-off verified."
+    },
+    {
+      "family": "account.two-step-turn-off-sheet / account.two-step-password-sheet",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:228421",
+        "23168:228466",
+        "23168:228515"
+      ],
+      "contract": "docs/design-system/contracts/settings_security_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_two_step_password_surface.dart",
+      "tests": [
+        "test/app/router/settings_phase03_routes_test.dart"
+      ],
+      "status": "Original source field and artwork; source 80% password scrim; actual Android keyboard, Cancel and server-confirmed Off verified. D-254 continuations deferred."
+    },
+    {
+      "family": "account.settings-device-card",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:228267"
+      ],
+      "contract": "docs/design-system/contracts/settings_security_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_device_card.dart",
+      "tests": [
+        "test/app/router/settings_phase03_routes_test.dart"
+      ],
+      "status": "Original 32 px computer artwork integrated. QR action remains inactive pending its continuation contract."
+    },
+    {
+      "family": "account.device-sign-out-sheet",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:228337"
+      ],
+      "contract": "settings-phase-05-report.md#devices-instance-contract",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_confirmation_surface.dart",
+      "tests": [
+        "test/app/router/settings_phase03_routes_test.dart",
+        "test/features/player_profile/account_menu_contract_test.dart"
+      ],
+      "status": "Dark shared-motion confirmation live with scoped mock operation and retry."
+    },
+    {
+      "family": "account.settings-volume-row",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:227814",
+        "23168:227824",
+        "23168:227834",
+        "23168:227844",
+        "23168:227854"
+      ],
+      "contract": "docs/design-system/contracts/settings_sound_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_volume_row.dart",
+      "tests": [
+        "test/app/router/settings_phase03_routes_test.dart",
+        "integration_test/settings_phase04_audio_test.dart"
+      ],
+      "status": "Dark route renders five persisted sliders with exact source icon exports. Native Android HTML5 mixer acknowledgement passed. Menu feedback and additional capability controls remain pending."
+    },
+    {
+      "family": "account.settings-group / account.settings-row",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:227684",
+        "23168:227685",
+        "23168:226193",
+        "23168:226202"
+      ],
+      "contract": "settings-phase-04-report.md#settings-body-implementation",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_group.dart",
+      "tests": [
+        "test/app/router/settings_phase03_routes_test.dart",
+        "test/features/player_profile/account_menu_test.dart"
+      ],
+      "status": "Shared Dark groups and rows are live. Original leading SVGs and complete visual acceptance are pending."
+    },
+    {
+      "family": "account.settings-actions",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:227722"
+      ],
+      "contract": "settings-phase-04-report.md#settings-body-implementation",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_actions.dart",
+      "tests": [
+        "test/app/router/settings_phase03_routes_test.dart"
+      ],
+      "status": "Source CTA composition with D-250 foreground; uses the shared sign-out confirmation."
+    },
+    {
+      "family": "account.edit-avatar",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224761",
+        "23168:224762",
+        "23168:224765"
+      ],
+      "contract": "docs/design-system/contracts/settings_edit_identity_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_edit_avatar.dart",
+      "tests": [
+        "test/features/player_profile/profile_edit_identity_v2_test.dart"
+      ],
+      "status": "Dark route renders source geometry, a staged preview and the confirmed account-scoped photo. D-247 AppSheet and PE-010 platform selection are wired. Native verification remains open under P03-MEDIA-01."
+    },
+    {
+      "family": "account.edit-identity-fields",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224778",
+        "23168:224779"
+      ],
+      "contract": "docs/design-system/contracts/settings_edit_identity_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_edit_identity_fields.dart",
+      "tests": [
+        "test/features/player_profile/profile_edit_identity_v2_test.dart"
+      ],
+      "status": "Dark route renders editable Display name and separate backend-confirmed Username status; The original Number Sign is integrated; full visual acceptance remains open."
+    },
+    {
+      "family": "account.profile-play-highlights",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224437",
+        "23168:224438",
+        "23168:224441",
+        "23168:224444"
+      ],
+      "contract": "docs/design-system/contracts/settings_profile_activity_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_play_stats.dart",
+      "tests": [
+        "test/features/player_profile/profile_activity_v2_test.dart"
+      ],
+      "status": "Wired to actual Dark Profile. Focused checks pass and full-frame acceptance remains open."
+    },
+    {
+      "family": "account.profile-play-time",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224407",
+        "23168:224408",
+        "23168:224417",
+        "23168:224420"
+      ],
+      "contract": "docs/design-system/contracts/settings_profile_activity_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_play_stats.dart",
+      "tests": [
+        "test/features/player_profile/profile_activity_v2_test.dart"
+      ],
+      "status": "Original tracks and reference arcs, server fractions and D-248 retargeting are integrated and focused verified."
+    },
+    {
+      "family": "account.profile-play-stats",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224394",
+        "23168:224395",
+        "23168:224397",
+        "23168:224398",
+        "23168:224401",
+        "23168:224404"
+      ],
+      "contract": "docs/design-system/contracts/settings_profile_activity_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_play_stats.dart",
+      "tests": [
+        "test/features/player_profile/profile_activity_v2_test.dart"
+      ],
+      "status": "Wired to actual Dark Profile. Focused checks pass and full-frame acceptance remains open."
+    },
+    {
+      "family": "account.profile-recent-games",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224387",
+        "23168:224388",
+        "23168:224389",
+        "23168:224390",
+        "23168:224391",
+        "23168:224392",
+        "23168:224393"
+      ],
+      "contract": "docs/design-system/contracts/settings_profile_activity_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_recent_games.dart",
+      "tests": [
+        "test/features/player_profile/profile_activity_v2_test.dart"
+      ],
+      "status": "Wired to actual Dark Profile. Focused checks pass and full-frame acceptance remains open."
+    },
+    {
+      "family": "account.invite-qr-sheet",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:225622",
+        "23168:225864"
+      ],
+      "contract": "docs/design-system/contracts/settings_invite_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_invite_card.dart",
+      "tests": [
+        "test/features/player_profile/profile_invite_v2_test.dart"
+      ],
+      "status": "Wired to actual Dark route; visual/native acceptance pending"
+    },
+    {
+      "family": "account.invite-groups",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:225243",
+        "23168:225255",
+        "23168:225256",
+        "23168:225269",
+        "23168:225279"
+      ],
+      "contract": "docs/design-system/contracts/settings_invite_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_invite_groups.dart",
+      "tests": [
+        "test/features/player_profile/profile_invite_v2_test.dart"
+      ],
+      "status": "Dark runtime renders the original retained 24 px Person Add in Friend signs up. Recruiter artwork and visual acceptance remain open.",
+      "evidence": "evidence/phase-03/phase03-invite-artwork-regression.log; evidence/phase-03/invite-signup-artwork-comparison.json"
+    },
+    {
+      "family": "account.invite-qr-image",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:225001",
+        "23168:225629"
+      ],
+      "contract": "docs/design-system/contracts/settings_invite_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_invite_card.dart",
+      "tests": [
+        "test/features/player_profile/profile_invite_v2_test.dart"
+      ],
+      "status": "Wired to actual Dark route; visual/native acceptance pending"
+    },
+    {
+      "family": "account.invite-card",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:225000",
+        "23168:225236",
+        "23168:225240"
+      ],
+      "contract": "docs/design-system/contracts/settings_invite_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_invite_card.dart",
+      "tests": [
+        "test/features/player_profile/profile_invite_v2_test.dart"
+      ],
+      "status": "Wired to actual Dark route; visual/native acceptance pending"
+    },
+    {
+      "family": "account.profile-back-bar",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224890"
+      ],
+      "contract": "docs/design-system/contracts/settings_back_bar_instance.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_back_bar.dart",
+      "tests": [
+        "test/features/player_profile/profile_back_bar_test.dart"
+      ],
+      "status": "Wired to actual Dark route; focused verification passed; full-frame acceptance and identified original artwork/raster remain open",
+      "evidence": "evidence/phase-03/achievements-summary-final-regression.log"
+    },
+    {
+      "family": "account.profile-progress",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224915",
+        "23168:224916"
+      ],
+      "contract": "docs/design-system/contracts/settings_achievements_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_progress_track.dart",
+      "tests": [
+        "test/features/player_profile/profile_progress_track_test.dart"
+      ],
+      "status": "Wired to actual Dark route; focused verification passed; full-frame acceptance and identified original artwork/raster remain open",
+      "evidence": "evidence/phase-03/achievements-summary-final-regression.log"
+    },
+    {
+      "family": "account.profile-achievement-row",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224933",
+        "23168:224947",
+        "23168:224948"
+      ],
+      "contract": "docs/design-system/contracts/settings_achievements_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_achievements_list.dart",
+      "tests": [
+        "test/features/player_profile/profile_achievements_v2_test.dart"
+      ],
+      "status": "Dark route renders the original retained Figma Fill Lock in both locked instances. Full-frame and raster acceptance remain open.",
+      "evidence": "evidence/phase-03/phase03-artwork-regression.log; evidence/phase-03/source/artwork-candidate-render-comparison.json"
+    },
+    {
+      "family": "account.profile-achievements",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224902",
+        "23168:224932",
+        "23168:224946"
+      ],
+      "contract": "docs/design-system/contracts/settings_achievements_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_achievements_list.dart",
+      "tests": [
+        "test/features/player_profile/profile_achievements_v2_test.dart"
+      ],
+      "status": "Wired to actual Dark route. Focused verification passed with the original retained Fill Lock artwork. Full-frame and raster acceptance remain open.",
+      "evidence": "evidence/phase-03/phase03-artwork-regression.log"
+    },
+    {
+      "family": "account.profile-summary-row",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224457",
+        "23168:224458",
+        "23168:224469",
+        "23168:224470",
+        "23168:224471",
+        "23168:224472"
+      ],
+      "contract": "docs/design-system/contracts/settings_profile_summary_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_summary_group.dart",
+      "tests": [
+        "test/features/player_profile/profile_summary_groups_test.dart"
+      ],
+      "status": "Dark route renders the original retained Wallet SVG with Profile paint. The privacy composite, raster and full-frame acceptance remain open.",
+      "evidence": "evidence/phase-03/phase03-artwork-regression.log; evidence/phase-03/source/artwork-candidate-render-comparison.json"
+    },
+    {
+      "family": "account.profile-summary-group",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224447",
+        "23168:224459"
+      ],
+      "contract": "docs/design-system/contracts/settings_profile_summary_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_summary_group.dart",
+      "tests": [
+        "test/features/player_profile/profile_summary_groups_test.dart"
+      ],
+      "status": "Wired to actual Dark route. Focused verification passed with the Wallet glyph. The privacy composite, raster and full-frame acceptance remain open.",
+      "evidence": "evidence/phase-03/phase03-artwork-regression.log"
+    },
+    {
+      "family": "account.profile-favourites",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224781",
+        "23168:224791",
+        "23168:224792"
+      ],
+      "contract": "docs/design-system/contracts/settings_edit_selection_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_favourite_games.dart",
+      "tests": [
+        "test/features/player_profile/profile_edit_selection_test.dart"
+      ],
+      "status": "wired to Dark Edit; selection/geometry checks pass; auto text width residual recorded without acceptance"
+    },
+    {
+      "family": "account.profile-preference",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224807",
+        "23168:224808"
+      ],
+      "contract": "docs/design-system/contracts/settings_edit_selection_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_preference_row.dart",
+      "tests": [
+        "test/features/player_profile/profile_edit_selection_test.dart"
+      ],
+      "status": "wired to Dark Edit; single accessible action and 60px source geometry verified; original Groups SVG integrated"
+    },
+    {
+      "family": "account.profile-page-heading",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224760",
+        "23168:224962",
+        "23168:224892"
+      ],
+      "contract": "docs/design-system/contracts/settings_my_games_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_page_heading.dart",
+      "status": "Wired to Dark Edit, My Games and Achievements; full-frame acceptance pending"
+    },
+    {
+      "family": "account.profile-games",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224961",
+        "23168:224963",
+        "23168:224974",
+        "23168:224984"
+      ],
+      "contract": "docs/design-system/contracts/settings_my_games_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_games_list.dart",
+      "tests": [
+        "test/features/player_profile/profile_games_v2_test.dart"
+      ],
+      "status": "Dark route renders the source Back bar, normal-tracking Bookmark hint, and complete scrolled hint at 320 px and 2x. The unread artwork and full-frame raster acceptance remain open.",
+      "evidence": "evidence/phase-03/my-games-fidelity-regression.log; evidence/phase-03/my-games-fidelity-layout-comparison.json"
+    },
+    {
+      "family": "account.profile-game-row",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224973"
+      ],
+      "contract": "docs/design-system/contracts/settings_my_games_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_games_list.dart",
+      "tests": [
+        "test/features/player_profile/profile_games_v2_test.dart"
+      ],
+      "status": "Source 370x88 geometry, metadata gaps and real decoded fixture image verified. RTL/2x wraps. Launch requires a supported kind and capability.",
+      "evidence": "evidence/phase-03/my-games-fidelity-regression.log; evidence/phase-03/my-games-fidelity-layout-comparison.json"
+    },
+    {
+      "family": "account.profile-bio",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224780"
+      ],
+      "action": "source multiline Bio composition with caller-owned account draft",
+      "contract": "docs/design-system/contracts/settings_edit_bio_instance.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_bio_field.dart",
+      "tokens": "SettingsProfileInstanceMetrics/SettingsProfileInstanceText",
+      "identity": "source instance only; no draft content in metadata",
+      "tests": [
+        "test/features/player_profile/profile_bio_field_test.dart",
+        "test/features/player_profile/account_edit_lifecycle_test.dart"
+      ],
+      "status": "wired to Dark Edit; focused tests pass; full Edit migration/appearance gate pending"
+    },
+    {
+      "family": "account.profile-identity",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224352",
+        "23168:224353"
+      ],
+      "action": "new identity composition; extend existing AccountMenuAvatar profile usage; preserve old usages",
+      "contract": "docs/design-system/contracts/settings_profile_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_identity_block.dart",
+      "tokens": "SettingsProfileInstanceMetrics/SettingsProfileInstanceText",
+      "identity": "source instances only; no private content in metadata",
+      "tests": [
+        "test/features/player_profile/profile_source_parts_test.dart",
+        "test/features/player_profile/profile_v2_parts_integration_test.dart"
+      ],
+      "status": "wired to actual Dark Profile; geometry/functional checks pass; remaining raster and full-frame acceptance pending"
+    },
+    {
+      "family": "account.profile-stats",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:224368"
+      ],
+      "action": "new fixed three-slot source composition with caller-formatted server values",
+      "contract": "docs/design-system/contracts/settings_profile_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/profile_stats_card.dart",
+      "tokens": "SettingsProfileInstanceMetrics/SettingsProfileInstanceText",
+      "identity": "source instance only; no balance values in metadata",
+      "tests": [
+        "test/features/player_profile/profile_source_parts_test.dart",
+        "test/features/player_profile/profile_v2_parts_integration_test.dart"
+      ],
+      "status": "wired to actual Dark Profile; geometry/functional checks pass; remaining raster and full-frame acceptance pending"
+    },
     {
       "family": "account.menu-item",
       "level": 2,
@@ -168,8 +770,386 @@
         "tool/settings/check_account_menu_http.dart"
       ],
       "status": "five portable cases and three real HTTP scenario groups pass in external full run172348351Z; provider/UI lifecycle integration pending Phase02"
+    },
+    {
+      "family": "account.password-field",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:229554",
+        "23168:229603",
+        "23168:229745",
+        "23168:229746"
+      ],
+      "contract": "docs/design-system/contracts/settings_password_recovery_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_password_field.dart",
+      "tests": [
+        "test/app/router/settings_phase05_password_test.dart",
+        "test/features/player_profile/account_password_contract_test.dart",
+        "integration_test/settings_phase05_password_test.dart"
+      ],
+      "status": "D-261 Dark source composition; actual-router/authenticated mock and Android SMS consent verified; final visual/adaptive acceptance pending. Existing DS reused."
+    },
+    {
+      "family": "account.password-sheet / account.password-recovery-option / account.password-strength",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:229543",
+        "23168:229642",
+        "23168:229747"
+      ],
+      "contract": "docs/design-system/contracts/settings_password_recovery_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_password_surfaces.dart",
+      "tests": [
+        "test/app/router/settings_phase05_password_test.dart",
+        "test/features/player_profile/account_password_contract_test.dart",
+        "integration_test/settings_phase05_password_test.dart"
+      ],
+      "status": "D-261 Dark source composition; actual-router/authenticated mock and Android SMS consent verified; final visual/adaptive acceptance pending. Existing DS reused."
+    },
+    {
+      "family": "account.password-otp",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:229693",
+        "23168:229719"
+      ],
+      "contract": "docs/design-system/contracts/settings_password_recovery_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_password_otp.dart",
+      "tests": [
+        "test/app/router/settings_phase05_password_test.dart",
+        "test/features/player_profile/account_password_contract_test.dart",
+        "integration_test/settings_phase05_password_test.dart"
+      ],
+      "status": "D-261 Dark source composition; actual-router/authenticated mock and Android SMS consent verified; final visual/adaptive acceptance pending. Existing DS reused."
+    },
+    {
+      "family": "account.password-text-link",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:229543",
+        "23168:229685",
+        "23168:229711"
+      ],
+      "contract": "docs/design-system/contracts/settings_password_recovery_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_password_text_link.dart",
+      "tests": [
+        "test/app/router/settings_phase05_password_test.dart",
+        "test/features/player_profile/account_password_contract_test.dart",
+        "integration_test/settings_phase05_password_test.dart"
+      ],
+      "status": "D-261 Dark source composition; actual-router/authenticated mock and Android SMS consent verified; final visual/adaptive acceptance pending. Existing DS reused."
+    },
+    {
+      "family": "account.password-toast",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:229792"
+      ],
+      "contract": "docs/design-system/contracts/settings_password_recovery_instances.md",
+      "code": "lib/features/player_profile/src/presentation/widgets/settings_password_toast.dart",
+      "tests": [
+        "test/app/router/settings_phase05_password_test.dart",
+        "test/features/player_profile/account_password_contract_test.dart",
+        "integration_test/settings_phase05_password_test.dart"
+      ],
+      "status": "D-261 Dark source composition; actual-router/authenticated mock and Android SMS consent verified; final visual/adaptive acceptance pending. Existing DS reused."
+    },
+    {
+      "family": "account.password-flow",
+      "level": 3,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:229543",
+        "23168:229642",
+        "23168:229685",
+        "23168:229711",
+        "23168:229737",
+        "23168:229791"
+      ],
+      "contract": "docs/design-system/contracts/settings_password_recovery_instances.md",
+      "code": "lib/features/player_profile/src/presentation/account_password_flow.dart",
+      "tests": [
+        "test/app/router/settings_phase05_password_test.dart",
+        "test/features/player_profile/account_password_contract_test.dart",
+        "integration_test/settings_phase05_password_test.dart"
+      ],
+      "status": "D-261 Dark source composition; actual-router/authenticated mock and Android SMS consent verified; final visual/adaptive acceptance pending. Existing DS reused."
+    },
+    {
+      "family": "account.settings-preference-artwork",
+      "level": 2,
+      "owner": "player_profile",
+      "sourceNodes": [
+        "23168:227674",
+        "23168:229424",
+        "23168:229452"
+      ],
+      "contract": "docs/design-system/contracts/settings_preferences_instances.md",
+      "code": "lib/features/player_profile/src/presentation/account_settings_v2_body.dart",
+      "tests": [
+        "test/app/router/settings_phase03_routes_test.dart"
+      ],
+      "status": "Original SVGs mapped into existing Settings/Appearance/Language rows. No new DS widget. Source comparison pending final phase acceptance."
+    },
+    {
+      "family": "game-stage.audio-host",
+      "level": 3,
+      "owner": "games",
+      "sourceNodes": [],
+      "contract": "settings-phase-04-html5-audio-contract.md",
+      "code": "lib/features/games/src/stage/game_audio_host.dart",
+      "tests": [
+        "test/features/games/game_audio_host_test.dart",
+        "integration_test/settings_phase04_host_audio_test.dart",
+        "tool/settings/verify_game_audio_host.cjs"
+      ],
+      "status": "Nonvisual feature capability D-264/D-265/D-266/D-267 and PE-013/014; no new DS widget. Android native Master, Mono, ringer gating and background graph execution verified; plain-media Mono partial. iOS attenuation/processing/background evidence remains open. D-268 makes further04/05 work lower priority."
+    },
+    {
+      "family": "shop.delivery-selection",
+      "level": 2,
+      "owner": "shared AddressSavedCard/SettingsChoiceMark; Shop-owned recipient row",
+      "sourceNodes": [
+        "23168:218188",
+        "23168:218201",
+        "23168:218202",
+        "23168:218206",
+        "23168:218207",
+        "23168:218208"
+      ],
+      "contract": "docs/design-system/contracts/settings_delivery_instances.md",
+      "status": "Source host implemented; saved address and Add return orchestration verified; actual renderer/Other recipient/native/raster acceptance pending"
     }
   ],
+  "phase06Progress": {
+    "report": "settings-phase-06-report.md",
+    "status": "IN_PROGRESS",
+    "privacyContract": "docs/design-system/contracts/settings_privacy_instances.md",
+    "layer2": [
+      "SettingsGroup",
+      "SettingsRow sourceIntrinsic value layout",
+      "SettingsChoiceMark",
+      "PrivacyAudienceSurface",
+      "ProfilePageHeading",
+      "ProfileBackBar"
+    ],
+    "layer3": [
+      "AccountPrivacyBody",
+      "AccountPrivacySheet",
+      "PrivacyActions",
+      "AccountPrivacyData"
+    ],
+    "artworkManifest": "design/figma/2026-12-02_settings-privacy-instances/artwork.json",
+    "sourceInstancesAdded": 14,
+    "newPublicDsWidgets": 0,
+    "currentScope": "Dark Privacy and Legal implemented with Android Privacy evidence. Linked mock browser approve/Cancel/Back now Android-verified with server readback; production provider, final visual and iOS gates remain open.",
+    "evidence": "evidence/phase-06/phase06-privacy-comparisons.json",
+    "privacyNative": {
+      "status": "ANDROID_HTTP_SCENARIO_VERIFIED_VISUAL_IOS_PENDING",
+      "scenarioCount": 1,
+      "evidence": "evidence/phase-06/phase06-privacy-native.log",
+      "verdict": "evidence/phase-06/phase06-privacy-native-verdict.json",
+      "captures": [
+        "evidence/phase-06/runtime/phase06-privacy-native-viewport.png",
+        "evidence/phase-06/runtime/phase06-privacy-native-points.png"
+      ],
+      "viewport": "412x915; diagnostic debug host; not source-normalized",
+      "verified": [
+        "Settings caller and Back restoration",
+        "Sheet Cancel/system Back discard",
+        "server-committed lost-response Retry",
+        "switch confirmed readback",
+        "second authenticated account isolation"
+      ],
+      "remaining": [
+        "final visual acceptance",
+        "iOS"
+      ]
+    }
+  },
+  "phase07Progress": {
+    "report": "settings-phase-07-report.md",
+    "status": "IN_PROGRESS",
+    "contract": "docs/design-system/contracts/settings_address_instances.md",
+    "layer2": [
+      "AddressPageLayout",
+      "AddressSavedCard",
+      "AddressInputField",
+      "AddressKindChoices",
+      "AddressSteps",
+      "ProfilePageHeading",
+      "ProfileBackBar",
+      "AddressMapPreview",
+      "ShopDeliveryRecipient",
+      "shared SettingsChoiceMark",
+      "AddressMapPreview source Edit/marker composition"
+    ],
+    "layer3": [
+      "AccountAddressesScreen",
+      "AccountAddressActions",
+      "AccountAddress",
+      "AddressFixtureActions (development server only)",
+      "AddressMapSelection",
+      "ShopDeliveryPage",
+      "ShopPhysicalScreen Delivery selection",
+      "shopDeliveryAddressBookProvider",
+      "AccountAddressPreview renderer lifecycle",
+      "AddressMapEditResult typed outcomes"
+    ],
+    "artworkManifest": "design/figma/2026-12-02_settings-address-instances/artwork.json",
+    "sourceInstancesAdded": 13,
+    "newPublicDsWidgets": 0,
+    "currentScope": "Current source list/Map/Details/Manual, geographic Pin/Me, independent preview/Edit, keyboard composition, typed Shop saved-ID return and authenticated temporary BFF raster bindings implemented. Actual API36 Approximate Allow/Me/known-server search/Details Save, Deny/Manual, unanswered-prompt background/original-task return, services-off/Manual and pre-granted Precise pass with original OS state and ordinary APK restored. Neshan remains preferred and backend-owned; real provider/style/production wire/R-124 attribution, older Android/iOS, Other recipient and final visual acceptance remain open. Earlier nested increment descriptions retain their historical checkpoint scope. D-301 actual Settings revocation/OS termination and same-APK/cache fresh Map denial/Manual HTTP return verified; fixture mock login does not certify production session/draft recovery.",
+    "evidence": "evidence/phase-07/phase07-address-comparisons.json",
+    "detailsEvidence": [
+      "evidence/phase-07/phase07-details-regression.log",
+      "evidence/phase-07/phase07-details-root-tests.log",
+      "evidence/phase-07/runtime/phase07-address-details-unavailable-preview-comparison.png"
+    ],
+    "mapIncrement": {
+      "decision": "D-277",
+      "route": "/account/address-map",
+      "status": "CHROME_AND_PORT_ORCHESTRATION_IMPLEMENTED_REAL_RENDERER_PENDING",
+      "layer2": [
+        "AddressMapSearch",
+        "AddressMapIconAction",
+        "AddressMapControls",
+        "AddressMapPin",
+        "AddressMapFooter"
+      ],
+      "layer3": [
+        "AccountAddressMapScreen",
+        "AddressMapRenderer injection",
+        "AddressMapGateway",
+        "HttpDevAddressMapGateway",
+        "AddressCurrentLocation injection"
+      ],
+      "sourceArtworkAdded": 10,
+      "retainedOriginalArtworkTotal": 142,
+      "newPublicDsWidgets": 0,
+      "contract": "docs/design-system/contracts/settings_address_map_instances.md",
+      "evidence": [
+        "evidence/phase-07/phase07-map-final-functional.log",
+        "evidence/phase-07/phase07-map-root-tests.log",
+        "evidence/phase-07/runtime/phase07-address-map-unavailable-comparison.png"
+      ],
+      "remaining": [
+        "Real map rendering/gesture/projection/Me marker; D-282 preview/Edit orchestration implemented with test renderer",
+        "Permission UI/denial/revocation, coarse-only/services-off native paths and iOS; pre-authorized Android acquisition passed",
+        "Menu/public activation and real-map native Shop acceptance; D-280 bridge/typed caller and server ownership tests pass",
+        "Final visual/native/iOS acceptance"
+      ]
+    },
+    "locationIncrement": {
+      "decisions": [
+        "D-278",
+        "D-279",
+        "PE-016",
+        "D-289",
+        "D-290",
+        "D-291"
+      ],
+      "port": "AddressCurrentLocation",
+      "adapter": "SystemAddressCurrentLocation",
+      "native": [
+        "AddressLocationHandler.kt",
+        "AddressLocationController.swift"
+      ],
+      "status": "ANDROID_PREAUTHORIZED_PRECISE_COARSE_AND_SERVICES_OFF_MANUAL_PATH_VERIFIED_PERMISSION_UI_IOS_PENDING",
+      "nativeVerdict": "evidence/phase-07/phase07-location-native-verdict.json",
+      "functional": "evidence/phase-07/phase07-location-functional.log",
+      "root": "evidence/phase-07/phase07-location-root-tests.log",
+      "contract": "settings-phase-07-location-contract.md",
+      "permissionGrantsRestored": true,
+      "pointCached": false,
+      "realMapRendererConfigured": "D-288 supports configured authenticated backend sources; ordinary default unavailable",
+      "coarseNativeVerdict": "evidence/phase-07/phase07-location-coarse-native-verdict.json",
+      "sourceRationale": "evidence/phase-07/phase07-location-coarse-provider-proof.json",
+      "servicesOffNativeVerdict": "evidence/phase-07/phase07-location-off-state-verdict.json",
+      "servicesOffNativeScope": "Actual root native error/Retry, available search/Manual and authenticated Manual Save/typed caller return; original OS/grants/flags/APK restored"
+    },
+    "shopDeliveryBridge": {
+      "decision": "D-280/D-281",
+      "status": "DELIVERY_HOST_AND_SAVED_SELECTION_VERIFIED_REAL_MAP_NATIVE_ACCEPTANCE_PENDING",
+      "contract": "settings-phase-07-shop-address-contract.md",
+      "layer3": [
+        "ShopDeliveryAddressReference",
+        "shopDeliveryAddressPickerProvider",
+        "app/router/shop_address_bridge.dart",
+        "ShopPhysicalScreen saved-ID continuation",
+        "trusted development host delivery-address resolver"
+      ],
+      "newPublicDsWidgets": 0,
+      "newArtwork": 4,
+      "evidence": [
+        "evidence/phase-07/phase07-delivery-regression.log",
+        "evidence/phase-07/phase07-delivery-root-tests.log",
+        "evidence/phase-07/phase07-delivery-comparisons.json"
+      ],
+      "ordinaryBuildEnabled": true,
+      "remaining": [
+        "real map renderer/provider configuration and Add activation",
+        "Someone else recipient form/backend contract",
+        "native Shop-map path",
+        "final raster/iOS acceptance"
+      ],
+      "mapAddEnabled": false,
+      "sourceHost": "23168:218188",
+      "sourceTrigger": "23168:218208",
+      "visualContract": "docs/design-system/contracts/settings_delivery_instances.md",
+      "nativeEvidence": "evidence/phase-07/phase07-shop-map-native-verdict.json",
+      "nativeScope": "Actual root Delivery/Add/Map Cancel/Details Save/draft/explicit Continue/Review with authenticated BFF grid; balance/session unchanged; no provider/KYC/permission claim"
+    },
+    "previewIncrement": {
+      "decision": "D-282",
+      "status": "PREVIEW_AND_EDIT_ORCHESTRATION_VERIFIED_REAL_RENDERER_PENDING",
+      "contract": "docs/design-system/contracts/settings_address_preview_instances.md",
+      "sourceNodes": [
+        "23168:227366",
+        "23168:227368",
+        "23168:227369",
+        "23168:227370"
+      ],
+      "sourceArtworkAdded": 2,
+      "newPublicDsWidgets": 0,
+      "evidence": [
+        "evidence/phase-07/phase07-preview-final-regression.log",
+        "evidence/phase-07/phase07-preview-comparisons.json"
+      ],
+      "remaining": [
+        "Real map/provider rendering and projection",
+        "Native provider/iOS execution",
+        "Final whole-frame/native raster acceptance; source marker filter resolved by D-283"
+      ],
+      "productionRendererConfigured": false
+    },
+    "markerRendering": {
+      "decision": "D-283",
+      "status": "EXACT_SOURCE_PIXELS_VERIFIED_1X_3X",
+      "contract": "docs/design-system/contracts/settings_filtered_marker_rendering.md",
+      "sourceSvgCount": 142,
+      "sourcePngVariants": 4,
+      "sourceNodes": [
+        "23168:227341",
+        "23168:227368"
+      ],
+      "rasterManifest": "design/figma/2026-12-02_settings-marker-raster/rendering.json",
+      "canonicalSvgUnchanged": true,
+      "newPublicDsWidgets": 0,
+      "evidence": [
+        "evidence/phase-07/phase07-marker-pixels.log",
+        "evidence/phase-07/phase07-marker-final-pixels.log",
+        "evidence/phase-07/phase07-marker-regression.log"
+      ],
+      "scope": "Two markers only; real map/native/iOS and whole-frame raster acceptance remain open"
+    },
+    "sourceStepRecheck": "evidence/phase-07/source/address-step-wizard-reconnected-2026-12-03.json"
+  },
   "foundationGate": {
     "evidence": "evidence/phase-01/phase-01-acceptance.json",
     "finalFramesAccepted": 0,
@@ -200,18 +1180,1154 @@
     ],
     "finalFramesAccepted": 0,
     "focusedTests": 176,
-    "currentIntegratedScope": "Dark Main and Sign Out; Light preserved; Help added pending fresh checks; Switch/roster/session lifecycle/final visual gate unfinished",
+    "currentIntegratedScope": "Dark Main, Switch, Help surface and shared Sign Out; runtime account selection and ordered development teardown connected; Light preserved; Help trigger deferred; visual/HTTP/device phase gates open",
     "focusedEvidence": [
-      "evidence/phase-02/session-and-account-regression-verified.log"
+      "evidence/phase-02/d241-final-regression.log",
+      "evidence/phase-02/d241-shell-policy-final.log",
+      "evidence/phase-02/font-face-diagnostic/findings.md"
     ],
     "sessionIncrement": {
       "contract": "settings-phase-02-session-contract.md",
       "serverIdentityAndLogout": "implemented; development only",
-      "candidateSelection": "verified isolated adapter; not runtime-bound",
-      "orderedTeardown": "verified required-hook transaction; actual feature/platform hook composition pending",
+      "candidateSelection": "runtime-bound; isolated server-verified remembered selection; actual destination closes once after own scope commit",
+      "orderedTeardown": "runtime-bound cancellation/game/WebView/push retry/cache/pending hooks; D-241 server receipt retained for local-only logout retry",
       "scope": "Profile/Balance/Menu/profile-selection watches; Mission repository rebuild",
       "realHttp": "BLOCKED socket10057; evidence/phase-02/account-menu-current-real-http.log",
-      "finalFramesAccepted": 0
+      "finalFramesAccepted": 0,
+      "logoutPolicy": "D-241 implemented; server pending preflight and warning; confirmed local recovery blocks Stay/Back/barrier, never resends logout"
+    },
+    "closure": "CLOSED_WITH_VERIFICATION_EXCEPTIONS D-242",
+    "closureReport": "settings-phase-02-closeout.md"
+  },
+  "legalPhase06": {
+    "decision": "D-273",
+    "status": "ANDROID_FULL_TEXT_AND_BOTH_ACCOUNT_CALLERS_VERIFIED_VISUAL_IOS_PENDING",
+    "route": "/legal/:doc",
+    "sourceFrames": [
+      "23168:226457",
+      "23168:226598",
+      "23168:226739",
+      "23168:226869"
+    ],
+    "layer2Shared": [
+      "ProfileBackBar",
+      "ProfilePageHeading",
+      "AccountSourceArtwork",
+      "accountInstanceIdentity"
+    ],
+    "layer2Legal": [
+      "SourceLegalTabs",
+      "SourceLegalDocument"
+    ],
+    "layer3": [
+      "SourceLegalReader",
+      "localized legalCopy projection"
+    ],
+    "newPublicDsWidgets": 0,
+    "sourceArtworkAdded": 2,
+    "copySectionsVerified": 17,
+    "contract": "docs/design-system/contracts/settings_legal_instances.md",
+    "evidence": [
+      "evidence/phase-06/phase06-legal-comparisons.json",
+      "evidence/phase-06/phase06-legal-copy-comparison.json",
+      "evidence/phase-06/phase06-legal-regression.log",
+      "evidence/phase-06/phase06-legal-native.log",
+      "evidence/phase-06/phase06-legal-native-driver.json",
+      "evidence/phase-06/phase06-legal-native-verdict.json"
+    ],
+    "behavior": "Settings and Account matching initial tabs; Authentication public route; contents jumps; tab fade/indicator; Back restores caller/scroll without session mutation",
+    "remaining": "Final raster/font acceptance and iOS execution; overall Phase06 also requires Linked Accounts and outstanding Privacy acceptance"
+  },
+  "linkedPhase06": {
+    "decision": "D-274/D-275/PE-015",
+    "route": "/account/linked-accounts",
+    "status": "ANDROID_MOCK_BROWSER_APPROVE_CANCEL_BACK_VERIFIED_VISUAL_IOS_PENDING",
+    "implemented": [
+      "source connected cards",
+      "service draft selection",
+      "explicit scoped disconnect and strict server readback",
+      "failure/lost-response Retry",
+      "busy and stale-account guards",
+      "isolated native browser adapter",
+      "authenticated operation/proof handshake",
+      "real-HTTP explicit mock consent and idempotent recovery",
+      "source linked toast"
+    ],
+    "layer2": [
+      "SettingsLinkedCard",
+      "LinkedServiceChoice",
+      "AccountSheetSurface linkAccount/disconnectAccount usages",
+      "shared Back and heading"
+    ],
+    "layer3": [
+      "AccountLinkedScreen/Sheet",
+      "AccountLinkedActions",
+      "LinkedAccountService validation",
+      "HttpDevAccountLinkAuthorization",
+      "scoped server-confirmed success toast"
+    ],
+    "newPublicDsWidgets": 0,
+    "artworkAdded": 4,
+    "retainedOriginalArtworkTotal": 126,
+    "contract": "docs/design-system/contracts/settings_linked_instances.md",
+    "evidence": [
+      "evidence/phase-06/phase06-link-auth-regression.log",
+      "evidence/phase-06/phase06-link-auth-root-tests.log",
+      "evidence/phase-06/phase06-linked-comparisons.json",
+      "evidence/phase-06/phase06-link-auth-native-verdict.json",
+      "evidence/phase-06/phase06-link-browser-verdict.json"
+    ],
+    "remaining": [
+      "iOS execution",
+      "final raster acceptance",
+      "production BFF actual provider callback/exchange/revocation"
+    ],
+    "capability": "Development fake operation/proof/readback/toast and three actual Android Custom Tab mock flows verified after visible accountless Chrome setup. Production provider integration remains backend-owned/unavailable; iOS and final visuals remain pending.",
+    "authorizationContract": "settings-phase-06-linked-authorization-contract.md"
+  },
+  "perGameAudioPhase04": {
+    "decision": "D-284",
+    "sourceEntry": "23168:227896",
+    "status": "IMPLEMENTED_FUNCTIONAL_AND_TWO_ANDROID_SCENARIOS_VERIFIED_FINAL_GATES_PENDING",
+    "contract": "docs/design-system/contracts/settings_game_audio_editor.md",
+    "layer2": [
+      "Existing SettingsRow/SettingsVolumeRow/AppSheet composition"
+    ],
+    "layer3": [
+      "AccountGameAudioSheet",
+      "accountAudioGamesProvider server catalog projection",
+      "GameAudioController confirmed persistence",
+      "gameAudioLevelsProvider stage adaptation"
+    ],
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "scope": "device-local four numeric game multipliers; no account identity/credentials",
+    "evidence": [
+      "evidence/phase-04/phase04-per-game-regression.log",
+      "evidence/phase-04/phase04-per-game-restoration.log",
+      "evidence/phase-04/phase04-per-game-host-native.log",
+      "evidence/phase-04/phase04-per-game-sdk-native.log",
+      "evidence/phase-04/phase04-per-game-root-tests.log",
+      "evidence/phase-04/runtime/phase04-per-game-editor.png"
+    ],
+    "remaining": [
+      "iOS execution",
+      "Provisional editor design and final visual acceptance",
+      "Separate output/voice/noise capability work"
+    ]
+  },
+  "mapProjectionPhase07": {
+    "decision": "D-287",
+    "status": "CLIENT_FULL_BLEED_PIN_PREVIEW_AND_ME_PROJECTION_VERIFIED_PROVIDER_AND_FINAL_GATES_PENDING",
+    "contract": "docs/design-system/contracts/settings_address_map_projection.md",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "canonicalOriginalSvgCount": 142,
+    "sourceMetrics": [
+      "mapPinGroundExtent5",
+      "mapPinDiscCenterOffset2"
+    ],
+    "evidence": [
+      "evidence/phase-07/phase07-projection-final-regression.log",
+      "evidence/phase-07/phase07-projection-root-tests.log",
+      "evidence/phase-07/phase07-projection-native-verdict.json",
+      "evidence/phase-07/runtime/phase07-projection-map-diagnostic.png",
+      "evidence/phase-07/runtime/phase07-projection-preview-diagnostic.png"
+    ],
+    "remaining": [
+      "Backend provider tile binding and attribution",
+      "Actual provider style/data and whole-frame visual acceptance",
+      "Remaining native permissions/coarse/services-off and iOS"
+    ],
+    "phaseGate": "IN_PROGRESS"
+  },
+  "backendRasterPhase07": {
+    "decision": "D-288",
+    "status": "AUTHENTICATED_ROOT_BINDING_ANDROID_MENU_MAP_ROTATION_SAVE_VERIFIED_PROVIDER_AND_FINAL_GATES_PENDING",
+    "contract": "docs/design-system/contracts/settings_address_backend_raster.md",
+    "layer": "shared/backend pure contracts; feature data adapter and presentation provider; app root binding; layer2 provisional caption",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "designerRequest": "R-124",
+    "default": "unavailable without trusted backend configuration",
+    "evidence": [
+      "evidence/phase-07/phase07-backend-raster-final-regression.log",
+      "evidence/phase-07/phase07-backend-raster-final-root-tests.log",
+      "evidence/phase-07/runtime/phase07-backend-map-diagnostic.png",
+      "evidence/phase-07/runtime/phase07-backend-attribution-2x-diagnostic.png",
+      "evidence/phase-07/phase07-backend-raster-native-verdict.json",
+      "evidence/phase-07/phase07-backend-raster-decode-race.log"
+    ],
+    "remaining": [
+      "Real provider tiles/style and backend production wire",
+      "Attribution branding/link/licensing and final source acceptance",
+      "Native permission scenarios and iOS",
+      "Other recipient"
+    ],
+    "phaseGate": "IN_PROGRESS"
+  },
+  "deviceInactivityPhase05": {
+    "decision": "D-292",
+    "status": "IMPLEMENTED_ANDROID_HTTP_VERIFIED_PROVISIONAL_SELECTOR_DESIGN_PENDING",
+    "contract": "docs/design-system/contracts/settings_device_inactivity.md",
+    "sourceRow": "23168:228288",
+    "layer1": [
+      "Existing AppRadio/AppRadioGroup",
+      "Existing AppButton"
+    ],
+    "layer2": [
+      "AccountChoiceSheetSurface: reused Privacy anatomy",
+      "PrivacyAudienceSurface compatibility wrapper"
+    ],
+    "layer3": [
+      "AccountInactivitySheet",
+      "InactivityActions"
+    ],
+    "domain": "AccountInactivityPolicy",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "designerRequest": "R-125",
+    "backendAuthority": "Allowed months/order, writable state, selected value and eventual session expiry; no client expiry timer",
+    "evidence": [
+      "evidence/phase-05/phase05-inactivity-functional.log",
+      "evidence/phase-05/phase05-inactivity-root-tests.log",
+      "evidence/phase-05/phase05-inactivity-native-verdict.json",
+      "evidence/phase-05/phase05-inactivity-privacy-pixel-preservation.json",
+      "evidence/phase-05/runtime/phase05-inactivity-en-1.0x.png",
+      "evidence/phase-05/runtime/phase05-inactivity-en-2.0x.png"
+    ],
+    "phaseGate": "IN_PROGRESS"
+  },
+  "addressKeyboardPhase07": {
+    "decision": "D-293",
+    "sourceFrames": [
+      "23168:227413",
+      "23168:227447"
+    ],
+    "layer": "Feature composition in keyed manual/details form; existing layer2 AddressPageLayout/AddressInputField and Layer1 PageScaffold/AppButton",
+    "details": "Actual bottom IME inset omits preview/category; closing restores normal composition and preserves controller/focus",
+    "manual": "Categories remain; all required fields scroll; Save pinned above actual IME",
+    "newDsWidgets": 0,
+    "newArtwork": 0,
+    "contract": "docs/design-system/contracts/settings_address_instances.md",
+    "gate": "IN_PROGRESS; scoped Android/HTTP and EN/RTL2x evidence, no iOS/final visual claim"
+  },
+  "locationDenialVerificationPhase07": {
+    "decision": "D-294",
+    "layer": "Existing native PE-016 adapter and source feature composition unchanged; native test/runner only",
+    "test": "integration_test/settings_phase07_permission_denial_test.dart",
+    "runner": "tool/settings/run_phase07_permission_denial_test.ps1",
+    "result": "Actual two Android native Deny controls, error/Retry/no Me, available search/Manual and HTTP Save/readback/caller/session verified",
+    "newDsWidgets": 0,
+    "newArtwork": 0,
+    "noGrantIssued": true,
+    "scope": "Owned unconfigured emulator; exact grants/flags/ordinary APK restoration",
+    "remaining": "Allow/revocation, older Android/iOS, provider/source phase acceptance"
+  },
+  "currentLocationApiPhase07": {
+    "decisions": [
+      "D-295",
+      "D-296",
+      "D-297",
+      "D-298",
+      "D-299"
+    ],
+    "layer": "Native Android PE-016 adapter; existing feature Me/Map/Details composition; integration-only UI/ack fixture",
+    "implementation": "Installed AndroidX1.13.1 single-current API; framework cancellation per enabled provider; unchanged30s freshness/20s deadline/current request+permission+foreground validation",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "nativeScenarios": [
+      "actual Approximate/Me/known-server search/Details Save",
+      "two actual Deny prompts/Manual Save",
+      "unanswered prompt/Home/original task return/cancellation",
+      "services-off/Retry/Manual Save",
+      "pre-authorized Precise one-shot"
+    ],
+    "serverBoundary": "OS coarse Me is not a normalized backend address; explicit known-server result selected before Details Save",
+    "cleanup": "Exact grants/flags/ordinary APK restoration; only disposable test-package reset may remove OS selected-accuracy flag",
+    "temporaryNativeProbeRetained": false,
+    "contract": "docs/reports/setting/settings-phase-07-location-contract.md",
+    "phaseGate": "IN_PROGRESS"
+  },
+  "linkedBrowserAndroidVerification": {
+    "decision": "D-300 / D-275 / PE-015",
+    "status": "ANDROID_MOCK_BROWSER_APPROVE_CANCEL_BACK_VERIFIED_VISUAL_IOS_PENDING",
+    "evidence": "evidence/phase-06/phase06-link-browser-verdict.json",
+    "hostDriver": "tool/settings/run_phase06_link_browser_test.ps1",
+    "scenarios": [
+      "actual mock page approval and server proof/readback/source toast",
+      "actual mock page Cancel without linking",
+      "native Back closes browser without linking"
+    ],
+    "nativeTabShownAndContentObserved": true,
+    "outOfBrowserApprovalClientUsed": false,
+    "appSessionPreserved": true,
+    "ordinaryApkRestored": true,
+    "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+    "browserFirstRunPrerequisite": "RESOLVED_ON_OWNED_API36_EMULATOR_BY_VISIBLE_ACCOUNTLESS_SETUP",
+    "externalProviderAuthenticated": false,
+    "iosVerified": false,
+    "finalVisualAccepted": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "locationRevocationAndroidVerification": {
+    "decision": "D-301",
+    "status": "ACTUAL_ANDROID_SETTINGS_REVOCATION_AND_SAME_APK_RELAUNCH_VERIFIED",
+    "contract": "settings-phase-07-location-contract.md",
+    "evidence": "evidence/phase-07/phase07-permission-revocation-verdict.json",
+    "beforeStagePassingTest": false,
+    "afterStagePassingScenarios": 1,
+    "nativeMeThenOsPidTermination": true,
+    "sameTestApkAndCacheContinuation": true,
+    "freshMapNoMeAndDeniedExplicitAccess": true,
+    "manualHttpSaveReadbackAndFreshCaller": true,
+    "ordinaryApkAndOriginalPermissionFlagsRestored": true,
+    "productionSessionDraftRestorationCertified": false,
+    "providerDataCertified": false,
+    "olderAndroidVerified": false,
+    "iosVerified": false,
+    "finalVisualAccepted": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "legacyLocationAndroidVerification": {
+    "decision": "D-302/D-303/D-304",
+    "status": "ANDROID9_ACQUISITION_AND_DENIAL_MANUAL_VERIFIED_OTHER_LEGACY_GATES_OPEN",
+    "evidence": "evidence/phase-07/phase07-location-api28-native-verdict.json",
+    "regression": "evidence/phase-07/phase07-location-metadata-native-verdict.json",
+    "helper": "tool/settings/location_permission_snapshot.ps1",
+    "actualApi": 28,
+    "androidRelease": "9",
+    "nativeScenarios": 2,
+    "parserGuards": 6,
+    "expectedApiMismatchRejected": true,
+    "originalPermissionsFlagsAndApkRestored": true,
+    "legacyPermissionUiVerified": false,
+    "mapShopUiOnApi28Verified": false,
+    "api26Verified": false,
+    "iosVerified": false,
+    "providerDataCertified": false,
+    "phaseGate": "IN_PROGRESS",
+    "nativeScenarioScope": "API28 acquisition plus API28 denial/Manual; modern regression recorded separately",
+    "legacyDenialUiVerified": true,
+    "mapDenialManualUiOnApi28Verified": true,
+    "currentDenialEvidence": "evidence/phase-07/phase07-denial-api28-verdict.json",
+    "currentAcquisitionEvidence": "evidence/phase-07/phase07-acquisition-api28-retained-native-verdict.json"
+  },
+  "otherRecipientSourceRecheck": {
+    "source": "23168:218188/218202",
+    "evidence": "evidence/phase-07/source/delivery-recipient-recheck-2026-12-03.json",
+    "decision": "D-281",
+    "request": "R-126",
+    "status": "explicitly deferred; supplied frame has no continuation; no whole-file absence claim",
+    "productCodeChanged": false
+  },
+  "legacyDenialAndCleanupVerification": {
+    "decisions": [
+      "D-303",
+      "D-304"
+    ],
+    "status": "API28_TWO_NATIVE_DENIALS_MANUAL_HTTP_AND_EXPLICIT_CLEANUP_VERIFIED",
+    "legacyDenialEvidence": "evidence/phase-07/phase07-denial-api28-verdict.json",
+    "modernRegression": "evidence/phase-07/phase07-denial-api36-retained-verdict.json",
+    "retainedLegacyAcquisition": "evidence/phase-07/phase07-acquisition-api28-retained-native-verdict.json",
+    "currentNativeScenarios": 3,
+    "observedApi28DenyChoices": 2,
+    "secondDontAskAgainChecked": false,
+    "api28UserFixedClaimed": false,
+    "automaticFrameworkUninstall": false,
+    "beforeAfterDisposableGuardsVerified": true,
+    "controlledDisposalGuardCases": 5,
+    "legacyPackageReset": true,
+    "originalGrantsFlagsAndApksRestored": true,
+    "sourceVisualAccepted": false,
+    "realProviderDataCertified": false,
+    "legacyAllowVerified": false,
+    "legacyRevocationVerified": false,
+    "legacyServicesOffVerified": false,
+    "api26Verified": false,
+    "iosVerified": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "legalNativeCallerVerification": {
+    "date": "2026-12-03T17:20:35.2824378Z",
+    "status": "ANDROID_LEGAL_EXTENDED_CALLERS_AND_CAPTURE_VERIFIED",
+    "decision": "D-273",
+    "nativeScenarioCount": 1,
+    "driverHarnessCount": 2,
+    "verdict": "evidence/phase-06/phase06-legal-native-verdict.json",
+    "preAuthNativeEntryVerified": false,
+    "sourceVisualAccepted": false,
+    "iosVerified": false,
+    "runtimeChanged": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "deviceQrSourceReview": {
+    "request": "R-127",
+    "status": "SOURCE_CARD_PRESENT_CONTINUATION_UNPROVIDED",
+    "figmaAccess": "read-only",
+    "inspectedNodes": [
+      "23168:228259",
+      "23168:228297",
+      "23168:228267"
+    ],
+    "receipt": "evidence/phase-05/source/phase05-devices-qr-reactions-2026-12-03.json",
+    "wholeFileAbsenceClaimed": false,
+    "scannerImplemented": false,
+    "authenticationProtocolInvented": false,
+    "sourceCardPreserved": true,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "legacyInviteGalleryVerification": {
+    "decisions": [
+      "D-246",
+      "D-305",
+      "D-306"
+    ],
+    "platformException": "PE-009",
+    "status": "ACTUAL_API28_DENY_RETRY_ALLOW_EXACT_SERVER_PNG_AND_CLEANUP_VERIFIED",
+    "runId": "931d3d8153c7492a934d3fc8b8b10c5c",
+    "verdict": "evidence/phase-03/phase03-legacy-gallery-verdict.json",
+    "scenarios": 1,
+    "nativeChoices": 2,
+    "opensWithoutPrompt": true,
+    "denialCreatesNoImage": true,
+    "savedPngMatchesAuthenticatedServer": true,
+    "ownMediaAndPermissionStateRestored": true,
+    "ordinaryApkRestored": true,
+    "runtimeChanged": false,
+    "cameraQrDecodeVerified": false,
+    "api26Executed": false,
+    "iosVerified": false,
+    "finalSourceAccepted": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "inviteQrReadabilityVerification": {
+    "date": "2026-12-04T07:46:38.2103358Z",
+    "status": "INDEPENDENT_SOFTWARE_QR_READABILITY_VERIFIED",
+    "decoder": "zxing2 0.2.4",
+    "scope": "test/tool only; no runtime imports",
+    "authenticatedHttpAccounts": 2,
+    "accountLinkAndCodeEqualityVerified": true,
+    "unauthenticatedReadStatus": 401,
+    "renderedSamples": 8,
+    "representations": [
+      "402px viewport",
+      "402px expanded",
+      "320px EN2x",
+      "320px RTL2x plumbing"
+    ],
+    "renderedUsages": [
+      "card178px",
+      "sheet238px"
+    ],
+    "capturePixelRatio": 1,
+    "nativeGalleryPngDecoded": true,
+    "nativeExpectedLinkArgumentSupplied": false,
+    "cameraExecutionVerified": false,
+    "iosVerified": false,
+    "productRuntimeChanged": false,
+    "sourceVisualAccepted": false,
+    "focusedTestsPassed": 13,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-03/phase03-independent-qr-focused-tests.log",
+      "evidence/phase-03/phase03-independent-qr-http.json",
+      "evidence/phase-03/phase03-independent-qr-native-export.json",
+      "evidence/phase-03/phase03-independent-qr-dependency-check.json"
+    ]
+  },
+  "phase02NativeWebViewVerification": {
+    "decision": "D-307",
+    "status": "ACTUAL_ANDROID_API28_STAGE_COOKIE_LOCALSTORAGE_CLEANUP_VERIFIED",
+    "runId": "cc372a85ed184ac1bb62711c13874f13",
+    "device": "emulator-5556",
+    "api": 28,
+    "webViewProvider": "com.android.chrome 69.0.3497.100",
+    "nativeScenarios": 1,
+    "stageLoads": 3,
+    "seedReadBack": true,
+    "negativeControlBothStoresRetained": true,
+    "bothStoresAbsentAfterAdapter": true,
+    "deletionProvenBeforeFixtureReset": true,
+    "originalApkAndPermissionsRestored": true,
+    "dataPreservationGuardCases": 8,
+    "storesTested": [
+      "cookie",
+      "localStorage"
+    ],
+    "accountSwitcherUiVerified": false,
+    "jsonCredentialAdoptionVerified": false,
+    "processRestartRecoveryImplemented": false,
+    "processRestartRecoveryVerified": false,
+    "iosVerified": false,
+    "visualAccepted": false,
+    "productRuntimeChanged": false,
+    "phaseStatus": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+    "evidence": [
+      "evidence/phase-02/phase02-native-cleanup-execution.json",
+      "evidence/phase-02/phase02-native-cleanup-verdict.json",
+      "evidence/phase-02/phase02-native-cleanup-guard-checks.json"
+    ],
+    "recoveryImplementationSupersededBy": "D-311: durable implementation and actual API36 process-kill/relaunch verified; production cookie persistence/ACK-write window/iOS remain separate"
+  },
+  "legacyLocationAllowVerification": {
+    "decision": "D-308",
+    "date": "2026-12-04",
+    "status": "ACTUAL_API28_ALLOW_ME_SERVER_SEARCH_DETAILS_SAVE_CALLER_VERIFIED",
+    "runId": "4f2b75fb86424040a7901673c7cbf2ab",
+    "device": "emulator-5556",
+    "api": 28,
+    "nativeScenarios": 1,
+    "observedNativeAllow": true,
+    "permissionPregrantUsed": false,
+    "nativeMeVerified": true,
+    "serverSelectedAddressSaveReadBack": true,
+    "callerAndSessionPreserved": true,
+    "originalApkAndPermissionsRestored": true,
+    "dataAndPermissionGuardCases": 13,
+    "nativePointReverseGeocoded": false,
+    "providerVerified": false,
+    "legacyRevocationVerified": false,
+    "legacyServicesOffVerified": false,
+    "api26Verified": false,
+    "iosVerified": false,
+    "visualAccepted": false,
+    "productRuntimeChanged": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-07/phase07-legacy-allow-native.log",
+      "evidence/phase-07/phase07-legacy-allow-observer.json",
+      "evidence/phase-07/phase07-legacy-allow-verdict.json",
+      "evidence/phase-07/phase07-legacy-allow-allow.png",
+      "evidence/phase-07/phase07-legacy-allow-guards.json"
+    ]
+  },
+  "addressFieldSourceStateVerification": {
+    "decision": "D-309",
+    "date": "2026-12-04",
+    "status": "SOURCE_FIELD_STATE_CENTERED_PAINT_AND_ANDROID_KEYBOARD_VERIFIED",
+    "layer": "feature-owned AddressInputField; existing tokens only",
+    "corrects": "D-293 global Outline/Base interpretation; inside-stroke paint; Written using placeholder typography",
+    "sourceFrames": [
+      "23168:227388",
+      "23168:227447",
+      "23168:227356",
+      "23168:227413"
+    ],
+    "default": {
+      "fontStyle": "English/Muted/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Outline/Variant",
+      "weight": 400,
+      "width": 1.5
+    },
+    "focusedEmpty": {
+      "fontStyle": "English/Muted/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Outline/Base",
+      "weight": 400,
+      "width": 2
+    },
+    "written": {
+      "fontStyle": "English/Baseline/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Outline/Base",
+      "weight": 600,
+      "width": 1.5
+    },
+    "focusedWritten": {
+      "fontStyle": "English/Baseline/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Palette/Primary",
+      "weight": 600,
+      "width": 1.5
+    },
+    "sourceStateCaptures": 5,
+    "pageComparisons": 2,
+    "focusedRouteAndPaintTests": 90,
+    "nativeKeyboardScenarios": 1,
+    "nativeCaptures": 4,
+    "nativeSaveAndCallerReadBackVerified": true,
+    "fontAssetsChanged": false,
+    "newTokens": 0,
+    "newPublicDsWidgets": 0,
+    "providerVerified": false,
+    "iosVerified": false,
+    "sourceRasterResidualAccepted": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-07/source/address-fields-2026-12-04-border-bindings.json",
+      "evidence/phase-07/source/address-fields-2026-12-04-variants.json",
+      "evidence/phase-07/phase07-address-stroke-final-focused-tests.log",
+      "evidence/phase-07/phase07-address-stroke-comparisons.json",
+      "evidence/phase-07/phase07-address-stroke-native-verdict.json"
+    ],
+    "completeRootTests": 1839,
+    "rootExistingSkips": 10,
+    "completeDsTests": 625,
+    "completeViewerTests": 38,
+    "currentOrdinaryApkSha256": "6ce64a2bd34d82c818f2d98b903f867362de871e7bb673a0d08c48ddbfd7e431"
+  },
+  "legalPreAuthNativeVerification": {
+    "decision": "D-310",
+    "date": "2026-12-04",
+    "status": "ACTUAL_ANDROID_PREAUTH_LEGAL_LINKS_CALLER_DRAFT_GUEST_AND_NATIVE_BACK_VERIFIED",
+    "runId": "5f2a07621ae44cf783079537d9860d6d",
+    "device": "emulator-5554",
+    "api": 36,
+    "nativeScenarios": 1,
+    "execution": "flutter test --no-uninstall with nonce-owned image export",
+    "actualAuthEntryLinksVerified": true,
+    "termsAndPrivacyInitialDocumentsVerified": true,
+    "contentsNavigationVerified": true,
+    "termsSourceBackVerified": true,
+    "privacyNativeBackVerified": true,
+    "callerAndEditorRetained": true,
+    "draftAndAuthStateUnchanged": true,
+    "guestScopeUnchanged": true,
+    "noSessionCookiesCreated": true,
+    "authenticationSubmitted": false,
+    "nativePngCaptures": 3,
+    "nativePngCapturesInspected": 3,
+    "exportGuards": 5,
+    "ownedTemporaryCaptureCacheRemoved": true,
+    "ordinaryApkAndPermissionsRestored": true,
+    "productRuntimeChanged": false,
+    "sourceVisualAccepted": false,
+    "iosVerified": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-06/phase06-legal-preauth-native.log",
+      "evidence/phase-06/phase06-legal-preauth-observer.json",
+      "evidence/phase-06/phase06-legal-preauth-driver.json",
+      "evidence/phase-06/phase06-legal-preauth-verdict.json",
+      "evidence/phase-06/phase06-legal-preauth-export-guards.json"
+    ]
+  },
+  "durableConfirmedLogoutRecovery": {
+    "decision": "D-311",
+    "date": "2026-12-04",
+    "status": "DURABLE_DEV_LOGOUT_FILE_REOPEN_STARTUP_RETRY_AND_NEWER_CANDIDATE_GUARDS_VERIFIED",
+    "implementationBoundary": "existing temporary development backend; no production auth/financial protocol",
+    "durableReceiptImplemented": true,
+    "startupRecoveryGateImplemented": true,
+    "actualFileStoreReopenVerified": true,
+    "repeatedServerLogoutOnRetry": false,
+    "financialReferencesSeparateFromCache": true,
+    "newerUnpublishedSameUserCandidatePreserved": true,
+    "corruptRecordBlocksStartup": true,
+    "explicitRetryOnly": true,
+    "lifecycleTests": 10,
+    "focusedRegressionTests": 66,
+    "rootTests": 1852,
+    "rootExistingSkips": 10,
+    "dsTests": 625,
+    "viewerTests": 38,
+    "analysesClean": true,
+    "formattedSourceFiles": 1113,
+    "formatChanges": 0,
+    "architecturePassed": true,
+    "generatedAgentCheck": 36,
+    "provisionalVisualRequest": "R-128",
+    "diagnosticCapturesInspected": 4,
+    "nativeProcessDeathReceiptReplayVerified": true,
+    "backendAckToLocalWriteGapResolved": false,
+    "actualSwitchUiNativeAdoptionVerified": false,
+    "iosVerified": false,
+    "sourceVisualAccepted": false,
+    "phaseStatus": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+    "currentOrdinaryApkSha256": "d50a1144a71e180fd540d4decf030e9dc5c30d65648f97429f5a0e062d3f0869",
+    "evidence": [
+      "evidence/phase-02/phase02-durable-logout-coverage.json",
+      "evidence/phase-02/phase02-durable-logout-final-focused-tests.log",
+      "evidence/phase-02/phase02-durable-logout-final-root-tests.log",
+      "evidence/phase-02/phase02-durable-logout-ordinary-apk.json"
+    ],
+    "nativeEvidence": "evidence/phase-02/phase02-logout-restart-verdict.json"
+  },
+  "confirmedLogoutNativeProcessVerification": {
+    "decision": "D-311",
+    "date": "2026-12-04",
+    "status": "ACTUAL_API36_TWO_PROCESS_CONFIRMED_LOGOUT_REPLAY_AND_STARTUP_RETRY_VERIFIED",
+    "run": "2a60e553d1cb44949da4f31351e844da",
+    "device": "emulator-5554",
+    "api": 36,
+    "nativeScenarios": 1,
+    "beforeCheckpointPassingTest": false,
+    "originalPid": 25908,
+    "freshPid": 26036,
+    "sameSavedApkVerified": true,
+    "testApkSha256": "72d12e555d23590d9e95845c0380f2010235b69c19d43bfd9b7542acfb9573b6",
+    "receiptWrittenByActualHttpLogout": true,
+    "confirmedLogoutRequests": 1,
+    "recoveryRequests": 0,
+    "actualStartupFailureRetryVerified": true,
+    "oldAccountCacheRemoved": true,
+    "otherAccountCachePreserved": true,
+    "pendingAndPushRetryPreserved": true,
+    "oldAccountNotAuthenticated": true,
+    "receiptRemovedAfterSuccess": true,
+    "productionCookiePersistenceVerified": false,
+    "nativeWebViewAdapterVerifiedInThisScenario": false,
+    "backendAckToLocalWriteGapResolved": false,
+    "iosVerified": false,
+    "captureInspected": true,
+    "captureRequest": "R-128 provisional; no Figma visual acceptance",
+    "cleanupGuardCases": 9,
+    "ordinaryApkRestored": true,
+    "permissionGrantsAndFlagsUnchanged": true,
+    "applicationDataCleared": false,
+    "exactOwnedFixtureRemoved": true,
+    "productRuntimeChanged": false,
+    "phaseStatus": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+    "evidence": [
+      "evidence/phase-02/phase02-logout-restart-execution.json",
+      "evidence/phase-02/phase02-logout-restart-kill-observer.json",
+      "evidence/phase-02/phase02-logout-restart-verdict.json",
+      "evidence/phase-02/phase02-logout-restart-cleanup-guards.json",
+      "evidence/phase-02/runtime/phase02-logout-restart-native-retry.png"
+    ]
+  },
+  "savedAddressNumberPresentationVerification": {
+    "decision": "D-312",
+    "date": "2026-12-04",
+    "status": "SOURCE_SAVED_ADDRESS_DISPLAY_GROUPING_AND_RAW_WIRE_PRESERVATION_VERIFIED",
+    "sourceNode": "23168:227315",
+    "sourceChildren": [
+      "I23168:227323;20604:215",
+      "I23168:227323;20604:217"
+    ],
+    "figmaAccess": "READ_ONLY",
+    "sourceScreenshotByteIdentical": true,
+    "sourcePostalGrouping": "5/5",
+    "sourceLocalMobileGrouping": "4/3/4",
+    "unsupportedPhoneStructuresPreserved": true,
+    "localeDigitConversion": "existing shared digits contract",
+    "modelCacheAndWireUnchanged": true,
+    "sharedCardStyledOrChanged": false,
+    "layer": "shared pure formatter and feature display caller; existing layer2 card unchanged",
+    "newDsWidgets": 0,
+    "newTokens": 0,
+    "newArtwork": 0,
+    "fontWeightOrAssetsChanged": false,
+    "focusedRouteAndFormatterCases": 90,
+    "finalScrolled2xCases": 2,
+    "caseCountsOverlap": true,
+    "rootTests": 1852,
+    "rootExistingSkips": 10,
+    "dsTests": 625,
+    "viewerTests": 38,
+    "analysesClean": true,
+    "formattedSourceFiles": 1115,
+    "formatChanges": 0,
+    "architecturePassed": true,
+    "agentFilesChecked": 36,
+    "diagnosticCapturesInspected": 5,
+    "comparisonInspected": true,
+    "rasterResidualSeverity": "low, not accepted",
+    "nativeFormattedCardScenarioRun": false,
+    "currentOrdinaryApkSha256": "75e502695d64ce5d59b3819f601ca695f4dd88ce3b4818b1334b9b94ecf82cce",
+    "ordinaryBuildAndInstallVerified": true,
+    "permissionsUnchanged": true,
+    "applicationDataCleared": false,
+    "persianReleased": false,
+    "newLightCreated": false,
+    "iosVerified": false,
+    "sourceVisualAccepted": false,
+    "phaseStatus": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-07/phase07-saved-address-format-coverage.json",
+      "evidence/phase-07/runtime/phase07-addresses-d312-comparison.png",
+      "evidence/phase-07/phase07-saved-address-format-focused.log",
+      "evidence/phase-07/phase07-saved-address-format-scrolled-2x.log",
+      "evidence/phase-07/phase07-saved-address-format-ordinary-apk.json"
+    ]
+  },
+  "finalWaveImplementation": {
+    "decision": "D-314/D-315/D-316",
+    "date": "2026-12-04",
+    "status": "PARALLEL_FINAL_WAVE_STARTED_SOURCE_AND_INITIAL_FOUNDATIONS_VERIFIED",
+    "phases": [
+      "08",
+      "09",
+      "10"
+    ],
+    "priority": "primary; earlier-phase repairs when necessary",
+    "figmaAccess": "READ_ONLY",
+    "sourceFrames": 33,
+    "sourceCounts": {
+      "10": 7,
+      "08": 17,
+      "09": 9
+    },
+    "phase08": {
+      "strictFeedbackModelImplemented": true,
+      "feedbackTests": 5,
+      "introMotionSpecified": false,
+      "phaseGate": "IN_PROGRESS",
+      "motionAuthority": "D-315 owner brief",
+      "finalAnimationImplemented": false,
+      "actualServerOrCameraBound": false,
+      "physicalPoseOrder": [
+        "centre",
+        "left",
+        "right"
+      ],
+      "motionPlan": "settings-phase-08-face-check-motion-plan.md"
+    },
+    "phase09": {
+      "chartMotion": "D-315 approved560ms shared motion",
+      "partialFailureAndRetryVerified": true,
+      "contentBytesMeasured": true,
+      "allStorageCategoriesRegistered": false,
+      "phaseGate": "IN_PROGRESS",
+      "cacheOwnerTests": 8,
+      "conditionalPerKeyDeletionImplemented": true,
+      "liveStorageScreenBound": false,
+      "firstMeasuredOwner": "current-account downloadable game-detail JSON only",
+      "usageAccessNativeVerified": false,
+      "bookmarksAndEssentialStateProtected": true
+    },
+    "phase10": {
+      "legacyRetirementComplete": false,
+      "activatedInLiveSettings": false,
+      "sourceReasonSurfaceImplemented": true,
+      "sourceComparisonInspected": true,
+      "surfaceTests": 2,
+      "compact1x2xRenderedAndInspected": true,
+      "phaseGate": "IN_PROGRESS",
+      "sourceVisualAccepted": false,
+      "completeChallengeDeletionFlowImplemented": false
+    },
+    "checks": {
+      "initialExitReason": "Seven brace-only lint infos; all1867 tests passed",
+      "ds": 625,
+      "formatSourceFiles": 1123,
+      "root": 1867,
+      "finalFocusedAfterBraces": 25,
+      "rootTestRunnerExit": 0,
+      "viewer": 38,
+      "initialCombinedRootCheckExit": 1,
+      "finalAnalysisClean": true,
+      "rootExistingSkips": 10,
+      "focused": 25,
+      "buildPassed": true,
+      "generatedAgentCheck": 36,
+      "focusedOverlap": "5 face-feedback +8 cache +2 reason surface +10 existing durable logout cases",
+      "architecturePassed": true,
+      "formatChanges": 0
+    },
+    "productionLivenessOrDeletionServiceClaimed": false,
+    "nativeFinalWaveFlowsVerified": false,
+    "newDsWidgets": 0,
+    "newTokens": 0,
+    "newIcons": 0,
+    "newGoldenBaselines": 0,
+    "newLightCreated": false,
+    "persianReleased": false,
+    "earlierPhaseGatesWaived": false,
+    "fullGoalComplete": false,
+    "commitOrPush": false,
+    "evidence": [
+      "evidence/phase-10/phase10-final-wave-root-tests.log",
+      "evidence/phase-10/phase10-final-wave-final-focused-tests.log",
+      "evidence/phase-10/phase10-final-wave-analysis.log",
+      "evidence/phase-10/phase10-final-wave-source-inventory.json",
+      "evidence/phase-10/phase10-final-wave-ordinary-apk.json"
+    ]
+  },
+  "legacyServicesOffVerification": {
+    "evidence": "evidence/phase-07/phase07-legacy-location-off-verdict.json",
+    "captures": 3,
+    "phaseGate": "IN_PROGRESS",
+    "status": "ACTUAL_API28_SERVICES_OFF_RETRY_MANUAL_HTTP_RETURN_VERIFIED",
+    "productionProviderVerified": false,
+    "exactProviderListRestored": "gps",
+    "cleanupGuardCases": 17,
+    "run": "cd35d72fadd4423e97de6832199335b9",
+    "decision": "D-313",
+    "iosVerified": false,
+    "permissionGrantsAndFlagsRestored": true,
+    "runnerPassed": true
+  },
+  "storageSequentialEntrance": {
+    "decision": "D-317",
+    "date": "2026-12-04",
+    "ownerSpecifiedColorOrder": [
+      "blue",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "delegatedFinalCategory": "gray Other",
+    "categoryOrder": [
+      "gamesData",
+      "reelsAndVideos",
+      "images",
+      "cache",
+      "other"
+    ],
+    "status": "SCREEN_ADOPTED_PARTIAL_REAL_CACHE_BINDING_NATIVE_AND_FINAL_FIDELITY_PENDING",
+    "duration": "existing approved560ms total",
+    "timing": "existing easing; actual angular shares partition the reveal budget",
+    "measurements": "all five categories explicitly measured; unknown rejected",
+    "zeroSlices": "skipped",
+    "reducedMotion": "final progress immediately",
+    "rebuildAndScroll": "do not restart mounted-page entrance",
+    "laterData": "actual controller retargets current visible sweeps and layout, including mid-entrance",
+    "focusedTests": 11,
+    "analysisClean": true,
+    "newTimingLiteral": false,
+    "paintedChartImplemented": true,
+    "nativeVisualAccepted": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-09/phase09-storage-sequential-motion-tests.log",
+      "evidence/phase-09/phase09-storage-sequential-motion-analysis.log",
+      "evidence/phase-09/phase09-storage-ring-widget-tests.log",
+      "evidence/phase-09/phase09-storage-ring-root-tests.log",
+      "evidence/phase-09/phase09-storage-ring-analysis.log",
+      "evidence/phase-09/phase09-storage-ring-ds-tests.log",
+      "evidence/phase-09/phase09-storage-ring-viewer-tests.log",
+      "evidence/phase-09/phase09-storage-ring-architecture.log",
+      "evidence/phase-09/phase09-storage-ring-format.log",
+      "evidence/phase-09/phase09-storage-ring-agent-sync.log"
+    ],
+    "controllerLifecycleVerified": true,
+    "liveScreenActivated": true,
+    "sourceComparison": "runtime/phase09-storage-ring-source-comparison.png; left Figma/right Flutter; center slot omitted",
+    "fullChecks": {
+      "rootPassed": 1878,
+      "rootExistingSkips": 10,
+      "dsPassed": 625,
+      "viewerPassed": 38,
+      "analysesClean": 3,
+      "architecturePassed": true,
+      "formattedFiles": 1119,
+      "formatChanges": 0,
+      "agentFilesChecked": 36,
+      "tokenGeneratorCheck": true,
+      "nativeCheck": false
+    },
+    "adoptionCoverage": "evidence/phase-09/phase09-storage-screen-coverage.json"
+  },
+  "storageScreenMigration": {
+    "decision": "D-318",
+    "date": "2026-12-04",
+    "status": "PRODUCT_ROUTES_AND_FIRST_REAL_CACHE_OWNER_BOUND_POLICIES_MEDIA_NATIVE_AND_FINAL_VISUAL_PENDING",
+    "routes": [
+      "/account/data-storage",
+      "/account/storage-usage"
+    ],
+    "sourceFrames": [
+      "23168:228010",
+      "23168:228054",
+      "23168:228098",
+      "23168:228178"
+    ],
+    "sourceFlows": [
+      "23168:229868",
+      "23168:229843"
+    ],
+    "layer": "Layer3 feature screens/summary/category; reused Layer2 groups/chrome and DS controls",
+    "newPublicDsWidgets": 0,
+    "newOriginalSvgs": 10,
+    "verifiedArtworkEntries": 152,
+    "liveScreenActivated": true,
+    "registeredMeasuredCategories": [
+      "cache: current-account downloadable game-detail JSON only"
+    ],
+    "unknownCategories": [
+      "gamesData",
+      "reelsAndVideos",
+      "images",
+      "other"
+    ],
+    "completeChartRequiresFiveMeasurements": true,
+    "selectedCleanupBound": true,
+    "actualFileUiDeletionVerified": true,
+    "protectedDataPreserved": [
+      "bookmarks",
+      "game/save/progress",
+      "wallet",
+      "session",
+      "pending",
+      "other-account game file"
+    ],
+    "actualAfterMeasurement": true,
+    "partialRetry": true,
+    "singleFlight": true,
+    "staleScopeGuard": true,
+    "inMemoryReadInvalidation": "current game-details repository/read providers after actual deletion; no bookmark/save invalidation",
+    "sourceBackAndScrollVerified": true,
+    "rapidTapCoalescingVerified": true,
+    "completedEntranceSurvivesRetry": true,
+    "sourceAccess": "strictly read-only",
+    "light": "deferred; direct entry uses only existing neutral unavailable host",
+    "focusedTests": {
+      "controller": 6,
+      "ringMath": 5,
+      "ringWidget": 6,
+      "actualCache": 8,
+      "total": 34,
+      "screens": 9
+    },
+    "checks": {
+      "viewerPassed": 38,
+      "dsPassed": 625,
+      "analysesClean": 3,
+      "formattedFiles": 1125,
+      "generatorsChecked": true,
+      "architecture": true,
+      "formatChanges": 0,
+      "rootExistingSkips": 10,
+      "rootPassed": 1903,
+      "agentFilesChecked": 36
+    },
+    "build": {
+      "ordinaryDebug": true,
+      "sha256": "3b3dd4af7bafef85773bd2e443b6076046510794a9a594714fc117940c944733",
+      "nativeVerified": false,
+      "deviceInstallPerformed": false
+    },
+    "visual": {
+      "sourceComparisonInspected": true,
+      "approved": false,
+      "residuals": [
+        "unavailable device capacity line/bar",
+        "unapplied policy/data usage values and controls",
+        "existing low text raster residual"
+      ],
+      "evidence": [
+        "runtime/phase09-storage-page-source-comparison.png",
+        "runtime/phase09-data-storage-page-source-comparison.png",
+        "runtime/phase09-storage-page-2x.png",
+        "runtime/phase09-storage-page-2x-after-clear.png",
+        "runtime/phase09-data-storage-page-2x-scrolled.png"
+      ]
+    },
+    "remaining": [
+      "native/full-app capacity",
+      "media/image/reel/temp owners",
+      "automatic download/data saver/retention/max-size policy and enforcement",
+      "Data usage continuation",
+      "Responsible play usage/limit/break/native/iOS",
+      "final source/native acceptance"
+    ],
+    "evidence": [
+      "evidence/phase-09/phase09-storage-screen-focused-tests.log",
+      "evidence/phase-09/phase09-storage-screen-root-tests.log",
+      "evidence/phase-09/phase09-storage-screen-build.log",
+      "evidence/phase-09/phase09-storage-screen-analysis.log",
+      "evidence/phase-09/phase09-storage-screen-ds-tests.log",
+      "evidence/phase-09/phase09-storage-screen-viewer-tests.log",
+      "evidence/phase-09/phase09-storage-screen-format.log",
+      "evidence/phase-09/phase09-storage-screen-architecture.log",
+      "evidence/phase-09/phase09-storage-screen-agent-sync.log"
+    ],
+    "phaseGate": "IN_PROGRESS",
+    "phasePassClaimed": false,
+    "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+    "prdSha256": "D20937440EA74F064A335BC2A355C0229717D960F7C1874EC9698FC3A2758A53",
+    "reportSha256": "6366B6630892EDA46A38C9E725FF5E2A83A8A5AF0C5EE779A71F9A464043BEC8",
+    "accessibleTotalVerified": true,
+    "ownedFixtureCleanup": "phase09-storage-screen-fixture-cleanup.json: exact empty interrupted fixture removed after parent/time/content checks; no recursive deletion"
+  },
+  "accountDeletionMigration": {
+    "decision": "D-319",
+    "status": "SOURCE_DARK_FLOW_AND_BOUNDED_ANDROID_HTTP_ROOT_TEARDOWN_VERIFIED_FINAL_GATES_PENDING",
+    "frames": [
+      "23168:229349",
+      "23168:229193",
+      "23168:229225",
+      "23168:229247",
+      "23168:229273",
+      "23168:229299",
+      "23168:229325"
+    ],
+    "flows": [
+      "23168:229866",
+      "23168:229854",
+      "23168:229851",
+      "23168:229852",
+      "23168:229853"
+    ],
+    "routes": [
+      "/account/delete-account",
+      "/account/delete-reason",
+      "/account/delete-confirm",
+      "/account/delete-code",
+      "/account/deleted"
+    ],
+    "newPublicDsWidgets": 0,
+    "originalArtwork": 4,
+    "contract": "docs/design-system/contracts/settings_account_deletion_flow.md",
+    "evidence": [
+      "evidence/phase-10/phase10-deletion-coverage.json",
+      "evidence/phase-10/phase10-deletion-comparisons.json",
+      "evidence/phase-10/phase10-deletion-root-regression-final.log",
+      "evidence/phase-10/phase10-deletion-http-root-tests-final.log",
+      "evidence/phase-10/phase10-deletion-trigger-final-tests.log",
+      "evidence/phase-10/phase10-deletion-native-verdict.json",
+      "evidence/phase-10/phase10-deletion-native-android-verified.log",
+      "evidence/phase-10/phase10-deletion-root-refresh-regression-final.log",
+      "evidence/phase-10/phase10-deletion-root-regression-verified.log"
+    ],
+    "native": "Android API36 actual HTTP/root/native editor/cleanup/Auth return PASS within verdict limits; SMS/restart/iOS/final visual open",
+    "finalGate": "IN_PROGRESS; no phase PASS",
+    "ordinaryProduct": {
+      "installed": true,
+      "sha256": "b7933aa932dde70801f886769e652c2360885663f059a6bdc286e9a65cb376c6",
+      "evidence": "evidence/phase-10/phase10-deletion-ordinary-apk.json"
     }
+  },
+  "identityVerificationMigration": {
+    "decisions": [
+      "D-320",
+      "D-321",
+      "PE-017"
+    ],
+    "status": "IN_PROGRESS_PROTOCOL_CAMERA_SDK_AND_TWO_SOURCE_COMPOSITIONS",
+    "phasePassClaimed": false,
+    "liveEntryEnabled": false,
+    "requiredFrames": 17,
+    "evidence": "evidence/phase-08/phase08-identity-coverage.json",
+    "nativeProof": "bounded rear SDK only; front camera absent; no integrated KYC result",
+    "components": "Layer3 Intro/Document composition, presentation-only choices; no new public DS widget",
+    "remaining": [
+      "Actual route coordinator and all remaining fifteen source representations",
+      "Activate and verify Account229881 and Shop238231 against complete real flow",
+      "Real capture upload, preview/retake, server feedback guide/ring and silent-clip acceptance",
+      "Name/ID keyboard states, server-bounded birth-date sheet and all checking/results",
+      "Backend-owned Account/Shop verified projection refresh and actual caller return",
+      "Camera pending-operation concurrency/lifecycle/error/permission Deny/Retry/revocation and external Profile Photo permission regression",
+      "Front-camera hardware capture and physical user-left/right calibration; current emulators have rear only",
+      "Intro-card motion and full Face guide quality/pose motion; Reduced Motion/native rendering",
+      "Production endpoint/identity provider contract and iOS execution",
+      "Final frame/flow visual acceptance and earlier phase carries"
+    ]
+  },
+  "identityDocumentCapture": {
+    "decision": "D-322",
+    "status": "IN_PROGRESS_FIVE_SOURCE_COMPOSITIONS_AND_NATIVE_DOCUMENT_HTTP_CONTROLLER",
+    "evidence": "evidence/phase-08/phase08-document-capture-coverage.json",
+    "native": "evidence/phase-08/phase08-document-camera-native-verdict.json",
+    "liveEntryEnabled": false,
+    "phasePassClaimed": false,
+    "requiredPhaseFrames": 17,
+    "compositions": 5,
+    "layer": "Layer3 feature display widgets and controllers, shared ports, app/platform SDK ownership; no new public DS widget",
+    "remaining": [
+      "Actual complete route/transition coordinator and Account/Shop activation",
+      "Camera guide/scrim/control source integration and explanation/error/Retry/settings UI",
+      "Actual route lifecycle hooks, Deny/revocation/native Profile Photo regression",
+      "Front-camera hardware capture and physical centre-left-right calibration",
+      "Face stream/quality/ring/head motion, server recording and clip ACK",
+      "Split first/last name source form, ID details keyboard and Solar Hijri date sheet",
+      "Checking and all server-selected results, backend Account/Shop projections, real caller return",
+      "Automatic document-quality detection is not implemented by manual capture/mock envelopes",
+      "Intro motion, iOS, production contract and final visual/flow gates",
+      "Earlier incomplete phase obligations remain unchanged"
+    ]
   }
 }

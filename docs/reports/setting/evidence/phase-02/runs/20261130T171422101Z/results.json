@@ -1,0 +1,80 @@
+{
+  "verdict": "AUTOMATED_EVIDENCE_ONLY_REQUIRES_SOURCE_VISUAL_FUNCTIONAL_DEVICE_REVIEW",
+  "deviceRequested": false,
+  "changedRuntimeSources": [
+    {
+      "sha256": "CABBA439411AFD4C7F239DE40BBC87869F5584975BFA9F05A2EBA28E1FE6D583",
+      "path": "lib\\app\\lifecycle\\dev_session_lifecycle.dart"
+    }
+  ],
+  "allChecksPassed": false,
+  "rootOnly": true,
+  "checks": [
+    {
+      "seconds": 56.7879817,
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "analyze",
+        "--no-pub"
+      ],
+      "name": "analyze-root",
+      "directory": ".",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T171422101Z\\analyze-root.log",
+      "exitCode": -1073741816
+    },
+    {
+      "seconds": 150.6559014,
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "test",
+        "--no-pub",
+        "--reporter",
+        "expanded",
+        "--experimental-faster-testing"
+      ],
+      "name": "test-root",
+      "directory": ".",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T171422101Z\\test-root.log",
+      "exitCode": -1073741816
+    },
+    {
+      "seconds": 8.6036072,
+      "arguments": [
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "."
+      ],
+      "name": "format",
+      "directory": ".",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T171422101Z\\format.log",
+      "exitCode": 1
+    },
+    {
+      "seconds": 0.8958342,
+      "arguments": [
+        "tool/check_architecture.dart"
+      ],
+      "name": "architecture",
+      "directory": ".",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T171422101Z\\architecture.log",
+      "exitCode": 0
+    },
+    {
+      "seconds": 0.2645142,
+      "arguments": [
+        "tool/agents/sync_agent_files.dart",
+        "--check"
+      ],
+      "name": "agent-sync",
+      "directory": ".",
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T171422101Z\\agent-sync.log",
+      "exitCode": 0
+    }
+  ],
+  "runner": "isolate-channel"
+}

@@ -1,0 +1,100 @@
+{
+  "flows": 78,
+  "formatFiles": 1107,
+  "rootFinalSuite": "PASS",
+  "dsTests": 625,
+  "frames": 89,
+  "architecture": "PASS",
+  "date": "2026-12-04T09:05:54.4416573Z",
+  "uniqueFrames": 89,
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "viewerTests": 38,
+  "rootAnalysis": "No issues found",
+  "generatedAgentFiles": 36,
+  "verification": {
+    "decision": "D-309",
+    "date": "2026-12-04",
+    "status": "SOURCE_FIELD_STATE_CENTERED_PAINT_AND_ANDROID_KEYBOARD_VERIFIED",
+    "layer": "feature-owned AddressInputField; existing tokens only",
+    "corrects": "D-293 global Outline/Base interpretation; inside-stroke paint; Written using placeholder typography",
+    "sourceFrames": [
+      "23168:227388",
+      "23168:227447",
+      "23168:227356",
+      "23168:227413"
+    ],
+    "default": {
+      "fontStyle": "English/Muted/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Outline/Variant",
+      "weight": 400,
+      "width": 1.5
+    },
+    "focusedEmpty": {
+      "fontStyle": "English/Muted/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Outline/Base",
+      "weight": 400,
+      "width": 2
+    },
+    "written": {
+      "fontStyle": "English/Baseline/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Outline/Base",
+      "weight": 600,
+      "width": 1.5
+    },
+    "focusedWritten": {
+      "fontStyle": "English/Baseline/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Palette/Primary",
+      "weight": 600,
+      "width": 1.5
+    },
+    "sourceStateCaptures": 5,
+    "pageComparisons": 2,
+    "focusedRouteAndPaintTests": 90,
+    "nativeKeyboardScenarios": 1,
+    "nativeCaptures": 4,
+    "nativeSaveAndCallerReadBackVerified": true,
+    "fontAssetsChanged": false,
+    "newTokens": 0,
+    "newPublicDsWidgets": 0,
+    "providerVerified": false,
+    "iosVerified": false,
+    "sourceRasterResidualAccepted": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-07/source/address-fields-2026-12-04-border-bindings.json",
+      "evidence/phase-07/source/address-fields-2026-12-04-variants.json",
+      "evidence/phase-07/phase07-address-stroke-final-focused-tests.log",
+      "evidence/phase-07/phase07-address-stroke-comparisons.json",
+      "evidence/phase-07/phase07-address-stroke-native-verdict.json"
+    ]
+  },
+  "phaseGate": "IN_PROGRESS",
+  "formatChanges": 0,
+  "dsAnalysis": "No issues found",
+  "viewerAnalysis": "No issues found",
+  "rootTests": 1839,
+  "rootExistingSkips": 10,
+  "finalChecks": {
+    "phasePassClaimed": false,
+    "rootAndNativeExit": 0,
+    "sourceManifestUnchanged": true,
+    "addressInputSourceSha256": "2F9C4501046D7AF69514C64BEDB7F322F002D3C886FC60046AA9D790B709A850",
+    "sourceFlows": 78,
+    "ordinaryHostAndDeviceSha256": "6ce64a2bd34d82c818f2d98b903f867362de871e7bb673a0d08c48ddbfd7e431",
+    "checkedAt": "2026-12-04T09:07:59.3830858Z",
+    "immutableAuditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+    "phaseGate": "IN_PROGRESS",
+    "sourcePageComparisonsInspected": 2,
+    "nativeScreenshots": 4,
+    "productGoldenChanged": false,
+    "nativeManualScreenshotInspected": true,
+    "unchangedStepArtworkSha256": "09E38FF28C0461AB2FD3D13605597C4CF2F45B548A0F87F1DB99962CDEFD460C",
+    "sourceStateCaptures": 5,
+    "noTemporaryFigmaRuntimeUrlsAdded": true,
+    "sourceFrames": 89
+  }
+}

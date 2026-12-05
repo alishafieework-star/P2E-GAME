@@ -1,0 +1,14 @@
+{
+  "permissions": [
+    "android.permission.ACCESS_COARSE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.ACCESS_FINE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.INTERNET: granted=true",
+    "android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION: granted=true"
+  ],
+  "device": "emulator-5554",
+  "originalSha256": "d50a1144a71e180fd540d4decf030e9dc5c30d65648f97429f5a0e062d3f0869",
+  "api": 36,
+  "run": "4bd8c43642654617ab55f7d7d9e561b7",
+  "ownedRoot": "files/settings-logout-restart-4bd8c43642654617ab55f7d7d9e561b7"
+}

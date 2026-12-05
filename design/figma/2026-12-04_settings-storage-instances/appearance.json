@@ -1,0 +1,32 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "scope": "Read-only EN Dark Storage donut228186; Light deferred D-231",
+  "evidence": "geometry.json; phase09/source/23168-228178-context.txt",
+  "metrics": {
+    "storageRingSize": 220,
+    "storageRingInnerRatio": 0.7400000095367432,
+    "storageRingGapRadians": 0.04999995231628418
+  },
+  "colors": {
+    "storageGames": {
+      "sourceName": "Palette/Primary · 23168:228187",
+      "argb": "ff00a6f4"
+    },
+    "storageReels": {
+      "sourceName": "Brand/Google-Green · 23168:228188",
+      "argb": "ff34a853"
+    },
+    "storageImages": {
+      "sourceName": "Brand/Google-Red · 23168:228189",
+      "argb": "ffeb4335"
+    },
+    "storageCache": {
+      "sourceName": "Cache bound source paint · 23168:228190",
+      "argb": "fffe9a00"
+    },
+    "storageOther": {
+      "sourceName": "On-Surface/Muted · 23168:228191",
+      "argb": "ff525252"
+    }
+  }
+}

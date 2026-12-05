@@ -1,0 +1,120 @@
+{
+  "frame": "23168:225620",
+  "mode": "EN Dark",
+  "scrimNode": "23168:225621",
+  "source": "Overlay/Scrim 70",
+  "sourceOpacity": 0.7,
+  "previousOpacity": 0.8,
+  "newOpacity": 0.7,
+  "imageCoordinates": "x,y pixels from top-left",
+  "images": [
+    {
+      "name": "figmaInvite",
+      "path": "source/225306-0-source.png",
+      "sha256": "3BE778F9E2BAEB66EF552777CB8E17C7727B319BB2B679B7B35CA55615C533F8"
+    },
+    {
+      "name": "figmaQr",
+      "path": "source/225620-render-0-source.png",
+      "sha256": "D95F1D671FD227D0065ED9D930044C7B3915351F82EA69ACE438EEAF68308FED"
+    },
+    {
+      "name": "flutterInvite",
+      "path": "runtime/invite-artwork/invite-en-402-1x.png",
+      "sha256": "1474A111D57D089AC049A93BAAC1546A709485BCDA54B8CC8FD39E34962E66DB"
+    },
+    {
+      "name": "previousFlutterQr",
+      "path": "runtime/invite-artwork/invite-qr-en-402-1x.png",
+      "sha256": "8224BC8C00FE9B88700A0E9076A6F1369170DC563DB0E7BA15CB8A99B4B07C2E"
+    },
+    {
+      "name": "currentFlutterQr",
+      "path": "runtime/invite-qr-scrim/invite-qr-en-402-1x.png",
+      "sha256": "18939F13487D59F17DDBE15DE342181AE14060DD7F5EC4A8DD428FD0FD33CAE2"
+    }
+  ],
+  "samples": [
+    {
+      "region": "Page background",
+      "sample": [
+        200,
+        150
+      ],
+      "redChannel": {
+        "figmaInvite": 10,
+        "figmaQr": 3,
+        "flutterInvite": 10,
+        "previousFlutterQr": 2,
+        "currentFlutterQr": 3
+      },
+      "currentAbsoluteError": 0,
+      "previousAbsoluteError": 1
+    },
+    {
+      "region": "White QR top edge",
+      "sample": [
+        200,
+        225
+      ],
+      "redChannel": {
+        "figmaInvite": 255,
+        "figmaQr": 77,
+        "flutterInvite": 255,
+        "previousFlutterQr": 51,
+        "currentFlutterQr": 76
+      },
+      "currentAbsoluteError": 1,
+      "previousAbsoluteError": 26
+    },
+    {
+      "region": "White QR left margin",
+      "sample": [
+        116,
+        300
+      ],
+      "redChannel": {
+        "figmaInvite": 255,
+        "figmaQr": 77,
+        "flutterInvite": 255,
+        "previousFlutterQr": 51,
+        "currentFlutterQr": 76
+      },
+      "currentAbsoluteError": 1,
+      "previousAbsoluteError": 26
+    },
+    {
+      "region": "Invite card surface",
+      "sample": [
+        31,
+        300
+      ],
+      "redChannel": {
+        "figmaInvite": 23,
+        "figmaQr": 7,
+        "flutterInvite": 23,
+        "previousFlutterQr": 5,
+        "currentFlutterQr": 7
+      },
+      "currentAbsoluteError": 0,
+      "previousAbsoluteError": 2
+    },
+    {
+      "region": "Page edge",
+      "sample": [
+        10,
+        310
+      ],
+      "redChannel": {
+        "figmaInvite": 10,
+        "figmaQr": 3,
+        "flutterInvite": 10,
+        "previousFlutterQr": 2,
+        "currentFlutterQr": 3
+      },
+      "currentAbsoluteError": 0,
+      "previousAbsoluteError": 1
+    }
+  ],
+  "note": "Uniform host pixels above the sheet. The QR payload, native chrome and type raster remain independent from this check."
+}

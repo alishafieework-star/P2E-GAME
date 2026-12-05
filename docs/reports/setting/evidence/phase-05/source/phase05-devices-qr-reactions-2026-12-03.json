@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-03",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "access": "read-only",
+  "scope": [
+    "23168:228259",
+    "23168:228297",
+    "23168:228267"
+  ],
+  "operation": "Read node IDs/names and reactions recursively; no mutations",
+  "result": [
+    "[{\"root\":\"23168:228259\",\"nodes\":[{\"id\":\"23168:228267\",\"name\":\"Link Device\",\"type\":\"FRAME\",\"reactions\":[]},{\"id\":\"23168:228270\",\"name\":\"Sign in on a computer\",\"type\":\"TEXT\",\"reactions\":[]}]},{\"root\":\"23168:228297\",\"nodes\":[{\"id\":\"23168:228305\",\"name\":\"Link Device\",\"type\":\"FRAME\",\"reactions\":[]},{\"id\":\"23168:228308\",\"name\":\"Sign in on a computer\",\"type\":\"TEXT\",\"reactions\":[]}]},{\"root\":\"23168:228267\",\"nodes\":[{\"id\":\"23168:228267\",\"name\":\"Link Device\",\"type\":\"FRAME\",\"reactions\":[]},{\"id\":\"23168:228270\",\"name\":\"Sign in on a computer\",\"type\":\"TEXT\",\"reactions\":[]}]}]"
+  ],
+  "request": "R-127",
+  "limitation": "No whole-file absence claim. The supplied Devices subtree has no discovered reaction destination; a scanner/confirmation/handshake remains unprovided."
+}

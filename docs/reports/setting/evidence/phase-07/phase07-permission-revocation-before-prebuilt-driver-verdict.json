@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-03T14:12:34.5401839Z",
+  "runId": "7a2cfa421e9b4af09e70907ba73bad62",
+  "nativeRevocationScenarioPassed": false,
+  "beforeCheckpoint": {
+    "runId": "7a2cfa421e9b4af09e70907ba73bad62",
+    "stage": "before",
+    "nativeMeCheckpoint": true,
+    "originalPid": "11838",
+    "originalPidTerminated": true,
+    "bothPermissionsRevoked": true,
+    "nativeDenyRadioConfirmed": true,
+    "forceStopUsedForRevocation": false,
+    "passingFlutterTestClaimed": false,
+    "testApkSha256": "2b1127ce97ad587a1f4ca6b0c37e93e27dc4ff700f06fdf4338a5138d2773896",
+    "continuationMarkerWritten": true,
+    "time": "2026-12-03T14:11:56.9979375Z"
+  },
+  "beforeStageExitCode": 79,
+  "beforeStagePassingTest": false,
+  "afterStage": null,
+  "afterStagePassingTests": 0,
+  "before": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "afterTest": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED|USER_SET"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED|USER_SET"
+    }
+  },
+  "restored": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "originalPermissionsAndFlagsRestored": true,
+  "hostSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "productionSessionOrDraftPersistenceCertified": false,
+  "providerDataCertified": false,
+  "iosVerified": false,
+  "phaseGate": "IN_PROGRESS"
+}

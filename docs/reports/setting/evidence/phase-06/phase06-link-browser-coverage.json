@@ -1,0 +1,43 @@
+{
+  "decision": "D-300 / D-275 / PE-015",
+  "status": "ANDROID_MOCK_BROWSER_APPROVE_CANCEL_BACK_VERIFIED_VISUAL_IOS_PENDING",
+  "evidence": "evidence/phase-06/phase06-link-browser-verdict.json",
+  "hostDriver": "tool/settings/run_phase06_link_browser_test.ps1",
+  "scenarios": [
+    "actual mock page approval and server proof/readback/source toast",
+    "actual mock page Cancel without linking",
+    "native Back closes browser without linking"
+  ],
+  "nativeTabShownAndContentObserved": true,
+  "outOfBrowserApprovalClientUsed": false,
+  "appSessionPreserved": true,
+  "ordinaryApkRestored": true,
+  "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "browserFirstRunPrerequisite": "RESOLVED_ON_OWNED_API36_EMULATOR_BY_VISIBLE_ACCOUNTLESS_SETUP",
+  "externalProviderAuthenticated": false,
+  "iosVerified": false,
+  "finalVisualAccepted": false,
+  "phaseGate": "IN_PROGRESS",
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "coverageCardinalityCheck": "89 unique frames / 78 unique flows preserved",
+  "nativeScenarioCount": 3,
+  "validation": {
+    "rootPassed": 1836,
+    "rootSkipped": 10,
+    "designSystemPassed": 625,
+    "viewerPassed": 38,
+    "analyses": "root/DS/Viewer clean",
+    "sourceFormatFiles": 1098,
+    "sourceFormatChanges": 0,
+    "wholeTreeFormat": "build Gradle long-path listing error retained; explicit source directories verified",
+    "architecture": "PASS",
+    "generatedAgentFiles": 36,
+    "originalArtwork": 142,
+    "sourceTokenCheck": "PASS",
+    "initialRootIncompleteCases": 9,
+    "focusedProfileRecheckPassed": 11,
+    "initialRootIncompleteCause": "unproven",
+    "completeRootRerun": "PASS",
+    "goldenBaselinesChanged": false
+  }
+}

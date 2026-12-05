@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "frames": 89,
+  "uniqueFrames": 89,
+  "flows": 78,
+  "uniqueFlows": 78,
+  "navigationAuditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "nativeScenarioPassed": true,
+  "nativeScope": "Actual authenticated Android Shop Delivery/Add/Cancel/Map Save/draft/Continue/Review",
+  "nativeVerdict": "phase07-shop-map-native-verdict.json",
+  "rootBroaderEvidence": "phase07-location-coarse-root-tests.log:1820 passed/10 skipped",
+  "providerDataCertified": false,
+  "phaseGate": "IN_PROGRESS"
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "decision": "D-283",
+  "apkSha256": "9d19df6f7be7cba40f875c1b40e140e88713fd8e83d42cedc4ee5bb87ee440b4",
+  "checks": [
+    {
+      "sourceNode": "23168:227341",
+      "asset": "assets/icons/system/settings/mapPin.svg",
+      "sha256": "46c431dd57b52f7917cb56657879b86d75a3d8a9e81d72b94361d7671d759133",
+      "matchesOriginal": true,
+      "bytes": 2066
+    },
+    {
+      "sourceNode": "23168:227341",
+      "asset": "assets/icons/system/settings/mapPin.png",
+      "sha256": "6b69bff5791a2ed5da8c628cd9e5ca5a536f638679b15e7f0f9ce47ce449a9e2",
+      "matchesOriginal": true,
+      "bytes": 4852
+    },
+    {
+      "sourceNode": "23168:227341",
+      "asset": "assets/icons/system/settings/3.0x/mapPin.png",
+      "sha256": "f749c77935ba9ad5f8fb79e3052971debc71a062a5b4b02cdf232bd692d98af6",
+      "matchesOriginal": true,
+      "bytes": 25703
+    },
+    {
+      "sourceNode": "23168:227368",
+      "asset": "assets/icons/system/settings/mapPreviewPin.svg",
+      "sha256": "2ca89f310195a71712d089d9d630f9f8b16ee1ac7c96208d7c94592a65501c3e",
+      "matchesOriginal": true,
+      "bytes": 2066
+    },
+    {
+      "sourceNode": "23168:227368",
+      "asset": "assets/icons/system/settings/mapPreviewPin.png",
+      "sha256": "6b69bff5791a2ed5da8c628cd9e5ca5a536f638679b15e7f0f9ce47ce449a9e2",
+      "matchesOriginal": true,
+      "bytes": 4852
+    },
+    {
+      "sourceNode": "23168:227368",
+      "asset": "assets/icons/system/settings/3.0x/mapPreviewPin.png",
+      "sha256": "f749c77935ba9ad5f8fb79e3052971debc71a062a5b4b02cdf232bd692d98af6",
+      "matchesOriginal": true,
+      "bytes": 25703
+    }
+  ],
+  "verdict": "PASS scoped packaged source SVG/PNG integrity; not native pixel or real map acceptance"
+}

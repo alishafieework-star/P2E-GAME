@@ -1,2 +1,12 @@
 export 'src/data/http_player_hub_repository.dart';
 export 'src/data/http_account_menu_gateway.dart';
+export 'src/data/http_account_deletion_gateway.dart';
+export 'src/data/http_account_password_gateway.dart';
+export 'src/domain/account_link_authorization.dart';
+export 'src/data/http_account_link_authorization.dart';
+export 'src/domain/account_address_data.dart';
+export 'src/domain/address_map_selection.dart';
+export 'src/data/http_dev_address_map_gateway.dart';
+export 'src/data/http_dev_address_raster_source.dart';
+export '../../shared/backend/address_map_rendering.dart';
+export 'src/data/http_identity_verification_gateway.dart';

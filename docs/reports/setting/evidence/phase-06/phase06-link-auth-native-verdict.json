@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "status": "BLOCKED_NATIVE_ACCEPTANCE",
+  "requiredEvent": "Chrome Custom Tabs TAB_SHOWN / Safari onOpened",
+  "observed": "Chrome FirstRunActivity; no TAB_SHOWN; corrected test failed rather than declaring success",
+  "previousLaunchOnlyRun": "phase06-link-auth-native-before-tab-shown-wait.log is insufficient for native-browser success",
+  "sourceForm": "not reproduced; D-275/PE-015 isolated browser",
+  "userAction": "Initialize emulator Chrome manually without a Google account; requested asynchronously",
+  "independentEvidence": "phase06-link-auth-regression.log; phase06-link-auth-root-tests.log",
+  "supersededAndroidNativeVerificationBy": "phase06-link-browser-verdict.json",
+  "historicalFailurePreserved": true
+}

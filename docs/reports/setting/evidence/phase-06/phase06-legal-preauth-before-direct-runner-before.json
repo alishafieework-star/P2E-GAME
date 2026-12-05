@@ -1,0 +1,13 @@
+{
+  "device": "emulator-5554",
+  "permissions": [
+    "android.permission.ACCESS_COARSE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.ACCESS_FINE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.INTERNET: granted=true",
+    "android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION: granted=true"
+  ],
+  "runId": "1ddb291bc3504095864ab3fdf429b52b",
+  "originalApkSha256": "6ce64a2bd34d82c818f2d98b903f867362de871e7bb673a0d08c48ddbfd7e431",
+  "api": 36
+}

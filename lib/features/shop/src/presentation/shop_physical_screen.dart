@@ -10,11 +10,13 @@ import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/formatting/digits.dart';
 import 'package:mygame_p2e/shared/platform/external_links.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
+import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../domain/shop_physical.dart';
 import 'shop_browse_page.dart';
 import 'shop_providers.dart';
+import 'shop_delivery_page.dart';
 import 'widgets/shop_identity.dart';
 import 'widgets/shop_marks.dart';
 import 'widgets/shop_physical_content.dart';
@@ -68,6 +70,10 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
   bool photoFailure = false;
   bool? wasCurrent;
   VoidCallback? localRecovery;
+  bool _deliveryActive = false;
+  String? _deliveryAddressId;
+  bool get _deliveryRetryPending =>
+      failure != null && retryFields.containsKey('addressId');
 
   Future<bool> _copy(String text) async {
     try {
@@ -97,6 +103,8 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
         mounted &&
         data != null &&
         !busy &&
+        !_deliveryActive &&
+        !_deliveryRetryPending &&
         (ModalRoute.of(context)?.isCurrent ?? true)) {
       _request(ShopPhysicalAction.read, navigate: false);
     }
@@ -180,9 +188,16 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
   void didChangeDependencies() {
     super.didChangeDependencies();
     final current = ModalRoute.of(context)?.isCurrent ?? true;
-    if (current && wasCurrent == false && data != null && !busy) {
+    if (current &&
+        wasCurrent == false &&
+        data != null &&
+        !busy &&
+        !_deliveryActive &&
+        !_deliveryRetryPending) {
       Future.microtask(() {
-        if (mounted) _request(ShopPhysicalAction.read, navigate: false);
+        if (mounted && !_deliveryActive && !_deliveryRetryPending) {
+          _request(ShopPhysicalAction.read, navigate: false);
+        }
       });
     }
     wasCurrent = current;
@@ -237,6 +252,7 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
     bool replace = false,
   }) async {
     if (!mounted || busy) return;
+    final requestScope = ref.read(sessionScopeProvider);
     final repository = ref.read(shopRepositoryProvider);
     setState(() {
       busy = true;
@@ -274,6 +290,25 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
           )
         : const Failure<ShopPhysicalSnapshot>(VersionUnsupportedFailure());
     if (!mounted) return;
+    if (values.containsKey('addressId') &&
+        (ref.read(sessionScopeProvider) != requestScope ||
+            ref.read(sessionControllerProvider) != SessionStatus.signedIn)) {
+      _discardDeliveryContext();
+      return;
+    }
+    if (values.containsKey('addressId') &&
+        result is Success<ShopPhysicalSnapshot>) {
+      final saved = result.value;
+      if (saved.reference != (data?.reference ?? widget.reference) ||
+          saved.step != ShopPhysicalStep.review ||
+          saved.value('addressId') != values['addressId']) {
+        setState(() {
+          busy = false;
+          failure = const UnknownFailure();
+        });
+        return;
+      }
+    }
     switch (result) {
       case Failure<ShopPhysicalSnapshot>(:final error):
         setState(() {
@@ -297,6 +332,68 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
           _scheduleReview();
         }
     }
+  }
+
+  Future<void> _chooseDeliveryAddress() async {
+    final picker = ref.read(shopDeliveryAddressPickerProvider);
+    if (busy || _deliveryActive || picker == null || data == null) return;
+    final scope = ref.read(sessionScopeProvider), reference = data!.reference;
+    setState(() {
+      busy = true;
+      failure = null;
+      localRecovery = null;
+      _deliveryActive = true;
+    });
+    try {
+      final selected = await picker(context);
+      if (!mounted) return;
+      if (ref.read(sessionScopeProvider) != scope ||
+          ref.read(sessionControllerProvider) != SessionStatus.signedIn ||
+          data?.reference != reference) {
+        _discardDeliveryContext();
+        return;
+      }
+      if (selected != null) {
+        final book = await ref.refresh(shopDeliveryAddressBookProvider.future);
+        if (!mounted || ref.read(sessionScopeProvider) != scope) return;
+        if (book == null ||
+            !book.addresses.any((row) => row.id == selected.id)) {
+          throw const FormatException('Saved Delivery address absent');
+        }
+        setState(() => _deliveryAddressId = selected.id);
+      }
+    } catch (_) {
+      if (mounted && ref.read(sessionScopeProvider) == scope) {
+        setState(() {
+          busy = false;
+          failure = const UnknownFailure();
+          localRecovery = () => unawaited(_chooseDeliveryAddress());
+        });
+      }
+    } finally {
+      _deliveryActive = false;
+      if (mounted && ref.read(sessionScopeProvider) == scope && busy) {
+        setState(() => busy = false);
+      }
+    }
+  }
+
+  void _discardDeliveryContext() {
+    for (final controller in fields.values) {
+      controller.clear();
+    }
+    reviewTimer?.cancel();
+    setState(() {
+      data = null;
+      _deliveryAddressId = null;
+      busy = false;
+      photoReference = null;
+      photoFailure = false;
+      failure = const UnauthorizedFailure();
+      retryAction = null;
+      retryFields = const {};
+      localRecovery = null;
+    });
   }
 
   Map<String, String> _input(List<String> keys) => {
@@ -374,6 +471,51 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
 
   @override
   Widget build(BuildContext context) {
+    ref.listen(sessionScopeProvider, (_, _) {
+      if (_deliveryActive ||
+          _deliveryRetryPending ||
+          (data?.step == ShopPhysicalStep.address &&
+              ref.read(shopDeliveryV2AvailableProvider))) {
+        _discardDeliveryContext();
+      }
+    });
+    if (data?.step == ShopPhysicalStep.address &&
+        Theme.of(context).brightness == Brightness.dark &&
+        ref.watch(shopDeliveryV2AvailableProvider)) {
+      final state = ref.watch(shopDeliveryAddressBookProvider),
+          book = state.isLoading ? null : state.value;
+      final defaultId = book?.addresses
+          .where((row) => row.isDefault)
+          .firstOrNull
+          ?.id;
+      final selected = _deliveryAddressId ?? defaultId;
+      final valid =
+          book != null && book.addresses.any((row) => row.id == selected);
+      final s = AppLocalizations.of(context);
+      return ShopDeliveryPage(
+        book: book,
+        recipient: data!.value('name'),
+        phone: data!.value('phone'),
+        selectedId: valid ? selected : null,
+        busy: busy,
+        onSelect: (id) => setState(() => _deliveryAddressId = id),
+        onContinue: valid
+            ? () => _request(
+                ShopPhysicalAction.saveAddress,
+                values: {'addressId': selected!},
+              )
+            : null,
+        onAdd: ref.watch(shopDeliveryAddressPickerProvider) == null
+            ? null
+            : _chooseDeliveryAddress,
+        error: failure != null || state.hasError ? s.shopError : null,
+        onRetry:
+            localRecovery ??
+            (failure != null && retryAction != null
+                ? () => _request(retryAction!, values: retryFields)
+                : () => ref.invalidate(shopDeliveryAddressBookProvider)),
+      );
+    }
     return AnimatedSwitcher(
       duration: MediaQuery.disableAnimationsOf(context)
           ? Duration.zero
@@ -400,7 +542,9 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
               : _button(
                   'retry',
                   s.shopRetry,
-                  () => _request(retryAction!, navigate: false),
+                  retryAction == null
+                      ? null
+                      : () => _request(retryAction!, navigate: false),
                 ),
         ),
       );
@@ -782,7 +926,14 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
             ]),
             label(s.shopPhysicalAddressLabel),
             details([
-              (s.shopPhysicalCity, '${v('province')}, ${v('city')}'),
+              if (d.value('province').isNotEmpty || d.value('city').isNotEmpty)
+                (
+                  s.shopPhysicalCity,
+                  [
+                    v('province'),
+                    v('city'),
+                  ].where((part) => part.isNotEmpty).join(', '),
+                ),
               (s.shopPhysicalAddressLabel, v('address')),
               (s.shopPhysicalPostal, v('postalCode')),
               (s.shopPhysicalPhone, v('phone')),

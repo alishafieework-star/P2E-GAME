@@ -1,6 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
-import 'package:mygame_p2e/features/auth/src/domain/player_sms_code.dart';
 
 void main() {
   const sample = 'سلام، کد شما P-50069 است. اعتبار ۱۰ دقیقه. لغو=11';

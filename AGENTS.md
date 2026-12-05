@@ -66,7 +66,9 @@ already complies. They do not authorize a broad runtime rewrite as part of a doc
    set once in `lib/app`; per-platform behavior built into Flutter widgets (text selection, keyboard) is accepted.
 8. **Icons come only from the Figma SVG exports** in `packages/design_system/assets/icons/system/` through the `AppIcon` input
    (`AssetAppIcon(AppIconId.x)` for the scoped local renderer).
-   Never `Icons.*`, `CupertinoIcons.*` or an icon package.
+   Never `Icons.*`, `CupertinoIcons.*` or an icon package. D-283/D-321 permit only the two filtered Settings map markers
+   and KYC Intro card illustration to display exact1x/3x Figma PNG render exports through the same AppIcon input;
+   their original SVGs remain canonical.
 9. **Fonts are bundled.** No runtime font download. Latin: Outfit (from Figma). Persian: Vazirmatn as a provisional fallback until
    the designer defines Persian typography.
 10. **No hard-coded user-visible strings.** Fixed interface copy goes through `l10n/` ARB files. Dynamic product content

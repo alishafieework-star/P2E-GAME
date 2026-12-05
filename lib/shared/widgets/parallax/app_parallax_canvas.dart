@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/widgets.dart';
 
-import '../../../../core/sensors/device_tilt_service.dart';
+import '../../../core/sensors/device_tilt_service.dart';
 import 'parallax_layer.dart';
 
 /// Reusable, multi-layer 2D parallax canvas responding to vertical scroll

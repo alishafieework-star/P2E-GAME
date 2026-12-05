@@ -1,0 +1,28 @@
+Installing build\product-verification\phase02-logout-restart-test.apk...         3.6s
+D/nativeloader(26036): Load /data/app/~~wftu0Wkw7rkmpczoDSbjcw==/ir.mci.mygame.p2e-SsWN-zBTzUYqIZClwkwCYg==/base.apk!/lib/x86_64/libdartjni.so using class loader ns clns-9 (caller=/data/app/~~wftu0Wkw7rkmpczoDSbjcw==/ir.mci.mygame.p2e-SsWN-zBTzUYqIZClwkwCYg==/base.apk!classes9.dex): ok
+I/.mci.mygame.p2e(26036): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(26036): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(26036): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(26036): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+D/AccessibilityBridge(26036): Setting not found: accessibility_display_inversion_enabled, using default: 0
+D/FlutterRenderer(26036): Width is zero. 0,0
+D/CompatChangeReporter(26036): Compat change id reported: 377864165; UID 10302; state: ENABLED
+W/HWUI    (26036): Unknown dataspace 0
+I/flutter (26036): 00:00 +0: confirmed logout resumes after an observed Android process kill
+I/Choreographer(26036): Skipped 642 frames!  The application may be doing too much work on its main thread.
+I/.mci.mygame.p2e(26036): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+I/WindowExtensionsImpl(26036): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+D/FlutterRenderer(26036): Width is zero. 0,0
+D/FlutterJNI(26036): Sending viewport metrics to the engine.
+D/WindowLayoutComponentImpl(26036): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@f5e60c7, of which baseContext=android.app.ContextImpl@8eda57f
+I/Choreographer(26036): Skipped 95 frames!  The application may be doing too much work on its main thread.
+I/HWUI    (26036): Davey! duration=1744ms; Flags=1, FrameTimelineVsyncId=1015379, IntendedVsync=110764765615434, Vsync=110766348948704, InputEventId=0, HandleInputStart=110766365053794, AnimationStart=110766365066294, PerformTraversalsStart=110766365083294, DrawStart=110766390841994, FrameDeadline=110764782282100, FrameStartTime=110766364578594, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=110766391673694, SyncStart=110766397528894, IssueDrawCommandsStart=110766397674394, SwapBuffers=110766495306094, FrameCompleted=110766515754994, DequeueBufferDuration=12526100, QueueBufferDuration=2904800, GpuCompleted=110766503089094, SwapBuffersCompleted=110766515754994, DisplayPresentTime=0, CommandSubmissionCompleted=110766495306094, 
+D/FlutterJNI(26036): Sending viewport metrics to the engine.
+D/InsetsController(26036): hide(ime(), fromIme=false)
+I/ImeTracker(26036): ir.mci.mygame.p2e:98fafa88: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/ProfileInstaller(26036): Installing profile for ir.mci.mygame.p2e
+I/.mci.mygame.p2e(26036): AssetManager2(0x72efe1df2778) locale list changing from [] to [en-US]
+I/flutter (26036): LOGOUT_RESTART_RESULT_2a60e553d1cb44949da4f31351e844da:{"run":"2a60e553d1cb44949da4f31351e844da","originalPid":25908,"newPid":26036,"receiptWrittenByActualHttpLogout":true,"priorLogoutRequests":1,"recoveryRequests":0,"freshProcessAndFiles":true,"actualStartupFailureAndRetry":true,"oldCacheRemoved":true,"otherAccountCachePreserved":true,"pendingReferencePreservedAndHidden":true,"pushRetryPreserved":true,"receiptRemovedAfterSuccess":true,"guestPreserved":true,"realNativeWebViewCleanupClaimed":false,"productionCookiePersistenceClaimed":false,"iosVerified":false}
+I/flutter (26036): 00:09 +1: (tearDownAll)
+All tests passed.
+Leaving the application running.

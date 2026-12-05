@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03T16:48:58.3625573Z",
+  "closedReaders": [
+    {
+      "processId": 30844,
+      "parentProcessId": 35588,
+      "scope": "orphaned log reader from completed D-301 native test",
+      "reason": "original parent is absent; owned completed run/time/target checked"
+    },
+    {
+      "processId": 38632,
+      "parentProcessId": 42736,
+      "scope": "orphaned log reader from completed D-301 native test",
+      "reason": "original parent is absent; owned completed run/time/target checked"
+    }
+  ],
+  "adbServerStopped": false,
+  "emulatorsRestarted": false,
+  "globalForwardsRemoved": false,
+  "adbFailureCauseClaimed": false
+}

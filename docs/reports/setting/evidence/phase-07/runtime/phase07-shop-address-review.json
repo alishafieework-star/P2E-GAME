@@ -1,0 +1,12 @@
+{
+  "sourceNode": "19177:22845",
+  "scope": "Existing Shop Review with backend-owned saved address; no inferred city/province",
+  "locale": "en",
+  "theme": "Dark",
+  "scale": 1,
+  "mapRenderer": "test-only; no real-map acceptance",
+  "width": 402,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

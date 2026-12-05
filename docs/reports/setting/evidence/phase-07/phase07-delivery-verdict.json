@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "decision": "D-281",
+  "figmaAccess": "read-only",
+  "phase": "07",
+  "phaseGate": "IN_PROGRESS",
+  "focused": {
+    "passed": 71
+  },
+  "root": {
+    "passed": 1776,
+    "skipped": 10
+  },
+  "designSystem": {
+    "passed": 625
+  },
+  "viewer": {
+    "passed": 38
+  },
+  "analysis": "no issues in root, DS and Viewer",
+  "format": {
+    "files": 1062,
+    "changed": 0
+  },
+  "architecture": "passed",
+  "generatedAgentFiles": 36,
+  "originalArtworkInstances": 140,
+  "sourceNode": "23168:218188",
+  "flowNode": "23168:238234",
+  "triggerNode": "23168:218208",
+  "sourceInventory": {
+    "frames": 89,
+    "flows": 78
+  },
+  "nativeShopMapAccepted": false,
+  "visualAccepted": false,
+  "remaining": [
+    "Real renderer/backend rendering configuration",
+    "Add/public map activation and Details preview",
+    "Someone else recipient contract",
+    "Native map/permission and iOS execution",
+    "Final low raster acceptance"
+  ],
+  "ordinaryProductVerification": "phase07-delivery-product-verified.json"
+}

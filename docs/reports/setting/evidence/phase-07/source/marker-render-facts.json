@@ -1,0 +1,96 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "access": "read-only",
+  "nodes": [
+    {
+      "id": "23168:227341",
+      "width": 40,
+      "height": 59,
+      "bounds": {
+        "x": 30033,
+        "y": 8885,
+        "width": 40,
+        "height": 59
+      },
+      "renderBounds": {
+        "x": 30021,
+        "y": 8877,
+        "width": 64,
+        "height": 67
+      },
+      "effects": [],
+      "childEffects": [
+        {
+          "id": "I23168:227341;20607:165",
+          "name": "Disc",
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "visible": true,
+              "radius": 12,
+              "boundVariables": {},
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0.4000000059604645
+              },
+              "offset": {
+                "x": 0,
+                "y": 4
+              },
+              "spread": 0,
+              "blendMode": "NORMAL",
+              "showShadowBehindNode": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23168:227368",
+      "width": 40,
+      "height": 59,
+      "bounds": {
+        "x": 31015,
+        "y": 8807.009765625,
+        "width": 40,
+        "height": 59
+      },
+      "renderBounds": {
+        "x": 31003,
+        "y": 8799.009765625,
+        "width": 64,
+        "height": 67
+      },
+      "effects": [],
+      "childEffects": [
+        {
+          "id": "I23168:227368;20607:165",
+          "name": "Disc",
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "visible": true,
+              "radius": 12,
+              "boundVariables": {},
+              "color": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0.4000000059604645
+              },
+              "offset": {
+                "x": 0,
+                "y": 4
+              },
+              "spread": 0,
+              "blendMode": "NORMAL",
+              "showShadowBehindNode": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "figmaAccess": "READ_ONLY",
+  "records": [
+    {
+      "right": "Flutter",
+      "nodeId": "23168:227388",
+      "source": "source/manual-227388-2026-12-04.png",
+      "crop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "comparison": "runtime/phase07-address-manual-d309-comparison.png",
+      "left": "Figma",
+      "runtime": "runtime/phase07-address-manual-d309.png",
+      "accepted": false
+    },
+    {
+      "right": "Flutter",
+      "nodeId": "23168:227356",
+      "source": "source/227356.png",
+      "crop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "comparison": "runtime/phase07-address-details-preview-chrome-d309-comparison.png",
+      "left": "Figma",
+      "runtime": "runtime/phase07-address-details-preview-chrome-d309.png",
+      "accepted": false
+    }
+  ],
+  "scope": "Centered field stroke, source state and Written600/placeholder400 correction; whole-frame/font raster/provider/iOS acceptance not inferred",
+  "date": "2026-12-04T09:05:02.5354641Z",
+  "decision": "D-309"
+}

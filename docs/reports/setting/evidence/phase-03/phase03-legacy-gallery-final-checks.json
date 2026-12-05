@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-04T07:25:37.6171942Z",
+  "syntax": "PASS",
+  "newSourceWhitespace": "PASS",
+  "scopedDiffCheck": "PASS",
+  "nativeVerdictCurrent": true,
+  "savedPngMatchesCurrentServer": true,
+  "ordinaryDevices": [
+    {
+      "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+      "device": "emulator-5554",
+      "matched": true
+    },
+    {
+      "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+      "device": "emulator-5556",
+      "matched": true
+    }
+  ],
+  "phaseGate": "IN_PROGRESS"
+}

@@ -1,0 +1,96 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-07/source/map-export-read-only.json",
+  "artworks": [
+    {
+      "id": "mapBack",
+      "file": "mapback.svg",
+      "nodeId": "23168:227335",
+      "width": 22,
+      "height": 22,
+      "sha256": "16caeac2ed3e6f1fb5ce6148ed3dce37a997759d138714dc75008add826e56c6",
+      "mirrorInRtl": true
+    },
+    {
+      "id": "mapSearch",
+      "file": "mapsearch.svg",
+      "nodeId": "23168:227337",
+      "width": 20,
+      "height": 20,
+      "sha256": "743b5275767a686d2fcc15d1a65fb79502a534ffc038c9d324e9899cf245750e",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "mapPin",
+      "file": "mappin.svg",
+      "nodeId": "23168:227341",
+      "width": 64,
+      "height": 67,
+      "sha256": "46c431dd57b52f7917cb56657879b86d75a3d8a9e81d72b94361d7671d759133",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "mapMe",
+      "file": "mapme.svg",
+      "nodeId": "23168:227340",
+      "width": 48,
+      "height": 48,
+      "sha256": "c231dae7a3c4b03be37ab7dbc131352dc9fea71738a25199badb644b4a9b3509",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "mapLocation",
+      "file": "maplocation.svg",
+      "nodeId": "23168:227350",
+      "width": 22,
+      "height": 22,
+      "sha256": "38321395a35e22fca9af0fb089afb5abec1ccac5edafb1a66f60c2ec253c8299",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "mapZoomIn",
+      "file": "mapzoomin.svg",
+      "nodeId": "I23168:227343;20607:282",
+      "width": 20,
+      "height": 20,
+      "sha256": "f48b7aeda3bdfd1502b08a01a847897cc42aebd15ffcc676655f87dec304f1dd",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "mapZoomOut",
+      "file": "mapzoomout.svg",
+      "nodeId": "I23168:227343;20607:286",
+      "width": 20,
+      "height": 20,
+      "sha256": "0fbabd2e003865d98415fd22db1632b826b972935256366362009461bb9a407c",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "mapMyLocation",
+      "file": "mapmylocation.svg",
+      "nodeId": "I23168:227344;20607:290",
+      "width": 20,
+      "height": 20,
+      "sha256": "2479d8d5b9217f9f40a26c60b943e6ddfef5e0200e5f5f3db9aa4a3c98e3b99b",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "mapCalloutLocation",
+      "file": "mapcalloutlocation.svg",
+      "nodeId": "I23168:227342;20607:299",
+      "width": 20,
+      "height": 20,
+      "sha256": "25ff613ec350ec2f4553b4b67b4d604217e36aa00fed1153a5c40553b2a59658",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "mapHandle",
+      "file": "maphandle.svg",
+      "nodeId": "23168:227346",
+      "width": 36,
+      "height": 4,
+      "sha256": "2a897abe7e98012f4752f75207536d52b22b9c12d4b4051c0fd8ec0010e280ce",
+      "mirrorInRtl": false
+    }
+  ]
+}

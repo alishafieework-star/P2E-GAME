@@ -1,0 +1,47 @@
+Warning: This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+Info: Parsing D:\Android\sdk\build-tools\28.0.3\package.xml
+Info: Parsing D:\Android\sdk\build-tools\34.0.0\package.xml
+Info: Parsing D:\Android\sdk\build-tools\36.0.0\package.xml
+Info: Parsing D:\Android\sdk\cmake\3.22.1\package.xml
+Info: Parsing legacy package: D:\Android\sdk\cmdline-tools\latest
+Info: Parsing D:\Android\sdk\emulator\package.xml
+Info: Parsing D:\Android\sdk\ndk\28.2.13676358\package.xml
+Info: Parsing D:\Android\sdk\platform-tools\package.xml
+Info: Parsing D:\Android\sdk\platforms\android-34\package.xml
+Info: Parsing D:\Android\sdk\platforms\android-35\package.xml
+Info: Parsing D:\Android\sdk\platforms\android-36\package.xml
+Info: Parsing D:\Android\sdk\system-images\android-36\google_apis\x86_64\package.xml
+                                                                                
+Info: Preparing "Install Google APIs Intel x86_64 Atom System Image API 28 (revision 11)".
+Warning: An error occurred while preparing SDK package Google APIs Intel x86_64 Atom System Image: An established connection was aborted by the software in your host machine.
+java.net.SocketException: An established connection was aborted by the software in your host machine
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:330)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:355)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:808)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:966)
+                                                                                
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:484)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readFully(SSLSocketInputRecord.java:467)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decodeInputRecord(SSLSocketInputRecord.java:243)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:181)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1513)
+	at java.base/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1484)
+	at java.base/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1069)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:282)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+	at java.base/sun.net.www.MeteredStream.read(MeteredStream.java:141)
+	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:132)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection$HttpInputStream.read(HttpURLConnection.java:3719)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection$HttpInputStream.read(HttpURLConnection.java:3712)
+	at com.android.sdklib.repository.legacy.LegacyDownloader.downloadFully(LegacyDownloader.java:133)
+	at com.android.repository.api.Downloader.downloadFullyWithCaching(Downloader.java:104)
+	at com.android.repository.impl.installer.BasicInstaller.doPrepare(BasicInstaller.java:75)
+	at com.android.repository.impl.installer.AbstractPackageOperation.prepare(AbstractPackageOperation.java:340)
+	at com.android.sdklib.tool.sdkmanager.SdkPackagesAction.applyPackageOperation(SdkPackagesAction.java:38)
+	at com.android.sdklib.tool.sdkmanager.InstallAction.execute(InstallAction.java:96)
+	at com.android.sdklib.tool.sdkmanager.SdkManagerCli.run(SdkManagerCli.java:104)
+	at com.android.sdklib.tool.sdkmanager.SdkManagerCli.main(SdkManagerCli.java:81)
+	at com.android.sdklib.tool.sdkmanager.SdkManagerCli.main(SdkManagerCli.java:48)
+                                                                                
+Info: "Install Google APIs Intel x86_64 Atom System Image API 28 (revision 11)" failed.

@@ -1,0 +1,42 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="226.92" height="153.76" viewBox="0 0 226.92 153.76" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="ID Card" filter="url(#filter0_d_0_92)">
+<g clip-path="url(#clip0_0_92)">
+<rect x="14.88" y="9.92" width="197.16" height="124" rx="8.68" fill="#262626"/>
+<rect id="Header" x="14.88" y="9.92" width="197.16" height="24.8" fill="#404040"/>
+<rect id="Title line" x="26.04" y="17.36" width="79.36" height="4.96" rx="2.48" fill="#737373"/>
+<rect id="Subtitle line" x="26.04" y="25.42" width="52.08" height="3.72" rx="1.86" fill="#525252"/>
+<circle id="Emblem" cx="193.44" cy="22.32" r="6.975" stroke-width="0.93" stroke="#737373"/>
+<rect id="Photo" x="26.04" y="43.4" width="45.88" height="58.28" rx="6.2" fill="#404040"/>
+<g id="Fill" clip-path="url(#clip1_0_92)">
+<path id="Vector" d="M52.1608 78.7458C50.7247 77.3097 50.0067 75.5833 50.0067 73.5667C50.0067 71.55 50.7247 69.8236 52.1608 68.3875C53.5969 66.9514 55.3233 66.2333 57.34 66.2333C59.3567 66.2333 61.0831 66.9514 62.5192 68.3875C63.9553 69.8236 64.6733 71.55 64.6733 73.5667C64.6733 75.5833 63.9553 77.3097 62.5192 78.7458C61.0831 80.1819 59.3567 80.9 57.34 80.9C55.3233 80.9 53.5969 80.1819 52.1608 78.7458ZM42.6733 91.9V90.4333C42.6733 89.3944 42.9407 88.4396 43.4754 87.5687C44.0101 86.6979 44.7206 86.0333 45.6067 85.575C47.5011 84.6278 49.4261 83.9174 51.3817 83.4437C53.3372 82.9701 55.3233 82.7333 57.34 82.7333C59.3567 82.7333 61.3428 82.9701 63.2983 83.4437C65.2539 83.9174 67.1789 84.6278 69.0733 85.575C69.9594 86.0333 70.6699 86.6979 71.2046 87.5687C71.7393 88.4396 72.0067 89.3944 72.0067 90.4333V91.9C72.0067 92.9083 71.6476 93.7715 70.9296 94.4896C70.2115 95.2076 69.3483 95.5667 68.34 95.5667H46.34C45.3317 95.5667 44.4685 95.2076 43.7504 94.4896C43.0324 93.7715 42.6733 92.9083 42.6733 91.9Z" fill="#737373"/>
+</g>
+<rect id="Line 1" x="81.84" y="45.88" width="93" height="4.96" rx="2.48" fill="#404040"/>
+<rect id="Line 2" x="81.84" y="57.04" width="69.44" height="4.96" rx="2.48" fill="#404040"/>
+<rect id="Line 3" x="81.84" y="68.2" width="85.56" height="4.96" rx="2.48" fill="#404040"/>
+<rect id="Line 4" x="81.84" y="79.36" width="59.52" height="4.96" rx="2.48" fill="#404040"/>
+<rect id="Chip" x="81.84" y="94.24" width="22.32" height="17.36" rx="3.72" fill="#404040"/>
+<rect id="Chip line" x="81.84" y="100.44" width="22.32" height="0.62" fill="#262626"/>
+<rect id="Chip line_2" x="91.76" y="94.24" width="0.62" height="17.36" fill="#262626"/>
+<rect id="ID digits 1" x="26.04" y="116.56" width="29.76" height="4.96" rx="2.48" fill="#525252"/>
+<rect id="ID digits 2" x="60.76" y="116.56" width="29.76" height="4.96" rx="2.48" fill="#525252"/>
+<rect id="ID digits 3" x="95.48" y="116.56" width="38.44" height="4.96" rx="2.48" fill="#525252"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_92" x="0" y="0" width="226.92" height="153.76" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4.96"/>
+<feGaussianBlur stdDeviation="7.44"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_92"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_92" result="shape"/>
+</filter>
+<clipPath id="clip0_0_92">
+<rect x="14.88" y="9.92" width="197.16" height="124" rx="8.68" fill="white"/>
+</clipPath>
+<clipPath id="clip1_0_92">
+<rect width="27.28" height="27.28" fill="white" transform="translate(35.34 58.9)"/>
+</clipPath>
+</defs>
+</svg>

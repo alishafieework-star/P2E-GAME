@@ -1,0 +1,165 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart
+00:00 +0: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Backend raster capability rejects unsupported provider and zoom/pixel values
+00:00 +1: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Ready requires every visible decoded tile, then disposal retires the source
+00:00 +2: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Gesture clears old selection before reporting a covered center; RTL keeps geography
+00:00 +3: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Animated move waits for target coverage; reduced zoom clamps at backend bounds
+00:00 +4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map camera movement retires Confirm before an old lookup can finish
+00:00 +4: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Malformed tile dimensions fail instead of certifying a map
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+00:00 +5: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map camera movement retires Confirm before an old lookup can finish
+00:00 +5: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Late tiles from a retired account cannot make a new map ready
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+00:00 +6: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map camera movement retires Confirm before an old lookup can finish
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+pumpAndSettle timed out
+
+When the exception was thrown, this was the stack:
+#0      WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:717:11)
+<asynchronous suspension>
+#1      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#2      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:603:7)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Map camera movement retires Confirm before an old lookup can finish
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +6 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map camera movement retires Confirm before an old lookup can finish [E]
+  Test failed. See exception logs above.
+  The test description was: Map camera movement retires Confirm before an old lookup can finish
+  
+00:04 +6 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Real raster renderer drives Map and independent Details preview through actual routes
+00:05 +7 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery source selection and Add return preserve caller until explicit Continue
+00:05 +8 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery selects an existing address without requiring a map renderer
+00:06 +9 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery already-verified start shows selection and Back preserves parent
+00:06 +10 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery ignores a Map address returned after account replacement
+00:06 +11 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 en 1.0x
+00:06 +12 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 en 2.0x
+00:06 +13 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 fa 1.0x
+00:06 +14 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 fa 2.0x
+00:07 +15 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 en 1.0x
+00:07 +16 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 en 2.0x
+00:07 +17 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 fa 1.0x
+00:07 +18 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 fa 2.0x
+00:07 +19 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Manual action cancels a location request before opening its form
+00:07 +20 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Back cancels a pending native-location port without accepting a point
+00:07 +21 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Manual Save forwards the server address to its original caller
+00:08 +22 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable remains truthful and Manual Back restores the map caller
+00:08 +23 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Confirm routes through backend Details and returns the saved typed address to caller
+00:08 +24 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Search uses server matches, moves renderer, and zoom controls dispatch to it
+00:08 +25 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map new point rejects late old resolution and account replacement disposes renderer
+00:08 +26 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map location requests only on tap and denial keeps manual entry available
+00:08 +27 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map renderer failure Retry replaces the renderer and ignores its old callbacks
+00:09 +28 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map ready at320 2x keeps selected address readable in footer without callout overflow
+00:09 +29 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map list Add requires capability and Details Cancel restores selection
+00:09 +30 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable at320 2x rtl=false keeps Manual accessible
+00:09 +31 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable at320 2x rtl=true keeps Manual accessible
+00:09 +32 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details preview readiness, Retry, disposal and text correction
+00:09 +33 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details Edit map Cancel preserves draft and Confirm remains unsaved until Save
+00:09 +34 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details Edit map Manual Save forwards one confirmed address through its caller
+00:10 +35 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details draft survives same-account reload and clears on account replacement
+00:10 +36 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details changed point uses explicit mock readback and clears old dependent fields
+00:10 +37 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details Edit map rejects confirmation readback after account replacement
+00:10 +38 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Hidden Map and Details preview retire immediately on account replacement
+00:10 +39 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address Details keeps normalized server point and returns the confirmed saved address
+00:10 +40 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details edited address clears obsolete point and foreign selection cannot resolve
+00:11 +41 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address Details at 320px 2x rtl=false keeps fields and keyboard Save scrollable
+00:11 +42 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address Details at 320px 2x rtl=true keeps fields and keyboard Save scrollable
+00:11 +43 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked confirmed consent creates source success toast without changing account session
+00:11 +44 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked disconnect drops stale completion on account replacement
+00:11 +45 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked Accounts source page, choice draft and confirmed disconnect Retry
+00:11 +46 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked Accounts 320px 2x and unavailable authorization en
+00:11 +47 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked Accounts 320px 2x and unavailable authorization fa
+00:11 +48 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Legal pre-authentication route returns without authenticating
+00:11 +49 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Legal actual Settings and Menu callers retain tab and scroll on Back
+00:12 +50 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:13 +51 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=true
+00:14 +52 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Profile starts at the top for a replacement session
+00:14 +53 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Edit returns to Profile or Manage account and saves only on confirmation
+00:14 +54 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase04 and Phase05 source hubs share Settings rows on the real router
+00:14 +55 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings opens Language and the selection preview changes only inside its test frame
+00:15 +56 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices confirms a single server session and sends current device to shared Log Out
+00:15 +57 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound sliders persist locally and reset on the real Settings route
+00:15 +58 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound Expand renders source row geometry and Back chrome
+00:16 +59 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound haptics choices persist, dismiss safely and reset
+00:16 +60 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound processing switches persist coupled choices and Reset
+00:16 +61 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound playback switches persist and Reset restores source policy
+00:17 +62 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy caller, draft Cancel, server failure Retry and switches
+00:17 +63 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy pending write cannot lock or overwrite replacement account
+00:17 +64 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy module order and row presence follow server composition
+00:17 +65 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy full source canvas retains all source groups
+00:17 +66 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy compact 2x remains scrollable en
+00:18 +67 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy compact 2x remains scrollable fa
+00:18 +68 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address list and manual input save through server with lost-response Retry
+00:18 +69 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address manual keyboard and 2x layout en
+00:18 +70 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address manual keyboard and 2x layout fa
+00:18 +71 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address draft disappears on account replacement while save is pending
+00:18 +72 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings arms account-scoped replay through the real router
+00:19 +73 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Appearance persists its motion choice and applies it through the real app root
+00:19 +74 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Two-step routes show password keyboard, and confirmed turn-off keeps the original page
+00:20 +75 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices full source canvas includes every session and policy
+00:20 +76 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings full source canvas retains all groups and footer actions
+00:20 +77 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x en
+00:20 +78 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x fa
+00:20 +79 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Invite QR preserves the page and restores its scroll and menu
+00:21 +80 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet medium-portrait
+00:21 +81 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+00:21 +82 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map camera movement retires Confirm before an old lookup can finish

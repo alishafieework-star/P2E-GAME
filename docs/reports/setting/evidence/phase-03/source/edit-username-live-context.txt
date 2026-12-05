@@ -1,0 +1,53 @@
+const assetPathPrefix = "<temporary-export>";
+const imgLeadingIcon = `${assetPathPrefix}/2d697.svg`;
+const imgFill = `${assetPathPrefix}/df622.svg`;
+
+export default function TextFieldUsername() {
+  return (
+    <div className="content-stretch flex flex-col gap-[12px] items-center justify-center relative size-full" data-node-id="23168:224779" data-name="Text Field · Username">
+      <div className="content-stretch flex gap-[6px] items-center overflow-clip px-[8px] relative shrink-0 w-full" data-node-id="I23168:224779;18994:23783" data-name="Label">
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224779;18994:23784" data-name="Label Text">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23168:224779;18994:23785">
+            <p className="leading-[18px]">Username</p>
+          </div>
+        </div>
+        <div className="content-stretch flex h-[18px] items-center justify-center relative shrink-0 w-[117px]" data-node-id="I23168:224779;18994:23786" data-name="Indicator" />
+      </div>
+      <div className="content-stretch flex gap-[10px] items-center justify-center relative shrink-0 w-full" data-node-id="I23168:224779;18994:23791" data-name="Text Input">
+        <div className="bg-[var(--surface-container\/base,#171717)] border-[1.5px] border-[var(--outline\/variant,#262626)] border-solid content-stretch flex flex-[1_0_0] gap-[12px] items-start justify-center min-w-px overflow-clip p-[14px] relative rounded-[16px]" data-node-id="I23168:224779;18994:23792" data-name="Input Container">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I23168:224779;18994:23906" data-name="Leading Icon">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLeadingIcon} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] items-start min-w-px relative self-stretch" data-node-id="I23168:224779;18994:23796" data-name="Text Field">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224779;18994:23797" data-name="Input Text">
+              <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="I23168:224779;18994:23798">
+                <p className="leading-[20px]">ardeshir_r</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="flex flex-row items-center self-stretch" data-node-id="I23168:224779;18994:23801">
+          <div className="bg-[var(--surface-container\/base,#171717)] border-[1.5px] border-[var(--outline\/variant,#262626)] border-solid content-stretch flex gap-[4px] h-full items-center justify-center min-w-[56px] overflow-clip p-[14px] relative rounded-[16px] shrink-0" data-name="Validation Indicator Container">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224779;18994:23802" data-name="Icon (Required)">
+              <div className="relative shrink-0 size-[20px]" data-node-id="I23168:224779;18994:23803" data-name="Fill">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+              </div>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224779;18994:23804" data-name="Label Text">
+              <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23168:224779;18994:23805">
+                <p className="leading-[18px]">Available</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex gap-[4px] items-center px-[8px] relative shrink-0 w-full" data-node-id="I23168:224779;18994:23806" data-name="Supporting Text (Optional)">
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224779;18994:23809" data-name="Container">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="I23168:224779;18994:23810">
+            <p className="leading-[18px]">3–20 characters: letters, numbers and _</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

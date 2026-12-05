@@ -1,0 +1,132 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-05/source",
+  "artworks": [
+    {
+      "id": "passwordOtpDivider",
+      "file": "af88d.svg",
+      "nodeId": "23168:176805",
+      "sha256": "98CCB9EED277C5F2FDE289B0B8BA2690EC6BCE6ADDC8E7D005569966B2956FFD",
+      "width": 16,
+      "height": 4,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "securityPassword",
+      "file": "a03b4.svg",
+      "nodeId": "I23168:229803;20686:198682",
+      "sha256": "CFAC070BF7ABF578E1FE571A18516B76E72338C4F4790CF6633582C9D9D8563E",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "securityTwoStep",
+      "file": "ae38e.svg",
+      "nodeId": "I23168:229809;20686:198682",
+      "sha256": "477FE1332BACF53035C2FDC72C2607D0AD395FEB6E1476F53917808B2EBBE48E",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "securityAlerts",
+      "file": "1c84a.svg",
+      "nodeId": "I23168:229811;20686:198706",
+      "sha256": "E0EDBDD17CFEB5B93DED51519391223DBAB0248E1DF69C9D4CAE179E1C6D3652",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "securityDevices",
+      "file": "e3975.svg",
+      "nodeId": "I23168:229815;20686:198682",
+      "sha256": "FC299B6C2F5F10C207BA45E187BE5EDFDECE0970BB466B05A4FAD8172784D819",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "passwordEye",
+      "file": "07379.svg",
+      "nodeId": "I23168:229554;18675:15136",
+      "sha256": "71EB9DBDC8EB476A8CFF6941EAEF70020ADAD6559272A0098A55E706ED81FD8A",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "passwordEyeOff",
+      "file": "fd822.svg",
+      "nodeId": "I23168:229603;18675:14994",
+      "sha256": "968B71BE8F820F55CDB9AB8B3797D341600256A11B2361A2916F816ABA356ED8",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "passwordKeyboardHandle",
+      "file": "cc149.svg",
+      "nodeId": "23168:229595",
+      "sha256": "B16964B8652609FB09B07AD3160F7000F53CB1AD06236D36378B1F8044A30723",
+      "width": 384,
+      "height": 32,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "passwordRecoveryEmail",
+      "file": "871c2.svg",
+      "nodeId": "I23168:229653;20303:55",
+      "sha256": "F9506BAE639B529345E4F221C348B5973FACE7BFC62B6E31BB9B16DC486E67D7",
+      "width": 20,
+      "height": 20,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "passwordRecoveryPhone",
+      "file": "c70f5.svg",
+      "nodeId": "I23168:229654;20303:44",
+      "sha256": "217ED0C7ECED0D269233ADF561368367DAA40A326EABA3011ED0A02DB8A72FD8",
+      "width": 20,
+      "height": 20,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "passwordRuleMet",
+      "file": "6fded.svg",
+      "nodeId": "23168:229767",
+      "sha256": "5C8287217E7D52F6338B8AC3CC9307DDADEA52DE48CAD1E5F7C259B1E3A6DDCE",
+      "width": 16,
+      "height": 16,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "passwordStrengthSegment",
+      "file": "639d6.svg",
+      "nodeId": "23168:229749",
+      "sha256": "183FD31C41BD2AF91E198540FC590779D596E9A85BAC7B52EFB91D6338B217C0",
+      "width": 86.5,
+      "height": 4,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "passwordToastCheck",
+      "file": "8bf37.svg",
+      "nodeId": "I23168:229792;19845:30",
+      "sha256": "481C94640FC0ADA426AD3FCB34FD5AFB97FE0E544971F86B970FBDA50DCC67FE",
+      "width": 20,
+      "height": 20,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "passwordToastClose",
+      "file": "63276.svg",
+      "nodeId": "I23168:229792;19845:34",
+      "sha256": "E0F0EDA72462AC916CD4754C8C030CE27E1282AEC999180CEBE72F8115BDFD5B",
+      "width": 20,
+      "height": 20,
+      "mirrorInRtl": false
+    }
+  ]
+}

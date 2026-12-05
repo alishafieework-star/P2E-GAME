@@ -1,5 +1,10 @@
 # App Bar family
 
+Home tour anchors profile/wallet/help attach only to the `home.app-bar` instance.
+Other consumers may use HomeAppBar anatomy concurrently (including offstage
+Navigator branches) without installing those global anchors. This is locator
+plumbing only: appearance, Gallery variants, identity and motion are unchanged.
+
 ## Mission root reconciliation — D-221 / D-224; acceptance pending
 
 Read-only source `fIJ70UuEUkL93YMFsNeket`, instance `23115:58752`, detached Page=Store base `23115:49445`.

@@ -1,0 +1,17 @@
+Analyzing 14 items...                                           
+
+  error - The argument type 'PlatformAndroidGameInstaller' can't be assigned to the parameter type 'AndroidGameInstaller'.  - lib\app\bootstrap.dart:94:11 - argument_type_not_assignable
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart'. Try removing the import directive - lib\app\platform\invite_media_adapter.dart:1:8 - unnecessary_import
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart'. Try removing the import directive - lib\app\platform\invite_media_adapter.dart:2:8 - unnecessary_import
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\features\player_profile\src\presentation\account_invite_v2_body.dart:43:32 - use_build_context_synchronously
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_invite_v2_body.dart:109:7 - curly_braces_in_flow_control_structures
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\features\player_profile\src\presentation\account_invite_v2_body.dart:330:50 - use_build_context_synchronously
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_invite_v2_body.dart:331:17 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_invite_v2_body.dart:333:17 - curly_braces_in_flow_control_structures
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\features\player_profile\src\presentation\account_invite_v2_body.dart:335:49 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\features\player_profile\src\presentation\account_invite_v2_body.dart:337:19 - use_build_context_synchronously
+   info - Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?' - lib\features\player_profile\src\presentation\widgets\profile_invite_card.dart:312:17 - use_null_aware_elements
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart'. Try removing the import directive - test\features\player_profile\profile_invite_v2_test.dart:3:8 - unnecessary_import
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\features\player_profile\profile_invite_v2_test.dart:308:15 - curly_braces_in_flow_control_structures
+
+13 issues found. (ran in 48.0s)

@@ -1,0 +1,7 @@
+# Bounded font-face investigation
+
+The original unmodified Outfit-500.ttf was loaded alone as SettingsDiagnostic500 and rendered with the source16/20,500,-0.64 values. The existing registered package Outfit family rendered the same label at weight500. The comparison is exact native374x56 RGBA, with no resizing, post-processing, opacity adjustment or tolerant comparator. The result is0 differing bytes out of83776. Both PNGs are retained alongside result.txt and the reproducible test is test/features/player_profile/account_font_face_diagnostic_test.dart.
+
+Conclusion: this test does not show erroneous selection of another face through the multi-face FontLoader. It does not establish parity with the designer's installed font build, prove that source/runtime raster engines are equivalent, or explain the full-frame residual. It is insufficient to justify altering the product weight or accepting the visual difference. Product typography/assets remain unchanged.
+
+The latest read-only Figma PNGs are byte-identical to the original five references (source/current/source-continuity.json). Current full-page comparisons retain the thicker-looking runtime text reported to the owner. D-241 requests investigation and grants no acceptance. D-236 stays limited to its original single-row pair. Phase02 visual acceptance remains IN_PROGRESS pending a source/render match or a specific owner decision after this evidence; no broader tolerance is implied.

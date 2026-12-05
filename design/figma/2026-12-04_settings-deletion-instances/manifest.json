@@ -1,0 +1,29 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "date": "2026-12-04",
+  "readOnly": true,
+  "scope": "Bounded EN Dark deletion instances, not full DS snapshot",
+  "frames": [
+    "23168:229349",
+    "23168:229193",
+    "23168:229225",
+    "23168:229247",
+    "23168:229273",
+    "23168:229299",
+    "23168:229325"
+  ],
+  "facts": "facts.json",
+  "generatorInputs": [
+    "appearance.json",
+    "artwork.json"
+  ],
+  "originalSvgCount": 4,
+  "newPublicDsWidgets": 0,
+  "light": "deferred pending source twin",
+  "latestChanged": false,
+  "sha256": {
+    "facts.json": "724617cea007fc671a3d3ecbcca9e8882ac504961731135c789a5fb5e8436161",
+    "appearance.json": "7af9b767ba53e0a5b5b2b713ce25a8f9d0b174aa9b7e4494f839db1beb759c37",
+    "artwork.json": "a103e568c93d6e8e1111333cd0a553bc4e57f2b2208b83b03eb952cda86c9bcc"
+  }
+}

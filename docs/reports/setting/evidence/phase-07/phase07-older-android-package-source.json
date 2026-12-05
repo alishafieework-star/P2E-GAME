@@ -1,0 +1,19 @@
+{
+  "package": "system-images;android-28;google_apis;x86_64",
+  "revision": 11,
+  "archiveUrl": "https://dl.google.com/android/repository/sys-img/google_apis/x86_64-28_r11.zip",
+  "size": 1102721597,
+  "sha1": "1d93bd994e29c4e9bbe71fd9c278addc5418cbee",
+  "source": "Cached official Google SDK sys-img2-3.xml; downloaded by SDK repository client",
+  "licenseRef": "android-sdk-license",
+  "localPackageSourcePropertiesPresent": false,
+  "sdkManagerAttempts": 2,
+  "installed": false,
+  "initialFieldsScope": "Top-level installed/source.properties fields describe the initial pre-download observation.",
+  "currentInstallation": {
+    "installed": true,
+    "sdkManagerRecognized": true,
+    "actualBootApi": 28,
+    "archiveVerification": "phase07-older-android-archive-verified.json"
+  }
+}

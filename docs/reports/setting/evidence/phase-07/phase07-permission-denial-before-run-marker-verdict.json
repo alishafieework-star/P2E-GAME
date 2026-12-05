@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-03",
+  "nativeScenarioPassed": true,
+  "before": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "afterTest": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "restored": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "permissionRestorationPassed": true,
+  "hostSha256": "557f55d7bf6b6d0cfa996f393088af7e3d8c5083c95edf03c09e65c01171d8d8",
+  "installedSha256": "557f55d7bf6b6d0cfa996f393088af7e3d8c5083c95edf03c09e65c01171d8d8",
+  "integrationHostRetained": false,
+  "foregroundStartedAfterRestore": false,
+  "actualPermissionChoices": "two observed DENY controls; no grant or location fix",
+  "fixture": "owned unconfigured Android emulator only",
+  "phaseGate": "IN_PROGRESS"
+}

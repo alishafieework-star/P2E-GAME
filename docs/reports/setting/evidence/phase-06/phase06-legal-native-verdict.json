@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-03T17:18:26.8587270Z",
+  "runId": "f56cfd67e7944678aaab6b9094686fcc",
+  "device": "emulator-5554",
+  "api": "36",
+  "nativeLegalScenarioPassed": true,
+  "scenarios": 1,
+  "driver": {
+    "runId": "f56cfd67e7944678aaab6b9094686fcc",
+    "checks": {
+      "settingsTermsEntry": true,
+      "menuPrivacyEntry": true,
+      "contentsAnchor": true,
+      "bothCompleteDocumentsReachable": true,
+      "tabsResetScroll": true,
+      "bothCallerScrollPositionsRetained": true,
+      "accountAndSessionRetained": true,
+      "sourceVisualAccepted": false,
+      "iosVerified": false
+    },
+    "captures": [
+      "terms-top",
+      "terms-end",
+      "privacy-top",
+      "privacy-end"
+    ]
+  },
+  "hostSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "automaticFrameworkUninstallEnabled": false,
+  "permissionMutation": false,
+  "productionLegalPolicyCertified": false,
+  "finalVisualAccepted": false,
+  "iosVerified": false,
+  "phaseGate": "IN_PROGRESS"
+}

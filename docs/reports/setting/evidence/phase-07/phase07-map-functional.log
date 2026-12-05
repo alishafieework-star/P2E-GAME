@@ -1,0 +1,14 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP map lookup requires authentication and returns only account-bound fixture selections
+00:00 +1: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Disposing account map gateway aborts pending transport and rejects its late response
+00:00 +2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable remains truthful and Manual Back restores the map caller
+00:01 +3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Confirm routes through backend Details and returns the saved typed address to caller
+unhandled element <filter/>; Picture key: Svg loader
+00:01 +4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Search uses server matches, moves renderer, and zoom controls dispatch to it
+00:01 +5: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map new point rejects late old resolution and account replacement disposes renderer
+00:02 +6: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map location requests only on tap and denial keeps manual entry available
+00:02 +7: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map ready at320 2x keeps selected address readable in footer without callout overflow
+00:02 +8: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map list Add requires capability and Details Cancel restores selection
+00:02 +9: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable at320 2x rtl=false keeps Manual accessible
+00:02 +10: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable at320 2x rtl=true keeps Manual accessible
+00:02 +11: All tests passed!

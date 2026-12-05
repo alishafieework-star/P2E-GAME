@@ -1,0 +1,7 @@
+{"image_url":"https://www.figma.com/api/mcp/asset/6e56de11-4135-4e0a-9177-597100483ded.png","width":402,"height":874,"format":"png","original_width":402,"original_height":874}
+The screenshot is included inline as a base64-encoded PNG in the image content entry above (mimeType: image/png).
+It is also hosted at the URL in the first content entry (as JSON). To download a copy:
+
+  curl -f -L -o screenshot.png "https://www.figma.com/api/mcp/asset/6e56de11-4135-4e0a-9177-597100483ded.png"
+
+The URL returns raw PNG bytes (Content-Type: image/png). The URL is short-lived — treat it like a secret.

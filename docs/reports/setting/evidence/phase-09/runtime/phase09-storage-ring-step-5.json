@@ -1,0 +1,11 @@
+{
+  "source": "23168:228186",
+  "decision": "D-317",
+  "activeSlice": "other",
+  "elapsedMs": 262,
+  "scope": "isolated actual animated chart, not live Storage flow",
+  "width": 220,
+  "height": 220,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

@@ -1,0 +1,6 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: failed pending check requires explicit Retry before Exit
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:01 +3: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: server preflight pending=true gates Exit and local cleanup locks Stay/Back
+00:01 +4: All tests passed!

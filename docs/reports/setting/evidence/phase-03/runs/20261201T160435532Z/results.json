@@ -1,0 +1,164 @@
+{
+  "runner": "isolated Flutter test workers",
+  "timestampUtc": "2026-12-01T16:10:27.8268865Z",
+  "checks": [
+    {
+      "name": "analyze-root",
+      "directory": ".",
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "analyze",
+        "--no-pub"
+      ],
+      "exitCode": 0,
+      "seconds": 52.72,
+      "log": "analyze-root.log"
+    },
+    {
+      "name": "normalize-root",
+      "directory": ".",
+      "arguments": [
+        "tool/settings/normalize_local_package_paths.dart"
+      ],
+      "exitCode": 0,
+      "seconds": 0.21,
+      "log": "normalize-root.log"
+    },
+    {
+      "name": "test-root",
+      "directory": ".",
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "test",
+        "--no-pub",
+        "--experimental-faster-testing",
+        "--reporter",
+        "expanded"
+      ],
+      "exitCode": -1073741816,
+      "seconds": 147.01,
+      "log": "test-root.log"
+    },
+    {
+      "name": "analyze-ds",
+      "directory": "packages/design_system",
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "analyze",
+        "--no-pub"
+      ],
+      "exitCode": 0,
+      "seconds": 8.19,
+      "log": "analyze-ds.log"
+    },
+    {
+      "name": "normalize-ds",
+      "directory": ".",
+      "arguments": [
+        "tool/settings/normalize_local_package_paths.dart"
+      ],
+      "exitCode": 0,
+      "seconds": 0.22,
+      "log": "normalize-ds.log"
+    },
+    {
+      "name": "test-ds",
+      "directory": "packages/design_system",
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "test",
+        "--no-pub",
+        "--experimental-faster-testing",
+        "--reporter",
+        "expanded"
+      ],
+      "exitCode": 0,
+      "seconds": 81.94,
+      "log": "test-ds.log"
+    },
+    {
+      "name": "analyze-viewer",
+      "directory": "apps/design_system_viewer",
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "analyze",
+        "--no-pub"
+      ],
+      "exitCode": 0,
+      "seconds": 6.65,
+      "log": "analyze-viewer.log"
+    },
+    {
+      "name": "normalize-viewer",
+      "directory": ".",
+      "arguments": [
+        "tool/settings/normalize_local_package_paths.dart"
+      ],
+      "exitCode": 0,
+      "seconds": 0.24,
+      "log": "normalize-viewer.log"
+    },
+    {
+      "name": "test-viewer",
+      "directory": "apps/design_system_viewer",
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "test",
+        "--no-pub",
+        "--experimental-faster-testing",
+        "--reporter",
+        "expanded"
+      ],
+      "exitCode": 0,
+      "seconds": 46.12,
+      "log": "test-viewer.log"
+    },
+    {
+      "name": "format",
+      "directory": ".",
+      "arguments": [
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "."
+      ],
+      "exitCode": 1,
+      "seconds": 7.85,
+      "log": "format.log"
+    },
+    {
+      "name": "architecture",
+      "directory": ".",
+      "arguments": [
+        "tool/check_architecture.dart"
+      ],
+      "exitCode": 0,
+      "seconds": 0.86,
+      "log": "architecture.log"
+    },
+    {
+      "name": "agent-sync",
+      "directory": ".",
+      "arguments": [
+        "tool/agents/sync_agent_files.dart",
+        "--check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.25,
+      "log": "agent-sync.log"
+    }
+  ],
+  "verdict": "AUTOMATED_EVIDENCE_ONLY"
+}

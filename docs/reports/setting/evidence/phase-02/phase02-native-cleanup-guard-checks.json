@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-04T08:12:34.0891961Z",
+  "casesPassed": 8,
+  "readOnlyControlledFixtures": true,
+  "nativeCommandsExecuted": false,
+  "results": [
+    {
+      "expectedRejection": false,
+      "case": "fresh_empty_engine",
+      "passed": true,
+      "observedRejection": false
+    },
+    {
+      "expectedRejection": false,
+      "case": "known_created_webview",
+      "passed": true,
+      "observedRejection": false
+    },
+    {
+      "expectedRejection": true,
+      "case": "existing_configured_preferences",
+      "passed": true,
+      "observedRejection": true
+    },
+    {
+      "expectedRejection": true,
+      "case": "financial_file",
+      "passed": true,
+      "observedRejection": true
+    },
+    {
+      "expectedRejection": true,
+      "case": "financial_cache",
+      "passed": true,
+      "observedRejection": true
+    },
+    {
+      "expectedRejection": true,
+      "case": "nonempty_textures",
+      "passed": true,
+      "observedRejection": true
+    },
+    {
+      "expectedRejection": true,
+      "case": "credentials",
+      "passed": true,
+      "observedRejection": true
+    },
+    {
+      "expectedRejection": true,
+      "case": "unknown_flutter_document",
+      "passed": true,
+      "observedRejection": true
+    }
+  ]
+}

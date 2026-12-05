@@ -19,6 +19,7 @@ import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
+import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../support/dev_session_http_client.dart';
@@ -94,6 +95,12 @@ void main() {
     container
         .read(sessionControllerProvider.notifier)
         .update(SessionStatus.signedIn);
+    expect(container.read(sessionScopeProvider).userId, isNull);
+    final tourAccount = await container.read(
+      tourReplaySessionIdentityProvider.future,
+    );
+    expect(tourAccount, DevOtpApi.identityForSession(token)!['id']);
+    expect(container.read(tourReplayAccountProvider), tourAccount);
     final logout = container.read(accountMenuLogoutProvider)!;
     backend.beforeResponse = (_, uri) async {
       if (uri.path == '/auth/session/logout') {
@@ -110,10 +117,11 @@ void main() {
     );
     backend.beforeResponse = null;
     await logout();
-    expect(backend.requests, 2);
+    expect(backend.requests, 3);
     expect(DevOtpApi.isValidSessionToken(token), isFalse);
     expect(await cookies.readAll(), isEmpty);
     expect(container.read(sessionControllerProvider), SessionStatus.signedOut);
+    expect(container.read(tourReplayAccountProvider), isNull);
     expect(container.read(profileSelectionProvider), isNull);
   });
   testWidgets(

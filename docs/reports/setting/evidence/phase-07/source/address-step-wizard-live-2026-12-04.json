@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-04",
+  "figmaAccess": "READ_ONLY",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "nodeId": "23168:227393",
+  "method": "get_design_context with screenshot",
+  "authenticationSucceeded": true,
+  "context": "address-step-wizard-live-2026-12-04-context.txt",
+  "screenshot": "address-step-wizard-live-2026-12-04.png",
+  "currentSource": {
+    "component": "23168:180382",
+    "steps": 2,
+    "current": 2,
+    "states": ["Done", "Active"],
+    "inlinePadding": 24,
+    "bottomPadding": 12,
+    "segmentGap": 6,
+    "innerVerticalPadding": 2
+  },
+  "retainedArtworkSha256": "09e38ff28c0461ab2fd3d13605597c4cf2f45b548a0f87f1db99962cdefd460c",
+  "implementationInspected": [
+    "lib/features/player_profile/src/presentation/widgets/address_steps.dart",
+    "lib/features/player_profile/src/presentation/widgets/address_page_layout.dart"
+  ],
+  "comparison": "Live context and returned screenshot agree with the retained complete original round-cap artwork and existing contract. The page host adds no second step inset.",
+  "productCodeOrArtworkChanged": false,
+  "newVisualAcceptance": false,
+  "nativeTestsRerun": false,
+  "phaseStatus": "IN_PROGRESS",
+  "scope": "Rechecks the previously reported Figma authentication prerequisite only. Does not certify the whole address frame, actual provider tiles, iOS or remaining phase gates."
+}

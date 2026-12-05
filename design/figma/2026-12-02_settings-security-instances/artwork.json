@@ -1,0 +1,105 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-05/source",
+  "artworks": [
+    {
+      "id": "deviceLinkComputer",
+      "file": "14806.svg",
+      "nodeId": "23168:228307",
+      "sha256": "3EC3EBB37F5C5E7AD2201E9F670DA400E0D4326EDE07EF7BBCEFAC2CD95C091C",
+      "width": 32.0,
+      "height": 32.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "devicePhone",
+      "file": "a4fd6.svg",
+      "nodeId": "I23168:228314;20686:198695",
+      "sha256": "5220C2D86EEB23280CE99D94BFB2798803B5A9DC3A580A9F540CEABD56F0316B",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "deviceSignOutOthers",
+      "file": "d44c3.svg",
+      "nodeId": "I23168:228316;20686:198695",
+      "sha256": "FE56786B4E69A9052416AE80B3148442A42F9E5E13F25DB9622D55677EB8B445",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "deviceDesktop",
+      "file": "8e883.svg",
+      "nodeId": "I23168:228320;20686:198682",
+      "sha256": "E41BC60E700DB6A734415A70D1B5E194D35ACACE8F129C208EE412DA262CC95A",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "deviceTablet",
+      "file": "e29fb.svg",
+      "nodeId": "I23168:228322;20686:198682",
+      "sha256": "3470F599E42EF3BB970BD551C2291C1B4E1A9698825C4C337D657BD2E5EB815C",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "deviceInactive",
+      "file": "bfbc1.svg",
+      "nodeId": "I23168:228326;20686:198682",
+      "sha256": "C4327F231C1DB46F362851E5388F03A6DE726F067E4BCAFF60BF7DF9DE7A1E41",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "twoStepOn",
+      "file": "898d9.svg",
+      "nodeId": "23168:228397",
+      "sha256": "EA0A5F06440ECAD7A7CBF13F904D5E15FB0F3EDE8978774CCF205F2D1BBE4290",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "twoStepPassword",
+      "file": "8f6a9.svg",
+      "nodeId": "I23168:228404;20686:198682",
+      "sha256": "6BD90941A7CAC1BCDFEA38E4037E9385D93971AECC2B0A69316F2E4EC9E13367",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "twoStepRecoveryEmail",
+      "file": "1b5f1.svg",
+      "nodeId": "I23168:228406;20686:198682",
+      "sha256": "A3C30DAF4A519EE2A217D535F0A47F1E4FFE04F068983059F2B48152924221A6",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "twoStepHint",
+      "file": "74dfd.svg",
+      "nodeId": "I23168:228408;20686:198682",
+      "sha256": "4CCFE314C2A33E5D0A34FC9C73D32ADC3987A56AA977C84681DE82B9FE820736",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "twoStepTurnOff",
+      "file": "072d9.svg",
+      "nodeId": "I23168:228410;20686:198706",
+      "sha256": "7474A50A0B06A99D8D928AFCB90553DE74F5EAB24C46241AB3A7C588BA39ECAD",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    }
+  ]
+}

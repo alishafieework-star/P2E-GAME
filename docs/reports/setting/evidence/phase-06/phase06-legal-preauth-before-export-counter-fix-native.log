@@ -1,0 +1,20 @@
+00:00 +0: loading D:/projects/My-Game/integration_test/settings_phase06_legal_preauth_test.dart
+Running Gradle task 'assembleDebug'...                          
+"fa": 207 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             39.2s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           4.8s
+00:00 +0: Android pre-auth Legal links retain guest draft and caller
+LEGAL_PREAUTH_NATIVE_BACK_289baa9d57f14e26a657219fb5f4f263
+LEGAL_PREAUTH_RESULT_289baa9d57f14e26a657219fb5f4f263:{"runId":"289baa9d57f14e26a657219fb5f4f263","checks":{"actualAuthLinksUsed":true,"initialDocumentsVerified":true,"contentsNavigationVerified":true,"termsSourceBackVerified":true,"privacyNativeBackVerified":true,"sameCallerAndEditorRetained":true,"draftAndAuthStateUnchanged":true,"guestScopeUnchanged":true,"noSessionCookiesCreated":true,"authenticationSubmitted":false},"captureDirectory":"/data/user/0/ir.mci.mygame.p2e/cache/settings-legal-preauth-289baa9d57f14e26a657219fb5f4f263","captures":{"terms":{"runId":"289baa9d57f14e26a657219fb5f4f263","source":"23168:226457","width":412,"height":915,"scope":"Actual Android guest caller; not source visual acceptance"},"privacy":{"runId":"289baa9d57f14e26a657219fb5f4f263","source":"23168:226739","width":412,"height":915,"scope":"Actual Android guest caller; not source visual acceptance"},"caller-return":{"runId":"289baa9d57f14e26a657219fb5f4f263","source":"existing Auth Entry caller","width":412,"height":915,"scope":"Actual Android guest caller; not source visual acceptance"}}}
+LEGAL_PREAUTH_CALLER_DRAFT_GUEST_CONFIRMED_289baa9d57f14e26a657219fb5f4f263
+00:25 +1: (tearDownAll)
+00:27 +1: All tests passed!

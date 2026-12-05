@@ -36,23 +36,30 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
   }
 
   List<HomeStory> get _stories => [
-    _story('royale', 'Royale Cup', live: 'LIVE', ringSegments: 3),
-    _story('points', '2× Points'),
-    _story('new-game', 'New game', ringSegments: 2),
-    _story('chess', 'Chess Week'),
-    _story('winners', 'Winners', ringSegments: 4),
-    _story('kings', '9 Kings'),
+    _story(
+      'royale',
+      'Royale Cup',
+      'story_royale.jpeg',
+      live: 'LIVE',
+      ringSegments: 3,
+    ),
+    _story('points', '2× Points', 'story_points.png'),
+    _story('new-game', 'New game', 'story_new.png', ringSegments: 2),
+    _story('chess', 'Chess Week', 'story_chess.png'),
+    _story('winners', 'Winners', 'pool.png', ringSegments: 3),
+    _story('kings', '9 Kings', 'story_kings.png'),
   ];
 
   HomeStory _story(
     String id,
-    String title, {
+    String title,
+    String artwork, {
     String? live,
     int ringSegments = 1,
   }) => HomeStory(
     id: id,
     title: title,
-    artwork: _art('hero_background.jpg'),
+    artwork: _art(artwork),
     publisher: 'MyGame Events',
     timeLabel: '2h',
     liveLabel: live,
@@ -80,7 +87,7 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
       id: 'pool',
       title: '8 Ball Pool',
       publisher: 'Miniclip',
-      artwork: _art('hero_background.jpg'),
+      artwork: _art('pool.png'),
       ratingLabel: '4.6',
     ),
     HomeSponsoredGame(
@@ -100,25 +107,47 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
   ];
 
   List<HomeReelItem> get _reels => [
-    _reel(
-      'royale',
-      'Royale Cup finals: the last 10 seconds of the final round.',
+    HomeReelItem(
+      id: 'royale',
+      caption: 'Royale Cup finals: last 10 seconds',
+      poster: _art('reel_royale.jpg'),
+      gameArtwork: _art('story_royale.jpeg'),
+      gameName: 'Clash Royale',
+      studio: 'Supercell',
+      viewLabel: '24.1K',
+      ctaLabel: 'Install · +520 pts',
     ),
-    _reel('monopoly', 'MONOPOLY night recap.'),
-    _reel('chess', 'Chess Week: best move so far.'),
-    _reel('sifu', 'Double points run in Sifu.'),
+    HomeReelItem(
+      id: 'monopoly',
+      caption: 'MONOPOLY night recap',
+      poster: _art('reel_monopoly.jpg'),
+      gameArtwork: _art('reel_monopoly_icon.png'),
+      gameName: 'MONOPOLY',
+      studio: 'Marmalade Game',
+      viewLabel: '9.8K',
+      ctaLabel: 'Install · +520 pts',
+    ),
+    HomeReelItem(
+      id: 'chess',
+      caption: 'Chess Week: best move so far',
+      poster: _art('reel_chess.jpg'),
+      gameArtwork: _art('story_chess.png'),
+      gameName: 'Chess',
+      studio: 'Chess.com',
+      viewLabel: '12.4K',
+      ctaLabel: 'Install · +520 pts',
+    ),
+    HomeReelItem(
+      id: 'sifu',
+      caption: 'Double points run in Sifu',
+      poster: _art('reel_sifu.jpg'),
+      gameArtwork: _art('story_points.png'),
+      gameName: 'Sifu',
+      studio: 'Kepler Interactive',
+      viewLabel: '6.3K',
+      ctaLabel: 'Install · +520 pts',
+    ),
   ];
-
-  HomeReelItem _reel(String id, String caption) => HomeReelItem(
-    id: id,
-    caption: caption,
-    poster: _art('hero_background.jpg'),
-    gameArtwork: _art('hero_background.jpg'),
-    gameName: 'Clash Royale',
-    studio: 'Supercell',
-    viewLabel: '12.4k',
-    ctaLabel: 'Install · +520 pts',
-  );
 
   HomeStreak get _streak => const HomeStreak(
     description: 'Check in today and get 10 Coins.',

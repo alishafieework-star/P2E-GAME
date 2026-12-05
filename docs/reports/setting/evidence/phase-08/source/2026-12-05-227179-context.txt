@@ -1,0 +1,385 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/c8a4d77a-12a2-4ae1-9520-f5290c096e7e";
+const imgOutline = `${assetPathPrefix}/0372a.svg`;
+const imgStateActiveSizeRegular = `${assetPathPrefix}/eebd6.svg`;
+const imgStateNextSizeRegular = `${assetPathPrefix}/daf3f.svg`;
+const imgStateDoneSizeRegular = `${assetPathPrefix}/fa223.svg`;
+const imgCellularConnection = `${assetPathPrefix}/d29d8.svg`;
+const imgWifi = `${assetPathPrefix}/c540a.svg`;
+const imgVector = `${assetPathPrefix}/96959.svg`;
+const imgEllipse = `${assetPathPrefix}/11fc9.svg`;
+const imgEllipse1 = `${assetPathPrefix}/03ce4.svg`;
+const imgEllipse2 = `${assetPathPrefix}/fdb5e.svg`;
+const imgScrim = `${assetPathPrefix}/ecb15.svg`;
+const imgClose = `${assetPathPrefix}/a1202.svg`;
+const imgFlashOn = `${assetPathPrefix}/a3d1c.svg`;
+const imgCorner = `${assetPathPrefix}/7ea59.svg`;
+const imgCorner1 = `${assetPathPrefix}/bb255.svg`;
+const imgCorner2 = `${assetPathPrefix}/71dc9.svg`;
+const imgCorner3 = `${assetPathPrefix}/18b60.svg`;
+const imgPhotoLibrary = `${assetPathPrefix}/13305.svg`;
+const imgShutter = `${assetPathPrefix}/e4c7c.svg`;
+
+type IdCardProps = {
+  className?: string;
+  side?: "Back";
+};
+
+function IdCard({ className, side = "Back" }: IdCardProps) {
+  return (
+    <div className={className || "bg-[var(--surface-container\\/high,#262626)] h-[200px] overflow-clip relative rounded-[14px] shadow-[0px_8px_24px_0px_rgba(0,0,0,0.35)] w-[318px]"} data-node-id="23168:180758">
+      <div className="absolute bg-[var(--surface-container\/highest,#404040)] h-[14px] left-0 top-0 w-[318px]" data-node-id="23168:180762" data-name="Header" />
+      <div className="absolute h-[40px] left-[18px] overflow-clip top-[28px] w-[170px]" data-node-id="23168:180763" data-name="Barcode">
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-0 top-0 w-[4.5px]" data-node-id="23168:180764" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[6.5px] top-0 w-[1.5px]" data-node-id="23168:180765" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[10px] top-0 w-[3px]" data-node-id="23168:180766" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[15px] top-0 w-[1.5px]" data-node-id="23168:180767" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[18.5px] top-0 w-[4.5px]" data-node-id="23168:180768" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[25px] top-0 w-[3px]" data-node-id="23168:180769" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[30px] top-0 w-[1.5px]" data-node-id="23168:180770" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[33.5px] top-0 w-[1.5px]" data-node-id="23168:180771" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[37px] top-0 w-[3px]" data-node-id="23168:180772" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[42px] top-0 w-[4.5px]" data-node-id="23168:180773" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[48.5px] top-0 w-[1.5px]" data-node-id="23168:180774" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[52px] top-0 w-[3px]" data-node-id="23168:180775" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[57px] top-0 w-[1.5px]" data-node-id="23168:180776" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[60.5px] top-0 w-[4.5px]" data-node-id="23168:180777" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[67px] top-0 w-[1.5px]" data-node-id="23168:180778" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[70.5px] top-0 w-[3px]" data-node-id="23168:180779" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[75.5px] top-0 w-[3px]" data-node-id="23168:180780" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[80.5px] top-0 w-[1.5px]" data-node-id="23168:180781" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[84px] top-0 w-[4.5px]" data-node-id="23168:180782" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[90.5px] top-0 w-[1.5px]" data-node-id="23168:180783" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[94px] top-0 w-[1.5px]" data-node-id="23168:180784" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[97.5px] top-0 w-[3px]" data-node-id="23168:180785" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[102.5px] top-0 w-[1.5px]" data-node-id="23168:180786" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[106px] top-0 w-[4.5px]" data-node-id="23168:180787" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[112.5px] top-0 w-[3px]" data-node-id="23168:180788" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[117.5px] top-0 w-[1.5px]" data-node-id="23168:180789" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[121px] top-0 w-[3px]" data-node-id="23168:180790" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[126px] top-0 w-[1.5px]" data-node-id="23168:180791" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[129.5px] top-0 w-[1.5px]" data-node-id="23168:180792" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[133px] top-0 w-[4.5px]" data-node-id="23168:180793" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[139.5px] top-0 w-[3px]" data-node-id="23168:180794" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[144.5px] top-0 w-[1.5px]" data-node-id="23168:180795" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[148px] top-0 w-[3px]" data-node-id="23168:180796" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[153px] top-0 w-[4.5px]" data-node-id="23168:180797" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[159.5px] top-0 w-[1.5px]" data-node-id="23168:180798" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[163px] top-0 w-[1.5px]" data-node-id="23168:180799" data-name="Bar" />
+        <div className="absolute bg-[var(--on-surface\/variant,#737373)] h-[40px] left-[166.5px] top-0 w-[3px]" data-node-id="23168:180800" data-name="Bar" />
+      </div>
+      <div className="absolute left-[256px] size-[44px] top-[26px]" data-node-id="23168:180801" data-name="Outline">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline} />
+      </div>
+      <div className="absolute h-[8px] left-[18px] overflow-clip top-[140px] w-[282px]" data-node-id="23168:180802" data-name="MRZ 1">
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-0 rounded-[2px] top-0 w-[7px]" data-node-id="23168:180803" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[10px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180804" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[20px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180805" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[30px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180806" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[40px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180807" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[50px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180808" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[60px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180809" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[70px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180810" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[80px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180811" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[90px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180812" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[100px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180813" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[110px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180814" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[120px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180815" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[130px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180816" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[140px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180817" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[150px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180818" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[160px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180819" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[170px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180820" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[180px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180821" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[190px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180822" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[200px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180823" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[210px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180824" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[220px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180825" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[230px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180826" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[240px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180827" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[250px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180828" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[260px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180829" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[270px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180830" data-name="c" />
+      </div>
+      <div className="absolute h-[8px] left-[18px] overflow-clip top-[156px] w-[282px]" data-node-id="23168:180831" data-name="MRZ 2">
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-0 rounded-[2px] top-0 w-[7px]" data-node-id="23168:180832" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[10px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180833" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[20px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180834" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[30px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180835" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[40px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180836" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[50px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180837" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[60px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180838" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[70px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180839" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[80px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180840" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[90px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180841" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[100px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180842" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[110px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180843" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[120px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180844" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[130px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180845" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[140px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180846" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[150px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180847" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[160px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180848" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[170px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180849" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[180px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180850" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[190px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180851" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[200px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180852" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[210px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180853" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[220px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180854" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[230px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180855" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[240px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180856" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[250px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180857" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[260px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180858" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[270px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180859" data-name="c" />
+      </div>
+      <div className="absolute h-[8px] left-[18px] overflow-clip top-[172px] w-[282px]" data-node-id="23168:180860" data-name="MRZ 3">
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-0 rounded-[2px] top-0 w-[7px]" data-node-id="23168:180861" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[10px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180862" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[20px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180863" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[30px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180864" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[40px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180865" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[50px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180866" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[60px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180867" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[70px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180868" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[80px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180869" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[90px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180870" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[100px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180871" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[110px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180872" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[120px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180873" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[130px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180874" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[140px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180875" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[150px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180876" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[160px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180877" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[170px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180878" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[180px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180879" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[190px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180880" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[200px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180881" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[210px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180882" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[220px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180883" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[230px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180884" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[240px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180885" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[250px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180886" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[260px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180887" data-name="c" />
+        <div className="absolute bg-[var(--on-surface\/muted,#525252)] h-[8px] left-[270px] rounded-[2px] top-0 w-[7px]" data-node-id="23168:180888" data-name="c" />
+      </div>
+    </div>
+  );
+}
+
+type TourStepDotProps = {
+  className?: string;
+  size?: "Regular";
+  state?: "Active" | "Next" | "Done";
+};
+
+function TourStepDot({ className, size = "Regular", state = "Active" }: TourStepDotProps) {
+  const isDoneAndRegular = state === "Done" && size === "Regular";
+  const isNextAndRegular = state === "Next" && size === "Regular";
+  const isRegularAndIsNextOrDone = size === "Regular" && ["Next", "Done"].includes(state);
+  return (
+    <div className={className || `h-[0.01px] relative ${isRegularAndIsNextOrDone ? "w-[16px]" : "w-[20px]"}`} id={isDoneAndRegular ? "node-23168_177605" : isNextAndRegular ? "node-23168_177603" : "node-23168_177601"}>
+      <div className={`absolute ${isRegularAndIsNextOrDone ? "inset-[-2px_-12.5%_-1.99px_-12.5%]" : "inset-[-2px_-10%_-1.99px_-10%]"}`}>
+        <img alt="" className="block max-w-none size-full" src={isDoneAndRegular ? imgStateDoneSizeRegular : isNextAndRegular ? imgStateNextSizeRegular : imgStateActiveSizeRegular} />
+      </div>
+    </div>
+  );
+}
+
+type StepWizardProps = {
+  className?: string;
+  current?: "2";
+  steps?: "5";
+};
+
+function StepWizard({ className, current = "2", steps = "5" }: StepWizardProps) {
+  return (
+    <div className={className || "content-stretch flex gap-[6px] items-center py-[2px] relative w-[354px]"} data-node-id="23168:180423">
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" state="Done" />
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" />
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" state="Next" />
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" state="Next" />
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" state="Next" />
+    </div>
+  );
+}
+
+type IPhoneStatusBarProps = {
+  className?: string;
+  theme?: "Dark";
+};
+
+function IPhoneStatusBar({ className, theme = "Dark" }: IPhoneStatusBarProps) {
+  return (
+    <div className={className || "content-stretch flex flex-col h-[54px] items-center justify-center pt-[10px] relative w-[410px]"} data-node-id="23168:173669">
+      <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="23168:173670" data-name="Status Bar Frame">
+        <div className="content-stretch flex flex-[1_0_0] items-center min-w-px pl-[40px] pr-[6px] relative" data-node-id="23168:173671" data-name="Time">
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[17px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="23168:173672" style={{ fontVariationSettings: '"wdth" 100' }}>
+            9:41
+          </p>
+        </div>
+        <div className="h-[10px] relative shrink-0 w-[125px]" data-node-id="23168:173673" data-name="Dynamic Island Spacer" />
+        <div className="content-stretch flex flex-[1_0_0] gap-[10px] items-center justify-center min-w-px pl-[6px] pr-[16px] relative" data-node-id="23168:173674" data-name="Levels">
+          <div className="h-[12.226px] relative shrink-0 w-[19.2px]" data-node-id="23168:173675" data-name="Cellular Connection">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCellularConnection} />
+          </div>
+          <div className="h-[12.328px] relative shrink-0 w-[17.142px]" data-node-id="23168:173677" data-name="Wifi">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWifi} />
+          </div>
+          <div className="content-stretch flex flex-col items-center justify-center relative shrink-0" data-node-id="23168:173679" data-name="Battery">
+            <div className="h-[13px] relative shrink-0 w-[27.328px]" data-node-id="23168:173680" data-name="Vector">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function ProfileIdentityVerificationCameraBack() {
+  return (
+    <div className="bg-[var(--neutral\/950,#0a0a0a)] relative size-full" data-node-id="23168:227179" data-name="Profile - Identity verification · Camera · Back">
+      <div className="absolute bg-[var(--neutral\/950,#0a0a0a)] content-stretch flex flex-col h-[874px] items-center left-0 overflow-clip top-0 w-[402px]" data-node-id="23168:227180" data-name="Camera View">
+        <div className="absolute bg-gradient-to-b from-[#3d3833] inset-0 overflow-clip to-[#17171a]" data-node-id="I23168:227180;20634:159" data-name="Scene">
+          <div className="absolute h-[260px] left-[-80px] top-[520px] w-[360px]" data-node-id="I23168:227180;20634:160" data-name="Ellipse">
+            <div className="absolute inset-[-23.08%_-16.67%]">
+              <img alt="" className="block max-w-none size-full" src={imgEllipse} />
+            </div>
+          </div>
+          <div className="absolute h-[220px] left-[220px] top-[120px] w-[260px]" data-node-id="I23168:227180;20634:161" data-name="Ellipse">
+            <div className="absolute inset-[-27.27%_-23.08%]">
+              <img alt="" className="block max-w-none size-full" src={imgEllipse1} />
+            </div>
+          </div>
+          <div className="absolute h-[200px] left-[60px] top-[760px] w-[320px]" data-node-id="I23168:227180;20634:162" data-name="Ellipse">
+            <div className="absolute inset-[-30%_-18.75%]">
+              <img alt="" className="block max-w-none size-full" src={imgEllipse2} />
+            </div>
+          </div>
+        </div>
+        <div className="absolute h-[874px] left-0 top-0 w-[402px]" data-node-id="I23168:227180;20634:172" data-name="Scrim">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgScrim} />
+        </div>
+        <IPhoneStatusBar className="content-stretch flex flex-col h-[54px] items-center justify-center pt-[10px] relative shrink-0 w-full" />
+        <div className="content-stretch flex h-[56px] items-center justify-between px-[16px] py-[12px] relative shrink-0 w-full" data-node-id="I23168:227180;20634:181" data-name="Top Bar">
+          <div className="bg-[rgba(255,255,255,0.14)] content-stretch flex items-center justify-center relative rounded-[24px] shrink-0 size-[48px]" data-node-id="I23168:227180;20634:182" data-name="Close Button">
+            <div className="relative shrink-0 size-[24px]" data-node-id="I23168:227180;20634:183" data-name="Close">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgClose} />
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col gap-[2px] items-center relative shrink-0" data-node-id="I23168:227180;20634:184" data-name="Title">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227180;20634:185" data-name="Text Label">
+              <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[20px] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="I23168:227180;20634:186">
+                Back of national card
+              </p>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:227180;20634:187" data-name="Text Label">
+              <p className="[word-break:break-word] font-['Outfit:Medium'] font-medium leading-[14px] relative shrink-0 text-[12px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.48px] whitespace-nowrap" data-node-id="I23168:227180;20634:188">
+                Hold still · capturing
+              </p>
+            </div>
+          </div>
+          <div className="bg-[rgba(255,255,255,0.14)] content-stretch flex items-center justify-center relative rounded-[24px] shrink-0 size-[48px]" data-node-id="I23168:227180;20634:189" data-name="Flash On Button">
+            <div className="relative shrink-0 size-[24px]" data-node-id="I23168:227180;20634:190" data-name="Flash On">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFlashOn} />
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex items-center justify-center overflow-clip px-[24px] py-[8px] relative shrink-0 w-full" data-node-id="I23168:227180;20740:417" data-name="Wizard">
+          <StepWizard className="content-stretch flex flex-[1_0_0] gap-[6px] items-center min-w-px py-[2px] relative" />
+        </div>
+        <div className="content-stretch flex flex-[1_0_0] flex-col gap-[28px] items-center justify-center min-h-px overflow-clip relative w-full" data-node-id="I23168:227180;20740:416" data-name="Viewport">
+          <div className="h-[214px] relative shrink-0 w-[338px]" data-node-id="I23168:227180;20740:415" data-name="Guide Frame">
+            <IdCard className="absolute bg-[var(--surface-container\/high,#262626)] h-[200px] left-[10px] overflow-clip rounded-[14px] shadow-[0px_8px_24px_0px_rgba(0,0,0,0.35)] top-[7px] w-[318px]" />
+            <div className="absolute border-2 border-[var(--overlay\/white-90,rgba(255,255,255,0.9))] border-dashed h-[214px] left-0 opacity-90 rounded-[18px] top-0 w-[338px]" data-node-id="I23168:227180;20634:175" data-name="Guide" />
+            <div className="absolute left-0 size-[28px] top-0" data-node-id="I23168:227180;20634:176" data-name="Corner">
+              <div className="absolute inset-[-7.14%]">
+                <img alt="" className="block max-w-none size-full" src={imgCorner} />
+              </div>
+            </div>
+            <div className="absolute left-[310px] size-[28px] top-0" data-node-id="I23168:227180;20634:177" data-name="Corner">
+              <div className="absolute inset-[-7.14%]">
+                <img alt="" className="block max-w-none size-full" src={imgCorner1} />
+              </div>
+            </div>
+            <div className="absolute left-0 size-[28px] top-[186px]" data-node-id="I23168:227180;20634:178" data-name="Corner">
+              <div className="absolute inset-[-7.14%]">
+                <img alt="" className="block max-w-none size-full" src={imgCorner2} />
+              </div>
+            </div>
+            <div className="absolute left-[310px] size-[28px] top-[186px]" data-node-id="I23168:227180;20634:179" data-name="Corner">
+              <div className="absolute inset-[-7.14%]">
+                <img alt="" className="block max-w-none size-full" src={imgCorner3} />
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col gap-[6px] items-center px-[32px] relative shrink-0 w-full" data-node-id="I23168:227180;20634:191" data-name="Instruction">
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="I23168:227180;20634:192" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:SemiBold'] font-semibold leading-[24px] min-w-px relative text-[18px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.72px]" data-node-id="I23168:227180;20634:193">
+                Now turn the card over
+              </p>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="I23168:227180;20634:194" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[18px] min-w-px relative text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px]" data-node-id="I23168:227180;20634:195">
+                Keep the barcode sharp and the whole card in the frame
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex h-[72px] items-center justify-between px-[40px] py-[12px] relative shrink-0 w-full" data-node-id="I23168:227180;20634:196" data-name="Controls">
+          <div className="bg-[rgba(255,255,255,0.14)] content-stretch flex items-center justify-center relative rounded-[24px] shrink-0 size-[48px]" data-node-id="I23168:227180;20634:197" data-name="Photo Library Button">
+            <div className="relative shrink-0 size-[24px]" data-node-id="I23168:227180;20634:198" data-name="Photo Library">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPhotoLibrary} />
+            </div>
+          </div>
+          <div className="relative shrink-0 size-[72px]" data-node-id="I23168:227180;20634:199" data-name="Shutter">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgShutter} />
+          </div>
+          <div className="relative shrink-0 size-[48px]" data-node-id="I23168:227180;20634:201" data-name="Spacer" />
+        </div>
+        <div className="content-stretch flex items-center justify-center overflow-clip pb-[8px] pt-[21px] relative shrink-0 w-full" data-node-id="I23168:227180;20740:418" data-name="Home Indicator">
+          <div className="bg-[var(--on-surface\/emphasis,white)] h-[5px] relative rounded-[3px] shrink-0 w-[134px]" data-node-id="I23168:227180;20634:202" data-name="Home Bar" />
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: English/Baseline/Label-Medium: Font(family: "Outfit", style: SemiBold, size: 16, weight: 600, lineHeight: 20, letterSpacing: -4), English/Variant/Body-Small: Font(family: "Outfit", style: Medium, size: 12, weight: 500, lineHeight: 14, letterSpacing: -4), English/Baseline/Title-Small: Font(family: "Outfit", style: SemiBold, size: 18, weight: 600, lineHeight: 24, letterSpacing: -4), English/Variant/Body-Medium: Font(family: "Outfit", style: Medium, size: 14, weight: 500, lineHeight: 18, letterSpacing: -4).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Camera View
+**Node ID:** 23168:180894
+
+Full-screen verification camera · Document: ID-1 card frame with primary corner guides, gallery + shutter · Face: oval with live progress ring, auto capture.
+
+## iPhone - Status Bar
+**Node ID:** 23168:173668
+
+iOS status bar (time, signal, Wi-Fi, battery) in Dark and Light themes. Sits at the very top of every screen.
+
+## Outline
+**Node ID:** 23168:175578
+
+Outline icon set (Material Symbols, outline style). Pick the glyph with the Icon variant. Use for inactive, secondary and on-surface icons; pair with the Fill set for active states.
+
+## Step Wizard
+**Node ID:** 23168:180378
+
+Progress for multi-step flows (identity verification, physical card, delivery). Same segments as the tour tip step wizard: done and current in primary, next in grey. Place under the app bar, 24px side padding.
+
+## Tour Step Dot
+**Node ID:** 23168:177600
+
+One step marker inside Tour-Tip Show: Done and Active use Primary, Next uses Surface Container/High.
+
+## ID Card
+**Node ID:** 23168:180737
+
+National ID card illustration used on identity verification screens (camera guide, tips and photo check). Front shows photo, data lines, chip and number; Back shows barcode, fingerprint and MRZ dots.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

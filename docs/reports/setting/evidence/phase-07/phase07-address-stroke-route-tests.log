@@ -1,0 +1,91 @@
+00:00 +0: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart
+00:00 +0: Device inactivity Cancel and Back discard draft and preserve Devices scroll
+00:01 +1: Device inactivity lost-response Retry retains draft and confirms server assignment
+00:01 +2: Pending inactivity Save blocks duplicate submission, Cancel and Back
+00:01 +3: Inactivity server option changes retain valid draft and require replacing a removed choice
+00:01 +4: Withdrawal of inactivity editing while the Sheet is open disables choices and Save
+00:01 +5: Unwritable inactivity capability keeps its source row inactive
+00:01 +6: Account replacement retires the pending inactivity draft and leaves the new policy untouched
+00:02 +7: Inactivity provisional selector scrolls at en 1.0x
+00:02 +8: Inactivity provisional selector scrolls at en 2.0x
+00:02 +9: Inactivity provisional selector scrolls at fa 2.0x
+00:02 +10: An unanswered location completed after background cannot publish Me or Confirm
+00:02 +11: Me exists only after explicit location and clears on background/account replacement
+00:03 +12: Map camera movement retires Confirm before an old lookup can finish
+00:03 +13: Real raster renderer drives Map and independent Details preview through actual routes
+00:03 +14: Shop Delivery source selection and Add return preserve caller until explicit Continue
+00:04 +15: Shop Delivery selects an existing address without requiring a map renderer
+00:04 +16: Shop Delivery already-verified start shows selection and Back preserves parent
+00:04 +17: Shop Delivery ignores a Map address returned after account replacement
+00:04 +18: Delivery layout 320.0 en 1.0x
+00:05 +19: Delivery layout 320.0 en 2.0x
+00:05 +20: Delivery layout 320.0 fa 1.0x
+00:05 +21: Delivery layout 320.0 fa 2.0x
+00:05 +22: Delivery layout 402.0 en 1.0x
+00:05 +23: Delivery layout 402.0 en 2.0x
+00:05 +24: Delivery layout 402.0 fa 1.0x
+00:05 +25: Delivery layout 402.0 fa 2.0x
+00:06 +26: Map Manual action cancels a location request before opening its form
+00:06 +27: Map Back cancels a pending native-location port without accepting a point
+00:06 +28: Map Manual Save forwards the server address to its original caller
+00:06 +29: Map unavailable remains truthful and Manual Back restores the map caller
+00:06 +30: Map Confirm routes through backend Details and returns the saved typed address to caller
+00:06 +31: Map Search uses server matches, moves renderer, and zoom controls dispatch to it
+00:06 +32: Map new point rejects late old resolution and account replacement disposes renderer
+00:07 +33: Map location requests only on tap and denial keeps manual entry available
+00:07 +34: Map renderer failure Retry replaces the renderer and ignores its old callbacks
+00:07 +35: Map ready at320 2x keeps selected address readable in footer without callout overflow
+00:07 +36: Map list Add requires capability and Details Cancel restores selection
+00:07 +37: Map unavailable at320 2x rtl=false keeps Manual accessible
+00:07 +38: Map unavailable at320 2x rtl=true keeps Manual accessible
+00:07 +39: Details preview readiness, Retry, disposal and text correction
+00:07 +40: Details Edit map Cancel preserves draft and Confirm remains unsaved until Save
+00:08 +41: Details Edit map Manual Save forwards one confirmed address through its caller
+00:08 +42: Details draft survives same-account reload and clears on account replacement
+00:08 +43: Details changed point uses explicit mock readback and clears old dependent fields
+00:08 +44: Details Edit map rejects confirmation readback after account replacement
+00:08 +45: Hidden Map and Details preview retire immediately on account replacement
+00:08 +46: Address Details keeps normalized server point and returns the confirmed saved address
+00:09 +47: Details edited address clears obsolete point and foreign selection cannot resolve
+00:09 +48: Address Details at 320px 2x rtl=false keeps fields and keyboard Save scrollable
+00:09 +49: Address Details at 320px 2x rtl=true keeps fields and keyboard Save scrollable
+00:09 +50: Linked confirmed consent creates source success toast without changing account session
+00:09 +51: Linked disconnect drops stale completion on account replacement
+00:09 +52: Linked Accounts source page, choice draft and confirmed disconnect Retry
+00:09 +53: Linked Accounts 320px 2x and unavailable authorization en
+00:09 +54: Linked Accounts 320px 2x and unavailable authorization fa
+00:09 +55: Legal pre-authentication route returns without authenticating
+00:10 +56: Legal actual Settings and Menu callers retain tab and scroll on Back
+00:10 +57: real Profile routes and shared page motion reduced=false
+00:11 +58: real Profile routes and shared page motion reduced=true
+00:11 +59: Profile starts at the top for a replacement session
+00:11 +60: real Edit returns to Profile or Manage account and saves only on confirmation
+00:11 +61: Phase04 and Phase05 source hubs share Settings rows on the real router
+00:12 +62: Settings opens Language and the selection preview changes only inside its test frame
+00:12 +63: Devices confirms a single server session and sends current device to shared Log Out
+00:12 +64: Sound sliders persist locally and reset on the real Settings route
+00:12 +65: Sound Expand renders source row geometry and Back chrome
+00:13 +66: Sound haptics choices persist, dismiss safely and reset
+00:13 +67: Sound processing switches persist coupled choices and Reset
+00:13 +68: Sound playback switches persist and Reset restores source policy
+00:13 +69: Privacy caller, draft Cancel, server failure Retry and switches
+00:13 +70: Privacy pending write cannot lock or overwrite replacement account
+00:14 +71: Privacy module order and row presence follow server composition
+00:14 +72: Privacy full source canvas retains all source groups
+00:14 +73: Privacy compact 2x remains scrollable en
+00:14 +74: Privacy compact 2x remains scrollable fa
+00:14 +75: Address list and manual input save through server with lost-response Retry
+00:14 +76: Address manual keyboard and 2x layout en
+00:14 +77: Address manual keyboard and 2x layout fa
+00:14 +78: Address draft disappears on account replacement while save is pending
+00:15 +79: Settings arms account-scoped replay through the real router
+00:15 +80: Appearance persists its motion choice and applies it through the real app root
+00:15 +81: Two-step routes show password keyboard, and confirmed turn-off keeps the original page
+00:16 +82: Devices full source canvas includes every session and policy
+00:16 +83: Settings full source canvas retains all groups and footer actions
+00:16 +84: Settings/Security destinations remain reachable at compact 2x en
+00:16 +85: Settings/Security destinations remain reachable at compact 2x fa
+00:16 +86: real Invite QR preserves the page and restores its scroll and menu
+00:16 +87: Phase03 real routes on a tablet medium-portrait
+00:17 +88: Phase03 real routes on a tablet expanded-landscape
+00:17 +89: All tests passed!

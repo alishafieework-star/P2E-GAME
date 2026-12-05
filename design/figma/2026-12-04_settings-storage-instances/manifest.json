@@ -1,0 +1,28 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "fileLabel": "MY-P2E Copy",
+  "date": "2026-12-04",
+  "scope": "Bounded EN Dark Storage donut facts, D-229/D-231/D-317; not a complete DS snapshot or LATEST replacement",
+  "readOnly": true,
+  "sourceFrame": "23168:228178",
+  "sourceNode": "23168:228186",
+  "ellipseNodes": [
+    "23168:228187",
+    "23168:228188",
+    "23168:228189",
+    "23168:228190",
+    "23168:228191"
+  ],
+  "evidence": "docs/reports/setting/evidence/phase-09/source/23168-228178-context.txt",
+  "rawFacts": "geometry.json",
+  "generatorInput": "appearance.json",
+  "generator": "tool/tokens/generate_settings_profile_instances.cjs",
+  "originalSnapshotsChanged": false,
+  "latestChanged": false,
+  "newRuntimeSvgAssets": 0,
+  "light": "deferred pending source twin",
+  "sha256": {
+    "geometry.json": "fbebb56a7e64ecdd90b5badc2f5a8c6e9f0eee7bbaee22ea2bf8e36630dbd603",
+    "appearance.json": "d8f11a0402aa3966acf1a20e1f8fd574b86fd8fc36e1e569f3163aa89a1ca46d"
+  }
+}

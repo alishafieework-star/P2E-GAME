@@ -1,0 +1,13 @@
+Performing Streamed Install
+adb.exe: failed to install build/app/outputs/apk/debug/app-debug.apk: Failure [INSTALL_FAILED_UPDATE_INCOMPATIBLE: Existing package ir.mci.mygame.p2e signatures do not match newer version; ignoring!]
+
+Signer #1 certificate SHA-256 digest: ce9f7b8fa862b1f48364001fce79f217bc5b62360b3a1e29d253e7b4c22e410f
+
+Algorithm : SHA256
+Hash      : D80FA364FCA8EA6970B1BE2028642AEFB871D8DB3C17A80644C4626D8EDE931B
+
+
+Performing Streamed Install
+Success
+d80fa364fca8ea6970b1be2028642aefb871d8db3c17a80644c4626d8ede931b  /data/app/~~td5UGrYbF4_0y1jFIWjqkA==/ir.mci.mygame.p2e-7NgFY4mWvCjoQnTiZyAv1g==/base.apk
+Starting: Intent { cmp=ir.mci.mygame.p2e/.MainActivity }

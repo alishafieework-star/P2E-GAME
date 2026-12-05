@@ -1,0 +1,8 @@
+00:00 +0: loading D:/projects/My-Game/test/shared/preferences/device_game_audio_test.dart
+00:00 +0: failed restoration never exposes a guessed effective gain and explicit reload recovers
+00:00 +1: per-game gain never bypasses global mute or changes Menu
+00:00 +2: serialized updates persist separately and use-global removes only selected game
+00:00 +3: write failure retains confirmed state and unchanged Retry works
+00:00 +4: corrupt saved entries are rejected without corrupting valid game settings
+00:00 +5: effective output waits for restoration, updates only selected ID and stays device-local
+00:00 +6: All tests passed!

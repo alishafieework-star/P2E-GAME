@@ -1,0 +1,59 @@
+{
+  "locale": "en",
+  "textScale": 1.0,
+  "sourceFrame": "23168:224956",
+  "scope": "actual My games destination with reference safe-area insets",
+  "runtimeGeometry": {
+    "gameRow": [
+      16.0,
+      246.0,
+      370.0,
+      88.0
+    ],
+    "category": [
+      104.0,
+      282.0,
+      42.61201095581055,
+      14.0
+    ],
+    "rating": [
+      155.6920084953308,
+      282.0,
+      16.655990600585938,
+      14.0
+    ],
+    "ratingStar": [
+      174.34799909591675,
+      283.0,
+      12.0,
+      12.0
+    ],
+    "sizeSeparator": [
+      190.34799909591675,
+      282.0,
+      1.0799975395202637,
+      14.0
+    ],
+    "size": [
+      195.427996635437,
+      282.0,
+      35.784000396728516,
+      14.0
+    ],
+    "bookmarkHint": [
+      72.0,
+      412.0,
+      262.0,
+      40.0
+    ]
+  },
+  "incomplete": [
+    "P03-SVG-04 original unread artwork",
+    "system status and navigation indicators",
+    "full-frame raster acceptance"
+  ],
+  "width": 402,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

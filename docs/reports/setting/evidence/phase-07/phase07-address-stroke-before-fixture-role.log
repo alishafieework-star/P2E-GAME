@@ -1,0 +1,18 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart
+test/features/player_profile/address_input_source_states_test.dart:33:43: Error: The getter 'surface' isn't defined for the type 'SkinRoleValues'.
+ - 'SkinRoleValues' is from 'package:p2e_design_system/src/tokens/generated/skin_roles.g.dart' ('packages/design_system/lib/src/tokens/generated/skin_roles.g.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'surface'.
+                  color: productSkin.dark.surface,
+                                          ^^^^^^^
+00:00 +0 -1: loading D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: test/features/player_profile/address_input_source_states_test.dart:33:43: Error: The getter 'surface' isn't defined for the type 'SkinRoleValues'.
+   - 'SkinRoleValues' is from 'package:p2e_design_system/src/tokens/generated/skin_roles.g.dart' ('packages/design_system/lib/src/tokens/generated/skin_roles.g.dart').
+  Try correcting the name to the name of an existing getter, or defining a getter or field named 'surface'.
+                    color: productSkin.dark.surface,
+                                            ^^^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: loading D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart

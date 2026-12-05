@@ -1,0 +1,74 @@
+<frame id="23168:224394" name="Play stats" x="0" y="616" width="402" height="365">
+  <frame id="23168:224395" name="Section Title" x="16" y="16" width="370" height="23">
+    <text id="23168:224396" name="Play stats" x="0" y="0" width="370" height="23" />
+  </frame>
+  <frame id="23168:224397" name="Range" x="16" y="51" width="279" height="34">
+    <frame id="23168:224398" name="Chip · This week" x="0" y="0" width="89" height="34">
+      <frame id="23168:224399" name="Text Label" x="14" y="8" width="61" height="18">
+        <text id="23168:224400" name="This week" x="0" y="0" width="61" height="18" />
+      </frame>
+    </frame>
+    <frame id="23168:224401" name="Chip · This month" x="97" y="0" width="98" height="34">
+      <frame id="23168:224402" name="Text Label" x="14" y="8" width="70" height="18">
+        <text id="23168:224403" name="This month" x="0" y="0" width="70" height="18" />
+      </frame>
+    </frame>
+    <frame id="23168:224404" name="Chip · All time" x="203" y="0" width="76" height="34">
+      <frame id="23168:224405" name="Text Label" x="14" y="8" width="48" height="18">
+        <text id="23168:224406" name="All time" x="0" y="0" width="48" height="18" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="23168:224407" name="Time by category" x="16" y="97" width="370" height="172">
+    <frame id="23168:224408" name="Rings" x="16" y="16" width="140" height="140">
+      <ellipse id="23168:224409" name="Track · Action" x="0" y="0" width="140" height="140" />
+      <ellipse id="23168:224410" name="Action" x="0" y="0" width="140" height="140" />
+      <ellipse id="23168:224411" name="Track · Puzzle" x="12" y="12" width="116" height="116" />
+      <ellipse id="23168:224412" name="Puzzle" x="12" y="12" width="116" height="116" />
+      <ellipse id="23168:224413" name="Track · Sports" x="24" y="24" width="92" height="92" />
+      <ellipse id="23168:224414" name="Sports" x="24" y="24" width="92" height="92" />
+      <ellipse id="23168:224415" name="Track · Casual" x="36" y="36" width="68" height="68" />
+      <ellipse id="23168:224416" name="Casual" x="36" y="36" width="68" height="68" />
+      <frame id="23168:224417" name="Center" x="54" y="55" width="33" height="31">
+        <text id="23168:224418" name="12.5h" x="0" y="0" width="33" height="18" />
+        <text id="23168:224419" name="total" x="6" y="18" width="21" height="13" />
+      </frame>
+    </frame>
+    <frame id="23168:224420" name="Legend" x="172" y="35" width="182" height="102">
+      <frame id="23168:224421" name="Action" x="0" y="0" width="182" height="18">
+        <rounded-rectangle id="23168:224422" name="Rectangle" x="0" y="5" width="14" height="8" />
+        <text id="23168:224423" name="Action" x="22" y="0" width="108" height="18" />
+        <text id="23168:224424" name="4h 45m" x="138" y="1" width="44" height="16" />
+      </frame>
+      <frame id="23168:224425" name="Puzzle" x="0" y="28" width="182" height="18">
+        <rounded-rectangle id="23168:224426" name="Rectangle" x="0" y="5" width="14" height="8" />
+        <text id="23168:224427" name="Puzzle" x="22" y="0" width="106" height="18" />
+        <text id="23168:224428" name="3h 00m" x="136" y="1" width="46" height="16" />
+      </frame>
+      <frame id="23168:224429" name="Sports" x="0" y="56" width="182" height="18">
+        <rounded-rectangle id="23168:224430" name="Rectangle" x="0" y="5" width="14" height="8" />
+        <text id="23168:224431" name="Sports" x="22" y="0" width="108" height="18" />
+        <text id="23168:224432" name="2h 30m" x="138" y="1" width="44" height="16" />
+      </frame>
+      <frame id="23168:224433" name="Casual" x="0" y="84" width="182" height="18">
+        <rounded-rectangle id="23168:224434" name="Rectangle" x="0" y="5" width="14" height="8" />
+        <text id="23168:224435" name="Casual" x="22" y="0" width="112" height="18" />
+        <text id="23168:224436" name="2h 15m" x="142" y="1" width="40" height="16" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="23168:224437" name="Highlights" x="16" y="281" width="370" height="68">
+    <frame id="23168:224438" name="Games played" x="0" y="0" width="118" height="68">
+      <text id="23168:224439" name="9" x="53.5" y="14" width="11" height="23" />
+      <text id="23168:224440" name="Games played" x="20.5" y="39" width="77" height="15" />
+    </frame>
+    <frame id="23168:224441" name="Win rate" x="126" y="0" width="118" height="68">
+      <text id="23168:224442" name="58%" x="42.5" y="14" width="33" height="23" />
+      <text id="23168:224443" name="Win rate" x="36" y="39" width="46" height="15" />
+    </frame>
+    <frame id="23168:224444" name="Best streak" x="252" y="0" width="118" height="68">
+      <text id="23168:224445" name="6 days" x="32.5" y="14" width="53" height="23" />
+      <text id="23168:224446" name="Best streak" x="29" y="39" width="60" height="15" />
+    </frame>
+  </frame>
+</frame>

@@ -1,0 +1,344 @@
+{
+  "checkedAt": "2026-12-04T17:33:02.7513692Z",
+  "verification": {
+    "decision": "D-314/D-315/D-316",
+    "date": "2026-12-04",
+    "status": "PARALLEL_FINAL_WAVE_STARTED_SOURCE_AND_INITIAL_FOUNDATIONS_VERIFIED",
+    "phases": [
+      "08",
+      "09",
+      "10"
+    ],
+    "priority": "primary; earlier-phase repairs when necessary",
+    "figmaAccess": "READ_ONLY",
+    "sourceFrames": 33,
+    "sourceCounts": {
+      "10": 7,
+      "08": 17,
+      "09": 9
+    },
+    "phase08": {
+      "strictFeedbackModelImplemented": true,
+      "feedbackTests": 5,
+      "introMotionSpecified": false,
+      "phaseGate": "IN_PROGRESS",
+      "motionAuthority": "D-315 owner brief",
+      "finalAnimationImplemented": false,
+      "actualServerOrCameraBound": false,
+      "physicalPoseOrder": [
+        "centre",
+        "left",
+        "right"
+      ],
+      "motionPlan": "settings-phase-08-face-check-motion-plan.md"
+    },
+    "phase09": {
+      "chartMotion": "D-315 approved560ms shared motion",
+      "partialFailureAndRetryVerified": true,
+      "contentBytesMeasured": true,
+      "allStorageCategoriesRegistered": false,
+      "phaseGate": "IN_PROGRESS",
+      "cacheOwnerTests": 8,
+      "conditionalPerKeyDeletionImplemented": true,
+      "liveStorageScreenBound": false,
+      "firstMeasuredOwner": "current-account downloadable game-detail JSON only",
+      "usageAccessNativeVerified": false,
+      "bookmarksAndEssentialStateProtected": true
+    },
+    "phase10": {
+      "legacyRetirementComplete": false,
+      "activatedInLiveSettings": false,
+      "sourceReasonSurfaceImplemented": true,
+      "sourceComparisonInspected": true,
+      "surfaceTests": 2,
+      "compact1x2xRenderedAndInspected": true,
+      "phaseGate": "IN_PROGRESS",
+      "sourceVisualAccepted": false,
+      "completeChallengeDeletionFlowImplemented": false
+    },
+    "checks": {
+      "initialExitReason": "Seven brace-only lint infos; all1867 tests passed",
+      "ds": 625,
+      "formatSourceFiles": 1123,
+      "root": 1867,
+      "finalFocusedAfterBraces": 25,
+      "rootTestRunnerExit": 0,
+      "viewer": 38,
+      "initialCombinedRootCheckExit": 1,
+      "finalAnalysisClean": true,
+      "rootExistingSkips": 10,
+      "focused": 25,
+      "buildPassed": true,
+      "generatedAgentCheck": 36,
+      "focusedOverlap": "5 face-feedback +8 cache +2 reason surface +10 existing durable logout cases",
+      "architecturePassed": true,
+      "formatChanges": 0
+    },
+    "productionLivenessOrDeletionServiceClaimed": false,
+    "nativeFinalWaveFlowsVerified": false,
+    "newDsWidgets": 0,
+    "newTokens": 0,
+    "newIcons": 0,
+    "newGoldenBaselines": 0,
+    "newLightCreated": false,
+    "persianReleased": false,
+    "earlierPhaseGatesWaived": false,
+    "fullGoalComplete": false,
+    "commitOrPush": false,
+    "evidence": [
+      "evidence/phase-10/phase10-final-wave-root-tests.log",
+      "evidence/phase-10/phase10-final-wave-final-focused-tests.log",
+      "evidence/phase-10/phase10-final-wave-analysis.log",
+      "evidence/phase-10/phase10-final-wave-source-inventory.json",
+      "evidence/phase-10/phase10-final-wave-ordinary-apk.json"
+    ]
+  },
+  "ordinaryApk": {
+    "reasonScreenActivation": "isolated verified composition only, live deletion entry unchanged pending full challenge flow",
+    "device": "emulator-5554",
+    "buildAndInstallVerified": true,
+    "installedSha256": "3627806e36be5eca7c26b9f241e0bf91ce800416ae22bce93aad2f555ac40375",
+    "checkedAt": "2026-12-04T17:30:35.7083979Z",
+    "applicationDataCleared": false,
+    "permissionsUnchanged": true,
+    "nativeFinalWaveFlowsVerified": false,
+    "currentOrdinarySha256": "3627806e36be5eca7c26b9f241e0bf91ce800416ae22bce93aad2f555ac40375",
+    "api": 36,
+    "cameraAndUsageAccessVerified": false,
+    "previousOrdinarySha256": "75e502695d64ce5d59b3819f601ca695f4dd88ce3b4818b1334b9b94ecf82cce"
+  },
+  "sourceSha256": {
+    "prd": "2CD1AF9C28FD4DD6C89643465A5336EBB19B8784B1F4E47562BBC979E0EAF4A9",
+    "audit": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+    "phase08Plan": "158D037AD054940C440E4F2AB20AEE4F415098C4D50B166122FB4DC950F654F0",
+    "phase07Report": "9AE7DA75C670F7C503A33BC495E1EDBA519E34150926A10616C4E5359CFDC42B"
+  },
+  "tests": {
+    "root": "phase10-final-wave-root-tests.log",
+    "format": "phase10-final-wave-format.log",
+    "build": "phase10-final-wave-build.log",
+    "agents": "phase10-final-wave-agent-sync.log",
+    "viewer": "phase10-final-wave-viewer-tests.log",
+    "analysis": [
+      "phase10-final-wave-analysis.log",
+      "phase10-final-wave-ds-analysis.log",
+      "phase10-final-wave-viewer-analysis.log"
+    ],
+    "focused": "phase10-final-wave-final-focused-tests.log",
+    "ds": "phase10-final-wave-ds-tests.log",
+    "architecture": "phase10-final-wave-architecture.log"
+  },
+  "sourceReasonComparison": {
+    "residual": "low heavier-looking text raster, not accepted",
+    "crop": [
+      0,
+      54,
+      402,
+      808
+    ],
+    "runtime": "runtime/phase10-deletion-reason-1x.png",
+    "source": "source/23168-229193.png",
+    "comparison": "runtime/phase10-deletion-reason-comparison.png",
+    "phaseGate": "IN_PROGRESS",
+    "left": "Figma",
+    "inspected": true,
+    "right": "Flutter"
+  },
+  "history": {
+    "identityFix": "invalid camelCase logical ids replaced with kebab-case; original failure retained",
+    "colorSymbolFix": "incorrect existing color symbol corrected to onPrimary; compile failure retained",
+    "noNativeFinalWavePassInferred": true,
+    "lintFix": "seven brace-only infos repaired after complete green root tests; final analysis and25 focused tests pass"
+  },
+  "storageRingFollowup": {
+    "decision": "D-317",
+    "date": "2026-12-04",
+    "ownerSpecifiedColorOrder": [
+      "blue",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "delegatedFinalCategory": "gray Other",
+    "categoryOrder": [
+      "gamesData",
+      "reelsAndVideos",
+      "images",
+      "cache",
+      "other"
+    ],
+    "status": "SCREEN_ADOPTED_PARTIAL_REAL_CACHE_BINDING_NATIVE_AND_FINAL_FIDELITY_PENDING",
+    "duration": "existing approved560ms total",
+    "timing": "existing easing; actual angular shares partition the reveal budget",
+    "measurements": "all five categories explicitly measured; unknown rejected",
+    "zeroSlices": "skipped",
+    "reducedMotion": "final progress immediately",
+    "rebuildAndScroll": "do not restart mounted-page entrance",
+    "laterData": "actual controller retargets current visible sweeps and layout, including mid-entrance",
+    "focusedTests": 11,
+    "analysisClean": true,
+    "newTimingLiteral": false,
+    "paintedChartImplemented": true,
+    "nativeVisualAccepted": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-09/phase09-storage-sequential-motion-tests.log",
+      "evidence/phase-09/phase09-storage-sequential-motion-analysis.log",
+      "evidence/phase-09/phase09-storage-ring-widget-tests.log",
+      "evidence/phase-09/phase09-storage-ring-root-tests.log",
+      "evidence/phase-09/phase09-storage-ring-analysis.log",
+      "evidence/phase-09/phase09-storage-ring-ds-tests.log",
+      "evidence/phase-09/phase09-storage-ring-viewer-tests.log",
+      "evidence/phase-09/phase09-storage-ring-architecture.log",
+      "evidence/phase-09/phase09-storage-ring-format.log",
+      "evidence/phase-09/phase09-storage-ring-agent-sync.log"
+    ],
+    "controllerLifecycleVerified": true,
+    "liveScreenActivated": true,
+    "sourceComparison": "runtime/phase09-storage-ring-source-comparison.png; left Figma/right Flutter; center slot omitted",
+    "fullChecks": {
+      "rootPassed": 1878,
+      "rootExistingSkips": 10,
+      "dsPassed": 625,
+      "viewerPassed": 38,
+      "analysesClean": 3,
+      "architecturePassed": true,
+      "formattedFiles": 1119,
+      "formatChanges": 0,
+      "agentFilesChecked": 36,
+      "tokenGeneratorCheck": true,
+      "nativeCheck": false
+    }
+  },
+  "storageScreenMigration": {
+    "decision": "D-318",
+    "date": "2026-12-04",
+    "status": "PRODUCT_ROUTES_AND_FIRST_REAL_CACHE_OWNER_BOUND_POLICIES_MEDIA_NATIVE_AND_FINAL_VISUAL_PENDING",
+    "routes": [
+      "/account/data-storage",
+      "/account/storage-usage"
+    ],
+    "sourceFrames": [
+      "23168:228010",
+      "23168:228054",
+      "23168:228098",
+      "23168:228178"
+    ],
+    "sourceFlows": [
+      "23168:229868",
+      "23168:229843"
+    ],
+    "layer": "Layer3 feature screens/summary/category; reused Layer2 groups/chrome and DS controls",
+    "newPublicDsWidgets": 0,
+    "newOriginalSvgs": 10,
+    "verifiedArtworkEntries": 152,
+    "liveScreenActivated": true,
+    "registeredMeasuredCategories": [
+      "cache: current-account downloadable game-detail JSON only"
+    ],
+    "unknownCategories": [
+      "gamesData",
+      "reelsAndVideos",
+      "images",
+      "other"
+    ],
+    "completeChartRequiresFiveMeasurements": true,
+    "selectedCleanupBound": true,
+    "actualFileUiDeletionVerified": true,
+    "protectedDataPreserved": [
+      "bookmarks",
+      "game/save/progress",
+      "wallet",
+      "session",
+      "pending",
+      "other-account game file"
+    ],
+    "actualAfterMeasurement": true,
+    "partialRetry": true,
+    "singleFlight": true,
+    "staleScopeGuard": true,
+    "inMemoryReadInvalidation": "current game-details repository/read providers after actual deletion; no bookmark/save invalidation",
+    "sourceBackAndScrollVerified": true,
+    "rapidTapCoalescingVerified": true,
+    "completedEntranceSurvivesRetry": true,
+    "sourceAccess": "strictly read-only",
+    "light": "deferred; direct entry uses only existing neutral unavailable host",
+    "focusedTests": {
+      "controller": 6,
+      "ringMath": 5,
+      "ringWidget": 6,
+      "actualCache": 8,
+      "total": 34,
+      "screens": 9
+    },
+    "checks": {
+      "viewerPassed": 38,
+      "dsPassed": 625,
+      "analysesClean": 3,
+      "formattedFiles": 1125,
+      "generatorsChecked": true,
+      "architecture": true,
+      "formatChanges": 0,
+      "rootExistingSkips": 10,
+      "rootPassed": 1903,
+      "agentFilesChecked": 36
+    },
+    "build": {
+      "ordinaryDebug": true,
+      "sha256": "3b3dd4af7bafef85773bd2e443b6076046510794a9a594714fc117940c944733",
+      "nativeVerified": false,
+      "deviceInstallPerformed": false
+    },
+    "visual": {
+      "sourceComparisonInspected": true,
+      "approved": false,
+      "residuals": [
+        "unavailable device capacity line/bar",
+        "unapplied policy/data usage values and controls",
+        "existing low text raster residual"
+      ],
+      "evidence": [
+        "runtime/phase09-storage-page-source-comparison.png",
+        "runtime/phase09-data-storage-page-source-comparison.png",
+        "runtime/phase09-storage-page-2x.png",
+        "runtime/phase09-storage-page-2x-after-clear.png",
+        "runtime/phase09-data-storage-page-2x-scrolled.png"
+      ]
+    },
+    "remaining": [
+      "native/full-app capacity",
+      "media/image/reel/temp owners",
+      "automatic download/data saver/retention/max-size policy and enforcement",
+      "Data usage continuation",
+      "Responsible play usage/limit/break/native/iOS",
+      "final source/native acceptance"
+    ],
+    "evidence": [
+      "evidence/phase-09/phase09-storage-screen-focused-tests.log",
+      "evidence/phase-09/phase09-storage-screen-root-tests.log",
+      "evidence/phase-09/phase09-storage-screen-build.log",
+      "evidence/phase-09/phase09-storage-screen-analysis.log",
+      "evidence/phase-09/phase09-storage-screen-ds-tests.log",
+      "evidence/phase-09/phase09-storage-screen-viewer-tests.log",
+      "evidence/phase-09/phase09-storage-screen-format.log",
+      "evidence/phase-09/phase09-storage-screen-architecture.log",
+      "evidence/phase-09/phase09-storage-screen-agent-sync.log"
+    ],
+    "phaseGate": "IN_PROGRESS",
+    "phasePassClaimed": false,
+    "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+    "prdSha256": "D20937440EA74F064A335BC2A355C0229717D960F7C1874EC9698FC3A2758A53",
+    "reportSha256": "6366B6630892EDA46A38C9E725FF5E2A83A8A5AF0C5EE779A71F9A464043BEC8",
+    "accessibleTotalVerified": true,
+    "ownedFixtureCleanup": "phase09-storage-screen-fixture-cleanup.json: exact empty interrupted fixture removed after parent/time/content checks; no recursive deletion"
+  },
+  "latestDeletionIncrement": {
+    "decision": "D-319",
+    "date": "2026-12-05",
+    "coverage": "phase10-deletion-coverage.json",
+    "nativeVerdict": "phase10-deletion-native-verdict.json",
+    "ordinaryApk": "phase10-deletion-ordinary-apk.json",
+    "status": "SOURCE_DARK_FLOW_AND_BOUNDED_ANDROID_HTTP_ROOT_TEARDOWN_VERIFIED_FINAL_GATES_PENDING",
+    "phasePass": false
+  }
+}

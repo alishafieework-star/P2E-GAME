@@ -1,0 +1,349 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/5b8d9d48-3994-4856-ba44-e292c40a92ec";
+const imgFill = `${assetPathPrefix}/1471c.svg`;
+const imgOutline = `${assetPathPrefix}/63885.svg`;
+const imgFill1 = `${assetPathPrefix}/a3650.svg`;
+const imgOutline1 = `${assetPathPrefix}/ca2a7.svg`;
+const imgHomeSlider = `${assetPathPrefix}/3853f.svg`;
+
+type MediumFillButtonProps = {
+  className?: string;
+  button?: "Filled" | "Text";
+  fillIcon?: boolean;
+  icon?: boolean;
+  label?: string;
+  outlineIcon?: boolean;
+};
+
+function MediumFillButton({ className, button = "Filled", fillIcon = true, icon = true, label = "Text Label", outlineIcon = true }: MediumFillButtonProps) {
+  const isFilled = button === "Filled";
+  const isText = button === "Text";
+  return (
+    <div className={className || `content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] w-[330px] ${isText ? "" : String.raw`bg-[var(--palette\/primary,#00a6f4)]`}`} id={isText ? "node-23168_176164" : "node-23168_176146"}>
+      {isFilled && icon && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="23168:176147" data-name="Icon (Optional)">
+          {fillIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176148" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+            </div>
+          )}
+          {outlineIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176149" data-name="Outline">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline} />
+            </div>
+          )}
+        </div>
+      )}
+      {isFilled && (
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:176150" data-name="Text Label">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--palette\/on-primary,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176151">
+            <p className="leading-[20px]" dir="auto">
+              {label}
+            </p>
+          </div>
+        </div>
+      )}
+      {isText && icon && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="23168:176165" data-name="Icon (Optional)">
+          {fillIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176166" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+            </div>
+          )}
+          {outlineIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176167" data-name="Outline">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline1} />
+            </div>
+          )}
+        </div>
+      )}
+      {isText && (
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:176168" data-name="Text Label">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176169">
+            <p className="leading-[20px]" dir="auto">
+              {label}
+            </p>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default function Sheet() {
+  return (
+    <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-col gap-[16px] items-center justify-center pb-[8px] pt-[12px] px-[24px] relative rounded-tl-[24px] rounded-tr-[24px] size-full" data-node-id="23168:225622" data-name="Sheet">
+      <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="23168:225623" data-name="Grabber Row">
+        <div className="bg-[var(--on-surface\/muted,#525252)] h-[4px] relative rounded-[2px] shrink-0 w-[40px]" data-node-id="23168:225624" data-name="Grabber" />
+      </div>
+      <div className="content-stretch flex items-center relative shrink-0" data-node-id="23168:225625" data-name="Sheet Title">
+        <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[28px] relative shrink-0 text-[22px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.88px] whitespace-nowrap" data-node-id="23168:225626">
+          Your invite QR
+        </p>
+      </div>
+      <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="23168:225627" data-name="Sheet Text">
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[18px] min-w-px relative text-[14px] text-[color:var(--on-surface\/variant,#737373)] text-center tracking-[-0.56px]" data-node-id="23168:225628">
+          Friends scan it with their phone camera to join you.
+        </p>
+      </div>
+      <div className="bg-[var(--alpha\/white,white)] overflow-clip relative rounded-[20px] shrink-0 size-[238px]" data-node-id="23168:225629" data-name="QR Code">
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14px] rounded-[16.8px] size-[58.8px] top-[14px]" data-node-id="23168:225630" data-name="Rectangle" />
+        <div className="absolute bg-[var(--alpha\/white,white)] left-[22.4px] rounded-[11.76px] size-[42px] top-[22.4px]" data-node-id="23168:225631" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[30.8px] rounded-[7.56px] size-[25.2px] top-[30.8px]" data-node-id="23168:225632" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.2px] rounded-[16.8px] size-[58.8px] top-[14px]" data-node-id="23168:225633" data-name="Rectangle" />
+        <div className="absolute bg-[var(--alpha\/white,white)] left-[173.6px] rounded-[11.76px] size-[42px] top-[22.4px]" data-node-id="23168:225634" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[182px] rounded-[7.56px] size-[25.2px] top-[30.8px]" data-node-id="23168:225635" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14px] rounded-[16.8px] size-[58.8px] top-[165.2px]" data-node-id="23168:225636" data-name="Rectangle" />
+        <div className="absolute bg-[var(--alpha\/white,white)] left-[22.4px] rounded-[11.76px] size-[42px] top-[173.6px]" data-node-id="23168:225637" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[30.8px] rounded-[7.56px] size-[25.2px] top-[182px]" data-node-id="23168:225638" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[14.5px]" data-node-id="23168:225639" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[14.5px]" data-node-id="23168:225640" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[14.5px]" data-node-id="23168:225641" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[14.5px]" data-node-id="23168:225642" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[81.7px] rounded-[2.94px] size-[7.4px] top-[22.9px]" data-node-id="23168:225643" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[22.9px]" data-node-id="23168:225644" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[22.9px]" data-node-id="23168:225645" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[22.9px]" data-node-id="23168:225646" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[22.9px]" data-node-id="23168:225647" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[31.3px]" data-node-id="23168:225648" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[31.3px]" data-node-id="23168:225649" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[31.3px]" data-node-id="23168:225650" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[31.3px]" data-node-id="23168:225651" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[81.7px] rounded-[2.94px] size-[7.4px] top-[39.7px]" data-node-id="23168:225652" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[39.7px]" data-node-id="23168:225653" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[39.7px]" data-node-id="23168:225654" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[39.7px]" data-node-id="23168:225655" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[39.7px]" data-node-id="23168:225656" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[39.7px]" data-node-id="23168:225657" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[48.1px]" data-node-id="23168:225658" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[48.1px]" data-node-id="23168:225659" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[48.1px]" data-node-id="23168:225660" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[48.1px]" data-node-id="23168:225661" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[48.1px]" data-node-id="23168:225662" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[48.1px]" data-node-id="23168:225663" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[56.5px]" data-node-id="23168:225664" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[56.5px]" data-node-id="23168:225665" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[56.5px]" data-node-id="23168:225666" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[56.5px]" data-node-id="23168:225667" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[81.7px] rounded-[2.94px] size-[7.4px] top-[64.9px]" data-node-id="23168:225668" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[64.9px]" data-node-id="23168:225669" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[64.9px]" data-node-id="23168:225670" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[64.9px]" data-node-id="23168:225671" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[64.9px]" data-node-id="23168:225672" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[64.9px]" data-node-id="23168:225673" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[73.3px]" data-node-id="23168:225674" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[73.3px]" data-node-id="23168:225675" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[73.3px]" data-node-id="23168:225676" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[73.3px]" data-node-id="23168:225677" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[73.3px]" data-node-id="23168:225678" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[73.3px]" data-node-id="23168:225679" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225680" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225681" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225682" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225683" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225684" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225685" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225686" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225687" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[174.1px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225688" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225689" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[199.3px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225690" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[81.7px]" data-node-id="23168:225691" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[39.7px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225692" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[64.9px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225693" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[73.3px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225694" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[81.7px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225695" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225696" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225697" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225698" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[157.3px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225699" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225700" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[199.3px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225701" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[90.1px]" data-node-id="23168:225702" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225703" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[31.3px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225704" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[39.7px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225705" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[48.1px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225706" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[56.5px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225707" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[73.3px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225708" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[81.7px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225709" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225710" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225711" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225712" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225713" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225714" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225715" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225716" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[182.5px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225717" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[98.5px]" data-node-id="23168:225718" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225719" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[22.9px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225720" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[39.7px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225721" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[48.1px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225722" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[56.5px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225723" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[64.9px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225724" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[73.3px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225725" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225726" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225727" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225728" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225729" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225730" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[106.9px]" data-node-id="23168:225731" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[81.7px] rounded-[2.94px] size-[7.4px] top-[115.3px]" data-node-id="23168:225732" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[115.3px]" data-node-id="23168:225733" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[115.3px]" data-node-id="23168:225734" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[157.3px] rounded-[2.94px] size-[7.4px] top-[115.3px]" data-node-id="23168:225735" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[182.5px] rounded-[2.94px] size-[7.4px] top-[115.3px]" data-node-id="23168:225736" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[115.3px]" data-node-id="23168:225737" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225738" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[31.3px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225739" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[39.7px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225740" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[56.5px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225741" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[64.9px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225742" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225743" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225744" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225745" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225746" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225747" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225748" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[182.5px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225749" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225750" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[199.3px] rounded-[2.94px] size-[7.4px] top-[123.7px]" data-node-id="23168:225751" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225752" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[22.9px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225753" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[39.7px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225754" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[48.1px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225755" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[64.9px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225756" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[73.3px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225757" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[81.7px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225758" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225759" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225760" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225761" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225762" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225763" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[157.3px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225764" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225765" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225766" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[207.7px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225767" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[132.1px]" data-node-id="23168:225768" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225769" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[39.7px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225770" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[73.3px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225771" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225772" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225773" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225774" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225775" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[157.3px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225776" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225777" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[174.1px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225778" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[182.5px] rounded-[2.94px] size-[7.4px] top-[140.5px]" data-node-id="23168:225779" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225780" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[31.3px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225781" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[64.9px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225782" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[73.3px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225783" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225784" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225785" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[157.3px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225786" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225787" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[174.1px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225788" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[182.5px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225789" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[148.9px]" data-node-id="23168:225790" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[157.3px]" data-node-id="23168:225791" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[157.3px]" data-node-id="23168:225792" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[157.3px]" data-node-id="23168:225793" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[157.3px]" data-node-id="23168:225794" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[157.3px]" data-node-id="23168:225795" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[157.3px]" data-node-id="23168:225796" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[157.3px]" data-node-id="23168:225797" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[157.3px] rounded-[2.94px] size-[7.4px] top-[157.3px]" data-node-id="23168:225798" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[199.3px] rounded-[2.94px] size-[7.4px] top-[157.3px]" data-node-id="23168:225799" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[157.3px]" data-node-id="23168:225800" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[165.7px]" data-node-id="23168:225801" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[165.7px]" data-node-id="23168:225802" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[165.7px]" data-node-id="23168:225803" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[157.3px] rounded-[2.94px] size-[7.4px] top-[165.7px]" data-node-id="23168:225804" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[165.7px]" data-node-id="23168:225805" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[182.5px] rounded-[2.94px] size-[7.4px] top-[165.7px]" data-node-id="23168:225806" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[165.7px]" data-node-id="23168:225807" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[207.7px] rounded-[2.94px] size-[7.4px] top-[165.7px]" data-node-id="23168:225808" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[165.7px]" data-node-id="23168:225809" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[81.7px] rounded-[2.94px] size-[7.4px] top-[174.1px]" data-node-id="23168:225810" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[174.1px]" data-node-id="23168:225811" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[174.1px]" data-node-id="23168:225812" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[174.1px]" data-node-id="23168:225813" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[174.1px]" data-node-id="23168:225814" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[199.3px] rounded-[2.94px] size-[7.4px] top-[174.1px]" data-node-id="23168:225815" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[174.1px]" data-node-id="23168:225816" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[182.5px]" data-node-id="23168:225817" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[182.5px]" data-node-id="23168:225818" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[182.5px]" data-node-id="23168:225819" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[182.5px]" data-node-id="23168:225820" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[157.3px] rounded-[2.94px] size-[7.4px] top-[182.5px]" data-node-id="23168:225821" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[182.5px]" data-node-id="23168:225822" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[174.1px] rounded-[2.94px] size-[7.4px] top-[182.5px]" data-node-id="23168:225823" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[182.5px] rounded-[2.94px] size-[7.4px] top-[182.5px]" data-node-id="23168:225824" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[182.5px]" data-node-id="23168:225825" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225826" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225827" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225828" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225829" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225830" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225831" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225832" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225833" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[157.3px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225834" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225835" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[174.1px] rounded-[2.94px] size-[7.4px] top-[190.9px]" data-node-id="23168:225836" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[81.7px] rounded-[2.94px] size-[7.4px] top-[199.3px]" data-node-id="23168:225837" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[199.3px]" data-node-id="23168:225838" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[199.3px]" data-node-id="23168:225839" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[199.3px]" data-node-id="23168:225840" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[199.3px]" data-node-id="23168:225841" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[182.5px] rounded-[2.94px] size-[7.4px] top-[199.3px]" data-node-id="23168:225842" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[199.3px]" data-node-id="23168:225843" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[199.3px]" data-node-id="23168:225844" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[90.1px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225845" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225846" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[115.3px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225847" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[123.7px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225848" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[132.1px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225849" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225850" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225851" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[165.7px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225852" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[174.1px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225853" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225854" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[207.7px] rounded-[2.94px] size-[7.4px] top-[207.7px]" data-node-id="23168:225855" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[81.7px] rounded-[2.94px] size-[7.4px] top-[216.1px]" data-node-id="23168:225856" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[106.9px] rounded-[2.94px] size-[7.4px] top-[216.1px]" data-node-id="23168:225857" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.94px] size-[7.4px] top-[216.1px]" data-node-id="23168:225858" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[148.9px] rounded-[2.94px] size-[7.4px] top-[216.1px]" data-node-id="23168:225859" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[157.3px] rounded-[2.94px] size-[7.4px] top-[216.1px]" data-node-id="23168:225860" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[190.9px] rounded-[2.94px] size-[7.4px] top-[216.1px]" data-node-id="23168:225861" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[199.3px] rounded-[2.94px] size-[7.4px] top-[216.1px]" data-node-id="23168:225862" data-name="Rectangle" />
+        <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[216.1px] rounded-[2.94px] size-[7.4px] top-[216.1px]" data-node-id="23168:225863" data-name="Rectangle" />
+      </div>
+      <div className="content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0 w-full" data-node-id="23168:225864" data-name="CTA">
+        <MediumFillButton className="bg-[var(--palette\/primary,#00a6f4)] content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] shrink-0 w-full" icon={false} label="Share" />
+        <MediumFillButton button="Text" className="content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] shrink-0 w-full" icon={false} label="Save image" />
+      </div>
+      <div className="h-[12px] relative shrink-0 w-full" data-node-id="23168:225867" data-name="Home Slider">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHomeSlider} />
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: English/Baseline/Title-Large: Font(family: "Outfit", style: SemiBold, size: 22, weight: 600, lineHeight: 28, letterSpacing: -4), English/Variant/Body-Medium: Font(family: "Outfit", style: Medium, size: 14, weight: 500, lineHeight: 18, letterSpacing: -4), English/Baseline/Button-Medium: Font(family: "Outfit", style: SemiBold, size: 16, weight: 600, lineHeight: 20, letterSpacing: -4).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Medium Fill Button
+**Node ID:** 23168:176145
+
+Medium full-width button (46 px tall). The default primary CTA at the bottom of screens and sheets. Style with Button; toggle Icon and choose Fill or Outline icon.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

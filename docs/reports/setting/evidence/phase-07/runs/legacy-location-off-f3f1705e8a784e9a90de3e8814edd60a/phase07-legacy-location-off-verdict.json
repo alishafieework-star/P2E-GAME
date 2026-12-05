@@ -1,0 +1,63 @@
+{
+  "permissionsUnchanged": false,
+  "api": 28,
+  "device": "emulator-5556",
+  "hostOrdinarySha256": "75e502695d64ce5d59b3819f601ca695f4dd88ce3b4818b1334b9b94ecf82cce",
+  "permissionUiObserved": false,
+  "iosVerified": false,
+  "providersRestored": "",
+  "providersAfterTest": "",
+  "failure": null,
+  "deviceOrdinarySha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "ownedAppFocusSamples": 8,
+  "runnerPassed": false,
+  "appOpsChanged": false,
+  "capturesExported": true,
+  "nativeScenarioPassed": true,
+  "hostOrdinaryRestored": false,
+  "permissionBefore": {
+    "READ_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    }
+  },
+  "permissionAfter": null,
+  "execution": {
+    "run": "f3f1705e8a784e9a90de3e8814edd60a",
+    "servicesDisabledAndRetryVerified": true,
+    "noNativeMeOrConfirmAfterFailure": true,
+    "searchAndManualRemainAvailable": true,
+    "manualAuthenticatedSaveAndReadBack": true,
+    "manualCoordinateAndSelectionRemainAbsent": true,
+    "originalCallerAndSessionPreserved": true,
+    "sourceGroupedSavedCardRendered": true,
+    "captureCount": 3,
+    "productionProviderVerified": false,
+    "iosVerified": false
+  },
+  "providersBefore": "gps",
+  "ownedCapturesRemoved": true,
+  "productionProviderVerified": false,
+  "testProviderAdded": false,
+  "nativeExit": 0,
+  "phaseGate": "IN_PROGRESS",
+  "applicationDataCleared": false,
+  "finalVisualAccepted": false,
+  "permissionGrantCommand": "NONE",
+  "cleanupFailure": "Original provider list/native switch not restored",
+  "run": "f3f1705e8a784e9a90de3e8814edd60a",
+  "nativeSwitchRestored": false,
+  "deviceOrdinaryRestored": false
+}

@@ -1,0 +1,25 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\platform\identity_camera_operations.dart:11:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\platform\identity_camera_operations.dart:13:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:116:11 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:165:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:177:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:184:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:192:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:199:7 - curly_braces_in_flow_control_structures
+warning - Returning a 'Future' without 'await' inside a try block. Try adding an 'await' - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:218:7 - unawaited_return_in_try_block
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:221:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:235:7 - curly_braces_in_flow_control_structures
+warning - Returning a 'Future' without 'await' inside a try block. Try adding an 'await' - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:268:7 - unawaited_return_in_try_block
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:271:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:286:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:290:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:308:11 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:314:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:331:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:334:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:353:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_document_capture_controller.dart:361:9 - curly_braces_in_flow_control_structures
+
+21 issues found. (ran in 15.8s)

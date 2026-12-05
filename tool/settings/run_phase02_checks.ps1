@@ -22,8 +22,11 @@ function Invoke-PhaseCheck([string]$Name, [string]$Directory, [string[]]$Argumen
     arguments=$Arguments; log=$log; seconds=([DateTime]::UtcNow-$started).TotalSeconds })
   Write-Output "$Name exit=$result"
 }
-Push-Location $settingsRepository
-try { $settingsSourceFiles = & rg --files lib l10n packages/design_system/lib apps/design_system_viewer/lib } finally { Pop-Location }
+$settingsSourceFiles = @(foreach($settingsSourceRoot in @('lib','l10n','packages/design_system/lib','apps/design_system_viewer/lib')) {
+  Get-ChildItem -LiteralPath (Join-Path $settingsRepository $settingsSourceRoot) -Recurse -File |
+    Where-Object { $_.Extension -in @('.dart','.arb') } |
+    ForEach-Object { $_.FullName.Substring($settingsRepository.Length + 1) }
+})
 $settingsHashes = @($settingsSourceFiles | ForEach-Object {
   @{ path=$_; sha256=(Get-FileHash -LiteralPath (Join-Path $settingsRepository $_) -Algorithm SHA256).Hash }
 })
@@ -35,6 +38,16 @@ foreach ($app in $settingsApps) {
   $settingsTestArgs = @($settingsFlutter,'--no-version-check','--suppress-analytics','test','--no-pub','--reporter','expanded')
   if ($IsolateRunner) { $settingsTestArgs += '--experimental-faster-testing' }
   Invoke-PhaseCheck "test-$($app.name)" $app.dir $settingsTestArgs
+}
+if($DeviceId -eq 'auto') {
+  $settingsAdb = if($env:ANDROID_HOME) {Join-Path $env:ANDROID_HOME 'platform-tools/adb.exe'} else {'adb.exe'}
+  $settingsDeviceOutput = & $settingsAdb devices 2>&1
+  $settingsDeviceOutput | Set-Content -LiteralPath (Join-Path $settingsRun 'device-discovery.log') -Encoding utf8
+  $settingsAttached = @($settingsDeviceOutput | ForEach-Object { if("$_" -match '^(\S+)\s+device\s*$') {$Matches[1]} })
+  if($settingsAttached.Count -eq 1) { $DeviceId = $settingsAttached[0] } else {
+    $DeviceId = ''
+    Write-Output 'Native device check NOT_RUN: connect exactly one authorized Android device/emulator or supply -DeviceId explicitly.'
+  }
 }
 if($DeviceId) {
   Invoke-PhaseCheck 'native-device' '.' @($settingsFlutter,'--no-version-check','--suppress-analytics','test','--no-pub','integration_test/settings_phase02_native_cleanup_test.dart','-d',$DeviceId,'--reporter','expanded')

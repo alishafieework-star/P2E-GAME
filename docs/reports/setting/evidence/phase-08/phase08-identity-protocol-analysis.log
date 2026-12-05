@@ -1,0 +1,42 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:57:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:63:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:115:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:121:11 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:136:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:143:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:147:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:150:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:153:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:207:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:214:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:221:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:243:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\auth\src\data\fake\identity_verification_api.dart:248:9 - curly_braces_in_flow_control_structures
+  error - A value of type 'Object' can't be returned from the function 'wire' because it has a return type of 'String' - lib\features\player_profile\src\domain\identity_verification.dart:17:22 - return_of_invalid_type
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:49:5 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:56:5 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:59:5 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:117:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:123:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:126:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:143:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:148:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:152:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:213:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:217:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:227:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:231:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:234:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:237:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:240:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:243:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\identity_verification.dart:245:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_verification_controller.dart:142:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_verification_controller.dart:148:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_verification_controller.dart:165:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_verification_controller.dart:174:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_verification_controller.dart:245:9 - curly_braces_in_flow_control_structures
+
+38 issues found. (ran in 14.8s)

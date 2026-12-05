@@ -1,0 +1,44 @@
+00:00 +0: loading D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart
+00:00 +0: confirmed disk receipt reopens without auth replay; pushFailure=false
+00:00 +1: confirmed disk receipt reopens without auth replay; pushFailure=true
+00:00 +2: corrupt startup receipt cannot clear credentials, cache or call the server
+00:30 +2 -1: corrupt startup receipt cannot clear credentials, cache or call the server [E]
+  TimeoutException after 0:00:30.000000: Test timed out after 30 seconds. See https://pub.dev/packages/test#timeouts
+  dart:isolate  _RawReceivePort._handleMessage
+  
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Instance of 'Future<void>'>
+     Which: threw StateError:<Bad state: The provider FutureProvider<void>#3ae9b was disposed during loading state, yet no value could be emitted.>
+            stack package:riverpod/src/core/element.dart 341:70                  ElementWithFuture.dispose
+                  package:riverpod/src/core/provider_container.dart 1317:15      ProviderContainer._dispose
+                  package:riverpod/src/core/provider_container.dart 1335:21      ProviderContainer.dispose
+                  test\app\lifecycle\confirmed_logout_recovery_test.dart 124:15  _Host.close
+                  ===== asynchronous gap ===========================
+                  dart:async                                                     _Completer.completeError
+                  package:riverpod/src/core/element.dart 341:19                  ElementWithFuture.dispose
+                  package:riverpod/src/core/provider_container.dart 1317:15      ProviderContainer._dispose
+                  package:riverpod/src/core/provider_container.dart 1335:21      ProviderContainer.dispose
+                  test\app\lifecycle\confirmed_logout_recovery_test.dart 124:15  _Host.close
+                  
+            which is not an instance of 'FormatException'
+  
+  package:matcher                                                expectLater
+  package:flutter_test/src/widget_tester.dart 507:8              expectLater
+  test\app\lifecycle\confirmed_logout_recovery_test.dart 255:11  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                     _CustomZone.registerUnaryCallback
+  test\app\lifecycle\confirmed_logout_recovery_test.dart 243:32  main.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                     _CustomZone.registerUnaryCallback
+  test\app\lifecycle\confirmed_logout_recovery_test.dart 232:5   main.<fn>
+  
+00:30 +2 -1: new verified login to the same user keeps its fresh cache and active financial projection
+00:30 +3 -1: receipt write failure stops teardown; same-lifecycle Retry never logs out twice
+00:30 +4 -1: receipt removal failure after clear remains locally retryable
+00:30 +5 -1: restart preserves newer credentials; duringCleanup=false
+00:30 +6 -1: restart preserves newer credentials; duringCleanup=true
+00:30 +7 -1: strict record parsing and write-once retries reject conflicting metadata
+00:30 +8 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: corrupt startup receipt cannot clear credentials, cache or call the server

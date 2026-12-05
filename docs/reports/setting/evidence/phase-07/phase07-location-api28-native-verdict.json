@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "entrypoint": "lib/main.dart",
+  "hostSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "forcedForeground": false,
+  "device": "emulator-5556",
+  "androidApi": 28,
+  "androidRelease": "9",
+  "androidAbi": "x86_64",
+  "expectedApi": 28,
+  "accuracyFixture": "Precise",
+  "permissionFixture": "pre-granted owned Android emulator; no OS permission UI action",
+  "before": {
+    "ACCESS_COARSE_LOCATION": false,
+    "ACCESS_FINE_LOCATION": false
+  },
+  "after": {
+    "ACCESS_COARSE_LOCATION": false,
+    "ACCESS_FINE_LOCATION": false
+  },
+  "beforeFlags": {
+    "ACCESS_COARSE_LOCATION": "",
+    "ACCESS_FINE_LOCATION": ""
+  },
+  "afterFlags": {
+    "ACCESS_COARSE_LOCATION": "",
+    "ACCESS_FINE_LOCATION": ""
+  },
+  "coarseOnlySamples": 0,
+  "fineGrantedSamples": 17,
+  "nativeAcquisitionPassed": true,
+  "permissionPromptAcceptance": "NOT_RUN",
+  "systemLocationSwitchChanged": false,
+  "testProviderAdded": false,
+  "emulatorFix": "public development fixture"
+}

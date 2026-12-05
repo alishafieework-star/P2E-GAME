@@ -1,0 +1,98 @@
+00:00 +0: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/inactivity_policy_test.dart: Supported month values/order are server-owned; malformed or unsupported policy is rejected
+00:00 +1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity Cancel and Back discard draft and preserve Devices scroll
+00:00 +2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity Cancel and Back discard draft and preserve Devices scroll
+00:00 +3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity Cancel and Back discard draft and preserve Devices scroll
+00:00 +4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity Cancel and Back discard draft and preserve Devices scroll
+00:00 +5: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity Cancel and Back discard draft and preserve Devices scroll
+00:00 +6: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity Cancel and Back discard draft and preserve Devices scroll
+00:00 +7: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity Cancel and Back discard draft and preserve Devices scroll
+00:00 +8: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity Cancel and Back discard draft and preserve Devices scroll
+00:01 +9: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity lost-response Retry retains draft and confirms server assignment
+00:01 +10: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Pending inactivity Save blocks duplicate submission, Cancel and Back
+00:01 +11: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Inactivity server option changes retain valid draft and require replacing a removed choice
+00:01 +12: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Unwritable inactivity capability keeps its source row inactive
+00:02 +13: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Account replacement retires the pending inactivity draft and leaves the new policy untouched
+00:02 +14: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Inactivity provisional selector scrolls at en 1.0x
+00:02 +15: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Inactivity provisional selector scrolls at en 2.0x
+00:02 +16: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Inactivity provisional selector scrolls at fa 2.0x
+00:02 +17: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: An unanswered location completed after background cannot publish Me or Confirm
+00:03 +18: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Me exists only after explicit location and clears on background/account replacement
+00:03 +19: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map camera movement retires Confirm before an old lookup can finish
+00:03 +20: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Real raster renderer drives Map and independent Details preview through actual routes
+00:04 +21: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery source selection and Add return preserve caller until explicit Continue
+00:05 +22: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery selects an existing address without requiring a map renderer
+00:05 +23: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery already-verified start shows selection and Back preserves parent
+00:05 +24: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery ignores a Map address returned after account replacement
+00:06 +25: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 en 1.0x
+00:06 +26: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 en 2.0x
+00:06 +27: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 fa 1.0x
+00:06 +28: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 fa 2.0x
+00:06 +29: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 en 1.0x
+00:07 +30: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 en 2.0x
+00:07 +31: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 fa 1.0x
+00:07 +32: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 fa 2.0x
+00:07 +33: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Manual action cancels a location request before opening its form
+00:07 +34: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Back cancels a pending native-location port without accepting a point
+00:07 +35: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Manual Save forwards the server address to its original caller
+00:07 +36: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable remains truthful and Manual Back restores the map caller
+00:08 +37: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Confirm routes through backend Details and returns the saved typed address to caller
+00:08 +38: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Search uses server matches, moves renderer, and zoom controls dispatch to it
+00:08 +39: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map new point rejects late old resolution and account replacement disposes renderer
+00:08 +40: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map location requests only on tap and denial keeps manual entry available
+00:08 +41: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map renderer failure Retry replaces the renderer and ignores its old callbacks
+00:08 +42: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map ready at320 2x keeps selected address readable in footer without callout overflow
+00:08 +43: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map list Add requires capability and Details Cancel restores selection
+00:09 +44: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable at320 2x rtl=false keeps Manual accessible
+00:09 +45: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable at320 2x rtl=true keeps Manual accessible
+00:09 +46: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details preview readiness, Retry, disposal and text correction
+00:09 +47: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details Edit map Cancel preserves draft and Confirm remains unsaved until Save
+00:09 +48: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details Edit map Manual Save forwards one confirmed address through its caller
+00:09 +49: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details draft survives same-account reload and clears on account replacement
+00:09 +50: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details changed point uses explicit mock readback and clears old dependent fields
+00:10 +51: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details Edit map rejects confirmation readback after account replacement
+00:10 +52: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Hidden Map and Details preview retire immediately on account replacement
+00:10 +53: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address Details keeps normalized server point and returns the confirmed saved address
+00:10 +54: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details edited address clears obsolete point and foreign selection cannot resolve
+00:10 +55: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address Details at 320px 2x rtl=false keeps fields and keyboard Save scrollable
+00:10 +56: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address Details at 320px 2x rtl=true keeps fields and keyboard Save scrollable
+00:10 +57: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked confirmed consent creates source success toast without changing account session
+00:11 +58: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked disconnect drops stale completion on account replacement
+00:11 +59: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked Accounts source page, choice draft and confirmed disconnect Retry
+00:11 +60: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked Accounts 320px 2x and unavailable authorization en
+00:11 +61: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked Accounts 320px 2x and unavailable authorization fa
+00:11 +62: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Legal pre-authentication route returns without authenticating
+00:11 +63: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Legal actual Settings and Menu callers retain tab and scroll on Back
+00:11 +64: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:12 +65: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=true
+00:13 +66: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Profile starts at the top for a replacement session
+00:13 +67: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Edit returns to Profile or Manage account and saves only on confirmation
+00:13 +68: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase04 and Phase05 source hubs share Settings rows on the real router
+00:13 +69: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings opens Language and the selection preview changes only inside its test frame
+00:13 +70: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices confirms a single server session and sends current device to shared Log Out
+00:14 +71: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound sliders persist locally and reset on the real Settings route
+00:14 +72: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound Expand renders source row geometry and Back chrome
+00:14 +73: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound haptics choices persist, dismiss safely and reset
+00:14 +74: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound processing switches persist coupled choices and Reset
+00:15 +75: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound playback switches persist and Reset restores source policy
+00:15 +76: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy caller, draft Cancel, server failure Retry and switches
+00:15 +77: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy pending write cannot lock or overwrite replacement account
+00:15 +78: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy module order and row presence follow server composition
+00:16 +79: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy full source canvas retains all source groups
+00:16 +80: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy compact 2x remains scrollable en
+00:16 +81: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy compact 2x remains scrollable fa
+00:16 +82: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address list and manual input save through server with lost-response Retry
+00:16 +83: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address manual keyboard and 2x layout en
+00:16 +84: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address manual keyboard and 2x layout fa
+00:16 +85: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address draft disappears on account replacement while save is pending
+00:16 +86: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings arms account-scoped replay through the real router
+00:16 +87: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Appearance persists its motion choice and applies it through the real app root
+00:17 +88: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Two-step routes show password keyboard, and confirmed turn-off keeps the original page
+00:17 +89: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices full source canvas includes every session and policy
+00:17 +90: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings full source canvas retains all groups and footer actions
+00:17 +91: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x en
+00:18 +92: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x fa
+00:18 +93: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Invite QR preserves the page and restores its scroll and menu
+00:18 +94: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet medium-portrait
+00:18 +95: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+00:19 +96: All tests passed!

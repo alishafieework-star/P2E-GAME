@@ -1,0 +1,5 @@
+Analyzing 2 items...                                            
+
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\features\player_profile\src\presentation\player_hub_screen.dart:95:45 - use_build_context_synchronously
+
+1 issue found. (ran in 36.6s)

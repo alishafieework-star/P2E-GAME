@@ -46,8 +46,12 @@ String _login(String phone) {
 final class _WebCleanup implements WebViewDataCleanup {
   _WebCleanup(this.events);
   final List<String> events;
+  bool fail = false;
   @override
-  Future<void> clear() async => events.add('web');
+  Future<void> clear() async {
+    events.add('web');
+    if (fail) throw StateError('Controlled native cleanup failure');
+  }
 }
 
 final class _Host {
@@ -56,6 +60,7 @@ final class _Host {
   final cache = MemoryJsonStore(), recovery = MemoryJsonStore();
   final events = <String>[];
   final clients = <DevSessionHttpClient>[];
+  late final webCleanup = _WebCleanup(events);
   late final ProviderContainer container;
   late final IoJsonTransport active;
   late final DevSessionIdentity first;
@@ -88,7 +93,7 @@ final class _Host {
       gameBookmarkStoreProvider.overrideWithValue(
         JsonGameBookmarkStore(MemoryJsonStore()),
       ),
-      webViewDataCleanupProvider.overrideWithValue(_WebCleanup(events)),
+      webViewDataCleanupProvider.overrideWithValue(webCleanup),
     ];
     container = ProviderContainer(
       overrides: {for (final override in overrides) override.origin: override}
@@ -246,8 +251,64 @@ void main() {
     expect(await journal.references(h.first.id), ['payment-one']);
   });
 
+  test('confirmed logout retries only local cleanup and does not resend revoked-session logout', () async {
+    DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
+    final h = await host();
+    await h.load();
+    expect(await h.container.read(accountLogoutPreflightProvider)!(), isTrue);
+    var logoutRequests = 0;
+    h.backend.beforeResponse = (_, uri) async {
+      if (uri.path == '/auth/session/logout') logoutRequests++;
+    };
+    h.webCleanup.fail = true;
+    final logout = h.container.read(accountMenuLogoutProvider)!;
+    await expectLater(logout(), throwsStateError);
+    expect(logoutRequests, 1);
+    expect(h.container.read(accountLogoutCleanupProvider), isTrue);
+    expect(h.container.read(sessionControllerProvider), SessionStatus.signedIn);
+    await expectLater(logout(), throwsStateError);
+    expect(logoutRequests, 1);
+    h.webCleanup.fail = false;
+    await logout();
+    expect(logoutRequests, 1);
+    expect(h.container.read(accountLogoutCleanupProvider), isFalse);
+    expect(
+      h.container.read(sessionControllerProvider),
+      SessionStatus.signedOut,
+    );
+    expect(
+      await h.container
+          .read(pendingOperationJournalProvider)
+          .references(h.first.id),
+      ['payment-one'],
+    );
+  });
+
+  test('cleanup Retry cannot erase credentials installed by an independent newer session', () async {
+    final h = await host();
+    await h.load();
+    h.webCleanup.fail = true;
+    final logout = h.container.read(accountMenuLogoutProvider)!;
+    await expectLater(logout(), throwsStateError);
+    final replacement = MemorySessionCookieStore();
+    await replacement.writeAll({
+      _base.host: {'AuthToken': _login(_second)},
+    });
+    await h.active.adoptDevelopmentSession(
+      _base,
+      replacement,
+      canCommit: () => true,
+    );
+    h.webCleanup.fail = false;
+    await expectLater(logout(), throwsA(isA<UnauthorizedFailure>()));
+    expect(
+      (await HttpDevSessionClient(h.active, _base).current()).contact,
+      _second,
+    );
+  });
+
   testWidgets(
-    'actual destination closes Switch Sheet exactly once after its own scope commit',
+    'actual destination reaches Home after its own verified account-switch commit',
     (tester) async {
       final h = await host();
       await h.load();
@@ -259,6 +320,7 @@ void main() {
       final router = GoRouter(
         initialLocation: '/account',
         routes: [
+          GoRoute(path: '/home', builder: (_, _) => const SizedBox.expand()),
           GoRoute(path: '/account', builder: (_, _) => const SizedBox.expand()),
           GoRoute(
             path: '/account/switch',
@@ -291,7 +353,7 @@ void main() {
       await tester.tap(find.text(firstContact));
       await tester.pumpAndSettle();
       expect(h.container.read(sessionScopeProvider).userId, h.first.id);
-      expect(router.routeInformationProvider.value.uri.path, '/account');
+      expect(router.routeInformationProvider.value.uri.path, '/home');
       expect(find.byType(AccountSwitcherSheet), findsNothing);
       expect(tester.takeException(), isNull);
     },

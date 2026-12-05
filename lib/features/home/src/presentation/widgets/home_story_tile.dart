@@ -21,7 +21,10 @@ class HomeStoryTile extends StatelessWidget {
     required this.ringSegments,
     required this.onPressed,
     this.liveLabel,
-  });
+  }) : assert(
+         ringSegments >= 1 && ringSegments <= 10,
+         'Story rings cover 1 to 10 segments.',
+       );
 
   final String elementId, title;
   final ImageProvider artwork;
@@ -50,7 +53,11 @@ class HomeStoryTile extends StatelessWidget {
                   CustomPaint(
                     size: const Size.square(HomeTokens.v2StoryRing),
                     painter: _StoryRingPainter(
-                      color: roles.color('Rose/500'),
+                      colors: [
+                        roles.color('Action/Accent'),
+                        HomePaints.storyRingMid,
+                        roles.color('Rose/500'),
+                      ],
                       segments: ringSegments,
                     ),
                   ),
@@ -127,34 +134,38 @@ class _LiveTag extends StatelessWidget {
 }
 
 class _StoryRingPainter extends CustomPainter {
-  const _StoryRingPainter({required this.color, required this.segments});
+  const _StoryRingPainter({required this.colors, required this.segments});
 
-  final Color color;
+  final List<Color> colors;
   final int segments;
 
   @override
   void paint(Canvas canvas, Size size) {
     final stroke = HomeTokens.v2StoryRingStroke;
-    final rect = (Offset.zero & size).deflate(stroke / 2);
+    final bounds = Offset.zero & size;
+    final rect = bounds.deflate(stroke / 2);
     final paint = Paint()
-      ..color = color
       ..style = PaintingStyle.stroke
       ..strokeWidth = stroke
-      ..strokeCap = StrokeCap.round;
-    final count = segments < 1 ? 1 : segments;
-    if (count == 1) {
+      ..strokeCap = StrokeCap.round
+      ..shader = LinearGradient(
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+        colors: colors,
+      ).createShader(bounds);
+    if (segments == 1) {
       canvas.drawArc(rect, 0, math.pi * 2, false, paint);
       return;
     }
     final gap = HomeTokens.v2StoryRingGap * math.pi / 180;
-    final sweep = (math.pi * 2 - gap * count) / count;
+    final sweep = (math.pi * 2 - gap * segments) / segments;
     const start = -math.pi / 2;
-    for (var index = 0; index < count; index++) {
+    for (var index = 0; index < segments; index++) {
       canvas.drawArc(rect, start + index * (sweep + gap), sweep, false, paint);
     }
   }
 
   @override
   bool shouldRepaint(covariant _StoryRingPainter oldDelegate) =>
-      oldDelegate.color != color || oldDelegate.segments != segments;
+      oldDelegate.colors != colors || oldDelegate.segments != segments;
 }

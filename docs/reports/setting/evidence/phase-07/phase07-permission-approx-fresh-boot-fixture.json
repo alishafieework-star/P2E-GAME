@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-03",
+  "method": "standard adb reboot on owned p2e_phone emulator",
+  "bootCompleted": true,
+  "bootReason": "reboot,shell",
+  "userDataWiped": false,
+  "permissionStateChangedByReboot": false,
+  "purpose": "Independent fresh-OS-cache positive Approximate acquisition; prior warm-cache failures retained and not waived"
+}

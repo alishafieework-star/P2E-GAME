@@ -1,0 +1,40 @@
+00:00 +0: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: same instance as
+ScrollPositionWithSingleContext:<ScrollPositionWithSingleContext#31f04(offset: 745.0, range:
+0.0..745.0, viewport: 744.0, ScrollableState, ClampingScrollPhysics ->
+RangeMaintainingScrollPhysics, null, ScrollDirection.idle)>
+  Actual: ScrollPositionWithSingleContext:<ScrollPositionWithSingleContext#0c345(offset: 0.0, range:
+0.0..745.0, viewport: 744.0, ScrollableState, ClampingScrollPhysics ->
+RangeMaintainingScrollPhysics, IdleScrollActivity#0cf98, ScrollDirection.idle)>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:218:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart line 218
+The test description was:
+  real Profile routes and shared page motion reduced=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -1: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:02 +0 -1: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false [E]
+  Test failed. See exception logs above.
+  The test description was: real Profile routes and shared page motion reduced=false
+  
+00:02 +1 -1: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=true
+00:02 +2 -1: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:03 +3 -1: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:03 +4 -1: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:03 +5 -1: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false

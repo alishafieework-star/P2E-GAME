@@ -1,0 +1,126 @@
+{
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-08/source",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "artworks": [
+    {
+      "nodeId": "23168:227007",
+      "id": "kycIntroCard",
+      "file": "kycintrocard.svg",
+      "mirrorInRtl": false,
+      "height": 153.76,
+      "width": 226.92,
+      "sha256": "bc596e9d5f45032c58827f7af5836a191997395c954f0f46916f8cb596558363",
+      "hasSvgFilter": true
+    },
+    {
+      "nodeId": "23168:227009",
+      "id": "kycIntroFace",
+      "file": "kycintroface.svg",
+      "mirrorInRtl": false,
+      "height": 36,
+      "width": 36,
+      "sha256": "acdeca18372ec625c7acdd9a4ede5a7991226ce60aa87cf7375b58f6a72aab97",
+      "hasSvgFilter": false
+    },
+    {
+      "nodeId": "23168:227011",
+      "id": "kycIntroCheck",
+      "file": "kycintrocheck.svg",
+      "mirrorInRtl": false,
+      "height": 20,
+      "width": 20,
+      "sha256": "020e4aa05a826c89cf2130d3ab2af7f1759b812c267f7de7bcc70492b2c4baec",
+      "hasSvgFilter": false
+    },
+    {
+      "nodeId": "23168:227024",
+      "id": "kycRequiredDocument",
+      "file": "kycrequireddocument.svg",
+      "mirrorInRtl": false,
+      "height": 24,
+      "width": 24,
+      "sha256": "08c414997b8dac746e5242e004af6cf16b7dacc44c3c7949ec49d95f9ef771e7",
+      "hasSvgFilter": false
+    },
+    {
+      "nodeId": "23168:227032",
+      "id": "kycSun",
+      "file": "kycsun.svg",
+      "mirrorInRtl": false,
+      "height": 24,
+      "width": 24,
+      "sha256": "7f5e077523565dda5f3723a2e3f2edb011bb0725cf1cde91e658f0d24a5198d4",
+      "hasSvgFilter": false
+    },
+    {
+      "nodeId": "23168:227040",
+      "id": "kycRequiredFace",
+      "file": "kycrequiredface.svg",
+      "mirrorInRtl": false,
+      "height": 24,
+      "width": 24,
+      "sha256": "6519c9ceaff91216827dca198b60ab52f03388b132c1e42a13a53b372f30eb61",
+      "hasSvgFilter": false
+    },
+    {
+      "nodeId": "23168:227045",
+      "id": "kycLock",
+      "file": "kyclock.svg",
+      "mirrorInRtl": false,
+      "height": 14,
+      "width": 14,
+      "sha256": "af157e9c1498afe1360d8ca68e69de9cc050ea8e002db30649fd9392cda7ce3b",
+      "hasSvgFilter": false
+    },
+    {
+      "nodeId": "23168:227064",
+      "id": "kycCountryMap",
+      "file": "kyccountrymap.svg",
+      "mirrorInRtl": false,
+      "height": 22,
+      "width": 22,
+      "sha256": "1cfc17a8ebc7a275eff925dd9dc7fe647bfa8540f1b0e59016088c4fc6ac3c63",
+      "hasSvgFilter": false
+    },
+    {
+      "nodeId": "I23168:227071;20604:158",
+      "id": "kycNationalCard",
+      "file": "kycnationalcard.svg",
+      "mirrorInRtl": false,
+      "height": 24,
+      "width": 24,
+      "sha256": "0773c4c306afade5e37d25816bef01b898a4cefa4a83381c51f1bf221216463f",
+      "hasSvgFilter": false
+    },
+    {
+      "nodeId": "I23168:227072;20604:137",
+      "id": "kycBirthCertificate",
+      "file": "kycbirthcertificate.svg",
+      "mirrorInRtl": false,
+      "height": 24,
+      "width": 24,
+      "sha256": "f3aad0108c52bdf414f69433bbd26d786a27835793e38457f50b5a07e2ebd89a",
+      "hasSvgFilter": false
+    },
+    {
+      "nodeId": "I23168:227073;20604:137",
+      "id": "kycDrivingLicence",
+      "file": "kycdrivinglicence.svg",
+      "mirrorInRtl": false,
+      "height": 24,
+      "width": 24,
+      "sha256": "a214f60028f6447207d1e915a1a868be2c295f19deb233eda4342da64c98e8cf",
+      "hasSvgFilter": false
+    },
+    {
+      "nodeId": "23168:227058",
+      "id": "kycDocumentSteps",
+      "file": "kycdocumentsteps.svg",
+      "width": 402,
+      "height": 17,
+      "mirrorInRtl": false,
+      "sha256": "ce434a01af4be82d786ccad3e7c3602be853a0499e60ad2d6ebe7fcd292bd95e"
+    }
+  ]
+}

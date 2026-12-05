@@ -1,0 +1,12 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\home_bindings.dart:462:11 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\lifecycle\dev_session_lifecycle.dart:388:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_deletion_controller.dart:46:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_deletion_controller.dart:167:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_deletion_controller.dart:176:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_deletion_controller.dart:189:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_deletion_controller.dart:207:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_deletion_controller.dart:263:7 - curly_braces_in_flow_control_structures
+
+8 issues found. (ran in 11.8s)

@@ -1,0 +1,15 @@
+{
+  "runId": "3a9f8fd691d741938f95828c2e978a77",
+  "nativeUiAndSaveScenarioPassed": true,
+  "observedNativeChoices": [
+    "DENY",
+    "ALLOW"
+  ],
+  "savedPngMatchesServer": true,
+  "savedPngBytes": 8335,
+  "savedPngSha256": "0a60638e66f83b6f423deb98b536c63a9bc7adb8d10acf5c6e5f7898251131b5",
+  "ownedImageRemoved": true,
+  "runnerPassed": false,
+  "reason": "Final storage permission parser rejected the real API28 explicit grant without zero flags suffix",
+  "cleanupRecoveredBy": "phase03-legacy-gallery-zero-flag-recovery.json"
+}

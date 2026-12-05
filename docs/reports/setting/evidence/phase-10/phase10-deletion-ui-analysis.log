@@ -1,0 +1,7 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\home_bindings.dart:462:11 - curly_braces_in_flow_control_structures
+  error - The getter 'destination' isn't defined for the type 'AccountDeletionContact'. Try importing the library that defines 'destination', correcting the name to the name of an existing getter, or defining a getter or field named 'destination' - lib\features\player_profile\src\presentation\account_deletion_flow.dart:223:41 - undefined_getter
+warning - The '!' will have no effect because the receiver can't be null. Try removing the '!' operator - lib\features\player_profile\src\presentation\account_deletion_flow.dart:351:45 - unnecessary_non_null_assertion
+
+3 issues found. (ran in 15.3s)

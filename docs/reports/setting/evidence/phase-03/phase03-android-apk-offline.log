@@ -1,0 +1,10 @@
+Offline Android x86_64 :app:assembleDebug, --no-daemon
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+FAILURE: Build failed with an exception.
+Could not connect to the Gradle daemon.
+
+Offline Android x86_64 :app:assembleDebug, same JVM settings on the Gradle client
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+FAILURE: Build failed with an exception.
+Could not connect to the Gradle daemon.
+

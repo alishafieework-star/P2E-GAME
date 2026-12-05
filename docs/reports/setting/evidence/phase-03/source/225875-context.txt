@@ -1,0 +1,814 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/1c1d61bb-af87-46fc-a5e7-cabc96dad22c";
+const imgFill = `${assetPathPrefix}/a05c8.svg`;
+const imgFill1 = `${assetPathPrefix}/92d8c.svg`;
+const imgFill2 = `${assetPathPrefix}/1471c.svg`;
+const imgOutline = `${assetPathPrefix}/63885.svg`;
+const imgFill3 = `${assetPathPrefix}/a3650.svg`;
+const imgOutline1 = `${assetPathPrefix}/ca2a7.svg`;
+const imgOutline2 = `${assetPathPrefix}/27240.svg`;
+const imgOutline3 = `${assetPathPrefix}/6112d.svg`;
+const imgOutline4 = `${assetPathPrefix}/37964.svg`;
+const imgOutline5 = `${assetPathPrefix}/e0cb6.svg`;
+const imgOutline6 = `${assetPathPrefix}/0c6cc.svg`;
+const imgFill4 = `${assetPathPrefix}/96535.svg`;
+const imgOutline7 = `${assetPathPrefix}/d8123.svg`;
+const imgOutline8 = `${assetPathPrefix}/7d06d.svg`;
+const imgIcon = `${assetPathPrefix}/26acd.svg`;
+const imgChevron = `${assetPathPrefix}/09ea9.svg`;
+
+function Divider({ className }: { className?: string }) {
+  return (
+    <div className={className || "content-stretch flex h-px items-center justify-center relative w-[370px]"} data-node-id="23168:180571" data-name="Divider">
+      <div className="bg-[var(--outline\/variant,#262626)] flex-[1_0_0] h-px min-w-px relative" data-node-id="23168:180572" data-name="Line" />
+    </div>
+  );
+}
+
+type PriceTagPointsProps = {
+  className?: string;
+  amount?: string;
+  size?: "Small" | "Medium";
+  style?: "Pill" | "Plain";
+  type?: "Points";
+};
+
+function PriceTagPoints({ className, amount = "+1,000", size = "Small", style = "Pill", type = "Points" }: PriceTagPointsProps) {
+  const isPointsAndMediumAndPlain = type === "Points" && size === "Medium" && style === "Plain";
+  const isPointsAndSmallAndPill = type === "Points" && size === "Small" && style === "Pill";
+  return (
+    <div className={className || `content-stretch flex gap-[4px] items-center justify-center overflow-clip relative ${isPointsAndMediumAndPlain ? "" : String.raw`bg-[var(--surface-container\/highest,#404040)] pl-[4px] pr-[6px] py-[4px] rounded-[12px]`}`} id={isPointsAndMediumAndPlain ? "node-23168_175494" : "node-23168_175432"}>
+      <div className={`${String.raw`bg-[var(--container\/pink,#eeb0c6)] relative rounded-[1000px] shrink-0 `}${isPointsAndMediumAndPlain ? "size-[20px]" : "size-[16px]"}`} id={isPointsAndMediumAndPlain ? "node-23168_175495" : "node-23168_175433"} data-name="Icon">
+        <div className={`absolute ${isPointsAndMediumAndPlain ? "inset-[5%]" : "inset-[6.25%]"}`} id={isPointsAndMediumAndPlain ? "node-I23168_175495-20288_11" : "node-I23168_175433-20078_303"} data-name="Fill">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={isPointsAndMediumAndPlain ? imgFill1 : imgFill} />
+        </div>
+      </div>
+      <div className={`[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] overflow-clip relative shrink-0 text-center whitespace-nowrap ${isPointsAndMediumAndPlain ? "text-[14px]" : "text-[12px]"}`} id={isPointsAndMediumAndPlain ? "node-23168_175496" : "node-23168_175434"} data-name="Points Amount">
+        {isPointsAndSmallAndPill && (
+          <>
+            <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="23168:175435">
+              <p className="leading-[14px]">{amount}</p>
+            </div>
+            <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="23168:175436">
+              <p className="leading-[14px]">pts</p>
+            </div>
+          </>
+        )}
+        {isPointsAndMediumAndPlain && (
+          <>
+            <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="23168:175497">
+              <p className="leading-[18px]">{amount}</p>
+            </div>
+            <div className="flex flex-col font-['Outfit:Regular'] font-normal justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="23168:175498">
+              <p className="leading-[18px]">pts</p>
+            </div>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
+
+type MediumFillButtonProps = {
+  className?: string;
+  button?: "Filled" | "Text";
+  fillIcon?: boolean;
+  icon?: boolean;
+  label?: string;
+  outlineIcon?: boolean;
+};
+
+function MediumFillButton({ className, button = "Filled", fillIcon = true, icon = true, label = "Text Label", outlineIcon = true }: MediumFillButtonProps) {
+  const isFilled = button === "Filled";
+  const isText = button === "Text";
+  return (
+    <div className={className || `content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] w-[330px] ${isText ? "" : String.raw`bg-[var(--palette\/primary,#00a6f4)]`}`} id={isText ? "node-23168_176164" : "node-23168_176146"}>
+      {isFilled && icon && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="23168:176147" data-name="Icon (Optional)">
+          {fillIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176148" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill2} />
+            </div>
+          )}
+          {outlineIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176149" data-name="Outline">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline} />
+            </div>
+          )}
+        </div>
+      )}
+      {isFilled && (
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:176150" data-name="Text Label">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--palette\/on-primary,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176151">
+            <p className="leading-[20px]" dir="auto">
+              {label}
+            </p>
+          </div>
+        </div>
+      )}
+      {isText && icon && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="23168:176165" data-name="Icon (Optional)">
+          {fillIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176166" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill3} />
+            </div>
+          )}
+          {outlineIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176167" data-name="Outline">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline1} />
+            </div>
+          )}
+        </div>
+      )}
+      {isText && (
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:176168" data-name="Text Label">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176169">
+            <p className="leading-[20px]" dir="auto">
+              {label}
+            </p>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default function Groups() {
+  return (
+    <div className="content-stretch flex flex-col gap-[12px] items-start pb-[24px] px-[14px] relative size-full" data-node-id="23168:225875" data-name="Groups">
+      <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-col gap-[16px] items-center overflow-clip p-[20px] relative rounded-[20px] shrink-0 w-full" data-node-id="23168:225876" data-name="Your Invite">
+        <div className="bg-[var(--alpha\/white,white)] overflow-clip relative rounded-[20px] shrink-0 size-[178px]" data-node-id="23168:225877" data-name="QR Code">
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14px] rounded-[12px] size-[42px] top-[14px]" data-node-id="23168:225878" data-name="Rectangle" />
+          <div className="absolute bg-[var(--alpha\/white,white)] left-[20px] rounded-[8.4px] size-[30px] top-[20px]" data-node-id="23168:225879" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[26px] rounded-[5.4px] size-[18px] top-[26px]" data-node-id="23168:225880" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122px] rounded-[12px] size-[42px] top-[14px]" data-node-id="23168:225881" data-name="Rectangle" />
+          <div className="absolute bg-[var(--alpha\/white,white)] left-[128px] rounded-[8.4px] size-[30px] top-[20px]" data-node-id="23168:225882" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[134px] rounded-[5.4px] size-[18px] top-[26px]" data-node-id="23168:225883" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14px] rounded-[12px] size-[42px] top-[122px]" data-node-id="23168:225884" data-name="Rectangle" />
+          <div className="absolute bg-[var(--alpha\/white,white)] left-[20px] rounded-[8.4px] size-[30px] top-[128px]" data-node-id="23168:225885" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[26px] rounded-[5.4px] size-[18px] top-[134px]" data-node-id="23168:225886" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[14.5px]" data-node-id="23168:225887" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[14.5px]" data-node-id="23168:225888" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[14.5px]" data-node-id="23168:225889" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[14.5px]" data-node-id="23168:225890" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[62.5px] rounded-[2.1px] size-[5px] top-[20.5px]" data-node-id="23168:225891" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[20.5px]" data-node-id="23168:225892" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[20.5px]" data-node-id="23168:225893" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[20.5px]" data-node-id="23168:225894" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[20.5px]" data-node-id="23168:225895" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[26.5px]" data-node-id="23168:225896" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[26.5px]" data-node-id="23168:225897" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[26.5px]" data-node-id="23168:225898" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[26.5px]" data-node-id="23168:225899" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[62.5px] rounded-[2.1px] size-[5px] top-[32.5px]" data-node-id="23168:225900" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[32.5px]" data-node-id="23168:225901" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[32.5px]" data-node-id="23168:225902" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[32.5px]" data-node-id="23168:225903" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[32.5px]" data-node-id="23168:225904" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[32.5px]" data-node-id="23168:225905" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[38.5px]" data-node-id="23168:225906" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[38.5px]" data-node-id="23168:225907" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[38.5px]" data-node-id="23168:225908" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[38.5px]" data-node-id="23168:225909" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[38.5px]" data-node-id="23168:225910" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[38.5px]" data-node-id="23168:225911" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[44.5px]" data-node-id="23168:225912" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[44.5px]" data-node-id="23168:225913" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[44.5px]" data-node-id="23168:225914" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[44.5px]" data-node-id="23168:225915" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[62.5px] rounded-[2.1px] size-[5px] top-[50.5px]" data-node-id="23168:225916" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[50.5px]" data-node-id="23168:225917" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[50.5px]" data-node-id="23168:225918" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[50.5px]" data-node-id="23168:225919" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[50.5px]" data-node-id="23168:225920" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[50.5px]" data-node-id="23168:225921" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[56.5px]" data-node-id="23168:225922" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[56.5px]" data-node-id="23168:225923" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[56.5px]" data-node-id="23168:225924" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[56.5px]" data-node-id="23168:225925" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[56.5px]" data-node-id="23168:225926" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[56.5px]" data-node-id="23168:225927" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225928" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225929" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225930" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225931" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225932" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225933" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225934" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225935" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[128.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225936" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225937" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[146.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225938" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[62.5px]" data-node-id="23168:225939" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[32.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225940" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[50.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225941" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[56.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225942" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[62.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225943" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225944" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225945" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225946" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[116.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225947" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225948" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[146.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225949" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[68.5px]" data-node-id="23168:225950" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225951" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[26.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225952" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[32.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225953" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[38.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225954" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[44.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225955" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[56.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225956" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[62.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225957" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225958" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225959" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225960" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225961" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225962" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225963" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225964" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[134.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225965" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[74.5px]" data-node-id="23168:225966" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225967" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[20.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225968" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[32.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225969" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[38.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225970" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[44.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225971" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[50.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225972" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[56.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225973" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225974" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225975" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225976" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225977" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225978" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[80.5px]" data-node-id="23168:225979" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[62.5px] rounded-[2.1px] size-[5px] top-[86.5px]" data-node-id="23168:225980" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[86.5px]" data-node-id="23168:225981" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[86.5px]" data-node-id="23168:225982" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[116.5px] rounded-[2.1px] size-[5px] top-[86.5px]" data-node-id="23168:225983" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[134.5px] rounded-[2.1px] size-[5px] top-[86.5px]" data-node-id="23168:225984" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[86.5px]" data-node-id="23168:225985" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225986" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[26.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225987" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[32.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225988" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[44.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225989" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[50.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225990" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225991" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225992" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225993" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225994" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225995" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225996" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[134.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225997" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225998" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[146.5px] rounded-[2.1px] size-[5px] top-[92.5px]" data-node-id="23168:225999" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226000" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[20.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226001" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[32.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226002" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[38.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226003" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[50.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226004" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[56.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226005" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[62.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226006" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226007" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226008" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226009" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226010" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226011" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[116.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226012" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226013" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226014" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[152.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226015" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[98.5px]" data-node-id="23168:226016" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226017" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[32.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226018" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[56.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226019" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226020" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226021" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226022" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226023" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[116.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226024" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226025" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[128.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226026" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[134.5px] rounded-[2.1px] size-[5px] top-[104.5px]" data-node-id="23168:226027" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[14.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226028" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[26.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226029" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[50.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226030" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[56.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226031" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226032" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226033" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[116.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226034" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226035" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[128.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226036" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[134.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226037" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[110.5px]" data-node-id="23168:226038" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[116.5px]" data-node-id="23168:226039" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[116.5px]" data-node-id="23168:226040" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[116.5px]" data-node-id="23168:226041" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[116.5px]" data-node-id="23168:226042" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[116.5px]" data-node-id="23168:226043" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[116.5px]" data-node-id="23168:226044" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[116.5px]" data-node-id="23168:226045" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[116.5px] rounded-[2.1px] size-[5px] top-[116.5px]" data-node-id="23168:226046" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[146.5px] rounded-[2.1px] size-[5px] top-[116.5px]" data-node-id="23168:226047" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[116.5px]" data-node-id="23168:226048" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[122.5px]" data-node-id="23168:226049" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[122.5px]" data-node-id="23168:226050" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[122.5px]" data-node-id="23168:226051" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[116.5px] rounded-[2.1px] size-[5px] top-[122.5px]" data-node-id="23168:226052" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[122.5px]" data-node-id="23168:226053" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[134.5px] rounded-[2.1px] size-[5px] top-[122.5px]" data-node-id="23168:226054" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[122.5px]" data-node-id="23168:226055" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[152.5px] rounded-[2.1px] size-[5px] top-[122.5px]" data-node-id="23168:226056" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[122.5px]" data-node-id="23168:226057" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[62.5px] rounded-[2.1px] size-[5px] top-[128.5px]" data-node-id="23168:226058" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[128.5px]" data-node-id="23168:226059" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[128.5px]" data-node-id="23168:226060" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[128.5px]" data-node-id="23168:226061" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[128.5px]" data-node-id="23168:226062" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[146.5px] rounded-[2.1px] size-[5px] top-[128.5px]" data-node-id="23168:226063" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[128.5px]" data-node-id="23168:226064" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[134.5px]" data-node-id="23168:226065" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[134.5px]" data-node-id="23168:226066" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[134.5px]" data-node-id="23168:226067" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[134.5px]" data-node-id="23168:226068" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[116.5px] rounded-[2.1px] size-[5px] top-[134.5px]" data-node-id="23168:226069" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[134.5px]" data-node-id="23168:226070" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[128.5px] rounded-[2.1px] size-[5px] top-[134.5px]" data-node-id="23168:226071" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[134.5px] rounded-[2.1px] size-[5px] top-[134.5px]" data-node-id="23168:226072" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[134.5px]" data-node-id="23168:226073" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226074" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226075" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226076" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226077" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226078" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226079" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226080" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226081" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[116.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226082" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226083" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[128.5px] rounded-[2.1px] size-[5px] top-[140.5px]" data-node-id="23168:226084" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[62.5px] rounded-[2.1px] size-[5px] top-[146.5px]" data-node-id="23168:226085" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[146.5px]" data-node-id="23168:226086" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[146.5px]" data-node-id="23168:226087" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[146.5px]" data-node-id="23168:226088" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[146.5px]" data-node-id="23168:226089" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[134.5px] rounded-[2.1px] size-[5px] top-[146.5px]" data-node-id="23168:226090" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[146.5px]" data-node-id="23168:226091" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[146.5px]" data-node-id="23168:226092" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[68.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226093" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[74.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226094" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[86.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226095" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[92.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226096" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[98.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226097" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226098" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226099" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[122.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226100" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[128.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226101" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226102" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[152.5px] rounded-[2.1px] size-[5px] top-[152.5px]" data-node-id="23168:226103" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[62.5px] rounded-[2.1px] size-[5px] top-[158.5px]" data-node-id="23168:226104" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[80.5px] rounded-[2.1px] size-[5px] top-[158.5px]" data-node-id="23168:226105" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[104.5px] rounded-[2.1px] size-[5px] top-[158.5px]" data-node-id="23168:226106" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[110.5px] rounded-[2.1px] size-[5px] top-[158.5px]" data-node-id="23168:226107" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[116.5px] rounded-[2.1px] size-[5px] top-[158.5px]" data-node-id="23168:226108" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[140.5px] rounded-[2.1px] size-[5px] top-[158.5px]" data-node-id="23168:226109" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[146.5px] rounded-[2.1px] size-[5px] top-[158.5px]" data-node-id="23168:226110" data-name="Rectangle" />
+          <div className="absolute bg-[var(--surface\/base,#0a0a0a)] left-[158.5px] rounded-[2.1px] size-[5px] top-[158.5px]" data-node-id="23168:226111" data-name="Rectangle" />
+        </div>
+        <div className="bg-[var(--surface-container\/high,#262626)] content-stretch flex gap-[10px] items-center overflow-clip px-[14px] py-[12px] relative rounded-[14px] shrink-0 w-full" data-node-id="23168:226112" data-name="Invite Link">
+          <div className="relative shrink-0 size-[20px]" data-node-id="23168:226113" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline2} />
+          </div>
+          <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[normal] min-w-px relative text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="23168:226114">
+            mygame.ir/i/ardeshir_r
+          </p>
+          <div className="relative shrink-0 size-[20px]" data-node-id="23168:226115" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline3} />
+          </div>
+        </div>
+        <div className="content-stretch flex gap-[8px] items-center overflow-clip relative shrink-0 w-full" data-node-id="23168:226116" data-name="Actions">
+          <MediumFillButton className="flex flex-[1_0_0] flex-row items-center self-stretch" icon={false} label="Share link" />
+          <MediumFillButton button="Text" className="flex flex-[1_0_0] flex-row items-center self-stretch" icon={false} label="Show QR" />
+        </div>
+      </div>
+      <div className="content-stretch flex gap-[8px] items-start overflow-clip relative shrink-0 w-full" data-node-id="23168:226119" data-name="Stats">
+        <div className="[word-break:break-word] bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-center justify-center leading-[normal] min-w-px overflow-clip p-[14px] relative rounded-[16px] self-stretch whitespace-nowrap" data-node-id="23168:226120" data-name="Invited">
+          <p className="font-['Outfit:SemiBold'] font-semibold relative shrink-0 text-[20px] text-[color:var(--on-surface\/emphasis,white)]" data-node-id="23168:226121">
+            12
+          </p>
+          <p className="font-['Outfit:Regular'] font-normal relative shrink-0 text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="23168:226122">
+            Invited
+          </p>
+        </div>
+        <div className="[word-break:break-word] bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-center justify-center leading-[normal] min-w-px overflow-clip p-[14px] relative rounded-[16px] self-stretch whitespace-nowrap" data-node-id="23168:226123" data-name="Joined">
+          <p className="font-['Outfit:SemiBold'] font-semibold relative shrink-0 text-[20px] text-[color:var(--on-surface\/emphasis,white)]" data-node-id="23168:226124">
+            8
+          </p>
+          <p className="font-['Outfit:Regular'] font-normal relative shrink-0 text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="23168:226125">
+            Joined
+          </p>
+        </div>
+        <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-center justify-center min-w-px overflow-clip p-[14px] relative rounded-[16px] self-stretch" data-node-id="23168:226126" data-name="Points earned">
+          <PriceTagPoints amount="2,600" className="content-stretch flex gap-[4px] items-center justify-center overflow-clip relative shrink-0" size="Medium" style="Plain" />
+          <p className="[word-break:break-word] font-['Outfit:Regular'] font-normal leading-[normal] relative shrink-0 text-[12px] text-[color:var(--on-surface\/muted,#525252)] whitespace-nowrap" data-node-id="23168:226128">
+            Points earned
+          </p>
+        </div>
+      </div>
+      <div className="content-stretch flex items-center px-[4px] relative shrink-0 w-full" data-node-id="23168:226129" data-name="Group Title · Rewards">
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[18px] min-w-px relative text-[14px] text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.56px]" data-node-id="23168:226130">
+          Rewards
+        </p>
+      </div>
+      <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[26px] shrink-0 w-full" data-node-id="23168:226131" data-name="Group · Rewards">
+        <div className="content-stretch flex gap-[14px] items-center min-h-[56px] px-[18px] py-[16px] relative shrink-0 w-full" data-node-id="23168:226132" data-name="Friend signs up">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I23168:226132;20737:205737" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline4} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px overflow-clip relative" data-node-id="I23168:226132;20737:205738" data-name="Meta">
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226132;20737:205739" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[normal] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226132;20737:205740">
+                Friend signs up
+              </p>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226132;20737:205741" data-name="Detail">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Regular'] font-normal leading-[normal] min-w-px relative text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="I23168:226132;20737:205742">
+                After they verify their phone
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex items-start overflow-clip relative shrink-0" data-node-id="I23168:226132;20737:205743" data-name="Trailing">
+            <PriceTagPoints amount="+200" className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center overflow-clip pl-[4px] pr-[6px] py-[4px] relative rounded-[12px] shrink-0" />
+          </div>
+        </div>
+        <Divider className="content-stretch flex h-px items-center justify-center relative shrink-0 w-full" />
+        <div className="content-stretch flex gap-[14px] items-center min-h-[56px] px-[18px] py-[16px] relative shrink-0 w-full" data-node-id="23168:226134" data-name="Friend finishes a mission">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I23168:226134;20737:205737" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline5} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px overflow-clip relative" data-node-id="I23168:226134;20737:205738" data-name="Meta">
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226134;20737:205739" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[normal] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226134;20737:205740">
+                Friend finishes a mission
+              </p>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226134;20737:205741" data-name="Detail">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Regular'] font-normal leading-[normal] min-w-px relative text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="I23168:226134;20737:205742">
+                Their first mission, any game
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex items-start overflow-clip relative shrink-0" data-node-id="I23168:226134;20737:205743" data-name="Trailing">
+            <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center overflow-clip pl-[4px] pr-[6px] py-[4px] relative rounded-[12px] shrink-0" data-node-id="I23168:226134;20737:205747" data-name="Reward">
+              <div className="bg-[var(--container\/pink,#eeb0c6)] relative rounded-[1000px] shrink-0 size-[16px]" data-node-id="I23168:226134;20737:205747;20078:351" data-name="Icon">
+                <div className="absolute inset-[6.25%]" data-node-id="I23168:226134;20737:205747;20078:351;20078:303" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[12px] text-center whitespace-nowrap" data-node-id="I23168:226134;20737:205747;20078:348" data-name="Points Amount">
+                <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23168:226134;20737:205747;20078:349">
+                  <p className="leading-[14px]">+200</p>
+                </div>
+                <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226134;20737:205747;20078:350">
+                  <p className="leading-[14px]">pts</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <Divider className="content-stretch flex h-px items-center justify-center relative shrink-0 w-full" />
+        <div className="content-stretch flex gap-[14px] items-center min-h-[56px] px-[18px] py-[16px] relative shrink-0 w-full" data-node-id="23168:226136" data-name="3 friends joined">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I23168:226136;20737:205737" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline6} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px overflow-clip relative" data-node-id="I23168:226136;20737:205738" data-name="Meta">
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226136;20737:205739" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[normal] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226136;20737:205740">
+                3 friends joined
+              </p>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226136;20737:205741" data-name="Detail">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Regular'] font-normal leading-[normal] min-w-px relative text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="I23168:226136;20737:205742">
+                Unlocked
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex items-start overflow-clip relative shrink-0" data-node-id="I23168:226136;20737:205743" data-name="Trailing">
+            <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center overflow-clip pl-[4px] pr-[8px] py-[4px] relative rounded-[14px] shrink-0" data-node-id="I23168:226136;20737:205747" data-name="Reward">
+              <div className="bg-[var(--container\/emerald,#a1f2dc)] relative rounded-[1000px] shrink-0 size-[20px]" data-node-id="I23168:226136;20737:205747;20288:91914" data-name="Icon">
+                <div className="absolute inset-[5%]" data-node-id="I23168:226136;20737:205747;20288:91914;20288:20" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill4} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[14px] text-center whitespace-nowrap" data-node-id="I23168:226136;20737:205747;20288:91915" data-name="Points Amount">
+                <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23168:226136;20737:205747;20288:91916">
+                  <p className="leading-[18px]">+50</p>
+                </div>
+                <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226136;20737:205747;20288:91917">
+                  <p className="leading-[18px]">coins</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <Divider className="content-stretch flex h-px items-center justify-center relative shrink-0 w-full" />
+        <div className="content-stretch flex gap-[14px] items-center min-h-[56px] px-[18px] py-[16px] relative shrink-0 w-full" data-node-id="23168:226138" data-name="5 friends joined">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I23168:226138;20737:205737" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline6} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px overflow-clip relative" data-node-id="I23168:226138;20737:205738" data-name="Meta">
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226138;20737:205739" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[normal] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226138;20737:205740">
+                5 friends joined
+              </p>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226138;20737:205741" data-name="Detail">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Regular'] font-normal leading-[normal] min-w-px relative text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="I23168:226138;20737:205742">
+                Unlocked
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex items-start overflow-clip relative shrink-0" data-node-id="I23168:226138;20737:205743" data-name="Trailing">
+            <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center overflow-clip pl-[4px] pr-[8px] py-[4px] relative rounded-[14px] shrink-0" data-node-id="I23168:226138;20737:205747" data-name="Reward">
+              <div className="bg-[var(--container\/emerald,#a1f2dc)] relative rounded-[1000px] shrink-0 size-[20px]" data-node-id="I23168:226138;20737:205747;20288:91914" data-name="Icon">
+                <div className="absolute inset-[5%]" data-node-id="I23168:226138;20737:205747;20288:91914;20288:20" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill4} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[14px] text-center whitespace-nowrap" data-node-id="I23168:226138;20737:205747;20288:91915" data-name="Points Amount">
+                <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23168:226138;20737:205747;20288:91916">
+                  <p className="leading-[18px]">+100</p>
+                </div>
+                <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226138;20737:205747;20288:91917">
+                  <p className="leading-[18px]">coins</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <Divider className="content-stretch flex h-px items-center justify-center relative shrink-0 w-full" />
+        <div className="content-stretch flex gap-[14px] items-center min-h-[56px] px-[18px] py-[16px] relative shrink-0 w-full" data-node-id="23168:226140" data-name="10 friends joined">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I23168:226140;20737:205737" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline7} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px overflow-clip relative" data-node-id="I23168:226140;20737:205738" data-name="Meta">
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226140;20737:205739" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[normal] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226140;20737:205740">
+                10 friends joined
+              </p>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226140;20737:205741" data-name="Detail">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Regular'] font-normal leading-[normal] min-w-px relative text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="I23168:226140;20737:205742">
+                Recruiter badge · 8 of 10
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex items-start overflow-clip relative shrink-0" data-node-id="I23168:226140;20737:205743" data-name="Trailing">
+            <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center overflow-clip pl-[4px] pr-[8px] py-[4px] relative rounded-[14px] shrink-0" data-node-id="I23168:226140;20737:205747" data-name="Reward">
+              <div className="bg-[var(--container\/emerald,#a1f2dc)] relative rounded-[1000px] shrink-0 size-[20px]" data-node-id="I23168:226140;20737:205747;20288:91914" data-name="Icon">
+                <div className="absolute inset-[5%]" data-node-id="I23168:226140;20737:205747;20288:91914;20288:20" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill4} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[14px] text-center whitespace-nowrap" data-node-id="I23168:226140;20737:205747;20288:91915" data-name="Points Amount">
+                <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23168:226140;20737:205747;20288:91916">
+                  <p className="leading-[18px]">+250</p>
+                </div>
+                <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226140;20737:205747;20288:91917">
+                  <p className="leading-[18px]">coins</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex items-center overflow-clip px-[4px] relative shrink-0 w-full" data-node-id="23168:226141" data-name="Note">
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Regular'] font-normal leading-[16px] min-w-px relative text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="23168:226142">
+          Your friend gets 100 points to start. Rewards are capped at 50 friends a month.
+        </p>
+      </div>
+      <div className="content-stretch flex items-center px-[4px] relative shrink-0 w-full" data-node-id="23168:226143" data-name="Group Title · Your invites">
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[18px] min-w-px relative text-[14px] text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.56px]" data-node-id="23168:226144">
+          Your invites
+        </p>
+      </div>
+      <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[26px] shrink-0 w-full" data-node-id="23168:226145" data-name="Group · Your invites">
+        <div className="content-stretch flex gap-[14px] items-center min-h-[56px] px-[18px] py-[16px] relative shrink-0 w-full" data-node-id="23168:226146" data-name="sara.m">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I23168:226146;20737:205737" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline8} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px overflow-clip relative" data-node-id="I23168:226146;20737:205738" data-name="Meta">
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226146;20737:205739" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[normal] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226146;20737:205740">
+                sara.m
+              </p>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226146;20737:205741" data-name="Detail">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Regular'] font-normal leading-[normal] min-w-px relative text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="I23168:226146;20737:205742">
+                Finished her first mission
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex items-start overflow-clip relative shrink-0" data-node-id="I23168:226146;20737:205743" data-name="Trailing">
+            <div className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center overflow-clip pl-[4px] pr-[6px] py-[4px] relative rounded-[12px] shrink-0" data-node-id="I23168:226146;20737:205747" data-name="Reward">
+              <div className="bg-[var(--container\/pink,#eeb0c6)] relative rounded-[1000px] shrink-0 size-[16px]" data-node-id="I23168:226146;20737:205747;20078:351" data-name="Icon">
+                <div className="absolute inset-[6.25%]" data-node-id="I23168:226146;20737:205747;20078:351;20078:303" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[12px] text-center whitespace-nowrap" data-node-id="I23168:226146;20737:205747;20078:348" data-name="Points Amount">
+                <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23168:226146;20737:205747;20078:349">
+                  <p className="leading-[14px]">+200</p>
+                </div>
+                <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226146;20737:205747;20078:350">
+                  <p className="leading-[14px]">pts</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <Divider className="content-stretch flex h-px items-center justify-center relative shrink-0 w-full" />
+        <div className="content-stretch flex gap-[14px] items-center min-h-[56px] px-[18px] py-[16px] relative shrink-0 w-full" data-node-id="23168:226148" data-name="reza_k">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I23168:226148;20737:205737" data-name="Outline">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline8} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px overflow-clip relative" data-node-id="I23168:226148;20737:205738" data-name="Meta">
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226148;20737:205739" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[normal] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226148;20737:205740">
+                reza_k
+              </p>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226148;20737:205741" data-name="Detail">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Regular'] font-normal leading-[normal] min-w-px relative text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="I23168:226148;20737:205742">
+                Joined 2 days ago
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex items-start overflow-clip relative shrink-0" data-node-id="I23168:226148;20737:205743" data-name="Trailing">
+            <PriceTagPoints amount="+200" className="bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center overflow-clip pl-[4px] pr-[6px] py-[4px] relative rounded-[12px] shrink-0" />
+          </div>
+        </div>
+        <Divider className="content-stretch flex h-px items-center justify-center relative shrink-0 w-full" />
+        <div className="content-stretch flex gap-[14px] items-center min-h-[56px] px-[18px] py-[16px] relative shrink-0 w-full" data-node-id="23168:226150" data-name="nima.gh">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I23168:226150;20686:198695" data-name="Icon">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px overflow-clip relative" data-node-id="I23168:226150;20686:198697" data-name="Meta">
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226150;20686:198698" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[normal] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226150;20686:198699">
+                nima.gh
+              </p>
+            </div>
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226150;20686:198700" data-name="Detail">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Regular'] font-normal leading-[normal] min-w-px relative text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="I23168:226150;20686:198701">
+                Link opened, not joined yet
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex items-start overflow-clip relative shrink-0" data-node-id="I23168:226150;20686:198702" data-name="Trailing">
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0" data-node-id="I23168:226150;20686:198703" data-name="Value">
+              <p className="[word-break:break-word] font-['Outfit:Regular'] font-normal leading-[normal] relative shrink-0 text-[14px] text-[color:var(--palette\/primary,#00a6f4)] whitespace-nowrap" data-node-id="I23168:226150;20686:198704">
+                Pending
+              </p>
+            </div>
+          </div>
+        </div>
+        <Divider className="content-stretch flex h-px items-center justify-center relative shrink-0 w-full" />
+        <div className="content-stretch flex gap-[14px] items-center min-h-[56px] px-[18px] py-[16px] relative shrink-0 w-full" data-node-id="23168:226152" data-name="See all 12 invites">
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px overflow-clip relative" data-node-id="I23168:226152;20686:198684" data-name="Meta">
+            <div className="content-stretch flex items-start overflow-clip relative shrink-0 w-full" data-node-id="I23168:226152;20686:198685" data-name="Text Label">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[normal] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:226152;20686:198686">
+                See all 12 invites
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[6px] items-start overflow-clip relative shrink-0" data-node-id="I23168:226152;20686:198689" data-name="Trailing">
+            <div className="relative shrink-0 size-[20px]" data-node-id="I23168:226152;20686:198692" data-name="Chevron">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChevron} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex items-center px-[4px] relative shrink-0 w-full" data-node-id="23168:226153" data-name="Group Title · Design">
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[18px] min-w-px relative text-[14px] text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.56px]" data-node-id="23168:226154">
+          How it works
+        </p>
+      </div>
+      <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-col gap-[14px] items-start overflow-clip p-[16px] relative rounded-[20px] shrink-0 w-full" data-node-id="23168:226155" data-name="How it works">
+        <div className="content-stretch flex gap-[12px] items-start overflow-clip relative shrink-0 w-full" data-node-id="23168:226156" data-name="Step 1">
+          <div className="bg-[var(--palette\/primary-container,rgba(0,166,244,0.1))] content-stretch flex items-center justify-center overflow-clip relative rounded-[14px] shrink-0 size-[28px]" data-node-id="23168:226157" data-name="Number">
+            <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[normal] relative shrink-0 text-[14px] text-[color:var(--palette\/primary,#00a6f4)] whitespace-nowrap" data-node-id="23168:226158">
+              1
+            </p>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start leading-[normal] min-w-px overflow-clip relative whitespace-nowrap" data-node-id="23168:226159" data-name="Meta">
+            <p className="font-['Outfit:Medium'] font-medium relative shrink-0 text-[15px] text-[color:var(--on-surface\/emphasis,white)]" data-node-id="23168:226160">
+              Share your link or QR
+            </p>
+            <p className="font-['Outfit:Regular'] font-normal relative shrink-0 text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="23168:226161">
+              In a chat, a story or face to face.
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex gap-[12px] items-start overflow-clip relative shrink-0 w-full" data-node-id="23168:226162" data-name="Step 2">
+          <div className="bg-[var(--palette\/primary-container,rgba(0,166,244,0.1))] content-stretch flex items-center justify-center overflow-clip relative rounded-[14px] shrink-0 size-[28px]" data-node-id="23168:226163" data-name="Number">
+            <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[normal] relative shrink-0 text-[14px] text-[color:var(--palette\/primary,#00a6f4)] whitespace-nowrap" data-node-id="23168:226164">
+              2
+            </p>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start leading-[normal] min-w-px overflow-clip relative whitespace-nowrap" data-node-id="23168:226165" data-name="Meta">
+            <p className="font-['Outfit:Medium'] font-medium relative shrink-0 text-[15px] text-[color:var(--on-surface\/emphasis,white)]" data-node-id="23168:226166">
+              Your friend signs up
+            </p>
+            <p className="font-['Outfit:Regular'] font-normal relative shrink-0 text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="23168:226167">
+              They verify their phone number to count.
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex gap-[12px] items-start overflow-clip relative shrink-0 w-full" data-node-id="23168:226168" data-name="Step 3">
+          <div className="bg-[var(--palette\/primary-container,rgba(0,166,244,0.1))] content-stretch flex items-center justify-center overflow-clip relative rounded-[14px] shrink-0 size-[28px]" data-node-id="23168:226169" data-name="Number">
+            <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[normal] relative shrink-0 text-[14px] text-[color:var(--palette\/primary,#00a6f4)] whitespace-nowrap" data-node-id="23168:226170">
+              3
+            </p>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start leading-[normal] min-w-px overflow-clip relative whitespace-nowrap" data-node-id="23168:226171" data-name="Meta">
+            <p className="font-['Outfit:Medium'] font-medium relative shrink-0 text-[15px] text-[color:var(--on-surface\/emphasis,white)]" data-node-id="23168:226172">
+              You both earn
+            </p>
+            <p className="font-['Outfit:Regular'] font-normal relative shrink-0 text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="23168:226173">
+              You get points, they get a head start.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex items-center overflow-clip px-[4px] relative shrink-0 w-full" data-node-id="23168:226174" data-name="Note">
+        <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Regular'] font-normal leading-[16px] min-w-px relative text-[12px] text-[color:var(--on-surface\/muted,#525252)]" data-node-id="23168:226175">
+          Duplicate or fake accounts are removed and their rewards reversed.
+        </p>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: English/Baseline/Button-Medium: Font(family: "Outfit", style: SemiBold, size: 16, weight: 600, lineHeight: 20, letterSpacing: -4), English/Baseline/Number-Medium: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: 0), English/Muted/Number-Medium: Font(family: "Outfit", style: Regular, size: 14, weight: 400, lineHeight: 18, letterSpacing: 0), English/Variant/Body-Medium: Font(family: "Outfit", style: Medium, size: 14, weight: 500, lineHeight: 18, letterSpacing: -4), English/Baseline/Number-Small: Font(family: "Outfit", style: SemiBold, size: 12, weight: 600, lineHeight: 14, letterSpacing: 0), English/Variant/Number-Small: Font(family: "Outfit", style: Medium, size: 12, weight: 500, lineHeight: 14, letterSpacing: 0), English/Variant/Number-Medium: Font(family: "Outfit", style: Medium, size: 14, weight: 500, lineHeight: 18, letterSpacing: 0).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Outline
+**Node ID:** 23168:175578
+
+Outline icon set (Material Symbols, outline style). Pick the glyph with the Icon variant. Use for inactive, secondary and on-surface icons; pair with the Fill set for active states.
+
+## Medium Fill Button
+**Node ID:** 23168:176145
+
+Medium full-width button (46 px tall). The default primary CTA at the bottom of screens and sheets. Style with Button; toggle Icon and choose Fill or Outline icon.
+
+## Type=Points, Size=Medium, Style=Plain
+**Node ID:** 23168:175494
+
+Icon + amount + unit pill for points, coins and tokens.
+
+## Price Tag / Points
+**Node ID:** 23168:175431
+
+Price tag: icon (from Price Tag / Icon) + amount + unit. Type: Points, Coins, Token, Rial. Size: Small 12px / icon 16, Medium 14px / icon 20, Large 16px / icon 24. Style: Pill (chip background) or Plain (inline).
+
+## Price Tag / Icon
+**Node ID:** 23168:175386
+
+Currency / reward icon chip. Type: Points (crown), Coins (chip), Token, Level, Rial. Size: Small 16, Medium 20, Large 24, X-Large 48. Change a glyph or colour here and every Price Tag, card and screen follows.
+
+## Fill
+**Node ID:** 23168:174819
+
+Filled icon set (Material Symbols, fill style). Pick the glyph with the Icon variant. Use for active, selected and emphasized states.
+
+## Trailing=Reward
+**Node ID:** 23168:180631
+
+Settings row with a reward Price Tag on the right (Amount/Type editable on the nested Reward instance).
+
+## Settings Row
+**Node ID:** 23168:180573
+
+Settings list row: outline icon, label, optional detail, trailing value+chevron / value / switch / radio. Use inside grouped Surface Container cards.
+
+## Type=Points, Size=Small, Style=Pill
+**Node ID:** 23168:175432
+
+Icon + amount + unit pill for points, coins and tokens.
+
+## Divider
+**Node ID:** 23168:180571
+
+1px list divider. Put it between list item instances inside an auto-layout list (width FILL).
+
+## Type=Coins, Size=Medium, Style=Pill
+**Node ID:** 23168:175452
+
+Icon + amount + unit pill for points, coins and tokens.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

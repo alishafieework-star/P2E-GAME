@@ -23,6 +23,7 @@ class GameCompactCard extends StatelessWidget {
     required this.rewardUnit,
     this.creator,
     this.showMark = true,
+    this.rewardOverlay,
     this.onPressed,
     this.runtimeLocator,
   }) : assert(name != '' && rating != ''),
@@ -37,6 +38,9 @@ class GameCompactCard extends StatelessWidget {
   final ImageProvider image;
   final String? creator;
   final bool showMark;
+
+  /// Optional prepared content for the cover stack's reward slot.
+  final Widget? rewardOverlay;
   final VoidCallback? onPressed;
   final UiRuntimeLocator? runtimeLocator;
 
@@ -88,16 +92,17 @@ class GameCompactCard extends StatelessWidget {
                     errorBuilder: (_, _, _) => const SizedBox.shrink(),
                   ),
                 ),
-                PositionedDirectional(
-                  top: HomeTokens.rewardOverlayInsetTop,
-                  end: HomeTokens.rewardOverlayInsetEnd,
-                  child: RewardBadge(
-                    elementId: '$elementId.reward',
-                    appearance: RewardBadgeAppearance.overlay,
-                    amount: rewardAmount,
-                    unit: rewardUnit,
-                  ),
-                ),
+                rewardOverlay ??
+                    PositionedDirectional(
+                      top: HomeTokens.rewardOverlayInsetTop,
+                      end: HomeTokens.rewardOverlayInsetEnd,
+                      child: RewardBadge(
+                        elementId: '$elementId.reward',
+                        appearance: RewardBadgeAppearance.pill,
+                        amount: rewardAmount,
+                        unit: rewardUnit,
+                      ),
+                    ),
               ],
             ),
           ),

@@ -5,7 +5,12 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'account_instance_identity.dart';
 
-enum AccountMenuAvatarUsage { identityCard, accountSwitcher }
+enum AccountMenuAvatarUsage {
+  identityCard,
+  accountSwitcher,
+  profile,
+  editProfile,
+}
 
 /// Display-only server image/initial. Its caller owns media cache/account scope.
 class AccountMenuAvatar extends StatelessWidget {
@@ -29,14 +34,29 @@ class AccountMenuAvatar extends StatelessWidget {
       'New Settings Light awaits its source design (D-231).',
     );
     assert(initial.characters.length <= 1, 'Pass a display-ready initial.');
-    final menu = usage == AccountMenuAvatarUsage.identityCard;
     final persian = Directionality.of(context) == TextDirection.rtl;
-    final style = (menu
-        ? SettingsAccountInstanceText.menuAvatar(persian: persian)
-        : SettingsAccountInstanceText.switchAvatar(persian: persian));
-    final sourceExtent = menu
-        ? SettingsAccountInstanceMetrics.menuAvatarExtent
-        : SettingsAccountInstanceMetrics.switchAvatarExtent;
+    final (style, sourceExtent, sourceNode) = switch (usage) {
+      AccountMenuAvatarUsage.identityCard => (
+        SettingsAccountInstanceText.menuAvatar(persian: persian),
+        SettingsAccountInstanceMetrics.menuAvatarExtent,
+        '23168:224122',
+      ),
+      AccountMenuAvatarUsage.accountSwitcher => (
+        SettingsAccountInstanceText.switchAvatar(persian: persian),
+        SettingsAccountInstanceMetrics.switchAvatarExtent,
+        '23168:224251',
+      ),
+      AccountMenuAvatarUsage.profile => (
+        SettingsProfileInstanceText.avatar(persian: persian),
+        SettingsProfileInstanceMetrics.avatarExtent,
+        '23168:224353',
+      ),
+      AccountMenuAvatarUsage.editProfile => (
+        SettingsProfileInstanceText.avatar(persian: persian),
+        SettingsProfileInstanceMetrics.avatarExtent,
+        '23168:224762',
+      ),
+    };
     // D-044: preserve the source minimum, growing for the actual scaled line.
     // Reserve the same space for a loaded image and its initial/error state.
     final extent = math.max(
@@ -52,8 +72,12 @@ class AccountMenuAvatar extends StatelessWidget {
     return accountInstanceIdentity(
       context,
       elementId: elementId,
-      componentId: 'account.menu-avatar',
-      sourceNode: menu ? '23168:224122' : '23168:224251',
+      componentId:
+          usage == AccountMenuAvatarUsage.profile ||
+              usage == AccountMenuAvatarUsage.editProfile
+          ? 'account.profile-avatar'
+          : 'account.menu-avatar',
+      sourceNode: sourceNode,
       rawName: 'Avatar',
       variants: {'usage': usage.name, 'hasImage': (image != null).toString()},
       child: ExcludeSemantics(

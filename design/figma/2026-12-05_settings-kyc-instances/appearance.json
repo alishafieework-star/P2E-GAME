@@ -1,0 +1,56 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "scope": "Bounded Intro/Document source facts, not a LATEST replacement",
+  "metrics": {
+    "kycHeroWidth": 402,
+    "kycHeroHeight": 190,
+    "kycHeroCardX": 77.12,
+    "kycHeroCardY": 24.08,
+    "kycHeroFaceX": 250,
+    "kycHeroFaceY": 104,
+    "kycHeroFaceSize": 72,
+    "kycHeroFaceStroke": 4,
+    "kycHeroFaceRadius": 36,
+    "kycHeroCheckX": 298,
+    "kycHeroCheckY": 96,
+    "kycHeroCheckSize": 32,
+    "kycHeroCheckRadius": 16,
+    "kycTrustGap": 6,
+    "kycCountryIcon": 22,
+    "kycDocumentTile": 40,
+    "kycDocumentStroke": 1.5,
+    "kycDocumentTextGap": 2,
+    "kycIntroItemGap": 14,
+    "kycDocumentRadius": 16,
+    "kycDocumentTileRadius": 12,
+    "kycStepGap": 6,
+    "kycStepThickness": 4,
+    "kycFooterInline": 16,
+    "kycFooterBlock": 12,
+    "kycStepHeaderHeight": 16.010000228881836,
+    "kycCountryPaddingBlock": 12
+  },
+  "colors": {
+    "kycSuccess": {
+      "sourceName": "Status/Success; source23168:227010",
+      "argb": "ff00c951"
+    }
+  },
+  "text": {
+    "kycBodyMedium": {
+      "sourceName": "English/Variant/Body-Medium",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "trackingPercent": -4
+    },
+    "kycBodySmall": {
+      "sourceName": "English/Variant/Body-Small",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 500,
+      "trackingPercent": -4
+    }
+  }
+}

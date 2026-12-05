@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-04T08:21:15.1216116Z",
+  "prdPath": "settings-implementation-prd-v2.md",
+  "prdConsultedSha256": "0ED0356B62E8FE6C323130BF2F8107868B9A8E60AECD45C35EB53F108212F4EF",
+  "auditPath": "settings-wireframe-navigation-audit-v2.md",
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "predecessor": "settings-phase-01-report.md",
+  "predecessorSha256": "ACEA6A1A058798776016A8C35E644F4983E5032EC516B08C7E041BF5F120D6A4",
+  "scope": "Phase02 D-242 carried HTTP/native verification; current PRD/audit4.1,4.2,4.5,6.1 and architecture10.4; no appearance change"
+}

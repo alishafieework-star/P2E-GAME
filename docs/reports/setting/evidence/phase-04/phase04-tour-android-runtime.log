@@ -1,0 +1,5 @@
+Verified installed APK SHA-256 6F7A56C0F150928109B5F6901D661798B09C8E7E680C0BA9CE44727118B5CC76
+Normal mock sign-in -> Home -> Account Menu -> Settings: replay switch Off -> On.
+Home replay shown once. Skip dismissed Home while the remaining allowances kept Settings On.
+After process restart and fresh mock sign-in, Home stayed consumed and the remaining allowances persisted.
+Manual Off cleared the remaining development replay allowances.

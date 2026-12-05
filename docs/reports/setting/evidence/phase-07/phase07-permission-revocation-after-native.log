@@ -1,0 +1,131 @@
+Installing build\product-verification\phase07-permission-revocation-test.apk...      1,154ms
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/WindowLayoutComponentImpl(13026): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@f5e60c7, of which baseContext=android.app.ContextImpl@4e3a4c6
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+I/.mci.mygame.p2e(13026): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:52816/z1hlmuh5XtY=/
+VMServiceFlutterDriver: Isolate found with number: 7737426707086303
+VMServiceFlutterDriver: Isolate 7737426707086303 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter (13026): 00:00 +0: Android revoked permission after process restart preserves Manual and caller
+VMServiceFlutterDriver: Connected to Flutter application.
+D/InsetsController(13026): hide(ime(), fromIme=false)
+I/ImeTracker(13026): ir.mci.mygame.p2e:d7487810: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/.mci.mygame.p2e(13026): AssetManager2(0x72efe1ddcc98) locale list changing from [] to [en-US]
+D/ProfileInstaller(13026): Installing profile for ir.mci.mygame.p2e
+I/flutter (13026): LOCATION_REVOCATION_AFTER_READY_5da7d64db60440dcb3a874da4e3c6ee1
+I/flutter (13026): LOCATION_REVOCATION_EXPLICIT_REQUEST_5da7d64db60440dcb3a874da4e3c6ee1
+I/.mci.mygame.p2e(13026): NativeAlloc concurrent mark compact GC freed 2732KB AllocSpace bytes, 4(192KB) LOS objects, 49% free, 3093KB/6186KB, paused 622us,6.351ms total 63.340ms
+I/flutter (13026): LOCATION_REVOCATION_AFTER_DENIED_5da7d64db60440dcb3a874da4e3c6ee1
+D/InsetsController(13026): hide(ime(), fromIme=false)
+I/ImeTracker(13026): ir.mci.mygame.p2e:88bff618: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/.mci.mygame.p2e(13026): AssetManager2(0x72efe1deb0b8) locale list changing from [] to [en-US]
+I/ImeTracker(13026): ir.mci.mygame.p2e:364a8c55: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(13026): show(ime(), fromIme=false)
+D/InsetsController(13026): Setting requestedVisibleTypes to -1 (was -9)
+I/ImeTracker(13026): ir.mci.mygame.p2e:31a2cd00: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(13026): show(ime(), fromIme=false)
+I/ImeTracker(13026): ir.mci.mygame.p2e:31a2cd00: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+D/InputConnectionAdaptor(13026): The input method toggled cursor monitoring on
+I/AssistStructure(13026): Flattened final assist data: 416 bytes, containing 1 windows, 3 views
+I/ImeTracker(13026): ir.mci.mygame.p2e:e87171ba: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(13026): show(ime(), fromIme=false)
+I/ImeTracker(13026): ir.mci.mygame.p2e:e87171ba: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker(13026): ir.mci.mygame.p2e:662e1c09: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(13026): show(ime(), fromIme=false)
+I/ImeTracker(13026): ir.mci.mygame.p2e:662e1c09: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/AssistStructure(13026): Flattened final assist data: 416 bytes, containing 1 windows, 3 views
+I/ImeTracker(13026): ir.mci.mygame.p2e:7a8ec5e3: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(13026): show(ime(), fromIme=false)
+I/ImeTracker(13026): ir.mci.mygame.p2e:7a8ec5e3: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/ImeTracker(13026): ir.mci.mygame.p2e:b8d363b2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(13026): show(ime(), fromIme=false)
+I/ImeTracker(13026): ir.mci.mygame.p2e:b8d363b2: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+I/AssistStructure(13026): Flattened final assist data: 416 bytes, containing 1 windows, 3 views
+W/InteractionJankMonitor(13026): Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=ir.mci.mygame.p2e
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+W/RemoteInputConnectionImpl(13026): requestCursorUpdates on inactive InputConnection
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+W/RemoteInputConnectionImpl(13026): getSurroundingText on inactive InputConnection
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+I/ImeTracker(13026): ir.mci.mygame.p2e:364a8c55: onShown
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/InputConnectionAdaptor(13026): The input method toggled cursor monitoring on
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 403810, 22174740, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 403832, 33472674, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 403847, 36449208, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed App frame:UNKNOWN: 3, 403868, 67185042, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:UNKNOWN: 3, 403868, 67185042, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed App frame:UNKNOWN: 3, 403906, 16982878, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:UNKNOWN: 3, 403906, 16982878, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 403927, 19950712, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 403942, 16096246, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 403964, 23365880, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 403986, 17922014, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404001, 18374248, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404023, 15803582, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404038, 18905316, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed App frame:UNKNOWN: 3, 404060, 148084650, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:UNKNOWN: 3, 404060, 148084650, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+V/PerfettoTrigger(13026): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-80
+I/ImeTracker(13026): ir.mci.mygame.p2e:63727952: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(13026): show(ime(), fromIme=false)
+I/ImeTracker(13026): ir.mci.mygame.p2e:63727952: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker(13026): ir.mci.mygame.p2e:6eb707be: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(13026): show(ime(), fromIme=false)
+I/ImeTracker(13026): ir.mci.mygame.p2e:6eb707be: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InputConnectionAdaptor(13026): The input method toggled cursor monitoring on
+I/AssistStructure(13026): Flattened final assist data: 416 bytes, containing 1 windows, 3 views
+I/ImeTracker(13026): ir.mci.mygame.p2e:9d69b8ab: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController(13026): hide(ime(), fromIme=false)
+W/WindowOnBackDispatcher(13026): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@a30b115
+D/InsetsController(13026): Setting requestedVisibleTypes to -9 (was -1)
+D/CompatChangeReporter(13026): Compat change id reported: 395521150; UID 10300; state: ENABLED
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+D/FlutterJNI(13026): Sending viewport metrics to the engine.
+I/ImeTracker(13026): system_server:e2b2df71: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404402, 26847018, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404417, 18449352, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404432, 17854686, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed App frame:UNKNOWN: 3, 404440, 40224120, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:UNKNOWN: 3, 404440, 40224120, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404455, 34650954, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404463, 119604322, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404493, 20241960, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404508, 18154594, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404530, 14112328, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404545, 11556062, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404567, 11108596, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(13026): Missed SF frame:JANK_COMPOSER, 404589, 19845430, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+V/PerfettoTrigger(13026): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-81
+W/WindowOnBackDispatcher(13026): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@215d34e
+I/flutter (13026): LOCATION_REVOCATION_AFTER_MANUAL_HTTP_SAVE_CONFIRMED_WITHOUT_COORDINATE
+I/flutter (13026): 00:13 +1: (tearDownAll)
+All tests passed.
+I/flutter (13026): 00:13 +2: All tests passed!
+Leaving the application running.

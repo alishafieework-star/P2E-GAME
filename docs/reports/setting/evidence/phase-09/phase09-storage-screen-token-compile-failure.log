@@ -1,0 +1,62 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart
+lib/features/player_profile/src/presentation/account_storage_screen.dart:212:22: Error: The getter 'onPrimary' isn't defined for the type 'SkinRoleValues'.
+ - 'SkinRoleValues' is from 'package:p2e_design_system/src/tokens/generated/skin_roles.g.dart' ('packages/design_system/lib/src/tokens/generated/skin_roles.g.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'onPrimary'.
+                    .onPrimary,
+                     ^^^^^^^^^
+00:00 +0 -1: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: lib/features/player_profile/src/presentation/account_storage_screen.dart:212:22: Error: The getter 'onPrimary' isn't defined for the type 'SkinRoleValues'.
+   - 'SkinRoleValues' is from 'package:p2e_design_system/src/tokens/generated/skin_roles.g.dart' ('packages/design_system/lib/src/tokens/generated/skin_roles.g.dart').
+  Try correcting the name to the name of an existing getter, or defining a getter or field named 'onPrimary'.
+                      .onPrimary,
+                       ^^^^^^^^^
+  .
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 34:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1024:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/zone_root.dart 48:47                  _rootRunUnary
+  dart:async/zone.dart 816:35                      _CustomZone.runUnary
+  dart:async/future_impl.dart 948:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 977:13               Future._propagateToListeners
+  dart:async/future_impl.dart 862:9                Future._propagateToListeners
+  dart:async/future_impl.dart 720:5                Future._completeWithValue
+  dart:async/future_impl.dart 804:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone_root.dart 35:13                  _rootRun
+  dart:async/zone.dart 810:35                      _CustomZone.run
+  dart:async/zone.dart 702:7                       _CustomZone.runGuarded
+  dart:async/zone.dart 743:23                      _CustomZone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+  
+00:00 +0 -1: D:/projects/My-Game/test/features/player_profile/account_storage_controller_test.dart: partial measurement selects only known categories; unknown is not zero
+00:00 +1 -1: D:/projects/My-Game/test/features/player_profile/account_storage_controller_test.dart: selected cleanup is single-flight; partial remaining bytes retry to zero
+00:00 +2 -1: D:/projects/My-Game/test/features/player_profile/account_storage_controller_test.dart: failed cleanup retires unconfirmed sizes and measurement Retry recovers
+00:00 +3 -1: D:/projects/My-Game/test/features/player_profile/account_storage_controller_test.dart: measurement error is unavailable, explicit Retry does not fabricate zero
+00:00 +4 -1: D:/projects/My-Game/test/features/player_profile/account_storage_controller_test.dart: late account-A measurement and cleanup never publish into signed-out scope
+00:00 +5 -1: D:/projects/My-Game/test/features/player_profile/account_storage_controller_test.dart: inventory rejects duplicate and negative measurements
+00:00 +6 -1: D:/projects/My-Game/test/app/platform/account_managed_cache_test.dart: actual files measure UTF8 and selected clear preserves bookmarks, other accounts and recovery
+00:00 +7 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +8 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +9 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +10 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +11 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +12 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +13 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +14 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +15 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +16 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +17 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +18 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +19 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +20 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: first valid payload enters once; equal rebuild does not restart
+00:00 +21 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: new values retarget from actual mid-entrance and completed frame
+00:00 +22 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: Reduced Motion completes immediately, including mid-motion
+00:00 +23 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: temporary unavailable data hides ring and resumes same entrance
+00:00 +24 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: unknown/invalid prepared proportions are rejected; true zero is valid
+00:00 +25 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart

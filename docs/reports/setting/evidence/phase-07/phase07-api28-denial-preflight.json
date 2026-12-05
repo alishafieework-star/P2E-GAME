@@ -1,0 +1,12 @@
+{
+  "device": "emulator-5556",
+  "api": 28,
+  "legacyDeniedScenarioRun": false,
+  "permissionDialogPackageObserved": false,
+  "clearPermissionFlagsShellCommandSupported": false,
+  "observedResponse": "Unknown command: clear-permission-flags",
+  "requiredNextWork": "Adapt native prompt observation and strict disposable-test-package cleanup before changing a test-created legacy user choice; D-296/D-302 safeguards remain",
+  "preauthorizedAcquisition": "PASS in phase07-location-api28-native-verdict.json",
+  "phaseGate": "IN_PROGRESS",
+  "supersededBy": "phase07-denial-api28-verdict.json (D-303/D-304 actual native denial/Manual and explicit guarded cleanup now passed)"
+}

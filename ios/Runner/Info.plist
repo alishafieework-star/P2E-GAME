@@ -51,6 +51,12 @@
 	</dict>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Save your My Game invite QR image to Photos.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Take profile photos and capture identity documents and a selfie video.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Use your current location to help you choose a delivery address.</string>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIMainStoryboardFile</key>

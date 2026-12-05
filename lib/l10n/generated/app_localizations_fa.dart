@@ -979,6 +979,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeValueUnknown => '—';
 
   @override
+  String get homeBalanceMasked => '••••';
+
+  @override
+  String get homeBalanceHidden => 'Balance hidden';
+
+  @override
   String get homeProfile => 'نمایه';
 
   @override
@@ -2099,6 +2105,53 @@ class AppLocalizationsFa extends AppLocalizations {
   String get legalContents => 'فهرست';
 
   @override
+  String get legalContentsHeading => 'CONTENTS';
+
+  @override
+  String legalDocumentFooter(String updated, String read) {
+    return '$updated · $read';
+  }
+
+  @override
+  String accountLinkedSuccess(String service) {
+    return '$service linked. Progress and friends will sync.';
+  }
+
+  @override
+  String get accountLinkedTitle => 'Linked accounts';
+
+  @override
+  String get accountLinkedSubtitle =>
+      'Link accounts to sync game progress and friends.';
+
+  @override
+  String get accountLinkedUnavailable =>
+      'Account linking is unavailable right now. Please try again later.';
+
+  @override
+  String get accountLinkedEmpty => 'No linked accounts.';
+
+  @override
+  String get accountLinkedAdd => 'Link another account';
+
+  @override
+  String get accountLinkedChooseTitle => 'Link an account';
+
+  @override
+  String get accountLinkedChooseNote =>
+      'Pick a service. You’ll sign in on its page and come right back here.';
+
+  @override
+  String accountLinkedDisconnectTitle(String service) {
+    return 'Disconnect $service?';
+  }
+
+  @override
+  String accountLinkedDisconnectNote(String service) {
+    return 'MyGame will stop syncing progress and friends from $service. You can link it again anytime.';
+  }
+
+  @override
   String get legalTitle => 'حقوقی';
 
   @override
@@ -3106,6 +3159,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountMenuSwitch => 'تعویض حساب';
 
   @override
+  String get accountPendingPaymentWarning =>
+      'یک پرداخت در انتظار داری. با خروج حذف نمی‌شود؛ بعد از ورود دوباره، وضعیتش را بررسی کن.';
+
+  @override
   String get accountMenuSwitchBodyV2 =>
       'حسابت را انتخاب کن یا حساب دیگری اضافه کن.';
 
@@ -3149,6 +3206,53 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountDetailEdit => 'ویرایش پروفایل';
+
+  @override
+  String accountAchievementGroupV2(String label, String count) {
+    return '$label ($count)';
+  }
+
+  @override
+  String accountAchievementSummaryV2(String earned, String total) {
+    return '$earned از $total';
+  }
+
+  @override
+  String accountAchievementFractionV2(String current, String target) {
+    return '$current / $target';
+  }
+
+  @override
+  String get accountAchievementUnlockedV2 => 'بازشده';
+
+  @override
+  String get accountGamesSubtitleV2 => 'بازی‌های نصب‌شده و نشان‌شده';
+
+  @override
+  String get accountGamesBookmarkHintV2 =>
+      'برای نگه داشتن بازی در اینجا، در صفحهٔ بازی دکمهٔ نشان کردن را بزن.';
+
+  @override
+  String get accountEditDisplayHintV2 => 'نام نمایشی تو';
+
+  @override
+  String get accountEditDisplayNoteV2 =>
+      'در پروفایل و جدول‌های رتبه‌بندی نمایش داده می‌شود';
+
+  @override
+  String get accountEditUsernameRulesV2 => '۳ تا ۲۰ نویسه: حروف، اعداد و _';
+
+  @override
+  String get accountEditSaveV2 => 'ذخیرهٔ تغییرات';
+
+  @override
+  String get accountEditSavingPhoto => 'در حال ذخیرهٔ عکس پروفایل';
+
+  @override
+  String get accountEditChoosePhoto => 'انتخاب عکس';
+
+  @override
+  String get accountEditTakePhoto => 'گرفتن عکس';
 
   @override
   String get accountDetailDisplay => 'نام نمایشی';
@@ -3345,6 +3449,388 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountDetailSecurity => 'رمز عبور و امنیت';
+
+  @override
+  String get accountSecuritySubtitleV2 => 'از حسابت محافظت کن.';
+
+  @override
+  String get accountAppearanceSubtitle =>
+      'Pick how My Game looks on this phone.';
+
+  @override
+  String get accountAppearanceDisplay => 'Display';
+
+  @override
+  String get accountAppearanceTextSize => 'Text size';
+
+  @override
+  String get accountAppearanceReduceMotion => 'Reduce motion';
+
+  @override
+  String get accountAppearanceReduceMotionNote =>
+      'Fewer animations and no confetti';
+
+  @override
+  String get accountAppearanceHomeBalance => 'Show balance on Home';
+
+  @override
+  String get accountAppearanceHomeBalanceNote =>
+      'Hide it when you play in public';
+
+  @override
+  String get accountAppearanceSystemNote =>
+      'System follows your phone\'s light or dark setting.';
+
+  @override
+  String get accountTwoStepSubtitle => 'An extra password for new devices.';
+
+  @override
+  String get accountTwoStepOnTitle => 'Two-step verification is on';
+
+  @override
+  String get accountTwoStepOnNote =>
+      'You enter this password when you sign in on a new device.';
+
+  @override
+  String get accountTwoStepManage => 'Manage';
+
+  @override
+  String get accountTwoStepRecoveryEmail => 'Recovery email';
+
+  @override
+  String get accountTwoStepHint => 'Password hint';
+
+  @override
+  String get accountTwoStepHintSet => 'Set';
+
+  @override
+  String get accountTwoStepTurnOff => 'Turn off two-step verification';
+
+  @override
+  String get accountTwoStepRecoveryNote =>
+      'Forgot this password? We send a reset link to your recovery email.';
+
+  @override
+  String get accountTwoStepTurnOffTitle => 'Turn off two-step verification?';
+
+  @override
+  String get accountTwoStepTurnOffNote =>
+      'Anyone with your SIM could sign in with just an SMS code. We recommend keeping it on.';
+
+  @override
+  String get accountTwoStepDisable => 'Turn off';
+
+  @override
+  String get accountTwoStepKeep => 'Keep it on';
+
+  @override
+  String get accountTwoStepPasswordNote =>
+      'Enter your current password to continue.';
+
+  @override
+  String get accountTwoStepPasswordHint => 'Enter your current password';
+
+  @override
+  String get accountTwoStepForgot => 'Forgot your password?';
+
+  @override
+  String get accountSettingsLanguageSubtitle =>
+      'The app restarts in the language you pick.';
+
+  @override
+  String get accountSettingsAppLanguage => 'App language';
+
+  @override
+  String get accountSettingsLanguageDefault => 'Default';
+
+  @override
+  String get accountSettingsLanguageNote =>
+      'Each game keeps its own language. You can change it inside the game.';
+
+  @override
+  String get accountDevicesSubtitle =>
+      'Phones and computers signed in to your account.';
+
+  @override
+  String get accountDevicesLinkTitle => 'Sign in on a computer';
+
+  @override
+  String get accountDevicesLinkDetail =>
+      'Open web.mygame.ir and scan its QR code with this phone.';
+
+  @override
+  String get accountDevicesScan => 'Scan QR code';
+
+  @override
+  String get accountDevicesCurrent => 'This device';
+
+  @override
+  String get accountDevicesOnline => 'Online';
+
+  @override
+  String get accountDevicesSignOutOthers => 'Sign out all other devices';
+
+  @override
+  String get accountDevicesSignOutOthersNote =>
+      'Logs out everywhere except this phone';
+
+  @override
+  String get accountDevicesActive => 'Active sessions';
+
+  @override
+  String get accountDevicesAutomatic => 'Sign out automatically';
+
+  @override
+  String get accountDevicesInactiveFor => 'If inactive for';
+
+  @override
+  String get accountDevicesInactiveNote =>
+      'Devices you don\'t use for this long are signed out on their own.';
+
+  @override
+  String accountDevicesMonths(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count months',
+      one: '1 month',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get accountDevicesNoOtherSessions => 'No other active sessions.';
+
+  @override
+  String accountDevicesSignOutTitle(String device) {
+    return 'Sign out $device?';
+  }
+
+  @override
+  String get accountDevicesSignOutNote =>
+      'It will need your password and SMS code to sign in again.';
+
+  @override
+  String get accountDevicesPolicySave => 'Save';
+
+  @override
+  String get accountDevicesInactivityChanged =>
+      'Available durations changed. Choose an option again.';
+
+  @override
+  String get accountDevicesInactivityUnavailable =>
+      'This setting is currently unavailable.';
+
+  @override
+  String get accountDevicesCancel => 'Cancel';
+
+  @override
+  String get accountSettingsPreferences => 'ترجیحات';
+
+  @override
+  String get accountSettingsPlay => 'بازی';
+
+  @override
+  String get accountSettingsPrivacySecurity => 'حریم خصوصی و امنیت';
+
+  @override
+  String get accountSettingsData => 'داده‌ها';
+
+  @override
+  String get accountSettingsAbout => 'درباره';
+
+  @override
+  String get accountSettingsSound => 'صدا و لرزش';
+
+  @override
+  String get accountAudioSubtitle =>
+      'Works in My Game and every game that supports it.';
+
+  @override
+  String get accountAudioVolume => 'Volume';
+
+  @override
+  String get accountAudioMaster => 'Master volume';
+
+  @override
+  String get accountAudioMusic => 'Music';
+
+  @override
+  String get accountAudioEffects => 'Game effects';
+
+  @override
+  String get accountAudioVoice => 'Voice chat';
+
+  @override
+  String get accountAudioMenu => 'Menu sounds';
+
+  @override
+  String get accountAudioSound => 'Sound';
+
+  @override
+  String get accountAudioBackground => 'Play in background';
+
+  @override
+  String get accountAudioBackgroundHint =>
+      'Keep game audio when you switch apps';
+
+  @override
+  String get accountAudioSilent => 'Mute when phone is silent';
+
+  @override
+  String get accountAudioSpatial => 'Spatial audio';
+
+  @override
+  String get accountAudioSpatialHint => '3D sound with headphones';
+
+  @override
+  String get accountAudioMono => 'Mono audio';
+
+  @override
+  String get accountAudioMonoHint => 'Same sound in both ears';
+
+  @override
+  String get accountAudioOutput => 'Audio output';
+
+  @override
+  String get accountAudioAutomatic => 'Automatic';
+
+  @override
+  String get accountAudioVoiceHint =>
+      'Talk with your clan and friends in games';
+
+  @override
+  String get accountAudioPushTalk => 'Push to talk';
+
+  @override
+  String get accountAudioPushTalkHint => 'Hold the mic button to talk';
+
+  @override
+  String get accountAudioNoise => 'Noise suppression';
+
+  @override
+  String get accountAudioHaptics => 'Haptics';
+
+  @override
+  String get accountAudioVibration => 'Vibration';
+
+  @override
+  String get accountAudioStrength => 'Vibration strength';
+
+  @override
+  String get accountAudioMedium => 'Medium';
+
+  @override
+  String get accountAudioLow => 'Low';
+
+  @override
+  String get accountAudioHigh => 'High';
+
+  @override
+  String get accountAudioGameHaptics => 'Game haptics';
+
+  @override
+  String get accountAudioGameHapticsHint => 'Hits, wins and rewards';
+
+  @override
+  String get accountAudioKeyboard => 'Keyboard haptics';
+
+  @override
+  String get accountAudioPerGame => 'Per game';
+
+  @override
+  String get accountAudioOverrides => 'Game sound overrides';
+
+  @override
+  String get accountAudioOverridesHint => 'Games with their own sound settings';
+
+  @override
+  String get accountAudioReset => 'Reset to defaults';
+
+  @override
+  String get accountSettingsCustom => 'سفارشی';
+
+  @override
+  String get accountSettingsTours => 'نمایش دوبارهٔ راهنمای صفحه‌ها';
+
+  @override
+  String get accountSettingsToursNote =>
+      'راهنمای هر صفحه یک بار نمایش داده می‌شود و بعد این گزینه خاموش می‌شود';
+
+  @override
+  String get accountSettingsStorage => 'داده و فضای ذخیره‌سازی';
+
+  @override
+  String get accountSettingsSupport => 'راهنما و پشتیبانی';
+
+  @override
+  String accountSettingsSupportTime(String start, String end) {
+    return 'هر روز، $start تا $end';
+  }
+
+  @override
+  String get accountSettingsAboutMyGame => 'دربارهٔ مای گیم';
+
+  @override
+  String get accountSettingsOn => 'روشن';
+
+  @override
+  String get accountSettingsOff => 'خاموش';
+
+  @override
+  String accountSettingsDeviceCount(String count) {
+    return '$count فعال';
+  }
+
+  @override
+  String get accountSettingsPassword => 'رمز عبور';
+
+  @override
+  String get accountSettingsProtection => 'محافظت';
+
+  @override
+  String get accountSettingsSessions => 'نشست‌ها';
+
+  @override
+  String get accountSettingsDevices => 'دستگاه‌ها';
+
+  @override
+  String get accountSettingsPasswordNote =>
+      'رمزت را فراموش کردی؟ با کدی که به ایمیل یا شماره‌ات می‌فرستیم آن را بازیابی کن.';
+
+  @override
+  String get accountSettingsTwoStepNote => 'یک رمز اضافه در دستگاه‌های جدید';
+
+  @override
+  String get accountSettingsSignInNote => 'وقتی کسی وارد شد به من خبر بده';
+
+  @override
+  String get accountSettingsDevicesNote =>
+      'دستگاه‌های دیگر را ببین و از آن‌ها خارج شو';
+
+  @override
+  String accountSettingsPasswordChanged(String date) {
+    return 'تغییر در $date';
+  }
+
+  @override
+  String accountSettingsPasswordLastChanged(String date) {
+    return 'آخرین تغییر در $date';
+  }
+
+  @override
+  String get accountSettingsDeleteV2 => 'حذف حساب';
+
+  @override
+  String get accountSettingsLogoutV2 => 'خروج';
+
+  @override
+  String accountSettingsVersion(String version) {
+    return 'نسخهٔ $version';
+  }
+
+  @override
+  String get accountSettingsPublisher => 'مای گیم، سرویسی از همراه اول';
 
   @override
   String get accountDetailLinked => 'حساب‌های متصل';
@@ -3794,4 +4280,871 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get missionHubTourStep6Body =>
       'انجام شده، اما همکار هنوز باید بررسی‌اش کند. بعد از تأیید، به آمادهٔ دریافت می‌رود.';
+
+  @override
+  String get accountProfilePrivacyV2 => 'حریم خصوصی پروفایل';
+
+  @override
+  String get accountProfilePrivacyDetailV2 =>
+      'چه کسانی امتیاز، عکس و رتبه‌ات را ببینند';
+
+  @override
+  String accountProfileNextV2(String title) {
+    return 'دستاورد بعدی: $title';
+  }
+
+  @override
+  String accountProfileWalletV2(String amount, String currency) {
+    return '$amount $currency';
+  }
+
+  @override
+  String get accountInviteSubtitleV2 =>
+      'برای هر دوستی که بازی کند، امتیاز و سکه می‌گیری.';
+
+  @override
+  String get accountInviteShowQrV2 => 'نمایش QR';
+
+  @override
+  String get accountInviteQrTitleV2 => 'کد QR دعوتت';
+
+  @override
+  String get accountInviteQrDescriptionV2 =>
+      'دوستانت با دوربین گوشی اسکنش می‌کنند تا به تو بپیوندند.';
+
+  @override
+  String get accountInviteQrShareV2 => 'اشتراک‌گذاری';
+
+  @override
+  String get accountInviteQrSaveV2 => 'ذخیرهٔ تصویر';
+
+  @override
+  String get accountInviteCopyLinkV2 => 'کپی لینک دعوت';
+
+  @override
+  String get accountInvitePointsEarnedV2 => 'امتیاز دریافتی';
+
+  @override
+  String get accountInviteRewardsV2 => 'پاداش‌ها';
+
+  @override
+  String get accountInvitePendingV2 => 'در انتظار';
+
+  @override
+  String accountInviteSeeAllV2(String count) {
+    return 'مشاهدهٔ هر $count دعوت';
+  }
+
+  @override
+  String get accountProfilePlayStatsV2 => 'آمار بازی';
+
+  @override
+  String get accountProfilePlayWeekV2 => 'این هفته';
+
+  @override
+  String get accountProfilePlayMonthV2 => 'این ماه';
+
+  @override
+  String get accountProfilePlayAllV2 => 'همهٔ زمان‌ها';
+
+  @override
+  String get accountProfilePlayActionV2 => 'اکشن';
+
+  @override
+  String get accountProfilePlayPuzzleV2 => 'معمایی';
+
+  @override
+  String get accountProfilePlaySportsV2 => 'ورزشی';
+
+  @override
+  String get accountProfilePlayCasualV2 => 'تفننی';
+
+  @override
+  String get accountProfilePlayTotalV2 => 'مجموع';
+
+  @override
+  String get accountProfilePlayGamesV2 => 'بازی‌های انجام‌شده';
+
+  @override
+  String get accountProfilePlayWinV2 => 'نرخ برد';
+
+  @override
+  String get accountProfilePlayStreakV2 => 'بهترین تداوم';
+
+  @override
+  String accountProfilePlayTimeV2(String hours, String minutes) {
+    return '$hours س و $minutes د';
+  }
+
+  @override
+  String accountProfilePlayTotalHoursV2(String hours) {
+    return '$hours ساعت';
+  }
+
+  @override
+  String get accountProfileEditV2 => 'ویرایش پروفایل';
+
+  @override
+  String accountProfilePlayDaysV2(int count) {
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString روز';
+  }
+
+  @override
+  String get accountEditAvatarHintV2 => 'برای تغییر عکس پروفایل ضربه بزن';
+
+  @override
+  String get accountPasswordEmailOption => 'Email';
+
+  @override
+  String get accountPasswordCurrentNote =>
+      'Enter your current password to continue.';
+
+  @override
+  String get accountPasswordCurrentHint => 'Enter your current password';
+
+  @override
+  String get accountPasswordResetTitle => 'Reset your password';
+
+  @override
+  String get accountPasswordResetNote => 'Where should we send the code?';
+
+  @override
+  String get accountPasswordPhoneOption => 'Phone (SMS)';
+
+  @override
+  String get accountPasswordSendCode => 'Send Code';
+
+  @override
+  String get accountPasswordMessages => 'Check Your Messages';
+
+  @override
+  String get accountPasswordNoEmail => 'No access to this email?';
+
+  @override
+  String get accountPasswordNoPhone => 'No access to this phone?';
+
+  @override
+  String get accountPasswordUseEmail => 'Use email';
+
+  @override
+  String get accountPasswordUsePhone => 'Use phone';
+
+  @override
+  String get accountPasswordSubmit => 'Change Password';
+
+  @override
+  String get accountPasswordChanged => 'Password changed';
+
+  @override
+  String get accountPasswordWrong => 'That password is not correct. Try again.';
+
+  @override
+  String get accountPasswordExpired =>
+      'This verification has expired. Start again.';
+
+  @override
+  String get accountPasswordLocked =>
+      'Too many attempts. Wait a moment and try again.';
+
+  @override
+  String get accountPasswordReused =>
+      'Choose a password you have not used here before.';
+
+  @override
+  String get accountPasswordRestart => 'Start again';
+
+  @override
+  String get accountPasswordUnavailable =>
+      'Password changes are currently unavailable.';
+
+  @override
+  String get accountPasswordInvalid =>
+      'Check the password requirements and confirmation.';
+
+  @override
+  String accountPasswordCodeSent(String destination) {
+    return 'Enter the code we sent to $destination.';
+  }
+
+  @override
+  String accountPasswordRuleLength(int count) {
+    return '$count+ characters';
+  }
+
+  @override
+  String get accountPasswordNewNote =>
+      'Use something you haven’t used here before.';
+
+  @override
+  String get accountPasswordRuleSymbol => 'A symbol (#, !, @…)';
+
+  @override
+  String get accountPasswordChecking => 'Checking password';
+
+  @override
+  String get accountPasswordSending => 'Sending code';
+
+  @override
+  String get accountPasswordSaving => 'Changing password';
+
+  @override
+  String get accountPasswordLoading => 'Loading password options';
+
+  @override
+  String get accountPrivacySubtitle => 'Choose what other players see.';
+
+  @override
+  String get accountPrivacyWhoSees => 'Who can see';
+
+  @override
+  String get accountPrivacyPhoto => 'Profile photo';
+
+  @override
+  String get accountPrivacyPoints => 'Points & level';
+
+  @override
+  String get accountPrivacyActivity => 'Game activity';
+
+  @override
+  String get accountPrivacyActivityHint =>
+      'What you play and your achievements';
+
+  @override
+  String get accountPrivacyOnline => 'Online status';
+
+  @override
+  String get accountPrivacyClan => 'Clan';
+
+  @override
+  String get accountPrivacyLeaderboards => 'Leaderboards';
+
+  @override
+  String get accountPrivacyPublicBoards => 'Show me on public leaderboards';
+
+  @override
+  String get accountPrivacyRealName => 'Show my real name';
+
+  @override
+  String get accountPrivacyRealNameHint => 'Others see only your username';
+
+  @override
+  String get accountPrivacyRealNameOnHint => 'Your real name is visible';
+
+  @override
+  String get accountPrivacyClanRank => 'Show my rank in clan';
+
+  @override
+  String get accountPrivacyWhoCan => 'Who can';
+
+  @override
+  String get accountPrivacyFriendRequests => 'Send me friend requests';
+
+  @override
+  String get accountPrivacyChallenges => 'Challenge me';
+
+  @override
+  String get accountPrivacyClanInvites => 'Invite me to clans';
+
+  @override
+  String get accountPrivacyNote =>
+      'Your username and avatar frame always stay visible so friends can find you.';
+
+  @override
+  String get accountPrivacyEverybody => 'Everybody';
+
+  @override
+  String get accountPrivacyFriends => 'Friends';
+
+  @override
+  String get accountPrivacyFriendsOfFriends => 'Friends of friends';
+
+  @override
+  String get accountPrivacyNobody => 'Nobody';
+
+  @override
+  String get accountPrivacyPointsNote =>
+      'Who can see your points, coins and level?';
+
+  @override
+  String get accountPrivacyAudienceNote =>
+      'Choose who can see this information.';
+
+  @override
+  String get accountPrivacyInteractionNote =>
+      'Choose who can interact with you.';
+
+  @override
+  String get accountPrivacySave => 'Save';
+
+  @override
+  String get accountAddressDetails => 'Address details';
+
+  @override
+  String get accountAddressDetailsNote =>
+      'We filled in what we found on the map. Add the plaque, unit and postal code.';
+
+  @override
+  String get accountAddressMapUnavailable =>
+      'Map preview is unavailable right now.';
+
+  @override
+  String get accountAddressEditMap => 'Edit on map';
+
+  @override
+  String get accountAddressTitle => 'Addresses';
+
+  @override
+  String get accountAddressSubtitle =>
+      'Where we send your physical card and prizes. The default one is picked first.';
+
+  @override
+  String get accountAddressNew => 'New address';
+
+  @override
+  String get accountAddressManualNote =>
+      'Type the address yourself. You can drop a pin later for faster delivery.';
+
+  @override
+  String get accountAddressHome => 'Home';
+
+  @override
+  String get accountAddressWork => 'Work';
+
+  @override
+  String get accountAddressOther => 'Other';
+
+  @override
+  String get accountAddressDefault => 'Default';
+
+  @override
+  String get accountAddressField => 'Address';
+
+  @override
+  String get accountAddressHint => 'Street, alley and building';
+
+  @override
+  String get accountAddressRequired => '(Required)';
+
+  @override
+  String get accountAddressPlaque => 'Plaque';
+
+  @override
+  String get accountAddressPlaqueHint => 'No.';
+
+  @override
+  String get accountAddressUnit => 'Unit';
+
+  @override
+  String get accountAddressPostal => 'Postal code';
+
+  @override
+  String get accountAddressPostalHint => '10 digits';
+
+  @override
+  String get accountAddressSetDefault => 'Set as default address';
+
+  @override
+  String get accountAddressDefaultHint => 'Used first for cards and prizes';
+
+  @override
+  String get accountAddressSave => 'Save address';
+
+  @override
+  String get accountAddressAdd => 'Add new address';
+
+  @override
+  String get accountAddressEdit => 'Edit address';
+
+  @override
+  String get accountAddressEmpty => 'No saved addresses yet.';
+
+  @override
+  String get accountAddressInvalid =>
+      'Check the required fields and enter a 10-digit postal code.';
+
+  @override
+  String accountAddressDetailsLine(
+    String plaque,
+    String unit,
+    String postalCode,
+  ) {
+    return 'Plaque $plaque · Unit $unit · Postal code $postalCode';
+  }
+
+  @override
+  String get accountAddressSearch => 'Search a street or place';
+
+  @override
+  String get accountAddressMapAdjust => 'Move the map to adjust';
+
+  @override
+  String get accountAddressRightPlace => 'Is this the right place?';
+
+  @override
+  String get accountAddressConfirmLocation => 'Confirm location';
+
+  @override
+  String get accountAddressEnterManually => 'Enter address manually';
+
+  @override
+  String get accountAddressNoMatch =>
+      'No address found for this location. Try another location or enter it manually.';
+
+  @override
+  String get accountAddressSearchEmpty => 'No matching places found.';
+
+  @override
+  String get accountAddressZoomIn => 'Zoom in';
+
+  @override
+  String get accountAddressZoomOut => 'Zoom out';
+
+  @override
+  String get accountAddressMyLocation => 'My location';
+
+  @override
+  String get accountAddressLocationDenied =>
+      'Location permission was not granted. Choose a place on the map or enter the address manually.';
+
+  @override
+  String get accountAddressLocationDisabled =>
+      'Location services are off. Choose a place on the map or enter the address manually.';
+
+  @override
+  String get accountAddressLocationUnavailable =>
+      'Your location is unavailable. Please try again.';
+
+  @override
+  String get shopDeliveryTitle => 'Step 1 of 2 · Delivery';
+
+  @override
+  String get shopDeliverySubtitle => 'Who receives it, and where should it go?';
+
+  @override
+  String get shopDeliveryWho => 'Who receives it';
+
+  @override
+  String get shopDeliveryMe => 'Me';
+
+  @override
+  String get shopDeliveryOther => 'Someone else';
+
+  @override
+  String get shopDeliveryOtherNote => 'Their full name, national ID and mobile';
+
+  @override
+  String get shopDeliveryTo => 'Deliver to';
+
+  @override
+  String get accountAudioGamesUnavailable =>
+      'Game sound settings are unavailable right now.';
+
+  @override
+  String get accountAudioGamesEmpty =>
+      'No supported HTML5 games are available.';
+
+  @override
+  String get accountAudioCustom => 'Custom';
+
+  @override
+  String get accountAudioGlobal => 'Global';
+
+  @override
+  String get accountAudioUseGlobal => 'Use global settings';
+
+  @override
+  String get accountAudioMultiplierNote =>
+      'Percentages apply to global levels. Global mute always takes priority. Music, effects and voice require game support.';
+
+  @override
+  String get sessionLogoutRecoveryError =>
+      'Your session couldn\'t be prepared. Try again to continue.';
+
+  @override
+  String get sessionLogoutRecoveryLoading => 'Preparing your session…';
+
+  @override
+  String get accountDeletionReasonTitle => 'Why are you leaving?';
+
+  @override
+  String get accountDeletionReasonNote =>
+      'Your answer helps us improve. It does not stop the deletion.';
+
+  @override
+  String get accountDeletionPickOne => 'Pick one';
+
+  @override
+  String get accountDeletionReasonUnused => 'I don’t use it anymore';
+
+  @override
+  String get accountDeletionReasonAnother => 'I have another account';
+
+  @override
+  String get accountDeletionReasonPrivacy => 'Privacy concerns';
+
+  @override
+  String get accountDeletionReasonNotifications => 'Too many notifications';
+
+  @override
+  String get accountDeletionReasonRewards => 'Rewards are not worth it';
+
+  @override
+  String get accountDeletionReasonOther => 'Something else';
+
+  @override
+  String get accountDeletionWithdrawNote =>
+      'You can still withdraw your Rial balance before you continue.';
+
+  @override
+  String get accountDataStorageTitle => 'Data & storage';
+
+  @override
+  String get accountDataStorageNote =>
+      'Control downloads, data use and space on your phone.';
+
+  @override
+  String get accountStorageTitle => 'Storage usage';
+
+  @override
+  String get accountStorageUsageGroup => 'Usage';
+
+  @override
+  String get accountStorageUsageNote => 'Games, media and cache on this phone';
+
+  @override
+  String get accountStorageDataUsage => 'Data usage';
+
+  @override
+  String get accountStorageAutomatic => 'Automatic downloads';
+
+  @override
+  String get accountStorageGameWifi => 'Game updates on Wi-Fi';
+
+  @override
+  String get accountStorageGameWifiNote => 'Updates download in the background';
+
+  @override
+  String get accountStorageGameMobile => 'Game updates on mobile data';
+
+  @override
+  String get accountStorageMediaWifi => 'Media on Wi-Fi';
+
+  @override
+  String get accountStorageMediaWifiNote => 'Photos and videos up to 15 MB';
+
+  @override
+  String get accountStorageMediaMobile => 'Media on mobile data';
+
+  @override
+  String get accountStorageSaver => 'Data saver';
+
+  @override
+  String get accountStorageSaverNote =>
+      'Lower quality reels and streams on mobile data';
+
+  @override
+  String get accountStorageHd => 'Stream reels in HD';
+
+  @override
+  String get accountStorageHdNote => 'Only on Wi-Fi';
+
+  @override
+  String get accountStorageKeep => 'Keep media cache for';
+
+  @override
+  String get accountStorageMaximum => 'Maximum cache size';
+
+  @override
+  String get accountStorageSafeNote =>
+      'Clearing cache never deletes your games, progress or wallet. Everything can be downloaded again.';
+
+  @override
+  String get accountStorageGames => 'Games data';
+
+  @override
+  String get accountStorageReels => 'Reels & videos';
+
+  @override
+  String get accountStorageImages => 'Images';
+
+  @override
+  String get accountStorageCache => 'Cache';
+
+  @override
+  String get accountStorageOther => 'Other';
+
+  @override
+  String accountStorageClear(String size) {
+    return 'Clear cache · $size';
+  }
+
+  @override
+  String get accountStorageClearNote =>
+      'Your games, progress and wallet stay in your account. Cleared media downloads again when you open it.';
+
+  @override
+  String get accountStorageAutoRemove => 'Auto-remove cached media';
+
+  @override
+  String get accountStorageDownloads => 'Game downloads';
+
+  @override
+  String get accountStorageCapacityUnknown =>
+      'Phone storage information is unavailable.';
+
+  @override
+  String get accountStorageIncomplete =>
+      'Some storage categories are unavailable. Measured categories can still be cleared.';
+
+  @override
+  String get accountStorageMeasureError =>
+      'Could not measure storage. Try again.';
+
+  @override
+  String get accountStorageLoading => 'Measuring storage…';
+
+  @override
+  String get accountStoragePartialError =>
+      'Some selected cache could not be cleared. Review the remaining size and retry.';
+
+  @override
+  String get accountStorageClearError =>
+      'Cache could not be fully cleared. Measure storage again before retrying.';
+
+  @override
+  String get accountStorageUnitBytes => 'B';
+
+  @override
+  String get accountStorageUnitKb => 'KB';
+
+  @override
+  String get accountStorageUnitMb => 'MB';
+
+  @override
+  String get accountStorageUnitGb => 'GB';
+
+  @override
+  String get accountStorageUnitTb => 'TB';
+
+  @override
+  String accountAudioGameCount(String count) {
+    return '$count games';
+  }
+
+  @override
+  String get accountDeletionIntroTitle => 'Delete your account?';
+
+  @override
+  String get accountDeletionIntroNote =>
+      'All points, coins and progress will be erased for good. We will send you a code to confirm it is you.';
+
+  @override
+  String get accountDeletionConfirmTitle => 'Confirm it’s you';
+
+  @override
+  String get accountDeletionConfirmNote =>
+      'We will send a 6-character code. Enter it to delete your account.';
+
+  @override
+  String get accountDeletionSendTo => 'Send the code to';
+
+  @override
+  String get accountDeletionTextMessage => 'Text message';
+
+  @override
+  String get accountDeletionSendCode => 'Send code';
+
+  @override
+  String get accountDeletionCodeTitle => 'Enter the code';
+
+  @override
+  String accountDeletionCodeNote(String destination) {
+    return 'We sent it to $destination. Entering it deletes your account.';
+  }
+
+  @override
+  String get accountDeletionWrongCode => 'That Code doesn’t match.';
+
+  @override
+  String get accountDeletionDeletedTitle => 'Your account is deleted';
+
+  @override
+  String get accountDeletionDeletedNote =>
+      'We are sorry to see you go. You can create a new account anytime.';
+
+  @override
+  String get accountDeletionBackStart => 'Back to start';
+
+  @override
+  String get accountDeletionUnknown =>
+      'Could not confirm the result. Retry to recover the same request.';
+
+  @override
+  String get accountDeletionCleanupFailed =>
+      'Your account was deleted. Device cleanup could not finish. Retry to continue.';
+
+  @override
+  String get accountDeletionPending =>
+      'Complete or resolve pending transactions before deleting your account.';
+
+  @override
+  String get accountDeletionAlternatePrompt => 'Prefer email?';
+
+  @override
+  String get accountDeletionUseEmail => 'Send it by email';
+
+  @override
+  String get accountDeletionUsePhone => 'Send it by text message';
+
+  @override
+  String get accountDeletionAlternatePhonePrompt => 'Prefer text message?';
+
+  @override
+  String get accountDeletionLoading => 'Loading deletion options';
+
+  @override
+  String get accountDeletionConfirming => 'Confirming deletion';
+
+  @override
+  String get accountDeletionCleaning => 'Finishing device cleanup';
+
+  @override
+  String get accountIdentityTitle => 'Verify your identity';
+
+  @override
+  String get accountIdentityIntroNote =>
+      'Needed for physical cards and prizes. It takes about 3 minutes and you only do it once.';
+
+  @override
+  String get accountIdentityNeeds => 'What you\'ll need';
+
+  @override
+  String get accountIdentityRequiredDocument =>
+      'National card, birth certificate or driving licence';
+
+  @override
+  String get accountIdentityRequiredLight => 'A bright spot without glare';
+
+  @override
+  String get accountIdentityRequiredFace => 'A few seconds for a selfie video';
+
+  @override
+  String get accountIdentityTrust =>
+      'Encrypted · used only to confirm it is you';
+
+  @override
+  String get accountIdentityStart => 'Start verification';
+
+  @override
+  String get accountIdentityDocumentTitle => 'Choose your document';
+
+  @override
+  String get accountIdentityDocumentNote =>
+      'Use the original. Photocopies and screenshots are not accepted.';
+
+  @override
+  String get accountIdentityCountry => 'Issuing country';
+
+  @override
+  String get accountIdentityRecommended => 'Recommended';
+
+  @override
+  String get accountIdentityPreparing => 'Preparing identity verification';
+
+  @override
+  String get accountIdentityFrontTitle => 'Photograph the front';
+
+  @override
+  String get accountIdentityFrontNote =>
+      'We take the photo for you as soon as the card is sharp.';
+
+  @override
+  String get accountIdentityFrontSurface => 'Lay it flat on a dark surface';
+
+  @override
+  String get accountIdentityFrontGlare => 'Avoid glare and shadows';
+
+  @override
+  String get accountIdentityFrontCorners => 'Keep all four corners in view';
+
+  @override
+  String get accountIdentityTakePhoto => 'Take photo';
+
+  @override
+  String get accountIdentityGallery => 'Upload from gallery';
+
+  @override
+  String get accountIdentityReviewTitle => 'Is everything readable?';
+
+  @override
+  String get accountIdentityReviewNote => 'Check the photo before we send it.';
+
+  @override
+  String get accountIdentityReviewCorners => 'All four corners are visible';
+
+  @override
+  String get accountIdentityReviewSharp => 'Text and photo are sharp';
+
+  @override
+  String get accountIdentityReviewGlare => 'No glare on the card';
+
+  @override
+  String get accountIdentityPhotoContinue => 'Yes, continue';
+
+  @override
+  String get accountIdentityRetake => 'Retake';
+
+  @override
+  String get accountIdentityPhotoLabel =>
+      'Captured front of your identity document';
+
+  @override
+  String get accountIdentitySelfieTitle => 'Now a quick selfie video';
+
+  @override
+  String get accountIdentitySelfieNote =>
+      'Hold your phone at eye level. We will ask you to look straight ahead, then turn your head left and right.';
+
+  @override
+  String get accountIdentitySelfieLight => 'Face a light, not a window';
+
+  @override
+  String get accountIdentitySelfieAccessories => 'Take off glasses and hat';
+
+  @override
+  String get accountIdentitySelfieDuration => 'About 10 seconds';
+
+  @override
+  String get accountIdentityStartSelfie => 'Start selfie';
+
+  @override
+  String get accountIdentityFrontCameraTitle => 'Front of your document';
+
+  @override
+  String get accountIdentityBackCameraTitle => 'Back of your document';
+
+  @override
+  String get accountIdentityCameraHold => 'Hold still · capturing';
+
+  @override
+  String get accountIdentityFrontCameraInstruction =>
+      'Keep the front in the frame';
+
+  @override
+  String get accountIdentityFrontCameraNote =>
+      'Keep all four corners visible and the text sharp';
+
+  @override
+  String get accountIdentityBackCameraInstruction => 'Now turn the card over';
+
+  @override
+  String get accountIdentityBackCameraNote =>
+      'Keep the barcode sharp and the whole card in the frame';
+
+  @override
+  String get accountIdentityCameraFlash => 'Toggle camera light';
 }

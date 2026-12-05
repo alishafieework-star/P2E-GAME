@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "device": "emulator-5554",
+  "action": "Open about:blank, read resumed native Activity; no UI control",
+  "observedActivity": "topResumedActivity=ActivityRecord{13333637 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity t215}",
+  "firstRunObserved": true,
+  "browserPrerequisiteReady": false,
+  "signInOrOnboardingAction": "NONE",
+  "chromePreferenceOrSecurityChange": "NONE",
+  "externalProviderAuthenticationCertified": false,
+  "nextAction": "Existing manual Chrome first-run setup request remains pending; do not repeat isolated-browser test yet"
+}

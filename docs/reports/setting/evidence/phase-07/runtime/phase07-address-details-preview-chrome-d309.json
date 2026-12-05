@@ -1,0 +1,11 @@
+{
+  "sourceNode": "23168:227356",
+  "mapBase": "test-only empty renderer; no real map acceptance",
+  "locale": "en",
+  "scale": 1,
+  "theme": "Dark",
+  "width": 402,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

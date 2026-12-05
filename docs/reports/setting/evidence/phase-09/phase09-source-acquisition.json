@@ -1,0 +1,97 @@
+{
+  "checkedAt": "2026-12-04T17:16:25.1145763Z",
+  "predecessorSha256": "FD252912EB780E8AB4E6EE36CF33B8B9D28FED28D0A5017B42A079A890E429AF",
+  "records": [
+    {
+      "nodeId": "23168:228010",
+      "screenshotSha256": "B4FC23A38058EA9369EEFD7502FAAEB5BE6C6B46DA4EC0968319BA8FCFCB5794",
+      "screenshot": "23168-228010.png",
+      "context": "23168-228010-context.txt",
+      "contextSha256": "D617BDAD9B2E19185C9A0C7C8CD4F912027EAB137ACBEBBD057133A7F42932ED",
+      "screenshotWidth": 402,
+      "screenshotHeight": 1103
+    },
+    {
+      "nodeId": "23168:228054",
+      "screenshotSha256": "52A6706BD34AF6765B9A41A4FA8A926E9DAE475EB7871EAF54582D9AACB2D13F",
+      "screenshot": "23168-228054.png",
+      "context": "23168-228054-context.txt",
+      "contextSha256": "49BB39057C70B1800CC793DC69B5734E9BCD3529A2E95D642B6652A3AFB94EA7",
+      "screenshotWidth": 402,
+      "screenshotHeight": 874
+    },
+    {
+      "nodeId": "23168:228098",
+      "screenshotSha256": "6412DB1B1442FB6CAF7F4A90F84121379E97DA63E7BD44C926ECEF9E29245DDD",
+      "screenshot": "23168-228098.png",
+      "context": "23168-228098-context.txt",
+      "contextSha256": "15C559C710066CD9E7C3DF2AB2F0968BD8514B059F82622DE47DD126733FB544",
+      "screenshotWidth": 402,
+      "screenshotHeight": 1096
+    },
+    {
+      "nodeId": "23168:228178",
+      "screenshotSha256": "1D8E9399CC04B52A88CD0869A5F2B818FB785E3A1D62EE4EC0E7476255990BDD",
+      "screenshot": "23168-228178.png",
+      "context": "23168-228178-context.txt",
+      "contextSha256": "74079D9370C7C59B20AE667FF7610B3B54E0C4B387C88693E3D02528F41A9205",
+      "screenshotWidth": 402,
+      "screenshotHeight": 874
+    },
+    {
+      "nodeId": "23168:228720",
+      "screenshotSha256": "429BC9995A0D234614784D1D7843CA4835C7788AE23D1F14D037C931F60D40F9",
+      "screenshot": "23168-228720.png",
+      "context": "23168-228720-context.txt",
+      "contextSha256": "350842D2085A228FA6F51BAB501A2A3B300D7D3E54C259E6C3EED15219042A52",
+      "screenshotWidth": 402,
+      "screenshotHeight": 1482
+    },
+    {
+      "nodeId": "23168:228799",
+      "screenshotSha256": "DFDEFEFD98C88868BA751687F2C7C5D644A112FEE1AD509FFD82BE76F31A5325",
+      "screenshot": "23168-228799.png",
+      "context": "23168-228799-context.txt",
+      "contextSha256": "00F1836AB95D333268733E76BA6DFF78C34ECA780ED72217468B54A5D48D99A2",
+      "screenshotWidth": 402,
+      "screenshotHeight": 874
+    },
+    {
+      "nodeId": "23168:228878",
+      "screenshotSha256": "701ECB39C1079AFA9440BC0088124768B62B0B19B7615E1FE0F07D777178D82B",
+      "screenshot": "23168-228878.png",
+      "context": "23168-228878-context.txt",
+      "contextSha256": "B222BDD2D0CC679A53BD4BB3A12F86A30305478691311B8A427160EE5AF050B4",
+      "screenshotWidth": 402,
+      "screenshotHeight": 874
+    },
+    {
+      "nodeId": "23168:228996",
+      "screenshotSha256": "B161E6100B189034330B48B31DBEFA8A281078980F74083A4010A80DBF796346",
+      "screenshot": "23168-228996.png",
+      "context": "23168-228996-context.txt",
+      "contextSha256": "948045853EE8AF3D785796068DB73BB652B3038AD57614ADF208EF241636E23F",
+      "screenshotWidth": 402,
+      "screenshotHeight": 874
+    },
+    {
+      "nodeId": "23168:229090",
+      "screenshotSha256": "F181681E1AD23803B6FF6D0544149809D69EF656E5DD184955644257380CE287",
+      "screenshot": "23168-229090.png",
+      "context": "23168-229090-context.txt",
+      "contextSha256": "978FB75CD5003232AC91E58827AD61480414857E943851479C6E09D2DFF8FD9A",
+      "screenshotWidth": 402,
+      "screenshotHeight": 874
+    }
+  ],
+  "prdSha256": "2CD1AF9C28FD4DD6C89643465A5336EBB19B8784B1F4E47562BBC979E0EAF4A9",
+  "phase": "09",
+  "phaseGate": "IN_PROGRESS",
+  "predecessorReport": "settings-phase-08-report.md",
+  "scheduling": "D-314 owner-approved parallel final wave",
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "figmaAccess": "READ_ONLY",
+  "sourceCount": 9,
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "fullResolutionCorrection": "Three long frames initially had default1024-edge context screenshots. Canonical PNGs now re-exported read-only at natural402px width through get_screenshot maxDimension4096; initial scaled renders retained as *-context-scaled.png, not implementation assets."
+}

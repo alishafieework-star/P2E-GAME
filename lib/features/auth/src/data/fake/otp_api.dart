@@ -1,8 +1,14 @@
 import 'dart:convert';
 import 'dart:math';
 
+import 'package:crypto/crypto.dart';
+
 import '../../domain/models.dart';
 import '../sources.dart';
+
+part 'account_password_api.dart';
+part 'account_deletion_api.dart';
+part 'identity_verification_api.dart';
 
 /// D-068: pure development OTP contract. No socket and no logging of the body.
 final class OtpApiRequest {
@@ -19,10 +25,18 @@ final class OtpApiRequest {
 }
 
 final class OtpApiResponse {
-  const OtpApiResponse(this.status, this.body, {this.headers = const {}});
+  const OtpApiResponse(
+    this.status,
+    this.body, {
+    this.headers = const {},
+    this.deletedAccountId,
+  });
   final int status;
   final String body;
   final Map<String, String> headers;
+
+  /// Trusted host-only deletion side effect; never parsed from request JSON.
+  final String? deletedAccountId;
 }
 
 /// Feature data calls this. The socket implementation stays in app/platform.
@@ -41,8 +55,24 @@ abstract final class DevOtpApi {
   static final _sessionTokens = <String>{};
   static final _sessionAccounts = <String, String>{};
   static final _accountUsernames = <String, String>{};
-  static final _accountIds = <String, String>{};
   static final _challengeAccounts = <String, String>{};
+  static final _deletedAccounts = <String>{};
+  static final _accountGenerations = <String, int>{};
+
+  static void _deleteVerifiedAccount(String account) {
+    DevIdentityVerificationApi.eraseAccount(account);
+    final tokens = _sessionAccounts.entries
+        .where((entry) => entry.value == account)
+        .map((entry) => entry.key)
+        .toList();
+    for (final token in tokens) {
+      revokeSession(token);
+    }
+    passwords.remove(account);
+    _accountUsernames.remove(account);
+    _deletedAccounts.add(account);
+    _accountGenerations[account] = (_accountGenerations[account] ?? 0) + 1;
+  }
 
   static String _opaqueId(String prefix) {
     final rng = Random.secure();
@@ -60,12 +90,20 @@ abstract final class DevOtpApi {
   static String? accountForSession(String token) =>
       isValidSessionToken(token) ? _sessionAccounts[token] : null;
 
+  static String? passwordChangedAtForSession(String token) =>
+      DevAccountPasswordApi.changedAt(token);
+
   /// Trusted mock-host metadata. Never returns the credential or its hash.
   static Map<String, String>? identityForSession(String token) {
     final account = accountForSession(token);
     if (account == null) return null;
+    final generation = _accountGenerations[account] ?? 0;
+    final identityKey = generation == 0
+        ? 'mygame.dev:$account'
+        : 'mygame.dev:$account:$generation';
     return Map.unmodifiable({
-      'id': _accountIds.putIfAbsent(account, () => _opaqueId('dev-account-')),
+      // D-257: dev identity survives a mock-host restart. Tokens stay random.
+      'id': 'dev-account-${sha256.convert(utf8.encode(identityKey))}',
       'username': usernameForAccount(account),
       'contact': account.startsWith('+') || account.contains('@')
           ? account
@@ -131,6 +169,9 @@ abstract final class DevOtpApi {
   /// Phones in [passwords] or matching prototype/1111 have a password.
   /// Phones ending in 2222 are new accounts (D-139 / HTML prototype).
   static PhoneAccountStatus phoneStatus(String e164) {
+    if (_deletedAccounts.contains(e164)) {
+      return PhoneAccountStatus.notRegistered;
+    }
     if (passwords.containsKey(e164) ||
         e164 == prototypePhone ||
         e164.endsWith('1111')) {
@@ -141,12 +182,16 @@ abstract final class DevOtpApi {
   }
 
   static void debugReset() {
+    DevAccountPasswordApi.reset();
+    DevAccountDeletionApi.reset();
+    DevIdentityVerificationApi.reset();
+    _deletedAccounts.clear();
+    _accountGenerations.clear();
     debugPendingReferences.clear();
     debugPushUnbindFailures.clear();
     debugPushBoundAccounts.clear();
     _sessionTokens.clear();
     _sessionAccounts.clear();
-    _accountIds.clear();
     _challengeAccounts.clear();
     _accountUsernames.clear();
     passwords.clear();
@@ -178,6 +223,15 @@ abstract final class DevOtpApi {
     OtpApiRequest request, {
     DateTime Function()? clock,
   }) {
+    if (request.path.startsWith('/auth/identity/')) {
+      return DevIdentityVerificationApi.handle(request, clock ?? DateTime.now);
+    }
+    if (request.path.startsWith('/auth/account/delete/')) {
+      return DevAccountDeletionApi.handle(request, clock ?? DateTime.now);
+    }
+    if (request.path.startsWith('/auth/account/password/')) {
+      return DevAccountPasswordApi.handle(request, clock ?? DateTime.now);
+    }
     if (request.path.startsWith('/auth/session/') ||
         request.path == '/auth/session' ||
         request.path == '/auth/session/logout') {
@@ -340,7 +394,11 @@ abstract final class DevOtpApi {
         if (email is! String || email.isEmpty || password is! String) {
           return const OtpApiResponse(400, '{"error":"destination"}');
         }
-        return _secret(email, password == passwordFor(email), now);
+        return _secret(
+          email,
+          !_deletedAccounts.contains(email) && password == passwordFor(email),
+          now,
+        );
       case '/auth/phone/status':
         final phone = payload['phone'];
         if (phone is! String || phone.isEmpty) {
@@ -360,8 +418,11 @@ abstract final class DevOtpApi {
             passwords[phone] ??
             (phone == prototypePhone ? prototypePassword : phonePassword);
         final matches =
-            phoneSecret == expected ||
-            (phone == prototypePhone && phoneSecret == phonePassword);
+            !_deletedAccounts.contains(phone) &&
+            (phoneSecret == expected ||
+                (!passwords.containsKey(phone) &&
+                    phone == prototypePhone &&
+                    phoneSecret == phonePassword));
         return _secret(phone, matches, now);
       case '/auth/phone/password/create':
         final createdPhone = payload['phone'];
@@ -373,6 +434,7 @@ abstract final class DevOtpApi {
           return const OtpApiResponse(422, '{"error":"invalid_password"}');
         }
         passwords[createdPhone] = createdPhonePassword;
+        _deletedAccounts.remove(createdPhone);
         return const OtpApiResponse(200, '{"created":true}');
       case '/auth/phone/reset/request':
       case '/auth/phone/reset/resend':
@@ -421,6 +483,7 @@ abstract final class DevOtpApi {
           return const OtpApiResponse(422, '{"error":"invalid_password"}');
         }
         passwords[createdEmail] = createdPassword;
+        _deletedAccounts.remove(createdEmail);
         return const OtpApiResponse(200, '{"created":true}');
       case '/auth/otp/verify':
       case '/auth/email/reset/verify':

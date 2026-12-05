@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-03",
+  "nativeScenarioPassed": true,
+  "before": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "afterTest": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "restored": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "permissionRestorationPassed": true,
+  "hostSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "foregroundStartedAfterRestore": false,
+  "expectedPermissionChoices": "observed Approximate radio then While using; public GPS fixture; no Fine grant",
+  "recordedActionCount": 2,
+  "fixture": "owned unconfigured Android emulator only",
+  "phaseGate": "IN_PROGRESS"
+}

@@ -1,0 +1,6 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\app\lifecycle\confirmed_logout_recovery_test.dart:395:11 - curly_braces_in_flow_control_structures
+   info - 'of' is deprecated and shouldn't be used. Use TickerMode.valuesOf to get both enabled and forceFrames. This feature was deprecated after v3.35.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - test\app\startup_logout_recovery_test.dart:95:27 - deprecated_member_use
+
+2 issues found. (ran in 11.5s)

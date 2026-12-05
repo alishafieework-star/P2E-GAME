@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-04T14:05:20.9842621Z",
+  "decision": "D-310",
+  "runId": "289baa9d57f14e26a657219fb5f4f263",
+  "device": "emulator-5554",
+  "api": 36,
+  "nativeExitCode": 0,
+  "nativeScenarioPassed": true,
+  "runnerPassed": true,
+  "cleanupFailure": null,
+  "driver": {
+    "runId": "289baa9d57f14e26a657219fb5f4f263",
+    "checks": {
+      "actualAuthLinksUsed": true,
+      "initialDocumentsVerified": true,
+      "contentsNavigationVerified": true,
+      "termsSourceBackVerified": true,
+      "privacyNativeBackVerified": true,
+      "sameCallerAndEditorRetained": true,
+      "draftAndAuthStateUnchanged": true,
+      "guestScopeUnchanged": true,
+      "noSessionCookiesCreated": true,
+      "authenticationSubmitted": false
+    },
+    "captureDirectory": "/data/user/0/ir.mci.mygame.p2e/cache/settings-legal-preauth-289baa9d57f14e26a657219fb5f4f263",
+    "captures": {
+      "terms": {
+        "runId": "289baa9d57f14e26a657219fb5f4f263",
+        "source": "23168:226457",
+        "width": 412,
+        "height": 915,
+        "scope": "Actual Android guest caller; not source visual acceptance"
+      },
+      "privacy": {
+        "runId": "289baa9d57f14e26a657219fb5f4f263",
+        "source": "23168:226739",
+        "width": 412,
+        "height": 915,
+        "scope": "Actual Android guest caller; not source visual acceptance"
+      },
+      "caller-return": {
+        "runId": "289baa9d57f14e26a657219fb5f4f263",
+        "source": "existing Auth Entry caller",
+        "width": 412,
+        "height": 915,
+        "scope": "Actual Android guest caller; not source visual acceptance"
+      }
+    }
+  },
+  "observer": {
+    "runId": "289baa9d57f14e26a657219fb5f4f263",
+    "action": "KEYCODE_BACK",
+    "nativeBackDispatched": true,
+    "observedFocus": "  mCurrentFocus=Window{6473476 u0 ir.mci.mygame.p2e/ir.mci.mygame.p2e.MainActivity}",
+    "credentialsEntered": false
+  },
+  "originalApkSha256": "6ce64a2bd34d82c818f2d98b903f867362de871e7bb673a0d08c48ddbfd7e431",
+  "restoredApkSha256": "6ce64a2bd34d82c818f2d98b903f867362de871e7bb673a0d08c48ddbfd7e431",
+  "ordinaryRestored": true,
+  "integrationHostRetained": false,
+  "permissionsUnchanged": true,
+  "automaticFrameworkUninstallEnabled": false,
+  "dataResetPerformed": false,
+  "authenticationSubmitted": false,
+  "iosVerified": false,
+  "visualAccepted": false,
+  "phaseGate": "IN_PROGRESS"
+}

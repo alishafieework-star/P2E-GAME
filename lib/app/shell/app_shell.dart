@@ -98,7 +98,7 @@ class AppShell extends ConsumerWidget {
             ),
           ),
         ),
-        const HomeTour(),
+        if (shell.currentIndex == 0) const HomeTour(),
       ],
     );
   }

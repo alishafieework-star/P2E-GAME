@@ -1,0 +1,17 @@
+{
+  "checkpoint": {
+    "run": "43bb3a9283d14538bc3580d8bb05ea9f",
+    "port": 45479,
+    "user": "dev-account-dc0b750a6cb1dfab66328d32c765ea7a5a640506f0e76983879fc535fef2bf8a",
+    "originalPid": 25157,
+    "logoutRequests": 1,
+    "requestCount": 5,
+    "receiptWrittenByActualLogout": true
+  },
+  "run": "43bb3a9283d14538bc3580d8bb05ea9f",
+  "passingTestClaimed": false,
+  "originalPidTerminated": true,
+  "testApkSha256": "da2de8d91c151d1311b4dadc97650c8346b11de57131f92be02ee8703e85f435",
+  "originalPid": "25157",
+  "plannedForceStop": true
+}

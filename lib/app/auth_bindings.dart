@@ -6,6 +6,7 @@ import '../features/player_profile/player_profile.dart';
 import '../shared/balance/balance.dart';
 import '../shared/profile/profile.dart';
 import '../shared/session/session.dart';
+import '../shared/tour/tour_replay.dart';
 import '../core/diagnostics/app_logger.dart';
 import '../core/errors/app_failure.dart';
 import 'config/app_config.dart';
@@ -30,6 +31,31 @@ const _useFake =
     'fake';
 
 List<Override> authBindings(AppConfig config) => [
+  tourReplaySessionIdentityProvider.overrideWith((ref) async {
+    if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+      return null;
+    }
+    final scope = ref.watch(sessionScopeProvider);
+    if (scope.userId != null) return scope.userId;
+    final fake = _useFake && config.backendMode == BackendMode.fake;
+    if (!fake && !_remote(config)) return null;
+    final transport = ref.watch(jsonHttpTransportProvider);
+    final revision = transport.sessionRevision;
+    final id = fake
+        ? (await HttpDevSessionClient(
+            transport,
+            Uri.parse(config.fakeApiBase),
+          ).current()).id
+        : await ref
+              .watch(usersApiClientProvider(_bind(config)))
+              .verifiedPlayerId();
+    return ref.mounted &&
+            ref.read(sessionControllerProvider) == SessionStatus.signedIn &&
+            ref.read(sessionScopeProvider) == scope &&
+            transport.sessionRevision == revision
+        ? id
+        : null;
+  }),
   accountMenuLogoutProvider.overrideWith((ref) {
     final remote = _remote(config);
     final fake = _useFake && config.backendMode == BackendMode.fake;
@@ -81,6 +107,13 @@ List<Override> authBindings(AppConfig config) => [
         ? const DevOtpSmsFormat()
         : const PlayerSmsCodeFormat(),
   ),
+  accountPasswordSmsParserProvider.overrideWith(
+    (ref) => ref.watch(otpSmsFormatProvider)?.read,
+  ),
+  accountPasswordSmsSenderProvider.overrideWithValue(
+    PlayerSmsCode.androidSender,
+  ),
+  accountPasswordSmsExplanationProvider.overrideWithValue(showSmsAccessSheet),
   welcomeOfferRepositoryProvider.overrideWith((ref) {
     if (_useFake && config.backendMode == BackendMode.fake) {
       final env = FakeAuthEnvironment(

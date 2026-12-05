@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "figmaAccess": "read-only",
+  "nativeKeyboard": "excluded from app pixel comparison; actual Android execution recorded separately",
+  "records": [
+    {
+      "nodeId": "23168:227315",
+      "source": "source/227315.png",
+      "runtime": "runtime/phase07-addresses.png",
+      "comparison": "runtime/phase07-addresses-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:227388",
+      "source": "source/227388.png",
+      "runtime": "runtime/phase07-address-manual.png",
+      "comparison": "runtime/phase07-address-manual-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:227356",
+      "source": "source/227356.png",
+      "runtime": "runtime/phase07-address-details-unavailable-preview.png",
+      "comparison": "runtime/phase07-address-details-unavailable-preview-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:227330",
+      "source": "source/227330.png",
+      "runtime": "runtime/phase07-address-map-unavailable.png",
+      "comparison": "runtime/phase07-address-map-unavailable-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    }
+  ]
+}

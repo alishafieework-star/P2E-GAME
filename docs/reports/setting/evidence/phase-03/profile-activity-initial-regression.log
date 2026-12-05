@@ -1,0 +1,169 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: server ranges and category values project without fabricating absent values
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:00 +3: /D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:01 +4: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:02 +5: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:02 +6: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:02 +7: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:02 +7 ~1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:02 +7 ~2: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:02 +8 ~2: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:02 +9 ~2: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:02 +10 ~2: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:02 +11 ~2: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:03 +12 ~2: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:03 +13 ~2: /D:/projects/My-Game/test/features/home/home_screen_test.dart: Home follows the Figma Home Expand frame at 402 (Brightness.light)
+00:03 +14 ~2: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits en Brightness.dark at 402.0px and 1.0x
+00:03 +15 ~2: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-expand-en-402-1x
+00:04 +15 ~2: /D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shows the source content and live countdown
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Finder returned more than one element.
+
+When the exception was thrown, this was the stack:
+#0      SemanticsController.find (package:flutter_test/src/controller.dart:101:7)
+#1      WidgetController.getSemantics (package:flutter_test/src/controller.dart:2364:79)
+#2      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/home/home_screen_test.dart:217:25)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Home shows the source content and live countdown
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +15 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-expand-en-402-1x
+00:04 +15 ~2 -1: /D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shows the source content and live countdown [E]
+  Test failed. See exception logs above.
+  The test description was: Home shows the source content and live countdown
+  
+00:04 +16 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-expand-en-402-1x
+00:04 +17 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-expand-en-402-1x
+00:04 +18 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-expand-en-402-1x
+00:04 +19 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-expand-en-402-1x
+00:04 +20 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-expand-en-402-1x
+00:04 +21 ~2 -1: /D:/projects/My-Game/test/features/home/home_screen_test.dart: Persian Home fits 600.0px at 2x (Brightness.dark)
+00:05 +22 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits en Brightness.dark at 402.0px and 1.0x
+00:05 +23 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-320-2x
+00:05 +24 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-320-2x
+00:05 +25 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-320-2x
+00:05 +26 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-320-2x
+00:05 +27 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-320-2x
+00:05 +28 ~2 -1: /D:/projects/My-Game/test/features/home/home_screen_test.dart: Persian Home fits 320.0px at 2x (Brightness.light)
+00:05 +29 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.dark at 402.0px and 1.0x
+00:05 +30 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-fa-320-2x
+00:05 +31 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-fa-320-2x
+00:05 +32 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-fa-320-2x
+00:05 +33 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-fa-320-2x
+00:05 +34 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-fa-320-2x
+00:06 +35 ~2 -1: /D:/projects/My-Game/test/features/home/home_screen_test.dart: Home lays out at text scale 2.0 (Brightness.light)
+00:06 +36 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits en Brightness.dark at 402.0px and 1.0x
+00:06 +37 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: server range selection and horizontal game details keep their destinations
+00:06 +38 ~2 -1: /D:/projects/My-Game/test/features/home/home_screen_test.dart: a failed feed shows a retry inside its section
+00:06 +39 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits en Brightness.dark at 402.0px and 1.0x
+00:06 +40 ~2 -1: /D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: account replacement clears retained activity and selects the new account default
+00:06 +41 ~2 -1: /D:/projects/My-Game/test/features/home/home_screen_test.dart: status scrim appears only after the page scrolls
+00:06 +42 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits en Brightness.dark at 402.0px and 1.0x
+00:06 +43 ~2 -1: /D:/projects/My-Game/test/features/home/home_screen_test.dart: Home centers a 600 column from Medium upward
+00:06 +44 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits en Brightness.dark at 402.0px and 1.0x
+00:06 +45 ~2 -1: /D:/projects/My-Game/test/features/home/home_screen_test.dart: hero foreground lags with scroll and stays still when reduced
+00:06 +46 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits en Brightness.dark at 402.0px and 1.0x
+00:06 +47 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits en Brightness.dark at 402.0px and 1.0x
+00:06 +48 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits en Brightness.dark at 402.0px and 1.0x
+00:06 +49 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +50 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +51 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +52 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +53 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +54 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +55 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +56 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +57 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +58 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +59 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +60 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +61 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +62 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +63 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +64 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +65 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +66 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +67 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +68 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +69 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.dark at 402.0px and 1.0x
+00:07 +70 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +71 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +72 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +73 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +74 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +75 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +76 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +77 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +78 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +79 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +80 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +81 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +82 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +83 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +84 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +85 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +86 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +87 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +88 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +89 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +90 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +91 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.light at 320.0px and 2.0x
+00:07 +92 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.light at 320.0px and 2.0x
+00:07 +93 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.light at 320.0px and 2.0x
+00:07 +94 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.light at 320.0px and 2.0x
+00:07 +95 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.light at 320.0px and 2.0x
+00:08 +96 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.light at 320.0px and 2.0x
+00:08 +97 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.light at 320.0px and 2.0x
+00:08 +98 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.light at 320.0px and 2.0x
+00:08 +99 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.light at 320.0px and 2.0x
+00:08 +100 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.light at 320.0px and 2.0x
+00:08 +101 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.light at 320.0px and 2.0x
+00:08 +102 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.light at 320.0px and 2.0x
+00:08 +103 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.light at 320.0px and 2.0x
+00:08 +104 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.light at 320.0px and 2.0x
+00:08 +105 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.light at 320.0px and 2.0x
+00:08 +106 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.light at 320.0px and 2.0x
+00:08 +107 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.light at 320.0px and 2.0x
+00:08 +108 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.light at 320.0px and 2.0x
+00:08 +109 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.light at 320.0px and 2.0x
+00:08 +110 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.light at 320.0px and 2.0x
+00:08 +111 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.light at 320.0px and 2.0x
+00:08 +112 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.light at 744.0px and 1.0x
+00:08 +113 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits en Brightness.light at 744.0px and 1.0x
+00:08 +114 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits en Brightness.light at 744.0px and 1.0x
+00:08 +115 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits en Brightness.light at 744.0px and 1.0x
+00:08 +116 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits en Brightness.light at 744.0px and 1.0x
+00:08 +117 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits en Brightness.light at 744.0px and 1.0x
+00:08 +118 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits en Brightness.light at 744.0px and 1.0x
+00:08 +119 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits en Brightness.light at 744.0px and 1.0x
+00:08 +120 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits en Brightness.light at 744.0px and 1.0x
+00:08 +121 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits en Brightness.light at 744.0px and 1.0x
+00:08 +122 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits en Brightness.light at 744.0px and 1.0x
+00:08 +123 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.light at 744.0px and 1.0x
+00:08 +124 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits en Brightness.light at 744.0px and 1.0x
+00:08 +125 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits en Brightness.light at 744.0px and 1.0x
+00:08 +126 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits en Brightness.light at 744.0px and 1.0x
+00:08 +127 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits en Brightness.light at 744.0px and 1.0x
+00:08 +128 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits en Brightness.light at 744.0px and 1.0x
+00:08 +129 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits en Brightness.light at 744.0px and 1.0x
+00:08 +130 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits en Brightness.light at 744.0px and 1.0x
+00:08 +131 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits en Brightness.light at 744.0px and 1.0x
+00:08 +132 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits en Brightness.light at 744.0px and 1.0x
+00:08 +133 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in en Brightness.dark
+00:08 +134 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in en Brightness.light
+00:08 +135 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in fa Brightness.dark
+00:08 +136 ~2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in fa Brightness.light
+00:08 +137 ~2 -1: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shows the source content and live countdown

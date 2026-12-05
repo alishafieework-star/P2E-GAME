@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "decision": "D-283",
+  "phase": "07",
+  "phaseGate": "IN_PROGRESS",
+  "figmaAccess": "read-only",
+  "pixelCases": {
+    "passed": 4,
+    "densities": [
+      1,
+      3
+    ],
+    "rgbaDifferenceBytes": 0
+  },
+  "allSourceArtAndPixelCases": 5,
+  "routerAndPixelCases": 79,
+  "root": {
+    "passed": 1787,
+    "skipped": 10,
+    "concurrency": 4
+  },
+  "designSystem": {
+    "passed": 625
+  },
+  "viewer": {
+    "passed": 38
+  },
+  "analysis": "clean in all3 packages",
+  "format": {
+    "files": 1065,
+    "changed": 0
+  },
+  "architecture": "passed",
+  "agentFiles": 36,
+  "canonicalSvgCount": 142,
+  "sourcePngVariants": 4,
+  "packagedAssetsVerified": 6,
+  "wholeFrameVisualAccepted": false,
+  "nativeMapAccepted": false,
+  "sourceInventory": {
+    "frames": 89,
+    "flows": 78
+  },
+  "ordinaryProductVerification": "phase07-marker-product-verified.json"
+}

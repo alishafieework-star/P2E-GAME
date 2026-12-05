@@ -1,0 +1,475 @@
+Waiting for another flutter command to release the startup lock...
+test/features/player_profile/account_edit_lifecycle_test.dart:7:8: Error: Error when reading '/D:/lib/features/player_profile/player_profile.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/player_profile/player_profile.dart';
+       ^
+test/features/player_profile/player_hub_account_scope_test.dart:7:8: Error: Error when reading '/D:/lib/features/player_profile/player_profile.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/player_profile/player_profile.dart';
+       ^
+test/features/player_profile/account_edit_lifecycle_test.dart:8:8: Error: Error when reading '/D:/lib/shared/profile/profile.dart': The system cannot find the path specified
+import 'package:mygame_p2e/shared/profile/profile.dart';
+       ^
+test/features/player_profile/account_edit_lifecycle_test.dart:9:8: Error: Error when reading '/D:/lib/shared/session/session.dart': The system cannot find the path specified
+import 'package:mygame_p2e/shared/session/session.dart';
+       ^
+test/features/player_profile/player_hub_account_scope_test.dart:9:8: Error: Error when reading '/D:/lib/shared/session/session.dart': The system cannot find the path specified
+import 'package:mygame_p2e/shared/session/session.dart';
+       ^
+test/features/player_profile/account_edit_lifecycle_test.dart:10:8: Error: Error when reading '/D:/lib/l10n/generated/app_localizations.dart': The system cannot find the path specified
+import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+       ^
+test/features/player_profile/player_hub_account_scope_test.dart:8:8: Error: Error when reading '/D:/lib/l10n/generated/app_localizations.dart': The system cannot find the path specified
+import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+       ^
+test/features/player_profile/account_edit_lifecycle_test.dart:11:8: Error: Error when reading '/D:/packages/design_system/lib/design_system.dart': The system cannot find the path specified
+import 'package:p2e_design_system/design_system.dart';
+       ^
+test/features/player_profile/player_hub_account_scope_test.dart:10:8: Error: Error when reading '/D:/packages/design_system/lib/design_system.dart': The system cannot find the path specified
+import 'package:p2e_design_system/design_system.dart';
+       ^
+test/features/player_profile/player_hub_account_scope_test.dart:6:8: Error: Error when reading '/D:/lib/core/errors/app_failure.dart': The system cannot find the path specified
+import 'package:mygame_p2e/core/errors/app_failure.dart';
+       ^
+test/features/player_profile/account_edit_lifecycle_test.dart:13:27: Error: Type 'AccountMenuGateway' not found.
+class _Gateway implements AccountMenuGateway {
+                          ^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:14:13: Error: Type 'AccountMenuData' not found.
+  Completer<AccountMenuData>? pending;
+            ^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:18:3: Error: Type 'AccountMenuData' not found.
+  AccountMenuData get data => {
+  ^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:28:10: Error: Type 'AccountMenuData' not found.
+  Future<AccountMenuData> load() async => data;
+         ^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:31:10: Error: Type 'AccountMenuData' not found.
+  Future<AccountMenuData> save(AccountMenuData values) {
+         ^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:31:32: Error: Type 'AccountMenuData' not found.
+  Future<AccountMenuData> save(AccountMenuData values) {
+                               ^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:12:1: Error: Type 'PlayerHubPage' not found.
+PlayerHubPage _page(String id) => PlayerHubPage(
+^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:20:36: Error: Type 'PlayerHubRepository' not found.
+final class _Repository implements PlayerHubRepository {
+                                   ^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:23:17: Error: Type 'PlayerHubPage' not found.
+  Future<Result<PlayerHubPage>> read() {
+                ^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:23:10: Error: Type 'Result' not found.
+  Future<Result<PlayerHubPage>> read() {
+         ^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:30:17: Error: Type 'PlayerHubPage' not found.
+  Future<Result<PlayerHubPage>> review({
+                ^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:30:10: Error: Type 'Result' not found.
+  Future<Result<PlayerHubPage>> review({
+         ^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:21:35: Error: 'PlayerHubPage' isn't a type.
+  final reads = <Completer<Result<PlayerHubPage>>>[];
+                                  ^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:21:28: Error: 'Result' isn't a type.
+  final reads = <Completer<Result<PlayerHubPage>>>[];
+                           ^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:14:13: Error: 'AccountMenuData' isn't a type.
+  Completer<AccountMenuData>? pending;
+            ^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:31:32: Error: 'AccountMenuData' isn't a type.
+  Future<AccountMenuData> save(AccountMenuData values) {
+                               ^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:33:25: Error: 'AccountMenuData' isn't a type.
+    pending = Completer<AccountMenuData>();
+                        ^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:48:7: Error: Undefined name 'accountMenuGatewayProvider'.
+      accountMenuGatewayProvider.overrideWithValue(gateway),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:50:19: Error: Undefined name 'sessionScopeProvider'.
+        ref.watch(sessionScopeProvider);
+                  ^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:51:16: Error: Method not found: 'Profile'.
+        return Profile(displayName: gateway.name, username: 'server_user');
+               ^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:49:7: Error: Undefined name 'profileProvider'.
+      profileProvider.overrideWith((ref) async {
+      ^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:56:18: Error: Undefined name 'sessionScopeProvider'.
+  container.read(sessionScopeProvider.notifier).advance('first');
+                 ^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:58:13: Error: Undefined name 'sessionControllerProvider'.
+      .read(sessionControllerProvider.notifier)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:59:15: Error: Undefined name 'SessionStatus'.
+      .update(SessionStatus.signedIn);
+              ^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:75:43: Error: Undefined name 'AccountDestination'.
+          child: AccountDestinationScreen(AccountDestination.edit),
+                                          ^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:75:18: Error: Method not found: 'AccountDestinationScreen'.
+          child: AccountDestinationScreen(AccountDestination.edit),
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:73:34: Error: Couldn't find constructor 'UiIdentityScope'.
+        builder: (_, _) => const UiIdentityScope(
+                                 ^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:88:17: Error: Undefined name 'productSkin'.
+          skin: productSkin,
+                ^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:86:16: Error: Undefined name 'AppThemeFactory'.
+        theme: AppThemeFactory.build(
+               ^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:90:33: Error: Undefined name 'AppLocalizations'.
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+                                ^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:91:27: Error: Undefined name 'AppLocalizations'.
+        supportedLocales: AppLocalizations.supportedLocales,
+                          ^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:102:17: Error: 'AppTextField' isn't a type.
+    (w) => w is AppTextField && w.elementId == 'account.edit.name',
+                ^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:102:35: Error: The getter 'elementId' isn't defined for the type 'Widget'.
+ - 'Widget' is from 'package:flutter/src/widgets/framework.dart' ('/D:/tools/flutter/packages/flutter/lib/src/widgets/framework.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'elementId'.
+    (w) => w is AppTextField && w.elementId == 'account.edit.name',
+                                  ^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:109:17: Error: 'AppButton' isn't a type.
+    (w) => w is AppButton && w.elementId == 'account.edit.save',
+                ^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:109:32: Error: The getter 'elementId' isn't defined for the type 'Widget'.
+ - 'Widget' is from 'package:flutter/src/widgets/framework.dart' ('/D:/tools/flutter/packages/flutter/lib/src/widgets/framework.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'elementId'.
+    (w) => w is AppButton && w.elementId == 'account.edit.save',
+                               ^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:173:31: Error: Undefined name 'accountMenuDataProvider'.
+    host.container.invalidate(accountMenuDataProvider);
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:191:29: Error: Undefined name 'sessionScopeProvider'.
+        host.container.read(sessionScopeProvider.notifier).advance('second');
+                            ^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:214:36: Error: Undefined name 'profileSelectionProvider'.
+        expect(host.container.read(profileSelectionProvider), isNull);
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_edit_lifecycle_test.dart:147:20: Error: Unexpected type 'invalid-type' of a map spread entry.  Expected 'dynamic' or a Map.
+        ...gateway.data,
+                   ^
+test/features/player_profile/account_edit_lifecycle_test.dart:201:24: Error: Unexpected type 'invalid-type' of a map spread entry.  Expected 'dynamic' or a Map.
+            ...gateway.data,
+                       ^
+test/features/player_profile/player_hub_account_scope_test.dart:12:35: Error: Method not found: 'PlayerHubPage'.
+PlayerHubPage _page(String id) => PlayerHubPage(
+                                  ^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:24:39: Error: 'PlayerHubPage' isn't a type.
+    final response = Completer<Result<PlayerHubPage>>();
+                                      ^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:24:32: Error: 'Result' isn't a type.
+    final response = Completer<Result<PlayerHubPage>>();
+                               ^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:42:17: Error: Undefined name 'playerHubRepositoryProvider'.
+    overrides: [playerHubRepositoryProvider.overrideWithValue(repository)],
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:46:13: Error: Undefined name 'sessionControllerProvider'.
+      .read(sessionControllerProvider.notifier)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:47:15: Error: Undefined name 'SessionStatus'.
+      .update(SessionStatus.signedIn);
+              ^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:48:18: Error: Undefined name 'sessionScopeProvider'.
+  container.read(sessionScopeProvider.notifier).advance('first');
+                 ^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:55:17: Error: Undefined name 'productSkin'.
+          skin: productSkin,
+                ^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:53:16: Error: Undefined name 'AppThemeFactory'.
+        theme: AppThemeFactory.build(
+               ^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:57:33: Error: Undefined name 'AppLocalizations'.
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+                                ^^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:58:27: Error: Undefined name 'AppLocalizations'.
+        supportedLocales: AppLocalizations.supportedLocales,
+                          ^^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:65:18: Error: Method not found: 'PlayerHubScreen'.
+          child: PlayerHubScreen(),
+                 ^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:63:21: Error: Couldn't find constructor 'UiIdentityScope'.
+        home: const UiIdentityScope(
+                    ^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:81:20: Error: Undefined name 'sessionScopeProvider'.
+    container.read(sessionScopeProvider.notifier).advance('second');
+                   ^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:84:34: Error: Method not found: 'Success'.
+    repository.reads[1].complete(Success(_page('second')));
+                                 ^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:87:34: Error: Method not found: 'Success'.
+    repository.reads[0].complete(Success(_page('first')));
+                                 ^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:99:39: Error: Method not found: 'Success'.
+      repository.reads.first.complete(Success(_page('first')));
+                                      ^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:102:22: Error: Undefined name 'sessionScopeProvider'.
+      container.read(sessionScopeProvider.notifier).advance('second');
+                     ^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:106:36: Error: Method not found: 'Success'.
+      repository.reads[1].complete(Success(_page('second')));
+                                   ^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:118:17: Error: Undefined name 'sessionControllerProvider'.
+          .read(sessionControllerProvider.notifier)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:119:19: Error: Undefined name 'SessionStatus'.
+          .update(SessionStatus.signedOut);
+                  ^^^^^^^^^^^^^
+test/features/player_profile/player_hub_account_scope_test.dart:121:39: Error: Method not found: 'Success'.
+      repository.reads.first.complete(Success(_page('first')));
+                                      ^^^^^^^
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: Back discards draft and preserves /profile entry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart': error:
+test/features/player_profile/account_edit_lifecycle_test.dart:48:7: Error: Undefined name
+'accountMenuGatewayProvider'.
+      accountMenuGatewayProvider.overrideWithValue(gateway),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart:123:26)
+#1      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#2      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Back discards draft and preserves /profile entry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: old Profile read cannot overwrite next-account response
+00:00 +0 -1: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: Back discards draft and preserves /profile entry [E]
+  Test failed. See exception logs above.
+  The test description was: Back discards draft and preserves /profile entry
+  
+00:00 +0 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: old Profile read cannot overwrite next-account response
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart':
+error: test/features/player_profile/player_hub_account_scope_test.dart:81:20: Error: Undefined name
+'sessionScopeProvider'.
+    container.read(sessionScopeProvider.notifier).advance('second');
+                   ^^^^^^^^^^^^^^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  old Profile read cannot overwrite next-account response
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -2: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: old Profile read cannot overwrite next-account response [E]
+  Test failed. See exception logs above.
+  The test description was: old Profile read cannot overwrite next-account response
+  
+00:00 +0 -2: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: confirmed Save returns to /profile
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart': error:
+test/features/player_profile/account_edit_lifecycle_test.dart:147:20: Error: Unexpected type
+'invalid-type' of a map spread entry.  Expected 'dynamic' or a Map.
+        ...gateway.data,
+                   ^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  confirmed Save returns to /profile
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -3: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: account switch clears already displayed identity before replacement loads
+00:00 +0 -3: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: confirmed Save returns to /profile [E]
+  Test failed. See exception logs above.
+  The test description was: confirmed Save returns to /profile
+  
+00:00 +0 -3: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: account switch clears already displayed identity before replacement loads
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart':
+error: test/features/player_profile/player_hub_account_scope_test.dart:99:39: Error: Method not
+found: 'Success'.
+      repository.reads.first.complete(Success(_page('first')));
+                                      ^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  account switch clears already displayed identity before replacement loads
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -4: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: account switch clears already displayed identity before replacement loads [E]
+  Test failed. See exception logs above.
+  The test description was: account switch clears already displayed identity before replacement loads
+  
+00:00 +0 -4: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: Back discards draft and preserves /account entry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart': error:
+test/features/player_profile/account_edit_lifecycle_test.dart:48:7: Error: Undefined name
+'accountMenuGatewayProvider'.
+      accountMenuGatewayProvider.overrideWithValue(gateway),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart:123:26)
+#1      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#2      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Back discards draft and preserves /account entry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -5: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: logout discards an in-flight Profile read without fetching another account
+00:00 +0 -5: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: Back discards draft and preserves /account entry [E]
+  Test failed. See exception logs above.
+  The test description was: Back discards draft and preserves /account entry
+  
+00:00 +0 -5: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: logout discards an in-flight Profile read without fetching another account
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart':
+error: test/features/player_profile/player_hub_account_scope_test.dart:118:17: Error: Undefined name
+'sessionControllerProvider'.
+          .read(sessionControllerProvider.notifier)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  logout discards an in-flight Profile read without fetching another account
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -6: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: logout discards an in-flight Profile read without fetching another account [E]
+  Test failed. See exception logs above.
+  The test description was: logout discards an in-flight Profile read without fetching another account
+  
+00:00 +0 -6: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: confirmed Save returns to /account
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart': error:
+test/features/player_profile/account_edit_lifecycle_test.dart:147:20: Error: Unexpected type
+'invalid-type' of a map spread entry.  Expected 'dynamic' or a Map.
+        ...gateway.data,
+                   ^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  confirmed Save returns to /account
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -7: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: confirmed Save returns to /account [E]
+  Test failed. See exception logs above.
+  The test description was: confirmed Save returns to /account
+  
+00:00 +0 -7: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: failed Save and same-account refresh preserve the draft
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart': error:
+test/features/player_profile/account_edit_lifecycle_test.dart:173:31: Error: Undefined name
+'accountMenuDataProvider'.
+    host.container.invalidate(accountMenuDataProvider);
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  failed Save and same-account refresh preserve the draft
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -8: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: failed Save and same-account refresh preserve the draft [E]
+  Test failed. See exception logs above.
+  The test description was: failed Save and same-account refresh preserve the draft
+  
+00:00 +0 -8: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: old-account Save success/failure=false cannot affect replacement
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart': error:
+test/features/player_profile/account_edit_lifecycle_test.dart:191:29: Error: Undefined name
+'sessionScopeProvider'.
+        host.container.read(sessionScopeProvider.notifier).advance('second');
+                            ^^^^^^^^^^^^^^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  old-account Save success/failure=false cannot affect replacement
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -9: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: old-account Save success/failure=false cannot affect replacement [E]
+  Test failed. See exception logs above.
+  The test description was: old-account Save success/failure=false cannot affect replacement
+  
+00:00 +0 -9: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: old-account Save success/failure=true cannot affect replacement
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart': error:
+test/features/player_profile/account_edit_lifecycle_test.dart:191:29: Error: Undefined name
+'sessionScopeProvider'.
+        host.container.read(sessionScopeProvider.notifier).advance('second');
+                            ^^^^^^^^^^^^^^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  old-account Save success/failure=true cannot affect replacement
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -10: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: old-account Save success/failure=true cannot affect replacement [E]
+  Test failed. See exception logs above.
+  The test description was: old-account Save success/failure=true cannot affect replacement
+  
+00:00 +0 -10: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: Back discards draft and preserves /account entry
+  /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: Back discards draft and preserves /profile entry
+  /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: confirmed Save returns to /account
+  /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: confirmed Save returns to /profile
+  ... and 6 more

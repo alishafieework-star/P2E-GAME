@@ -1,0 +1,13 @@
+<instance id="23168:224890" name="App Bar Container" x="0" y="0" width="402" height="64">
+  <frame id="I23168:224890;18618:13170" name="Trailing Icon" x="16" y="8" width="48" height="48">
+    <frame id="I23168:224890;18618:13171" name="Icon" x="8" y="8" width="32" height="32">
+      <instance id="I23168:224890;18618:13172" name="Fill" x="8" y="8" width="16" height="16" />
+    </frame>
+  </frame>
+  <frame id="I23168:224890;18618:13173" name="Empty Space" x="64" y="8" width="274" height="48" />
+  <frame id="I23168:224890;18618:13178" name="Trailing Icon · Notifications" x="338" y="8" width="48" height="48">
+    <instance id="I23168:224890;18618:13179" name="Notifications" x="12" y="12" width="24" height="24" />
+    <ellipse id="I23168:224890;20680:274" name="Unread Dot" x="29" y="11" width="8" height="8" />
+  </frame>
+</instance>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

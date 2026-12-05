@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "decision": "D-292",
+  "nativeScenarioPassed": false,
+  "hostSha256": "1fff2a5d8d16a706ab36de3555963034bfbdf666bcc9aad470b470ae1c49c534",
+  "installedSha256": "1fff2a5d8d16a706ab36de3555963034bfbdf666bcc9aad470b470ae1c49c534",
+  "integrationHostRetained": false,
+  "foregroundStartedAfterRestore": false,
+  "gateway": "Real cookie-authenticated loopback HTTP mock",
+  "resultLossFixture": "Client wrapper discards first confirmed HTTP operation result; not a real dropped TCP packet",
+  "productionSessionExpiryCertified": false,
+  "permissionOrSecuritySettingAction": "NONE",
+  "phaseGate": "IN_PROGRESS"
+}

@@ -1,0 +1,690 @@
+{
+  "schemaVersion": "1.0",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "scope": "Scoped EN/Dark Profile, Edit, My Games, Achievements plus Back bar and Invite instance facts from read-only Figma; not a complete DS snapshot; do not publish LATEST",
+  "evidence": "docs/reports/setting/evidence/phase-03/source/224346-context.txt",
+  "bioEvidence": "docs/reports/setting/evidence/phase-03/source/224754-context.txt",
+  "gamesEvidence": "docs/reports/setting/evidence/phase-03/source/224956-context.txt",
+  "inviteScrimEvidence": "docs/reports/setting/evidence/phase-03/source/invite-qr-scrim-live.txt",
+  "achievementsEvidence": "docs/reports/setting/evidence/phase-03/source/224886-context.txt; E-143/D-244 ratio correction",
+  "backBarEvidence": "read-only get_design_context23168:224890; metadata of the same visible instance; scoped EN/Dark",
+  "nodes": {
+    "identity": "23168:224352",
+    "avatar": "23168:224353",
+    "stats": "23168:224368",
+    "bio": "23168:224780"
+  },
+  "metrics": {
+    "passwordToastWidth": 370,
+    "passwordToastBottom": 90,
+    "passwordFieldMinimumHeight": 60,
+    "passwordFieldPaddingInline": 16,
+    "passwordFieldPaddingBlock": 8,
+    "passwordFieldFloatingPaddingBlock": 10,
+    "passwordFieldRadius": 16,
+    "passwordFieldStroke": 2,
+    "passwordLabelHeight": 24,
+    "passwordFloatingLabelHeight": 20,
+    "passwordVisibilityTarget": 44,
+    "passwordSheetKeyboardInset": 8,
+    "passwordOptionMinimumHeight": 64,
+    "passwordOptionPadding": 12,
+    "passwordOptionGap": 12,
+    "passwordOptionRadius": 16,
+    "passwordOptionStroke": 1.5,
+    "passwordOptionIconTile": 40,
+    "passwordOptionIconRadius": 12,
+    "passwordRulesPadding": 12,
+    "passwordRuleGap": 6,
+    "passwordRulesGap": 8,
+    "passwordRuleIcon": 16,
+    "avatarExtent": 96,
+    "identityPaddingBlock": 8,
+    "identityGap": 6,
+    "statPaddingInline": 8,
+    "statPaddingBlock": 14,
+    "statRadius": 20,
+    "statGap": 2,
+    "statDividerWidth": 2,
+    "statDividerHeight": 36,
+    "sectionPadding": 16,
+    "bioGap": 12,
+    "bioLabelPadding": 8,
+    "bioLabelGap": 6,
+    "bioInputPadding": 14,
+    "bioInputMinimumHeight": 104,
+    "bioInputRadius": 16,
+    "bioInputBorder": 1.5,
+    "favouriteChipHeight": 36,
+    "favouriteChipRadius": 18,
+    "favouriteChipPaddingStart": 14,
+    "favouriteChipPaddingEnd": 16,
+    "favouriteChipPaddingBlock": 9,
+    "favouriteChipGap": 6,
+    "favouriteChipRunGap": 8,
+    "preferenceMinimumHeight": 60,
+    "preferencePaddingInline": 18,
+    "preferencePaddingBlock": 16,
+    "preferenceGap": 14,
+    "preferenceIcon": 24,
+    "volumePaddingBlock": 14,
+    "volumeTrackHeight": 4,
+    "volumeThumbRadius": 10,
+    "volumeTrackSlot": 20,
+    "preferenceSwitchWidth": 48,
+    "preferenceSwitchHeight": 28,
+    "preferenceRadius": 16,
+    "pageHeadingPaddingInline": 24,
+    "pageHeadingPaddingBlock": 16,
+    "gamePadding": 12,
+    "gameGap": 12,
+    "gameIcon": 64,
+    "gameIconRadius": 14,
+    "gameRadius": 16,
+    "gameContentGap": 4,
+    "gameMetaGap": 4,
+    "gameRatingGap": 2,
+    "gameStar": 12,
+    "gameBadgePaddingInline": 8,
+    "gameBadgePaddingBlock": 4,
+    "gameBadgeRadius": 6,
+    "gameActionPadding": 12,
+    "gameActionHeight": 36,
+    "gameActionRadius": 10,
+    "gameActionIcon": 20,
+    "gameActionPaddingBlock": 9,
+    "achievementListGap": 10,
+    "achievementIconTile": 44,
+    "achievementIconTileRadius": 12,
+    "achievementIcon": 22,
+    "achievementContentGap": 6,
+    "achievementMetaGap": 8,
+    "achievementRewardStart": 4,
+    "achievementRewardEnd": 6,
+    "achievementRewardBlock": 4,
+    "achievementRewardGap": 4,
+    "achievementRewardAmountGap": 2,
+    "achievementRewardRadius": 12,
+    "achievementRewardPlate": 16,
+    "achievementRewardIcon": 14,
+    "achievementLockedRewardOpacity": 0.6,
+    "achievementProgressHeight": 6,
+    "achievementProgressRadius": 6,
+    "achievementOverviewBlock": 12,
+    "achievementOverviewGap": 16,
+    "achievementOverviewTitleHeight": 24,
+    "backBarHeight": 64,
+    "backBarPaddingInline": 16,
+    "backBarTarget": 48,
+    "backBarPlate": 32,
+    "backBarRadius": 10,
+    "backBarIcon": 16,
+    "backBarNotificationIcon": 24,
+    "summaryMinimumHeight": 56,
+    "summaryChevron": 20,
+    "settingsRowValueGap": 6,
+    "settingsChoiceExtent": 24,
+    "settingsChoiceBorder": 2,
+    "settingsChoiceRadius": 10,
+    "settingsChoiceInset": 5,
+    "settingsDeviceIcon": 32,
+    "themePreviewWidth": 102,
+    "themePreviewHeight": 72,
+    "themePreviewHalf": 51,
+    "themePreviewTop": 8,
+    "themePreviewTitleWidth": 36,
+    "themePreviewTitleHeight": 6,
+    "themePreviewTitleRadius": 3,
+    "themePreviewCardTop": 20,
+    "themePreviewCardWidth": 86,
+    "themePreviewCardHeight": 24,
+    "themePreviewCardRadius": 6,
+    "themePreviewAccentStart": 14,
+    "themePreviewAccentTop": 30,
+    "themePreviewAccentWidth": 48,
+    "themePreviewAccentHeight": 4,
+    "themePreviewAccentRadius": 2,
+    "themePreviewTileTop": 50,
+    "themePreviewTileWidth": 41,
+    "themePreviewTileHeight": 14,
+    "themePreviewTileRadius": 5,
+    "themePreviewTileSecond": 53,
+    "themeOptionGap": 10,
+    "themeOptionLabelBottom": 2,
+    "invitePageInline": 14,
+    "invitePageBottom": 24,
+    "inviteCardPadding": 20,
+    "inviteQrCard": 178,
+    "inviteQrSheet": 238,
+    "inviteQrRadius": 20,
+    "inviteGroupRadius": 26,
+    "inviteLinkInline": 14,
+    "inviteLinkBlock": 12,
+    "inviteLinkRadius": 14,
+    "inviteLinkGap": 10,
+    "inviteLinkIcon": 20,
+    "inviteStatsGap": 8,
+    "inviteStatsPad": 14,
+    "inviteStepPlate": 28,
+    "inviteStepGap": 14,
+    "inviteLabelInset": 4,
+    "inviteSheetGrabberWidth": 40,
+    "inviteSheetGrabberHeight": 4,
+    "inviteSheetGrabberRadius": 2,
+    "inviteSheetTop": 12,
+    "inviteSheetBottom": 8,
+    "inviteSheetButtonGap": 8,
+    "inviteCardActionHeight": 52,
+    "inviteRewardIcon": 18,
+    "recentTitleInset": 12,
+    "recentRewardTop": 5,
+    "playChipInline": 14,
+    "playChipBlock": 8,
+    "playChipRadius": 18,
+    "playChartExtent": 140,
+    "playLegendGap": 10,
+    "playSwatchWidth": 14,
+    "playSwatchHeight": 8,
+    "playSwatchRadius": 4,
+    "playHighlightHeight": 68,
+    "editFieldMinimum": 52,
+    "editFieldPairGap": 10,
+    "editValidationGap": 4,
+    "editValidationGlyph": 20,
+    "editAvatarBadge": 32,
+    "editAvatarBadgeStroke": 4,
+    "editAvatarGlyph": 16,
+    "editAvatarOverhang": 2,
+    "passwordKeyboardStroke": 1,
+    "passwordPowerPaddingInline": 8,
+    "passwordPowerPaddingBlock": 14,
+    "passwordPowerGap": 6,
+    "passwordRulesPaddingBlock": 10,
+    "passwordOtpDividerWidth": 12,
+    "passwordOtpGap": 8,
+    "passwordLinkRadius": 10,
+    "passwordLinkSmallInset": 4
+  },
+  "colors": {
+    "appearanceSelected": {
+      "sourceName": "Sky/400",
+      "argb": "ff00bcff"
+    },
+    "twoStepStatusContainer": {
+      "sourceName": "Status/Success Container",
+      "argb": "ff00c951",
+      "opacity": 0.1
+    },
+    "favouriteSelected": {
+      "sourceName": "Sky/900",
+      "argb": "ff024a71"
+    },
+    "favouriteSelectedInk": {
+      "sourceName": "Sky/100",
+      "argb": "ffdff2fe"
+    },
+    "installed": {
+      "sourceName": "Green/500",
+      "argb": "ff00c951"
+    },
+    "installedContainer": {
+      "sourceName": "Green/500 at 10% (source Status Badge)",
+      "argb": "ff00c951",
+      "opacity": 0.1
+    },
+    "star": {
+      "sourceName": "Star solid paint sampled from retained 224956 source PNG; variable unavailable",
+      "argb": "fffdc700"
+    },
+    "inviteStepContainer": {
+      "sourceName": "Palette/Primary Container source Invite Step Number",
+      "argb": "1a00a6f4"
+    },
+    "inviteSheetScrim": {
+      "sourceName": "Overlay/Scrim 70 (Invite QR Modal 23168:225621)",
+      "argb": "ff000000",
+      "opacity": 0.7
+    },
+    "playPuzzle": {
+      "sourceName": "Brand/Google-Green",
+      "argb": "ff34a853"
+    },
+    "playSports": {
+      "sourceName": "Medal/Gold",
+      "argb": "fffe9a00"
+    },
+    "playCasual": {
+      "sourceName": "Brand/Google-Red",
+      "argb": "ffeb4335"
+    },
+    "passwordSheetScrim": {
+      "sourceName": "Overlay/Scrim-80",
+      "argb": "ff000000",
+      "opacity": 0.8
+    },
+    "passwordStrong": {
+      "sourceName": "Green/500 from 23168:229762",
+      "argb": "ff00c951"
+    },
+    "passwordKeyboardOutline": {
+      "opacity": 0.06,
+      "argb": "ffffffff",
+      "sourceName": "Overlay/White-6"
+    },
+    "passwordLinkBackground": {
+      "sourceName": "Text Button absent fill",
+      "argb": "00000000"
+    }
+  },
+  "gradients": {
+    "achievementAggregate": {
+      "colors": [
+        "ff00a6f4",
+        "ff8a38f5",
+        "ffff2056"
+      ],
+      "stops": [
+        0,
+        0.49689,
+        1
+      ]
+    },
+    "achievementRow": {
+      "colors": [
+        "ff00a6f4",
+        "ff8a38f5",
+        "ffff2056"
+      ],
+      "stops": [
+        0,
+        0.5,
+        1
+      ]
+    }
+  },
+  "text": {
+    "volumeTitle": {
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 500,
+      "trackingPercent": 0,
+      "sourceName": "Sound & haptics Volume 23168:227817"
+    },
+    "volumeValue": {
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 400,
+      "trackingPercent": 0,
+      "sourceName": "Sound & haptics Volume value 23168:227818"
+    },
+    "achievementRewardAmount": {
+      "sourceName": "English/Baseline/Number-Small",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 600,
+      "trackingPercent": 0
+    },
+    "achievementRewardUnit": {
+      "sourceName": "English/Variant/Number-Small",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 500,
+      "trackingPercent": 0
+    },
+    "achievementPercent": {
+      "sourceName": "English/Variant/Number-Medium",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "trackingPercent": 0
+    },
+    "avatar": {
+      "sourceName": "English/Baseline/Headline-Small",
+      "size": 24,
+      "lineHeight": 30,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "username": {
+      "sourceName": "English/Baseline/Title-Medium",
+      "size": 20,
+      "lineHeight": 26,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "member": {
+      "sourceName": "English/Muted/Body-Small",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 400,
+      "trackingPercent": -4
+    },
+    "statValue": {
+      "sourceName": "English/Baseline/Title-Medium",
+      "size": 20,
+      "lineHeight": 26,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "pageTitle": {
+      "sourceName": "English/Baseline/Headline-Small",
+      "size": 24,
+      "lineHeight": 30,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "pageSubtitle": {
+      "sourceName": "English/Variant/Body-Large",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 500,
+      "trackingPercent": -4
+    },
+    "gameTitle": {
+      "sourceName": "English/Baseline/Label-Medium",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "gameMeta": {
+      "sourceName": "English/Muted/Body-Small",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 400,
+      "trackingPercent": -4
+    },
+    "gameRating": {
+      "sourceName": "English/Muted/Number-Small",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 400,
+      "trackingPercent": 0
+    },
+    "gameStatus": {
+      "sourceName": "English/Baseline/Status-Large",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "gameAction": {
+      "sourceName": "English/Baseline/Button-Small",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "favouriteChip": {
+      "sourceName": "English/Variant/Label-Small",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "trackingPercent": -4
+    },
+    "preferenceLabel": {
+      "sourceName": "English/Variant/Body-Large",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 500,
+      "trackingPercent": -4
+    },
+    "bioLabel": {
+      "sourceName": "English/Baseline/Label-Small",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "bioOptional": {
+      "sourceName": "English/Muted/Label-Small",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 400,
+      "trackingPercent": -4
+    },
+    "bioInput": {
+      "sourceName": "English/Muted/Body-Large",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 400,
+      "trackingPercent": -4
+    },
+    "bioCounter": {
+      "sourceName": "English/Variant/Label-Small",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "trackingPercent": -4
+    },
+    "statLabel": {
+      "sourceName": "English/Muted/Body-Small",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 400,
+      "trackingPercent": -4
+    },
+    "summaryLabel": {
+      "sourceName": "Settings Row instance Meta/Text Label, Outfit Medium normal tracking",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 500,
+      "trackingPercent": 0
+    },
+    "summaryDetail": {
+      "sourceName": "Settings Row instance Meta/Detail, Outfit Regular normal tracking",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 400,
+      "trackingPercent": 0
+    },
+    "settingsRowValue": {
+      "sourceName": "Settings Row · Second Label, Outfit Regular normal tracking",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 400,
+      "trackingPercent": 0
+    },
+    "settingsRowDetail": {
+      "sourceName": "Settings Row · Detail, Outfit Regular normal tracking for Language and Devices",
+      "size": 12,
+      "lineHeight": 15,
+      "weight": 400,
+      "trackingPercent": 0
+    },
+    "settingsDeviceLinkDetails": {
+      "sourceName": "Devices · Link Device body, Outfit Regular",
+      "size": 13,
+      "lineHeight": 18,
+      "weight": 400,
+      "trackingPercent": 0
+    },
+    "inviteLink": {
+      "sourceName": "Invite Link instance Outfit Medium normal tracking",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "trackingPercent": 0
+    },
+    "inviteStat": {
+      "sourceName": "Invite Stats instance Outfit SemiBold normal tracking",
+      "size": 20,
+      "lineHeight": 25,
+      "weight": 600,
+      "trackingPercent": 0
+    },
+    "inviteSection": {
+      "sourceName": "Invite group title Outfit Medium tracking-4%",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "trackingPercent": -4
+    },
+    "inviteNote": {
+      "sourceName": "Invite Note instance Outfit Regular normal tracking",
+      "size": 12,
+      "lineHeight": 16,
+      "weight": 400,
+      "trackingPercent": 0
+    },
+    "inviteStepTitle": {
+      "sourceName": "Invite Step Meta title Outfit Medium normal tracking",
+      "size": 15,
+      "lineHeight": 19,
+      "weight": 500,
+      "trackingPercent": 0
+    },
+    "inviteStepNumber": {
+      "sourceName": "Invite Step Number Outfit SemiBold normal tracking",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 600,
+      "trackingPercent": 0
+    },
+    "inviteSheetTitle": {
+      "sourceName": "Invite QR Sheet Title Outfit SemiBold tracking-4%",
+      "size": 22,
+      "lineHeight": 28,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "inviteDetail": {
+      "sourceName": "Invite Detail instance Outfit Regular line box from metadata225875",
+      "size": 12,
+      "lineHeight": 15,
+      "weight": 400,
+      "trackingPercent": 0
+    },
+    "inviteRewardMedium": {
+      "sourceName": "Invite medium reward Outfit SemiBold number",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 600,
+      "trackingPercent": 0
+    },
+    "recentTitle": {
+      "sourceName": "English/Baseline/Title-Small",
+      "size": 18,
+      "lineHeight": 24,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "playTitle": {
+      "sourceName": "Play stats Section Title instance, Outfit SemiBold normal tracking",
+      "size": 18,
+      "lineHeight": 23,
+      "weight": 600,
+      "trackingPercent": 0
+    },
+    "playCategoryTime": {
+      "sourceName": "Time by category value instance, Outfit Regular normal tracking",
+      "size": 13,
+      "lineHeight": 16,
+      "weight": 400,
+      "trackingPercent": 0
+    },
+    "playTotal": {
+      "sourceName": "Time by category center total, Outfit Regular normal tracking",
+      "size": 10,
+      "lineHeight": 13,
+      "weight": 400,
+      "trackingPercent": 0
+    },
+    "editHint": {
+      "sourceName": "Display Name empty text 23168:224692, Outfit Regular 16/20",
+      "size": 16,
+      "lineHeight": 20,
+      "weight": 400,
+      "trackingPercent": -4
+    },
+    "passwordLabel": {
+      "size": 16,
+      "weight": 500,
+      "sourceName": "English/Variant/Body-Large",
+      "trackingPercent": -4,
+      "lineHeight": 20
+    },
+    "passwordFloatingLabel": {
+      "size": 14,
+      "weight": 500,
+      "sourceName": "English/Variant/Label-Small",
+      "trackingPercent": -4,
+      "lineHeight": 18
+    },
+    "passwordInput": {
+      "size": 18,
+      "weight": 400,
+      "sourceName": "English/Muted/Body-Large",
+      "trackingPercent": -4,
+      "lineHeight": 24
+    },
+    "passwordStrengthLevel": {
+      "size": 14,
+      "trackingPercent": -4,
+      "sourceName": "English/Baseline/Label-Small",
+      "weight": 600,
+      "lineHeight": 18
+    },
+    "passwordLinkMedium": {
+      "size": 16,
+      "trackingPercent": -4,
+      "sourceName": "English/Baseline/Button-Medium",
+      "weight": 600,
+      "lineHeight": 20
+    },
+    "passwordLinkSmall": {
+      "size": 14,
+      "trackingPercent": -4,
+      "sourceName": "English/Baseline/Button-Small",
+      "weight": 600,
+      "lineHeight": 18
+    },
+    "passwordPromptMedium": {
+      "size": 16,
+      "trackingPercent": -4,
+      "sourceName": "English/Baseline/Label-Medium",
+      "weight": 600,
+      "lineHeight": 20
+    },
+    "passwordPromptSmall": {
+      "size": 14,
+      "trackingPercent": -4,
+      "sourceName": "English/Baseline/Button-Small",
+      "weight": 600,
+      "lineHeight": 18
+    }
+  },
+  "paints": {
+    "avatar": "Container/Purple",
+    "avatarInk": "On Container/Purple",
+    "username": "On Surface/Emphasis",
+    "member": "On Surface/Muted",
+    "statContainer": "Surface Container/Base",
+    "statValue": "On Surface/Emphasis",
+    "statLabel": "On Surface/Variant",
+    "divider": "Surface/Base"
+  },
+  "summaryEvidence": "docs/reports/setting/evidence/phase-03/source/224346-context.txt; rows224457/458/469/470/471/472",
+  "inviteEvidence": "docs/reports/setting/evidence/phase-03/source/224992-context.txt and 225622-context.txt; EN/Dark read-only",
+  "activityEvidence": "docs/reports/setting/evidence/phase-03/source/play-stats-live-context.txt, play-stats-live-metadata.txt and recently-played-live-context.txt",
+  "editFormEvidence": "docs/reports/setting/evidence/phase-03/source/224754-context.txt and live Edit Username/Avatar metadata",
+  "passwordEvidence": "docs/reports/setting/evidence/phase-05/source/229543-design-context.txt; 229592; 229642; 229737",
+  "shadows": {
+    "passwordToast": {
+      "opacity": 0.45,
+      "blur": 32,
+      "argb": "ff000000",
+      "x": 0,
+      "spread": 0,
+      "y": 12
+    },
+    "passwordKeyboard": {
+      "opacity": 0.55,
+      "blur": 32,
+      "argb": "ff000000",
+      "x": 0,
+      "spread": 0,
+      "y": 12
+    }
+  }
+}

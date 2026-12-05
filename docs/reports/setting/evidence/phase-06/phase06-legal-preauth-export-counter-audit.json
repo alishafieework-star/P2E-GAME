@@ -1,0 +1,10 @@
+{
+  "nativeAssertionsPassed": true,
+  "reason": "Host used enumerated PSNoteProperty.Count values instead of array collection count. Export refused; finally restored original APK and removed its own three temporary PNGs. Historical verdict runnerPassed=true is incorrect and is rejected by this audit.",
+  "nativeExitCode": 0,
+  "runId": "289baa9d57f14e26a657219fb5f4f263",
+  "hostExitCode": 1,
+  "overallRunnerPassed": false,
+  "acceptedAsFullRun": false,
+  "date": "2026-12-04T14:06:03.5324251Z"
+}

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-enum RewardBadgeAppearance { overlay, step, total }
+enum RewardBadgeAppearance { overlay, pill, step, total }
 
 enum RewardBadgeEmphasis { active, upcoming }
 
@@ -37,6 +37,7 @@ class RewardBadge extends StatelessWidget {
   Widget build(BuildContext context) {
     final body = switch (appearance) {
       RewardBadgeAppearance.overlay => _overlay(context),
+      RewardBadgeAppearance.pill => _pill(context),
       RewardBadgeAppearance.step => _step(context),
       RewardBadgeAppearance.total => _total(context),
     };
@@ -65,6 +66,53 @@ class RewardBadge extends StatelessWidget {
             ? '$amount / $secondaryAmount $unit'
             : '$amount $unit',
         child: body,
+      ),
+    );
+  }
+
+  /// Solid small price tag. Compact cards use this; scrolling overlays stay
+  /// on the E-120 scrim.
+  Widget _pill(BuildContext context) {
+    final surface = SkinTheme.of(context)
+        .valuesFor(Theme.of(context).brightness)
+        .color('Surface Container/Highest');
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: surface,
+        borderRadius: const BorderRadius.all(
+          Radius.circular(HomeTokens.rewardPillRadius),
+        ),
+      ),
+      child: Padding(
+        padding: const EdgeInsetsDirectional.fromSTEB(
+          HomeTokens.rewardOverlayPadStart,
+          HomeTokens.rewardOverlayPadTop,
+          HomeTokens.rewardOverlayPadEnd,
+          HomeTokens.rewardOverlayPadBottom,
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            _Crown(
+              plate: HomeRoles.overlayPlate,
+              artwork: HomeRoles.overlayArtwork,
+            ),
+            const SizedBox(width: HomeTokens.rewardOverlayGap),
+            _number(
+              amount,
+              HomeText.rewardAmount,
+              HomeRoles.overlayAmount,
+              context,
+            ),
+            const SizedBox(width: HomeTokens.rewardAmountUnitGap),
+            Text(
+              unit,
+              style: HomeText.rewardUnit.copyWith(
+                color: HomeRoles.overlayUnit.resolve(context),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }

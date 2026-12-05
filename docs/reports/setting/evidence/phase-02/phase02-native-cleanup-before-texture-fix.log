@@ -1,0 +1,23 @@
+00:00 +0: loading D:/projects/My-Game/integration_test/settings_phase02_native_cleanup_test.dart
+Running Gradle task 'assembleDebug'...                          
+"fa": 207 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             21.6s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...        2,822ms
+00:00 +0: real Stage teardown removes native cookie and localStorage before another account game
+SETTINGS_NATIVE_WEBVIEW_STARTED_91b674450d624a75b6a8db7e0628d168
+Host game audio applied: master=0, mono=false, monoContexts=0, limitedMonoMedia=0, media=0, contexts=0, limitedMedia=0, background=false, effectiveMaster=0
+Game audio processing applied: 
+Game audio applied: 
+SETTINGS_NATIVE_WEBVIEW_SEEDED_91b674450d624a75b6a8db7e0628d168
+SETTINGS_NATIVE_WEBVIEW_RESULT_91b674450d624a75b6a8db7e0628d168:{"realNativeStageUsed":true,"loopbackHttpUsed":true,"firstCookieAndStorageSeeded":true,"gameEndedBeforeCleanup":true,"nativeCookieRemoved":true,"nextStageLocalStorageAndCookieAbsent":true,"testedStores":["cookie","localStorage"],"accountSwitcherUiExercised":false,"processRestartRecoveryVerified":false,"iosVerified":false}
+00:08 +1: (tearDownAll)
+00:09 +1: All tests passed!

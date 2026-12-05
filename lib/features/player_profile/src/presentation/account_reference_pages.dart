@@ -9,6 +9,7 @@ import '../../../../shared/formatting/numbers.dart';
 import '../domain/account_destination_models.dart';
 import '../domain/account_menu_data.dart';
 import 'widgets/account_chrome.dart';
+import 'widgets/profile_games_list.dart';
 
 typedef _T = AccountMenuTokens;
 
@@ -209,14 +210,54 @@ class AccountGamesBody extends StatelessWidget {
     required this.bookmarks,
     required this.openable,
     required this.onOpen,
+    this.sections = const [],
   });
   final List<LibraryGame> installed, bookmarks;
+  final List<String> sections;
   final Set<String> openable;
   final ValueChanged<LibraryGame>? onOpen;
 
   @override
   Widget build(BuildContext context) {
     final s = AppLocalizations.of(context);
+    if (Theme.of(context).brightness == Brightness.dark) {
+      ProfileLibraryEntry entry(LibraryGame game, {required bool installed}) =>
+          (
+            title: game.title,
+            category: game.category,
+            rating: game.rating == null
+                ? null
+                : formatRating(game.rating!, languageCode: s.localeName),
+            size: game.sizeMb == null
+                ? null
+                : s.accountReferenceGameSize(
+                    formatCount(game.sizeMb!, languageCode: s.localeName),
+                  ),
+            status: installed ? s.accountDetailInstalled : null,
+            action: s.accountReferenceOpen,
+            image: game.artwork.startsWith('assets/')
+                ? AssetImage(game.artwork)
+                : (game.artwork.startsWith('https://') ||
+                      game.artwork.startsWith('http://'))
+                ? NetworkImage(game.artwork)
+                : null,
+            onOpen: installed && onOpen != null && openable.contains(game.id)
+                ? () => onOpen!(game)
+                : null,
+          );
+      return ProfileGamesList(
+        elementId: 'account.games.library',
+        order: sections,
+        installedLabel: s.accountDetailInstalled,
+        bookmarksLabel: s.accountDetailSaved,
+        installedEmpty: s.accountReferenceNoInstalled,
+        bookmarksEmpty: s.accountGamesBookmarkHintV2,
+        installed: [for (final game in installed) entry(game, installed: true)],
+        bookmarks: [
+          for (final game in bookmarks) entry(game, installed: false),
+        ],
+      );
+    }
     Widget library(
       String label,
       List<LibraryGame> games,

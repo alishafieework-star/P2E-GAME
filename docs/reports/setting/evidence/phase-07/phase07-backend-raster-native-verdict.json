@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-03",
+  "scenario": "backend_raster",
+  "nativeRasterScenarioPassed": true,
+  "hostSha256": "719136a9a28777b621d0e2a492a05c1a57252c249d0e152b654c9281cb742cda",
+  "installedSha256": "719136a9a28777b621d0e2a492a05c1a57252c249d0e152b654c9281cb742cda",
+  "integrationHostRetained": false,
+  "foregroundStartedAfterRestore": false,
+  "tileSource": "explicit generated test-only geometry grid",
+  "tileDelivery": "cookie-authenticated loopback BFF JSON/PNG via ordinary homeBindings",
+  "locationSource": "not exercised",
+  "addressGateway": "real authenticated loopback HTTP mock",
+  "providerDataCertified": false,
+  "nativePermissionInteraction": "NONE",
+  "phaseGate": "IN_PROGRESS"
+}

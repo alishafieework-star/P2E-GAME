@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-03T16:13:58.5516604Z",
+  "test": "ExpectedApi mismatch guard",
+  "device": "emulator-5554",
+  "expectedApi": 28,
+  "observedApi": 36,
+  "rejectedBeforeBuildOrPermissionChange": true,
+  "actualApi28RuntimeCertified": false,
+  "independentApi36Fixture": "phase07-location-metadata-native-verdict.json"
+}

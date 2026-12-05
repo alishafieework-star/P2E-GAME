@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-04T07:11:38.2095383Z",
+  "pid": 37500,
+  "parentPid": 42832,
+  "runId": "8cd5a8123f514fa2958f4acea26dc9e6",
+  "reason": "Current-run marker not observed: LEGACY_GALLERY_READY_8cd5a8123f514fa2958f4acea26dc9e6",
+  "nativeAppPidObserved": false,
+  "action": "Stop only matched failed diagnostic dartvm process; allow parent PowerShell finally to restore",
+  "adbServerStopped": false,
+  "emulatorStopped": false
+}

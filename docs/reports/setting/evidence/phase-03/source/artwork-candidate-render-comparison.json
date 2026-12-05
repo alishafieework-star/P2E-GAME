@@ -1,0 +1,44 @@
+[
+  {
+    "glyph": "wallet",
+    "source": "source/profile-wallet-live.png",
+    "candidate": "runtime/artwork-verified/glyphs/wallet-candidate.png",
+    "pathBase": "phase-03 evidence directory",
+    "sourceSha256": "2FF6D29A0098F1B2AFED872A611C8FB05CE02A63959447E80DBE7F7ACC742F92",
+    "candidateSha256": "63225551D8DBA20B2DF5170875015DF150A15C40439FC22D436DDD9082601A1C",
+    "bounds": [
+      18,
+      22,
+      24,
+      25
+    ],
+    "sourceSurface": 23,
+    "runtimeSurface": 23,
+    "sourceForeground": 161,
+    "runtimeForeground": 161,
+    "meanAbsoluteRedError": 0.66667,
+    "maxAbsoluteRedError": 25,
+    "differingPixels": 58
+  },
+  {
+    "glyph": "lock",
+    "source": "source/achievement-lock-row-live.png",
+    "candidate": "runtime/artwork-verified/glyphs/lock-candidate.png",
+    "pathBase": "phase-03 evidence directory",
+    "sourceSha256": "DFAC268BA6A9B601F43F94ABB797D4C74BCEBA4C1620CE2A2FC369A55BA0CF24",
+    "candidateSha256": "9B1441D630B62A487A068752B42976B992C92D80B80192CAE02365F57BCC65CC",
+    "bounds": [
+      23,
+      23,
+      22,
+      22
+    ],
+    "sourceSurface": 38,
+    "runtimeSurface": 38,
+    "sourceForeground": 82,
+    "runtimeForeground": 82,
+    "meanAbsoluteRedError": 0.59504,
+    "maxAbsoluteRedError": 8,
+    "differingPixels": 88
+  }
+]

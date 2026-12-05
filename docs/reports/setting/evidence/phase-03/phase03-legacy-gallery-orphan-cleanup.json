@@ -1,0 +1,63 @@
+{
+  "time": "2026-12-04T07:14:06.7042895Z",
+  "sourceRun": "86b319e527734cef82fb2b1961c9053f",
+  "failedRerun": "8cd5a8123f514fa2958f4acea26dc9e6",
+  "action": "Observed native DENY retires orphaned test-owned storage prompt; guarded disposable app reinstall",
+  "countsAsPassingNativeScenario": false,
+  "before": {
+    "WRITE_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    }
+  },
+  "afterObservedDeny": {
+    "WRITE_EXTERNAL_STORAGE": {
+      "flags": "USER_SET",
+      "granted": false
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "flags": "USER_SET",
+      "granted": false
+    }
+  },
+  "restored": {
+    "WRITE_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    }
+  },
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "originalMediaRetained": true
+}

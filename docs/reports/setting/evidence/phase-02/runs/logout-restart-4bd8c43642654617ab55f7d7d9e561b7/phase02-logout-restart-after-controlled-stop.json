@@ -1,0 +1,7 @@
+{
+  "nativeDataObservation": "receipt removed, pending/push/other-cache files retained; not a final passing test",
+  "run": "4bd8c43642654617ab55f7d7d9e561b7",
+  "reason": "test waits for pumpAndSettle after entering Onboarding; existing Onboarding motion uses loop.repeat and never settles",
+  "ownedWindowsPid": 9512,
+  "action": "terminate only owned after-stage runner; wrapper finally restores ordinary APK"
+}

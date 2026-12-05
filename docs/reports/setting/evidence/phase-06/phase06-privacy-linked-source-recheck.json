@@ -1,0 +1,28 @@
+{
+  "source": "source/privacy-linked-bounds-2026-12-04.json",
+  "inspectedProductFiles": [
+    "lib/features/player_profile/src/presentation/widgets/settings_group.dart",
+    "lib/features/player_profile/src/presentation/widgets/settings_linked_card.dart"
+  ],
+  "productAppearanceChanged": false,
+  "date": "2026-12-04T09:23:35.5262792Z",
+  "scope": "Source-bounded group and border read. Existing archived Privacy/Linked comparisons reviewed. No new raw value, source asset, font weight, runtime fix or broad raster acceptance justified by these facts.",
+  "figmaAccess": "READ_ONLY",
+  "linkedDisconnectActions": [
+    "I23168:226231;20213:107",
+    "I23168:226232;20213:107",
+    "I23168:226233;20213:107"
+  ],
+  "runtimeFullFrameAccepted": false,
+  "groupSourceWidth": 374,
+  "linkedDisconnectStrokeWidth": 1.5,
+  "linkedDisconnectStrokeAlign": "INSIDE",
+  "linkedDisconnectSourceHeight": 36,
+  "groupStrokes": "none",
+  "globalCenteredStrokeChangeAppropriate": false,
+  "sourceGroups": [
+    "23168:228578",
+    "23168:228590",
+    "23168:228598"
+  ]
+}

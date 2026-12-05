@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-12-04T17:29:12.9523386Z",
+  "cases": [
+    {
+      "group": "cleanup",
+      "rejected": false,
+      "name": "known files",
+      "passed": true
+    },
+    {
+      "group": "cleanup",
+      "rejected": true,
+      "name": "unknown",
+      "passed": true
+    },
+    {
+      "group": "cleanup",
+      "rejected": true,
+      "name": "adjacent",
+      "passed": true
+    },
+    {
+      "group": "cleanup",
+      "rejected": true,
+      "name": "traversal",
+      "passed": true
+    },
+    {
+      "group": "cleanup",
+      "rejected": true,
+      "name": "nonce",
+      "passed": true
+    },
+    {
+      "group": "cleanup",
+      "rejected": true,
+      "name": "symlink",
+      "passed": true
+    },
+    {
+      "group": "cleanup",
+      "rejected": false,
+      "name": "absent",
+      "passed": true
+    },
+    {
+      "group": "cleanup",
+      "rejected": true,
+      "name": "nested",
+      "passed": true
+    },
+    {
+      "group": "permission",
+      "rejected": false,
+      "name": "absent defaults",
+      "passed": true
+    },
+    {
+      "group": "permission",
+      "rejected": false,
+      "name": "grant without flags",
+      "passed": true
+    },
+    {
+      "group": "permission",
+      "rejected": false,
+      "name": "user flags",
+      "passed": true
+    },
+    {
+      "group": "permission",
+      "rejected": true,
+      "name": "policy flag",
+      "passed": true
+    },
+    {
+      "group": "permission",
+      "rejected": true,
+      "name": "duplicate",
+      "passed": true
+    },
+    {
+      "group": "permission",
+      "rejected": true,
+      "name": "malformed",
+      "passed": true
+    },
+    {
+      "group": "permission",
+      "rejected": true,
+      "name": "missing manifest",
+      "passed": true
+    },
+    {
+      "group": "permission",
+      "rejected": true,
+      "name": "multiple users",
+      "passed": true
+    },
+    {
+      "group": "permission",
+      "rejected": true,
+      "name": "missing runtime",
+      "passed": true
+    }
+  ],
+  "count": 17,
+  "earlierGuardHarnessFailure": "Initial synthetic User0 line omitted native indentation; corrected fixture shape, actual parser unchanged",
+  "passed": true,
+  "method": "Actual runner functions extracted via PowerShell AST; native calls replaced by recording mocks; no device mutation"
+}

@@ -1,0 +1,39 @@
+{
+  "runId": "5433193085d8473d98dca5add5d3ac95",
+  "actions": [
+    {
+      "scenario": "approve",
+      "runId": "5433193085d8473d98dca5add5d3ac95",
+      "nativeTabShown": true,
+      "actualCustomTabContentObserved": true,
+      "page": "Development connection test",
+      "action": "Approve test connection",
+      "bounds": "[21,723][443,784]",
+      "time": "2026-12-03T09:56:03.8717275Z",
+      "externalProviderAuthenticated": false
+    },
+    {
+      "scenario": "cancel",
+      "runId": "5433193085d8473d98dca5add5d3ac95",
+      "nativeTabShown": true,
+      "actualCustomTabContentObserved": true,
+      "page": "Development connection test",
+      "action": "Cancel",
+      "bounds": "[451,723][601,784]",
+      "time": "2026-12-03T09:56:09.1133506Z",
+      "externalProviderAuthenticated": false
+    },
+    {
+      "scenario": "close",
+      "runId": "5433193085d8473d98dca5add5d3ac95",
+      "nativeTabShown": true,
+      "actualCustomTabContentObserved": true,
+      "page": "Development connection test",
+      "action": "native Back on observed owned Custom Tab",
+      "bounds": "[21,723][443,784]",
+      "time": "2026-12-03T09:56:13.7337371Z",
+      "externalProviderAuthenticated": false
+    }
+  ],
+  "allThreeObserved": true
+}

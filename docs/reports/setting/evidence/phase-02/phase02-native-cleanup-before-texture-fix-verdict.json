@@ -1,0 +1,23 @@
+{
+  "runId": "91b674450d624a75b6a8db7e0628d168",
+  "nativeAssertionsReportedSuccess": true,
+  "originalRunnerPassed": false,
+  "reason": "Post-run guard refused app_textures; inspected empty; observed WebView cache directories now explicitly bounded",
+  "textureDirectoryEmpty": true,
+  "afterTestData": [
+    "app_flutter",
+    "app_textures",
+    "app_webview",
+    "cache",
+    "code_cache",
+    "files",
+    "shared_prefs"
+  ],
+  "guardedFixtureRecovery": true,
+  "restoredData": [
+    "cache",
+    "code_cache"
+  ],
+  "restoredPermissions": "android.permission.INTERNET: granted=true",
+  "restoredApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f"
+}

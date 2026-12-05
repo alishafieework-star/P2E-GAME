@@ -1,0 +1,715 @@
+00:00 +0: loading D:/projects/My-Game/test/app/account_logout_binding_test.dart
+00:00 +0: D:/projects/My-Game/test/app/account_logout_binding_test.dart: development logout binding requires server confirmation before local cleanup
+00:00 +1: D:/projects/My-Game/test/app/account_logout_binding_test.dart: existing confirmation retains route/account on failure and allows Retry
+00:00 +2: D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry
+00:00 +3: D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:00 +4: D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:00 +5: D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:00 +6: D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:00 +7: D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:01 +8: D:/projects/My-Game/test/app/design_system_dependency_test.dart: product consumes the shared package and bundled package fonts
+00:01 +9: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:01 +10: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +11: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +12: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +13: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +14: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +15: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +16: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +17: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +18: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +19: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +20: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +21: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +22: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +23: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +24: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +25: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +26: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +27: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +28: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +29: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +30: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +31: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +32: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +33: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:02 +34: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:02 +35: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:02 +36: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:02 +37: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:02 +38: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:02 +39: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:02 +40: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:02 +41: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:02 +42: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:02 +43: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:03 +44: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:03 +45: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:03 +46: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:03 +47: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:03 +48: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +49: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +50: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +51: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +52: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +53: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +54: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +55: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +56: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +57: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +58: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +59: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +60: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +61: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +62: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +63: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +64: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +65: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +66: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +67: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +68: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +69: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +70: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +71: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +72: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +73: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +74: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +75: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:03 +76: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:04 +77: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:04 +78: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:04 +79: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:04 +80: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:04 +81: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +82: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +83: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +84: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +85: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +86: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +87: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +88: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +89: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +90: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +91: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +92: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:04 +93: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:05 +94: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:05 +95: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:05 +96: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:05 +97: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:05 +98: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:05 +99: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:05 +100: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:06 +101: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:06 +102: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:06 +103: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:06 +104: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:06 +105: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:06 +106: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:06 +107: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:06 +108: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:06 +109: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:06 +110: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:06 +111: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +112: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +113: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +114: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +115: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +116: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +117: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +118: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +119: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +120: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +121: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +122: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +123: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +124: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +125: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +126: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +127: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +128: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +129: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +130: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +131: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +132: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +133: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +134: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +135: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +136: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +137: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +138: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +139: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +140: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +141: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +142: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +143: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +144: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +145: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +146: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +147: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +148: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +149: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +150: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +151: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +152: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +153: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:07 +154: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +155: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +156: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +157: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +158: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +159: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +160: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +161: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +162: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +163: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +164: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +165: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +166: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +167: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +168: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +169: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +170: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +171: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +172: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +173: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +174: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +175: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +176: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +177: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +178: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +179: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +180: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +181: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +182: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +183: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +184: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +185: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +186: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +187: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +188: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +189: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +190: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +191: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +192: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +193: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +194: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +195: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +196: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +197: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+Shell: dev-otp POST /auth/otp/request 200
+Shell: dev-otp POST /auth/otp/verify 422
+Shell: dev-otp POST /auth/otp/verify 200
+Shell: dev-otp POST /auth/otp/resend 200
+00:09 +198: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +199: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +200: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +201: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +202: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +203: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +204: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +205: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +206: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +207: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +208: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +209: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +210: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +211: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +212: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +213: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +214: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +215: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +216: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:09 +217: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:09 +218: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:09 +219: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:09 +220: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +221: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +222: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +223: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +224: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +225: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +226: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +227: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +228: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +229: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +230: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +231: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +232: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +233: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +234: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope en 09123456789 keyboard=false
+00:10 +235: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:11 +236: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:11 +237: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:11 +238: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:11 +239: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:11 +240: D:/projects/My-Game/test/features/auth/keyboard_transition_test.dart: keyboard open and close keep the editor and settle
+00:11 +241: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:11 +242: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:11 +243: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:11 +244: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:11 +245: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:11 +246: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:11 +247: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:12 +248: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:12 +249: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:12 +250: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:12 +251: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:12 +252: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:12 +253: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:12 +254: D:/projects/My-Game/test/features/auth/password_screen_test.dart: Persian password editor keeps the exact LTR value and selection
+00:12 +255: D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:12 +256: D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:12 +257: D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:12 +258: D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:12 +259: D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:12 +260: D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:12 +261: D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:12 +262: D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:12 +263: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in en
+00:12 +264: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in en
+00:12 +265: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in en
+00:12 +265 ~1: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in en
+00:12 +265 ~2: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in en
+00:12 +266 ~2: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in en
+00:12 +267 ~2: D:/projects/My-Game/test/features/auth/otp_screen_test.dart: local registration from OTP reaches Home in en
+00:12 +268 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:12 +269 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:12 +270 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:12 +271 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:12 +272 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:12 +273 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:12 +274 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +275 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +276 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +277 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +278 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +279 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +280 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +281 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +282 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +283 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +284 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +285 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +286 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +287 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +288 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +289 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +290 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +291 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +292 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +293 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +294 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +295 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +296 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +297 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +298 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +299 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +300 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +301 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: both narrow Legal links work independently in en
+00:13 +302 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:13 +303 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:13 +304 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:13 +305 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +306 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +307 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +308 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +309 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +310 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +311 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +312 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +313 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +314 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +315 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +316 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +317 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +318 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +319 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +320 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +321 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +322 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +323 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +324 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +325 ~2: D:/projects/My-Game/test/features/auth/username_screen_test.dart: Persian username explains the Latin rule and shows suggestions at 2x
+00:14 +326 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:14 +327 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:14 +328 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +329 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +330 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +331 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +332 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +333 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +334 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +335 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +336 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +337 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +338 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +339 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +340 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +341 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +342 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +343 ~2: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:15 +344 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound sliders persist locally and reset on the real Settings route
+00:15 +345 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound sliders persist locally and reset on the real Settings route
+00:15 +346 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound sliders persist locally and reset on the real Settings route
+00:15 +347 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.success maps through DTO repository without throwing
+00:15 +348 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:15 +349 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:15 +350 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:15 +351 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +352 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +353 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +354 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +355 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +356 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +357 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +358 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +359 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +360 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +361 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +362 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +363 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +364 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +365 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +366 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +367 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +368 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +369 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +370 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +371 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +372 ~2: D:/projects/My-Game/test/features/auth/hit_envelope_test.dart: real Auth envelope fa user@example.com keyboard=false
+00:16 +373 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +374 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +375 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +376 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+
+===== CRASH =====
+ExceptionCode=-1073741819, ExceptionFlags=0, ExceptionAddress=00007FF69ED192CC
+version=3.13.5 (stable) (Tue Sep 29 01:00:52 2026 -0700) on "windows_x64"
+pid=39312, thread=6420, isolate_group=main(0000008000AD5CF0), isolate=(nil)(0000000000000000)
+os=windows, arch=x64, comp=no, sim=no
+isolate_instructions=1981e4a8000, vm_instructions=0
+fp=56, sp=8000fbfb70, pc=7ff69ed192cc
+Stack dump aborted because GetAndValidateCurrentThreadStackBounds failed.
+  pc 0x00007ff69ed192cc fp 0x0000000000000056 Dart_IsolateRunnableLatencyMetric+0x7c3ec
+00:16 +377 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +378 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +379 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +380 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +381 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +382 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +383 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +384 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +385 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +386 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +387 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +388 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +389 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +390 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:16 +391 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +392 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +393 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +394 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +395 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +396 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +397 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +398 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +399 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +400 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +401 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +402 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +403 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +404 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +405 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +406 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +407 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +408 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +409 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:17 +410 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +411 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +412 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +413 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +414 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +415 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +416 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +417 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +418 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +419 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +420 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +421 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +422 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +423 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +424 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +425 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +426 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +427 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +428 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +429 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +430 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.slow maps through DTO repository without throwing
+00:18 +431 ~2: D:/projects/My-Game/test/features/auth/keyboard_focus_test.dart: keyboard retains editor fa Brightness.light 2.0 09123456789
+00:18 +432 ~2: D:/projects/My-Game/test/features/auth/keyboard_focus_test.dart: keyboard retains editor fa Brightness.light 2.0 09123456789
+00:18 +433 ~2: D:/projects/My-Game/test/features/auth/keyboard_focus_test.dart: keyboard retains editor fa Brightness.light 2.0 09123456789
+00:18 +434 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x en
+00:19 +435 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x en
+00:19 +436 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x en
+00:19 +437 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x en
+00:19 +438 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x en
+00:19 +439 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back
+00:19 +440 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back
+00:19 +441 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back
+00:19 +442 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back
+00:19 +443 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.offline maps through DTO repository without throwing
+00:19 +444 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x fa
+00:19 +445 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x fa
+00:19 +446 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x fa
+00:19 +447 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:19 +448 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:19 +449 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:19 +450 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:19 +451 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:19 +452 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:19 +453 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:20 +454 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:20 +455 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:20 +456 ~2: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:20 +457 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet medium-portrait
+00:20 +458 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet medium-portrait
+00:20 +459 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet medium-portrait
+00:20 +460 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.rateLimited maps through DTO repository without throwing
+00:20 +461 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.rateLimited maps through DTO repository without throwing
+00:20 +462 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.rateLimited maps through DTO repository without throwing
+00:20 +463 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.rateLimited maps through DTO repository without throwing
+00:20 +464 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.rateLimited maps through DTO repository without throwing
+00:20 +465 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.rateLimited maps through DTO repository without throwing
+00:20 +466 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+00:20 +467 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+00:20 +468 ~2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+00:20 +469 ~2: D:/projects/My-Game/test/app/shell_test.dart: signing out from a tab returns to Entry
+00:20 +470 ~2: D:/projects/My-Game/test/app/shell_test.dart: signing out from a tab returns to Entry
+00:20 +471 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.notConfigured maps through DTO repository without throwing
+00:21 +472 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.notConfigured maps through DTO repository without throwing
+00:21 +473 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.notConfigured maps through DTO repository without throwing
+00:21 +474 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.notConfigured maps through DTO repository without throwing
+00:21 +475 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.notConfigured maps through DTO repository without throwing
+00:21 +476 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: scenario FakeAuthScenario.notConfigured maps through DTO repository without throwing
+00:21 +477 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.dark scale2.0 width402.0 focused keyboardtrue
+00:21 +478 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +479 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +480 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +481 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +482 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +483 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +484 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +485 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +486 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +487 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +488 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:21 +489 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:22 +490 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:22 +491 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:22 +492 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:22 +493 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:22 +494 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:22 +495 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:22 +496 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:22 +497 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:22 +498 ~2: D:/projects/My-Game/test/features/auth/repository_contract_test.dart: deterministic blocked suffix and new email rule
+00:22 +499 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width320.0 idle keyboardfalse
+00:22 +500 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width320.0 idle keyboardfalse
+00:22 +501 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width320.0 idle keyboardtrue
+00:22 +502 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width320.0 focused keyboardfalse
+00:22 +503 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width320.0 focused keyboardtrue
+00:22 +504 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width320.0 phone keyboardfalse
+00:22 +505 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width320.0 phone keyboardtrue
+00:22 +506 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width320.0 email keyboardfalse
+00:22 +507 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width320.0 email keyboardtrue
+00:22 +508 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width402.0 idle keyboardfalse
+00:22 +509 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width402.0 idle keyboardtrue
+00:22 +510 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width402.0 focused keyboardfalse
+00:23 +511 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width402.0 focused keyboardtrue
+00:23 +512 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width402.0 phone keyboardfalse
+00:23 +513 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width402.0 phone keyboardtrue
+00:23 +514 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width402.0 email keyboardfalse
+00:23 +515 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width402.0 email keyboardtrue
+00:23 +516 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width744.0 idle keyboardfalse
+00:23 +517 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width744.0 idle keyboardtrue
+00:23 +518 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width744.0 focused keyboardfalse
+00:23 +519 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width744.0 focused keyboardtrue
+00:23 +520 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width744.0 phone keyboardfalse
+00:23 +521 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width744.0 phone keyboardtrue
+00:23 +522 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width744.0 email keyboardfalse
+00:23 +523 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width744.0 email keyboardtrue
+00:23 +524 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width1024.0 idle keyboardfalse
+00:23 +525 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width1024.0 idle keyboardtrue
+00:23 +526 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width1024.0 focused keyboardfalse
+00:23 +527 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width1024.0 focused keyboardtrue
+00:23 +528 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width1024.0 phone keyboardfalse
+00:23 +529 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width1024.0 phone keyboardtrue
+00:24 +530 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width1024.0 email keyboardfalse
+00:24 +531 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale1.0 width1024.0 email keyboardtrue
+00:24 +532 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width320.0 idle keyboardfalse
+00:24 +533 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width320.0 idle keyboardtrue
+00:24 +534 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width320.0 focused keyboardfalse
+00:24 +535 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width320.0 focused keyboardtrue
+00:24 +536 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width320.0 phone keyboardfalse
+00:24 +537 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width320.0 phone keyboardtrue
+00:24 +538 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width320.0 email keyboardfalse
+00:24 +539 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width320.0 email keyboardtrue
+00:24 +540 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width402.0 idle keyboardfalse
+00:24 +541 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width402.0 idle keyboardtrue
+00:24 +542 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width402.0 focused keyboardfalse
+00:24 +543 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width402.0 focused keyboardtrue
+00:24 +544 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width402.0 phone keyboardfalse
+00:24 +545 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width402.0 phone keyboardtrue
+00:24 +546 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width402.0 email keyboardfalse
+00:24 +547 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width402.0 email keyboardtrue
+00:24 +548 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width744.0 idle keyboardfalse
+00:24 +549 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width744.0 idle keyboardtrue
+00:25 +550 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width744.0 focused keyboardfalse
+00:25 +551 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width744.0 focused keyboardtrue
+00:25 +552 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width744.0 phone keyboardfalse
+00:25 +553 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width744.0 phone keyboardtrue
+00:25 +554 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width744.0 email keyboardfalse
+00:25 +555 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width744.0 email keyboardtrue
+00:25 +556 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width1024.0 idle keyboardfalse
+00:25 +557 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width1024.0 idle keyboardtrue
+00:25 +558 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width1024.0 focused keyboardfalse
+00:25 +559 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width1024.0 focused keyboardtrue
+00:25 +560 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width1024.0 phone keyboardfalse
+00:25 +561 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width1024.0 phone keyboardtrue
+00:25 +562 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width1024.0 email keyboardfalse
+00:25 +563 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: en Brightness.light scale2.0 width1024.0 email keyboardtrue
+00:25 +564 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width320.0 idle keyboardfalse
+00:25 +565 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width320.0 idle keyboardtrue
+00:25 +566 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width320.0 focused keyboardfalse
+00:25 +567 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width320.0 focused keyboardtrue
+00:25 +568 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width320.0 phone keyboardfalse
+00:26 +569 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width320.0 phone keyboardtrue
+00:26 +570 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width320.0 email keyboardfalse
+00:26 +571 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width320.0 email keyboardtrue
+00:26 +572 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width402.0 idle keyboardfalse
+00:26 +573 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width402.0 idle keyboardtrue
+00:26 +574 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width402.0 focused keyboardfalse
+00:26 +575 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width402.0 focused keyboardtrue
+00:26 +576 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width402.0 phone keyboardfalse
+00:26 +577 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width402.0 phone keyboardtrue
+00:26 +578 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width402.0 email keyboardfalse
+00:26 +579 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width402.0 email keyboardtrue
+00:26 +580 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width744.0 idle keyboardfalse
+00:26 +581 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width744.0 idle keyboardtrue
+00:26 +582 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width744.0 focused keyboardfalse
+00:26 +583 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width744.0 focused keyboardtrue
+00:26 +584 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width744.0 phone keyboardfalse
+00:26 +585 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width744.0 phone keyboardtrue
+00:26 +586 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width744.0 email keyboardfalse
+00:26 +587 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width744.0 email keyboardtrue
+00:27 +588 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width1024.0 idle keyboardfalse
+00:27 +589 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width1024.0 idle keyboardtrue
+00:27 +590 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width1024.0 focused keyboardfalse
+00:27 +591 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width1024.0 focused keyboardtrue
+00:27 +592 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width1024.0 phone keyboardfalse
+00:27 +593 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width1024.0 phone keyboardtrue
+00:27 +594 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width1024.0 email keyboardfalse
+00:27 +595 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale1.0 width1024.0 email keyboardtrue
+00:27 +596 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width320.0 idle keyboardfalse
+00:27 +597 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width320.0 idle keyboardtrue
+00:27 +598 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width320.0 focused keyboardfalse
+00:27 +599 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width320.0 focused keyboardtrue
+00:27 +600 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width320.0 phone keyboardfalse
+00:27 +601 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width320.0 phone keyboardtrue
+00:27 +602 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width320.0 email keyboardfalse
+00:27 +603 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width320.0 email keyboardtrue
+00:27 +604 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width402.0 idle keyboardfalse
+00:27 +605 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width402.0 idle keyboardtrue
+00:28 +606 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width402.0 focused keyboardfalse
+00:28 +607 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width402.0 focused keyboardtrue
+00:28 +608 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width402.0 phone keyboardfalse
+00:28 +609 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width402.0 phone keyboardtrue
+00:28 +610 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width402.0 email keyboardfalse
+00:28 +611 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width402.0 email keyboardtrue
+00:28 +612 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width744.0 idle keyboardfalse
+00:28 +613 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width744.0 idle keyboardtrue
+00:28 +614 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width744.0 focused keyboardfalse
+00:28 +615 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width744.0 focused keyboardtrue
+00:28 +616 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width744.0 phone keyboardfalse
+00:28 +617 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width744.0 phone keyboardtrue
+00:28 +618 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width744.0 email keyboardfalse
+00:28 +619 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width744.0 email keyboardtrue
+00:28 +620 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width1024.0 idle keyboardfalse
+00:28 +621 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width1024.0 idle keyboardtrue
+00:28 +622 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width1024.0 focused keyboardfalse
+00:28 +623 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width1024.0 focused keyboardtrue
+00:28 +624 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width1024.0 phone keyboardfalse
+00:28 +625 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width1024.0 phone keyboardtrue
+00:28 +626 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width1024.0 email keyboardfalse
+00:29 +627 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.dark scale2.0 width1024.0 email keyboardtrue
+00:29 +628 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width320.0 idle keyboardfalse
+00:29 +629 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width320.0 idle keyboardtrue
+00:29 +630 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width320.0 focused keyboardfalse
+00:29 +631 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width320.0 focused keyboardtrue
+00:29 +632 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width320.0 phone keyboardfalse
+00:29 +633 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width320.0 phone keyboardtrue
+00:29 +634 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width320.0 email keyboardfalse
+00:29 +635 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width320.0 email keyboardtrue
+00:29 +636 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width402.0 idle keyboardfalse
+00:29 +637 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width402.0 idle keyboardtrue
+00:29 +638 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width402.0 focused keyboardfalse
+00:29 +639 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width402.0 focused keyboardtrue
+00:29 +640 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width402.0 phone keyboardfalse
+00:29 +641 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width402.0 phone keyboardtrue
+00:29 +642 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width402.0 email keyboardfalse
+00:29 +643 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width402.0 email keyboardtrue
+00:29 +644 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width744.0 idle keyboardfalse
+00:29 +645 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width744.0 idle keyboardtrue
+00:29 +646 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width744.0 focused keyboardfalse
+00:29 +647 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width744.0 focused keyboardtrue
+00:29 +648 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width744.0 phone keyboardfalse
+00:29 +649 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width744.0 phone keyboardtrue
+00:30 +650 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width744.0 email keyboardfalse
+00:30 +651 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width744.0 email keyboardtrue
+00:30 +652 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width1024.0 idle keyboardfalse
+00:30 +653 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width1024.0 idle keyboardtrue
+00:30 +654 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width1024.0 focused keyboardfalse
+00:30 +655 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width1024.0 focused keyboardtrue
+00:30 +656 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width1024.0 phone keyboardfalse
+00:30 +657 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width1024.0 phone keyboardtrue
+00:30 +658 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width1024.0 email keyboardfalse
+00:30 +659 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale1.0 width1024.0 email keyboardtrue
+00:30 +660 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width320.0 idle keyboardfalse
+00:30 +661 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width320.0 idle keyboardtrue
+00:30 +662 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width320.0 focused keyboardfalse
+00:30 +663 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width320.0 focused keyboardtrue
+00:30 +664 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width320.0 phone keyboardfalse
+00:30 +665 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width320.0 phone keyboardtrue
+00:30 +666 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width320.0 email keyboardfalse
+00:30 +667 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width320.0 email keyboardtrue
+00:30 +668 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width402.0 idle keyboardfalse
+00:30 +669 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width402.0 idle keyboardtrue
+00:30 +670 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width402.0 focused keyboardfalse
+00:31 +671 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width402.0 focused keyboardtrue
+00:31 +672 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width402.0 phone keyboardfalse
+00:31 +673 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width402.0 phone keyboardtrue
+00:31 +674 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width402.0 email keyboardfalse
+00:31 +675 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width402.0 email keyboardtrue
+00:31 +676 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width744.0 idle keyboardfalse
+00:31 +677 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width744.0 idle keyboardtrue
+00:31 +678 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width744.0 focused keyboardfalse
+00:31 +679 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width744.0 focused keyboardtrue
+00:31 +680 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width744.0 phone keyboardfalse
+00:31 +681 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width744.0 phone keyboardtrue
+00:31 +682 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width744.0 email keyboardfalse
+00:31 +683 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width744.0 email keyboardtrue
+00:31 +684 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width1024.0 idle keyboardfalse
+00:31 +685 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width1024.0 idle keyboardtrue
+00:31 +686 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width1024.0 focused keyboardfalse
+00:31 +687 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width1024.0 focused keyboardtrue
+00:31 +688 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width1024.0 phone keyboardfalse
+00:31 +689 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width1024.0 phone keyboardtrue
+00:31 +690 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width1024.0 email keyboardfalse
+00:31 +691 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: fa Brightness.light scale2.0 width1024.0 email keyboardtrue
+00:31 +692 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: submit routes through flow provider and Back preserves input/remember
+00:32 +693 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: continue as shows the stored number unchanged
+00:32 +694 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: continue as keeps the stored digits in Persian layout
+00:32 +695 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: not you removes the remembered account
+00:32 +696 ~2: D:/projects/My-Game/test/features/auth/screen_test.dart: continue as submits the stored account
+Runner stalled after 696 passes and two skips with no live flutter_tester child. No product-test failure was reported. Only this task-owned run was stopped; rerunning with concurrency 4 and no pub resolution.

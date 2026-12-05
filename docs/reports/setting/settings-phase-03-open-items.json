@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0",
+  "phase": "03",
+  "items": [
+    {
+      "id": "P03-SVG-04",
+      "status": "RESOLVED",
+      "scope": "Original48px notification frame03399.svg or Unread Dot c9729.svg in Back bar23168:224890",
+      "acceptanceWaived": false,
+      "resolution": "The 48 px original unread frame and dot are integrated for the server unread state.",
+      "evidence": "evidence/phase-03/phase03-restored-artwork-regression.log; design/figma/2026-12-01_settings-profile-instances/artwork.json"
+    },
+    {
+      "id": "P03-SVG-01",
+      "status": "RESOLVED",
+      "ownerInstruction": "Continue other sections; explicitly flag the unavailable original chart SVGs as unfinished.",
+      "scope": "Profile Play stats Rings23168:224408; eight original ring/track SVGs",
+      "source": "evidence/phase-03/source/asset-manifest.json",
+      "motionDecision": "D-248 owner approved 560ms from zero on entry, from the displayed value on range change, immediate under Reduced Motion. Figma motion query returned no authored nodes.",
+      "acceptanceWaived": false,
+      "evidence": "evidence/phase-03/phase03-restored-artwork-regression.log; design/figma/2026-12-01_settings-profile-instances/artwork.json",
+      "resolution": "The eight exact SVG exports and server-driven D-248 reveal are integrated. Focused rendering and retargeting passed."
+    },
+    {
+      "id": "P03-SVG-03",
+      "status": "RESOLVED",
+      "scope": "Lock artwork in Achievements locked rows 23168:224947/224948",
+      "resolution": "The generated fixed asset copies the retained original Figma Fill Lock SVG from Shop unchanged. The 22 px runtime render is measured against the EN/Dark Locked row screenshot.",
+      "runtime": "Both locked instances use On Surface/Muted paint. The measured edge raster difference remains part of visual review.",
+      "evidence": "evidence/phase-03/source/artwork-candidate-render-comparison.json; evidence/phase-03/phase03-artwork-regression.log; evidence/phase-03/runtime/artwork-verified/achievements-expand-en-402-1x.png",
+      "blocks": [],
+      "acceptanceWaived": false
+    },
+    {
+      "id": "P03-SVG-02",
+      "status": "RESOLVED",
+      "scope": "Original groups icon in discoverability row23168:224808",
+      "evidence": "evidence/phase-03/phase03-restored-artwork-regression.log; design/figma/2026-12-01_settings-profile-instances/artwork.json",
+      "acceptanceWaived": false,
+      "resolution": "The original 24 px Groups SVG is integrated on the Dark Edit row."
+    },
+    {
+      "id": "P03-SVG-05",
+      "status": "RESOLVED",
+      "scope": "Original Profile privacy eye-and-lock composite in 23168:224471",
+      "resolvedScope": "Wallet 23168:224470 uses the retained original Account Menu Outline Wallet export at 24 px with On Surface/Base paint. Live source and final runtime crops verify the match with minor edge raster differences.",
+      "evidence": "evidence/phase-03/phase03-restored-artwork-regression.log; design/figma/2026-12-01_settings-profile-instances/artwork.json",
+      "acceptanceWaived": false,
+      "resolution": "The original 24 px privacy eye-and-lock composite and the verified Wallet glyph are integrated."
+    },
+    {
+      "id": "P03-SVG-06",
+      "status": "RESOLVED",
+      "scope": "Original Invite Clipboard 23168:225239 and Recruiter 23168:225264 glyphs",
+      "resolvedScope": "Friend signs up 23168:225256 uses the retained original Account Menu Outline Person Add SVG at 24 px. Read-only Figma references and the full runtime capture verify shape and paint with a small raster residual.",
+      "evidence": "evidence/phase-03/phase03-restored-artwork-regression.log; design/figma/2026-12-01_settings-profile-instances/artwork.json",
+      "acceptanceWaived": false,
+      "resolution": "The original clipboard, Person Add and Recruiter glyphs are integrated in Invite."
+    },
+    {
+      "id": "P03-SVG-07",
+      "status": "RESOLVED",
+      "scope": "Original Number Sign 2d697.svg in Edit Username 23168:224779",
+      "source": "evidence/phase-03/source/edit-username-live-context.txt",
+      "acceptanceWaived": false,
+      "resolution": "The original 24 px Number Sign SVG is integrated on the username field.",
+      "evidence": "evidence/phase-03/phase03-restored-artwork-regression.log; design/figma/2026-12-01_settings-profile-instances/artwork.json"
+    },
+    {
+      "id": "P03-MEDIA-01",
+      "status": "INCOMPLETE",
+      "scope": "P-02 native Edit Profile Photos/camera, permission denial, cancellation, capture and Save on iOS and Android",
+      "runtime": "D-247 opens the shared two-option AppSheet. PE-010 binds system media selection and capture. Edit stages a private preview and sends it through the development gateway only on Save. The signed x86_64 Android debug APK includes the native picker and private FileProvider.",
+      "reason": "The current Android 16 emulator build verified Photo Picker dismissal, library selection and Save, and camera capture and Save. The first camera attempt did not visibly stage an image. The successful repeat confirmed persistence after reopening. iOS and native denial scenarios remain open.",
+      "evidence": "evidence/phase-03/phase03-android-restored-access.log; evidence/phase-03/phase03-android-camera-result.log; evidence/phase-03/runtime/android-restored/android-library-photo-saved-reopen.png; evidence/phase-03/runtime/android-restored/android-camera-saved-reopen.png",
+      "blocks": [
+        "Edit photo native verification",
+        "Phase03 acceptance"
+      ],
+      "acceptanceWaived": false
+    },
+    {
+      "id": "P03-QR-01",
+      "status": "INCOMPLETE",
+      "scope": "Actual Android/iOS Gallery permission/save, QR camera scan and image sharing",
+      "runtime": "D-246/PE-009 retains the backend PNG. Actual Android16 and API28 Gallery export are verified. Independent zxing2 decodes two authenticated account PNG/link pairs, eight rendered Card/Sheet samples and the retained actual API28 Gallery PNG. The decoder is test/tool-only; no product scanner is introduced.",
+      "reason": "Android16 Gallery/share evidence retained. D-305/D-306 now verify actual Android9/API28 on-demand storage Deny/no image, Retry/Allow and exact authenticated server-PNG export with own media/permissions/ordinary APK restored. API26 execution, QR camera decoding and iOS remain unverified. Independent software readability is now verified; this does not certify an actual camera scan.",
+      "evidence": "evidence/phase-03/phase03-android-restored-access.log; evidence/phase-03/phase03-android-qr-mediastore.log; evidence/phase-03/phase03-android-qr-sharesheet.log; evidence/phase-03/qr-invalid-payload-regression.log; evidence/phase-03/phase03-legacy-gallery-verdict.json; evidence/phase-03/phase03-legacy-gallery-observer.json; evidence/phase-03/phase03-independent-qr-focused-tests.log; evidence/phase-03/phase03-independent-qr-http.json; evidence/phase-03/phase03-independent-qr-native-export.json",
+      "blocks": [
+        "Phase03 native capability gate"
+      ],
+      "acceptanceWaived": false
+    }
+  ]
+}

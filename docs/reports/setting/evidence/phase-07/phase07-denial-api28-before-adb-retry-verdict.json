@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-03",
+  "nativeScenarioPassed": false,
+  "device": "emulator-5556",
+  "androidApi": 28,
+  "androidRelease": "9",
+  "expectedApi": 28,
+  "legacyDisposablePackageReset": false,
+  "before": {
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false,
+      "encoding": "AOSP_API28_absent_default"
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false,
+      "encoding": "AOSP_API28_absent_default"
+    }
+  },
+  "afterTest": {
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false,
+      "encoding": "AOSP_API28_absent_default"
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false,
+      "encoding": "AOSP_API28_absent_default"
+    }
+  },
+  "restored": {
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false,
+      "encoding": "AOSP_API28_absent_default"
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false,
+      "encoding": "AOSP_API28_absent_default"
+    }
+  },
+  "permissionRestorationPassed": true,
+  "hostSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "foregroundStartedAfterRestore": false,
+  "expectedPermissionChoices": "two observed DENY controls; no grant or location fix",
+  "recordedDenyChoices": 0,
+  "fixture": "owned unconfigured Android emulator only",
+  "phaseGate": "IN_PROGRESS"
+}

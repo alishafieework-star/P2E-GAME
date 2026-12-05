@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-03T17:33:22.7464057Z",
+  "expectedApi": 28,
+  "observedDevice": "emulator-5554",
+  "mutationAttempted": false,
+  "result": "PASS_REJECTED_BEFORE_BUILD_INPUT_OR_PERMISSION_CHANGE",
+  "reason": "Named owned Android9/user0 emulator required."
+}

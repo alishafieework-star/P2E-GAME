@@ -1,0 +1,306 @@
+{
+  "method": "Unscaled 1× PNG crops. RGB red-channel contrast over a flat neutral surface. Relative contrast is diagnostic only.",
+  "source": "source/224754-native.png",
+  "runtime": "runtime/edit-identity/edit-identity-expand-en-402-1x.png",
+  "sourceSha256": "6A7911CF5714DF45C8AEEA0EF20854D355CDD4D77319031DAA7B53073F883375",
+  "runtimeSha256": "243F5A53264B490D05A56A76C05FB5DC363EE4A81F28797D22FF22681E271DED",
+  "measurements": [
+    {
+      "text": "Edit profile",
+      "crop": [
+        23,
+        136,
+        156,
+        165
+      ],
+      "figma": {
+        "backgroundRed": 10,
+        "peakContrastRed": 245,
+        "inkBounds": [
+          25.0,
+          140.0,
+          108.0,
+          23.0
+        ],
+        "pixelsAtHalfPeak": 872,
+        "normalizedInk": 875.0
+      },
+      "flutter": {
+        "backgroundRed": 10,
+        "peakContrastRed": 245,
+        "inkBounds": [
+          25.0,
+          140.0,
+          108.0,
+          23.0
+        ],
+        "pixelsAtHalfPeak": 1071,
+        "normalizedInk": 979.68
+      }
+    },
+    {
+      "text": "Tap to change your avatar",
+      "crop": [
+        129,
+        290,
+        273,
+        306
+      ],
+      "figma": {
+        "backgroundRed": 10,
+        "peakContrastRed": 72,
+        "inkBounds": [
+          137.0,
+          292.0,
+          128.0,
+          12.0
+        ],
+        "pixelsAtHalfPeak": 351,
+        "normalizedInk": 330.42
+      },
+      "flutter": {
+        "backgroundRed": 10,
+        "peakContrastRed": 72,
+        "inkBounds": [
+          137.0,
+          292.0,
+          128.0,
+          12.0
+        ],
+        "pixelsAtHalfPeak": 281,
+        "normalizedInk": 304.65
+      }
+    },
+    {
+      "text": "Display name",
+      "crop": [
+        22,
+        327,
+        133,
+        351
+      ],
+      "figma": {
+        "backgroundRed": 10,
+        "peakContrastRed": 245,
+        "inkBounds": [
+          25.0,
+          332.0,
+          79.0,
+          13.0
+        ],
+        "pixelsAtHalfPeak": 362,
+        "normalizedInk": 342.96
+      },
+      "flutter": {
+        "backgroundRed": 10,
+        "peakContrastRed": 245,
+        "inkBounds": [
+          24.0,
+          331.0,
+          80.0,
+          14.0
+        ],
+        "pixelsAtHalfPeak": 469,
+        "normalizedInk": 420.51
+      }
+    },
+    {
+      "text": "Shown on your profile and leaderboards",
+      "crop": [
+        22,
+        421,
+        285,
+        443
+      ],
+      "figma": {
+        "backgroundRed": 10,
+        "peakContrastRed": 105,
+        "inkBounds": [
+          24.0,
+          425.0,
+          227.0,
+          14.0
+        ],
+        "pixelsAtHalfPeak": 853,
+        "normalizedInk": 834.84
+      },
+      "flutter": {
+        "backgroundRed": 10,
+        "peakContrastRed": 105,
+        "inkBounds": [
+          24.0,
+          425.0,
+          226.0,
+          14.0
+        ],
+        "pixelsAtHalfPeak": 799,
+        "normalizedInk": 841.15
+      }
+    },
+    {
+      "text": "Username",
+      "crop": [
+        22,
+        457,
+        108,
+        475
+      ],
+      "figma": {
+        "backgroundRed": 10,
+        "peakContrastRed": 245,
+        "inkBounds": [
+          25.0,
+          460.0,
+          61.0,
+          10.0
+        ],
+        "pixelsAtHalfPeak": 264,
+        "normalizedInk": 249.21
+      },
+      "flutter": {
+        "backgroundRed": 10,
+        "peakContrastRed": 245,
+        "inkBounds": [
+          24.0,
+          460.0,
+          61.0,
+          11.0
+        ],
+        "pixelsAtHalfPeak": 332,
+        "normalizedInk": 304.11
+      }
+    },
+    {
+      "text": "ardeshir_r",
+      "crop": [
+        64,
+        500,
+        160,
+        524
+      ],
+      "figma": {
+        "backgroundRed": 23,
+        "peakContrastRed": 232,
+        "inkBounds": [
+          66.0,
+          504.0,
+          70.0,
+          15.0
+        ],
+        "pixelsAtHalfPeak": 329,
+        "normalizedInk": 313.8
+      },
+      "flutter": {
+        "backgroundRed": 23,
+        "peakContrastRed": 232,
+        "inkBounds": [
+          66.0,
+          506.0,
+          70.0,
+          15.0
+        ],
+        "pixelsAtHalfPeak": 421,
+        "normalizedInk": 372.58
+      }
+    },
+    {
+      "text": "Available",
+      "crop": [
+        319,
+        500,
+        376,
+        525
+      ],
+      "figma": {
+        "backgroundRed": 23,
+        "peakContrastRed": 232,
+        "inkBounds": [
+          319.0,
+          507.0,
+          53.0,
+          10.0
+        ],
+        "pixelsAtHalfPeak": 231,
+        "normalizedInk": 216.48
+      },
+      "flutter": {
+        "backgroundRed": 23,
+        "peakContrastRed": 232,
+        "inkBounds": [
+          319.0,
+          507.0,
+          53.0,
+          11.0
+        ],
+        "pixelsAtHalfPeak": 305,
+        "normalizedInk": 270.59
+      }
+    },
+    {
+      "text": "Bio",
+      "crop": [
+        23,
+        585,
+        46,
+        603
+      ],
+      "figma": {
+        "backgroundRed": 10,
+        "peakContrastRed": 245,
+        "inkBounds": [
+          25.0,
+          588.0,
+          19.0,
+          10.0
+        ],
+        "pixelsAtHalfPeak": 94,
+        "normalizedInk": 96.13
+      },
+      "flutter": {
+        "backgroundRed": 10,
+        "peakContrastRed": 245,
+        "inkBounds": [
+          24.0,
+          588.0,
+          19.0,
+          11.0
+        ],
+        "pixelsAtHalfPeak": 128,
+        "normalizedInk": 116.35
+      }
+    },
+    {
+      "text": "Favourite games",
+      "crop": [
+        22,
+        779,
+        145,
+        804
+      ],
+      "figma": {
+        "backgroundRed": 10,
+        "peakContrastRed": 245,
+        "inkBounds": [
+          25.0,
+          784.0,
+          97.0,
+          13.0
+        ],
+        "pixelsAtHalfPeak": 435,
+        "normalizedInk": 409.6
+      },
+      "flutter": {
+        "backgroundRed": 10,
+        "peakContrastRed": 245,
+        "inkBounds": [
+          24.0,
+          784.0,
+          98.0,
+          13.0
+        ],
+        "pixelsAtHalfPeak": 550,
+        "normalizedInk": 496.33
+      }
+    }
+  ]
+}

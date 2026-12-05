@@ -1,0 +1,37 @@
+Running Gradle task 'assembleDebug'...                          
+"fa": 209 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             23.5s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           4.5s
+I/.mci.mygame.p2e(25908): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(25908): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(25908): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(25908): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+D/AccessibilityBridge(25908): Setting not found: accessibility_display_inversion_enabled, using default: 0
+D/FlutterRenderer(25908): Width is zero. 0,0
+D/CompatChangeReporter(25908): Compat change id reported: 377864165; UID 10302; state: ENABLED
+W/HWUI    (25908): Unknown dataspace 0
+I/flutter (25908): 00:00 +0: confirmed logout resumes after an observed Android process kill
+I/Choreographer(25908): Skipped 179 frames!  The application may be doing too much work on its main thread.
+D/ProfileInstaller(25908): Installing profile for ir.mci.mygame.p2e
+I/.mci.mygame.p2e(25908): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+I/WindowExtensionsImpl(25908): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+D/FlutterRenderer(25908): Width is zero. 0,0
+D/FlutterJNI(25908): Sending viewport metrics to the engine.
+I/Choreographer(25908): Skipped 42 frames!  The application may be doing too much work on its main thread.
+D/WindowLayoutComponentImpl(25908): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@f5e60c7, of which baseContext=android.app.ContextImpl@8eda57f
+D/FlutterJNI(25908): Sending viewport metrics to the engine.
+I/flutter (25908): LOGOUT_RESTART_CHECKPOINT_2a60e553d1cb44949da4f31351e844da:{"run":"2a60e553d1cb44949da4f31351e844da","port":46355,"user":"dev-account-dc0b750a6cb1dfab66328d32c765ea7a5a640506f0e76983879fc535fef2bf8a","originalPid":25908,"logoutRequests":1,"requestCount":5,"receiptWrittenByActualLogout":true}
+I/Choreographer(25908): Skipped 46 frames!  The application may be doing too much work on its main thread.
+D/InsetsController(25908): hide(ime(), fromIme=false)
+I/ImeTracker(25908): ir.mci.mygame.p2e:afdbe3c5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/.mci.mygame.p2e(25908): Background concurrent mark compact GC freed 2659KB AllocSpace bytes, 4(192KB) LOS objects, 49% free, 3037KB/6074KB, paused 2.748ms,8.670ms total 148.778ms
+Leaving the application running.

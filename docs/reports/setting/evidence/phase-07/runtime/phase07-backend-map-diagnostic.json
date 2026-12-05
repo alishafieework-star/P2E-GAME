@@ -1,0 +1,13 @@
+{
+  "locale": "en",
+  "scale": 1,
+  "theme": "dark",
+  "tileDelivery": "real cookie-authenticated loopback HTTP through homeBindings",
+  "basemap": "explicit test grid, not provider data",
+  "attribution": "provisional text-only backend caption R-124",
+  "shadowsDisabledByTestBinding": true,
+  "width": 402,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

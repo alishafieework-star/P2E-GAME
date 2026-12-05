@@ -1,0 +1,26 @@
+{
+  "retainedArtwork": "packages/design_system/assets/icons/system/settings/wallet.svg",
+  "originalSha256": "51BF18D0AAB17E21447D2EE103E0D03FF7FA88224160E78180C2599C477C1DA1",
+  "sourceIds": [
+    "23168:224152",
+    "23168:224470"
+  ],
+  "menuExport": "55181.svg",
+  "profileExport": "a7409.svg",
+  "nominalTranslationY": 6.5,
+  "sameGlyphSlot": [
+    24,
+    24
+  ],
+  "whiteMenuForeground": 255,
+  "expectedProfileForeground": 161,
+  "background": [
+    23,
+    23
+  ],
+  "normalizedCoverageMenu": 236.20689655172404,
+  "normalizedCoverageProfile": 236.21739130434784,
+  "normalizedL1AfterTranslation": 7.949150424787605,
+  "commonCore": 156,
+  "unionCore": 178
+}

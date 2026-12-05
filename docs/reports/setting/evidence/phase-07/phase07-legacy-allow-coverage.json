@@ -1,0 +1,79 @@
+{
+  "uniqueFlows": 78,
+  "uniqueFrames": 89,
+  "formatChanges": 0,
+  "guardCasesPassed": 13,
+  "flows": 78,
+  "agentSyncFiles": 36,
+  "phaseGate": "IN_PROGRESS",
+  "date": "2026-12-04T08:42:47.397967Z",
+  "nativeExitCode": 0,
+  "unchangedProductChecks": "Retained Phase03 independent QR root1838/10 existing skips, DS625, Viewer38; not rerun for test-only increment",
+  "architecture": "PASS",
+  "consultedSources": [
+    {
+      "path": "docs/reports/setting/settings-implementation-prd-v2.md",
+      "sha256": "dcafdb029d772c401993d9d1fe88f0d7848901a29e16b7f58f2f3cfaeb56ede9"
+    },
+    {
+      "path": "docs/reports/setting/settings-wireframe-navigation-audit-v2.md",
+      "sha256": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262"
+    },
+    {
+      "path": "docs/reports/setting/settings-phase-06-report.md",
+      "sha256": "c90f7d1330d7a87812fd181994ab5f36098f20d7ae2fb2f6dac871144f7a73c0"
+    },
+    {
+      "path": "docs/reports/setting/settings-phase-07-location-contract.md",
+      "sha256": "3fb0ca353b86efce1615387e3e52de2e9f6b90f8b45fd4afb1bb2d4af0e048f7"
+    }
+  ],
+  "frames": 89,
+  "analysis": "No issues found",
+  "verification": {
+    "decision": "D-308",
+    "date": "2026-12-04",
+    "status": "ACTUAL_API28_ALLOW_ME_SERVER_SEARCH_DETAILS_SAVE_CALLER_VERIFIED",
+    "runId": "4f2b75fb86424040a7901673c7cbf2ab",
+    "device": "emulator-5556",
+    "api": 28,
+    "nativeScenarios": 1,
+    "observedNativeAllow": true,
+    "permissionPregrantUsed": false,
+    "nativeMeVerified": true,
+    "serverSelectedAddressSaveReadBack": true,
+    "callerAndSessionPreserved": true,
+    "originalApkAndPermissionsRestored": true,
+    "dataAndPermissionGuardCases": 13,
+    "nativePointReverseGeocoded": false,
+    "providerVerified": false,
+    "legacyRevocationVerified": false,
+    "legacyServicesOffVerified": false,
+    "api26Verified": false,
+    "iosVerified": false,
+    "visualAccepted": false,
+    "productRuntimeChanged": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-07/phase07-legacy-allow-native.log",
+      "evidence/phase-07/phase07-legacy-allow-observer.json",
+      "evidence/phase-07/phase07-legacy-allow-verdict.json",
+      "evidence/phase-07/phase07-legacy-allow-allow.png",
+      "evidence/phase-07/phase07-legacy-allow-guards.json"
+    ]
+  },
+  "runnerPassed": true,
+  "finalChecks": {
+    "productRuntimeChanged": false,
+    "checkedAt": "2026-12-04T08:44:03.5822687Z",
+    "scopedDiffCheck": "PASS",
+    "phasePassClaimed": false,
+    "coverage89Frames78Flows": true,
+    "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+    "installedOrdinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+    "powershellSyntax": "PASS",
+    "ledgerNonceMatches": true,
+    "nativeScreenshotInspected": true,
+    "nativeAndRunnerExit": 0
+  }
+}

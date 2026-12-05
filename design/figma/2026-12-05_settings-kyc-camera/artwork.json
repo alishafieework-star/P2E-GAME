@@ -1,0 +1,97 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-08/source/2026-12-05-227129-context.txt; successful original instructed curl downloads; reconnected read-only original subtree exports; no example scene/card",
+  "artworks": [
+    {
+      "id": "kycCameraClose",
+      "nodeId": "I23168:227130;20605:199",
+      "file": "kyccameraclose.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "4fc64bb432caf50a0f9bed13dd6affae4d1699e5990b3435c0421900e5348e32"
+    },
+    {
+      "id": "kycCameraFlash",
+      "nodeId": "I23168:227130;20605:207",
+      "file": "kyccameraflash.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "c3ede53bf103935372373d071261594e8a49acdee884542ef3f40869445d5d45"
+    },
+    {
+      "id": "kycCameraGallery",
+      "nodeId": "I23168:227130;20605:216",
+      "file": "kyccameragallery.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "8e80e7aa4a0f841ceef6bc8afcaec07a3e3b604d6890462bca0ef4c7bfd4831f"
+    },
+    {
+      "id": "kycCameraShutter",
+      "nodeId": "I23168:227130;20605:218",
+      "file": "kyccamerashutter.svg",
+      "width": 72,
+      "height": 72,
+      "mirrorInRtl": false,
+      "sha256": "311bc9e12332e7b42b70e6f2c36a1d85cdbc3ae8448918c1b8d3333b0eae6f9e"
+    },
+    {
+      "id": "kycCameraGuide",
+      "nodeId": "I23168:227130;20605:175",
+      "file": "kyccameraguide.svg",
+      "width": 342,
+      "height": 218,
+      "mirrorInRtl": false,
+      "sha256": "6f83da0d26d345364e2756fa140c7efdff0d080391872e1a09be22929c2ce584"
+    },
+    {
+      "id": "kycCameraWizard",
+      "nodeId": "I23168:227130;20740:409",
+      "file": "kyccamerawizard.svg",
+      "width": 402,
+      "height": 21,
+      "mirrorInRtl": false,
+      "sha256": "c2075087939912645ba9cbdf11be39be6fc2c7a4660cd978fa16820dc21926ff"
+    },
+    {
+      "id": "kycCornerTopStart",
+      "nodeId": "I23168:227130;20605:176",
+      "file": "kyccornertopstart.svg",
+      "width": 32,
+      "height": 32,
+      "mirrorInRtl": false,
+      "sha256": "e852ed83760c1a10802650103aace0f98bb804a66eedc5412c25eb54d703663c"
+    },
+    {
+      "id": "kycCornerTopEnd",
+      "nodeId": "I23168:227130;20605:177",
+      "file": "kyccornertopend.svg",
+      "width": 32,
+      "height": 32,
+      "mirrorInRtl": false,
+      "sha256": "cfe14a1de50b1a2c6f99a9ca15a515f4b24a3af91c941c9c1b415edf79dab117"
+    },
+    {
+      "id": "kycCornerBottomStart",
+      "nodeId": "I23168:227130;20605:178",
+      "file": "kyccornerbottomstart.svg",
+      "width": 32,
+      "height": 32,
+      "mirrorInRtl": false,
+      "sha256": "d9747bf3e5448972e966a128bee921c06dea8b58fe7c331db18e58c56dc9a6a9"
+    },
+    {
+      "id": "kycCornerBottomEnd",
+      "nodeId": "I23168:227130;20605:179",
+      "file": "kyccornerbottomend.svg",
+      "width": 32,
+      "height": 32,
+      "mirrorInRtl": false,
+      "sha256": "e1b72b18959eb4c93b1161d84a0294a6242a3cd8b90e920a72e2412ba9ecaae9"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "sourceFrame": "23168:224956",
+  "readOnly": true,
+  "coordinateOrder": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "sourceLayout": "source/my-games-live-layout.txt",
+  "sourceScreenshot": "source/224956-0-source.png",
+  "sourceSha256": "D27CC4D4FAE217C3815C0C092BCD2FF037DB2D400CE1F620F105CB467E584AE1",
+  "runtimeScreenshot": "runtime/my-games-fidelity/my-games-en-402-1x.png",
+  "runtimeSha256": "27D21C944C968BF07D44636D4FCB3DB0FC029FE8BC9A02511ACF5B4684474CF2",
+  "shapes": [
+    {
+      "region": "gameRow",
+      "figmaFrame": [
+        16,
+        246,
+        370,
+        88
+      ],
+      "flutterBox": [
+        16.0,
+        246.0,
+        370.0,
+        88.0
+      ],
+      "offsetDelta": [
+        0.0,
+        0.0
+      ],
+      "widthMeaning": "layout box width"
+    },
+    {
+      "region": "category",
+      "figmaFrame": [
+        104,
+        282,
+        44,
+        14
+      ],
+      "flutterBox": [
+        104.0,
+        282.0,
+        42.61201095581055,
+        14.0
+      ],
+      "offsetDelta": [
+        0.0,
+        0.0
+      ],
+      "widthMeaning": "layout box width"
+    },
+    {
+      "region": "rating",
+      "figmaFrame": [
+        158,
+        282,
+        17,
+        14
+      ],
+      "flutterBox": [
+        155.6920084953308,
+        282.0,
+        16.655990600585938,
+        14.0
+      ],
+      "offsetDelta": [
+        -2.308,
+        0.0
+      ],
+      "widthMeaning": "layout box width"
+    },
+    {
+      "region": "ratingStar",
+      "figmaFrame": [
+        177,
+        283,
+        12,
+        12
+      ],
+      "flutterBox": [
+        174.34799909591675,
+        283.0,
+        12.0,
+        12.0
+      ],
+      "offsetDelta": [
+        -2.652,
+        0.0
+      ],
+      "widthMeaning": "layout box width"
+    },
+    {
+      "region": "sizeSeparator",
+      "figmaFrame": [
+        193,
+        282,
+        2,
+        14
+      ],
+      "flutterBox": [
+        190.34799909591675,
+        282.0,
+        1.0799975395202637,
+        14.0
+      ],
+      "offsetDelta": [
+        -2.652,
+        0.0
+      ],
+      "widthMeaning": "layout box width"
+    },
+    {
+      "region": "size",
+      "figmaFrame": [
+        199,
+        282,
+        105,
+        14
+      ],
+      "flutterBox": [
+        195.427996635437,
+        282.0,
+        35.784000396728516,
+        14.0
+      ],
+      "offsetDelta": [
+        -3.572,
+        0.0
+      ],
+      "widthMeaning": "Figma slot vs. Flutter intrinsic text width"
+    },
+    {
+      "region": "bookmarkHint",
+      "figmaFrame": [
+        72,
+        412,
+        262,
+        40
+      ],
+      "flutterBox": [
+        72.0,
+        412.0,
+        262.0,
+        40.0
+      ],
+      "offsetDelta": [
+        0.0,
+        0.0
+      ],
+      "widthMeaning": "layout box width"
+    }
+  ],
+  "confirmed": [
+    "2 px rating to star",
+    "4 px star to size separator",
+    "4 px separator to size",
+    "rating and star share vertical center",
+    "Bookmark hint wraps before game"
+  ],
+  "visualAcceptance": "PARTIAL"
+}

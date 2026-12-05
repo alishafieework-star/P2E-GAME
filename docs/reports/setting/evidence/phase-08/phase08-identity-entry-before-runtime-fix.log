@@ -1,0 +1,648 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart
+00:00 +0: Intro and document choice source surfaces at 1.0x RTL=false
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following StateError was thrown building IdentityIntroHero(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#0f379]]):
+Bad state: Unavailable skin role: Status/Success
+
+The relevant error-causing widget was:
+  IdentityIntroHero
+  IdentityIntroHero:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/identity_entry_screens.dart:33:17
+
+When the exception was thrown, this was the stack:
+#0      SkinRoleValues.color (package:p2e_design_system/src/tokens/generated/skin_roles.g.dart:125:27)
+#1      IdentityIntroHero.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:156:36)
+#2      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#3      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#4      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#5      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#6      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#7      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#8      MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#9      MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#10     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#11     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#12     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (105 frames)
+#117    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#118    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#119    _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#120    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#121    _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#122    RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#123    RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#124    RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#125    PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#126    RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#127    RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#128    _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#129    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#130    RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#131    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#132    MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#133    _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#134    MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#135    RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#136    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#137    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#138    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#139    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#140    _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#141    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#142    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#143    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#144    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#145    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#146    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#147    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#148    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#149    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#150    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#151    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#152    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#153    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#154    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#155    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#156    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#157    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#158    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#159    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#160    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#161    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#162    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#163    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#164    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#165    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#166    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#167    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#168    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#169    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#170    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#171    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#172    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#173    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#174    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#175    RenderOffstage.performLayout (package:flutter/src/rendering/proxy_box.dart:3923:13)
+#176    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#177    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#178    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#179    _RenderTheaterMixin.layoutChild (package:flutter/src/widgets/overlay.dart:1124:13)
+#180    _RenderTheater.performLayout (package:flutter/src/widgets/overlay.dart:1482:9)
+#181    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#182    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#183    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#184    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#185    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#186    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#187    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#188    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#189    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#190    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#191    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#192    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#193    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#194    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#195    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#196    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#197    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#198    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#199    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#200    RenderView.performLayout (package:flutter/src/rendering/view.dart:292:12)
+#201    RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#202    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#203    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#204    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2434:27)
+#205    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#206    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#207    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#208    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#211    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#212    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#213    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#216    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#217    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#218    main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart:80:24)
+#219    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#220    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <190>
+  Actual: <100000.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart:95:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart line 95
+The test description was:
+  Intro and document choice source surfaces at 1.0x RTL=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -1: Intro and document choice source surfaces at 1.0x RTL=false [E]
+  Test failed. See exception logs above.
+  The test description was: Intro and document choice source surfaces at 1.0x RTL=false
+  
+00:00 +0 -1: Intro and document choice source surfaces at 1.0x RTL=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: StateError:<Bad state: Unavailable skin role: Status/Success>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart:116:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart line 116
+The test description was:
+  Intro and document choice source surfaces at 1.0x RTL=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -2: Intro and document choice source surfaces at 1.0x RTL=true [E]
+  Test failed. See exception logs above.
+  The test description was: Intro and document choice source surfaces at 1.0x RTL=true
+  
+00:00 +0 -2: Intro and document choice source surfaces at 2.0x RTL=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: StateError:<Bad state: Unavailable skin role: Status/Success>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart:116:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart line 116
+The test description was:
+  Intro and document choice source surfaces at 2.0x RTL=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -3: Intro and document choice source surfaces at 2.0x RTL=false [E]
+  Test failed. See exception logs above.
+  The test description was: Intro and document choice source surfaces at 2.0x RTL=false
+  
+00:00 +0 -3: Intro and document choice source surfaces at 2.0x RTL=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: StateError:<Bad state: Unavailable skin role: Status/Success>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart:116:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart line 116
+The test description was:
+  Intro and document choice source surfaces at 2.0x RTL=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -4: Intro and document choice source surfaces at 2.0x RTL=true [E]
+  Test failed. See exception logs above.
+  The test description was: Intro and document choice source surfaces at 2.0x RTL=true
+  
+00:00 +0 -4: busy and unavailable entry actions cannot dispatch
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following StateError was thrown building IdentityIntroHero(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#54bc9]]):
+Bad state: Unavailable skin role: Status/Success
+
+The relevant error-causing widget was:
+  IdentityIntroHero
+  IdentityIntroHero:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/identity_entry_screens.dart:33:17
+
+When the exception was thrown, this was the stack:
+#0      SkinRoleValues.color (package:p2e_design_system/src/tokens/generated/skin_roles.g.dart:125:27)
+#1      IdentityIntroHero.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:156:36)
+#2      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#3      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#4      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#5      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#6      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#7      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#8      MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#9      MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#10     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#11     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#12     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (105 frames)
+#117    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#118    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#119    _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#120    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#121    _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#122    RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#123    RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#124    RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#125    PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#126    RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#127    RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#128    _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#129    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#130    RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#131    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#132    MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#133    _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#134    MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#135    RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#136    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#137    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#138    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#139    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#140    _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#141    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#142    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#143    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#144    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#145    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#146    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#147    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#148    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#149    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#150    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#151    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#152    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#153    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#154    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#155    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#156    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#157    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#158    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#159    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#160    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#161    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#162    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#163    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#164    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#165    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#166    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#167    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#168    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#169    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#170    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#171    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#172    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#173    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#174    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#175    RenderOffstage.performLayout (package:flutter/src/rendering/proxy_box.dart:3923:13)
+#176    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#177    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#178    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#179    _RenderTheaterMixin.layoutChild (package:flutter/src/widgets/overlay.dart:1124:13)
+#180    _RenderTheater.performLayout (package:flutter/src/widgets/overlay.dart:1482:9)
+#181    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#182    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#183    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#184    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#185    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#186    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#187    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#188    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#189    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#190    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#191    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#192    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#193    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#194    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#195    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#196    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#197    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#198    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#199    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#200    RenderView.performLayout (package:flutter/src/rendering/view.dart:292:12)
+#201    RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#202    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#203    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#204    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2434:27)
+#205    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#206    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#207    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#208    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#211    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#212    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#213    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#216    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#217    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#218    main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart:183:18)
+#219    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#220    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following ArgumentError was thrown building _IdentityChoice(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#54bc9], _RouteIdentity]):
+Invalid argument (elementId): Invalid v1.1 UI identity syntax:
+"account.identity.document.nationalCard"
+
+The relevant error-causing widget was:
+  _IdentityChoice
+  _IdentityChoice:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:424:13
+
+When the exception was thrown, this was the stack:
+#0      UiIdentitySyntax.check (package:p2e_design_system/src/identity/element_identity.dart:15:7)
+#1      UiIdentitySyntax.element (package:p2e_design_system/src/identity/element_identity.dart:23:40)
+#2      new ElementIdentity (package:p2e_design_system/src/identity/element_identity.dart:195:22)
+#3      accountInstanceIdentity (package:mygame_p2e/shared/widgets/settings_source_identity.dart:19:10)
+#4      _IdentityChoice.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:529:41)
+#5      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#9      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#10     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#11     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#12     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (10 frames)
+#22     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#23     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#24     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#25     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#26     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#27     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (105 frames)
+#132    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#133    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#134    _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#135    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#136    _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#137    RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#138    RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#139    RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#140    PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#141    RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#142    RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#143    _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#144    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#145    RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#146    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#147    MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#148    _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#149    MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#150    RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#151    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#152    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#153    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#154    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#155    _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#156    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#157    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#158    RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#159    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#160    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#161    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2434:27)
+#162    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#163    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#164    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#165    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#168    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#169    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#170    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#173    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#174    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#175    main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart:201:18)
+<asynchronous suspension>
+#176    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#177    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following ArgumentError was thrown building _IdentityChoice(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#54bc9], _RouteIdentity]):
+Invalid argument (elementId): Invalid v1.1 UI identity syntax:
+"account.identity.document.birthCertificate"
+
+The relevant error-causing widget was:
+  _IdentityChoice
+  _IdentityChoice:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:424:13
+
+When the exception was thrown, this was the stack:
+#0      UiIdentitySyntax.check (package:p2e_design_system/src/identity/element_identity.dart:15:7)
+#1      UiIdentitySyntax.element (package:p2e_design_system/src/identity/element_identity.dart:23:40)
+#2      new ElementIdentity (package:p2e_design_system/src/identity/element_identity.dart:195:22)
+#3      accountInstanceIdentity (package:mygame_p2e/shared/widgets/settings_source_identity.dart:19:10)
+#4      _IdentityChoice.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:529:41)
+#5      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#9      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#10     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#11     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#12     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (10 frames)
+#22     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#23     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#24     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#25     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#26     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#27     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (105 frames)
+#132    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#133    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#134    _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#135    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#136    _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#137    RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#138    RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#139    RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#140    PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#141    RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#142    RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#143    _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#144    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#145    RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#146    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#147    MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#148    _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#149    MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#150    RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#151    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#152    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#153    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#154    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#155    _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#156    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#157    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#158    RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#159    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#160    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#161    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2434:27)
+#162    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#163    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#164    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#165    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#168    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#169    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#170    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#173    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#174    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#175    main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart:201:18)
+<asynchronous suspension>
+#176    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#177    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following ArgumentError was thrown building _IdentityChoice(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#54bc9], _RouteIdentity]):
+Invalid argument (elementId): Invalid v1.1 UI identity syntax:
+"account.identity.document.drivingLicence"
+
+The relevant error-causing widget was:
+  _IdentityChoice
+  _IdentityChoice:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:424:13
+
+When the exception was thrown, this was the stack:
+#0      UiIdentitySyntax.check (package:p2e_design_system/src/identity/element_identity.dart:15:7)
+#1      UiIdentitySyntax.element (package:p2e_design_system/src/identity/element_identity.dart:23:40)
+#2      new ElementIdentity (package:p2e_design_system/src/identity/element_identity.dart:195:22)
+#3      accountInstanceIdentity (package:mygame_p2e/shared/widgets/settings_source_identity.dart:19:10)
+#4      _IdentityChoice.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:529:41)
+#5      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#9      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#10     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#11     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#12     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (10 frames)
+#22     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#23     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#24     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#25     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#26     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#27     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (105 frames)
+#132    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#133    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#134    _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#135    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#136    _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#137    RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#138    RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#139    RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#140    PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#141    RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#142    RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#143    _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#144    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#145    RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#146    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#147    MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#148    _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#149    MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#150    RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#151    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#152    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#153    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#154    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#155    _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#156    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#157    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#158    RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#159    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#160    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#161    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2434:27)
+#162    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#163    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#164    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#165    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#168    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#169    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#170    WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#173    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#174    WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#175    main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart:201:18)
+<asynchronous suspension>
+#176    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#177    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with text "Driving licence": []" (used in a call to "tap()") could not
+find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2095:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart:217:18)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  busy and unavailable entry actions cannot dispatch
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (5) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -5: busy and unavailable entry actions cannot dispatch [E]
+  Test failed. See exception logs above.
+  The test description was: busy and unavailable entry actions cannot dispatch
+  
+00:01 +0 -5: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro and document choice source surfaces at 1.0x RTL=false
+  D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro and document choice source surfaces at 1.0x RTL=true
+  D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro and document choice source surfaces at 2.0x RTL=false
+  D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro and document choice source surfaces at 2.0x RTL=true
+  D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: busy and unavailable entry actions cannot dispatch

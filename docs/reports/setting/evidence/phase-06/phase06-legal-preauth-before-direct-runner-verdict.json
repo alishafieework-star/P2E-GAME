@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04T09:30:00.1726736Z",
+  "decision": "D-310",
+  "runId": "1ddb291bc3504095864ab3fdf429b52b",
+  "device": "emulator-5554",
+  "api": 36,
+  "nativeExitCode": -1,
+  "nativeScenarioPassed": false,
+  "runnerPassed": false,
+  "cleanupFailure": null,
+  "driver": null,
+  "observer": {
+    "runId": "1ddb291bc3504095864ab3fdf429b52b",
+    "error": "No current-run Legal guest Back request",
+    "nativeBackDispatched": false
+  },
+  "originalApkSha256": "6ce64a2bd34d82c818f2d98b903f867362de871e7bb673a0d08c48ddbfd7e431",
+  "restoredApkSha256": "6ce64a2bd34d82c818f2d98b903f867362de871e7bb673a0d08c48ddbfd7e431",
+  "ordinaryRestored": true,
+  "integrationHostRetained": false,
+  "permissionsUnchanged": true,
+  "automaticFrameworkUninstallEnabled": false,
+  "dataResetPerformed": false,
+  "authenticationSubmitted": false,
+  "iosVerified": false,
+  "visualAccepted": false,
+  "phaseGate": "IN_PROGRESS"
+}

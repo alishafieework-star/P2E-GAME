@@ -1,0 +1,8 @@
+{
+  "backend": "fake",
+  "hostSha256": "982DD49F38BB1A3FA29A5890DDB04D3EEB9D1764AEF09D95C8170CAF3186493A",
+  "installedSha256": "982DD49F38BB1A3FA29A5890DDB04D3EEB9D1764AEF09D95C8170CAF3186493A",
+  "entrypoint": "lib/main.dart",
+  "integrationHost": false,
+  "foreground": "topResumedActivity=ActivityRecord{46121415 u0 ir.mci.mygame.p2e/.MainActivity t174}"
+}

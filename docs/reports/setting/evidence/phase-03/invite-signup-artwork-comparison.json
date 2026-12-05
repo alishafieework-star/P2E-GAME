@@ -1,0 +1,65 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "figmaReadOnly": true,
+  "componentSet": "23168:175578",
+  "baselineNode": "23168:224158",
+  "targetNode": "23168:225256",
+  "targetArtwork": "37964.svg",
+  "originalPackagePath": "packages/design_system/assets/icons/system/settings/invite.svg",
+  "originalExport": "e5fdf.svg",
+  "originalSha256": "393C768BC8E99465BD065B6AD13A7CD7486A8192B356597579745C8675A35819",
+  "archivedSha256": "393C768BC8E99465BD065B6AD13A7CD7486A8192B356597579745C8675A35819",
+  "cropCoordinateOrder": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "captures": [
+    {
+      "label": "Figma Account Menu",
+      "path": "docs/reports/setting/evidence/phase-03/source/menu-invite-live.png",
+      "sha256": "1A64CCF9E42704D851C99CC076D771C92562ACE6F571A24656E440624ACC1A0B",
+      "crop": [
+        18,
+        16,
+        24,
+        24
+      ],
+      "channelMin": 23.0,
+      "channelMax": 255.0,
+      "normalizedInk": 131.96982759
+    },
+    {
+      "label": "Figma Friend signs up",
+      "path": "docs/reports/setting/evidence/phase-03/source/invite-signup-live.png",
+      "sha256": "C8110DF973D70453C6CCA350BDB0F42D8B274A83C00E2EF07025FD40D18559B5",
+      "crop": [
+        18,
+        22,
+        24,
+        25
+      ],
+      "channelMin": 23.0,
+      "channelMax": 255.0,
+      "normalizedInk": 131.90948276
+    },
+    {
+      "label": "Flutter Friend signs up",
+      "path": "docs/reports/setting/evidence/phase-03/runtime/invite-artwork/invite-expand-en-402-1x.png",
+      "sha256": "36529CF293FD4A0319D03E2EF3DAE8F5CAA1A490447A847C3A9D42771EFBD6C9",
+      "crop": [
+        32,
+        692,
+        24,
+        25
+      ],
+      "channelMin": 23.0,
+      "channelMax": 255.0,
+      "normalizedInk": 129.11637931
+    }
+  ],
+  "meanAbsoluteRedDifference": 1.66333,
+  "maxAbsoluteRedDifference": 37.0,
+  "differingPixels": 79
+}

@@ -1,0 +1,86 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "scope": "Bounded EN/Dark map chrome227330, read-only; not LATEST",
+  "evidence": "docs/reports/setting/evidence/phase-07/source/map-export-read-only.json",
+  "metrics": {
+    "mapBarExtent": 56,
+    "mapSearchExtent": 44,
+    "mapControlExtent": 40,
+    "mapControlFrame": 42,
+    "mapRoundRadius": 20,
+    "mapInline": 16,
+    "mapGap": 10,
+    "mapSearchInline": 14,
+    "mapFooterGap": 14,
+    "mapFooterTop": 10,
+    "mapFooterRadius": 28,
+    "mapFooterBottom": 34,
+    "mapCalloutWidth": 280,
+    "mapCalloutGap": 12,
+    "mapCalloutTile": 36,
+    "mapStroke": 1,
+    "mapPinOverhangInline": 12,
+    "mapPinOverhangTop": 8,
+    "mapPinLayoutHeight": 59,
+    "mapPinLayoutWidth": 40,
+    "mapCalloutTailGap": 12,
+    "mapControlsBottom": 43,
+    "mapControlsStackExtent": 135,
+    "mapPinGroundExtent": 5,
+    "mapPinDiscCenterOffset": 2
+  },
+  "text": {
+    "mapTitle": {
+      "sourceName": "English/Baseline/Title-Small",
+      "size": 18,
+      "lineHeight": 24,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "mapBody": {
+      "sourceName": "English/Variant/Body-Medium",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "trackingPercent": -4
+    },
+    "mapCalloutTitle": {
+      "sourceName": "English/Baseline/Label-Small",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 600,
+      "trackingPercent": -4
+    },
+    "mapDetail": {
+      "sourceName": "English/Variant/Body-Small",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 500,
+      "trackingPercent": -4
+    }
+  },
+  "colors": {
+    "mapControl": {
+      "sourceName": "Zinc/900",
+      "argb": "ff18181b"
+    },
+    "mapSearch": {
+      "sourceName": "Zinc/800",
+      "argb": "ff27272a"
+    },
+    "mapStroke": {
+      "sourceName": "Zinc/700",
+      "argb": "ff3f3f47"
+    }
+  },
+  "shadows": {
+    "mapCallout": {
+      "argb": "ff000000",
+      "opacity": 0.35,
+      "x": 0,
+      "y": 8,
+      "blur": 24,
+      "spread": 0
+    }
+  }
+}

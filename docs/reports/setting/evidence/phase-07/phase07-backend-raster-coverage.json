@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "decision": "D-288",
+  "frames": 89,
+  "flows": 78,
+  "navigationAuditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "canonicalSvgCount": 142,
+  "rootPassed": 1820,
+  "rootSkipped": 10,
+  "focusedPassed": 97,
+  "dsPassed": 625,
+  "viewerPassed": 38,
+  "nativeScenarioPassed": true,
+  "nativeScope": "Actual homeBindings Menu/Add/Map/Details/source rotation/Save return via authenticated BFF diagnostic tile fixture",
+  "nativeVerdict": "phase07-backend-raster-native-verdict.json",
+  "providerDataCertified": false,
+  "phaseGate": "IN_PROGRESS"
+}

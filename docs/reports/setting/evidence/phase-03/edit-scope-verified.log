@@ -1,0 +1,12 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: Back discards draft and preserves /profile entry
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: old Profile read cannot overwrite next-account response
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: confirmed Save returns to /profile
+00:01 +3: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: account switch clears already displayed identity before replacement loads
+00:01 +4: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: Back discards draft and preserves /account entry
+00:01 +5: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: logout discards an in-flight Profile read without fetching another account
+00:01 +6: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: confirmed Save returns to /account
+00:01 +7: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: failed Save and same-account refresh preserve the draft
+00:01 +8: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: old-account Save success/failure=false cannot affect replacement
+00:01 +9: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: old-account Save success/failure=true cannot affect replacement
+00:01 +10: All tests passed!

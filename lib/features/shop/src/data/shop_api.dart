@@ -17,6 +17,7 @@ final class ShopApiRequest {
     this.body = '',
     this.mediaBase,
     this.accountKey,
+    this.resolveDeliveryAddress,
   });
 
   final String method;
@@ -25,6 +26,9 @@ final class ShopApiRequest {
   final String body;
   final String? mediaBase;
   final String? accountKey;
+
+  /// Trusted host/account-bound resolver; never deserialized from request JSON.
+  final Map<String, String>? Function(String id)? resolveDeliveryAddress;
 }
 
 final class ShopApiResponse {

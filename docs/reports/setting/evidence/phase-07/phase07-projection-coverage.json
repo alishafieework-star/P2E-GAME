@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-03",
+  "decision": "D-287",
+  "frames": 89,
+  "flows": 78,
+  "navigationAuditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "canonicalSvgCount": 142,
+  "rootPassed": 1809,
+  "rootSkipped": 10,
+  "focusedPassed": 88,
+  "dsPassed": 625,
+  "viewerPassed": 38,
+  "nativeScope": "fixture raster/location with authenticated loopback HTTP",
+  "phaseGate": "IN_PROGRESS",
+  "providerDataCertified": false
+}

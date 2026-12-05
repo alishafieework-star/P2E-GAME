@@ -1,0 +1,15 @@
+00:00 +0: loading D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual composition switches both ways, purges only old cache and restores only owning pending references
+00:01 +1: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: failed pending check requires explicit Retry before Exit
+00:01 +2: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:01 +3: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:01 +4: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:01 +5: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:01 +6: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:01 +7: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:01 +8: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:01 +9: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:01 +10: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:01 +11: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: cleanup Retry cannot erase credentials installed by an independent newer session
+00:01 +12: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination closes Switch Sheet exactly once after its own scope commit
+00:01 +13: All tests passed!

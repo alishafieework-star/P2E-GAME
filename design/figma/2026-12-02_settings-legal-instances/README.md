@@ -1,0 +1,3 @@
+# Bounded Legal source increment
+
+Read-only EN Dark v2 instances from the MY-P2E copy file. This folder records only the two original artwork slots and measured Legal instance metrics/text used by the existing generators. It is not a complete design-system snapshot and does not update LATEST. Source contexts and four original PNGs are retained in docs/reports/setting/evidence/phase-06/source. D-273 and docs/design-system/contracts/settings_legal_instances.md define consumption. Compared with the existing scoped Settings inputs, this increment adds2 original SVGs,18 layout metrics and1 complete named typography style; existing source assets and font weights remain unchanged.

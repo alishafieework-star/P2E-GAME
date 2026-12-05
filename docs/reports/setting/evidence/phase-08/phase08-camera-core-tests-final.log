@@ -1,0 +1,28 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart
+00:00 +0: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: three-plane padded YUV and two-plane UV preserve grayscale without stride padding artifacts
+00:00 +1: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: NV21 interleaved VU produces the same encoded pixels as planar YUV
+00:00 +2: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: padded BGRA retains channel order and source dimensions
+00:00 +3: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: copied planes and JPEG pass-through do not alias native buffers
+00:00 +4: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: malformed buffers/dimensions/strides fail rather than send fabricated black frames
+00:02 +5: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: camera cleanup is awaited before WebView/credential teardown and retried after an ACK
+00:02 +6: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: camera cleanup is awaited before WebView/credential teardown and retried after an ACK
+00:02 +7: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: camera cleanup is awaited before WebView/credential teardown and retried after an ACK
+00:02 +8: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: adverse backend feedback never accepts a pose; cancelled/expired drafts cannot be resumed
+00:02 +9: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: adverse backend feedback never accepts a pose; cancelled/expired drafts cannot be resumed
+00:02 +10: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative inReview only from backend
+00:02 +11: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: deletion ACK adopts durable cleanup; WebView Retry sends no further delete or logout
+00:02 +12: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative rejected only from backend
+00:02 +13: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: lost deletion ACK retains one operation; another operation cannot release its lock
+00:02 +14: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: controller keeps immutable operation through lost response and rejects late account options
+00:02 +15: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=false
+00:02 +16: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=false
+00:03 +17: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=true
+00:03 +18: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: corrupt startup receipt cannot clear credentials, cache or call the server
+00:03 +19: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new verified login to the same user keeps its fresh cache and active financial projection
+00:03 +20: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new same-user credentials adopted during cleanup preserve fresh unpublished data
+00:03 +21: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt write failure stops teardown; same-lifecycle Retry never logs out twice
+00:03 +22: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt removal failure after clear remains locally retryable
+00:03 +23: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=false
+00:03 +24: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=true
+00:03 +25: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: strict record parsing and write-once retries reject conflicting metadata
+00:03 +26: All tests passed!

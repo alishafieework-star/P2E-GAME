@@ -1,13 +1,18 @@
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 
 enum GamesTourPage {
-  games,
-  downloads,
-  about,
-  reviews,
-  studio,
-  campaign,
-  missions,
+  games(ReplayTourPage.games),
+  downloads(ReplayTourPage.downloads),
+  about(ReplayTourPage.about),
+  reviews(ReplayTourPage.reviews),
+  studio(ReplayTourPage.studio),
+  campaign(ReplayTourPage.campaign),
+  missions(ReplayTourPage.gameMissions);
+
+  const GamesTourPage(this.replayPage);
+
+  final ReplayTourPage replayPage;
 }
 
 typedef GamesTourStop = (String target, String title, String description);

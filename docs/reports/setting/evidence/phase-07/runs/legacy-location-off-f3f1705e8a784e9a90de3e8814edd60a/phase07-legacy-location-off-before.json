@@ -1,0 +1,27 @@
+{
+  "api": 28,
+  "permissions": {
+    "READ_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    }
+  },
+  "device": "emulator-5556",
+  "nativeSwitchChecked": true,
+  "hostOrdinarySha256": "75e502695d64ce5d59b3819f601ca695f4dd88ce3b4818b1334b9b94ecf82cce",
+  "run": "f3f1705e8a784e9a90de3e8814edd60a",
+  "deviceOrdinarySha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "providers": "gps"
+}

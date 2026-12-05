@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "decision": "D-296",
+  "nativeScenarioPassed": false,
+  "cleanup": "Standard uninstall/reinstall after metadata verified no shared preferences, database, backup, user documents or credentials; only test assets/installer files",
+  "ordinaryHostSha256": "557F55D7BF6B6D0CFA996F393088AF7E3D8C5083C95EDF03C09E65C01171D8D8",
+  "ordinaryDeviceSha256": "557f55d7bf6b6d0cfa996f393088af7e3d8c5083c95edf03c09e65c01171d8d8",
+  "coarseGranted": false,
+  "fineGranted": false,
+  "originalAccuracyFlagAbsentRestored": true,
+  "noGlobalPermissionReset": true,
+  "source": "AOSP Android16 PackageManager selected location accuracy flag1<<19; shell unsupported reset list",
+  "sourceLinks": [
+    "https://android.googlesource.com/platform/frameworks/base/+/android16-qpr2-release/core/java/android/content/pm/PackageManager.java",
+    "https://android.googlesource.com/platform/frameworks/base/+/android16-release/services/core/java/com/android/server/pm/PackageManagerShellCommand.java"
+  ]
+}

@@ -1,0 +1,21 @@
+00:00 +0: loading D:/projects/My-Game/test/app/shell_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +1: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:03 +2: /D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in fa
+00:04 +3: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=true
+00:04 +4: /D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:04 +5: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Profile starts at the top for a replacement session
+00:04 +6: /D:/projects/My-Game/test/app/shell_test.dart: game details open over the Mission games list and return
+00:05 +7: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Edit returns to Profile or Manage account and saves only on confirmation
+00:05 +8: /D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:06 +9: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Invite QR preserves the page and restores its scroll and menu
+00:06 +10: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in en
+00:06 +11: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in fa
+00:06 +12: /D:/projects/My-Game/test/app/shell_test.dart: a mouse drag pages the Home quest shelf
+00:07 +13: /D:/projects/My-Game/test/app/shell_test.dart: D-240 Home View More stays unmapped; explicit tab navigation returns
+00:07 +14: /D:/projects/My-Game/test/app/shell_test.dart: Games header and search results open registered screens
+00:07 +15: /D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back
+00:08 +16: /D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:08 +17: /D:/projects/My-Game/test/app/shell_test.dart: a game card opens details inside the same tab
+00:09 +18: /D:/projects/My-Game/test/app/shell_test.dart: signing out from a tab returns to Entry
+00:09 +19: All tests passed!

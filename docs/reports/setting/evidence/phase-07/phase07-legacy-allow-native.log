@@ -1,0 +1,26 @@
+00:00 +0: loading D:/projects/My-Game/integration_test/settings_phase07_permission_approx_test.dart
+Running Gradle task 'assembleDebug'...                          
+"fa": 207 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             22.9s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           5.5s
+00:00 +0: Android actual legacy Allow supplies Me and confirmed Details Save
+LOCATION_LEGACY_REQUEST_4f2b75fb86424040a7901673c7cbf2ab
+00:03 +0: loading D:/projects/My-Game/integration_test/settings_phase07_permission_approx_test.dart
+LOCATION_APPROX_LIFECYCLE_inactive
+LOCATION_APPROX_LIFECYCLE_resumed
+00:07 +0: Android actual legacy Allow supplies Me and confirmed Details Save
+LOCATION_LEGACY_PERMISSION_RETURNED_4f2b75fb86424040a7901673c7cbf2ab
+LOCATION_LEGACY_POINT_CONFIRMED_4f2b75fb86424040a7901673c7cbf2ab
+LOCATION_LEGACY_NATIVE_ME_DETAILS_SAVE_HTTP_CALLER_SESSION_CONFIRMED
+LOCATION_LEGACY_RESULT_4f2b75fb86424040a7901673c7cbf2ab:{"nativeMeVisible":true,"actualFlutterMapRendered":true,"serverSearchResultSelected":true,"detailsSaveReadBackVerified":true,"originalCallerRestored":true,"accountAndSessionPreserved":true,"nativePointReverseGeocoded":false,"productionProviderVerified":false}
+00:12 +1: (tearDownAll)
+00:12 +1: All tests passed!

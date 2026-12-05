@@ -1,0 +1,17 @@
+Installing build\product-verification\phase02-logout-restart-test.apk...         5.5s
+I/flutter (25684): 00:00 +0: confirmed logout resumes after an observed Android process kill
+I/Choreographer(25684): Skipped 430 frames!  The application may be doing too much work on its main thread.
+I/.mci.mygame.p2e(25684): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+I/WindowExtensionsImpl(25684): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+D/FlutterRenderer(25684): Width is zero. 0,0
+D/FlutterJNI(25684): Sending viewport metrics to the engine.
+I/Choreographer(25684): Skipped 43 frames!  The application may be doing too much work on its main thread.
+D/WindowLayoutComponentImpl(25684): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@1598206, of which baseContext=android.app.ContextImpl@3ec869e
+I/Choreographer(25684): Skipped 85 frames!  The application may be doing too much work on its main thread.
+I/HWUI    (25684): Davey! duration=1489ms; Flags=1, FrameTimelineVsyncId=977317, IntendedVsync=110516232292042, Vsync=110517648958652, InputEventId=0, HandleInputStart=110517662125694, AnimationStart=110517662143994, PerformTraversalsStart=110517662162394, DrawStart=110517692136894, FrameDeadline=110516248958708, FrameStartTime=110517653301794, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=110517693479594, SyncStart=110517694624694, IssueDrawCommandsStart=110517694775494, SwapBuffers=110517702105894, FrameCompleted=110517722766894, DequeueBufferDuration=2929200, QueueBufferDuration=3979800, GpuCompleted=110517722766894, SwapBuffersCompleted=110517710755194, DisplayPresentTime=0, CommandSubmissionCompleted=110517702105894, 
+D/FlutterJNI(25684): Sending viewport metrics to the engine.
+D/InsetsController(25684): hide(ime(), fromIme=false)
+I/ImeTracker(25684): ir.mci.mygame.p2e:f8de65a5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/ProfileInstaller(25684): Installing profile for ir.mci.mygame.p2e
+I/.mci.mygame.p2e(25684): AssetManager2(0x72efe1df2db8) locale list changing from [] to [en-US]
+I/.mci.mygame.p2e(25684): Background concurrent mark compact GC freed 2647KB AllocSpace bytes, 4(192KB) LOS objects, 49% free, 3049KB/6098KB, paused 12.449ms,23.785ms total 83.749ms

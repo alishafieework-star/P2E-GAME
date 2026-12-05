@@ -3,6 +3,7 @@
 // design/engineering/home.json.
 const fs = require('node:fs');
 const path = require('node:path');
+const { execFileSync } = require('node:child_process');
 
 const root = path.resolve(__dirname, '../..');
 const evidenceDir = path.join(root, 'docs/snapshots/2026-10-24_home/evidence');
@@ -775,6 +776,7 @@ ${numbers([
     'v2StreakCtaGap',
     'v2StreakPillRadius',
     'v2StreakCoin',
+    'rewardPillRadius',
   ].map((name) => [name, engineeringNumber(name)]),
 ])}}
 
@@ -783,6 +785,9 @@ ${themed('featuredSurface', fillRole(featuredRow), fillRole(at(featured('light')
 
 /// Source paints that may be unbound in one theme (E-103, E-105, E-109).
 abstract final class HomePaints {
+  /// Middle stop of the story ring. The ends are Action/Accent and Rose/500.
+  static const storyRingMid = Color(0xFF8A38F5);
+
 ${themedPaint('overlayScrim', paintSpec(overlay('dark').fills[0], 'dark scrim'), paintSpec(overlay('light').fills[0], 'light scrim'))}${themedPaint('ratingStarDetailed', paintSpec(paint(details.starArtwork['detailed.dark']), 'detailed star dark'), paintSpec(paint(details.starArtwork['detailed.light']), 'detailed star light'))}${themedPaint('ratingStarSimple', paintSpec(paint(details.starArtwork['simple.dark']), 'simple star dark'), paintSpec(paint(details.starArtwork['simple.light']), 'simple star light'))}${['segmentDone', 'segmentPending', 'markerDone', 'markerIdle', 'doneIcon', 'startIdleIcon', 'waitingIcon'].map((key) => themedPaint(`progress${key[0].toUpperCase()}${key.slice(1)}`, paintSpec(progress.dark[key], `dark ${key}`), paintSpec(progress.light[key], `light ${key}`))).join('')}}
 
 abstract final class HomeStrokes {
@@ -833,6 +838,14 @@ const outputs = {
   'collection_tokens.g.dart': collectionOutput,
   'home_tokens.g.dart': homeOutput,
 };
+// Keep generated output canonical rather than fixing formatting by hand.
+// Same pinned Dart formatter path used by the scoped Settings generators.
+const dart = process.env.DART || 'dart';
+for (const name of Object.keys(outputs)) {
+  outputs[name] = execFileSync(dart, ['format', '--output=show', '--summary=none'], {
+    input: outputs[name], encoding: 'utf8', cwd: root,
+  }).replace(/\r\n/g, '\n');
+}
 if (process.argv.includes('--check')) {
   for (const [file, content] of Object.entries(outputs)) {
     const target = path.join(generatedDir, file);

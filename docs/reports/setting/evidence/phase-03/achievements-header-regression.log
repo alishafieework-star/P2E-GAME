@@ -1,0 +1,612 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: server totals remain independent from loaded rows and completion ratio
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: D-244 reveal and changed value continue from actual presentation
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:01 +2: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  edit fits en Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +2 -1: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:01 +2 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: edit fits en Brightness.dark at 402.0px and 1.0x
+  
+00:01 +3 -1: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:01 +4 -1: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:01 +5 -1: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:01 +6 -1: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:01 +7 -1: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:01 +8 -1: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:02 +9 -1: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:02 +10 -1: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:02 +11 -1: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:02 +12 -1: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 402.0 RTL=false scale=1.0
+00:02 +13 -1: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-402-1x
+00:02 +14 -1: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-402-1x
+00:02 +15 -1: /D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: RTL fills from logical start and preserves the exact final ratio
+00:02 +16 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits en Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  games fits en Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +16 -2: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: Back discards draft and preserves /account entry
+00:02 +16 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits en Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: games fits en Brightness.dark at 402.0px and 1.0x
+  
+00:02 +17 -2: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 2.0
+00:02 +18 -2: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 2.0
+00:02 +19 -2: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 2.0
+00:02 +19 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits en Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  invite fits en Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +19 -3: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 2.0
+00:02 +19 -3: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits en Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: invite fits en Brightness.dark at 402.0px and 1.0x
+  
+00:02 +20 -3: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 2.0
+00:02 +21 -3: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 2.0
+00:03 +22 -3: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 2.0
+00:03 +23 -3: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 2.0
+00:03 +24 -3: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 2.0
+00:03 +25 -3: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 402.0 RTL=false scale=2.0
+00:03 +26 -3: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-402-2x
+00:03 +27 -3: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-402-2x
+00:03 +28 -3: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits en Brightness.dark at 402.0px and 1.0x
+00:03 +29 -3: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 true 1.0
+00:03 +30 -3: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 true 1.0
+00:03 +31 -3: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 true 1.0
+00:03 +32 -3: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 true 1.0
+00:03 +33 -3: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 402.0 RTL=true scale=1.0
+00:03 +34 -3: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-fa-402-1x
+00:03 +35 -3: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits en Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  profile fits en Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +35 -4: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 true 2.0
+00:04 +35 -4: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits en Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: profile fits en Brightness.dark at 402.0px and 1.0x
+  
+00:04 +35 -4: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  achievements fits en Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +35 -5: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 true 2.0
+00:04 +35 -5: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: achievements fits en Brightness.dark at 402.0px and 1.0x
+  
+00:04 +36 -5: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 true 2.0
+00:04 +37 -5: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 402.0 RTL=true scale=2.0
+00:04 +38 -5: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-fa-402-2x
+00:04 +39 -5: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits en Brightness.dark at 402.0px and 1.0x
+00:04 +40 -5: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 320.0 false 1.0
+00:04 +41 -5: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 320.0 false 1.0
+00:04 +42 -5: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 320.0 RTL=false scale=1.0
+00:04 +43 -5: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 320.0 RTL=false scale=1.0
+00:04 +44 -5: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-320-1x
+00:04 +45 -5: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 320.0 false 2.0
+00:04 +46 -5: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 320.0 false 2.0
+00:04 +47 -5: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 320.0 false 2.0
+00:04 +48 -5: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 320.0 RTL=false scale=2.0
+00:04 +49 -5: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 320.0 RTL=false scale=2.0
+00:04 +50 -5: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 320.0 RTL=false scale=2.0
+00:04 +51 -5: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-en-320-2x
+00:04 +52 -5: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 320.0 true 1.0
+00:04 +53 -5: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 320.0 true 1.0
+00:05 +54 -5: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 320.0 RTL=true scale=1.0
+00:05 +54 -5: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  edit fits fa Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +54 -6: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 320.0 RTL=true scale=1.0
+00:05 +54 -6: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: edit fits fa Brightness.dark at 402.0px and 1.0x
+  
+00:05 +55 -6: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 320.0 RTL=true scale=1.0
+00:05 +56 -6: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-fa-320-1x
+00:05 +57 -6: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 320.0 true 2.0
+00:05 +58 -6: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 320.0 true 2.0
+00:05 +58 -6: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  games fits fa Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +58 -7: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 320.0 true 2.0
+00:05 +58 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: games fits fa Brightness.dark at 402.0px and 1.0x
+  
+00:05 +59 -7: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 320.0 RTL=true scale=2.0
+00:05 +59 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  invite fits fa Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +59 -8: /D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 320.0 RTL=true scale=2.0
+00:05 +59 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: invite fits fa Brightness.dark at 402.0px and 1.0x
+  
+00:05 +60 -8: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-fa-320-2x
+00:05 +61 -8: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: Expand source and server-count labels independent from row count
+00:05 +62 -8: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: Expand source and server-count labels independent from row count
+00:05 +63 -8: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: Expand source and server-count labels independent from row count
+00:05 +64 -8: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: Expand source and server-count labels independent from row count
+00:05 +65 -8: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: missing launch kind never enables a native launch
+00:05 +66 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.dark at 402.0px and 1.0x
+00:05 +67 -8: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: actual Profile caller and Back retain their route
+00:05 +68 -8: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: sign-out removes the previous account library
+00:05 +69 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.dark at 402.0px and 1.0x
+00:05 +70 -8: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: empty composition uses the established empty state
+00:06 +71 -8: /D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: empty server lists render no fabricated game
+00:06 +72 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +73 -8: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: reordered, empty and omitted modules do not fabricate items
+00:06 +74 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  profile fits fa Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +74 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: profile fits fa Brightness.dark at 402.0px and 1.0x
+  
+00:06 +74 -9: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: malformed data exposes Retry without rendering partial points
+00:06 +75 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  achievements fits fa Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +75 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: achievements fits fa Brightness.dark at 402.0px and 1.0x
+  
+00:06 +75 -10: /D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: account replacement and sign-out remove old achievements immediately
+00:06 +76 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +77 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +78 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +79 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +80 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +81 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +82 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +83 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +84 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.dark at 402.0px and 1.0x
+00:06 +85 -10: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.dark at 320.0px and 2.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  edit fits fa Brightness.dark at 320.0px and 2.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +85 -11: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.dark at 320.0px and 2.0x [E]
+  Test failed. See exception logs above.
+  The test description was: edit fits fa Brightness.dark at 320.0px and 2.0x
+  
+00:06 +85 -11: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.dark at 320.0px and 2.0x
+00:06 +86 -11: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.dark at 320.0px and 2.0x
+00:06 +87 -11: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.dark at 320.0px and 2.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  games fits fa Brightness.dark at 320.0px and 2.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +87 -12: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.dark at 320.0px and 2.0x [E]
+  Test failed. See exception logs above.
+  The test description was: games fits fa Brightness.dark at 320.0px and 2.0x
+  
+00:06 +87 -12: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.dark at 320.0px and 2.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  invite fits fa Brightness.dark at 320.0px and 2.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +87 -13: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.dark at 320.0px and 2.0x [E]
+  Test failed. See exception logs above.
+  The test description was: invite fits fa Brightness.dark at 320.0px and 2.0x
+  
+00:06 +87 -13: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.dark at 320.0px and 2.0x
+00:06 +88 -13: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.dark at 320.0px and 2.0x
+00:06 +89 -13: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.dark at 320.0px and 2.0x
+00:06 +90 -13: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.dark at 320.0px and 2.0x
+00:06 +91 -13: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.dark at 320.0px and 2.0x
+00:06 +92 -13: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.dark at 320.0px and 2.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  profile fits fa Brightness.dark at 320.0px and 2.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +92 -14: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.dark at 320.0px and 2.0x [E]
+  Test failed. See exception logs above.
+  The test description was: profile fits fa Brightness.dark at 320.0px and 2.0x
+  
+00:06 +92 -14: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 320.0px and 2.0x
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '18618:13169'
+  Actual: '23168:224890'
+   Which: is different.
+          Expected: 18618:1316 ...
+            Actual: 23168:2248 ...
+                    ^
+           Differ at offset 0
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:113:13)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart line 113
+The test description was:
+  achievements fits fa Brightness.dark at 320.0px and 2.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +92 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 320.0px and 2.0x [E]
+  Test failed. See exception logs above.
+  The test description was: achievements fits fa Brightness.dark at 320.0px and 2.0x
+  
+00:07 +92 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +93 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +94 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +95 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +96 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +97 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +98 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +99 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +100 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.dark at 320.0px and 2.0x
+00:07 +101 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.light at 320.0px and 2.0x
+00:07 +102 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.light at 320.0px and 2.0x
+00:07 +103 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.light at 320.0px and 2.0x
+00:07 +104 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.light at 320.0px and 2.0x
+00:07 +105 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.light at 320.0px and 2.0x
+00:07 +106 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.light at 320.0px and 2.0x
+00:07 +107 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.light at 320.0px and 2.0x
+00:07 +108 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.light at 320.0px and 2.0x
+00:07 +109 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.light at 320.0px and 2.0x
+00:07 +110 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.light at 320.0px and 2.0x
+00:07 +111 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.light at 320.0px and 2.0x
+00:07 +112 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.light at 320.0px and 2.0x
+00:07 +113 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.light at 320.0px and 2.0x
+00:07 +114 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.light at 320.0px and 2.0x
+00:07 +115 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.light at 320.0px and 2.0x
+00:07 +116 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.light at 320.0px and 2.0x
+00:07 +117 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.light at 320.0px and 2.0x
+00:07 +118 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.light at 320.0px and 2.0x
+00:07 +119 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.light at 320.0px and 2.0x
+00:07 +120 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.light at 320.0px and 2.0x
+00:07 +121 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.light at 320.0px and 2.0x
+00:07 +122 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.light at 744.0px and 1.0x
+00:07 +123 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits en Brightness.light at 744.0px and 1.0x
+00:07 +124 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits en Brightness.light at 744.0px and 1.0x
+00:07 +125 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits en Brightness.light at 744.0px and 1.0x
+00:07 +126 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits en Brightness.light at 744.0px and 1.0x
+00:07 +127 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits en Brightness.light at 744.0px and 1.0x
+00:07 +128 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits en Brightness.light at 744.0px and 1.0x
+00:07 +129 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits en Brightness.light at 744.0px and 1.0x
+00:07 +130 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits en Brightness.light at 744.0px and 1.0x
+00:07 +131 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits en Brightness.light at 744.0px and 1.0x
+00:07 +132 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits en Brightness.light at 744.0px and 1.0x
+00:07 +133 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.light at 744.0px and 1.0x
+00:07 +134 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits en Brightness.light at 744.0px and 1.0x
+00:07 +135 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits en Brightness.light at 744.0px and 1.0x
+00:08 +136 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits en Brightness.light at 744.0px and 1.0x
+00:08 +137 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits en Brightness.light at 744.0px and 1.0x
+00:08 +138 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits en Brightness.light at 744.0px and 1.0x
+00:08 +139 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits en Brightness.light at 744.0px and 1.0x
+00:08 +140 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits en Brightness.light at 744.0px and 1.0x
+00:08 +141 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits en Brightness.light at 744.0px and 1.0x
+00:08 +142 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits en Brightness.light at 744.0px and 1.0x
+00:08 +143 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in en Brightness.dark
+00:08 +144 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in en Brightness.light
+00:08 +145 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in fa Brightness.dark
+00:08 +146 -15: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in fa Brightness.light
+00:08 +147 -15: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.dark at 402.0px and 1.0x
+  /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 320.0px and 2.0x
+  /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 402.0px and 1.0x
+  /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+  ... and 11 more

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../tokens/button_motion.dart';
+import 'control_feedback.dart';
 
 /// Paint-only scale: the layout and untransformed hit target stay unchanged.
 class PressAction extends StatefulWidget {
@@ -111,7 +112,12 @@ class _PressActionState extends State<PressAction> {
       ),
       child: TextButton(
         focusNode: widget.focusNode,
-        onPressed: widget.onPressed,
+        onPressed: widget.onPressed == null
+            ? null
+            : () {
+                ControlFeedback.emit(context, ControlFeedbackEvent.activation);
+                widget.onPressed!();
+              },
         style: widget.style,
         statesController: controller,
         child:

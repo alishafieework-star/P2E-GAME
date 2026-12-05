@@ -1,0 +1,32 @@
+00:00 +0: loading D:/projects/My-Game/integration_test/settings_phase07_permission_denial_test.dart
+Running Gradle task 'assembleDebug'...                          
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+"fa": 207 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             22.9s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           4.2s
+Error waiting for a debug connection: ProcessException: Process exited abnormally with exit code 1:
+* daemon still not running
+adb.exe: error: cannot connect to daemon at tcp:5037: cannot connect to 127.0.0.1:5037: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond. (10060)
+  Command: D:\Android\sdk\platform-tools\adb.exe -s emulator-5556 forward tcp:0 tcp:39113
+00:00 +0 -1: loading D:/projects/My-Game/integration_test/settings_phase07_permission_denial_test.dart [E]
+  Failed to load "D:/projects/My-Game/integration_test/settings_phase07_permission_denial_test.dart": Unable to start the app on the device.
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/integration_test/settings_phase07_permission_denial_test.dart: loading D:/projects/My-Game/integration_test/settings_phase07_permission_denial_test.dart

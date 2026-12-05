@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "decision": "D-284",
+  "phase": "04",
+  "phaseGate": "IN_PROGRESS",
+  "figmaAccess": "read-only",
+  "editorAppearance": "provisional existing component composition; R-123",
+  "root": {
+    "passed": 1796,
+    "skipped": 10,
+    "concurrency": 4
+  },
+  "focused": {
+    "passed": 88,
+    "restoration": 6
+  },
+  "designSystem": {
+    "passed": 625
+  },
+  "viewer": {
+    "passed": 38
+  },
+  "native": {
+    "androidScenarios": 2,
+    "hostMaster": [
+      40,
+      20,
+      80,
+      0,
+      25
+    ],
+    "sdk": {
+      "master": 100,
+      "music": 30,
+      "effects": 18,
+      "hostMaster": 40
+    },
+    "voiceAcknowledged": false,
+    "physicalAudibilityAccepted": false,
+    "iosExecuted": false
+  },
+  "analysis": "no issues in all3 packages",
+  "format": {
+    "files": 1069,
+    "changed": 0
+  },
+  "agentFiles": 36,
+  "newPublicDsWidgets": 0,
+  "newArtwork": 0,
+  "ordinaryProductVerification": "phase04-per-game-product-verified.json",
+  "sourceInventory": {
+    "frames": 89,
+    "flows": 78
+  },
+  "remaining": [
+    "Output selection",
+    "Voice/PTT/noise integration",
+    "iOS/plain-media/background execution",
+    "Native editor and final whole-frame visual acceptance"
+  ]
+}

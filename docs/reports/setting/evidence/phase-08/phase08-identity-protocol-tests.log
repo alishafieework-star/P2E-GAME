@@ -1,0 +1,21 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/face_check_feedback_test.dart: a full ring never grants a pose or completes capture
+00:00 +1: D:/projects/My-Game/test/features/player_profile/face_check_feedback_test.dart: server centre-left-right advances only from authoritative packets
+00:00 +2: D:/projects/My-Game/test/features/player_profile/face_check_feedback_test.dart: quality and ring can regress without granting or retracting an accepted pose
+00:00 +3: D:/projects/My-Game/test/features/player_profile/face_check_feedback_test.dart: stale sequence, other session/attempt and retraction are ignored
+00:00 +4: D:/projects/My-Game/test/features/player_profile/face_check_feedback_test.dart: malformed fractions, order, target, enums and premature completion cannot become success
+00:00 +5: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: authenticated complete server step machine; pose quality is independent of final result
+00:00 +6: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: foreign account, unsupported transitions, revision conflict, retake and cancellation remain server controlled
+00:00 +7: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: adverse backend feedback never accepts a pose; cancelled/expired drafts cannot be resumed
+00:00 +8: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative inReview only from backend
+00:00 +9: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative rejected only from backend
+00:00 +10: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: controller keeps immutable operation through lost response and rejects late account options
+00:00 +11: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: real loopback HTTP carries authenticated deletion protocol and server rejection
+00:00 +12: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: real loopback HTTP carries authenticated deletion protocol and server rejection
+00:00 +13: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +14: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: request replay, per-channel cooldown, session binding and retirement reject stale codes
+00:00 +15: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: expired and locked challenges never revoke authentication
+00:00 +16: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: pending and unknown financial references block deletion; explicit terminal references survive in ACK
+00:00 +17: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: lost response retries exact operation using revoked credential without repeating deletion
+00:00 +18: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: malformed/unconfirmed receipts and duplicate options cannot become successful UI state
+00:00 +19: All tests passed!

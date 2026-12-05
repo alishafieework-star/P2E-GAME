@@ -1,0 +1,5 @@
+Analyzing 5 items...                                            
+
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart'. Try removing the import directive - lib\features\player_profile\src\presentation\account_destinations.dart:3:8 - unnecessary_import
+
+1 issue found. (ran in 41.5s)

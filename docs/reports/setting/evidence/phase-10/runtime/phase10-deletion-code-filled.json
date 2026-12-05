@@ -1,0 +1,10 @@
+{
+  "source": "23168:229273",
+  "locale": "en",
+  "theme": "dark",
+  "scope": "real router and screens with explicit test gateway; not native server/keyboard acceptance",
+  "width": 402,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

@@ -1,0 +1,18 @@
+00:00 +0: loading D:/projects/My-Game/test/features/shop/shop_accessibility_matrix_test.dart
+00:00 +0: checkout en 1.0 Brightness.dark scrolls without clipping
+00:00 +1: history en 1.0 Brightness.dark scrolls without clipping
+00:01 +2: checkout en 1.0 Brightness.light scrolls without clipping
+00:01 +2 ~1: history en 1.0 Brightness.light scrolls without clipping
+00:01 +3 ~1: checkout en 2.0 Brightness.dark scrolls without clipping
+00:01 +4 ~1: history en 2.0 Brightness.dark scrolls without clipping
+00:01 +5 ~1: checkout en 2.0 Brightness.light scrolls without clipping
+00:01 +5 ~2: history en 2.0 Brightness.light scrolls without clipping
+00:01 +6 ~2: checkout fa 1.0 Brightness.dark scrolls without clipping
+00:01 +7 ~2: history fa 1.0 Brightness.dark scrolls without clipping
+00:01 +8 ~2: checkout fa 1.0 Brightness.light scrolls without clipping
+00:01 +8 ~3: history fa 1.0 Brightness.light scrolls without clipping
+00:01 +9 ~3: checkout fa 2.0 Brightness.dark scrolls without clipping
+00:01 +10 ~3: history fa 2.0 Brightness.dark scrolls without clipping
+00:01 +11 ~3: checkout fa 2.0 Brightness.light scrolls without clipping
+00:01 +11 ~4: history fa 2.0 Brightness.light scrolls without clipping
+00:02 +12 ~4: All tests passed!

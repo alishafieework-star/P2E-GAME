@@ -10,6 +10,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/app/bootstrap.dart';
 import 'package:mygame_p2e/app/config/app_config.dart';
 import 'package:mygame_p2e/app/router/app_router.dart';
+import 'package:mygame_p2e/app/platform/session_recovery_store.dart';
+import 'package:mygame_p2e/core/storage/memory_json_store.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
 import 'package:mygame_p2e/features/shop/shop.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
@@ -45,6 +47,7 @@ void main() {
         config: const AppConfig(environment: AppEnvironment.dev),
         rootWrapper: (root) => RepaintBoundary(key: key, child: root),
         providerOverrides: [
+          sessionRecoveryStoreProvider.overrideWithValue(MemoryJsonStore()),
           shopCatalogProvider.overrideWithValue(ShopCatalog.sample),
         ],
       ),

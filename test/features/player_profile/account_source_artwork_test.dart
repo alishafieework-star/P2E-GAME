@@ -2,18 +2,27 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_source_artwork.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
   testWidgets(
-    'every original Account SVG loads nonempty at its native geometry',
+    'every original Account artwork paints at native geometry with its canonical SVG retained',
     (tester) async {
       tester.view.physicalSize = const Size(700, 600);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
       for (final artwork in SettingsAccountArtwork.values) {
+        final svg = await rootBundle.loadString(
+          'packages/p2e_design_system/${artwork.assetPath}',
+        );
+        expect(
+          svg,
+          contains('<svg'),
+          reason: 'Canonical ${artwork.name} SVG remains packaged.',
+        );
         final boundary = GlobalKey();
         final icon = AccountSourceArtwork(artwork);
         expect(identical(icon.forControl(AppIconStyle.fill), icon), isTrue);
@@ -39,6 +48,14 @@ void main() {
             ),
           ),
         );
+        if (artwork.rasterAssetPath case final asset?) {
+          await tester.runAsync(
+            () => precacheImage(
+              AssetImage(asset, package: 'p2e_design_system'),
+              boundary.currentContext!,
+            ),
+          );
+        }
         await tester.pumpAndSettle();
         expect(
           tester.getSize(find.byType(AccountSourceArtwork)),

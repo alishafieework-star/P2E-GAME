@@ -1,11 +1,33 @@
 {
   "schemaVersion": "1.0",
-  "date": "2026-11-29",
+  "date": "2026-12-05",
+  "addressRasterRendering": {
+    "decision": "D-286",
+    "hosts": [
+      "/account/address-map",
+      "/account/address-details"
+    ],
+    "behavior": "Actual raster decoding, covered viewport, camera motion, stale-selection retirement and independent preview sessions; state survives animated Account body reparenting",
+    "evidence": "evidence/phase-07/phase07-raster-native-verdict.json",
+    "sourceBinding": "D-288 temporary authenticated JSON/PNG BFF adapter installed in fake-only root; trusted fixture default unavailable; real provider contract remains open",
+    "sourceAcceptance": "Client geometry and configured root routes verified; actual provider data, iOS and final source acceptance pending",
+    "phaseGate": "IN_PROGRESS",
+    "geometryResolvedBy": "D-287"
+  },
+  "addressPendingPermissionLifecycle": {
+    "decision": "D-285",
+    "host": "/account/address-map",
+    "behavior": "Background cancels permission/service-state waits and acquisition; late replies cannot revive a retired request",
+    "androidEvidence": "evidence/phase-07/phase07-permission-pending-verdict.json",
+    "sourceRecheck": "evidence/phase-07/source/address-steps-reauthenticated.json",
+    "scope": "One-shot adapter native lifecycle; public map activation and source flow remain pending",
+    "phaseGate": "IN_PROGRESS"
+  },
   "sourceDocuments": [
     "settings-implementation-prd-v2.md",
     "settings-wireframe-navigation-audit-v2.md"
   ],
-  "scope": "source-to-existing-family migration inventory; no runtime navigation changes",
+  "scope": "source-to-existing-family migration inventory with scoped verified increments; final frame acceptance requires phase-gate evidence",
   "frames": [
     {
       "phase": "02",
@@ -15,8 +37,21 @@
       "currentPublicRoute": "/account",
       "migration": "replace composition; retain public entry",
       "openItems": [],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "implemented_closed_with_verification_exceptions",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger",
+      "phaseGate": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+      "evidence": [
+        "settings-phase-02-report.md",
+        "evidence/phase-02/d241-final-regression.log",
+        "evidence/phase-02/source/current/source-continuity.json"
+      ],
+      "closureDecision": "D-242",
+      "visualAcceptance": "pending; no raster waiver",
+      "carryForward": [
+        "real HTTP and native device evidence",
+        "text raster parity/resolution",
+        "process restart recovery certification"
+      ]
     },
     {
       "phase": "02",
@@ -26,8 +61,21 @@
       "currentPublicRoute": "/account",
       "migration": "replace composition; retain public entry",
       "openItems": [],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "implemented_closed_with_verification_exceptions",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger",
+      "phaseGate": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+      "evidence": [
+        "settings-phase-02-report.md",
+        "evidence/phase-02/d241-final-regression.log",
+        "evidence/phase-02/source/current/source-continuity.json"
+      ],
+      "closureDecision": "D-242",
+      "visualAcceptance": "pending; no raster waiver",
+      "carryForward": [
+        "real HTTP and native device evidence",
+        "text raster parity/resolution",
+        "process restart recovery certification"
+      ]
     },
     {
       "phase": "02",
@@ -39,8 +87,22 @@
       "openItems": [
         "OPEN-05"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "implemented_closed_with_verification_exceptions",
+      "routeContract": "Audit section6.2 owner requirement: server-valid selected session goes to Home; rejected candidate goes to Authentication; network error retains account/Sheet with Retry.",
+      "phaseGate": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+      "evidence": [
+        "settings-phase-02-report.md",
+        "evidence/phase-02/d241-final-regression.log",
+        "evidence/phase-02/source/current/source-continuity.json"
+      ],
+      "closureDecision": "D-242",
+      "visualAcceptance": "pending; no raster waiver",
+      "carryForward": [
+        "real HTTP and native device evidence",
+        "text raster parity/resolution",
+        "process restart recovery certification"
+      ],
+      "navigationRepairEvidence": "evidence/phase-03/profile-scope-switch-home-verified.log"
     },
     {
       "phase": "03",
@@ -50,8 +112,15 @@
       "currentPublicRoute": "/profile",
       "migration": "replace composition; retain Account/Mission entry",
       "openItems": [],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "dark_runtime_migrated_verification_partial; ring art and media pending",
+      "routeContract": "Existing /profile with shared motion. Viewport and Expand render one route. Existing Edit, Achievements, My Games, Settings and Wallet targets. D-245 Profile privacy deferred to Phase06.",
+      "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+      "runtimeEvidence": "evidence/phase-03/profile-parts-final-regression.log",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression",
+      "summaryEvidence": "Source Achievement/Account groups wired. Retained Wallet SVG verified in phase03-artwork-regression.log and runtime/artwork-verified. D-245 privacy disabled until Phase06.",
+      "activityEvidence": "evidence/phase-03/profile-activity-verified.log; evidence/phase-03/runtime/profile-activity/",
+      "navigationEvidence": "evidence/phase-03/phase03-router-final-regression.log; real Account Menu entry and session-scoped scroll restoration",
+      "visualAcceptance": "original ring, unread and privacy artwork integrated; final media and raster verification pending"
     },
     {
       "phase": "03",
@@ -61,8 +130,15 @@
       "currentPublicRoute": "/profile",
       "migration": "replace composition; retain Account/Mission entry",
       "openItems": [],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "dark_runtime_migrated_verification_partial; ring art and media pending",
+      "routeContract": "Existing /profile with shared motion. Viewport and Expand render one route. Existing Edit, Achievements, My Games, Settings and Wallet targets. D-245 Profile privacy deferred to Phase06.",
+      "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+      "runtimeEvidence": "evidence/phase-03/profile-parts-final-regression.log",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression",
+      "summaryEvidence": "Source Achievement/Account groups wired. Retained Wallet SVG verified in phase03-artwork-regression.log and runtime/artwork-verified. D-245 privacy disabled until Phase06.",
+      "activityEvidence": "evidence/phase-03/profile-activity-verified.log; evidence/phase-03/runtime/profile-activity/",
+      "navigationEvidence": "evidence/phase-03/phase03-router-final-regression.log; real Edit, Achievements, My Games and existing Wallet routes",
+      "visualAcceptance": "original ring, unread and privacy artwork integrated; final media and raster verification pending"
     },
     {
       "phase": "02",
@@ -74,8 +150,22 @@
       "openItems": [
         "OPEN-01"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "implemented_closed_with_verification_exceptions",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger",
+      "phaseGate": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+      "evidence": [
+        "settings-phase-02-report.md",
+        "evidence/phase-02/d241-final-regression.log",
+        "evidence/phase-02/source/current/source-continuity.json"
+      ],
+      "triggerStatus": "DEFERRED_BY_OWNER D-233",
+      "closureDecision": "D-242",
+      "visualAcceptance": "pending; no raster waiver",
+      "carryForward": [
+        "real HTTP and native device evidence",
+        "text raster parity/resolution",
+        "process restart recovery certification"
+      ]
     },
     {
       "phase": "02",
@@ -87,8 +177,21 @@
       "openItems": [
         "OPEN-17"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "implemented_closed_with_verification_exceptions",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger",
+      "phaseGate": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+      "evidence": [
+        "settings-phase-02-report.md",
+        "evidence/phase-02/d241-final-regression.log",
+        "evidence/phase-02/source/current/source-continuity.json"
+      ],
+      "closureDecision": "D-242",
+      "visualAcceptance": "pending; no raster waiver",
+      "carryForward": [
+        "real HTTP and native device evidence",
+        "text raster parity/resolution",
+        "process restart recovery certification"
+      ]
     },
     {
       "phase": "03",
@@ -98,11 +201,18 @@
       "currentPublicRoute": "/account/edit",
       "migration": "replace composition; preserve profile save contract",
       "openItems": [
-        "OPEN-08",
-        "OPEN-16"
+        "OPEN-16",
+        "P03-MEDIA-01",
+        "P03-SVG-07"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark source form, avatar and username status wired. D-247 AppSheet and PE-010 media adapter are connected. Staged photo Save exercises the development API; native verification and full visual acceptance pending",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger",
+      "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+      "resolvedEditReturnPolicy": "D-243: successful Save returns to actual entry; Cancel/Back discard unsaved changes and return to entry",
+      "bioEvidence": "evidence/phase-03/edit-bio-regression.log; runtime/parts/edit-bio-*; isolated part only",
+      "currentEvidence": "evidence/phase-03/edit-photo-sources-final-verified.log; evidence/phase-03/runtime/edit-identity/edit-photo-source-en-402-1x.png; evidence/phase-03/runtime/edit-identity/edit-photo-draft-en-402-1x.png",
+      "originalArtworkFlag": "P03-SVG-02 and P03-SVG-07 original exports integrated",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression"
     },
     {
       "phase": "03",
@@ -112,11 +222,18 @@
       "currentPublicRoute": "/account/edit",
       "migration": "replace composition; preserve profile save contract",
       "openItems": [
-        "OPEN-08",
-        "OPEN-16"
+        "OPEN-16",
+        "P03-MEDIA-01",
+        "P03-SVG-07"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "same Dark route with actual editable focus and simulated keyboard insets in widget test; native keyboard verification pending",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger",
+      "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+      "resolvedEditReturnPolicy": "D-243: successful Save returns to actual entry; Cancel/Back discard unsaved changes and return to entry",
+      "bioEvidence": "evidence/phase-03/edit-bio-regression.log; runtime/parts/edit-bio-*; isolated part only",
+      "currentEvidence": "evidence/phase-03/edit-identity-final-regression.log; evidence/phase-03/runtime/edit-identity/edit-identity-keyboard-en-402-1x.png",
+      "originalArtworkFlag": "P03-SVG-07 original export integrated",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression"
     },
     {
       "phase": "03",
@@ -126,11 +243,18 @@
       "currentPublicRoute": "/account/edit",
       "migration": "replace composition; preserve profile save contract",
       "openItems": [
-        "OPEN-08",
-        "OPEN-16"
+        "OPEN-16",
+        "P03-MEDIA-01",
+        "P03-SVG-07"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "same Dark form captured with the Figma sample from the development backend; input baselines and full Save geometry verified; full visual acceptance pending",
+      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger",
+      "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+      "resolvedEditReturnPolicy": "D-243: successful Save returns to actual entry; Cancel/Back discard unsaved changes and return to entry",
+      "bioEvidence": "evidence/phase-03/edit-bio-regression.log; runtime/parts/edit-bio-*; isolated part only",
+      "currentEvidence": "evidence/phase-03/edit-expand-alignment-final-regression.log; evidence/phase-03/runtime/edit-identity/edit-identity-expand-en-402-1x-aligned.png",
+      "originalArtworkFlag": "P03-SVG-02 and P03-SVG-07 original exports integrated",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression"
     },
     {
       "phase": "03",
@@ -140,8 +264,12 @@
       "currentPublicRoute": "/account/achievements",
       "migration": "replace composition; retain destination",
       "openItems": [],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "body_and_header_migrated_verification_partial",
+      "routeContract": "Existing /account/achievements retained; Profile caller and Back verified; Expand is same route",
+      "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression",
+      "currentEvidence": "evidence/phase-03/phase03-artwork-regression.log; retained original Fill Lock is rendered in the locked list",
+      "visualAcceptance": "pending unread marker, raster and full-frame review; D-244 actual25% ratio approved"
     },
     {
       "phase": "03",
@@ -151,8 +279,12 @@
       "currentPublicRoute": "/account/achievements",
       "migration": "replace composition; retain destination",
       "openItems": [],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "body_and_header_migrated_verification_partial",
+      "routeContract": "Existing /account/achievements retained; Profile caller and Back verified; Expand is same route",
+      "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression",
+      "currentEvidence": "evidence/phase-03/phase03-artwork-regression.log; retained original Fill Lock is rendered in the locked list",
+      "visualAcceptance": "pending unread marker, raster and full-frame review; D-244 actual25% ratio approved"
     },
     {
       "phase": "03",
@@ -162,8 +294,11 @@
       "currentPublicRoute": "/account/games",
       "migration": "replace composition; preserve public games callbacks",
       "openItems": [],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark My Games body and shared Back bar render the measured Installed and Bookmark layouts. Unread artwork and full visual acceptance remain open.",
+      "routeContract": "Profile My games opens /account/games through the existing router. Back restores Profile scroll.",
+      "sourceEvidence": "evidence/phase-03/source/my-games-live-layout.txt; evidence/phase-03/source/224956-0-source.png",
+      "currentEvidence": "evidence/phase-03/my-games-fidelity-regression.log; evidence/phase-03/runtime/my-games-fidelity/",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression"
     },
     {
       "phase": "03",
@@ -175,8 +310,12 @@
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "dark_runtime_migrated_verification_partial",
+      "routeContract": "Existing /account/invite from Account Menu; one shared viewport/Expand route. D-246 See all disabled.",
+      "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression",
+      "currentEvidence": "evidence/phase-03/phase03-invite-artwork-regression.log; evidence/phase-03/runtime/invite-artwork/",
+      "visualAcceptance": "Person Add verified; original Clipboard and Recruiter glyphs, raster and device verification pending"
     },
     {
       "phase": "03",
@@ -188,8 +327,12 @@
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "dark_runtime_migrated_verification_partial",
+      "routeContract": "Existing /account/invite from Account Menu; one shared viewport/Expand route. D-246 See all disabled.",
+      "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression",
+      "currentEvidence": "evidence/phase-03/phase03-invite-artwork-regression.log; evidence/phase-03/runtime/invite-artwork/",
+      "visualAcceptance": "pending original SVGs, raster review and device verification"
     },
     {
       "phase": "03",
@@ -201,8 +344,14 @@
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "dark_runtime_migrated_verification_partial",
+      "routeContract": "Pageless AppSheet owned by Invite. Back/barrier dismiss to preserved host; account change removes overlay. D-246 gallery action.",
+      "sourceEvidence": "evidence/phase-03/source-access-2026-12-01.json",
+      "headerEvidence": "evidence/phase-03/achievements-summary-final-regression.log; D-245 Bell disabled; original unread marker integrated; restored artwork regression",
+      "currentEvidence": "evidence/phase-03/invite-qr-scrim-regression.log; evidence/phase-03/runtime/invite-qr-scrim/",
+      "scrimEvidence": "evidence/phase-03/source/invite-qr-scrim-live.txt; evidence/phase-03/invite-qr-scrim-comparison.json",
+      "invalidMediaEvidence": "evidence/phase-03/qr-invalid-payload-regression.log",
+      "visualAcceptance": "pending original SVGs, raster review and device verification"
     },
     {
       "phase": "05",
@@ -212,8 +361,9 @@
       "currentPublicRoute": "/account/security",
       "migration": "replace composition; preserve callers",
       "openItems": [],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark hub and account-backed sections wired; leading SVGs and security destinations pending",
+      "routeContract": "Existing /account/security opens from Settings and Back restores the host's scroll. Sign-in alerts use authenticated save and confirmed readback.",
+      "currentEvidence": "evidence/phase-04/phase04-05-body-regression.log; evidence/phase-05/runtime/phase05-security-body.png"
     },
     {
       "phase": "06",
@@ -225,8 +375,8 @@
       "openItems": [
         "OPEN-19"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "implemented_Android_mock_browser_family_verified_visual_ios_pending",
+      "routeContract": "D-274/D-275: retain /account/linked-accounts caller; chooser/browser/toast are states. Server-bound proof/readback required; Cancel/native Back does not connect. PE-015 owns OS chrome/keyboard."
     },
     {
       "phase": "06",
@@ -238,8 +388,8 @@
       "openItems": [
         "OPEN-19"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "implemented_Android_mock_browser_family_verified_visual_ios_pending",
+      "routeContract": "D-274/D-275: retain /account/linked-accounts caller; chooser/browser/toast are states. Server-bound proof/readback required; Cancel/native Back does not connect. PE-015 owns OS chrome/keyboard."
     },
     {
       "phase": "06",
@@ -251,8 +401,8 @@
       "openItems": [
         "OPEN-19"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "implemented_Android_mock_browser_family_verified_visual_ios_pending",
+      "routeContract": "D-274/D-275: retain /account/linked-accounts caller; chooser/browser/toast are states. Server-bound proof/readback required; Cancel/native Back does not connect. PE-015 owns OS chrome/keyboard."
     },
     {
       "phase": "06",
@@ -264,8 +414,8 @@
       "openItems": [
         "OPEN-19"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "implemented_Android_mock_browser_family_verified_visual_ios_pending",
+      "routeContract": "D-274/D-275: retain /account/linked-accounts caller; chooser/browser/toast are states. Server-bound proof/readback required; Cancel/native Back does not connect. PE-015 owns OS chrome/keyboard."
     },
     {
       "phase": "06",
@@ -277,8 +427,8 @@
       "openItems": [
         "OPEN-19"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "implemented_Android_mock_browser_family_verified_visual_ios_pending",
+      "routeContract": "D-274/D-275: retain /account/linked-accounts caller; chooser/browser/toast are states. Server-bound proof/readback required; Cancel/native Back does not connect. PE-015 owns OS chrome/keyboard."
     },
     {
       "phase": "06",
@@ -290,8 +440,8 @@
       "openItems": [
         "OPEN-19"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "isolated_browser_implemented_native_keyboard_not_exercised",
+      "routeContract": "D-274/D-275: retain /account/linked-accounts caller; chooser/browser/toast are states. Server-bound proof/readback required; Cancel/native Back does not connect. PE-015 owns OS chrome/keyboard."
     },
     {
       "phase": "06",
@@ -299,12 +449,12 @@
       "representation": "Page / frame",
       "family": "legal",
       "currentPublicRoute": "/legal/:doc",
-      "migration": "reuse public legal family; initial tab/caller pending",
+      "migration": "D-273 shared public Legal family implemented; source document/initial tab and caller preserved",
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "dark_migrated_android_full_text_settings_and_menu_verified_final_acceptance_pending",
+      "routeContract": "D-273: /legal/:doc; Settings opens Terms, Menu selects Terms/Privacy, public Authentication entry remains available. In-page tabs reset reader scroll; Back returns to the actual caller and preserves its scroll/session. Native Settings/Menu tested; D-310 separately verifies actual guest Auth Entry Terms/Privacy, same caller/draft/session and source/native Back. Final visual/iOS gates remain open."
     },
     {
       "phase": "06",
@@ -312,12 +462,12 @@
       "representation": "Expand",
       "family": "legal",
       "currentPublicRoute": "/legal/:doc",
-      "migration": "reuse public legal family; initial tab/caller pending",
+      "migration": "D-273 shared public Legal family implemented; source document/initial tab and caller preserved",
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "dark_migrated_android_full_text_settings_and_menu_verified_final_acceptance_pending",
+      "routeContract": "D-273: /legal/:doc; Settings opens Terms, Menu selects Terms/Privacy, public Authentication entry remains available. In-page tabs reset reader scroll; Back returns to the actual caller and preserves its scroll/session. Native Settings/Menu tested; D-310 separately verifies actual guest Auth Entry Terms/Privacy, same caller/draft/session and source/native Back. Final visual/iOS gates remain open."
     },
     {
       "phase": "06",
@@ -325,12 +475,12 @@
       "representation": "Tab state",
       "family": "legal",
       "currentPublicRoute": "/legal/:doc",
-      "migration": "reuse public legal family; initial tab/caller pending",
+      "migration": "D-273 shared public Legal family implemented; source document/initial tab and caller preserved",
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "dark_migrated_android_full_text_settings_and_menu_verified_final_acceptance_pending",
+      "routeContract": "D-273: /legal/:doc; Settings opens Terms, Menu selects Terms/Privacy, public Authentication entry remains available. In-page tabs reset reader scroll; Back returns to the actual caller and preserves its scroll/session. Native Settings/Menu tested; D-310 separately verifies actual guest Auth Entry Terms/Privacy, same caller/draft/session and source/native Back. Final visual/iOS gates remain open."
     },
     {
       "phase": "06",
@@ -338,12 +488,12 @@
       "representation": "Expand",
       "family": "legal",
       "currentPublicRoute": "/legal/:doc",
-      "migration": "reuse public legal family; initial tab/caller pending",
+      "migration": "D-273 shared public Legal family implemented; source document/initial tab and caller preserved",
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "dark_migrated_android_full_text_settings_and_menu_verified_final_acceptance_pending",
+      "routeContract": "D-273: /legal/:doc; Settings opens Terms, Menu selects Terms/Privacy, public Authentication entry remains available. In-page tabs reset reader scroll; Back returns to the actual caller and preserves its scroll/session. Native Settings/Menu tested; D-310 separately verifies actual guest Auth Entry Terms/Privacy, same caller/draft/session and source/native Back. Final visual/iOS gates remain open."
     },
     {
       "phase": "08",
@@ -356,8 +506,8 @@
         "OPEN-03",
         "OPEN-16"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "source_composition_and_widget_fixture_verified; live_coordinator_pending",
+      "routeContract": "D320 intended shared Account/Shop caller return; full source flow not activated"
     },
     {
       "phase": "08",
@@ -370,8 +520,8 @@
         "OPEN-03",
         "OPEN-16"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "source_composition_and_widget_fixture_verified; live_coordinator_pending",
+      "routeContract": "D320 intended shared Account/Shop caller return; full source flow not activated"
     },
     {
       "phase": "08",
@@ -384,8 +534,8 @@
         "OPEN-03",
         "OPEN-16"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "source_composition_and_widget_fixture_verified; document_controller_native_HTTP_bounded; complete_coordinator_pending",
+      "routeContract": "Source arrow remains incomplete until actual complete KYC route is activated; native probe is diagnostic, not router proof"
     },
     {
       "phase": "08",
@@ -412,8 +562,8 @@
         "OPEN-03",
         "OPEN-16"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "source_composition_and_widget_fixture_verified; document_controller_native_HTTP_bounded; complete_coordinator_pending",
+      "routeContract": "Source arrow remains incomplete until actual complete KYC route is activated; native probe is diagnostic, not router proof"
     },
     {
       "phase": "08",
@@ -440,8 +590,8 @@
         "OPEN-03",
         "OPEN-16"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "source_composition_and_widget_fixture_verified; document_controller_native_HTTP_bounded; complete_coordinator_pending",
+      "routeContract": "Source arrow remains incomplete until actual complete KYC route is activated; native probe is diagnostic, not router proof"
     },
     {
       "phase": "08",
@@ -518,84 +668,84 @@
       "nodeId": "23168:227315",
       "representation": "Page / frame",
       "family": "account.addresses",
-      "currentPublicRoute": null,
-      "migration": "new family; Shop enters map directly",
+      "currentPublicRoute": "/account/addresses",
+      "migration": "new family; Shop Add new address enters map directly",
       "openItems": [
         "OPEN-04",
         "OPEN-12"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "partial_runtime_implemented_acceptance_pending",
+      "routeContract": "D-272 actual list/manual review routes; Save returns confirmed typed address, Back discards; Menu/Add remain inactive until working map D-280/D-281: Delivery218188 selects account-owned saved addresses without a map. Only Add218208 opens capability-gated Map; Save returns a selected draft, explicit Continue sends the saved-ID to the authenticated Shop server before Review. Real map/native acceptance remains pending."
     },
     {
       "phase": "07",
       "nodeId": "23168:227330",
       "representation": "Page / frame",
       "family": "account.addresses",
-      "currentPublicRoute": null,
-      "migration": "new family; Shop enters map directly",
+      "currentPublicRoute": "/account/address-map",
+      "migration": "new family; Shop Add new address enters map directly",
       "openItems": [
         "OPEN-04",
         "OPEN-12"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "partial_chrome_and_lookup_orchestration; real renderer/native acceptance pending",
+      "routeContract": "D-277 capability-gated entry; explicit unavailable runtime; authenticated fixture lookup; test renderer proves Confirm/Details typed return, Manual Cancel and renderer/account guards. Menu/Shop remain deferred. D-278/D-279 add scoped foreground location and verified pre-authorized Android acquisition; Manual Save forwarding also passes. Real renderer and public Menu/Shop remain pending. D-280/D-281: Delivery218188 selects account-owned saved addresses without a map. Only Add218208 opens capability-gated Map; Save returns a selected draft, explicit Continue sends the saved-ID to the authenticated Shop server before Review. Real map/native acceptance remains pending. D-282: renderer-ready Details preview and typed editSelection Map mode; Cancel preserves draft, authenticated Confirm replaces draft only, explicit Manual Save forwards one confirmed record. Native renderers retire even offstage on scope/status replacement. Real renderer remains unavailable. D-283 marker shadow paint matches exact source PNG at1x/3x with canonical SVG retained; no real provider/native map acceptance implied."
     },
     {
       "phase": "07",
       "nodeId": "23168:227356",
       "representation": "Page / frame",
       "family": "account.addresses",
-      "currentPublicRoute": null,
-      "migration": "new family; Shop enters map directly",
+      "currentPublicRoute": "/account/address-details?selection=<opaque-id>",
+      "migration": "new family; Shop Add new address enters map directly",
       "openItems": [
         "OPEN-04",
         "OPEN-12"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "partial_runtime_implemented_acceptance_pending",
+      "routeContract": "D-276 account-scoped selection, typed saved address return, Back discards; preview/map and keyboard native/source acceptance open D-280/D-281: Delivery218188 selects account-owned saved addresses without a map. Only Add218208 opens capability-gated Map; Save returns a selected draft, explicit Continue sends the saved-ID to the authenticated Shop server before Review. Real map/native acceptance remains pending. D-282: renderer-ready Details preview and typed editSelection Map mode; Cancel preserves draft, authenticated Confirm replaces draft only, explicit Manual Save forwards one confirmed record. Native renderers retire even offstage on scope/status replacement. Real renderer remains unavailable. D-283 marker shadow paint matches exact source PNG at1x/3x with canonical SVG retained; no real provider/native map acceptance implied."
     },
     {
       "phase": "07",
       "nodeId": "23168:227388",
       "representation": "Page / frame",
       "family": "account.addresses",
-      "currentPublicRoute": null,
-      "migration": "new family; Shop enters map directly",
+      "currentPublicRoute": "/account/address-manual",
+      "migration": "new family; Shop Add new address enters map directly",
       "openItems": [
         "OPEN-04",
         "OPEN-12"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "partial_runtime_implemented_acceptance_pending",
+      "routeContract": "D-272 actual list/manual review routes; Save returns confirmed typed address, Back discards; Menu/Add remain inactive until working map D-280/D-281: Delivery218188 selects account-owned saved addresses without a map. Only Add218208 opens capability-gated Map; Save returns a selected draft, explicit Continue sends the saved-ID to the authenticated Shop server before Review. Real map/native acceptance remains pending."
     },
     {
       "phase": "07",
       "nodeId": "23168:227413",
       "representation": "Keyboard",
       "family": "account.addresses",
-      "currentPublicRoute": null,
-      "migration": "new family; Shop enters map directly",
+      "currentPublicRoute": "/account/address-details?selection=<opaque-id>",
+      "migration": "new family; Shop Add new address enters map directly",
       "openItems": [
         "OPEN-04",
         "OPEN-12"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "partial_runtime_implemented_acceptance_pending",
+      "routeContract": "D-276 account-scoped selection, typed saved address return, Back discards; preview/map and keyboard native/source acceptance open D-280/D-281: Delivery218188 selects account-owned saved addresses without a map. Only Add218208 opens capability-gated Map; Save returns a selected draft, explicit Continue sends the saved-ID to the authenticated Shop server before Review. Real map/native acceptance remains pending. D-282: renderer-ready Details preview and typed editSelection Map mode; Cancel preserves draft, authenticated Confirm replaces draft only, explicit Manual Save forwards one confirmed record. Native renderers retire even offstage on scope/status replacement. Real renderer remains unavailable."
     },
     {
       "phase": "07",
       "nodeId": "23168:227447",
       "representation": "Keyboard",
       "family": "account.addresses",
-      "currentPublicRoute": null,
-      "migration": "new family; Shop enters map directly",
+      "currentPublicRoute": "/account/address-manual",
+      "migration": "new family; Shop Add new address enters map directly",
       "openItems": [
         "OPEN-04",
         "OPEN-12"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "partial_runtime_implemented_acceptance_pending",
+      "routeContract": "D-272 actual list/manual review routes; Save returns confirmed typed address, Back discards; Menu/Add remain inactive until working map D-280/D-281: Delivery218188 selects account-owned saved addresses without a map. Only Add218208 opens capability-gated Map; Save returns a selected draft, explicit Continue sends the saved-ID to the authenticated Shop server before Review. Real map/native acceptance remains pending."
     },
     {
       "phase": "08",
@@ -656,12 +806,10 @@
       "family": "account.settings",
       "currentPublicRoute": "/account/settings",
       "migration": "replace composition; retain callers",
-      "openItems": [
-        "OPEN-17",
-        "OPEN-18"
-      ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "openItems": [],
+      "implementation": "Dark group and action composition wired. Tour replay is active under D-257. Remaining artwork, summaries and visual acceptance are pending.",
+      "routeContract": "Existing /account/settings serves the viewport and Expand representations. D-250 applies to the Log Out CTA. The tour switch updates this account's local allowance without navigation.",
+      "currentEvidence": "evidence/phase-04/phase04-05-body-regression.log; evidence/phase-04/phase04-tour-replay-regression.log; evidence/phase-04/runtime/phase04-settings-footer.png"
     },
     {
       "phase": "04",
@@ -670,38 +818,38 @@
       "family": "account.settings",
       "currentPublicRoute": "/account/settings",
       "migration": "replace composition; retain callers",
-      "openItems": [
-        "OPEN-17",
-        "OPEN-18"
-      ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "openItems": [],
+      "implementation": "Dark viewport, body and tour replay wired. Remaining artwork and preference destinations are pending.",
+      "routeContract": "Existing /account/settings opens from Account Menu. Password & security uses /account/security and Back preserves Settings scroll.",
+      "currentEvidence": "evidence/phase-04/phase04-tour-replay-regression.log; evidence/phase-04/runtime/phase04-settings-tour-row-figma-flutter.png"
     },
     {
       "phase": "04",
       "nodeId": "23168:227803",
       "representation": "Expand",
       "family": "account.sound",
-      "currentPublicRoute": null,
-      "migration": "new preference family; HTML5 effects need contract",
+      "currentPublicRoute": "/account/sound",
+      "migration": "new preference family; device-local volumes and supported HTML5 channels use D-258",
       "openItems": [
         "OPEN-13"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark source composition, five sliders and reset are wired. Additional sound, haptic and voice capability integration is pending.",
+      "routeContract": "Settings opens /account/sound with shared Account motion. Back returns to Settings. Direct-entry Back returns to Settings.",
+      "currentEvidence": "evidence/phase-04/runtime/phase04-sound-expand.png; evidence/phase-04/phase04-sound-native-audio.log"
     },
     {
       "phase": "04",
       "nodeId": "23168:227906",
       "representation": "Page / frame",
       "family": "account.sound",
-      "currentPublicRoute": null,
-      "migration": "new preference family; HTML5 effects need contract",
+      "currentPublicRoute": "/account/sound",
+      "migration": "new preference family; device-local volumes and supported HTML5 channels use D-258",
       "openItems": [
         "OPEN-13"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark source composition and persisted volume controls are wired. Final visual acceptance and remaining controls are pending.",
+      "routeContract": "The actual Settings Sound row opens /account/sound and Back restores its caller.",
+      "currentEvidence": "evidence/phase-04/runtime/phase04-sound-viewport.png; evidence/phase-04/phase04-sound-final-regression.log"
     },
     {
       "phase": "09",
@@ -760,117 +908,124 @@
       "nodeId": "23168:228259",
       "representation": "Expand",
       "family": "account.devices",
-      "currentPublicRoute": "/account/other-devices",
-      "migration": "replace legacy sheet with page and child sign-out sheet",
+      "currentPublicRoute": "/account/devices",
+      "migration": "show server sessions; retain legacy all-other-devices confirmation",
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark scroll body live; leading SVGs and auxiliary actions pending",
+      "routeContract": "The same page owns the viewport and lower scroll content.",
+      "currentEvidence": "evidence/phase-05/runtime/phase05-devices-scrolled.png"
     },
     {
       "phase": "05",
       "nodeId": "23168:228297",
       "representation": "Page / frame",
       "family": "account.devices",
-      "currentPublicRoute": "/account/other-devices",
+      "currentPublicRoute": "/account/devices",
       "migration": "replace legacy sheet with page and child sign-out sheet",
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark viewport and server-confirmed mock operations wired",
+      "routeContract": "Settings and Security open Devices. Back restores the host. The current row opens shared Log Out under D-252.",
+      "currentEvidence": "evidence/phase-05/phase04-05-language-devices-regression.log"
     },
     {
       "phase": "05",
       "nodeId": "23168:228335",
       "representation": "Modal / Sheet",
       "family": "account.devices",
-      "currentPublicRoute": "/account/other-devices",
-      "migration": "replace legacy sheet with page and child sign-out sheet",
+      "currentPublicRoute": "/account/devices",
+      "migration": "transient confirmation with one server-issued session ID",
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark sheet wired; Cancel, Retry and mock confirmation verified",
+      "routeContract": "One active other-session row opens the transient sheet on its existing Devices host.",
+      "currentEvidence": "evidence/phase-05/runtime/phase05-devices-sign-out-session.png"
     },
     {
       "phase": "05",
       "nodeId": "23168:228387",
       "representation": "Page / frame",
       "family": "account.two-step",
-      "currentPublicRoute": null,
+      "currentPublicRoute": "/account/two-step",
       "migration": "new family; independent from account password",
       "openItems": [
         "OPEN-19"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark page live with mock account status and D-254 Off state; artwork and setup pending",
+      "routeContract": "Both Settings and Security reach the page. Confirmed Turn off retains the page.",
+      "currentEvidence": "evidence/phase-05/runtime/phase05-two-step.png"
     },
     {
       "phase": "05",
       "nodeId": "23168:228419",
       "representation": "Modal / Sheet",
       "family": "account.two-step",
-      "currentPublicRoute": null,
+      "currentPublicRoute": "/account/two-step",
       "migration": "new family; independent from account password",
       "openItems": [
         "OPEN-19"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark confirmation and scoped mock operation verified",
+      "routeContract": "Transient source sheet on the existing Two-step host; D-254 keeps Off on that host.",
+      "currentEvidence": "evidence/phase-05/runtime/phase05-two-step-turn-off.png"
     },
     {
       "phase": "05",
       "nodeId": "23168:228464",
       "representation": "Modal / Sheet",
       "family": "account.two-step",
-      "currentPublicRoute": null,
+      "currentPublicRoute": "/account/two-step",
       "migration": "new family; independent from account password",
       "openItems": [
         "OPEN-19"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Current password sheet and Cancel live; D-254 defers continuation",
+      "routeContract": "Transient password sheet independent of account-password recovery.",
+      "currentEvidence": "evidence/phase-05/runtime/phase05-two-step-password.png"
     },
     {
       "phase": "05",
       "nodeId": "23168:228515",
       "representation": "Keyboard",
       "family": "account.two-step",
-      "currentPublicRoute": null,
+      "currentPublicRoute": "/account/two-step",
       "migration": "new family; independent from account password",
       "openItems": [
         "OPEN-19"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Simulated keyboard geometry and masked draft verified; native acceptance open",
+      "routeContract": "Focused form follows view insets in the same transient sheet.",
+      "currentEvidence": "evidence/phase-05/runtime/phase05-two-step-password-keyboard.png"
     },
     {
       "phase": "06",
       "nodeId": "23168:228568",
       "representation": "Expand",
       "family": "account.privacy",
-      "currentPublicRoute": null,
+      "currentPublicRoute": "/account/privacy",
       "migration": "new shared-caller family with Points & level sheet",
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark Privacy actual route/server changes verified; Android HTTP Sheet/Cancel/Retry/toggle/account isolation passed; final visual/iOS pending",
+      "routeContract": "D-270: Profile and Settings push the same family; Back restores caller. Points sheet draft Save requires server readback; Cancel/Back discard. No separate modal URI."
     },
     {
       "phase": "06",
       "nodeId": "23168:228612",
       "representation": "Page / frame",
       "family": "account.privacy",
-      "currentPublicRoute": null,
+      "currentPublicRoute": "/account/privacy",
       "migration": "new shared-caller family with Points & level sheet",
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark Privacy actual route/server changes verified; Android HTTP Sheet/Cancel/Retry/toggle/account isolation passed; final visual/iOS pending",
+      "routeContract": "D-270: Profile and Settings push the same family; Back restores caller. Points sheet draft Save requires server readback; Cancel/Back discard. No separate modal URI."
     },
     {
       "phase": "06",
@@ -882,8 +1037,8 @@
       "openItems": [
         "OPEN-08"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark Privacy actual route/server changes verified; Android HTTP Sheet/Cancel/Retry/toggle/account isolation passed; final visual/iOS pending",
+      "routeContract": "D-270: Profile and Settings push the same family; Back restores caller. Points sheet draft Save requires server readback; Cancel/Back discard. No separate modal URI."
     },
     {
       "phase": "09",
@@ -1053,27 +1208,31 @@
       "nodeId": "23168:229424",
       "representation": "Page / frame",
       "family": "account.appearance",
-      "currentPublicRoute": null,
+      "currentPublicRoute": "/account/appearance",
       "migration": "new Dark reference; Light activation deferred",
       "openItems": [
-        "D-231"
+        "D-231",
+        "D-253"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark page, stored motion preference and Home balance visibility are live. Original artwork and theme release remain pending.",
+      "routeContract": "Settings opens Appearance. D-253 keeps Text size on Default. D-259 applies stored balance visibility to Home.",
+      "currentEvidence": "evidence/phase-04/runtime/phase04-appearance-balance-hidden.png; evidence/phase-04/phase04-sound-balance-regression.log"
     },
     {
       "phase": "04",
       "nodeId": "23168:229452",
       "representation": "Page / frame",
       "family": "account.language",
-      "currentPublicRoute": null,
+      "currentPublicRoute": "/account/language",
       "migration": "new preference route; release activation policy retained",
       "openItems": [
         "D-206",
-        "D-207"
+        "D-207",
+        "D-251"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "Dark Language route and isolated selection frame wired; globe SVG pending",
+      "routeContract": "The Settings Language row opens the page. Back restores Settings. D-251 keeps product locale English.",
+      "currentEvidence": "evidence/phase-04/runtime/phase04-language-switch-test-frame.png"
     },
     {
       "phase": "08",
@@ -1284,5 +1443,1119 @@
     "report": "settings-phase-01-report.md",
     "result": "PASS",
     "phase": "01"
+  },
+  "legalPhase06": {
+    "decision": "D-273",
+    "status": "ANDROID_FULL_TEXT_AND_BOTH_ACCOUNT_CALLERS_VERIFIED_VISUAL_IOS_PENDING",
+    "route": "/legal/:doc",
+    "sourceFrames": [
+      "23168:226457",
+      "23168:226598",
+      "23168:226739",
+      "23168:226869"
+    ],
+    "layer2Shared": [
+      "ProfileBackBar",
+      "ProfilePageHeading",
+      "AccountSourceArtwork",
+      "accountInstanceIdentity"
+    ],
+    "layer2Legal": [
+      "SourceLegalTabs",
+      "SourceLegalDocument"
+    ],
+    "layer3": [
+      "SourceLegalReader",
+      "localized legalCopy projection"
+    ],
+    "newPublicDsWidgets": 0,
+    "sourceArtworkAdded": 2,
+    "copySectionsVerified": 17,
+    "contract": "docs/design-system/contracts/settings_legal_instances.md",
+    "evidence": [
+      "evidence/phase-06/phase06-legal-comparisons.json",
+      "evidence/phase-06/phase06-legal-copy-comparison.json",
+      "evidence/phase-06/phase06-legal-regression.log",
+      "evidence/phase-06/phase06-legal-native.log",
+      "evidence/phase-06/phase06-legal-native-driver.json",
+      "evidence/phase-06/phase06-legal-native-verdict.json"
+    ],
+    "behavior": "Settings and Account matching initial tabs; Authentication public route; contents jumps; tab fade/indicator; Back restores caller/scroll without session mutation",
+    "remaining": "Final raster/font acceptance and iOS execution; overall Phase06 also requires Linked Accounts and outstanding Privacy acceptance"
+  },
+  "linkedPhase06": {
+    "decision": "D-274/D-275/PE-015",
+    "route": "/account/linked-accounts",
+    "status": "ANDROID_MOCK_BROWSER_APPROVE_CANCEL_BACK_VERIFIED_VISUAL_IOS_PENDING",
+    "implemented": [
+      "source connected cards",
+      "service draft selection",
+      "explicit scoped disconnect and strict server readback",
+      "failure/lost-response Retry",
+      "busy and stale-account guards",
+      "isolated native browser adapter",
+      "authenticated operation/proof handshake",
+      "real-HTTP explicit mock consent and idempotent recovery",
+      "source linked toast"
+    ],
+    "layer2": [
+      "SettingsLinkedCard",
+      "LinkedServiceChoice",
+      "AccountSheetSurface linkAccount/disconnectAccount usages",
+      "shared Back and heading"
+    ],
+    "layer3": [
+      "AccountLinkedScreen/Sheet",
+      "AccountLinkedActions",
+      "LinkedAccountService validation",
+      "HttpDevAccountLinkAuthorization",
+      "scoped server-confirmed success toast"
+    ],
+    "newPublicDsWidgets": 0,
+    "artworkAdded": 4,
+    "retainedOriginalArtworkTotal": 126,
+    "contract": "docs/design-system/contracts/settings_linked_instances.md",
+    "evidence": [
+      "evidence/phase-06/phase06-link-auth-regression.log",
+      "evidence/phase-06/phase06-link-auth-root-tests.log",
+      "evidence/phase-06/phase06-linked-comparisons.json",
+      "evidence/phase-06/phase06-link-auth-native-verdict.json",
+      "evidence/phase-06/phase06-link-browser-verdict.json"
+    ],
+    "remaining": [
+      "iOS execution",
+      "final raster acceptance",
+      "production BFF actual provider callback/exchange/revocation"
+    ],
+    "capability": "Development fake operation/proof/readback/toast and three actual Android Custom Tab mock flows verified after visible accountless Chrome setup. Production provider integration remains backend-owned/unavailable; iOS and final visuals remain pending.",
+    "authorizationContract": "settings-phase-06-linked-authorization-contract.md"
+  },
+  "shopDeliveryHost": {
+    "nodeId": "23168:218188",
+    "triggerNodeId": "23168:218208",
+    "flow": "23168:238234",
+    "route": "/shop/physical/address (also server-selected start step)",
+    "decision": "D-281",
+    "implementation": "SOURCE_HOST_AND_SAVED_SELECTION_IMPLEMENTED",
+    "phaseGate": "IN_PROGRESS",
+    "sourceIncludedIn89FrameInventory": false,
+    "contract": "settings-phase-07-shop-address-contract.md",
+    "evidence": [
+      "evidence/phase-07/phase07-delivery-regression.log",
+      "evidence/phase-07/phase07-delivery-comparisons.json"
+    ],
+    "remaining": "Real renderer/Add capability, Other recipient contract, native map/iOS and raster acceptance"
+  },
+  "addressEditMode": {
+    "decision": "D-282",
+    "route": "/account/address-map?editSelection=<account-selection-id>",
+    "result": "AddressMapEditedSelection draft or AddressMapManualSave confirmed record",
+    "cancel": "null preserves original Details draft",
+    "source": "23168:227369",
+    "phaseGate": "IN_PROGRESS"
+  },
+  "perGameAudio": {
+    "decision": "D-284",
+    "host": "/account/sound",
+    "sourceEntry": "23168:227896",
+    "surface": "provisional AppSheet, no fabricated Figma frame ID",
+    "cancel": "discard draft",
+    "save": "confirmed local write before applying effective gain",
+    "scope": "device-local game ID; account retirement prevents stale editor use",
+    "phaseGate": "IN_PROGRESS"
+  },
+  "addressMapProjection": {
+    "decision": "D-287",
+    "hosts": [
+      "/account/address-map",
+      "/account/address-details"
+    ],
+    "geometry": "Measured ground anchor, full-bleed under chrome, independent preview, geographic Me",
+    "location": "Explicit point only; background/account clearing and late-reply epoch",
+    "evidence": "evidence/phase-07/phase07-projection-native-verdict.json",
+    "phaseGate": "IN_PROGRESS"
+  },
+  "addressBackendRaster": {
+    "decision": "D-288",
+    "hosts": [
+      "/account",
+      "/account/addresses",
+      "/account/address-map",
+      "/account/address-details"
+    ],
+    "activation": "Supported authenticated backend capability plus lookup; default unavailable",
+    "behavior": "Same-account readback keeps factory; rotation retains camera/form and typed Save/Cancel; 403/410 refresh retires binding",
+    "evidence": "evidence/phase-07/phase07-backend-raster-final-regression.log",
+    "nativeEvidence": "evidence/phase-07/phase07-backend-raster-native-verdict.json",
+    "phaseGate": "IN_PROGRESS",
+    "nativeScope": "Actual Menu/Add/Map/Details/rotation/Save/return with authenticated diagnostic tiles; no real provider/OS permissions/iOS"
+  },
+  "addressApproximateLocation": {
+    "decisions": [
+      "D-289",
+      "D-290"
+    ],
+    "host": "/account/address-map",
+    "nativeScope": "API36 real OS acquisition with Coarse granted/Fine denied, no permission UI",
+    "providerEligibility": "OS-authorized GPS/network/fused; coarse output controlled by platform",
+    "nativeEvidence": "evidence/phase-07/phase07-location-coarse-native-verdict.json",
+    "beforeFix": "native unavailable retained in before-provider-fix log",
+    "phaseGate": "IN_PROGRESS"
+  },
+  "shopDeliveryNativeMap": {
+    "host": "/shop/physical/address",
+    "flow": "23168:238234",
+    "evidence": "evidence/phase-07/phase07-shop-map-native-verdict.json",
+    "behavior": "Actual Add→Map, Cancel retains Delivery, confirmed Save selects draft, explicit Continue resolves ID to Review; balance/account/scope unchanged",
+    "providerScope": "Explicit authenticated BFF geometry grid, not real provider tiles",
+    "kycScope": "Existing authenticated mock precondition only; no Phase08",
+    "phaseGate": "IN_PROGRESS"
+  },
+  "addressServicesOffNative": {
+    "decision": "D-291",
+    "hosts": [
+      "/account/address-map",
+      "/account/address-manual",
+      "/account/addresses"
+    ],
+    "evidence": "evidence/phase-07/phase07-location-off-state-verdict.json",
+    "behavior": "Actual native servicesDisabled after My location/Retry; no Confirm/Me; Manual Save returns server record without coordinates to original caller",
+    "osScope": "Owned emulator Location OFF fixture, original switch/grants/flags/APK restored; no permission action",
+    "phaseGate": "IN_PROGRESS"
+  },
+  "deviceInactivityEditor": {
+    "decision": "D-292",
+    "host": "/account/devices",
+    "modalScope": "account.devices.inactivity",
+    "trigger": "Supported writable server month_options_v1 capability",
+    "cancel": "Discard draft, restore Devices and scroll",
+    "save": "Authenticated setDeviceInactivity assignment and matching readback; retain failed draft with Retry",
+    "source": "23168:228288 row only; selector provisional R-125 with null source node",
+    "evidence": "evidence/phase-05/phase05-inactivity-native-verdict.json",
+    "backendBoundary": "No client calendar-expiry/session-termination implementation",
+    "phaseGate": "IN_PROGRESS"
+  },
+  "addressKeyboardVerification": {
+    "decision": "D-293",
+    "details": "Actual Add/Map/Confirm/Details keyboard postal scroll/Save confirmed through HTTP and source caller",
+    "manual": "Actual repeated Addresses/Add/Map/Manual entry after Details Save; all fields reached with real IME, explicit Save/readback and return to Addresses; earlier direct-route diagnostic is superseded",
+    "sourceNodes": [
+      "23168:227413",
+      "23168:227447"
+    ],
+    "account": "Session, identity and scope retained; no OS location request",
+    "gate": "IN_PROGRESS"
+  },
+  "locationDenialAndroidVerification": {
+    "decision": "D-294",
+    "entry": "Typed Map route over Addresses; this scenario does not re-certify Add/Menu activation",
+    "interaction": "Actual My location native Deny, source Retry and second native Deny",
+    "result": "Actual Manual button/fields/Save, cookie-authenticated HTTP readback and typed return through Map to Addresses with account/session/scope retained",
+    "diagnosticTiles": "Trusted test grid, no provider acceptance",
+    "permission": "Coarse/Fine remain false during both denials; actual USER_SET/USER_FIXED observed; original grants/flags restored",
+    "gate": "IN_PROGRESS"
+  },
+  "approximateLocationAndroidVerification": {
+    "decisions": [
+      "D-295",
+      "D-297",
+      "D-298"
+    ],
+    "entry": "Typed Map route over Addresses; does not recertify Menu/Add entry",
+    "permission": "Observed Approximate radio checked then While using;7 Coarse-only/Fine-false samples and actual native Me",
+    "address": "Actual search/select existing authenticated server result, Confirm/Details Save/readback and typed return",
+    "coordinateAuthority": "Saved coordinate belongs to selected server result, not invented reverse lookup of native Me",
+    "scope": "Account/session unchanged; public OS GPS fixture, no physical/personal point",
+    "gate": "IN_PROGRESS"
+  },
+  "pendingPermissionTaskVerification": {
+    "decision": "D-299",
+    "action": "Observe original native permission task, Home, focus same task, verify foreground and acknowledge current nonce in real private PathProvider cache",
+    "required": "Real paused event; scoped acknowledgement; terminal cancelled result; exact grants/flags/normal APK restoration",
+    "noFlutterResumedClaim": true,
+    "noNewMainActivity": true,
+    "noPermissionChoice": true,
+    "controlCode": "Integration test only; empty marker deleted on teardown"
+  },
+  "linkedBrowserAndroidVerification": {
+    "decision": "D-300 / D-275 / PE-015",
+    "status": "ANDROID_MOCK_BROWSER_APPROVE_CANCEL_BACK_VERIFIED_VISUAL_IOS_PENDING",
+    "evidence": "evidence/phase-06/phase06-link-browser-verdict.json",
+    "hostDriver": "tool/settings/run_phase06_link_browser_test.ps1",
+    "scenarios": [
+      "actual mock page approval and server proof/readback/source toast",
+      "actual mock page Cancel without linking",
+      "native Back closes browser without linking"
+    ],
+    "nativeTabShownAndContentObserved": true,
+    "outOfBrowserApprovalClientUsed": false,
+    "appSessionPreserved": true,
+    "ordinaryApkRestored": true,
+    "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+    "browserFirstRunPrerequisite": "RESOLVED_ON_OWNED_API36_EMULATOR_BY_VISIBLE_ACCOUNTLESS_SETUP",
+    "externalProviderAuthenticated": false,
+    "iosVerified": false,
+    "finalVisualAccepted": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "locationRevocationAndroidVerification": {
+    "decision": "D-301",
+    "status": "ACTUAL_ANDROID_SETTINGS_REVOCATION_AND_SAME_APK_RELAUNCH_VERIFIED",
+    "contract": "settings-phase-07-location-contract.md",
+    "evidence": "evidence/phase-07/phase07-permission-revocation-verdict.json",
+    "beforeStagePassingTest": false,
+    "afterStagePassingScenarios": 1,
+    "nativeMeThenOsPidTermination": true,
+    "sameTestApkAndCacheContinuation": true,
+    "freshMapNoMeAndDeniedExplicitAccess": true,
+    "manualHttpSaveReadbackAndFreshCaller": true,
+    "ordinaryApkAndOriginalPermissionFlagsRestored": true,
+    "productionSessionDraftRestorationCertified": false,
+    "providerDataCertified": false,
+    "olderAndroidVerified": false,
+    "iosVerified": false,
+    "finalVisualAccepted": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "legacyLocationAndroidVerification": {
+    "decision": "D-302/D-303/D-304",
+    "status": "ANDROID9_ACQUISITION_AND_DENIAL_MANUAL_VERIFIED_OTHER_LEGACY_GATES_OPEN",
+    "evidence": "evidence/phase-07/phase07-location-api28-native-verdict.json",
+    "regression": "evidence/phase-07/phase07-location-metadata-native-verdict.json",
+    "helper": "tool/settings/location_permission_snapshot.ps1",
+    "actualApi": 28,
+    "androidRelease": "9",
+    "nativeScenarios": 2,
+    "parserGuards": 6,
+    "expectedApiMismatchRejected": true,
+    "originalPermissionsFlagsAndApkRestored": true,
+    "legacyPermissionUiVerified": false,
+    "mapShopUiOnApi28Verified": false,
+    "api26Verified": false,
+    "iosVerified": false,
+    "providerDataCertified": false,
+    "phaseGate": "IN_PROGRESS",
+    "nativeScenarioScope": "API28 acquisition plus API28 denial/Manual; modern regression recorded separately",
+    "legacyDenialUiVerified": true,
+    "mapDenialManualUiOnApi28Verified": true,
+    "currentDenialEvidence": "evidence/phase-07/phase07-denial-api28-verdict.json",
+    "currentAcquisitionEvidence": "evidence/phase-07/phase07-acquisition-api28-retained-native-verdict.json"
+  },
+  "otherRecipientSourceRecheck": {
+    "source": "23168:218188/218202",
+    "evidence": "evidence/phase-07/source/delivery-recipient-recheck-2026-12-03.json",
+    "decision": "D-281",
+    "request": "R-126",
+    "status": "explicitly deferred; supplied frame has no continuation; no whole-file absence claim",
+    "productCodeChanged": false
+  },
+  "legacyDenialAndCleanupVerification": {
+    "decisions": [
+      "D-303",
+      "D-304"
+    ],
+    "status": "API28_TWO_NATIVE_DENIALS_MANUAL_HTTP_AND_EXPLICIT_CLEANUP_VERIFIED",
+    "legacyDenialEvidence": "evidence/phase-07/phase07-denial-api28-verdict.json",
+    "modernRegression": "evidence/phase-07/phase07-denial-api36-retained-verdict.json",
+    "retainedLegacyAcquisition": "evidence/phase-07/phase07-acquisition-api28-retained-native-verdict.json",
+    "currentNativeScenarios": 3,
+    "observedApi28DenyChoices": 2,
+    "secondDontAskAgainChecked": false,
+    "api28UserFixedClaimed": false,
+    "automaticFrameworkUninstall": false,
+    "beforeAfterDisposableGuardsVerified": true,
+    "controlledDisposalGuardCases": 5,
+    "legacyPackageReset": true,
+    "originalGrantsFlagsAndApksRestored": true,
+    "sourceVisualAccepted": false,
+    "realProviderDataCertified": false,
+    "legacyAllowVerified": false,
+    "legacyRevocationVerified": false,
+    "legacyServicesOffVerified": false,
+    "api26Verified": false,
+    "iosVerified": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "legalNativeCallerVerification": {
+    "date": "2026-12-03T17:20:35.2824378Z",
+    "status": "ANDROID_LEGAL_EXTENDED_CALLERS_AND_CAPTURE_VERIFIED",
+    "decision": "D-273",
+    "nativeScenarioCount": 1,
+    "driverHarnessCount": 2,
+    "verdict": "evidence/phase-06/phase06-legal-native-verdict.json",
+    "preAuthNativeEntryVerified": false,
+    "sourceVisualAccepted": false,
+    "iosVerified": false,
+    "runtimeChanged": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "deviceQrSourceReview": {
+    "request": "R-127",
+    "status": "SOURCE_CARD_PRESENT_CONTINUATION_UNPROVIDED",
+    "figmaAccess": "read-only",
+    "inspectedNodes": [
+      "23168:228259",
+      "23168:228297",
+      "23168:228267"
+    ],
+    "receipt": "evidence/phase-05/source/phase05-devices-qr-reactions-2026-12-03.json",
+    "wholeFileAbsenceClaimed": false,
+    "scannerImplemented": false,
+    "authenticationProtocolInvented": false,
+    "sourceCardPreserved": true,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "legacyInviteGalleryVerification": {
+    "decisions": [
+      "D-246",
+      "D-305",
+      "D-306"
+    ],
+    "platformException": "PE-009",
+    "status": "ACTUAL_API28_DENY_RETRY_ALLOW_EXACT_SERVER_PNG_AND_CLEANUP_VERIFIED",
+    "runId": "931d3d8153c7492a934d3fc8b8b10c5c",
+    "verdict": "evidence/phase-03/phase03-legacy-gallery-verdict.json",
+    "scenarios": 1,
+    "nativeChoices": 2,
+    "opensWithoutPrompt": true,
+    "denialCreatesNoImage": true,
+    "savedPngMatchesAuthenticatedServer": true,
+    "ownMediaAndPermissionStateRestored": true,
+    "ordinaryApkRestored": true,
+    "runtimeChanged": false,
+    "cameraQrDecodeVerified": false,
+    "api26Executed": false,
+    "iosVerified": false,
+    "finalSourceAccepted": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "inviteQrReadabilityVerification": {
+    "date": "2026-12-04T07:46:38.2103358Z",
+    "status": "INDEPENDENT_SOFTWARE_QR_READABILITY_VERIFIED",
+    "decoder": "zxing2 0.2.4",
+    "scope": "test/tool only; no runtime imports",
+    "authenticatedHttpAccounts": 2,
+    "accountLinkAndCodeEqualityVerified": true,
+    "unauthenticatedReadStatus": 401,
+    "renderedSamples": 8,
+    "representations": [
+      "402px viewport",
+      "402px expanded",
+      "320px EN2x",
+      "320px RTL2x plumbing"
+    ],
+    "renderedUsages": [
+      "card178px",
+      "sheet238px"
+    ],
+    "capturePixelRatio": 1,
+    "nativeGalleryPngDecoded": true,
+    "nativeExpectedLinkArgumentSupplied": false,
+    "cameraExecutionVerified": false,
+    "iosVerified": false,
+    "productRuntimeChanged": false,
+    "sourceVisualAccepted": false,
+    "focusedTestsPassed": 13,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-03/phase03-independent-qr-focused-tests.log",
+      "evidence/phase-03/phase03-independent-qr-http.json",
+      "evidence/phase-03/phase03-independent-qr-native-export.json",
+      "evidence/phase-03/phase03-independent-qr-dependency-check.json"
+    ]
+  },
+  "phase02NativeWebViewVerification": {
+    "decision": "D-307",
+    "status": "ACTUAL_ANDROID_API28_STAGE_COOKIE_LOCALSTORAGE_CLEANUP_VERIFIED",
+    "runId": "cc372a85ed184ac1bb62711c13874f13",
+    "device": "emulator-5556",
+    "api": 28,
+    "webViewProvider": "com.android.chrome 69.0.3497.100",
+    "nativeScenarios": 1,
+    "stageLoads": 3,
+    "seedReadBack": true,
+    "negativeControlBothStoresRetained": true,
+    "bothStoresAbsentAfterAdapter": true,
+    "deletionProvenBeforeFixtureReset": true,
+    "originalApkAndPermissionsRestored": true,
+    "dataPreservationGuardCases": 8,
+    "storesTested": [
+      "cookie",
+      "localStorage"
+    ],
+    "accountSwitcherUiVerified": false,
+    "jsonCredentialAdoptionVerified": false,
+    "processRestartRecoveryImplemented": false,
+    "processRestartRecoveryVerified": false,
+    "iosVerified": false,
+    "visualAccepted": false,
+    "productRuntimeChanged": false,
+    "phaseStatus": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+    "evidence": [
+      "evidence/phase-02/phase02-native-cleanup-execution.json",
+      "evidence/phase-02/phase02-native-cleanup-verdict.json",
+      "evidence/phase-02/phase02-native-cleanup-guard-checks.json"
+    ],
+    "recoveryImplementationSupersededBy": "D-311: durable implementation and actual API36 process-kill/relaunch verified; production cookie persistence/ACK-write window/iOS remain separate"
+  },
+  "legacyLocationAllowVerification": {
+    "decision": "D-308",
+    "date": "2026-12-04",
+    "status": "ACTUAL_API28_ALLOW_ME_SERVER_SEARCH_DETAILS_SAVE_CALLER_VERIFIED",
+    "runId": "4f2b75fb86424040a7901673c7cbf2ab",
+    "device": "emulator-5556",
+    "api": 28,
+    "nativeScenarios": 1,
+    "observedNativeAllow": true,
+    "permissionPregrantUsed": false,
+    "nativeMeVerified": true,
+    "serverSelectedAddressSaveReadBack": true,
+    "callerAndSessionPreserved": true,
+    "originalApkAndPermissionsRestored": true,
+    "dataAndPermissionGuardCases": 13,
+    "nativePointReverseGeocoded": false,
+    "providerVerified": false,
+    "legacyRevocationVerified": false,
+    "legacyServicesOffVerified": false,
+    "api26Verified": false,
+    "iosVerified": false,
+    "visualAccepted": false,
+    "productRuntimeChanged": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-07/phase07-legacy-allow-native.log",
+      "evidence/phase-07/phase07-legacy-allow-observer.json",
+      "evidence/phase-07/phase07-legacy-allow-verdict.json",
+      "evidence/phase-07/phase07-legacy-allow-allow.png",
+      "evidence/phase-07/phase07-legacy-allow-guards.json"
+    ]
+  },
+  "addressFieldSourceStateVerification": {
+    "decision": "D-309",
+    "date": "2026-12-04",
+    "status": "SOURCE_FIELD_STATE_CENTERED_PAINT_AND_ANDROID_KEYBOARD_VERIFIED",
+    "layer": "feature-owned AddressInputField; existing tokens only",
+    "corrects": "D-293 global Outline/Base interpretation; inside-stroke paint; Written using placeholder typography",
+    "sourceFrames": [
+      "23168:227388",
+      "23168:227447",
+      "23168:227356",
+      "23168:227413"
+    ],
+    "default": {
+      "fontStyle": "English/Muted/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Outline/Variant",
+      "weight": 400,
+      "width": 1.5
+    },
+    "focusedEmpty": {
+      "fontStyle": "English/Muted/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Outline/Base",
+      "weight": 400,
+      "width": 2
+    },
+    "written": {
+      "fontStyle": "English/Baseline/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Outline/Base",
+      "weight": 600,
+      "width": 1.5
+    },
+    "focusedWritten": {
+      "fontStyle": "English/Baseline/Body-Large",
+      "alignment": "CENTER",
+      "stroke": "Palette/Primary",
+      "weight": 600,
+      "width": 1.5
+    },
+    "sourceStateCaptures": 5,
+    "pageComparisons": 2,
+    "focusedRouteAndPaintTests": 90,
+    "nativeKeyboardScenarios": 1,
+    "nativeCaptures": 4,
+    "nativeSaveAndCallerReadBackVerified": true,
+    "fontAssetsChanged": false,
+    "newTokens": 0,
+    "newPublicDsWidgets": 0,
+    "providerVerified": false,
+    "iosVerified": false,
+    "sourceRasterResidualAccepted": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-07/source/address-fields-2026-12-04-border-bindings.json",
+      "evidence/phase-07/source/address-fields-2026-12-04-variants.json",
+      "evidence/phase-07/phase07-address-stroke-final-focused-tests.log",
+      "evidence/phase-07/phase07-address-stroke-comparisons.json",
+      "evidence/phase-07/phase07-address-stroke-native-verdict.json"
+    ],
+    "completeRootTests": 1839,
+    "rootExistingSkips": 10,
+    "completeDsTests": 625,
+    "completeViewerTests": 38,
+    "currentOrdinaryApkSha256": "6ce64a2bd34d82c818f2d98b903f867362de871e7bb673a0d08c48ddbfd7e431"
+  },
+  "legalPreAuthNativeVerification": {
+    "decision": "D-310",
+    "date": "2026-12-04",
+    "status": "ACTUAL_ANDROID_PREAUTH_LEGAL_LINKS_CALLER_DRAFT_GUEST_AND_NATIVE_BACK_VERIFIED",
+    "runId": "5f2a07621ae44cf783079537d9860d6d",
+    "device": "emulator-5554",
+    "api": 36,
+    "nativeScenarios": 1,
+    "execution": "flutter test --no-uninstall with nonce-owned image export",
+    "actualAuthEntryLinksVerified": true,
+    "termsAndPrivacyInitialDocumentsVerified": true,
+    "contentsNavigationVerified": true,
+    "termsSourceBackVerified": true,
+    "privacyNativeBackVerified": true,
+    "callerAndEditorRetained": true,
+    "draftAndAuthStateUnchanged": true,
+    "guestScopeUnchanged": true,
+    "noSessionCookiesCreated": true,
+    "authenticationSubmitted": false,
+    "nativePngCaptures": 3,
+    "nativePngCapturesInspected": 3,
+    "exportGuards": 5,
+    "ownedTemporaryCaptureCacheRemoved": true,
+    "ordinaryApkAndPermissionsRestored": true,
+    "productRuntimeChanged": false,
+    "sourceVisualAccepted": false,
+    "iosVerified": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-06/phase06-legal-preauth-native.log",
+      "evidence/phase-06/phase06-legal-preauth-observer.json",
+      "evidence/phase-06/phase06-legal-preauth-driver.json",
+      "evidence/phase-06/phase06-legal-preauth-verdict.json",
+      "evidence/phase-06/phase06-legal-preauth-export-guards.json"
+    ]
+  },
+  "durableConfirmedLogoutRecovery": {
+    "decision": "D-311",
+    "date": "2026-12-04",
+    "status": "DURABLE_DEV_LOGOUT_FILE_REOPEN_STARTUP_RETRY_AND_NEWER_CANDIDATE_GUARDS_VERIFIED",
+    "implementationBoundary": "existing temporary development backend; no production auth/financial protocol",
+    "durableReceiptImplemented": true,
+    "startupRecoveryGateImplemented": true,
+    "actualFileStoreReopenVerified": true,
+    "repeatedServerLogoutOnRetry": false,
+    "financialReferencesSeparateFromCache": true,
+    "newerUnpublishedSameUserCandidatePreserved": true,
+    "corruptRecordBlocksStartup": true,
+    "explicitRetryOnly": true,
+    "lifecycleTests": 10,
+    "focusedRegressionTests": 66,
+    "rootTests": 1852,
+    "rootExistingSkips": 10,
+    "dsTests": 625,
+    "viewerTests": 38,
+    "analysesClean": true,
+    "formattedSourceFiles": 1113,
+    "formatChanges": 0,
+    "architecturePassed": true,
+    "generatedAgentCheck": 36,
+    "provisionalVisualRequest": "R-128",
+    "diagnosticCapturesInspected": 4,
+    "nativeProcessDeathReceiptReplayVerified": true,
+    "backendAckToLocalWriteGapResolved": false,
+    "actualSwitchUiNativeAdoptionVerified": false,
+    "iosVerified": false,
+    "sourceVisualAccepted": false,
+    "phaseStatus": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+    "currentOrdinaryApkSha256": "d50a1144a71e180fd540d4decf030e9dc5c30d65648f97429f5a0e062d3f0869",
+    "evidence": [
+      "evidence/phase-02/phase02-durable-logout-coverage.json",
+      "evidence/phase-02/phase02-durable-logout-final-focused-tests.log",
+      "evidence/phase-02/phase02-durable-logout-final-root-tests.log",
+      "evidence/phase-02/phase02-durable-logout-ordinary-apk.json"
+    ],
+    "nativeEvidence": "evidence/phase-02/phase02-logout-restart-verdict.json"
+  },
+  "confirmedLogoutNativeProcessVerification": {
+    "decision": "D-311",
+    "date": "2026-12-04",
+    "status": "ACTUAL_API36_TWO_PROCESS_CONFIRMED_LOGOUT_REPLAY_AND_STARTUP_RETRY_VERIFIED",
+    "run": "2a60e553d1cb44949da4f31351e844da",
+    "device": "emulator-5554",
+    "api": 36,
+    "nativeScenarios": 1,
+    "beforeCheckpointPassingTest": false,
+    "originalPid": 25908,
+    "freshPid": 26036,
+    "sameSavedApkVerified": true,
+    "testApkSha256": "72d12e555d23590d9e95845c0380f2010235b69c19d43bfd9b7542acfb9573b6",
+    "receiptWrittenByActualHttpLogout": true,
+    "confirmedLogoutRequests": 1,
+    "recoveryRequests": 0,
+    "actualStartupFailureRetryVerified": true,
+    "oldAccountCacheRemoved": true,
+    "otherAccountCachePreserved": true,
+    "pendingAndPushRetryPreserved": true,
+    "oldAccountNotAuthenticated": true,
+    "receiptRemovedAfterSuccess": true,
+    "productionCookiePersistenceVerified": false,
+    "nativeWebViewAdapterVerifiedInThisScenario": false,
+    "backendAckToLocalWriteGapResolved": false,
+    "iosVerified": false,
+    "captureInspected": true,
+    "captureRequest": "R-128 provisional; no Figma visual acceptance",
+    "cleanupGuardCases": 9,
+    "ordinaryApkRestored": true,
+    "permissionGrantsAndFlagsUnchanged": true,
+    "applicationDataCleared": false,
+    "exactOwnedFixtureRemoved": true,
+    "productRuntimeChanged": false,
+    "phaseStatus": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+    "evidence": [
+      "evidence/phase-02/phase02-logout-restart-execution.json",
+      "evidence/phase-02/phase02-logout-restart-kill-observer.json",
+      "evidence/phase-02/phase02-logout-restart-verdict.json",
+      "evidence/phase-02/phase02-logout-restart-cleanup-guards.json",
+      "evidence/phase-02/runtime/phase02-logout-restart-native-retry.png"
+    ]
+  },
+  "savedAddressNumberPresentationVerification": {
+    "decision": "D-312",
+    "date": "2026-12-04",
+    "status": "SOURCE_SAVED_ADDRESS_DISPLAY_GROUPING_AND_RAW_WIRE_PRESERVATION_VERIFIED",
+    "sourceNode": "23168:227315",
+    "sourceChildren": [
+      "I23168:227323;20604:215",
+      "I23168:227323;20604:217"
+    ],
+    "figmaAccess": "READ_ONLY",
+    "sourceScreenshotByteIdentical": true,
+    "sourcePostalGrouping": "5/5",
+    "sourceLocalMobileGrouping": "4/3/4",
+    "unsupportedPhoneStructuresPreserved": true,
+    "localeDigitConversion": "existing shared digits contract",
+    "modelCacheAndWireUnchanged": true,
+    "sharedCardStyledOrChanged": false,
+    "layer": "shared pure formatter and feature display caller; existing layer2 card unchanged",
+    "newDsWidgets": 0,
+    "newTokens": 0,
+    "newArtwork": 0,
+    "fontWeightOrAssetsChanged": false,
+    "focusedRouteAndFormatterCases": 90,
+    "finalScrolled2xCases": 2,
+    "caseCountsOverlap": true,
+    "rootTests": 1852,
+    "rootExistingSkips": 10,
+    "dsTests": 625,
+    "viewerTests": 38,
+    "analysesClean": true,
+    "formattedSourceFiles": 1115,
+    "formatChanges": 0,
+    "architecturePassed": true,
+    "agentFilesChecked": 36,
+    "diagnosticCapturesInspected": 5,
+    "comparisonInspected": true,
+    "rasterResidualSeverity": "low, not accepted",
+    "nativeFormattedCardScenarioRun": false,
+    "currentOrdinaryApkSha256": "75e502695d64ce5d59b3819f601ca695f4dd88ce3b4818b1334b9b94ecf82cce",
+    "ordinaryBuildAndInstallVerified": true,
+    "permissionsUnchanged": true,
+    "applicationDataCleared": false,
+    "persianReleased": false,
+    "newLightCreated": false,
+    "iosVerified": false,
+    "sourceVisualAccepted": false,
+    "phaseStatus": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-07/phase07-saved-address-format-coverage.json",
+      "evidence/phase-07/runtime/phase07-addresses-d312-comparison.png",
+      "evidence/phase-07/phase07-saved-address-format-focused.log",
+      "evidence/phase-07/phase07-saved-address-format-scrolled-2x.log",
+      "evidence/phase-07/phase07-saved-address-format-ordinary-apk.json"
+    ]
+  },
+  "finalWaveImplementation": {
+    "decision": "D-314/D-315/D-316",
+    "date": "2026-12-04",
+    "status": "PARALLEL_FINAL_WAVE_STARTED_SOURCE_AND_INITIAL_FOUNDATIONS_VERIFIED",
+    "phases": [
+      "08",
+      "09",
+      "10"
+    ],
+    "priority": "primary; earlier-phase repairs when necessary",
+    "figmaAccess": "READ_ONLY",
+    "sourceFrames": 33,
+    "sourceCounts": {
+      "10": 7,
+      "08": 17,
+      "09": 9
+    },
+    "phase08": {
+      "strictFeedbackModelImplemented": true,
+      "feedbackTests": 5,
+      "introMotionSpecified": false,
+      "phaseGate": "IN_PROGRESS",
+      "motionAuthority": "D-315 owner brief",
+      "finalAnimationImplemented": false,
+      "actualServerOrCameraBound": false,
+      "physicalPoseOrder": [
+        "centre",
+        "left",
+        "right"
+      ],
+      "motionPlan": "settings-phase-08-face-check-motion-plan.md"
+    },
+    "phase09": {
+      "chartMotion": "D-315 approved560ms shared motion",
+      "partialFailureAndRetryVerified": true,
+      "contentBytesMeasured": true,
+      "allStorageCategoriesRegistered": false,
+      "phaseGate": "IN_PROGRESS",
+      "cacheOwnerTests": 8,
+      "conditionalPerKeyDeletionImplemented": true,
+      "liveStorageScreenBound": false,
+      "firstMeasuredOwner": "current-account downloadable game-detail JSON only",
+      "usageAccessNativeVerified": false,
+      "bookmarksAndEssentialStateProtected": true
+    },
+    "phase10": {
+      "legacyRetirementComplete": false,
+      "activatedInLiveSettings": false,
+      "sourceReasonSurfaceImplemented": true,
+      "sourceComparisonInspected": true,
+      "surfaceTests": 2,
+      "compact1x2xRenderedAndInspected": true,
+      "phaseGate": "IN_PROGRESS",
+      "sourceVisualAccepted": false,
+      "completeChallengeDeletionFlowImplemented": false
+    },
+    "checks": {
+      "initialExitReason": "Seven brace-only lint infos; all1867 tests passed",
+      "ds": 625,
+      "formatSourceFiles": 1123,
+      "root": 1867,
+      "finalFocusedAfterBraces": 25,
+      "rootTestRunnerExit": 0,
+      "viewer": 38,
+      "initialCombinedRootCheckExit": 1,
+      "finalAnalysisClean": true,
+      "rootExistingSkips": 10,
+      "focused": 25,
+      "buildPassed": true,
+      "generatedAgentCheck": 36,
+      "focusedOverlap": "5 face-feedback +8 cache +2 reason surface +10 existing durable logout cases",
+      "architecturePassed": true,
+      "formatChanges": 0
+    },
+    "productionLivenessOrDeletionServiceClaimed": false,
+    "nativeFinalWaveFlowsVerified": false,
+    "newDsWidgets": 0,
+    "newTokens": 0,
+    "newIcons": 0,
+    "newGoldenBaselines": 0,
+    "newLightCreated": false,
+    "persianReleased": false,
+    "earlierPhaseGatesWaived": false,
+    "fullGoalComplete": false,
+    "commitOrPush": false,
+    "evidence": [
+      "evidence/phase-10/phase10-final-wave-root-tests.log",
+      "evidence/phase-10/phase10-final-wave-final-focused-tests.log",
+      "evidence/phase-10/phase10-final-wave-analysis.log",
+      "evidence/phase-10/phase10-final-wave-source-inventory.json",
+      "evidence/phase-10/phase10-final-wave-ordinary-apk.json"
+    ]
+  },
+  "legacyServicesOffVerification": {
+    "evidence": "evidence/phase-07/phase07-legacy-location-off-verdict.json",
+    "captures": 3,
+    "phaseGate": "IN_PROGRESS",
+    "status": "ACTUAL_API28_SERVICES_OFF_RETRY_MANUAL_HTTP_RETURN_VERIFIED",
+    "productionProviderVerified": false,
+    "exactProviderListRestored": "gps",
+    "cleanupGuardCases": 17,
+    "run": "cd35d72fadd4423e97de6832199335b9",
+    "decision": "D-313",
+    "iosVerified": false,
+    "permissionGrantsAndFlagsRestored": true,
+    "runnerPassed": true
+  },
+  "storageSequentialEntrance": {
+    "decision": "D-317",
+    "date": "2026-12-04",
+    "ownerSpecifiedColorOrder": [
+      "blue",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "delegatedFinalCategory": "gray Other",
+    "categoryOrder": [
+      "gamesData",
+      "reelsAndVideos",
+      "images",
+      "cache",
+      "other"
+    ],
+    "status": "SCREEN_ADOPTED_PARTIAL_REAL_CACHE_BINDING_NATIVE_AND_FINAL_FIDELITY_PENDING",
+    "duration": "existing approved560ms total",
+    "timing": "existing easing; actual angular shares partition the reveal budget",
+    "measurements": "all five categories explicitly measured; unknown rejected",
+    "zeroSlices": "skipped",
+    "reducedMotion": "final progress immediately",
+    "rebuildAndScroll": "do not restart mounted-page entrance",
+    "laterData": "actual controller retargets current visible sweeps and layout, including mid-entrance",
+    "focusedTests": 11,
+    "analysisClean": true,
+    "newTimingLiteral": false,
+    "paintedChartImplemented": true,
+    "nativeVisualAccepted": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-09/phase09-storage-sequential-motion-tests.log",
+      "evidence/phase-09/phase09-storage-sequential-motion-analysis.log",
+      "evidence/phase-09/phase09-storage-ring-widget-tests.log",
+      "evidence/phase-09/phase09-storage-ring-root-tests.log",
+      "evidence/phase-09/phase09-storage-ring-analysis.log",
+      "evidence/phase-09/phase09-storage-ring-ds-tests.log",
+      "evidence/phase-09/phase09-storage-ring-viewer-tests.log",
+      "evidence/phase-09/phase09-storage-ring-architecture.log",
+      "evidence/phase-09/phase09-storage-ring-format.log",
+      "evidence/phase-09/phase09-storage-ring-agent-sync.log"
+    ],
+    "controllerLifecycleVerified": true,
+    "liveScreenActivated": true,
+    "sourceComparison": "runtime/phase09-storage-ring-source-comparison.png; left Figma/right Flutter; center slot omitted",
+    "fullChecks": {
+      "rootPassed": 1878,
+      "rootExistingSkips": 10,
+      "dsPassed": 625,
+      "viewerPassed": 38,
+      "analysesClean": 3,
+      "architecturePassed": true,
+      "formattedFiles": 1119,
+      "formatChanges": 0,
+      "agentFilesChecked": 36,
+      "tokenGeneratorCheck": true,
+      "nativeCheck": false
+    },
+    "adoptionCoverage": "evidence/phase-09/phase09-storage-screen-coverage.json"
+  },
+  "storageScreenMigration": {
+    "decision": "D-318",
+    "date": "2026-12-04",
+    "status": "PRODUCT_ROUTES_AND_FIRST_REAL_CACHE_OWNER_BOUND_POLICIES_MEDIA_NATIVE_AND_FINAL_VISUAL_PENDING",
+    "routes": [
+      "/account/data-storage",
+      "/account/storage-usage"
+    ],
+    "sourceFrames": [
+      "23168:228010",
+      "23168:228054",
+      "23168:228098",
+      "23168:228178"
+    ],
+    "sourceFlows": [
+      "23168:229868",
+      "23168:229843"
+    ],
+    "layer": "Layer3 feature screens/summary/category; reused Layer2 groups/chrome and DS controls",
+    "newPublicDsWidgets": 0,
+    "newOriginalSvgs": 10,
+    "verifiedArtworkEntries": 152,
+    "liveScreenActivated": true,
+    "registeredMeasuredCategories": [
+      "cache: current-account downloadable game-detail JSON only"
+    ],
+    "unknownCategories": [
+      "gamesData",
+      "reelsAndVideos",
+      "images",
+      "other"
+    ],
+    "completeChartRequiresFiveMeasurements": true,
+    "selectedCleanupBound": true,
+    "actualFileUiDeletionVerified": true,
+    "protectedDataPreserved": [
+      "bookmarks",
+      "game/save/progress",
+      "wallet",
+      "session",
+      "pending",
+      "other-account game file"
+    ],
+    "actualAfterMeasurement": true,
+    "partialRetry": true,
+    "singleFlight": true,
+    "staleScopeGuard": true,
+    "inMemoryReadInvalidation": "current game-details repository/read providers after actual deletion; no bookmark/save invalidation",
+    "sourceBackAndScrollVerified": true,
+    "rapidTapCoalescingVerified": true,
+    "completedEntranceSurvivesRetry": true,
+    "sourceAccess": "strictly read-only",
+    "light": "deferred; direct entry uses only existing neutral unavailable host",
+    "focusedTests": {
+      "controller": 6,
+      "ringMath": 5,
+      "ringWidget": 6,
+      "actualCache": 8,
+      "total": 34,
+      "screens": 9
+    },
+    "checks": {
+      "viewerPassed": 38,
+      "dsPassed": 625,
+      "analysesClean": 3,
+      "formattedFiles": 1125,
+      "generatorsChecked": true,
+      "architecture": true,
+      "formatChanges": 0,
+      "rootExistingSkips": 10,
+      "rootPassed": 1903,
+      "agentFilesChecked": 36
+    },
+    "build": {
+      "ordinaryDebug": true,
+      "sha256": "3b3dd4af7bafef85773bd2e443b6076046510794a9a594714fc117940c944733",
+      "nativeVerified": false,
+      "deviceInstallPerformed": false
+    },
+    "visual": {
+      "sourceComparisonInspected": true,
+      "approved": false,
+      "residuals": [
+        "unavailable device capacity line/bar",
+        "unapplied policy/data usage values and controls",
+        "existing low text raster residual"
+      ],
+      "evidence": [
+        "runtime/phase09-storage-page-source-comparison.png",
+        "runtime/phase09-data-storage-page-source-comparison.png",
+        "runtime/phase09-storage-page-2x.png",
+        "runtime/phase09-storage-page-2x-after-clear.png",
+        "runtime/phase09-data-storage-page-2x-scrolled.png"
+      ]
+    },
+    "remaining": [
+      "native/full-app capacity",
+      "media/image/reel/temp owners",
+      "automatic download/data saver/retention/max-size policy and enforcement",
+      "Data usage continuation",
+      "Responsible play usage/limit/break/native/iOS",
+      "final source/native acceptance"
+    ],
+    "evidence": [
+      "evidence/phase-09/phase09-storage-screen-focused-tests.log",
+      "evidence/phase-09/phase09-storage-screen-root-tests.log",
+      "evidence/phase-09/phase09-storage-screen-build.log",
+      "evidence/phase-09/phase09-storage-screen-analysis.log",
+      "evidence/phase-09/phase09-storage-screen-ds-tests.log",
+      "evidence/phase-09/phase09-storage-screen-viewer-tests.log",
+      "evidence/phase-09/phase09-storage-screen-format.log",
+      "evidence/phase-09/phase09-storage-screen-architecture.log",
+      "evidence/phase-09/phase09-storage-screen-agent-sync.log"
+    ],
+    "phaseGate": "IN_PROGRESS",
+    "phasePassClaimed": false,
+    "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+    "prdSha256": "D20937440EA74F064A335BC2A355C0229717D960F7C1874EC9698FC3A2758A53",
+    "reportSha256": "6366B6630892EDA46A38C9E725FF5E2A83A8A5AF0C5EE779A71F9A464043BEC8",
+    "accessibleTotalVerified": true,
+    "ownedFixtureCleanup": "phase09-storage-screen-fixture-cleanup.json: exact empty interrupted fixture removed after parent/time/content checks; no recursive deletion"
+  },
+  "accountDeletionMigration": {
+    "decision": "D-319",
+    "status": "SOURCE_DARK_FLOW_AND_BOUNDED_ANDROID_HTTP_ROOT_TEARDOWN_VERIFIED_FINAL_GATES_PENDING",
+    "frames": [
+      "23168:229349",
+      "23168:229193",
+      "23168:229225",
+      "23168:229247",
+      "23168:229273",
+      "23168:229299",
+      "23168:229325"
+    ],
+    "flows": [
+      "23168:229866",
+      "23168:229854",
+      "23168:229851",
+      "23168:229852",
+      "23168:229853"
+    ],
+    "routes": [
+      "/account/delete-account",
+      "/account/delete-reason",
+      "/account/delete-confirm",
+      "/account/delete-code",
+      "/account/deleted"
+    ],
+    "newPublicDsWidgets": 0,
+    "originalArtwork": 4,
+    "contract": "docs/design-system/contracts/settings_account_deletion_flow.md",
+    "evidence": [
+      "evidence/phase-10/phase10-deletion-coverage.json",
+      "evidence/phase-10/phase10-deletion-comparisons.json",
+      "evidence/phase-10/phase10-deletion-root-regression-final.log",
+      "evidence/phase-10/phase10-deletion-http-root-tests-final.log",
+      "evidence/phase-10/phase10-deletion-trigger-final-tests.log",
+      "evidence/phase-10/phase10-deletion-native-verdict.json",
+      "evidence/phase-10/phase10-deletion-native-android-verified.log",
+      "evidence/phase-10/phase10-deletion-root-refresh-regression-final.log",
+      "evidence/phase-10/phase10-deletion-root-regression-verified.log"
+    ],
+    "native": "Android API36 actual HTTP/root/native editor/cleanup/Auth return PASS within verdict limits; SMS/restart/iOS/final visual open",
+    "finalGate": "IN_PROGRESS; no phase PASS",
+    "ordinaryProduct": {
+      "installed": true,
+      "sha256": "b7933aa932dde70801f886769e652c2360885663f059a6bdc286e9a65cb376c6",
+      "evidence": "evidence/phase-10/phase10-deletion-ordinary-apk.json"
+    }
+  },
+  "identityVerificationMigration": {
+    "decisions": [
+      "D-320",
+      "D-321",
+      "PE-017"
+    ],
+    "status": "IN_PROGRESS_PROTOCOL_CAMERA_SDK_AND_TWO_SOURCE_COMPOSITIONS",
+    "phasePassClaimed": false,
+    "liveEntryEnabled": false,
+    "requiredFrames": 17,
+    "evidence": "evidence/phase-08/phase08-identity-coverage.json",
+    "nativeProof": "bounded rear SDK only; front camera absent; no integrated KYC result",
+    "components": "Layer3 Intro/Document composition, presentation-only choices; no new public DS widget",
+    "remaining": [
+      "Actual route coordinator and all remaining fifteen source representations",
+      "Activate and verify Account229881 and Shop238231 against complete real flow",
+      "Real capture upload, preview/retake, server feedback guide/ring and silent-clip acceptance",
+      "Name/ID keyboard states, server-bounded birth-date sheet and all checking/results",
+      "Backend-owned Account/Shop verified projection refresh and actual caller return",
+      "Camera pending-operation concurrency/lifecycle/error/permission Deny/Retry/revocation and external Profile Photo permission regression",
+      "Front-camera hardware capture and physical user-left/right calibration; current emulators have rear only",
+      "Intro-card motion and full Face guide quality/pose motion; Reduced Motion/native rendering",
+      "Production endpoint/identity provider contract and iOS execution",
+      "Final frame/flow visual acceptance and earlier phase carries"
+    ]
+  },
+  "identityDocumentCapture": {
+    "decision": "D-322",
+    "status": "IN_PROGRESS_FIVE_SOURCE_COMPOSITIONS_AND_NATIVE_DOCUMENT_HTTP_CONTROLLER",
+    "evidence": "evidence/phase-08/phase08-document-capture-coverage.json",
+    "native": "evidence/phase-08/phase08-document-camera-native-verdict.json",
+    "liveEntryEnabled": false,
+    "phasePassClaimed": false,
+    "requiredPhaseFrames": 17,
+    "compositions": 5,
+    "layer": "Layer3 feature display widgets and controllers, shared ports, app/platform SDK ownership; no new public DS widget",
+    "remaining": [
+      "Actual complete route/transition coordinator and Account/Shop activation",
+      "Camera guide/scrim/control source integration and explanation/error/Retry/settings UI",
+      "Actual route lifecycle hooks, Deny/revocation/native Profile Photo regression",
+      "Front-camera hardware capture and physical centre-left-right calibration",
+      "Face stream/quality/ring/head motion, server recording and clip ACK",
+      "Split first/last name source form, ID details keyboard and Solar Hijri date sheet",
+      "Checking and all server-selected results, backend Account/Shop projections, real caller return",
+      "Automatic document-quality detection is not implemented by manual capture/mock envelopes",
+      "Intro motion, iOS, production contract and final visual/flow gates",
+      "Earlier incomplete phase obligations remain unchanged"
+    ]
   }
 }

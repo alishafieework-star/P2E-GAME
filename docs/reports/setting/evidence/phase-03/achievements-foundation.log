@@ -1,0 +1,569 @@
+lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type 'Object' can't be returned from a function with return type 'T?'.
+ - 'Object' is from 'dart:core'.
+  return value;
+         ^
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: server totals remain independent from loaded rows and completion ratio
+00:00 +0 -1: /D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: D-244 reveal and changed value continue from actual presentation
+00:00 +0 -1: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: server totals remain independent from loaded rows and completion ratio [E]
+  'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error: lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type 'Object' can't be returned from a function with return type 'T?'.
+   - 'Object' is from 'dart:core'.
+    return value;
+           ^
+  package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart 42:19  new AccountAchievementsData.from
+  test\features\player_profile\account_achievements_data_test.dart 39:44                      main.<fn>
+  
+00:00 +1 -1: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:00 +2 -1: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: absent data does not fabricate sections, rewards or dates
+00:00 +2 -2: /D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: Reduced Motion and accessible navigation are immediate
+00:00 +2 -2: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: absent data does not fabricate sections, rewards or dates [E]
+  'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error: lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type 'Object' can't be returned from a function with return type 'T?'.
+   - 'Object' is from 'dart:core'.
+    return value;
+           ^
+  package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart 42:19  new AccountAchievementsData.from
+  test\features\player_profile\account_achievements_data_test.dart 49:43                      main.<fn>
+  
+00:00 +3 -2: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits en Brightness.dark at 402.0px and 1.0x
+00:00 +4 -2: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: section reorder/omission is authoritative and lists are immutable
+00:00 +4 -3: /D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: enabling Reduced Motion finishes current animation without replay
+00:00 +4 -3: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: section reorder/omission is authoritative and lists are immutable [E]
+  'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error: lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type 'Object' can't be returned from a function with return type 'T?'.
+   - 'Object' is from 'dart:core'.
+    return value;
+           ^
+  package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart 42:19  new AccountAchievementsData.from
+  test\features\player_profile\account_achievements_data_test.dart 64:42                      main.<fn>
+  
+00:00 +5 -3: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits en Brightness.dark at 402.0px and 1.0x
+00:00 +6 -3: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: invalid recognized fields and unsupported sections are rejected
+00:00 +6 -4: /D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: RTL fills from logical start and preserves the exact final ratio
+00:01 +6 -4: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: invalid recognized fields and unsupported sections are rejected [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => AccountAchievementsData>
+     Which: threw _CompileTimeError:<'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error: lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type 'Object' can't be returned from a function with return type 'T?'.
+                   - 'Object' is from 'dart:core'.
+                    return value;
+                           ^>
+            stack package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart 42:19  new AccountAchievementsData.from
+                  test\features\player_profile\account_achievements_data_test.dart 83:39                      main.<fn>.<fn>
+                  package:matcher                                                                             expect
+                  package:flutter_test/src/widget_tester.dart 473:18                                          expect
+                  test\features\player_profile\account_achievements_data_test.dart 82:7                       main.<fn>
+                  
+            which is not an instance of 'FormatException'
+  
+  package:matcher                                                        expect
+  package:flutter_test/src/widget_tester.dart 473:18                     expect
+  test\features\player_profile\account_achievements_data_test.dart 82:7  main.<fn>
+  
+00:01 +7 -4: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits en Brightness.dark at 402.0px and 1.0x
+00:01 +8 -4: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: status cannot be inferred and duplicate ids/ranges are rejected
+00:01 +8 -5: /D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: disposing an active reveal leaves no ticker
+00:01 +8 -5: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: status cannot be inferred and duplicate ids/ranges are rejected [E]
+  Expected: throws <Instance of 'FormatException'>
+    Actual: <Closure: () => AccountAchievementsData>
+     Which: threw _CompileTimeError:<'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error: lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type 'Object' can't be returned from a function with return type 'T?'.
+                   - 'Object' is from 'dart:core'.
+                    return value;
+                           ^>
+            stack package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart 42:19  new AccountAchievementsData.from
+                  test\features\player_profile\account_achievements_data_test.dart 108:39                     main.<fn>.<fn>
+                  package:matcher                                                                             expect
+                  package:flutter_test/src/widget_tester.dart 473:18                                          expect
+                  test\features\player_profile\account_achievements_data_test.dart 107:7                      main.<fn>
+                  
+            which is not an instance of 'FormatException'
+  
+  package:matcher                                                         expect
+  package:flutter_test/src/widget_tester.dart 473:18                      expect
+  test\features\player_profile\account_achievements_data_test.dart 107:7  main.<fn>
+  
+00:01 +9 -5: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits en Brightness.dark at 402.0px and 1.0x
+00:01 +10 -5: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: authenticated development response supplies the complete source contract
+00:01 +10 -6: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits en Brightness.dark at 402.0px and 1.0x
+00:01 +10 -6: /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: authenticated development response supplies the complete source contract [E]
+  'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error: lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type 'Object' can't be returned from a function with return type 'T?'.
+   - 'Object' is from 'dart:core'.
+    return value;
+           ^
+  package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart 42:19  new AccountAchievementsData.from
+  test\features\player_profile\account_achievements_data_test.dart 128:44                     main.<fn>
+  
+00:01 +11 -6: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits en Brightness.dark at 402.0px and 1.0x
+00:01 +12 -6: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits en Brightness.dark at 402.0px and 1.0x
+00:01 +13 -6: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits en Brightness.dark at 402.0px and 1.0x
+00:01 +14 -6: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits en Brightness.dark at 402.0px and 1.0x
+00:01 +15 -6: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits en Brightness.dark at 402.0px and 1.0x
+00:01 +16 -6: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following _CompileTimeError was thrown building AccountDestinationScreen(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#d4e8f],
+_UncontrolledProviderScope], state: _DestinationState#2d0fd):
+'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error:
+lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type
+'Object' can't be returned from a function with return type 'T?'.
+ - 'Object' is from 'dart:core'.
+  return value;
+         ^
+
+The relevant error-causing widget was:
+  AccountDestinationScreen
+  AccountDestinationScreen:file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:99:26
+
+When the exception was thrown, this was the stack:
+#0      new AccountAchievementsData.from (package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart:42:19)
+#1      _DestinationState._content (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:997:45)
+#2      _DestinationState.build (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:408:14)
+#3      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#4      ConsumerStatefulElement.build (package:flutter_riverpod/src/core/consumer.dart:460:20)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#9      BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#10     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#11     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#12     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#13     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#14     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#15     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#18     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#19     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#20     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+#23     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#24     WidgetTester.pumpAndSettle (package:flutter_test/src/widget_tester.dart:712:27)
+#25     main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:104:24)
+<asynchronous suspension>
+#26     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#27     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following _CompileTimeError was thrown building AccountDestinationScreen(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#d4e8f],
+_UncontrolledProviderScope], state: _DestinationState#2d0fd):
+'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error:
+lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type
+'Object' can't be returned from a function with return type 'T?'.
+ - 'Object' is from 'dart:core'.
+  return value;
+         ^
+
+The relevant error-causing widget was:
+  AccountDestinationScreen
+  AccountDestinationScreen:file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:99:26
+
+When the exception was thrown, this was the stack:
+#0      new AccountAchievementsData.from (package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart:42:19)
+#1      _DestinationState._content (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:997:45)
+#2      _DestinationState.build (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:408:14)
+#3      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#4      ConsumerStatefulElement.build (package:flutter_riverpod/src/core/consumer.dart:460:20)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#9      BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#10     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#11     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#12     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#13     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#14     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#15     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#18     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#19     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#20     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+<asynchronous suspension>
+#21     TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#22     main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:104:11)
+<asynchronous suspension>
+#23     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#24     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.firstWhere (dart:core/iterable.dart:722:5)
+#1      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:110:36)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  achievements fits en Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (3) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +16 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: achievements fits en Brightness.dark at 402.0px and 1.0x
+  
+00:01 +16 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits en Brightness.dark at 402.0px and 1.0x
+00:01 +17 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits en Brightness.dark at 402.0px and 1.0x
+00:01 +18 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits en Brightness.dark at 402.0px and 1.0x
+00:01 +19 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits en Brightness.dark at 402.0px and 1.0x
+00:01 +20 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits en Brightness.dark at 402.0px and 1.0x
+00:01 +21 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits en Brightness.dark at 402.0px and 1.0x
+00:01 +22 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits en Brightness.dark at 402.0px and 1.0x
+00:01 +23 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits en Brightness.dark at 402.0px and 1.0x
+00:02 +24 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits en Brightness.dark at 402.0px and 1.0x
+00:02 +25 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +26 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +27 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +28 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +29 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +30 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +31 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +32 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +33 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +34 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +35 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +36 -7: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 402.0px and 1.0x
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following _CompileTimeError was thrown building AccountDestinationScreen(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#b3929],
+_UncontrolledProviderScope], state: _DestinationState#6894a):
+'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error:
+lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type
+'Object' can't be returned from a function with return type 'T?'.
+ - 'Object' is from 'dart:core'.
+  return value;
+         ^
+
+The relevant error-causing widget was:
+  AccountDestinationScreen
+  AccountDestinationScreen:file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:99:26
+
+When the exception was thrown, this was the stack:
+#0      new AccountAchievementsData.from (package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart:42:19)
+#1      _DestinationState._content (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:997:45)
+#2      _DestinationState.build (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:408:14)
+#3      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#4      ConsumerStatefulElement.build (package:flutter_riverpod/src/core/consumer.dart:460:20)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#9      BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#10     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#11     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#12     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#13     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#14     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#15     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#18     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#19     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#20     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+#23     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#24     WidgetTester.pumpAndSettle (package:flutter_test/src/widget_tester.dart:712:27)
+#25     main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:104:24)
+<asynchronous suspension>
+#26     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#27     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following _CompileTimeError was thrown building AccountDestinationScreen(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#b3929],
+_UncontrolledProviderScope], state: _DestinationState#6894a):
+'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error:
+lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type
+'Object' can't be returned from a function with return type 'T?'.
+ - 'Object' is from 'dart:core'.
+  return value;
+         ^
+
+The relevant error-causing widget was:
+  AccountDestinationScreen
+  AccountDestinationScreen:file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:99:26
+
+When the exception was thrown, this was the stack:
+#0      new AccountAchievementsData.from (package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart:42:19)
+#1      _DestinationState._content (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:997:45)
+#2      _DestinationState.build (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:408:14)
+#3      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#4      ConsumerStatefulElement.build (package:flutter_riverpod/src/core/consumer.dart:460:20)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#9      BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#10     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#11     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#12     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#13     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#14     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#15     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#18     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#19     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#20     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+<asynchronous suspension>
+#21     TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#22     main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:104:11)
+<asynchronous suspension>
+#23     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#24     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.firstWhere (dart:core/iterable.dart:722:5)
+#1      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:110:36)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  achievements fits fa Brightness.dark at 402.0px and 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (3) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +36 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 402.0px and 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: achievements fits fa Brightness.dark at 402.0px and 1.0x
+  
+00:02 +36 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +37 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +38 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +39 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +40 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +41 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +42 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +43 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +44 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.dark at 402.0px and 1.0x
+00:02 +45 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.dark at 320.0px and 2.0x
+00:02 +46 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.dark at 320.0px and 2.0x
+00:02 +47 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.dark at 320.0px and 2.0x
+00:02 +48 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.dark at 320.0px and 2.0x
+00:02 +49 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.dark at 320.0px and 2.0x
+00:02 +50 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +51 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +52 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +53 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +54 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +55 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +56 -8: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 320.0px and 2.0x
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following _CompileTimeError was thrown building AccountDestinationScreen(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#ed188],
+_UncontrolledProviderScope], state: _DestinationState#ec3d5):
+'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error:
+lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type
+'Object' can't be returned from a function with return type 'T?'.
+ - 'Object' is from 'dart:core'.
+  return value;
+         ^
+
+The relevant error-causing widget was:
+  AccountDestinationScreen
+  AccountDestinationScreen:file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:99:26
+
+When the exception was thrown, this was the stack:
+#0      new AccountAchievementsData.from (package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart:42:19)
+#1      _DestinationState._content (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:997:45)
+#2      _DestinationState.build (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:408:14)
+#3      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#4      ConsumerStatefulElement.build (package:flutter_riverpod/src/core/consumer.dart:460:20)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#9      BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#10     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#11     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#12     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#13     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#14     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#15     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#18     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#19     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#20     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+#23     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#24     WidgetTester.pumpAndSettle (package:flutter_test/src/widget_tester.dart:712:27)
+#25     main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:104:24)
+<asynchronous suspension>
+#26     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#27     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following _CompileTimeError was thrown building AccountDestinationScreen(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#ed188],
+_UncontrolledProviderScope], state: _DestinationState#ec3d5):
+'package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart': error:
+lib/features/player_profile/src/domain/account_achievements_data.dart:105:10: Error: A value of type
+'Object' can't be returned from a function with return type 'T?'.
+ - 'Object' is from 'dart:core'.
+  return value;
+         ^
+
+The relevant error-causing widget was:
+  AccountDestinationScreen
+  AccountDestinationScreen:file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:99:26
+
+When the exception was thrown, this was the stack:
+#0      new AccountAchievementsData.from (package:mygame_p2e/features/player_profile/src/domain/account_achievements_data.dart:42:19)
+#1      _DestinationState._content (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:997:45)
+#2      _DestinationState.build (package:mygame_p2e/features/player_profile/src/presentation/account_destinations.dart:408:14)
+#3      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#4      ConsumerStatefulElement.build (package:flutter_riverpod/src/core/consumer.dart:460:20)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#9      BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#10     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#11     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#12     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#13     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#14     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#15     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#18     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#19     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#20     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+<asynchronous suspension>
+#21     TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#22     main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:104:11)
+<asynchronous suspension>
+#23     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#24     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.firstWhere (dart:core/iterable.dart:722:5)
+#1      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_menu_test.dart:110:36)
+<asynchronous suspension>
+#2      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#3      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  achievements fits fa Brightness.dark at 320.0px and 2.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (3) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +56 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.dark at 320.0px and 2.0x [E]
+  Test failed. See exception logs above.
+  The test description was: achievements fits fa Brightness.dark at 320.0px and 2.0x
+  
+00:03 +56 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +57 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +58 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +59 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +60 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +61 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +62 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +63 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +64 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.dark at 320.0px and 2.0x
+00:03 +65 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits fa Brightness.light at 320.0px and 2.0x
+00:03 +66 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits fa Brightness.light at 320.0px and 2.0x
+00:03 +67 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits fa Brightness.light at 320.0px and 2.0x
+00:03 +68 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits fa Brightness.light at 320.0px and 2.0x
+00:03 +69 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits fa Brightness.light at 320.0px and 2.0x
+00:03 +70 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits fa Brightness.light at 320.0px and 2.0x
+00:03 +71 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits fa Brightness.light at 320.0px and 2.0x
+00:03 +72 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits fa Brightness.light at 320.0px and 2.0x
+00:03 +73 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits fa Brightness.light at 320.0px and 2.0x
+00:03 +74 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits fa Brightness.light at 320.0px and 2.0x
+00:03 +75 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits fa Brightness.light at 320.0px and 2.0x
+00:03 +76 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits fa Brightness.light at 320.0px and 2.0x
+00:03 +77 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits fa Brightness.light at 320.0px and 2.0x
+00:03 +78 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits fa Brightness.light at 320.0px and 2.0x
+00:03 +79 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits fa Brightness.light at 320.0px and 2.0x
+00:03 +80 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits fa Brightness.light at 320.0px and 2.0x
+00:03 +81 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits fa Brightness.light at 320.0px and 2.0x
+00:03 +82 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits fa Brightness.light at 320.0px and 2.0x
+00:03 +83 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits fa Brightness.light at 320.0px and 2.0x
+00:03 +84 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.light at 320.0px and 2.0x
+00:03 +85 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.light at 320.0px and 2.0x
+00:03 +86 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.light at 744.0px and 1.0x
+00:03 +87 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits en Brightness.light at 744.0px and 1.0x
+00:04 +88 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits en Brightness.light at 744.0px and 1.0x
+00:04 +89 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits en Brightness.light at 744.0px and 1.0x
+00:04 +90 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits en Brightness.light at 744.0px and 1.0x
+00:04 +91 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits en Brightness.light at 744.0px and 1.0x
+00:04 +92 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: help fits en Brightness.light at 744.0px and 1.0x
+00:04 +93 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: switch fits en Brightness.light at 744.0px and 1.0x
+00:04 +94 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: add-account fits en Brightness.light at 744.0px and 1.0x
+00:04 +95 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: signout fits en Brightness.light at 744.0px and 1.0x
+00:04 +96 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits en Brightness.light at 744.0px and 1.0x
+00:04 +97 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.light at 744.0px and 1.0x
+00:04 +98 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: top-up fits en Brightness.light at 744.0px and 1.0x
+00:04 +99 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits en Brightness.light at 744.0px and 1.0x
+00:04 +100 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: change-password fits en Brightness.light at 744.0px and 1.0x
+00:04 +101 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: other-devices fits en Brightness.light at 744.0px and 1.0x
+00:04 +102 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: linked-accounts fits en Brightness.light at 744.0px and 1.0x
+00:04 +103 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: responsible-play fits en Brightness.light at 744.0px and 1.0x
+00:04 +104 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: take-a-break fits en Brightness.light at 744.0px and 1.0x
+00:04 +105 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits en Brightness.light at 744.0px and 1.0x
+00:04 +106 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits en Brightness.light at 744.0px and 1.0x
+00:04 +107 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in en Brightness.dark
+00:04 +108 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in en Brightness.light
+00:04 +109 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in fa Brightness.dark
+00:04 +110 -9: /D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: Account fits 320px at 2x in fa Brightness.light
+00:04 +111 -9: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: absent data does not fabricate sections, rewards or dates
+  /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: authenticated development response supplies the complete source contract
+  /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: invalid recognized fields and unsupported sections are rejected
+  /D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: section reorder/omission is authoritative and lists are immutable
+  ... and 5 more

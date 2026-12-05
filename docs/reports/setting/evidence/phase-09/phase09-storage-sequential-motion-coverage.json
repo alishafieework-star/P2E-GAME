@@ -1,0 +1,71 @@
+{
+  "verification": {
+    "decision": "D-317",
+    "date": "2026-12-04",
+    "ownerSpecifiedColorOrder": [
+      "blue",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "delegatedFinalCategory": "gray Other",
+    "categoryOrder": [
+      "gamesData",
+      "reelsAndVideos",
+      "images",
+      "cache",
+      "other"
+    ],
+    "status": "SCREEN_ADOPTED_PARTIAL_REAL_CACHE_BINDING_NATIVE_AND_FINAL_FIDELITY_PENDING",
+    "duration": "existing approved560ms total",
+    "timing": "existing easing; actual angular shares partition the reveal budget",
+    "measurements": "all five categories explicitly measured; unknown rejected",
+    "zeroSlices": "skipped",
+    "reducedMotion": "final progress immediately",
+    "rebuildAndScroll": "do not restart mounted-page entrance",
+    "laterData": "actual controller retargets current visible sweeps and layout, including mid-entrance",
+    "focusedTests": 11,
+    "analysisClean": true,
+    "newTimingLiteral": false,
+    "paintedChartImplemented": true,
+    "nativeVisualAccepted": false,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-09/phase09-storage-sequential-motion-tests.log",
+      "evidence/phase-09/phase09-storage-sequential-motion-analysis.log",
+      "evidence/phase-09/phase09-storage-ring-widget-tests.log",
+      "evidence/phase-09/phase09-storage-ring-root-tests.log",
+      "evidence/phase-09/phase09-storage-ring-analysis.log",
+      "evidence/phase-09/phase09-storage-ring-ds-tests.log",
+      "evidence/phase-09/phase09-storage-ring-viewer-tests.log",
+      "evidence/phase-09/phase09-storage-ring-architecture.log",
+      "evidence/phase-09/phase09-storage-ring-format.log",
+      "evidence/phase-09/phase09-storage-ring-agent-sync.log"
+    ],
+    "controllerLifecycleVerified": true,
+    "liveScreenActivated": true,
+    "sourceComparison": "runtime/phase09-storage-ring-source-comparison.png; left Figma/right Flutter; center slot omitted",
+    "fullChecks": {
+      "rootPassed": 1878,
+      "rootExistingSkips": 10,
+      "dsPassed": 625,
+      "viewerPassed": 38,
+      "analysesClean": 3,
+      "architecturePassed": true,
+      "formattedFiles": 1119,
+      "formatChanges": 0,
+      "agentFilesChecked": 36,
+      "tokenGeneratorCheck": true,
+      "nativeCheck": false
+    }
+  },
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "checkedAt": "2026-12-04T17:52:07.4073722Z",
+  "lastFullRootRunBeforeThisPureMapping": "phase10-final-wave-root-tests.log:1867 PASS/10 existing skips; this new mapping separately has5 passing cases",
+  "phasePassClaimed": false,
+  "sourceFlows": 78,
+  "sourceFrames": 89,
+  "prdSha256": "D20937440EA74F064A335BC2A355C0229717D960F7C1874EC9698FC3A2758A53",
+  "currentFullRoot": "1903 PASS/10 existing skips; phase09-storage-screen-root-tests.log",
+  "screenAdoption": "phase09-storage-screen-coverage.json"
+}

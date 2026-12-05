@@ -1,0 +1,10 @@
+{
+  "failedRun": "phase07-denial-api28-before-adb-retry-native.log",
+  "failure": "ADB debug forward could not connect to local daemon:10060",
+  "nativePermissionChoicesRecorded": 0,
+  "deviceAfterFailure": "adb get-state=device; native readback responsive",
+  "emulatorRestarted": false,
+  "globalForwardsRemoved": false,
+  "ordinaryApkAndPermissionFlagsRestored": true,
+  "retry": "Terminal runner failed; resumed after authoritative ADB responsiveness, not an observation timeout restart"
+}

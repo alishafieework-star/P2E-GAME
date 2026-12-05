@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-02",
+  "nativeCancellationPassed": false,
+  "before": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED"
+    }
+  },
+  "after": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED"
+    }
+  },
+  "permissionStateUnchanged": true,
+  "hostSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "ordinaryTaskResetForCleanup": true,
+  "leftOrdinaryAppForeground": false,
+  "permissionChoiceAction": "NONE",
+  "grantRevokeCommands": "NONE",
+  "promptAcceptanceOrDenialCertified": false
+}

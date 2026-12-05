@@ -1,0 +1,14 @@
+00:00 +0: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart
+test/app/router/settings_phase03_routes_test.dart:523:30: Error: Undefined name 'singleElement'.
+      expect(renderer.moves, singleElement);
+                             ^^^^^^^^^^^^^
+00:00 +0 -1: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: test/app/router/settings_phase03_routes_test.dart:523:30: Error: Undefined name 'singleElement'.
+        expect(renderer.moves, singleElement);
+                               ^^^^^^^^^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart

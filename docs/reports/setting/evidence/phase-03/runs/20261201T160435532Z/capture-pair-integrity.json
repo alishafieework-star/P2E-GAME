@@ -1,0 +1,193 @@
+{
+  "evidence": "All retained reference/runtime dimensions match the Figma frame dimensions",
+  "visualAcceptance": "PENDING",
+  "pairs": [
+    {
+      "node": "23168:224267",
+      "representation": "Page / frame",
+      "locator": "profile",
+      "source": {
+        "path": "evidence/phase-03/source/224267-0-source.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "FEE909BCF3AE300F8F97BA733589E3CE69B0F913AE94B482CF534925A95CD996"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/profile-activity/profile-activity-en-402-1x.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "41D81DDBA95168828DD423DC4DC74F77DF63B24A8A1E79940B928988C63F7AA0"
+      }
+    },
+    {
+      "node": "23168:224346",
+      "representation": "Expand",
+      "locator": "profile",
+      "source": {
+        "path": "evidence/phase-03/source/224346-native.png",
+        "width": 402,
+        "height": 1623,
+        "sha256": "18854F4AEB68E476524FD9617E51488D46C93913ED859995D721BA2BC88CA528"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/profile-activity/profile-activity-expand-en-402-1x.png",
+        "width": 402,
+        "height": 1623,
+        "sha256": "A3B55382D3E7FA79A4E7FCF0FBA5C928AFE38082A1CCED8AB11A0D13522DC821"
+      }
+    },
+    {
+      "node": "23168:224630",
+      "representation": "Page / frame",
+      "locator": "account.edit",
+      "source": {
+        "path": "evidence/phase-03/source/224630-0-source.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "69570863F89DF625B2F30DC6B51F1387481EFD551E6DC56DE119BC9077B6E97B"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/edit-identity/edit-identity-en-402-1x-aligned.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "62A16C0A3AE0F5BE38FEF47B127BB4CE9FCFC240753548FA5EA2DE2D8609C9C9"
+      }
+    },
+    {
+      "node": "23168:224692",
+      "representation": "Keyboard",
+      "locator": "account.edit",
+      "source": {
+        "path": "evidence/phase-03/source/224692-0-source.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "F93F8CF0537255765B2F72CD9C14A5C0D0194E4A8E359906A195A72D84F3B5EA"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/edit-identity/edit-identity-keyboard-en-402-1x-aligned.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "8B196E83B168664EA21EC9B853B3588583B82DDD272BBDCBB36A5C39D3127FA1"
+      }
+    },
+    {
+      "node": "23168:224754",
+      "representation": "Expand",
+      "locator": "account.edit",
+      "source": {
+        "path": "evidence/phase-03/source/224754-native.png",
+        "width": 402,
+        "height": 1148,
+        "sha256": "6A7911CF5714DF45C8AEEA0EF20854D355CDD4D77319031DAA7B53073F883375"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/edit-identity/edit-identity-expand-en-402-1x-aligned.png",
+        "width": 402,
+        "height": 1148,
+        "sha256": "104121BC44DE68073073D2F735CF7D4F1538251C6DA19F92ACA2EA62F57B2FF4"
+      }
+    },
+    {
+      "node": "23168:224817",
+      "representation": "Page / frame",
+      "locator": "account.achievements",
+      "source": {
+        "path": "evidence/phase-03/source/224817-live-20261201.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "3296E233253E971B76BAFBC89D5B848D55D35E8EFB1A010CA47ACEDD55B6A9BF"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/achievements/achievements-en-402-1x.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "0D2D02527CE463D87D54A27C0BEFA9771813994FAFE37045AF5EEDDC88A617EF"
+      }
+    },
+    {
+      "node": "23168:224886",
+      "representation": "Expand",
+      "locator": "account.achievements",
+      "source": {
+        "path": "evidence/phase-03/source/224886-live-20261201.png",
+        "width": 402,
+        "height": 920,
+        "sha256": "2BB0AA57A290438A80F768DFF61A3D160BD72A5C19A876B5D685527F21D83893"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/achievements/achievements-expand-en-402-1x.png",
+        "width": 402,
+        "height": 920,
+        "sha256": "2AD515B7CF2D89ACA0E90647120720BFE519AC7DD78D6C9F193135FF84174EE5"
+      }
+    },
+    {
+      "node": "23168:224956",
+      "representation": "Page / frame",
+      "locator": "account.games",
+      "source": {
+        "path": "evidence/phase-03/source/224956-0-source.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "D27CC4D4FAE217C3815C0C092BCD2FF037DB2D400CE1F620F105CB467E584AE1"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/my-games/my-games-en-402-1x.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "CCFAEEF02640222F9C0DB450BBBE778582DBB0B96C0A185DA416CC7A1F3DB80A"
+      }
+    },
+    {
+      "node": "23168:224992",
+      "representation": "Expand",
+      "locator": "account.invite",
+      "source": {
+        "path": "evidence/phase-03/source/224992-native.png",
+        "width": 402,
+        "height": 1645,
+        "sha256": "06DEE49C613AA7BFBFBD9E935B6BDB467E6AE6067C11EA4F55E003777A122C15"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/invite/invite-expand-en-402-1x.png",
+        "width": 402,
+        "height": 1645,
+        "sha256": "5DA42773E136395BB88850AC13284375D1CC238BE55EFB91EC97F13E39B61C29"
+      }
+    },
+    {
+      "node": "23168:225306",
+      "representation": "Page / frame",
+      "locator": "account.invite",
+      "source": {
+        "path": "evidence/phase-03/source/225306-0-source.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "3BE778F9E2BAEB66EF552777CB8E17C7727B319BB2B679B7B35CA55615C533F8"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/invite/invite-en-402-1x.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "6EEF25AD2DA281FDF362D3D189211439B5376D50DD022A823202F9CA1304E0BD"
+      }
+    },
+    {
+      "node": "23168:225620",
+      "representation": "Modal / Sheet",
+      "locator": "account.invite.qr",
+      "source": {
+        "path": "evidence/phase-03/source/225620-render-0-source.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "D95F1D671FD227D0065ED9D930044C7B3915351F82EA69ACE438EEAF68308FED"
+      },
+      "runtime": {
+        "path": "evidence/phase-03/runtime/invite/invite-qr-en-402-1x.png",
+        "width": 402,
+        "height": 874,
+        "sha256": "8224BC8C00FE9B88700A0E9076A6F1369170DC563DB0E7BA15CB8A99B4B07C2E"
+      }
+    }
+  ]
+}

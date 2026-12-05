@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "figmaAccess": "read-only",
+  "nativeKeyboard": "excluded from app pixel comparison; actual Android execution recorded separately",
+  "records": [
+    {
+      "nodeId": "23168:218188",
+      "source": "source/218188.png",
+      "runtime": "runtime/phase07-shop-delivery.png",
+      "comparison": "runtime/phase07-shop-delivery-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    }
+  ]
+}

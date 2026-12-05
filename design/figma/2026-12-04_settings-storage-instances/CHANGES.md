@@ -1,0 +1,5 @@
+# Bounded Storage instance facts
+
+Read-only extraction adds the Storage220-square donut, its inner-radius ratio, inter-sector angle and five bound source paints for the single-owner Layer3 animated chart. It does not replace or modify prior snapshots/LATEST, re-extract icons, add a Light design or change existing token values. The existing profile-instance generator now consumes this additional bounded input and emits three metrics/five colors. Source ellipse arcData is retained unrounded in geometry.json; the generator input uses the first measured neighbor gap. The tiny floating-point differences between equivalent source gaps are preserved in the raw evidence.
+
+Physical clockwise order and the source appearance are unchanged. D-317 changes runtime entrance to sequential blue→green→red→yellow→gray using the approved existing motion. The chart is mathematical ellipse rendering, not a redrawn icon or a raster page implementation. Native visual acceptance and actual measurement/screen binding remain separate requirements.

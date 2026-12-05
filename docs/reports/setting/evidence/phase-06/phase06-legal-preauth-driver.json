@@ -1,0 +1,39 @@
+{
+  "runId": "5f2a07621ae44cf783079537d9860d6d",
+  "checks": {
+    "actualAuthLinksUsed": true,
+    "initialDocumentsVerified": true,
+    "contentsNavigationVerified": true,
+    "termsSourceBackVerified": true,
+    "privacyNativeBackVerified": true,
+    "sameCallerAndEditorRetained": true,
+    "draftAndAuthStateUnchanged": true,
+    "guestScopeUnchanged": true,
+    "noSessionCookiesCreated": true,
+    "authenticationSubmitted": false
+  },
+  "captureDirectory": "/data/user/0/ir.mci.mygame.p2e/cache/settings-legal-preauth-5f2a07621ae44cf783079537d9860d6d",
+  "captures": {
+    "terms": {
+      "runId": "5f2a07621ae44cf783079537d9860d6d",
+      "source": "23168:226457",
+      "width": 412,
+      "height": 915,
+      "scope": "Actual Android guest caller; not source visual acceptance"
+    },
+    "privacy": {
+      "runId": "5f2a07621ae44cf783079537d9860d6d",
+      "source": "23168:226739",
+      "width": 412,
+      "height": 915,
+      "scope": "Actual Android guest caller; not source visual acceptance"
+    },
+    "caller-return": {
+      "runId": "5f2a07621ae44cf783079537d9860d6d",
+      "source": "existing Auth Entry caller",
+      "width": 412,
+      "height": 915,
+      "scope": "Actual Android guest caller; not source visual acceptance"
+    }
+  }
+}

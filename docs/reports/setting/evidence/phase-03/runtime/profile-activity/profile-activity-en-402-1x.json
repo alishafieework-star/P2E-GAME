@@ -1,0 +1,16 @@
+{
+  "source": "23168:224267/224346",
+  "textScale": 1.0,
+  "locale": "en",
+  "incomplete": [
+    "P03-SVG-01 rings",
+    "P03-SVG-04 unread",
+    "P03-SVG-05 Wallet/privacy",
+    "raster",
+    "native chrome"
+  ],
+  "width": 402,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

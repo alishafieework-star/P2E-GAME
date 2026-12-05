@@ -8,9 +8,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/app/app.dart';
 import 'package:mygame_p2e/app/bootstrap.dart';
+import 'package:mygame_p2e/app/home_bindings.dart';
 import 'package:mygame_p2e/app/config/app_config.dart';
 import 'package:mygame_p2e/app/router/app_router.dart';
 import 'package:mygame_p2e/app/router/shop_transition.dart';
+import 'package:mygame_p2e/app/platform/session_recovery_store.dart';
+import 'package:mygame_p2e/core/storage/memory_json_store.dart';
 import 'package:mygame_p2e/core/platform/device_inputs.dart';
 import 'package:mygame_p2e/core/time/clock.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
@@ -19,6 +22,7 @@ import 'package:mygame_p2e/features/games/games_data.dart';
 import 'package:mygame_p2e/features/games/games_widgets.dart';
 import 'package:mygame_p2e/features/shop/shop.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
+import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/src/domain/account_menu_content.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
@@ -85,12 +89,22 @@ Future<ProviderContainer> _signIn(
   await tester.pumpWidget(
     composeApp(
       config: AppConfig(environment: environment),
-      includeHomeBindings: games == null,
+      includeHomeBindings: false,
       providerOverrides: [
+        sessionRecoveryStoreProvider.overrideWithValue(MemoryJsonStore()),
+        if (games == null)
+          ...homeBindings(AppConfig(environment: environment))
+              .where((override) => override.origin != questsRepositoryProvider),
         appLocaleProvider.overrideWithValue(Locale(locale)),
         clockProvider.overrideWithValue(_FixedClock(_now)),
         secondTickerProvider.overrideWith((_) => Stream.value(_now)),
         shopCatalogProvider.overrideWithValue(ShopCatalog.sample),
+        questsRepositoryProvider.overrideWith(
+          (_) => FakeQuestsRepository(
+            Uri.parse('http://127.0.0.1:8788'),
+            now: () => _now,
+          ),
+        ),
         // Navigation harness: explicit loaded data; HTTP errors/isolation have
         // their own integration coverage. This is never a product fallback.
         accountMenuContentProvider.overrideWith(
@@ -111,6 +125,7 @@ Future<ProviderContainer> _signIn(
   container
       .read(sessionControllerProvider.notifier)
       .update(SessionStatus.signedIn);
+  await container.read(questBoardProvider.future);
   await tester.pumpAndSettle();
   return container;
 }
@@ -420,10 +435,20 @@ void main() {
     await tester.pumpWidget(
       composeApp(
         config: const AppConfig(environment: AppEnvironment.dev),
+        includeHomeBindings: false,
         providerOverrides: [
+          ...homeBindings(const AppConfig(environment: AppEnvironment.dev))
+              .where((override) => override.origin != questsRepositoryProvider),
+          sessionRecoveryStoreProvider.overrideWithValue(MemoryJsonStore()),
           clockProvider.overrideWithValue(_FixedClock(_now)),
           secondTickerProvider.overrideWith((_) => Stream.value(_now)),
           deviceMouseDragProvider.overrideWithValue(true),
+          questsRepositoryProvider.overrideWith(
+            (_) => FakeQuestsRepository(
+              Uri.parse('http://127.0.0.1:8788'),
+              now: () => _now,
+            ),
+          ),
         ],
       ),
     );
@@ -437,6 +462,17 @@ void main() {
         .update(SessionStatus.signedIn);
     await tester.pumpAndSettle();
     final card = find.text('Clash Royal');
+    await tester.scrollUntilVisible(
+      card,
+      500,
+      scrollable: find
+          .descendant(
+            of: find.byKey(const ValueKey('home.page')),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
+    await tester.ensureVisible(card);
     final before = tester.getTopLeft(card).dx;
     await tester.drag(
       card,
@@ -448,36 +484,57 @@ void main() {
     expect(find.text('8 Ball Pool'), findsOneWidget);
   });
 
-  testWidgets('View More opens the owning tab; Home returns', (tester) async {
-    final container = await _signIn(tester);
-    await tester.tap(find.text('View More').first);
-    await tester.pumpAndSettle();
-    expect(_path(container), '/games');
-    expect(find.byType(GamesTabScreen), findsOneWidget);
+  testWidgets(
+    'D-240 Home View More stays unmapped; explicit tab navigation returns',
+    (tester) async {
+      final container = await _signIn(tester);
+      await tester.tap(find.text('View More').first);
+      await tester.pumpAndSettle();
+      expect(_path(container), '/home');
+      await tester.tap(find.byKey(const ValueKey('games')));
+      await tester.pumpAndSettle();
+      expect(_path(container), '/games');
+      expect(find.byType(GamesTabScreen), findsOneWidget);
 
-    final router = container.read(appRouterProvider);
-    router.push<void>(AppLocations.gamesSearch);
-    await tester.pumpAndSettle();
-    expect(find.byType(GamesSearchScreen), findsOneWidget);
-    router.push<void>(AppLocations.studioOn(AppLocations.games, 'supercell'));
-    await tester.pumpAndSettle();
-    expect(find.byType(GamesStudioScreen), findsOneWidget);
-    router.pop();
-    await tester.pumpAndSettle();
-    expect(find.byType(GamesSearchScreen), findsOneWidget);
-    router.pop();
-    await tester.pumpAndSettle();
-    expect(_path(container), AppLocations.games);
+      final router = container.read(appRouterProvider);
+      router.push<void>(AppLocations.gamesSearch);
+      await tester.pumpAndSettle();
+      expect(find.byType(GamesSearchScreen), findsOneWidget);
+      router.push<void>(AppLocations.studioOn(AppLocations.games, 'supercell'));
+      await tester.pumpAndSettle();
+      expect(find.byType(GamesStudioScreen), findsOneWidget);
+      router.pop();
+      await tester.pumpAndSettle();
+      expect(find.byType(GamesSearchScreen), findsOneWidget);
+      router.pop();
+      await tester.pumpAndSettle();
+      expect(_path(container), AppLocations.games);
 
-    await tester.tap(find.byKey(const ValueKey('home')));
-    await tester.pumpAndSettle();
-    expect(_path(container), '/home');
+      await tester.tap(find.byKey(const ValueKey('home')));
+      await tester.pumpAndSettle();
+      expect(_path(container), '/home');
 
-    await tester.tap(find.text('View All Missions'));
-    await tester.pumpAndSettle();
-    expect(_path(container), '/missions');
-    expect(find.byType(MissionScreen), findsOneWidget);
-  });
+      final viewMissions = find.text('View All Missions');
+      await tester.scrollUntilVisible(
+        viewMissions,
+        500,
+        scrollable: find
+            .descendant(
+              of: find.byKey(const ValueKey('home.page')),
+              matching: find.byType(Scrollable),
+            )
+            .first,
+      );
+      await tester.ensureVisible(viewMissions);
+      await tester.tap(viewMissions);
+      await tester.pumpAndSettle();
+      expect(_path(container), '/home');
+      await tester.tap(find.byKey(const ValueKey('mission')));
+      await tester.pumpAndSettle();
+      expect(_path(container), '/missions');
+      expect(find.byType(MissionScreen), findsOneWidget);
+    },
+  );
 
   testWidgets('Games header and search results open registered screens', (
     tester,
@@ -775,7 +832,11 @@ void main() {
 
   testWidgets('a game card opens details inside the same tab', (tester) async {
     final container = await _signIn(tester);
-    await tester.tap(find.text('Sifu'));
+    final game = find.descendant(
+      of: find.byType(GameCompactCard),
+      matching: find.text('Sifu'),
+    );
+    await tester.tap(game);
     await tester.pump();
     await tester.pump(const Duration(seconds: 1));
     expect(find.byKey(const ValueKey('game.details.page')), findsOneWidget);
@@ -789,6 +850,17 @@ void main() {
     expect(find.byKey(const ValueKey('home.page')), findsOneWidget);
     expect(_path(container), '/home');
 
+    await tester.scrollUntilVisible(
+      find.text('Continue'),
+      500,
+      scrollable: find
+          .descendant(
+            of: find.byKey(const ValueKey('home.page')),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
+    await tester.ensureVisible(find.text('Continue'));
     await tester.tap(find.text('Continue'));
     await tester.pumpAndSettle();
     expect(find.byType(QuestScreen), findsOneWidget);

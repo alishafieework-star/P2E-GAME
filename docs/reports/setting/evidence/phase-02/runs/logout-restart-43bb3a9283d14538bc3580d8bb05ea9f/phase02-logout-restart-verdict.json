@@ -1,0 +1,40 @@
+{
+  "device": "emulator-5554",
+  "phasePassClaimed": false,
+  "beforePassingTest": false,
+  "ordinarySha256": "d50a1144a71e180fd540d4decf030e9dc5c30d65648f97429f5a0e062d3f0869",
+  "ordinaryRestored": true,
+  "iosVerified": false,
+  "run": "43bb3a9283d14538bc3580d8bb05ea9f",
+  "afterProcess": null,
+  "cleanupFailure": null,
+  "nativeScenarioPassed": false,
+  "failure": "Fresh process did not produce a passing current result",
+  "permissionsUnchanged": true,
+  "api": 36,
+  "execution": null,
+  "afterExit": 1,
+  "captureExported": false,
+  "beforeCheckpoint": {
+    "checkpoint": {
+      "run": "43bb3a9283d14538bc3580d8bb05ea9f",
+      "port": 45479,
+      "user": "dev-account-dc0b750a6cb1dfab66328d32c765ea7a5a640506f0e76983879fc535fef2bf8a",
+      "originalPid": 25157,
+      "logoutRequests": 1,
+      "requestCount": 5,
+      "receiptWrittenByActualLogout": true
+    },
+    "run": "43bb3a9283d14538bc3580d8bb05ea9f",
+    "passingTestClaimed": false,
+    "originalPidTerminated": true,
+    "testApkSha256": "da2de8d91c151d1311b4dadc97650c8346b11de57131f92be02ee8703e85f435",
+    "originalPid": "25157",
+    "plannedForceStop": true
+  },
+  "ownedFixtureRemoved": true,
+  "realNativeWebViewCleanupClaimed": false,
+  "beforeExit": 1,
+  "applicationDataCleared": false,
+  "productionCookiePersistenceClaimed": false
+}

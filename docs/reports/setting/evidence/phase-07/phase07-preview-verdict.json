@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-02",
+  "decision": "D-282",
+  "figmaAccess": "read-only",
+  "phase": "07",
+  "phaseGate": "IN_PROGRESS",
+  "root": {
+    "passed": 1783,
+    "skipped": 10
+  },
+  "focused": {
+    "passed": 85,
+    "finalCompatibility": 243
+  },
+  "designSystem": {
+    "passed": 625
+  },
+  "viewer": {
+    "passed": 38
+  },
+  "analysis": "no issues in all3 packages",
+  "format": {
+    "files": 1064,
+    "changed": 0
+  },
+  "architecture": "passed",
+  "agentFiles": 36,
+  "originalArtworkInstances": 142,
+  "realProviderRendererConfigured": false,
+  "visualAccepted": false,
+  "nativeProviderAccepted": false,
+  "sourceInventory": {
+    "frames": 89,
+    "flows": 78
+  },
+  "ordinaryProductVerification": "phase07-preview-product-verified.json",
+  "remaining": [
+    "Real provider rendering/configuration and projection",
+    "Actual native map/Shop/permission and iOS execution",
+    "Other recipient form/backend contract",
+    "SVG marker filter shadow and final raster acceptance"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "access": "read-only",
+  "tools": ["get_design_context", "get_metadata"],
+  "nodes": ["23168:227356", "23168:227361", "23168:227393"],
+  "facts": {
+    "detailsAndManualWizardMatch": true,
+    "steps": 2,
+    "currentStep": 2,
+    "states": ["Done", "Active"],
+    "bothSegmentsUsePrimary": true,
+    "horizontalInset": 24,
+    "segmentGap": 6,
+    "bottomInset": 12,
+    "wrapperWidth": 402,
+    "sourceWrapperHeight": 16.010000228881836,
+    "instanceWidth": 354,
+    "existingArtworkSource": "23168:227393",
+    "existingArtworkId": "addressSteps"
+  },
+  "conclusion": "Existing complete original SVG is shared by visually matching Details/Manual instances. No new styling, artwork substitution or product layout change is required by this recheck.",
+  "scope": "Source structure and variant confirmation only; not whole-frame, native GPU or phase visual acceptance. No map-base asset was imported."
+}

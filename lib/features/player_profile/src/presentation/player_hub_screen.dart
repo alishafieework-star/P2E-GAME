@@ -11,6 +11,7 @@ import '../../../../core/errors/app_failure.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/navigation/app_locations.dart';
 import '../../../../shared/profile/profile.dart';
+import '../../../../shared/session/session.dart';
 import '../../../../shared/widgets/player_avatar.dart';
 import '../../../../shared/widgets/player_page_frame.dart';
 import '../../../../shared/widgets/confirmation_toast.dart';
@@ -32,6 +33,27 @@ class _PlayerHubScreenState extends ConsumerState<PlayerHubScreen> {
   bool _busy = false;
   int _stars = 0;
   bool _ratingVisible = true;
+  int _generation = 0;
+
+  bool _current(int generation, SessionScope scope, SessionStatus status) =>
+      mounted &&
+      generation == _generation &&
+      ref.read(sessionScopeProvider) == scope &&
+      ref.read(sessionControllerProvider) == status;
+
+  void _accountChanged() {
+    _generation++;
+    setState(() {
+      _result = null;
+      _busy = false;
+      _stars = 0;
+      _ratingVisible = true;
+    });
+    if (ref.read(sessionControllerProvider) == SessionStatus.signedIn) {
+      _load();
+    }
+  }
+
   @override
   void initState() {
     super.initState();
@@ -39,12 +61,23 @@ class _PlayerHubScreenState extends ConsumerState<PlayerHubScreen> {
   }
 
   Future<void> _load() async {
-    final result = await ref.read(playerHubRepositoryProvider).read();
-    if (mounted) setState(() => _result = result);
+    if (!mounted) return;
+    final generation = ++_generation;
+    final scope = ref.read(sessionScopeProvider);
+    final status = ref.read(sessionControllerProvider);
+    final repository = ref.read(playerHubRepositoryProvider);
+    final result = await repository.read();
+    if (_current(generation, scope, status) &&
+        identical(repository, ref.read(playerHubRepositoryProvider))) {
+      setState(() => _result = result);
+    }
   }
 
   Future<void> _review(PlayerHubItem item, int? stars) async {
     if (_busy) return;
+    final generation = _generation;
+    final scope = ref.read(sessionScopeProvider);
+    final status = ref.read(sessionControllerProvider);
     setState(() {
       _busy = true;
       _stars = stars ?? 0;
@@ -57,7 +90,7 @@ class _PlayerHubScreenState extends ConsumerState<PlayerHubScreen> {
             stars: stars,
             requestId: 'profile-review-${item.id}-${stars ?? 'skip'}',
           );
-      if (!mounted) return;
+      if (!mounted || !_current(generation, scope, status)) return;
       if (result is Success<PlayerHubPage>) {
         if (!MediaQuery.disableAnimationsOf(context)) {
           if (stars == null) {
@@ -67,13 +100,13 @@ class _PlayerHubScreenState extends ConsumerState<PlayerHubScreen> {
             await Future<void>.delayed(PlayerProfileMotion.ratingHold);
           }
         }
-        if (!mounted) return;
+        if (!_current(generation, scope, status)) return;
         setState(() => _result = result);
       } else {
         _failed();
       }
     } finally {
-      if (mounted) setState(() => _busy = false);
+      if (_current(generation, scope, status)) setState(() => _busy = false);
     }
   }
 
@@ -84,15 +117,18 @@ class _PlayerHubScreenState extends ConsumerState<PlayerHubScreen> {
   );
   Future<void> _play(String id) async {
     if (_busy) return;
+    final generation = _generation;
+    final scope = ref.read(sessionScopeProvider);
+    final status = ref.read(sessionControllerProvider);
     setState(() => _busy = true);
     try {
       await ref.read(playerHubLaunchProvider)(id);
     } on AppFailure {
-      if (mounted) _failed();
+      if (_current(generation, scope, status)) _failed();
     } on Exception {
-      if (mounted) _failed();
+      if (_current(generation, scope, status)) _failed();
     } finally {
-      if (mounted) setState(() => _busy = false);
+      if (_current(generation, scope, status)) setState(() => _busy = false);
     }
   }
 
@@ -119,13 +155,18 @@ class _PlayerHubScreenState extends ConsumerState<PlayerHubScreen> {
   );
   @override
   Widget build(BuildContext context) {
+    ref.listen(sessionScopeProvider, (_, _) => _accountChanged());
+    ref.listen(sessionControllerProvider, (_, _) => _accountChanged());
     final strings = AppLocalizations.of(context);
     final result = _result;
     final router = GoRouter.maybeOf(context);
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final muted = roles.color('On Surface/Base');
+    final profile = ref.watch(profileProvider);
     final avatar =
-        ref.watch(profileProvider).value?.avatar ??
+        (profile.isLoading || profile.hasError
+            ? null
+            : profile.value?.avatar) ??
         const PlayerAvatarSelection.initial();
     return PlayerPageFrame(
       elementId: 'profile.page',

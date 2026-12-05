@@ -6,6 +6,12 @@ abstract interface class JsonStore {
   Future<List<String>> keys();
 }
 
+/// Optional per-key atomic mutation. Implementations serialize this with writes
+/// and deletes so cache cleanup cannot erase a freshly replaced payload.
+abstract interface class ConditionalJsonStore implements JsonStore {
+  Future<bool> deleteIfUnchanged(String key, String expected);
+}
+
 final _key = RegExp(r'^[a-z0-9][a-z0-9_./-]{0,160}$');
 
 String requireStoreKey(String key) {

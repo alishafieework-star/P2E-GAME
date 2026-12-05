@@ -1,0 +1,37 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "scope": "EN/Dark Legal source instances; copy file, not a complete DS snapshot",
+  "evidence": [
+    "docs/reports/setting/evidence/phase-06/source/226598-context.txt",
+    "docs/reports/setting/evidence/phase-06/source/226869-context.txt"
+  ],
+  "text": {
+    "legalInactiveTab": {
+      "sourceName": "English/Variant/Body-Small",
+      "size": 12,
+      "lineHeight": 14,
+      "weight": 500,
+      "trackingPercent": -4
+    }
+  },
+  "metrics": {
+    "legalFooterTop": 20,
+    "legalFooterStroke": 1,
+    "legalTabPaddingBlock": 6,
+    "legalTabPadding": 4,
+    "legalTabGap": 2,
+    "legalTabRadius": 14,
+    "legalTabItemRadius": 10,
+    "legalTabMinimum": 36,
+    "legalCardRadius": 20,
+    "legalSummaryGap": 10,
+    "legalPointGap": 8,
+    "legalContentsGap": 12,
+    "legalRowInline": 16,
+    "legalRowBlock": 14,
+    "legalRowGap": 12,
+    "legalDivider": 2,
+    "legalSectionGap": 24,
+    "legalParagraphGap": 8
+  }
+}

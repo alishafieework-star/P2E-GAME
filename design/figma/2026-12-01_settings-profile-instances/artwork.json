@@ -1,0 +1,145 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "scope": "Original read-only Profile, Edit, Invite, Back bar and Play stats source exports",
+  "artworks": [
+    {
+      "id": "profileAchievementLock",
+      "file": "db5fb.svg",
+      "nodeId": "I23168:224947;20213:75",
+      "retainedSource": "assets/images/shop/figma/physical_lock.svg",
+      "retainedFileKey": "6j6P4U7CuCpb2veyJfXKoW",
+      "retainedNodeId": "19180:20866",
+      "sha256": "A010542A96CA7A9F6D207AD3A55BD1137CE7688BC3E33D8042F7FE59762A69AE",
+      "width": 22,
+      "height": 22,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "playTrackAction",
+      "file": "c9fef.svg",
+      "nodeId": "23168:224409",
+      "sha256": "08D3DDC0AB6C4142A3E397E5F8A90F6314B74AB8CEEC030091658BA11E7C86D3",
+      "width": 140.0,
+      "height": 140.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "playArcAction",
+      "file": "33c60.svg",
+      "nodeId": "23168:224410",
+      "sha256": "CF555388FD85BC9BA3CCEB58DB1E5CFAB491F607DAC3A07C72D797717B8D7A56",
+      "width": 140.0,
+      "height": 140.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "playTrackPuzzle",
+      "file": "a07f0.svg",
+      "nodeId": "23168:224411",
+      "sha256": "F5E7124B97B43A59DF48D85D18276CEC2DB88A3968D83AC90C68B080F400BC7F",
+      "width": 116.0,
+      "height": 116.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "playArcPuzzle",
+      "file": "9babe.svg",
+      "nodeId": "23168:224412",
+      "sha256": "7053ED2B593E4C096C04AC8224A7B68DB34BB8B506FCC8FD3F5E4392741CA432",
+      "width": 71.3066,
+      "height": 116.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "playTrackSports",
+      "file": "55344.svg",
+      "nodeId": "23168:224413",
+      "sha256": "0C3297994D0CFBF4FAB7AE78E3899BD2B8CA4885E1797DF53C0BE5D45DA1A2B3",
+      "width": 92.0,
+      "height": 92.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "playArcSports",
+      "file": "e3360.svg",
+      "nodeId": "23168:224414",
+      "sha256": "F9FB47A24E4FC9B22951DAEF044F7E0C180945B05C298F666BDA5E3078045A47",
+      "width": 46.0001,
+      "height": 89.5076,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "playTrackCasual",
+      "file": "025db.svg",
+      "nodeId": "23168:224415",
+      "sha256": "7D1DCB743BE30F68420CB14F8E12A361EC309F4C394723E4A4606B80FE34A137",
+      "width": 68.0,
+      "height": 68.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "playArcCasual",
+      "file": "942f9.svg",
+      "nodeId": "23168:224416",
+      "sha256": "02C0CBA995D5D925244D71650DF2F0B2C34ECFA44537C7D053F30FF4DB1F41C6",
+      "width": 34.0,
+      "height": 61.8332,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "editDiscoverability",
+      "file": "1f4b9.svg",
+      "nodeId": "I23168:224808;20686:198706",
+      "sha256": "18863A013349F623FD3B3ABA18D2A0D8B92B431329CEEE0D9678940B675F42B2",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "profilePrivacy",
+      "file": "346f4.svg",
+      "nodeId": "I23168:224471;20686:198682",
+      "sha256": "42BA0D08EF44669FC92DBC25B0501B63DD220D014FF81538C041909B25F293B9",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "inviteClipboard",
+      "file": "6112d.svg",
+      "nodeId": "23168:225239",
+      "sha256": "02905EFF809895654A14B13D34A5434B268BCD0FDB980C2F3B1CEA8568FAB556",
+      "width": 20.0,
+      "height": 20.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "inviteRecruiter",
+      "file": "d8123.svg",
+      "nodeId": "I23168:225264;20737:205737",
+      "sha256": "19A6B267900E0AEE499A6C57F7B8BD63CADC9A5680AAF6ACE48709698778EB3B",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "editNumberSign",
+      "file": "2d697.svg",
+      "nodeId": "I23168:224779;18994:23906",
+      "sha256": "C26DDD7F119BFBBD6D06A1AC1388CE862A1389C086B87EC81C08AFA4F299841B",
+      "width": 24.0,
+      "height": 24.0,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "profileUnread",
+      "file": "03399.svg",
+      "nodeId": "23168:176350",
+      "sha256": "65A69F6CD9F4BB2DFA6901B8AA946104F759ABDE2662E83E718555314874F63D",
+      "width": 48.0,
+      "height": 48.0,
+      "mirrorInRtl": false
+    }
+  ]
+}

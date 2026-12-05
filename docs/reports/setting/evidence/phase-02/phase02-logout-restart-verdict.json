@@ -1,0 +1,62 @@
+{
+  "iosVerified": false,
+  "ordinarySha256": "d50a1144a71e180fd540d4decf030e9dc5c30d65648f97429f5a0e062d3f0869",
+  "run": "2a60e553d1cb44949da4f31351e844da",
+  "failure": null,
+  "beforeCheckpoint": {
+    "passingTestClaimed": false,
+    "plannedForceStop": true,
+    "checkpoint": {
+      "run": "2a60e553d1cb44949da4f31351e844da",
+      "port": 46355,
+      "user": "dev-account-dc0b750a6cb1dfab66328d32c765ea7a5a640506f0e76983879fc535fef2bf8a",
+      "originalPid": 25908,
+      "logoutRequests": 1,
+      "requestCount": 5,
+      "receiptWrittenByActualLogout": true
+    },
+    "originalPid": "25908",
+    "originalPidTerminated": true,
+    "testApkSha256": "72d12e555d23590d9e95845c0380f2010235b69c19d43bfd9b7542acfb9573b6",
+    "run": "2a60e553d1cb44949da4f31351e844da"
+  },
+  "phasePassClaimed": false,
+  "ownedFixtureRemoved": true,
+  "ordinaryRestored": true,
+  "afterExit": 0,
+  "cleanupFailure": null,
+  "execution": {
+    "run": "2a60e553d1cb44949da4f31351e844da",
+    "originalPid": 25908,
+    "newPid": 26036,
+    "receiptWrittenByActualHttpLogout": true,
+    "priorLogoutRequests": 1,
+    "recoveryRequests": 0,
+    "freshProcessAndFiles": true,
+    "actualStartupFailureAndRetry": true,
+    "oldCacheRemoved": true,
+    "otherAccountCachePreserved": true,
+    "pendingReferencePreservedAndHidden": true,
+    "pushRetryPreserved": true,
+    "receiptRemovedAfterSuccess": true,
+    "guestPreserved": true,
+    "realNativeWebViewCleanupClaimed": false,
+    "productionCookiePersistenceClaimed": false,
+    "iosVerified": false
+  },
+  "device": "emulator-5554",
+  "applicationDataCleared": false,
+  "productionCookiePersistenceClaimed": false,
+  "api": 36,
+  "nativeScenarioPassed": true,
+  "realNativeWebViewCleanupClaimed": false,
+  "beforeExit": 1,
+  "afterProcess": {
+    "sameSavedApk": true,
+    "newPid": "26036",
+    "testApkSha256": "72d12e555d23590d9e95845c0380f2010235b69c19d43bfd9b7542acfb9573b6"
+  },
+  "captureExported": true,
+  "beforePassingTest": false,
+  "permissionsUnchanged": true
+}

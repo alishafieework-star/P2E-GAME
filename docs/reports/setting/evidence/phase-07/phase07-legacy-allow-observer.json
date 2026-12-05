@@ -1,0 +1,33 @@
+{
+  "locationFix": "public emulator fixture; not a geocoder",
+  "pointConfirmed": true,
+  "permissionGrantCommand": "NONE",
+  "allObserved": true,
+  "samples": [
+    {
+      "coarse": true,
+      "fine": true
+    },
+    {
+      "coarse": true,
+      "fine": true
+    },
+    {
+      "coarse": true,
+      "fine": true
+    },
+    {
+      "coarse": true,
+      "fine": true
+    }
+  ],
+  "events": [
+    {
+      "bounds": "[691,986][876,1112]",
+      "action": "ALLOW",
+      "observedPackage": "com.google.android.packageinstaller",
+      "resourceId": "com.android.packageinstaller:id/permission_allow_button"
+    }
+  ],
+  "runId": "4f2b75fb86424040a7901673c7cbf2ab"
+}

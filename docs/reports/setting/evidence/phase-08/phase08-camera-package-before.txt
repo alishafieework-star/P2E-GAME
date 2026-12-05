@@ -1,0 +1,187 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        72356d9 ir.mci.mygame.p2e/.MainActivity filter 358489e
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        ee98795 ir.mci.mygame.p2e/androidx.profileinstaller.ProfileInstallReceiver filter 5737038
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      EXTRA_CHOSEN_COMPONENT:
+        aeb3f7f ir.mci.mygame.p2e/dev.fluttercommunity.plus.share.SharePlusPendingIntent filter ebceb4c
+          Action: "EXTRA_CHOSEN_COMPONENT"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        ee98795 ir.mci.mygame.p2e/androidx.profileinstaller.ProfileInstallReceiver filter 2fc50aa
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        ee98795 ir.mci.mygame.p2e/androidx.profileinstaller.ProfileInstallReceiver filter 37e549b
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        ee98795 ir.mci.mygame.p2e/androidx.profileinstaller.ProfileInstallReceiver filter 1a80811
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+
+Domain verification status:
+
+Permissions:
+  Permission [ir.mci.mygame.p2e.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (3c904a5):
+    sourcePackage=ir.mci.mygame.p2e
+    uid=10307 gids=[] type=0 prot=signature
+    perm=PermissionInfo{3911627 ir.mci.mygame.p2e.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  ir.mci.mygame.p2e/.ProfilePhotoFileProvider:
+    Provider{2b080d4 ir.mci.mygame.p2e/.ProfilePhotoFileProvider}
+  ir.mci.mygame.p2e/androidx.startup.InitializationProvider:
+    Provider{45fa27d ir.mci.mygame.p2e/androidx.startup.InitializationProvider}
+  ir.mci.mygame.p2e/dev.fluttercommunity.plus.share.ShareFileProvider:
+    Provider{9e87572 ir.mci.mygame.p2e/dev.fluttercommunity.plus.share.ShareFileProvider}
+
+ContentProvider Authorities:
+  [ir.mci.mygame.p2e.profile-photo]:
+    Provider{2b080d4 ir.mci.mygame.p2e/.ProfilePhotoFileProvider}
+      applicationInfo=ApplicationInfo{89f707a ir.mci.mygame.p2e}
+  [ir.mci.mygame.p2e.androidx-startup]:
+    Provider{45fa27d ir.mci.mygame.p2e/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{884402b ir.mci.mygame.p2e}
+  [ir.mci.mygame.p2e.flutter.share_provider]:
+    Provider{9e87572 ir.mci.mygame.p2e/dev.fluttercommunity.plus.share.ShareFileProvider}
+      applicationInfo=ApplicationInfo{81e9c88 ir.mci.mygame.p2e}
+
+Key Set Manager:
+  [ir.mci.mygame.p2e]
+      Signing KeySets: 61
+
+Packages:
+  Package [ir.mci.mygame.p2e] (4cff96b):
+    appId=10307
+    pkg=Package{dc476be ir.mci.mygame.p2e}
+    codePath=/data/app/~~jfLseihZzYIZ8MnzQSR5Qw==/ir.mci.mygame.p2e-iDeX2T5wWaZeLXzNyjFACQ==
+    resourcePath=/data/app/~~jfLseihZzYIZ8MnzQSR5Qw==/ir.mci.mygame.p2e-iDeX2T5wWaZeLXzNyjFACQ==
+    legacyNativeLibraryDir=/data/app/~~jfLseihZzYIZ8MnzQSR5Qw==/ir.mci.mygame.p2e-iDeX2T5wWaZeLXzNyjFACQ==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=x86_64
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=26 targetSdk=36
+    minExtensionVersions=[]
+    versionName=0.1.0
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    queriesIntents=[Intent { act=android.support.customtabs.action.CustomTabsService }, Intent { act=android.intent.action.PROCESS_TEXT dat=content://*/... typ=text/plain }, Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] }]
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system_ext/framework/androidx.window.extensions.jar
+      /system_ext/framework/androidx.window.sidecar.jar
+    timeStamp=2026-12-05 04:12:09
+    lastUpdateTime=2026-12-05 04:12:09
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{dc8a31f version:2, signatures:[60ba3a2c], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    declared permissions:
+      ir.mci.mygame.p2e.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      ir.mci.mygame.p2e.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      android.permission.POST_NOTIFICATIONS
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.INTERNET
+      android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.REQUEST_INSTALL_PACKAGES
+    install permissions:
+      ir.mci.mygame.p2e.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION: granted=true
+    User 0: ceDataInode=377584 deDataInode=58019 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/ir.mci.mygame.p2e
+      firstInstallTime=2026-12-05 04:12:09
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/EmulationPixel6/EmulationPixel6Overlay.apk
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      legacy overlay paths:
+        /product/overlay/EmulationPixel6/EmulationPixel6Overlay.apk
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      gids=[3003]
+      runtime permissions:
+        android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.ACCESS_FINE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.ACCESS_COARSE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.google.android.settings.intelligence:
+      ir.mci.mygame.p2e
+    com.google.android.as:
+      ir.mci.mygame.p2e
+    com.google.android.apps.accessibility.voiceaccess:
+      ir.mci.mygame.p2e
+    ir.mci.mygame.p2e:
+      com.google.android.documentsui
+      com.google.android.projection.gearhead
+      com.google.android.apps.safetyhub
+      com.google.android.dialer
+      com.google.android.apps.messaging
+      com.google.android.googlequicksearchbox
+      com.google.android.apps.accessibility.voiceaccess
+      com.google.android.apps.youtube.music
+      com.google.android.inputmethod.latin
+      com.google.android.youtube
+      com.android.camera2
+      com.google.android.gm
+      com.google.android.apps.photos
+      com.android.chrome
+      com.google.android.apps.maps
+      com.google.android.calendar
+      com.google.android.deskclock
+      com.google.android.contacts
+      com.google.android.apps.docs
+      com.google.android.cellbroadcastreceiver
+      com.android.virtualization.terminal
+      app.openreader.reader_app
+      com.example.p2esample
+  queryable via interaction:
+    User 0:
+      [android,com.android.keychain,com.android.settings,com.android.DeviceAsWebcam,com.android.dynsystem,com.android.server.telecom,com.android.inputdevices,com.android.localtransport,com.android.providers.settings,com.android.location.fused,com.android.emulator.multidisplay]:
+        ir.mci.mygame.p2e
+      com.google.android.gms:
+        ir.mci.mygame.p2e
+      com.google.android.inputmethod.latin:
+        ir.mci.mygame.p2e
+  queryable via uses-library:
+
+Dexopt state:
+  [ir.mci.mygame.p2e]
+    path: /data/app/~~jfLseihZzYIZ8MnzQSR5Qw==/ir.mci.mygame.p2e-iDeX2T5wWaZeLXzNyjFACQ==/base.apk
+      x86_64: [status=run-from-apk] [reason=unknown] [primary-abi]
+        [location is error]
+
+Compiler stats:
+  [ir.mci.mygame.p2e]
+     base.apk - 347

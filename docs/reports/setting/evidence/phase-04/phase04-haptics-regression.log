@@ -1,0 +1,45 @@
+00:00 +0: loading D:/projects/My-Game/test/shared/preferences/device_haptic_preferences_test.dart
+00:00 +0: D:/projects/My-Game/test/shared/preferences/device_haptic_preferences_test.dart: saved haptic choices persist together and reset to source defaults
+00:00 +1: D:/projects/My-Game/test/shared/preferences/device_haptic_preferences_test.dart: native requests obey the master, keyboard and game gates and tolerate failure
+00:00 +2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:01 +3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:01 +4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:02 +5: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=true
+00:03 +6: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Profile starts at the top for a replacement session
+00:03 +7: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Edit returns to Profile or Manage account and saves only on confirmation
+00:03 +8: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase04 and Phase05 source hubs share Settings rows on the real router
+00:04 +9: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings opens Language and the selection preview changes only inside its test frame
+00:04 +10: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices confirms a single server session and sends current device to shared Log Out
+00:04 +11: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound sliders persist locally and reset on the real Settings route
+00:05 +12: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound Expand renders source row geometry and Back chrome
+00:05 +13: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound haptics choices persist, dismiss safely and reset
+00:05 +14: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings arms account-scoped replay through the real router
+00:05 +15: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Appearance persists its motion choice and applies it through the real app root
+00:06 +16: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Two-step routes show password keyboard, and confirmed turn-off keeps the original page
+
+Warning: A call to tap() with finder "Found 1 widget with key [<'account.two-step.password.current.visual'>]: [
+  ConstrainedBox-[<'account.two-step.password.current.visual'>](BoxConstraints(0.0<=w<=Infinity, 60.0<=h<=Infinity), dependencies: [_ScrollableScope], renderObject: RenderConstrainedBox#a0fed relayoutBoundary=up23),
+]" derived an Offset (Offset(201.0, 708.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+The finder corresponds to this RenderBox: RenderConstrainedBox#a0fed relayoutBoundary=up23
+The hit test result at that offset is: HitTestResult(RenderDecoratedBox#59f9c@Offset(185.0, 32.0), RenderPointerListener#97971@Offset(185.0, 32.0), RenderSemanticsGestureHandler#5f0c4@Offset(185.0, 32.0), RenderFlex#19533@Offset(185.0, 32.0), RenderSemanticsAnnotations#bd449@Offset(185.0, 32.0), RenderPadding#fef1b@Offset(201.0, 32.0), RenderFlex#d7453@Offset(201.0, 148.0), _RenderInkFeatures#d6dcb@Offset(201.0, 148.0), RenderPhysicalModel#fa23e@Offset(201.0, 148.0), RenderClipRRect#ce201@Offset(201.0, 148.0), RenderPadding#40838@Offset(201.0, 148.0), _RenderSingleChildViewport#914d1@Offset(201.0, 148.0), RenderIgnorePointer#bb447@Offset(201.0, 148.0), RenderSemanticsAnnotations#1786d@Offset(201.0, 148.0), RenderPointerListener#93a47@Offset(201.0, 148.0), RenderSemanticsGestureHandler#4d5ba@Offset(201.0, 148.0), RenderPointerListener#de775@Offset(201.0, 148.0), _RenderScrollSemantics#11ca4@Offset(201.0, 148.0), RenderClipRect#cbf61@Offset(201.0, 148.0), RenderClipRRect#2dc2c@Offset(201.0, 148.0), RenderConstrainedBox#ad7cd@Offset(201.0, 148.0), RenderPositionedBox#fcea1@Offset(201.0, 708.0), RenderPadding#98c96@Offset(201.0, 708.0), RenderRepaintBoundary#fe18b@Offset(201.0, 708.0), RenderIgnorePointer#55d0b@Offset(201.0, 708.0), RenderRepaintBoundary#2228e@Offset(201.0, 708.0), RenderSemanticsAnnotations#3923d@Offset(201.0, 708.0), RenderOffstage#51dc7@Offset(201.0, 708.0), RenderSemanticsAnnotations#85b6f@Offset(201.0, 708.0), _RenderTheater#b42d0@Offset(201.0, 708.0), RenderAbsorbPointer#f7be8@Offset(201.0, 708.0), RenderPointerListener#891cb@Offset(201.0, 708.0), RenderRepaintBoundary#58b80@Offset(201.0, 708.0), RenderCustomPaint#37213@Offset(201.0, 708.0), RenderSemanticsAnnotations#c9e3c@Offset(201.0, 708.0), RenderSemanticsAnnotations#f8926@Offset(201.0, 708.0), RenderSemanticsAnnotations#55ef4@Offset(201.0, 708.0), RenderTapRegionSurface#369da@Offset(201.0, 708.0), RenderSemanticsAnnotations#30ffa@Offset(201.0, 708.0), RenderSemanticsAnnotations#65297@Offset(201.0, 708.0), HitTestEntry<HitTestTarget>#b3204(_ReusableRenderView#f33d7), HitTestEntry<HitTestTarget>#281de(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2165:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      _tap (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:218:16)
+<asynchronous suspension>
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:1106:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+#7      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+00:06 +17: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Invite QR preserves the page and restores its scroll and menu
+00:06 +18: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet medium-portrait
+00:07 +19: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+00:07 +20: All tests passed!

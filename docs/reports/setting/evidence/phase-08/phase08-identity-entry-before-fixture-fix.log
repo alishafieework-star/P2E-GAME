@@ -1,0 +1,26 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart
+test/features/player_profile/identity_entry_screens_test.dart:28:18: Error: Required named parameter 'body' must be provided.
+    OtpApiRequest(
+                 ^
+lib/features/auth/src/data/fake/otp_api.dart:15:9: Context: Found this candidate, but the arguments don't match.
+  const OtpApiRequest({
+        ^^^^^^^^^^^^^
+test/features/player_profile/identity_entry_screens_test.dart:66:19: Error: Member not found: 'reset'.
+  setUp(DevOtpApi.reset);
+                  ^^^^^
+00:00 +0 -1: loading D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: test/features/player_profile/identity_entry_screens_test.dart:28:18: Error: Required named parameter 'body' must be provided.
+      OtpApiRequest(
+                   ^
+  lib/features/auth/src/data/fake/otp_api.dart:15:9: Context: Found this candidate, but the arguments don't match.
+    const OtpApiRequest({
+          ^^^^^^^^^^^^^
+  test/features/player_profile/identity_entry_screens_test.dart:66:19: Error: Member not found: 'reset'.
+    setUp(DevOtpApi.reset);
+                    ^^^^^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: loading D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-04T07:46:38.3060017Z",
+  "frames": 89,
+  "uniqueFrames": 89,
+  "flows": 78,
+  "uniqueFlows": 78,
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "verification": {
+    "date": "2026-12-04T07:46:38.2103358Z",
+    "status": "INDEPENDENT_SOFTWARE_QR_READABILITY_VERIFIED",
+    "decoder": "zxing2 0.2.4",
+    "scope": "test/tool only; no runtime imports",
+    "authenticatedHttpAccounts": 2,
+    "accountLinkAndCodeEqualityVerified": true,
+    "unauthenticatedReadStatus": 401,
+    "renderedSamples": 8,
+    "representations": [
+      "402px viewport",
+      "402px expanded",
+      "320px EN2x",
+      "320px RTL2x plumbing"
+    ],
+    "renderedUsages": [
+      "card178px",
+      "sheet238px"
+    ],
+    "capturePixelRatio": 1,
+    "nativeGalleryPngDecoded": true,
+    "nativeExpectedLinkArgumentSupplied": false,
+    "cameraExecutionVerified": false,
+    "iosVerified": false,
+    "productRuntimeChanged": false,
+    "sourceVisualAccepted": false,
+    "focusedTestsPassed": 13,
+    "phaseGate": "IN_PROGRESS",
+    "evidence": [
+      "evidence/phase-03/phase03-independent-qr-focused-tests.log",
+      "evidence/phase-03/phase03-independent-qr-http.json",
+      "evidence/phase-03/phase03-independent-qr-native-export.json",
+      "evidence/phase-03/phase03-independent-qr-dependency-check.json"
+    ]
+  },
+  "phaseGate": "IN_PROGRESS",
+  "finalChecks": {
+    "checkedAt": "2026-12-04T07:47:37.6471447Z",
+    "completeSuites": {
+      "root": {
+        "skipped": 10,
+        "passed": 1838
+      },
+      "ds": {
+        "skipped": 0,
+        "passed": 625
+      },
+      "viewer": {
+        "skipped": 0,
+        "passed": 38
+      }
+    },
+    "analyses": "All three complete analyses clean",
+    "rootConcurrency": 2,
+    "earlierRootIncompleteTraceRetained": true,
+    "earlierRootFailureCauseProven": false,
+    "sourceFormatFiles": 1106,
+    "sourceFormatChanges": 0,
+    "architecture": "PASS",
+    "generatedAgentFiles": 36,
+    "scopedDiffCheck": "PASS",
+    "productRuntimeChanged": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source": "23168:224992/225306",
+  "textScale": 2.0,
+  "language": "fa",
+  "knownDifferences": [
+    "server QR payload",
+    "P03-SVG-06 original Clipboard and Recruiter glyphs",
+    "native OS chrome omitted"
+  ],
+  "width": 320,
+  "height": 700,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-02",
+  "entrypoint": "lib/main.dart",
+  "backend": "development fake",
+  "hostSha256": "912a876d8576b982513485147f5be279415e711c97e8e67fcb76f83325f1c999",
+  "installedSha256": "912a876d8576b982513485147f5be279415e711c97e8e67fcb76f83325f1c999",
+  "integrationHostRetained": false,
+  "forcedForeground": false,
+  "reason": "Leave emulator UI available for manual Chrome first-run setup; no Chrome/authentication UI automated"
+}

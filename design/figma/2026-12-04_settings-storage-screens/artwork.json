@@ -1,0 +1,97 @@
+{
+  "artworks": [
+    {
+      "nodeId": "I23168:228021;20686:198682",
+      "height": 24,
+      "mirrorInRtl": false,
+      "file": "storageusage.svg",
+      "sha256": "7eec512b794fb6df35766cd8ce33c7329f8cbb2118daa5818873b1b517253be2",
+      "id": "storageUsageIcon",
+      "width": 24
+    },
+    {
+      "nodeId": "I23168:228023;20686:198682",
+      "height": 24,
+      "mirrorInRtl": false,
+      "file": "storagedata.svg",
+      "sha256": "7a3dbdfd8baa7b9d8de9bddef9c85898e22cdbb103e0d8e5f9bd78802290060e",
+      "id": "storageDataIcon",
+      "width": 24
+    },
+    {
+      "nodeId": "I23168:228027;20686:198706",
+      "height": 24,
+      "mirrorInRtl": false,
+      "file": "storagewifi.svg",
+      "sha256": "7c247da275eb84c2f06bde2c5a6fa1b30d68f8eeef179317f1e41d5bac6994a2",
+      "id": "storageWifiIcon",
+      "width": 24
+    },
+    {
+      "nodeId": "I23168:228029;20686:198719",
+      "height": 24,
+      "mirrorInRtl": false,
+      "file": "storagemobile.svg",
+      "sha256": "c272b3a5e929fbb6d778ba5d665543f47ed8a0a2c9b8495e2cbea2bd87ad5252",
+      "id": "storageMobileIcon",
+      "width": 24
+    },
+    {
+      "nodeId": "I23168:228031;20686:198706",
+      "height": 24,
+      "mirrorInRtl": false,
+      "file": "storageimages.svg",
+      "sha256": "232735ddc32e5d0735b1f9435425a5876d03e15a6a54343b125c4dd7f8818262",
+      "id": "storageImagesIcon",
+      "width": 24
+    },
+    {
+      "nodeId": "I23168:228039;20686:198706",
+      "height": 24,
+      "mirrorInRtl": false,
+      "file": "storagereels.svg",
+      "sha256": "ad2ac6a8d5b3b19428caf0e270d52170fcf3eac863be3bf322a1d83f2972d5b8",
+      "id": "storageReelsIcon",
+      "width": 24
+    },
+    {
+      "nodeId": "I23168:228043;20686:198682",
+      "height": 24,
+      "mirrorInRtl": false,
+      "file": "storageretention.svg",
+      "sha256": "7afab52c2cdf36bf0d7214e981f43f33eb95885c8a1d049662876618f6fc287e",
+      "id": "storageRetentionIcon",
+      "width": 24
+    },
+    {
+      "nodeId": "I23168:228045;20686:198682",
+      "height": 24,
+      "mirrorInRtl": false,
+      "file": "storagemaximum.svg",
+      "sha256": "a011a0288a947f56db91845c567230126f903fe8ac8d5ccb7935941e0794e207",
+      "id": "storageMaximumIcon",
+      "width": 24
+    },
+    {
+      "nodeId": "23168:228124",
+      "height": 14,
+      "mirrorInRtl": false,
+      "file": "storagecheck.svg",
+      "sha256": "cd300e7e30b027178750c129b6552b6602aedbd8e6ed4989a538999ba3298bac",
+      "id": "storageCheck",
+      "width": 14
+    },
+    {
+      "nodeId": "I23168:228171;20686:198682",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "id": "storageDownloadsIcon",
+      "sha256": "7f1576dc46ad400018e4dc7d83af1a182f97cba222795370356dc1bec8909201",
+      "file": "storagedownloads.svg"
+    }
+  ],
+  "readOnly": true,
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-09/source/23168-228010-context.txt;23168-228098-context.txt"
+}

@@ -1,0 +1,72 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart
+lib/features/player_profile/src/domain/identity_verification.dart:17:43: Error: A value of type 'Object' can't be returned from a function with return type 'String'.
+ - 'Object' is from 'dart:core'.
+  String get wire => this == continueStep ? 'continue' : name;
+                                          ^
+00:00 +0 -1: loading D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: lib/features/player_profile/src/domain/identity_verification.dart:17:43: Error: A value of type 'Object' can't be returned from a function with return type 'String'.
+   - 'Object' is from 'dart:core'.
+    String get wire => this == continueStep ? 'continue' : name;
+                                            ^
+  .
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 34:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1024:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/zone_root.dart 48:47                  _rootRunUnary
+  dart:async/zone.dart 816:35                      _CustomZone.runUnary
+  dart:async/future_impl.dart 948:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 977:13               Future._propagateToListeners
+  dart:async/future_impl.dart 862:9                Future._propagateToListeners
+  dart:async/future_impl.dart 720:5                Future._completeWithValue
+  dart:async/future_impl.dart 804:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone_root.dart 35:13                  _rootRun
+  dart:async/zone.dart 810:35                      _CustomZone.run
+  dart:async/zone.dart 702:7                       _CustomZone.runGuarded
+  dart:async/zone.dart 743:23                      _CustomZone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+  
+lib/features/player_profile/src/domain/identity_verification.dart:17:43: Error: A value of type 'Object' can't be returned from a function with return type 'String'.
+ - 'Object' is from 'dart:core'.
+  String get wire => this == continueStep ? 'continue' : name;
+                                          ^
+00:00 +0 -2: loading D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: lib/features/player_profile/src/domain/identity_verification.dart:17:43: Error: A value of type 'Object' can't be returned from a function with return type 'String'.
+   - 'Object' is from 'dart:core'.
+    String get wire => this == continueStep ? 'continue' : name;
+                                            ^
+  .
+00:00 +0 -2: loading D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart [E]
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 34:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1024:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/zone_root.dart 48:47                  _rootRunUnary
+  dart:async/zone.dart 816:35                      _CustomZone.runUnary
+  dart:async/future_impl.dart 948:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 977:13               Future._propagateToListeners
+  dart:async/future_impl.dart 862:9                Future._propagateToListeners
+  dart:async/future_impl.dart 720:5                Future._completeWithValue
+  dart:async/future_impl.dart 804:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone_root.dart 35:13                  _rootRun
+  dart:async/zone.dart 810:35                      _CustomZone.run
+  dart:async/zone.dart 702:7                       _CustomZone.runGuarded
+  dart:async/zone.dart 743:23                      _CustomZone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+  
+00:00 +0 -2: D:/projects/My-Game/test/features/player_profile/face_check_feedback_test.dart: a full ring never grants a pose or completes capture
+00:00 +1 -2: D:/projects/My-Game/test/features/player_profile/face_check_feedback_test.dart: server centre-left-right advances only from authoritative packets
+00:00 +2 -2: D:/projects/My-Game/test/features/player_profile/face_check_feedback_test.dart: quality and ring can regress without granting or retracting an accepted pose
+00:00 +3 -2: D:/projects/My-Game/test/features/player_profile/face_check_feedback_test.dart: stale sequence, other session/attempt and retraction are ignored
+00:00 +4 -2: D:/projects/My-Game/test/features/player_profile/face_check_feedback_test.dart: malformed fractions, order, target, enums and premature completion cannot become success
+00:00 +5 -2: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: loading D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart
+  D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: loading D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart

@@ -1,0 +1,39 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart
+00:00 +0: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:00 +1: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:00 +2: real overview route opens Storage; Back preserves overview position
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '/account/storage-usage'
+  Actual: '/account/data-storage'
+   Which: is different.
+          Expected: /account/storage-us ...
+            Actual: /account/data-stora ...
+                             ^
+           Differ at offset 9
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart:182:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart line 182
+The test description was:
+  real overview route opens Storage; Back preserves overview position
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +2 -1: real overview route opens Storage; Back preserves overview position [E]
+  Test failed. See exception logs above.
+  The test description was: real overview route opens Storage; Back preserves overview position
+  
+00:01 +2 -1: partial real-port inventory does not draw a fake complete ring
+00:01 +3 -1: partial clear shows actual remaining sizes and explicit Retry
+00:01 +4 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position

@@ -1,0 +1,8 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\platform\identity_camera_adapter.dart:58:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\platform\identity_camera_adapter.dart:84:9 - curly_braces_in_flow_control_structures
+   info - Statements in a for should be enclosed in a block. Try wrapping the statement in a block - test\features\player_profile\identity_verification_contract_test.dart:216:7 - curly_braces_in_flow_control_structures
+   info - Statements in a for should be enclosed in a block. Try wrapping the statement in a block - test\features\player_profile\identity_verification_contract_test.dart:256:9 - curly_braces_in_flow_control_structures
+
+4 issues found. (ran in 90.7s)

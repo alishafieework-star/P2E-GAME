@@ -1,0 +1,463 @@
+[
+  {
+    "id": "23168:227007",
+    "name": "ID Card",
+    "type": "INSTANCE",
+    "width": 197.16000366210938,
+    "height": 124,
+    "x": 92,
+    "y": 34,
+    "master": "23168:180738",
+    "properties": {
+      "Side": {
+        "value": "Front",
+        "type": "VARIANT",
+        "boundVariables": {}
+      }
+    },
+    "renderBounds": {
+      "x": 28947.119140625,
+      "y": 2974.080078125,
+      "width": 226.921875,
+      "height": 153.760009765625
+    },
+    "children": [
+      {
+        "id": "I23168:227007;20756:203040",
+        "name": "Header",
+        "type": "RECTANGLE",
+        "width": 197.16000366210938,
+        "height": 24.799999237060547
+      },
+      {
+        "id": "I23168:227007;20756:203041",
+        "name": "Title line",
+        "type": "RECTANGLE",
+        "width": 79.36000061035156,
+        "height": 4.960000038146973
+      },
+      {
+        "id": "I23168:227007;20756:203042",
+        "name": "Subtitle line",
+        "type": "RECTANGLE",
+        "width": 52.08000183105469,
+        "height": 3.7200000286102295
+      },
+      {
+        "id": "I23168:227007;20756:203043",
+        "name": "Emblem",
+        "type": "ELLIPSE",
+        "width": 14.880000114440918,
+        "height": 14.880000114440918
+      },
+      {
+        "id": "I23168:227007;20756:203044",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 45.880001068115234,
+        "height": 58.279998779296875
+      },
+      {
+        "id": "I23168:227007;20756:203045",
+        "name": "Fill",
+        "type": "INSTANCE",
+        "width": 27.280000686645508,
+        "height": 27.280000686645508
+      },
+      {
+        "id": "I23168:227007;20756:203046",
+        "name": "Line 1",
+        "type": "RECTANGLE",
+        "width": 93,
+        "height": 4.960000038146973
+      },
+      {
+        "id": "I23168:227007;20756:203047",
+        "name": "Line 2",
+        "type": "RECTANGLE",
+        "width": 69.44000244140625,
+        "height": 4.960000038146973
+      },
+      {
+        "id": "I23168:227007;20756:203048",
+        "name": "Line 3",
+        "type": "RECTANGLE",
+        "width": 85.55999755859375,
+        "height": 4.960000038146973
+      },
+      {
+        "id": "I23168:227007;20756:203049",
+        "name": "Line 4",
+        "type": "RECTANGLE",
+        "width": 59.52000045776367,
+        "height": 4.960000038146973
+      },
+      {
+        "id": "I23168:227007;20756:203050",
+        "name": "Chip",
+        "type": "RECTANGLE",
+        "width": 22.31999969482422,
+        "height": 17.360000610351562
+      },
+      {
+        "id": "I23168:227007;20756:203051",
+        "name": "Chip line",
+        "type": "RECTANGLE",
+        "width": 22.31999969482422,
+        "height": 0.6200000047683716
+      },
+      {
+        "id": "I23168:227007;20756:203052",
+        "name": "Chip line",
+        "type": "RECTANGLE",
+        "width": 0.6200000047683716,
+        "height": 17.360000610351562
+      },
+      {
+        "id": "I23168:227007;20756:203053",
+        "name": "ID digits 1",
+        "type": "RECTANGLE",
+        "width": 29.760000228881836,
+        "height": 4.960000038146973
+      },
+      {
+        "id": "I23168:227007;20756:203054",
+        "name": "ID digits 2",
+        "type": "RECTANGLE",
+        "width": 29.760000228881836,
+        "height": 4.960000038146973
+      },
+      {
+        "id": "I23168:227007;20756:203055",
+        "name": "ID digits 3",
+        "type": "RECTANGLE",
+        "width": 38.439998626708984,
+        "height": 4.960000038146973
+      }
+    ]
+  },
+  {
+    "id": "23168:227092",
+    "name": "ID Card",
+    "type": "INSTANCE",
+    "width": 209.8800048828125,
+    "height": 132,
+    "x": 96,
+    "y": 35,
+    "master": "23168:180738",
+    "properties": {
+      "Side": {
+        "value": "Front",
+        "type": "VARIANT",
+        "boundVariables": {}
+      }
+    },
+    "renderBounds": {
+      "x": 30914.16015625,
+      "y": 2990.449951171875,
+      "width": 241.560546875,
+      "height": 163.68017578125
+    },
+    "children": [
+      {
+        "id": "I23168:227092;20756:203040",
+        "name": "Header",
+        "type": "RECTANGLE",
+        "width": 209.8800048828125,
+        "height": 26.400001525878906
+      },
+      {
+        "id": "I23168:227092;20756:203041",
+        "name": "Title line",
+        "type": "RECTANGLE",
+        "width": 84.4800033569336,
+        "height": 5.28000020980835
+      },
+      {
+        "id": "I23168:227092;20756:203042",
+        "name": "Subtitle line",
+        "type": "RECTANGLE",
+        "width": 55.44000244140625,
+        "height": 3.9600000381469727
+      },
+      {
+        "id": "I23168:227092;20756:203043",
+        "name": "Emblem",
+        "type": "ELLIPSE",
+        "width": 15.84000015258789,
+        "height": 15.84000015258789
+      },
+      {
+        "id": "I23168:227092;20756:203044",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 48.84000015258789,
+        "height": 62.040000915527344
+      },
+      {
+        "id": "I23168:227092;20756:203045",
+        "name": "Fill",
+        "type": "INSTANCE",
+        "width": 29.040000915527344,
+        "height": 29.040000915527344
+      },
+      {
+        "id": "I23168:227092;20756:203046",
+        "name": "Line 1",
+        "type": "RECTANGLE",
+        "width": 99.00000762939453,
+        "height": 5.28000020980835
+      },
+      {
+        "id": "I23168:227092;20756:203047",
+        "name": "Line 2",
+        "type": "RECTANGLE",
+        "width": 73.92000579833984,
+        "height": 5.28000020980835
+      },
+      {
+        "id": "I23168:227092;20756:203048",
+        "name": "Line 3",
+        "type": "RECTANGLE",
+        "width": 91.08000183105469,
+        "height": 5.28000020980835
+      },
+      {
+        "id": "I23168:227092;20756:203049",
+        "name": "Line 4",
+        "type": "RECTANGLE",
+        "width": 63.36000061035156,
+        "height": 5.28000020980835
+      },
+      {
+        "id": "I23168:227092;20756:203050",
+        "name": "Chip",
+        "type": "RECTANGLE",
+        "width": 23.760000228881836,
+        "height": 18.48000144958496
+      },
+      {
+        "id": "I23168:227092;20756:203051",
+        "name": "Chip line",
+        "type": "RECTANGLE",
+        "width": 23.760000228881836,
+        "height": 0.6600000262260437
+      },
+      {
+        "id": "I23168:227092;20756:203052",
+        "name": "Chip line",
+        "type": "RECTANGLE",
+        "width": 0.6600000262260437,
+        "height": 18.48000144958496
+      },
+      {
+        "id": "I23168:227092;20756:203053",
+        "name": "ID digits 1",
+        "type": "RECTANGLE",
+        "width": 31.68000030517578,
+        "height": 5.28000020980835
+      },
+      {
+        "id": "I23168:227092;20756:203054",
+        "name": "ID digits 2",
+        "type": "RECTANGLE",
+        "width": 31.68000030517578,
+        "height": 5.28000020980835
+      },
+      {
+        "id": "I23168:227092;20756:203055",
+        "name": "ID digits 3",
+        "type": "RECTANGLE",
+        "width": 40.92000198364258,
+        "height": 5.28000020980835
+      }
+    ]
+  },
+  {
+    "id": "23168:227141",
+    "name": "ID Card",
+    "type": "INSTANCE",
+    "width": 318,
+    "height": 200,
+    "x": 26,
+    "y": 16,
+    "master": "23168:180738",
+    "properties": {
+      "Side": {
+        "value": "Front",
+        "type": "VARIANT",
+        "boundVariables": {}
+      }
+    },
+    "renderBounds": {
+      "x": 32816,
+      "y": 2974.010009765625,
+      "width": 366,
+      "height": 232
+    },
+    "children": [
+      {
+        "id": "I23168:227141;20756:203040",
+        "name": "Header",
+        "type": "RECTANGLE",
+        "width": 318,
+        "height": 40
+      },
+      {
+        "id": "I23168:227141;20756:203041",
+        "name": "Title line",
+        "type": "RECTANGLE",
+        "width": 128,
+        "height": 8
+      },
+      {
+        "id": "I23168:227141;20756:203042",
+        "name": "Subtitle line",
+        "type": "RECTANGLE",
+        "width": 84,
+        "height": 6
+      },
+      {
+        "id": "I23168:227141;20756:203043",
+        "name": "Emblem",
+        "type": "ELLIPSE",
+        "width": 24,
+        "height": 24
+      },
+      {
+        "id": "I23168:227141;20756:203044",
+        "name": "Photo",
+        "type": "RECTANGLE",
+        "width": 74,
+        "height": 94
+      },
+      {
+        "id": "I23168:227141;20756:203045",
+        "name": "Fill",
+        "type": "INSTANCE",
+        "width": 44,
+        "height": 44
+      },
+      {
+        "id": "I23168:227141;20756:203046",
+        "name": "Line 1",
+        "type": "RECTANGLE",
+        "width": 150,
+        "height": 8
+      },
+      {
+        "id": "I23168:227141;20756:203047",
+        "name": "Line 2",
+        "type": "RECTANGLE",
+        "width": 112,
+        "height": 8
+      },
+      {
+        "id": "I23168:227141;20756:203048",
+        "name": "Line 3",
+        "type": "RECTANGLE",
+        "width": 138,
+        "height": 8
+      },
+      {
+        "id": "I23168:227141;20756:203049",
+        "name": "Line 4",
+        "type": "RECTANGLE",
+        "width": 96,
+        "height": 8
+      },
+      {
+        "id": "I23168:227141;20756:203050",
+        "name": "Chip",
+        "type": "RECTANGLE",
+        "width": 36,
+        "height": 28
+      },
+      {
+        "id": "I23168:227141;20756:203051",
+        "name": "Chip line",
+        "type": "RECTANGLE",
+        "width": 36,
+        "height": 1
+      },
+      {
+        "id": "I23168:227141;20756:203052",
+        "name": "Chip line",
+        "type": "RECTANGLE",
+        "width": 1,
+        "height": 28
+      },
+      {
+        "id": "I23168:227141;20756:203053",
+        "name": "ID digits 1",
+        "type": "RECTANGLE",
+        "width": 48,
+        "height": 8
+      },
+      {
+        "id": "I23168:227141;20756:203054",
+        "name": "ID digits 2",
+        "type": "RECTANGLE",
+        "width": 48,
+        "height": 8
+      },
+      {
+        "id": "I23168:227141;20756:203055",
+        "name": "ID digits 3",
+        "type": "RECTANGLE",
+        "width": 62,
+        "height": 8
+      }
+    ]
+  },
+  {
+    "id": "23168:227088",
+    "name": "Step Wizard",
+    "type": "FRAME",
+    "width": 402,
+    "height": 16.010000228881836,
+    "x": 0,
+    "y": 64,
+    "properties": null,
+    "renderBounds": {
+      "x": 30834,
+      "y": 2950,
+      "width": 402,
+      "height": 16.010009765625
+    },
+    "children": [
+      {
+        "id": "23168:227089",
+        "name": "Step Wizard",
+        "type": "INSTANCE",
+        "width": 354,
+        "height": 4.010000228881836
+      }
+    ]
+  },
+  {
+    "id": "23168:227186",
+    "name": "Step Wizard",
+    "type": "FRAME",
+    "width": 402,
+    "height": 28.010000228881836,
+    "x": 0,
+    "y": 64,
+    "properties": null,
+    "renderBounds": {
+      "x": 34762,
+      "y": 3710,
+      "width": 402,
+      "height": 28.010009765625
+    },
+    "children": [
+      {
+        "id": "23168:227187",
+        "name": "Step Wizard",
+        "type": "INSTANCE",
+        "width": 354,
+        "height": 4.010000228881836
+      }
+    ]
+  }
+]

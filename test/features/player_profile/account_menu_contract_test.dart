@@ -53,6 +53,31 @@ void main() {
       expect((await read(first))['walletMinor'], 2200);
       expect((await read(second))['walletMinor'], 1200);
       expect((await read(first))['walletActivity'][0]['minor'], 1000);
+      final firstDevices = (await read(first))['devices'] as List;
+      final otherId = firstDevices.firstWhere(
+        (d) => d['current'] != true,
+      )['id'];
+      final currentId = firstDevices.firstWhere(
+        (d) => d['current'] == true,
+      )['id'];
+      expect(
+        (await action(second, 'signOutDevice', {'id': otherId})).status,
+        400,
+      );
+      expect(
+        (await action(first, 'signOutDevice', {'id': currentId})).status,
+        400,
+      );
+      expect(
+        (await action(first, 'signOutDevice', {'id': otherId})).status,
+        200,
+      );
+      expect(
+        (await action(first, 'signOutDevice', {'id': otherId})).status,
+        200,
+      );
+      expect((await read(first))['activeDeviceCount'], 2);
+      expect((await read(second))['activeDeviceCount'], 3);
       expect((await action(first, 'signOutOtherDevices', {})).status, 200);
       expect((await read(first))['devices'], hasLength(1));
       expect((await read(second))['devices'], hasLength(3));
@@ -83,10 +108,35 @@ void main() {
       );
       expect((await read(first))['passwordChangedAt'], isA<String>());
       expect(
+        (await action(first, 'disableTwoStep', {'extra': true})).status,
+        400,
+      );
+      expect((await read(first))['twoStepVerification'], isTrue);
+      expect((await action(first, 'disableTwoStep', {})).status, 200);
+      expect((await action(first, 'disableTwoStep', {})).status, 200);
+      expect((await read(first))['twoStepVerification'], isFalse);
+      expect((await read(second))['twoStepVerification'], isTrue);
+      expect(
         (await action(first, 'linkedAccount', {'id': 'xbox'})).status,
+        400,
+      );
+      expect(
+        (await action(first, 'disconnectLinkedAccount', {'id': 'xbox'})).status,
         200,
       );
-      expect((await read(first))['linkedAccounts'][1]['connected'], isTrue);
+      expect(
+        (await action(first, 'disconnectLinkedAccount', {'id': 'xbox'})).status,
+        200,
+      );
+      expect(
+        (await action(first, 'disconnectLinkedAccount', {
+          'id': 'xbox',
+          'connected': true,
+        })).status,
+        400,
+      );
+      expect((await read(first))['linkedAccounts'][1]['connected'], isFalse);
+      expect((await read(second))['linkedAccounts'][1]['connected'], isTrue);
       expect(
         (await action(first, 'responsiblePlay', {
           'key': 'playLimit',
@@ -105,8 +155,12 @@ void main() {
       );
       expect((await read(first))['supportMessages'], ['Help please']);
       expect((await read(second))['supportMessages'], isEmpty);
-      expect((await action(first, 'deleteAccount', {})).revokeSession, isTrue);
-      expect((await action(first, 'signOutOtherDevices', {})).status, 401);
+      // D-319: the legacy command must not bypass verification or revoke.
+      final deletion = await action(first, 'deleteAccount', {});
+      expect(deletion.status, 409);
+      expect(deletion.revokeSession, isFalse);
+      expect((await read(first))['walletMinor'], 2200);
+      expect((await action(first, 'signOutOtherDevices', {})).status, 200);
       expect((await read(second))['walletMinor'], 1200);
     },
   );

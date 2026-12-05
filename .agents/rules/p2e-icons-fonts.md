@@ -33,3 +33,13 @@ flatten multicolor artwork. Default renderer paint is original; requested tint
 applies only to verified monochrome SVGs. Missing styles are explicit diagnostics.
 No license is established for the Figma icon artwork; font licenses are separate.
 Use the full registry in the existing package, shared by both consumers.
+
+## D-283/D-321 filtered Settings artwork rendering
+
+Only SettingsAccountArtwork.mapPin, mapPreviewPin and kycIntroCard may display exact read-only Figma PNG render exports
+at1x/3x through their existing AccountSourceArtwork/AppIcon input because flutter_svg cannot reproduce their original
+filtered rendering. D-321 adds only the original Intro card illustration23168:227007, not a screen or camera scene.
+Retain and hash the original SVGs unchanged, bind each raster to that exact source node/SVG hash and logical bounds,
+and verify PNG hashes, pixel dimensions (Figma rounds fractional render bounds up) and transparency in the existing
+generator. No manual repaint, tint, icon
+substitution, map-base raster or global registry-format migration is authorized. Other artwork stays SVG-rendered.

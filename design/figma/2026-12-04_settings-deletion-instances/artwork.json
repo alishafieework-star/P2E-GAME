@@ -1,0 +1,43 @@
+{
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-10/source",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "artworks": [
+    {
+      "nodeId": "I23168:229236;20686:198730",
+      "id": "deletionPhone",
+      "file": "deletionphone.svg",
+      "mirrorInRtl": false,
+      "height": 24,
+      "width": 24,
+      "sha256": "4e0741a382468c76ca20b87d77bac3941ffc09094e0f4b2a0afd938c57e5462a"
+    },
+    {
+      "nodeId": "I23168:229238;20686:198740",
+      "id": "deletionEmail",
+      "file": "deletionemail.svg",
+      "mirrorInRtl": false,
+      "height": 24,
+      "width": 24,
+      "sha256": "a3c30daf4a519ee2a217d535f0a47f1e4ffe04f068983059f2b48152924221a6"
+    },
+    {
+      "nodeId": "23168:229333",
+      "id": "deletionSuccess",
+      "file": "deletionsuccess.svg",
+      "mirrorInRtl": false,
+      "height": 52,
+      "width": 52,
+      "sha256": "88ad59173b4fdd3950ee2171a7695b019f21aa17c138d04a975322cf4bf62264"
+    },
+    {
+      "nodeId": "23168:176916",
+      "id": "deletionError",
+      "file": "deletionerror.svg",
+      "mirrorInRtl": false,
+      "height": 18,
+      "width": 18,
+      "sha256": "c6d635fdc739067044fc137d87118fc6e1a448e777aa5e015b74f36541410207"
+    }
+  ]
+}

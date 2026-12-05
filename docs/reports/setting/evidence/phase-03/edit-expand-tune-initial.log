@@ -1,0 +1,28 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo save is authenticated, validated atomically and isolated by account
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-1x
+00:01 +2: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-1x
+00:01 +3: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-1x
+00:01 +4: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-1x
+00:01 +5: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:01 +6: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: Back discards draft and preserves /account entry
+00:01 +7: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-2x
+00:01 +8: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-2x
+00:02 +9: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-2x
+00:02 +10: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-expand-en-402-1x
+00:02 +11: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-expand-en-402-1x
+00:02 +12: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-fa-402-1x
+00:02 +13: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-fa-402-1x
+00:02 +14: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-fa-320-2x
+00:02 +15: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-fa-402-2x
+00:02 +16: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: focused name remains editable above the simulated keyboard
+00:02 +17: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-320-1x
+00:03 +18: /D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-320-1x
+00:03 +19: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:03 +20: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:03 +21: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:03 +22: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:03 +23: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo Save waits for confirmation and retains a failed draft for retry
+00:04 +24: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: late selection cannot attach the prior account photo to replacement
+00:04 +25: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: old photo confirmation cannot exit or change the replacement account
+00:04 +26: All tests passed!

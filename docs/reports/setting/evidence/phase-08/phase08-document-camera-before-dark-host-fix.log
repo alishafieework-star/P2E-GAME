@@ -1,0 +1,809 @@
+00:00 +0: loading D:/projects/My-Game/integration_test/settings_phase08_camera_test.dart
+Running Gradle task 'assembleDebug'...                          
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+"fa": 316 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             24.7s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...          10.7s
+00:00 +0: actual camera permission, rear JPEG and silent video/live samples on an available lens
+KYC_NATIVE_CAMERA_PROBE {scope: native SDK probe; no KYC route/backend/liveness proof, initialPermission: denied, finalPermission: granted, rearJpegBytes: 10013, rearWidth: 480, rearHeight: 640, videoFacing: rear, frontCameraAvailable: false, frontCameraVerified: false, silentMp4Bytes: 429660, liveSamples: 10, sampleWidth: 640, sampleHeight: 480, sensorOrientation: 90, physicalMirroringVerified: false, iOSVerified: false}
+01:43 +1: real rear-camera review confirms via authenticated HTTP before back capture and selfie tips
+02:34 +1: actual camera permission, rear JPEG and silent video/live samples on an available lens
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building ProfileBackBar(dirty, dependencies:
+[InheritedCupertinoTheme, MediaQuery, _InheritedTheme, _LocalizationsScope-[GlobalKey#b901c]]):
+D-231: Settings Light awaits design.
+'package:mygame_p2e/shared/widgets/settings_source_identity.dart':
+Failed assertion: line 16 pos 5: 'Theme.of(context).brightness == Brightness.dark'
+
+The relevant error-causing widget was:
+  ProfileBackBar
+  ProfileBackBar:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:102:11
+
+When the exception was thrown, this was the stack:
+#2      accountInstanceIdentity (package:mygame_p2e/shared/widgets/settings_source_identity.dart:16:5)
+#3      ProfileBackBar.build (package:mygame_p2e/shared/widgets/settings_back_bar.dart:71:21)
+#4      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#7      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#8      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#9      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#10     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#11     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (28 frames)
+#39     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#40     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#41     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (141 frames)
+#182    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#183    Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#184    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#185    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#186    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#187    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#188    StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#189    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#190    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#191    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#192    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#193    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#194    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#195    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#196    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#197    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#198    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#199    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#200    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#201    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#202    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#203    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#204    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#205    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#206    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#207    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#208    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#209    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#210    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#211    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#212    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#213    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#214    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#215    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#216    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#217    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#218    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#219    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#220    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#221    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#222    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#223    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#224    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#225    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#226    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#227    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#228    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#229    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#230    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#231    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#232    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#233    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#234    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#235    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#236    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#237    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#238    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#239    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#240    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#241    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#242    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#243    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#244    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#245    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#246    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#247    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#248    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#249    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#250    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#251    StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#252    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#253    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#254    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#255    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#256    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#257    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#258    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#259    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#260    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#261    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#262    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#263    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#264    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#265    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#266    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#267    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#268    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#269    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#270    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#271    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#272    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#273    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#274    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#275    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#276    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#277    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#278    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#279    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#280    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#281    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#282    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#283    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#284    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#285    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#286    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#287    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#288    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#289    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#290    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#291    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#292    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#293    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#294    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#295    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#296    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#297    StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#298    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#299    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#300    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#301    StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#302    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#303    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#304    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#305    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#306    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#307    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#308    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#309    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#310    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#311    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#312    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#313    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#314    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#315    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#316    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#317    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#318    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#319    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#320    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#321    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#322    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#323    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#324    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#325    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#326    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#327    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#328    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#329    WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1571:21)
+#330    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#331    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#332    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#333    LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#334    SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#338    _invoke (dart:ui/hooks.dart:443:10)
+#339    PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#340    _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 5 frames from class _AssertionError and dart:async)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building AccountSourceArtwork(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#b901c]]):
+New Settings Light awaits its source design (D-231).
+'package:mygame_p2e/shared/widgets/settings_source_artwork.dart':
+Failed assertion: line 35 pos 7: 'Theme.of(context).brightness == Brightness.dark'
+
+The relevant error-causing widget was:
+  AccountSourceArtwork
+  AccountSourceArtwork:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:118:24
+
+When the exception was thrown, this was the stack:
+#2      AccountSourceArtwork.build (package:mygame_p2e/shared/widgets/settings_source_artwork.dart:35:7)
+#3      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#4      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#5      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#6      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#7      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+...     Normal element mounting (7 frames)
+#14     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#15     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#16     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (28 frames)
+#44     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#45     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#46     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (141 frames)
+#187    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#188    Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#189    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#190    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#191    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#192    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#193    StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#194    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#195    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#196    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#197    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#198    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#199    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#200    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#201    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#202    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#203    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#204    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#205    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#206    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#207    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#208    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#209    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#210    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#211    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#212    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#213    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#214    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#215    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#216    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#217    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#218    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#219    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#220    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#221    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#222    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#223    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#224    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#225    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#226    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#227    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#228    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#229    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#230    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#231    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#232    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#233    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#234    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#235    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#236    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#237    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#238    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#239    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#240    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#241    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#242    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#243    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#244    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#245    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#246    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#247    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#248    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#249    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#250    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#251    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#252    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#253    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#254    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#255    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#256    StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#257    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#258    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#259    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#260    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#261    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#262    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#263    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#264    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#265    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#266    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#267    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#268    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#269    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#270    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#271    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#272    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#273    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#274    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#275    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#276    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#277    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#278    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#279    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#280    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#281    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#282    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#283    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#284    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#285    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#286    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#287    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#288    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#289    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#290    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#291    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#292    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#293    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#294    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#295    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#296    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#297    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#298    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#299    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#300    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#301    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#302    StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#303    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#304    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#305    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#306    StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#307    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#308    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#309    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#310    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#311    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#312    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#313    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#314    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#315    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#316    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#317    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#318    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#319    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#320    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#321    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#322    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#323    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#324    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#325    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#326    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#327    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#328    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#329    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#330    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#331    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#332    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#333    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#334    WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1571:21)
+#335    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#336    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#337    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#338    LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#339    SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#343    _invoke (dart:ui/hooks.dart:443:10)
+#344    PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#345    _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 5 frames from class _AssertionError and dart:async)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building IdentityCapturedPhoto(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#b901c]], state:
+_IdentityCapturedPhotoState#1d125):
+D-231: Settings Light awaits design.
+'package:mygame_p2e/shared/widgets/settings_source_identity.dart':
+Failed assertion: line 16 pos 5: 'Theme.of(context).brightness == Brightness.dark'
+
+The relevant error-causing widget was:
+  IdentityCapturedPhoto
+  IdentityCapturedPhoto:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/identity_capture_screens.dart:110:11
+
+When the exception was thrown, this was the stack:
+#2      accountInstanceIdentity (package:mygame_p2e/shared/widgets/settings_source_identity.dart:16:5)
+#3      _IdentityCapturedPhotoState.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/identity_capture_surfaces.dart:105:41)
+#4      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#9      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5986:11)
+#10     ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#11     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#12     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#13     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#14     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#15     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#16     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (105 frames)
+#121    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#122    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#123    _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#124    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#125    _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#126    RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#127    RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#128    RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#129    PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#130    RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#131    RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#132    _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#133    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#134    RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#135    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#136    MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#137    _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#138    MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#139    RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#140    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#141    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#142    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#143    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#144    _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#145    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#146    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#147    RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#148    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#149    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#150    RendererBinding.drawFrame (package:flutter/src/rendering/binding.dart:692:23)
+#151    WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1573:13)
+#152    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#153    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#154    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#155    LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#156    SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#160    _invoke (dart:ui/hooks.dart:443:10)
+#161    PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#162    _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 5 frames from class _AssertionError and dart:async)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building IdentityIntroTitle(dirty, dependencies: [Directionality,
+InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#b901c]]):
+D-231: Settings Light awaits design.
+'package:mygame_p2e/shared/widgets/settings_source_identity.dart':
+Failed assertion: line 16 pos 5: 'Theme.of(context).brightness == Brightness.dark'
+
+The relevant error-causing widget was:
+  IdentityIntroTitle
+  IdentityIntroTitle:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/identity_capture_screens.dart:111:11
+
+When the exception was thrown, this was the stack:
+#2      accountInstanceIdentity (package:mygame_p2e/shared/widgets/settings_source_identity.dart:16:5)
+#3      IdentityIntroTitle.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:250:12)
+#4      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#7      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#8      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#9      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#10     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#11     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#12     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#13     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#14     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (105 frames)
+#119    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#120    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#121    _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#122    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#123    _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#124    RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#125    RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#126    RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#127    PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#128    RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#129    RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#130    _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#131    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#132    RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#133    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#134    MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#135    _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#136    MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#137    RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#138    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#139    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#140    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#141    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#142    _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#143    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#144    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#145    RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#146    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#147    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#148    RendererBinding.drawFrame (package:flutter/src/rendering/binding.dart:692:23)
+#149    WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1573:13)
+#150    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#151    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#152    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#153    LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#154    SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#158    _invoke (dart:ui/hooks.dart:443:10)
+#159    PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#160    _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 5 frames from class _AssertionError and dart:async)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building IdentityChecklist(dirty, dependencies: [Directionality,
+InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#b901c]]):
+D-231: Settings Light awaits design.
+'package:mygame_p2e/shared/widgets/settings_source_identity.dart':
+Failed assertion: line 16 pos 5: 'Theme.of(context).brightness == Brightness.dark'
+
+The relevant error-causing widget was:
+  IdentityChecklist
+  IdentityChecklist:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/identity_capture_screens.dart:116:11
+
+When the exception was thrown, this was the stack:
+#2      accountInstanceIdentity (package:mygame_p2e/shared/widgets/settings_source_identity.dart:16:5)
+#3      IdentityChecklist.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:327:12)
+#4      StatelessElement.build (package:flutter/src/widgets/framework.dart:5902:49)
+#5      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#6      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#7      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#8      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#9      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#10     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#11     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#12     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#13     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#14     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (105 frames)
+#119    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#120    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#121    _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#122    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#123    _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#124    RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#125    RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#126    RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#127    PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#128    RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#129    RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#130    _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#131    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#132    RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#133    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#134    MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#135    _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#136    MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#137    RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#138    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#139    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#140    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#141    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#142    _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#143    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#144    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#145    RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#146    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#147    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#148    RendererBinding.drawFrame (package:flutter/src/rendering/binding.dart:692:23)
+#149    WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1573:13)
+#150    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#151    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#152    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#153    LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#154    SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#158    _invoke (dart:ui/hooks.dart:443:10)
+#159    PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#160    _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 5 frames from class _AssertionError and dart:async)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following StateError was thrown building AppButton(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#b901c]], state:
+_AppButtonState#133db):
+Bad state: AppButton requires ButtonThemeTokens
+
+The relevant error-causing widget was:
+  AppButton
+  AppButton:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/widgets/identity_capture_surfaces.dart:161:9
+
+When the exception was thrown, this was the stack:
+#0      AppButton._build (package:p2e_design_system/src/components/buttons/app_button.dart:98:7)
+#1      _AppButtonState.build (package:p2e_design_system/src/components/buttons/app_button.dart:547:19)
+#2      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#3      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#4      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#5      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#6      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#7      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5986:11)
+#8      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#9      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#10     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#11     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (10 frames)
+#21     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#22     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#23     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (105 frames)
+#128    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#129    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#130    _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#131    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#132    _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#133    RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#134    RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#135    RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#136    PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#137    RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#138    RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#139    _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#140    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#141    RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#142    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#143    MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#144    _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#145    MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#146    RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#147    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#148    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#149    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#150    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#151    _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#152    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#153    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#154    RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#155    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#156    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#157    RendererBinding.drawFrame (package:flutter/src/rendering/binding.dart:692:23)
+#158    WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1573:13)
+#159    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#160    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#161    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#162    LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#163    SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#167    _invoke (dart:ui/hooks.dart:443:10)
+#168    PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#169    _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 3 frames from dart:async)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following StateError was thrown building AppButton(dirty, dependencies:
+[InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#b901c]], state:
+_AppButtonState#18fa6):
+Bad state: AppButton requires ButtonThemeTokens
+
+The relevant error-causing widget was:
+  AppButton
+  AppButton:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/widgets/identity_capture_surfaces.dart:176:11
+
+When the exception was thrown, this was the stack:
+#0      AppButton._build (package:p2e_design_system/src/components/buttons/app_button.dart:98:7)
+#1      _AppButtonState.build (package:p2e_design_system/src/components/buttons/app_button.dart:547:19)
+#2      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#3      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#4      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#5      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#6      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#7      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5986:11)
+#8      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#9      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#10     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#11     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (10 frames)
+#21     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#22     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#23     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (105 frames)
+#128    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#129    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#130    _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#131    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#132    _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#133    RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#134    RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#135    RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#136    PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#137    RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#138    RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#139    _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#140    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#141    RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#142    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#143    MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#144    _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#145    MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#146    RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#147    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#148    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#149    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#150    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#151    _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#152    RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#153    RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#154    RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#155    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#156    PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#157    RendererBinding.drawFrame (package:flutter/src/rendering/binding.dart:692:23)
+#158    WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1573:13)
+#159    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#160    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#161    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#162    LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#163    SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#167    _invoke (dart:ui/hooks.dart:443:10)
+#168    PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#169    _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 3 frames from dart:async)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 99887 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:99:14
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#7f107 relayoutBoundary=up2 OVERFLOWING:
+  creator: Column ← PreferredSize ← FlexibleSpaceBarSettings ← ConstrainedBox ← MediaQuery ←
+    LayoutId-[<_ScaffoldSlot.appBar>] ← CustomMultiChildLayout ← _ActionsScope ← Actions ← Builder ←
+    DefaultTextStyle ← AnimatedDefaultTextStyle ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=411.4, 0.0<=h<=128.8)
+  size: Size(411.4, 128.8)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: min
+  crossAxisAlignment: center
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+02:45 +1: real rear-camera review confirms via authenticated HTTP before back capture and selfie tips
+KYC_NATIVE_DOCUMENT_HTTP_PROBE localReviewBeforeUpload=true frontAck=true backAck=true serverStep=selfieTips resultGranted=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: 'Multiple exceptions (8) were detected during the running of the current test, and at
+least one was unexpected.'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/integration_test/settings_phase08_camera_test.dart:308:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/integration_test/settings_phase08_camera_test.dart line 308
+The test description was:
+  real rear-camera review confirms via authenticated HTTP before back capture and selfie tips
+════════════════════════════════════════════════════════════════════════════════════════════════════
+02:45 +1 -1: real rear-camera review confirms via authenticated HTTP before back capture and selfie tips [E]
+  Test failed. See exception logs above.
+  The test description was: real rear-camera review confirms via authenticated HTTP before back capture and selfie tips
+  
+02:45 +1 -1: (tearDownAll)
+02:49 +1 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/integration_test/settings_phase08_camera_test.dart: real rear-camera review confirms via authenticated HTTP before back capture and selfie tips

@@ -1,0 +1,21 @@
+{
+  "openedWithoutPromptOrGrant": true,
+  "runId": "3a9f8fd691d741938f95828c2e978a77",
+  "actions": [
+    {
+      "action": "DENY",
+      "observedPackage": "com.google.android.packageinstaller",
+      "dontAskAgainChanged": false,
+      "bounds": "[523,1017][691,1143]",
+      "resourceId": "com.android.packageinstaller:id/permission_deny_button"
+    },
+    {
+      "action": "ALLOW",
+      "observedPackage": "com.google.android.packageinstaller",
+      "dontAskAgainChanged": false,
+      "bounds": "[691,1075][876,1201]",
+      "resourceId": "com.android.packageinstaller:id/permission_allow_button"
+    }
+  ],
+  "denialCreatedNoImage": true
+}

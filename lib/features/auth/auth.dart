@@ -14,3 +14,5 @@ export 'src/presentation/auth_create_password_screen.dart';
 export 'src/presentation/account_journey_screens.dart';
 export 'src/presentation/account_setup.dart';
 export 'src/presentation/otp_code_listener.dart';
+export 'src/presentation/otp/sms_access_sheet.dart';
+export 'src/domain/player_sms_code.dart';

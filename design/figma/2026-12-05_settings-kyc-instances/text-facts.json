@@ -1,0 +1,242 @@
+[
+  {
+    "id": "23168:227014",
+    "characters": "Verify your identity",
+    "style": {
+      "id": "S:10c7544a5c9d687d3d17a67656eddc4659119e83,18436:1249",
+      "name": "English/Baseline/Headline-Small"
+    },
+    "fontSize": 24,
+    "fontName": {
+      "family": "Outfit",
+      "style": "SemiBold",
+      "variationSettings": {
+        "wght": 600
+      }
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 30
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -4
+    }
+  },
+  {
+    "id": "23168:227016",
+    "characters": "Needed for physical cards and prizes. It takes about 3 minutes and you only do it once.",
+    "style": {
+      "id": "S:50c22b8f7335b1b660879b6ad2b32e5125ec1d32,18646:242",
+      "name": "English/Variant/Body-Large"
+    },
+    "fontSize": 16,
+    "fontName": {
+      "family": "Outfit",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 20
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -4
+    }
+  },
+  {
+    "id": "23168:227019",
+    "characters": "What you'll need",
+    "style": {
+      "id": "S:ec01156b60c2df33ba08522dad3e740bece73804,18437:1303",
+      "name": "English/Baseline/Label-Small"
+    },
+    "fontSize": 14,
+    "fontName": {
+      "family": "Outfit",
+      "style": "SemiBold",
+      "variationSettings": {
+        "wght": 600
+      }
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -4
+    }
+  },
+  {
+    "id": "23168:227027",
+    "characters": "National card, birth certificate or driving licence",
+    "style": {
+      "id": "S:259069471e77b9d36377a79e8f76bcb74db60644,18563:177",
+      "name": "English/Variant/Body-Medium"
+    },
+    "fontSize": 14,
+    "fontName": {
+      "family": "Outfit",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -4
+    }
+  },
+  {
+    "id": "23168:227035",
+    "characters": "A bright spot without glare",
+    "style": {
+      "id": "S:259069471e77b9d36377a79e8f76bcb74db60644,18563:177",
+      "name": "English/Variant/Body-Medium"
+    },
+    "fontSize": 14,
+    "fontName": {
+      "family": "Outfit",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -4
+    }
+  },
+  {
+    "id": "23168:227043",
+    "characters": "A few seconds for a selfie video",
+    "style": {
+      "id": "S:259069471e77b9d36377a79e8f76bcb74db60644,18563:177",
+      "name": "English/Variant/Body-Medium"
+    },
+    "fontSize": 14,
+    "fontName": {
+      "family": "Outfit",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 18
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -4
+    }
+  },
+  {
+    "id": "23168:227047",
+    "characters": "Encrypted · used only to confirm it is you",
+    "style": {
+      "id": "S:3973c96735ecca669c101bdbe95dcb104f2fa0df,18563:181",
+      "name": "English/Variant/Body-Small"
+    },
+    "fontSize": 12,
+    "fontName": {
+      "family": "Outfit",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 14
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -4
+    }
+  },
+  {
+    "id": "23168:227067",
+    "characters": "Issuing country",
+    "style": {
+      "id": "S:3973c96735ecca669c101bdbe95dcb104f2fa0df,18563:181",
+      "name": "English/Variant/Body-Small"
+    },
+    "fontSize": 12,
+    "fontName": {
+      "family": "Outfit",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 14
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -4
+    }
+  },
+  {
+    "id": "23168:227069",
+    "characters": "Iran",
+    "style": {
+      "id": "S:d52cd994591f9983d5a71af77699d5855867576a,18437:1302",
+      "name": "English/Baseline/Label-Medium"
+    },
+    "fontSize": 16,
+    "fontName": {
+      "family": "Outfit",
+      "style": "SemiBold",
+      "variationSettings": {
+        "wght": 600
+      }
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 20
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -4
+    }
+  },
+  {
+    "id": "23168:227077",
+    "characters": "Encrypted · used only to confirm it is you",
+    "style": {
+      "id": "S:3973c96735ecca669c101bdbe95dcb104f2fa0df,18563:181",
+      "name": "English/Variant/Body-Small"
+    },
+    "fontSize": 12,
+    "fontName": {
+      "family": "Outfit",
+      "style": "Medium",
+      "variationSettings": {
+        "wght": 500
+      }
+    },
+    "lineHeight": {
+      "unit": "PIXELS",
+      "value": 14
+    },
+    "letterSpacing": {
+      "unit": "PERCENT",
+      "value": -4
+    }
+  }
+]

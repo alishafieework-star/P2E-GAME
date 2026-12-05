@@ -1,0 +1,107 @@
+{
+  "svg": "<svg width=\"402\" height=\"17\" viewBox=\"0 0 402 17\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M24 2.00488L198 2.00488\" stroke-width=\"4\" stroke-linecap=\"round\" stroke=\"#00A6F4\"/>\n<path d=\"M204 2.00488L378 2.00488\" stroke-width=\"4\" stroke-linecap=\"round\" stroke=\"#00A6F4\"/>\n</svg>\n",
+  "width": 402,
+  "height": 16.010000228881836,
+  "texts": [
+    {
+      "id": "I23168:227323;20604:203",
+      "text": "Home",
+      "fontSize": 16,
+      "fontName": {
+        "family": "Outfit",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -4
+      }
+    },
+    {
+      "id": "I23168:227323;20604:205;18437:2213",
+      "text": "Default",
+      "fontSize": 10,
+      "fontName": {
+        "family": "Outfit",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 12
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -4
+      }
+    },
+    {
+      "id": "I23168:227323;20604:213",
+      "text": "Tehran, Vanak Sq., Mollasadra St., Sheikh Bahaei St., No. 24",
+      "fontSize": 14,
+      "fontName": {
+        "family": "Outfit",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -4
+      }
+    },
+    {
+      "id": "I23168:227323;20604:215",
+      "text": "Plaque 24 · Unit 7 · Postal code 19919-45631",
+      "fontSize": 12,
+      "fontName": {
+        "family": "Outfit",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 14
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -4
+      }
+    },
+    {
+      "id": "I23168:227323;20604:217",
+      "text": "Ardeshir Rashidi · 0912 827 9503",
+      "fontSize": 12,
+      "fontName": {
+        "family": "Outfit",
+        "style": "Medium",
+        "variationSettings": {
+          "wght": 500
+        }
+      },
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 14
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -4
+      }
+    }
+  ]
+}

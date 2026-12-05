@@ -1,0 +1,123 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-07/source",
+  "artworks": [
+    {
+      "id": "addressHome",
+      "file": "be05b.svg",
+      "nodeId": "I23168:227323;20604:199",
+      "width": 24,
+      "height": 24,
+      "sha256": "225cd48746e160016a0790813962c653a3376f90d4ba22d3146feb487b7ae99d",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressWork",
+      "file": "e153b.svg",
+      "nodeId": "I23168:227324;20604:199",
+      "width": 24,
+      "height": 24,
+      "sha256": "2e734a560385cf9404a6da6e46c343e4fe362e5159c226b70fa53a4a6b1955fa",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressEdit",
+      "file": "efa72.svg",
+      "nodeId": "I23168:227323;20604:220",
+      "width": 18,
+      "height": 18,
+      "sha256": "a9a8937da60edee229377e87b0084b096adea33132bcf00fab11cfbdf78c8bb4",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressHomeChoice",
+      "file": "ff7ea.svg",
+      "nodeId": "I23168:227399;19858:37007",
+      "width": 20,
+      "height": 20,
+      "sha256": "5c4da51807ab56cac78e03011642d1f8c748244fb8d0891c664d0eecd48f67c5",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressWorkChoice",
+      "file": "537e1.svg",
+      "nodeId": "I23168:227400;19862:42704",
+      "width": 20,
+      "height": 20,
+      "sha256": "ea9e191b64dcc9a338b134140c3909b8ae30cae14224693a11f2ab56bc4f4b22",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressOtherChoice",
+      "file": "b07af.svg",
+      "nodeId": "I23168:227401;19862:42704",
+      "width": 20,
+      "height": 20,
+      "sha256": "8d738129c6a2f6f7994aa0b8949cbb02b35bd3fed9219a5760941938fd3b0aca",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressLocation",
+      "file": "c31b4.svg",
+      "nodeId": "I23168:227402;18994:23708",
+      "width": 24,
+      "height": 24,
+      "sha256": "1eff5547efcfb34e752c2deaf0d8c7559298fcc4fc20018001c56c560c370848",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressBuilding",
+      "file": "34ae4.svg",
+      "nodeId": "I23168:227404;18994:23708",
+      "width": 24,
+      "height": 24,
+      "sha256": "9d8714ae386f02a6913849ac8f5c9fdbbdb7896305bc385d8519739dc8e1c2a9",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressPostal",
+      "file": "61eda.svg",
+      "nodeId": "I23168:227406;18994:23708",
+      "width": 24,
+      "height": 24,
+      "sha256": "7f7c7fca2f814c27a8f5143baaa073b1e6ca29835b88b32a8c5a5b35c1385f55",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressDefault",
+      "file": "fe73a.svg",
+      "nodeId": "I23168:227407;20686:198706",
+      "width": 24,
+      "height": 24,
+      "sha256": "489c70ab491294af26f66c8338d1f2808fb0b9e7e7e93f6a62026f448aa203d2",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressStepDone",
+      "file": "fa223.svg",
+      "nodeId": "23168:177605",
+      "width": 20,
+      "height": 4,
+      "sha256": "979e7d25a755fcacf8edb8dda87d4016f2360b8ca523a3da310ce82bad79e9a4",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressStepActive",
+      "file": "eebd6.svg",
+      "nodeId": "23168:177601",
+      "width": 24,
+      "height": 4,
+      "sha256": "71bfad3d734214976d35e708e108b61acc3140a393e95414d11ac1dd529e3003",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "addressSteps",
+      "file": "addresssteps.svg",
+      "nodeId": "23168:227393",
+      "width": 402,
+      "height": 17,
+      "sha256": "09e38ff28c0461ab2fd3d13605597c4cf2f45b548a0f87f1db99962cdefd460c",
+      "mirrorInRtl": false
+    }
+  ]
+}

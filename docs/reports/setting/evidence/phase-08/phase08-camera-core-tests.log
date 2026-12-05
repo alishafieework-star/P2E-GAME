@@ -1,0 +1,26 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart
+00:00 +0: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: three-plane padded YUV and two-plane UV preserve grayscale without stride padding artifacts
+00:00 +1: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: NV21 interleaved VU produces the same encoded pixels as planar YUV
+00:00 +2: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: padded BGRA retains channel order and source dimensions
+00:00 +3: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: copied planes and JPEG pass-through do not alias native buffers
+00:00 +4: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: malformed buffers/dimensions/strides fail rather than send fabricated black frames
+lib/app/home_bindings.dart:74:9: Error: Method not found: 'unawaited'.
+        unawaited(port.stopAll().catchError((Object _) {}));
+        ^^^^^^^^^
+00:02 +5 -1: loading D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: lib/app/home_bindings.dart:74:9: Error: Method not found: 'unawaited'.
+          unawaited(port.stopAll().catchError((Object _) {}));
+          ^^^^^^^^^
+  .
+00:07 +5 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: authenticated complete server step machine; pose quality is independent of final result
+00:07 +6 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: foreign account, unsupported transitions, revision conflict, retake and cancellation remain server controlled
+00:07 +7 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: adverse backend feedback never accepts a pose; cancelled/expired drafts cannot be resumed
+00:07 +8 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative inReview only from backend
+00:07 +9 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative rejected only from backend
+00:07 +10 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: controller keeps immutable operation through lost response and rejects late account options
+00:07 +11 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: strict options/snapshots reject impossible dates and unconfirmed result shortcuts
+00:07 +12 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: loading D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart

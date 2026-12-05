@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
+import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'guided_page_tour.dart';
@@ -23,6 +24,7 @@ class MissionHubTour extends StatelessWidget {
       id: 'hub',
       preferenceNamespace: 'missionTour',
       elementPrefix: 'tour.missions',
+      replayPage: ReplayTourPage.missionHub,
       routePath: AppLocations.missions,
       sources: MissionTourSources.hub,
       stops: missionHubTourStops,

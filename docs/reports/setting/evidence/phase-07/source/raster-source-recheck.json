@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "nodes": ["23168:227330"],
+  "tool": "get_design_context",
+  "access": "read-only",
+  "screenshotInspected": true,
+  "mapData": "Dynamic provider content; source wireframe streets were not imported as runtime tiles",
+  "existingArtworkCount": 142,
+  "newArtwork": 0,
+  "ctaInkCorrection": "Existing SettingsAccountInstanceColors.onPrimary matches source white label",
+  "remainingClientAppearance": [
+    "Full-bleed renderer under the source header",
+    "Source Pin ground/preview anchor projection",
+    "Projected Me indicator",
+    "Final source/provider frame comparison"
+  ],
+  "verdict": "Implementation source evidence only; not phase visual acceptance"
+}

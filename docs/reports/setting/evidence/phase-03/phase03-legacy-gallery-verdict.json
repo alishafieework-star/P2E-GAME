@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-04T07:22:48.6268313Z",
+  "runId": "931d3d8153c7492a934d3fc8b8b10c5c",
+  "device": "emulator-5556",
+  "api": 28,
+  "nativeScenarioPassed": true,
+  "observer": {
+    "openedWithoutPromptOrGrant": true,
+    "runId": "931d3d8153c7492a934d3fc8b8b10c5c",
+    "denialCreatedNoImage": true,
+    "actions": [
+      {
+        "dontAskAgainChanged": false,
+        "bounds": "[523,1017][691,1143]",
+        "observedPackage": "com.google.android.packageinstaller",
+        "resourceId": "com.android.packageinstaller:id/permission_deny_button",
+        "action": "DENY"
+      },
+      {
+        "dontAskAgainChanged": false,
+        "bounds": "[691,1075][876,1201]",
+        "observedPackage": "com.google.android.packageinstaller",
+        "resourceId": "com.android.packageinstaller:id/permission_allow_button",
+        "action": "ALLOW"
+      }
+    ]
+  },
+  "driver": {
+    "runId": "931d3d8153c7492a934d3fc8b8b10c5c",
+    "expectedPngSha256": "0a60638e66f83b6f423deb98b536c63a9bc7adb8d10acf5c6e5f7898251131b5",
+    "expectedPngBytes": 8335,
+    "denyRetainedSheetAndAccount": true,
+    "retryAllowedAndServerBytesSaved": true,
+    "nativePromptActions": "verified separately by current-run host observer"
+  },
+  "observerTerminatedOwnFailedRunner": false,
+  "savedPngMatchesServer": true,
+  "ownedMediaRemoved": true,
+  "originalMediaCount": 0,
+  "legacyDisposablePackageReset": true,
+  "automaticFrameworkUninstallEnabled": false,
+  "before": {
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    }
+  },
+  "afterTest": {
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": true
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": true
+    }
+  },
+  "restored": {
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    }
+  },
+  "hostSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "qrCameraDecodeVerified": false,
+  "iosVerified": false,
+  "phaseGate": "IN_PROGRESS"
+}

@@ -1,0 +1,61 @@
+00:00 +0: loading D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart
+00:00 +0: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=false
+00:00 +1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=true
+00:00 +2: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: corrupt startup receipt cannot clear credentials, cache or call the server
+00:00 +3: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new verified login to the same user keeps its fresh cache and active financial projection
+00:00 +4: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new same-user credentials adopted during cleanup preserve fresh unpublished data
+00:00 +5: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt write failure stops teardown; same-lifecycle Retry never logs out twice
+00:00 +6: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt removal failure after clear remains locally retryable
+00:00 +7: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=false
+00:00 +8: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:00 +9: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:00 +10: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:01 +11: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:01 +12: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +13: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +14: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:01 +15: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:02 +16: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:02 +17: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +18: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:03 +19: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:04 +20: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:04 +21: D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:04 +22: D:/projects/My-Game/test/app/shell_test.dart: game details open over the Mission games list and return
+00:05 +23: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:05 +24: D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in en
+00:06 +25: D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in fa
+00:06 +26: D:/projects/My-Game/test/app/shell_test.dart: a mouse drag pages the Home quest shelf
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:457:14)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  a mouse drag pages the Home quest shelf
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +26 -1: D:/projects/My-Game/test/app/shell_test.dart: a mouse drag pages the Home quest shelf [E]
+  Test failed. See exception logs above.
+  The test description was: a mouse drag pages the Home quest shelf
+  
+00:06 +26 -1: D:/projects/My-Game/test/app/shell_test.dart: D-240 Home View More stays unmapped; explicit tab navigation returns
+00:06 +27 -1: D:/projects/My-Game/test/app/shell_test.dart: Games header and search results open registered screens
+00:07 +28 -1: D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back
+00:08 +29 -1: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:08 +30 -1: D:/projects/My-Game/test/app/shell_test.dart: a game card opens details inside the same tab
+00:08 +31 -1: D:/projects/My-Game/test/app/shell_test.dart: signing out from a tab returns to Entry
+00:09 +32 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/shell_test.dart: a mouse drag pages the Home quest shelf

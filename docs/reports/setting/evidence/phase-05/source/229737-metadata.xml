@@ -1,0 +1,88 @@
+<frame id="23168:229737" name="Profile - Password &amp; Security · Set New Password" x="3006" y="60" width="402" height="874">
+  <frame id="23168:229738" name="Header" x="0" y="0" width="402" height="118">
+    <instance id="23168:229739" name="iPhone - Status Bar" x="0" y="0" width="402" height="54" />
+    <instance id="23168:229740" name="App Bar Container" x="0" y="54" width="402" height="64" />
+  </frame>
+  <frame id="23168:229741" name="Body" x="0" y="118" width="402" height="425">
+    <instance id="23168:229742" name="Header" x="0" y="0" width="402" height="82" />
+    <frame id="23168:229743" name="Form" x="0" y="82" width="402" height="343">
+      <frame id="23168:229744" name="Text Fields" x="16" y="16" width="370" height="136">
+        <instance id="23168:229745" name="Base Password Field" x="0" y="0" width="370" height="64" />
+        <instance id="23168:229746" name="Base Password Field" x="0" y="72" width="370" height="64" />
+      </frame>
+      <frame id="23168:229747" name="Password Power" x="16" y="152" width="370" height="56">
+        <frame id="23168:229748" name="Password Level" x="8" y="14" width="354" height="4">
+          <frame id="23168:229749" name="Level" x="0" y="2" width="82.5" height="0">
+            <vector id="23168:229750" name="Caret Point" x="0" y="0" width="82.5" height="0" />
+          </frame>
+          <frame id="23168:229751" name="Level" x="90.5" y="2" width="82.5" height="0">
+            <vector id="23168:229752" name="Caret Point" x="0" y="0" width="82.5" height="0" />
+          </frame>
+          <frame id="23168:229753" name="Level" x="181" y="2" width="82.5" height="0">
+            <vector id="23168:229754" name="Caret Point" x="0" y="0" width="82.5" height="0" />
+          </frame>
+          <frame id="23168:229755" name="Level" x="271.5" y="2" width="82.5" height="0">
+            <vector id="23168:229756" name="Caret Point" x="0" y="0" width="82.5" height="0" />
+          </frame>
+        </frame>
+        <frame id="23168:229757" name="Password Quality" x="8" y="24" width="354" height="18">
+          <frame id="23168:229758" name="Text Label" x="0" y="0" width="107" height="18">
+            <text id="23168:229759" name="Password strength" x="0" y="0" width="107" height="18" />
+          </frame>
+          <frame id="23168:229760" name="Text Badge" x="313" y="0" width="41" height="18">
+            <frame id="23168:229761" name="Text Label" x="0" y="0" width="41" height="18">
+              <text id="23168:229762" name="Strong" x="0" y="0" width="41" height="18" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="23168:229763" name="Pssword Creation Checklist" x="16" y="208" width="370" height="64">
+        <frame id="23168:229764" name="Row" x="12" y="10" width="346" height="18">
+          <frame id="23168:229765" name="Item" x="0" y="0" width="169" height="18">
+            <frame id="23168:229766" name="Icon" x="0" y="1" width="16" height="16">
+              <instance id="23168:229767" name="Fill" x="0" y="0" width="16" height="16" />
+            </frame>
+            <frame id="23168:229768" name="Label Text" x="22" y="0" width="79" height="18">
+              <text id="23168:229769" name="8+ characters" x="0" y="0" width="79" height="18" />
+            </frame>
+          </frame>
+          <frame id="23168:229770" name="Item" x="177" y="0" width="169" height="18">
+            <frame id="23168:229771" name="Icon" x="0" y="1" width="16" height="16">
+              <instance id="23168:229772" name="Fill" x="0" y="0" width="16" height="16" />
+            </frame>
+            <frame id="23168:229773" name="Label Text" x="22" y="0" width="108" height="18">
+              <text id="23168:229774" name="Upper &amp; lowercase" x="0" y="0" width="108" height="18" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="23168:229775" name="Row" x="12" y="36" width="346" height="18">
+          <frame id="23168:229776" name="Item" x="0" y="0" width="169" height="18">
+            <frame id="23168:229777" name="Icon" x="0" y="1" width="16" height="16">
+              <instance id="23168:229778" name="Fill" x="0" y="0" width="16" height="16" />
+            </frame>
+            <frame id="23168:229779" name="Label Text" x="22" y="0" width="101" height="18">
+              <text id="23168:229780" name="At least a number" x="0" y="0" width="101" height="18" />
+            </frame>
+          </frame>
+          <frame id="23168:229781" name="Item" x="177" y="0" width="169" height="18">
+            <frame id="23168:229782" name="Icon" x="0" y="1" width="16" height="16">
+              <instance id="23168:229783" name="Fill" x="0" y="0" width="16" height="16" />
+            </frame>
+            <frame id="23168:229784" name="Label Text" x="22" y="0" width="105" height="18">
+              <text id="23168:229785" name="A symbol (#, !, @…)" x="0" y="0" width="105" height="18" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="23168:229786" name="CTA" x="16" y="272" width="370" height="55">
+        <instance id="23168:229787" name="Medium Fill Button" x="0" y="9" width="370" height="46" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="23168:229788" name="Footer" x="0" y="543" width="402" height="331">
+    <frame id="23168:229789" name="Keyboard" x="0" y="0" width="402" height="331">
+      <instance id="23168:229790" name="ios Keyboard Basic" x="0" y="0" width="402" height="331" />
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

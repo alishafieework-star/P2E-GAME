@@ -1,0 +1,130 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "access": "read-only",
+  "nodes": [
+    {
+      "id": "23168:218201",
+      "width": 370,
+      "height": 75,
+      "padding": 16,
+      "stroke": 1.5,
+      "strokesIncludedInLayout": true,
+      "children": [
+        {
+          "name": "Icon Tile",
+          "x": 17.5,
+          "y": 17.5,
+          "w": 40,
+          "h": 40
+        },
+        {
+          "name": "Text",
+          "x": 69.5,
+          "y": 19.5,
+          "w": 247,
+          "h": 36
+        },
+        {
+          "name": "Radio",
+          "x": 328.5,
+          "y": 25.5,
+          "w": 24,
+          "h": 24
+        }
+      ]
+    },
+    {
+      "id": "23168:218202",
+      "width": 370,
+      "height": 72,
+      "padding": 16,
+      "stroke": 1,
+      "strokesIncludedInLayout": true,
+      "children": [
+        {
+          "name": "Icon Tile",
+          "x": 16,
+          "y": 16,
+          "w": 40,
+          "h": 40
+        },
+        {
+          "name": "Text",
+          "x": 68,
+          "y": 18,
+          "w": 250,
+          "h": 36
+        },
+        {
+          "name": "Radio",
+          "x": 330,
+          "y": 24,
+          "w": 24,
+          "h": 24
+        }
+      ]
+    },
+    {
+      "id": "23168:218206",
+      "width": 370,
+      "height": 113,
+      "padding": 16,
+      "stroke": 1.5,
+      "strokesIncludedInLayout": true,
+      "children": [
+        {
+          "name": "Icon Tile",
+          "x": 17.5,
+          "y": 17.5,
+          "w": 40,
+          "h": 40
+        },
+        {
+          "name": "Text",
+          "x": 69.5,
+          "y": 17.5,
+          "w": 247,
+          "h": 78
+        },
+        {
+          "name": "Radio",
+          "x": 328.5,
+          "y": 17.5,
+          "w": 24,
+          "h": 24
+        }
+      ]
+    },
+    {
+      "id": "23168:218207",
+      "width": 370,
+      "height": 110,
+      "padding": 16,
+      "stroke": 1,
+      "strokesIncludedInLayout": true,
+      "children": [
+        {
+          "name": "Icon Tile",
+          "x": 16,
+          "y": 16,
+          "w": 40,
+          "h": 40
+        },
+        {
+          "name": "Text",
+          "x": 68,
+          "y": 16,
+          "w": 250,
+          "h": 78
+        },
+        {
+          "name": "Radio",
+          "x": 330,
+          "y": 16,
+          "w": 24,
+          "h": 24
+        }
+      ]
+    }
+  ]
+}

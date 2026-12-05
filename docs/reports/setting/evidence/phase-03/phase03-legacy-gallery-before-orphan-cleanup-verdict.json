@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-04T07:11:45.2379879Z",
+  "runId": "8cd5a8123f514fa2958f4acea26dc9e6",
+  "device": "emulator-5556",
+  "api": 28,
+  "nativeScenarioPassed": false,
+  "observer": {
+    "actions": [],
+    "observerFailed": true,
+    "runId": "8cd5a8123f514fa2958f4acea26dc9e6",
+    "reason": "Current-run marker not observed: LEGACY_GALLERY_READY_8cd5a8123f514fa2958f4acea26dc9e6"
+  },
+  "driver": null,
+  "savedPngMatchesServer": false,
+  "ownedMediaRemoved": false,
+  "originalMediaCount": 0,
+  "legacyDisposablePackageReset": false,
+  "automaticFrameworkUninstallEnabled": false,
+  "before": {
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    }
+  },
+  "afterTest": {
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    }
+  },
+  "restored": {
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    }
+  },
+  "hostSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "qrCameraDecodeVerified": false,
+  "iosVerified": false,
+  "phaseGate": "IN_PROGRESS"
+}

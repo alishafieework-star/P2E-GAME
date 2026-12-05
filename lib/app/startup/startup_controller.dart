@@ -5,10 +5,18 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../../shared/preferences/device_preferences.dart';
 import '../../shared/session/session.dart';
+import 'session_recovery.dart';
 
 part 'startup_controller.g.dart';
 
-enum StartupState { initializing, sessionCheck, onboarding, entry, ready }
+enum StartupState {
+  initializing,
+  sessionCheck,
+  recoveryFailure,
+  onboarding,
+  entry,
+  ready,
+}
 
 enum SplashGate { covering, collapsed }
 
@@ -48,6 +56,18 @@ class StartupController extends _$StartupController {
     if (splash != SplashGate.collapsed || onboardingSeen == null) {
       return StartupState.initializing;
     }
+    final recovery = ref.watch(startupSessionRecoveryProvider);
+    if (recovery.isLoading) {
+      scheduleMicrotask(() {
+        if (ref.mounted && generation == _generation) {
+          state = StartupState.sessionCheck;
+        }
+      });
+      return generation == 1
+          ? StartupState.initializing
+          : StartupState.sessionCheck;
+    }
+    if (recovery.hasError) return StartupState.recoveryFailure;
     final destination = _destination(session, onboardingSeen);
     scheduleMicrotask(() {
       if (!ref.mounted || generation != _generation) return;

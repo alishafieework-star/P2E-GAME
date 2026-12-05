@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-04T09:04:56.1302865Z",
+  "decision": "D-309",
+  "device": "emulator-5554",
+  "api": 36,
+  "nativeExitCode": 0,
+  "nativeScenarioPassed": true,
+  "captures": 4,
+  "ordinaryEntryPoint": "lib/main.dart",
+  "ordinaryHostSha256": "6ce64a2bd34d82c818f2d98b903f867362de871e7bb673a0d08c48ddbfd7e431",
+  "installedSha256": "6ce64a2bd34d82c818f2d98b903f867362de871e7bb673a0d08c48ddbfd7e431",
+  "ordinaryRestored": true,
+  "integrationHostRetained": false,
+  "permissionsBefore": [
+    "android.permission.ACCESS_COARSE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.ACCESS_FINE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.INTERNET: granted=true",
+    "android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION: granted=true"
+  ],
+  "permissionsAfter": [
+    "android.permission.ACCESS_COARSE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.ACCESS_FINE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.INTERNET: granted=true",
+    "android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]",
+    "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION: granted=true"
+  ],
+  "permissionsUnchanged": true,
+  "automaticFrameworkUninstallEnabled": false,
+  "forcedForeground": false,
+  "providerVerified": false,
+  "iosVerified": false,
+  "visualAccepted": false,
+  "phaseGate": "IN_PROGRESS"
+}

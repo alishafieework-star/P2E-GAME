@@ -1,0 +1,10 @@
+{
+  "ACCESS_COARSE_LOCATION": {
+    "granted": false,
+    "flags": "USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED"
+  },
+  "ACCESS_FINE_LOCATION": {
+    "granted": false,
+    "flags": "USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED"
+  }
+}

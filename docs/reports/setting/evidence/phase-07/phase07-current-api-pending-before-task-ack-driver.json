@@ -1,0 +1,11 @@
+{
+  "observedPrompt": true,
+  "activity": "GrantPermissionsActivity",
+  "action": "KEYCODE_HOME_THEN_RESUME_OWN_TEST",
+  "resumed": true,
+  "resumedTaskId": "148",
+  "resumeMethod": "focus observed task; no new MainActivity",
+  "permissionChoiceAction": "NONE",
+  "locationFixSupplied": false,
+  "time": "2026-12-03T09:20:53.0860177Z"
+}

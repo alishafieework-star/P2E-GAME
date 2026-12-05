@@ -1,0 +1,9 @@
+# Edit Profile identity fields
+
+The read-only Settings copy supplies EN Dark frames `23168:224630`, `224692` and `224754`. The feature owns these instances. Its appearance does not change the shared field or avatar masters.
+
+Display name `224778` and Username `224779` use separate 18px label, 52px minimum field and 18px helper regions, with 12px outer gaps. Both plates use Surface Container/Base, 14px padding, a 16px radius and a 1.5px stroke. Display name uses Outline/Base and original Person outline artwork. The native editor preserves keyboard, focus, selection and the existing display-name limit. The read-only Username uses Outline/Variant and a separate source Available plate with the original verified artwork. The badge reflects server verification of the displayed username. It does not infer availability from local format. The 24px Number Sign source slot is reserved until the original export arrives. Reflow the status beneath the input if scaled text needs the width.
+
+Avatar Block `224761` uses the scoped 96px profile avatar with 24/30 typography. The 32px edit badge is offset by 2px from the logical end and bottom and has a 4px outside stroke. The original 16px pencil and source caption are kept. The callback belongs to the account flow, and the widget can display an account-scoped confirmed image or the Edit draft. D-247 supplies the two-option chooser from AppSheet and tonal AppButton. Native pickers and permission use PE-010. Cancelling preserves the current image. The preview remains local until the server confirms Save.
+
+Existing Light fields and appearance continue under D-231. D-243 governs save, discard and initiating-route return. Tests use the actual account route, check source geometry and text scaling, and capture the focused state with simulated OS keyboard insets.

@@ -11,6 +11,7 @@ import 'package:mygame_p2e/features/shop/shop_data.dart';
 /// network socket. It never logs credential values or claims live HTTP proof.
 class DevSessionHttpBackend {
   Future<void> Function(String? token, Uri uri)? beforeResponse;
+  Future<void> Function(Uri uri, OtpApiResponse response)? afterResponse;
   int requests = 0;
   Future<OtpApiResponse> handle(
     Uri uri,
@@ -35,6 +36,9 @@ class DevSessionHttpBackend {
           accountKey: identity?['id'],
           accountUsername: identity?['username'],
           accountContact: identity?['contact'],
+          accountPasswordChangedAt: token == null
+              ? null
+              : DevOtpApi.passwordChangedAtForSession(token),
         ),
       );
       if (response.revokeSession && token != null) {
@@ -54,7 +58,7 @@ class DevSessionHttpBackend {
       );
       return OtpApiResponse(response.status, response.body);
     }
-    return DevOtpApi.handle(
+    final response = DevOtpApi.handle(
       OtpApiRequest(
         method: method,
         path: uri.path,
@@ -62,6 +66,11 @@ class DevSessionHttpBackend {
         authToken: token,
       ),
     );
+    if (response.deletedAccountId case final deleted?) {
+      DevMissionsApi.eraseDeletedAccount(deleted);
+    }
+    await afterResponse?.call(uri, response);
+    return response;
   }
 }
 

@@ -1,0 +1,26 @@
+const assetPathPrefix = "<temporary-export>";
+const imgFill = `${assetPathPrefix}/eec78.svg`;
+
+export default function AvatarBlock() {
+  return (
+    <div className="content-stretch flex flex-col gap-[6px] items-center justify-center py-[8px] relative size-full" data-node-id="23168:224761" data-name="Avatar Block">
+      <div className="bg-[var(--container\/purple,#d0c4e8)] content-stretch flex items-center justify-center relative rounded-[48px] shrink-0 size-[96px]" data-node-id="23168:224762" data-name="Avatar">
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:224763" data-name="Text Label">
+          <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[30px] relative shrink-0 text-[24px] text-[color:var(--on-container\/purple,#604598)] tracking-[-0.96px] whitespace-nowrap" data-node-id="23168:224764">
+            A
+          </p>
+        </div>
+        <div className="absolute bg-[var(--palette\/primary,#00a6f4)] border-4 border-[var(--surface\/base,#0a0a0a)] border-solid content-stretch flex items-center justify-center left-[66px] overflow-clip rounded-[16px] size-[32px] top-[66px]" data-node-id="23168:224765" data-name="Edit Badge">
+          <div className="relative shrink-0 size-[16px]" data-node-id="23168:224766" data-name="Fill">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:224767" data-name="Text Label">
+        <p className="[word-break:break-word] font-['Outfit:Regular'] font-normal leading-[14px] relative shrink-0 text-[12px] text-[color:var(--on-surface\/muted,#525252)] tracking-[-0.48px] whitespace-nowrap" data-node-id="23168:224768">
+          Tap to change your avatar
+        </p>
+      </div>
+    </div>
+  );
+}

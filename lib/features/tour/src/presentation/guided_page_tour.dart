@@ -10,6 +10,7 @@ import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:mygame_p2e/shared/tour/tour_layout_scope.dart';
+import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -51,6 +52,9 @@ class _GuidedPageTourState extends ConsumerState<GuidedPageTour>
   late final AnimationController _movement;
   late final AnimationController _message;
   String? _account;
+  SessionScope? _scope;
+  String? _replayAccount;
+  int? _replayGeneration;
   int _revision = 0;
   int _operation = 0;
   int _step = -1;
@@ -130,6 +134,10 @@ class _GuidedPageTourState extends ConsumerState<GuidedPageTour>
   }
 
   Future<void> _check(String account, int revision) async {
+    if (_replayGeneration != null) {
+      setState(() => _ready = true);
+      return;
+    }
     try {
       final store = await SharedPreferences.getInstance();
       if (!mounted || revision != _revision) return;
@@ -141,6 +149,12 @@ class _GuidedPageTourState extends ConsumerState<GuidedPageTour>
 
   Future<void> _finish() async {
     final account = _account;
+    final replayGeneration = _replayGeneration;
+    final accountId = _replayAccount;
+    final replayPage = widget.plan.replayPage;
+    final replay = replayGeneration != null && accountId != null
+        ? ref.read(tourReplayProvider(accountId).notifier)
+        : null;
     _cancel();
     setState(() {
       _step = -1;
@@ -156,6 +170,13 @@ class _GuidedPageTourState extends ConsumerState<GuidedPageTour>
       );
     } on Exception {
       // Dismissal remains effective in this route when storage is unavailable.
+    }
+    if (replay != null) {
+      try {
+        await replay.consume(replayPage, replayGeneration!);
+      } catch (_) {
+        // The allowance remains available when its write fails.
+      }
     }
   }
 
@@ -384,9 +405,21 @@ class _GuidedPageTourState extends ConsumerState<GuidedPageTour>
               .toLowerCase()
         : null;
     final account = username == null || username.isEmpty ? null : username;
-    if (account != _account) {
+    final scope = ref.watch(sessionScopeProvider);
+    final replayAccount = ref.watch(tourReplayAccountProvider);
+    final replay = replayAccount == null
+        ? null
+        : ref.watch(tourReplayProvider(replayAccount));
+    final replayGeneration = replay?.value?.forPage(widget.plan.replayPage);
+    if (account != _account ||
+        scope != _scope ||
+        replayAccount != _replayAccount ||
+        replayGeneration != _replayGeneration) {
       _cancel();
       _account = account;
+      _scope = scope;
+      _replayAccount = replayAccount;
+      _replayGeneration = replayGeneration;
       _revision++;
       _step = -1;
       _hole.value = null;
@@ -396,7 +429,12 @@ class _GuidedPageTourState extends ConsumerState<GuidedPageTour>
     }
     final router = GoRouter.maybeOf(context);
     void schedule() {
-      if (!mounted || account == null || !_onPage) return;
+      if (!mounted ||
+          account == null ||
+          !_onPage ||
+          replay?.isLoading == true) {
+        return;
+      }
       if (!_checked) {
         _checked = true;
         _check(account, _revision);

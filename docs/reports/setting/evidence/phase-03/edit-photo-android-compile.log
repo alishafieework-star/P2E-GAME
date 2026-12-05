@@ -1,0 +1,79 @@
+error: source file or directory not found: android\app\src\main\kotlin\ir\mci\mygame\p2e\SmsUserConsentHandler.kt
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:42:38: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+                            activity.runOnUiThread { result.success(null) }
+                                     ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:47:34: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+                        activity.runOnUiThread { result.error("gallery_write_failed", null, null) }
+                                 ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:56:18: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        activity.checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE) == PackageManager.PERMISSION_GRANTED
+                 ^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:65:22: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+            activity.requestPermissions(arrayOf(Manifest.permission.WRITE_EXTERNAL_STORAGE), WRITE_REQUEST)
+                     ^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:82:54: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+            MediaScannerConnection.scanFile(activity.applicationContext, arrayOf(file.path), arrayOf("image/png")) { _, uri ->
+                                                     ^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:84:26: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+                activity.runOnUiThread {
+                         ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\InviteGalleryHandler.kt:97:33: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        val resolver = activity.applicationContext.contentResolver
+                                ^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:9:1: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+class MainActivity : FlutterActivity() {
+^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:16:15: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'FlutterActivity'. Check your module classpath for missing or conflicting dependencies.
+        super.configureFlutterEngine(flutterEngine)
+              ^^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:18:9: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        inviteGallery = gallery
+        ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:22:9: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        profilePhoto = photo
+        ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:26:9: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        installs = installHandler
+        ^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:33:9: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        sms = handler
+        ^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:57:13: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+            installs?.onNotificationPermission(
+            ^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:63:13: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+            inviteGallery?.onStoragePermission(
+            ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:68:15: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'FlutterActivity'. Check your module classpath for missing or conflicting dependencies.
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:72:9: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        profilePhoto?.dispose()
+        ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:73:9: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        profilePhoto = null
+        ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:74:9: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        inviteGallery?.dispose()
+        ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:75:9: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        inviteGallery = null
+        ^^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:76:9: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        installs?.dispose()
+        ^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:77:9: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        installs = null
+        ^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:78:15: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'FlutterActivity'. Check your module classpath for missing or conflicting dependencies.
+        super.onDestroy()
+              ^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:83:13: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        if (profilePhoto?.onActivityResult(requestCode, resultCode, data) == true) return
+            ^^^^^^^^^^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:84:13: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'MainActivity'. Check your module classpath for missing or conflicting dependencies.
+        if (sms?.onActivityResult(requestCode, resultCode, data) == true) return
+            ^^^
+android\app\src\main\kotlin\ir\mci\mygame\p2e\MainActivity.kt:85:15: error: cannot access 'androidx.lifecycle.LifecycleOwner' which is a supertype of 'FlutterActivity'. Check your module classpath for missing or conflicting dependencies.
+        super.onActivityResult(requestCode, resultCode, data)
+              ^^^^^^^^^^^^^^^^

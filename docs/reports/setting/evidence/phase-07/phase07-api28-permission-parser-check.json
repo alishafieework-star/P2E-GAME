@@ -1,0 +1,21 @@
+{
+  "casesPassed": 6,
+  "actualApi28AbsentState": {
+    "flags": "",
+    "granted": false,
+    "encoding": "AOSP_API28_absent_default"
+  },
+  "explicitFixedDenial": {
+    "flags": "USER_FIXED|USER_SET",
+    "granted": false,
+    "encoding": "explicit"
+  },
+  "modernMissingRejected": true,
+  "malformedRejected": true,
+  "multipleUsersRejected": true,
+  "undeclaredRejected": true,
+  "source": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-9.0.0_r1/services/core/java/com/android/server/pm/permission/PermissionsState.java",
+  "scope": "read-only runner parser; no app/native permission mutation",
+  "helper": "tool/settings/location_permission_snapshot.ps1",
+  "finalSharedHelperRechecked": true
+}

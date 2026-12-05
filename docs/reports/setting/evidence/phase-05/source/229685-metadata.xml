@@ -1,0 +1,43 @@
+<frame id="23168:229685" name="Profile - Password &amp; Security · Verify Email" x="2024" y="60" width="402" height="874">
+  <frame id="23168:229686" name="Header" x="0" y="0" width="402" height="118">
+    <instance id="23168:229687" name="iPhone - Status Bar" x="0" y="0" width="402" height="54" />
+    <instance id="23168:229688" name="App Bar Container" x="0" y="54" width="402" height="64" />
+  </frame>
+  <frame id="23168:229689" name="Body" x="0" y="118" width="402" height="425">
+    <instance id="23168:229690" name="Header" x="0" y="0" width="402" height="82" />
+    <frame id="23168:229691" name="Form" x="0" y="82" width="402" height="343">
+      <frame id="23168:229692" name="Text Fields" x="16" y="16" width="370" height="110">
+        <instance id="23168:229693" name="OTP Field" x="0" y="0" width="370" height="62" />
+        <frame id="23168:229694" name="CTA Section" x="0" y="74" width="370" height="36">
+          <frame id="23168:229695" name="Text Label" x="92" y="8" width="85" height="20">
+            <text id="23168:229696" name="Didn’t get it?" x="0" y="0" width="85" height="20" />
+          </frame>
+          <frame id="23168:229697" name="Text Button" x="177" y="0" width="101" height="36">
+            <frame id="23168:229698" name="Text Label" x="8" y="8" width="85" height="20">
+              <text id="23168:229699" name="Resend code" x="0" y="0" width="85" height="20" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="23168:229700" name="CTA" x="16" y="126" width="370" height="201">
+        <instance id="23168:229701" name="Medium Fill Button" x="0" y="125" width="370" height="46" />
+        <frame id="23168:229702" name="CTA Section" x="0" y="183" width="370" height="18">
+          <frame id="23168:229703" name="Text Label" x="81.5" y="0" width="137" height="18">
+            <text id="23168:229704" name="No access to this email?" x="0" y="0" width="137" height="18" />
+          </frame>
+          <frame id="23168:229705" name="Text Button" x="218.5" y="0" width="70" height="18">
+            <frame id="23168:229706" name="Text Label" x="4" y="0" width="62" height="18">
+              <text id="23168:229707" name="Use phone" x="0" y="0" width="62" height="18" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="23168:229708" name="Footer" x="0" y="543" width="402" height="331">
+    <frame id="23168:229709" name="Keyboard" x="0" y="0" width="402" height="331">
+      <instance id="23168:229710" name="ios Keyboard Basic" x="0" y="0" width="402" height="331" />
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

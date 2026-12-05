@@ -1,0 +1,1404 @@
+test/app/shell_test.dart:98:18: Error: The argument type 'DateTime' can't be assigned to the parameter type 'DateTime Function()'.
+ - 'DateTime' is from 'dart:core'.
+            now: _now,
+                 ^
+test/app/shell_test.dart:437:20: Error: The argument type 'DateTime' can't be assigned to the parameter type 'DateTime Function()'.
+ - 'DateTime' is from 'dart:core'.
+              now: _now,
+                   ^
+00:00 +0: loading D:/projects/My-Game/test/app/shell_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:86:16)
+#82     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:136:33)
+#83     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#84     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:116:12)
+<asynchronous suspension>
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:136:27)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Home and Missions secondary game pages localize in en
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: Why This Ad cache stays on its account
+00:01 +0 -1: /D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en [E]
+  Test failed. See exception logs above.
+  The test description was: Home and Missions secondary game pages localize in en
+  
+00:01 +1 -1: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual composition switches both ways, purges only old cache and restores only owning pending references
+00:01 +2 -1: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: failed pending check requires explicit Retry before Exit
+00:01 +3 -1: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:01 +4 -1: /D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in fa
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:86:16)
+#82     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:136:33)
+#83     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#84     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:116:12)
+<asynchronous suspension>
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:136:27)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Home and Missions secondary game pages localize in fa
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +4 -2: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: a banner drag does not open the slide
+00:01 +4 -2: /D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in fa [E]
+  Test failed. See exception logs above.
+  The test description was: Home and Missions secondary game pages localize in fa
+  
+00:01 +5 -2: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: push failure is durable and retried using that account credentials on activation
+00:01 +6 -2: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: server preflight pending=false gates Exit and local cleanup locks Stay/Back
+00:01 +7 -2: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +7 -2: /D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:86:16)
+#82     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:185:29)
+#83     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#84     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:116:12)
+<asynchronous suspension>
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:185:23)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Home Account menu opens Settings and returns to Home
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +7 -3: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +7 -3: /D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home [E]
+  Test failed. See exception logs above.
+  The test description was: Home Account menu opens Settings and returns to Home
+  
+00:01 +8 -3: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +9 -3: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +10 -3: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +10 -3: /D:/projects/My-Game/test/app/shell_test.dart: game details open over the Mission games list and return
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:86:16)
+#82     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:240:29)
+#83     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#84     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:116:12)
+<asynchronous suspension>
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:240:23)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  game details open over the Mission games list and return
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +10 -4: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +10 -4: /D:/projects/My-Game/test/app/shell_test.dart: game details open over the Mission games list and return [E]
+  Test failed. See exception logs above.
+  The test description was: game details open over the Mission games list and return
+  
+00:01 +11 -4: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:01 +12 -4: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: failed server logout retains verified identity, scope and pending visibility until Retry
+00:01 +13 -4: /D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:86:16)
+#82     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:307:31)
+#83     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#84     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:116:12)
+<asynchronous suspension>
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:307:25)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  real Shop branch opens View All destinations above the shell and returns
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +13 -5: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: claim does not require a local balance change
+00:01 +13 -5: /D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns [E]
+  Test failed. See exception logs above.
+  The test description was: real Shop branch opens View All destinations above the shell and returns
+  
+00:01 +14 -5: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: confirmed logout retries only local cleanup and does not resend revoked-session logout
+00:01 +15 -5: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in en
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:86:16)
+#82     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:394:31)
+#83     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#84     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:116:12)
+<asynchronous suspension>
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:394:25)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  sign-in opens Home inside the five-tab shell in en
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +15 -6: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: a story tile stays 76 wide and draws its ring
+00:02 +15 -6: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in en [E]
+  Test failed. See exception logs above.
+  The test description was: sign-in opens Home inside the five-tab shell in en
+  
+00:02 +16 -6: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: cleanup Retry cannot erase credentials installed by an independent newer session
+00:02 +17 -6: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in fa
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:86:16)
+#82     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:394:31)
+#83     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#84     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:116:12)
+<asynchronous suspension>
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:394:25)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  sign-in opens Home inside the five-tab shell in fa
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +17 -7: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: a sponsored card keeps the meta on one line
+00:02 +17 -7: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in fa [E]
+  Test failed. See exception logs above.
+  The test description was: sign-in opens Home inside the five-tab shell in fa
+  
+00:02 +18 -7: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination closes Switch Sheet exactly once after its own scope commit
+00:02 +19 -7: /D:/projects/My-Game/test/app/shell_test.dart: a mouse drag pages the Home quest shelf
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:427:18)
+#82     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#83     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:446:14)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  a mouse drag pages the Home quest shelf
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +19 -8: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: a reel tile shows the view count, caption and game
+00:02 +19 -8: /D:/projects/My-Game/test/app/shell_test.dart: a mouse drag pages the Home quest shelf [E]
+  Test failed. See exception logs above.
+  The test description was: a mouse drag pages the Home quest shelf
+  
+00:02 +20 -8: /D:/projects/My-Game/test/app/shell_test.dart: D-240 Home View More stays unmapped; explicit tab navigation returns
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:86:16)
+#82     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:468:31)
+#83     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#84     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:116:12)
+<asynchronous suspension>
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:468:25)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  D-240 Home View More stays unmapped; explicit tab navigation returns
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +20 -9: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: Discover and Reels actions have no chevron
+00:02 +20 -9: /D:/projects/My-Game/test/app/shell_test.dart: D-240 Home View More stays unmapped; explicit tab navigation returns [E]
+  Test failed. See exception logs above.
+  The test description was: D-240 Home View More stays unmapped; explicit tab navigation returns
+  
+00:02 +21 -9: /D:/projects/My-Game/test/app/shell_test.dart: Games header and search results open registered screens
+00:03 +22 -9: /D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back
+00:04 +23 -9: /D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:04 +24 -9: /D:/projects/My-Game/test/app/shell_test.dart: a game card opens details inside the same tab
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:86:16)
+#82     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:802:29)
+#83     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#84     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:116:12)
+<asynchronous suspension>
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:802:23)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  a game card opens details inside the same tab
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +24 -10: /D:/projects/My-Game/test/app/shell_test.dart: a game card opens details inside the same tab [E]
+  Test failed. See exception logs above.
+  The test description was: a game card opens details inside the same tab
+  
+00:04 +24 -10: /D:/projects/My-Game/test/app/shell_test.dart: signing out from a tab returns to Entry
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building _FocusInheritedScope:
+Assertion failed: "Tried to override a provider twice within the same container:
+questsRepositoryProvider"
+
+When the exception was thrown, this was the stack:
+#0      new ProviderContainer (package:riverpod/src/core/provider_container.dart:923:15)
+#1      ProviderScopeState.initState (package:flutter_riverpod/src/core/provider_scope.dart:161:17)
+#2      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#3      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#4      Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#5      Element.updateChild (package:flutter/src/widgets/framework.dart:4066:20)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#7      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#8      ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#9      _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#10     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#11     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#12     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#14     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#15     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#16     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#17     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#18     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#19     _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#20     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#21     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#22     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#23     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#24     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#25     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#26     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#27     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#28     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#29     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#30     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#31     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#32     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#33     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#34     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#35     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#36     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#37     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#38     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#39     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#40     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#41     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#42     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#43     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#44     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#45     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#46     ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#47     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#48     _RawViewElement._updateChild (package:flutter/src/widgets/view.dart:488:16)
+#49     _RawViewElement.update (package:flutter/src/widgets/view.dart:575:5)
+#50     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#51     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#52     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#53     StatelessElement.update (package:flutter/src/widgets/framework.dart:5908:5)
+#54     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#55     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#56     StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#57     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#58     StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#59     Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#60     RootElement._rebuild (package:flutter/src/widgets/binding.dart:2091:16)
+#61     RootElement.update (package:flutter/src/widgets/binding.dart:2069:5)
+#62     RootElement.performRebuild (package:flutter/src/widgets/binding.dart:2083:7)
+#63     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#64     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#65     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#66     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#67     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#74     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#75     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#76     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#79     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#80     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#81     _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:86:16)
+#82     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:824:29)
+#83     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#84     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      _signIn (file:///D:/projects/My-Game/test/app/shell_test.dart:116:12)
+<asynchronous suspension>
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:824:23)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  signing out from a tab returns to Entry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +24 -11: /D:/projects/My-Game/test/app/shell_test.dart: signing out from a tab returns to Entry [E]
+  Test failed. See exception logs above.
+  The test description was: signing out from a tab returns to Entry
+  
+00:04 +24 -11: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/app/shell_test.dart: D-240 Home View More stays unmapped; explicit tab navigation returns
+  /D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+  /D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+  /D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in fa
+  ... and 7 more

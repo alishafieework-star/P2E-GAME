@@ -1,0 +1,15 @@
+{
+  "source": "23168:224447/224459 in224346",
+  "locale": "fa",
+  "textScale": 2.0,
+  "sourceAppearanceReference": false,
+  "incomplete": [
+    "P03-SVG-05 Wallet/privacy original glyphs",
+    "text raster review"
+  ],
+  "data": "authenticated development payload; USD12.00 intentionally varies from source IRR sample",
+  "width": 402,
+  "height": 900,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

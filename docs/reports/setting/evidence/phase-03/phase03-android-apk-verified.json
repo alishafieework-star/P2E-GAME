@@ -1,0 +1,35 @@
+{
+  "result": "ANDROID_DEBUG_PACKAGE_VERIFIED",
+  "apk": "build/app/outputs/apk/debug/app-debug.apk",
+  "signing": "workspace Android debug key",
+  "sha256": "147FBBF5062F822F2F58B95844245A1A78B9DCB6039C8A7DD22C5A92BA071492",
+  "sizeBytes": 118218595,
+  "badging": [
+    "package: name='ir.mci.mygame.p2e' versionCode='1' versionName='0.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+    "targetSdkVersion:'36'",
+    "native-code: 'arm64-v8a' 'armeabi-v7a' 'x86_64'"
+  ],
+  "dexClasses": [
+    "ProfilePhotoHandler",
+    "InviteGalleryHandler",
+    "ProfilePhotoFileProvider"
+  ],
+  "flutterAssets": [
+    "assets/flutter_assets/kernel_blob.bin",
+    "assets/flutter_assets/packages/p2e_design_system/assets/icons/system/settings/profileAchievementLock.svg",
+    "assets/flutter_assets/packages/p2e_design_system/assets/icons/system/settings/invite.svg"
+  ],
+  "legacyStorageMaxSdk": 28,
+  "photoProviderExported": false,
+  "photoProviderScopedUriGrants": true,
+  "onDeviceExecution": "NOT_RUN",
+  "flutterEngineABIs": [
+    "x86_64"
+  ],
+  "adbResult": "ADB daemon connection failed",
+  "minSdk": 26,
+  "debuggable": true,
+  "agpAndFlutterOutputsIdentical": true,
+  "previousSha256": "17A219BBBFA399A2ACE7E867BFA3E927312836E47C0B5B3ED69D07030A006A59",
+  "buildScope": "Phase03 debug build after Invite QR scrim correction and before Phase04/05 changes"
+}

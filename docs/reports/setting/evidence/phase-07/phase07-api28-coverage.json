@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-03T16:34:10.3866185Z",
+  "frames": 89,
+  "uniqueFrames": 89,
+  "flows": 78,
+  "uniqueFlows": 78,
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "legacy": {
+    "decision": "D-302",
+    "status": "ANDROID9_PREAUTHORIZED_LOCATION_VERIFIED_LEGACY_UI_PENDING",
+    "evidence": "evidence/phase-07/phase07-location-api28-native-verdict.json",
+    "regression": "evidence/phase-07/phase07-location-metadata-native-verdict.json",
+    "helper": "tool/settings/location_permission_snapshot.ps1",
+    "actualApi": 28,
+    "androidRelease": "9",
+    "nativeScenarios": 1,
+    "parserGuards": 6,
+    "expectedApiMismatchRejected": true,
+    "originalPermissionsFlagsAndApkRestored": true,
+    "legacyPermissionUiVerified": false,
+    "mapShopUiOnApi28Verified": false,
+    "api26Verified": false,
+    "iosVerified": false,
+    "providerDataCertified": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "retainedUnchangedProductChecks": "D-301 root1836/10 skips, DS625, Viewer38; no new Dart changes",
+  "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "otherRecipient": "D-281 deferral retained; R-126 request recorded; no gate waived",
+  "phaseGate": "IN_PROGRESS",
+  "finalChecks": {
+    "devices": [
+      {
+        "device": "emulator-5554",
+        "actualApi": 36,
+        "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f"
+      },
+      {
+        "device": "emulator-5556",
+        "actualApi": 28,
+        "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f"
+      }
+    ],
+    "powerShellSyntax": "PASS",
+    "newHelperWhitespace": "PASS",
+    "scopedDiffWhitespace": "PASS",
+    "snapshotGuards": 6,
+    "ordinaryHostAndDeviceHashesMatched": true,
+    "runtimeProductCodeChanged": false,
+    "figmaAccess": "READ_ONLY",
+    "commitOrPush": false,
+    "phase08Started": false
+  },
+  "supersededForLegacyDenialBy": "phase07-legacy-denial-coverage.json (D-303/D-304)"
+}

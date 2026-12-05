@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "entrypoint": "lib/main.dart",
+  "hostSha256": "a5c1508daef5a3e60ce53416bc2d275211767cc3fa8cef1ce0d8d646abdf5689",
+  "installedSha256": "a5c1508daef5a3e60ce53416bc2d275211767cc3fa8cef1ce0d8d646abdf5689",
+  "integrationHostRetained": false,
+  "forcedForeground": false,
+  "accuracyFixture": "Approximate",
+  "permissionFixture": "pre-granted owned Android emulator; no OS permission UI action",
+  "before": {
+    "ACCESS_COARSE_LOCATION": false,
+    "ACCESS_FINE_LOCATION": false
+  },
+  "after": {
+    "ACCESS_COARSE_LOCATION": false,
+    "ACCESS_FINE_LOCATION": false
+  },
+  "beforeFlags": {
+    "ACCESS_COARSE_LOCATION": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED",
+    "ACCESS_FINE_LOCATION": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+  },
+  "afterFlags": {
+    "ACCESS_COARSE_LOCATION": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED",
+    "ACCESS_FINE_LOCATION": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+  },
+  "coarseOnlySamples": 30,
+  "fineGrantedSamples": 0,
+  "nativeAcquisitionPassed": true,
+  "permissionPromptAcceptance": "NOT_RUN",
+  "systemLocationSwitchChanged": false,
+  "testProviderAdded": false,
+  "emulatorFix": "public development fixture"
+}

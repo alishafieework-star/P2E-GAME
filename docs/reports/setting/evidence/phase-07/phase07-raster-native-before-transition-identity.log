@@ -1,0 +1,366 @@
+00:00 +0: loading D:/projects/My-Game/integration_test/settings_phase07_raster_map_test.dart
+Running Gradle task 'assembleDebug'...                          
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+"fa": 204 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             23.6s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           5.4s
+00:00 +0: Android raster gestures, HTTP selection and independent Details preview
+RASTER_NATIVE_GESTURE_RETIRED_OLD_SELECTION
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following StateError was thrown building KeyedSubtree-[AddressRasterRenderer#a5bde]:
+Bad state: A map renderer cannot own two mounted surfaces
+
+When the exception was thrown, this was the stack:
+#0      _RasterSurfaceState.initState (package:mygame_p2e/app/platform/address_raster_renderer.dart:107:7)
+#1      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#2      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+...     Normal element mounting (16 frames)
+#18     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#19     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#20     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#21     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#22     Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#23     _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#24     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#25     _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#26     RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#27     RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#28     RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#29     PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#30     RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#31     RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#32     _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#33     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#34     ChildLayoutHelper.layoutChild (package:flutter/src/rendering/layout_helper.dart:62:11)
+#35     RenderFlex._computeSizes (package:flutter/src/rendering/flex.dart:1275:26)
+#36     RenderFlex.performLayout (package:flutter/src/rendering/flex.dart:1329:32)
+#37     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#38     _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:449:14)
+#39     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#40     RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#41     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#42     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#43     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#44     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#45     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#46     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#47     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#48     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#49     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#50     MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#51     _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#52     MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#53     RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#54     RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#55     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#56     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#57     RendererBinding.drawFrame (package:flutter/src/rendering/binding.dart:692:23)
+#58     WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1573:13)
+#59     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#60     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#61     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#62     LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#63     SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#67     _invoke (dart:ui/hooks.dart:443:10)
+#68     PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#69     _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 3 frames from dart:async)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following StateError was thrown building KeyedSubtree-[AddressRasterRenderer#cfa27]:
+Bad state: A map renderer cannot own two mounted surfaces
+
+The relevant error-causing widget was:
+  KeyedSubtree-[AddressRasterRenderer#cfa27]
+  KeyedSubtree:file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/account_address_map_screen.dart:457:44
+
+When the exception was thrown, this was the stack:
+#0      _RasterSurfaceState.initState (package:mygame_p2e/app/platform/address_raster_renderer.dart:107:7)
+#1      StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5963:55)
+#2      ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+...     Normal element mounting (16 frames)
+#18     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#19     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#20     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#21     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#22     Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#23     _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#24     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#25     _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#26     RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#27     RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#28     RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#29     PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#30     RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#31     RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#32     _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#33     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#34     ChildLayoutHelper.layoutChild (package:flutter/src/rendering/layout_helper.dart:62:11)
+#35     RenderFlex._computeSizes (package:flutter/src/rendering/flex.dart:1275:26)
+#36     RenderFlex.performLayout (package:flutter/src/rendering/flex.dart:1329:32)
+#37     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#38     _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:449:14)
+#39     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#40     RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#41     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#42     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#43     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#44     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#45     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#46     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#47     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#48     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#49     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#50     MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#51     _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#52     MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#53     RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#54     RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#55     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#56     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#57     RendererBinding.drawFrame (package:flutter/src/rendering/binding.dart:692:23)
+#58     WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1573:13)
+#59     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#60     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#61     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#62     LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#63     SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#67     _invoke (dart:ui/hooks.dart:443:10)
+#68     PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#69     _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 3 frames from dart:async)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGET INSPECTOR ╞══════════════════════════════════════════════════════════
+The following assertion was thrown:
+Looking up a deactivated widget's ancestor is unsafe.
+At this point the state of the widget's element tree is no longer stable.
+To safely refer to a widget's ancestor in its dispose() method, save a reference to the ancestor by
+calling dependOnInheritedWidgetOfExactType() in the widget's didChangeDependencies() method.
+
+When the exception was thrown, this was the stack:
+#0      Element._debugCheckStateIsActiveForAncestorLookup.<anonymous closure> (package:flutter/src/widgets/framework.dart:5062:9)
+#1      Element._debugCheckStateIsActiveForAncestorLookup (package:flutter/src/widgets/framework.dart:5076:6)
+#2      Element.visitAncestorElements (package:flutter/src/widgets/framework.dart:5187:12)
+#3      _describeRelevantUserCode (package:flutter/src/widgets/widget_inspector.dart:4342:13)
+#4      _parseDiagnosticsNode (package:flutter/src/widgets/widget_inspector.dart:4261:12)
+#5      debugTransformDebugCreator (package:flutter/src/widgets/widget_inspector.dart:4240:21)
+#6      _FlutterErrorDetailsNode.builder (package:flutter/src/foundation/assertions.dart:1300:31)
+#7      DiagnosticableNode.getProperties (package:flutter/src/foundation/diagnostics.dart:2943:68)
+#8      TextTreeRenderer._debugRender (package:flutter/src/foundation/diagnostics.dart:1270:63)
+#9      TextTreeRenderer.render (package:flutter/src/foundation/diagnostics.dart:1137:14)
+#10     FlutterError.dumpErrorToConsole (package:flutter/src/foundation/assertions.dart:1030:13)
+#11     TestWidgetsFlutterBinding._runTest.<anonymous closure> (package:flutter_test/src/binding.dart:1780:24)
+#12     FlutterError.reportError (package:flutter/src/foundation/assertions.dart:1193:14)
+#13     _reportException (package:flutter/src/widgets/framework.dart:7411:16)
+#14     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5858:9)
+#15     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#16     ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#17     ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+...     Normal element mounting (10 frames)
+#27     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#28     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#29     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#30     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#31     Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#32     _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#33     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#34     _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#35     RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#36     RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#37     RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#38     PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#39     RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#40     RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#41     _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#42     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#43     ChildLayoutHelper.layoutChild (package:flutter/src/rendering/layout_helper.dart:62:11)
+#44     RenderFlex._computeSizes (package:flutter/src/rendering/flex.dart:1275:26)
+#45     RenderFlex.performLayout (package:flutter/src/rendering/flex.dart:1329:32)
+#46     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#47     _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:449:14)
+#48     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#49     RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#50     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#51     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#52     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#53     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#54     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#55     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#56     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#57     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#58     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#59     MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#60     _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#61     MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#62     RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#63     RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#64     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#65     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#66     RendererBinding.drawFrame (package:flutter/src/rendering/binding.dart:692:23)
+#67     WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1573:13)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#72     SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#76     _invoke (dart:ui/hooks.dart:443:10)
+#77     PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#78     _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 3 frames from dart:async)
+
+This exception was caught while trying to describe the user-relevant code of another error.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGET INSPECTOR ╞══════════════════════════════════════════════════════════
+The following assertion was thrown:
+Looking up a deactivated widget's ancestor is unsafe.
+At this point the state of the widget's element tree is no longer stable.
+To safely refer to a widget's ancestor in its dispose() method, save a reference to the ancestor by
+calling dependOnInheritedWidgetOfExactType() in the widget's didChangeDependencies() method.
+
+When the exception was thrown, this was the stack:
+#0      Element._debugCheckStateIsActiveForAncestorLookup.<anonymous closure> (package:flutter/src/widgets/framework.dart:5062:9)
+#1      Element._debugCheckStateIsActiveForAncestorLookup (package:flutter/src/widgets/framework.dart:5076:6)
+#2      Element.visitAncestorElements (package:flutter/src/widgets/framework.dart:5187:12)
+#3      _describeRelevantUserCode (package:flutter/src/widgets/widget_inspector.dart:4342:13)
+#4      _parseDiagnosticsNode (package:flutter/src/widgets/widget_inspector.dart:4261:12)
+#5      debugTransformDebugCreator (package:flutter/src/widgets/widget_inspector.dart:4240:21)
+#6      _FlutterErrorDetailsNode.builder (package:flutter/src/foundation/assertions.dart:1300:31)
+#7      DiagnosticableNode.emptyBodyDescription (package:flutter/src/foundation/diagnostics.dart:2939:45)
+#8      TextTreeRenderer._debugRender (package:flutter/src/foundation/diagnostics.dart:1307:14)
+#9      TextTreeRenderer.render (package:flutter/src/foundation/diagnostics.dart:1137:14)
+#10     FlutterError.dumpErrorToConsole (package:flutter/src/foundation/assertions.dart:1030:13)
+#11     TestWidgetsFlutterBinding._runTest.<anonymous closure> (package:flutter_test/src/binding.dart:1780:24)
+#12     FlutterError.reportError (package:flutter/src/foundation/assertions.dart:1193:14)
+#13     _reportException (package:flutter/src/widgets/framework.dart:7411:16)
+#14     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5858:9)
+#15     Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#16     ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#17     ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+...     Normal element mounting (10 frames)
+#27     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#28     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#29     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+#30     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#31     Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#32     _LayoutBuilderElement._rebuildWithConstraints.updateChildCallback (package:flutter/src/widgets/layout_builder.dart:247:18)
+#33     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3114:19)
+#34     _LayoutBuilderElement._rebuildWithConstraints (package:flutter/src/widgets/layout_builder.dart:270:12)
+#35     RenderAbstractLayoutBuilderMixin.layoutCallback (package:flutter/src/widgets/layout_builder.dart:333:38)
+#36     RenderObjectWithLayoutCallbackMixin.runLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:4313:33)
+#37     RenderObject.invokeLayoutCallback.<anonymous closure> (package:flutter/src/rendering/object.dart:3042:17)
+#38     PipelineOwner._enableMutationsToDirtySubtrees (package:flutter/src/rendering/object.dart:1223:15)
+#39     RenderObject.invokeLayoutCallback (package:flutter/src/rendering/object.dart:3041:14)
+#40     RenderObjectWithLayoutCallbackMixin.runLayoutCallback (package:flutter/src/rendering/object.dart:4313:5)
+#41     _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:447:5)
+#42     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#43     ChildLayoutHelper.layoutChild (package:flutter/src/rendering/layout_helper.dart:62:11)
+#44     RenderFlex._computeSizes (package:flutter/src/rendering/flex.dart:1275:26)
+#45     RenderFlex.performLayout (package:flutter/src/rendering/flex.dart:1329:32)
+#46     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#47     _RenderLayoutBuilder.performLayout (package:flutter/src/widgets/layout_builder.dart:449:14)
+#48     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#49     RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#50     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#51     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#52     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#53     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#54     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#55     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#56     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#57     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#58     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#59     MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#60     _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#61     MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#62     RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#63     RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#64     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#65     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#66     RendererBinding.drawFrame (package:flutter/src/rendering/binding.dart:692:23)
+#67     WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1573:13)
+#68     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#69     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#70     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#71     LiveTestWidgetsFlutterBinding.handleDrawFrame (package:flutter_test/src/binding.dart:2812:13)
+#72     SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#76     _invoke (dart:ui/hooks.dart:443:10)
+#77     PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:450:5)
+#78     _drawFrame (dart:ui/hooks.dart:413:31)
+(elided 3 frames from dart:async)
+
+This exception was caught while trying to describe the user-relevant code of another error.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY IMAGE RESOURCE SERVICE ╞════════════════════════════════════════════════════
+The following StateError was thrown resolving a single-frame image stream:
+Bad state: Map tile unavailable
+
+When the exception was thrown, this was the stack:
+#0      _BackendTileImage._load (package:mygame_p2e/app/platform/address_raster_renderer.dart:416:7)
+<asynchronous suspension>
+#1      ImageStreamCompleter.setImage (package:flutter/src/painting/image_stream.dart:748:3)
+<asynchronous suspension>
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY IMAGE RESOURCE SERVICE ╞════════════════════════════════════════════════════
+The following StateError was thrown resolving a single-frame image stream:
+Bad state: Map tile unavailable
+
+When the exception was thrown, this was the stack:
+#0      _BackendTileImage._load (package:mygame_p2e/app/platform/address_raster_renderer.dart:416:7)
+<asynchronous suspension>
+#1      ImageStreamCompleter.setImage (package:flutter/src/painting/image_stream.dart:748:3)
+<asynchronous suspension>
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.waitFor (file:///D:/projects/My-Game/integration_test/settings_phase07_raster_map_test.dart:110:9)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///D:/projects/My-Game/integration_test/settings_phase07_raster_map_test.dart:142:7)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/integration_test/settings_phase07_raster_map_test.dart line 110
+The test description was:
+  Android raster gestures, HTTP selection and independent Details preview
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (7) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:30 +0 -1: Android raster gestures, HTTP selection and independent Details preview [E]
+  Test failed. See exception logs above.
+  The test description was: Android raster gestures, HTTP selection and independent Details preview
+  
+00:30 +0 -1: (tearDownAll)
+00:33 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/integration_test/settings_phase07_raster_map_test.dart: Android raster gestures, HTTP selection and independent Details preview

@@ -1,0 +1,12 @@
+{
+  "locale": "en",
+  "scale": 2,
+  "theme": "dark",
+  "basemap": "explicit test grid, not provider data",
+  "attribution": "provisional text-only full-copy scroll R-124",
+  "shadowsDisabledByTestBinding": true,
+  "width": 402,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

@@ -1,6 +1,7 @@
 import '../shell/shop_mission_branch_motion.dart';
 
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart' show Consumer;
 import 'package:go_router/go_router.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
@@ -47,6 +48,7 @@ Widget _buildProfileGame(RecentProfileGame game) => GameCompactCard(
   ratingLabel: game.ratingLabel,
   rewardAmount: game.reward,
   rewardUnit: game.rewardUnit,
+  rewardOverlay: game.rewardOverlay,
   onPressed: game.open,
 );
 
@@ -57,12 +59,63 @@ GoRouter appRouter(Ref ref) {
   final gate = ValueNotifier(0);
   ref.listen(startupControllerProvider, (_, _) => gate.value++);
   ref.listen(registrationResumeLockProvider, (_, _) => gate.value++);
+  ref.listen(accountDeletionCompletionProvider, (_, _) => gate.value++);
+  ref.listen(accountDeletionControllerProvider, (_, _) => gate.value++);
   final router = GoRouter(
     navigatorKey: rootNavigatorKey,
     initialLocation: '/startup',
     refreshListenable: gate,
+    onEnter: (_, current, _, _) {
+      final completion = ref.read(accountDeletionCompletionProvider);
+      if (ref.read(startupControllerProvider) == StartupState.ready &&
+          !completion.confirmed &&
+          (completion.status == DeletionCompletionStatus.confirming ||
+              completion.uncertain) &&
+          current.topRoute?.path == AccountDeletionLocations.code) {
+        // D-319: stop rather than redirect the already-mounted Code route.
+        // Refresh/deep-link requests must not rebuild its native editor or
+        // discard its immutable request while the server result is unknown.
+        return const Block.stop();
+      }
+      return const Allow();
+    },
     redirect: (_, state) {
       final phase = ref.read(startupControllerProvider);
+      // D-319: an actual server ACK owns the result even as its own teardown
+      // changes signed-in state. No cached flag bypasses startup recovery.
+      if (phase == StartupState.ready || phase == StartupState.entry) {
+        final completion = ref.read(accountDeletionCompletionProvider);
+        // Imperative pushes keep the base URI in top-level refresh state.
+        // Match the visible leaf so confirming does not replace/recreate Code
+        // and discard the live editor while its actual request is in flight.
+        final path = state.topRoute?.path ?? state.uri.path;
+        if (completion.confirmed) {
+          return path == AccountDeletionLocations.deleted
+              ? null
+              : AccountDeletionLocations.deleted;
+        }
+        if (completion.status == DeletionCompletionStatus.confirming ||
+            completion.uncertain) {
+          return path == AccountDeletionLocations.code
+              ? null
+              : AccountDeletionLocations.code;
+        }
+        if (path == AccountDeletionLocations.deleted) {
+          return phase == StartupState.ready
+              ? AccountDeletionLocations.settings
+              : '/entry';
+        }
+        final draft = ref.read(accountDeletionControllerProvider);
+        if (path == AccountDeletionLocations.reason && draft.options == null) {
+          return AccountDeletionLocations.settings;
+        }
+        if (path == AccountDeletionLocations.confirm && draft.reason == null) {
+          return AccountDeletionLocations.settings;
+        }
+        if (path == AccountDeletionLocations.code && draft.challenge == null) {
+          return AccountDeletionLocations.settings;
+        }
+      }
       if (state.uri.path.startsWith('/legal')) return null;
       if (phase == StartupState.entry && state.uri.path.startsWith('/entry/')) {
         final flow = ref.read(authFlowProvider);
@@ -72,7 +125,9 @@ GoRouter appRouter(Ref ref) {
       }
       final path = state.uri.path;
       final location = switch (phase) {
-        StartupState.initializing || StartupState.sessionCheck => '/startup',
+        StartupState.initializing ||
+        StartupState.sessionCheck ||
+        StartupState.recoveryFailure => '/startup',
         StartupState.onboarding => '/entry/onboarding',
         StartupState.entry => _entryLocation(ref, path),
         // A signed-in session may visit any product location.
@@ -529,8 +584,19 @@ GoRouter appRouter(Ref ref) {
               : HtmlJourneyTokens.legalExit,
           child: UiIdentityScope(
             routeName: 'legal.reader',
-            child: LegalReaderScreen(
-              doc: state.pathParameters['doc'] ?? 'terms',
+            child: Consumer(
+              builder: (context, ref, _) {
+                // D-273: optional account chrome never gates public Legal copy.
+                // Loading/error/account replacement clear the old unread badge.
+                final data = ref.watch(accountMenuDataProvider);
+                return LegalReaderScreen(
+                  doc: state.pathParameters['doc'] ?? 'terms',
+                  hasUnread:
+                      !data.isLoading &&
+                      !data.hasError &&
+                      data.value?['hasUnreadNotifications'] == true,
+                );
+              },
             ),
           ),
           transitionsBuilder: (context, animation, _, child) => SlideTransition(
@@ -578,6 +644,59 @@ GoRouter appRouter(Ref ref) {
           ),
         ),
       ),
+      GoRoute(
+        path: AccountPasswordLocations.reset,
+        pageBuilder: (context, state) => CustomTransitionPage<void>(
+          key: state.pageKey,
+          opaque: false,
+          barrierDismissible: true,
+          barrierLabel: MaterialLocalizations.of(context)
+              .modalBarrierDismissLabel,
+          barrierColor: SettingsProfileInstanceColors.passwordSheetScrim,
+          transitionDuration: MediaQuery.disableAnimationsOf(context)
+              ? Duration.zero
+              : HtmlJourneyTokens.sheetEnter,
+          reverseTransitionDuration: MediaQuery.disableAnimationsOf(context)
+              ? Duration.zero
+              : HtmlJourneyTokens.sheetExit,
+          transitionsBuilder: (context, animation, _, child) =>
+              AppSheet.routeTransition(context, animation, child),
+          child: const UiIdentityScope(
+            routeName: 'account.password.reset',
+            child: AccountPasswordSheet(reset: true),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AccountPasswordLocations.verify,
+        pageBuilder: (_, state) => AccountContentPage(
+          key: state.pageKey,
+          child: const UiIdentityScope(
+            routeName: 'account.password.verify',
+            child: AccountPasswordPage(newPassword: false),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AccountPasswordLocations.newPassword,
+        pageBuilder: (_, state) => AccountContentPage(
+          key: state.pageKey,
+          child: const UiIdentityScope(
+            routeName: 'account.password.new',
+            child: AccountPasswordPage(newPassword: true),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AccountDeletionLocations.deleted,
+        pageBuilder: (_, state) => AccountContentPage(
+          key: state.pageKey,
+          child: const UiIdentityScope(
+            routeName: 'account.deleted',
+            child: AccountDeletedScreen(),
+          ),
+        ),
+      ),
       for (final destination in AccountDestination.values.where(
         (page) => page != AccountDestination.profile,
       ))
@@ -598,10 +717,14 @@ GoRouter appRouter(Ref ref) {
               barrierDismissible: true,
               barrierLabel: MaterialLocalizations.of(context)
                   .modalBarrierDismissLabel,
-              barrierColor: SkinTheme.of(context)
-                  .valuesFor(Theme.of(context).brightness)
-                  .color('Alpha/Black')
-                  .withValues(alpha: ShopMetrics.modalScrimAlpha),
+              barrierColor:
+                  destination == AccountDestination.changePassword &&
+                      Theme.of(context).brightness == Brightness.dark
+                  ? SettingsProfileInstanceColors.passwordSheetScrim
+                  : SkinTheme.of(context)
+                        .valuesFor(Theme.of(context).brightness)
+                        .color('Alpha/Black')
+                        .withValues(alpha: ShopMetrics.modalScrimAlpha),
               transitionDuration: reduced
                   ? Duration.zero
                   : HtmlJourneyTokens.sheetEnter,

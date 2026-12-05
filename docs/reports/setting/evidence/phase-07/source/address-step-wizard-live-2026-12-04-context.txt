@@ -1,0 +1,67 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/a0289927-23f0-43fa-b20b-40c695f71f55";
+const imgStateActiveSizeRegular = `${assetPathPrefix}/eebd6.svg`;
+const imgStateDoneSizeRegular = `${assetPathPrefix}/fa223.svg`;
+
+type TourStepDotProps = {
+  className?: string;
+  size?: "Regular";
+  state?: "Active" | "Done";
+};
+
+function TourStepDot({ className, size = "Regular", state = "Active" }: TourStepDotProps) {
+  const isDoneAndRegular = state === "Done" && size === "Regular";
+  return (
+    <div className={className || `h-[0.01px] relative ${isDoneAndRegular ? "w-[16px]" : "w-[20px]"}`} id={isDoneAndRegular ? "node-23168_177605" : "node-23168_177601"}>
+      <div className={`absolute ${isDoneAndRegular ? "inset-[-2px_-12.5%_-1.99px_-12.5%]" : "inset-[-2px_-10%_-1.99px_-10%]"}`}>
+        <img alt="" className="block max-w-none size-full" src={isDoneAndRegular ? imgStateDoneSizeRegular : imgStateActiveSizeRegular} />
+      </div>
+    </div>
+  );
+}
+
+type StepWizardProps = {
+  className?: string;
+  current?: "2";
+  steps?: "2";
+};
+
+function StepWizard({ className, current = "2", steps = "2" }: StepWizardProps) {
+  return (
+    <div className={className || "content-stretch flex gap-[6px] items-center py-[2px] relative w-[354px]"} data-node-id="23168:180382">
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" state="Done" />
+      <TourStepDot className="flex-[1_0_0] h-[0.01px] min-w-px relative" />
+    </div>
+  );
+}
+
+export default function StepWizard1() {
+  return (
+    <div className="content-stretch flex items-start pb-[12px] px-[24px] relative size-full" data-node-id="23168:227393" data-name="Step Wizard">
+      <StepWizard className="content-stretch flex flex-[1_0_0] gap-[6px] items-center min-w-px py-[2px] relative" />
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Step Wizard
+**Node ID:** 23168:180378
+
+Progress for multi-step flows (identity verification, physical card, delivery). Same segments as the tour tip step wizard: done and current in primary, next in grey. Place under the app bar, 24px side padding.
+
+## Tour Step Dot
+**Node ID:** 23168:177600
+
+One step marker inside Tour-Tip Show: Done and Active use Primary, Next uses Surface Container/High.
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

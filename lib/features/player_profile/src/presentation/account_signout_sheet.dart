@@ -23,7 +23,7 @@ class _AccountSignoutSheetState extends ConsumerState<AccountSignoutSheet> {
   bool _busy = false;
   Object? _failure;
   void _close() {
-    if (_busy) return;
+    if (_busy || ref.read(accountLogoutCleanupProvider)) return;
     final router = GoRouter.of(context);
     router.canPop() ? router.pop() : router.go(AppLocations.accountMenu);
   }
@@ -52,31 +52,44 @@ class _AccountSignoutSheetState extends ConsumerState<AccountSignoutSheet> {
   Widget build(BuildContext context) {
     final s = AppLocalizations.of(context);
     final logout = ref.watch(accountMenuLogoutProvider);
+    final cleanup = ref.watch(accountLogoutCleanupProvider);
+    final pending = ref.watch(accountLogoutPendingProvider);
+    final checking = !cleanup && pending.isLoading;
+    final preflightFailed = !cleanup && pending.hasError;
+    final failure = _failure ?? (preflightFailed ? pending.error : null);
     return PopScope(
-      canPop: !_busy,
+      canPop: !_busy && !cleanup,
       child: AccountSheetHost(
         child: AccountSheetSurface(
           elementId: 'account.signout.sheet',
           usage: AccountSheetUsage.signOut,
           title: s.accountDetailExitTitle,
-          subtitle: s.accountMenuExitBodyV2,
-          primaryLabel: s.accountDetailExit,
-          onPrimary: logout == null || _busy ? null : _exit,
-          loading: _busy,
+          subtitle: pending.value == true
+              ? '${s.accountMenuExitBodyV2}\n\n${s.accountPendingPaymentWarning}'
+              : s.accountMenuExitBodyV2,
+          primaryLabel: cleanup ? s.accountDetailRetry : s.accountDetailExit,
+          onPrimary: logout == null || _busy || checking || preflightFailed
+              ? null
+              : _exit,
+          loading: _busy || checking,
           loadingLabel: s.accountMenuLoading,
           secondaryLabel: s.accountDetailStay,
-          onSecondary: _busy ? null : _close,
-          body: _failure == null
+          onSecondary: _busy || cleanup ? null : _close,
+          body: failure == null
               ? null
               : Semantics(
                   liveRegion: true,
                   child: SectionError(
                     elementId: 'account.signout.error',
-                    message: _failure is OfflineFailure
+                    message: failure is OfflineFailure
                         ? s.shopOffline
                         : s.accountDetailError,
                     retryLabel: s.accountDetailRetry,
-                    onRetry: _busy ? null : _exit,
+                    onRetry: _busy
+                        ? null
+                        : preflightFailed
+                        ? () => ref.invalidate(accountLogoutPendingProvider)
+                        : _exit,
                   ),
                 ),
         ),

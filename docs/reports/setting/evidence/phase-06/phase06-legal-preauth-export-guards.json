@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "rejected": false,
+      "passed": true,
+      "case": "exact current nonce and three PNGs"
+    },
+    {
+      "rejected": true,
+      "passed": true,
+      "case": "two PNGs"
+    },
+    {
+      "rejected": true,
+      "passed": true,
+      "case": "four PNGs"
+    },
+    {
+      "rejected": true,
+      "passed": true,
+      "case": "old nonce"
+    },
+    {
+      "rejected": true,
+      "passed": true,
+      "case": "outside owned cache"
+    }
+  ],
+  "nativeCommandsExecuted": false,
+  "source": "Actual AST-extracted export guard",
+  "filesDeleted": false,
+  "date": "2026-12-04T14:09:26.9061055Z",
+  "casesPassed": 5
+}

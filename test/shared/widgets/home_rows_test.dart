@@ -2,6 +2,7 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:mygame_p2e/features/games/src/presentation/widgets/game_compact_card.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
 import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
@@ -266,6 +267,38 @@ void main() {
         .whereType<BoxDecoration>()
         .firstWhere((decoration) => decoration.shape == BoxShape.rectangle);
     expect(scrim.color, (HomePaints.overlayScrim.light as RawPaint).color);
+  });
+
+  testWidgets('compact card reward is a solid highest pill', (tester) async {
+    await tester.pumpWidget(
+      _host(
+        Brightness.dark,
+        GameCompactCard(
+          elementId: 'games.compact.sifu',
+          appearance: GameCompactCardAppearance.simple,
+          image: _pixel,
+          name: 'Sifu',
+          rating: '4.4',
+          ratingLabel: '4.4',
+          rewardAmount: '+250',
+          rewardUnit: 'pts',
+        ),
+      ),
+    );
+    final colors = tester
+        .widgetList<DecoratedBox>(find.byType(DecoratedBox))
+        .map((box) => box.decoration)
+        .whereType<BoxDecoration>()
+        .map((decoration) => decoration.color)
+        .whereType<Color>();
+    expect(
+      colors,
+      contains(role(Brightness.dark, 'Surface Container/Highest')),
+    );
+    expect(
+      colors,
+      isNot(contains((HomePaints.overlayScrim.dark as RawPaint).color)),
+    );
   });
 }
 

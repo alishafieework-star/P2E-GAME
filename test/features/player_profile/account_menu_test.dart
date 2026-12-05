@@ -1,11 +1,20 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
+import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
+
+class _SignedInSession extends SessionController {
+  @override
+  SessionStatus build() => SessionStatus.signedIn;
+}
 
 void main() {
   for (final (size, locale, brightness, scale) in [
@@ -25,14 +34,38 @@ void main() {
           await tester.pumpWidget(
             ProviderScope(
               overrides: [
-                accountMenuDataProvider.overrideWith(
-                  (_) async => const {
+                sessionControllerProvider.overrideWith(_SignedInSession.new),
+                accountMenuDataProvider.overrideWith((_) async {
+                  if (destination == AccountDestination.settings ||
+                      destination == AccountDestination.security ||
+                      destination == AccountDestination.devices ||
+                      destination == AccountDestination.twoStep ||
+                      destination == AccountDestination.privacy ||
+                      destination == AccountDestination.addresses ||
+                      destination == AccountDestination.addressManual ||
+                      destination == AccountDestination.addressDetails ||
+                      destination == AccountDestination.addressMap ||
+                      destination == AccountDestination.linked) {
+                    final response = await DevMissionsApi.handle(
+                      MissionsApiRequest(
+                        method: 'GET',
+                        path: '/v1/missions/account-menu',
+                        accountKey: 'settings-layout-test',
+                        accountUsername: 'layout_player',
+                      ),
+                    );
+                    expect(response.status, 200);
+                    return jsonDecode(response.body) as AccountMenuData;
+                  }
+                  return const {
                     'displayName': 'Player',
                     'walletMinor': 1200,
                     'walletCurrency': 'USD',
                     'contact': '+1 202 555 0147',
                     'usernameVerified': true,
+                    'username': 'example_player',
                     'discoverableByUsername': true,
+                    'librarySections': ['installed', 'bookmarked'],
                     'topUpAmounts': [1000, 2000, 5000, 10000],
                     'playLimits': [0, 1, 2, 4],
                     'spendingLimits': [0, 100000, 250000, 500000],
@@ -42,6 +75,8 @@ void main() {
                     'breakReminders': false,
                     'nightMode': false,
                     'inviteCode': 'MG-ARDE-7Q',
+                    'inviteLink': 'https://example.com/i/MG-ARDE-7Q',
+                    'inviteSections': ['invite', 'stats'],
                     'inviteMilestones': [
                       {'target': 5, 'progress': 4, 'reward': 'یک ماه اشتراک'},
                     ],
@@ -64,8 +99,8 @@ void main() {
                     'walletActivity': [
                       {'kind': 'topup', 'method': 'card', 'minor': 1000},
                     ],
-                  },
-                ),
+                  };
+                }),
                 profileProvider.overrideWith(
                   (_) async => const Profile(
                     displayName: 'Player',
@@ -98,38 +133,108 @@ void main() {
           final identities = tester.widgetList<ElementIdentity>(
             find.byType(ElementIdentity),
           );
-          if (!destination.sheet && brightness == Brightness.dark) {
+          if (!destination.sheet &&
+              brightness == Brightness.dark &&
+              destination != AccountDestination.addressMap) {
             final bar = identities.firstWhere(
               (item) => item.elementId == 'account.${destination.slug}.app-bar',
             );
-            expect(bar.variantId, '18618:13169');
+            final sourceBar = switch (destination) {
+              AccountDestination.profile ||
+              AccountDestination.edit ||
+              AccountDestination.games ||
+              AccountDestination.achievements ||
+              AccountDestination.invite => '23168:224890',
+              AccountDestination.settings => '23168:227742',
+              AccountDestination.security => '23168:226187',
+              AccountDestination.language => '23168:229456',
+              AccountDestination.devices => '23168:228263',
+              AccountDestination.appearance => '23168:229428',
+              AccountDestination.sound => '23168:227806',
+              AccountDestination.dataStorage => '23168:228014',
+              AccountDestination.storageUsage => '23168:228102',
+              AccountDestination.deleteReason => '23168:229197',
+              AccountDestination.deleteConfirm => '23168:229229',
+              AccountDestination.deleteCode => '23168:229250',
+              AccountDestination.twoStep => '23168:228391',
+              AccountDestination.privacy => '23168:228571',
+              AccountDestination.linked => '23168:226218',
+              AccountDestination.addresses => '23168:227318',
+              AccountDestination.addressManual => '23168:227391',
+              AccountDestination.addressDetails => '23168:227360',
+              _ => null,
+            };
+            expect(bar.variantId, sourceBar ?? '18618:13169');
+            if (sourceBar != null &&
+                destination != AccountDestination.deleteCode) {
+              final bell = identities.firstWhere(
+                (item) =>
+                    item.elementId ==
+                    'account.${destination.slug}.app-bar.notifications',
+              );
+              expect(bell.variants['enabled'], 'false');
+            }
           }
           switch (destination) {
             case AccountDestination.edit:
               final username = identities.firstWhere(
                 (item) => item.elementId == 'account.edit.username',
               );
-              expect(username.variants['state'], 'success');
-              final field = (username.resolved['field'] as Map)['value'] as Map;
-              expect(field['basisVariantId'], isNotNull);
-              expect(field['readOnly'], isTrue);
+              if (brightness == Brightness.dark) {
+                expect(username.variantId, '23168:224779');
+                expect(username.variants['readOnly'], 'true');
+                expect(username.variants['verified'], 'true');
+              } else {
+                expect(username.variants['state'], 'success');
+                final field =
+                    (username.resolved['field'] as Map)['value'] as Map;
+                expect(field['basisVariantId'], isNotNull);
+                expect(field['readOnly'], isTrue);
+              }
             case AccountDestination.topUp:
             case AccountDestination.changePassword:
-            case AccountDestination.deleteAccount:
               final confirm = tester
                   .widgetList<AppButton>(find.byType(AppButton))
                   .firstWhere(
                     (item) =>
-                        item.elementId == 'account.${destination.slug}.confirm',
+                        item.elementId ==
+                        (destination == AccountDestination.changePassword &&
+                                brightness == Brightness.dark
+                            ? 'account.password.continue'
+                            : 'account.${destination.slug}.confirm'),
                   );
               expect(confirm.onPressed, isNull);
+            case AccountDestination.deleteAccount:
+              if (brightness == Brightness.dark) {
+                final confirm = tester
+                    .widgetList<AppButton>(find.byType(AppButton))
+                    .singleWhere(
+                      (item) =>
+                          item.elementId == 'account.deletion.intro.primary',
+                    );
+                expect(confirm.onPressed, isNull);
+              } else {
+                expect(
+                  find.byWidgetPredicate(
+                    (w) =>
+                        w is AppButton &&
+                        w.elementId == 'account.delete-account.confirm',
+                  ),
+                  findsNothing,
+                );
+              }
             case AccountDestination.wallet:
               expect(find.textContaining('9393'), findsOneWidget);
             case AccountDestination.games:
               expect(find.text('Clash of Clans'), findsOneWidget);
             case AccountDestination.invite:
-              expect(find.text('MG-ARDE-7Q'), findsOneWidget);
-              expect(find.byType(LinearProgressIndicator), findsOneWidget);
+              if (brightness == Brightness.dark) {
+                expect(find.text('example.com/i/MG-ARDE-7Q'), findsOneWidget);
+                expect(find.byType(LinearProgressIndicator), findsNothing);
+              } else {
+                expect(find.text('MG-ARDE-7Q'), findsOneWidget);
+                expect(find.byType(LinearProgressIndicator), findsOneWidget);
+              }
             default:
               break;
           }

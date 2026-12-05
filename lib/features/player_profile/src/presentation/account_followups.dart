@@ -326,9 +326,8 @@ class _AccountFollowupsState extends State<AccountFollowups> {
             row['connected'] == true
                 ? s.accountFlowDisconnect
                 : s.accountFlowConnect,
-            available
-                ? () => _run(AccountOperation.linkedAccount, {'id': id})
-                : null,
+            // D-274: legacy Light has no provider authorization contract.
+            null,
             tonal: true,
           ),
         ),

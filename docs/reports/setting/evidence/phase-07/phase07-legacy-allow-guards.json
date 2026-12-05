@@ -1,0 +1,74 @@
+{
+  "deviceStateMutated": false,
+  "date": "2026-12-04T08:39:45.4639768Z",
+  "casesPassed": 13,
+  "cases": [
+    {
+      "case": "fresh engine",
+      "rejected": false,
+      "passed": true
+    },
+    {
+      "case": "known engine assets",
+      "rejected": false,
+      "passed": true
+    },
+    {
+      "case": "credential preferences",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "case": "pending payment file",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "case": "unknown Flutter document",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "case": "nonempty cache",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "case": "unknown root",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "case": "absent default",
+      "rejected": false,
+      "passed": true
+    },
+    {
+      "case": "grant with omitted zero flags",
+      "rejected": false,
+      "passed": true
+    },
+    {
+      "case": "explicit user choice",
+      "rejected": false,
+      "passed": true
+    },
+    {
+      "case": "duplicate grant",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "case": "malformed grant",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "case": "unknown fixed flag",
+      "rejected": true,
+      "passed": true
+    }
+  ],
+  "source": "run_phase07_legacy_allow_test.ps1 AST-extracted guards",
+  "nativeCommandsExecuted": false
+}

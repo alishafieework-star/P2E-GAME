@@ -1,0 +1,43 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-08/source/kyc-camera-overlay-paints.json; high-fidelity227129/227179 contexts",
+  "metrics": {
+    "kycCameraHeaderHeight": 56,
+    "kycCameraControlSize": 48,
+    "kycCameraControlRadius": 24,
+    "kycCameraControlsHeight": 72,
+    "kycCameraControlsInline": 40,
+    "kycCameraWizardHeight": 20.010000228881836,
+    "kycCameraGuideWidth": 338,
+    "kycCameraGuideHeight": 214,
+    "kycCameraGuideRadius": 18,
+    "kycCameraGuideOverflow": 2,
+    "kycCameraCornerStart": 310,
+    "kycCameraCornerBottom": 186,
+    "kycCameraViewportGap": 28,
+    "kycCameraInstructionInline": 32,
+    "kycCameraInstructionGap": 6
+  },
+  "colors": {
+    "kycCameraScrim": {
+      "sourceName": "Document camera Scrim black70%",
+      "argb": "ff000000",
+      "opacity": 0.7
+    },
+    "kycCameraControl": {
+      "sourceName": "Camera control white14%",
+      "argb": "ffffffff",
+      "opacity": 0.14
+    }
+  },
+  "text": {
+    "kycCameraInstruction": {
+      "sourceName": "English/Baseline/Title-Small",
+      "size": 18,
+      "lineHeight": 24,
+      "weight": 600,
+      "trackingPercent": -4
+    }
+  }
+}

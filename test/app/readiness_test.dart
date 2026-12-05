@@ -3,6 +3,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/app/app.dart';
 import 'package:mygame_p2e/app/bootstrap.dart';
 import 'package:mygame_p2e/app/config/app_config.dart';
+import 'package:mygame_p2e/app/platform/session_recovery_store.dart';
+import 'package:mygame_p2e/core/storage/memory_json_store.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:p2e_design_system/testing.dart';
 
@@ -21,6 +23,9 @@ void main() {
     await tester.pumpWidget(
       composeApp(
         config: const AppConfig(environment: AppEnvironment.dev),
+        providerOverrides: [
+          sessionRecoveryStoreProvider.overrideWithValue(MemoryJsonStore()),
+        ],
         rootWrapper: (root) => MediaQuery(
           data: const MediaQueryData(textScaler: NonlinearScaler()),
           child: root,
@@ -41,7 +46,10 @@ void main() {
       await tester.pumpWidget(
         composeApp(
           config: const AppConfig(environment: AppEnvironment.dev),
-          providerOverrides: [appSkinProvider.overrideWithValue(testSkin)],
+          providerOverrides: [
+            appSkinProvider.overrideWithValue(testSkin),
+            sessionRecoveryStoreProvider.overrideWithValue(MemoryJsonStore()),
+          ],
         ),
       );
       await tester.pumpAndSettle();

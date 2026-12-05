@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/app/bootstrap.dart';
 import 'package:mygame_p2e/app/config/app_config.dart';
+import 'package:mygame_p2e/app/platform/session_recovery_store.dart';
+import 'package:mygame_p2e/core/storage/memory_json_store.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
@@ -15,6 +17,9 @@ void main() {
           height: 874,
           child: composeApp(
             config: const AppConfig(environment: AppEnvironment.dev),
+            providerOverrides: [
+              sessionRecoveryStoreProvider.overrideWithValue(MemoryJsonStore()),
+            ],
             rootWrapper: (root) => MediaQuery(
               data: const MediaQueryData(
                 size: Size(402, 874),

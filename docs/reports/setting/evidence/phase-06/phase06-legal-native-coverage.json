@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03T17:20:35.3687908Z",
+  "frames": 89,
+  "uniqueFrames": 89,
+  "flows": 78,
+  "uniqueFlows": 78,
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "native": {
+    "date": "2026-12-03T17:20:35.2824378Z",
+    "status": "ANDROID_LEGAL_EXTENDED_CALLERS_AND_CAPTURE_VERIFIED",
+    "decision": "D-273",
+    "nativeScenarioCount": 1,
+    "driverHarnessCount": 2,
+    "verdict": "evidence/phase-06/phase06-legal-native-verdict.json",
+    "preAuthNativeEntryVerified": false,
+    "sourceVisualAccepted": false,
+    "iosVerified": false,
+    "runtimeChanged": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "fullSuites": "Retained unchanged-product D-300/D-301 root1836/10 skips, DS625, Viewer38; not newly rerun",
+  "checks": [
+    "native composite scenario",
+    "four validated native PNGs inspected",
+    "focused legal widget9",
+    "focused analysis",
+    "architecture",
+    "36 agent sync"
+  ],
+  "phaseGate": "IN_PROGRESS"
+}

@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart'
     show AsyncValueExtensions, Provider;
 import 'package:share_plus/share_plus.dart';
@@ -22,8 +24,12 @@ import '../shared/balance/fake_balance.dart';
 import '../shared/profile/fake_profile.dart';
 import '../shared/profile/profile.dart';
 import '../shared/session/session.dart';
+import '../shared/platform/identity_camera.dart';
+import 'platform/identity_camera_adapter.dart';
 import 'config/app_config.dart';
 import 'platform/game_details_store.dart';
+import 'platform/account_managed_cache.dart';
+import 'platform/dev_account_deletion_gateway.dart';
 import 'platform/dev_add_account.dart';
 import 'platform/dev_account_sessions.dart';
 import 'lifecycle/dev_session_lifecycle.dart';
@@ -31,6 +37,12 @@ import 'platform/isolated_session_transport.dart';
 import 'platform/remembered_account_sessions.dart';
 import 'platform/mission_launch_adapter.dart';
 import 'platform/transports.dart';
+import 'platform/linked_account_browser.dart';
+import 'platform/address_location_adapter.dart';
+import 'platform/address_raster_binding.dart';
+import 'platform/address_raster_renderer.dart';
+import 'router/shop_address_bridge.dart';
+import 'startup/session_recovery.dart';
 
 /// Compile-time dead branch in remote builds: fake factories are removed.
 const _useFake =
@@ -57,6 +69,28 @@ final _devRememberedAccountSessionsProvider =
 /// Home read models. Fake data is in-process; sample artwork comes from the
 /// development media origin and is never bundled (D-102).
 List<Override> homeBindings(AppConfig config) {
+  return [
+    identityCameraPortProvider.overrideWith((ref) {
+      final port = NativeIdentityCameraPort();
+      ref.onDispose(() {
+        unawaited(port.stopAll().catchError((Object _) {}));
+      });
+      return port;
+    }),
+    accountStoragePortProvider.overrideWith(
+      (ref) => ref.watch(accountManagedCacheProvider),
+    ),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      startupSessionRecoveryProvider.overrideWith(
+        (ref) => ref
+            .watch(devSessionLifecycleProvider(Uri.parse(config.fakeApiBase)))
+            .recoverConfirmedLogout(),
+      ),
+    ..._homeBindings(config),
+  ];
+}
+
+List<Override> _homeBindings(AppConfig config) {
   if (_devCatalog) return _sampleHome(config);
   final fake = _useFake && config.backendMode == BackendMode.fake;
   return [
@@ -120,6 +154,20 @@ List<Override> homeBindings(AppConfig config) {
 List<Override> _sampleHome(AppConfig config) {
   final media = Uri.parse(config.fakeMediaBase);
   return [
+    accountAudioGamesProvider.overrideWith((ref, language) async {
+      final scope = ref.watch(sessionScopeProvider);
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return const [];
+      }
+      final catalog = await ref.watch(gamesCatalogProvider(language).future);
+      if (!ref.mounted || ref.read(sessionScopeProvider) != scope) {
+        return const [];
+      }
+      return [
+        for (final game in catalog.games.values)
+          if (game.instant) (id: game.game.id, name: game.game.name),
+      ];
+    }),
     _launchBinding(config, http: true),
     gamesRepositoryProvider.overrideWith((_) => FakeGamesRepository(media)),
     homeExtrasRepositoryProvider.overrideWith(
@@ -228,6 +276,24 @@ List<Override> _missions(AppConfig config, {required bool http}) {
   }
   final media = Uri.parse(config.fakeMediaBase);
   return [
+    if (_useFake && config.backendMode == BackendMode.fake)
+      accountLinkAuthorizationProvider.overrideWith((ref) {
+        final scope = ref.watch(sessionScopeProvider);
+        final signedIn =
+            ref.watch(sessionControllerProvider) == SessionStatus.signedIn;
+        if (!signedIn) return null;
+        final adapter = HttpDevAccountLinkAuthorization(
+          transport: ref.watch(jsonHttpTransportProvider),
+          base: Uri.parse(config.fakeApiBase),
+          browser: const NativeLinkedAccountBrowser(),
+          current: () =>
+              ref.mounted &&
+              ref.read(sessionScopeProvider) == scope &&
+              ref.read(sessionControllerProvider) == SessionStatus.signedIn,
+        );
+        ref.onDispose(adapter.dispose);
+        return adapter;
+      }),
     accountMenuGatewayProvider.overrideWith(
       (ref) => HttpAccountMenuGateway(
         ref.watch(jsonHttpTransportProvider),
@@ -235,12 +301,141 @@ List<Override> _missions(AppConfig config, {required bool http}) {
       ),
     ),
     if (_useFake && config.backendMode == BackendMode.fake)
+      accountPasswordGatewayProvider.overrideWith(
+        (ref) => HttpAccountPasswordGateway(
+          ref.watch(jsonHttpTransportProvider),
+          Uri.parse(config.fakeApiBase),
+        ),
+      ),
+    if (_useFake && config.backendMode == BackendMode.fake)
       accountOperationsProvider.overrideWith(
         (ref) => HttpAccountMenuGateway(
           ref.watch(jsonHttpTransportProvider),
           Uri.parse(config.fakeApiBase),
         ),
       ),
+    shopDeliveryV2AvailableProvider.overrideWith(
+      (ref) =>
+          _useFake &&
+          config.backendMode == BackendMode.fake &&
+          ref.watch(sessionControllerProvider) == SessionStatus.signedIn,
+    ),
+    shopDeliveryAddressBookProvider.overrideWith((ref) async {
+      ref.watch(sessionScopeProvider);
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return null;
+      }
+      final payload = await ref.watch(accountMenuDataProvider.future);
+      final addresses = AccountAddress.readList(payload?['addresses']);
+      return ShopDeliveryBook(
+        addresses: [
+          for (final row in addresses)
+            ShopDeliveryAddress(
+              id: row.id,
+              kind: row.kind.name,
+              address: row.address,
+              plaque: row.plaque,
+              unit: row.unit,
+              postalCode: row.postalCode,
+              isDefault: row.isDefault,
+            ),
+        ],
+        hasUnread: payload?['hasUnreadNotifications'] == true,
+      );
+    }),
+    shopDeliveryAddressPickerProvider.overrideWith((ref) {
+      final scope = ref.watch(sessionScopeProvider);
+      final status = ref.watch(sessionControllerProvider);
+      if (!(_useFake && config.backendMode == BackendMode.fake) ||
+          status != SessionStatus.signedIn ||
+          ref.watch(addressMapRendererProvider) == null ||
+          ref.watch(addressMapGatewayProvider) == null) {
+        return null;
+      }
+      return (context) => pickShopDeliveryAddress(
+        context,
+        current: () =>
+            ref.mounted &&
+            ref.read(sessionScopeProvider) == scope &&
+            ref.read(sessionControllerProvider) == SessionStatus.signedIn,
+      );
+    }),
+    addressCurrentLocationProvider.overrideWith((ref) {
+      final scope = ref.watch(sessionScopeProvider);
+      ref.watch(sessionControllerProvider);
+      final location = SystemAddressCurrentLocation(
+        current: () =>
+            ref.mounted &&
+            ref.read(sessionScopeProvider) == scope &&
+            ref.read(sessionControllerProvider) == SessionStatus.signedIn,
+      );
+      ref.onDispose(location.dispose);
+      return location;
+    }),
+    addressMapRendererProvider.overrideWith((ref) {
+      final scope = ref.watch(sessionScopeProvider);
+      final status = ref.watch(sessionControllerProvider);
+      final open = ref.watch(addressRasterSourceFactoryProvider);
+      if (status != SessionStatus.signedIn || open == null) return null;
+      return () => AddressRasterRenderer(
+        open(),
+        current: () =>
+            ref.mounted &&
+            ref.read(sessionScopeProvider) == scope &&
+            ref.read(sessionControllerProvider) == SessionStatus.signedIn,
+      );
+    }),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      addressRasterSourceFactoryProvider.overrideWith((ref) {
+        final scope = ref.watch(sessionScopeProvider);
+        final signedIn =
+            ref.watch(sessionControllerProvider) == SessionStatus.signedIn;
+        final rendering = ref.watch(accountMapRenderingProvider);
+        final transport = ref.watch(jsonHttpTransportProvider);
+        if (!signedIn || rendering == null) return null;
+        final sources = <HttpDevAddressRasterSource>{};
+        bool current() =>
+            ref.mounted &&
+            ref.read(sessionScopeProvider) == scope &&
+            ref.read(sessionControllerProvider) == SessionStatus.signedIn &&
+            ref.read(accountMapRenderingProvider) == rendering;
+        ref.onDispose(() {
+          for (final source in sources.toList()) {
+            source.dispose();
+          }
+        });
+        return () {
+          if (!current()) throw StateError('Retired raster factory');
+          late final HttpDevAddressRasterSource source;
+          source = HttpDevAddressRasterSource(
+            transport: transport,
+            base: Uri.parse(config.fakeApiBase),
+            rendering: rendering,
+            current: current,
+            onDisposed: () => sources.remove(source),
+            onConfigurationRejected: () {
+              if (current()) ref.invalidate(accountMenuDataProvider);
+            },
+          );
+          sources.add(source);
+          return source;
+        };
+      }),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      addressMapGatewayProvider.overrideWith((ref) {
+        final scope = ref.watch(sessionScopeProvider);
+        ref.watch(sessionControllerProvider);
+        final gateway = HttpDevAddressMapGateway(
+          ref.watch(jsonHttpTransportProvider),
+          Uri.parse(config.fakeApiBase),
+          () =>
+              ref.mounted &&
+              ref.read(sessionScopeProvider) == scope &&
+              ref.read(sessionControllerProvider) == SessionStatus.signedIn,
+        );
+        ref.onDispose(gateway.dispose);
+        return gateway;
+      }),
     if (_useFake && config.backendMode == BackendMode.fake)
       accountAdditionAvailableProvider.overrideWithValue(true),
     if (_useFake && config.backendMode == BackendMode.fake)
@@ -271,6 +466,47 @@ List<Override> _missions(AppConfig config, {required bool http}) {
         );
         return lifecycle.logout;
       }),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      identityVerificationGatewayProvider.overrideWith((ref) {
+        ref.watch(sessionScopeProvider);
+        if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+          return null;
+        }
+        return HttpIdentityVerificationGateway(
+          ref.watch(jsonHttpTransportProvider),
+          Uri.parse(config.fakeApiBase),
+        );
+      }),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      accountDeletionGatewayProvider.overrideWith((ref) {
+        ref.watch(sessionScopeProvider);
+        if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+          return null;
+        }
+        return DevAccountDeletionGateway(
+          HttpAccountDeletionGateway(
+            ref.watch(jsonHttpTransportProvider),
+            Uri.parse(config.fakeApiBase),
+          ),
+          ref.watch(devSessionLifecycleProvider(Uri.parse(config.fakeApiBase))),
+        );
+      }),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      accountDeletionCleanupRetryProvider.overrideWith(
+        (ref) => ref
+            .watch(devSessionLifecycleProvider(Uri.parse(config.fakeApiBase)))
+            .logout,
+      ),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      deletedRememberedAccountCleanupProvider.overrideWith(
+        (ref) => ref.watch(_devRememberedAccountSessionsProvider).forget,
+      ),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      accountLogoutPreflightProvider.overrideWith(
+        (ref) => ref
+            .watch(devSessionLifecycleProvider(Uri.parse(config.fakeApiBase)))
+            .hasPending,
+      ),
     if (_useFake && config.backendMode == BackendMode.fake)
       addAccountSessionProvider.overrideWith((ref) {
         final lifecycle = ref.watch(

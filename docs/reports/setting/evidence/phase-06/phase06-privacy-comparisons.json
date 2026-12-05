@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-02",
+  "figmaAccess": "read-only",
+  "nativeKeyboard": "excluded from app pixel comparison; actual Android execution recorded separately",
+  "records": [
+    {
+      "nodeId": "23168:228612",
+      "source": "source/228612.png",
+      "runtime": "runtime/phase06-privacy-viewport.png",
+      "comparison": "runtime/phase06-privacy-viewport-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:228568",
+      "source": "source/228568.png",
+      "runtime": "runtime/phase06-privacy-expand.png",
+      "comparison": "runtime/phase06-privacy-expand-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        986
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:228656",
+      "source": "source/228656.png",
+      "runtime": "runtime/phase06-privacy-points.png",
+      "comparison": "runtime/phase06-privacy-points-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    }
+  ]
+}

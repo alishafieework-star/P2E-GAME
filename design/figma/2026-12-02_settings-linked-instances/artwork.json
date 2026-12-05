@@ -1,0 +1,43 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-06/source",
+  "artworks": [
+    {
+      "id": "linkedGoogle",
+      "file": "f43d1.svg",
+      "nodeId": "I23168:226231;20213:93",
+      "width": 22,
+      "height": 22,
+      "sha256": "2263b9b17767984c2d9a8ed8f58b579e072b19f09dabc7cd4cf1cda0805fa230",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "linkedXbox",
+      "file": "87c8a.svg",
+      "nodeId": "I23168:226232;20213:93",
+      "width": 22,
+      "height": 22,
+      "sha256": "185129bba96cdc534c21acbdee82d6da5333a9b8fb6b3f89caaf6be192a7619a",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "linkedController",
+      "file": "a5da6.svg",
+      "nodeId": "I23168:226233;20213:93",
+      "width": 22,
+      "height": 22,
+      "sha256": "5ee474fa01ae3afac164163bbe4f2f86c47cac68e5a158dfd056884eb0fd72c9",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "linkedAdd",
+      "file": "5a939.svg",
+      "nodeId": "23168:226235",
+      "width": 20,
+      "height": 20,
+      "sha256": "19e2ab82c2762e59f2f6f876b85df51015fc66d1807ee3c1708f1741a7c362ad",
+      "mirrorInRtl": false
+    }
+  ],
+  "reusedHandle": "modalHandle; exact bytes verified"
+}

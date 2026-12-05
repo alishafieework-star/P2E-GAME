@@ -1,0 +1,58 @@
+00:00 +0: loading D:/projects/My-Game/integration_test/settings_phase04_playback_test.dart
+Running Gradle task 'assembleDebug'...                          
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+"fa": 110 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             21.9s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           7.0s
+00:00 +0: native ringer and actual background WebView obey playback policy
+PLAYBACK_STEP SILENT
+Host game audio applied: master=0, mono=false, monoContexts=0, limitedMonoMedia=0, media=1, contexts=1, limitedMedia=0, background=false, effectiveMaster=0
+Game audio processing applied: 
+Game audio applied: 
+Host game audio applied: master=80, mono=false, monoContexts=0, limitedMonoMedia=0, media=1, contexts=1, limitedMedia=0, background=false, effectiveMaster=80
+Game audio processing applied: 
+Game audio applied: 
+Host game audio applied: master=0, mono=false, monoContexts=0, limitedMonoMedia=0, media=1, contexts=1, limitedMedia=0, background=false, effectiveMaster=0
+Game audio processing applied: 
+Game audio applied: 
+PLAYBACK_STEP NORMAL
+Host game audio applied: master=80, mono=false, monoContexts=0, limitedMonoMedia=0, media=1, contexts=1, limitedMedia=0, background=false, effectiveMaster=80
+Game audio processing applied: 
+Game audio applied: 
+PLAYBACK_STEP BACKGROUND_OFF
+00:22 +0: loading D:/projects/My-Game/integration_test/settings_phase04_playback_test.dart
+Host game audio applied: master=0, mono=false, monoContexts=0, limitedMonoMedia=0, media=1, contexts=1, limitedMedia=0, background=false, effectiveMaster=0
+Game audio processing applied: 
+Game audio applied: 
+00:25 +0: native ringer and actual background WebView obey playback policy
+Host game audio applied: master=80, mono=false, monoContexts=0, limitedMonoMedia=0, media=1, contexts=1, limitedMedia=0, background=true, effectiveMaster=80
+Game audio processing applied: 
+Game audio applied: 
+PLAYBACK_STEP BACKGROUND_ON
+00:26 +0: loading D:/projects/My-Game/integration_test/settings_phase04_playback_test.dart
+Host game audio applied: master=80, mono=false, monoContexts=0, limitedMonoMedia=0, media=1, contexts=1, limitedMedia=0, background=true, effectiveMaster=80
+Game audio processing applied: 
+Game audio applied: 
+Host game audio applied: master=80, mono=false, monoContexts=0, limitedMonoMedia=0, media=1, contexts=1, limitedMedia=0, background=true, effectiveMaster=80
+Game audio processing applied: 
+Game audio applied: 
+00:33 +0: native ringer and actual background WebView obey playback policy
+Native ringer change and real background WebView probes passed; no physical audibility claim
+00:34 +1: (tearDownAll)
+00:37 +1: All tests passed!

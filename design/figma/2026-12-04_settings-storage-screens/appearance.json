@@ -1,0 +1,45 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "scope": "Bounded read-only Storage228098/178 and Data228010/054, EN Dark; LATEST unchanged",
+  "metrics": {
+    "storageChartGap": 8,
+    "storageChartPaddingBlock": 8,
+    "storageGroupsTop": 16,
+    "storagePhoneBarWidth": 240,
+    "storagePhoneBarHeight": 6,
+    "storagePhoneBarRadius": 3,
+    "storageMarkExtent": 24,
+    "storageMarkRadius": 12,
+    "storageMarkIconExtent": 14
+  },
+  "text": {
+    "storageTotal": {
+      "sourceName": "Outfit SemiBold AUTO · 23168:228113",
+      "size": 40,
+      "lineHeight": 50,
+      "weight": 600,
+      "trackingPercent": 0
+    },
+    "storageTitle": {
+      "sourceName": "Outfit SemiBold AUTO · 23168:228116",
+      "size": 22,
+      "lineHeight": 28,
+      "weight": 600,
+      "trackingPercent": 0
+    },
+    "storageDetail": {
+      "sourceName": "Outfit Regular AUTO · 23168:228114/117/128",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 400,
+      "trackingPercent": 0
+    },
+    "storageShare": {
+      "sourceName": "Outfit Medium AUTO · 23168:228127",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 500,
+      "trackingPercent": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "device": "emulator-5554",
+  "inspection": "Launch about:blank in installed Chrome, read resumed Activity through adb dumpsys",
+  "observedActivity": "com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity",
+  "firstRunStillPending": true,
+  "authenticationUiOperated": false,
+  "securitySettingsChanged": false,
+  "nativeTestRerun": false,
+  "phaseGate": "IN_PROGRESS",
+  "action": "Previously requested manual Chrome first-run remains required; no repeated browser test claimed."
+}

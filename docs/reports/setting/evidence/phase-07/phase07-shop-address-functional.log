@@ -1,0 +1,7 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP Shop resolves only its authenticated saved address and retries without confirming redemption
+00:00 +1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop delivery opens Map directly; Cancel preserves caller and confirmed address returns to server review
+unhandled element <filter/>; Picture key: Svg loader
+00:01 +2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop delivery for an already-verified new redemption opens Map and Cancel returns to its caller
+00:01 +3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop delivery ignores a saved address returned after account replacement
+00:01 +4: All tests passed!

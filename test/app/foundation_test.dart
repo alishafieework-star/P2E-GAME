@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/app/config/app_config.dart';
 import 'package:mygame_p2e/app/startup/startup_controller.dart';
+import 'package:mygame_p2e/app/startup/session_recovery.dart';
 import 'package:mygame_p2e/shared/preferences/device_preferences.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/core/diagnostics/app_logger.dart';
@@ -27,6 +28,7 @@ void main() {
     () async {
       final container = ProviderContainer();
       addTearDown(container.dispose);
+      await container.read(startupSessionRecoveryProvider.future);
       await container.read(devicePreferencesProvider.future);
       await container
           .read(devicePreferencesProvider.notifier)
@@ -65,6 +67,7 @@ void main() {
   test('startup stale work cannot open a signed-out session', () async {
     final container = ProviderContainer();
     addTearDown(container.dispose);
+    await container.read(startupSessionRecoveryProvider.future);
     await container.read(devicePreferencesProvider.future);
     await container
         .read(devicePreferencesProvider.notifier)

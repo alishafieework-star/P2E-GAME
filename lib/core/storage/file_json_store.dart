@@ -3,7 +3,7 @@ import 'dart:io';
 import 'json_store.dart';
 
 /// Cache-directory JSON files. One store may hold several key prefixes.
-final class FileJsonStore implements JsonStore {
+final class FileJsonStore implements ConditionalJsonStore {
   FileJsonStore(this._directory);
   final Future<Directory> _directory;
 
@@ -31,9 +31,17 @@ final class FileJsonStore implements JsonStore {
 
   @override
   Future<void> write(String key, String value) {
+    return _serialize(key, () => _writeNow(key, value));
+  }
+
+  Future<T> _serialize<T>(String key, Future<T> Function() action) {
+    requireStoreKey(key);
     final previous = _writes[key] ?? Future.value();
-    final operation = previous.then((_) => _writeNow(key, value));
-    final tail = operation.catchError((_) {});
+    final operation = previous.then((_) => action());
+    final tail = operation.then<void>(
+      (_) {},
+      onError: (Object _, StackTrace _) {},
+    );
     _writes[key] = tail;
     tail.whenComplete(() {
       if (identical(_writes[key], tail)) _writes.remove(key);
@@ -59,10 +67,21 @@ final class FileJsonStore implements JsonStore {
   }
 
   @override
-  Future<void> delete(String key) async {
+  Future<void> delete(String key) => _serialize(key, () async {
     final file = _file(await _dir(), key);
     if (await file.exists()) await file.delete();
-  }
+  });
+
+  @override
+  Future<bool> deleteIfUnchanged(String key, String expected) =>
+      _serialize(key, () async {
+        final file = _file(await _dir(), key);
+        if (!await file.exists() || await file.readAsString() != expected) {
+          return false;
+        }
+        await file.delete();
+        return true;
+      });
 
   @override
   Future<List<String>> keys() async {

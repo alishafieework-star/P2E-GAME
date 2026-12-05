@@ -1,0 +1,282 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/6d730e37-d678-405c-8277-88027bb851f2";
+const imgFill = `${assetPathPrefix}/1471c.svg`;
+const imgOutline = `${assetPathPrefix}/63885.svg`;
+const imgFill1 = `${assetPathPrefix}/3e872.svg`;
+const imgTrailingIconNotifications = `${assetPathPrefix}/03399.svg`;
+const imgCellularConnection = `${assetPathPrefix}/d29d8.svg`;
+const imgWifi = `${assetPathPrefix}/c540a.svg`;
+const imgVector = `${assetPathPrefix}/96959.svg`;
+const imgIdCard = `${assetPathPrefix}/c01b9.svg`;
+const imgFace = `${assetPathPrefix}/a99a3.svg`;
+const imgCheck = `${assetPathPrefix}/777c4.svg`;
+const imgIdCard1 = `${assetPathPrefix}/1e96e.svg`;
+const imgSunny = `${assetPathPrefix}/93460.svg`;
+const imgFace1 = `${assetPathPrefix}/d9ffa.svg`;
+const imgLock = `${assetPathPrefix}/7a7ca.svg`;
+const imgHomeSlider = `${assetPathPrefix}/f61b6.svg`;
+
+type MediumFillButtonProps = {
+  className?: string;
+  button?: "Filled";
+  fillIcon?: boolean;
+  icon?: boolean;
+  label?: string;
+  outlineIcon?: boolean;
+};
+
+function MediumFillButton({ className, button = "Filled", fillIcon = true, icon = true, label = "Text Label", outlineIcon = true }: MediumFillButtonProps) {
+  return (
+    <div className={className || "bg-[var(--palette\\/primary,#00a6f4)] content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] w-[330px]"} data-node-id="23168:176146">
+      {icon && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="23168:176147" data-name="Icon (Optional)">
+          {fillIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176148" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+            </div>
+          )}
+          {outlineIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176149" data-name="Outline">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline} />
+            </div>
+          )}
+        </div>
+      )}
+      <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:176150" data-name="Text Label">
+        <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--palette\/on-primary,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176151">
+          <p className="leading-[20px]" dir="auto">
+            {label}
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Divider({ className }: { className?: string }) {
+  return (
+    <div className={className || "content-stretch flex h-px items-center justify-center relative w-[370px]"} data-node-id="23168:180571" data-name="Divider">
+      <div className="bg-[var(--outline\/variant,#262626)] flex-[1_0_0] h-px min-w-px relative" data-node-id="23168:180572" data-name="Line" />
+    </div>
+  );
+}
+
+type AppBarContainerProps = {
+  className?: string;
+  page?: "Back";
+};
+
+function AppBarContainer({ className, page = "Back" }: AppBarContainerProps) {
+  return (
+    <div className={className || "content-stretch flex h-[64px] items-center justify-center overflow-clip px-[16px] relative w-[402px]"} data-node-id="23168:176345">
+      <div className="content-stretch flex items-center justify-center overflow-clip relative shrink-0 size-[48px]" data-node-id="23168:176346" data-name="Trailing Icon">
+        <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex items-center justify-center relative rounded-[10px] shrink-0 size-[32px]" data-node-id="23168:176347" data-name="Icon">
+          <div className="relative shrink-0 size-[16px]" data-node-id="23168:176348" data-name="Fill">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+          </div>
+        </div>
+      </div>
+      <div className="flex-[1_0_0] h-[48px] min-w-px relative" data-node-id="23168:176349" data-name="Empty Space" />
+      <div className="relative shrink-0 size-[48px]" data-node-id="23168:176350" data-name="Trailing Icon · Notifications">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgTrailingIconNotifications} />
+      </div>
+    </div>
+  );
+}
+
+type IPhoneStatusBarProps = {
+  className?: string;
+  theme?: "Dark";
+};
+
+function IPhoneStatusBar({ className, theme = "Dark" }: IPhoneStatusBarProps) {
+  return (
+    <div className={className || "content-stretch flex flex-col h-[54px] items-center justify-center pt-[10px] relative w-[410px]"} data-node-id="23168:173669">
+      <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="23168:173670" data-name="Status Bar Frame">
+        <div className="content-stretch flex flex-[1_0_0] items-center min-w-px pl-[40px] pr-[6px] relative" data-node-id="23168:173671" data-name="Time">
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[17px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="23168:173672" style={{ fontVariationSettings: '"wdth" 100' }}>
+            9:41
+          </p>
+        </div>
+        <div className="h-[10px] relative shrink-0 w-[125px]" data-node-id="23168:173673" data-name="Dynamic Island Spacer" />
+        <div className="content-stretch flex flex-[1_0_0] gap-[10px] items-center justify-center min-w-px pl-[6px] pr-[16px] relative" data-node-id="23168:173674" data-name="Levels">
+          <div className="h-[12.226px] relative shrink-0 w-[19.2px]" data-node-id="23168:173675" data-name="Cellular Connection">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCellularConnection} />
+          </div>
+          <div className="h-[12.328px] relative shrink-0 w-[17.142px]" data-node-id="23168:173677" data-name="Wifi">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWifi} />
+          </div>
+          <div className="content-stretch flex flex-col items-center justify-center relative shrink-0" data-node-id="23168:173679" data-name="Battery">
+            <div className="h-[13px] relative shrink-0 w-[27.328px]" data-node-id="23168:173680" data-name="Vector">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function ProfileIdentityVerificationIntro() {
+  return (
+    <div className="bg-[var(--surface\/base,#0a0a0a)] content-stretch flex flex-col items-start relative size-full" data-node-id="23168:227000" data-name="Profile - Identity verification · Intro">
+      <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-full" data-node-id="23168:227001" data-name="Phone Components">
+        <IPhoneStatusBar className="content-stretch flex flex-col h-[54px] items-center justify-center pt-[10px] relative shrink-0 w-full" />
+      </div>
+      <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-full" data-node-id="23168:227003" data-name="Header">
+        <AppBarContainer className="content-stretch flex h-[64px] items-center justify-center overflow-x-clip overflow-y-auto px-[16px] relative shrink-0 w-full" />
+      </div>
+      <div className="content-stretch flex flex-[1_0_0] flex-col items-center min-h-px overflow-clip pb-[24px] relative w-full" data-node-id="23168:227005" data-name="Body">
+        <div className="h-[190px] overflow-clip relative shrink-0 w-full" data-node-id="23168:227006" data-name="Hero">
+          <div className="absolute h-[124px] left-[92px] top-[34px] w-[197.16px]" data-node-id="23168:227007" data-name="ID Card">
+            <div className="absolute inset-[-8%_-7.55%_-16%_-7.55%]">
+              <img alt="" className="block max-w-none size-full" src={imgIdCard} />
+            </div>
+          </div>
+          <div className="absolute bg-[var(--surface-container\/highest,#404040)] border-4 border-[var(--surface\/base,#0a0a0a)] border-solid content-stretch flex items-center justify-center left-[250px] overflow-clip rounded-[36px] size-[72px] top-[104px]" data-node-id="23168:227008" data-name="Face Badge">
+            <div className="relative shrink-0 size-[36px]" data-node-id="23168:227009" data-name="Face">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFace} />
+            </div>
+          </div>
+          <div className="absolute bg-[var(--status\/success,#00c951)] content-stretch flex items-center justify-center left-[298px] overflow-clip rounded-[16px] size-[32px] top-[96px]" data-node-id="23168:227010" data-name="Check Badge">
+            <div className="relative shrink-0 size-[20px]" data-node-id="23168:227011" data-name="Check">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCheck} />
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[8px] items-center overflow-clip px-[24px] py-[8px] relative shrink-0 w-full" data-node-id="23168:227012" data-name="Title Container">
+          <div className="content-stretch flex items-center justify-center overflow-clip relative shrink-0 w-full" data-node-id="23168:227013" data-name="Text Label">
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:SemiBold'] font-semibold leading-[30px] min-w-px relative text-[24px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.96px]" data-node-id="23168:227014">
+              Verify your identity
+            </p>
+          </div>
+          <div className="content-stretch flex items-center justify-center overflow-clip relative shrink-0 w-full" data-node-id="23168:227015" data-name="Text Label">
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[20px] min-w-px relative text-[16px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.64px]" data-node-id="23168:227016">
+              Needed for physical cards and prizes. It takes about 3 minutes and you only do it once.
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[12px] items-start overflow-clip pb-[8px] pt-[16px] px-[24px] relative shrink-0 w-full" data-node-id="23168:227017" data-name="Checklist">
+          <div className="content-stretch flex items-center overflow-clip relative shrink-0" data-node-id="23168:227018" data-name="Text Label">
+            <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[18px] relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.56px] whitespace-nowrap" data-node-id="23168:227019">{`What you'll need`}</p>
+          </div>
+          <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-col items-start overflow-clip relative rounded-[26px] shrink-0 w-full" data-node-id="23168:227020" data-name="Group">
+            <div className="content-stretch flex gap-[14px] items-center justify-center p-[16px] relative shrink-0 w-full" data-node-id="23168:227021" data-name="Item · National card, birth cer">
+              <div className="content-stretch flex items-center justify-center overflow-clip relative rounded-[16px] shrink-0" data-node-id="23168:227022" data-name="Trilling Icon">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:227023" data-name="Icon">
+                  <div className="relative shrink-0 size-[24px]" data-node-id="23168:227024" data-name="Id Card">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIdCard1} />
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] items-center justify-center min-w-px relative" data-node-id="23168:227025" data-name="Context">
+                <div className="content-stretch flex flex-[1_0_0] items-center min-w-px overflow-clip relative" data-node-id="23168:227026" data-name="Text Label">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[18px] min-w-px relative text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.56px]" data-node-id="23168:227027">
+                    National card, birth certificate or driving licence
+                  </p>
+                </div>
+              </div>
+            </div>
+            <Divider className="content-stretch flex h-px items-center justify-center relative shrink-0 w-full" />
+            <div className="content-stretch flex gap-[14px] items-center justify-center p-[16px] relative shrink-0 w-full" data-node-id="23168:227029" data-name="Item · A bright spot without gl">
+              <div className="content-stretch flex items-center justify-center overflow-clip relative rounded-[16px] shrink-0" data-node-id="23168:227030" data-name="Trilling Icon">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:227031" data-name="Icon">
+                  <div className="relative shrink-0 size-[24px]" data-node-id="23168:227032" data-name="Sunny">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSunny} />
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] items-center justify-center min-w-px relative" data-node-id="23168:227033" data-name="Context">
+                <div className="content-stretch flex flex-[1_0_0] items-center min-w-px overflow-clip relative" data-node-id="23168:227034" data-name="Text Label">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[18px] min-w-px relative text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.56px]" data-node-id="23168:227035">
+                    A bright spot without glare
+                  </p>
+                </div>
+              </div>
+            </div>
+            <Divider className="content-stretch flex h-px items-center justify-center relative shrink-0 w-full" />
+            <div className="content-stretch flex gap-[14px] items-center justify-center p-[16px] relative shrink-0 w-full" data-node-id="23168:227037" data-name="Item · A few seconds for a self">
+              <div className="content-stretch flex items-center justify-center overflow-clip relative rounded-[16px] shrink-0" data-node-id="23168:227038" data-name="Trilling Icon">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:227039" data-name="Icon">
+                  <div className="relative shrink-0 size-[24px]" data-node-id="23168:227040" data-name="Face">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFace1} />
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] items-center justify-center min-w-px relative" data-node-id="23168:227041" data-name="Context">
+                <div className="content-stretch flex flex-[1_0_0] items-center min-w-px overflow-clip relative" data-node-id="23168:227042" data-name="Text Label">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[18px] min-w-px relative text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.56px]" data-node-id="23168:227043">
+                    A few seconds for a selfie video
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex gap-[6px] items-center justify-center overflow-clip px-[24px] py-[8px] relative shrink-0 w-full" data-node-id="23168:227044" data-name="Trust">
+          <div className="relative shrink-0 size-[14px]" data-node-id="23168:227045" data-name="Lock">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLock} />
+          </div>
+          <div className="content-stretch flex items-center overflow-clip relative shrink-0" data-node-id="23168:227046" data-name="Text Label">
+            <p className="[word-break:break-word] font-['Outfit:Medium'] font-medium leading-[14px] relative shrink-0 text-[12px] text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.48px] whitespace-nowrap" data-node-id="23168:227047">
+              Encrypted · used only to confirm it is you
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full" data-node-id="23168:227048" data-name="Footer">
+        <div className="content-stretch flex flex-col items-center justify-center px-[16px] py-[12px] relative shrink-0 w-full" data-node-id="23168:227049" data-name="CTA">
+          <MediumFillButton className="bg-[var(--palette\/primary,#00a6f4)] content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] shrink-0 w-full" icon={false} label="Start verification" />
+        </div>
+        <div className="h-[12px] relative shrink-0 w-full" data-node-id="23168:227051" data-name="Home Slider">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHomeSlider} />
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: English/Baseline/Headline-Small: Font(family: "Outfit", style: SemiBold, size: 24, weight: 600, lineHeight: 30, letterSpacing: -4), English/Variant/Body-Large: Font(family: "Outfit", style: Medium, size: 16, weight: 500, lineHeight: 20, letterSpacing: -4), English/Baseline/Label-Small: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: -4), English/Variant/Body-Medium: Font(family: "Outfit", style: Medium, size: 14, weight: 500, lineHeight: 18, letterSpacing: -4), English/Variant/Body-Small: Font(family: "Outfit", style: Medium, size: 12, weight: 500, lineHeight: 14, letterSpacing: -4), English/Baseline/Button-Medium: Font(family: "Outfit", style: SemiBold, size: 16, weight: 600, lineHeight: 20, letterSpacing: -4).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## iPhone - Status Bar
+**Node ID:** 23168:173668
+
+iOS status bar (time, signal, Wi-Fi, battery) in Dark and Light themes. Sits at the very top of every screen.
+
+## App Bar Container
+**Node ID:** 23168:176246
+
+Top app bar under the status bar. Page selects the layout: main tabs (Home, Mission, Games, Store) show balances; Back shows a back button and actions.
+
+## Fill
+**Node ID:** 23168:174819
+
+Filled icon set (Material Symbols, fill style). Pick the glyph with the Icon variant. Use for active, selected and emphasized states.
+
+## Outline
+**Node ID:** 23168:175578
+
+Outline icon set (Material Symbols, outline style). Pick the glyph with the Icon variant. Use for inactive, secondary and on-surface icons; pair with the Fill set for active states.
+
+## ID Card
+**Node ID:** 23168:180737
+
+National ID card illustration used on identity verification screens (camera guide, tips and photo check). Front shows photo, data lines, chip and number; Back shows barcode, fingerprint and MRZ dots.
+
+## Divider
+**Node ID:** 23168:180571
+
+1px list divider. Put it between list item instances inside an auto-layout list (width FILL).
+
+## Medium Fill Button
+**Node ID:** 23168:176145
+
+Medium full-width button (46 px tall). The default primary CTA at the bottom of screens and sheets. Style with Button; toggle Icon and choose Fill or Outline icon.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

@@ -1,0 +1,22 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo save is authenticated, validated atomically and isolated by account
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: logout clears the draft and ignores a pending Save
+00:01 +2: /D:/projects/My-Game/test/app/platform/profile_photo_adapter_test.dart: passes only the selected source and returns the system JPEG
+00:01 +3: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:01 +4: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:01 +5: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:01 +6: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:01 +7: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:01 +8: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: confirmed Save returns to /account
+00:01 +9: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-expand-en-402-1x
+00:01 +10: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-expand-en-402-1x
+00:02 +11: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-expand-en-402-1x
+00:02 +12: /D:/projects/My-Game/test/features/player_profile/account_edit_lifecycle_test.dart: old-account Save success/failure=true cannot affect replacement
+00:02 +13: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-fa-320-2x
+00:02 +14: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: focused name remains editable above the simulated keyboard
+00:02 +15: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: confirmed photo is shared on Profile and Edit and cleared when account changes
+00:02 +16: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:03 +17: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo Save waits for confirmation and retains a failed draft for retry
+00:03 +18: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: late selection cannot attach the prior account photo to replacement
+00:03 +19: /D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: old photo confirmation cannot exit or change the replacement account
+00:04 +20: All tests passed!

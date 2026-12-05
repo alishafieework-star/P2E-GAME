@@ -1,0 +1,45 @@
+{
+  "time": "2026-12-04T07:20:34.5933880Z",
+  "sourceRun": "3a9f8fd691d741938f95828c2e978a77",
+  "reason": "Native UI/Save passed; final runner failed reading omitted-zero flags",
+  "aospSource": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-9.0.0_r1/services/core/java/com/android/server/pm/Settings.java",
+  "aospLines": "5064-5088",
+  "afterTestExplicitState": {
+    "WRITE_EXTERNAL_STORAGE": {
+      "granted": true,
+      "flags": ""
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "granted": true,
+      "flags": ""
+    }
+  },
+  "guardedReinstall": true,
+  "restored": {
+    "WRITE_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    }
+  },
+  "runnerPassClaimed": false
+}

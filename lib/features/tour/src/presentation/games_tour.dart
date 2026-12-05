@@ -26,6 +26,7 @@ class GamesTour extends StatelessWidget {
       id: page.name,
       preferenceNamespace: 'gamesTour',
       elementPrefix: 'tour.games',
+      replayPage: page.replayPage,
       routePath: page == GamesTourPage.games ? '/games' : null,
       wide: page == GamesTourPage.games || page == GamesTourPage.studio,
       compactProgress: page == GamesTourPage.games,

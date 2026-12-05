@@ -214,7 +214,11 @@ void main() {
     }
     expect(find.bySemanticsLabel('750 / 1,750 pts'), findsOneWidget);
     expect(find.bySemanticsLabel('0 / 1,750 pts'), findsOneWidget);
-    final sifu = tester.getSemantics(find.text('Sifu')).getSemanticsData();
+    final sifuCardTitle = find.descendant(
+      of: find.byType(GameCompactCard),
+      matching: find.text('Sifu'),
+    );
+    final sifu = tester.getSemantics(sifuCardTitle).getSemanticsData();
     expect(sifu.label, startsWith('Sifu\nKepler Interactive'));
     expect(sifu.label, contains('Rated 4.4 out of 5'));
     expect(sifu.label, contains('+520 pts'));

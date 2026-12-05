@@ -1,0 +1,13 @@
+{
+  "downloadComplete": true,
+  "officialSizeMatched": true,
+  "officialSha1Matched": true,
+  "size": 1102721597,
+  "sha1": "1d93bd994e29c4e9bbe71fd9c278addc5418cbee",
+  "sha256": "57fcdae393eac7dbe4bf854093e18d225ca7bfb9746321de70f01c5faa0c37ed",
+  "httpsResumeUsed": true,
+  "tlsVerificationBypassed": false,
+  "source": "https://dl.google.com/android/repository/sys-img/google_apis/x86_64-28_r11.zip",
+  "installed": true,
+  "extraction": "Official byte-verified archive; each destination guarded within exact SDK package; no installed image overwritten; SDK manager recognized API28 revision11"
+}

@@ -1,0 +1,20 @@
+00:00 +0: loading D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart
+00:00 +0: confirmed receipt survives a fresh container and disk store; no auth replay
+00:00 +0 -1: confirmed receipt survives a fresh container and disk store; no auth replay [E]
+  Expected: ['unresolved-payment']
+    Actual: []
+     Which: at location [0] is [] which shorter than expected
+  
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test\app\lifecycle\confirmed_logout_recovery_test.dart 205:5  main.<fn>
+  
+00:00 +0 -1: receipt write failure stops teardown; same-lifecycle Retry never logs out twice
+00:00 +1 -1: receipt removal failure after clear remains locally retryable
+00:00 +2 -1: restart preserves newer credentials; duringCleanup=false
+00:00 +3 -1: restart preserves newer credentials; duringCleanup=true
+00:00 +4 -1: strict record parsing and write-once retries reject conflicting metadata
+00:00 +5 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed receipt survives a fresh container and disk store; no auth replay

@@ -4,6 +4,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/tour/src/presentation/home_tour.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/preferences/device_preferences.dart';
+import 'package:mygame_p2e/shared/session/session.dart';
+import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 import 'package:mygame_p2e/shared/tour/tour_target.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -107,15 +109,16 @@ Future<void> _pump(
   Locale locale = const Locale('en'),
   double width = 402,
   double scale = 1,
+  bool firstRun = true,
 }) async {
   tester.view.devicePixelRatio = 1;
   tester.view.physicalSize = Size(width, 874);
   addTearDown(tester.view.reset);
   addTearDown(TourTarget.contexts.clear);
   final prefs = EphemeralDevicePreferences()
-    ..value = const DevicePreferences(
+    ..value = DevicePreferences(
       onboardingSeen: true,
-      homeTourPending: true,
+      homeTourPending: firstRun,
     );
   await tester.pumpWidget(
     ProviderScope(
@@ -155,6 +158,33 @@ Rect _slot(WidgetTester tester, String id) =>
     tester.getRect(find.byKey(ValueKey('slot.$id')));
 
 void main() {
+  testWidgets('Home consumes its replay independently of onboarding', (
+    tester,
+  ) async {
+    const account = 'home-replay';
+    await _pump(tester, const _Page(featuredHeight: 200), firstRun: false);
+    final container = ProviderScope.containerOf(
+      tester.element(find.byType(HomeTour)),
+    );
+    container.read(sessionScopeProvider.notifier).advance(account);
+    container
+        .read(sessionControllerProvider.notifier)
+        .update(SessionStatus.signedIn);
+    await container.read(tourReplayProvider(account).notifier).setEnabled(true);
+    await _settle(tester);
+    expect(find.byType(TourSpotlight), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('tour.skip')));
+    await _settle(tester);
+    expect(find.byType(TourSpotlight), findsNothing);
+    final remaining = await container.read(tourReplayProvider(account).future);
+    expect(remaining.pending, isNot(contains(ReplayTourPage.home)));
+    expect(remaining.pending, contains(ReplayTourPage.games));
+    expect(
+      (await container.read(devicePreferencesProvider.future)).homeTourPending,
+      isFalse,
+    );
+  });
+
   testWidgets('Persian tour advances through every visible target and closes', (
     tester,
   ) async {

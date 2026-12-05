@@ -1,0 +1,132 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-06/source",
+  "artworks": [
+    {
+      "id": "privacyPhoto",
+      "file": "40e7d.svg",
+      "nodeId": "I23168:228579;20686:198682",
+      "sha256": "232735ddc32e5d0735b1f9435425a5876d03e15a6a54343b125c4dd7f8818262",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyPoints",
+      "file": "aa61d.svg",
+      "nodeId": "I23168:228581;20686:198682",
+      "sha256": "8a4a652474f1b0d6539d84687c601aa6470987bc5586f6133e92fb3378b8b649",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyActivity",
+      "file": "a1eb2.svg",
+      "nodeId": "I23168:228583;20686:198682",
+      "sha256": "61644033625a77218c114640ed811a9ad7a22321f87ab2896a050f19f86f780a",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyOnline",
+      "file": "00092.svg",
+      "nodeId": "I23168:228585;20686:198682",
+      "sha256": "5847de76aaa8eb0b5c5c825fe4d612f05c61bd20c4f2ca78dfe255ca7433f133",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyClan",
+      "file": "6562f.svg",
+      "nodeId": "I23168:228587;20686:198682",
+      "sha256": "e17b2237033929b817891d9ca5611bf7cc24681971929001fcaddf377fb568c5",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyLeaderboard",
+      "file": "b7320.svg",
+      "nodeId": "I23168:228591;20686:198706",
+      "sha256": "53b7165d58f450344fbe5952b3ff9b8662a49a5e4e89c883a98c1baf080f61f9",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyRealName",
+      "file": "26acd.svg",
+      "nodeId": "I23168:228593;20686:198719",
+      "sha256": "3ae48460e9b1ba7d18f644fced015668dd94d72c5201db4530bed1516c83157b",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyClanRank",
+      "file": "7bd17.svg",
+      "nodeId": "I23168:228595;20686:198706",
+      "sha256": "7961d376b90585cf0ddadce79928c835aff6f1bb00771375a49db14162149362",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyFriendRequests",
+      "file": "4f0f9.svg",
+      "nodeId": "I23168:228599;20686:198682",
+      "sha256": "2978f7e619c0e6a1c9e1d43dd6fa54b76f2bef9517b65a06fc9c227f66998e06",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyChallenges",
+      "file": "ec5c1.svg",
+      "nodeId": "I23168:228601;20686:198682",
+      "sha256": "b650e7eee35f096951edf53add232327dc385a940d8fd036d5b9990029e464e7",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyClanInvites",
+      "file": "da8de.svg",
+      "nodeId": "I23168:228603;20686:198682",
+      "sha256": "e54860451fa9105f903201cb82a9ee51ccb349d1c819fda2365d0cf029cfcd7d",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyEverybody",
+      "file": "57900.svg",
+      "nodeId": "I23168:228666;20686:198740",
+      "sha256": "0fd3ab283326f9041b8d51298ecb42a102ef55d1ddc01a715770c98ee23a9d57",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyFriends",
+      "file": "b8f9c.svg",
+      "nodeId": "I23168:228668;20686:198730",
+      "sha256": "762d74495f6b55de36b0348412f66f8e73eadfcad832d454d5c1a269d5ce9008",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    },
+    {
+      "id": "privacyNobody",
+      "file": "bba09.svg",
+      "nodeId": "I23168:228670;20686:198740",
+      "sha256": "815477ca97e19a0630c03563fd178ab99c9d66281aab72049f51856cfeb911ae",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false
+    }
+  ]
+}

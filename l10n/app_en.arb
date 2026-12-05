@@ -1,312 +1,671 @@
 {
   "gameAboutPageTitle": "About this game",
-  "@gameAboutPageTitle": {"description": "Standalone About page title."},
+  "@gameAboutPageTitle": {
+    "description": "Standalone About page title."
+  },
   "gameAboutYes": "Yes",
-  "@gameAboutYes": {"description": "The game supports in-app purchases."},
+  "@gameAboutYes": {
+    "description": "The game supports in-app purchases."
+  },
   "gameAboutNo": "No",
-  "@gameAboutNo": {"description": "The game does not support in-app purchases."},
+  "@gameAboutNo": {
+    "description": "The game does not support in-app purchases."
+  },
   "gameAboutFeatures": "Features",
-  "@gameAboutFeatures": {"description": "Heading of the capabilities listed in About This Game."},
+  "@gameAboutFeatures": {
+    "description": "Heading of the capabilities listed in About This Game."
+  },
   "gameAboutRelease": "What’s new",
-  "@gameAboutRelease": {"description": "Heading of release notes in About This Game."},
+  "@gameAboutRelease": {
+    "description": "Heading of release notes in About This Game."
+  },
   "gameAboutInformation": "Information",
-  "@gameAboutInformation": {"description": "Heading of the app facts in About This Game."},
+  "@gameAboutInformation": {
+    "description": "Heading of the app facts in About This Game."
+  },
   "gameAboutDeveloper": "Developer",
-  "@gameAboutDeveloper": {"description": "Label for the game developer."},
+  "@gameAboutDeveloper": {
+    "description": "Label for the game developer."
+  },
   "gameAboutSize": "Size",
-  "@gameAboutSize": {"description": "Label for the install size."},
+  "@gameAboutSize": {
+    "description": "Label for the install size."
+  },
   "gameAboutPurchases": "In-app purchases",
-  "@gameAboutPurchases": {"description": "Label for whether the game offers purchases."},
+  "@gameAboutPurchases": {
+    "description": "Label for whether the game offers purchases."
+  },
   "gamesTour1Step1Title": "Bookmarks",
-  "@gamesTour1Step1Title": {"description": "Games tour 1, step 1, title."},
+  "@gamesTour1Step1Title": {
+    "description": "Games tour 1, step 1, title."
+  },
   "gamesTour1Step1Body": "Opens your bookmarked games. Tap one to go straight to it.",
-  "@gamesTour1Step1Body": {"description": "Games tour 1, step 1, body."},
+  "@gamesTour1Step1Body": {
+    "description": "Games tour 1, step 1, body."
+  },
   "gamesTour1Step2Title": "Downloads",
-  "@gamesTour1Step2Title": {"description": "Games tour 1, step 2, title."},
+  "@gamesTour1Step2Title": {
+    "description": "Games tour 1, step 2, title."
+  },
   "gamesTour1Step2Body": "Your download queue, game updates and everything you installed.",
-  "@gamesTour1Step2Body": {"description": "Games tour 1, step 2, body."},
+  "@gamesTour1Step2Body": {
+    "description": "Games tour 1, step 2, body."
+  },
   "gamesTour1Step3Title": "Search",
-  "@gamesTour1Step3Title": {"description": "Games tour 1, step 3, title."},
+  "@gamesTour1Step3Title": {
+    "description": "Games tour 1, step 3, title."
+  },
   "gamesTour1Step3Body": "Find any game by name, studio or category.",
-  "@gamesTour1Step3Body": {"description": "Games tour 1, step 3, body."},
+  "@gamesTour1Step3Body": {
+    "description": "Games tour 1, step 3, body."
+  },
   "gamesTour1Step4Title": "Game of the week",
-  "@gamesTour1Step4Title": {"description": "Games tour 1, step 4, title."},
+  "@gamesTour1Step4Title": {
+    "description": "Games tour 1, step 4, title."
+  },
   "gamesTour1Step4Body": "Our pick for this week. Play it straight from here.",
-  "@gamesTour1Step4Body": {"description": "Games tour 1, step 4, body."},
+  "@gamesTour1Step4Body": {
+    "description": "Games tour 1, step 4, body."
+  },
   "gamesTour1Step5Title": "Play instantly",
-  "@gamesTour1Step5Title": {"description": "Games tour 1, step 5, title."},
+  "@gamesTour1Step5Title": {
+    "description": "Games tour 1, step 5, title."
+  },
   "gamesTour1Step5Body": "No download needed. These games open right away.",
-  "@gamesTour1Step5Body": {"description": "Games tour 1, step 5, body."},
+  "@gamesTour1Step5Body": {
+    "description": "Games tour 1, step 5, body."
+  },
   "gamesTour1Step6Title": "Sponsored games",
-  "@gamesTour1Step6Title": {"description": "Games tour 1, step 6, title."},
+  "@gamesTour1Step6Title": {
+    "description": "Games tour 1, step 6, title."
+  },
   "gamesTour1Step6Body": "Studios pay to show these games here. “Why this ad?” tells you why you see them.",
-  "@gamesTour1Step6Body": {"description": "Games tour 1, step 6, body."},
+  "@gamesTour1Step6Body": {
+    "description": "Games tour 1, step 6, body."
+  },
   "gamesTour1Step7Title": "Picked for you",
-  "@gamesTour1Step7Title": {"description": "Games tour 1, step 7, title."},
+  "@gamesTour1Step7Title": {
+    "description": "Games tour 1, step 7, title."
+  },
   "gamesTour1Step7Body": "Chosen from the games you play. The badge shows the points each one pays out.",
-  "@gamesTour1Step7Body": {"description": "Games tour 1, step 7, body."},
+  "@gamesTour1Step7Body": {
+    "description": "Games tour 1, step 7, body."
+  },
   "gamesTour1Step8Title": "Install games",
-  "@gamesTour1Step8Title": {"description": "Games tour 1, step 8, title."},
+  "@gamesTour1Step8Title": {
+    "description": "Games tour 1, step 8, title."
+  },
   "gamesTour1Step8Body": "Bigger games you download once. They usually pay the most points.",
-  "@gamesTour1Step8Body": {"description": "Games tour 1, step 8, body."},
+  "@gamesTour1Step8Body": {
+    "description": "Games tour 1, step 8, body."
+  },
   "gamesTour1Step9Title": "Competitive games",
-  "@gamesTour1Step9Title": {"description": "Games tour 1, step 9, title."},
+  "@gamesTour1Step9Title": {
+    "description": "Games tour 1, step 9, title."
+  },
   "gamesTour1Step9Body": "Ranked games. Every win moves you up that game’s leaderboard.",
-  "@gamesTour1Step9Body": {"description": "Games tour 1, step 9, body."},
+  "@gamesTour1Step9Body": {
+    "description": "Games tour 1, step 9, body."
+  },
   "gamesTour1Step10Title": "Game reels",
-  "@gamesTour1Step10Title": {"description": "Games tour 1, step 10, title."},
+  "@gamesTour1Step10Title": {
+    "description": "Games tour 1, step 10, title."
+  },
   "gamesTour1Step10Body": "Short clips from players and studios. Tap one to watch.",
-  "@gamesTour1Step10Body": {"description": "Games tour 1, step 10, body."},
+  "@gamesTour1Step10Body": {
+    "description": "Games tour 1, step 10, body."
+  },
   "gamesTour1Step11Title": "Featured studios",
-  "@gamesTour1Step11Title": {"description": "Games tour 1, step 11, title."},
+  "@gamesTour1Step11Title": {
+    "description": "Games tour 1, step 11, title."
+  },
   "gamesTour1Step11Body": "Sponsored studio picks. Follow a studio to hear about its new games and events first.",
-  "@gamesTour1Step11Body": {"description": "Games tour 1, step 11, body."},
+  "@gamesTour1Step11Body": {
+    "description": "Games tour 1, step 11, body."
+  },
   "gamesTour1Step12Title": "Top charts",
-  "@gamesTour1Step12Title": {"description": "Games tour 1, step 12, title."},
+  "@gamesTour1Step12Title": {
+    "description": "Games tour 1, step 12, title."
+  },
   "gamesTour1Step12Body": "Switch between popular, trending and new games.",
-  "@gamesTour1Step12Body": {"description": "Games tour 1, step 12, body."},
+  "@gamesTour1Step12Body": {
+    "description": "Games tour 1, step 12, body."
+  },
   "gamesTour1Step13Title": "All studios",
-  "@gamesTour1Step13Title": {"description": "Games tour 1, step 13, title."},
+  "@gamesTour1Step13Title": {
+    "description": "Games tour 1, step 13, title."
+  },
   "gamesTour1Step13Body": "Every studio on My Game. View Studio shows its games, news and live events.",
-  "@gamesTour1Step13Body": {"description": "Games tour 1, step 13, body."},
+  "@gamesTour1Step13Body": {
+    "description": "Games tour 1, step 13, body."
+  },
   "gamesTour2Step1Title": "Storage",
-  "@gamesTour2Step1Title": {"description": "Games tour 2, step 1, title."},
+  "@gamesTour2Step1Title": {
+    "description": "Games tour 2, step 1, title."
+  },
   "gamesTour2Step1Body": "See how much space is available for game downloads on this phone.",
-  "@gamesTour2Step1Body": {"description": "Games tour 2, step 1, body."},
+  "@gamesTour2Step1Body": {
+    "description": "Games tour 2, step 1, body."
+  },
   "gamesTour2Step2Title": "Downloading",
-  "@gamesTour2Step2Title": {"description": "Games tour 2, step 2, title."},
+  "@gamesTour2Step2Title": {
+    "description": "Games tour 2, step 2, title."
+  },
   "gamesTour2Step2Body": "The game being downloaded and the queue after it. Pause or cancel any of them.",
-  "@gamesTour2Step2Body": {"description": "Games tour 2, step 2, body."},
+  "@gamesTour2Step2Body": {
+    "description": "Games tour 2, step 2, body."
+  },
   "gamesTour2Step3Title": "Updates",
-  "@gamesTour2Step3Title": {"description": "Games tour 2, step 3, title."},
+  "@gamesTour2Step3Title": {
+    "description": "Games tour 2, step 3, title."
+  },
   "gamesTour2Step3Body": "Installed games with a new version. Update one, or all at once.",
-  "@gamesTour2Step3Body": {"description": "Games tour 2, step 3, body."},
+  "@gamesTour2Step3Body": {
+    "description": "Games tour 2, step 3, body."
+  },
   "gamesTour2Step4Title": "Installed",
-  "@gamesTour2Step4Title": {"description": "Games tour 2, step 4, title."},
+  "@gamesTour2Step4Title": {
+    "description": "Games tour 2, step 4, title."
+  },
   "gamesTour2Step4Body": "Everything you installed. Open a game straight from here.",
-  "@gamesTour2Step4Body": {"description": "Games tour 2, step 4, body."},
+  "@gamesTour2Step4Body": {
+    "description": "Games tour 2, step 4, body."
+  },
   "gamesTour2Step5Title": "Auto-update",
-  "@gamesTour2Step5Title": {"description": "Games tour 2, step 5, title."},
+  "@gamesTour2Step5Title": {
+    "description": "Games tour 2, step 5, title."
+  },
   "gamesTour2Step5Body": "Keep games up to date on Wi-Fi without using mobile data.",
-  "@gamesTour2Step5Body": {"description": "Games tour 2, step 5, body."},
+  "@gamesTour2Step5Body": {
+    "description": "Games tour 2, step 5, body."
+  },
   "gamesTour3Step1Title": "About this game",
-  "@gamesTour3Step1Title": {"description": "Games tour 3, step 1, title."},
+  "@gamesTour3Step1Title": {
+    "description": "Games tour 3, step 1, title."
+  },
   "gamesTour3Step1Body": "What the game is, when it was updated and where it runs.",
-  "@gamesTour3Step1Body": {"description": "Games tour 3, step 1, body."},
+  "@gamesTour3Step1Body": {
+    "description": "Games tour 3, step 1, body."
+  },
   "gamesTour3Step2Title": "Features",
-  "@gamesTour3Step2Title": {"description": "Games tour 3, step 2, title."},
+  "@gamesTour3Step2Title": {
+    "description": "Games tour 3, step 2, title."
+  },
   "gamesTour3Step2Body": "What you can do in the game.",
-  "@gamesTour3Step2Body": {"description": "Games tour 3, step 2, body."},
+  "@gamesTour3Step2Body": {
+    "description": "Games tour 3, step 2, body."
+  },
   "gamesTour3Step3Title": "What’s new",
-  "@gamesTour3Step3Title": {"description": "Games tour 3, step 3, title."},
+  "@gamesTour3Step3Title": {
+    "description": "Games tour 3, step 3, title."
+  },
   "gamesTour3Step3Body": "The latest version and what changed.",
-  "@gamesTour3Step3Body": {"description": "Games tour 3, step 3, body."},
+  "@gamesTour3Step3Body": {
+    "description": "Games tour 3, step 3, body."
+  },
   "gamesTour3Step4Title": "Information",
-  "@gamesTour3Step4Title": {"description": "Games tour 3, step 4, title."},
+  "@gamesTour3Step4Title": {
+    "description": "Games tour 3, step 4, title."
+  },
   "gamesTour3Step4Body": "Developer, size, platforms and in-app purchases.",
-  "@gamesTour3Step4Body": {"description": "Games tour 3, step 4, body."},
+  "@gamesTour3Step4Body": {
+    "description": "Games tour 3, step 4, body."
+  },
   "gamesTour4Step1Title": "Rating",
-  "@gamesTour4Step1Title": {"description": "Games tour 4, step 1, title."},
+  "@gamesTour4Step1Title": {
+    "description": "Games tour 4, step 1, title."
+  },
   "gamesTour4Step1Body": "The average rating and how the stars split.",
-  "@gamesTour4Step1Body": {"description": "Games tour 4, step 1, body."},
+  "@gamesTour4Step1Body": {
+    "description": "Games tour 4, step 1, body."
+  },
   "gamesTour4Step2Title": "Summary",
-  "@gamesTour4Step2Title": {"description": "Games tour 4, step 2, title."},
+  "@gamesTour4Step2Title": {
+    "description": "Games tour 4, step 2, title."
+  },
   "gamesTour4Step2Body": "What players say most, summed up by AI.",
-  "@gamesTour4Step2Body": {"description": "Games tour 4, step 2, body."},
+  "@gamesTour4Step2Body": {
+    "description": "Games tour 4, step 2, body."
+  },
   "gamesTour4Step3Title": "Rate it",
-  "@gamesTour4Step3Title": {"description": "Games tour 4, step 3, title."},
+  "@gamesTour4Step3Title": {
+    "description": "Games tour 4, step 3, title."
+  },
   "gamesTour4Step3Body": "Tap the stars, then Write a review.",
-  "@gamesTour4Step3Body": {"description": "Games tour 4, step 3, body."},
+  "@gamesTour4Step3Body": {
+    "description": "Games tour 4, step 3, body."
+  },
   "gamesTour4Step4Title": "Sort",
-  "@gamesTour4Step4Title": {"description": "Games tour 4, step 4, title."},
+  "@gamesTour4Step4Title": {
+    "description": "Games tour 4, step 4, title."
+  },
   "gamesTour4Step4Body": "Most relevant first, or switch the order.",
-  "@gamesTour4Step4Body": {"description": "Games tour 4, step 4, body."},
+  "@gamesTour4Step4Body": {
+    "description": "Games tour 4, step 4, body."
+  },
   "gamesTour4Step5Title": "Filter by stars",
-  "@gamesTour4Step5Title": {"description": "Games tour 4, step 5, title."},
+  "@gamesTour4Step5Title": {
+    "description": "Games tour 4, step 5, title."
+  },
   "gamesTour4Step5Body": "Show only reviews with a certain rating.",
-  "@gamesTour4Step5Body": {"description": "Games tour 4, step 5, body."},
+  "@gamesTour4Step5Body": {
+    "description": "Games tour 4, step 5, body."
+  },
   "gamesTour4Step6Title": "Reviews",
-  "@gamesTour4Step6Title": {"description": "Games tour 4, step 6, title."},
+  "@gamesTour4Step6Title": {
+    "description": "Games tour 4, step 6, title."
+  },
   "gamesTour4Step6Body": "What players wrote. Like a review or report it.",
-  "@gamesTour4Step6Body": {"description": "Games tour 4, step 6, body."},
+  "@gamesTour4Step6Body": {
+    "description": "Games tour 4, step 6, body."
+  },
   "gamesTour5Step1Title": "The studio",
-  "@gamesTour5Step1Title": {"description": "Games tour 5, step 1, title."},
+  "@gamesTour5Step1Title": {
+    "description": "Games tour 5, step 1, title."
+  },
   "gamesTour5Step1Body": "Its games, followers and rating. Follow to get its news; the bell turns its alerts on.",
-  "@gamesTour5Step1Body": {"description": "Games tour 5, step 1, body."},
+  "@gamesTour5Step1Body": {
+    "description": "Games tour 5, step 1, body."
+  },
   "gamesTour5Step2Title": "Live events",
-  "@gamesTour5Step2Title": {"description": "Games tour 5, step 2, title."},
+  "@gamesTour5Step2Title": {
+    "description": "Games tour 5, step 2, title."
+  },
   "gamesTour5Step2Body": "Events running now in this studio’s games.",
-  "@gamesTour5Step2Body": {"description": "Games tour 5, step 2, body."},
+  "@gamesTour5Step2Body": {
+    "description": "Games tour 5, step 2, body."
+  },
   "gamesTour5Step3Title": "Follower perk",
-  "@gamesTour5Step3Title": {"description": "Games tour 5, step 3, title."},
+  "@gamesTour5Step3Title": {
+    "description": "Games tour 5, step 3, title."
+  },
   "gamesTour5Step3Body": "Following this studio unlocks this bonus.",
-  "@gamesTour5Step3Body": {"description": "Games tour 5, step 3, body."},
+  "@gamesTour5Step3Body": {
+    "description": "Games tour 5, step 3, body."
+  },
   "gamesTour5Step4Title": "Games",
-  "@gamesTour5Step4Title": {"description": "Games tour 5, step 4, title."},
+  "@gamesTour5Step4Title": {
+    "description": "Games tour 5, step 4, title."
+  },
   "gamesTour5Step4Body": "Every game from this studio. Open one or install it.",
-  "@gamesTour5Step4Body": {"description": "Games tour 5, step 4, body."},
+  "@gamesTour5Step4Body": {
+    "description": "Games tour 5, step 4, body."
+  },
   "gamesTour5Step5Title": "News",
-  "@gamesTour5Step5Title": {"description": "Games tour 5, step 5, title."},
+  "@gamesTour5Step5Title": {
+    "description": "Games tour 5, step 5, title."
+  },
   "gamesTour5Step5Body": "Updates and events from the studio.",
-  "@gamesTour5Step5Body": {"description": "Games tour 5, step 5, body."},
+  "@gamesTour5Step5Body": {
+    "description": "Games tour 5, step 5, body."
+  },
   "gamesTour5Step6Title": "Coming soon",
-  "@gamesTour5Step6Title": {"description": "Games tour 5, step 6, title."},
+  "@gamesTour5Step6Title": {
+    "description": "Games tour 5, step 6, title."
+  },
   "gamesTour5Step6Body": "Pre-register now to get points when it launches.",
-  "@gamesTour5Step6Body": {"description": "Games tour 5, step 6, body."},
+  "@gamesTour5Step6Body": {
+    "description": "Games tour 5, step 6, body."
+  },
   "gamesTour5Step7Title": "Most popular",
-  "@gamesTour5Step7Title": {"description": "Games tour 5, step 7, title."},
+  "@gamesTour5Step7Title": {
+    "description": "Games tour 5, step 7, title."
+  },
   "gamesTour5Step7Body": "This studio’s most played games.",
-  "@gamesTour5Step7Body": {"description": "Games tour 5, step 7, body."},
+  "@gamesTour5Step7Body": {
+    "description": "Games tour 5, step 7, body."
+  },
   "gamesTour5Step8Title": "Other studios",
-  "@gamesTour5Step8Title": {"description": "Games tour 5, step 8, title."},
+  "@gamesTour5Step8Title": {
+    "description": "Games tour 5, step 8, title."
+  },
   "gamesTour5Step8Body": "More studios you might like.",
-  "@gamesTour5Step8Body": {"description": "Games tour 5, step 8, body."},
+  "@gamesTour5Step8Body": {
+    "description": "Games tour 5, step 8, body."
+  },
   "gamesTour6Step1Title": "The campaign",
-  "@gamesTour6Step1Title": {"description": "Games tour 6, step 1, title."},
+  "@gamesTour6Step1Title": {
+    "description": "Games tour 6, step 1, title."
+  },
   "gamesTour6Step1Body": "What it is and the total reward.",
-  "@gamesTour6Step1Body": {"description": "Games tour 6, step 1, body."},
+  "@gamesTour6Step1Body": {
+    "description": "Games tour 6, step 1, body."
+  },
   "gamesTour6Step2Title": "Details",
-  "@gamesTour6Step2Title": {"description": "Games tour 6, step 2, title."},
+  "@gamesTour6Step2Title": {
+    "description": "Games tour 6, step 2, title."
+  },
   "gamesTour6Step2Body": "Time left, how many joined and the game.",
-  "@gamesTour6Step2Body": {"description": "Games tour 6, step 2, body."},
+  "@gamesTour6Step2Body": {
+    "description": "Games tour 6, step 2, body."
+  },
   "gamesTour6Step3Title": "Steps",
-  "@gamesTour6Step3Title": {"description": "Games tour 6, step 3, title."},
+  "@gamesTour6Step3Title": {
+    "description": "Games tour 6, step 3, title."
+  },
   "gamesTour6Step3Body": "Each step and what it pays. Your progress fills in as you play.",
-  "@gamesTour6Step3Body": {"description": "Games tour 6, step 3, body."},
+  "@gamesTour6Step3Body": {
+    "description": "Games tour 6, step 3, body."
+  },
   "gamesTour6Step4Title": "Join",
-  "@gamesTour6Step4Title": {"description": "Games tour 6, step 4, title."},
+  "@gamesTour6Step4Title": {
+    "description": "Games tour 6, step 4, title."
+  },
   "gamesTour6Step4Body": "Join Campaign starts counting your progress.",
-  "@gamesTour6Step4Body": {"description": "Games tour 6, step 4, body."},
+  "@gamesTour6Step4Body": {
+    "description": "Games tour 6, step 4, body."
+  },
   "gamesTour7Step1Title": "Play level",
-  "@gamesTour7Step1Title": {"description": "Games tour 7, step 1, title."},
+  "@gamesTour7Step1Title": {
+    "description": "Games tour 7, step 1, title."
+  },
   "gamesTour7Step1Body": "Your play level in this game and how long until the next one.",
-  "@gamesTour7Step1Body": {"description": "Games tour 7, step 1, body."},
+  "@gamesTour7Step1Body": {
+    "description": "Games tour 7, step 1, body."
+  },
   "gamesTour7Step2Title": "Active or history",
-  "@gamesTour7Step2Title": {"description": "Games tour 7, step 2, title."},
+  "@gamesTour7Step2Title": {
+    "description": "Games tour 7, step 2, title."
+  },
   "gamesTour7Step2Body": "Missions you can do now, or the ones you finished.",
-  "@gamesTour7Step2Body": {"description": "Games tour 7, step 2, body."},
+  "@gamesTour7Step2Body": {
+    "description": "Games tour 7, step 2, body."
+  },
   "gamesTour7Step3Title": "A mission",
-  "@gamesTour7Step3Title": {"description": "Games tour 7, step 3, title."},
+  "@gamesTour7Step3Title": {
+    "description": "Games tour 7, step 3, title."
+  },
   "gamesTour7Step3Body": "Its steps and the points it pays. Continue picks up where you left off.",
-  "@gamesTour7Step3Body": {"description": "Games tour 7, step 3, body."},
+  "@gamesTour7Step3Body": {
+    "description": "Games tour 7, step 3, body."
+  },
   "gameWriteReview": "Write a review",
-  "@gameWriteReview": {"description": "Action that opens the game review composer."},
+  "@gameWriteReview": {
+    "description": "Action that opens the game review composer."
+  },
   "gameReviewRate": "Rate {game}",
   "gameReviewRateThisGame": "Rate this game",
-  "@gameReviewRateThisGame": {"description": "Label above the inline star selector on the reviews page."},
-  "@gameReviewRate": {"description": "Review composer heading.", "placeholders": {"game": {"type": "String"}}},
+  "@gameReviewRateThisGame": {
+    "description": "Label above the inline star selector on the reviews page."
+  },
+  "@gameReviewRate": {
+    "description": "Review composer heading.",
+    "placeholders": {
+      "game": {
+        "type": "String"
+      }
+    }
+  },
   "gameReviewPrompt": "Your review is public and shows your username.",
-  "@gameReviewPrompt": {"description": "Review composer subtitle."},
+  "@gameReviewPrompt": {
+    "description": "Review composer subtitle."
+  },
   "gameReviewText": "Your review",
-  "@gameReviewText": {"description": "Multiline game review field label."},
+  "@gameReviewText": {
+    "description": "Multiline game review field label."
+  },
   "gameReviewTextHint": "What did you like or dislike?",
-  "@gameReviewTextHint": {"description": "Placeholder for optional review text."},
+  "@gameReviewTextHint": {
+    "description": "Placeholder for optional review text."
+  },
   "gameReviewTextOptional": "(Optional)",
-  "@gameReviewTextOptional": {"description": "Indicates that written feedback is optional."},
+  "@gameReviewTextOptional": {
+    "description": "Indicates that written feedback is optional."
+  },
   "gameReviewCount": "{count} / {limit}",
-  "@gameReviewCount": {"description": "Number of characters typed followed by the allowed limit.", "placeholders": {"count": {"type": "String"}, "limit": {"type": "String"}}},
+  "@gameReviewCount": {
+    "description": "Number of characters typed followed by the allowed limit.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
   "gameReviewSubmit": "Post review",
-  "@gameReviewSubmit": {"description": "Publishes the current review."},
+  "@gameReviewSubmit": {
+    "description": "Publishes the current review."
+  },
   "gameReviewSubmitting": "Posting review",
-  "@gameReviewSubmitting": {"description": "Accessible status while the review request is pending."},
+  "@gameReviewSubmitting": {
+    "description": "Accessible status while the review request is pending."
+  },
   "gameReviewFailure": "Your review couldn't be submitted. Try again.",
-  "@gameReviewFailure": {"description": "Review submission failed and the text is still editable."},
+  "@gameReviewFailure": {
+    "description": "Review submission failed and the text is still editable."
+  },
   "gameReviewMostRelevant": "Most relevant",
-  "@gameReviewMostRelevant": {"description": "Label for the server's default review ordering."},
+  "@gameReviewMostRelevant": {
+    "description": "Label for the server's default review ordering."
+  },
   "gameReviewNoMatches": "No reviews match this rating.",
-  "@gameReviewNoMatches": {"description": "Review list empty state for the selected rating filter."},
+  "@gameReviewNoMatches": {
+    "description": "Review list empty state for the selected rating filter."
+  },
   "gameReviewTooLong": "Use {limit} characters or fewer.",
-  "@gameReviewTooLong": {"description": "Review exceeds the current submission limit.", "placeholders": {"limit": {"type": "String"}}},
+  "@gameReviewTooLong": {
+    "description": "Review exceeds the current submission limit.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
   "gameProgressHeading": "Your progress in this game",
   "gameProgressOffline": "You are offline. Reconnect to view your game progress.",
-  "@gameProgressOffline": {"description": "Shown when play progress cannot be read without a connection."},
+  "@gameProgressOffline": {
+    "description": "Shown when play progress cannot be read without a connection."
+  },
   "gameProgressLoading": "Loading game progress…",
-  "@gameProgressLoading": {"description": "Status while fetching play level and achievement progress."},
-  "@gameProgressHeading": {"description": "Heading above play level and achievements in an installed game."},
+  "@gameProgressLoading": {
+    "description": "Status while fetching play level and achievement progress."
+  },
+  "@gameProgressHeading": {
+    "description": "Heading above play level and achievements in an installed game."
+  },
   "gamePlayLevel": "Play level",
-  "@gamePlayLevel": {"description": "Play level card and sheet title."},
+  "@gamePlayLevel": {
+    "description": "Play level card and sheet title."
+  },
   "gameProgressAchievements": "Achievements",
-  "@gameProgressAchievements": {"description": "Game achievement progress card title."},
+  "@gameProgressAchievements": {
+    "description": "Game achievement progress card title."
+  },
   "gameProgressMinutesPlayed": "minutes played",
-  "@gameProgressMinutesPlayed": {"description": "Caption under the total play time in minutes."},
+  "@gameProgressMinutesPlayed": {
+    "description": "Caption under the total play time in minutes."
+  },
   "gameProgressMinutes": "{minutes} min",
-  "@gameProgressMinutes": {"description": "Localized abbreviated duration with a preformatted number.", "placeholders": {"minutes": {"type": "String"}}},
+  "@gameProgressMinutes": {
+    "description": "Localized abbreviated duration with a preformatted number.",
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
   "gameProgressHours": "{hours, plural, one{1 hour} other{{hours} hours}}",
-  "@gameProgressHours": {"description": "Whole-hour play level milestone threshold.", "placeholders": {"hours": {"type": "int", "format": "decimalPattern"}}},
+  "@gameProgressHours": {
+    "description": "Whole-hour play level milestone threshold.",
+    "placeholders": {
+      "hours": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
   "gameProgressCurrent": "{minutes} min · now",
-  "@gameProgressCurrent": {"description": "Time played at the current milestone.", "placeholders": {"minutes": {"type": "String"}}},
+  "@gameProgressCurrent": {
+    "description": "Time played at the current milestone.",
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
   "gameProgressNextLevel": "{minutes} min until {level}",
-  "@gameProgressNextLevel": {"description": "Remaining minutes to the next play level.", "placeholders": {"minutes": {"type": "String"}, "level": {"type": "String"}}},
+  "@gameProgressNextLevel": {
+    "description": "Remaining minutes to the next play level.",
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
   "gameProgressCardNext": "{minutes} min · next: {level}",
-  "@gameProgressCardNext": {"description": "Total play time and the next level on the progress card.", "placeholders": {"minutes": {"type": "String"}, "level": {"type": "String"}}},
+  "@gameProgressCardNext": {
+    "description": "Total play time and the next level on the progress card.",
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
   "gameProgressEarned": "{percent}% earned",
-  "@gameProgressEarned": {"description": "Percentage of game achievements earned.", "placeholders": {"percent": {"type": "String"}}},
+  "@gameProgressEarned": {
+    "description": "Percentage of game achievements earned.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
   "gameLeaderboard": "Leaderboard",
-  "@gameLeaderboard": {"description": "Heading of the game leaderboard."},
+  "@gameLeaderboard": {
+    "description": "Heading of the game leaderboard."
+  },
   "gameLeaderboardLoading": "Loading leaderboard…",
-  "@gameLeaderboardLoading": {"description": "Status while fetching rankings."},
+  "@gameLeaderboardLoading": {
+    "description": "Status while fetching rankings."
+  },
   "gameLeaderboardUnavailableOffline": "Connect to the internet to load the leaderboard.",
-  "@gameLeaderboardUnavailableOffline": {"description": "Error when rankings cannot be fetched because the network is unavailable."},
+  "@gameLeaderboardUnavailableOffline": {
+    "description": "Error when rankings cannot be fetched because the network is unavailable."
+  },
   "gameLeaderboardPosition": "Your position",
-  "@gameLeaderboardPosition": {"description": "Opens the player's position sheet."},
+  "@gameLeaderboardPosition": {
+    "description": "Opens the player's position sheet."
+  },
   "gameLeaderboardRank": "Rank",
-  "@gameLeaderboardRank": {"description": "Rank statistic in the player's position sheet."},
+  "@gameLeaderboardRank": {
+    "description": "Rank statistic in the player's position sheet."
+  },
   "gameLeaderboardPoints": "Points",
-  "@gameLeaderboardPoints": {"description": "Points statistic in the player's position sheet."},
+  "@gameLeaderboardPoints": {
+    "description": "Points statistic in the player's position sheet."
+  },
   "gameLeaderboardNextRank": "to next rank",
-  "@gameLeaderboardNextRank": {"description": "Points needed to reach the next rank."},
+  "@gameLeaderboardNextRank": {
+    "description": "Points needed to reach the next rank."
+  },
   "gameLeaderboardSearchPlayers": "Search players",
-  "@gameLeaderboardSearchPlayers": {"description": "Search field in the player's position sheet."},
+  "@gameLeaderboardSearchPlayers": {
+    "description": "Search field in the player's position sheet."
+  },
   "gamesViewAll": "View All",
-  "@gamesViewAll": {"description": "Label for the disabled Reel section header action when the catalog omits it."},
+  "@gamesViewAll": {
+    "description": "Label for the disabled Reel section header action when the catalog omits it."
+  },
   "gamesEmptyBookmarksFilter": "No saved games match this filter.",
-  "@gamesEmptyBookmarksFilter": {"description": "Empty result for the selected category on Games Bookmarks."},
+  "@gamesEmptyBookmarksFilter": {
+    "description": "Empty result for the selected category on Games Bookmarks."
+  },
   "gamesEmptyCatalog": "No games are available right now.",
-  "@gamesEmptyCatalog": {"description":"Empty Games tab when the server supplies no modules."},
+  "@gamesEmptyCatalog": {
+    "description": "Empty Games tab when the server supplies no modules."
+  },
   "gamesSearchRecents": "Recent searches",
-  "@gamesSearchRecents": {"description": "Title of the account search history."},
+  "@gamesSearchRecents": {
+    "description": "Title of the account search history."
+  },
   "gamesSearchHint": "Search games or studios",
-  "@gamesSearchHint": {"description": "Placeholder in the Games catalog search field."},
+  "@gamesSearchHint": {
+    "description": "Placeholder in the Games catalog search field."
+  },
   "gamesSearchClear": "Clear",
-  "@gamesSearchClear": {"description": "Clears search history or the selected search category."},
+  "@gamesSearchClear": {
+    "description": "Clears search history or the selected search category."
+  },
   "gamesSearchTop": "Top searches",
-  "@gamesSearchTop": {"description": "Title for ranked Games search suggestions."},
+  "@gamesSearchTop": {
+    "description": "Title for ranked Games search suggestions."
+  },
   "gamesSearchStudios": "Studios",
-  "@gamesSearchStudios": {"description": "Heading above the studio matches in Games search."},
+  "@gamesSearchStudios": {
+    "description": "Heading above the studio matches in Games search."
+  },
   "gamesSearchResultCount": "{count, plural, one{{displayCount} result} other{{displayCount} results}}",
   "@gamesSearchResultCount": {
     "description": "Heading above the matching games in Games search.",
     "placeholders": {
-      "count": {"type": "int"},
-      "displayCount": {"type": "String"}
+      "count": {
+        "type": "int"
+      },
+      "displayCount": {
+        "type": "String"
+      }
     }
   },
   "gamesSearchCategories": "Categories",
-  "@gamesSearchCategories": {"description": "Title for the Games search categories."},
+  "@gamesSearchCategories": {
+    "description": "Title for the Games search categories."
+  },
   "gamesFilterAll": "All",
-  "@gamesFilterAll": {"description": "Bookmark filter for all games."},
+  "@gamesFilterAll": {
+    "description": "Bookmark filter for all games."
+  },
   "gamesFilterInstant": "Instant",
-  "@gamesFilterInstant": {"description": "Bookmark filter for instant games."},
+  "@gamesFilterInstant": {
+    "description": "Bookmark filter for instant games."
+  },
   "gamesFilterInstall": "Install",
-  "@gamesFilterInstall": {"description": "Bookmark filter for downloadable games."},
+  "@gamesFilterInstall": {
+    "description": "Bookmark filter for downloadable games."
+  },
   "gamesNoSearchResults": "No results found",
-  "@gamesNoSearchResults": {"description": "Empty Games search results."},
+  "@gamesNoSearchResults": {
+    "description": "Empty Games search results."
+  },
   "gamesFollow": "Follow",
-  "@gamesFollow": {"description": "Follow a game studio."},
+  "@gamesFollow": {
+    "description": "Follow a game studio."
+  },
   "gamesFollowing": "Following",
-  "@gamesFollowing": {"description": "Status of a followed game studio."},
+  "@gamesFollowing": {
+    "description": "Status of a followed game studio."
+  },
   "gamesNotify": "Notifications",
-  "@gamesNotify": {"description": "Accessibility label for the Studio notification control."},
+  "@gamesNotify": {
+    "description": "Accessibility label for the Studio notification control."
+  },
   "gamesReelLike": "Like",
-  "@gamesReelLike": {"description": "Accessibility label for liking a Reel."},
+  "@gamesReelLike": {
+    "description": "Accessibility label for liking a Reel."
+  },
   "gamesReelComment": "Comment",
-  "@gamesReelComment": {"description": "Accessibility label for Reel comments."},
+  "@gamesReelComment": {
+    "description": "Accessibility label for Reel comments."
+  },
   "gamesReelSave": "Save reel",
-  "@gamesReelSave": {"description": "Accessibility label for saving a Reel."},
+  "@gamesReelSave": {
+    "description": "Accessibility label for saving a Reel."
+  },
   "gamesReelShare": "Share",
-  "@gamesReelShare": {"description": "Accessibility label for sharing a Reel."},
+  "@gamesReelShare": {
+    "description": "Accessibility label for sharing a Reel."
+  },
   "gamesBookmarksDescription": "Games you saved for later",
-  "@gamesBookmarksDescription": {"description": "Supporting copy on the Games Bookmarks page."},
+  "@gamesBookmarksDescription": {
+    "description": "Supporting copy on the Games Bookmarks page."
+  },
   "@@locale": "en",
   "appTitle": "MyGame P2E",
   "startupPlaceholder": "Temporary startup placeholder",
@@ -620,37 +979,69 @@
     "description": "Shown when a story or reel id is missing from the current feed."
   },
   "homeTourAccountTitle": "Your account",
-  "@homeTourAccountTitle": {"description": "Home tour step 1 title."},
+  "@homeTourAccountTitle": {
+    "description": "Home tour step 1 title."
+  },
   "homeTourAccountBody": "Your profile, wallet, settings and the ticket center open from here.",
-  "@homeTourAccountBody": {"description": "Home tour step 1 body."},
+  "@homeTourAccountBody": {
+    "description": "Home tour step 1 body."
+  },
   "homeTourHelpTitle": "Help on every page",
-  "@homeTourHelpTitle": {"description": "Home tour step 3 title."},
+  "@homeTourHelpTitle": {
+    "description": "Home tour step 3 title."
+  },
   "homeTourHelpBody": "Lost on a page? Tap ? and you get a short tour of that page.",
-  "@homeTourHelpBody": {"description": "Home tour step 3 body."},
+  "@homeTourHelpBody": {
+    "description": "Home tour step 3 body."
+  },
   "homeTourStoriesTitle": "Stories",
-  "@homeTourStoriesTitle": {"description": "Home tour step 4 title."},
+  "@homeTourStoriesTitle": {
+    "description": "Home tour step 4 title."
+  },
   "homeTourStoriesBody": "News from games and events. Tap the sides to move through a story, drag sideways for the next one.",
-  "@homeTourStoriesBody": {"description": "Home tour step 4 body."},
+  "@homeTourStoriesBody": {
+    "description": "Home tour step 4 body."
+  },
   "homeTourEventsTitle": "Live events",
-  "@homeTourEventsTitle": {"description": "Home tour step 5 title."},
+  "@homeTourEventsTitle": {
+    "description": "Home tour step 5 title."
+  },
   "homeTourEventsBody": "Tournaments and events turn over on their own. Drag to flip through them, tap one to join.",
-  "@homeTourEventsBody": {"description": "Home tour step 5 body."},
+  "@homeTourEventsBody": {
+    "description": "Home tour step 5 body."
+  },
   "homeTourSponsoredTitle": "Sponsored games",
-  "@homeTourSponsoredTitle": {"description": "Home tour step 6 title."},
+  "@homeTourSponsoredTitle": {
+    "description": "Home tour step 6 title."
+  },
   "homeTourSponsoredBody": "Studios pay to show these games here. \"Why this ad?\" tells you why you see them.",
-  "@homeTourSponsoredBody": {"description": "Home tour step 6 body."},
+  "@homeTourSponsoredBody": {
+    "description": "Home tour step 6 body."
+  },
   "homeTourReelsTitle": "Event reels",
-  "@homeTourReelsTitle": {"description": "Home tour step 8 title."},
+  "@homeTourReelsTitle": {
+    "description": "Home tour step 8 title."
+  },
   "homeTourReelsBody": "Short clips from tournaments and events. Tap one to watch, View All opens the full feed.",
-  "@homeTourReelsBody": {"description": "Home tour step 8 body."},
+  "@homeTourReelsBody": {
+    "description": "Home tour step 8 body."
+  },
   "homeTourCompetitionTitle": "Competition games",
-  "@homeTourCompetitionTitle": {"description": "Home tour step 10 title."},
+  "@homeTourCompetitionTitle": {
+    "description": "Home tour step 10 title."
+  },
   "homeTourCompetitionBody": "Ranked games. Every win moves you up that game's leaderboard.",
-  "@homeTourCompetitionBody": {"description": "Home tour step 10 body."},
+  "@homeTourCompetitionBody": {
+    "description": "Home tour step 10 body."
+  },
   "homeTourStreakTitle": "Daily streak",
-  "@homeTourStreakTitle": {"description": "Home tour step 11 title."},
+  "@homeTourStreakTitle": {
+    "description": "Home tour step 11 title."
+  },
   "homeTourStreakBody": "Check in once a day to collect coins. After you check in, the button counts down to the next one.",
-  "@homeTourStreakBody": {"description": "Home tour step 11 body."},
+  "@homeTourStreakBody": {
+    "description": "Home tour step 11 body."
+  },
   "homePlayNow": "Play Now",
   "@homePlayNow": {
     "description": "Primary game action on Home cards."
@@ -783,6 +1174,14 @@
     "description": "Retry action of a failed section."
   },
   "homeValueUnknown": "—",
+  "homeBalanceMasked": "••••",
+  "@homeBalanceMasked": {
+    "description": "Mask for hidden Home points and coins."
+  },
+  "homeBalanceHidden": "Balance hidden",
+  "@homeBalanceHidden": {
+    "description": "Screen reader label when the Home balance is hidden."
+  },
   "@homeValueUnknown": {
     "description": "Shown while a wallet or profile value is unknown."
   },
@@ -1710,15 +2109,25 @@
     "description": "Android package download is in progress (D-160)."
   },
   "gameInstallQueued": "Queued",
-  "@gameInstallQueued": {"description": "An Android game is waiting in the download queue."},
+  "@gameInstallQueued": {
+    "description": "An Android game is waiting in the download queue."
+  },
   "gameInstallPaused": "Download paused",
-  "@gameInstallPaused": {"description": "The player has paused an Android game download."},
+  "@gameInstallPaused": {
+    "description": "The player has paused an Android game download."
+  },
   "gamePauseDownload": "Pause download",
-  "@gamePauseDownload": {"description": "Accessible label for the queue pause button."},
+  "@gamePauseDownload": {
+    "description": "Accessible label for the queue pause button."
+  },
   "gameResumeDownload": "Resume download",
-  "@gameResumeDownload": {"description": "Accessible label for the queue resume button."},
+  "@gameResumeDownload": {
+    "description": "Accessible label for the queue resume button."
+  },
   "gameCancelDownload": "Cancel download",
-  "@gameCancelDownload": {"description": "Accessible label for the queue cancel button."},
+  "@gameCancelDownload": {
+    "description": "Accessible label for the queue cancel button."
+  },
   "gameInstallInstalling": "Installing",
   "@gameInstallInstalling": {
     "description": "The system installer is confirming an Android package."
@@ -1769,27 +2178,89 @@
   },
   "gameDownloads": "Downloads",
   "gamesDownloadsLoading": "Checking installed games…",
-  "@gamesDownloadsLoading": {"description": "Status while checking the device for installed games."},
+  "@gamesDownloadsLoading": {
+    "description": "Status while checking the device for installed games."
+  },
   "gamesDownloadsUpdates": "Updates",
   "gamesDownloadsStorage": "Storage",
-  "@gamesDownloadsStorage": {"description": "Heading for the storage volume used for game downloads."},
+  "@gamesDownloadsStorage": {
+    "description": "Heading for the storage volume used for game downloads."
+  },
   "gamesDownloadsStorageUsed": "{used} of {total} used",
-  "@gamesDownloadsStorageUsed": {"description": "Used space on the storage volume, including other files and apps.", "placeholders": {"used": {"type": "String"}, "total": {"type": "String"}}},
+  "@gamesDownloadsStorageUsed": {
+    "description": "Used space on the storage volume, including other files and apps.",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
   "gamesDownloadsStorageFree": "{available} free on the storage used for game downloads.",
-  "@gamesDownloadsStorageFree": {"description": "Available space on the storage volume where game downloads are saved.", "placeholders": {"available": {"type": "String"}}},
+  "@gamesDownloadsStorageFree": {
+    "description": "Available space on the storage volume where game downloads are saved.",
+    "placeholders": {
+      "available": {
+        "type": "String"
+      }
+    }
+  },
   "gamesDownloadsUpdateAll": "Update all",
-  "@gamesDownloadsUpdateAll": {"description": "Starts the available game updates in sequence."},
+  "@gamesDownloadsUpdateAll": {
+    "description": "Starts the available game updates in sequence."
+  },
   "gamesDownloadCounts": "{downloading} downloading · {updates} updates · {installed} installed",
-  "@gamesDownloadCounts": {"description": "Download overview. Installed includes games with an update available.", "placeholders": {"downloading": {"type": "String"}, "updates": {"type": "String"}, "installed": {"type": "String"}}},
+  "@gamesDownloadCounts": {
+    "description": "Download overview. Installed includes games with an update available.",
+    "placeholders": {
+      "downloading": {
+        "type": "String"
+      },
+      "updates": {
+        "type": "String"
+      },
+      "installed": {
+        "type": "String"
+      }
+    }
+  },
   "gamesDownloadGroupCount": "{title} · {count}",
-  "@gamesDownloadGroupCount": {"description": "Download group title followed by its game count.", "placeholders": {"title": {"type": "String"}, "count": {"type": "String"}}},
+  "@gamesDownloadGroupCount": {
+    "description": "Download group title followed by its game count.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "gamesDownloadUpdateReady": "Update ready",
   "gamesDownloadUpdateSize": "Update ready · {amount} {unit}",
-  "@gamesDownloadUpdateSize": {"description": "Status and download size of an available update.", "placeholders": {"amount": {"type": "String"}, "unit": {"type": "String"}}},
-  "@gamesDownloadUpdateReady": {"description": "Status of an installed game with an update available."},
+  "@gamesDownloadUpdateSize": {
+    "description": "Status and download size of an available update.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "@gamesDownloadUpdateReady": {
+    "description": "Status of an installed game with an update available."
+  },
   "gamesDownloadUpToDate": "Up to date",
-  "@gamesDownloadUpToDate": {"description": "Status of a game with its latest version installed."},
-  "@gamesDownloadsUpdates": {"description": "Heading for installed games with updates available."},
+  "@gamesDownloadUpToDate": {
+    "description": "Status of a game with its latest version installed."
+  },
+  "@gamesDownloadsUpdates": {
+    "description": "Heading for installed games with updates available."
+  },
   "@gameDownloads": {
     "description": "Caption under the download count, and the unavailable downloads action."
   },
@@ -2010,6 +2481,77 @@
   "legalReadPrivacy": "5 min read",
   "legalSummary": "The short version",
   "legalContents": "Contents",
+  "legalContentsHeading": "CONTENTS",
+  "@legalContentsHeading": {
+    "description": "Uppercase contents heading in the Figma Legal reader."
+  },
+  "legalDocumentFooter": "{updated} · {read}",
+  "@legalDocumentFooter": {
+    "description": "Legal document revision and reading time.",
+    "placeholders": {
+      "updated": {
+        "type": "String"
+      },
+      "read": {
+        "type": "String"
+      }
+    }
+  },
+  "accountLinkedSuccess": "{service} linked. Progress and friends will sync.",
+  "@accountLinkedSuccess": {
+    "description": "Source success toast after server-confirmed linked account.",
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "accountLinkedTitle": "Linked accounts",
+  "@accountLinkedTitle": {
+    "description": "Settings Linked Accounts source interface copy."
+  },
+  "accountLinkedSubtitle": "Link accounts to sync game progress and friends.",
+  "@accountLinkedSubtitle": {
+    "description": "Settings Linked Accounts source interface copy."
+  },
+  "accountLinkedUnavailable": "Account linking is unavailable right now. Please try again later.",
+  "@accountLinkedUnavailable": {
+    "description": "Provisional unavailable state for account linking; never expose integration details."
+  },
+  "accountLinkedEmpty": "No linked accounts.",
+  "@accountLinkedEmpty": {
+    "description": "Settings Linked Accounts source interface copy. Provisional empty state."
+  },
+  "accountLinkedAdd": "Link another account",
+  "@accountLinkedAdd": {
+    "description": "Settings Linked Accounts source interface copy."
+  },
+  "accountLinkedChooseTitle": "Link an account",
+  "@accountLinkedChooseTitle": {
+    "description": "Settings Linked Accounts source interface copy."
+  },
+  "accountLinkedChooseNote": "Pick a service. You’ll sign in on its page and come right back here.",
+  "@accountLinkedChooseNote": {
+    "description": "Settings Linked Accounts source interface copy."
+  },
+  "accountLinkedDisconnectTitle": "Disconnect {service}?",
+  "@accountLinkedDisconnectTitle": {
+    "description": "Settings Linked Accounts source interface copy.",
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "accountLinkedDisconnectNote": "MyGame will stop syncing progress and friends from {service}. You can link it again anytime.",
+  "@accountLinkedDisconnectNote": {
+    "description": "Settings Linked Accounts source interface copy.",
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
   "legalTitle": "Legal",
   "legalTldr": "TL;DR",
   "legalGotIt": "Got it",
@@ -2021,7 +2563,7 @@
   "legalTermsPoint3": "You can redeem points only for rewards listed in the Shop, under the rules shown there.",
   "legalTermsPoint4": "Cheating, bots or multiple accounts can lead to lost points and a closed account.",
   "legalTermsTitle1": "Who we are",
-  "legalTermsBody1": "These Terms are an agreement between you and P2E, the operator of the app. By creating an account or using the app you accept these Terms. If you do not agree, please do not use the app.",
+  "legalTermsBody1": "These Terms are an agreement between you and My Game (a service of Hamrah-e Aval), the operator of the app. By creating an account or using the app you accept these Terms. If you do not agree, please do not use the app.",
   "legalTermsTitle2": "Your account",
   "legalTermsBody2": "You must be at least 18, or the age of majority where you live, to register. Give accurate details and keep your login private. You are responsible for everything that happens on your account. One person, one account.",
   "legalTermsTitle3": "Points and rewards",
@@ -2029,14 +2571,14 @@
   "legalTermsTitle4": "Fair play",
   "legalTermsBody4": "Do not use cheats, scripts, emulators, exploits or bots, and do not manipulate games, quests or referrals. If we find unfair play we may remove the points involved, limit features or close the account. You can appeal any decision through Support.",
   "legalTermsTitle5": "Games from partners",
-  "legalTermsBody5": "Many games are made by other studios. Their own terms and rules apply while you play them, and they are responsible for their games. Points shown on a game card are paid by P2E, not by the studio.",
+  "legalTermsBody5": "Many games are made by other studios. Their own terms and rules apply while you play them, and they are responsible for their games. Points shown on a game card are paid by My Game, not by the studio.",
   "legalTermsTitle6": "Purchases",
   "legalTermsBody6": "Some games offer optional in-app purchases. Purchases are handled by the app store you use and follow its refund rules. Buying anything is never required to earn points.",
   "legalTermsTitle7": "Ending the agreement",
   "legalTermsBody7": "You can delete your account at any time in Settings. Unredeemed points are lost when the account is deleted. We may suspend or close accounts that break these Terms.",
   "legalTermsTitle8": "Liability",
   "legalTermsBody8": "The app is provided as is. To the extent the law allows, we are not liable for indirect losses or for outages outside our control. Nothing here limits rights you have under consumer law.",
-  "legalTermsTitle9": "Changes",
+  "legalTermsTitle9": "Changes to these terms",
   "legalTermsBody9": "If we change these Terms in a way that matters, we will let you know in the app at least 14 days before the change takes effect.",
   "legalTermsEnd": "Questions about this agreement? Contact Support from the Help menu in the app.",
   "legalPrivacyPoint1": "We collect only what we need to run your account, track your points and keep play fair.",
@@ -2057,7 +2599,7 @@
   "legalPrivacyBody6": "Data is encrypted in transit and at rest, access is limited to staff who need it, and we test our systems regularly. If a breach affects you, we will tell you without undue delay.",
   "legalPrivacyTitle7": "Children",
   "legalPrivacyBody7": "The app is not meant for anyone under 18. If we learn that a minor has created an account, we close it and delete the data.",
-  "legalPrivacyTitle8": "Changes",
+  "legalPrivacyTitle8": "Changes to this policy",
   "legalPrivacyBody8": "We will tell you in the app before any important change to this policy takes effect.",
   "legalPrivacyEnd": "Questions about this policy? Contact Support from the Help menu in the app.",
   "legalTermsBody": "These Terms are an agreement between you and P2E. You must be at least 18. Points are a loyalty feature, not currency. Do not cheat. You can delete your account in Settings.",
@@ -2077,8 +2619,12 @@
   "@tourProgress": {
     "description": "Screen reader announcement for the current Home tour step.",
     "placeholders": {
-      "step": { "type": "String" },
-      "count": { "type": "String" }
+      "step": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
     }
   },
   "gameStatsLabel": "Rated {rating}, {reviews} reviews, {downloads} downloads, {size}",
@@ -2889,7 +3435,9 @@
   "missionCampaignSteps": "Campaign steps",
   "missionJoinCampaign": "Join Campaign",
   "missionJoiningCampaign": "Joining campaign",
-  "@missionJoiningCampaign": {"description": "Accessible status while the campaign join request is pending."},
+  "@missionJoiningCampaign": {
+    "description": "Accessible status while the campaign join request is pending."
+  },
   "missionContinueCampaign": "Continue campaign",
   "missionJoinTest": "Join Test",
   "@missionQaTitle": {
@@ -3043,7 +3591,9 @@
   },
   "accountMenuPoints": "Points",
   "accountMenuLoading": "Loading account",
-  "@accountMenuLoading": {"description": "Accessible loading status for the Account menu server read."},
+  "@accountMenuLoading": {
+    "description": "Accessible loading status for the Account menu server read."
+  },
   "accountMenuCoins": "Coins",
   "accountMenuLevel": "Level",
   "accountMenuManage": "Manage your My Game account",
@@ -3059,58 +3609,211 @@
   "accountMenuHelp": "Help & support",
   "accountMenuSignOut": "Sign out",
   "accountMenuSwitch": "Switch account",
+  "accountPendingPaymentWarning": "You have a pending payment. Logging out won’t delete it; sign in again to check its status.",
+  "@accountPendingPaymentWarning": {
+    "description": "D-241: server-confirmed pending payment warning in logout confirmation."
+  },
   "accountMenuSwitchBodyV2": "Pick an account to continue, or add another one.",
-  "@accountMenuSwitchBodyV2": {"description":"Figma Settings v2 Switch Account sheet subtitle, node 23168:224247."},
+  "@accountMenuSwitchBodyV2": {
+    "description": "Figma Settings v2 Switch Account sheet subtitle, node 23168:224247."
+  },
   "accountMenuTerms": "Terms of Use",
   "accountMenuPrivacy": "Privacy",
   "accountMenuHelpFaq": "Help & FAQ",
-  "@accountMenuHelpFaq": {"description": "Account v2 Help & FAQ row; temporarily disabled under D-235."},
+  "@accountMenuHelpFaq": {
+    "description": "Account v2 Help & FAQ row; temporarily disabled under D-235."
+  },
   "accountMenuVerification": "Identity verification",
-  "@accountMenuVerification": {"description": "Account v2 identity-verification row label."},
+  "@accountMenuVerification": {
+    "description": "Account v2 identity-verification row label."
+  },
   "accountMenuAddresses": "Addresses",
-  "@accountMenuAddresses": {"description": "Account v2 address-book row label."},
+  "@accountMenuAddresses": {
+    "description": "Account v2 address-book row label."
+  },
   "accountMenuInventory": "Inventory",
-  "@accountMenuInventory": {"description": "Account v2 inventory row label."},
+  "@accountMenuInventory": {
+    "description": "Account v2 inventory row label."
+  },
   "accountMenuVerifyNow": "Verify now",
-  "@accountMenuVerifyNow": {"description": "Account v2 verification action badge when the server requests verification."},
+  "@accountMenuVerifyNow": {
+    "description": "Account v2 verification action badge when the server requests verification."
+  },
   "accountMenuSavedCount": "{count} saved",
-  "@accountMenuSavedCount": {"description": "Account v2 saved-address count badge; count is server-owned and already locale-formatted.", "placeholders": {"count": {"type": "String"}}},
+  "@accountMenuSavedCount": {
+    "description": "Account v2 saved-address count badge; count is server-owned and already locale-formatted.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "accountMenuActiveCount": "{count} active",
-  "@accountMenuActiveCount": {"description": "Account v2 active-inventory count badge; count is server-owned and already locale-formatted.", "placeholders": {"count": {"type": "String"}}},
+  "@accountMenuActiveCount": {
+    "description": "Account v2 active-inventory count badge; count is server-owned and already locale-formatted.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "accountMenuLegalSeparator": "·",
-  "@accountMenuLegalSeparator": {"description": "Decorative separator between Account v2 Terms of Use and Privacy links."},
+  "@accountMenuLegalSeparator": {
+    "description": "Decorative separator between Account v2 Terms of Use and Privacy links."
+  },
   "accountMenuExitBodyV2": "Next time you’ll sign in with your account and your password or a one-time code.",
-  "@accountMenuExitBodyV2": {"description": "Account v2 logout-confirmation explanation from Figma 23168:224627."},
+  "@accountMenuExitBodyV2": {
+    "description": "Account v2 logout-confirmation explanation from Figma 23168:224627."
+  },
   "accountDetailEdit": "Edit profile",
+  "accountAchievementGroupV2": "{label} ({count})",
+  "@accountAchievementGroupV2": {
+    "description": "Achievements section count from Figma 23168:224924/224938; server count is independent from loaded rows.",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "accountAchievementSummaryV2": "{earned} of {total}",
+  "@accountAchievementSummaryV2": {
+    "description": "Progress summary from Figma 23168:224909.",
+    "placeholders": {
+      "earned": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "accountAchievementFractionV2": "{current} / {target}",
+  "@accountAchievementFractionV2": {
+    "description": "Locked-achievement progress fraction; unit, if any, comes from the server.",
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "accountAchievementUnlockedV2": "Unlocked",
+  "@accountAchievementUnlockedV2": {
+    "description": "Read-only earned-achievement status in Figma 23168:224933."
+  },
+  "accountGamesSubtitleV2": "Installed games and bookmarks",
+  "@accountGamesSubtitleV2": {
+    "description": "My games source page subtitle, Figma 23168:224962."
+  },
+  "accountGamesBookmarkHintV2": "Use the bookmark button on any game page to keep it here.",
+  "@accountGamesBookmarkHintV2": {
+    "description": "Informational empty bookmark row from Figma 23168:224984."
+  },
+  "accountEditDisplayHintV2": "Your display name",
+  "@accountEditDisplayHintV2": {
+    "description": "Display name placeholder from Edit keyboard frame 23168:224692."
+  },
+  "accountEditDisplayNoteV2": "Shown on your profile and leaderboards",
+  "@accountEditDisplayNoteV2": {
+    "description": "Display name supporting copy from Figma 23168:224778."
+  },
+  "accountEditUsernameRulesV2": "3–20 characters: letters, numbers and _",
+  "@accountEditUsernameRulesV2": {
+    "description": "Username supporting copy from Figma 23168:224779; not a new account rename policy."
+  },
+  "accountEditSaveV2": "Save Changes",
+  "@accountEditSaveV2": {
+    "description": "Source Edit CTA casing, Figma 23168:224809."
+  },
+  "accountEditSavingPhoto": "Saving profile photo",
+  "@accountEditSavingPhoto": {
+    "description": "Accessible status while the profile photo and draft are being saved."
+  },
+  "accountEditChoosePhoto": "Choose photo",
+  "@accountEditChoosePhoto": {
+    "description": "Action to choose an existing profile photo using the system picker."
+  },
+  "accountEditTakePhoto": "Take photo",
+  "@accountEditTakePhoto": {
+    "description": "Action to take a new profile photo using the device camera."
+  },
   "accountDetailDisplay": "Display name",
   "accountDetailUsername": "Username",
   "accountDetailBio": "Bio",
   "accountDetailBioHint": "A few words about how you play…",
-  "@accountDetailBioHint": {"description": "Placeholder in the profile biography field."},
+  "@accountDetailBioHint": {
+    "description": "Placeholder in the profile biography field."
+  },
   "accountDetailAvatarHint": "Tap to change the colour",
-  "@accountDetailAvatarHint": {"description": "Label for the control that cycles avatar colours."},
+  "@accountDetailAvatarHint": {
+    "description": "Label for the control that cycles avatar colours."
+  },
   "accountDetailPlusTitle": "My Game Plus",
-  "@accountDetailPlusTitle": {"description": "Title of the My Game Plus account destination."},
+  "@accountDetailPlusTitle": {
+    "description": "Title of the My Game Plus account destination."
+  },
   "accountDetailEnglishRegion": "English (US)",
-  "@accountDetailEnglishRegion": {"description": "Secondary label for the US English language option."},
+  "@accountDetailEnglishRegion": {
+    "description": "Secondary label for the US English language option."
+  },
   "accountDetailPersianNative": "فارسی",
-  "@accountDetailPersianNative": {"description": "Endonym for Persian in the language settings."},
+  "@accountDetailPersianNative": {
+    "description": "Endonym for Persian in the language settings."
+  },
   "accountDetailArabicNative": "العربية",
-  "@accountDetailArabicNative": {"description": "Endonym for Arabic in the language settings."},
+  "@accountDetailArabicNative": {
+    "description": "Endonym for Arabic in the language settings."
+  },
   "accountDetailLimitsNote": "Play time and spending limits",
-  "@accountDetailLimitsNote": {"description": "Explanation under Responsible play in Settings."},
+  "@accountDetailLimitsNote": {
+    "description": "Explanation under Responsible play in Settings."
+  },
   "accountDetailSupportHours": "Every day, 9:00–21:00",
-  "@accountDetailSupportHours": {"description": "Support hours displayed in the Settings account list."},
+  "@accountDetailSupportHours": {
+    "description": "Support hours displayed in the Settings account list."
+  },
   "accountDetailTourNote": "Wallet, games and missions walkthrough",
-  "@accountDetailTourNote": {"description": "Explanation under Replay the home tour."},
+  "@accountDetailTourNote": {
+    "description": "Explanation under Replay the home tour."
+  },
   "accountDetailLogout": "Log out",
-  "@accountDetailLogout": {"description": "Label of the logout control in Settings."},
+  "@accountDetailLogout": {
+    "description": "Label of the logout control in Settings."
+  },
   "accountDetailDaysAgo": "{days, plural, one{1 day ago} other{{days} days ago}}",
-  "@accountDetailDaysAgo": {"description": "Age in days of a wallet activity.", "placeholders": {"days": {"type": "int", "format": "decimalPattern"}}},
+  "@accountDetailDaysAgo": {
+    "description": "Age in days of a wallet activity.",
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
   "accountDetailWeeksAgo": "{weeks, plural, one{Last week} other{{weeks} weeks ago}}",
-  "@accountDetailWeeksAgo": {"description": "Age in weeks of a wallet activity.", "placeholders": {"weeks": {"type": "int", "format": "decimalPattern"}}},
+  "@accountDetailWeeksAgo": {
+    "description": "Age in weeks of a wallet activity.",
+    "placeholders": {
+      "weeks": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
   "accountDetailBoughtCoins": "Bought {count} coins",
-  "@accountDetailBoughtCoins": {"description": "Wallet coin purchase with a localized quantity.", "placeholders": {"count": {"type": "String"}}},
+  "@accountDetailBoughtCoins": {
+    "description": "Wallet coin purchase with a localized quantity.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "accountDetailSeasonReward": "Season reward",
   "accountDetailRewardsPass": "Rewards Pass",
   "accountDetailActivityBank": "Bank card (IPG)",
@@ -3119,12 +3822,20 @@
   "accountDetailActivityUnknown": "Wallet activity",
   "accountDetailToday": "Today",
   "accountDetailActivityTopUp": "Top-up",
-  "@accountDetailActivityTopUp": {"description": "Title of a completed wallet top-up in the activity list."},
-  "@accountDetailToday": {"description": "Wallet activity date when it occurred on the current day."},
+  "@accountDetailActivityTopUp": {
+    "description": "Title of a completed wallet top-up in the activity list."
+  },
+  "@accountDetailToday": {
+    "description": "Wallet activity date when it occurred on the current day."
+  },
   "accountDetailCoinsUnit": "coins",
-  "@accountDetailCoinsUnit": {"description": "Lowercase unit label on the wallet balance pill."},
+  "@accountDetailCoinsUnit": {
+    "description": "Lowercase unit label on the wallet balance pill."
+  },
   "accountDetailCopyShort": "Copy code",
-  "@accountDetailCopyShort": {"description": "Short label on the invite card button that copies the invite code."},
+  "@accountDetailCopyShort": {
+    "description": "Short label on the invite card button that copies the invite code."
+  },
   "accountDetailSave": "Save changes",
   "accountDetailFavorites": "Favourite games",
   "accountDetailLeaderboard": "Show me on leaderboards",
@@ -3157,6 +3868,496 @@
   "accountDetailOffers": "Special offers",
   "accountDetailAccount": "Account",
   "accountDetailSecurity": "Password & security",
+  "accountSecuritySubtitleV2": "Keep your account safe.",
+  "@accountSecuritySubtitleV2": {
+    "description": "Subtitle of the Password & security page in the English Settings v2 design."
+  },
+  "accountAppearanceSubtitle": "Pick how My Game looks on this phone.",
+  "@accountAppearanceSubtitle": {
+    "description": "account Appearance Subtitle in English Settings v2."
+  },
+  "accountAppearanceDisplay": "Display",
+  "@accountAppearanceDisplay": {
+    "description": "account Appearance Display in English Settings v2."
+  },
+  "accountAppearanceTextSize": "Text size",
+  "@accountAppearanceTextSize": {
+    "description": "account Appearance Text Size in English Settings v2."
+  },
+  "accountAppearanceReduceMotion": "Reduce motion",
+  "@accountAppearanceReduceMotion": {
+    "description": "account Appearance Reduce Motion in English Settings v2."
+  },
+  "accountAppearanceReduceMotionNote": "Fewer animations and no confetti",
+  "@accountAppearanceReduceMotionNote": {
+    "description": "account Appearance Reduce Motion Note in English Settings v2."
+  },
+  "accountAppearanceHomeBalance": "Show balance on Home",
+  "@accountAppearanceHomeBalance": {
+    "description": "account Appearance Home Balance in English Settings v2."
+  },
+  "accountAppearanceHomeBalanceNote": "Hide it when you play in public",
+  "@accountAppearanceHomeBalanceNote": {
+    "description": "account Appearance Home Balance Note in English Settings v2."
+  },
+  "accountAppearanceSystemNote": "System follows your phone's light or dark setting.",
+  "@accountAppearanceSystemNote": {
+    "description": "account Appearance System Note in English Settings v2."
+  },
+  "accountTwoStepSubtitle": "An extra password for new devices.",
+  "@accountTwoStepSubtitle": {
+    "description": "account Two Step Subtitle in English Settings v2."
+  },
+  "accountTwoStepOnTitle": "Two-step verification is on",
+  "@accountTwoStepOnTitle": {
+    "description": "account Two Step On Title in English Settings v2."
+  },
+  "accountTwoStepOnNote": "You enter this password when you sign in on a new device.",
+  "@accountTwoStepOnNote": {
+    "description": "account Two Step On Note in English Settings v2."
+  },
+  "accountTwoStepManage": "Manage",
+  "@accountTwoStepManage": {
+    "description": "account Two Step Manage in English Settings v2."
+  },
+  "accountTwoStepRecoveryEmail": "Recovery email",
+  "@accountTwoStepRecoveryEmail": {
+    "description": "account Two Step Recovery Email in English Settings v2."
+  },
+  "accountTwoStepHint": "Password hint",
+  "@accountTwoStepHint": {
+    "description": "account Two Step Hint in English Settings v2."
+  },
+  "accountTwoStepHintSet": "Set",
+  "@accountTwoStepHintSet": {
+    "description": "account Two Step Hint Set in English Settings v2."
+  },
+  "accountTwoStepTurnOff": "Turn off two-step verification",
+  "@accountTwoStepTurnOff": {
+    "description": "account Two Step Turn Off in English Settings v2."
+  },
+  "accountTwoStepRecoveryNote": "Forgot this password? We send a reset link to your recovery email.",
+  "@accountTwoStepRecoveryNote": {
+    "description": "account Two Step Recovery Note in English Settings v2."
+  },
+  "accountTwoStepTurnOffTitle": "Turn off two-step verification?",
+  "@accountTwoStepTurnOffTitle": {
+    "description": "account Two Step Turn Off Title in English Settings v2."
+  },
+  "accountTwoStepTurnOffNote": "Anyone with your SIM could sign in with just an SMS code. We recommend keeping it on.",
+  "@accountTwoStepTurnOffNote": {
+    "description": "account Two Step Turn Off Note in English Settings v2."
+  },
+  "accountTwoStepDisable": "Turn off",
+  "@accountTwoStepDisable": {
+    "description": "account Two Step Disable in English Settings v2."
+  },
+  "accountTwoStepKeep": "Keep it on",
+  "@accountTwoStepKeep": {
+    "description": "account Two Step Keep in English Settings v2."
+  },
+  "accountTwoStepPasswordNote": "Enter your current password to continue.",
+  "@accountTwoStepPasswordNote": {
+    "description": "account Two Step Password Note in English Settings v2."
+  },
+  "accountTwoStepPasswordHint": "Enter your current password",
+  "@accountTwoStepPasswordHint": {
+    "description": "account Two Step Password Hint in English Settings v2."
+  },
+  "accountTwoStepForgot": "Forgot your password?",
+  "@accountTwoStepForgot": {
+    "description": "account Two Step Forgot in English Settings v2."
+  },
+  "accountSettingsLanguageSubtitle": "The app restarts in the language you pick.",
+  "@accountSettingsLanguageSubtitle": {
+    "description": "account Settings Language Subtitle, English Settings v2 interface."
+  },
+  "accountSettingsAppLanguage": "App language",
+  "@accountSettingsAppLanguage": {
+    "description": "account Settings App Language, English Settings v2 interface."
+  },
+  "accountSettingsLanguageDefault": "Default",
+  "@accountSettingsLanguageDefault": {
+    "description": "account Settings Language Default, English Settings v2 interface."
+  },
+  "accountSettingsLanguageNote": "Each game keeps its own language. You can change it inside the game.",
+  "@accountSettingsLanguageNote": {
+    "description": "account Settings Language Note, English Settings v2 interface."
+  },
+  "accountDevicesSubtitle": "Phones and computers signed in to your account.",
+  "@accountDevicesSubtitle": {
+    "description": "account Devices Subtitle, English Settings v2 interface."
+  },
+  "accountDevicesLinkTitle": "Sign in on a computer",
+  "@accountDevicesLinkTitle": {
+    "description": "account Devices Link Title, English Settings v2 interface."
+  },
+  "accountDevicesLinkDetail": "Open web.mygame.ir and scan its QR code with this phone.",
+  "@accountDevicesLinkDetail": {
+    "description": "account Devices Link Detail, English Settings v2 interface."
+  },
+  "accountDevicesScan": "Scan QR code",
+  "@accountDevicesScan": {
+    "description": "account Devices Scan, English Settings v2 interface."
+  },
+  "accountDevicesCurrent": "This device",
+  "@accountDevicesCurrent": {
+    "description": "account Devices Current, English Settings v2 interface."
+  },
+  "accountDevicesOnline": "Online",
+  "@accountDevicesOnline": {
+    "description": "account Devices Online, English Settings v2 interface."
+  },
+  "accountDevicesSignOutOthers": "Sign out all other devices",
+  "@accountDevicesSignOutOthers": {
+    "description": "account Devices Sign Out Others, English Settings v2 interface."
+  },
+  "accountDevicesSignOutOthersNote": "Logs out everywhere except this phone",
+  "@accountDevicesSignOutOthersNote": {
+    "description": "account Devices Sign Out Others Note, English Settings v2 interface."
+  },
+  "accountDevicesActive": "Active sessions",
+  "@accountDevicesActive": {
+    "description": "account Devices Active, English Settings v2 interface."
+  },
+  "accountDevicesAutomatic": "Sign out automatically",
+  "@accountDevicesAutomatic": {
+    "description": "account Devices Automatic, English Settings v2 interface."
+  },
+  "accountDevicesInactiveFor": "If inactive for",
+  "@accountDevicesInactiveFor": {
+    "description": "account Devices Inactive For, English Settings v2 interface."
+  },
+  "accountDevicesInactiveNote": "Devices you don't use for this long are signed out on their own.",
+  "@accountDevicesInactiveNote": {
+    "description": "account Devices Inactive Note, English Settings v2 interface."
+  },
+  "accountDevicesMonths": "{count, plural, one{1 month} other{{count} months}}",
+  "@accountDevicesMonths": {
+    "description": "account Devices Months, English Settings v2 interface.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountDevicesNoOtherSessions": "No other active sessions.",
+  "@accountDevicesNoOtherSessions": {
+    "description": "account Devices No Other Sessions, English Settings v2 interface."
+  },
+  "accountDevicesSignOutTitle": "Sign out {device}?",
+  "@accountDevicesSignOutTitle": {
+    "description": "account Devices Sign Out Title, English Settings v2 interface.",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDevicesSignOutNote": "It will need your password and SMS code to sign in again.",
+  "@accountDevicesSignOutNote": {
+    "description": "account Devices Sign Out Note, English Settings v2 interface."
+  },
+  "accountDevicesPolicySave": "Save",
+  "@accountDevicesPolicySave": {
+    "description": "Explicitly save the selected server inactivity policy."
+  },
+  "accountDevicesInactivityChanged": "Available durations changed. Choose an option again.",
+  "accountDevicesInactivityUnavailable": "This setting is currently unavailable.",
+  "@accountDevicesInactivityUnavailable": {
+    "description": "The server withdrew or disabled the supported device inactivity editor."
+  },
+  "@accountDevicesInactivityChanged": {
+    "description": "The server no longer supports the draft inactivity option or editing capability."
+  },
+  "accountDevicesCancel": "Cancel",
+  "@accountDevicesCancel": {
+    "description": "account Devices Cancel, English Settings v2 interface."
+  },
+  "accountSettingsPreferences": "Preferences",
+  "@accountSettingsPreferences": {
+    "description": "Settings v2 preferences interface copy."
+  },
+  "accountSettingsPlay": "Play",
+  "@accountSettingsPlay": {
+    "description": "Settings v2 play interface copy."
+  },
+  "accountSettingsPrivacySecurity": "Privacy & security",
+  "@accountSettingsPrivacySecurity": {
+    "description": "Settings v2 privacy security interface copy."
+  },
+  "accountSettingsData": "Data",
+  "@accountSettingsData": {
+    "description": "Settings v2 data interface copy."
+  },
+  "accountSettingsAbout": "About",
+  "@accountSettingsAbout": {
+    "description": "Settings v2 about interface copy."
+  },
+  "accountSettingsSound": "Sound & haptics",
+  "accountAudioSubtitle": "Works in My Game and every game that supports it.",
+  "@accountAudioSubtitle": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioVolume": "Volume",
+  "@accountAudioVolume": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioMaster": "Master volume",
+  "@accountAudioMaster": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioMusic": "Music",
+  "@accountAudioMusic": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioEffects": "Game effects",
+  "@accountAudioEffects": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioVoice": "Voice chat",
+  "@accountAudioVoice": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioMenu": "Menu sounds",
+  "@accountAudioMenu": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioSound": "Sound",
+  "@accountAudioSound": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioBackground": "Play in background",
+  "@accountAudioBackground": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioBackgroundHint": "Keep game audio when you switch apps",
+  "@accountAudioBackgroundHint": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioSilent": "Mute when phone is silent",
+  "@accountAudioSilent": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioSpatial": "Spatial audio",
+  "@accountAudioSpatial": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioSpatialHint": "3D sound with headphones",
+  "@accountAudioSpatialHint": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioMono": "Mono audio",
+  "@accountAudioMono": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioMonoHint": "Same sound in both ears",
+  "@accountAudioMonoHint": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioOutput": "Audio output",
+  "@accountAudioOutput": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioAutomatic": "Automatic",
+  "@accountAudioAutomatic": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioVoiceHint": "Talk with your clan and friends in games",
+  "@accountAudioVoiceHint": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioPushTalk": "Push to talk",
+  "@accountAudioPushTalk": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioPushTalkHint": "Hold the mic button to talk",
+  "@accountAudioPushTalkHint": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioNoise": "Noise suppression",
+  "@accountAudioNoise": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioHaptics": "Haptics",
+  "@accountAudioHaptics": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioVibration": "Vibration",
+  "@accountAudioVibration": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioStrength": "Vibration strength",
+  "@accountAudioStrength": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioMedium": "Medium",
+  "accountAudioLow": "Low",
+  "@accountAudioLow": {
+    "description": "D-260 haptic impact choice."
+  },
+  "accountAudioHigh": "High",
+  "@accountAudioHigh": {
+    "description": "D-260 haptic impact choice."
+  },
+  "@accountAudioMedium": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioGameHaptics": "Game haptics",
+  "@accountAudioGameHaptics": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioGameHapticsHint": "Hits, wins and rewards",
+  "@accountAudioGameHapticsHint": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioKeyboard": "Keyboard haptics",
+  "@accountAudioKeyboard": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioPerGame": "Per game",
+  "@accountAudioPerGame": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioOverrides": "Game sound overrides",
+  "@accountAudioOverrides": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioOverridesHint": "Games with their own sound settings",
+  "@accountAudioOverridesHint": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "accountAudioReset": "Reset to defaults",
+  "@accountAudioReset": {
+    "description": "EN Sound and haptics Figma copy."
+  },
+  "@accountSettingsSound": {
+    "description": "Settings v2 sound interface copy."
+  },
+  "accountSettingsCustom": "Custom",
+  "@accountSettingsCustom": {
+    "description": "Settings v2 custom interface copy."
+  },
+  "accountSettingsTours": "Show page tours again",
+  "@accountSettingsTours": {
+    "description": "Settings v2 tours interface copy."
+  },
+  "accountSettingsToursNote": "Each page shows its tour once, then this turns itself off",
+  "@accountSettingsToursNote": {
+    "description": "Settings v2 tours note interface copy."
+  },
+  "accountSettingsStorage": "Data & storage",
+  "@accountSettingsStorage": {
+    "description": "Settings v2 storage interface copy."
+  },
+  "accountSettingsSupport": "Help & support",
+  "@accountSettingsSupport": {
+    "description": "Settings v2 support interface copy."
+  },
+  "accountSettingsSupportTime": "Every day, {start}–{end}",
+  "@accountSettingsSupportTime": {
+    "description": "Settings v2 support time interface copy.",
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "accountSettingsAboutMyGame": "About My Game",
+  "@accountSettingsAboutMyGame": {
+    "description": "Settings v2 about my game interface copy."
+  },
+  "accountSettingsOn": "On",
+  "@accountSettingsOn": {
+    "description": "Settings v2 on interface copy."
+  },
+  "accountSettingsOff": "Off",
+  "@accountSettingsOff": {
+    "description": "Settings v2 off interface copy."
+  },
+  "accountSettingsDeviceCount": "{count} active",
+  "@accountSettingsDeviceCount": {
+    "description": "Settings v2 device count interface copy.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "accountSettingsPassword": "Password",
+  "@accountSettingsPassword": {
+    "description": "Settings v2 password interface copy."
+  },
+  "accountSettingsProtection": "Protection",
+  "@accountSettingsProtection": {
+    "description": "Settings v2 protection interface copy."
+  },
+  "accountSettingsSessions": "Sessions",
+  "@accountSettingsSessions": {
+    "description": "Settings v2 sessions interface copy."
+  },
+  "accountSettingsDevices": "Devices",
+  "@accountSettingsDevices": {
+    "description": "Settings v2 devices interface copy."
+  },
+  "accountSettingsPasswordNote": "Forgot it? Reset it with a code sent to your email or phone.",
+  "@accountSettingsPasswordNote": {
+    "description": "Settings v2 password note interface copy."
+  },
+  "accountSettingsTwoStepNote": "An extra password on new devices",
+  "@accountSettingsTwoStepNote": {
+    "description": "Settings v2 two step note interface copy."
+  },
+  "accountSettingsSignInNote": "Tell me when someone signs in",
+  "@accountSettingsSignInNote": {
+    "description": "Settings v2 sign in note interface copy."
+  },
+  "accountSettingsDevicesNote": "See and sign out other devices",
+  "@accountSettingsDevicesNote": {
+    "description": "Settings v2 devices note interface copy."
+  },
+  "accountSettingsPasswordChanged": "Changed {date}",
+  "@accountSettingsPasswordChanged": {
+    "description": "Settings v2 password changed interface copy.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountSettingsPasswordLastChanged": "Last changed {date}",
+  "@accountSettingsPasswordLastChanged": {
+    "description": "Settings v2 password last changed interface copy.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountSettingsDeleteV2": "Delete Account",
+  "@accountSettingsDeleteV2": {
+    "description": "Settings v2 delete v2 interface copy."
+  },
+  "accountSettingsLogoutV2": "Log Out",
+  "@accountSettingsLogoutV2": {
+    "description": "Settings v2 logout v2 interface copy."
+  },
+  "accountSettingsVersion": "Version {version}",
+  "@accountSettingsVersion": {
+    "description": "Settings v2 version interface copy.",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "accountSettingsPublisher": "My Game, a service of Hamrah-e Aval (MCI)",
+  "@accountSettingsPublisher": {
+    "description": "Settings v2 publisher interface copy."
+  },
   "accountDetailLinked": "Linked accounts",
   "accountDetailLimits": "Responsible play",
   "accountDetailLegal": "Terms & privacy",
@@ -3204,9 +4405,21 @@
   "accountReferenceNoInstalled": "No installed games yet",
   "accountReferenceNoBookmarks": "Use the bookmark button on any game page to keep it here.",
   "accountReferenceGameSize": "{size} MB",
-  "@accountReferenceGameSize": {"placeholders":{"size":{"type":"String"}}},
+  "@accountReferenceGameSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
   "accountReferenceMilestone": "{count} friends join",
-  "@accountReferenceMilestone": {"placeholders":{"count":{"type":"String"}}},
+  "@accountReferenceMilestone": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "accountReferenceWalletIntro": "Your My Game balance for coins and Plus.",
   "accountReferenceTopUp": "Top up",
   "accountReferenceCardProvider": "Shaparak gateway · IPG",
@@ -3214,139 +4427,316 @@
   "accountReferenceDefault": "Default",
   "accountReferenceCoinPurchase": "Coin pack",
   "accountFlowAchievements": "Achievements",
-  "@accountFlowAchievements": {"description":"Account flow Achievements label."},
+  "@accountFlowAchievements": {
+    "description": "Account flow Achievements label."
+  },
   "accountFlowTopUpTitle": "Top up wallet",
-  "@accountFlowTopUpTitle": {"description":"Account flow TopUpTitle label."},
+  "@accountFlowTopUpTitle": {
+    "description": "Account flow TopUpTitle label."
+  },
   "accountFlowOtherDevices": "Sign out other devices",
-  "@accountFlowOtherDevices": {"description":"Account flow OtherDevices label."},
+  "@accountFlowOtherDevices": {
+    "description": "Account flow OtherDevices label."
+  },
   "accountFlowChangePassword": "Change password",
-  "@accountFlowChangePassword": {"description":"Account flow ChangePassword label."},
+  "@accountFlowChangePassword": {
+    "description": "Account flow ChangePassword label."
+  },
   "accountFlowTakeBreak": "Take a break",
-  "@accountFlowTakeBreak": {"description":"Account flow TakeBreak label."},
+  "@accountFlowTakeBreak": {
+    "description": "Account flow TakeBreak label."
+  },
   "accountFlowSupportChat": "Support chat",
-  "@accountFlowSupportChat": {"description":"Account flow SupportChat label."},
+  "@accountFlowSupportChat": {
+    "description": "Account flow SupportChat label."
+  },
   "accountFlowAddAccountTitle": "Add another account",
-  "@accountFlowAddAccountTitle": {"description":"Account flow AddAccountTitle label."},
+  "@accountFlowAddAccountTitle": {
+    "description": "Account flow AddAccountTitle label."
+  },
   "accountFlowDiscoverable": "Let friends find me by username",
-  "@accountFlowDiscoverable": {"description":"Account flow Discoverable label."},
+  "@accountFlowDiscoverable": {
+    "description": "Account flow Discoverable label."
+  },
   "accountFlowSelectionUnknown": "No preference saved",
-  "@accountFlowSelectionUnknown": {"description":"Account flow SelectionUnknown label."},
+  "@accountFlowSelectionUnknown": {
+    "description": "Account flow SelectionUnknown label."
+  },
   "accountFlowYes": "Allow",
-  "@accountFlowYes": {"description":"Account flow Yes label."},
+  "@accountFlowYes": {
+    "description": "Account flow Yes label."
+  },
   "accountFlowNo": "Don't allow",
-  "@accountFlowNo": {"description":"Account flow No label."},
+  "@accountFlowNo": {
+    "description": "Account flow No label."
+  },
   "accountFlowMemberSince": "Member since {date}",
-  "@accountFlowMemberSince": {"description":"Account flow MemberSince label.","placeholders":{"date":{"type":"String"}}},
+  "@accountFlowMemberSince": {
+    "description": "Account flow MemberSince label.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "accountFlowRecentlyPlayed": "Recently played",
-  "@accountFlowRecentlyPlayed": {"description":"Account flow RecentlyPlayed label."},
+  "@accountFlowRecentlyPlayed": {
+    "description": "Account flow RecentlyPlayed label."
+  },
   "accountFlowAchievementProgress": "Achievement progress",
-  "@accountFlowAchievementProgress": {"description":"Account flow AchievementProgress label."},
+  "@accountFlowAchievementProgress": {
+    "description": "Account flow AchievementProgress label."
+  },
   "accountFlowAchievementCount": "{earned} of {total} earned",
-  "@accountFlowAchievementCount": {"description":"Account flow AchievementCount label.","placeholders":{"earned":{"type":"String"},"total":{"type":"String"}}},
+  "@accountFlowAchievementCount": {
+    "description": "Account flow AchievementCount label.",
+    "placeholders": {
+      "earned": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
   "accountFlowEarned": "Earned",
-  "@accountFlowEarned": {"description":"Account flow Earned label."},
+  "@accountFlowEarned": {
+    "description": "Account flow Earned label."
+  },
   "accountFlowLocked": "Locked",
-  "@accountFlowLocked": {"description":"Account flow Locked label."},
+  "@accountFlowLocked": {
+    "description": "Account flow Locked label."
+  },
   "accountFlowAmount": "Amount",
-  "@accountFlowAmount": {"description":"Account flow Amount label."},
+  "@accountFlowAmount": {
+    "description": "Account flow Amount label."
+  },
   "accountFlowPaymentMethod": "Payment method",
-  "@accountFlowPaymentMethod": {"description":"Account flow PaymentMethod label."},
+  "@accountFlowPaymentMethod": {
+    "description": "Account flow PaymentMethod label."
+  },
   "accountFlowBankCard": "Bank card (IPG)",
-  "@accountFlowBankCard": {"description":"Account flow BankCard label."},
+  "@accountFlowBankCard": {
+    "description": "Account flow BankCard label."
+  },
   "accountFlowMobileBill": "Mobile bill (DCB)",
-  "@accountFlowMobileBill": {"description":"Account flow MobileBill label."},
+  "@accountFlowMobileBill": {
+    "description": "Account flow MobileBill label."
+  },
   "accountFlowDevices": "Active devices",
-  "@accountFlowDevices": {"description":"Account flow Devices label."},
+  "@accountFlowDevices": {
+    "description": "Account flow Devices label."
+  },
   "accountFlowThisDevice": "This device",
-  "@accountFlowThisDevice": {"description":"Account flow ThisDevice label."},
+  "@accountFlowThisDevice": {
+    "description": "Account flow ThisDevice label."
+  },
   "accountFlowSignInAlerts": "Sign-in alerts",
-  "@accountFlowSignInAlerts": {"description":"Account flow SignInAlerts label."},
+  "@accountFlowSignInAlerts": {
+    "description": "Account flow SignInAlerts label."
+  },
   "accountFlowTwoStep": "Two-step verification",
-  "@accountFlowTwoStep": {"description":"Account flow TwoStep label."},
+  "@accountFlowTwoStep": {
+    "description": "Account flow TwoStep label."
+  },
   "accountFlowCurrentPassword": "Current password",
-  "@accountFlowCurrentPassword": {"description":"Account flow CurrentPassword label."},
+  "@accountFlowCurrentPassword": {
+    "description": "Account flow CurrentPassword label."
+  },
   "accountFlowNewPassword": "New password",
-  "@accountFlowNewPassword": {"description":"Account flow NewPassword label."},
+  "@accountFlowNewPassword": {
+    "description": "Account flow NewPassword label."
+  },
   "accountFlowConfirmPassword": "Confirm new password",
-  "@accountFlowConfirmPassword": {"description":"Account flow ConfirmPassword label."},
+  "@accountFlowConfirmPassword": {
+    "description": "Account flow ConfirmPassword label."
+  },
   "accountFlowShowPassword": "Show password",
-  "@accountFlowShowPassword": {"description":"Account flow ShowPassword label."},
+  "@accountFlowShowPassword": {
+    "description": "Account flow ShowPassword label."
+  },
   "accountFlowHidePassword": "Hide password",
-  "@accountFlowHidePassword": {"description":"Account flow HidePassword label."},
+  "@accountFlowHidePassword": {
+    "description": "Account flow HidePassword label."
+  },
   "accountFlowPasswordMismatch": "Passwords must match and the new password must have at least 8 characters.",
-  "@accountFlowPasswordMismatch": {"description":"Account flow PasswordMismatch label."},
+  "@accountFlowPasswordMismatch": {
+    "description": "Account flow PasswordMismatch label."
+  },
   "accountFlowOtherDevicesBody": "Sign out of other devices and keep this device signed in?",
-  "@accountFlowOtherDevicesBody": {"description":"Account flow OtherDevicesBody label."},
+  "@accountFlowOtherDevicesBody": {
+    "description": "Account flow OtherDevicesBody label."
+  },
   "accountFlowConnected": "Connected",
-  "@accountFlowConnected": {"description":"Account flow Connected label."},
+  "@accountFlowConnected": {
+    "description": "Account flow Connected label."
+  },
   "accountFlowNotConnected": "Not connected",
-  "@accountFlowNotConnected": {"description":"Account flow NotConnected label."},
+  "@accountFlowNotConnected": {
+    "description": "Account flow NotConnected label."
+  },
   "accountFlowConnect": "Connect",
-  "@accountFlowConnect": {"description":"Account flow Connect label."},
+  "@accountFlowConnect": {
+    "description": "Account flow Connect label."
+  },
   "accountFlowDisconnect": "Disconnect",
-  "@accountFlowDisconnect": {"description":"Account flow Disconnect label."},
+  "@accountFlowDisconnect": {
+    "description": "Account flow Disconnect label."
+  },
   "accountFlowLinkedIntro": "Link accounts to sync game progress and access connected services.",
-  "@accountFlowLinkedIntro": {"description":"Account flow LinkedIntro label."},
+  "@accountFlowLinkedIntro": {
+    "description": "Account flow LinkedIntro label."
+  },
   "accountFlowLimitsIntro": "Set your own limits for play time and spending.",
-  "@accountFlowLimitsIntro": {"description":"Account flow LimitsIntro label."},
+  "@accountFlowLimitsIntro": {
+    "description": "Account flow LimitsIntro label."
+  },
   "accountFlowDailyTime": "Daily play time limit",
-  "@accountFlowDailyTime": {"description":"Account flow DailyTime label."},
+  "@accountFlowDailyTime": {
+    "description": "Account flow DailyTime label."
+  },
   "accountFlowSpending": "Monthly spending limit (IRR)",
-  "@accountFlowSpending": {"description":"Account flow Spending label."},
+  "@accountFlowSpending": {
+    "description": "Account flow Spending label."
+  },
   "accountFlowNone": "None",
-  "@accountFlowNone": {"description":"Account flow None label."},
+  "@accountFlowNone": {
+    "description": "Account flow None label."
+  },
   "accountFlowHours": "{count} h",
-  "@accountFlowHours": {"description":"Account flow Hours label.","placeholders":{"count":{"type":"String"}}},
+  "@accountFlowHours": {
+    "description": "Account flow Hours label.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "accountFlowDays": "{count} days",
-  "@accountFlowDays": {"description":"Account flow Days label.","placeholders":{"count":{"type":"String"}}},
+  "@accountFlowDays": {
+    "description": "Account flow Days label.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "accountFlowBreakReminders": "Break reminders · Every 45 minutes",
-  "@accountFlowBreakReminders": {"description":"Account flow BreakReminders label."},
+  "@accountFlowBreakReminders": {
+    "description": "Account flow BreakReminders label."
+  },
   "accountFlowNightMode": "Night mode · No notifications 23:00–07:00",
-  "@accountFlowNightMode": {"description":"Account flow NightMode label."},
+  "@accountFlowNightMode": {
+    "description": "Account flow NightMode label."
+  },
   "accountFlowBreakBody": "Choose how long to pause play on this account.",
-  "@accountFlowBreakBody": {"description":"Account flow BreakBody label."},
+  "@accountFlowBreakBody": {
+    "description": "Account flow BreakBody label."
+  },
   "accountFlowDeleteBody": "Delete this account and its data? This action is permanent.",
-  "@accountFlowDeleteBody": {"description":"Account flow DeleteBody label."},
+  "@accountFlowDeleteBody": {
+    "description": "Account flow DeleteBody label."
+  },
   "accountFlowSupportIntro": "How can we help? Our team answers every day, 9:00–21:00.",
-  "@accountFlowSupportIntro": {"description":"Account flow SupportIntro label."},
+  "@accountFlowSupportIntro": {
+    "description": "Account flow SupportIntro label."
+  },
   "accountFlowMessage": "Message",
-  "@accountFlowMessage": {"description":"Account flow Message label."},
+  "@accountFlowMessage": {
+    "description": "Account flow Message label."
+  },
   "accountFlowSend": "Send",
-  "@accountFlowSend": {"description":"Account flow Send label."},
+  "@accountFlowSend": {
+    "description": "Account flow Send label."
+  },
   "accountFlowUnavailable": "This action is currently unavailable.",
-  "@accountFlowUnavailable": {"description":"Account flow Unavailable label."},
+  "@accountFlowUnavailable": {
+    "description": "Account flow Unavailable label."
+  },
   "accountFlowEmpty": "There is nothing to show yet.",
-  "@accountFlowEmpty": {"description":"Account flow Empty label."},
+  "@accountFlowEmpty": {
+    "description": "Account flow Empty label."
+  },
   "accountFlowDone": "Saved",
-  "@accountFlowDone": {"description":"Account flow Done label."},
+  "@accountFlowDone": {
+    "description": "Account flow Done label."
+  },
   "accountFlowContinue": "Continue",
-  "@accountFlowContinue": {"description":"Account flow Continue label."},
+  "@accountFlowContinue": {
+    "description": "Account flow Continue label."
+  },
   "accountFlowConfirm": "Confirm",
-  "@accountFlowConfirm": {"description":"Account flow Confirm label."},
+  "@accountFlowConfirm": {
+    "description": "Account flow Confirm label."
+  },
   "accountFlowPasswordChanged": "Password updated",
-  "@accountFlowPasswordChanged": {"description":"Account flow PasswordChanged label."},
+  "@accountFlowPasswordChanged": {
+    "description": "Account flow PasswordChanged label."
+  },
   "accountFlowEditProfile": "Edit profile",
-  "@accountFlowEditProfile": {"description":"Account flow EditProfile label."},
+  "@accountFlowEditProfile": {
+    "description": "Account flow EditProfile label."
+  },
   "accountFlowEmailOrPhone": "Phone number",
-  "@accountFlowEmailOrPhone": {"description":"Account flow EmailOrPhone label."},
+  "@accountFlowEmailOrPhone": {
+    "description": "Account flow EmailOrPhone label."
+  },
   "accountFlowVerificationCode": "Verification code",
-  "@accountFlowVerificationCode": {"description":"Account flow VerificationCode label."},
+  "@accountFlowVerificationCode": {
+    "description": "Account flow VerificationCode label."
+  },
   "accountFlowGetCode": "Send verification code",
-  "@accountFlowGetCode": {"description":"Account flow GetCode label."},
+  "@accountFlowGetCode": {
+    "description": "Account flow GetCode label."
+  },
   "accountFlowSignIn": "Sign in",
-  "@accountFlowSignIn": {"description":"Account flow SignIn label."},
+  "@accountFlowSignIn": {
+    "description": "Account flow SignIn label."
+  },
   "accountFlowWalletBalance": "Balance: {amount}",
-  "@accountFlowWalletBalance": {"description":"Top-up sheet balance.","placeholders":{"amount":{"type":"String"}}},
+  "@accountFlowWalletBalance": {
+    "description": "Top-up sheet balance.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "accountFlowTopUpAmount": "Top up {amount}",
-  "@accountFlowTopUpAmount": {"description":"Top-up confirmation label.","placeholders":{"amount":{"type":"String"}}},
+  "@accountFlowTopUpAmount": {
+    "description": "Top-up confirmation label.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "accountFlowInstalledSummary": "{count} installed",
-  "@accountFlowInstalledSummary": {"description":"Profile account row summary.","placeholders":{"count":{"type":"String"}}},
+  "@accountFlowInstalledSummary": {
+    "description": "Profile account row summary.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "gamesDownloadsAutoUpdateWifi": "Auto-update on Wi-Fi",
-  "@gamesDownloadsAutoUpdateWifi": {"description":"Downloads account preference label; background execution is outside the development mock scope."},
+  "@gamesDownloadsAutoUpdateWifi": {
+    "description": "Downloads account preference label; background execution is outside the development mock scope."
+  },
   "gamesDownloadsAutoUpdateDescription": "Updates download only on Wi-Fi, so they never use your mobile data.",
-  "@gamesDownloadsAutoUpdateDescription": {"description":"Figma helper text below the Downloads Wi-Fi update preference."},
+  "@gamesDownloadsAutoUpdateDescription": {
+    "description": "Figma helper text below the Downloads Wi-Fi update preference."
+  },
   "accountFlowInviteSummary": "Get {count} coins",
-  "@accountFlowInviteSummary": {"description":"Profile account row summary.","placeholders":{"count":{"type":"String"}}},
+  "@accountFlowInviteSummary": {
+    "description": "Profile account row summary.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "missionAdLabel": "AD",
   "@missionAdLabel": {
     "description": "Mission sponsorship interface label: missionAdLabel."
@@ -3406,5 +4796,1118 @@
   "missionHubTourStep6Body": "Done, but a partner still has to check it. Once they confirm, it moves to Ready to claim.",
   "@missionHubTourStep6Body": {
     "description": "Mission Hub Tour step 6 body; read-only Figma 23115:63057."
+  },
+  "accountProfilePrivacyV2": "Profile privacy",
+  "accountProfilePrivacyDetailV2": "Who sees your points, photo and rank",
+  "accountProfileNextV2": "Next: {title}",
+  "accountProfileWalletV2": "{amount} {currency}",
+  "@accountProfilePrivacyV2": {
+    "description": "Profile Account row label, read-only Figma224471; disabled until Phase06."
+  },
+  "@accountProfilePrivacyDetailV2": {
+    "description": "Profile privacy row detail from Figma224471."
+  },
+  "@accountProfileNextV2": {
+    "description": "Profile next achievement prefix; title is backend content.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "@accountProfileWalletV2": {
+    "description": "Profile wallet amount followed by backend currency code; read-only display.",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "accountInviteSubtitleV2": "Earn points and coins for every friend who plays.",
+  "@accountInviteSubtitleV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source."
+  },
+  "accountInviteShowQrV2": "Show QR",
+  "@accountInviteShowQrV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source."
+  },
+  "accountInviteQrTitleV2": "Your invite QR",
+  "@accountInviteQrTitleV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source."
+  },
+  "accountInviteQrDescriptionV2": "Friends scan it with their phone camera to join you.",
+  "@accountInviteQrDescriptionV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source."
+  },
+  "accountInviteQrShareV2": "Share",
+  "@accountInviteQrShareV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source."
+  },
+  "accountInviteQrSaveV2": "Save image",
+  "@accountInviteQrSaveV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source."
+  },
+  "accountInviteCopyLinkV2": "Copy invite link",
+  "@accountInviteCopyLinkV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source."
+  },
+  "accountInvitePointsEarnedV2": "Points earned",
+  "@accountInvitePointsEarnedV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source."
+  },
+  "accountInviteRewardsV2": "Rewards",
+  "@accountInviteRewardsV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source."
+  },
+  "accountInvitePendingV2": "Pending",
+  "@accountInvitePendingV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source."
+  },
+  "accountInviteSeeAllV2": "See all {count} invites",
+  "@accountInviteSeeAllV2": {
+    "description": "Invite Friends or QR sheet interface copy from the EN Figma source.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "accountProfilePlayStatsV2": "Play stats",
+  "@accountProfilePlayStatsV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayWeekV2": "This week",
+  "@accountProfilePlayWeekV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayMonthV2": "This month",
+  "@accountProfilePlayMonthV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayAllV2": "All time",
+  "@accountProfilePlayAllV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayActionV2": "Action",
+  "@accountProfilePlayActionV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayPuzzleV2": "Puzzle",
+  "@accountProfilePlayPuzzleV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlaySportsV2": "Sports",
+  "@accountProfilePlaySportsV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayCasualV2": "Casual",
+  "@accountProfilePlayCasualV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayTotalV2": "total",
+  "@accountProfilePlayTotalV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayGamesV2": "Games played",
+  "@accountProfilePlayGamesV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayWinV2": "Win rate",
+  "@accountProfilePlayWinV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayStreakV2": "Best streak",
+  "@accountProfilePlayStreakV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394."
+  },
+  "accountProfilePlayTimeV2": "{hours}h {minutes}m",
+  "@accountProfilePlayTimeV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394.",
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "accountProfilePlayTotalHoursV2": "{hours}h",
+  "@accountProfilePlayTotalHoursV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394.",
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "accountProfileEditV2": "Edit Profile",
+  "@accountProfileEditV2": {
+    "description": "Source CTA casing in Profile Expand Figma 23168:224386."
+  },
+  "accountProfilePlayDaysV2": "{count, plural, one{1 day} other{{count} days}}",
+  "@accountProfilePlayDaysV2": {
+    "description": "Profile Play stats controls and measurement labels from Figma 23168:224394.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "accountEditAvatarHintV2": "Tap to change your avatar",
+  "@accountEditAvatarHintV2": {
+    "description": "Caption for the Edit Profile avatar button from Figma 23168:224768."
+  },
+  "accountPasswordEmailOption": "Email",
+  "@accountPasswordEmailOption": {
+    "description": "Email password recovery channel from Figma 23168:229653."
+  },
+  "accountPasswordCurrentNote": "Enter your current password to continue.",
+  "@accountPasswordCurrentNote": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordCurrentHint": "Enter your current password",
+  "@accountPasswordCurrentHint": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordResetTitle": "Reset your password",
+  "@accountPasswordResetTitle": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordResetNote": "Where should we send the code?",
+  "@accountPasswordResetNote": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordPhoneOption": "Phone (SMS)",
+  "@accountPasswordPhoneOption": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordSendCode": "Send Code",
+  "@accountPasswordSendCode": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordMessages": "Check Your Messages",
+  "@accountPasswordMessages": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordNoEmail": "No access to this email?",
+  "@accountPasswordNoEmail": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordNoPhone": "No access to this phone?",
+  "@accountPasswordNoPhone": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordUseEmail": "Use email",
+  "@accountPasswordUseEmail": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordUsePhone": "Use phone",
+  "@accountPasswordUsePhone": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordSubmit": "Change Password",
+  "@accountPasswordSubmit": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordChanged": "Password changed",
+  "@accountPasswordChanged": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordWrong": "That password is not correct. Try again.",
+  "@accountPasswordWrong": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordExpired": "This verification has expired. Start again.",
+  "@accountPasswordExpired": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordLocked": "Too many attempts. Wait a moment and try again.",
+  "@accountPasswordLocked": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordReused": "Choose a password you have not used here before.",
+  "@accountPasswordReused": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordRestart": "Start again",
+  "@accountPasswordRestart": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordUnavailable": "Password changes are currently unavailable.",
+  "@accountPasswordUnavailable": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordInvalid": "Check the password requirements and confirmation.",
+  "@accountPasswordInvalid": {
+    "description": "Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261."
+  },
+  "accountPasswordCodeSent": "Enter the code we sent to {destination}.",
+  "@accountPasswordCodeSent": {
+    "description": "Recovery channel destination supplied by the authenticated server.",
+    "placeholders": {
+      "destination": {
+        "type": "String"
+      }
+    }
+  },
+  "accountPasswordRuleLength": "{count}+ characters",
+  "@accountPasswordRuleLength": {
+    "description": "Supported password minimum supplied by the server.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountPasswordNewNote": "Use something you haven’t used here before.",
+  "@accountPasswordNewNote": {
+    "description": "New account password subtitle from Figma 23168:229742."
+  },
+  "accountPasswordRuleSymbol": "A symbol (#, !, @…)",
+  "@accountPasswordRuleSymbol": {
+    "description": "Password rule label from Figma 23168:229785."
+  },
+  "accountPasswordChecking": "Checking password",
+  "@accountPasswordChecking": {
+    "description": "Accessible progress for current account password verification."
+  },
+  "accountPasswordSending": "Sending code",
+  "@accountPasswordSending": {
+    "description": "Accessible progress while sending a recovery code."
+  },
+  "accountPasswordSaving": "Changing password",
+  "@accountPasswordSaving": {
+    "description": "Accessible progress while the server changes the account password."
+  },
+  "accountPasswordLoading": "Loading password options",
+  "@accountPasswordLoading": {
+    "description": "Accessible progress while retrieving available recovery contacts."
+  },
+  "accountPrivacySubtitle": "Choose what other players see.",
+  "@accountPrivacySubtitle": {
+    "description": "Privacy heading subtitle from Figma 23168:228568."
+  },
+  "accountPrivacyWhoSees": "Who can see",
+  "@accountPrivacyWhoSees": {
+    "description": "Privacy visibility group heading from Figma."
+  },
+  "accountPrivacyPhoto": "Profile photo",
+  "@accountPrivacyPhoto": {
+    "description": "Privacy photo audience row from Figma."
+  },
+  "accountPrivacyPoints": "Points & level",
+  "@accountPrivacyPoints": {
+    "description": "Privacy points audience row and source sheet title."
+  },
+  "accountPrivacyActivity": "Game activity",
+  "@accountPrivacyActivity": {
+    "description": "Privacy game activity audience row from Figma."
+  },
+  "accountPrivacyActivityHint": "What you play and your achievements",
+  "@accountPrivacyActivityHint": {
+    "description": "Privacy game activity detail from Figma."
+  },
+  "accountPrivacyOnline": "Online status",
+  "@accountPrivacyOnline": {
+    "description": "Privacy online status audience row from Figma."
+  },
+  "accountPrivacyClan": "Clan",
+  "@accountPrivacyClan": {
+    "description": "Privacy clan visibility row from Figma."
+  },
+  "accountPrivacyLeaderboards": "Leaderboards",
+  "@accountPrivacyLeaderboards": {
+    "description": "Privacy leaderboard group heading from Figma."
+  },
+  "accountPrivacyPublicBoards": "Show me on public leaderboards",
+  "@accountPrivacyPublicBoards": {
+    "description": "Privacy public leaderboard switch from Figma."
+  },
+  "accountPrivacyRealName": "Show my real name",
+  "@accountPrivacyRealName": {
+    "description": "Privacy real-name switch from Figma."
+  },
+  "accountPrivacyRealNameHint": "Others see only your username",
+  "@accountPrivacyRealNameHint": {
+    "description": "Privacy real-name Off-state detail from Figma."
+  },
+  "accountPrivacyRealNameOnHint": "Your real name is visible",
+  "@accountPrivacyRealNameOnHint": {
+    "description": "Provisional On-state explanation for the server-confirmed real-name preference under D-270."
+  },
+  "accountPrivacyClanRank": "Show my rank in clan",
+  "@accountPrivacyClanRank": {
+    "description": "Privacy clan-rank switch from Figma."
+  },
+  "accountPrivacyWhoCan": "Who can",
+  "@accountPrivacyWhoCan": {
+    "description": "Privacy interaction group heading from Figma."
+  },
+  "accountPrivacyFriendRequests": "Send me friend requests",
+  "@accountPrivacyFriendRequests": {
+    "description": "Privacy friend-request audience row from Figma."
+  },
+  "accountPrivacyChallenges": "Challenge me",
+  "@accountPrivacyChallenges": {
+    "description": "Privacy challenge audience row from Figma."
+  },
+  "accountPrivacyClanInvites": "Invite me to clans",
+  "@accountPrivacyClanInvites": {
+    "description": "Privacy clan-invite audience row from Figma."
+  },
+  "accountPrivacyNote": "Your username and avatar frame always stay visible so friends can find you.",
+  "@accountPrivacyNote": {
+    "description": "Privacy footer note from Figma."
+  },
+  "accountPrivacyEverybody": "Everybody",
+  "@accountPrivacyEverybody": {
+    "description": "Privacy Everybody audience option from Figma."
+  },
+  "accountPrivacyFriends": "Friends",
+  "@accountPrivacyFriends": {
+    "description": "Privacy Friends audience option from Figma."
+  },
+  "accountPrivacyFriendsOfFriends": "Friends of friends",
+  "@accountPrivacyFriendsOfFriends": {
+    "description": "Privacy clan-invite audience value from Figma."
+  },
+  "accountPrivacyNobody": "Nobody",
+  "@accountPrivacyNobody": {
+    "description": "Privacy Nobody audience option from Figma."
+  },
+  "accountPrivacyPointsNote": "Who can see your points, coins and level?",
+  "@accountPrivacyPointsNote": {
+    "description": "Exact Points sheet prompt from Figma 23168:228664."
+  },
+  "accountPrivacyAudienceNote": "Choose who can see this information.",
+  "@accountPrivacyAudienceNote": {
+    "description": "Provisional shared privacy audience prompt under D-270; Points uses its exact Figma prompt."
+  },
+  "accountPrivacyInteractionNote": "Choose who can interact with you.",
+  "@accountPrivacyInteractionNote": {
+    "description": "Provisional shared interaction audience prompt under D-270."
+  },
+  "accountPrivacySave": "Save",
+  "@accountPrivacySave": {
+    "description": "Privacy sheet source Save action."
+  },
+  "accountAddressDetails": "Address details",
+  "@accountAddressDetails": {
+    "description": "Settings source Address details interface copy."
+  },
+  "accountAddressDetailsNote": "We filled in what we found on the map. Add the plaque, unit and postal code.",
+  "@accountAddressDetailsNote": {
+    "description": "Settings source Address details interface copy."
+  },
+  "accountAddressMapUnavailable": "Map preview is unavailable right now.",
+  "@accountAddressMapUnavailable": {
+    "description": "Provisional unavailable map-preview copy."
+  },
+  "accountAddressEditMap": "Edit on map",
+  "@accountAddressEditMap": {
+    "description": "Settings source Address details interface copy."
+  },
+  "accountAddressTitle": "Addresses",
+  "@accountAddressTitle": {
+    "description": "Address list title from Figma 23168:227315."
+  },
+  "accountAddressSubtitle": "Where we send your physical card and prizes. The default one is picked first.",
+  "@accountAddressSubtitle": {
+    "description": "Address list subtitle from Figma."
+  },
+  "accountAddressNew": "New address",
+  "@accountAddressNew": {
+    "description": "Manual address title from Figma 23168:227388."
+  },
+  "accountAddressManualNote": "Type the address yourself. You can drop a pin later for faster delivery.",
+  "@accountAddressManualNote": {
+    "description": "Manual address subtitle from Figma."
+  },
+  "accountAddressHome": "Home",
+  "@accountAddressHome": {
+    "description": "Address category Home from Figma."
+  },
+  "accountAddressWork": "Work",
+  "@accountAddressWork": {
+    "description": "Address category Work from Figma."
+  },
+  "accountAddressOther": "Other",
+  "@accountAddressOther": {
+    "description": "Address category Other from Figma."
+  },
+  "accountAddressDefault": "Default",
+  "@accountAddressDefault": {
+    "description": "Default address badge from Figma."
+  },
+  "accountAddressField": "Address",
+  "@accountAddressField": {
+    "description": "Address input label from Figma."
+  },
+  "accountAddressHint": "Street, alley and building",
+  "@accountAddressHint": {
+    "description": "Manual address placeholder from Figma."
+  },
+  "accountAddressRequired": "(Required)",
+  "@accountAddressRequired": {
+    "description": "Required address field indicator from Figma."
+  },
+  "accountAddressPlaque": "Plaque",
+  "@accountAddressPlaque": {
+    "description": "Building plaque label from Figma."
+  },
+  "accountAddressPlaqueHint": "No.",
+  "@accountAddressPlaqueHint": {
+    "description": "Building plaque placeholder from Figma."
+  },
+  "accountAddressUnit": "Unit",
+  "@accountAddressUnit": {
+    "description": "Address unit label and placeholder from Figma."
+  },
+  "accountAddressPostal": "Postal code",
+  "@accountAddressPostal": {
+    "description": "Postal code label from Figma."
+  },
+  "accountAddressPostalHint": "10 digits",
+  "@accountAddressPostalHint": {
+    "description": "Postal code placeholder from Figma."
+  },
+  "accountAddressSetDefault": "Set as default address",
+  "@accountAddressSetDefault": {
+    "description": "Default address switch from Figma."
+  },
+  "accountAddressDefaultHint": "Used first for cards and prizes",
+  "@accountAddressDefaultHint": {
+    "description": "Default address switch detail from Figma."
+  },
+  "accountAddressSave": "Save address",
+  "@accountAddressSave": {
+    "description": "Save address source action."
+  },
+  "accountAddressAdd": "Add new address",
+  "@accountAddressAdd": {
+    "description": "Add address source action; map entry activates with the real map flow."
+  },
+  "accountAddressEdit": "Edit address",
+  "@accountAddressEdit": {
+    "description": "Accessible label for source address edit glyph."
+  },
+  "accountAddressEmpty": "No saved addresses yet.",
+  "@accountAddressEmpty": {
+    "description": "Provisional address list empty state under D-272."
+  },
+  "accountAddressInvalid": "Check the required fields and enter a 10-digit postal code.",
+  "@accountAddressInvalid": {
+    "description": "Provisional address validation message under D-272."
+  },
+  "accountAddressDetailsLine": "Plaque {plaque} · Unit {unit} · Postal code {postalCode}",
+  "@accountAddressDetailsLine": {
+    "description": "Localized address metadata structure from Figma; values come from server.",
+    "placeholders": {
+      "plaque": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      },
+      "postalCode": {
+        "type": "String"
+      }
+    }
+  },
+  "accountAddressSearch": "Search a street or place",
+  "@accountAddressSearch": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressMapAdjust": "Move the map to adjust",
+  "@accountAddressMapAdjust": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressRightPlace": "Is this the right place?",
+  "@accountAddressRightPlace": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressConfirmLocation": "Confirm location",
+  "@accountAddressConfirmLocation": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressEnterManually": "Enter address manually",
+  "@accountAddressEnterManually": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressNoMatch": "No address found for this location. Try another location or enter it manually.",
+  "@accountAddressNoMatch": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressSearchEmpty": "No matching places found.",
+  "@accountAddressSearchEmpty": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressZoomIn": "Zoom in",
+  "@accountAddressZoomIn": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressZoomOut": "Zoom out",
+  "@accountAddressZoomOut": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressMyLocation": "My location",
+  "@accountAddressMyLocation": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressLocationDenied": "Location permission was not granted. Choose a place on the map or enter the address manually.",
+  "@accountAddressLocationDenied": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressLocationDisabled": "Location services are off. Choose a place on the map or enter the address manually.",
+  "@accountAddressLocationDisabled": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "accountAddressLocationUnavailable": "Your location is unavailable. Please try again.",
+  "@accountAddressLocationUnavailable": {
+    "description": "Address map source interface or provisional unavailable state, D-277."
+  },
+  "shopDeliveryTitle": "Step 1 of 2 · Delivery",
+  "@shopDeliveryTitle": {
+    "description": "Source English Delivery218188 interface copy."
+  },
+  "shopDeliverySubtitle": "Who receives it, and where should it go?",
+  "@shopDeliverySubtitle": {
+    "description": "Source English Delivery218188 interface copy."
+  },
+  "shopDeliveryWho": "Who receives it",
+  "@shopDeliveryWho": {
+    "description": "Source English Delivery218188 interface copy."
+  },
+  "shopDeliveryMe": "Me",
+  "@shopDeliveryMe": {
+    "description": "Source English Delivery218188 interface copy."
+  },
+  "shopDeliveryOther": "Someone else",
+  "@shopDeliveryOther": {
+    "description": "Source English Delivery218188 interface copy."
+  },
+  "shopDeliveryOtherNote": "Their full name, national ID and mobile",
+  "@shopDeliveryOtherNote": {
+    "description": "Source English Delivery218188 interface copy."
+  },
+  "shopDeliveryTo": "Deliver to",
+  "@shopDeliveryTo": {
+    "description": "Source English Delivery218188 interface copy."
+  },
+  "accountAudioGamesUnavailable": "Game sound settings are unavailable right now.",
+  "@accountAudioGamesUnavailable": {
+    "description": "D-284 provisional per-game sound editor copy; server supplies game names and roster."
+  },
+  "accountAudioGamesEmpty": "No supported HTML5 games are available.",
+  "@accountAudioGamesEmpty": {
+    "description": "D-284 provisional per-game sound editor copy; server supplies game names and roster."
+  },
+  "accountAudioCustom": "Custom",
+  "@accountAudioCustom": {
+    "description": "D-284 provisional per-game sound editor copy; server supplies game names and roster."
+  },
+  "accountAudioGlobal": "Global",
+  "@accountAudioGlobal": {
+    "description": "D-284 provisional per-game sound editor copy; server supplies game names and roster."
+  },
+  "accountAudioUseGlobal": "Use global settings",
+  "@accountAudioUseGlobal": {
+    "description": "D-284 provisional per-game sound editor copy; server supplies game names and roster."
+  },
+  "accountAudioMultiplierNote": "Percentages apply to global levels. Global mute always takes priority. Music, effects and voice require game support.",
+  "@accountAudioMultiplierNote": {
+    "description": "D-284 provisional per-game sound editor copy; server supplies game names and roster."
+  },
+  "sessionLogoutRecoveryError": "Your session couldn't be prepared. Try again to continue.",
+  "sessionLogoutRecoveryLoading": "Preparing your session…",
+  "@sessionLogoutRecoveryLoading": {
+    "description": "D-311 provisional local startup recovery progress; this does not indicate that a user is authenticated."
+  },
+  "@sessionLogoutRecoveryError": {
+    "description": "D-311 provisional startup cleanup failure. Retry resumes a confirmed logout locally; it does not sign in or repeat the server logout."
+  },
+  "accountDeletionReasonTitle": "Why are you leaving?",
+  "@accountDeletionReasonTitle": {
+    "description": "Settings v2 deletion source229193 fixed interface copy."
+  },
+  "accountDeletionReasonNote": "Your answer helps us improve. It does not stop the deletion.",
+  "@accountDeletionReasonNote": {
+    "description": "Settings v2 deletion source229193 fixed interface copy."
+  },
+  "accountDeletionPickOne": "Pick one",
+  "@accountDeletionPickOne": {
+    "description": "Settings v2 deletion source229193 fixed interface copy."
+  },
+  "accountDeletionReasonUnused": "I don’t use it anymore",
+  "@accountDeletionReasonUnused": {
+    "description": "Settings v2 deletion source229193 fixed interface copy."
+  },
+  "accountDeletionReasonAnother": "I have another account",
+  "@accountDeletionReasonAnother": {
+    "description": "Settings v2 deletion source229193 fixed interface copy."
+  },
+  "accountDeletionReasonPrivacy": "Privacy concerns",
+  "@accountDeletionReasonPrivacy": {
+    "description": "Settings v2 deletion source229193 fixed interface copy."
+  },
+  "accountDeletionReasonNotifications": "Too many notifications",
+  "@accountDeletionReasonNotifications": {
+    "description": "Settings v2 deletion source229193 fixed interface copy."
+  },
+  "accountDeletionReasonRewards": "Rewards are not worth it",
+  "@accountDeletionReasonRewards": {
+    "description": "Settings v2 deletion source229193 fixed interface copy."
+  },
+  "accountDeletionReasonOther": "Something else",
+  "@accountDeletionReasonOther": {
+    "description": "Settings v2 deletion source229193 fixed interface copy."
+  },
+  "accountDeletionWithdrawNote": "You can still withdraw your Rial balance before you continue.",
+  "@accountDeletionWithdrawNote": {
+    "description": "Settings v2 deletion source229193 fixed interface copy."
+  },
+  "accountDataStorageTitle": "Data & storage",
+  "@accountDataStorageTitle": {
+    "description": "Settings Data and storage source228010 title."
+  },
+  "accountDataStorageNote": "Control downloads, data use and space on your phone.",
+  "@accountDataStorageNote": {
+    "description": "Settings Data and storage source228010 subtitle."
+  },
+  "accountStorageTitle": "Storage usage",
+  "@accountStorageTitle": {
+    "description": "Settings Storage usage source228178 title."
+  },
+  "accountStorageUsageGroup": "Usage",
+  "@accountStorageUsageGroup": {
+    "description": "Settings Data usage group title."
+  },
+  "accountStorageUsageNote": "Games, media and cache on this phone",
+  "@accountStorageUsageNote": {
+    "description": "Settings Storage usage entry detail."
+  },
+  "accountStorageDataUsage": "Data usage",
+  "@accountStorageDataUsage": {
+    "description": "Settings Data usage row."
+  },
+  "accountStorageAutomatic": "Automatic downloads",
+  "@accountStorageAutomatic": {
+    "description": "Settings Automatic downloads group."
+  },
+  "accountStorageGameWifi": "Game updates on Wi-Fi",
+  "@accountStorageGameWifi": {
+    "description": "Settings automatic game downloads Wi-Fi label."
+  },
+  "accountStorageGameWifiNote": "Updates download in the background",
+  "@accountStorageGameWifiNote": {
+    "description": "Settings automatic game downloads detail."
+  },
+  "accountStorageGameMobile": "Game updates on mobile data",
+  "@accountStorageGameMobile": {
+    "description": "Settings automatic game downloads mobile label."
+  },
+  "accountStorageMediaWifi": "Media on Wi-Fi",
+  "@accountStorageMediaWifi": {
+    "description": "Settings automatic media downloads Wi-Fi label."
+  },
+  "accountStorageMediaWifiNote": "Photos and videos up to 15 MB",
+  "@accountStorageMediaWifiNote": {
+    "description": "Fixed source228010 explanatory copy, not a runtime download-size policy."
+  },
+  "accountStorageMediaMobile": "Media on mobile data",
+  "@accountStorageMediaMobile": {
+    "description": "Settings automatic media downloads mobile label."
+  },
+  "accountStorageSaver": "Data saver",
+  "@accountStorageSaver": {
+    "description": "Settings Data saver group and row."
+  },
+  "accountStorageSaverNote": "Lower quality reels and streams on mobile data",
+  "@accountStorageSaverNote": {
+    "description": "Settings Data saver explanation."
+  },
+  "accountStorageHd": "Stream reels in HD",
+  "@accountStorageHd": {
+    "description": "Settings high-definition reels preference."
+  },
+  "accountStorageHdNote": "Only on Wi-Fi",
+  "@accountStorageHdNote": {
+    "description": "Settings high-definition reels explanation."
+  },
+  "accountStorageKeep": "Keep media cache for",
+  "@accountStorageKeep": {
+    "description": "Settings retention entry."
+  },
+  "accountStorageMaximum": "Maximum cache size",
+  "@accountStorageMaximum": {
+    "description": "Settings maximum cache entry."
+  },
+  "accountStorageSafeNote": "Clearing cache never deletes your games, progress or wallet. Everything can be downloaded again.",
+  "@accountStorageSafeNote": {
+    "description": "Settings Data and storage source228010 cache note."
+  },
+  "accountStorageGames": "Games data",
+  "@accountStorageGames": {
+    "description": "Settings Storage category label."
+  },
+  "accountStorageReels": "Reels & videos",
+  "@accountStorageReels": {
+    "description": "Settings Storage category label."
+  },
+  "accountStorageImages": "Images",
+  "@accountStorageImages": {
+    "description": "Settings Storage category label."
+  },
+  "accountStorageCache": "Cache",
+  "@accountStorageCache": {
+    "description": "Settings Storage category and group label."
+  },
+  "accountStorageOther": "Other",
+  "@accountStorageOther": {
+    "description": "Settings Storage category label."
+  },
+  "accountStorageClear": "Clear cache · {size}",
+  "@accountStorageClear": {
+    "description": "Settings source clear selected cache action; actual measured size.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "accountStorageClearNote": "Your games, progress and wallet stay in your account. Cleared media downloads again when you open it.",
+  "@accountStorageClearNote": {
+    "description": "Settings Storage source228098 protection note."
+  },
+  "accountStorageAutoRemove": "Auto-remove cached media",
+  "@accountStorageAutoRemove": {
+    "description": "Settings Storage retention group title."
+  },
+  "accountStorageDownloads": "Game downloads",
+  "@accountStorageDownloads": {
+    "description": "Settings Storage retention row."
+  },
+  "accountStorageCapacityUnknown": "Phone storage information is unavailable.",
+  "@accountStorageCapacityUnknown": {
+    "description": "D-318 provisional missing device-capacity state; no fabricated phone percentage."
+  },
+  "accountStorageIncomplete": "Some storage categories are unavailable. Measured categories can still be cleared.",
+  "@accountStorageIncomplete": {
+    "description": "D-318 provisional partial-measurement explanation."
+  },
+  "accountStorageMeasureError": "Could not measure storage. Try again.",
+  "accountStorageLoading": "Measuring storage…",
+  "@accountStorageLoading": {
+    "description": "D-318 provisional storage measurement progress copy."
+  },
+  "@accountStorageMeasureError": {
+    "description": "D-318 provisional storage measurement failure."
+  },
+  "accountStoragePartialError": "Some selected cache could not be cleared. Review the remaining size and retry.",
+  "@accountStoragePartialError": {
+    "description": "D-318 provisional actual partial cleanup failure."
+  },
+  "accountStorageClearError": "Cache could not be fully cleared. Measure storage again before retrying.",
+  "@accountStorageClearError": {
+    "description": "D-318 provisional cleanup error with unconfirmed after-size."
+  },
+  "accountStorageUnitBytes": "B",
+  "@accountStorageUnitBytes": {
+    "description": "Decimal byte-size unit."
+  },
+  "accountStorageUnitKb": "KB",
+  "@accountStorageUnitKb": {
+    "description": "Decimal kilobyte-size unit."
+  },
+  "accountStorageUnitMb": "MB",
+  "@accountStorageUnitMb": {
+    "description": "Decimal megabyte-size unit."
+  },
+  "accountStorageUnitGb": "GB",
+  "@accountStorageUnitGb": {
+    "description": "Decimal gigabyte-size unit."
+  },
+  "accountStorageUnitTb": "TB",
+  "@accountStorageUnitTb": {
+    "description": "Decimal terabyte-size unit."
+  },
+  "accountAudioGameCount": "{count} games",
+  "@accountAudioGameCount": {
+    "description": "D-284 provisional per-game sound editor copy; server supplies game names and roster.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeletionIntroTitle": "Delete your account?",
+  "@accountDeletionIntroTitle": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionIntroNote": "All points, coins and progress will be erased for good. We will send you a code to confirm it is you.",
+  "@accountDeletionIntroNote": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionConfirmTitle": "Confirm it’s you",
+  "@accountDeletionConfirmTitle": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionConfirmNote": "We will send a 6-character code. Enter it to delete your account.",
+  "@accountDeletionConfirmNote": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionSendTo": "Send the code to",
+  "@accountDeletionSendTo": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionTextMessage": "Text message",
+  "@accountDeletionTextMessage": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionSendCode": "Send code",
+  "@accountDeletionSendCode": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionCodeTitle": "Enter the code",
+  "@accountDeletionCodeTitle": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionCodeNote": "We sent it to {destination}. Entering it deletes your account.",
+  "@accountDeletionCodeNote": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.",
+    "placeholders": {
+      "destination": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeletionWrongCode": "That Code doesn’t match.",
+  "@accountDeletionWrongCode": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionDeletedTitle": "Your account is deleted",
+  "@accountDeletionDeletedTitle": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionDeletedNote": "We are sorry to see you go. You can create a new account anytime.",
+  "@accountDeletionDeletedNote": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionBackStart": "Back to start",
+  "@accountDeletionBackStart": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionUnknown": "Could not confirm the result. Retry to recover the same request.",
+  "@accountDeletionUnknown": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionCleanupFailed": "Your account was deleted. Device cleanup could not finish. Retry to continue.",
+  "@accountDeletionCleanupFailed": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionPending": "Complete or resolve pending transactions before deleting your account.",
+  "@accountDeletionPending": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionAlternatePrompt": "Prefer email?",
+  "@accountDeletionAlternatePrompt": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionUseEmail": "Send it by email",
+  "@accountDeletionUseEmail": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionUsePhone": "Send it by text message",
+  "@accountDeletionUsePhone": {
+    "description": "Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255."
+  },
+  "accountDeletionAlternatePhonePrompt": "Prefer text message?",
+  "@accountDeletionAlternatePhonePrompt": {
+    "description": "D-319 counterpart when the server sent deletion verification by email."
+  },
+  "accountDeletionLoading": "Loading deletion options",
+  "@accountDeletionLoading": {
+    "description": "D-319 accessible loading label for actual asynchronous deletion flow."
+  },
+  "accountDeletionConfirming": "Confirming deletion",
+  "@accountDeletionConfirming": {
+    "description": "D-319 accessible loading label for actual asynchronous deletion flow."
+  },
+  "accountDeletionCleaning": "Finishing device cleanup",
+  "@accountDeletionCleaning": {
+    "description": "D-319 accessible loading label for actual asynchronous deletion flow."
+  },
+  "accountIdentityTitle": "Verify your identity",
+  "@accountIdentityTitle": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityIntroNote": "Needed for physical cards and prizes. It takes about 3 minutes and you only do it once.",
+  "@accountIdentityIntroNote": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityNeeds": "What you'll need",
+  "@accountIdentityNeeds": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityRequiredDocument": "National card, birth certificate or driving licence",
+  "@accountIdentityRequiredDocument": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityRequiredLight": "A bright spot without glare",
+  "@accountIdentityRequiredLight": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityRequiredFace": "A few seconds for a selfie video",
+  "@accountIdentityRequiredFace": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityTrust": "Encrypted · used only to confirm it is you",
+  "@accountIdentityTrust": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityStart": "Start verification",
+  "@accountIdentityStart": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityDocumentTitle": "Choose your document",
+  "@accountIdentityDocumentTitle": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityDocumentNote": "Use the original. Photocopies and screenshots are not accepted.",
+  "@accountIdentityDocumentNote": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityCountry": "Issuing country",
+  "@accountIdentityCountry": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityRecommended": "Recommended",
+  "@accountIdentityRecommended": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityPreparing": "Preparing identity verification",
+  "@accountIdentityPreparing": {
+    "description": "KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional."
+  },
+  "accountIdentityFrontTitle": "Photograph the front",
+  "@accountIdentityFrontTitle": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityFrontNote": "We take the photo for you as soon as the card is sharp.",
+  "@accountIdentityFrontNote": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityFrontSurface": "Lay it flat on a dark surface",
+  "@accountIdentityFrontSurface": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityFrontGlare": "Avoid glare and shadows",
+  "@accountIdentityFrontGlare": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityFrontCorners": "Keep all four corners in view",
+  "@accountIdentityFrontCorners": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityTakePhoto": "Take photo",
+  "@accountIdentityTakePhoto": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityGallery": "Upload from gallery",
+  "@accountIdentityGallery": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityReviewTitle": "Is everything readable?",
+  "@accountIdentityReviewTitle": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityReviewNote": "Check the photo before we send it.",
+  "@accountIdentityReviewNote": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityReviewCorners": "All four corners are visible",
+  "@accountIdentityReviewCorners": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityReviewSharp": "Text and photo are sharp",
+  "@accountIdentityReviewSharp": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityReviewGlare": "No glare on the card",
+  "@accountIdentityReviewGlare": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityPhotoContinue": "Yes, continue",
+  "@accountIdentityPhotoContinue": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityRetake": "Retake",
+  "@accountIdentityRetake": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityPhotoLabel": "Captured front of your identity document",
+  "@accountIdentityPhotoLabel": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentitySelfieTitle": "Now a quick selfie video",
+  "@accountIdentitySelfieTitle": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentitySelfieNote": "Hold your phone at eye level. We will ask you to look straight ahead, then turn your head left and right.",
+  "@accountIdentitySelfieNote": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentitySelfieLight": "Face a light, not a window",
+  "@accountIdentitySelfieLight": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentitySelfieAccessories": "Take off glasses and hat",
+  "@accountIdentitySelfieAccessories": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentitySelfieDuration": "About 10 seconds",
+  "@accountIdentitySelfieDuration": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityStartSelfie": "Start selfie",
+  "@accountIdentityStartSelfie": {
+    "description": "Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content."
+  },
+  "accountIdentityFrontCameraTitle": "Front of your document",
+  "@accountIdentityFrontCameraTitle": {
+    "description": "KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result."
+  },
+  "accountIdentityBackCameraTitle": "Back of your document",
+  "@accountIdentityBackCameraTitle": {
+    "description": "KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result."
+  },
+  "accountIdentityCameraHold": "Hold still · capturing",
+  "@accountIdentityCameraHold": {
+    "description": "KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result."
+  },
+  "accountIdentityFrontCameraInstruction": "Keep the front in the frame",
+  "@accountIdentityFrontCameraInstruction": {
+    "description": "KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result."
+  },
+  "accountIdentityFrontCameraNote": "Keep all four corners visible and the text sharp",
+  "@accountIdentityFrontCameraNote": {
+    "description": "KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result."
+  },
+  "accountIdentityBackCameraInstruction": "Now turn the card over",
+  "@accountIdentityBackCameraInstruction": {
+    "description": "KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result."
+  },
+  "accountIdentityBackCameraNote": "Keep the barcode sharp and the whole card in the frame",
+  "@accountIdentityBackCameraNote": {
+    "description": "KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result."
+  },
+  "accountIdentityCameraFlash": "Toggle camera light",
+  "@accountIdentityCameraFlash": {
+    "description": "KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result."
   }
 }

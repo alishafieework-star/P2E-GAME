@@ -29,6 +29,12 @@ dependencies:
   crypto: 3.0.7
   share_plus: ^12.0.2
   file_selector: 1.1.0
+  # QR PNG fixture encoding for the development backend, not the product UI.
+  image: ^4.12.0
+  qr: ^3.0.2
+  flutter_map: 8.4.0
+  latlong2: 0.9.1
+  camera: 0.12.2
 
 dev_dependencies:
   http: ^1.6.0
@@ -40,6 +46,8 @@ dev_dependencies:
   riverpod_generator: ^4.0.9
   riverpod_lint: ^3.1.9
   build_runner: ^2.15.1
+  # Independent QR decoding in verification only; never used by product code.
+  zxing2: 0.2.4
 flutter:
   # Bundled framework font for the accepted native text-selection toolbar.
   # Product control artwork continues to use Figma SVGs through AppIcon only.
@@ -47,6 +55,7 @@ flutter:
   uses-material-design: true
   generate: true
   assets:
+    - assets/audio/
     - assets/images/shop/
     - assets/images/account_menu/
     - assets/images/missions/

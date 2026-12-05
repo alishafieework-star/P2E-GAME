@@ -1,0 +1,14 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/account_password_contract_test.dart: real authenticated cookie transport changes the sign-in password and preserves its session
+00:00 +1: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +2: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +3: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +4: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +5: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +6: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +7: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: request replay, per-channel cooldown, session binding and retirement reject stale codes
+00:00 +8: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: expired and locked challenges never revoke authentication
+00:00 +9: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: pending and unknown financial references block deletion; explicit terminal references survive in ACK
+00:00 +10: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: lost response retries exact operation using revoked credential without repeating deletion
+00:00 +11: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: malformed/unconfirmed receipts and duplicate options cannot become successful UI state
+00:00 +12: All tests passed!

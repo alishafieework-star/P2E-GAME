@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-03",
+  "decision": "D-291",
+  "nativeScenarioPassed": true,
+  "failureReason": null,
+  "locationBefore": "true",
+  "locationAfterTest": "false",
+  "locationRestored": "true",
+  "permissionsBefore": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "permissionsAfter": {
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    },
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": "USER_SENSITIVE_WHEN_DENIED|USER_SENSITIVE_WHEN_GRANTED"
+    }
+  },
+  "restorationPassed": true,
+  "permissionGrantOrPromptAction": "NONE",
+  "testProviderAdded": false,
+  "appOpsChanged": false,
+  "osLocationAcquisitionCertified": false,
+  "scope": "Actual services-off native error/Retry and manual authenticated Save/caller return",
+  "ordinaryApkVerdict": "phase07-location-off-native-verdict.json",
+  "phaseGate": "IN_PROGRESS"
+}

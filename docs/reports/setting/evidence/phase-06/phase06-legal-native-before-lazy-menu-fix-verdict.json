@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03T17:16:59.4762142Z",
+  "runId": "552cff121634485c93656da256e2bf25",
+  "device": "emulator-5554",
+  "api": "36",
+  "nativeLegalScenarioPassed": false,
+  "scenarios": 1,
+  "driver": null,
+  "hostSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "installedSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "automaticFrameworkUninstallEnabled": false,
+  "permissionMutation": false,
+  "productionLegalPolicyCertified": false,
+  "finalVisualAccepted": false,
+  "iosVerified": false,
+  "phaseGate": "IN_PROGRESS"
+}

@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-04T08:41:23.4524409Z",
+  "runId": "4f2b75fb86424040a7901673c7cbf2ab",
+  "device": "emulator-5556",
+  "api": 28,
+  "nativeExitCode": 0,
+  "nativeScenarioPassed": true,
+  "runnerPassed": true,
+  "cleanupFailure": null,
+  "nativeResult": {
+    "nativeMeVisible": true,
+    "actualFlutterMapRendered": true,
+    "serverSearchResultSelected": true,
+    "detailsSaveReadBackVerified": true,
+    "originalCallerRestored": true,
+    "accountAndSessionPreserved": true,
+    "nativePointReverseGeocoded": false,
+    "productionProviderVerified": false
+  },
+  "observer": {
+    "locationFix": "public emulator fixture; not a geocoder",
+    "pointConfirmed": true,
+    "permissionGrantCommand": "NONE",
+    "allObserved": true,
+    "samples": [
+      {
+        "coarse": true,
+        "fine": true
+      },
+      {
+        "coarse": true,
+        "fine": true
+      },
+      {
+        "coarse": true,
+        "fine": true
+      },
+      {
+        "coarse": true,
+        "fine": true
+      }
+    ],
+    "events": [
+      {
+        "bounds": "[691,986][876,1112]",
+        "action": "ALLOW",
+        "observedPackage": "com.google.android.packageinstaller",
+        "resourceId": "com.android.packageinstaller:id/permission_allow_button"
+      }
+    ],
+    "runId": "4f2b75fb86424040a7901673c7cbf2ab"
+  },
+  "before": {
+    "READ_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    }
+  },
+  "afterTest": {
+    "READ_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": true
+    },
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": true
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    }
+  },
+  "restored": {
+    "READ_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    }
+  },
+  "fixturePackageReset": true,
+  "originalApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "restoredApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "permissionGrantCommand": "NONE",
+  "systemLocationSwitchChanged": false,
+  "productionProviderVerified": false,
+  "iosVerified": false,
+  "finalVisualAccepted": false,
+  "phaseStatus": "IN_PROGRESS"
+}

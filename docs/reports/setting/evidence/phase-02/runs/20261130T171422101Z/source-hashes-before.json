@@ -1,0 +1,2494 @@
+[
+  {
+    "sha256": "7047519E8463CC26ED63D07E802B3379F241355A60868672DE07B3EE5E255296",
+    "path": "apps/design_system_viewer/lib\\viewer_theme.dart"
+  },
+  {
+    "sha256": "2A33F84AC5FCE83B8A735B666871CD7391CC01C973872D2BB2100B60D0CE4839",
+    "path": "apps/design_system_viewer/lib\\viewer_style.dart"
+  },
+  {
+    "sha256": "ED86365F6D60A51D73292558D708C3FEE56C94557F5D2DAFB6408A2E65ACBAFF",
+    "path": "apps/design_system_viewer/lib\\viewer_shell.dart"
+  },
+  {
+    "sha256": "A8FC416E16BEBA205C2804113F73CFDC1C6315AB8BEAA856B11CC8A74E960DB7",
+    "path": "apps/design_system_viewer/lib\\viewer_fonts.dart"
+  },
+  {
+    "sha256": "2A317DCB0D364AEF240CC6DFE9A0E824C12D3B37312AEE5488C0D50F479E65C5",
+    "path": "apps/design_system_viewer/lib\\verification\\measurement.dart"
+  },
+  {
+    "sha256": "18402DBEA4F5988158BF9F5B77A2962AFB5D7C1DD548AE338E6130BA221B08E8",
+    "path": "apps/design_system_viewer/lib\\verification\\generated\\text_only_examples.g.dart"
+  },
+  {
+    "sha256": "C67E7139AFBE4FABD764C9C10D0B7177A337FF8B5CC1D58D9B3D6E939664B307",
+    "path": "apps/design_system_viewer/lib\\specs\\generated\\app_button.spec.json"
+  },
+  {
+    "sha256": "8D431A89A72F14CA1872DEF6CA41628B741286D0D63A320558904014E92A647E",
+    "path": "apps/design_system_viewer/lib\\badges\\badge_browser.dart"
+  },
+  {
+    "sha256": "D4FE6723C79DDAA447CA1A47370B2B81CB19767260EF530E324CC0BF90304F0F",
+    "path": "apps/design_system_viewer/lib\\main.dart"
+  },
+  {
+    "sha256": "FF98B27E94A7A4DB944F37B29481D630D9CFD115AB9BC24C17B17E7ED89DC8A6",
+    "path": "apps/design_system_viewer/lib\\icons\\icon_browser.dart"
+  },
+  {
+    "sha256": "599EEF0596D9FFC0C9967CBE1B7CA4D0C77B11C78C59F71D545E125DE74A33B4",
+    "path": "apps/design_system_viewer/lib\\board\\button_board.dart"
+  },
+  {
+    "sha256": "F3C845C2BC84F8923D6749E234D3DE5EC142439426FF9D8A99E8F0D103CB5030",
+    "path": "apps/design_system_viewer/lib\\board\\button_sample.dart"
+  },
+  {
+    "sha256": "ECE9ACEBF97BCC19FF52B90D95AC8EBE45D3FF6A8823A05BE61E36D5BFCE735E",
+    "path": "apps/design_system_viewer/lib\\board\\preview_settings.dart"
+  },
+  {
+    "sha256": "98C1621D2E72FA8A4057911625842568DA0761A85E19F001815F4D0E477A9F74",
+    "path": "apps/design_system_viewer/lib\\fields\\field_browser.dart"
+  },
+  {
+    "sha256": "FEE85B190DCC00617EC5725457225F5A57883785731CD2323ACAA460108514F2",
+    "path": "apps/design_system_viewer/lib\\navigation\\navigation_browser.dart"
+  },
+  {
+    "sha256": "E81C53BC7785FCA441FC7E12461F77761F0F0773248BDA81BB1F83B416B9B06E",
+    "path": "apps/design_system_viewer/lib\\app_bars\\app_bar_browser.dart"
+  },
+  {
+    "sha256": "6E79CF2F5EA473FC9C3A383CB7B3BBEA6A86722B2BAC7321FD9DF13389D1067C",
+    "path": "apps/design_system_viewer/lib\\catalog\\button_catalog.dart"
+  },
+  {
+    "sha256": "912B2AFBDA98B7E6998BD93D869C3C8D3D2835D76117DB1E7FFBBD70BE6D48E3",
+    "path": "packages/design_system/lib\\testing.dart"
+  },
+  {
+    "sha256": "8D47AF05D5004E480F6DDD7A7AFDBCC70F1E80629D6CCFC2C3DD2782B26F2C91",
+    "path": "apps/design_system_viewer/lib\\components\\tabs_gallery.dart"
+  },
+  {
+    "sha256": "2980D945357C77DC42A8B2DE1C1F9633B57C85C3147B98854016FCF3A87D0DC0",
+    "path": "apps/design_system_viewer/lib\\components\\progress_gallery.dart"
+  },
+  {
+    "sha256": "7BCFD1B2887E1FC05344144472AC204FD34588E72F4213F233B8E86E211806C3",
+    "path": "apps/design_system_viewer/lib\\components\\page_scaffold_gallery.dart"
+  },
+  {
+    "sha256": "40CA00BCFCBB29A9368430BAB81EBECB4D63B5EBE9BA361DF0E70E717A04DCB1",
+    "path": "apps/design_system_viewer/lib\\components\\mission_overlay_gallery.dart"
+  },
+  {
+    "sha256": "19ADE2F12535AE9E89FC2659C4B81F65F19FA98606868D643B4555A58F549715",
+    "path": "apps/design_system_viewer/lib\\components\\key_value_gallery.dart"
+  },
+  {
+    "sha256": "6526C598C5C9CF627B12F9406E03CD90755F351CDBE62C47F4D5CD805E7FE750",
+    "path": "apps/design_system_viewer/lib\\components\\games_gallery.dart"
+  },
+  {
+    "sha256": "5631CE8A1D1006EC265861274CDB44503CABFDB4B45C1CD0079C01390234017B",
+    "path": "apps/design_system_viewer/lib\\components\\components_browser.dart"
+  },
+  {
+    "sha256": "81472D0485C1D078F8B419D9A7B786424DC4B0C5613B9276A25EB763FAC0E577",
+    "path": "apps/design_system_viewer/lib\\components\\collections_gallery.dart"
+  },
+  {
+    "sha256": "53955A44CC871BEC3B34B778B932BF5D25C6028A44CD3F45F10A3FA9461682C1",
+    "path": "apps/design_system_viewer/lib\\components\\chips_gallery.dart"
+  },
+  {
+    "sha256": "F7EEB59C45CCF4301E888BA464E94908777343C17CD4BEF518D2A8B2DA83DB41",
+    "path": "apps/design_system_viewer/lib\\components\\action_bar_gallery.dart"
+  },
+  {
+    "sha256": "30B944546B4DB6D6A5A39E77736C51F2639ABECF2E4C269BA09B53C0359068E2",
+    "path": "packages/design_system/lib\\design_system.dart"
+  },
+  {
+    "sha256": "9AFF0F84D0C4346971DE32D1FF41F1F2E6C0CA9B6EEA442EAA580AD9FC56B50B",
+    "path": "packages/design_system/lib\\inspection.dart"
+  },
+  {
+    "sha256": "24D4102AA9CD45DF3F530818F59A322988C98766AD9CBBFAC58E0E946B12526A",
+    "path": "apps/design_system_viewer/lib\\inspection\\viewer_selection_frame.dart"
+  },
+  {
+    "sha256": "7246DF853D4B85690C3D3DD617A6F7223137A646C8E9221811A4B633BD2D98C0",
+    "path": "apps/design_system_viewer/lib\\inspection\\inspection_record.dart"
+  },
+  {
+    "sha256": "BBF4D681DE6576FDF515EB54B8E9F8DEFC08CF32790945834E1E32AC8A067971",
+    "path": "apps/design_system_viewer/lib\\inspection\\component_inspector.dart"
+  },
+  {
+    "sha256": "7DEB90B17EE791F1A537956C2C0041A20A214CC5E27479ADDC40CDD90F8B4A24",
+    "path": "l10n\\app_fa.arb"
+  },
+  {
+    "sha256": "DFC3B217ECDBFB39FEF98CD5F7A53756AA8911C51AC29276176C3F1616F725D3",
+    "path": "l10n\\app_en.arb"
+  },
+  {
+    "sha256": "967A3218FE3B5733B761E0302870E91C56D9CFA1EE62D6711854638C369144E9",
+    "path": "apps/design_system_viewer/lib\\catalog\\generated\\button_reference_labels.g.dart"
+  },
+  {
+    "sha256": "99D71DA8B6E1A40C9E1D8909B64AFA53597B7C55D2CC793D649453C5C85685FC",
+    "path": "apps/design_system_viewer/lib\\l10n\\generated\\viewer_localizations_fa.dart"
+  },
+  {
+    "sha256": "21B5C23F3A525C3F6747E4AD28D9938FD6FFB889927DEBFA5639F2B8FCFBBF0B",
+    "path": "apps/design_system_viewer/lib\\l10n\\generated\\viewer_localizations_en.dart"
+  },
+  {
+    "sha256": "3FAE9BD477F38DF8DA1A68F8332A8E40A90FF2C664267BA524DD38610EEBB8B9",
+    "path": "apps/design_system_viewer/lib\\l10n\\generated\\viewer_localizations.dart"
+  },
+  {
+    "sha256": "B34C7522E677115B30FB5E1CCA8B9D9C1B2E79F5FD61F5ADA3B91A1A6B2B5071",
+    "path": "packages/design_system/lib\\src\\adaptive\\size_class.dart"
+  },
+  {
+    "sha256": "82A69A6B65B1FD3970FA3C11770424D1E77EAAC858A3EB979952DB3CC53C07E0",
+    "path": "packages/design_system/lib\\src\\adaptive\\page_scaffold.dart"
+  },
+  {
+    "sha256": "B1FFE0B05C71AE011D8D3767FA622A7850AC9CDE0374999E5739FDE3FA60FDA9",
+    "path": "packages/design_system/lib\\src\\adaptive\\page_motion.dart"
+  },
+  {
+    "sha256": "51BC10C33BBF4A3EBD4AD6BE2987727E09168C948DC888A3A341A4B454E9B051",
+    "path": "lib\\shared\\widgets\\section_error.dart"
+  },
+  {
+    "sha256": "CCD5B518400261E4D425EFA2D971704508300269DAA136C4D6F1A4FB49B50210",
+    "path": "lib\\shared\\widgets\\scroll_debug_post_stub.dart"
+  },
+  {
+    "sha256": "810F0912EF53C1B3BA6C81B997F51EBEFB3DD27F35754C7AC626028256C0F526",
+    "path": "lib\\shared\\widgets\\scroll_debug_post_io.dart"
+  },
+  {
+    "sha256": "434F9321D96CEDDF7642564084417A64675217767550EAC647A24753CAAC24D0",
+    "path": "lib\\shared\\widgets\\scroll_debug_log.dart"
+  },
+  {
+    "sha256": "A5DC8E1CA8A34D619C0AA9F9E6BABABB7E37FE3EAAA1F8A1166A7507D9200EA5",
+    "path": "lib\\shared\\widgets\\reward_pill.dart"
+  },
+  {
+    "sha256": "3D5CF979154A2D129EFB1757B7EB234E44597C6F5D28DC22AD03520259B501F3",
+    "path": "lib\\shared\\widgets\\reward_badge.dart"
+  },
+  {
+    "sha256": "DF1CC8A92C9ADCD4BD6FD8B9F4DCC50564EF2B2F90F9D3948A1A2DF14B9ACF72",
+    "path": "lib\\shared\\widgets\\rating_badge.dart"
+  },
+  {
+    "sha256": "A0EABD62362F9FECC4B68D7F9F931A488CBCFA9D3BFF84BB0A7C0B08219EF8B4",
+    "path": "lib\\shared\\widgets\\player_page_frame.dart"
+  },
+  {
+    "sha256": "4EE968D1B2B36C1D3A6624CD785B2ED088CA7E1CB0F9F5FBAD85403A08FD013F",
+    "path": "lib\\shared\\widgets\\player_header_artwork.dart"
+  },
+  {
+    "sha256": "3097603E1DAA505FF9CDB9C7EF509935EF0733FE62115724FEE1CD44CB845179",
+    "path": "lib\\shared\\widgets\\player_avatar.dart"
+  },
+  {
+    "sha256": "C8029915E8B09407553628EFE8B74F3DFC495BDC818BE4990CDC9CAD67D927E9",
+    "path": "packages/design_system/lib\\src\\components\\chips\\app_filter_chip.dart"
+  },
+  {
+    "sha256": "9EA1CCFA4A1A9BC8BFBB5E7E4AF21A889B65D2C2B9FA2EBA01F1B8BA1C48665B",
+    "path": "packages/design_system/lib\\src\\tokens\\specs\\generated\\auth_entry_spec.g.dart"
+  },
+  {
+    "sha256": "0361A6693EF32D3EC25536937F3B1599ACFB1EF3D34B838B45EF262651348AA7",
+    "path": "packages/design_system/lib\\src\\components\\tabs\\app_segmented_tabs.dart"
+  },
+  {
+    "sha256": "4D17D2C769154AA50811D4A5C426C8ADFB0C7301B7D09EF38894DD4A44E5FE3F",
+    "path": "packages/design_system/lib\\src\\tokens\\specs\\generated\\app_button_spec.g.dart"
+  },
+  {
+    "sha256": "1124C77DDB48FAE85F8ADB6267C4D8B5B2410F1807D5C4A9C1E0FF3F3D306280",
+    "path": "packages/design_system/lib\\src\\tokens\\specs\\button_spec.dart"
+  },
+  {
+    "sha256": "9246267DDDCEEAE9E4B0649227312791633C841183411F629E6C140A2CA75017",
+    "path": "packages/design_system/lib\\src\\tokens\\navigation_spec.dart"
+  },
+  {
+    "sha256": "18AC37F0D8EF96512996BAA7FCA34E4BFA0DE52ECA6193CA3290CC681E93FB6A",
+    "path": "lib\\shared\\widgets\\parallax\\parallax_layer.dart"
+  },
+  {
+    "sha256": "54278AA6CC955B2ED065F825F417CA6A94BB837634E8FE5F3AD2B8B698A93232",
+    "path": "lib\\shared\\widgets\\parallax\\app_parallax_canvas.dart"
+  },
+  {
+    "sha256": "D122AE867EBB558C676D86BCE4F8BB3E172FD7EC7CBCF359BA3B77BB3882F7B7",
+    "path": "lib\\shared\\widgets\\mission_reward_feedback.dart"
+  },
+  {
+    "sha256": "F6630BAC340AB981B3C0E5C03BE29B38BBF24E599AAE2469FF79B5B252768CB9",
+    "path": "lib\\shared\\widgets\\mission_confetti.dart"
+  },
+  {
+    "sha256": "07BA835E33979A82DFB8F9449802740272ACCA65358F6FFCBEFE94AA9BF83F1D",
+    "path": "lib\\shared\\widgets\\leaderboard_board.dart"
+  },
+  {
+    "sha256": "6CF04E2E49F293F103AA39279E75C96C53DCC16468A953C9C0C8B0FF2BA530C8",
+    "path": "lib\\shared\\widgets\\journey_confetti.dart"
+  },
+  {
+    "sha256": "00395B95936FC031BAD6C10F7E8D09BA7E2C71CFA8EF92CE519ED4C090CBB0BC",
+    "path": "lib\\shared\\widgets\\game_info_row.dart"
+  },
+  {
+    "sha256": "47543A2358FAF07C5532CD5FBDCBB84F87FFF112822BF1BD474334301BD2F228",
+    "path": "lib\\shared\\widgets\\event_offer_card.dart"
+  },
+  {
+    "sha256": "E551098BFC349E2A222BF30EACC61753014B0CDD6BF001A6336A6477FAAE5D4B",
+    "path": "lib\\shared\\widgets\\cover_image.dart"
+  },
+  {
+    "sha256": "0EB68373553DDEE9A3E5CDDC46B56EBE09C0F3BB4ED4703849A04407C821F6E9",
+    "path": "lib\\shared\\widgets\\confirmation_toast.dart"
+  },
+  {
+    "sha256": "2298E00FD080D7A81913959682AF39B076969E55580780BA1EFB8D3136846195",
+    "path": "lib\\shared\\widgets\\complete_tap_envelope.dart"
+  },
+  {
+    "sha256": "982C02709004B8D1C7483D0EE845221FD14DEC70DC9F651F3CEBFB7394A79B4C",
+    "path": "lib\\shared\\widgets\\collection_section.dart"
+  },
+  {
+    "sha256": "30E96E63B82A46D4D68DD8503B48767242CDBEE82D7B681D9AC62569EF3F255B",
+    "path": "lib\\shared\\widgets\\cash_currency_glyph.dart"
+  },
+  {
+    "sha256": "6AA227F0EBD4AC3C311F291D395A3EA599E7D6565374A91B4BF951F54B8D958A",
+    "path": "lib\\shared\\widgets\\auth_intro.dart"
+  },
+  {
+    "sha256": "F278A8F3C750581DD0CD673A1CBDC308E873AF0E6C8153AA60FAF5A276BE2E0A",
+    "path": "lib\\shared\\widgets\\ad_explanation_content.dart"
+  },
+  {
+    "sha256": "EF8A57FCD0FDA1456D9F44CC29E5A189A30C184C699AF30FEC6353786EA77C93",
+    "path": "packages/design_system/lib\\src\\components\\buttons\\app_button.dart"
+  },
+  {
+    "sha256": "1B6568B53249732DFC0DCC5A49E2A6722BE2F47A950C2E5EB162B77CF4D08E31",
+    "path": "packages/design_system/lib\\src\\components\\sheets\\app_sheet.dart"
+  },
+  {
+    "sha256": "0113CBFB1CF51A1BF7CBB3F833841752638A116576831BBB4B51F88E2801D6F2",
+    "path": "packages/design_system/lib\\src\\components\\sheets\\app_filter_sheet.dart"
+  },
+  {
+    "sha256": "E4112ACB398AAF9842121A84704C5F580F5EE99D3F9AC6D6170AB52BB482757D",
+    "path": "packages/design_system/lib\\src\\components\\sheets\\app_dialog.dart"
+  },
+  {
+    "sha256": "8E237123B9AB5343CC5E08C64213915CF5227116184CA1FECB6AE1AE2D4A01E9",
+    "path": "lib\\shared\\tour\\tour_target.dart"
+  },
+  {
+    "sha256": "CF47E9F18DDA115B3B221353160A507962D0CDCA5DCE2F6F58AE8D60ADEC3267",
+    "path": "lib\\shared\\tour\\tour_layout_scope.dart"
+  },
+  {
+    "sha256": "A68EB82F390ACD63AB657F596E8F15DDADE9E92681F391BE2BFAC0EE07378A11",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\skin_roles.g.dart"
+  },
+  {
+    "sha256": "99AFA76A20BA0078874ADA988FC9F71311F4B3366A756B584E20DCF115438664",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\shop_components_tokens.g.dart"
+  },
+  {
+    "sha256": "CB9B57E18E21C9BF1B44C11C7E98FF0C6B0545575EC172D31167B746A5E213CF",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\settings_menu_item.g.dart"
+  },
+  {
+    "sha256": "D7A54339B4EC13E156496D80AD9D48E28D3B126765F63836A990438D15C1DFC4",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\settings_account_instances.g.dart"
+  },
+  {
+    "sha256": "53725766B1FF6D492F7CC3C8917D4E3C1940D9A880DE109D7F44EFA7C2FEC817",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\settings_account_artwork.g.dart"
+  },
+  {
+    "sha256": "DA4FEE8CA7B8462178F7672D7A85378E43B82EC39B06251C5DB02FA00D87B093",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\readiness_tokens.g.dart"
+  },
+  {
+    "sha256": "3A900E65B38C959B5BE6B7B94E2D85C9EF779F666CCDC4ECF6A417876BEEE9E2",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\product_skin.g.dart"
+  },
+  {
+    "sha256": "7E95448EC02D5DC219391810DF4F4EE51E92C036F491FAD1CD49BC27A6ED4CC2",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\player_profile.g.dart"
+  },
+  {
+    "sha256": "1FCEC87998D7C33E13C5B522914A4DB0CDC45D3812C15F70739BE86481FC7B3A",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\navigation_data.g.dart"
+  },
+  {
+    "sha256": "6B6796EC7598A1FC1B0C2B33859ED19620804BA91B29882E28A9B4DBF3970E37",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\mission_tours.g.dart"
+  },
+  {
+    "sha256": "6BFDAB79ACE66E89C8D22032927703B61435DE0D6C1974300713C1DDC749AA52",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\mission_motion.g.dart"
+  },
+  {
+    "sha256": "D0CBA628ABE1FFABF7767FAF0D4820D94016CBEF81E33418BEAB127B6FB9EE02",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\mission_components.g.dart"
+  },
+  {
+    "sha256": "BDD2C1098436ECB68F4847F515411E709877CB8F6E3EBE19AD5A76E35F8429D4",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\html_journey_tokens.g.dart"
+  },
+  {
+    "sha256": "E4FF2D3B2CA633F87DCEF6A98CDE246C170DDA2571D9F83718106BB7D518E2FB",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\home_tokens.g.dart"
+  },
+  {
+    "sha256": "17369FC4985E95509CE23CE367C4176F41EB66303E827E0B01A91F75D9269CC9",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\game_details_tokens.g.dart"
+  },
+  {
+    "sha256": "1E5541E4457CE8181874453388648F7D7613EC86ECF1CBF931007D97523F4BC5",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\games_tour_motion.g.dart"
+  },
+  {
+    "sha256": "8F866536B8D78C6269873482E621F94EA751624C62A0A0DD5A863AD43FF4BA08",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\games_components.g.dart"
+  },
+  {
+    "sha256": "01AA56C5A1D78B5B55EF37CA6780DDB8EA9AB678316D9BDFE6606A08B2FDEBD0",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\field_data.g.dart"
+  },
+  {
+    "sha256": "831E05E1E29CCDD0C4B123BCC322158BDB72BF5B58AF55F2DF83880057814E5B",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\collection_tokens.g.dart"
+  },
+  {
+    "sha256": "49AA6E25F798039A6995ABB848CB03451F2B6F01110F95F0721053A569947406",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\button_tokens.g.dart"
+  },
+  {
+    "sha256": "36C7D7F7EFA0214E3F3BC0CDA2BBB777D13BC88E3F3879DF1A195A07746F9997",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\button_motion.g.dart"
+  },
+  {
+    "sha256": "D65949CE8DAAF58E3E432C3BAF49002A8D049A8C24CA77EE4A2A0D5E963D4E97",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\badge_data.g.dart"
+  },
+  {
+    "sha256": "D38DB60C313CE1639813EEC69A3F67727BF29E62405AA3111C6C8F64FEBFF7F0",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\auth_entry_tokens.g.dart"
+  },
+  {
+    "sha256": "A5042DB72F486FB823A6F23B81C28E769E83AC13BC7380680731A8934E2A8894",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\app_bar_data.g.dart"
+  },
+  {
+    "sha256": "E0EBE1FD6525300A71C1A0B465B2157DFA0309D941FBB92C2345C1580D84C919",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\adaptive_tokens.g.dart"
+  },
+  {
+    "sha256": "554B67066152C71761DABE03DAFF7EA68D609AF5326E9C8F8711E2D4CD3A0EF5",
+    "path": "packages/design_system/lib\\src\\tokens\\generated\\account_menu.g.dart"
+  },
+  {
+    "sha256": "83CF02E3D99585DD084D41E3A583EA363C17115413D8CC914F320AE7CFCFAA27",
+    "path": "packages/design_system/lib\\src\\tokens\\field_spec.dart"
+  },
+  {
+    "sha256": "D080490262445EEC04E4374ECE9C53F56D78EAAFA8CE27859CAC94C81FDF7E22",
+    "path": "packages/design_system/lib\\src\\tokens\\button_token_types.dart"
+  },
+  {
+    "sha256": "43F3D4E34A5229907733760F67B7372F8021888C312842A8C5BEB824D9D89A30",
+    "path": "packages/design_system/lib\\src\\tokens\\button_motion.dart"
+  },
+  {
+    "sha256": "B79699872CA760C55EE3740F418449F151F68B08C0BCBD102022937D49F6D69A",
+    "path": "packages/design_system/lib\\src\\tokens\\badge_spec.dart"
+  },
+  {
+    "sha256": "EE0B6EFC478DA2DBE4071D3CB3035401EEA12AF5A159BC4AC1C87D02BB4057D6",
+    "path": "packages/design_system/lib\\src\\tokens\\app_bar_spec.dart"
+  },
+  {
+    "sha256": "CFC8269796BBBD14B7C2A806C210D7C592406B25FC528FE11B9054507F12A4DE",
+    "path": "packages/design_system/lib\\src\\components\\badges\\app_status_chip.dart"
+  },
+  {
+    "sha256": "7E01C209BE97C20B14F40E737862CB6C296EDB5B33FD8E1F5466C730A7B38555",
+    "path": "packages/design_system/lib\\src\\components\\badges\\app_badge.dart"
+  },
+  {
+    "sha256": "EF98008A779AE0E4A5034607DC51FDE102D8F47B343E1763CA1CE85E2B41905E",
+    "path": "packages/design_system/lib\\src\\components\\progress\\app_progress_bar.dart"
+  },
+  {
+    "sha256": "57AF7CD3FEEF2BD17E3090F467937F4FCB053180193D5CE51B017998EECE3393",
+    "path": "lib\\shared\\session\\session_scope.dart"
+  },
+  {
+    "sha256": "7FFF093CA70E6BC1EFC25A0A9DCFC5D501200AE788145F286984A7192017FC94",
+    "path": "lib\\shared\\session\\session.g.dart"
+  },
+  {
+    "sha256": "1D7D1FFD3374CD1F2C664FECF6499741B15BFCA9C83DB749073740AA55DF0AD9",
+    "path": "lib\\shared\\session\\session.dart"
+  },
+  {
+    "sha256": "008CFE00A3BC07497AC514F67D6D4889619968C5EF520D9E3A7E9FE1E1EEE2EF",
+    "path": "lib\\shared\\profile\\profile.g.dart"
+  },
+  {
+    "sha256": "64AA418FFB550A6939CBC3C8A925971E31B66EEFD67D88B2FE166367350E4421",
+    "path": "lib\\shared\\profile\\profile.dart"
+  },
+  {
+    "sha256": "7E8DF1B17B3F939EDDEB179AA7F4C396B047879A8F3EE54ECC780B06E285A405",
+    "path": "lib\\shared\\profile\\fake_profile.dart"
+  },
+  {
+    "sha256": "FA74BC0913005814F47FBF96444A668F296F37A286C1ECAF0E18FC8037E10746",
+    "path": "packages/design_system/lib\\src\\theme\\themed_role.dart"
+  },
+  {
+    "sha256": "10174260009B1B8BA3915995E36F0BD6AAFF3D745622E582461A863770A932F3",
+    "path": "packages/design_system/lib\\src\\theme\\skin_theme.dart"
+  },
+  {
+    "sha256": "EE29FB5553E4A2CC333161F4C940B4976B692AD0576FEB90D6C93CC4553F84D9",
+    "path": "packages/design_system/lib\\src\\theme\\button_theme_tokens.dart"
+  },
+  {
+    "sha256": "C4CD57C27FB8725338620654BD83E1813E78B3B7DB7A8210E2C51D0F663C7FD9",
+    "path": "packages/design_system/lib\\src\\theme\\bundled_typography.dart"
+  },
+  {
+    "sha256": "B8A0CAAF13BB8A127112E8390023F32958DB6BA2BC0BFBE7070970CEC6B7F4D5",
+    "path": "packages/design_system/lib\\src\\theme\\app_theme_factory.dart"
+  },
+  {
+    "sha256": "ECF68A8D1D08824CF88FB18E1878AB53AEFEED36B86DFD9DE25FC35A4DCB8294",
+    "path": "packages/design_system/lib\\src\\components\\app_bars\\app_bar_scaffold_adapter.dart"
+  },
+  {
+    "sha256": "58C23A33A03B14D074AFF717D186F597BD85E51BEE9AF6EC0BEF3DE57355AA56",
+    "path": "packages/design_system/lib\\src\\components\\app_bars\\app_bar_layout.dart"
+  },
+  {
+    "sha256": "381E0DF347C4F950C212364805EAD6593B8DE28830AC9C31ED590F0E8520B2B9",
+    "path": "packages/design_system/lib\\src\\components\\app_bars\\app_bar_content.dart"
+  },
+  {
+    "sha256": "43058BE25328071F7722F9DDEFB0DA9674B5087DED02F3CCACDB67B556962EB1",
+    "path": "packages/design_system/lib\\src\\components\\app_bars\\app_bar_configuration.dart"
+  },
+  {
+    "sha256": "63E892374547B91B525CA7C289D0E28E8C7EDA360C940564BA97D2D602F3D6AF",
+    "path": "packages/design_system/lib\\src\\components\\navigation\\navigation_layout.dart"
+  },
+  {
+    "sha256": "3594DDD97141ACEE2C3902E0C1B008F520016B63B56845B6602D1D1B419F0E7F",
+    "path": "packages/design_system/lib\\src\\components\\navigation\\navigation_item.dart"
+  },
+  {
+    "sha256": "74DD3C4BCE4CD583537575EC0EF9197D8C4E5F48781A3DB86422C25B61438E01",
+    "path": "packages/design_system/lib\\src\\components\\navigation\\navigation_destination.dart"
+  },
+  {
+    "sha256": "8AE6CC9CC15D0EDF0DE2C8184209FD3FA026C1380CC93A990BF46312B3552F8D",
+    "path": "packages/design_system/lib\\src\\components\\navigation\\app_sticky_action_bar.dart"
+  },
+  {
+    "sha256": "E843EEA46C55D8A2F9C8367659DC0EB28320FC8312C5CFB436355A3433A49423",
+    "path": "packages/design_system/lib\\src\\components\\navigation\\app_navigation_bar.dart"
+  },
+  {
+    "sha256": "A87C62A8C893FB3ADC16227A565F9723D447EF79F80FA68F4F9ADF8A15E9B0C7",
+    "path": "lib\\shared\\preferences\\device_preferences.dart"
+  },
+  {
+    "sha256": "E341301813DDA79A6D5A06172AF4BD1BD09A9E91F57F7F45BA356B675D8ED2F0",
+    "path": "packages/design_system/lib\\src\\components\\collections\\app_shelf.dart"
+  },
+  {
+    "sha256": "922C859D48EE4A9B58479D997B1C9C5616B21FC9F8959AA79D14B5981F3525F1",
+    "path": "packages/design_system/lib\\src\\components\\collections\\app_section_header.dart"
+  },
+  {
+    "sha256": "BA7C280970048508C1DD5FDC623DAA845E29AF62572F7B4205E33882677F1CDC",
+    "path": "packages/design_system/lib\\src\\components\\collections\\app_page_indicator.dart"
+  },
+  {
+    "sha256": "AD40606F72B9059689B7B603FAAC3547363373BAD11FE5FC4162AB0B12D8FDC0",
+    "path": "packages/design_system/lib\\src\\components\\collections\\app_key_value_row.dart"
+  },
+  {
+    "sha256": "CA0556CCC41AC521762A3B4EAF8B5E1470FD01BBE92D9179594317F108271F93",
+    "path": "lib\\shared\\player_chrome\\authenticated_player_page.dart"
+  },
+  {
+    "sha256": "8D1A6FBB510F288917DC2304D6DA791439765653DF9591DEFDCD71FE93C24135",
+    "path": "packages/design_system/lib\\src\\testing\\identity_test_support.dart"
+  },
+  {
+    "sha256": "D30F24DC670EC2EA153F12DA8E08795501681C6AC39BC3C56A0720F7DCEB65BE",
+    "path": "packages/design_system/lib\\src\\components\\fields\\input_lease.dart"
+  },
+  {
+    "sha256": "DB5A821EE201804B2F9F652EB630FC274CD09D1E0CA42C2964317A5608EB4B66",
+    "path": "packages/design_system/lib\\src\\components\\fields\\field_surface.dart"
+  },
+  {
+    "sha256": "D42F8BCC59E274BA6294C877AA48159ABBBCFB923018FDCB1FAAFF46CA2B0273",
+    "path": "packages/design_system/lib\\src\\components\\fields\\field_models.dart"
+  },
+  {
+    "sha256": "127E5EF14A7F1E6A0558A8697E6AB39494CD2C5E53D57233B96B8CFF90912DD4",
+    "path": "packages/design_system/lib\\src\\components\\fields\\field_identity.dart"
+  },
+  {
+    "sha256": "89976FF400925B9AB1E9E56CD5939A9966D4A4D569A2A6CB3293AABB411D0D76",
+    "path": "packages/design_system/lib\\src\\components\\fields\\app_text_field.dart"
+  },
+  {
+    "sha256": "044EFC052C774C1E102AB821D6A36A2E35C0272E3F75ACDCB6A3EDB38DBC27B8",
+    "path": "packages/design_system/lib\\src\\components\\fields\\app_switch.dart"
+  },
+  {
+    "sha256": "AD007B4774069D8FA0CBCE87EFD42BCCF8FC077B910BD12CCE14CADCD8CB0C90",
+    "path": "packages/design_system/lib\\src\\components\\fields\\app_search_field.dart"
+  },
+  {
+    "sha256": "05D8118ED68DACAB830649D6D0D51A3A2CA00BC3F21A64B9218D74BF94AFA283",
+    "path": "packages/design_system/lib\\src\\components\\fields\\app_radio.dart"
+  },
+  {
+    "sha256": "A57E0AD06CC245DC3C034DF0C2ECA269D9CB3151E9FB8A25911A1BD225A5A0D7",
+    "path": "packages/design_system/lib\\src\\components\\fields\\app_otp_field.dart"
+  },
+  {
+    "sha256": "7A769D96DE8682FC6F1734DD32F5B192CC15D3ABB4D8AFA48210C789D0217444",
+    "path": "packages/design_system/lib\\src\\components\\fields\\app_checkbox.dart"
+  },
+  {
+    "sha256": "BD169C96693E65B9329B2BC26ACF68B90603760F6EAD7B7E6D14461CA1DDBFB5",
+    "path": "packages/design_system/lib\\src\\identity\\element_identity.dart"
+  },
+  {
+    "sha256": "2A14037083A3BE9551F60CA32A819B52AF898879B6E7AF37238D7C32060CA2B3",
+    "path": "lib\\main.dart"
+  },
+  {
+    "sha256": "0F9B8DB92405E4F3CCF5EBC16FDEB9233593F8F0202414F2E13A23C1C45CB908",
+    "path": "packages/design_system/lib\\src\\interaction\\press_action.dart"
+  },
+  {
+    "sha256": "47421CBB7A4DDED41AE91AA9946B679D088541D064F1B5C8DAA00D3DF3F9B157",
+    "path": "packages/design_system/lib\\src\\testing\\generated\\test_skin.g.dart"
+  },
+  {
+    "sha256": "20AB1FCD0C7752188FB3B038B27FB2ABEE944BD37A6F7CE34A744C57FA06215A",
+    "path": "lib\\shared\\platform\\receipt_export.dart"
+  },
+  {
+    "sha256": "B67C98F37484EB37066E4A12B11D401E28A885628FBE3A2F42FF9E03FECAF4BA",
+    "path": "lib\\shared\\platform\\one_time_code.dart"
+  },
+  {
+    "sha256": "B9B3593AC7A3772AB42ED13FF256C52AD71E429FAC1A7C23629F4DE313DB676D",
+    "path": "lib\\shared\\platform\\notification_permission.dart"
+  },
+  {
+    "sha256": "5BB1A768F237E9856A33815C9FDF393AB7FBB37879BE69943EAD8BFF8FCC9780",
+    "path": "packages/design_system/lib\\src\\icons\\icon_registry.dart"
+  },
+  {
+    "sha256": "94E66A91A836E0AF59F08B180FFE0775FB4820BE451FFAACD74876DF009A7DCC",
+    "path": "lib\\shared\\platform\\image_selection.dart"
+  },
+  {
+    "sha256": "0D32DB3C97CBA01DCC0E66932C4DA6AC0E63545EAC770332166A8AF0C27EC4D7",
+    "path": "lib\\shared\\platform\\external_links.dart"
+  },
+  {
+    "sha256": "50D2CFB90A8C28F54355A5C7C49D1189056D40232CD5C9ABF164E04B1383C98C",
+    "path": "packages/design_system/lib\\src\\icons\\generated\\icon_registry.g.dart"
+  },
+  {
+    "sha256": "56C5F668EBBA1F8D958AA9069CEA769C9F9F1C0870378574907C2149485C25E0",
+    "path": "packages/design_system/lib\\src\\icons\\app_icon.dart"
+  },
+  {
+    "sha256": "D5BD16908A803F4AF52C0B4713926AB66C3940AAD9E2A5B5A42A1816904C705D",
+    "path": "lib\\l10n\\generated\\app_localizations_fa.dart"
+  },
+  {
+    "sha256": "B159CE860349745A0609E0FC49A515B2F3D5DEA5F650BA78F567B183AA6A5C53",
+    "path": "lib\\l10n\\generated\\app_localizations_en.dart"
+  },
+  {
+    "sha256": "661417CD1A03E21EBFAFC0B838AA7FAA26F7817CDCD2C567003C4E6C77F2F2A0",
+    "path": "lib\\l10n\\generated\\app_localizations.dart"
+  },
+  {
+    "sha256": "13043D514AB0D962DEF8087EB3C1572C17913089E0990AF23247B676B5E99FE9",
+    "path": "lib\\shared\\navigation\\push_once.dart"
+  },
+  {
+    "sha256": "FA91C3B8487BFCA93373DF4CE563BCFD22447AA235291FC03C9BDC131A1836CF",
+    "path": "lib\\shared\\navigation\\app_locations.dart"
+  },
+  {
+    "sha256": "A83BFE3700027B5BBECF3E5B6C79531404EB7B6DBC1EE542566929F0751ACEA4",
+    "path": "lib\\shared\\formatting\\text_direction.dart"
+  },
+  {
+    "sha256": "D57BE3A1532ABBFFAE03B841E9C13BA2B361B7B18BFFE10BA764E2828EE4D349",
+    "path": "lib\\shared\\formatting\\rewards.dart"
+  },
+  {
+    "sha256": "86CAECC96EBA57AF0984BFA1F0484743946E1F53B22E5658CC16B674A63463D5",
+    "path": "lib\\shared\\formatting\\quantities.dart"
+  },
+  {
+    "sha256": "E70E31ECD67F3C8A292056AF1E675B62D14E41BCA5CA0A1EF121F0E9D9A11F16",
+    "path": "lib\\shared\\formatting\\numbers.dart"
+  },
+  {
+    "sha256": "DD5873C2BD3A95D3C185F7270E2A9CB357A821015AC95E7F0B2985D86EF1991C",
+    "path": "lib\\shared\\formatting\\initials.dart"
+  },
+  {
+    "sha256": "EBA5538BACD9DE41328396D569F80C77DEF8C73D387174BCF12238F48367991A",
+    "path": "lib\\shared\\formatting\\digits.dart"
+  },
+  {
+    "sha256": "DF1161E5B250EBF30403FDCBBC1FA31053582B47B7F729C279BC67F15EB9A74C",
+    "path": "lib\\shared\\formatting\\dates.dart"
+  },
+  {
+    "sha256": "3EC78020C90C476D9C9D95A242CBD0140D815E5B05E44645A05428612F0C1E82",
+    "path": "lib\\core\\time\\clock.g.dart"
+  },
+  {
+    "sha256": "FD75F5BFE49B2E6E86238350C4C44BEE431CB79AED9923C81A321D378E2B17BC",
+    "path": "lib\\core\\time\\clock.dart"
+  },
+  {
+    "sha256": "3D5EEF1899988EB5B900986A28312959203E9D9651A5D3DF8F1903153E5FE054",
+    "path": "lib\\core\\errors\\retry_policy.dart"
+  },
+  {
+    "sha256": "EE1DF3A8922D76D590B1F92DF5DB8EA94E732CD0E1950AA7FE3135FA12BBFB37",
+    "path": "lib\\core\\errors\\app_failure.dart"
+  },
+  {
+    "sha256": "ED0791F011C918FE22A4FE005F2A7AD4C4D436FAA144733A7BFE2FD7721F73EE",
+    "path": "lib\\shared\\balance\\fake_balance.dart"
+  },
+  {
+    "sha256": "8C826AEB69D12DEDD2D85B56D99C0CF3DFF8AAD615B9270B456081D56F3B9A32",
+    "path": "lib\\shared\\balance\\balance.g.dart"
+  },
+  {
+    "sha256": "5016743BA2A16DA383740A26D9024434FA775C16FC540077A6804D20AAF204ED",
+    "path": "lib\\shared\\balance\\balance.dart"
+  },
+  {
+    "sha256": "2660ABF8DCB9AD5CCE042C1BA6C0E3E86D6C0B377A17DCA8B3AB5579F3FEAF52",
+    "path": "lib\\shared\\backend\\json_transport.dart"
+  },
+  {
+    "sha256": "519E3B062F399FECB3D3436AD8DD13F9E4005B6F6DE066E285D682D8345EC797",
+    "path": "lib\\core\\storage\\memory_json_store.dart"
+  },
+  {
+    "sha256": "4A05D32D060360FF1000FEA6D12F67D00D0C6AF3280FEDC8B2249D40B4FBDAC6",
+    "path": "lib\\core\\storage\\json_store.dart"
+  },
+  {
+    "sha256": "9E8622FFB39319EFE8D310B81F7656036D0408B020D9D90B934A020264D27987",
+    "path": "lib\\core\\storage\\file_json_store.dart"
+  },
+  {
+    "sha256": "85FA32CC23971075C554B274F4B0AF31BC16BE65A117A19DAA4DC91D66260761",
+    "path": "lib\\core\\storage\\account_json_store.dart"
+  },
+  {
+    "sha256": "01A5181EBC2AEAE2802282D817961FE7CC236892F0F600581352624C7B556467",
+    "path": "lib\\features\\tour\\tour.dart"
+  },
+  {
+    "sha256": "2CC2FAC4523D8DC057B0D1602B507405B0DA0F0016AD6D77A70BF71EDFF7960E",
+    "path": "lib\\core\\sensors\\device_tilt_service.dart"
+  },
+  {
+    "sha256": "DE277AAF4212843A4B3B799F9E8D3389A52900D67416839154B36A580470C834",
+    "path": "lib\\app\\config\\app_config.g.dart"
+  },
+  {
+    "sha256": "13EC4A77A941A6D0099367D4309919BCB688A2769B12DB74CAAD724ADCDCBDE7",
+    "path": "lib\\app\\config\\app_config.dart"
+  },
+  {
+    "sha256": "A35222AA4F8E0E2DC5BD01B35A94685AE3FD77BDA1B1D7616CED69B0DC579AEE",
+    "path": "lib\\app\\bootstrap.dart"
+  },
+  {
+    "sha256": "CC18650AFAF3C250061027FE6C35BB5052B8D05FDEE62AB75B90DC1B02E50036",
+    "path": "lib\\app\\auth_bindings.dart"
+  },
+  {
+    "sha256": "3B79CE39CD6D2D4ED4526C94693EF865E609A21C63F1357484CE29E19DEA3309",
+    "path": "lib\\app\\app.g.dart"
+  },
+  {
+    "sha256": "09B968208495DEF0246071EC5024192EA4DDA15989EA1EBE53F81F29EA0256DF",
+    "path": "lib\\app\\app.dart"
+  },
+  {
+    "sha256": "FCEC66CA6912898C1DC7C273973B8685FFD29449092DC1E4F67B320999C87A5F",
+    "path": "lib\\features\\auth\\auth_data.dart"
+  },
+  {
+    "sha256": "15B2E0945058664B17FFB74E8367258E049BCCFE860D036907AE76B4E5C25007",
+    "path": "lib\\features\\auth\\auth.dart"
+  },
+  {
+    "sha256": "A8548A1D59988167B93AD9B8A285D8532435AA05CB5864639ECF25063992EE9C",
+    "path": "lib\\features\\auth\\auth_session_data.dart"
+  },
+  {
+    "sha256": "9ED04B04B70C34B57EB57F78EC37688F1D566B6777E09CF2B1AC942D7527C9DA",
+    "path": "lib\\core\\diagnostics\\app_logger.dart"
+  },
+  {
+    "sha256": "49E288AB20E77D1059A40B2E1001BA3D8CB0DC5058A56C18FBB7AF29FFC9D0C1",
+    "path": "lib\\app\\startup\\startup_controller.g.dart"
+  },
+  {
+    "sha256": "7379A2B81C7622352658919E730BD452F627DFEBF73AA166CF198C438C51087C",
+    "path": "lib\\core\\diagnostics\\agent_debug_log.dart"
+  },
+  {
+    "sha256": "0A4DC5D662E580F0AE2200AF2453B5E831C4C54F031D0506F3331A31DD4EC487",
+    "path": "lib\\features\\missions\\missions.dart"
+  },
+  {
+    "sha256": "53A7F7B3D7CFD929C875DBF0589E6F1F62A4C7A5BDBAA6DCAF52D2720A703BA8",
+    "path": "lib\\app\\startup\\startup_controller.dart"
+  },
+  {
+    "sha256": "422C0D744449DCB840F0F28895477A8538D5AAF50789E5B1DBB14479EE7DF2C9",
+    "path": "lib\\app\\startup\\splash_overlay.dart"
+  },
+  {
+    "sha256": "B22C816FC93CE7678CBBAFE83E8223DA6198B37A37E5FC1BF2AC1E87AF1DEF32",
+    "path": "lib\\core\\platform\\device_inputs.dart"
+  },
+  {
+    "sha256": "1A771001F3B80746FD83A1A9845893EFEDFC07DE2801384DD82393632BBB8D08",
+    "path": "lib\\app\\startup\\remote_session_probe.dart"
+  },
+  {
+    "sha256": "264E7C0883081647DA1F251E87C338D24C3996EB27DEF66213334D98AB56A9F1",
+    "path": "lib\\app\\startup\\registration_resume.dart"
+  },
+  {
+    "sha256": "728063C34BA3C86DDA605A11CBA2DA25D1A58FCFBAD0F7B464026518D7BB597E",
+    "path": "lib\\app\\startup\\animated_logo.dart"
+  },
+  {
+    "sha256": "B129EF5AD57A3CFDDE29B20E2A4464027ACC43B034DAF3556C0773CFC5DAC0DA",
+    "path": "lib\\features\\missions\\missions_data.dart"
+  },
+  {
+    "sha256": "6C81DD212551F326DC9AD242B04F01ECB42FBC864B18A4A8D946BFAE54B4F59F",
+    "path": "lib\\app\\shell\\shop_mission_branch_motion.dart"
+  },
+  {
+    "sha256": "944EDECF84AE0714D29298CBF84A626308A255AC4201F8C66F330D6DB08BED95",
+    "path": "lib\\app\\shell\\shell_placeholders.dart"
+  },
+  {
+    "sha256": "CC65A7903164DEED69F590D7B2F43D367FA2FA6EF3A633260F8B451D759C3952",
+    "path": "lib\\app\\shell\\app_shell.dart"
+  },
+  {
+    "sha256": "D0768CE79843B86EC1F2D92F0EA94725D6AB21AED3174C58D300A90EB7B07590",
+    "path": "lib\\app\\platform\\webview_data_cleanup.dart"
+  },
+  {
+    "sha256": "C9550E5E32189B0F6BB8132F0632B6E0B297C1A5F7157E229A1E5310424808FF",
+    "path": "lib\\app\\platform\\users_api_provider.dart"
+  },
+  {
+    "sha256": "4CFF2529C5BB68723A36ACFA5531C6F1A963B4F6DA38563082DDAA36FC1C33C6",
+    "path": "lib\\app\\platform\\transports.g.dart"
+  },
+  {
+    "sha256": "95F1A8B5903CEFD41ADB9D328986C7CB5DF2C76265C02F4136358BA57188848E",
+    "path": "lib\\app\\platform\\transports.dart"
+  },
+  {
+    "sha256": "9366B969FB3FF08759D3911BFE4D80D7043CAE81D4540AA6442A25737723C046",
+    "path": "lib\\app\\platform\\system_chrome.dart"
+  },
+  {
+    "sha256": "C87F982228DAF7B2BDA7F4A6C6064D45713B6142B4C16A6EBCB13CCC11BEFC9A",
+    "path": "lib\\app\\platform\\session_recovery_store.dart"
+  },
+  {
+    "sha256": "FD2B880F5EB48F1D28D1DCD888DC8CAC26535F5E7ABF012D0F9AC8130342D5C8",
+    "path": "lib\\app\\platform\\session_cookie_store.dart"
+  },
+  {
+    "sha256": "5F3DD8268364958A4A0C0320EC71D0F48B30BA23ED1C7DC8AA359FCFE7498834",
+    "path": "lib\\app\\platform\\secure_session_cookie_store.dart"
+  },
+  {
+    "sha256": "DA7D7A715365BD2DFBD205DFA345DDDDB010E007B2EDAFDD36771C65C388B3C6",
+    "path": "lib\\app\\platform\\remembered_account_sessions.dart"
+  },
+  {
+    "sha256": "406E01726B3519C423728F9F81CF4C49146E2B252C93B26AD7BA31E2E77E55BC",
+    "path": "lib\\app\\platform\\receipt_export_adapter.dart"
+  },
+  {
+    "sha256": "D761808E9DC11F0678FCDC931F7FE88DA620ABCB0DF6E1A8704CD4CD9F074574",
+    "path": "lib\\app\\platform\\partner_web_app_page.dart"
+  },
+  {
+    "sha256": "E7C44271E5979A8194E1173CC47CC25A549E55745F3713099682433BC542C051",
+    "path": "lib\\app\\platform\\one_time_code_adapter.dart"
+  },
+  {
+    "sha256": "A9EB464DE1AF8552BBCC5D9CFEEC3159517F0DA0BC103D691B4D413AEF76AC18",
+    "path": "lib\\app\\platform\\notification_permission_adapter.dart"
+  },
+  {
+    "sha256": "8F948520913E07D218FDD16275469D0386CDF4229235CDC062A22D26116EBB64",
+    "path": "lib\\app\\platform\\mission_launch_adapter.dart"
+  },
+  {
+    "sha256": "FA46AB64AB17A57894F5DE8944751696E58C9D23F417AB2150BEB76B2D9BF201",
+    "path": "lib\\app\\platform\\json_http_transport.dart"
+  },
+  {
+    "sha256": "463C5DAD2BC8240894948DF291C09484B8B2FB913ED736AD0D4084776518A029",
+    "path": "lib\\app\\platform\\isolated_session_transport.dart"
+  },
+  {
+    "sha256": "03366690C430B1BF2C20B7DB3F5B04E7D0EFF00A23DD92FCF2E46D53AB283742",
+    "path": "lib\\app\\platform\\image_selection_adapter.dart"
+  },
+  {
+    "sha256": "E5B03F05B1AA6282128162C4F5835B90EF7E050DF3797EA71667DAB1CA937713",
+    "path": "lib\\app\\platform\\game_details_store.dart"
+  },
+  {
+    "sha256": "51AB5E79512EEBE8147A9E93A3A5CC3EB5FECA1FEC9F55D1E1BE0548A977E728",
+    "path": "lib\\app\\platform\\external_link_adapter.dart"
+  },
+  {
+    "sha256": "D3B0958B9DEADB98ED6F0C02E0CE41C95414B869943426688B5201288A35987F",
+    "path": "lib\\app\\platform\\dev_otp_transport.dart"
+  },
+  {
+    "sha256": "D1AFB487DF9ABD48B23434BA8CF6F15024BDECED7B6108B0E0EBE5E75F8A16A9",
+    "path": "lib\\app\\platform\\dev_otp_server.dart"
+  },
+  {
+    "sha256": "F6F70E08B01EE096B943E01C0DA37DFB000B0549E1C3FE9213CA6E2014D71040",
+    "path": "lib\\app\\platform\\dev_game_reviews.dart"
+  },
+  {
+    "sha256": "F8AE2F98A005E41059A4456DC85A7D391FCBF3CE1F25D6373EB3A9343CF4B1E8",
+    "path": "lib\\app\\platform\\dev_games_server.dart"
+  },
+  {
+    "sha256": "273B44E819CF1B7ED8638755E191A24EEB3AB68D24FB7510BCC9F76006A51CDF",
+    "path": "lib\\app\\platform\\dev_fake_stack.dart"
+  },
+  {
+    "sha256": "A57CCE0F5D42AC0E7866FA52BCDD2B2C24E5C25C381C916658AC9ADE62CF141F",
+    "path": "lib\\app\\platform\\dev_add_account.dart"
+  },
+  {
+    "sha256": "89C30D80D287FF3464AF7F4583DDD9942BE21E1DC645F81FF26D3D96E4C01FB8",
+    "path": "lib\\app\\platform\\dev_account_sessions.dart"
+  },
+  {
+    "sha256": "808895D3A41FDD8B2BE0D0C561CE453BA49D9C0D7113627177886FDF4872F0BE",
+    "path": "lib\\app\\platform\\app_navigator.dart"
+  },
+  {
+    "sha256": "E1D09A7D07F9A0950C9BCD356C2F67C1D7ABCE843351328284FD65E9F0ABF220",
+    "path": "lib\\app\\platform\\android_game_installer.dart"
+  },
+  {
+    "sha256": "10F416F24F1DA90B67CA2B6EE2D9D4840654A071F17CB9F85CF60FA98B0D5921",
+    "path": "lib\\app\\platform\\agent_debug_log.dart"
+  },
+  {
+    "sha256": "392574DD66A84AC79E6413CE13D09EC07D70CB779481743BA3777BD8FFD71515",
+    "path": "lib\\app\\router\\shop_transition.dart"
+  },
+  {
+    "sha256": "77EB91E25A8031B578BF0DDC1EC11CDE544254B7B4095792B333A7FEEB5E5CB1",
+    "path": "lib\\app\\router\\onboarding_transition.dart"
+  },
+  {
+    "sha256": "2A694FDE70952157E29B96E38F9FEA2603B7AC1E690A34C858C8A14271928E3F",
+    "path": "lib\\app\\router\\mission_tour_destination.dart"
+  },
+  {
+    "sha256": "9D54F4B9730B57C0333AC838F167A7B0929C25C13645CC852F4A984D6986202A",
+    "path": "lib\\app\\router\\game_missions_destination.dart"
+  },
+  {
+    "sha256": "B3C02CC3F0B45ECD2B9FF54DDBCF3146C1879B3F55DD9A5FE18C5148F179D828",
+    "path": "lib\\app\\router\\game_detail_transition.dart"
+  },
+  {
+    "sha256": "C584C1AECEA190FC41B6159C29DB713318EA7C39B8E2B6004BD7CEF4E1A1C20D",
+    "path": "lib\\app\\router\\games_tour_destination.dart"
+  },
+  {
+    "sha256": "4335D8FF7C34FA9D081DF44FF3964249DCBECD3C597837D77CB0FDED4BA9C318",
+    "path": "lib\\app\\router\\auth_transition.dart"
+  },
+  {
+    "sha256": "917946FDB4DE627B509A42F9B5ABFF6DF6E1943C4ABEBE3294A2EEF5D5525869",
+    "path": "lib\\app\\router\\app_router.g.dart"
+  },
+  {
+    "sha256": "8EEEE1012A2DA0391F0A6066FF7EC0C3A4410B107DD30805A8B08826FF2B01F0",
+    "path": "lib\\app\\router\\app_router.dart"
+  },
+  {
+    "sha256": "4CF9085AD1FEF0DB5F76225DCF63D849AD239679543BD8A30F7F59FEFEDBC8F1",
+    "path": "lib\\app\\router\\account_transition.dart"
+  },
+  {
+    "sha256": "19A5ACB7F6BD9F96815D633AC7ACDF2217C70330D1DF5400CF4337F8675EF099",
+    "path": "lib\\features\\home\\home_data.dart"
+  },
+  {
+    "sha256": "210A60379D8B80F951842993CD7DCC2CE628FF092902DB77292DDEA275231A04",
+    "path": "lib\\features\\home\\home.dart"
+  },
+  {
+    "sha256": "7C0D2EEFF1E8C59BFBCC339E711C1BDAAA3AEDFD854955FE8348949CD84B1C53",
+    "path": "lib\\features\\tour\\src\\presentation\\widgets\\source_tour_placement.dart"
+  },
+  {
+    "sha256": "5ED33BCBF7661CD02B605C9301B2491EDEFEE58B31B3D74D979E8EDE35337333",
+    "path": "lib\\features\\tour\\src\\presentation\\widgets\\games_tour_spotlight.dart"
+  },
+  {
+    "sha256": "402B8E417E98CB8D01556A55C745C25412DAA3BB2E0C8410A65BEB8D2F35BC76",
+    "path": "lib\\features\\tour\\src\\presentation\\widgets\\games_tour_message.dart"
+  },
+  {
+    "sha256": "46BCC945F7D854F03F8B17078AAE8DB142C41DCE79EE1698094F331D367FB9E0",
+    "path": "lib\\features\\tour\\src\\presentation\\page_tour_plan.dart"
+  },
+  {
+    "sha256": "BBD6DE0C5D6B667DB0979800B2EE6190AAE663F625F86530BCEAE25A017F0E62",
+    "path": "lib\\features\\tour\\src\\presentation\\mission_tour.dart"
+  },
+  {
+    "sha256": "385109FC637E6E8B0112840AE6385DDBA6E09CB32ACE96566F10C051C5D8C26D",
+    "path": "lib\\features\\tour\\src\\presentation\\home_tour.dart"
+  },
+  {
+    "sha256": "649DDA4530B9C7178A14D11D54717DF6BEEA75D526948D41BB4B887473312FB6",
+    "path": "lib\\features\\tour\\src\\presentation\\guided_page_tour.dart"
+  },
+  {
+    "sha256": "870C84678DF0C7A4D146F4AE475CEEC595768C432B423C8451F2E32021C9996D",
+    "path": "lib\\features\\tour\\src\\presentation\\games_tour_steps.dart"
+  },
+  {
+    "sha256": "46F9A8C0F1E85DFB26B21E814F41B7F13906E8CBFBA059A4308A93F8DB26F8EE",
+    "path": "lib\\features\\tour\\src\\presentation\\games_tour.dart"
+  },
+  {
+    "sha256": "42E226F6AA1AC47FD5F752A093978769432A56EE715098B142AF00963D3128C6",
+    "path": "lib\\features\\auth\\src\\presentation\\widgets\\journey_layout.dart"
+  },
+  {
+    "sha256": "3116326DBF78588435DA7975779871397BC0702A448DEEFFE02035C2B1DB3E79",
+    "path": "lib\\features\\auth\\src\\presentation\\username_screen.dart"
+  },
+  {
+    "sha256": "8ED481F7A0B06E3C208C248C10434C3694D1E33BC281DD7589F748646A5577E8",
+    "path": "lib\\app\\lifecycle\\session_teardown.dart"
+  },
+  {
+    "sha256": "CABBA439411AFD4C7F239DE40BBC87869F5584975BFA9F05A2EBA28E1FE6D583",
+    "path": "lib\\app\\lifecycle\\dev_session_lifecycle.dart"
+  },
+  {
+    "sha256": "926AD38208643CD3A4A63944C8CBF6E51DB6BBA60CB26353A9265F2788C4E9B4",
+    "path": "lib\\app\\home_bindings.dart"
+  },
+  {
+    "sha256": "0576408A30D0E700AC8C10DE73917078B8660E3BB0715BFC57CEB189C57431E7",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_otp_controller.dart"
+  },
+  {
+    "sha256": "300B03A21D798D0F05429CF3D350501283377B36EF527A65FDE463A04E1CD555",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_messages.dart"
+  },
+  {
+    "sha256": "47DE26A487D29DA3AFF870FE2C27BBFB3CE2DD690D28A128768BA5A5134BE535",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_flow.g.dart"
+  },
+  {
+    "sha256": "67486A8145E66C8BC252D2BB0567DBB0CD58A832A6BC17D6EBF8EA54D8DBAC99",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_flow.dart"
+  },
+  {
+    "sha256": "FE81CEA929A14B13E4F6AE14CBE8580C8BBD795E4CFC6F74838C1F259DA8FE8A",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_entry_screen.dart"
+  },
+  {
+    "sha256": "B56B42C816265AF0A6D51C0F76C36B8FC5DFB7FC0887455BC2C1318DA32A1913",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_entry_controller.g.dart"
+  },
+  {
+    "sha256": "63CC5ECBDC47DD44C78F8011E340784ED8A53CB91F7076272F5BFB069DFBF52E",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_entry_controller.dart"
+  },
+  {
+    "sha256": "CF77E36D7E534A5B81DDAF3373E020AC236E27059041CE5FDBFC4646E484D560",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_create_password_screen.g.dart"
+  },
+  {
+    "sha256": "AE4F38FB9D616B00F237C943FCC4BDF4BABAB9322F8297F6A1CECE39AF29D764",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_create_password_screen.dart"
+  },
+  {
+    "sha256": "9CC58A0FB1CBE44C6254E8B341DBDDD710612626DAE3FEA7B361E2DBE3E765A5",
+    "path": "lib\\features\\auth\\src\\presentation\\account_setup.dart"
+  },
+  {
+    "sha256": "5F2E47F8A96D6EBEA704964636035224792998F568C6E3AA2A6FA7D377D82D80",
+    "path": "lib\\features\\auth\\src\\presentation\\account_journey_screens.dart"
+  },
+  {
+    "sha256": "B895E867BB268280C3796D9EA790BD40A9D0C4D8FFDC79C77F85C3A90C086F9C",
+    "path": "lib\\features\\legal\\src\\presentation\\widgets\\legal_type.dart"
+  },
+  {
+    "sha256": "365957F7E43972A276E79F9512475A2729F6603FD0388B5A4DD4D2DA8FC2597D",
+    "path": "lib\\features\\auth\\src\\domain\\repositories.dart"
+  },
+  {
+    "sha256": "C0F54F813903C60AC43FCAB32443F04D8ABDC20C8179297F9FC4A726A76387E6",
+    "path": "lib\\features\\legal\\src\\presentation\\widgets\\legal_document.dart"
+  },
+  {
+    "sha256": "9D4EDF9F2BBCC77F5398CE544AB50FB3682FF987531E0DE738BF74484F0851D3",
+    "path": "lib\\features\\auth\\src\\domain\\player_sms_code.dart"
+  },
+  {
+    "sha256": "B7404B78AF1E0FD8C82A1B7D372F12EA1EB8D473836762313D43BD6A6B102345",
+    "path": "lib\\features\\auth\\src\\domain\\otp_sms.dart"
+  },
+  {
+    "sha256": "1525DDA077BE196FEB689BD5D923A3A74D2554CFC9D598AFC0008CE517439EE3",
+    "path": "lib\\features\\auth\\src\\domain\\models.dart"
+  },
+  {
+    "sha256": "1AE19A3969939BDCE311DF2C438AB7185BA870634EE0FCE22579CAD4D6062DE8",
+    "path": "lib\\features\\auth\\src\\domain\\identifier.dart"
+  },
+  {
+    "sha256": "278800EF6E5FED6E53F0263D98F1DAF7D7C5CBEF7009F56651FBE40B64D9E3BF",
+    "path": "lib\\features\\legal\\src\\presentation\\legal_reader_screen.dart"
+  },
+  {
+    "sha256": "F4EE32F92888DCF2A46FF6A6E09E3C24B5402A6546A7D210EE1DCCD666F26CB4",
+    "path": "lib\\features\\legal\\legal.dart"
+  },
+  {
+    "sha256": "B409EA2914B0C6D4ACBBB0C93D906D06C19450B20225BDAEB96E5DEC7698EB2B",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_followups.dart"
+  },
+  {
+    "sha256": "4943EF045930B7D8D77B40D19E7ECDC23263DCFB4C305BD668459AADACC768D2",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_destinations.dart"
+  },
+  {
+    "sha256": "D77263BF9196B7268686D5289E267BDBA2BFD5635D6EC1583ABE5705D4E90872",
+    "path": "lib\\features\\home\\src\\presentation\\widgets\\home_why_ad_sheet.dart"
+  },
+  {
+    "sha256": "5072FAE1FD4C9940FA3A76F1BB57382D9EE61084B4547FED42304D85172C1367",
+    "path": "lib\\features\\home\\src\\presentation\\widgets\\home_streak_sheet.dart"
+  },
+  {
+    "sha256": "472C00DB9384C719E0407D30A6F275C9687B5C0DCEACD454259D026D27BAC949",
+    "path": "lib\\features\\home\\src\\presentation\\widgets\\home_streak_card.dart"
+  },
+  {
+    "sha256": "14BA2D63BF61CEA963963C216140F1B7726E972ABFCC9C3F406F424A0B2FBEA1",
+    "path": "lib\\features\\home\\src\\presentation\\widgets\\home_story_tile.dart"
+  },
+  {
+    "sha256": "F836F1566D3BDE06A1D274401DF2E7388A07F5728854E76B034CA3C478F265F2",
+    "path": "lib\\features\\home\\src\\presentation\\widgets\\home_sponsored_card.dart"
+  },
+  {
+    "sha256": "1C6EBE7D0C92AE96095540B9176742E6D03BAFBA4AFFE74B04D72892614F3149",
+    "path": "lib\\features\\home\\src\\presentation\\widgets\\home_reel_tile.dart"
+  },
+  {
+    "sha256": "604DD30FA0BC6A5DE7CA55928FB5EF7F913746466189CF4D7CB0A191E4257723",
+    "path": "lib\\features\\home\\src\\presentation\\widgets\\home_event_banner.dart"
+  },
+  {
+    "sha256": "22FD2C7129B3773B5A0BCD845F655209EBB80D5102E80E69505BBD0767C8F315",
+    "path": "lib\\features\\home\\src\\presentation\\home_streak_section.dart"
+  },
+  {
+    "sha256": "88023174CFC7BC5A59888A4296E51205C877861B726F2099F5CF99EB3460033F",
+    "path": "lib\\features\\home\\src\\presentation\\home_story_screen.dart"
+  },
+  {
+    "sha256": "A8EF6EB8178D1DF2A8664B699B8572A836B36F0CAB3E99EFEE6FB2AF4AC17CD3",
+    "path": "lib\\features\\home\\src\\presentation\\home_stories_section.dart"
+  },
+  {
+    "sha256": "36EF8A9BB930C611CAF6B93A13E9D28E09B19F6DA4FB0472A5E45D7E3887B366",
+    "path": "lib\\features\\home\\src\\presentation\\home_screen.dart"
+  },
+  {
+    "sha256": "3B69BA4C1CDABB08C61052FC8D3896E7A9B602D3867B29451C22141F89AB267D",
+    "path": "lib\\features\\home\\src\\presentation\\home_reel_screen.dart"
+  },
+  {
+    "sha256": "F525A92F14117154F1A64F87EFE2A06B458ED627D66620C5B7C1104F1FF0CBBF",
+    "path": "lib\\features\\home\\src\\presentation\\home_reels_section.dart"
+  },
+  {
+    "sha256": "CA9D2FCC9963E2D17D8B0C69D4983781FD12A197F88F9FDE07B0ED72849B604E",
+    "path": "lib\\features\\home\\src\\presentation\\home_extras_providers.dart"
+  },
+  {
+    "sha256": "24F253292FC12B7EF83CC8592D124FE8D5BAB300B72994EBC3FF3BAB2E6B9480",
+    "path": "lib\\features\\home\\src\\presentation\\home_event_banner_section.dart"
+  },
+  {
+    "sha256": "141FDB4C79C4F917C9915B74075BADE0C8AA313636CE9E86181F5277B3E5141D",
+    "path": "lib\\features\\home\\src\\presentation\\home_discover_section.dart"
+  },
+  {
+    "sha256": "B6415CD68EF78239042395E21E64087F6040EFB6EFE3DEE2D74F60CE5DD1741B",
+    "path": "lib\\features\\home\\src\\presentation\\home_app_bar.dart"
+  },
+  {
+    "sha256": "F84B47729EFB996B6D5EAACCD0F5AA5119C4A18D3BE27118294C7F8DFF2BA80A",
+    "path": "lib\\features\\auth\\src\\presentation\\password\\widgets\\password_strength.dart"
+  },
+  {
+    "sha256": "00DA40C003ED29874BA878AEFF99BA06A71DBCEFB6DB4A8DA32C2F0FEC31A2A7",
+    "path": "lib\\features\\auth\\src\\presentation\\password\\widgets\\password_action_row.dart"
+  },
+  {
+    "sha256": "90F899B5F3F17BC5E3CF45AF910C07C890BB05321D601ACAE1F2EAA6D90FAF87",
+    "path": "lib\\features\\auth\\src\\presentation\\password\\widgets\\password_account_card.dart"
+  },
+  {
+    "sha256": "D80F9F3A2A96ABE31FDFEEBDE5DD7588B272A50F097EBF036703CEF63B887048",
+    "path": "lib\\features\\auth\\src\\presentation\\password\\password_rules.dart"
+  },
+  {
+    "sha256": "346B257D125B28D6F078946539363A51D931158973F580C31E1141C9A6FA73FD",
+    "path": "lib\\features\\auth\\src\\presentation\\otp_code_listener.dart"
+  },
+  {
+    "sha256": "59C8898D0069AE491863FBACABFD22A9F148673D08BD36979C4A46893FF10FC0",
+    "path": "lib\\features\\auth\\src\\data\\sources.dart"
+  },
+  {
+    "sha256": "511D0FABF754D7503950DC2AEEFD7790976A3EFBAB2AC2B22A61001BF494194A",
+    "path": "lib\\features\\auth\\src\\data\\repositories.dart"
+  },
+  {
+    "sha256": "1ACF08D624953AE49D9EABD3063CF2075768FC070F959DBCDD9BEB754FDC9379",
+    "path": "lib\\features\\home\\src\\domain\\why_ad_cache.dart"
+  },
+  {
+    "sha256": "46F5D2669C3424CE1892CE91F5A57EFE85DFA559488A6294CF887A53016A2913",
+    "path": "lib\\features\\home\\src\\domain\\home_extras_repository.dart"
+  },
+  {
+    "sha256": "210966B2148B3A50E444E8DAA1F2724DD40BD55FC212F86EA77F7264F51B09B0",
+    "path": "lib\\features\\home\\src\\domain\\home_extras.dart"
+  },
+  {
+    "sha256": "6416AA687F71BB671709FD352812D1E7ED10B19C4FB9F7D271AD7F64110721EB",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\quest_visibility.dart"
+  },
+  {
+    "sha256": "1977E1C2A3E665AC0FFDAC32F02BCDAC6B122EEC62F7491A0A9D9F832F2B7818",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\quest_progress.dart"
+  },
+  {
+    "sha256": "C2F22020FA1005CA3EDAC732B06B06C576406AA765467DE6CAD4408652332E1C",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\quest_entrance.dart"
+  },
+  {
+    "sha256": "375C0530744D08EAEC2E92DB020B0083E35ADFCDA195D704E4CCE76C36EEDD8D",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\quest_card.dart"
+  },
+  {
+    "sha256": "A1BAA705651BFBDF1B1C222EE45AF918DA0299EC152A3CF365E99A0241AAE475",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_task_sheet.dart"
+  },
+  {
+    "sha256": "736AF5250DED1771475A7E201E2A5570E703040B169503A78BC90B404C2CBC82",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_task_carousel.dart"
+  },
+  {
+    "sha256": "C61FC6CACF97D79762AC4DE08C00234FD6C5A7B0534F3771BA5F278169B03D73",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_task_card.dart"
+  },
+  {
+    "sha256": "C23631047324982F039A9F2B5576D794B6C61E8E5563A0CD50B72F6F81D30AAE",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_tap_surface.dart"
+  },
+  {
+    "sha256": "26E5CEB3EAC359FA4496E181074A29E983FA6BCCAA57BAD2E649AD46ED6D76AB",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_survey_terminal_actions.dart"
+  },
+  {
+    "sha256": "65A4B02988828F0B9489075C5AA8E3EEF4240650BE3BF7573B18DF10837198FC",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_survey_result.dart"
+  },
+  {
+    "sha256": "6A2B0CD67D06D0631BA9EA9C110FC185416193F7D50F8CB211CA662D16F57E19",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_survey_instructions.dart"
+  },
+  {
+    "sha256": "0A1916DE880CF94A7C9CCB6450E3C2392A329A8B23ACC7CBC5D0DCAD463FE8F8",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_survey_choice.dart"
+  },
+  {
+    "sha256": "80A6FD6B232457B1CA651C487F14960D9E0464D51ABA5D437443F9632F3D363E",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_surface_card.dart"
+  },
+  {
+    "sha256": "3678C8171AD756D68D749CFBFFA1A0AFCE1579D0E5D66430BC1DF26EA5865F20",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_story_card.dart"
+  },
+  {
+    "sha256": "78EBB7C90BCC32FA0CFED20AA6D1EAAA930A54E578666D044399BC0CEC1865F3",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_sponsored_quest.dart"
+  },
+  {
+    "sha256": "75BC425A6F6B12E45C3035104C0C81295927297022B3EAEF9B8D948B51D23309",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_source_tag.dart"
+  },
+  {
+    "sha256": "0E4B08DF156608ACDE030603F69C3DB8348DC6AD3BD7521EFE34AB6EAF069521",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_reward_button.dart"
+  },
+  {
+    "sha256": "7BEBE3CE5A79745BBDB2450968D1134C9BEBEA9C4FC7090801AAED49D4252C00",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_receipt.dart"
+  },
+  {
+    "sha256": "B2956056AF62FB93C04201CADCF73FBD2D0134AF7E784C27781928111EA3BE42",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_ready_card.dart"
+  },
+  {
+    "sha256": "F1FBC5FC4BCA65C1CF54E3B693408422ADFE0B7D2770ADD56FFA7E2572D3C0C2",
+    "path": "lib\\features\\player_profile\\src\\domain\\player_hub_repository.dart"
+  },
+  {
+    "sha256": "2C8C33E1204F0634F9D293F621E193F52B6DA88B4232124552958BC1D65A157F",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_quest_terminal_actions.dart"
+  },
+  {
+    "sha256": "646D70D993BD060243C99EABF64F24811281ADECD3C5BC7AEE60254F03C72547",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_quest_steps.dart"
+  },
+  {
+    "sha256": "69A270AA510C32323F815F3BE4AB3B0E4D73A8FD8418D6006184C5736E6F17D7",
+    "path": "lib\\features\\player_profile\\src\\domain\\player_hub_model.dart"
+  },
+  {
+    "sha256": "358BB39DF3BBBE9091198D5E2422A0EFD316676D21FF3E64DDC4BBAFA60625F9",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_progress_panel.dart"
+  },
+  {
+    "sha256": "5258BBA8FC10FF6A02F7994D2BC216368D0405CD2B717F862AC38AF05DFAEC4A",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_panel.dart"
+  },
+  {
+    "sha256": "A705FE79F68C3525097E21C9B7AF39F23E81D660DACFB3C2D7D2B60062C26CEA",
+    "path": "lib\\features\\player_profile\\src\\domain\\account_sessions.dart"
+  },
+  {
+    "sha256": "BEDC00EDA40567A9AF951F49D8E9608A4DA7E08CDA646DDF9EEBAEB7BDC47B7D",
+    "path": "lib\\features\\player_profile\\src\\domain\\account_menu_data.dart"
+  },
+  {
+    "sha256": "236F348D2DF27A0B0F871CDF7054E2C68812D3BAE48F5D70BB4E01195947EB3B",
+    "path": "lib\\features\\player_profile\\src\\domain\\account_menu_content.dart"
+  },
+  {
+    "sha256": "F07F8C664A2986114410128490E244F67485F20F317927CCB1833954CEB0B857",
+    "path": "lib\\features\\player_profile\\src\\domain\\account_destination_models.dart"
+  },
+  {
+    "sha256": "079AFFA0C52D30A4667BA104CD95F5079EFD4EBE3EDF5F911AD23453C753AC22",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_heading.dart"
+  },
+  {
+    "sha256": "F14061BDF6B3C02BF58529DAC0A111DE895C42BD9E465611CF3D30AB263D832F",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_header_artwork.dart"
+  },
+  {
+    "sha256": "85B044A7C916A0182A3609E57C112BEFAB197C1DBED2A8F0103D3A0F8E45F3F4",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_game_row.dart"
+  },
+  {
+    "sha256": "111972215B2D5B7B1EABD2A38799638810D6D480CE3BD5282FDD00C25DF571DA",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_games_tabs.dart"
+  },
+  {
+    "sha256": "D4E90C8235A06184CC20AC368D0AF5FD02F1933FA442FFA7A73573D69132B170",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_filter_button.dart"
+  },
+  {
+    "sha256": "505A204BA197FD304619389F602B9CBBBC249985A914CAC5D990736ABDB15CD4",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_category_tile.dart"
+  },
+  {
+    "sha256": "2F56AA4261D1138098A5A24E8DEF40F40D7DE9AD35C196C895C660605CE81486",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_carousel.dart"
+  },
+  {
+    "sha256": "0D90F0FD52FBA09C07685CC8F4CAD0FF5DA23E4C42FF568FE7F38FFCCFEEA718",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_card_badge.dart"
+  },
+  {
+    "sha256": "66641E4FE46C161DAC6C002232B069690ABC0589E65EAC3E6E17F5FE2A6582AF",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\mission_campaign_banner.dart"
+  },
+  {
+    "sha256": "898E4295A848CCFF6C01C0ED3671E8601C0B52B95BA9D311DB8D16910B4D6E2B",
+    "path": "lib\\features\\missions\\src\\presentation\\widgets\\countdown.dart"
+  },
+  {
+    "sha256": "9387322A5E420CA6CCA94EA8D585A45795747848FC38E5ADE097E8E909B13059",
+    "path": "lib\\features\\missions\\src\\presentation\\survey_screen.dart"
+  },
+  {
+    "sha256": "0245A99088AB72A190EE4227FD777D06D2004F996D132BD37B58E2167864327C",
+    "path": "lib\\features\\missions\\src\\presentation\\quest_screen.dart"
+  },
+  {
+    "sha256": "E475E962B0EE6A3E7C114C36D15171086864C1728F3CBEA7D5871B61AEE82B91",
+    "path": "lib\\features\\missions\\src\\presentation\\quest_home_section.dart"
+  },
+  {
+    "sha256": "1C9282F2FD309EC4BBE5DB5D104AE23999FE47377EF266266AF49ABBB06949A7",
+    "path": "lib\\features\\missions\\src\\presentation\\qa_screen.dart"
+  },
+  {
+    "sha256": "A48B7FF3461C405178706FB8B5C1A8C7EA089B22890ADD5E29545EA53EFEBEA6",
+    "path": "lib\\features\\missions\\src\\presentation\\providers.g.dart"
+  },
+  {
+    "sha256": "0AF3D9C1360AE7EFF899A73B78A7FA0A600EAABD0153D266E26F5FBA84A0B245",
+    "path": "lib\\features\\missions\\src\\presentation\\providers.dart"
+  },
+  {
+    "sha256": "79A7D700BCBC9DB0CA53891FB71410C1AE2713A03F09304E73BD83D56697D7E1",
+    "path": "lib\\features\\missions\\src\\presentation\\platform_screen.dart"
+  },
+  {
+    "sha256": "26887726A70BA34CD7584D01A5195E90E26B981D322F9E243631E9951315A923",
+    "path": "lib\\features\\missions\\src\\presentation\\mission_screen.dart"
+  },
+  {
+    "sha256": "BC7209305F486CB04618A5F9E8C2C4B4CF9C08D83E1EACF5FC1B9A93EB4703C0",
+    "path": "lib\\features\\missions\\src\\presentation\\mission_progress_copy.dart"
+  },
+  {
+    "sha256": "EC68655F25E597D672C1562CB61C1A234A327AE07EC161AABC6EEEFF8B8CD2B0",
+    "path": "lib\\features\\missions\\src\\presentation\\mission_page.dart"
+  },
+  {
+    "sha256": "3FEF8A089505B2F23A35A4DC0AE1D7390F6D84EAA69442A26167A4406BFE6228",
+    "path": "lib\\features\\missions\\src\\presentation\\mission_filter.dart"
+  },
+  {
+    "sha256": "854D2309739A8838758C457063A74C5CF7D4EE98C37860AEE30AA70956770965",
+    "path": "lib\\features\\missions\\src\\presentation\\mission_content.dart"
+  },
+  {
+    "sha256": "F8F9E8DB6A3138338FCA3C1A19358FE44662986FA38ACB610E69B1C4DD31A6AE",
+    "path": "lib\\features\\missions\\src\\presentation\\mission_commands.dart"
+  },
+  {
+    "sha256": "B4F5432960E0CE70517EAEE3B41FE34F86B020742F3561C6454037174161C4C5",
+    "path": "lib\\features\\missions\\src\\presentation\\mission_actions.dart"
+  },
+  {
+    "sha256": "F135C993588AA3765D0A9073ED70D85D4CF4247A8344164CC8E0ABF7FC26C719",
+    "path": "lib\\features\\missions\\src\\presentation\\launch_port.dart"
+  },
+  {
+    "sha256": "2408AB72F2A5EC44FADCF532A5236A0970539EE9BE36F30F6940F9B0D5D48C5A",
+    "path": "lib\\features\\missions\\src\\presentation\\games_screen.dart"
+  },
+  {
+    "sha256": "10C35E82DCC2C5E6C83372BF14E29109A2F4161B89DB28294F68172E0211EA04",
+    "path": "lib\\features\\missions\\src\\presentation\\campaign_screen.dart"
+  },
+  {
+    "sha256": "AE49108BD1A5DC0B240AA51C333637C59F380E8B45520EF6CF0E321A6093CA81",
+    "path": "lib\\features\\missions\\src\\presentation\\apps_screen.dart"
+  },
+  {
+    "sha256": "A6F5741DC01585327AFA390C438E2A8DB7952417764DD0A79347A1FA72E6266A",
+    "path": "lib\\features\\games\\src\\stage\\stage_hud.dart"
+  },
+  {
+    "sha256": "1654E17FDB88F8BEC3958D2AFEDF050755E1B2E540B262DD68DF8401B9ACDD3D",
+    "path": "lib\\features\\games\\src\\stage\\html5_game_stage.dart"
+  },
+  {
+    "sha256": "EF513AA3CC369ACAE0B506F09A387E51EE3B34FFBA5763FA9625DF8F9079F7AA",
+    "path": "lib\\features\\games\\src\\stage\\html5_game_registry.dart"
+  },
+  {
+    "sha256": "9555B8200A69E44A7F4FBE1C426E3302D57AB12E30C91CCEEBFACBE6C55F4566",
+    "path": "lib\\features\\games\\src\\stage\\game_bridge_controller.dart"
+  },
+  {
+    "sha256": "81834986ACA1AC3517167694EDE88FE94C23601F2E12DC814A4A17019BFF5016",
+    "path": "lib\\features\\games\\src\\stage\\active_game_sessions.dart"
+  },
+  {
+    "sha256": "EF2BD30908C104B413548FB5246D75AB9E24F4C57DEC7F3416961DE99C8A82FD",
+    "path": "lib\\features\\auth\\src\\data\\remote\\users_api_client.dart"
+  },
+  {
+    "sha256": "DD2EB123284BC57D1CA97C31CCAF08BD104668CECD8BFEB5F24177D29AC6DA14",
+    "path": "lib\\features\\auth\\src\\data\\remote\\stub_sources.dart"
+  },
+  {
+    "sha256": "A34DD04BFA633E78C59E2CDA6BC37CC50F33B70FF3FB4C7B1C8B3A1AA239B997",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\player_hub_widgets.dart"
+  },
+  {
+    "sha256": "4A3832FEA4B629447EB4C520476FFF62D4CE23080A1AD3C2BA6AD41CC8936900",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\player_hub_playtime.dart"
+  },
+  {
+    "sha256": "4766663DCEA3F64B8CBF45E5B73F80142FC10DB3457D37BCA0B4A70C6440719C",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\player_hub_installed_game.dart"
+  },
+  {
+    "sha256": "C3C87FC6E50E8F8012996CFC6A5353C379E69168126FBBF1F7A6396319B891FC",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\player_hub_achievement.dart"
+  },
+  {
+    "sha256": "A70FD7C51998B30BF5184782F56F751146FEF254F61B356336DE04A50518E2AA",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_switcher_list.dart"
+  },
+  {
+    "sha256": "2C80F4F8A306F7DC27B5081D9356EC113B075174984EBF215512D863BC1AE408",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_status_parts.dart"
+  },
+  {
+    "sha256": "18EA0551AD9B9A7B069053F49450015CD1A6445FE10F4FF2ACD846B4A40B8C2F",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_source_artwork.dart"
+  },
+  {
+    "sha256": "F2C4E3CE2D9E67E5AE9B7580967A8F5C3DA3487296CA34E896F2FE83885D91C4",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_sheet_surface.dart"
+  },
+  {
+    "sha256": "8E0F21378317386C1AD12A9D1CD2B68F416B56DBA26FB36E49C2A106AA595888",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_sheet_host.dart"
+  },
+  {
+    "sha256": "6DD04496C5FB218DDBD00A1993709858795F9CE57BDE0E78579178C44A87F6A2",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_view.dart"
+  },
+  {
+    "sha256": "68F2A9CE639D9074BFAD676E7F5003A4D7474AE3FEBF2C13216C28A65D0D6A0A",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_status_view.dart"
+  },
+  {
+    "sha256": "A792F13BFD125E3AA85E8519B9658EDA11ECB5AED6752039871B22C6ABCB0427",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_stat.dart"
+  },
+  {
+    "sha256": "8CDE05DD3696A4F7155BF677500131DE8BCD3D98A0F8DBA76286A92D16726783",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_legal_links.dart"
+  },
+  {
+    "sha256": "46E871E3D441757624CE077A09CB77E04FAF70B8218074056FC1803864739345",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_item.dart"
+  },
+  {
+    "sha256": "D4B8C5D2A7BFAC108C4C857A4EF27B7BCD024301E57377BD03096E0FB5696839",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_identity_card.dart"
+  },
+  {
+    "sha256": "459C605E64B45EAC78C1214F0230B24B7A866BC4A8710E5A77C81254170B73CC",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_group.dart"
+  },
+  {
+    "sha256": "C140C5B35FB4E2DFE2D8496915C03D0C5F0BF590A1871298C050E6F004AD673D",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_close.dart"
+  },
+  {
+    "sha256": "9288D5AE68E1A2877CC5C6373C88BFB018F6DFF457A2C28EBF388E9725EABAA9",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_badge.dart"
+  },
+  {
+    "sha256": "FCA906C2A43DC3AC298478928648AFEB84EF126818482D2A7F1C8396BF5DDFF5",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_avatar.dart"
+  },
+  {
+    "sha256": "B58908E40CE684B533B6EEF79DEBE4CBBDB27DCCF655D55BEEF9DBAF4253D7FF",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_menu_action.dart"
+  },
+  {
+    "sha256": "B05D328F024500C8436F2FA7C03BEF116C125119F7CE3F2AA83C15172C813306",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_instance_identity.dart"
+  },
+  {
+    "sha256": "E91DEFB72FF15E069816D3AF9F71B139865E87AC96FB18DA69033DD19D75AE15",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_edit_field.dart"
+  },
+  {
+    "sha256": "E62711C90A68EC0867DC128B55D367B50BEF8591B9D709BC9EF2941E495C8F31",
+    "path": "lib\\features\\player_profile\\src\\presentation\\widgets\\account_chrome.dart"
+  },
+  {
+    "sha256": "23E7D4FB4DBB745646D09D631406BFFA7C37B2B05ECE352883710C225C524B8A",
+    "path": "lib\\features\\player_profile\\src\\presentation\\providers.dart"
+  },
+  {
+    "sha256": "FD81D0C0989F5356A78196A5EB159FF0F77193D1757881EDC8B23B6A8C1D5B58",
+    "path": "lib\\features\\auth\\src\\presentation\\otp\\widgets\\otp_prompt_row.dart"
+  },
+  {
+    "sha256": "4BB9D9C2DBBD7E20E1FB4121E39D37A3F9D152E2C4F7F9E1F0FAD6366B5B273C",
+    "path": "lib\\features\\player_profile\\src\\presentation\\player_hub_screen.dart"
+  },
+  {
+    "sha256": "1EE93990B5531838B06E507402A3BFC6293F2A39ABD58D3D7DA8349130EFBF25",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_switcher_sheet.dart"
+  },
+  {
+    "sha256": "182E25E92C72C1109270B35FF2798591D9DEACC4E3C225BB046204B8F09BB9C3",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_switcher_controller.dart"
+  },
+  {
+    "sha256": "8EEB696F160BC74C120E6955776B4C8C144439B2A2B22757E8817C3AC914B6D8",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_signout_sheet.dart"
+  },
+  {
+    "sha256": "73A74A990EAF42C43831A37ECDD95349E3D5F90637EFFD757EC7059BBDE71839",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_reference_pages.dart"
+  },
+  {
+    "sha256": "48132C6D7F76A96D79D4AF83C9FC950A84D61E8CAF6E64F3264F1ECC53318216",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_profile_body.dart"
+  },
+  {
+    "sha256": "1677DA3F5891FB7CEB4A3E67A6F2600C13D153999F604F6951BEF3B4041FF438",
+    "path": "lib\\features\\auth\\src\\presentation\\otp\\sms_access_sheet.dart"
+  },
+  {
+    "sha256": "675F7EC4403D5C452D30435CE1FFEB65A77AA4448A8268DA1D3619284B5E17D8",
+    "path": "lib\\features\\auth\\src\\presentation\\otp\\player_otp_input.dart"
+  },
+  {
+    "sha256": "FC7DFEDB6261AC967A928DB53AD31941B5CDA6B42685EC4C6D1A2BAB0EFDA38F",
+    "path": "lib\\features\\player_profile\\src\\data\\http_player_hub_repository.dart"
+  },
+  {
+    "sha256": "EF97206589A76DECBCC93881B5A5621E0AA7C1E72E03A091CBCFA0C811B78397",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_menu_v2_screen.dart"
+  },
+  {
+    "sha256": "7A3546399AF4D743F7E59E422E9E7FD808C63DB0E655CC4F293F58FCB8D0B9A1",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_menu_screen.dart"
+  },
+  {
+    "sha256": "F76F2D0F90C6A4691B00E604B8D6D5FAADF994A62627E3C0E3CAC6FD0FD55EE5",
+    "path": "lib\\features\\missions\\src\\domain\\repositories.dart"
+  },
+  {
+    "sha256": "DB651B7F0F1B3AB46E771E34E871A974B64CE7CE438BE0F27AAE8AD5DD5C5215",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_menu_providers.dart"
+  },
+  {
+    "sha256": "17FA9AE2CC8AF0074DECADAF1286A64E54DEBBA9EE38582CE57DF4813CD610FF",
+    "path": "lib\\features\\missions\\src\\domain\\models.dart"
+  },
+  {
+    "sha256": "C387A15B7C45DD1567BDD016FAFF44D445E5A548C848F79E318D92A73C2F1887",
+    "path": "lib\\features\\player_profile\\src\\data\\http_account_menu_gateway.dart"
+  },
+  {
+    "sha256": "258D4A5D1840A7EECFE5F3726676DA8812491B38DE363FDB0E094DA7410DC4CC",
+    "path": "lib\\features\\auth\\src\\presentation\\journey_support.dart"
+  },
+  {
+    "sha256": "D9CA2F544BF4C2FD8A7D5EF39A2998963CF8863521BB854D46AD57901DC2E0B5",
+    "path": "lib\\features\\missions\\src\\domain\\mission_flow.dart"
+  },
+  {
+    "sha256": "BCEBD4823098A8FFD74BD0A98588BFF8C70479844B924B8BB1267BACBA2EEF7F",
+    "path": "lib\\features\\player_profile\\src\\presentation\\account_help_sheet.dart"
+  },
+  {
+    "sha256": "348A04396CA2FE8F9360F98361803C98C5AC6EDA61B89DD928DFEC5C6F76174F",
+    "path": "lib\\features\\player_profile\\src\\data\\account_menu_content_provider.dart"
+  },
+  {
+    "sha256": "A048F27D955C4F0A08F0127A268069F9F7DEBA9425E8D0FEA907188F38B28D92",
+    "path": "lib\\features\\player_profile\\src\\data\\account_menu_content_codec.dart"
+  },
+  {
+    "sha256": "A0B4888C5FBB007C676290C54A95AC9241CDBF26D6F6471014F7C688F8E4C720",
+    "path": "lib\\features\\missions\\src\\domain\\launch_target.dart"
+  },
+  {
+    "sha256": "9AD22EF556F43EB1F633A6A05FF42762FA7148AF11A1FA899867EE8CA72C1915",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_coin_packs_screen.dart"
+  },
+  {
+    "sha256": "53BDFD7A718A07C12AFE773AA67F66EA74CF8F00F68D5F8B4A654CA7C44382AB",
+    "path": "lib\\features\\player_profile\\player_profile_sessions.dart"
+  },
+  {
+    "sha256": "6425BDB79E83FF247BB41C775D32AB3EB51EF3ECC206EDEB92A6B95683DE88C9",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_catalog.dart"
+  },
+  {
+    "sha256": "14F59E64180BF29E431D639BA5EE98CB22CA683DFCFEA1E4180BFFDE8EAF52D2",
+    "path": "lib\\features\\player_profile\\player_profile_data.dart"
+  },
+  {
+    "sha256": "0FCA88183FD4EBDA455AC5DA0F109F48934D708F8176B5F31FEFCC31395417FE",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_buy_coins_screen.dart"
+  },
+  {
+    "sha256": "D5FA07D22B945CD4E2150E377177B71F6EB533EA632FAC721A593ADBAF1F7741",
+    "path": "lib\\features\\player_profile\\player_profile.dart"
+  },
+  {
+    "sha256": "108F36EDED75F1002F37CAF4491AD0B195CC41C83A17CA4FFA2C0A26EBC072BA",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_browse_page.dart"
+  },
+  {
+    "sha256": "80DC9757881BF24633BBEDC542757F64DD7FC618765C554D659F68E88FEBD946",
+    "path": "lib\\features\\auth\\src\\data\\fake\\scenario_provider.g.dart"
+  },
+  {
+    "sha256": "93A7FCF3E3BF1CDE4A9FCA54BDAD88BAC1DDE108DDCBE7E3D0E9AF90005CCCEA",
+    "path": "lib\\features\\auth\\src\\data\\fake\\scenario_provider.dart"
+  },
+  {
+    "sha256": "09490859E277D63B0B6DC129D2B6BE575FBD7BD0F75830C9CF3182F3073E1808",
+    "path": "lib\\features\\auth\\src\\data\\fake\\otp_api.dart"
+  },
+  {
+    "sha256": "D86C17D598028C8F2C8097A6EF0B80F94345886726BB2D6F4F2A31AA5DFDB833",
+    "path": "lib\\features\\auth\\src\\data\\fake\\http_session_client.dart"
+  },
+  {
+    "sha256": "AE94189B18810997D23D22F83E1C63015F4FA0648D90D921DAC9CA18F4558323",
+    "path": "lib\\features\\auth\\src\\data\\fake\\http_phone_source.dart"
+  },
+  {
+    "sha256": "DD9E62F5A9E88D320F226C8C9FDCD4FE82C6893E47AC8C2F7087B8435122221E",
+    "path": "lib\\features\\auth\\src\\data\\fake\\http_email_source.dart"
+  },
+  {
+    "sha256": "AA368DBC74CB9D850F5CCC3CADF5A572165A9AAC714CC7A2507D2A89C0CD8425",
+    "path": "lib\\features\\auth\\src\\data\\fake\\fake_sources.dart"
+  },
+  {
+    "sha256": "50EE0F1DBFCA0A31893FD551EE7DB0BFEFB3CAAE8521E2E9584BD455BCCBD55F",
+    "path": "lib\\features\\auth\\src\\data\\fake\\dev_otp_sms_format.dart"
+  },
+  {
+    "sha256": "D75360B658B7A61411FB44A753EC6A2CD0FE1BA9434302CD29AA89FAEACE36DB",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_password_screen.dart"
+  },
+  {
+    "sha256": "5BBD4A4EA952A7654E78C493FE4BE220FA60A70067F6EDC0E54D150ECBAF41B5",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_password_controller.g.dart"
+  },
+  {
+    "sha256": "A812F5CF231685436C5BD78159AF684042DB77AACA1F6030F455F4C2CAF718AF",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_password_controller.dart"
+  },
+  {
+    "sha256": "9DABD9626523B34680E1FBCCE099B2A9CACF8C82F739BA717B7A63A44BB086B1",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_otp_screen.dart"
+  },
+  {
+    "sha256": "353C4562121BA778B790213439A231EFF612FAB009C0B9DB0CCF0D49C16D3D3E",
+    "path": "lib\\features\\auth\\src\\presentation\\auth_otp_controller.g.dart"
+  },
+  {
+    "sha256": "183D9DBD9C1878B17D4A816A2069851C80E5F95F34D921F7AD36ABEF606A863A",
+    "path": "lib\\features\\auth\\src\\presentation\\dependencies.dart"
+  },
+  {
+    "sha256": "315664C85AD5A09601FE1D2857B5D20FEEA4CFD9D66093CE12201EA8256B8D26",
+    "path": "lib\\features\\auth\\src\\presentation\\avatar_screen.dart"
+  },
+  {
+    "sha256": "A2B6CF3D165F757616D44E506AC54B5567E58D3B93B11D592A64339DE93B8D5C",
+    "path": "lib\\features\\auth\\src\\presentation\\dependencies.g.dart"
+  },
+  {
+    "sha256": "2028EDA65EC4FB59D3584B6442D4C5EE1EC29F0E2D691CD32CC3EEF5F95D4D78",
+    "path": "lib\\features\\auth\\src\\presentation\\email_display.dart"
+  },
+  {
+    "sha256": "5410361CCC409C32016E632C60BEAE1C1BC7289AAA038E8D511AF7ED219FE1D6",
+    "path": "lib\\features\\games\\src\\presentation\\games_catalog_screen.dart"
+  },
+  {
+    "sha256": "EA5776F4EFE65CA1FF7959006EBEF483B2EFC72C6EE4984DEA85E97ADF3E1CFA",
+    "path": "lib\\features\\games\\src\\presentation\\games_catalog_providers.dart"
+  },
+  {
+    "sha256": "4A693451BE4DD81425F0EA3C83A0724230AE0EF42E36D923D77BD082F9506263",
+    "path": "lib\\features\\games\\src\\presentation\\featured_game_hero.dart"
+  },
+  {
+    "sha256": "3BBBD5F13B5D7A42E829C46782A02F77B9E25FA359D526AEE4248B2CD07AF384",
+    "path": "lib\\features\\home\\src\\data\\remote\\remote_home_extras_repository.dart"
+  },
+  {
+    "sha256": "945A8FF5903DB854B52E461CC6847C4B7F5C1E986EA207919596679341E0D0F6",
+    "path": "lib\\features\\shop\\src\\domain\\shop_repository.dart"
+  },
+  {
+    "sha256": "275A54925D24352CC37D8F1CD0894FC80A8A01057B0961131FEE5200FBEC2644",
+    "path": "lib\\features\\shop\\src\\domain\\shop_physical.dart"
+  },
+  {
+    "sha256": "4044EC6B0CA4B835DD4033DFA58CD6199C1733E0717137F78F79AFB9C76C7B77",
+    "path": "lib\\features\\shop\\src\\domain\\shop_checkout.dart"
+  },
+  {
+    "sha256": "D768016358F6AD9141B1946C57C4CA69EDE19CA64EDEC9211BE0DC758463F9C4",
+    "path": "lib\\features\\shop\\src\\domain\\shop_catalog.dart"
+  },
+  {
+    "sha256": "F0D1881C248712FBD81F7BCE09625FEA8148C246066779EAEA92FEA5613CCF46",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_transaction_card.dart"
+  },
+  {
+    "sha256": "FC2FFFEB80563550563E7D917D68E468F5221D32E358C77C87DF2371E2627325",
+    "path": "lib\\features\\home\\src\\data\\fake\\fake_home_extras_repository.dart"
+  },
+  {
+    "sha256": "57A148C1A2C5B1029A3DEAF659B9124D592D02DE17D3F55342B8B87B8B0BBA46",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_source_artwork.dart"
+  },
+  {
+    "sha256": "359D83CB66CE3CBF68F9A78402E7C14637B860D8CA3C93D7BE474E3086F6263B",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_sheet.dart"
+  },
+  {
+    "sha256": "AA8E8012FDB3C9D97F7735A903CB6564DDEB57E32DFB1558236B4C5BAAF01D7B",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_rewards_pass_card.dart"
+  },
+  {
+    "sha256": "0816183A316A8A01FDCB040E0CA9E7EBC5080E5FECAC74307D989E4DB9E4472D",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_redeem_sheet.dart"
+  },
+  {
+    "sha256": "B749F870E4D330ACEC0EA4CAFC3AC76CE6AFF002260F369E5A9730903D4B69DC",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_receipt_paper.dart"
+  },
+  {
+    "sha256": "81889E67668C12B401D31B99CE333E265160E75EF2548C9E9C2FEBABF68B09B6",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_receipt_models.dart"
+  },
+  {
+    "sha256": "51DE5ACABB9AF519FEE8075EBD99E78D7DCA11D8B8D4A96013EF26C86DCD29C4",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_receipt_machine.dart"
+  },
+  {
+    "sha256": "76850A496D85DB038DFEFB2CC208DABBF1894E56ECDC05FDA656EE01AD8C89EE",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_receipt.dart"
+  },
+  {
+    "sha256": "37D9BA1A48BABD53816CAB23B09B172F6E7439358B30986FEDC0B2684776BEF3",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_promo_banner.dart"
+  },
+  {
+    "sha256": "AF5B1A94BF57E9D255361FA6F83626FE4EF44C498DC1E2E8B0BBA9311C7E9F93",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_prize_detail_content.dart"
+  },
+  {
+    "sha256": "0DDDBFBB781853C64B452607C64CD316F8477ABA68CF856F12E53EA5DF0AD595",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_price_line.dart"
+  },
+  {
+    "sha256": "5F4017A9C1961F84C7C19FE33C61B613BFC91B4A2D13F3B614EDCAED9CC98B5B",
+    "path": "lib\\features\\onboarding\\onboarding.dart"
+  },
+  {
+    "sha256": "BAA6D5189CD164E35E5CFD2E71E8242E1BDE09F5CC98415DA40AC07CBAA0C68C",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_points_inventory.dart"
+  },
+  {
+    "sha256": "AD2E48287C3DE98A92EC36EECD58BBB641E7D181407C75660127A7C6BBF1966B",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_plus_plan.dart"
+  },
+  {
+    "sha256": "A593538826E0AD18D0647770290AE1CA53F6C462A5DBED0C3989A15C3F2ED6EE",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_plus_hero.dart"
+  },
+  {
+    "sha256": "3B191197D7D1CA17EDF8E1754B04E5EC0BF4C7EB6D0C992A8F01155508000DFE",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_plus_benefit.dart"
+  },
+  {
+    "sha256": "61FEA00060C89F08F0A122F6581E7C49201117A5568015C56F81175048F31A8C",
+    "path": "lib\\features\\missions\\src\\data\\survey_fixture_content.dart"
+  },
+  {
+    "sha256": "C59B7E1C0B6A24CD2FBE480C58EF962013729A5FD29D59288FE055B56F52358D",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_physical_prize_card.dart"
+  },
+  {
+    "sha256": "44929CA4827FEDF1349E0CB98ACFA4ADF3763DB8537272F6699182793D1C89AD",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_physical_content.dart"
+  },
+  {
+    "sha256": "5187862BFC375F1E04286CD442AA72CFF27D15BCA463A1A587C0EB17108299B1",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_payment_note.dart"
+  },
+  {
+    "sha256": "8DF5FC41E93C4E3E9B37173733CA985688700AAC93B8BCAE686B2BED58D24303",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_payment_method_row.dart"
+  },
+  {
+    "sha256": "92C8C51AB98B78D27835E34916321E740341242AB37AE39F25921083AA829A23",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_pack_divider.dart"
+  },
+  {
+    "sha256": "22396668027A292FAA3771898FBD99D8EF037AEF9293B76502BED43E30D87F60",
+    "path": "lib\\features\\missions\\src\\data\\missions_codec.dart"
+  },
+  {
+    "sha256": "BC627A950BE9B23B84B66B00B1B5F5B94E97585DA4FF1BA36C2D225B5FDDAFC8",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_pack_card.dart"
+  },
+  {
+    "sha256": "69540BAF8BE2DA0229E5DA0F24807D80CFCF17D601D9115984D01836AE7EBDA0",
+    "path": "lib\\features\\missions\\src\\data\\missions_api.dart"
+  },
+  {
+    "sha256": "267ED926DE7A397529DCE1C812730565EAEAB8D3B5B5D1520134B3B290B6A44F",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_owned_item_card.dart"
+  },
+  {
+    "sha256": "561617A1570F83E6C44D94260E3F5A155B737CAD2F3DDDC0681D47755B7E25B8",
+    "path": "lib\\features\\missions\\src\\data\\http_mission_launch_resolver.dart"
+  },
+  {
+    "sha256": "37AC5210CBFE46BCE785FF691CB727B1B7CD55C17C29BD5F381C4A3C1907085C",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_owned_code.dart"
+  },
+  {
+    "sha256": "5F083118C51CED3E5E30184A78D0C0339452F71F50E62B676B851EEB5F6E18D7",
+    "path": "lib\\features\\missions\\src\\data\\http_missions_repository.dart"
+  },
+  {
+    "sha256": "2998BBDA81B42EE73FC4D6F78466BB3CC424DF5DF2F0CA110858BB6370DB20CF",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_money_icon.dart"
+  },
+  {
+    "sha256": "AC8CB89526696A0CA627430A771669B120A28A4D067623DE1D234E85F14B5D6D",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_mci_header.dart"
+  },
+  {
+    "sha256": "DADCD5231AFD481E24762204EC422EC188378DE99D6010B2DC479D23EEA0254D",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_mci_categories.dart"
+  },
+  {
+    "sha256": "87FD76402E0D6F9AFC07BC4C54FC037519A02905BE362535D9790E869512244C",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_marks.dart"
+  },
+  {
+    "sha256": "8AB8D3F7E15F3C1F934124C919490FDF6B9ED8A9DEA9F88BEB93C36E382D1B7F",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_inventory_tabs.dart"
+  },
+  {
+    "sha256": "7502FAD560EE834A472982B26CA0C0D3381473D64045801D008E9C3BAA922AB0",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_inventory_coin_artwork.dart"
+  },
+  {
+    "sha256": "571902B624528E0A1C02E16B54254C701013B67170CE74A704D5A8E0A3D8926B",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_internet_header.dart"
+  },
+  {
+    "sha256": "9B9AC5C2DF42DE27EEDD6588E131993D332C4190838901E96409AF80D7BE79C7",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_identity_attachment.dart"
+  },
+  {
+    "sha256": "24AC3D23CF01CE7C4A77C54C3BDA742B085BAD7CBB0FBC449CC239A8722027BA",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_identity.dart"
+  },
+  {
+    "sha256": "CD9415F6D6A1955B88BDB1DDFD3E1E6B9FD341604E096ED8269DB26E0B97C091",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_history_filters.dart"
+  },
+  {
+    "sha256": "DADDD15B568AE529B9290DE265C38859256DD49407101084B950DD70B8E3AB93",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_history_filter.dart"
+  },
+  {
+    "sha256": "80D91EE751FF25859BCB07CFC1BB4F0D54FC06F055FE2E61F1B7F6CDE8695048",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_filter_chip.dart"
+  },
+  {
+    "sha256": "9E51ED22FBC162A9225EF50E41959335D134E53F2425A663ECBA5B3038342D37",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_discount_field.dart"
+  },
+  {
+    "sha256": "A875DA508DAE301F5828BD83F4597162014D6ACBC1507E50DF3FFE95CFE272BC",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_coin_packs_header.dart"
+  },
+  {
+    "sha256": "3FFD43CE51E8EECA334430FDEEABC18267DEBFDFC054A98F0CB05051A3589BD1",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_category_card.dart"
+  },
+  {
+    "sha256": "B3F23C174C05FA60A9495B7DE99BDEDBC04FBEDC90CCA0F55623DD3B1A8FC462",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_catalog_grid.dart"
+  },
+  {
+    "sha256": "B0A9900D9F132DC0F7952263259E9031316EA3DE4969D30BC7E1AA7C961D48AA",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_catalog_content.dart"
+  },
+  {
+    "sha256": "21DFE9B7E933AB7680D7417470B05AE4E3655AE8CD49BF695F392D7AF3951404",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_bill_verification.dart"
+  },
+  {
+    "sha256": "5FB3C0B19A4560AEA2B60CE4B1202B63ADCD941A00B419C8E1EBD4CD937D3237",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\shop_artwork_image.dart"
+  },
+  {
+    "sha256": "8C87337EE013BE2ADC6797375A4E373DF1C600C049EB11C1CB2AA6FD9FEFD47C",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\receipt_status_swap.dart"
+  },
+  {
+    "sha256": "42F78C089B3D6D3CEF12AD7C8F8D6846480277E264E67FA3C903AA1C4FCD3BDA",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\receipt_spinner.dart"
+  },
+  {
+    "sha256": "64C2915D3837EC538B570A2CA3D0297B10180787E9390449E44E016C1D4C1F4B",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\receipt_feed.dart"
+  },
+  {
+    "sha256": "BD9EED37C6BC5F65E9AA1A09F65FD4DDD85886D463B7595D0B4221C0AE021DD4",
+    "path": "lib\\features\\shop\\src\\presentation\\widgets\\receipt_confetti.dart"
+  },
+  {
+    "sha256": "1EE8CF698000287892B3D1B902CA668E3FDA9444820691AA92C80DC20C2C58B3",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_screen.dart"
+  },
+  {
+    "sha256": "7CA7FEEE0D98823E9742B615F09BEBFE6EB6AEB24561F1143AF2BAD9D6A957D8",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_providers.dart"
+  },
+  {
+    "sha256": "BC84DDF90106CDFF182C6A5D1CAA9A0B4D2F908089011E10ABF4E0C87886607F",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_prizes_screen.dart"
+  },
+  {
+    "sha256": "FA880A89FA49836B5719E2F09CAA4C420EC8A2E6ABF27DB204C69325F708835E",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_physical_screen.dart"
+  },
+  {
+    "sha256": "79E651008DE15A243679FD037D9F6FECFC5448EB371E5CE9DD61D3A31C019861",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_pack_checkout.dart"
+  },
+  {
+    "sha256": "2E1E3900DDAA707AE89AF478FF533A63B2439A8335A792449205A5757508AE44",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_mci_packages_screen.dart"
+  },
+  {
+    "sha256": "84B930E542D511BE8006DAA808A77F7CCE5B1FBDA6087CFD1B32CACB3BB0886D",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_internet_packages_screen.dart"
+  },
+  {
+    "sha256": "B5555A804CD83FD063589C8B53D41BEC42EC067FFA6CFE3ACDD1D10C2AC0531E",
+    "path": "lib\\features\\shop\\src\\presentation\\shop_history_screen.dart"
+  },
+  {
+    "sha256": "332B4E6D97BE20334A5D59C2257886E96489B75A035DB0523D3764D00CB23CDF",
+    "path": "lib\\features\\games\\games_widgets.dart"
+  },
+  {
+    "sha256": "BB2CE1C073FEA7C93DC4BD156AE4BAD076D7B450ACD272FBC0BFAF8337E9CA2E",
+    "path": "lib\\features\\games\\games_data.dart"
+  },
+  {
+    "sha256": "101E808420408230000706D6C9F964D2E7ABB3A1C2965DBF5E3749A8C7344CEB",
+    "path": "lib\\features\\games\\games.dart"
+  },
+  {
+    "sha256": "E81D56C57D63B368FD9C79B0AB014C2A39A7623E534754F13526860BD02092AE",
+    "path": "lib\\features\\auth\\src\\presentation\\entry\\widgets\\continue_as_card.dart"
+  },
+  {
+    "sha256": "659D072C39D507132E6EB2CFABE922FB07562D1886CCDBFCF86A5EF7AF3C1465",
+    "path": "lib\\features\\auth\\src\\presentation\\entry\\widgets\\auth_entry_widgets.dart"
+  },
+  {
+    "sha256": "3565834E4A2AB2935E93D86F29AE12400CE3E3C0179F7BD24ADB774DDA4E5D86",
+    "path": "lib\\features\\games\\src\\presentation\\game_details_providers.g.dart"
+  },
+  {
+    "sha256": "4324174D653C7943B9B67A270E85BC77DF4C006ED6C19E2735CCE611476D2296",
+    "path": "lib\\features\\games\\src\\presentation\\game_details_providers.dart"
+  },
+  {
+    "sha256": "67A0466F2E8ED5EDB96BBC224B0D69FBDBE6AF6841DEB26DF728C59BDD92FEC8",
+    "path": "lib\\features\\games\\src\\presentation\\games_reel_screen.dart"
+  },
+  {
+    "sha256": "76EF251A55779D60F3D78E4E7C5D22B321CC32DDB0684C63C98D7C82CD15EE0C",
+    "path": "lib\\features\\games\\src\\presentation\\games_navigation.dart"
+  },
+  {
+    "sha256": "5391D2EE983AB762093E8D7E65711F98B5FC6B1AE2BA9C5ABC0D7D10DBBD0FFB",
+    "path": "lib\\features\\games\\src\\presentation\\games_destinations.dart"
+  },
+  {
+    "sha256": "4E5E2422F34B9FFA1D2F76DCD5A66A6B8613F264371A2138DDAE56BB48F9C793",
+    "path": "lib\\features\\games\\src\\presentation\\game_shelf_section.dart"
+  },
+  {
+    "sha256": "AAFE91CC9AED8D0A321C4B0B98A8D63EF4E47D0ACB4C984A0E2877911AC4C326",
+    "path": "lib\\features\\games\\src\\presentation\\game_leaderboard_screen.dart"
+  },
+  {
+    "sha256": "15D6F246B941A0527421750C035D367E0F0C164760CEB290C50F20C95FF55C98",
+    "path": "lib\\features\\games\\src\\presentation\\game_labels.dart"
+  },
+  {
+    "sha256": "40BB4BE68A6A624F5C820EA39A6A194A564A7002F538D1CF21E8C9741AD500CD",
+    "path": "lib\\features\\games\\src\\presentation\\providers.dart"
+  },
+  {
+    "sha256": "118F3788CD03E7395893BDE824F2B3EAF011AB250A1338735BA247EF35D681AD",
+    "path": "lib\\features\\games\\src\\presentation\\providers.g.dart"
+  },
+  {
+    "sha256": "B657F2A57BF1C0AAC382ECE5F05248A664EC13E07BE5D3A2F2C9F8FC360DDB91",
+    "path": "lib\\features\\missions\\src\\data\\app_fixture_content.dart"
+  },
+  {
+    "sha256": "680953FC0D0A8515B4CCC8B199E1F5A4E9A8A3E2919D14ABA2F053D10DC5DFED",
+    "path": "lib\\features\\missions\\src\\data\\partner_web_fixture.dart"
+  },
+  {
+    "sha256": "B74592D0200E70E6CBD19CE4FACAAC81EC57A04B3DDF9D790F610F9AA8BAC311",
+    "path": "lib\\features\\missions\\src\\data\\mission_fixture_content.dart"
+  },
+  {
+    "sha256": "60DEB6D4F200B1ED9FAC24A7747880DE5EEE8B1F88C54CE6B58AC17031FD93DA",
+    "path": "lib\\features\\missions\\src\\data\\player_profile_fixture.dart"
+  },
+  {
+    "sha256": "FFAD8AB187969B7ABC050F0C2FCE76FBB1207A427BF38D52A91E931621103872",
+    "path": "lib\\features\\shop\\shop_data.dart"
+  },
+  {
+    "sha256": "2056216A0C460CE0E4600ED17B742E48A81D3AADAD697E6EA7B233DEB581A9FF",
+    "path": "lib\\features\\shop\\shop.dart"
+  },
+  {
+    "sha256": "4D7520526160F88E861341693BCA7602375C0FF7B1EADE3FE619DC347126EF7B",
+    "path": "lib\\features\\shop\\shop_lifecycle.dart"
+  },
+  {
+    "sha256": "A98C24A60B2E765C98C7B95FA475777FC308F93D4BE19EEA7F97B46068AE0BA7",
+    "path": "lib\\features\\shop\\src\\data\\shop_repository_client.dart"
+  },
+  {
+    "sha256": "B9DDDC6D458E8F8ECD4EA726987CE37E6B00033F6D799022659C01B2AB5336F6",
+    "path": "lib\\features\\shop\\src\\data\\shop_physical_codec.dart"
+  },
+  {
+    "sha256": "E3C5CC7C585274C023D754EF0E5382053FBD67590E9A827E1C962151EDDA014A",
+    "path": "lib\\features\\shop\\src\\data\\shop_codec.dart"
+  },
+  {
+    "sha256": "A802BB5AC06A24F7F68B890DB32E6196E722522AD0712813C57611610C4EE50E",
+    "path": "lib\\features\\shop\\src\\data\\shop_api.dart"
+  },
+  {
+    "sha256": "B10D972C425DDFBB573B36CA3CE1F5346E0361736DD535FF2C64675E894F1437",
+    "path": "lib\\features\\shop\\src\\data\\remote_shop_repository.dart"
+  },
+  {
+    "sha256": "6C28CF61224DCAC5DF030491DCFAF1E51137430E59E5C276BB3C59D70A7E9BDE",
+    "path": "lib\\features\\shop\\src\\data\\pending_operation_journal.dart"
+  },
+  {
+    "sha256": "85AEB16BCD7756E1868148D1C1C5E5FB80E0F2FD1539C543DA5E6460A2AC0B1D",
+    "path": "lib\\features\\shop\\src\\data\\http_shop_repository.dart"
+  },
+  {
+    "sha256": "2A353FF208EF502D6D5F5EB5AD4EAD3B8DB133FABB514482649F93B41A509BFC",
+    "path": "lib\\features\\shop\\src\\data\\fake_shop_repository.dart"
+  },
+  {
+    "sha256": "6BBE66FAB6C418F2D2BBA788F7EA4E8114E15DECAA81DF8F6AEB362ACE28C28F",
+    "path": "lib\\features\\shop\\src\\data\\dev_physical_shop_api.dart"
+  },
+  {
+    "sha256": "0554F873FB73D24D7D05FC3D96079BCA1B7B8F9673B6DEC3DCB5E3E920DC5133",
+    "path": "lib\\features\\games\\src\\presentation\\details\\game_events_section.dart"
+  },
+  {
+    "sha256": "15F7FF4174881163EA610C28599872884A89A77D8AA057A637BA3B9ED7EAF0E1",
+    "path": "lib\\features\\games\\src\\presentation\\details\\game_details_screen.dart"
+  },
+  {
+    "sha256": "1A0712F396B76E6D181089EFC5C66159A73EBEF958C0CD34CC79B2E4101AF94B",
+    "path": "lib\\features\\games\\src\\presentation\\details\\game_about_section.dart"
+  },
+  {
+    "sha256": "C987770F14765102E450F481348E46D58350C6A1B468C6D3A4351BD90A30FBFE",
+    "path": "lib\\features\\games\\src\\presentation\\android_install_controller.dart"
+  },
+  {
+    "sha256": "A5BE165EA537A5AEDA54AC4A3BB1257F36EE402BAA624238926143FA9C7C55B3",
+    "path": "lib\\features\\games\\src\\presentation\\details\\game_play_progress_section.dart"
+  },
+  {
+    "sha256": "7247F769ACC117123DC9E6AEAD0302C2D117021BD74C136E510809C5F49EC974",
+    "path": "lib\\features\\games\\src\\presentation\\details\\game_placeholders.dart"
+  },
+  {
+    "sha256": "884CF637C24FCC67C8B8FF6F9E581D85EA164290B370A2AFE29451C856F59559",
+    "path": "lib\\features\\games\\src\\presentation\\details\\game_review_composer.dart"
+  },
+  {
+    "sha256": "C9D5C10F0110B90672A75ED28344248FD84C3E2566553668C956EC37A72FCF0C",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\games_component_identity.dart"
+  },
+  {
+    "sha256": "80E54F0A28B88C621DA53702465E85E993B1D6F567A090A59AF4ED1E9807149D",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\games_card_artwork.dart"
+  },
+  {
+    "sha256": "721C7D9813422ACFCAA3E8D5383C779B0E1B59DA31294DCC603AA71CF0385408",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\games_back_bar.dart"
+  },
+  {
+    "sha256": "D5C3324239FEF1458BD99CDD4C08F14911D167681AA80CC60F1AC45BC4452F6C",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\follower_perk.dart"
+  },
+  {
+    "sha256": "2EFAC9E8297AECB7F6026888F0199ECE531D93FA46DA98B0234834BD21DBBEC4",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\download_preference_row.dart"
+  },
+  {
+    "sha256": "159A070C393B84F120D08765BBEAD195E60991F29F054E5F406C7E9FB35567BE",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\download_game_row.dart"
+  },
+  {
+    "sha256": "B24503929B118D56F9E6183976783BF68CCAD99686C97644574304FCE2625818",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\coming_soon_card.dart"
+  },
+  {
+    "sha256": "6E7E36F8A391B0ED86CD4BC3CBB45A96A84521E6237C015A95307E69C629F838",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\ad_explanation_content.dart"
+  },
+  {
+    "sha256": "C5AE7169F41429E30559D646BFCCD6F2F9908C7AC7ECD0CA71F682C190964EBA",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\game_action_row.dart"
+  },
+  {
+    "sha256": "3A8804F168C4D4BB9771EA5D2FC5F97E93E332D0EBD9079F03444904A7AE12DD",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\games_page_intro.dart"
+  },
+  {
+    "sha256": "96830DE7EE3C696891C02C1BAB7A89F5A7048EF96C08E2F2798FEF27672C8853",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\games_item_parts.dart"
+  },
+  {
+    "sha256": "B5479058FD69DCACAE1EF49A4C88E384A16C083F54AEEEF36724635C75E1268B",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\games_filter_options.dart"
+  },
+  {
+    "sha256": "ADB7C1D4E460718772955F2166F81E70EBF0A975BD9EEE73A17A2629B8FE0052",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\game_expand_card.dart"
+  },
+  {
+    "sha256": "A6D65D72C394D48035D6794EDB6C4120FABB2EDB26B3082BA241C217909424A6",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\game_compact_card.dart"
+  },
+  {
+    "sha256": "D476D95AD3884931889709728986992A5CD286C825649611D3838D5B897E5090",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\home_hero_banner.dart"
+  },
+  {
+    "sha256": "91F29010B7CF71EEC535180D6D997CF5C707127624A729634A8C7AADCF7CFFE9",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\reel_action_rail.dart"
+  },
+  {
+    "sha256": "18EE481756FC41F8AD64BE4BD5AA01EF3A8FB5760EF9E7C97A111CD44C6F16DE",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\studio_search_result_row.dart"
+  },
+  {
+    "sha256": "9F039BF7C4D1E4145E34A019162E02220FC9D513A29D170A3B7E721E1E8B9547",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\studio_news_row.dart"
+  },
+  {
+    "sha256": "9E398499192A529743365E8CD22E201D58177D8CD41977ED65067762859DCACC",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\studio_hero.dart"
+  },
+  {
+    "sha256": "0F12DDE228625FF84E0E2DC5754BA4C858FE6B590526FBAA779F284CC7F6A591",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\studio_event_card.dart"
+  },
+  {
+    "sha256": "62978F121507CF341AE703C49BDF97EFBFD103E2967E6D7ABE38543C26777017",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\sponsored_game_card.dart"
+  },
+  {
+    "sha256": "6387E47BF6B37A06792E22674F819DA768ADC14E18D839220264CEEAC0224E49",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\search_suggestion_row.dart"
+  },
+  {
+    "sha256": "1ED74C5F5F70757F5B06A2334E397F64BF7B6ADBB3A3208760CCC8C86E843090",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\search_category_tile.dart"
+  },
+  {
+    "sha256": "2727F99ACEC548B5A40F91D293C1E3C2565576758FEB29466D750DE94250E492",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\reel_tile.dart"
+  },
+  {
+    "sha256": "92D0594F926E68CD884DE770FEBB4EA7C91414140FAEB6935EB3F7892434D12B",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\reel_game_overlay.dart"
+  },
+  {
+    "sha256": "CD2363B32D0C7E1BF623B8445049528083E6A22143A6D395AF6F1FD22F1DBC24",
+    "path": "lib\\features\\games\\src\\presentation\\widgets\\reel_chrome.dart"
+  },
+  {
+    "sha256": "7619C660119C4ECF47E609147A666A749CEFDADAECE1A7EA3E4F15CC7C0CE7C4",
+    "path": "lib\\features\\games\\src\\presentation\\details\\widgets\\event_offer_card.dart"
+  },
+  {
+    "sha256": "E1D6A2DAADC76BD87805DB9E714FA8FE3FDBE690E081AD3FCAF3E07B594F762A",
+    "path": "lib\\features\\games\\src\\domain\\android_game_installer.dart"
+  },
+  {
+    "sha256": "57031D60AB1740EE4927320F03A09951E75E0F1729312E5860C74D2756C92E07",
+    "path": "lib\\features\\games\\src\\presentation\\details\\widgets\\game_about_card.dart"
+  },
+  {
+    "sha256": "40AF38AAE2ED23E6423663EF63570F79F7055401AC65357E37F1ECA0091477A0",
+    "path": "lib\\features\\games\\src\\data\\cached_game_details_repository.dart"
+  },
+  {
+    "sha256": "747F1CB133BCFEBA06C045EB4D922D0F13AC052900D796C3BEDADCEC90AE4A15",
+    "path": "lib\\features\\games\\src\\domain\\repositories.dart"
+  },
+  {
+    "sha256": "7268B56AD285ECFC3CE428A990080F23F61DCF70167E6B5D13355C2D2AD66959",
+    "path": "lib\\features\\games\\src\\domain\\models.dart"
+  },
+  {
+    "sha256": "F1F7A92DFF12CE49EA4BC1C0231610E6F47314BF456DDC6FFA15211D41AB16DD",
+    "path": "lib\\features\\games\\src\\domain\\game_play_progress.dart"
+  },
+  {
+    "sha256": "09736D6D7C672AB2026F4E3204D9A8147F27EE3717714830ECCCCDB43A204FCB",
+    "path": "lib\\features\\games\\src\\domain\\game_leaderboard.dart"
+  },
+  {
+    "sha256": "1B343B1F340B5C4384389F3C515EDE6FCE69F6483E84DEDE721BCA314F5DA1C3",
+    "path": "lib\\features\\games\\src\\domain\\game_details_repository.dart"
+  },
+  {
+    "sha256": "51E06415AF57612400FCDB83E28A80ADF9AA61220B49745CEA3AF10D3B8D0FD7",
+    "path": "lib\\features\\games\\src\\domain\\game_details.dart"
+  },
+  {
+    "sha256": "2DD5905D47F38F26E4A325F7F592B8B0CBFB7D924E55CE3C7B67BADB693A8EDF",
+    "path": "lib\\features\\games\\src\\domain\\games_catalog.dart"
+  },
+  {
+    "sha256": "EB30E6BE877CF1F363C8622D93BF7C8A4F73098B74D1B1100FAE46859A30B53F",
+    "path": "lib\\features\\games\\src\\domain\\android_install.dart"
+  },
+  {
+    "sha256": "7C879D8A7EDA4715933D959257055DEC8D7B02D6FB2205788A95E8132F73B18F",
+    "path": "lib\\features\\games\\src\\presentation\\details\\widgets\\studio_card.dart"
+  },
+  {
+    "sha256": "1A472F5BA1412D187B8F058034AE020E686D6083DC6F708F4C31DD2A22A41C2B",
+    "path": "lib\\features\\games\\src\\presentation\\details\\widgets\\game_surface.dart"
+  },
+  {
+    "sha256": "EE5FB4E7D1A7BE725A3049E0528A147DBB826B9AFEC5BF8D9D73B2F10A76BB80",
+    "path": "lib\\features\\games\\src\\presentation\\details\\widgets\\game_ratings.dart"
+  },
+  {
+    "sha256": "8985E654F7D76AD5BE4B670DFE09C7246FAC15EC4233F80B36743C29D122A06D",
+    "path": "lib\\features\\games\\src\\presentation\\details\\widgets\\game_media_viewer.dart"
+  },
+  {
+    "sha256": "8BDBEE52798C6E27B483B88AA9078E90EEAB9E66584E57CC554B1A73C5F918C1",
+    "path": "lib\\features\\games\\src\\presentation\\details\\widgets\\game_primary_data.dart"
+  },
+  {
+    "sha256": "C1D07505B510BEAECF897E79C25A5DF85918751BA2F5C5F1C48A7E4370B29495",
+    "path": "lib\\features\\games\\src\\presentation\\details\\widgets\\game_media_tile.dart"
+  },
+  {
+    "sha256": "813BE576F18286A0391486346492F1C4150BD4458BC4A6368FC0F47789EC8C0A",
+    "path": "lib\\features\\games\\src\\data\\http_games_catalog_repository.dart"
+  },
+  {
+    "sha256": "68DC49A38C69C48D5340D6876D58CE162ABEF23FD682DD0632D74C0E9544D253",
+    "path": "lib\\features\\games\\src\\data\\http_games_account.dart"
+  },
+  {
+    "sha256": "BC788BB5E45A01423AEB4EB881B2B0C6AD2197C55D6F3734B995E3E3B5C92DB5",
+    "path": "lib\\features\\games\\src\\data\\game_details_codec.dart"
+  },
+  {
+    "sha256": "2FAA63B99464EBDBB866E9CBB30CC47DF28DFE12B8E8540A46D51C68ABA921D1",
+    "path": "lib\\features\\games\\src\\data\\http_game_leaderboard.dart"
+  },
+  {
+    "sha256": "0D58F7FA3757BF2464B4D43607A82FA05A8C0541FC02731E3948BD8DD983F5DA",
+    "path": "lib\\features\\games\\src\\data\\http_game_play_progress.dart"
+  },
+  {
+    "sha256": "86447CC4B62270EB3E8577B98690074059A9F906EC2077A55AF81C2B3D75A089",
+    "path": "lib\\features\\games\\src\\data\\http_game_details_source.dart"
+  },
+  {
+    "sha256": "C8DE8BBDFF00DBC610A9B975816B02D76C9350949B7217BE9125D8764D6696E9",
+    "path": "lib\\features\\games\\src\\data\\remote_game_details_repository.dart"
+  },
+  {
+    "sha256": "EF3E453A319AD81F3ACF27562FC64F466B40FD1C5531C0D9D2A93412F088AA43",
+    "path": "lib\\features\\missions\\src\\data\\fake\\fake_quests_repository.dart"
+  },
+  {
+    "sha256": "C02D8F7FBC8E00322AFF8F42DA30B46A9D192CDDD4ED9C18FF2223278DB75943",
+    "path": "lib\\features\\games\\src\\data\\http_game_reviews.dart"
+  },
+  {
+    "sha256": "1E4095570BDAD8800AE0B9515D0D8CE1BEAE2432B14CD0FCD9A6C0242973CAB5",
+    "path": "lib\\features\\games\\src\\data\\json_bookmark_store.dart"
+  },
+  {
+    "sha256": "4D4A6166763B10FA0E0D45D89E9EC5B618E3CA8756F21C8506F5F0AC50588263",
+    "path": "lib\\features\\missions\\src\\data\\remote\\remote_quests_repository.dart"
+  },
+  {
+    "sha256": "9A241F43BCF6D3AB42875A4C64B85720AD7D28963C92112174A3099DB3D57673",
+    "path": "lib\\features\\missions\\src\\data\\remote\\remote_missions_repository.dart"
+  },
+  {
+    "sha256": "161068BB5D2FEA1D5C3B893602BCD97A8C7ED10ADBF6F4C1520D082061B10809",
+    "path": "lib\\features\\onboarding\\src\\presentation\\onboarding_quests.dart"
+  },
+  {
+    "sha256": "175A79CEFE380E12B49AB194FCD066052C3CFFFA8AF57E7ECE0CF6B6DDADFF05",
+    "path": "lib\\features\\onboarding\\src\\presentation\\onboarding_climb.dart"
+  },
+  {
+    "sha256": "FE1A9937BD20A9DB989C8863ED1A007A2CBC5CB3A9990DEB455CB6E3E73E702D",
+    "path": "lib\\features\\onboarding\\src\\presentation\\onboarding_board.dart"
+  },
+  {
+    "sha256": "18638FDE15E921E2F851B4B79EC9389841C03CFAFE829C92F6164BFF632B2DD1",
+    "path": "lib\\features\\onboarding\\src\\presentation\\onboarding_ring.dart"
+  },
+  {
+    "sha256": "BEF7686789926F8D04D037E16579E1901D3DFCAEECE1C5F94178BC8015156A80",
+    "path": "lib\\features\\onboarding\\src\\presentation\\onboarding_screen.dart"
+  },
+  {
+    "sha256": "1016ADE65A2EDCF9D13C7C02C2CD4676E8A4D8E0930965127168F212C27F48D4",
+    "path": "lib\\features\\onboarding\\src\\presentation\\onboarding_wall.dart"
+  },
+  {
+    "sha256": "0A64FE2781E71DFFFCFEBED8EC00FDD90F7C650285E9A9E1308DB64EBEDF3280",
+    "path": "lib\\features\\games\\src\\data\\fake\\fake_games_repository.dart"
+  },
+  {
+    "sha256": "6EFB3DC488420800E7B38251FBAB458F83906F693889B270A604D893991CB6B2",
+    "path": "lib\\features\\onboarding\\src\\presentation\\onboarding_timing.dart"
+  },
+  {
+    "sha256": "F14454333A805D266F5973074B6DA6A9AF4C1A28F21BB7F149A086D8813F4717",
+    "path": "lib\\features\\onboarding\\src\\presentation\\onboarding_steps.dart"
+  },
+  {
+    "sha256": "314007C23D617742C5A0F27F13F525323F9CAF8F79CBF40C43EED25B3B236F2A",
+    "path": "lib\\features\\games\\src\\data\\remote\\remote_games_repository.dart"
+  }
+]

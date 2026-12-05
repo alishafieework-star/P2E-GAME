@@ -1,0 +1,61 @@
+{
+  "cases": [
+    {
+      "rejected": false,
+      "case": "known isolated files",
+      "deleted": 6,
+      "passed": true
+    },
+    {
+      "rejected": true,
+      "case": "unknown private file",
+      "deleted": 0,
+      "passed": true
+    },
+    {
+      "rejected": true,
+      "case": "incomplete write",
+      "deleted": 0,
+      "passed": true
+    },
+    {
+      "rejected": true,
+      "case": "path traversal",
+      "deleted": 0,
+      "passed": true
+    },
+    {
+      "rejected": true,
+      "case": "adjacent nonce",
+      "deleted": 0,
+      "passed": true
+    },
+    {
+      "rejected": true,
+      "case": "outside root",
+      "deleted": 0,
+      "passed": true
+    },
+    {
+      "rejected": true,
+      "case": "symlink",
+      "deleted": 0,
+      "passed": true
+    },
+    {
+      "rejected": true,
+      "case": "invalid nonce",
+      "deleted": 0,
+      "passed": true
+    },
+    {
+      "rejected": false,
+      "case": "absent fixture",
+      "deleted": 0,
+      "passed": true
+    }
+  ],
+  "count": 9,
+  "passed": true,
+  "method": "AST-extracted actual RemoveOwnedFixture with native calls replaced by recording mocks; no device mutations"
+}

@@ -1,0 +1,24 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-07/source/preview-original-exports.json",
+  "artworks": [
+    {
+      "id": "mapPreviewPin",
+      "file": "mappreviewpin.svg",
+      "nodeId": "23168:227368",
+      "width": 64,
+      "height": 67,
+      "sha256": "2ca89f310195a71712d089d9d630f9f8b16ee1ac7c96208d7c94592a65501c3e",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "mapPreviewEdit",
+      "file": "mappreviewedit.svg",
+      "nodeId": "23168:227370",
+      "width": 16,
+      "height": 16,
+      "sha256": "b0929b97a16fc1e39215fc5adaaff527c5ae5b0fe6eab3a25480e975ae74c40d",
+      "mirrorInRtl": false
+    }
+  ]
+}

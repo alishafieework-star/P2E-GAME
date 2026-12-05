@@ -1,0 +1,24 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-06/source",
+  "artworks": [
+    {
+      "id": "legalCheck",
+      "file": "588ab.svg",
+      "nodeId": "23168:226612",
+      "width": 18,
+      "height": 18,
+      "sha256": "afb1b46b09dbcdde8409cff664f0575a3207c5b686d17773cf74297c44d074cc",
+      "mirrorInRtl": false
+    },
+    {
+      "id": "legalChevron",
+      "file": "914a6.svg",
+      "nodeId": "23168:226636",
+      "width": 20,
+      "height": 20,
+      "sha256": "811b175382db78b1d9c30c4a861e6f206429b791d9c77f53f5dafad946cb6dea",
+      "mirrorInRtl": true
+    }
+  ]
+}

@@ -92,6 +92,18 @@ void main() {
     expect(again.id, a.id);
     expect(again.username, a.username);
   });
+  test(
+    'the mock account ID survives a host restart without preserving tokens',
+    () async {
+      const phone = '+989110001111';
+      final previousToken = _signIn(phone);
+      final previous = await _client(_ServerTransport(previousToken)).current();
+      DevOtpApi.debugReset();
+      expect(DevOtpApi.isValidSessionToken(previousToken), isFalse);
+      final current = await _client(_ServerTransport(_signIn(phone))).current();
+      expect(current.id, previous.id);
+    },
+  );
   test('concurrent issued OTP challenges resolve their own account, not the latest candidate', () async {
     String challenge(String phone) {
       final result = DevOtpApi.handle(

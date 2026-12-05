@@ -33,6 +33,17 @@ The existing development Add Account binding now calls that real game hook befor
 
 ## Evidence and limits
 
+Current composition supersedes the earlier unbound statements: homeBindings installs remembered-account selection, the actual Switch Sheet, account cache namespaces and DevSessionLifecycle with ordered teardown and scope commit. PendingOperationJournal belongs to shop/data and its separate app-support store survives cache cleanup/logout. Mock pending reconciliation returns explicit resolved references, and mock push unbind records durable retries. Production Users/push/checkout endpoints are unchanged. Runtime journey25-case and receipt/shell23-case logs pass. Final whole-root/socket/native/visual gates remain distinct.
+
+D-241 now checks pending state in the actual Sign Out modal before enabling Exit, uses the approved warning, and retains a confirmed logout receipt across local failures. Stay/Back/barrier dismissal are blocked until cleanup succeeds. Retry invokes local steps only, never another request against a revoked session. d241-modal-retry-verified.log11 PASS covers both logic and real route behavior. The retained receipt currently lives in the lifecycle instance; process termination during recovery is not certified by these tests.
+
+The final D-241 regression adds a live-credential-revision guard to recovery:
+an independently installed newer session cannot be cleared by an old cleanup
+Retry. d241-final-regression.log13 PASS includes that race and the bounded font
+face diagnostic. Pending preflight is explicit-retry only, with no automatic
+replay. The source visual residual remains unresolved; the exact500 single-face
+diagnostic rules out a different registered face only in its bounded render.
+
 IoJsonTransport.cancelInFlight now supplies the actual cancellation hook and is installed before game/native cleanup in the existing Add Account binding. Request epochs are independent of authentication revision: cancellation closes/aborts previous requests and waits for credential-write draining without logging out, so subsequent teardown calls can still authenticate. Late responses/cookies/body completions are rejected, and an adoption already in progress when cancellation starts cannot commit. Response cookies are now persisted before in-memory publication and rolled back to the current jar if invalidated mid-write. Evidence: session-request-cancellation-verified.log46 PASS and overlapping request-cancellation-runtime-binding-verified.log13 PASS, including an assertion that runtime cancellation closes the previous client before ending the game. Native/socket, full ordered transaction and runtime Switch Sheet gaps below remain open.
 
 PE-008 is owner approved and registered. NativeWebViewDataCleanup is now installed in the actual Add Account pre-adoption pipeline after ending live games; it awaits native cookie deletion, Android JavaScript storage/iOS typed website-data deletion, then resource/disk-cache removal. Its app/platform OS branch uses the approved annotation. Errors prevent adoption. A changed active revision/disposed binding after game shutdown prevents the stale attempt from invoking native deletion. Current evidence: webview-cleanup-runtime-verified.log25 PASS, analyze-webview-cleanup-final.log no issues/exit0. Native boundaries are mocked in Windows tests; device isolation remains unproven. Other complete teardown/session selection requirements above remain open.

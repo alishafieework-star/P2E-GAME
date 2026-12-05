@@ -256,6 +256,43 @@ abstract final class DevPhysicalShopApi {
           flow.step = ShopPhysicalStep.address;
         case ShopPhysicalAction.saveAddress:
           if (!actor.verified || flow.confirmed) return _invalid();
+          if (fields.containsKey('addressId')) {
+            if (fields.length != 1 ||
+                !{
+                  ShopPhysicalStep.verified,
+                  ShopPhysicalStep.address,
+                  ShopPhysicalStep.review,
+                }.contains(flow.step)) {
+              return _invalid();
+            }
+            final address = request.resolveDeliveryAddress?.call(
+              fields['addressId']!,
+            );
+            if (address == null ||
+                address['addressId'] != fields['addressId'] ||
+                !RegExp(r'^\d{10}$').hasMatch(address['postalCode'] ?? '') ||
+                [
+                  'address',
+                  'plaque',
+                  'unit',
+                ].any((key) => (address[key] ?? '').trim().isEmpty)) {
+              return _invalid();
+            }
+            final phone = (address['phone'] ?? actor.identity['phone'] ?? '')
+                .trim();
+            if (phone.isEmpty) return _invalid();
+            // Backend formatting of the saved address, never inferred geography.
+            flow.address = {
+              ...address,
+              'address':
+                  '${address['address']}, Plaque ${address['plaque']}, Unit ${address['unit']}',
+              'province': '',
+              'city': '',
+              'phone': phone,
+            };
+            flow.step = ShopPhysicalStep.review;
+            break;
+          }
           if ([
             'province',
             'city',
@@ -337,6 +374,9 @@ abstract final class DevPhysicalShopApi {
               ? '001 ••• 5678'
               : '${actor.identity['nationalId']!.substring(0, 3)} ••• ${actor.identity['nationalId']!.substring(6)}',
           'city': address['city'] ?? 'Tehran',
+          'addressId': address['addressId'] ?? '',
+          'plaque': address['plaque'] ?? '',
+          'unit': address['unit'] ?? '',
           'province': address['province'] ?? 'Tehran',
           'address': address['address'] ?? 'Valiasr St, No. 12, Unit 3',
           'postalCode': address['postalCode'] ?? '1234567890',

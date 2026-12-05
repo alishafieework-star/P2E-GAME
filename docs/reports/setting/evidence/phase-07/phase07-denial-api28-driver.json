@@ -1,0 +1,46 @@
+{
+  "allObserved": true,
+  "locationFixSupplied": false,
+  "runId": "16bb984df8c54c7f9be3a5132f231652",
+  "grantsIssued": false,
+  "events": [
+    {
+      "observedText": "DENY",
+      "dontAskAgainChanged": false,
+      "activity": "GrantPermissionsActivity",
+      "action": "DENY",
+      "sequence": 1,
+      "observedPackage": "com.google.android.packageinstaller",
+      "permissions": {
+        "ACCESS_FINE_LOCATION": {
+          "granted": false,
+          "flags": "USER_SET"
+        },
+        "ACCESS_COARSE_LOCATION": {
+          "granted": false,
+          "flags": "USER_SET"
+        }
+      },
+      "observedResource": "com.android.packageinstaller:id/permission_deny_button"
+    },
+    {
+      "observedText": "DENY",
+      "dontAskAgainChanged": false,
+      "activity": "GrantPermissionsActivity",
+      "action": "DENY",
+      "sequence": 2,
+      "observedPackage": "com.google.android.packageinstaller",
+      "permissions": {
+        "ACCESS_FINE_LOCATION": {
+          "granted": false,
+          "flags": "USER_SET"
+        },
+        "ACCESS_COARSE_LOCATION": {
+          "granted": false,
+          "flags": "USER_SET"
+        }
+      },
+      "observedResource": "com.android.packageinstaller:id/permission_deny_button"
+    }
+  ]
+}

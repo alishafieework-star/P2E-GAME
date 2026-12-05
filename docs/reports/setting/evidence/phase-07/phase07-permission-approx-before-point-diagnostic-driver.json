@@ -1,0 +1,189 @@
+{
+  "allObserved": false,
+  "error": "No actual point under observed Coarse-only access",
+  "runId": "94c68160355b4bfbac4c22c91f38a0f7",
+  "samples": [
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    },
+    {
+      "coarse": true,
+      "fine": false
+    }
+  ],
+  "events": [
+    {
+      "action": "SELECT_APPROXIMATE",
+      "resource": "com.android.permissioncontroller:id/permission_location_accuracy_radio_coarse"
+    },
+    {
+      "action": "ALLOW_WHILE_USING",
+      "resource": "com.android.permissioncontroller:id/permission_allow_foreground_only_button"
+    }
+  ]
+}

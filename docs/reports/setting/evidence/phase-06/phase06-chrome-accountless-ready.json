@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03T09:55:24.9758388Z",
+  "decision": "D-300",
+  "surface": "native Android Chrome on owned emulator-5554",
+  "observedActivity": "ChromeTabbedActivity",
+  "observedUrl": "about:blank",
+  "firstRunCompleted": true,
+  "accountAdded": false,
+  "credentialsEntered": false,
+  "optionalUsageCrashReporting": false,
+  "notifications": "No thanks",
+  "profileReset": false,
+  "flagsOrPreferencesBypass": false,
+  "securityOverride": false,
+  "externalProviderAuthenticated": false,
+  "actions": [
+    "Manage optional metrics",
+    "Verified usage/crash switch checked=false",
+    "Done",
+    "Use without an account",
+    "No thanks to optional Chrome notifications"
+  ],
+  "scope": "Prerequisite only; browser integration requires independent TAB_SHOWN/content evidence"
+}

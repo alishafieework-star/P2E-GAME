@@ -80,6 +80,47 @@ Future<void> mount(
 Finder key(String value) => find.byKey(ValueKey('test.bar.$value'));
 
 void main() {
+  testWidgets(
+    'Home anchors remain unique when other Home-shaped bars coexist',
+    (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppThemeFactory.build(brightness: Brightness.dark),
+          home: Scaffold(
+            body: Column(
+              children: [
+                AppBarContent(
+                  elementId: 'home.app-bar',
+                  runtimeLocator: locator,
+                  configuration: home(),
+                ),
+                AppBarContent(
+                  elementId: 'shop.app-bar',
+                  runtimeLocator: locator,
+                  configuration: home(),
+                ),
+                AppBarContent(
+                  elementId: 'profile.app-bar',
+                  runtimeLocator: locator,
+                  configuration: home(),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      for (final anchor in [
+        AppBarAnchors.profile,
+        AppBarAnchors.wallet,
+        AppBarAnchors.help,
+      ]) {
+        expect(find.byKey(anchor), findsOneWidget);
+      }
+      expect(find.byType(AppBarContent), findsNWidgets(3));
+      expect(tester.takeException(), isNull);
+    },
+  );
   for (final direction in TextDirection.values) {
     testWidgets(
       'Mission history and notification actions are independent $direction',

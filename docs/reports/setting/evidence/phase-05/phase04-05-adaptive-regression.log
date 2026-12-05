@@ -1,0 +1,22 @@
+00:00 +0: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart
+00:00 +0: real Profile routes and shared page motion reduced=false
+00:02 +1: real Profile routes and shared page motion reduced=true
+00:02 +2: Profile starts at the top for a replacement session
+00:03 +3: real Edit returns to Profile or Manage account and saves only on confirmation
+00:03 +4: Phase04 and Phase05 source hubs share Settings rows on the real router
+00:04 +5: Settings opens Language and the selection preview changes only inside its test frame
+00:04 +6: Devices confirms a single server session and sends current device to shared Log Out
+00:04 +7: Sound sliders persist locally and reset on the real Settings route
+00:05 +8: Sound Expand renders source row geometry and Back chrome
+00:05 +9: Sound haptics choices persist, dismiss safely and reset
+00:05 +10: Settings arms account-scoped replay through the real router
+00:05 +11: Appearance persists its motion choice and applies it through the real app root
+00:06 +12: Two-step routes show password keyboard, and confirmed turn-off keeps the original page
+00:06 +13: Devices full source canvas includes every session and policy
+00:07 +14: Settings full source canvas retains all groups and footer actions
+00:07 +15: Settings/Security destinations remain reachable at compact 2x en
+00:07 +16: Settings/Security destinations remain reachable at compact 2x fa
+00:07 +17: real Invite QR preserves the page and restores its scroll and menu
+00:08 +18: Phase03 real routes on a tablet medium-portrait
+00:08 +19: Phase03 real routes on a tablet expanded-landscape
+00:08 +20: All tests passed!

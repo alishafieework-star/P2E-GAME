@@ -1,0 +1,17 @@
+{
+  "plannedForceStop": true,
+  "passingTestClaimed": false,
+  "testApkSha256": "5afecaba45d5f6cd4ac8acfb14b465ee4443fac554ed825236fd1048ace48987",
+  "run": "4bd8c43642654617ab55f7d7d9e561b7",
+  "checkpoint": {
+    "run": "4bd8c43642654617ab55f7d7d9e561b7",
+    "port": 36191,
+    "user": "dev-account-dc0b750a6cb1dfab66328d32c765ea7a5a640506f0e76983879fc535fef2bf8a",
+    "originalPid": 25554,
+    "logoutRequests": 1,
+    "requestCount": 5,
+    "receiptWrittenByActualLogout": true
+  },
+  "originalPidTerminated": true,
+  "originalPid": "25554"
+}

@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-05",
+  "decisions": [
+    "D-320",
+    "D-321",
+    "PE-017"
+  ],
+  "status": "IN_PROGRESS_PROTOCOL_CAMERA_SDK_AND_TWO_SOURCE_COMPOSITIONS",
+  "phasePassClaimed": false,
+  "sourceFrames": 89,
+  "sourceFlows": 78,
+  "phase08RequiredFrames": 17,
+  "liveEntryEnabled": false,
+  "sourceAccess": "strictly read-only EN Dark; no Light synthesis or Figma edits",
+  "implemented": [
+    "Strict authenticated revisioned/idempotent options/start/status/command protocol and actor/attempt guards",
+    "Diagnostic server stage/result/face-quality scenarios; no production liveness",
+    "Controller immutable unknown-response Retry and session-scope retirement",
+    "Shared camera port, native silent SDK adapter and bounded JPEG frame codec",
+    "Root teardown stops camera before shared game/WebView/credential sequence",
+    "Source Intro and Document compositions with original artwork, server-supplied choices and fixed ARB instructions",
+    "D321 exact1x/3x filtered-card render compatibility; original SVG unchanged"
+  ],
+  "checks": {
+    "focusedPassed": 31,
+    "rootPassed": 1954,
+    "rootExistingSkips": 10,
+    "designSystemPassed": 625,
+    "viewerPassed": 38,
+    "analysesClean": 3,
+    "finalRootAnalysisClean": true,
+    "architecturePassed": true,
+    "sourceFormattedFiles": 1149,
+    "formatChanges": 0,
+    "dotFormat": "failed on pre-existing ignored Gradle cache path; explicit source/runtime/test/tool directories pass",
+    "agentFilesChecked": 36,
+    "originalAccountArtworksVerified": 168,
+    "originalNewKycSvgs": 12,
+    "kycCardPngDensities": [
+      1,
+      3
+    ],
+    "nativeProbe": "phase08-camera-native-verdict.json",
+    "ordinaryBuild": "phase08-identity-ordinary-apk.json",
+    "finalPresentationBoundary": "architecture caught widget domain import; fixed to prepared enum/record view inputs; final five-widget suite and root analysis pass after this refactor"
+  },
+  "visual": {
+    "intro": "runtime/phase08-identity-intro.png",
+    "document": "runtime/phase08-identity-document.png",
+    "inspectedAgainst": [
+      "source/2026-12-05-227000.png",
+      "source/23168-227053.png"
+    ],
+    "geometry": "Source402x874/insets54+12; Intro hero y118/h190; footer x16..386/y850; Document country y244.01/h60 and selected option h75 asserted",
+    "status": "layout inspected, no final native/source acceptance",
+    "residual": "low heavier font raster unaccepted outside D236; exact country-chevron source equivalence still to certify; native OS chrome intentionally excluded"
+  },
+  "remaining": [
+    "Actual route coordinator and all remaining fifteen source representations",
+    "Activate and verify Account229881 and Shop238231 against complete real flow",
+    "Real capture upload, preview/retake, server feedback guide/ring and silent-clip acceptance",
+    "Name/ID keyboard states, server-bounded birth-date sheet and all checking/results",
+    "Backend-owned Account/Shop verified projection refresh and actual caller return",
+    "Camera pending-operation concurrency/lifecycle/error/permission Deny/Retry/revocation and external Profile Photo permission regression",
+    "Front-camera hardware capture and physical user-left/right calibration; current emulators have rear only",
+    "Intro-card motion and full Face guide quality/pose motion; Reduced Motion/native rendering",
+    "Production endpoint/identity provider contract and iOS execution",
+    "Final frame/flow visual acceptance and earlier phase carries"
+  ],
+  "auditSha256": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262",
+  "prdSha256": "fc6e44ea27050851dbb6f18066296e64fe5505168d1de34e63aaca77818db1b2",
+  "checkedAt": "2026-12-05T04:26:42.740Z"
+}

@@ -1,0 +1,70 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-08/source/2026-12-05-227083-context.txt; 227131/227181 context; original read-only exportAsync",
+  "artworks": [
+    {
+      "id": "kycFrontSteps",
+      "file": "kycfrontsteps.svg",
+      "nodeId": "23168:227088",
+      "width": 402,
+      "height": 17,
+      "mirrorInRtl": false,
+      "sha256": "cfb344da72b5a504bb7621e797075be50aef6bcc0292e112a6931fffdaf00602"
+    },
+    {
+      "id": "kycSelfieSteps",
+      "file": "kycselfiesteps.svg",
+      "nodeId": "23168:227186",
+      "width": 402,
+      "height": 29,
+      "mirrorInRtl": false,
+      "sha256": "ea5ed96614c415385836a826f33b3ba7b0620b7374ec60147d7e34690956c084"
+    },
+    {
+      "id": "kycSelfieGuide",
+      "file": "kycselfieguide.svg",
+      "nodeId": "23168:227189",
+      "width": 402,
+      "height": 210,
+      "mirrorInRtl": false,
+      "sha256": "7cb472c3a79fbe98731fca5a7aae3595e9cdd5154aae2c0909576bf1348342c8"
+    },
+    {
+      "id": "kycTipsDocument",
+      "file": "kyctipsdocument.svg",
+      "nodeId": "23168:227103",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "f7973c520da692d3e188ce88ff4deebad5b4ec29c8cf9000c7cd808b6de0c286"
+    },
+    {
+      "id": "kycTipsCorners",
+      "file": "kyctipscorners.svg",
+      "nodeId": "23168:227119",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "a447e87597fff89f1cf99b25c991b99e5a8e3269c56e44d98e1dc214f25fdb13"
+    },
+    {
+      "id": "kycPhotoCheck",
+      "file": "kycphotocheck.svg",
+      "nodeId": "23168:227152",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "0a92818dda6e7cdb3d522329de31ce56a3a76ccc679dc9da9d3bb89ef4b499d3"
+    },
+    {
+      "id": "kycSelfieClock",
+      "file": "kycselfieclock.svg",
+      "nodeId": "23168:227231",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "2e20e49eb6430e79827f000664c35c0ae4917056d550277dd46977d47af82998"
+    }
+  ]
+}

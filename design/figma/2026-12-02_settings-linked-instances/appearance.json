@@ -1,0 +1,34 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "scope": "Bounded EN/Dark Linked Accounts instances; not LATEST",
+  "evidence": "docs/reports/setting/evidence/phase-06/source/226214-linked-context.txt",
+  "text": {
+    "linkedChoiceDetail": {
+      "sourceName": "Settings Row Detail, Outfit Regular normal line height (measured15px)",
+      "size": 12,
+      "lineHeight": 15,
+      "weight": 400,
+      "trackingPercent": 0
+    }
+  },
+  "metrics": {
+    "linkedTile": 44,
+    "linkedGlyph": 22,
+    "linkedBadgeInline": 8,
+    "linkedBadgeBlock": 4,
+    "linkedBadgeRadius": 6,
+    "linkedActionMinimum": 36,
+    "linkedActionStroke": 1.5
+  },
+  "colors": {
+    "linkedConnected": {
+      "sourceName": "Green/500",
+      "argb": "ff00c951"
+    },
+    "linkedConnectedContainer": {
+      "sourceName": "Green/500 at 10% (Status Badge)",
+      "argb": "ff00c951",
+      "opacity": 0.1
+    }
+  }
+}

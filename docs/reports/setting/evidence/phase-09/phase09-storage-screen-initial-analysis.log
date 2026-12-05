@@ -1,0 +1,8 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_storage_controller.dart:89:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_storage_controller.dart:118:7 - curly_braces_in_flow_control_structures
+  error - The getter 'accountDetailUnavailable' isn't defined for the type 'AppLocalizations'. Try importing the library that defines 'accountDetailUnavailable', correcting the name to the name of an existing getter, or defining a getter or field named 'accountDetailUnavailable' - lib\features\player_profile\src\presentation\account_storage_screen.dart:134:39 - undefined_getter
+  error - The getter 'accountDetailLoading' isn't defined for the type 'AppLocalizations'. Try importing the library that defines 'accountDetailLoading', correcting the name to the name of an existing getter, or defining a getter or field named 'accountDetailLoading' - lib\features\player_profile\src\presentation\account_storage_screen.dart:151:41 - undefined_getter
+
+4 issues found. (ran in 21.0s)

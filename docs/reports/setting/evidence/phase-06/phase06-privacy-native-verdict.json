@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "nativeTest": "Android Privacy authenticated HTTP and route interaction",
+  "nativeResult": "PASS_SCOPED",
+  "scenarioCount": 1,
+  "driverHarnessSummaryNotScenarioCount": true,
+  "entrypointRestored": "lib/main.dart",
+  "hostSha256": "c8583588d9f2042027ff7f9defd950cdbd85379f9060827e935cacf0de8f080d",
+  "installedSha256": "c8583588d9f2042027ff7f9defd950cdbd85379f9060827e935cacf0de8f080d",
+  "integrationHostRetained": false,
+  "forcedForeground": false,
+  "visualAcceptance": "PENDING; native raster and source viewport differ",
+  "nativeCaptures": [
+    "runtime/phase06-privacy-native-viewport.png",
+    "runtime/phase06-privacy-native-points.png"
+  ],
+  "ios": "NOT_RUN"
+}

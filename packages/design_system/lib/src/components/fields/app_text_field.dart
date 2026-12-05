@@ -1,6 +1,9 @@
 import '../../theme/skin_theme.dart';
 
 import 'package:flutter/material.dart';
+
+import '../../interaction/control_feedback.dart';
+
 import 'package:flutter/services.dart';
 
 import '../../icons/app_icon.dart';
@@ -367,7 +370,10 @@ class _EditableFieldState extends State<_EditableField> {
         inputFormatters: o.inputFormatters,
         autofillHints: o.autofillHints,
         textInputAction: o.textInputAction,
-        onChanged: o.onChanged,
+        onChanged: (value) {
+          ControlFeedback.emit(context, ControlFeedbackEvent.textEdit);
+          o.onChanged?.call(value);
+        },
         onSubmitted: o.onSubmitted,
         style: inputStyle,
         // Source vector may be rotated; its longer local axis is the caret.

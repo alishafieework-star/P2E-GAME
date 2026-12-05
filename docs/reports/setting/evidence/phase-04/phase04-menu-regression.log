@@ -1,0 +1,95 @@
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 103.0.0 (111.0.0 available)
+  analysis_server_plugin 0.3.18 (0.3.26 available)
+  analyzer 13.3.0 (14.7.0 available)
+  analyzer_plugin 0.14.12 (0.14.20 available)
+  archive 4.5.1 (4.7.1 available)
+  build 4.0.7 (5.0.0 available)
+  build_config 1.3.3 (1.4.0 available)
+  build_runner 2.15.1 (2.17.1 available)
+  built_collection 5.1.2 (6.0.0 available)
+  built_value 8.13.0 (8.13.1 available)
+  code_assets 1.2.1 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  cupertino_ui 1.1.4 (1.1.7 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  flutter_svg 2.3.0 (2.5.1 available)
+  go_router 18.1.1 (18.1.5 available)
+  hooks 2.0.2 (2.2.0 available)
+  image 4.12.0 (4.13.1 available)
+  jni 1.1.0 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  js 0.6.7 (0.7.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.8.0 (1.12.0 available)
+  meta 1.18.3 (1.19.0 available)
+  objective_c 9.5.0 (9.6.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  permission_handler 12.0.3 (13.0.2 available)
+  permission_handler_android 13.0.1 (14.1.1 available)
+  permission_handler_apple 9.6.4 (9.6.5 available)
+  permission_handler_platform_interface 4.4.1 (4.5.0 available)
+  permission_handler_windows 0.2.2 (0.2.4 available)
+  petitparser 7.0.2 (7.1.0 available)
+  posix 6.5.2 (6.5.4 available)
+  pubspec_parse 1.6.0 (1.7.0 available)
+  qr 3.0.2 (4.0.1 available)
+  record_use 0.6.0 (1.1.1 available)
+  riverpod 3.4.3 (3.5.0 available)
+  riverpod_analyzer_utils 1.0.0-dev.12 (1.0.0 available)
+  riverpod_annotation 4.0.7 (4.0.8 available)
+  riverpod_generator 4.0.9 (4.0.10 available)
+  riverpod_lint 3.1.9 (3.2.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences_android 2.5.4 (2.5.5 available)
+  shared_preferences_foundation 2.5.7 (2.6.2 available)
+  source_gen 4.2.4 (4.3.1 available)
+  test_api 0.7.12 (0.7.15 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  vector_graphics 1.2.4 (1.3.2 available)
+  vector_graphics_codec 1.1.13 (1.2.0 available)
+  vector_graphics_compiler 1.3.2 (1.3.8 available)
+  vector_math 2.4.0 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.15.0 (6.4.0 available)
+  xml 7.0.1 (7.1.0 available)
+Got dependencies!
+62 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading D:/projects/My-Game/test/shared/platform/menu_feedback_test.dart
+00:00 +0: D:/projects/My-Game/test/shared/platform/menu_feedback_test.dart: Master and Menu combine; both independently mute native playback
+00:00 +1: D:/projects/My-Game/test/app/platform/menu_feedback_adapter_test.dart: Native adapter prepares bundled PCM once and forwards app-local gain
+00:00 +2: D:/projects/My-Game/test/shared/platform/menu_feedback_test.dart: No sound before restoration, repeated presses are bounded, failure is optional
+00:00 +3: D:/projects/My-Game/test/shared/preferences/device_audio_preferences_test.dart: a failed write retains the confirmed level and allows Retry
+00:00 +4: D:/projects/My-Game/test/shared/preferences/device_audio_preferences_test.dart: volume commits serialize, survive a new container and reset
+00:00 +5: D:/projects/My-Game/test/shared/preferences/device_audio_preferences_test.dart: corrupt persisted fields restore bounded defaults
+00:06 +6: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:08 +7: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=true
+00:09 +8: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Profile starts at the top for a replacement session
+00:09 +9: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Edit returns to Profile or Manage account and saves only on confirmation
+00:09 +10: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase04 and Phase05 source hubs share Settings rows on the real router
+00:10 +11: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings opens Language and the selection preview changes only inside its test frame
+00:10 +12: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices confirms a single server session and sends current device to shared Log Out
+00:11 +13: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound sliders persist locally and reset on the real Settings route
+00:11 +14: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound Expand renders source row geometry and Back chrome
+00:11 +15: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound haptics choices persist, dismiss safely and reset
+00:11 +16: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings arms account-scoped replay through the real router
+00:12 +17: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Appearance persists its motion choice and applies it through the real app root
+00:12 +18: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Two-step routes show password keyboard, and confirmed turn-off keeps the original page
+00:13 +19: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices full source canvas includes every session and policy
+00:13 +20: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings full source canvas retains all groups and footer actions
+00:13 +21: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x en
+00:13 +22: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x fa
+00:14 +23: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Invite QR preserves the page and restores its scroll and menu
+00:14 +24: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet medium-portrait
+00:14 +25: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+00:15 +26: All tests passed!

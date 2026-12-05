@@ -1,0 +1,20 @@
+{
+  "source": "23168:224992/225306",
+  "textScale": 1.0,
+  "language": "en",
+  "signupGlyphBounds": [
+    32.0,
+    692.5,
+    24.0,
+    24.0
+  ],
+  "knownDifferences": [
+    "server QR payload",
+    "P03-SVG-06 original Clipboard and Recruiter glyphs",
+    "native OS chrome omitted"
+  ],
+  "width": 402,
+  "height": 1645,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

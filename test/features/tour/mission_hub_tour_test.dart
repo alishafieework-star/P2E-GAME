@@ -13,6 +13,7 @@ import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 
 Finder action(String name) => find.byWidgetPredicate(
   (widget) => widget is AppButton && widget.elementId == 'tour.missions.$name',
@@ -27,6 +28,7 @@ Future<(ProviderContainer, GoRouter, ScrollController)> host(
   bool ready = true,
   bool targets = true,
   String account = 'mission-tour-a',
+  bool replay = false,
 }) async {
   tester.view.devicePixelRatio = 1;
   tester.view.physicalSize = const Size(402, 874);
@@ -38,6 +40,10 @@ Future<(ProviderContainer, GoRouter, ScrollController)> host(
   container
       .read(sessionControllerProvider.notifier)
       .update(SessionStatus.signedIn);
+  if (replay) {
+    container.read(sessionScopeProvider.notifier).advance(account);
+    await container.read(tourReplayProvider(account).notifier).setEnabled(true);
+  }
   final controller = ScrollController();
   addTearDown(controller.dispose);
   final router = GoRouter(
@@ -226,6 +232,34 @@ void main() {
     await host(tester, account: 'mission-tour-b');
     expect(find.text('Shop history'), findsOneWidget);
   });
+
+  testWidgets(
+    'Settings replay overrides seen Mission once and preserves Home',
+    (tester) async {
+      const account = 'mission-tour-replay';
+      SharedPreferences.setMockInitialValues({preference(account): true});
+      final (container, router, _) = await host(
+        tester,
+        account: account,
+        reduced: true,
+        replay: true,
+      );
+      expect(find.text('Shop history'), findsOneWidget);
+      await tester.tap(action('skip'));
+      await tester.pumpAndSettle();
+      final remaining = await container.read(
+        tourReplayProvider(account).future,
+      );
+      expect(remaining.pending, isNot(contains(ReplayTourPage.missionHub)));
+      expect(remaining.pending, contains(ReplayTourPage.home));
+
+      router.go('/games');
+      await tester.pumpAndSettle();
+      router.go('/missions');
+      await tester.pumpAndSettle();
+      expect(find.byType(GamesTourSpotlight), findsNothing);
+    },
+  );
 
   testWidgets('Next is locked during D-220 motion and Skip cancels it', (
     tester,

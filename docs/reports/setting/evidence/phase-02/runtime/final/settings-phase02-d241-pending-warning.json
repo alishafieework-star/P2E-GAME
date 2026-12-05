@@ -1,0 +1,10 @@
+{
+  "locale": "en",
+  "dpr": 1,
+  "textScale": 1,
+  "scenario": "actual Sign Out composition with explicit server-pending test response",
+  "decision": "D-241",
+  "width": 402,
+  "height": 874,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

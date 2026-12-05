@@ -1,0 +1,122 @@
+{
+  "decision": "D-318",
+  "date": "2026-12-04",
+  "status": "PRODUCT_ROUTES_AND_FIRST_REAL_CACHE_OWNER_BOUND_POLICIES_MEDIA_NATIVE_AND_FINAL_VISUAL_PENDING",
+  "routes": [
+    "/account/data-storage",
+    "/account/storage-usage"
+  ],
+  "sourceFrames": [
+    "23168:228010",
+    "23168:228054",
+    "23168:228098",
+    "23168:228178"
+  ],
+  "sourceFlows": [
+    "23168:229868",
+    "23168:229843"
+  ],
+  "layer": "Layer3 feature screens/summary/category; reused Layer2 groups/chrome and DS controls",
+  "newPublicDsWidgets": 0,
+  "newOriginalSvgs": 10,
+  "verifiedArtworkEntries": 152,
+  "liveScreenActivated": true,
+  "registeredMeasuredCategories": [
+    "cache: current-account downloadable game-detail JSON only"
+  ],
+  "unknownCategories": [
+    "gamesData",
+    "reelsAndVideos",
+    "images",
+    "other"
+  ],
+  "completeChartRequiresFiveMeasurements": true,
+  "selectedCleanupBound": true,
+  "actualFileUiDeletionVerified": true,
+  "protectedDataPreserved": [
+    "bookmarks",
+    "game/save/progress",
+    "wallet",
+    "session",
+    "pending",
+    "other-account game file"
+  ],
+  "actualAfterMeasurement": true,
+  "partialRetry": true,
+  "singleFlight": true,
+  "staleScopeGuard": true,
+  "inMemoryReadInvalidation": "current game-details repository/read providers after actual deletion; no bookmark/save invalidation",
+  "sourceBackAndScrollVerified": true,
+  "rapidTapCoalescingVerified": true,
+  "completedEntranceSurvivesRetry": true,
+  "sourceAccess": "strictly read-only",
+  "light": "deferred; direct entry uses only existing neutral unavailable host",
+  "focusedTests": {
+    "controller": 6,
+    "ringMath": 5,
+    "ringWidget": 6,
+    "actualCache": 8,
+    "total": 34,
+    "screens": 9
+  },
+  "checks": {
+    "viewerPassed": 38,
+    "dsPassed": 625,
+    "analysesClean": 3,
+    "formattedFiles": 1125,
+    "generatorsChecked": true,
+    "architecture": true,
+    "formatChanges": 0,
+    "rootExistingSkips": 10,
+    "rootPassed": 1903,
+    "agentFilesChecked": 36
+  },
+  "build": {
+    "ordinaryDebug": true,
+    "sha256": "3b3dd4af7bafef85773bd2e443b6076046510794a9a594714fc117940c944733",
+    "nativeVerified": false,
+    "deviceInstallPerformed": false
+  },
+  "visual": {
+    "sourceComparisonInspected": true,
+    "approved": false,
+    "residuals": [
+      "unavailable device capacity line/bar",
+      "unapplied policy/data usage values and controls",
+      "existing low text raster residual"
+    ],
+    "evidence": [
+      "runtime/phase09-storage-page-source-comparison.png",
+      "runtime/phase09-data-storage-page-source-comparison.png",
+      "runtime/phase09-storage-page-2x.png",
+      "runtime/phase09-storage-page-2x-after-clear.png",
+      "runtime/phase09-data-storage-page-2x-scrolled.png"
+    ]
+  },
+  "remaining": [
+    "native/full-app capacity",
+    "media/image/reel/temp owners",
+    "automatic download/data saver/retention/max-size policy and enforcement",
+    "Data usage continuation",
+    "Responsible play usage/limit/break/native/iOS",
+    "final source/native acceptance"
+  ],
+  "evidence": [
+    "evidence/phase-09/phase09-storage-screen-focused-tests.log",
+    "evidence/phase-09/phase09-storage-screen-root-tests.log",
+    "evidence/phase-09/phase09-storage-screen-build.log",
+    "evidence/phase-09/phase09-storage-screen-analysis.log",
+    "evidence/phase-09/phase09-storage-screen-ds-tests.log",
+    "evidence/phase-09/phase09-storage-screen-viewer-tests.log",
+    "evidence/phase-09/phase09-storage-screen-format.log",
+    "evidence/phase-09/phase09-storage-screen-architecture.log",
+    "evidence/phase-09/phase09-storage-screen-agent-sync.log"
+  ],
+  "phaseGate": "IN_PROGRESS",
+  "phasePassClaimed": false,
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "prdSha256": "D20937440EA74F064A335BC2A355C0229717D960F7C1874EC9698FC3A2758A53",
+  "reportSha256": "6366B6630892EDA46A38C9E725FF5E2A83A8A5AF0C5EE779A71F9A464043BEC8",
+  "accessibleTotalVerified": true,
+  "ownedFixtureCleanup": "phase09-storage-screen-fixture-cleanup.json: exact empty interrupted fixture removed after parent/time/content checks; no recursive deletion"
+}

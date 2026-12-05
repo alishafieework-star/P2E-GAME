@@ -1,0 +1,80 @@
+{
+  "deviceOrdinaryRestored": true,
+  "cleanupFailure": null,
+  "run": "cd35d72fadd4423e97de6832199335b9",
+  "ownedAppFocusSamples": 8,
+  "phaseGate": "IN_PROGRESS",
+  "nativeScenarioPassed": true,
+  "testProviderAdded": false,
+  "ownedCapturesRemoved": true,
+  "providersRestored": "gps",
+  "appOpsChanged": false,
+  "hostOrdinaryRestored": true,
+  "iosVerified": false,
+  "providersAfterTest": "",
+  "device": "emulator-5556",
+  "nativeSwitchRestored": true,
+  "permissionUiObserved": false,
+  "providersBefore": "gps",
+  "deviceOrdinarySha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "applicationDataCleared": false,
+  "hostOrdinarySha256": "75e502695d64ce5d59b3819f601ca695f4dd88ce3b4818b1334b9b94ecf82cce",
+  "permissionBefore": {
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    }
+  },
+  "failure": null,
+  "permissionsUnchanged": true,
+  "finalVisualAccepted": false,
+  "api": 28,
+  "runnerPassed": true,
+  "capturesExported": true,
+  "productionProviderVerified": false,
+  "execution": {
+    "run": "cd35d72fadd4423e97de6832199335b9",
+    "servicesDisabledAndRetryVerified": true,
+    "noNativeMeOrConfirmAfterFailure": true,
+    "searchAndManualRemainAvailable": true,
+    "manualAuthenticatedSaveAndReadBack": true,
+    "manualCoordinateAndSelectionRemainAbsent": true,
+    "originalCallerAndSessionPreserved": true,
+    "sourceGroupedSavedCardRendered": true,
+    "captureCount": 3,
+    "productionProviderVerified": false,
+    "iosVerified": false
+  },
+  "permissionAfter": {
+    "ACCESS_FINE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "ACCESS_COARSE_LOCATION": {
+      "granted": false,
+      "flags": ""
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "granted": false,
+      "flags": ""
+    }
+  },
+  "nativeExit": 0,
+  "permissionGrantCommand": "NONE"
+}

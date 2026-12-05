@@ -1,0 +1,81 @@
+Installing build\product-verification\phase02-logout-restart-test.apk...         5.0s
+I/.mci.mygame.p2e(25332): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(25332): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(25332): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(25332): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+D/AccessibilityBridge(25332): Setting not found: accessibility_display_inversion_enabled, using default: 0
+D/FlutterRenderer(25332): Width is zero. 0,0
+D/CompatChangeReporter(25332): Compat change id reported: 377864165; UID 10302; state: ENABLED
+W/HWUI    (25332): Unknown dataspace 0
+W/.mci.mygame.p2e(25332): Verification of void androidx.profileinstaller.ProfileInstaller.<clinit>() took 100.266ms (149.60 bytecodes/s) (0B arena alloc)
+D/ProfileInstaller(25332): Installing profile for ir.mci.mygame.p2e
+I/WindowExtensionsImpl(25332): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+D/FlutterRenderer(25332): Width is zero. 0,0
+D/FlutterJNI(25332): Sending viewport metrics to the engine.
+I/flutter (25332): 00:00 +0: confirmed logout resumes after an observed Android process kill
+I/.mci.mygame.p2e(25332): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+I/Choreographer(25332): Skipped 173 frames!  The application may be doing too much work on its main thread.
+I/HWUI    (25332): Davey! duration=2932ms; Flags=1, FrameTimelineVsyncId=971623, IntendedVsync=110304182300524, Vsync=110307065633742, InputEventId=0, HandleInputStart=110307086762594, AnimationStart=110307086781694, PerformTraversalsStart=110307086799194, DrawStart=110307097468994, FrameDeadline=110304198967190, FrameStartTime=110307081864294, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=110307098280994, SyncStart=110307103271494, IssueDrawCommandsStart=110307103441594, SwapBuffers=110307110952794, FrameCompleted=110307120212794, DequeueBufferDuration=5411300, QueueBufferDuration=2076200, GpuCompleted=110307120199594, SwapBuffersCompleted=110307120212794, DisplayPresentTime=0, CommandSubmissionCompleted=110307110952794, 
+D/WindowLayoutComponentImpl(25332): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@d9606f4, of which baseContext=android.app.ContextImpl@f2485e4
+D/FlutterJNI(25332): Sending viewport metrics to the engine.
+D/InsetsController(25332): hide(ime(), fromIme=false)
+I/ImeTracker(25332): ir.mci.mygame.p2e:2eef9537: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/.mci.mygame.p2e(25332): Background concurrent mark compact GC freed 2619KB AllocSpace bytes, 4(192KB) LOS objects, 49% free, 3045KB/6090KB, paused 12.132ms,42.886ms total 203.751ms
+I/.mci.mygame.p2e(25332): AssetManager2(0x72efe1df1af8) locale list changing from [] to [en-US]
+I/flutter (25332): ══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+I/flutter (25332): The following TestFailure was thrown running a test:
+I/flutter (25332): Expected: true
+I/flutter (25332):   Actual: <false>
+I/flutter (25332): 
+I/flutter (25332): When the exception was thrown, this was the stack:
+I/flutter (25332): #4      main.<anonymous closure>.until (file:///D:/projects/My-Game/integration_test/settings_phase02_logout_restart_test.dart:220:9)
+I/flutter (25332): <asynchronous suspension>
+I/flutter (25332): #5      main.<anonymous closure> (file:///D:/projects/My-Game/integration_test/settings_phase02_logout_restart_test.dart:258:7)
+I/flutter (25332): <asynchronous suspension>
+I/flutter (25332): #6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+I/flutter (25332): <asynchronous suspension>
+I/flutter (25332): #7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+I/flutter (25332): <asynchronous suspension>
+I/flutter (25332): #8      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1707:12)
+I/flutter (25332): <asynchronous suspension>
+I/flutter (25332): 
+I/flutter (25332): This was caught by the test expectation on the following line:
+I/flutter (25332):   file:///D:/projects/My-Game/integration_test/settings_phase02_logout_restart_test.dart line 220
+I/flutter (25332): The test description was:
+I/flutter (25332):   confirmed logout resumes after an observed Android process kill
+I/flutter (25332): ════════════════════════════════════════════════════════════════════════════════════════════════════
+I/flutter (25332): 00:42 +0: confirmed logout resumes after an observed Android process kill [E]
+I/flutter (25332):   Test failed. See exception logs above.
+I/flutter (25332):   The test description was: confirmed logout resumes after an observed Android process kill
+I/flutter (25332):   
+I/flutter (25332): 00:42 +0 -1: (tearDownAll)
+Failure Details:
+Failure in method: confirmed logout resumes after an observed Android process kill
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞═════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.until (file:///D:/projects/My-Game/integration_test/settings_phase02_logout_restart_test.dart:220:9)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///D:/projects/My-Game/integration_test/settings_phase02_logout_restart_test.dart:258:7)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._createTestCompletionHandler.<anonymous closure> (package:flutter_test/src/binding.dart:1707:12)
+<asynchronous suspension>
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/integration_test/settings_phase02_logout_restart_test.dart line 220
+The test description was:
+  confirmed logout resumes after an observed Android process kill
+═════════════════════════════════════════════════════════════════
+
+end of failure 1
+
+
+
+Leaving the application running.

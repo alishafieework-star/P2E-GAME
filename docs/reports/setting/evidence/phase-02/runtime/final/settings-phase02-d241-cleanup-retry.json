@@ -1,0 +1,10 @@
+{
+  "locale": "en",
+  "dpr": 1,
+  "textScale": 1,
+  "scenario": "confirmed logout; controlled local cleanup error; Stay and Back blocked",
+  "decision": "D-241",
+  "width": 402,
+  "height": 874,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

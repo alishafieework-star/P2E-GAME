@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "decision": "D-319",
+  "phaseStatus": "IN_PROGRESS",
+  "frameCount": 89,
+  "flowCount": 78,
+  "readOnlyFigma": true,
+  "ordinaryInstalledSha256": "b7933aa932dde70801f886769e652c2360885663f059a6bdc286e9a65cb376c6",
+  "sha256": {
+    "settings-implementation-prd-v2.md": "c7f84de0fb9d7399c5ba78074250f9b4c612f5320f016e6a201b8e396f867cb7",
+    "settings-wireframe-navigation-audit-v2.md": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262",
+    "settings-phase-10-report.md": "b1f637a00923266c5a7cde71ceed3b342611d2a6dfcb242b39f689fb0974da3c",
+    "settings-component-ledger-v2.json": "30e06d7c79624b0eb6e236bf6d620eb3300ab0af9086cf9268081cd66c51fe3c",
+    "settings-route-migration-ledger-v2.json": "d0b11d7c9431353b0a62ee5e007e4b1fb134ff2fb7d73db6ba4b3a40e3a86aab",
+    "settings-frame-coverage-v2.csv": "c9481b314e777db2a54b0b9478eb98578f0df44af0dbccdca861dbbaa4df5ea6",
+    "settings-flow-coverage-v2.csv": "c7c1890d630546ca1f93add7388ff63c31bbcfcb09f9692a3ff6321366930268"
+  },
+  "automated": {
+    "rootPass": 1936,
+    "existingRootSkips": 10,
+    "dsPass": 625,
+    "viewerPass": 38,
+    "androidApi36": "bounded PASS; see native verdict"
+  },
+  "remaining": [
+    "Native SMS/lifecycle/iOS and final source acceptance",
+    "Production API/contact-code delivery and persistence contract",
+    "D-311 server-ACK-to-durable-write and production credential persistence limitation",
+    "Full89-frame/78-flow final integration and earlier phase carries"
+  ]
+}

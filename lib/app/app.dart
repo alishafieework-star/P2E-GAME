@@ -1,4 +1,7 @@
 import 'package:flutter/gestures.dart';
+
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:p2e_design_system/design_system.dart';
@@ -7,10 +10,17 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 import '../features/games/games.dart';
 import '../l10n/generated/app_localizations.dart';
 import '../core/platform/device_inputs.dart';
+import '../shared/preferences/device_motion_preference.dart';
+import '../shared/preferences/device_haptic_preferences.dart';
+import '../shared/platform/app_haptics.dart';
+import '../shared/platform/menu_feedback.dart';
 import 'router/app_router.dart';
 import 'router/auth_transition.dart';
 import 'platform/system_chrome.dart';
 import 'startup/splash_overlay.dart';
+import 'startup/startup_controller.dart';
+import 'startup/session_recovery.dart';
+import 'startup/session_recovery_surface.dart';
 part 'app.g.dart';
 
 // D-065: English until Persian product copy is ready.
@@ -30,31 +40,60 @@ SkinDefinition appSkin(Ref ref) => productSkin;
 /// mouse-drag flag) from re-running the copyWith work, and rebuild only when
 /// the skin or the platform target actually changes.
 @Riverpod(keepAlive: true)
-ThemeData appLightTheme(Ref ref) =>
-    AppThemeFactory.build(
-      brightness: Brightness.light,
-      skin: ref.watch(appSkinProvider),
-    ).copyWith(
-      platform: ref.watch(deviceTargetPlatformProvider),
-      pageTransitionsTheme: sharedAuthPageTransitions,
-    );
+ThemeData appLightTheme(Ref ref) => _interactionTheme(
+  AppThemeFactory.build(
+    brightness: Brightness.light,
+    skin: ref.watch(appSkinProvider),
+  ).copyWith(
+    platform: ref.watch(deviceTargetPlatformProvider),
+    pageTransitionsTheme: sharedAuthPageTransitions,
+  ),
+  ref,
+);
 
 @Riverpod(keepAlive: true)
-ThemeData appDarkTheme(Ref ref) =>
-    AppThemeFactory.build(
-      brightness: Brightness.dark,
-      skin: ref.watch(appSkinProvider),
-    ).copyWith(
-      platform: ref.watch(deviceTargetPlatformProvider),
-      pageTransitionsTheme: sharedAuthPageTransitions,
-    );
+ThemeData appDarkTheme(Ref ref) => _interactionTheme(
+  AppThemeFactory.build(
+    brightness: Brightness.dark,
+    skin: ref.watch(appSkinProvider),
+  ).copyWith(
+    platform: ref.watch(deviceTargetPlatformProvider),
+    pageTransitionsTheme: sharedAuthPageTransitions,
+  ),
+  ref,
+);
+
+ThemeData _interactionTheme(ThemeData theme, Ref ref) => theme.copyWith(
+  extensions: [
+    ...theme.extensions.values,
+    ControlFeedback((event) {
+      if (!ref.mounted) return;
+      if (event == ControlFeedbackEvent.activation) {
+        unawaited(ref.read(menuFeedbackProvider).activate());
+      }
+      unawaited(
+        ref.read(appHapticsProvider).emit(switch (event) {
+          ControlFeedbackEvent.activation => HapticEvent.activation,
+          ControlFeedbackEvent.textEdit => HapticEvent.textEdit,
+        }),
+      );
+    }),
+  ],
+);
 
 class P2EApp extends ConsumerWidget {
   const P2EApp({super.key});
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final mouseDrag = ref.watch(deviceMouseDragProvider);
+    final reduceMotion = ref.watch(deviceReduceMotionProvider).value ?? false;
+    ref.watch(deviceHapticSettingsProvider);
     ref.watch(gameDetailsSessionProvider);
+    final startup = ref.watch(startupControllerProvider);
+    final recoveryFailed = startup == StartupState.recoveryFailure;
+    final recoveryPending =
+        startup == StartupState.sessionCheck &&
+        ref.read(startupSessionRecoveryProvider).isLoading;
     return MaterialApp.router(
       debugShowCheckedModeBanner: false,
       onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
@@ -67,17 +106,26 @@ class P2EApp extends ConsumerWidget {
       supportedLocales: AppLocalizations.supportedLocales,
       routerConfig: ref.watch(appRouterProvider),
       builder: (context, child) {
+        final media = MediaQuery.of(context);
         final page = AppSystemChrome(
           child: MediaQuery(
-            data: MediaQuery.of(context).copyWith(
-              textScaler: MediaQuery.textScalerOf(context)
-                  .clamp(maxScaleFactor: contentTextScaleCap),
+            data: media.copyWith(
+              disableAnimations: reduceMotion || media.disableAnimations,
+              textScaler: media.textScaler.clamp(
+                maxScaleFactor: contentTextScaleCap,
+              ),
             ),
             child: SplashOverlay(
               // D-145: pages move over a solid surface, not a bare window.
               child: ColoredBox(
                 color: Theme.of(context).scaffoldBackgroundColor,
-                child: child!,
+                child: recoveryFailed || recoveryPending
+                    ? StartupSessionRecoverySurface(
+                        failed: recoveryFailed,
+                        onRetry: () =>
+                            ref.invalidate(startupSessionRecoveryProvider),
+                      )
+                    : child!,
               ),
             ),
           ),

@@ -8,12 +8,22 @@ import 'dart:async';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:mygame_p2e/features/games/games.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart' show Override;
 
 import '../core/diagnostics/app_logger.dart';
-import '../features/games/games.dart';
+import '../features/player_profile/player_profile.dart';
 import '../shared/platform/notification_permission.dart';
 import '../shared/preferences/device_preferences.dart';
+import '../shared/preferences/device_motion_preference.dart';
+import '../shared/preferences/device_audio_preferences.dart';
+import '../shared/preferences/device_audio_processing.dart';
+import '../shared/preferences/device_haptic_preferences.dart';
+import '../shared/platform/app_haptics.dart';
+import '../shared/platform/menu_feedback.dart';
+import '../shared/preferences/device_boolean_preference.dart';
+import '../shared/preferences/home_balance_visibility.dart';
+import '../shared/tour/tour_replay.dart';
 import 'app.dart';
 import 'auth_bindings.dart';
 import 'config/app_config.dart';
@@ -23,6 +33,15 @@ import 'startup/remote_session_probe.dart';
 import 'platform/android_game_installer.dart';
 import 'platform/dev_fake_stack.dart';
 import 'platform/notification_permission_adapter.dart';
+import 'platform/invite_media_adapter.dart';
+import 'platform/profile_photo_adapter.dart';
+import 'platform/app_haptics_adapter.dart';
+import 'platform/menu_feedback_adapter.dart';
+import 'platform/game_audio_support.dart';
+import 'platform/game_audio_policy_adapter.dart';
+import '../shared/platform/game_audio_policy.dart';
+import '../shared/preferences/device_audio_playback.dart';
+import '../shared/preferences/device_game_audio.dart';
 
 /// Compile-time dead branch in remote builds: the in-app fake stack is
 /// removed (D-150).
@@ -85,6 +104,41 @@ void bootstrap({
         devicePreferencesRepositoryProvider.overrideWithValue(
           SharedPrefsDevicePreferences(),
         ),
+        deviceMotionStoreProvider.overrideWithValue(
+          const SharedPrefsDeviceMotionStore(),
+        ),
+        deviceAudioStoreProvider.overrideWithValue(
+          const SharedPrefsDeviceAudioStore(),
+        ),
+        deviceGameAudioStoreProvider.overrideWithValue(
+          const SharedPrefsGameAudioStore(),
+        ),
+        deviceAudioProcessingStoreProvider.overrideWithValue(
+          const SharedPrefsAudioProcessingStore(),
+        ),
+        deviceAudioPlaybackStoreProvider.overrideWithValue(
+          const SharedPrefsAudioPlaybackStore(),
+        ),
+        gameAudioPolicyPortProvider.overrideWithValue(
+          SystemGameAudioPolicyPort(),
+        ),
+        deviceHapticStoreProvider.overrideWithValue(
+          const SharedPrefsDeviceHapticStore(),
+        ),
+        appHapticPortProvider.overrideWithValue(const SystemAppHapticPort()),
+        menuFeedbackPortProvider.overrideWithValue(SystemMenuFeedbackPort()),
+        gameAudioDocumentStartProvider.overrideWith(
+          (_) => supportsGameAudioDocumentStart(),
+        ),
+        homeBalanceStoreProvider.overrideWithValue(
+          const SharedPrefsBoolPreferenceStore(
+            'pref.showHomeBalance',
+            defaultValue: true,
+          ),
+        ),
+        tourReplayStoreProvider.overrideWithValue(
+          const SharedPrefsTourReplayStore(),
+        ),
         notificationPermissionPortProvider.overrideWith(
           (_) => const PermissionHandlerNotificationAdapter(),
         ),
@@ -93,6 +147,13 @@ void bootstrap({
         ),
         receiptExportPortProvider.overrideWithValue(
           const SystemReceiptExport(),
+        ),
+        accountInviteShareImageProvider.overrideWithValue(shareInviteQrPng),
+        accountInviteGalleryProvider.overrideWithValue(
+          const SystemInviteGallery(),
+        ),
+        accountAvatarMediaProvider.overrideWithValue(
+          const SystemProfilePhoto(),
         ),
         ...providerOverrides,
       ],

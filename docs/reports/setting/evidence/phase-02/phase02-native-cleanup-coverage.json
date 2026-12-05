@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-04T08:28:11.295686Z",
+  "frames": 89,
+  "uniqueFrames": 89,
+  "flows": 78,
+  "uniqueFlows": 78,
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "verification": {
+    "decision": "D-307",
+    "status": "ACTUAL_ANDROID_API28_STAGE_COOKIE_LOCALSTORAGE_CLEANUP_VERIFIED",
+    "runId": "cc372a85ed184ac1bb62711c13874f13",
+    "device": "emulator-5556",
+    "api": 28,
+    "webViewProvider": "com.android.chrome 69.0.3497.100",
+    "nativeScenarios": 1,
+    "stageLoads": 3,
+    "seedReadBack": true,
+    "negativeControlBothStoresRetained": true,
+    "bothStoresAbsentAfterAdapter": true,
+    "deletionProvenBeforeFixtureReset": true,
+    "originalApkAndPermissionsRestored": true,
+    "dataPreservationGuardCases": 8,
+    "storesTested": [
+      "cookie",
+      "localStorage"
+    ],
+    "accountSwitcherUiVerified": false,
+    "jsonCredentialAdoptionVerified": false,
+    "processRestartRecoveryImplemented": false,
+    "processRestartRecoveryVerified": false,
+    "iosVerified": false,
+    "visualAccepted": false,
+    "productRuntimeChanged": false,
+    "phaseStatus": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+    "evidence": [
+      "evidence/phase-02/phase02-native-cleanup-execution.json",
+      "evidence/phase-02/phase02-native-cleanup-verdict.json",
+      "evidence/phase-02/phase02-native-cleanup-guard-checks.json"
+    ]
+  },
+  "checks": [
+    "native assertions and complete runner exit0",
+    "eight read-only data-preservation guards",
+    "focused analysis",
+    "architecture",
+    "36 agent sync",
+    "integration source format"
+  ],
+  "retainedUnchangedProductChecks": "Current phase03 independent QR root1838/10 skips, DS625, Viewer38",
+  "phaseStatus": "CLOSED_WITH_VERIFICATION_EXCEPTIONS",
+  "finalChecks": {
+    "checkedAt": "2026-12-04T08:31:21.6788568Z",
+    "powershellSyntax": "PASS",
+    "newSourceWhitespace": "PASS",
+    "scopedDiffCheck": "PASS outside pre-existing report hardbreaks",
+    "currentReportIncrementWhitespace": "PASS",
+    "preexistingReportHardbreakLines": [
+      4,
+      6
+    ],
+    "rawReportDiffCheck": "Retained warning/failure for existing intentional Markdown hardbreaks; not relabelled PASS",
+    "nativeAssertionAndRunnerExit": 0,
+    "bothStoreNegativeControlVerified": true,
+    "originalInstalledApkHashVerified": true,
+    "guardCases": 8,
+    "focusedAnalysis": "No issues found",
+    "architecture": "PASS",
+    "generatedAgentFiles": 36,
+    "nativeSourceFormat": "0 changes",
+    "productRuntimeChanged": false,
+    "visualAcceptanceClaimed": false
+  }
+}

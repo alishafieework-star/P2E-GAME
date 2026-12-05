@@ -1,0 +1,6 @@
+Analyzing 10 items...                                           
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\app\platform\profile_photo_adapter_test.dart:41:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\features\player_profile\profile_edit_identity_v2_test.dart:135:5 - curly_braces_in_flow_control_structures
+
+2 issues found. (ran in 45.6s)

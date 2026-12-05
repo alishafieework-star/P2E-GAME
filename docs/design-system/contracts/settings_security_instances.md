@@ -1,0 +1,11 @@
+# Settings security instance composition
+
+Source: read-only EN/Dark Devices `23168:228297` and Two-step `23168:228387/228464/228515`; detailed contexts and original renders are retained in `docs/reports/setting/evidence/phase-05/source/`. New Light is deferred under D-231. This is an instance composition, not a new Design System family.
+
+Layer 2 reuses `SettingsGroup`, `SettingsRow`, `SettingsDeviceCard`, `SettingsTwoStepStatus` and the existing password editor/sheet pieces. Layer 3 owns localization, server state and callbacks. Original source SVGs render through `AccountSourceArtwork` with generated dimensions and hashes. Phone, desktop and tablet artwork is selected only from the server's typed device kind; an unsupported kind reserves the slot without guessing artwork.
+
+Devices has a 374 px card at 402 px viewport, 20 px padding/radius, 12 px vertical gaps, a 32 px computer glyph in a 56 px tile and a full-width source medium button. Session groups keep their existing 24 px icon slots and server-owned detail text. This device uses shared Log Out under D-252. Other-device removal remains server-confirmed and scoped. QR scanning and inactivity editing have no supplied continuation frame: remain inactive pending an actual contract, never navigate to a placeholder.
+
+Two-step's source status tile is 40 px (24 px glyph and 8 px padding), radius 12 px; source status radius is 20 px and horizontal gap 14 px. Manage and destructive rows use their own original 24 px glyphs. D-254 governs Off and keeps the independent password continuation and recovery inactive. Recovery-email and hint editing remain inactive because no continuation is supplied. Account-password recovery is a separate D-261 flow.
+
+Two-step password reuses the source current-password field and sheet anatomy: field 60 px at rest, floating label when editing, original visibility artwork, 308 px resting modal and keyboard insets. D-262 records its own explicit 80% scrim in both source representations, without changing other confirmation sheets. Its source IDs remain scoped to Two-step, not to account-password recovery. Cancel and system Back discard the draft; native focus/draft survive keyboard changes. Source artwork and geometry are checked in real-font router captures; no product golden baseline or final phase acceptance is inferred.

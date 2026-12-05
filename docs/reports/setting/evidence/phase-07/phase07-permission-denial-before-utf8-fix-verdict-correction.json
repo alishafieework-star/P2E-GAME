@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-03",
+  "correctedArtifact": "phase07-permission-denial-before-utf8-fix-verdict.json",
+  "mislabelledField": "actualPermissionChoices",
+  "meaning": "Static text described expected fixture, not performed actions; ignore it in the failed diagnostic.",
+  "recordedDenyChoices": 0,
+  "nativeScenarioPassed": false,
+  "proof": "phase07-permission-denial-before-utf8-fix-driver.json records events=[] and label guard failure",
+  "finalEvidence": "phase07-permission-denial-verdict.json and current-run driver now distinguish expected/recorded choices"
+}

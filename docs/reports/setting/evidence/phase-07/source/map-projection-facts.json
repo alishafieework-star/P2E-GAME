@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "access": "read-only",
+  "nodes": [
+    "23168:227330",
+    "23168:227340",
+    "23168:227341",
+    "23168:227368"
+  ],
+  "me": {
+    "sourceNode": "23168:227340",
+    "width": 48,
+    "height": 48,
+    "coordinate": "latest explicit OS fix only; never the wireframe sample position"
+  },
+  "pick": {
+    "canvas": [
+      402,
+      874
+    ],
+    "topBarBottom": 110,
+    "footerTop": 608,
+    "discTop": 337,
+    "discExtent": 40,
+    "groundExtent": 5,
+    "discCenterOffset": 2
+  },
+  "preview": {
+    "height": 140,
+    "pinTop": 15,
+    "pinLayoutHeight": 59,
+    "groundCenterY": 71.5
+  },
+  "scope": "Bounded source geometry and original Me SVG only; no LATEST replacement, map-base artwork, provider or Figma mutation"
+}

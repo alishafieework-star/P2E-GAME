@@ -1,0 +1,11 @@
+{
+  "provider": "neshan",
+  "scope": "isolated server-side connectivity probe",
+  "endpoint": "https://api.neshan.org/v1/reverse",
+  "input": "official public example coordinates",
+  "postalLookupVerified": false,
+  "credentialPersisted": false,
+  "httpStatus": 200,
+  "addressReturned": true,
+  "responseCode": null
+}

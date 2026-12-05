@@ -1,0 +1,66 @@
+File: fIJ70UuEUkL93YMFsNeket
+Source: Figma get_metadata (read-only)
+
+
+<frame id="23168:224956" name="Profile - My Games" x="60" y="60" width="402" height="874">
+  <frame id="23168:224959" name="Header" x="0" y="54" width="402" height="64">
+  <frame id="23168:224961" name="Body" x="0" y="118" width="402" height="744">
+    <frame id="23168:224963" name="Installed" x="0" y="82" width="402" height="150">
+      <frame id="23168:224972" name="List" x="16" y="46" width="370" height="88">
+        <instance id="23168:224973" name="Clash of Clans" x="0" y="0" width="370" height="88" />
+    <frame id="23168:224974" name="Bookmarks" x="0" y="232" width="402" height="134">
+      <frame id="23168:224983" name="List" x="16" y="46" width="370" height="72">
+        <instance id="23168:224984" name="Use the bookmark button on any game page to keep it here." x="0" y="0" width="370" height="72" />
+
+<instance id="23168:224973" name="Clash of Clans" x="0" y="0" width="370" height="88">
+  <frame id="I23168:224973;20213:137" name="Game Icon" x="12" y="12" width="64" height="64" />
+  <frame id="I23168:224973;20213:138" name="Content" x="88" y="12" width="200" height="64">
+    <frame id="I23168:224973;20250:154300" name="Title" x="0" y="0" width="200" height="20">
+      <text id="I23168:224973;20213:139" name="Title" x="0" y="0" width="200" height="20" />
+    </frame>
+    <frame id="I23168:224973;20249:201797" name="Meta" x="0" y="24" width="200" height="14">
+      <frame id="I23168:224973;20249:201798" name="Genre" x="0" y="0" width="44" height="14">
+        <text id="I23168:224973;20213:140" name="Genre" x="0" y="0" width="44" height="14" />
+      </frame>
+      <frame id="I23168:224973;20249:201805" name="Rating" x="48" y="0" width="37" height="14">
+        <frame id="I23168:224973;20249:201806" name="Divider" x="0" y="0" width="2" height="14">
+          <text id="I23168:224973;20249:201807" name="·" x="0" y="0" width="2" height="14" />
+        </frame>
+        <frame id="I23168:224973;20249:201801" name="Rate" x="6" y="0" width="31" height="14">
+          <frame id="I23168:224973;20249:201800" name="Text Label" x="0" y="0" width="17" height="14">
+            <text id="I23168:224973;20249:201799" name="Rating" x="0" y="0" width="17" height="14" />
+          </frame>
+          <frame id="I23168:224973;20249:201802" name="Icon" x="19" y="1" width="12" height="12">
+            <instance id="I23168:224973;20249:201803" name="Star" x="0" y="0" width="12" height="12" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="I23168:224973;20249:201810" name="Size" x="89" y="0" width="111" height="14">
+        <frame id="I23168:224973;20249:201811" name="Divider" x="0" y="0" width="2" height="14">
+          <text id="I23168:224973;20249:201812" name="·" x="0" y="0" width="2" height="14" />
+        </frame>
+        <frame id="I23168:224973;20249:201809" name="Text Label" x="6" y="0" width="105" height="14">
+          <text id="I23168:224973;20249:201808" name="Size" x="0" y="0" width="105" height="14" />
+        </frame>
+      </frame>
+    </frame>
+    <instance id="I23168:224973;20213:141" name="Status Badge" x="0" y="42" width="59" height="22" />
+  </frame>
+  <instance id="I23168:224973;20213:149" name="Action Button" x="300" y="26" width="58" height="36" />
+</instance>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+
+<instance id="23168:224984" name="Use the bookmark button on any game page to keep it here." x="0" y="0" width="370" height="72">
+  <instance id="I23168:224984;20686:198682" name="Icon" x="18" y="24" width="24" height="24" />
+  <frame id="I23168:224984;20686:198684" name="Meta" x="56" y="16" width="262" height="40">
+    <frame id="I23168:224984;20686:198685" name="Text Label" x="0" y="0" width="262" height="40">
+      <text id="I23168:224984;20686:198686" name="Label" x="0" y="0" width="262" height="40" />
+    </frame>
+    <frame id="I23168:224984;20686:198687" name="Detail" x="0" y="22" width="241" height="15" hidden="true" />
+  </frame>
+  <frame id="I23168:224984;20686:198689" name="Trailing" x="332" y="26" width="20" height="20">
+    <frame id="I23168:224984;20686:198690" name="Value" x="0" y="0" width="19" height="18" hidden="true" />
+    <instance id="I23168:224984;20686:198692" name="Chevron" x="0" y="0" width="20" height="20" />
+  </frame>
+</instance>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

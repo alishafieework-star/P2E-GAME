@@ -14,6 +14,7 @@ import '../../../../shared/navigation/push_once.dart';
 import '../../../../shared/profile/profile.dart';
 import 'account_destinations.dart';
 import 'account_menu_providers.dart';
+import 'address_map_ports.dart';
 import 'widgets/account_menu_action.dart';
 import 'widgets/account_menu_badge.dart';
 import 'widgets/account_menu_close.dart';
@@ -46,6 +47,8 @@ class AccountMenuV2Screen extends ConsumerWidget {
         ? null
         : balanceState.value;
     final data = state.isLoading || state.hasError ? null : state.value;
+    final rendererAvailable = ref.watch(addressMapRendererProvider) != null;
+    final lookupAvailable = ref.watch(addressMapGatewayProvider) != null;
     void open(String path) =>
         pushOnce<void>(context, path, origin: RouteOrigin.account);
     void close() {
@@ -103,10 +106,12 @@ class AccountMenuV2Screen extends ConsumerWidget {
       AccountMenuItemKind.signOut => () => open(
         AppLocations.accountDestination('signout'),
       ),
+      AccountMenuItemKind.addresses =>
+        rendererAvailable && lookupAvailable
+            ? () => open(AppLocations.accountDestination('addresses'))
+            : null,
       // D-235/D-239: real destinations will be activated in their owning phases.
-      AccountMenuItemKind.help ||
-      AccountMenuItemKind.addresses ||
-      AccountMenuItemKind.verification => null,
+      AccountMenuItemKind.help || AccountMenuItemKind.verification => null,
     };
     final labels = <AccountMenuItemKind, String>{
       AccountMenuItemKind.profile: s.accountMenuProfile,

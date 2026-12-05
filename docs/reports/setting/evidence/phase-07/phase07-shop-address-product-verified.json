@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "entrypoint": "lib/main.dart",
+  "backend": "development fake",
+  "hostSha256": "ff16078d4ecb0ea8421d9f6e67292611dcbbb400bcb3620347b23196b715cb78",
+  "installedSha256": "ff16078d4ecb0ea8421d9f6e67292611dcbbb400bcb3620347b23196b715cb78",
+  "integrationHostRetained": false,
+  "forcedForeground": false,
+  "realMapRendererConfigured": false,
+  "shopBridge": "dormant until real renderer/lookup",
+  "nativeShopMapAcceptance": "NOT_RUN"
+}

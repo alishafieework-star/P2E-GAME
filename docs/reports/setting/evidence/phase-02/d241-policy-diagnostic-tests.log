@@ -1,0 +1,619 @@
+test/app/dev_account_lifecycle_integration_test.dart:9:8: Error: Error when reading '/D:/lib/app/auth_bindings.dart': The system cannot find the path specified
+import 'package:mygame_p2e/app/auth_bindings.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:10:8: Error: Error when reading '/D:/lib/app/home_bindings.dart': The system cannot find the path specified
+import 'package:mygame_p2e/app/home_bindings.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:11:8: Error: Error when reading '/D:/lib/app/config/app_config.dart': The system cannot find the path specified
+import 'package:mygame_p2e/app/config/app_config.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:12:8: Error: Error when reading '/D:/lib/app/platform/game_details_store.dart': The system cannot find the path specified
+import 'package:mygame_p2e/app/platform/game_details_store.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:13:8: Error: Error when reading '/D:/lib/app/platform/isolated_session_transport.dart': The system cannot find the path specified
+import 'package:mygame_p2e/app/platform/isolated_session_transport.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:14:8: Error: Error when reading '/D:/lib/app/platform/json_http_transport.dart': The system cannot find the path specified
+import 'package:mygame_p2e/app/platform/json_http_transport.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:15:8: Error: Error when reading '/D:/lib/app/platform/session_cookie_store.dart': The system cannot find the path specified
+import 'package:mygame_p2e/app/platform/session_cookie_store.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:16:8: Error: Error when reading '/D:/lib/app/platform/session_recovery_store.dart': The system cannot find the path specified
+import 'package:mygame_p2e/app/platform/session_recovery_store.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:17:8: Error: Error when reading '/D:/lib/app/platform/transports.dart': The system cannot find the path specified
+import 'package:mygame_p2e/app/platform/transports.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:18:8: Error: Error when reading '/D:/lib/app/platform/webview_data_cleanup.dart': The system cannot find the path specified
+import 'package:mygame_p2e/app/platform/webview_data_cleanup.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:19:8: Error: Error when reading '/D:/lib/core/storage/account_json_store.dart': The system cannot find the path specified
+import 'package:mygame_p2e/core/storage/account_json_store.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:20:8: Error: Error when reading '/D:/lib/core/storage/memory_json_store.dart': The system cannot find the path specified
+import 'package:mygame_p2e/core/storage/memory_json_store.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:21:8: Error: Error when reading '/D:/lib/core/errors/app_failure.dart': The system cannot find the path specified
+import 'package:mygame_p2e/core/errors/app_failure.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:22:8: Error: Error when reading '/D:/lib/features/auth/auth_session_data.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/auth/auth_session_data.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:23:8: Error: Error when reading '/D:/lib/features/games/games.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/games/games.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:24:8: Error: Error when reading '/D:/lib/features/games/games_data.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/games/games_data.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:25:8: Error: Error when reading '/D:/lib/features/player_profile/player_profile.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/player_profile/player_profile.dart';
+       ^
+test/features/player_profile/account_logout_policy_test.dart:6:8: Error: Error when reading '/D:/lib/features/player_profile/player_profile.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/player_profile/player_profile.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:26:8: Error: Error when reading '/D:/lib/features/player_profile/src/presentation/account_switcher_sheet.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/player_profile/src/presentation/account_switcher_sheet.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:27:8: Error: Error when reading '/D:/lib/l10n/generated/app_localizations.dart': The system cannot find the path specified
+import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+       ^
+test/features/player_profile/account_logout_policy_test.dart:8:8: Error: Error when reading '/D:/lib/l10n/generated/app_localizations.dart': The system cannot find the path specified
+import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:28:8: Error: Error when reading '/D:/lib/shared/session/session.dart': The system cannot find the path specified
+import 'package:mygame_p2e/shared/session/session.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:29:8: Error: Error when reading '/D:/packages/design_system/lib/design_system.dart': The system cannot find the path specified
+import 'package:p2e_design_system/design_system.dart';
+       ^
+test/features/player_profile/account_logout_policy_test.dart:9:8: Error: Error when reading '/D:/packages/design_system/lib/design_system.dart': The system cannot find the path specified
+import 'package:p2e_design_system/design_system.dart';
+       ^
+test/features/player_profile/account_font_face_diagnostic_test.dart:7:8: Error: Error when reading '/D:/packages/design_system/lib/design_system.dart': The system cannot find the path specified
+import 'package:p2e_design_system/design_system.dart';
+       ^
+test/features/player_profile/account_logout_policy_test.dart:7:8: Error: Error when reading '/D:/lib/features/player_profile/src/presentation/account_signout_sheet.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/player_profile/src/presentation/account_signout_sheet.dart';
+       ^
+test/support/dev_session_http_client.dart:5:8: Error: Error when reading '/D:/lib/features/auth/auth_data.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/auth/auth_data.dart';
+       ^
+test/support/dev_session_http_client.dart:6:8: Error: Error when reading '/D:/lib/features/missions/missions_data.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/missions/missions_data.dart';
+       ^
+test/support/dev_session_http_client.dart:7:8: Error: Error when reading '/D:/lib/features/shop/shop_data.dart': The system cannot find the path specified
+import 'package:mygame_p2e/features/shop/shop_data.dart';
+       ^
+test/app/dev_account_lifecycle_integration_test.dart:46:36: Error: Type 'WebViewDataCleanup' not found.
+final class _WebCleanup implements WebViewDataCleanup {
+                                   ^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:65:14: Error: Type 'IoJsonTransport' not found.
+  late final IoJsonTransport active;
+             ^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:66:14: Error: Type 'DevSessionIdentity' not found.
+  late final DevSessionIdentity first;
+             ^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:67:3: Error: Type 'IoJsonTransport' not found.
+  IoJsonTransport transport(SessionCookieStore store) => IoJsonTransport(
+  ^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:67:29: Error: Type 'SessionCookieStore' not found.
+  IoJsonTransport transport(SessionCookieStore store) => IoJsonTransport(
+                            ^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:116:10: Error: Type 'AccountRoster' not found.
+  Future<AccountRoster> load() =>
+         ^^^^^^^^^^^^^
+test/support/dev_session_http_client.dart:15:10: Error: Type 'OtpApiResponse' not found.
+  Future<OtpApiResponse> handle(
+         ^^^^^^^^^^^^^^
+test/support/dev_session_http_client.dart:121:9: Error: Type 'OtpApiResponse' not found.
+  final OtpApiResponse result;
+        ^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:59:19: Error: Method not found: 'MemorySessionCookieStore'.
+  final cookies = MemorySessionCookieStore();
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:60:17: Error: Method not found: 'MemoryJsonStore'.
+  final cache = MemoryJsonStore(), recovery = MemoryJsonStore();
+                ^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:60:47: Error: Method not found: 'MemoryJsonStore'.
+  final cache = MemoryJsonStore(), recovery = MemoryJsonStore();
+                                              ^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:40:53: Error: Undefined name 'DevOtpApi'.
+      body: jsonEncode({'phone': phone, 'password': DevOtpApi.phonePassword}),
+                                                    ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:37:5: Error: Method not found: 'OtpApiRequest'.
+    OtpApiRequest(
+    ^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:36:20: Error: Undefined name 'DevOtpApi'.
+  final response = DevOtpApi.handle(
+                   ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:65:14: Error: 'IoJsonTransport' isn't a type.
+  late final IoJsonTransport active;
+             ^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:66:14: Error: 'DevSessionIdentity' isn't a type.
+  late final DevSessionIdentity first;
+             ^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:67:29: Error: 'SessionCookieStore' isn't a type.
+  IoJsonTransport transport(SessionCookieStore store) => IoJsonTransport(
+                            ^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:67:58: Error: The method 'IoJsonTransport' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'IoJsonTransport'.
+  IoJsonTransport transport(SessionCookieStore store) => IoJsonTransport(
+                                                         ^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:80:19: Error: The method 'HttpDevSessionClient' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'HttpDevSessionClient'.
+    first = await HttpDevSessionClient(active, _base).current();
+                  ^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:82:20: Error: The getter 'AppEnvironment' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'AppEnvironment'.
+      environment: AppEnvironment.dev,
+                   ^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:81:20: Error: The method 'AppConfig' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'AppConfig'.
+    final config = AppConfig(
+                   ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:86:10: Error: The method 'authBindings' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'authBindings'.
+      ...authBindings(config),
+         ^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:87:10: Error: The method 'homeBindings' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'homeBindings'.
+      ...homeBindings(config),
+         ^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:88:7: Error: The getter 'jsonHttpTransportProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'jsonHttpTransportProvider'.
+      jsonHttpTransportProvider.overrideWithValue(active),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:89:7: Error: The getter 'sessionCookieStoreProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'sessionCookieStoreProvider'.
+      sessionCookieStoreProvider.overrideWithValue(cookies),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:90:7: Error: The getter 'isolatedSessionTransportProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'isolatedSessionTransportProvider'.
+      isolatedSessionTransportProvider.overrideWithValue(transport),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:91:7: Error: The getter 'gameDetailsCacheStoreProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'gameDetailsCacheStoreProvider'.
+      gameDetailsCacheStoreProvider.overrideWithValue(cache),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:92:7: Error: The getter 'sessionRecoveryStoreProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'sessionRecoveryStoreProvider'.
+      sessionRecoveryStoreProvider.overrideWithValue(recovery),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:93:7: Error: The getter 'gameBookmarkStoreProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'gameBookmarkStoreProvider'.
+      gameBookmarkStoreProvider.overrideWithValue(
+      ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:94:31: Error: The method 'MemoryJsonStore' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'MemoryJsonStore'.
+        JsonGameBookmarkStore(MemoryJsonStore()),
+                              ^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:94:9: Error: The method 'JsonGameBookmarkStore' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'JsonGameBookmarkStore'.
+        JsonGameBookmarkStore(MemoryJsonStore()),
+        ^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:96:7: Error: The getter 'webViewDataCleanupProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'webViewDataCleanupProvider'.
+      webViewDataCleanupProvider.overrideWithValue(webCleanup),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:101:12: Error: The argument type 'List<dynamic>' can't be assigned to the parameter type 'List<Override>'.
+ - 'List' is from 'dart:core'.
+ - 'Override' is from 'package:riverpod/src/framework.dart' ('/C:/Users/PC/AppData/Local/Pub/Cache/hosted/pub.dev/riverpod-3.4.3/lib/src/framework.dart').
+          .toList(),
+           ^
+test/app/dev_account_lifecycle_integration_test.dart:104:15: Error: The getter 'sessionControllerProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'sessionControllerProvider'.
+        .read(sessionControllerProvider.notifier)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:105:17: Error: The getter 'SessionStatus' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'SessionStatus'.
+        .update(SessionStatus.signedIn);
+                ^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:106:20: Error: The getter 'activeGameSessionsProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'activeGameSessionsProvider'.
+    container.read(activeGameSessionsProvider).register(() async {
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:117:22: Error: The getter 'accountSessionsProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'accountSessionsProvider'.
+      container.read(accountSessionsProvider)!.load();
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:119:37: Error: The getter 'addAccountSessionProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'addAccountSessionProvider'.
+    final addition = container.read(addAccountSessionProvider)!;
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:120:35: Error: The getter 'addAccountSessionProvider' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'addAccountSessionProvider'.
+    final keep = container.listen(addAccountSessionProvider, (_, _) {});
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:123:38: Error: The getter 'DevOtpApi' isn't defined for the type '_Host'.
+ - '_Host' is from 'test/app/dev_account_lifecycle_integration_test.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'DevOtpApi'.
+      await addition.verifyAndSwitch(DevOtpApi.acceptedCode);
+                                     ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:136:9: Error: Undefined name 'DevOtpApi'.
+  setUp(DevOtpApi.debugReset);
+        ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:145:5: Error: Undefined name 'DevOtpApi'.
+    DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
+    ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:146:5: Error: Undefined name 'DevOtpApi'.
+    DevOtpApi.debugPendingReferences[_second] = {'payment-two': true};
+    ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:149:22: Error: Method not found: 'AccountJsonStore'.
+    final oldCache = AccountJsonStore(h.cache, h.first.id);
+                     ^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:157:38: Error: Undefined name 'pendingOperationJournalProvider'.
+    final journal = h.container.read(pendingOperationJournalProvider);
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:164:25: Error: Method not found: 'AccountJsonStore'.
+    final secondCache = AccountJsonStore(h.cache, secondId);
+                        ^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:167:30: Error: Undefined name 'accountSessionsProvider'.
+      await h.container.read(accountSessionsProvider)!.select(h.first.id),
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:168:7: Error: Undefined name 'AccountSelectionResult'.
+      AccountSelectionResult.switched,
+      ^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:170:29: Error: Undefined name 'sessionScopeProvider'.
+    expect(h.container.read(sessionScopeProvider).userId, h.first.id);
+                            ^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:180:5: Error: Undefined name 'DevOtpApi'.
+    DevOtpApi.debugPushBoundAccounts.add(_first);
+    ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:181:5: Error: Undefined name 'DevOtpApi'.
+    DevOtpApi.debugPushUnbindFailures.add(_first);
+    ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:183:38: Error: Undefined name 'pushUnbindRetryProvider'.
+    final retries = h.container.read(pushUnbindRetryProvider);
+                                     ^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:185:12: Error: Undefined name 'DevOtpApi'.
+    expect(DevOtpApi.debugPushBoundAccounts, contains(_first));
+           ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:186:5: Error: Undefined name 'DevOtpApi'.
+    DevOtpApi.debugPushUnbindFailures.remove(_first);
+    ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:187:28: Error: Undefined name 'accountSessionsProvider'.
+    await h.container.read(accountSessionsProvider)!.select(h.first.id);
+                           ^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:189:12: Error: Undefined name 'DevOtpApi'.
+    expect(DevOtpApi.debugPushBoundAccounts, isNot(contains(_first)));
+           ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:193:5: Error: Undefined name 'DevOtpApi'.
+    DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
+    ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:196:28: Error: Undefined name 'accountMenuLogoutProvider'.
+    await h.container.read(accountMenuLogoutProvider)!();
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:197:38: Error: Undefined name 'pendingOperationJournalProvider'.
+    final journal = h.container.read(pendingOperationJournalProvider);
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:201:24: Error: Undefined name 'sessionControllerProvider'.
+      h.container.read(sessionControllerProvider),
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:202:7: Error: Undefined name 'SessionStatus'.
+      SessionStatus.signedOut,
+      ^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:204:29: Error: Undefined name 'sessionScopeProvider'.
+    expect(h.container.read(sessionScopeProvider).userId, isNull);
+                            ^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:205:18: Error: Method not found: 'MemorySessionCookieStore'.
+    final next = MemorySessionCookieStore();
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:209:5: Error: Undefined name 'DevOtpApi'.
+    DevOtpApi.debugPendingReferences[_first]!['payment-one'] = false;
+    ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:212:15: Error: Undefined name 'sessionControllerProvider'.
+        .read(sessionControllerProvider.notifier)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:213:17: Error: Undefined name 'SessionStatus'.
+        .update(SessionStatus.signedIn);
+                ^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:219:5: Error: Undefined name 'DevOtpApi'.
+    DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
+    ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:222:37: Error: Undefined name 'sessionScopeProvider'.
+    final before = h.container.read(sessionScopeProvider);
+                                    ^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:223:22: Error: Method not found: 'AccountJsonStore'.
+    final oldCache = AccountJsonStore(h.cache, h.first.id);
+                     ^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:232:37: Error: Undefined name 'accountMenuLogoutProvider'.
+    final logout = h.container.read(accountMenuLogoutProvider)!;
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:233:45: Error: 'OfflineFailure' isn't a type.
+    await expectLater(logout(), throwsA(isA<OfflineFailure>()));
+                                            ^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:236:29: Error: Undefined name 'sessionControllerProvider'.
+    expect(h.container.read(sessionControllerProvider), SessionStatus.signedIn);
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:236:57: Error: Undefined name 'SessionStatus'.
+    expect(h.container.read(sessionControllerProvider), SessionStatus.signedIn);
+                                                        ^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:237:29: Error: Undefined name 'sessionScopeProvider'.
+    expect(h.container.read(sessionScopeProvider), before);
+                            ^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:239:14: Error: Method not found: 'HttpDevSessionClient'.
+      (await HttpDevSessionClient(h.active, _base).current()).id,
+             ^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:242:38: Error: Undefined name 'pendingOperationJournalProvider'.
+    final journal = h.container.read(pendingOperationJournalProvider);
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:247:24: Error: Undefined name 'sessionControllerProvider'.
+      h.container.read(sessionControllerProvider),
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:248:7: Error: Undefined name 'SessionStatus'.
+      SessionStatus.signedOut,
+      ^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:255:5: Error: Undefined name 'DevOtpApi'.
+    DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
+    ^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:258:35: Error: Undefined name 'accountLogoutPreflightProvider'.
+    expect(await h.container.read(accountLogoutPreflightProvider)!(), isTrue);
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:264:37: Error: Undefined name 'accountMenuLogoutProvider'.
+    final logout = h.container.read(accountMenuLogoutProvider)!;
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:267:29: Error: Undefined name 'accountLogoutCleanupProvider'.
+    expect(h.container.read(accountLogoutCleanupProvider), isTrue);
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:268:29: Error: Undefined name 'sessionControllerProvider'.
+    expect(h.container.read(sessionControllerProvider), SessionStatus.signedIn);
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:268:57: Error: Undefined name 'SessionStatus'.
+    expect(h.container.read(sessionControllerProvider), SessionStatus.signedIn);
+                                                        ^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:274:29: Error: Undefined name 'accountLogoutCleanupProvider'.
+    expect(h.container.read(accountLogoutCleanupProvider), isFalse);
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:276:24: Error: Undefined name 'sessionControllerProvider'.
+      h.container.read(sessionControllerProvider),
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:277:7: Error: Undefined name 'SessionStatus'.
+      SessionStatus.signedOut,
+      ^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:281:17: Error: Undefined name 'pendingOperationJournalProvider'.
+          .read(pendingOperationJournalProvider)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:304:15: Error: Undefined name 'AccountDestination'.
+              AccountDestination.switchAccount,
+              ^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:303:38: Error: Couldn't find constructor 'AccountDestinationScreen'.
+            builder: (_, _) => const AccountDestinationScreen(
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:317:21: Error: Undefined name 'productSkin'.
+              skin: productSkin,
+                    ^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:315:20: Error: Undefined name 'AppThemeFactory'.
+            theme: AppThemeFactory.build(
+                   ^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:319:37: Error: Undefined name 'AppLocalizations'.
+            localizationsDelegates: AppLocalizations.localizationsDelegates,
+                                    ^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:320:31: Error: Undefined name 'AppLocalizations'.
+            supportedLocales: AppLocalizations.supportedLocales,
+                              ^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:322:17: Error: Method not found: 'UiIdentityScope'.
+                UiIdentityScope(routeName: 'account.fixture', child: child!),
+                ^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:328:26: Error: Undefined name 'AccountSwitcherSheet'.
+      expect(find.byType(AccountSwitcherSheet), findsOneWidget);
+                         ^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:331:31: Error: Undefined name 'sessionScopeProvider'.
+      expect(h.container.read(sessionScopeProvider).userId, h.first.id);
+                              ^^^^^^^^^^^^^^^^^^^^
+test/app/dev_account_lifecycle_integration_test.dart:333:26: Error: Undefined name 'AccountSwitcherSheet'.
+      expect(find.byType(AccountSwitcherSheet), findsNothing);
+                         ^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:21:13: Error: Undefined name 'accountLogoutPreflightProvider'.
+            accountLogoutPreflightProvider.overrideWithValue(() {
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:28:25: Error: Undefined name 'accountLogoutCleanupProvider'.
+                  .read(accountLogoutCleanupProvider.notifier)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:25:13: Error: Undefined name 'accountMenuLogoutProvider'.
+            accountMenuLogoutProvider.overrideWithValue(() async {
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:41:23: Error: Undefined name 'productSkin'.
+                skin: productSkin,
+                      ^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:39:22: Error: Undefined name 'AppThemeFactory'.
+              theme: AppThemeFactory.build(
+                     ^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:43:39: Error: Undefined name 'AppLocalizations'.
+              localizationsDelegates: AppLocalizations.localizationsDelegates,
+                                      ^^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:44:33: Error: Undefined name 'AppLocalizations'.
+              supportedLocales: AppLocalizations.supportedLocales,
+                                ^^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:47:24: Error: Method not found: 'AccountSignoutSheet'.
+                child: AccountSignoutSheet(),
+                       ^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:45:27: Error: Couldn't find constructor 'UiIdentityScope'.
+              home: const UiIdentityScope(
+                          ^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:53:37: Error: Undefined name 'AppButton'.
+        final buttons = find.byType(AppButton);
+                                    ^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:54:30: Error: 'AppButton' isn't a type.
+        expect(tester.widget<AppButton>(buttons.last).onPressed, isNull);
+                             ^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:58:52: Error: Undefined name 'AccountSignoutSheet'.
+        final context = tester.element(find.byType(AccountSignoutSheet));
+                                                   ^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:59:25: Error: Undefined name 'AppLocalizations'.
+        final warning = AppLocalizations.of(context)
+                        ^^^^^^^^^^^^^^^^
+test/features/player_profile/account_logout_policy_test.dart:69:30: Error: 'AppButton' isn't a type.
+        expect(tester.widget<AppButton>(buttons.first).onPressed, isNull);
+                             ^^^^^^^^^
+test/features/player_profile/account_font_face_diagnostic_test.dart:31:26: Error: Undefined name 'productSkin'.
+        Paint()..color = productSkin.dark.surfaceContainerBase,
+                         ^^^^^^^^^^^
+test/features/player_profile/account_font_face_diagnostic_test.dart:36:18: Error: Undefined name 'SettingsMenuItemText'.
+          style: SettingsMenuItemText.label(persian: false).copyWith(
+                 ^^^^^^^^^^^^^^^^^^^^
+test/features/player_profile/account_font_face_diagnostic_test.dart:38:20: Error: Undefined name 'productSkin'.
+            color: productSkin.dark.onSurfaceEmphasis,
+                   ^^^^^^^^^^^
+test/support/dev_session_http_client.dart:27:45: Error: The getter 'DevOtpApi' isn't defined for the type 'DevSessionHttpBackend'.
+ - 'DevSessionHttpBackend' is from 'test/support/dev_session_http_client.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'DevOtpApi'.
+    final identity = token == null ? null : DevOtpApi.identityForSession(token);
+                                            ^^^^^^^^^
+test/support/dev_session_http_client.dart:29:30: Error: The getter 'DevMissionsApi' isn't defined for the type 'DevSessionHttpBackend'.
+ - 'DevSessionHttpBackend' is from 'test/support/dev_session_http_client.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'DevMissionsApi'.
+      final response = await DevMissionsApi.handle(
+                             ^^^^^^^^^^^^^^
+test/support/dev_session_http_client.dart:30:9: Error: The method 'MissionsApiRequest' isn't defined for the type 'DevSessionHttpBackend'.
+ - 'DevSessionHttpBackend' is from 'test/support/dev_session_http_client.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'MissionsApiRequest'.
+        MissionsApiRequest(
+        ^^^^^^^^^^^^^^^^^^
+test/support/dev_session_http_client.dart:41:9: Error: The getter 'DevOtpApi' isn't defined for the type 'DevSessionHttpBackend'.
+ - 'DevSessionHttpBackend' is from 'test/support/dev_session_http_client.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'DevOtpApi'.
+        DevOtpApi.revokeSession(token);
+        ^^^^^^^^^
+test/support/dev_session_http_client.dart:43:14: Error: The method 'OtpApiResponse' isn't defined for the type 'DevSessionHttpBackend'.
+ - 'DevSessionHttpBackend' is from 'test/support/dev_session_http_client.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'OtpApiResponse'.
+      return OtpApiResponse(response.status, response.body);
+             ^^^^^^^^^^^^^^
+test/support/dev_session_http_client.dart:46:24: Error: The getter 'DevShopApi' isn't defined for the type 'DevSessionHttpBackend'.
+ - 'DevSessionHttpBackend' is from 'test/support/dev_session_http_client.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'DevShopApi'.
+      final response = DevShopApi.handle(
+                       ^^^^^^^^^^
+test/support/dev_session_http_client.dart:47:9: Error: The method 'ShopApiRequest' isn't defined for the type 'DevSessionHttpBackend'.
+ - 'DevSessionHttpBackend' is from 'test/support/dev_session_http_client.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'ShopApiRequest'.
+        ShopApiRequest(
+        ^^^^^^^^^^^^^^
+test/support/dev_session_http_client.dart:55:14: Error: The method 'OtpApiResponse' isn't defined for the type 'DevSessionHttpBackend'.
+ - 'DevSessionHttpBackend' is from 'test/support/dev_session_http_client.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'OtpApiResponse'.
+      return OtpApiResponse(response.status, response.body);
+             ^^^^^^^^^^^^^^
+test/support/dev_session_http_client.dart:57:12: Error: The getter 'DevOtpApi' isn't defined for the type 'DevSessionHttpBackend'.
+ - 'DevSessionHttpBackend' is from 'test/support/dev_session_http_client.dart'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'DevOtpApi'.
+    return DevOtpApi.handle(
+           ^^^^^^^^^
+test/support/dev_session_http_client.dart:58:7: Error: The method 'OtpApiRequest' isn't defined for the type 'DevSessionHttpBackend'.
+ - 'DevSessionHttpBackend' is from 'test/support/dev_session_http_client.dart'.
+Try correcting the name to the name of an existing method, or defining a method named 'OtpApiRequest'.
+      OtpApiRequest(
+      ^^^^^^^^^^^^^
+test/support/dev_session_http_client.dart:121:9: Error: 'OtpApiResponse' isn't a type.
+  final OtpApiResponse result;
+        ^^^^^^^^^^^^^^
+00:00 +0: loading D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart
+00:00 +0 -1: loading D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart [E]
+  Failed to load "/D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart":
+  'file:///D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart': error: test/app/dev_account_lifecycle_integration_test.dart:136:9: Error: Undefined name 'DevOtpApi'.
+    setUp(DevOtpApi.debugReset);
+          ^^^^^^^^^
+  test\flutter_test_config.dart 21:17  testExecutable
+  
+00:00 +0 -1: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: server preflight pending=false gates Exit and local cleanup locks Stay/Back
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart': error:
+test/features/player_profile/account_logout_policy_test.dart:21:13: Error: Undefined name
+'accountLogoutPreflightProvider'.
+            accountLogoutPreflightProvider.overrideWithValue(() {
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  server preflight pending=false gates Exit and local cleanup locks Stay/Back
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -2: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+00:00 +0 -2: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: server preflight pending=false gates Exit and local cleanup locks Stay/Back [E]
+  Test failed. See exception logs above.
+  The test description was: server preflight pending=false gates Exit and local cleanup locks Stay/Back
+  
+00:00 +0 -2: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart':
+error: test/features/player_profile/account_font_face_diagnostic_test.dart:31:26: Error: Undefined
+name 'productSkin'.
+        Paint()..color = productSkin.dark.surfaceContainerBase,
+                         ^^^^^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  compare registered Outfit500 with isolated exact500 asset
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -3: /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset [E]
+  Test failed. See exception logs above.
+  The test description was: compare registered Outfit500 with isolated exact500 asset
+  
+00:00 +0 -3: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: server preflight pending=true gates Exit and local cleanup locks Stay/Back
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _CompileTimeError was thrown running a test:
+'file:///D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart': error:
+test/features/player_profile/account_logout_policy_test.dart:21:13: Error: Undefined name
+'accountLogoutPreflightProvider'.
+            accountLogoutPreflightProvider.overrideWithValue(() {
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When the exception was thrown, this was the stack:
+#0      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#1      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  server preflight pending=true gates Exit and local cleanup locks Stay/Back
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -4: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: server preflight pending=true gates Exit and local cleanup locks Stay/Back [E]
+  Test failed. See exception logs above.
+  The test description was: server preflight pending=true gates Exit and local cleanup locks Stay/Back
+  
+00:00 +0 -4: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/player_profile/account_font_face_diagnostic_test.dart: compare registered Outfit500 with isolated exact500 asset
+  /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: server preflight pending=false gates Exit and local cleanup locks Stay/Back
+  /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: server preflight pending=true gates Exit and local cleanup locks Stay/Back
+  D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: loading D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "figmaAccess": "READ_ONLY",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "call": "get_design_context with screenshot",
+  "sourceFrame": "23168:218188",
+  "selfRow": "23168:218201",
+  "otherRow": "23168:218202",
+  "otherCopy": "Someone else",
+  "otherHint": "Their full name, national ID and mobile",
+  "sourceContainsOtherContinuation": false,
+  "wholeFileDesignAbsenceClaimed": false,
+  "auditEntryFlow": "23168:238234",
+  "auditEntryTrigger": "23168:218208",
+  "auditDestination": "23168:227330",
+  "existingDecision": "D-281",
+  "designerRequest": "R-126",
+  "outcome": "Keep the explicitly deferred recipient branch disabled; require a supplied continuation and backend requirements before collecting another recipient identity. Continue independent Phase07 work.",
+  "productCodeChanged": false,
+  "sourceFrameOrFlowCountChanged": false,
+  "phaseGate": "IN_PROGRESS"
+}

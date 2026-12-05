@@ -9,9 +9,36 @@ import io.flutter.plugin.common.MethodChannel
 class MainActivity : FlutterActivity() {
     private var sms: SmsUserConsentHandler? = null
     private var installs: AndroidGameInstallHandler? = null
+    private var inviteGallery: InviteGalleryHandler? = null
+    private var profilePhoto: ProfilePhotoHandler? = null
+    private var menuFeedback: MenuFeedbackHandler? = null
+    private var gameAudioPolicy: GameAudioPolicyHandler? = null
+    private var addressLocation: AddressLocationHandler? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        val location = AddressLocationHandler(this)
+        addressLocation = location
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/address_location")
+            .setMethodCallHandler(location)
+        val audioPolicy = GameAudioPolicyHandler(this)
+        gameAudioPolicy = audioPolicy
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/game_audio_policy")
+            .setMethodCallHandler(audioPolicy)
+        EventChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/game_audio_silent")
+            .setStreamHandler(audioPolicy)
+        val feedback = MenuFeedbackHandler(this)
+        menuFeedback = feedback
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/menu_feedback")
+            .setMethodCallHandler(feedback)
+        val gallery = InviteGalleryHandler(this)
+        inviteGallery = gallery
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/invite_gallery")
+            .setMethodCallHandler(gallery)
+        val photo = ProfilePhotoHandler(this)
+        profilePhoto = photo
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/profile_photo")
+            .setMethodCallHandler(photo)
         val installHandler = AndroidGameInstallHandler(this)
         installs = installHandler
         installHandler.register()
@@ -43,8 +70,19 @@ class MainActivity : FlutterActivity() {
         permissions: Array<out String>,
         grantResults: IntArray,
     ) {
+        if (profilePhoto?.onPermissionResult(requestCode, grantResults) == true) return
+        if (requestCode == AddressLocationHandler.PERMISSION_REQUEST) {
+            addressLocation?.onPermissionResult()
+            return
+        }
         if (requestCode == AndroidGameInstallHandler.NOTIFICATION_REQUEST) {
             installs?.onNotificationPermission(
+                grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
+            )
+            return
+        }
+        if (requestCode == InviteGalleryHandler.WRITE_REQUEST) {
+            inviteGallery?.onStoragePermission(
                 grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED,
             )
             return
@@ -52,7 +90,27 @@ class MainActivity : FlutterActivity() {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults)
     }
 
+    override fun onStart() {
+        super.onStart()
+        addressLocation?.onStart()
+    }
+
+    override fun onStop() {
+        addressLocation?.onStop()
+        super.onStop()
+    }
+
     override fun onDestroy() {
+        addressLocation?.dispose()
+        addressLocation = null
+        gameAudioPolicy?.dispose()
+        gameAudioPolicy = null
+        menuFeedback?.dispose()
+        menuFeedback = null
+        profilePhoto?.dispose()
+        profilePhoto = null
+        inviteGallery?.dispose()
+        inviteGallery = null
         installs?.dispose()
         installs = null
         super.onDestroy()
@@ -60,6 +118,7 @@ class MainActivity : FlutterActivity() {
 
     @Deprecated("FlutterActivity still delivers the consent result here.")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        if (profilePhoto?.onActivityResult(requestCode, resultCode, data) == true) return
         if (sms?.onActivityResult(requestCode, resultCode, data) == true) return
         super.onActivityResult(requestCode, resultCode, data)
     }

@@ -1,0 +1,12 @@
+{
+  "ACCESS_FINE_LOCATION": {
+    "encoding": "AOSP_API28_absent_default",
+    "flags": "",
+    "granted": false
+  },
+  "ACCESS_COARSE_LOCATION": {
+    "encoding": "AOSP_API28_absent_default",
+    "flags": "",
+    "granted": false
+  }
+}

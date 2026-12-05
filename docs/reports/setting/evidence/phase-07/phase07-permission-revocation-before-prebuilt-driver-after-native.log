@@ -1,0 +1,32 @@
+00:00 +0: loading D:/projects/My-Game/integration_test/settings_phase07_permission_revocation_test.dart
+Running Gradle task 'assembleDebug'...                          
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+"fa": 207 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             22.4s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...        1,263ms
+00:00 +0: Android revoked permission after process restart preserves Manual and caller
+LOCATION_REVOCATION_AFTER_READY_7a2cfa421e9b4af09e70907ba73bad62
+00:04 +0: Android revoked permission after process restart preserves Manual and caller - did not complete [E]
+00:04 +0: (tearDownAll) - did not complete [E]
+00:04 +0: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/integration_test/settings_phase07_permission_revocation_test.dart: (tearDownAll) (did not complete)
+  D:/projects/My-Game/integration_test/settings_phase07_permission_revocation_test.dart: Android revoked permission after process restart preserves Manual and caller (did not complete)
+No tests were found.

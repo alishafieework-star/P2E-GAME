@@ -82,7 +82,7 @@ class HomeReelTile extends StatelessWidget {
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           AssetAppIcon(
-                            AppIconId.visibility,
+                            AppIconId.playArrow,
                             style: AppIconStyle.fill,
                             size: HomeTokens.v2ReelIcon,
                             color: ink,

@@ -1,0 +1,137 @@
+{
+  "verdict": "AUTOMATED_EVIDENCE_ONLY_REQUIRES_SOURCE_VISUAL_FUNCTIONAL_DEVICE_REVIEW",
+  "rootOnly": false,
+  "runner": "isolate-channel",
+  "changedRuntimeSources": [],
+  "allChecksPassed": false,
+  "checks": [
+    {
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T172425421Z\\analyze-root.log",
+      "exitCode": 0,
+      "seconds": 50.7261506,
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "analyze",
+        "--no-pub"
+      ],
+      "directory": ".",
+      "name": "analyze-root"
+    },
+    {
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T172425421Z\\test-root.log",
+      "exitCode": -1073741816,
+      "seconds": 140.9932166,
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "test",
+        "--no-pub",
+        "--reporter",
+        "expanded",
+        "--experimental-faster-testing"
+      ],
+      "directory": ".",
+      "name": "test-root"
+    },
+    {
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T172425421Z\\analyze-ds.log",
+      "exitCode": 0,
+      "seconds": 8.7602559,
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "analyze",
+        "--no-pub"
+      ],
+      "directory": "packages/design_system",
+      "name": "analyze-ds"
+    },
+    {
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T172425421Z\\test-ds.log",
+      "exitCode": 0,
+      "seconds": 90.2637528,
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "test",
+        "--no-pub",
+        "--reporter",
+        "expanded",
+        "--experimental-faster-testing"
+      ],
+      "directory": "packages/design_system",
+      "name": "test-ds"
+    },
+    {
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T172425421Z\\analyze-viewer.log",
+      "exitCode": 0,
+      "seconds": 8.3458457,
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "analyze",
+        "--no-pub"
+      ],
+      "directory": "apps/design_system_viewer",
+      "name": "analyze-viewer"
+    },
+    {
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T172425421Z\\test-viewer.log",
+      "exitCode": 0,
+      "seconds": 53.2741913,
+      "arguments": [
+        "D:\\projects\\My-Game\\.dart_tool\\settings-flutter-sdk\\bin\\cache\\flutter_tools.snapshot",
+        "--no-version-check",
+        "--suppress-analytics",
+        "test",
+        "--no-pub",
+        "--reporter",
+        "expanded",
+        "--experimental-faster-testing"
+      ],
+      "directory": "apps/design_system_viewer",
+      "name": "test-viewer"
+    },
+    {
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T172425421Z\\format.log",
+      "exitCode": 0,
+      "seconds": 7.4781416,
+      "arguments": [
+        "format",
+        "--output=none",
+        "--set-exit-if-changed",
+        "."
+      ],
+      "directory": ".",
+      "name": "format"
+    },
+    {
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T172425421Z\\architecture.log",
+      "exitCode": 0,
+      "seconds": 0.7952204,
+      "arguments": [
+        "tool/check_architecture.dart"
+      ],
+      "directory": ".",
+      "name": "architecture"
+    },
+    {
+      "log": "D:\\projects\\My-Game\\docs\\reports\\setting\\evidence\\phase-02\\runs\\20261130T172425421Z\\agent-sync.log",
+      "exitCode": 0,
+      "seconds": 0.2032808,
+      "arguments": [
+        "tool/agents/sync_agent_files.dart",
+        "--check"
+      ],
+      "directory": ".",
+      "name": "agent-sync"
+    }
+  ],
+  "deviceRequested": false
+}

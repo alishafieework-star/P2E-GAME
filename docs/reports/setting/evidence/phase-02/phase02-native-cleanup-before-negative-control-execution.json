@@ -1,0 +1,20 @@
+{
+  "runId": "e2a3dd3481fb4c7ebdba723bb1e8b92c",
+  "nativeExitCode": 0,
+  "nativeAssertionsPassed": true,
+  "result": {
+    "realNativeStageUsed": true,
+    "loopbackHttpUsed": true,
+    "firstCookieAndStorageSeeded": true,
+    "gameEndedBeforeCleanup": true,
+    "nativeCookieRemoved": true,
+    "nextStageLocalStorageAndCookieAbsent": true,
+    "testedStores": [
+      "cookie",
+      "localStorage"
+    ],
+    "accountSwitcherUiExercised": false,
+    "processRestartRecoveryVerified": false,
+    "iosVerified": false
+  }
+}

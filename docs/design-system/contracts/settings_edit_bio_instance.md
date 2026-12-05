@@ -1,0 +1,9 @@
+# Settings Edit Bio — scoped Dark instance
+
+Source: read-only Figma copy fIJ70UuEUkL93YMFsNeket, instance23168:224780 in Edit Expand23168:224754. Context and native screenshot are retained in Phase03 source evidence. This Level2 feature widget does not add a public DS component or certify unseen master axes. New Light remains deferred under D-231; the legacy field remains in Light.
+
+ProfileBioField receives a controller, prepared label/optional/hint/counter strings, input limit and read-only state. It imports no localization, routing, providers or domain/data. The route owns localization, account scope, draft, grapheme counter and server-confirmed Save. The existing120-character limit remains unchanged.
+
+Source anatomy: gap12; label/optional wrap with gap6 and inline8 padding; input Surface Container/Base, radius16, Outline/Variant1.5 border, padding14, minimum104 high (76 content plus28 padding); counter inline8 padding. Label is English/Baseline/Label-Small60014/18; optional is English/Muted/Label-Small40014/18; input/hint English/Muted/Body-Large40016/20; counter English/Variant/Label-Small50014/18. All tracking is-4%. Label/input use On Surface/Emphasis, optional/hint On Surface/Muted, counter On Surface/Variant. Tokens come from the bounded source capture and existing generator; no global theme or LATEST change.
+
+Focus retains the existing shared input primary border/cursor and native selection behavior; no new motion policy is introduced. Text grows and wraps through2x under D-044; the field has a minimum, never a fixed height. Label and optional copy wrap instead of clipping. Identity contains source mapping and read-only state, never Bio content. The visible label is excluded from semantics in favor of the editable control's label. Source screenshots are comparison evidence only, not runtime artwork or golden baselines.

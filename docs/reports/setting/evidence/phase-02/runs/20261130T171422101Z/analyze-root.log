@@ -1,0 +1,6 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - integration_test\settings_phase02_native_cleanup_test.dart:74:13 - curly_braces_in_flow_control_structures
+   info - The import of 'package:mygame_p2e/features/home/src/data/fake/fake_home_extras_repository.dart' is unnecessary because all of the used elements are also provided by the import of 'package:mygame_p2e/features/home/home_data.dart'. Try removing the import directive - test\features\home\home_v2_modules_test.dart:5:8 - unnecessary_import
+
+2 issues found. (ran in 56.6s)

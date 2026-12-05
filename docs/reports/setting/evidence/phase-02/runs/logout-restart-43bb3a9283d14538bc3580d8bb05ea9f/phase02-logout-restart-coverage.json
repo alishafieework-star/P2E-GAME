@@ -1,0 +1,16 @@
+{
+  "scope": "D-311 actual two-process native receipt recovery; controlled WebView failure seam, no native WebView claim",
+  "newPhaseStarted": false,
+  "run": "43bb3a9283d14538bc3580d8bb05ea9f",
+  "sourceSha256": {
+    "audit": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+    "prd": "CD7ACB0E8EE0A841566E85328B5D4B3B8A10C0B9DAB297EFC527E52773D810A4",
+    "predecessor": "ACEA6A1A058798776016A8C35E644F4983E5032EC516B08C7E041BF5F120D6A4"
+  },
+  "nativeScenarioPassed": false,
+  "status": "RUNNING_BEFORE_CHECKPOINT_NO_PASS",
+  "phasePassClaimed": false,
+  "rootRuntimeChanged": false,
+  "checkedAt": "2026-12-04T15:19:01.0585711Z",
+  "cleanupGuardCases": 9
+}

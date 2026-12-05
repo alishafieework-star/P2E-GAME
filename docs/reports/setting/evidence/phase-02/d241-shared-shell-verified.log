@@ -1,0 +1,174 @@
+test/app/shell_test.dart:102:18: Error: The argument type 'DateTime' can't be assigned to the parameter type 'DateTime Function()'.
+ - 'DateTime' is from 'dart:core'.
+            now: _now,
+                 ^
+test/app/shell_test.dart:444:20: Error: The argument type 'DateTime' can't be assigned to the parameter type 'DateTime Function()'.
+ - 'DateTime' is from 'dart:core'.
+              now: _now,
+                   ^
+00:00 +0: loading D:/projects/My-Game/test/app/shell_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:01 +1: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: Why This Ad cache stays on its account
+00:02 +2: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual composition switches both ways, purges only old cache and restores only owning pending references
+00:02 +3: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: failed pending check requires explicit Retry before Exit
+00:02 +4: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:02 +5: /D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in fa
+00:03 +6: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: a banner drag does not open the slide
+00:03 +7: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: push failure is durable and retried using that account credentials on activation
+00:03 +8: /D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: server preflight pending=false gates Exit and local cleanup locks Stay/Back
+00:03 +9: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +10: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +11: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +12: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +13: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +14: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +15: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +16: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +17: /D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:05 +18: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: claim does not require a local balance change
+00:05 +19: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: confirmed logout retries only local cleanup and does not resend revoked-session logout
+00:05 +20: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in en
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '1'
+  Actual: <null>
+   Which: not an <Instance of 'String'>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:413:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/app/shell_test.dart line 413
+The test description was:
+  sign-in opens Home inside the five-tab shell in en
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +20 -1: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: a story tile stays 76 wide and draws its ring
+00:06 +20 -1: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in en [E]
+  Test failed. See exception logs above.
+  The test description was: sign-in opens Home inside the five-tab shell in en
+  
+00:06 +21 -1: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: cleanup Retry cannot erase credentials installed by an independent newer session
+00:06 +22 -1: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in fa
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '۱'
+  Actual: <null>
+   Which: not an <Instance of 'String'>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:413:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/app/shell_test.dart line 413
+The test description was:
+  sign-in opens Home inside the five-tab shell in fa
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +22 -2: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: a sponsored card keeps the meta on one line
+00:07 +22 -2: /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in fa [E]
+  Test failed. See exception logs above.
+  The test description was: sign-in opens Home inside the five-tab shell in fa
+  
+00:07 +23 -2: /D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination closes Switch Sheet exactly once after its own scope commit
+00:07 +24 -2: /D:/projects/My-Game/test/app/shell_test.dart: a mouse drag pages the Home quest shelf
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:460:18)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  a mouse drag pages the Home quest shelf
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +24 -3: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: a reel tile shows the view count, caption and game
+00:08 +24 -3: /D:/projects/My-Game/test/app/shell_test.dart: a mouse drag pages the Home quest shelf [E]
+  Test failed. See exception logs above.
+  The test description was: a mouse drag pages the Home quest shelf
+  
+00:08 +25 -3: /D:/projects/My-Game/test/app/shell_test.dart: D-240 Home View More stays unmapped; explicit tab navigation returns
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:503:20)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  D-240 Home View More stays unmapped; explicit tab navigation returns
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +25 -4: /D:/projects/My-Game/test/features/home/home_v2_modules_test.dart: Discover and Reels actions have no chevron
+00:09 +25 -4: /D:/projects/My-Game/test/app/shell_test.dart: D-240 Home View More stays unmapped; explicit tab navigation returns [E]
+  Test failed. See exception logs above.
+  The test description was: D-240 Home View More stays unmapped; explicit tab navigation returns
+  
+00:09 +26 -4: /D:/projects/My-Game/test/app/shell_test.dart: Games header and search results open registered screens
+00:10 +27 -4: /D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back
+00:10 +28 -4: /D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:11 +29 -4: /D:/projects/My-Game/test/app/shell_test.dart: a game card opens details inside the same tab
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:824:18)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  a game card opens details inside the same tab
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +29 -5: /D:/projects/My-Game/test/app/shell_test.dart: a game card opens details inside the same tab [E]
+  Test failed. See exception logs above.
+  The test description was: a game card opens details inside the same tab
+  
+00:12 +29 -5: /D:/projects/My-Game/test/app/shell_test.dart: signing out from a tab returns to Entry
+00:12 +30 -5: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/app/shell_test.dart: D-240 Home View More stays unmapped; explicit tab navigation returns
+  /D:/projects/My-Game/test/app/shell_test.dart: a game card opens details inside the same tab
+  /D:/projects/My-Game/test/app/shell_test.dart: a mouse drag pages the Home quest shelf
+  /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in en
+  /D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in fa

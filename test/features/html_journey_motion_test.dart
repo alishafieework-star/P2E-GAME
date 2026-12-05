@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/auth/src/presentation/account_journey_screens.dart';
 import 'package:mygame_p2e/features/legal/src/presentation/legal_reader_screen.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
 import 'package:mygame_p2e/features/onboarding/src/presentation/onboarding_quests.dart';
 import 'package:mygame_p2e/features/onboarding/src/presentation/onboarding_screen.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
@@ -101,7 +102,9 @@ void main() {
           of: toc,
           matching: find.byWidgetPredicate(
             (widget) =>
-                widget is AssetAppIcon && widget.id == AppIconId.chevronRight,
+                widget is AccountSourceArtwork &&
+                widget.artwork == SettingsAccountArtwork.legalChevron &&
+                widget.artwork.mirrorInRtl,
           ),
         ),
         findsOneWidget,
@@ -122,50 +125,47 @@ void main() {
     expect(find.text('1,750'), findsOneWidget);
   });
 
-  testWidgets(
-    'legal reader lists every HTML section and slides the indicator',
-    (tester) async {
-      await _pump(tester, const LegalReaderScreen(doc: 'terms'), reduced: true);
-      expect(
-        find.byWidgetPredicate(
-          (w) =>
-              w.key is ValueKey<String> &&
-              (w.key! as ValueKey<String>).value.startsWith('legal.toc.'),
-        ),
-        findsNWidgets(9),
-      );
-      expect(
-        find.byWidgetPredicate(
-          (widget) =>
-              widget is Text && (widget.data?.contains('Who we are') ?? false),
-        ),
-        findsWidgets,
-      );
-      final indicator = tester.widget<AnimatedAlign>(
-        find.byKey(const ValueKey('legal.indicator')),
-      );
-      expect(indicator.alignment, AlignmentDirectional.centerStart);
-      expect(indicator.curve, HtmlJourneyTokens.spring);
-      await tester.tap(find.text('Privacy Policy'));
-      await tester.pump();
-      expect(
-        tester
-            .widget<AnimatedAlign>(
-              find.byKey(const ValueKey('legal.indicator')),
-            )
-            .alignment,
-        AlignmentDirectional.centerEnd,
-      );
-      expect(
-        find.byWidgetPredicate(
-          (w) =>
-              w.key is ValueKey<String> &&
-              (w.key! as ValueKey<String>).value.startsWith('legal.toc.'),
-        ),
-        findsNWidgets(8),
-      );
-    },
-  );
+  testWidgets('source Legal lists every section and slides the indicator', (
+    tester,
+  ) async {
+    await _pump(tester, const LegalReaderScreen(doc: 'terms'), reduced: true);
+    expect(
+      find.byWidgetPredicate(
+        (w) =>
+            w.key is ValueKey<String> &&
+            (w.key! as ValueKey<String>).value.startsWith('legal.toc.'),
+      ),
+      findsNWidgets(9),
+    );
+    expect(
+      find.byWidgetPredicate(
+        (widget) =>
+            widget is Text && (widget.data?.contains('Who we are') ?? false),
+      ),
+      findsWidgets,
+    );
+    final indicator = tester.widget<AnimatedAlign>(
+      find.byKey(const ValueKey('legal.indicator')),
+    );
+    expect(indicator.alignment, AlignmentDirectional.centerStart);
+    expect(indicator.curve, HtmlJourneyTokens.spring);
+    await tester.tap(find.text('Privacy Policy'));
+    await tester.pump();
+    expect(
+      tester
+          .widget<AnimatedAlign>(find.byKey(const ValueKey('legal.indicator')))
+          .alignment,
+      AlignmentDirectional.centerEnd,
+    );
+    expect(
+      find.byWidgetPredicate(
+        (w) =>
+            w.key is ValueKey<String> &&
+            (w.key! as ValueKey<String>).value.startsWith('legal.toc.'),
+      ),
+      findsNWidgets(8),
+    );
+  });
 
   testWidgets('notification permission screen shows the three HTML rows', (
     tester,

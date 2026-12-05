@@ -1,0 +1,405 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "scope": "Read-only EN Dark Storage donut; bounded facts, not LATEST",
+  "nodes": [
+    {
+      "id": "23168:228186",
+      "name": "Donut",
+      "type": "FRAME",
+      "x": 91,
+      "y": 8,
+      "width": 220,
+      "height": 220,
+      "rotation": 0,
+      "fills": [],
+      "boundVariables": {},
+      "children": [
+        {
+          "id": "23168:228187",
+          "type": "ELLIPSE",
+          "x": 0,
+          "y": 0,
+          "width": 220,
+          "height": 220,
+          "arcData": {
+            "startingAngle": -1.545796275138855,
+            "endingAngle": 1.6714600324630737,
+            "innerRadius": 0.7400000095367432
+          },
+          "rotation": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0,
+                "g": 0.6509804129600525,
+                "b": 0.95686274766922
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:6a287a1cc591c82c5ed1451e29933de846b1e8d9/18828:5"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "23168:228188",
+          "type": "ELLIPSE",
+          "x": 0,
+          "y": 0,
+          "width": 220,
+          "height": 220,
+          "arcData": {
+            "startingAngle": 1.721459984779358,
+            "endingAngle": 2.6139378547668457,
+            "innerRadius": 0.7400000095367432
+          },
+          "rotation": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.20392157137393951,
+                "g": 0.658823549747467,
+                "b": 0.32549020648002625
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:6f59f1ed54def66fd2ac2ead80695098618fe368/20340:48"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "23168:228189",
+          "type": "ELLIPSE",
+          "x": 0,
+          "y": 0,
+          "width": 220,
+          "height": 220,
+          "arcData": {
+            "startingAngle": 2.66393780708313,
+            "endingAngle": 3.4935836791992188,
+            "innerRadius": 0.7400000095367432
+          },
+          "rotation": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9215686321258545,
+                "g": 0.26274511218070984,
+                "b": 0.2078431397676468
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:0a26a283aa10c7dccddb4dbe8856d5c62e814fc8/20340:53"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "23168:228190",
+          "type": "ELLIPSE",
+          "x": 0,
+          "y": 0,
+          "width": 220,
+          "height": 220,
+          "arcData": {
+            "startingAngle": 3.543583869934082,
+            "endingAngle": 4.059070587158203,
+            "innerRadius": 0.7400000095367432
+          },
+          "rotation": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.9960784316062927,
+                "g": 0.6039215922355652,
+                "b": 0
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:06eca61b3f58c097158089439916a7c2eb3ef16a/20340:39"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "23168:228191",
+          "type": "ELLIPSE",
+          "x": 0,
+          "y": 0,
+          "width": 220,
+          "height": 220,
+          "arcData": {
+            "startingAngle": 4.109070301055908,
+            "endingAngle": 4.687388896942139,
+            "innerRadius": 0.7400000095367432
+          },
+          "rotation": 0,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.32156863808631897,
+                "g": 0.32156863808631897,
+                "b": 0.32156863808631897
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:69bbbf431b0698ab9805d54421ddb3ba3f90232d/19475:273"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "23168:228192",
+          "type": "FRAME",
+          "x": 76,
+          "y": 76,
+          "width": 68,
+          "height": 68,
+          "rotation": 0,
+          "fills": []
+        }
+      ]
+    },
+    {
+      "id": "23168:228187",
+      "name": "Games data",
+      "type": "ELLIPSE",
+      "x": 0,
+      "y": 0,
+      "width": 220,
+      "height": 220,
+      "arcData": {
+        "startingAngle": -1.545796275138855,
+        "endingAngle": 1.6714600324630737,
+        "innerRadius": 0.7400000095367432
+      },
+      "rotation": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0,
+            "g": 0.6509804129600525,
+            "b": 0.95686274766922
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6a287a1cc591c82c5ed1451e29933de846b1e8d9/18828:5"
+            }
+          }
+        }
+      ],
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:6a287a1cc591c82c5ed1451e29933de846b1e8d9/18828:5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "23168:228188",
+      "name": "Reels & videos",
+      "type": "ELLIPSE",
+      "x": 0,
+      "y": 0,
+      "width": 220,
+      "height": 220,
+      "arcData": {
+        "startingAngle": 1.721459984779358,
+        "endingAngle": 2.6139378547668457,
+        "innerRadius": 0.7400000095367432
+      },
+      "rotation": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.20392157137393951,
+            "g": 0.658823549747467,
+            "b": 0.32549020648002625
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:6f59f1ed54def66fd2ac2ead80695098618fe368/20340:48"
+            }
+          }
+        }
+      ],
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:6f59f1ed54def66fd2ac2ead80695098618fe368/20340:48"
+          }
+        ]
+      }
+    },
+    {
+      "id": "23168:228189",
+      "name": "Images",
+      "type": "ELLIPSE",
+      "x": 0,
+      "y": 0,
+      "width": 220,
+      "height": 220,
+      "arcData": {
+        "startingAngle": 2.66393780708313,
+        "endingAngle": 3.4935836791992188,
+        "innerRadius": 0.7400000095367432
+      },
+      "rotation": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9215686321258545,
+            "g": 0.26274511218070984,
+            "b": 0.2078431397676468
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:0a26a283aa10c7dccddb4dbe8856d5c62e814fc8/20340:53"
+            }
+          }
+        }
+      ],
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:0a26a283aa10c7dccddb4dbe8856d5c62e814fc8/20340:53"
+          }
+        ]
+      }
+    },
+    {
+      "id": "23168:228190",
+      "name": "Cache",
+      "type": "ELLIPSE",
+      "x": 0,
+      "y": 0,
+      "width": 220,
+      "height": 220,
+      "arcData": {
+        "startingAngle": 3.543583869934082,
+        "endingAngle": 4.059070587158203,
+        "innerRadius": 0.7400000095367432
+      },
+      "rotation": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9960784316062927,
+            "g": 0.6039215922355652,
+            "b": 0
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:06eca61b3f58c097158089439916a7c2eb3ef16a/20340:39"
+            }
+          }
+        }
+      ],
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:06eca61b3f58c097158089439916a7c2eb3ef16a/20340:39"
+          }
+        ]
+      }
+    },
+    {
+      "id": "23168:228191",
+      "name": "Other",
+      "type": "ELLIPSE",
+      "x": 0,
+      "y": 0,
+      "width": 220,
+      "height": 220,
+      "arcData": {
+        "startingAngle": 4.109070301055908,
+        "endingAngle": 4.687388896942139,
+        "innerRadius": 0.7400000095367432
+      },
+      "rotation": 0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.32156863808631897,
+            "g": 0.32156863808631897,
+            "b": 0.32156863808631897
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:69bbbf431b0698ab9805d54421ddb3ba3f90232d/19475:273"
+            }
+          }
+        }
+      ],
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:69bbbf431b0698ab9805d54421ddb3ba3f90232d/19475:273"
+          }
+        ]
+      }
+    }
+  ]
+}

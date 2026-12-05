@@ -1,0 +1,42 @@
+{
+  "grantsIssued": false,
+  "locationFixSupplied": false,
+  "allObserved": true,
+  "runId": "02964ed3ad0a44038382b47ca7bd8bdb",
+  "events": [
+    {
+      "permissions": {
+        "ACCESS_COARSE_LOCATION": {
+          "granted": false,
+          "flags": "USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED"
+        },
+        "ACCESS_FINE_LOCATION": {
+          "granted": false,
+          "flags": "USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED"
+        }
+      },
+      "observedText": "Don’t allow",
+      "observedResource": "com.android.permissioncontroller:id/permission_deny_button",
+      "activity": "GrantPermissionsActivity",
+      "action": "DENY",
+      "sequence": 1
+    },
+    {
+      "permissions": {
+        "ACCESS_COARSE_LOCATION": {
+          "granted": false,
+          "flags": "USER_SET|USER_FIXED|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED"
+        },
+        "ACCESS_FINE_LOCATION": {
+          "granted": false,
+          "flags": "USER_SET|USER_FIXED|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED"
+        }
+      },
+      "observedText": "Don’t allow",
+      "observedResource": "com.android.permissioncontroller:id/permission_deny_and_dont_ask_again_button",
+      "activity": "GrantPermissionsActivity",
+      "action": "DENY",
+      "sequence": 2
+    }
+  ]
+}

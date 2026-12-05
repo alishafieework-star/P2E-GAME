@@ -1,0 +1,14 @@
+{
+  "source": "23168:224992/225306",
+  "textScale": 1.0,
+  "language": "en",
+  "knownDifferences": [
+    "server QR payload",
+    "P03-SVG-06",
+    "native OS chrome omitted"
+  ],
+  "width": 402,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

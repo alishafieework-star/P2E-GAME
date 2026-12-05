@@ -1,0 +1,6 @@
+{
+  "expectedApi": 28,
+  "observedDeviceApi": 36,
+  "rejectedBeforeMutation": true,
+  "scope": "denial runner guard only; no native test"
+}

@@ -1,0 +1,6 @@
+Analyzing 12 items...                                           
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\account_achievements_data.dart:55:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\domain\account_achievements_data.dart:111:5 - curly_braces_in_flow_control_structures
+
+2 issues found. (ran in 38.1s)

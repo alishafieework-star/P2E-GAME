@@ -1,0 +1,28 @@
+{
+  "decoder": "zxing2 0.2.4",
+  "encoder": "backend qr package; no shared decode matrix",
+  "transport": "real authenticated loopback HTTP",
+  "accounts": [
+    {
+      "account": 1,
+      "pngSha256": "0a60638e66f83b6f423deb98b536c63a9bc7adb8d10acf5c6e5f7898251131b5",
+      "pngBytes": 8335,
+      "decodedLink": "https://example.com/i/MG-000001",
+      "matchesAuthenticatedAccountLink": true,
+      "matchesAuthenticatedAccountCode": true,
+      "serverSessionUnchanged": true
+    },
+    {
+      "account": 2,
+      "pngSha256": "5230e897787dba4286e48f7c71f2e34530359384749987bf38a9c7a64eb3496d",
+      "pngBytes": 8382,
+      "decodedLink": "https://example.com/i/MG-000002",
+      "matchesAuthenticatedAccountLink": true,
+      "matchesAuthenticatedAccountCode": true,
+      "serverSessionUnchanged": true
+    }
+  ],
+  "unauthenticatedAccountReadStatus": 401,
+  "cameraVerified": false,
+  "phaseGate": "IN_PROGRESS"
+}

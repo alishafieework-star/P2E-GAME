@@ -1,0 +1,21 @@
+{
+  "runId": "9df9ba34be0a42ff8bd60b323750fa23",
+  "stage": "coarse_only_observed",
+  "allObserved": false,
+  "events": [
+    {
+      "action": "SELECT_APPROXIMATE",
+      "resource": "com.android.permissioncontroller:id/permission_location_accuracy_radio_coarse"
+    },
+    {
+      "action": "ALLOW_WHILE_USING",
+      "resource": "com.android.permissioncontroller:id/permission_allow_foreground_only_button"
+    }
+  ],
+  "samples": [
+    {
+      "coarse": true,
+      "fine": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "readOnly": true,
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "sessionId": "684d1c8b-6745-4e08-b780-b0b6a621092f",
+  "date": "2026-12-01",
+  "previousAttempt": {
+    "date": "2026-11-30",
+    "result": "requires reauthentication",
+    "evidence": "source-access.json"
+  },
+  "currentAttempt": {
+    "result": "source context and screenshots received",
+    "nodes": [
+      "23168:224267",
+      "23168:224346",
+      "23168:224630",
+      "23168:224692",
+      "23168:224754",
+      "23168:224817",
+      "23168:224886",
+      "23168:224956",
+      "23168:224992",
+      "23168:225306",
+      "23168:225620"
+    ],
+    "sparseNode": "23168:225620",
+    "resolvedThrough": [
+      "23168:225622",
+      "23168:225875"
+    ],
+    "sourceFolder": "source/",
+    "appearanceAcceptance": "NOT_RUN",
+    "assets": {
+      "references": 163,
+      "uniqueSourceNames": 62,
+      "directDownload": "curl failed: Could not resolve host: www.figma.com",
+      "readOnlySvgExport": "tool requires approval; approval policy never; no document mutation performed",
+      "runtimeSubstitutionAuthorized": false
+    }
+  }
+}

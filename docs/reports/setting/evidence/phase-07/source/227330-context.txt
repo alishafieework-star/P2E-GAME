@@ -1,0 +1,408 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/9676fd70-7df9-4b6c-b09a-cf730745a18e";
+const imgFill = `${assetPathPrefix}/1471c.svg`;
+const imgOutline = `${assetPathPrefix}/63885.svg`;
+const imgFill1 = `${assetPathPrefix}/a3650.svg`;
+const imgOutline1 = `${assetPathPrefix}/ca2a7.svg`;
+const imgHome = `${assetPathPrefix}/1ff63.svg`;
+const imgGround = `${assetPathPrefix}/c1c6c.svg`;
+const imgMe = `${assetPathPrefix}/1028d.svg`;
+const imgCellularConnection = `${assetPathPrefix}/d29d8.svg`;
+const imgWifi = `${assetPathPrefix}/c540a.svg`;
+const imgVector = `${assetPathPrefix}/96959.svg`;
+const imgMinor = `${assetPathPrefix}/88cb3.svg`;
+const imgStreet = `${assetPathPrefix}/39e19.svg`;
+const imgStreet1 = `${assetPathPrefix}/3f854.svg`;
+const imgStreet2 = `${assetPathPrefix}/c65e8.svg`;
+const imgPark = `${assetPathPrefix}/35dfc.svg`;
+const imgPark1 = `${assetPathPrefix}/513f0.svg`;
+const imgRiverEdge = `${assetPathPrefix}/f75df.svg`;
+const imgRiver = `${assetPathPrefix}/80b6c.svg`;
+const imgAvenue = `${assetPathPrefix}/91d35.svg`;
+const imgAvenue1 = `${assetPathPrefix}/66f94.svg`;
+const imgAvenue2 = `${assetPathPrefix}/ff53d.svg`;
+const imgAvenue3 = `${assetPathPrefix}/19895.svg`;
+const imgHighwayCasing = `${assetPathPrefix}/c6d67.svg`;
+const imgHighway = `${assetPathPrefix}/e0a64.svg`;
+const imgChevronLeft = `${assetPathPrefix}/c4573.svg`;
+const imgSearch = `${assetPathPrefix}/56184.svg`;
+const imgLocationOn = `${assetPathPrefix}/ba7aa.svg`;
+const imgAdd = `${assetPathPrefix}/f6b28.svg`;
+const imgRemove = `${assetPathPrefix}/1f2d1.svg`;
+const imgMyLocation = `${assetPathPrefix}/5d56a.svg`;
+const imgLocationOn1 = `${assetPathPrefix}/bf07f.svg`;
+
+type MediumFillButtonProps = {
+  className?: string;
+  button?: "Filled" | "Text";
+  fillIcon?: boolean;
+  icon?: boolean;
+  label?: string;
+  outlineIcon?: boolean;
+};
+
+function MediumFillButton({ className, button = "Filled", fillIcon = true, icon = true, label = "Text Label", outlineIcon = true }: MediumFillButtonProps) {
+  const isFilled = button === "Filled";
+  const isText = button === "Text";
+  return (
+    <div className={className || `content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] w-[330px] ${isText ? "" : String.raw`bg-[var(--palette\/primary,#00a6f4)]`}`} id={isText ? "node-23168_176164" : "node-23168_176146"}>
+      {isFilled && icon && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="23168:176147" data-name="Icon (Optional)">
+          {fillIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176148" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+            </div>
+          )}
+          {outlineIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176149" data-name="Outline">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline} />
+            </div>
+          )}
+        </div>
+      )}
+      {isFilled && (
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:176150" data-name="Text Label">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--palette\/on-primary,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176151">
+            <p className="leading-[20px]" dir="auto">
+              {label}
+            </p>
+          </div>
+        </div>
+      )}
+      {isText && icon && (
+        <div className="relative shrink-0 size-[20px]" data-node-id="23168:176165" data-name="Icon (Optional)">
+          {fillIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176166" data-name="Fill">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+            </div>
+          )}
+          {outlineIcon && (
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute left-1/2 size-[20px] top-1/2" data-node-id="23168:176167" data-name="Outline">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOutline1} />
+            </div>
+          )}
+        </div>
+      )}
+      {isText && (
+        <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:176168" data-name="Text Label">
+          <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.64px] whitespace-nowrap" data-node-id="23168:176169">
+            <p className="leading-[20px]" dir="auto">
+              {label}
+            </p>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+type MapMarkerProps = {
+  className?: string;
+  type?: "Pin" | "Me";
+};
+
+function MapMarker({ className, type = "Pin" }: MapMarkerProps) {
+  const isMe = type === "Me";
+  const isPin = type === "Pin";
+  return (
+    <div className={className || "content-stretch flex flex-col items-center relative"} id={isMe ? "node-23168_181257" : "node-23168_181230"}>
+      {isPin && (
+        <>
+          <div className="bg-[var(--palette\/primary,#00a6f4)] border-3 border-[var(--on-surface\/emphasis,white)] border-solid content-stretch drop-shadow-[0px_4px_6px_rgba(0,0,0,0.4)] flex items-center justify-center relative rounded-[20px] shrink-0 size-[40px]" data-node-id="23168:181231" data-name="Disc">
+            <div className="relative shrink-0 size-[20px]" data-node-id="23168:181232" data-name="Home">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHome} />
+            </div>
+          </div>
+          <div className="bg-[var(--on-surface\/emphasis,white)] h-[14px] relative shrink-0 w-[3px]" data-node-id="23168:181233" data-name="Stem" />
+          <div className="h-[5px] relative shrink-0 w-[12px]" data-node-id="23168:181234" data-name="Ground">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGround} />
+          </div>
+        </>
+      )}
+      {isMe && (
+        <div className="relative shrink-0 size-[48px]" data-node-id="23168:181258" data-name="Me">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMe} />
+        </div>
+      )}
+    </div>
+  );
+}
+
+type IPhoneStatusBarProps = {
+  className?: string;
+  theme?: "Dark";
+};
+
+function IPhoneStatusBar({ className, theme = "Dark" }: IPhoneStatusBarProps) {
+  return (
+    <div className={className || "content-stretch flex flex-col h-[54px] items-center justify-center pt-[10px] relative w-[410px]"} data-node-id="23168:173669">
+      <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="23168:173670" data-name="Status Bar Frame">
+        <div className="content-stretch flex flex-[1_0_0] items-center min-w-px pl-[40px] pr-[6px] relative" data-node-id="23168:173671" data-name="Time">
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[17px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="23168:173672" style={{ fontVariationSettings: '"wdth" 100' }}>
+            9:41
+          </p>
+        </div>
+        <div className="h-[10px] relative shrink-0 w-[125px]" data-node-id="23168:173673" data-name="Dynamic Island Spacer" />
+        <div className="content-stretch flex flex-[1_0_0] gap-[10px] items-center justify-center min-w-px pl-[6px] pr-[16px] relative" data-node-id="23168:173674" data-name="Levels">
+          <div className="h-[12.226px] relative shrink-0 w-[19.2px]" data-node-id="23168:173675" data-name="Cellular Connection">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCellularConnection} />
+          </div>
+          <div className="h-[12.328px] relative shrink-0 w-[17.142px]" data-node-id="23168:173677" data-name="Wifi">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWifi} />
+          </div>
+          <div className="content-stretch flex flex-col items-center justify-center relative shrink-0" data-node-id="23168:173679" data-name="Battery">
+            <div className="h-[13px] relative shrink-0 w-[27.328px]" data-node-id="23168:173680" data-name="Vector">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Map({ className }: { className?: string }) {
+  return (
+    <div className={className || "bg-[var(--zinc\\/900,#18181b)] h-[874px] overflow-clip relative w-[402px]"} data-node-id="23168:181046" data-name="Map">
+      <div className="absolute flex inset-[-13.73%_-70.98%_-72.14%_-178.78%] items-center justify-center" data-node-id="23168:181047" style={{ containerType: "size" }}>
+        <div className="flex-none h-[hypot(-24.0887cqw,83.619cqh)] rotate-14 w-[hypot(75.9113cqw,16.381cqh)]">
+          <div className="relative size-full" data-name="Streets">
+            <div className="absolute h-[1400px] left-0 top-0 w-[1100px]" data-node-id="23168:181048" data-name="Minor">
+              <div className="absolute inset-[-0.11%_-0.14%]">
+                <img alt="" className="block max-w-none size-full" src={imgMinor} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute inset-[22.88%_42.79%_51.95%_-4.98%]" data-node-id="23168:181049" data-name="Street">
+        <div className="absolute inset-[-1.14%_-1%]">
+          <img alt="" className="block max-w-none size-full" src={imgStreet} />
+        </div>
+      </div>
+      <div className="absolute inset-[48.05%_-4.48%_-2.97%_14.93%]" data-node-id="23168:181050" data-name="Street">
+        <div className="absolute inset-[-0.52%_-0.69%]">
+          <img alt="" className="block max-w-none size-full" src={imgStreet1} />
+        </div>
+      </div>
+      <div className="absolute inset-[29.75%_-6.97%_40.5%_-4.98%]" data-node-id="23168:181051" data-name="Street">
+        <div className="absolute inset-[-0.96%_-0.56%]">
+          <img alt="" className="block max-w-none size-full" src={imgStreet2} />
+        </div>
+      </div>
+      <div className="absolute inset-[8.37%_43.69%_70.68%_1.64%]" data-node-id="23168:181052" data-name="Park">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPark} />
+      </div>
+      <div className="absolute inset-[68.65%_-4.48%_16.48%_71.69%]" data-node-id="23168:181053" data-name="Park">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPark1} />
+      </div>
+      <div className="absolute inset-[48.75%_-6.97%_36.63%_-4.98%]" data-node-id="23168:181054" data-name="River Edge">
+        <div className="absolute inset-[-8.61%_-2.44%_-8.61%_-2.45%]">
+          <img alt="" className="block max-w-none size-full" src={imgRiverEdge} />
+        </div>
+      </div>
+      <div className="absolute inset-[48.75%_-6.97%_36.63%_-4.98%]" data-node-id="23168:181055" data-name="River">
+        <div className="absolute inset-[-7.04%_-2%]">
+          <img alt="" className="block max-w-none size-full" src={imgRiver} />
+        </div>
+      </div>
+      <div className="absolute inset-[21.74%_-6.97%_65.68%_-4.98%]" data-node-id="23168:181056" data-name="Avenue">
+        <div className="absolute inset-[-3.18%_-0.78%]">
+          <img alt="" className="block max-w-none size-full" src={imgAvenue} />
+        </div>
+      </div>
+      <div className="absolute inset-[-2.29%_35.32%_-2.97%_29.85%]" data-node-id="23168:181057" data-name="Avenue">
+        <div className="absolute inset-[-0.38%_-2.5%]">
+          <img alt="" className="block max-w-none size-full" src={imgAvenue1} />
+        </div>
+      </div>
+      <div className="absolute inset-[73.23%_-6.97%_13.04%_-4.98%]" data-node-id="23168:181058" data-name="Avenue">
+        <div className="absolute inset-[-2.92%_-0.78%]">
+          <img alt="" className="block max-w-none size-full" src={imgAvenue2} />
+        </div>
+      </div>
+      <div className="absolute inset-[-2.29%_17.91%_-2.97%_74.63%]" data-node-id="23168:181059" data-name="Avenue">
+        <div className="absolute inset-[-0.33%_-10%]">
+          <img alt="" className="block max-w-none size-full" src={imgAvenue3} />
+        </div>
+      </div>
+      <div className="absolute inset-[13.73%_-9.45%_6.18%_-7.46%]" data-node-id="23168:181060" data-name="Highway Casing">
+        <div className="absolute inset-[-1%_-1.49%]">
+          <img alt="" className="block max-w-none size-full" src={imgHighwayCasing} />
+        </div>
+      </div>
+      <div className="absolute inset-[13.73%_-9.45%_6.18%_-7.46%]" data-node-id="23168:181061" data-name="Highway">
+        <div className="absolute inset-[-0.64%_-0.96%]">
+          <img alt="" className="block max-w-none size-full" src={imgHighway} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Outfit:SemiBold'] font-semibold inset-[4.58%_75.37%_94.05%_9.95%] leading-[12px] text-[10px] text-[color:var(--zinc\/500,#71717b)] tracking-[1.4px] whitespace-nowrap" data-node-id="23168:181062">
+        ELAHIYEH
+      </p>
+      <p className="[word-break:break-word] absolute font-['Outfit:SemiBold'] font-semibold inset-[8.01%_17.41%_90.62%_62.19%] leading-[12px] text-[10px] text-[color:var(--zinc\/500,#71717b)] tracking-[1.4px] whitespace-nowrap" data-node-id="23168:181063">
+        ZAFARANIYEH
+      </p>
+      <p className="[word-break:break-word] absolute font-['Outfit:SemiBold'] font-semibold inset-[37.76%_35.07%_60.87%_54.73%] leading-[12px] text-[10px] text-[color:var(--zinc\/500,#71717b)] tracking-[1.4px] whitespace-nowrap" data-node-id="23168:181064">
+        VANAK
+      </p>
+      <p className="[word-break:break-word] absolute font-['Outfit:SemiBold'] font-semibold inset-[40.05%_77.86%_58.58%_9.95%] leading-[12px] text-[10px] text-[color:var(--zinc\/500,#71717b)] tracking-[1.4px] whitespace-nowrap" data-node-id="23168:181065">
+        JORDAN
+      </p>
+      <p className="[word-break:break-word] absolute font-['Outfit:SemiBold'] font-semibold inset-[68.65%_78.36%_29.98%_9.95%] leading-[12px] text-[10px] text-[color:var(--zinc\/500,#71717b)] tracking-[1.4px] whitespace-nowrap" data-node-id="23168:181066">
+        GANDHI
+      </p>
+      <p className="[word-break:break-word] absolute font-['Outfit:SemiBold'] font-semibold inset-[89.24%_32.09%_9.38%_47.26%] leading-[12px] text-[10px] text-[color:var(--zinc\/500,#71717b)] tracking-[1.4px] whitespace-nowrap" data-node-id="23168:181067">
+        YOUSEF ABAD
+      </p>
+      <p className="[word-break:break-word] absolute font-['Outfit:SemiBold'] font-semibold inset-[59.5%_14.18%_39.13%_69.65%] leading-[12px] text-[10px] text-[color:var(--zinc\/500,#71717b)] tracking-[1.4px] whitespace-nowrap" data-node-id="23168:181068">
+        MIRDAMAD
+      </p>
+      <p className="[word-break:break-word] absolute font-['Outfit:SemiBold'] font-semibold inset-[93.82%_71.89%_4.81%_7.46%] leading-[12px] text-[10px] text-[color:var(--zinc\/500,#71717b)] tracking-[1.4px] whitespace-nowrap" data-node-id="23168:181069">
+        SAADAT ABAD
+      </p>
+    </div>
+  );
+}
+
+export default function ProfileAddressesPickOnMap() {
+  return (
+    <div className="bg-[var(--zinc\/900,#18181b)] relative size-full" data-node-id="23168:227330" data-name="Profile - Addresses · Pick on map">
+      <Map className="absolute bg-[var(--zinc\/900,#18181b)] h-[874px] left-0 overflow-clip top-0 w-[402px]" />
+      <IPhoneStatusBar className="absolute content-stretch flex flex-col h-[54px] items-center justify-center left-0 pt-[10px] top-0 w-[402px]" />
+      <div className="absolute content-stretch flex gap-[10px] h-[56px] items-center left-0 px-[16px] py-[4px] top-[54px] w-[402px]" data-node-id="23168:227333" data-name="Top Bar">
+        <div className="bg-[var(--zinc\/800,#27272a)] border border-[var(--zinc\/700,#3f3f47)] border-solid content-stretch flex items-center justify-center relative rounded-[20px] shrink-0 size-[40px]" data-node-id="23168:227334" data-name="Back Button">
+          <div className="relative shrink-0 size-[22px]" data-node-id="23168:227335" data-name="Chevron Left">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChevronLeft} />
+          </div>
+        </div>
+        <div className="bg-[var(--zinc\/800,#27272a)] border border-[var(--zinc\/700,#3f3f47)] border-solid content-stretch flex flex-[1_0_0] gap-[10px] h-[44px] items-center min-w-px px-[14px] relative rounded-[20px]" data-node-id="23168:227336" data-name="Search">
+          <div className="relative shrink-0 size-[20px]" data-node-id="23168:227337" data-name="Search">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSearch} />
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0" data-node-id="23168:227338" data-name="Text Label">
+            <p className="[word-break:break-word] font-['Outfit:Medium'] font-medium leading-[18px] relative shrink-0 text-[14px] text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.56px] whitespace-nowrap" data-node-id="23168:227339">
+              Search a street or place
+            </p>
+          </div>
+        </div>
+      </div>
+      <MapMarker className="absolute content-stretch flex flex-col items-center left-[96px] top-[468px]" type="Me" />
+      <MapMarker className="absolute content-stretch flex flex-col items-center left-[181px] top-[337px]" />
+      <div className="absolute bg-[var(--zinc\/800,#27272a)] border border-[var(--zinc\/700,#3f3f47)] border-solid content-stretch drop-shadow-[0px_8px_12px_rgba(0,0,0,0.35)] flex gap-[10px] items-center left-[61px] p-[12px] rounded-[16px] top-[263px] w-[280px]" data-node-id="23168:227342" data-name="Map Callout">
+        <div className="bg-[var(--palette\/primary-container,rgba(0,166,244,0.1))] content-stretch flex items-center justify-center relative rounded-[10px] shrink-0 size-[36px]" data-node-id="I23168:227342;20607:298" data-name="Icon Tile">
+          <div className="relative shrink-0 size-[20px]" data-node-id="I23168:227342;20607:299" data-name="Location On">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLocationOn} />
+          </div>
+        </div>
+        <div className="content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px relative" data-node-id="I23168:227342;20607:301" data-name="Text">
+          <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="I23168:227342;20607:303" data-name="Text Label">
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:SemiBold'] font-semibold leading-[18px] min-w-px relative text-[14px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.56px]" data-node-id="I23168:227342;20607:302">
+              Sheikh Bahaei St.
+            </p>
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="I23168:227342;20607:305" data-name="Text Label">
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[14px] min-w-px relative text-[12px] text-[color:var(--on-surface\/variant,#737373)] tracking-[-0.48px]" data-node-id="I23168:227342;20607:304">
+              Vanak, Tehran · move the map to adjust
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="absolute bg-[var(--zinc\/900,#18181b)] border border-[var(--zinc\/700,#3f3f47)] border-solid content-stretch flex flex-col items-start left-[344px] overflow-clip rounded-[12px] top-[430px]" data-node-id="23168:227343" data-name="Map Control">
+        <div className="content-stretch flex items-center justify-center relative shrink-0 size-[40px]" data-node-id="I23168:227343;20607:281" data-name="Add">
+          <div className="relative shrink-0 size-[20px]" data-node-id="I23168:227343;20607:282" data-name="Add">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgAdd} />
+          </div>
+        </div>
+        <div className="bg-[var(--zinc\/700,#3f3f47)] h-px relative shrink-0 w-[40px]" data-node-id="I23168:227343;20607:284" data-name="Divider" />
+        <div className="content-stretch flex items-center justify-center relative shrink-0 size-[40px]" data-node-id="I23168:227343;20607:285" data-name="Remove">
+          <div className="relative shrink-0 size-[20px]" data-node-id="I23168:227343;20607:286" data-name="Remove">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRemove} />
+          </div>
+        </div>
+      </div>
+      <div className="absolute bg-[var(--zinc\/900,#18181b)] border border-[var(--zinc\/700,#3f3f47)] border-solid content-stretch flex flex-col items-start left-[344px] overflow-clip rounded-[12px] top-[523px]" data-node-id="23168:227344" data-name="Map Control">
+        <div className="content-stretch flex items-center justify-center relative shrink-0 size-[40px]" data-node-id="I23168:227344;20607:289" data-name="My Location">
+          <div className="relative shrink-0 size-[20px]" data-node-id="I23168:227344;20607:290" data-name="My Location">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMyLocation} />
+          </div>
+        </div>
+      </div>
+      <div className="absolute bg-[var(--surface-container\/base,#171717)] content-stretch flex flex-col gap-[14px] items-center left-0 pb-[34px] pt-[10px] px-[16px] rounded-tl-[28px] rounded-tr-[28px] top-[608px] w-[402px]" data-node-id="23168:227345" data-name="Sheet">
+        <div className="bg-[var(--outline\/variant,#262626)] h-[4px] relative rounded-[2px] shrink-0 w-[36px]" data-node-id="23168:227346" data-name="Handle" />
+        <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="23168:227347" data-name="Text Label">
+          <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:SemiBold'] font-semibold leading-[24px] min-w-px relative text-[18px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.72px]" data-node-id="23168:227348">
+            Is this the right place?
+          </p>
+        </div>
+        <div className="bg-[var(--surface-container\/high,#262626)] content-stretch flex gap-[12px] items-center px-[14px] py-[12px] relative rounded-[16px] shrink-0 w-full" data-node-id="23168:227349" data-name="Converted Address">
+          <div className="relative shrink-0 size-[22px]" data-node-id="23168:227350" data-name="Location On">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLocationOn1} />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] items-center min-w-px relative" data-node-id="23168:227351" data-name="Text Label">
+            <p className="[word-break:break-word] flex-[1_0_0] font-['Outfit:Medium'] font-medium leading-[18px] min-w-px relative text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] tracking-[-0.56px]" data-node-id="23168:227352">
+              Tehran, Vanak, Mollasadra St., Sheikh Bahaei St.
+            </p>
+          </div>
+        </div>
+        <MediumFillButton className="bg-[var(--palette\/primary,#00a6f4)] content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] shrink-0 w-full" icon={false} label="Confirm location" />
+        <MediumFillButton button="Text" className="content-stretch flex gap-[8px] h-[46px] items-center justify-center overflow-clip p-[16px] relative rounded-[12px] shrink-0 w-full" icon={false} label="Enter address manually" />
+      </div>
+      <div className="absolute bg-[var(--on-surface\/emphasis,white)] h-[5px] left-[134px] rounded-[3px] top-[861px] w-[134px]" data-node-id="23168:227355" data-name="Home Bar" />
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: English/Variant/Body-Medium: Font(family: "Outfit", style: Medium, size: 14, weight: 500, lineHeight: 18, letterSpacing: -4), English/Baseline/Label-Small: Font(family: "Outfit", style: SemiBold, size: 14, weight: 600, lineHeight: 18, letterSpacing: -4), English/Variant/Body-Small: Font(family: "Outfit", style: Medium, size: 12, weight: 500, lineHeight: 14, letterSpacing: -4), English/Baseline/Title-Small: Font(family: "Outfit", style: SemiBold, size: 18, weight: 600, lineHeight: 24, letterSpacing: -4), English/Baseline/Button-Medium: Font(family: "Outfit", style: SemiBold, size: 16, weight: 600, lineHeight: 20, letterSpacing: -4).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Map
+**Node ID:** 23168:181046
+
+Dark monochrome map base (402×874). Place Map Marker, Map Control and Map Callout instances on top. Crop it inside a frame for thumbnails.
+
+## iPhone - Status Bar
+**Node ID:** 23168:173668
+
+iOS status bar (time, signal, Wi-Fi, battery) in Dark and Light themes. Sits at the very top of every screen.
+
+## Outline
+**Node ID:** 23168:175578
+
+Outline icon set (Material Symbols, outline style). Pick the glyph with the Icon variant. Use for inactive, secondary and on-surface icons; pair with the Fill set for active states.
+
+## Map Marker
+**Node ID:** 23168:181229
+
+Map pins · Pin = chosen delivery spot (centre of the map), Place / Place Active = saved places, Progress = delivery on its way, Cluster = grouped pins, Brand = partner store with points, Me = current location.
+
+## Fill
+**Node ID:** 23168:174819
+
+Filled icon set (Material Symbols, fill style). Pick the glyph with the Icon variant. Use for active, selected and emphasized states.
+
+## Map Callout
+**Node ID:** 23168:181261
+
+Floating card above a pin: place name and the address it converts to. Sits 12px above the Pin marker.
+
+## Map Control
+**Node ID:** 23168:181269
+
+Floating map buttons: zoom in/out, go to my location, full screen.
+
+## Medium Fill Button
+**Node ID:** 23168:176145
+
+Medium full-width button (46 px tall). The default primary CTA at the bottom of screens and sheets. Style with Button; toggle Icon and choose Fill or Outline icon.
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

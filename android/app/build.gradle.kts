@@ -50,6 +50,7 @@ flutter {
 }
 
 dependencies {
+    implementation("androidx.core:core:1.13.1")
     // D-156: SMS User Consent. Pinned so the Play services client stays stable.
     implementation("com.google.android.gms:play-services-auth-api-phone:18.2.0")
 }

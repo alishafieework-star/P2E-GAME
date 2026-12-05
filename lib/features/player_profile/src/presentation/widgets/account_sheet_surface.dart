@@ -9,7 +9,10 @@ import 'account_source_artwork.dart';
 enum AccountSheetUsage {
   switchAccount('23168:224240', '23168:224264'),
   help('23168:224545', '23168:224553'),
-  signOut('23168:224620', '23168:224628');
+  signOut('23168:224620', '23168:224628'),
+  linkAccount('23168:226243', '23168:226256'),
+  deleteAccount('23168:229351', '23168:229359'),
+  disconnectAccount('23168:226366', '23168:226376');
 
   const AccountSheetUsage(this.surfaceNode, this.actionsNode);
   final String surfaceNode, actionsNode;
@@ -50,8 +53,11 @@ class AccountSheetSurface extends StatelessWidget {
     final persian = Directionality.of(context) == TextDirection.rtl;
     final primaryPaint = switch (usage) {
       AccountSheetUsage.switchAccount => roles.surfaceContainerHigh,
-      AccountSheetUsage.help => SettingsAccountInstanceColors.primary,
-      AccountSheetUsage.signOut => roles.rose500,
+      AccountSheetUsage.help ||
+      AccountSheetUsage.deleteAccount ||
+      AccountSheetUsage.linkAccount => SettingsAccountInstanceColors.primary,
+      AccountSheetUsage.signOut ||
+      AccountSheetUsage.disconnectAccount => roles.rose500,
     };
     Widget button({required bool primary}) => accountInstanceIdentity(
       context,

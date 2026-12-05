@@ -7,6 +7,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/preferences/device_preferences.dart';
+import 'package:mygame_p2e/shared/session/session.dart';
+import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 import 'package:mygame_p2e/shared/tour/tour_target.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -97,14 +99,50 @@ const tourStops = <TourStop>[
 ///
 /// The spotlight is measured from the live render box of each slot on every
 /// frame, so scrolling, resizing and content changes never leave it behind.
-class HomeTour extends ConsumerStatefulWidget {
+class HomeTour extends ConsumerWidget {
   const HomeTour({super.key});
 
   @override
-  ConsumerState<HomeTour> createState() => _HomeTourState();
+  Widget build(BuildContext context, WidgetRef ref) {
+    if (ModalRoute.isCurrentOf(context) == false) {
+      return const SizedBox.shrink();
+    }
+    final scope = ref.watch(sessionScopeProvider);
+    final firstRun =
+        ref.watch(devicePreferencesProvider).value?.homeTourPending == true;
+    final accountId = ref.watch(tourReplayAccountProvider);
+    final generation = accountId == null
+        ? null
+        : ref
+              .watch(tourReplayProvider(accountId))
+              .value
+              ?.forPage(ReplayTourPage.home);
+    if (!firstRun && generation == null) return const SizedBox.shrink();
+    return _HomeTourCycle(
+      key: ValueKey((scope, generation)),
+      firstRun: firstRun,
+      replay: generation == null || accountId == null
+          ? null
+          : (accountId: accountId, generation: generation),
+    );
+  }
 }
 
-class _HomeTourState extends ConsumerState<HomeTour>
+class _HomeTourCycle extends ConsumerStatefulWidget {
+  const _HomeTourCycle({
+    super.key,
+    required this.firstRun,
+    required this.replay,
+  });
+
+  final bool firstRun;
+  final ({String accountId, int generation})? replay;
+
+  @override
+  ConsumerState<_HomeTourCycle> createState() => _HomeTourState();
+}
+
+class _HomeTourState extends ConsumerState<_HomeTourCycle>
     with TickerProviderStateMixin {
   var step = 0;
   var placed = false;
@@ -112,6 +150,7 @@ class _HomeTourState extends ConsumerState<HomeTour>
   var closing = false;
   var busy = false;
   var started = false;
+  var dismissed = false;
 
   /// While the page scrolls to the next slot the frame rides along with the
   /// slot it already shows (HTML `onSc`). Null otherwise.
@@ -348,22 +387,42 @@ class _HomeTourState extends ConsumerState<HomeTour>
   Future<void> close() async {
     if (closing) return;
     setState(() => closing = true);
-    if (!reduced) await fade.forward();
+    if (!reduced) {
+      try {
+        await fade.forward().orCancel;
+      } on TickerCanceled {
+        return;
+      }
+    }
     if (!mounted) return;
-    final current =
-        ref.read(devicePreferencesProvider).value ?? const DevicePreferences();
-    await ref
-        .read(devicePreferencesProvider.notifier)
-        .save(current.copyWith(homeTourPending: false));
+    setState(() => dismissed = true);
     pulseTimer?.cancel();
     pulse.stop();
     if (ticker.isActive) ticker.stop();
+    final replay = widget.replay;
+    final replayController = replay == null
+        ? null
+        : ref.read(tourReplayProvider(replay.accountId).notifier);
+    try {
+      if (widget.firstRun) {
+        final current =
+            ref.read(devicePreferencesProvider).value ??
+            const DevicePreferences();
+        await ref
+            .read(devicePreferencesProvider.notifier)
+            .save(current.copyWith(homeTourPending: false));
+      }
+      if (replay != null && replayController != null) {
+        await replayController.consume(ReplayTourPage.home, replay.generation);
+      }
+    } catch (_) {
+      // The tour can close even when local storage is unavailable.
+    }
   }
 
   @override
   Widget build(BuildContext context) {
-    final prefs = ref.watch(devicePreferencesProvider).value;
-    if (prefs?.homeTourPending != true) return const SizedBox.shrink();
+    if (dismissed) return const SizedBox.shrink();
     if (!started) {
       started = true;
       WidgetsBinding.instance.addPostFrameCallback((_) {

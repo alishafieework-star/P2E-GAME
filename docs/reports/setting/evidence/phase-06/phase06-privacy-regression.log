@@ -1,0 +1,34 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/privacy_actions_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/privacy_actions_test.dart: Privacy requires matching server readback, then allows idempotent Retry
+00:00 +1: D:/projects/My-Game/test/features/player_profile/privacy_actions_test.dart: Changed session cannot read or apply a prior privacy response
+00:00 +2: D:/projects/My-Game/test/features/player_profile/settings_phase06_07_data_test.dart: Privacy server updates are validated and isolated by authenticated account
+00:00 +3: D:/projects/My-Game/test/features/player_profile/settings_phase06_07_data_test.dart: Typed privacy rejects incomplete or unsupported server data
+00:00 +4: D:/projects/My-Game/test/features/player_profile/settings_phase06_07_data_test.dart: Server addresses preserve absent coordinates and validate list identities
+00:00 +5: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:02 +6: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=true
+00:03 +7: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Profile starts at the top for a replacement session
+00:03 +8: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Edit returns to Profile or Manage account and saves only on confirmation
+00:03 +9: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase04 and Phase05 source hubs share Settings rows on the real router
+00:04 +10: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings opens Language and the selection preview changes only inside its test frame
+00:04 +11: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices confirms a single server session and sends current device to shared Log Out
+00:05 +12: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound sliders persist locally and reset on the real Settings route
+00:05 +13: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound Expand renders source row geometry and Back chrome
+00:05 +14: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound haptics choices persist, dismiss safely and reset
+00:06 +15: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound processing switches persist coupled choices and Reset
+00:06 +16: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound playback switches persist and Reset restores source policy
+00:06 +17: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy caller, draft Cancel, server failure Retry and switches
+00:06 +18: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy module order and row presence follow server composition
+00:07 +19: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy full source canvas retains all source groups
+00:07 +20: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy compact 2x remains scrollable en
+00:07 +21: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy compact 2x remains scrollable fa
+00:07 +22: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings arms account-scoped replay through the real router
+00:07 +23: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Appearance persists its motion choice and applies it through the real app root
+00:08 +24: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Two-step routes show password keyboard, and confirmed turn-off keeps the original page
+00:08 +25: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices full source canvas includes every session and policy
+00:08 +26: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings full source canvas retains all groups and footer actions
+00:08 +27: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x en
+00:08 +28: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x fa
+00:09 +29: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Invite QR preserves the page and restores its scroll and menu
+00:09 +30: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet medium-portrait
+00:09 +31: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+00:10 +32: All tests passed!

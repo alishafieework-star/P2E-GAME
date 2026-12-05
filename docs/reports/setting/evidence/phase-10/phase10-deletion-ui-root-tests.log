@@ -1,0 +1,19 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: prefixed code input normalizes digits, rejects another prefix and clears
+00:00 +1: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: real source routes render intro/contact/code; wrong code never opens Deleted
+00:01 +2: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: uncertain confirmation retries immutable code/operation; route result requires server ACK
+00:01 +3: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: 2x RTL contact/code scroll safely; alternate delivery uncertainty has explicit Retry
+00:01 +4: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: deletion ACK adopts durable cleanup; WebView Retry sends no further delete or logout
+00:02 +5: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: deletion ACK adopts durable cleanup; WebView Retry sends no further delete or logout
+00:02 +6: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: lost deletion ACK retains one operation; another operation cannot release its lock
+00:02 +7: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=false
+00:02 +8: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=true
+00:02 +9: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: corrupt startup receipt cannot clear credentials, cache or call the server
+00:02 +10: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new verified login to the same user keeps its fresh cache and active financial projection
+00:02 +11: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new same-user credentials adopted during cleanup preserve fresh unpublished data
+00:02 +12: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt write failure stops teardown; same-lifecycle Retry never logs out twice
+00:02 +13: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt removal failure after clear remains locally retryable
+00:02 +14: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=false
+00:02 +15: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=true
+00:02 +16: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: strict record parsing and write-once retries reject conflicting metadata
+00:02 +17: All tests passed!

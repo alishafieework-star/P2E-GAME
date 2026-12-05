@@ -329,24 +329,26 @@ final class UsersApiClient {
   /// signed-out, not a startup error.
   Future<bool> restorePlayer() async {
     try {
-      final response = await _send(
-        JsonMethod.get,
-        'general/auth/Me',
-        null,
-        null,
-      );
-      if (response.status == 401) return false;
-      final data = _require(response);
-      final id = data?['id'];
-      return data?['userType'] == 4 &&
-          id is num &&
-          id > 0 &&
-          data?['fullName'] is String;
+      return await verifiedPlayerId() != null;
     } on AuthDataException {
       return false;
     } on AppFailure {
       return false;
     }
+  }
+
+  /// Reads the existing verified player ID without changing the active session.
+  Future<String?> verifiedPlayerId() async {
+    final response = await _send(JsonMethod.get, 'general/auth/Me', null, null);
+    if (response.status == 401) return null;
+    final data = _require(response);
+    final id = data?['id'];
+    return data?['userType'] == 4 &&
+            id is num &&
+            id > 0 &&
+            data?['fullName'] is String
+        ? id.toString()
+        : null;
   }
 
   Future<void> logout() async {

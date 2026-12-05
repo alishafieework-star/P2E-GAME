@@ -1,0 +1,53 @@
+{
+  "decision": "D-283",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "evidence": "docs/reports/setting/evidence/phase-07/source/marker-png-exports.json",
+  "assets": [
+    {
+      "artwork": "mapPin",
+      "sourceNode": "23168:227341",
+      "svgSha256": "46c431dd57b52f7917cb56657879b86d75a3d8a9e81d72b94361d7671d759133",
+      "logicalWidth": 64,
+      "logicalHeight": 67,
+      "variants": [
+        {
+          "scale": 1,
+          "file": "mappin.png",
+          "width": 64,
+          "height": 67,
+          "sha256": "6b69bff5791a2ed5da8c628cd9e5ca5a536f638679b15e7f0f9ce47ce449a9e2"
+        },
+        {
+          "scale": 3,
+          "file": "3.0x/mappin.png",
+          "width": 192,
+          "height": 201,
+          "sha256": "f749c77935ba9ad5f8fb79e3052971debc71a062a5b4b02cdf232bd692d98af6"
+        }
+      ]
+    },
+    {
+      "artwork": "mapPreviewPin",
+      "sourceNode": "23168:227368",
+      "svgSha256": "2ca89f310195a71712d089d9d630f9f8b16ee1ac7c96208d7c94592a65501c3e",
+      "logicalWidth": 64,
+      "logicalHeight": 67,
+      "variants": [
+        {
+          "scale": 1,
+          "file": "mappreviewpin.png",
+          "width": 64,
+          "height": 67,
+          "sha256": "6b69bff5791a2ed5da8c628cd9e5ca5a536f638679b15e7f0f9ce47ce449a9e2"
+        },
+        {
+          "scale": 3,
+          "file": "3.0x/mappreviewpin.png",
+          "width": 192,
+          "height": 201,
+          "sha256": "f749c77935ba9ad5f8fb79e3052971debc71a062a5b4b02cdf232bd692d98af6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fineGrantedSamples": 0,
+  "allObserved": true,
+  "permissionGrantCommand": "NONE",
+  "locationFix": "public emulator fixture seeded before native Allow and repeated afterward; no personal fix",
+  "pointConfirmed": true,
+  "runId": "4aa6e732286b4b399c7accb54dd755fc",
+  "coarseOnlySamples": 7,
+  "events": [
+    {
+      "resource": "com.android.permissioncontroller:id/permission_location_accuracy_radio_coarse",
+      "action": "SELECT_APPROXIMATE"
+    },
+    {
+      "resource": "com.android.permissioncontroller:id/permission_allow_foreground_only_button",
+      "action": "ALLOW_WHILE_USING"
+    }
+  ]
+}

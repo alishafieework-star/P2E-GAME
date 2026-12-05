@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "stage": "before D-285 native lifecycle fix",
+  "kotlinSha256": "64cb0f745c709c1155fe0788ede897cad2b4cea97267eb4433796e9e61b68c69",
+  "swiftSha256": "398ef854a952993e4a2f01d90509131f31672ed9335691c74f4400f9d48d4cb4",
+  "compiledTestApkSha256": "fb6361dbd111e615b653484bfe1a748114b2c101bed32205f513343accca49b7",
+  "test": "phase07-permission-pending-repro",
+  "compiledBeforeSourceEdit": true
+}

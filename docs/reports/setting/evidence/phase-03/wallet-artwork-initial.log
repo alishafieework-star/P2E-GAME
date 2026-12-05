@@ -1,0 +1,15 @@
+00:00 +0: loading D:/projects/My-Game/build/settings-asset-audit/glyph_probe_test.dart
+00:00 +0: /D:/projects/My-Game/build/settings-asset-audit/glyph_probe_test.dart: render exact retained glyphs at Figma positions and paint
+00:00 +1: /D:/projects/My-Game/build/settings-asset-audit/glyph_probe_test.dart: render exact retained glyphs at Figma positions and paint
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account SVG loads nonempty at its native geometry
+00:00 +3: /D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account SVG loads nonempty at its native geometry
+00:00 +4: /D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account SVG loads nonempty at its native geometry
+00:00 +5: /D:/projects/My-Game/test/features/player_profile/profile_summary_groups_test.dart: source groups and readable text profile-summary-fa-402-1x
+00:00 +6: /D:/projects/My-Game/test/features/player_profile/profile_summary_groups_test.dart: source groups and readable text profile-summary-fa-402-2x
+00:00 +7: /D:/projects/My-Game/test/features/player_profile/profile_summary_groups_test.dart: source groups and readable text profile-summary-en-320-1x
+00:00 +8: /D:/projects/My-Game/test/features/player_profile/profile_summary_groups_test.dart: source groups and readable text profile-summary-en-320-2x
+00:01 +9: /D:/projects/My-Game/test/features/player_profile/profile_summary_groups_test.dart: source groups and readable text profile-summary-fa-320-1x
+00:01 +10: /D:/projects/My-Game/test/features/player_profile/profile_summary_groups_test.dart: source groups and readable text profile-summary-fa-320-2x
+00:01 +11: /D:/projects/My-Game/test/features/player_profile/profile_summary_groups_test.dart: row actions use real destination callbacks; privacy stays disabled
+00:01 +12: /D:/projects/My-Game/test/features/player_profile/profile_summary_groups_test.dart: server order and presence are honored without inserting missing rows
+00:01 +13: All tests passed!

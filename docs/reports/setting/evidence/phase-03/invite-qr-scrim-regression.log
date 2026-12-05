@@ -1,0 +1,24 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: mock PNG encodes the exact account link with a quiet zone
+00:02 +1: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+00:02 +2: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:02 +3: /D:/projects/My-Game/test/app/platform/invite_media_adapter_test.dart: direct QR save sends original PNG bytes only to the system gallery channel
+00:02 +4: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: unsupported composition, unsafe link and malformed QR are rejected
+00:02 +5: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=true
+00:03 +6: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:03 +7: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:03 +8: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:03 +9: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +10: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +11: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:04 +12: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet medium-portrait
+00:04 +13: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-expand-en-402-1x
+00:05 +14: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+00:05 +15: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+00:05 +16: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-fa-320-2x
+00:05 +17: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: copy and both share actions use server values; See all stays inactive
+00:05 +18: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: missing link and image disables actions without fake media
+00:05 +19: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: a truncated server QR stays unavailable until a successful retry
+00:05 +20: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: gallery denial keeps QR open and a retry saves only the server PNG
+00:05 +21: /D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: permission completing after account switch cannot export previous PNG
+00:06 +22: All tests passed!

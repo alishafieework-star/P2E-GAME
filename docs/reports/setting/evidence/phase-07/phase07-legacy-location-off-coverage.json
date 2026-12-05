@@ -1,0 +1,30 @@
+{
+  "run": "cd35d72fadd4423e97de6832199335b9",
+  "originalPermissionsRestored": true,
+  "aospProviderOperationReference": "https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-9.0.0_r49/services/core/java/com/android/server/LocationManagerService.java",
+  "nativeServicesOffPassed": true,
+  "earlierRollbackFailureRetained": "runs/legacy-location-off-f3f1705e8a784e9a90de3e8814edd60a/",
+  "switchAndExactProviderListRestored": true,
+  "remaining": "legacy revocation, API26/iOS, real provider/backend attribution, Other recipient and final visuals",
+  "phaseGate": "IN_PROGRESS",
+  "appDataCleared": false,
+  "decision": "D-313",
+  "checkedAt": "2026-12-04T17:36:02.3316851Z",
+  "hostAndDeviceOrdinaryRestored": true,
+  "nativeScenarioCount": 1,
+  "cleanupParserGuards": 17,
+  "captureCount": 3,
+  "nativeResult": {
+    "run": "cd35d72fadd4423e97de6832199335b9",
+    "servicesDisabledAndRetryVerified": true,
+    "noNativeMeOrConfirmAfterFailure": true,
+    "searchAndManualRemainAvailable": true,
+    "manualAuthenticatedSaveAndReadBack": true,
+    "manualCoordinateAndSelectionRemainAbsent": true,
+    "originalCallerAndSessionPreserved": true,
+    "sourceGroupedSavedCardRendered": true,
+    "captureCount": 3,
+    "productionProviderVerified": false,
+    "iosVerified": false
+  }
+}

@@ -1,0 +1,282 @@
+const assetPathPrefix = "<temporary-export>";
+const imgImage = `${assetPathPrefix}/84bb7.png`;
+const imgImage1 = `${assetPathPrefix}/48322.png`;
+const imgImage2 = `${assetPathPrefix}/9a16b.png`;
+const imgImage3 = `${assetPathPrefix}/84c60.png`;
+const imgFill = `${assetPathPrefix}/a05c8.svg`;
+const imgFill1 = `${assetPathPrefix}/40629.svg`;
+
+type SectionHeaderProps = {
+  className?: string;
+  action?: string;
+  context?: string;
+  showAction?: boolean;
+  showContext?: boolean;
+  showTitleNote?: boolean;
+  title?: string;
+  titleNote?: string;
+};
+
+function SectionHeader({ className, action = "View More", context = "Clash of Clans ", showAction = true, showContext = true, showTitleNote = true, title = "Recently played", titleNote = "Title Note" }: SectionHeaderProps) {
+  return (
+    <div className={className || "content-stretch flex items-center justify-between relative w-[370px]"} data-node-id="23168:177241" data-name="Section Header">
+      <div className="content-stretch flex gap-[6px] items-center justify-center px-[12px] relative shrink-0" data-node-id="23168:177242" data-name="Section Title">
+        <div className="content-stretch flex gap-[4px] items-center justify-center relative shrink-0" data-node-id="23168:177243" data-name="Meta">
+          <div className="content-stretch flex items-center relative shrink-0" data-node-id="23168:177244" data-name="Title">
+            <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[18px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.72px] whitespace-nowrap" data-node-id="23168:177245">
+              <p className="leading-[24px]">{title}</p>
+            </div>
+          </div>
+          {showTitleNote && (
+            <div className="content-stretch flex gap-[4px] items-center relative shrink-0" data-node-id="23168:177246" data-name="Title Note">
+              <div className="content-stretch flex items-center relative shrink-0" data-node-id="23168:177247" data-name="Divider">
+                <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[24px] relative shrink-0 text-[18px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.72px] whitespace-nowrap" data-node-id="23168:177248">
+                  ·
+                </p>
+              </div>
+              <div className="content-stretch flex items-center relative shrink-0" data-node-id="23168:177249" data-name="Text Label">
+                <p className="[word-break:break-word] font-['Outfit:SemiBold'] font-semibold leading-[24px] relative shrink-0 text-[18px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.72px] whitespace-nowrap" data-node-id="23168:177250">
+                  {titleNote}
+                </p>
+              </div>
+            </div>
+          )}
+        </div>
+        {showContext && (
+          <div className="content-stretch flex items-center overflow-clip relative shrink-0" data-node-id="23168:177251" data-name="Context">
+            <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[18px] text-[color:var(--on-surface\/emphasis,white)] text-center tracking-[-0.72px] whitespace-nowrap" data-node-id="23168:177252">
+              <p className="leading-[24px]">{context}</p>
+            </div>
+          </div>
+        )}
+      </div>
+      {showAction && (
+        <div className="flex flex-row items-center self-stretch" data-node-id="23168:177253">
+          <div className="content-stretch flex h-full items-center justify-center overflow-clip p-[8px] relative rounded-[10px] shrink-0" data-name="Text Button">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="23168:177254" data-name="Text Label">
+              <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--palette\/primary,#00a6f4)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="23168:177255">
+                <p className="leading-[18px]" dir="auto">
+                  {action}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default function RecentlyPlayed() {
+  return (
+    <div className="content-stretch flex flex-col gap-[12px] items-center justify-center p-[16px] relative size-full" data-node-id="23168:224387" data-name="Recently played">
+      <SectionHeader className="content-stretch flex items-center justify-between relative shrink-0 w-full" showAction={false} showContext={false} showTitleNote={false} />
+      <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-full" data-node-id="23168:224389" data-name="Games Slider">
+        <div className="content-stretch flex flex-col gap-[8px] items-center justify-center relative shrink-0 w-[120px]" data-node-id="23168:224390" data-name="Game Compact Card">
+          <div className="content-stretch flex gap-[10px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 size-[120px]" data-node-id="I23168:224390;18451:10155" data-name="Game Icon">
+            <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="I23168:224390;18451:10351" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage} />
+            </div>
+            <div className="absolute bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center left-[39px] overflow-clip pl-[4px] pr-[6px] py-[4px] rounded-[12px] top-[5px]" data-node-id="I23168:224390;20590:271462" data-name="Price Tag">
+              <div className="bg-[var(--container\/pink,#eeb0c6)] relative rounded-[1000px] shrink-0 size-[16px]" data-node-id="I23168:224390;20590:271462;20078:351" data-name="Icon">
+                <div className="absolute inset-[6.25%]" data-node-id="I23168:224390;20590:271462;20078:351;20078:303" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[12px] text-center whitespace-nowrap" data-node-id="I23168:224390;20590:271462;20078:348" data-name="Points Amount">
+                <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23168:224390;20590:271462;20078:349">
+                  <p className="leading-[14px]">+250</p>
+                </div>
+                <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:224390;20590:271462;20078:350">
+                  <p className="leading-[14px]">pts</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-start justify-center overflow-clip px-[4px] relative shrink-0 w-full" data-node-id="I23168:224390;18451:10163" data-name="Game Information">
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="I23168:224390;18451:10164" data-name="Game Name">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[18px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.72px]" data-node-id="I23168:224390;18451:10165">
+                <p className="leading-[24px]">MONOPOLY</p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] content-stretch flex font-['Outfit:SemiBold'] font-semibold gap-[2px] items-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] w-full whitespace-nowrap" data-node-id="I23168:224390;18451:10166" data-name="Game Creator">
+              <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23168:224390;18451:10167">
+                <p className="leading-[18px]">Marmalade Game</p>
+              </div>
+              <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23168:224390;18451:10168">
+                <p className="leading-[18px]">®</p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col items-center justify-center py-[6px] relative shrink-0" data-node-id="I23168:224390;18531:3884" data-name="Rate Badge">
+              <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex gap-[2px] items-center justify-center px-[6px] py-[2px] relative rounded-[8px] shrink-0" data-node-id="I23168:224390;18531:3757" data-name="Rate">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224390;18531:3758" data-name="Text Label">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="I23168:224390;18531:3759">
+                    <p className="leading-[18px]">4.2</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224390;18531:3760" data-name="Icon">
+                  <div className="relative shrink-0 size-[16px]" data-node-id="I23168:224390;18531:3761" data-name="Fill">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[8px] items-center justify-center relative shrink-0 w-[120px]" data-node-id="23168:224391" data-name="Game Compact Card">
+          <div className="content-stretch flex gap-[10px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 size-[120px]" data-node-id="I23168:224391;18451:10155" data-name="Game Icon">
+            <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="I23168:224391;18451:10351" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage1} />
+            </div>
+            <div className="absolute bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center left-[39px] overflow-clip pl-[4px] pr-[6px] py-[4px] rounded-[12px] top-[5px]" data-node-id="I23168:224391;20590:271462" data-name="Price Tag">
+              <div className="bg-[var(--container\/pink,#eeb0c6)] relative rounded-[1000px] shrink-0 size-[16px]" data-node-id="I23168:224391;20590:271462;20078:351" data-name="Icon">
+                <div className="absolute inset-[6.25%]" data-node-id="I23168:224391;20590:271462;20078:351;20078:303" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[12px] text-center whitespace-nowrap" data-node-id="I23168:224391;20590:271462;20078:348" data-name="Points Amount">
+                <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23168:224391;20590:271462;20078:349">
+                  <p className="leading-[14px]">+250</p>
+                </div>
+                <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:224391;20590:271462;20078:350">
+                  <p className="leading-[14px]">pts</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-start justify-center overflow-clip px-[4px] relative shrink-0 w-full" data-node-id="I23168:224391;18451:10163" data-name="Game Information">
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="I23168:224391;18451:10164" data-name="Game Name">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[18px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.72px]" data-node-id="I23168:224391;18451:10165">
+                <p className="leading-[24px]">8 Ball Pool</p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] content-stretch flex font-['Outfit:SemiBold'] font-semibold gap-[2px] items-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] w-full whitespace-nowrap" data-node-id="I23168:224391;18451:10166" data-name="Game Creator">
+              <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23168:224391;18451:10167">
+                <p className="leading-[18px]">Miniclip.com</p>
+              </div>
+              <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23168:224391;18451:10168">
+                <p className="leading-[18px]">®</p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col items-center justify-center py-[6px] relative shrink-0" data-node-id="I23168:224391;18531:3884" data-name="Rate Badge">
+              <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex gap-[2px] items-center justify-center px-[6px] py-[2px] relative rounded-[8px] shrink-0" data-node-id="I23168:224391;18531:3757" data-name="Rate">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224391;18531:3758" data-name="Text Label">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="I23168:224391;18531:3759">
+                    <p className="leading-[18px]">4.6</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224391;18531:3760" data-name="Icon">
+                  <div className="relative shrink-0 size-[16px]" data-node-id="I23168:224391;18531:3761" data-name="Fill">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[8px] items-center justify-center relative shrink-0 w-[120px]" data-node-id="23168:224392" data-name="Game Compact Card">
+          <div className="content-stretch flex gap-[10px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 size-[120px]" data-node-id="I23168:224392;18451:10155" data-name="Game Icon">
+            <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="I23168:224392;18451:10351" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage2} />
+            </div>
+            <div className="absolute bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center left-[39px] overflow-clip pl-[4px] pr-[6px] py-[4px] rounded-[12px] top-[5px]" data-node-id="I23168:224392;20590:271462" data-name="Price Tag">
+              <div className="bg-[var(--container\/pink,#eeb0c6)] relative rounded-[1000px] shrink-0 size-[16px]" data-node-id="I23168:224392;20590:271462;20078:351" data-name="Icon">
+                <div className="absolute inset-[6.25%]" data-node-id="I23168:224392;20590:271462;20078:351;20078:303" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[12px] text-center whitespace-nowrap" data-node-id="I23168:224392;20590:271462;20078:348" data-name="Points Amount">
+                <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23168:224392;20590:271462;20078:349">
+                  <p className="leading-[14px]">+250</p>
+                </div>
+                <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:224392;20590:271462;20078:350">
+                  <p className="leading-[14px]">pts</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-start justify-center overflow-clip px-[4px] relative shrink-0 w-full" data-node-id="I23168:224392;18451:10163" data-name="Game Information">
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="I23168:224392;18451:10164" data-name="Game Name">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[18px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.72px]" data-node-id="I23168:224392;18451:10165">
+                <p className="leading-[24px]">Chess</p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] content-stretch flex font-['Outfit:SemiBold'] font-semibold gap-[2px] items-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] w-full whitespace-nowrap" data-node-id="I23168:224392;18451:10166" data-name="Game Creator">
+              <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23168:224392;18451:10167">
+                <p className="leading-[18px]">Chess.com</p>
+              </div>
+              <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23168:224392;18451:10168">
+                <p className="leading-[18px]">®</p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col items-center justify-center py-[6px] relative shrink-0" data-node-id="I23168:224392;18531:3884" data-name="Rate Badge">
+              <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex gap-[2px] items-center justify-center px-[6px] py-[2px] relative rounded-[8px] shrink-0" data-node-id="I23168:224392;18531:3757" data-name="Rate">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224392;18531:3758" data-name="Text Label">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="I23168:224392;18531:3759">
+                    <p className="leading-[18px]">4.9</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224392;18531:3760" data-name="Icon">
+                  <div className="relative shrink-0 size-[16px]" data-node-id="I23168:224392;18531:3761" data-name="Fill">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[8px] items-center justify-center relative shrink-0 w-[120px]" data-node-id="23168:224393" data-name="Game Compact Card">
+          <div className="content-stretch flex gap-[10px] items-center justify-center overflow-clip relative rounded-[16px] shrink-0 size-[120px]" data-node-id="I23168:224393;18451:10155" data-name="Game Icon">
+            <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="I23168:224393;18451:10351" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage3} />
+            </div>
+            <div className="absolute bg-[var(--surface-container\/highest,#404040)] content-stretch flex gap-[4px] items-center justify-center left-[39px] overflow-clip pl-[4px] pr-[6px] py-[4px] rounded-[12px] top-[5px]" data-node-id="I23168:224393;20590:271462" data-name="Price Tag">
+              <div className="bg-[var(--container\/pink,#eeb0c6)] relative rounded-[1000px] shrink-0 size-[16px]" data-node-id="I23168:224393;20590:271462;20078:351" data-name="Icon">
+                <div className="absolute inset-[6.25%]" data-node-id="I23168:224393;20590:271462;20078:351;20078:303" data-name="Fill">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] content-stretch flex gap-[2px] items-center justify-center leading-[0] overflow-clip relative shrink-0 text-[12px] text-center whitespace-nowrap" data-node-id="I23168:224393;20590:271462;20078:348" data-name="Points Amount">
+                <div className="flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center relative shrink-0 text-[color:var(--on-surface\/emphasis,white)]" data-node-id="I23168:224393;20590:271462;20078:349">
+                  <p className="leading-[14px]">+250</p>
+                </div>
+                <div className="flex flex-col font-['Outfit:Medium'] font-medium justify-center relative shrink-0 text-[color:var(--on-surface\/base,#a1a1a1)]" data-node-id="I23168:224393;20590:271462;20078:350">
+                  <p className="leading-[14px]">pts</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-start justify-center overflow-clip px-[4px] relative shrink-0 w-full" data-node-id="I23168:224393;18451:10163" data-name="Game Information">
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="I23168:224393;18451:10164" data-name="Game Name">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[18px] text-[color:var(--on-surface\/emphasis,white)] tracking-[-0.72px]" data-node-id="I23168:224393;18451:10165">
+                <p className="leading-[24px]">Clash Royale</p>
+              </div>
+            </div>
+            <div className="[word-break:break-word] content-stretch flex font-['Outfit:SemiBold'] font-semibold gap-[2px] items-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/base,#a1a1a1)] text-center tracking-[-0.56px] w-full whitespace-nowrap" data-node-id="I23168:224393;18451:10166" data-name="Game Creator">
+              <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23168:224393;18451:10167">
+                <p className="leading-[18px]">Supercell</p>
+              </div>
+              <div className="flex flex-col justify-center relative shrink-0" data-node-id="I23168:224393;18451:10168">
+                <p className="leading-[18px]">®</p>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col items-center justify-center py-[6px] relative shrink-0" data-node-id="I23168:224393;18531:3884" data-name="Rate Badge">
+              <div className="bg-[var(--surface-container\/base,#171717)] content-stretch flex gap-[2px] items-center justify-center px-[6px] py-[2px] relative rounded-[8px] shrink-0" data-node-id="I23168:224393;18531:3757" data-name="Rate">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224393;18531:3758" data-name="Text Label">
+                  <div className="[word-break:break-word] flex flex-col font-['Outfit:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--on-surface\/emphasis,white)] text-center whitespace-nowrap" data-node-id="I23168:224393;18531:3759">
+                    <p className="leading-[18px]">4.7</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I23168:224393;18531:3760" data-name="Icon">
+                  <div className="relative shrink-0 size-[16px]" data-node-id="I23168:224393;18531:3761" data-name="Fill">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFill1} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

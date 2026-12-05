@@ -1,0 +1,207 @@
+[
+  {
+    "id": "I23168:227130;20605:181",
+    "name": "Scrim",
+    "width": 402,
+    "height": 874,
+    "x": 0,
+    "y": 0,
+    "cornerRadius": 0,
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 0.699999988079071,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0,
+          "g": 0,
+          "b": 0
+        },
+        "boundVariables": {}
+      }
+    ],
+    "strokes": [],
+    "strokeWeight": 1,
+    "children": [
+      {
+        "name": "Rectangle",
+        "x": 0,
+        "y": 0,
+        "width": 402,
+        "height": 874,
+        "cornerRadius": 0
+      },
+      {
+        "name": "Rectangle",
+        "x": 32,
+        "y": 304.0048828125,
+        "width": 338,
+        "height": 214,
+        "cornerRadius": 18
+      }
+    ]
+  },
+  {
+    "id": "I23168:227130;20605:175",
+    "name": "Guide",
+    "width": 338,
+    "height": 214,
+    "x": 0,
+    "y": 0,
+    "cornerRadius": 18,
+    "fills": [],
+    "strokes": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 0.8999999761581421,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:049f1d727d247bb52cc2de314d2e9c8a39c191ae/20340:15"
+          }
+        }
+      }
+    ],
+    "strokeWeight": 2
+  },
+  {
+    "id": "I23168:227130;20605:198",
+    "name": "Close Button",
+    "width": 48,
+    "height": 48,
+    "x": 16,
+    "y": 4,
+    "itemSpacing": 0,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "cornerRadius": 24,
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 0.14000000059604645,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "boundVariables": {}
+      }
+    ],
+    "strokes": [],
+    "strokeWeight": 1
+  },
+  {
+    "id": "I23168:227130;20605:197",
+    "name": "Top Bar",
+    "width": 402,
+    "height": 56,
+    "x": 0,
+    "y": 54,
+    "itemSpacing": 0,
+    "paddingTop": 12,
+    "paddingBottom": 12,
+    "paddingLeft": 16,
+    "paddingRight": 16,
+    "cornerRadius": 0,
+    "fills": [],
+    "strokes": [],
+    "strokeWeight": 1
+  },
+  {
+    "id": "I23168:227130;20740:408",
+    "name": "Viewport",
+    "width": 402,
+    "height": 637.989990234375,
+    "x": 0,
+    "y": 130.00999450683594,
+    "itemSpacing": 28,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "cornerRadius": 0,
+    "fills": [],
+    "strokes": [],
+    "strokeWeight": 1
+  },
+  {
+    "id": "I23168:227130;20605:209",
+    "name": "Instruction",
+    "width": 402,
+    "height": 48,
+    "x": 0,
+    "y": 415.9949951171875,
+    "itemSpacing": 6,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "paddingLeft": 32,
+    "paddingRight": 32,
+    "cornerRadius": 0,
+    "fills": [],
+    "strokes": [],
+    "strokeWeight": 1
+  },
+  {
+    "id": "I23168:227130;20605:214",
+    "name": "Controls",
+    "width": 402,
+    "height": 72,
+    "x": 0,
+    "y": 768,
+    "itemSpacing": 0,
+    "paddingTop": 12,
+    "paddingBottom": 12,
+    "paddingLeft": 40,
+    "paddingRight": 40,
+    "cornerRadius": 0,
+    "fills": [],
+    "strokes": [],
+    "strokeWeight": 1
+  },
+  {
+    "id": "I23168:227130;20740:409",
+    "name": "Wizard",
+    "width": 402,
+    "height": 20.010000228881836,
+    "x": 0,
+    "y": 110,
+    "itemSpacing": 0,
+    "paddingTop": 8,
+    "paddingBottom": 8,
+    "paddingLeft": 24,
+    "paddingRight": 24,
+    "cornerRadius": 0,
+    "fills": [],
+    "strokes": [],
+    "strokeWeight": 1
+  },
+  {
+    "id": "I23168:227130;20740:410",
+    "name": "Home Indicator",
+    "width": 402,
+    "height": 34,
+    "x": 0,
+    "y": 840,
+    "itemSpacing": 0,
+    "paddingTop": 21,
+    "paddingBottom": 8,
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "cornerRadius": 0,
+    "fills": [],
+    "strokes": [],
+    "strokeWeight": 1
+  }
+]

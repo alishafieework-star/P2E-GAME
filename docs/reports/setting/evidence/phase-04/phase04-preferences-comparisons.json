@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-02",
+  "figmaAccess": "read-only",
+  "nativeKeyboard": "excluded from app pixel comparison; actual Android execution recorded separately",
+  "records": [
+    {
+      "nodeId": "23168:227738",
+      "source": "source/227738.png",
+      "runtime": "runtime/phase04-settings-body.png",
+      "comparison": "runtime/phase04-settings-body-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:227674",
+      "source": "source/227674-native.png",
+      "runtime": "runtime/phase04-settings-expand.png",
+      "comparison": "runtime/phase04-settings-expand-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        1402
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:229424",
+      "source": "source/229424.png",
+      "runtime": "runtime/phase04-appearance.png",
+      "comparison": "runtime/phase04-appearance-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:229452",
+      "source": "source/229452.png",
+      "runtime": "runtime/phase04-language.png",
+      "comparison": "runtime/phase04-language-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:227906",
+      "source": "source/227906.png",
+      "runtime": "runtime/phase04-sound-viewport.png",
+      "comparison": "runtime/phase04-sound-viewport-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        808
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    },
+    {
+      "nodeId": "23168:227803",
+      "source": "source/227803.png",
+      "runtime": "runtime/phase04-sound-expand.png",
+      "comparison": "runtime/phase04-sound-expand-comparison.png",
+      "sourceCrop": [
+        0,
+        54,
+        402,
+        1682
+      ],
+      "left": "Figma",
+      "right": "Flutter",
+      "acceptance": "pending visual acceptance; dynamic server values, explicit disabled controls and cooldown states may differ"
+    }
+  ]
+}

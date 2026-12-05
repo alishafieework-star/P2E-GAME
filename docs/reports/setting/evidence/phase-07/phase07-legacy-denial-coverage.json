@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03T17:00:17.8174351Z",
+  "frames": 89,
+  "uniqueFrames": 89,
+  "flows": 78,
+  "uniqueFlows": 78,
+  "auditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "verification": {
+    "decisions": [
+      "D-303",
+      "D-304"
+    ],
+    "status": "API28_TWO_NATIVE_DENIALS_MANUAL_HTTP_AND_EXPLICIT_CLEANUP_VERIFIED",
+    "legacyDenialEvidence": "evidence/phase-07/phase07-denial-api28-verdict.json",
+    "modernRegression": "evidence/phase-07/phase07-denial-api36-retained-verdict.json",
+    "retainedLegacyAcquisition": "evidence/phase-07/phase07-acquisition-api28-retained-native-verdict.json",
+    "currentNativeScenarios": 3,
+    "observedApi28DenyChoices": 2,
+    "secondDontAskAgainChecked": false,
+    "api28UserFixedClaimed": false,
+    "automaticFrameworkUninstall": false,
+    "beforeAfterDisposableGuardsVerified": true,
+    "controlledDisposalGuardCases": 5,
+    "legacyPackageReset": true,
+    "originalGrantsFlagsAndApksRestored": true,
+    "sourceVisualAccepted": false,
+    "realProviderDataCertified": false,
+    "legacyAllowVerified": false,
+    "legacyRevocationVerified": false,
+    "legacyServicesOffVerified": false,
+    "api26Verified": false,
+    "iosVerified": false,
+    "phaseGate": "IN_PROGRESS"
+  },
+  "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "unchangedProductChecks": "D-301 root1836/10 skips, DS625, Viewer38 and analyses retained; no runtime code changes",
+  "phaseGate": "IN_PROGRESS",
+  "finalChecks": {
+    "checkedAt": "2026-12-03T17:13:01.3233715Z",
+    "ordinaryDevices": [
+      {
+        "device": "emulator-5554",
+        "api": "36",
+        "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+        "matches": true
+      },
+      {
+        "device": "emulator-5556",
+        "api": "28",
+        "ordinaryApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+        "matches": true
+      }
+    ],
+    "powershellSyntax": "PASS",
+    "parsedScripts": [
+      "tool/settings/run_phase07_permission_denial_test.ps1",
+      "tool/settings/run_phase07_location_emulator_test.ps1",
+      "tool/settings/location_permission_snapshot.ps1"
+    ],
+    "scopedDiffCheck": "PASS"
+  }
+}

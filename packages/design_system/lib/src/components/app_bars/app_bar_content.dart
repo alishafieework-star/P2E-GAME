@@ -663,7 +663,7 @@ class _AppBarPresentation extends StatelessWidget {
         ],
         final HomeAppBar home => [
           KeyedSubtree(
-            key: AppBarAnchors.profile,
+            key: elementId == 'home.app-bar' ? AppBarAnchors.profile : null,
             child: action(
               'profile',
               home.profile,
@@ -675,7 +675,7 @@ class _AppBarPresentation extends StatelessWidget {
           const Spacer(),
           wallet(context, home),
           KeyedSubtree(
-            key: AppBarAnchors.help,
+            key: elementId == 'home.app-bar' ? AppBarAnchors.help : null,
             child: action(
               'help',
               home.help,

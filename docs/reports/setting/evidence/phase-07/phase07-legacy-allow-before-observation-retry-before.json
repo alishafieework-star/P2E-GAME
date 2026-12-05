@@ -1,0 +1,28 @@
+{
+  "runId": "83ead63f81194571bd8cbc916641e13b",
+  "device": "emulator-5556",
+  "api": 28,
+  "permissions": {
+    "ACCESS_COARSE_LOCATION": {
+      "flags": "",
+      "granted": false
+    },
+    "WRITE_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    },
+    "READ_EXTERNAL_STORAGE": {
+      "flags": "",
+      "granted": false
+    },
+    "ACCESS_FINE_LOCATION": {
+      "flags": "",
+      "granted": false
+    }
+  },
+  "data": [
+    "cache",
+    "code_cache"
+  ],
+  "originalApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f"
+}

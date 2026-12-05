@@ -1,0 +1,16 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: old Profile read cannot overwrite next-account response
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: profile requires an authenticated account and reviews are isolated
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: account switch clears already displayed identity before replacement loads
+00:00 +3: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:00 +4: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: logout discards an in-flight Profile read without fetching another account
+00:01 +5: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=2.0
+00:01 +6: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=true scale=1.0
+00:01 +7: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=true scale=2.0
+00:01 +8: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=false scale=1.0
+00:01 +9: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=false scale=2.0
+00:01 +10: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=true scale=1.0
+00:01 +11: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=true scale=2.0
+00:01 +12: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: Profile Playtime opens and closes at 320px and 2x, RTL=false
+00:02 +13: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: Profile Playtime opens and closes at 320px and 2x, RTL=true
+00:02 +14: All tests passed!

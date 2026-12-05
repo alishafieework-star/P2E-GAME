@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-04T08:14:51.0324712Z",
+  "runId": "cc372a85ed184ac1bb62711c13874f13",
+  "device": "emulator-5556",
+  "api": 28,
+  "nativeExitCode": 0,
+  "runnerDeadlineExceeded": false,
+  "nativeCleanupScenarioPassed": true,
+  "runnerPassed": true,
+  "cleanupFailure": null,
+  "nativeResult": {
+    "realNativeStageUsed": true,
+    "loopbackHttpUsed": true,
+    "firstCookieAndStorageSeeded": true,
+    "nativeSeedReadBackVerified": true,
+    "negativeControlWithoutCleanupVerified": true,
+    "negativeControlBothStoresRetained": true,
+    "gameEndedBeforeCleanup": true,
+    "nativeCookieRemoved": true,
+    "nextStageLocalStorageAndCookieAbsent": true,
+    "testedStores": [
+      "cookie",
+      "localStorage"
+    ],
+    "accountSwitcherUiExercised": false,
+    "processRestartRecoveryVerified": false,
+    "iosVerified": false
+  },
+  "beforeData": [
+    "cache",
+    "code_cache"
+  ],
+  "afterTestData": [
+    "app_flutter",
+    "app_textures",
+    "app_webview",
+    "cache",
+    "code_cache",
+    "files",
+    "shared_prefs"
+  ],
+  "fixturePackageReset": true,
+  "resetWasNotUsedAsDeletionProof": true,
+  "restoredData": [
+    "cache",
+    "code_cache"
+  ],
+  "beforePermissions": "android.permission.INTERNET: granted=true",
+  "restoredPermissions": "android.permission.INTERNET: granted=true",
+  "originalApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "restoredApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "integrationHostRetained": false,
+  "accountSwitcherUiVerified": false,
+  "processRestartRecoveryVerified": false,
+  "iosVerified": false,
+  "finalVisualAccepted": false,
+  "phaseStatus": "CLOSED_WITH_VERIFICATION_EXCEPTIONS"
+}

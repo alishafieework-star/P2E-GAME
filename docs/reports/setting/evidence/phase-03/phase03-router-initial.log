@@ -1,0 +1,92 @@
+00:00 +0: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart
+00:00 +0: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: same instance as
+ScrollPositionWithSingleContext:<ScrollPositionWithSingleContext#b87b0(offset: 745.0, range:
+0.0..745.0, viewport: 744.0, ScrollableState, ClampingScrollPhysics ->
+RangeMaintainingScrollPhysics, null, ScrollDirection.idle)>
+  Actual: ScrollPositionWithSingleContext:<ScrollPositionWithSingleContext#0a489(offset: 0.0, range:
+0.0..745.0, viewport: 744.0, ScrollableState, ClampingScrollPhysics ->
+RangeMaintainingScrollPhysics, IdleScrollActivity#d6a53, ScrollDirection.idle)>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:218:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart line 218
+The test description was:
+  real Profile routes and shared page motion reduced=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -1: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:02 +0 -1: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false [E]
+  Test failed. See exception logs above.
+  The test description was: real Profile routes and shared page motion reduced=false
+  
+00:02 +1 -1: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=true
+00:02 +2 -1: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:03 +2 -1: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Edit returns to Profile or Manage account and saves only on confirmation
+
+Warning: A call to tap() with finder "Found 1 widget with widget matching predicate: [
+  AppButton-[<'account.edit.save-anchor'>](dependencies: [Directionality, InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#3e837], _RouteIdentity, _ScrollableScope], state: _AppButtonState#f1aff),
+]" derived an Offset (Offset(201.0, 907.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+Indeed, Offset(201.0, 907.0) is outside the bounds of the root of the render tree, Size(402.0, 874.0).
+The finder corresponds to this RenderBox: _RenderButtonTapExtent#6548c relayoutBoundary=up18
+The hit test result at that offset is: HitTestResult(HitTestEntry<HitTestTarget>#c538b(_ReusableRenderView#86e1d), HitTestEntry<HitTestTarget>#411c0(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2165:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      _tap (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:141:16)
+<asynchronous suspension>
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:260:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+#7      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '/account'
+  Actual: '/account/edit'
+   Which: is different. Both strings start the same, but the actual value also has the following
+trailing characters: /edit
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:262:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart line 262
+The test description was:
+  real Edit returns to Profile or Manage account and saves only on confirmation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +2 -2: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:03 +2 -2: /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Edit returns to Profile or Manage account and saves only on confirmation [E]
+  Test failed. See exception logs above.
+  The test description was: real Edit returns to Profile or Manage account and saves only on confirmation
+  
+00:03 +3 -2: /D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=true
+00:04 +4 -2: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Edit returns to Profile or Manage account and saves only on confirmation
+  /D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false

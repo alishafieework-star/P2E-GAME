@@ -1,0 +1,5 @@
+Analyzing 10 items...                                           
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\features\player_profile\profile_edit_selection_test.dart:73:43 - curly_braces_in_flow_control_structures
+
+1 issue found. (ran in 38.3s)

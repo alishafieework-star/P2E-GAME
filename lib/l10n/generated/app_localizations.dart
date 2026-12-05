@@ -1845,6 +1845,18 @@ abstract class AppLocalizations {
   /// **'—'**
   String get homeValueUnknown;
 
+  /// Mask for hidden Home points and coins.
+  ///
+  /// In en, this message translates to:
+  /// **'••••'**
+  String get homeBalanceMasked;
+
+  /// Screen reader label when the Home balance is hidden.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance hidden'**
+  String get homeBalanceHidden;
+
   /// App Bar avatar action.
   ///
   /// In en, this message translates to:
@@ -3913,6 +3925,78 @@ abstract class AppLocalizations {
   /// **'Contents'**
   String get legalContents;
 
+  /// Uppercase contents heading in the Figma Legal reader.
+  ///
+  /// In en, this message translates to:
+  /// **'CONTENTS'**
+  String get legalContentsHeading;
+
+  /// Legal document revision and reading time.
+  ///
+  /// In en, this message translates to:
+  /// **'{updated} · {read}'**
+  String legalDocumentFooter(String updated, String read);
+
+  /// Source success toast after server-confirmed linked account.
+  ///
+  /// In en, this message translates to:
+  /// **'{service} linked. Progress and friends will sync.'**
+  String accountLinkedSuccess(String service);
+
+  /// Settings Linked Accounts source interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Linked accounts'**
+  String get accountLinkedTitle;
+
+  /// Settings Linked Accounts source interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Link accounts to sync game progress and friends.'**
+  String get accountLinkedSubtitle;
+
+  /// Provisional unavailable state for account linking; never expose integration details.
+  ///
+  /// In en, this message translates to:
+  /// **'Account linking is unavailable right now. Please try again later.'**
+  String get accountLinkedUnavailable;
+
+  /// Settings Linked Accounts source interface copy. Provisional empty state.
+  ///
+  /// In en, this message translates to:
+  /// **'No linked accounts.'**
+  String get accountLinkedEmpty;
+
+  /// Settings Linked Accounts source interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Link another account'**
+  String get accountLinkedAdd;
+
+  /// Settings Linked Accounts source interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Link an account'**
+  String get accountLinkedChooseTitle;
+
+  /// Settings Linked Accounts source interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick a service. You’ll sign in on its page and come right back here.'**
+  String get accountLinkedChooseNote;
+
+  /// Settings Linked Accounts source interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Disconnect {service}?'**
+  String accountLinkedDisconnectTitle(String service);
+
+  /// Settings Linked Accounts source interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'MyGame will stop syncing progress and friends from {service}. You can link it again anytime.'**
+  String accountLinkedDisconnectNote(String service);
+
   /// No description provided for @legalTitle.
   ///
   /// In en, this message translates to:
@@ -3982,7 +4066,7 @@ abstract class AppLocalizations {
   /// No description provided for @legalTermsBody1.
   ///
   /// In en, this message translates to:
-  /// **'These Terms are an agreement between you and P2E, the operator of the app. By creating an account or using the app you accept these Terms. If you do not agree, please do not use the app.'**
+  /// **'These Terms are an agreement between you and My Game (a service of Hamrah-e Aval), the operator of the app. By creating an account or using the app you accept these Terms. If you do not agree, please do not use the app.'**
   String get legalTermsBody1;
 
   /// No description provided for @legalTermsTitle2.
@@ -4030,7 +4114,7 @@ abstract class AppLocalizations {
   /// No description provided for @legalTermsBody5.
   ///
   /// In en, this message translates to:
-  /// **'Many games are made by other studios. Their own terms and rules apply while you play them, and they are responsible for their games. Points shown on a game card are paid by P2E, not by the studio.'**
+  /// **'Many games are made by other studios. Their own terms and rules apply while you play them, and they are responsible for their games. Points shown on a game card are paid by My Game, not by the studio.'**
   String get legalTermsBody5;
 
   /// No description provided for @legalTermsTitle6.
@@ -4072,7 +4156,7 @@ abstract class AppLocalizations {
   /// No description provided for @legalTermsTitle9.
   ///
   /// In en, this message translates to:
-  /// **'Changes'**
+  /// **'Changes to these terms'**
   String get legalTermsTitle9;
 
   /// No description provided for @legalTermsBody9.
@@ -4198,7 +4282,7 @@ abstract class AppLocalizations {
   /// No description provided for @legalPrivacyTitle8.
   ///
   /// In en, this message translates to:
-  /// **'Changes'**
+  /// **'Changes to this policy'**
   String get legalPrivacyTitle8;
 
   /// No description provided for @legalPrivacyBody8.
@@ -5742,6 +5826,12 @@ abstract class AppLocalizations {
   /// **'Switch account'**
   String get accountMenuSwitch;
 
+  /// D-241: server-confirmed pending payment warning in logout confirmation.
+  ///
+  /// In en, this message translates to:
+  /// **'You have a pending payment. Logging out won’t delete it; sign in again to check its status.'**
+  String get accountPendingPaymentWarning;
+
   /// Figma Settings v2 Switch Account sheet subtitle, node 23168:224247.
   ///
   /// In en, this message translates to:
@@ -5819,6 +5909,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Edit profile'**
   String get accountDetailEdit;
+
+  /// Achievements section count from Figma 23168:224924/224938; server count is independent from loaded rows.
+  ///
+  /// In en, this message translates to:
+  /// **'{label} ({count})'**
+  String accountAchievementGroupV2(String label, String count);
+
+  /// Progress summary from Figma 23168:224909.
+  ///
+  /// In en, this message translates to:
+  /// **'{earned} of {total}'**
+  String accountAchievementSummaryV2(String earned, String total);
+
+  /// Locked-achievement progress fraction; unit, if any, comes from the server.
+  ///
+  /// In en, this message translates to:
+  /// **'{current} / {target}'**
+  String accountAchievementFractionV2(String current, String target);
+
+  /// Read-only earned-achievement status in Figma 23168:224933.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlocked'**
+  String get accountAchievementUnlockedV2;
+
+  /// My games source page subtitle, Figma 23168:224962.
+  ///
+  /// In en, this message translates to:
+  /// **'Installed games and bookmarks'**
+  String get accountGamesSubtitleV2;
+
+  /// Informational empty bookmark row from Figma 23168:224984.
+  ///
+  /// In en, this message translates to:
+  /// **'Use the bookmark button on any game page to keep it here.'**
+  String get accountGamesBookmarkHintV2;
+
+  /// Display name placeholder from Edit keyboard frame 23168:224692.
+  ///
+  /// In en, this message translates to:
+  /// **'Your display name'**
+  String get accountEditDisplayHintV2;
+
+  /// Display name supporting copy from Figma 23168:224778.
+  ///
+  /// In en, this message translates to:
+  /// **'Shown on your profile and leaderboards'**
+  String get accountEditDisplayNoteV2;
+
+  /// Username supporting copy from Figma 23168:224779; not a new account rename policy.
+  ///
+  /// In en, this message translates to:
+  /// **'3–20 characters: letters, numbers and _'**
+  String get accountEditUsernameRulesV2;
+
+  /// Source Edit CTA casing, Figma 23168:224809.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Changes'**
+  String get accountEditSaveV2;
+
+  /// Accessible status while the profile photo and draft are being saved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saving profile photo'**
+  String get accountEditSavingPhoto;
+
+  /// Action to choose an existing profile photo using the system picker.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose photo'**
+  String get accountEditChoosePhoto;
+
+  /// Action to take a new profile photo using the device camera.
+  ///
+  /// In en, this message translates to:
+  /// **'Take photo'**
+  String get accountEditTakePhoto;
 
   /// No description provided for @accountDetailDisplay.
   ///
@@ -6167,6 +6335,684 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Password & security'**
   String get accountDetailSecurity;
+
+  /// Subtitle of the Password & security page in the English Settings v2 design.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep your account safe.'**
+  String get accountSecuritySubtitleV2;
+
+  /// account Appearance Subtitle in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick how My Game looks on this phone.'**
+  String get accountAppearanceSubtitle;
+
+  /// account Appearance Display in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Display'**
+  String get accountAppearanceDisplay;
+
+  /// account Appearance Text Size in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Text size'**
+  String get accountAppearanceTextSize;
+
+  /// account Appearance Reduce Motion in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Reduce motion'**
+  String get accountAppearanceReduceMotion;
+
+  /// account Appearance Reduce Motion Note in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Fewer animations and no confetti'**
+  String get accountAppearanceReduceMotionNote;
+
+  /// account Appearance Home Balance in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Show balance on Home'**
+  String get accountAppearanceHomeBalance;
+
+  /// account Appearance Home Balance Note in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide it when you play in public'**
+  String get accountAppearanceHomeBalanceNote;
+
+  /// account Appearance System Note in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'System follows your phone\'s light or dark setting.'**
+  String get accountAppearanceSystemNote;
+
+  /// account Two Step Subtitle in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'An extra password for new devices.'**
+  String get accountTwoStepSubtitle;
+
+  /// account Two Step On Title in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Two-step verification is on'**
+  String get accountTwoStepOnTitle;
+
+  /// account Two Step On Note in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'You enter this password when you sign in on a new device.'**
+  String get accountTwoStepOnNote;
+
+  /// account Two Step Manage in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage'**
+  String get accountTwoStepManage;
+
+  /// account Two Step Recovery Email in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Recovery email'**
+  String get accountTwoStepRecoveryEmail;
+
+  /// account Two Step Hint in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Password hint'**
+  String get accountTwoStepHint;
+
+  /// account Two Step Hint Set in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Set'**
+  String get accountTwoStepHintSet;
+
+  /// account Two Step Turn Off in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn off two-step verification'**
+  String get accountTwoStepTurnOff;
+
+  /// account Two Step Recovery Note in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot this password? We send a reset link to your recovery email.'**
+  String get accountTwoStepRecoveryNote;
+
+  /// account Two Step Turn Off Title in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn off two-step verification?'**
+  String get accountTwoStepTurnOffTitle;
+
+  /// account Two Step Turn Off Note in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Anyone with your SIM could sign in with just an SMS code. We recommend keeping it on.'**
+  String get accountTwoStepTurnOffNote;
+
+  /// account Two Step Disable in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn off'**
+  String get accountTwoStepDisable;
+
+  /// account Two Step Keep in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it on'**
+  String get accountTwoStepKeep;
+
+  /// account Two Step Password Note in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your current password to continue.'**
+  String get accountTwoStepPasswordNote;
+
+  /// account Two Step Password Hint in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your current password'**
+  String get accountTwoStepPasswordHint;
+
+  /// account Two Step Forgot in English Settings v2.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot your password?'**
+  String get accountTwoStepForgot;
+
+  /// account Settings Language Subtitle, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'The app restarts in the language you pick.'**
+  String get accountSettingsLanguageSubtitle;
+
+  /// account Settings App Language, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'App language'**
+  String get accountSettingsAppLanguage;
+
+  /// account Settings Language Default, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Default'**
+  String get accountSettingsLanguageDefault;
+
+  /// account Settings Language Note, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Each game keeps its own language. You can change it inside the game.'**
+  String get accountSettingsLanguageNote;
+
+  /// account Devices Subtitle, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Phones and computers signed in to your account.'**
+  String get accountDevicesSubtitle;
+
+  /// account Devices Link Title, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in on a computer'**
+  String get accountDevicesLinkTitle;
+
+  /// account Devices Link Detail, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Open web.mygame.ir and scan its QR code with this phone.'**
+  String get accountDevicesLinkDetail;
+
+  /// account Devices Scan, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan QR code'**
+  String get accountDevicesScan;
+
+  /// account Devices Current, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'This device'**
+  String get accountDevicesCurrent;
+
+  /// account Devices Online, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Online'**
+  String get accountDevicesOnline;
+
+  /// account Devices Sign Out Others, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out all other devices'**
+  String get accountDevicesSignOutOthers;
+
+  /// account Devices Sign Out Others Note, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Logs out everywhere except this phone'**
+  String get accountDevicesSignOutOthersNote;
+
+  /// account Devices Active, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Active sessions'**
+  String get accountDevicesActive;
+
+  /// account Devices Automatic, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out automatically'**
+  String get accountDevicesAutomatic;
+
+  /// account Devices Inactive For, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'If inactive for'**
+  String get accountDevicesInactiveFor;
+
+  /// account Devices Inactive Note, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Devices you don\'t use for this long are signed out on their own.'**
+  String get accountDevicesInactiveNote;
+
+  /// account Devices Months, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 month} other{{count} months}}'**
+  String accountDevicesMonths(int count);
+
+  /// account Devices No Other Sessions, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'No other active sessions.'**
+  String get accountDevicesNoOtherSessions;
+
+  /// account Devices Sign Out Title, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out {device}?'**
+  String accountDevicesSignOutTitle(String device);
+
+  /// account Devices Sign Out Note, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'It will need your password and SMS code to sign in again.'**
+  String get accountDevicesSignOutNote;
+
+  /// Explicitly save the selected server inactivity policy.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get accountDevicesPolicySave;
+
+  /// The server no longer supports the draft inactivity option or editing capability.
+  ///
+  /// In en, this message translates to:
+  /// **'Available durations changed. Choose an option again.'**
+  String get accountDevicesInactivityChanged;
+
+  /// The server withdrew or disabled the supported device inactivity editor.
+  ///
+  /// In en, this message translates to:
+  /// **'This setting is currently unavailable.'**
+  String get accountDevicesInactivityUnavailable;
+
+  /// account Devices Cancel, English Settings v2 interface.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get accountDevicesCancel;
+
+  /// Settings v2 preferences interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Preferences'**
+  String get accountSettingsPreferences;
+
+  /// Settings v2 play interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Play'**
+  String get accountSettingsPlay;
+
+  /// Settings v2 privacy security interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy & security'**
+  String get accountSettingsPrivacySecurity;
+
+  /// Settings v2 data interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Data'**
+  String get accountSettingsData;
+
+  /// Settings v2 about interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'About'**
+  String get accountSettingsAbout;
+
+  /// Settings v2 sound interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound & haptics'**
+  String get accountSettingsSound;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Works in My Game and every game that supports it.'**
+  String get accountAudioSubtitle;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Volume'**
+  String get accountAudioVolume;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Master volume'**
+  String get accountAudioMaster;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Music'**
+  String get accountAudioMusic;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Game effects'**
+  String get accountAudioEffects;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Voice chat'**
+  String get accountAudioVoice;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Menu sounds'**
+  String get accountAudioMenu;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound'**
+  String get accountAudioSound;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Play in background'**
+  String get accountAudioBackground;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep game audio when you switch apps'**
+  String get accountAudioBackgroundHint;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Mute when phone is silent'**
+  String get accountAudioSilent;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Spatial audio'**
+  String get accountAudioSpatial;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'3D sound with headphones'**
+  String get accountAudioSpatialHint;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Mono audio'**
+  String get accountAudioMono;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Same sound in both ears'**
+  String get accountAudioMonoHint;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Audio output'**
+  String get accountAudioOutput;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic'**
+  String get accountAudioAutomatic;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Talk with your clan and friends in games'**
+  String get accountAudioVoiceHint;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Push to talk'**
+  String get accountAudioPushTalk;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold the mic button to talk'**
+  String get accountAudioPushTalkHint;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Noise suppression'**
+  String get accountAudioNoise;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Haptics'**
+  String get accountAudioHaptics;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Vibration'**
+  String get accountAudioVibration;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Vibration strength'**
+  String get accountAudioStrength;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Medium'**
+  String get accountAudioMedium;
+
+  /// D-260 haptic impact choice.
+  ///
+  /// In en, this message translates to:
+  /// **'Low'**
+  String get accountAudioLow;
+
+  /// D-260 haptic impact choice.
+  ///
+  /// In en, this message translates to:
+  /// **'High'**
+  String get accountAudioHigh;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Game haptics'**
+  String get accountAudioGameHaptics;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Hits, wins and rewards'**
+  String get accountAudioGameHapticsHint;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Keyboard haptics'**
+  String get accountAudioKeyboard;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Per game'**
+  String get accountAudioPerGame;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Game sound overrides'**
+  String get accountAudioOverrides;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Games with their own sound settings'**
+  String get accountAudioOverridesHint;
+
+  /// EN Sound and haptics Figma copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset to defaults'**
+  String get accountAudioReset;
+
+  /// Settings v2 custom interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom'**
+  String get accountSettingsCustom;
+
+  /// Settings v2 tours interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Show page tours again'**
+  String get accountSettingsTours;
+
+  /// Settings v2 tours note interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Each page shows its tour once, then this turns itself off'**
+  String get accountSettingsToursNote;
+
+  /// Settings v2 storage interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Data & storage'**
+  String get accountSettingsStorage;
+
+  /// Settings v2 support interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Help & support'**
+  String get accountSettingsSupport;
+
+  /// Settings v2 support time interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Every day, {start}–{end}'**
+  String accountSettingsSupportTime(String start, String end);
+
+  /// Settings v2 about my game interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'About My Game'**
+  String get accountSettingsAboutMyGame;
+
+  /// Settings v2 on interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'On'**
+  String get accountSettingsOn;
+
+  /// Settings v2 off interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get accountSettingsOff;
+
+  /// Settings v2 device count interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} active'**
+  String accountSettingsDeviceCount(String count);
+
+  /// Settings v2 password interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get accountSettingsPassword;
+
+  /// Settings v2 protection interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Protection'**
+  String get accountSettingsProtection;
+
+  /// Settings v2 sessions interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Sessions'**
+  String get accountSettingsSessions;
+
+  /// Settings v2 devices interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Devices'**
+  String get accountSettingsDevices;
+
+  /// Settings v2 password note interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot it? Reset it with a code sent to your email or phone.'**
+  String get accountSettingsPasswordNote;
+
+  /// Settings v2 two step note interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'An extra password on new devices'**
+  String get accountSettingsTwoStepNote;
+
+  /// Settings v2 sign in note interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell me when someone signs in'**
+  String get accountSettingsSignInNote;
+
+  /// Settings v2 devices note interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'See and sign out other devices'**
+  String get accountSettingsDevicesNote;
+
+  /// Settings v2 password changed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Changed {date}'**
+  String accountSettingsPasswordChanged(String date);
+
+  /// Settings v2 password last changed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Last changed {date}'**
+  String accountSettingsPasswordLastChanged(String date);
+
+  /// Settings v2 delete v2 interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete Account'**
+  String get accountSettingsDeleteV2;
+
+  /// Settings v2 logout v2 interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Log Out'**
+  String get accountSettingsLogoutV2;
+
+  /// Settings v2 version interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Version {version}'**
+  String accountSettingsVersion(String version);
+
+  /// Settings v2 publisher interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'My Game, a service of Hamrah-e Aval (MCI)'**
+  String get accountSettingsPublisher;
 
   /// No description provided for @accountDetailLinked.
   ///
@@ -6983,6 +7829,1570 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Done, but a partner still has to check it. Once they confirm, it moves to Ready to claim.'**
   String get missionHubTourStep6Body;
+
+  /// Profile Account row label, read-only Figma224471; disabled until Phase06.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile privacy'**
+  String get accountProfilePrivacyV2;
+
+  /// Profile privacy row detail from Figma224471.
+  ///
+  /// In en, this message translates to:
+  /// **'Who sees your points, photo and rank'**
+  String get accountProfilePrivacyDetailV2;
+
+  /// Profile next achievement prefix; title is backend content.
+  ///
+  /// In en, this message translates to:
+  /// **'Next: {title}'**
+  String accountProfileNextV2(String title);
+
+  /// Profile wallet amount followed by backend currency code; read-only display.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} {currency}'**
+  String accountProfileWalletV2(String amount, String currency);
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn points and coins for every friend who plays.'**
+  String get accountInviteSubtitleV2;
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'Show QR'**
+  String get accountInviteShowQrV2;
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'Your invite QR'**
+  String get accountInviteQrTitleV2;
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'Friends scan it with their phone camera to join you.'**
+  String get accountInviteQrDescriptionV2;
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get accountInviteQrShareV2;
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'Save image'**
+  String get accountInviteQrSaveV2;
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy invite link'**
+  String get accountInviteCopyLinkV2;
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'Points earned'**
+  String get accountInvitePointsEarnedV2;
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'Rewards'**
+  String get accountInviteRewardsV2;
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending'**
+  String get accountInvitePendingV2;
+
+  /// Invite Friends or QR sheet interface copy from the EN Figma source.
+  ///
+  /// In en, this message translates to:
+  /// **'See all {count} invites'**
+  String accountInviteSeeAllV2(String count);
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'Play stats'**
+  String get accountProfilePlayStatsV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'This week'**
+  String get accountProfilePlayWeekV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'This month'**
+  String get accountProfilePlayMonthV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'All time'**
+  String get accountProfilePlayAllV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'Action'**
+  String get accountProfilePlayActionV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'Puzzle'**
+  String get accountProfilePlayPuzzleV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'Sports'**
+  String get accountProfilePlaySportsV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'Casual'**
+  String get accountProfilePlayCasualV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'total'**
+  String get accountProfilePlayTotalV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'Games played'**
+  String get accountProfilePlayGamesV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'Win rate'**
+  String get accountProfilePlayWinV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'Best streak'**
+  String get accountProfilePlayStreakV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'{hours}h {minutes}m'**
+  String accountProfilePlayTimeV2(String hours, String minutes);
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'{hours}h'**
+  String accountProfilePlayTotalHoursV2(String hours);
+
+  /// Source CTA casing in Profile Expand Figma 23168:224386.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Profile'**
+  String get accountProfileEditV2;
+
+  /// Profile Play stats controls and measurement labels from Figma 23168:224394.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 day} other{{count} days}}'**
+  String accountProfilePlayDaysV2(int count);
+
+  /// Caption for the Edit Profile avatar button from Figma 23168:224768.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to change your avatar'**
+  String get accountEditAvatarHintV2;
+
+  /// Email password recovery channel from Figma 23168:229653.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get accountPasswordEmailOption;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your current password to continue.'**
+  String get accountPasswordCurrentNote;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your current password'**
+  String get accountPasswordCurrentHint;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset your password'**
+  String get accountPasswordResetTitle;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Where should we send the code?'**
+  String get accountPasswordResetNote;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone (SMS)'**
+  String get accountPasswordPhoneOption;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Send Code'**
+  String get accountPasswordSendCode;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Check Your Messages'**
+  String get accountPasswordMessages;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'No access to this email?'**
+  String get accountPasswordNoEmail;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'No access to this phone?'**
+  String get accountPasswordNoPhone;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Use email'**
+  String get accountPasswordUseEmail;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Use phone'**
+  String get accountPasswordUsePhone;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Change Password'**
+  String get accountPasswordSubmit;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Password changed'**
+  String get accountPasswordChanged;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'That password is not correct. Try again.'**
+  String get accountPasswordWrong;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'This verification has expired. Start again.'**
+  String get accountPasswordExpired;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many attempts. Wait a moment and try again.'**
+  String get accountPasswordLocked;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a password you have not used here before.'**
+  String get accountPasswordReused;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Start again'**
+  String get accountPasswordRestart;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Password changes are currently unavailable.'**
+  String get accountPasswordUnavailable;
+
+  /// Account password recovery copy from Figma 23168:229543-229791; errors are provisional under D-261.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the password requirements and confirmation.'**
+  String get accountPasswordInvalid;
+
+  /// Recovery channel destination supplied by the authenticated server.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the code we sent to {destination}.'**
+  String accountPasswordCodeSent(String destination);
+
+  /// Supported password minimum supplied by the server.
+  ///
+  /// In en, this message translates to:
+  /// **'{count}+ characters'**
+  String accountPasswordRuleLength(int count);
+
+  /// New account password subtitle from Figma 23168:229742.
+  ///
+  /// In en, this message translates to:
+  /// **'Use something you haven’t used here before.'**
+  String get accountPasswordNewNote;
+
+  /// Password rule label from Figma 23168:229785.
+  ///
+  /// In en, this message translates to:
+  /// **'A symbol (#, !, @…)'**
+  String get accountPasswordRuleSymbol;
+
+  /// Accessible progress for current account password verification.
+  ///
+  /// In en, this message translates to:
+  /// **'Checking password'**
+  String get accountPasswordChecking;
+
+  /// Accessible progress while sending a recovery code.
+  ///
+  /// In en, this message translates to:
+  /// **'Sending code'**
+  String get accountPasswordSending;
+
+  /// Accessible progress while the server changes the account password.
+  ///
+  /// In en, this message translates to:
+  /// **'Changing password'**
+  String get accountPasswordSaving;
+
+  /// Accessible progress while retrieving available recovery contacts.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading password options'**
+  String get accountPasswordLoading;
+
+  /// Privacy heading subtitle from Figma 23168:228568.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose what other players see.'**
+  String get accountPrivacySubtitle;
+
+  /// Privacy visibility group heading from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Who can see'**
+  String get accountPrivacyWhoSees;
+
+  /// Privacy photo audience row from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile photo'**
+  String get accountPrivacyPhoto;
+
+  /// Privacy points audience row and source sheet title.
+  ///
+  /// In en, this message translates to:
+  /// **'Points & level'**
+  String get accountPrivacyPoints;
+
+  /// Privacy game activity audience row from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Game activity'**
+  String get accountPrivacyActivity;
+
+  /// Privacy game activity detail from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'What you play and your achievements'**
+  String get accountPrivacyActivityHint;
+
+  /// Privacy online status audience row from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Online status'**
+  String get accountPrivacyOnline;
+
+  /// Privacy clan visibility row from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Clan'**
+  String get accountPrivacyClan;
+
+  /// Privacy leaderboard group heading from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Leaderboards'**
+  String get accountPrivacyLeaderboards;
+
+  /// Privacy public leaderboard switch from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Show me on public leaderboards'**
+  String get accountPrivacyPublicBoards;
+
+  /// Privacy real-name switch from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Show my real name'**
+  String get accountPrivacyRealName;
+
+  /// Privacy real-name Off-state detail from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Others see only your username'**
+  String get accountPrivacyRealNameHint;
+
+  /// Provisional On-state explanation for the server-confirmed real-name preference under D-270.
+  ///
+  /// In en, this message translates to:
+  /// **'Your real name is visible'**
+  String get accountPrivacyRealNameOnHint;
+
+  /// Privacy clan-rank switch from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Show my rank in clan'**
+  String get accountPrivacyClanRank;
+
+  /// Privacy interaction group heading from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Who can'**
+  String get accountPrivacyWhoCan;
+
+  /// Privacy friend-request audience row from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Send me friend requests'**
+  String get accountPrivacyFriendRequests;
+
+  /// Privacy challenge audience row from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Challenge me'**
+  String get accountPrivacyChallenges;
+
+  /// Privacy clan-invite audience row from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Invite me to clans'**
+  String get accountPrivacyClanInvites;
+
+  /// Privacy footer note from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Your username and avatar frame always stay visible so friends can find you.'**
+  String get accountPrivacyNote;
+
+  /// Privacy Everybody audience option from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Everybody'**
+  String get accountPrivacyEverybody;
+
+  /// Privacy Friends audience option from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Friends'**
+  String get accountPrivacyFriends;
+
+  /// Privacy clan-invite audience value from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Friends of friends'**
+  String get accountPrivacyFriendsOfFriends;
+
+  /// Privacy Nobody audience option from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody'**
+  String get accountPrivacyNobody;
+
+  /// Exact Points sheet prompt from Figma 23168:228664.
+  ///
+  /// In en, this message translates to:
+  /// **'Who can see your points, coins and level?'**
+  String get accountPrivacyPointsNote;
+
+  /// Provisional shared privacy audience prompt under D-270; Points uses its exact Figma prompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose who can see this information.'**
+  String get accountPrivacyAudienceNote;
+
+  /// Provisional shared interaction audience prompt under D-270.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose who can interact with you.'**
+  String get accountPrivacyInteractionNote;
+
+  /// Privacy sheet source Save action.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get accountPrivacySave;
+
+  /// Settings source Address details interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Address details'**
+  String get accountAddressDetails;
+
+  /// Settings source Address details interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'We filled in what we found on the map. Add the plaque, unit and postal code.'**
+  String get accountAddressDetailsNote;
+
+  /// Provisional unavailable map-preview copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Map preview is unavailable right now.'**
+  String get accountAddressMapUnavailable;
+
+  /// Settings source Address details interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit on map'**
+  String get accountAddressEditMap;
+
+  /// Address list title from Figma 23168:227315.
+  ///
+  /// In en, this message translates to:
+  /// **'Addresses'**
+  String get accountAddressTitle;
+
+  /// Address list subtitle from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Where we send your physical card and prizes. The default one is picked first.'**
+  String get accountAddressSubtitle;
+
+  /// Manual address title from Figma 23168:227388.
+  ///
+  /// In en, this message translates to:
+  /// **'New address'**
+  String get accountAddressNew;
+
+  /// Manual address subtitle from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Type the address yourself. You can drop a pin later for faster delivery.'**
+  String get accountAddressManualNote;
+
+  /// Address category Home from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get accountAddressHome;
+
+  /// Address category Work from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Work'**
+  String get accountAddressWork;
+
+  /// Address category Other from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get accountAddressOther;
+
+  /// Default address badge from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Default'**
+  String get accountAddressDefault;
+
+  /// Address input label from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Address'**
+  String get accountAddressField;
+
+  /// Manual address placeholder from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Street, alley and building'**
+  String get accountAddressHint;
+
+  /// Required address field indicator from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'(Required)'**
+  String get accountAddressRequired;
+
+  /// Building plaque label from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Plaque'**
+  String get accountAddressPlaque;
+
+  /// Building plaque placeholder from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'No.'**
+  String get accountAddressPlaqueHint;
+
+  /// Address unit label and placeholder from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Unit'**
+  String get accountAddressUnit;
+
+  /// Postal code label from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Postal code'**
+  String get accountAddressPostal;
+
+  /// Postal code placeholder from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'10 digits'**
+  String get accountAddressPostalHint;
+
+  /// Default address switch from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Set as default address'**
+  String get accountAddressSetDefault;
+
+  /// Default address switch detail from Figma.
+  ///
+  /// In en, this message translates to:
+  /// **'Used first for cards and prizes'**
+  String get accountAddressDefaultHint;
+
+  /// Save address source action.
+  ///
+  /// In en, this message translates to:
+  /// **'Save address'**
+  String get accountAddressSave;
+
+  /// Add address source action; map entry activates with the real map flow.
+  ///
+  /// In en, this message translates to:
+  /// **'Add new address'**
+  String get accountAddressAdd;
+
+  /// Accessible label for source address edit glyph.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit address'**
+  String get accountAddressEdit;
+
+  /// Provisional address list empty state under D-272.
+  ///
+  /// In en, this message translates to:
+  /// **'No saved addresses yet.'**
+  String get accountAddressEmpty;
+
+  /// Provisional address validation message under D-272.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the required fields and enter a 10-digit postal code.'**
+  String get accountAddressInvalid;
+
+  /// Localized address metadata structure from Figma; values come from server.
+  ///
+  /// In en, this message translates to:
+  /// **'Plaque {plaque} · Unit {unit} · Postal code {postalCode}'**
+  String accountAddressDetailsLine(
+    String plaque,
+    String unit,
+    String postalCode,
+  );
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'Search a street or place'**
+  String get accountAddressSearch;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'Move the map to adjust'**
+  String get accountAddressMapAdjust;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'Is this the right place?'**
+  String get accountAddressRightPlace;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm location'**
+  String get accountAddressConfirmLocation;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter address manually'**
+  String get accountAddressEnterManually;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'No address found for this location. Try another location or enter it manually.'**
+  String get accountAddressNoMatch;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'No matching places found.'**
+  String get accountAddressSearchEmpty;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom in'**
+  String get accountAddressZoomIn;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom out'**
+  String get accountAddressZoomOut;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'My location'**
+  String get accountAddressMyLocation;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'Location permission was not granted. Choose a place on the map or enter the address manually.'**
+  String get accountAddressLocationDenied;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'Location services are off. Choose a place on the map or enter the address manually.'**
+  String get accountAddressLocationDisabled;
+
+  /// Address map source interface or provisional unavailable state, D-277.
+  ///
+  /// In en, this message translates to:
+  /// **'Your location is unavailable. Please try again.'**
+  String get accountAddressLocationUnavailable;
+
+  /// Source English Delivery218188 interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 1 of 2 · Delivery'**
+  String get shopDeliveryTitle;
+
+  /// Source English Delivery218188 interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Who receives it, and where should it go?'**
+  String get shopDeliverySubtitle;
+
+  /// Source English Delivery218188 interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Who receives it'**
+  String get shopDeliveryWho;
+
+  /// Source English Delivery218188 interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Me'**
+  String get shopDeliveryMe;
+
+  /// Source English Delivery218188 interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Someone else'**
+  String get shopDeliveryOther;
+
+  /// Source English Delivery218188 interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Their full name, national ID and mobile'**
+  String get shopDeliveryOtherNote;
+
+  /// Source English Delivery218188 interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Deliver to'**
+  String get shopDeliveryTo;
+
+  /// D-284 provisional per-game sound editor copy; server supplies game names and roster.
+  ///
+  /// In en, this message translates to:
+  /// **'Game sound settings are unavailable right now.'**
+  String get accountAudioGamesUnavailable;
+
+  /// D-284 provisional per-game sound editor copy; server supplies game names and roster.
+  ///
+  /// In en, this message translates to:
+  /// **'No supported HTML5 games are available.'**
+  String get accountAudioGamesEmpty;
+
+  /// D-284 provisional per-game sound editor copy; server supplies game names and roster.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom'**
+  String get accountAudioCustom;
+
+  /// D-284 provisional per-game sound editor copy; server supplies game names and roster.
+  ///
+  /// In en, this message translates to:
+  /// **'Global'**
+  String get accountAudioGlobal;
+
+  /// D-284 provisional per-game sound editor copy; server supplies game names and roster.
+  ///
+  /// In en, this message translates to:
+  /// **'Use global settings'**
+  String get accountAudioUseGlobal;
+
+  /// D-284 provisional per-game sound editor copy; server supplies game names and roster.
+  ///
+  /// In en, this message translates to:
+  /// **'Percentages apply to global levels. Global mute always takes priority. Music, effects and voice require game support.'**
+  String get accountAudioMultiplierNote;
+
+  /// D-311 provisional startup cleanup failure. Retry resumes a confirmed logout locally; it does not sign in or repeat the server logout.
+  ///
+  /// In en, this message translates to:
+  /// **'Your session couldn\'t be prepared. Try again to continue.'**
+  String get sessionLogoutRecoveryError;
+
+  /// D-311 provisional local startup recovery progress; this does not indicate that a user is authenticated.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparing your session…'**
+  String get sessionLogoutRecoveryLoading;
+
+  /// Settings v2 deletion source229193 fixed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Why are you leaving?'**
+  String get accountDeletionReasonTitle;
+
+  /// Settings v2 deletion source229193 fixed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answer helps us improve. It does not stop the deletion.'**
+  String get accountDeletionReasonNote;
+
+  /// Settings v2 deletion source229193 fixed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick one'**
+  String get accountDeletionPickOne;
+
+  /// Settings v2 deletion source229193 fixed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'I don’t use it anymore'**
+  String get accountDeletionReasonUnused;
+
+  /// Settings v2 deletion source229193 fixed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'I have another account'**
+  String get accountDeletionReasonAnother;
+
+  /// Settings v2 deletion source229193 fixed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy concerns'**
+  String get accountDeletionReasonPrivacy;
+
+  /// Settings v2 deletion source229193 fixed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many notifications'**
+  String get accountDeletionReasonNotifications;
+
+  /// Settings v2 deletion source229193 fixed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Rewards are not worth it'**
+  String get accountDeletionReasonRewards;
+
+  /// Settings v2 deletion source229193 fixed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Something else'**
+  String get accountDeletionReasonOther;
+
+  /// Settings v2 deletion source229193 fixed interface copy.
+  ///
+  /// In en, this message translates to:
+  /// **'You can still withdraw your Rial balance before you continue.'**
+  String get accountDeletionWithdrawNote;
+
+  /// Settings Data and storage source228010 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Data & storage'**
+  String get accountDataStorageTitle;
+
+  /// Settings Data and storage source228010 subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Control downloads, data use and space on your phone.'**
+  String get accountDataStorageNote;
+
+  /// Settings Storage usage source228178 title.
+  ///
+  /// In en, this message translates to:
+  /// **'Storage usage'**
+  String get accountStorageTitle;
+
+  /// Settings Data usage group title.
+  ///
+  /// In en, this message translates to:
+  /// **'Usage'**
+  String get accountStorageUsageGroup;
+
+  /// Settings Storage usage entry detail.
+  ///
+  /// In en, this message translates to:
+  /// **'Games, media and cache on this phone'**
+  String get accountStorageUsageNote;
+
+  /// Settings Data usage row.
+  ///
+  /// In en, this message translates to:
+  /// **'Data usage'**
+  String get accountStorageDataUsage;
+
+  /// Settings Automatic downloads group.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic downloads'**
+  String get accountStorageAutomatic;
+
+  /// Settings automatic game downloads Wi-Fi label.
+  ///
+  /// In en, this message translates to:
+  /// **'Game updates on Wi-Fi'**
+  String get accountStorageGameWifi;
+
+  /// Settings automatic game downloads detail.
+  ///
+  /// In en, this message translates to:
+  /// **'Updates download in the background'**
+  String get accountStorageGameWifiNote;
+
+  /// Settings automatic game downloads mobile label.
+  ///
+  /// In en, this message translates to:
+  /// **'Game updates on mobile data'**
+  String get accountStorageGameMobile;
+
+  /// Settings automatic media downloads Wi-Fi label.
+  ///
+  /// In en, this message translates to:
+  /// **'Media on Wi-Fi'**
+  String get accountStorageMediaWifi;
+
+  /// Fixed source228010 explanatory copy, not a runtime download-size policy.
+  ///
+  /// In en, this message translates to:
+  /// **'Photos and videos up to 15 MB'**
+  String get accountStorageMediaWifiNote;
+
+  /// Settings automatic media downloads mobile label.
+  ///
+  /// In en, this message translates to:
+  /// **'Media on mobile data'**
+  String get accountStorageMediaMobile;
+
+  /// Settings Data saver group and row.
+  ///
+  /// In en, this message translates to:
+  /// **'Data saver'**
+  String get accountStorageSaver;
+
+  /// Settings Data saver explanation.
+  ///
+  /// In en, this message translates to:
+  /// **'Lower quality reels and streams on mobile data'**
+  String get accountStorageSaverNote;
+
+  /// Settings high-definition reels preference.
+  ///
+  /// In en, this message translates to:
+  /// **'Stream reels in HD'**
+  String get accountStorageHd;
+
+  /// Settings high-definition reels explanation.
+  ///
+  /// In en, this message translates to:
+  /// **'Only on Wi-Fi'**
+  String get accountStorageHdNote;
+
+  /// Settings retention entry.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep media cache for'**
+  String get accountStorageKeep;
+
+  /// Settings maximum cache entry.
+  ///
+  /// In en, this message translates to:
+  /// **'Maximum cache size'**
+  String get accountStorageMaximum;
+
+  /// Settings Data and storage source228010 cache note.
+  ///
+  /// In en, this message translates to:
+  /// **'Clearing cache never deletes your games, progress or wallet. Everything can be downloaded again.'**
+  String get accountStorageSafeNote;
+
+  /// Settings Storage category label.
+  ///
+  /// In en, this message translates to:
+  /// **'Games data'**
+  String get accountStorageGames;
+
+  /// Settings Storage category label.
+  ///
+  /// In en, this message translates to:
+  /// **'Reels & videos'**
+  String get accountStorageReels;
+
+  /// Settings Storage category label.
+  ///
+  /// In en, this message translates to:
+  /// **'Images'**
+  String get accountStorageImages;
+
+  /// Settings Storage category and group label.
+  ///
+  /// In en, this message translates to:
+  /// **'Cache'**
+  String get accountStorageCache;
+
+  /// Settings Storage category label.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get accountStorageOther;
+
+  /// Settings source clear selected cache action; actual measured size.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear cache · {size}'**
+  String accountStorageClear(String size);
+
+  /// Settings Storage source228098 protection note.
+  ///
+  /// In en, this message translates to:
+  /// **'Your games, progress and wallet stay in your account. Cleared media downloads again when you open it.'**
+  String get accountStorageClearNote;
+
+  /// Settings Storage retention group title.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto-remove cached media'**
+  String get accountStorageAutoRemove;
+
+  /// Settings Storage retention row.
+  ///
+  /// In en, this message translates to:
+  /// **'Game downloads'**
+  String get accountStorageDownloads;
+
+  /// D-318 provisional missing device-capacity state; no fabricated phone percentage.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone storage information is unavailable.'**
+  String get accountStorageCapacityUnknown;
+
+  /// D-318 provisional partial-measurement explanation.
+  ///
+  /// In en, this message translates to:
+  /// **'Some storage categories are unavailable. Measured categories can still be cleared.'**
+  String get accountStorageIncomplete;
+
+  /// D-318 provisional storage measurement failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not measure storage. Try again.'**
+  String get accountStorageMeasureError;
+
+  /// D-318 provisional storage measurement progress copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Measuring storage…'**
+  String get accountStorageLoading;
+
+  /// D-318 provisional actual partial cleanup failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Some selected cache could not be cleared. Review the remaining size and retry.'**
+  String get accountStoragePartialError;
+
+  /// D-318 provisional cleanup error with unconfirmed after-size.
+  ///
+  /// In en, this message translates to:
+  /// **'Cache could not be fully cleared. Measure storage again before retrying.'**
+  String get accountStorageClearError;
+
+  /// Decimal byte-size unit.
+  ///
+  /// In en, this message translates to:
+  /// **'B'**
+  String get accountStorageUnitBytes;
+
+  /// Decimal kilobyte-size unit.
+  ///
+  /// In en, this message translates to:
+  /// **'KB'**
+  String get accountStorageUnitKb;
+
+  /// Decimal megabyte-size unit.
+  ///
+  /// In en, this message translates to:
+  /// **'MB'**
+  String get accountStorageUnitMb;
+
+  /// Decimal gigabyte-size unit.
+  ///
+  /// In en, this message translates to:
+  /// **'GB'**
+  String get accountStorageUnitGb;
+
+  /// Decimal terabyte-size unit.
+  ///
+  /// In en, this message translates to:
+  /// **'TB'**
+  String get accountStorageUnitTb;
+
+  /// D-284 provisional per-game sound editor copy; server supplies game names and roster.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} games'**
+  String accountAudioGameCount(String count);
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete your account?'**
+  String get accountDeletionIntroTitle;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'All points, coins and progress will be erased for good. We will send you a code to confirm it is you.'**
+  String get accountDeletionIntroNote;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm it’s you'**
+  String get accountDeletionConfirmTitle;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'We will send a 6-character code. Enter it to delete your account.'**
+  String get accountDeletionConfirmNote;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Send the code to'**
+  String get accountDeletionSendTo;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Text message'**
+  String get accountDeletionTextMessage;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Send code'**
+  String get accountDeletionSendCode;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the code'**
+  String get accountDeletionCodeTitle;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'We sent it to {destination}. Entering it deletes your account.'**
+  String accountDeletionCodeNote(String destination);
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'That Code doesn’t match.'**
+  String get accountDeletionWrongCode;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account is deleted'**
+  String get accountDeletionDeletedTitle;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'We are sorry to see you go. You can create a new account anytime.'**
+  String get accountDeletionDeletedNote;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to start'**
+  String get accountDeletionBackStart;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not confirm the result. Retry to recover the same request.'**
+  String get accountDeletionUnknown;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account was deleted. Device cleanup could not finish. Retry to continue.'**
+  String get accountDeletionCleanupFailed;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete or resolve pending transactions before deleting your account.'**
+  String get accountDeletionPending;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Prefer email?'**
+  String get accountDeletionAlternatePrompt;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Send it by email'**
+  String get accountDeletionUseEmail;
+
+  /// Settings deletion flow source229349/229225/229247/229325; D-319. Error/recovery copy is provisional under D-255.
+  ///
+  /// In en, this message translates to:
+  /// **'Send it by text message'**
+  String get accountDeletionUsePhone;
+
+  /// D-319 counterpart when the server sent deletion verification by email.
+  ///
+  /// In en, this message translates to:
+  /// **'Prefer text message?'**
+  String get accountDeletionAlternatePhonePrompt;
+
+  /// D-319 accessible loading label for actual asynchronous deletion flow.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading deletion options'**
+  String get accountDeletionLoading;
+
+  /// D-319 accessible loading label for actual asynchronous deletion flow.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirming deletion'**
+  String get accountDeletionConfirming;
+
+  /// D-319 accessible loading label for actual asynchronous deletion flow.
+  ///
+  /// In en, this message translates to:
+  /// **'Finishing device cleanup'**
+  String get accountDeletionCleaning;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify your identity'**
+  String get accountIdentityTitle;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'Needed for physical cards and prizes. It takes about 3 minutes and you only do it once.'**
+  String get accountIdentityIntroNote;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'What you\'ll need'**
+  String get accountIdentityNeeds;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'National card, birth certificate or driving licence'**
+  String get accountIdentityRequiredDocument;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'A bright spot without glare'**
+  String get accountIdentityRequiredLight;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'A few seconds for a selfie video'**
+  String get accountIdentityRequiredFace;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'Encrypted · used only to confirm it is you'**
+  String get accountIdentityTrust;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'Start verification'**
+  String get accountIdentityStart;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your document'**
+  String get accountIdentityDocumentTitle;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'Use the original. Photocopies and screenshots are not accepted.'**
+  String get accountIdentityDocumentNote;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'Issuing country'**
+  String get accountIdentityCountry;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'Recommended'**
+  String get accountIdentityRecommended;
+
+  /// KYC Intro/Document source227000/227053 fixed interface copy; D-320. Loading label is provisional.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparing identity verification'**
+  String get accountIdentityPreparing;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Photograph the front'**
+  String get accountIdentityFrontTitle;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'We take the photo for you as soon as the card is sharp.'**
+  String get accountIdentityFrontNote;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Lay it flat on a dark surface'**
+  String get accountIdentityFrontSurface;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Avoid glare and shadows'**
+  String get accountIdentityFrontGlare;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep all four corners in view'**
+  String get accountIdentityFrontCorners;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Take photo'**
+  String get accountIdentityTakePhoto;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload from gallery'**
+  String get accountIdentityGallery;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Is everything readable?'**
+  String get accountIdentityReviewTitle;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the photo before we send it.'**
+  String get accountIdentityReviewNote;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'All four corners are visible'**
+  String get accountIdentityReviewCorners;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Text and photo are sharp'**
+  String get accountIdentityReviewSharp;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'No glare on the card'**
+  String get accountIdentityReviewGlare;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes, continue'**
+  String get accountIdentityPhotoContinue;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Retake'**
+  String get accountIdentityRetake;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Captured front of your identity document'**
+  String get accountIdentityPhotoLabel;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Now a quick selfie video'**
+  String get accountIdentitySelfieTitle;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold your phone at eye level. We will ask you to look straight ahead, then turn your head left and right.'**
+  String get accountIdentitySelfieNote;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Face a light, not a window'**
+  String get accountIdentitySelfieLight;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Take off glasses and hat'**
+  String get accountIdentitySelfieAccessories;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'About 10 seconds'**
+  String get accountIdentitySelfieDuration;
+
+  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  ///
+  /// In en, this message translates to:
+  /// **'Start selfie'**
+  String get accountIdentityStartSelfie;
+
+  /// KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result.
+  ///
+  /// In en, this message translates to:
+  /// **'Front of your document'**
+  String get accountIdentityFrontCameraTitle;
+
+  /// KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result.
+  ///
+  /// In en, this message translates to:
+  /// **'Back of your document'**
+  String get accountIdentityBackCameraTitle;
+
+  /// KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold still · capturing'**
+  String get accountIdentityCameraHold;
+
+  /// KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the front in the frame'**
+  String get accountIdentityFrontCameraInstruction;
+
+  /// KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep all four corners visible and the text sharp'**
+  String get accountIdentityFrontCameraNote;
+
+  /// KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result.
+  ///
+  /// In en, this message translates to:
+  /// **'Now turn the card over'**
+  String get accountIdentityBackCameraInstruction;
+
+  /// KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the barcode sharp and the whole card in the frame'**
+  String get accountIdentityBackCameraNote;
+
+  /// KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result.
+  ///
+  /// In en, this message translates to:
+  /// **'Toggle camera light'**
+  String get accountIdentityCameraFlash;
 }
 
 class _AppLocalizationsDelegate

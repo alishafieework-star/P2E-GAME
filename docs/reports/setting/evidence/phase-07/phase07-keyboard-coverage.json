@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "decision": "D-293",
+  "frames": 89,
+  "uniqueFrames": 89,
+  "flows": 78,
+  "navigationAuditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "rootPassed": 1836,
+  "rootSkipped": 10,
+  "enhancedAdaptiveCases": 2,
+  "dsPassed": 625,
+  "viewerPassed": 38,
+  "nativeCompositeScenarios": 1,
+  "nativeCompleteAddMapBranches": true,
+  "nativeVerdict": "phase07-keyboard-native-verdict.json",
+  "actualImeMetricsStable": true,
+  "systemKeyboardPixelsInCapture": false,
+  "iOSCertified": false,
+  "sourceVisualAccepted": false,
+  "phaseGate": "IN_PROGRESS"
+}

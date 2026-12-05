@@ -1,0 +1,128 @@
+{
+  "decision": "D-319",
+  "date": "2026-12-04",
+  "status": "SOURCE_DARK_FLOW_AND_BOUNDED_ANDROID_HTTP_ROOT_TEARDOWN_VERIFIED_FINAL_GATES_PENDING",
+  "sourceReadOnly": true,
+  "sourceFrames": [
+    "23168:229349",
+    "23168:229193",
+    "23168:229225",
+    "23168:229247",
+    "23168:229273",
+    "23168:229299",
+    "23168:229325"
+  ],
+  "sourceFlows": [
+    "23168:229866",
+    "23168:229854",
+    "23168:229851",
+    "23168:229852",
+    "23168:229853"
+  ],
+  "routes": [
+    "/account/delete-account",
+    "/account/delete-reason",
+    "/account/delete-confirm",
+    "/account/delete-code",
+    "/account/deleted"
+  ],
+  "layers": {
+    "publicDsWidgets": 0,
+    "sourceArtwork": 4,
+    "shared": "existing Back chrome gains typed back-only composition",
+    "feature": "Deletion intro/reason/contact/code/result with scoped source compositions",
+    "root": "temporary authenticated gateway, durable ACK adoption and shared SessionTeardown"
+  },
+  "functional": {
+    "realSettingsTrigger": true,
+    "backCancelAndValidChallengeReuse": true,
+    "wrongExpiredLockedNeverConfirm": true,
+    "immutableLostResponseReplay": true,
+    "unknownDeliveryRetry": true,
+    "independentNewAccountProtected": true,
+    "localCleanupRetryWithoutRemoteReplay": true,
+    "realLoopbackHttp": true,
+    "uiGatewayFixtureIsNotFullStackProof": true,
+    "pendingRefreshKeepsActualEditor": true
+  },
+  "checks": {
+    "root": {
+      "passed": 1936,
+      "existingSkips": 10,
+      "log": "phase10-deletion-root-regression-verified.log"
+    },
+    "ds": {
+      "passed": 625,
+      "log": "phase10-deletion-ds-tests.log"
+    },
+    "viewer": {
+      "passed": 38,
+      "log": "phase10-deletion-viewer-tests.log"
+    },
+    "analyses": "root/DS/Viewer clean; final native-test analysis clean",
+    "architecture": "PASS",
+    "agentFiles": 36,
+    "format": {
+      "files": 1136,
+      "changed": 0,
+      "log": "phase10-deletion-final-format.log"
+    },
+    "tokens": "profile generator matches;156 original artwork instances verified",
+    "httpAndRoot": {
+      "passed": 20,
+      "log": "phase10-deletion-http-root-tests-final.log"
+    },
+    "triggerAndLegacy": {
+      "passed": 8,
+      "log": "phase10-deletion-trigger-final-tests.log"
+    },
+    "refreshAndSource": {
+      "passed": 10,
+      "log": "phase10-deletion-root-refresh-regression-final.log",
+      "scope": "root confirming refresh preserves actual native editor state and code; accessible loading; source reason/source routes"
+    }
+  },
+  "native": {
+    "android": "PASS_BOUNDED_ACTUAL_HTTP_ROOT_ROUTER_NATIVE_IME_AND_CLEANUP",
+    "ios": "NOT_RUN",
+    "sms": "manual editor path only; Android SMS delivery/autofill not yet integrated here",
+    "startup": "native test supplies verified entry precondition; no cold-start deletion proof",
+    "observedBeforeFix": [
+      "actual FlutterView keyboard inset and footer visibility",
+      "native wrong-code check exposed route refresh editor replacement; reproduced and repaired with a regression"
+    ],
+    "testBuildSha256": "53dee447b204966cf3fb5c985f9ee4081e6b17629d2ae4b23e1e3dd7e1dcaf1f",
+    "verdict": "phase10-deletion-native-verdict.json",
+    "log": "phase10-deletion-native-android-verified.log"
+  },
+  "ordinaryBuild": {
+    "sha256": "b7933aa932dde70801f886769e652c2360885663f059a6bdc286e9a65cb376c6",
+    "installed": true,
+    "installedSha256": "b7933aa932dde70801f886769e652c2360885663f059a6bdc286e9a65cb376c6",
+    "savedApk": "D:\\projects\\My-Game\\build\\settings\\phase10-deletion-ordinary-b7933aa932dde70801f886769e652c2360885663f059a6bdc286e9a65cb376c6.apk",
+    "receipt": "phase10-deletion-ordinary-apk.json",
+    "launchObserved": "ordinary Onboarding in foreground after am-start wait timed out; PID/activity and screenshot verified",
+    "screenshot": "runtime/phase10-ordinary-startup.png"
+  },
+  "visual": {
+    "comparisons": "phase10-deletion-comparisons.json",
+    "sourceAndRuntime": "seven app-content pairs, real fonts and original SVGs",
+    "nativeChrome": "excluded; fixture insets never draw a keyboard",
+    "verdict": "layout/source geometry inspected; final raster acceptance pending",
+    "knownDifferences": [
+      "server-supplied contact/code/cooldown values",
+      "E-146 six-character copy",
+      "Settings underlay uses live current scroll/data, not a raster reference",
+      "existing heavier-looking text raster remains unaccepted"
+    ]
+  },
+  "remaining": [
+    "Native SMS/lifecycle/iOS and final source acceptance",
+    "Production API/contact-code delivery and persistence contract",
+    "D-311 server-ACK-to-durable-write and production credential persistence limitation",
+    "Full89-frame/78-flow final integration and earlier phase carries"
+  ],
+  "auditSha256": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262",
+  "phasePass": false,
+  "latestVerificationDate": "2026-12-05"
+}

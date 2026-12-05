@@ -1,0 +1,13 @@
+{
+  "cameraPermission": "inspect phase08-camera-package-restored.txt; no pm grant or blanket permission change",
+  "date": "2026-12-05T04:24:21.0362746Z",
+  "sha256": "12dc7e282c895286ec86de2d9a5c29c0ee79cf4fa858be234898e85c38ae7bab",
+  "ordinaryApk": "D:\\projects\\My-Game\\build\\settings\\phase08-identity-ordinary-12dc7e282c895286ec86de2d9a5c29c0ee79cf4fa858be234898e85c38ae7bab.apk",
+  "installedHash": "12dc7e282c895286ec86de2d9a5c29c0ee79cf4fa858be234898e85c38ae7bab",
+  "certifiesUserDataPreservation": false,
+  "restoresProductBuild": true,
+  "nativeTestApkReplaced": true,
+  "device": "emulator-5554",
+  "launchWait": "am start -W timed out; exact process31336 and MainActivity subsequently observed; actual first product frame inspected separately",
+  "startupEvidence": "runtime/phase08-ordinary-startup.png"
+}

@@ -6,6 +6,7 @@ import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
+import 'package:mygame_p2e/shared/preferences/home_balance_visibility.dart';
 import 'package:mygame_p2e/shared/widgets/player_avatar.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -18,14 +19,19 @@ class HomeAppBarContent extends ConsumerWidget {
     final strings = AppLocalizations.of(context);
     final language = Localizations.localeOf(context).languageCode;
     final balance = ref.watch(balanceProvider).value;
+    final showBalance = ref.watch(homeBalanceVisibleProvider).value == true;
     final profile = ref.watch(profileProvider).value;
     final name = profile?.displayName.trim() ?? '';
     final avatar = profile?.avatar;
     final unknown = strings.homeValueUnknown;
-    final points = balance == null
+    final points = !showBalance
+        ? strings.homeBalanceMasked
+        : balance == null
         ? unknown
         : formatCount(balance.points, languageCode: language);
-    final coins = balance == null
+    final coins = !showBalance
+        ? strings.homeBalanceMasked
+        : balance == null
         ? unknown
         : formatCount(balance.coins, languageCode: language);
     return AppBarContent(
@@ -48,8 +54,12 @@ class HomeAppBarContent extends ConsumerWidget {
           points: points,
           unit: strings.homePointsUnit,
           coins: coins,
-          pointsSemanticLabel: strings.homePointsLabel(points),
-          coinsSemanticLabel: strings.homeCoinsLabel(coins),
+          pointsSemanticLabel: showBalance
+              ? strings.homePointsLabel(points)
+              : strings.homeBalanceHidden,
+          coinsSemanticLabel: showBalance
+              ? strings.homeCoinsLabel(coins)
+              : strings.homeBalanceHidden,
         ),
         profile: AppBarAction(
           label: strings.homeProfile,

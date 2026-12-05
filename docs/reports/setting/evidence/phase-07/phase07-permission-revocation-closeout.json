@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03T14:21:45.6773006Z",
+  "nativeRevocationVerified": true,
+  "sameTestApkAndCacheContinuationVerified": true,
+  "currentMarkersRemoved": true,
+  "ordinaryApkRestored": true,
+  "sha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "sourceAuditUnchanged": true,
+  "frames": 89,
+  "flows": 78,
+  "phase07": "IN_PROGRESS",
+  "phase08Started": false,
+  "commitOrPush": false
+}

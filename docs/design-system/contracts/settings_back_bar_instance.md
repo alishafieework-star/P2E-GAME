@@ -1,0 +1,13 @@
+# Settings Back bar — scoped EN/Dark instance
+
+Authority: read-only Figma visible instance23168:224890 in Achievements Header224889. Its get_design_context and screenshot are authoritative; metadata confirms a402x64 bar, inline16 padding and48x48 action slots, Back32x32 plate/radius10/16px Fill artwork and24px Outline Notifications. Header metadata rather than the inaccessible master node is used. This single-owner Level2 player_profile composition preserves the legacy global Back App Bar for other source families and Light.
+
+ProfileBackBar implements PreferredSizeWidget; preferred content height64 excludes native insets. Scaffold allocates status padding and the bar uses SafeArea(bottom:false), as the existing AppBarScaffoldAdapter does. Medium/Expanded use the established content cap only. Directional layout and source SVG mirroring handle RTL. There is no visual title or new typography in this chrome.
+
+D-319 adds typed ProfileBackBarActions.backOnly for deletion Code source229250, which has no notification control. Existing callers default to backAndNotifications with unchanged layout/behavior. Omitting that source-hidden control also omits its semantics/identity; disabled Notifications in other pages remain governed by D-245.
+
+Back receives prepared label/callback; Notifications receives prepared label and nullable callback. D-245 binds Notifications to null for all migrated Settings/Profile callers, never to the old Help route or OS permission port. Disabled controls retain source artwork and expose disabled semantics; they do not pretend to be active. Active Back uses the existing shared PressAction motion. Per-control identity includes source paths, not account data.
+
+The original local Fill Arrow Left and Outline Notifications exports supply the measured16/24px glyphs. The48px source notification frame also includes an8px Unread Dot ellipse at x29/y11; its SVG c9729.svg/whole frame03399.svg is not available locally. P03-SVG-04 explicitly leaves that original marker/frame unfinished rather than redrawing it. Source metadata/variables identify On Surface/Emphasis, Surface Container/Base, Rose/500 and Outline/Variant. Server hasUnreadNotifications requests the optional marker; absence of the original artwork is recorded separately from that state, never converted into a false unread-count claim.
+
+No full bar/frame visual acceptance is implied until original marker artwork and exact source comparison are complete. Figma appearance acceptance is EN/Dark only; RTL/large-text cases are accessibility regression evidence, not a Persian Figma twin. No Figma writes, DS master restyles or new Gallery family are introduced.

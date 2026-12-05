@@ -1,0 +1,27 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "fileLabel": "MY-P2E Copy",
+  "date": "2026-12-04",
+  "scope": "Bounded Storage/Data source facts and original artwork; not a complete DS snapshot or LATEST replacement",
+  "readOnly": true,
+  "frames": [
+    "23168:228010",
+    "23168:228054",
+    "23168:228098",
+    "23168:228178"
+  ],
+  "facts": "facts.json",
+  "generatorInputs": [
+    "appearance.json",
+    "artwork.json"
+  ],
+  "originalSvgCount": 10,
+  "newPublicDsWidgets": 0,
+  "light": "deferred pending source twin",
+  "latestChanged": false,
+  "sha256": {
+    "facts.json": "cd3c86e10060faa40a62cd263cdf4aef5b985bd2a55ab7ef748fa286e91fa7d1",
+    "appearance.json": "7e54f5c3eaf0d47d1aa0cf7a812acb0085954af92c91abf344452a976f821cb0",
+    "artwork.json": "7879ccea74f7da60e9d1f0fb6c2dd48a267d5e20213c7643839a529db4837bb0"
+  }
+}

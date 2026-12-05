@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03",
+  "decisions": [
+    "D-289",
+    "D-290"
+  ],
+  "frames": 89,
+  "flows": 78,
+  "navigationAuditSha256": "310D51040588116715FD9B3D2E95F0F624BE9BA914FABFFC5EB6977BF0C5D262",
+  "rootPassed": 1820,
+  "rootSkipped": 10,
+  "focusedPassed": 86,
+  "nativeScope": "Actual coarse-only OS one-shot acquisition, API36 emulator",
+  "nativePassed": true,
+  "phaseGate": "IN_PROGRESS",
+  "permissionUiCertified": false,
+  "servicesOffCertified": false,
+  "iosCertified": false
+}

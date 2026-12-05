@@ -1,0 +1,19 @@
+{
+  "locale": "en",
+  "textScale": 2.0,
+  "sourceFirstChipWidth": 89,
+  "runtimeFirstChipWidth": 151.29603576660156,
+  "sourceNodes": [
+    "23168:224781",
+    "23168:224807",
+    "23168:224808"
+  ],
+  "incomplete": [
+    "P03-SVG-02 discoverability original groups icon"
+  ],
+  "scope": "isolated selection parts; no complete Edit acceptance",
+  "width": 402,
+  "height": 576,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

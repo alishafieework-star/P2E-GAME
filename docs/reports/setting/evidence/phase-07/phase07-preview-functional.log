@@ -1,0 +1,15 @@
+00:00 +0: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart
+00:00 +0: Map Confirm routes through backend Details and returns the saved typed address to caller
+unhandled element <filter/>; Picture key: Svg loader
+00:01 +1: Map list Add requires capability and Details Cancel restores selection
+00:01 +2: Details preview readiness, Retry, disposal and text correction
+00:01 +3: Details Edit map Cancel preserves draft and Confirm remains unsaved until Save
+00:01 +4: Details Edit map Manual Save forwards one confirmed address through its caller
+00:02 +5: Details draft survives same-account reload and clears on account replacement
+00:02 +6: Details changed point uses explicit mock readback and clears old dependent fields
+00:02 +7: Details Edit map rejects confirmation readback after account replacement
+00:02 +8: Address Details keeps normalized server point and returns the confirmed saved address
+00:02 +9: Details edited address clears obsolete point and foreign selection cannot resolve
+00:03 +10: Address Details at 320px 2x rtl=false keeps fields and keyboard Save scrollable
+00:03 +11: Address Details at 320px 2x rtl=true keeps fields and keyboard Save scrollable
+00:03 +12: All tests passed!

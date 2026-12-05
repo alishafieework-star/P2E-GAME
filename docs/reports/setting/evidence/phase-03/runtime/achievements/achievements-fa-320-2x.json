@@ -1,0 +1,19 @@
+{
+  "locale": "fa",
+  "textScale": 2.0,
+  "sourceFrame": "23168:224817",
+  "nativeInsets": {
+    "top": 54,
+    "bottom": 12
+  },
+  "incomplete": [
+    "P03-SVG-03 Lock artwork",
+    "P03-SVG-04 unread marker",
+    "text raster acceptance"
+  ],
+  "approvedDifference": "E-143/D-244 actual25% ratio",
+  "width": 320,
+  "height": 874,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

@@ -1,0 +1,15 @@
+00:00 +0: loading D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart
+00:00 +0: new same-user credentials adopted during cleanup preserve fresh unpublished data
+00:00 +0 -1: new same-user credentials adopted during cleanup preserve fresh unpublished data [E]
+  Expected: 'fresh-unpublished-cache'
+    Actual: <null>
+     Which: not an <Instance of 'String'>
+  
+  package:matcher                                               expect
+  package:flutter_test/src/widget_tester.dart 473:18            expect
+  test\app\lifecycle\confirmed_logout_recovery_test.dart 349:5  main.<fn>
+  
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new same-user credentials adopted during cleanup preserve fresh unpublished data

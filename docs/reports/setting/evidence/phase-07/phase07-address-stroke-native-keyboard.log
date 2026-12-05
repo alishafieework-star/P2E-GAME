@@ -1,0 +1,168 @@
+Running Gradle task 'assembleDebug'...                          
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Running Gradle task 'assembleDebug'...                             12.9s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           4.2s
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:51177/hWbKtcs_-DM=/
+D/nativeloader(21164): Load /data/app/~~QNcBffI8m0_gC89E57mBzA==/ir.mci.mygame.p2e-ASLQimtmKGMmF7LO-Yx_TQ==/base.apk!/lib/x86_64/libdartjni.so using class loader ns clns-9 (caller=/data/app/~~QNcBffI8m0_gC89E57mBzA==/ir.mci.mygame.p2e-ASLQimtmKGMmF7LO-Yx_TQ==/base.apk!classes9.dex): ok
+VMServiceFlutterDriver: Isolate found with number: 2669698245206655
+W/.mci.mygame.p2e(21164): JNI critical lock held for 24.976ms on Thread[1,tid=21164,Runnable,Thread*=0x72f0f1dcb7b0,peer=0x73d80f98,"main"]
+VMServiceFlutterDriver: Waiting for isolate 2669698245206655 to be runnable.
+I/.mci.mygame.p2e(21164): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(21164): hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(21164): hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+I/.mci.mygame.p2e(21164): hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app) using reflection: allowed
+VMServiceFlutterDriver: Waiting for isolate 2669698245206655 to be runnable.
+D/AccessibilityBridge(21164): Setting not found: accessibility_display_inversion_enabled, using default: 0
+VMServiceFlutterDriver: Waiting for isolate 2669698245206655 to be runnable.
+D/FlutterRenderer(21164): Width is zero. 0,0
+D/CompatChangeReporter(21164): Compat change id reported: 377864165; UID 10302; state: ENABLED
+VMServiceFlutterDriver: Waiting for isolate 2669698245206655 to be runnable.
+W/HWUI    (21164): Unknown dataspace 0
+VMServiceFlutterDriver: Isolate 2669698245206655 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+W/.mci.mygame.p2e(21164): Suspending all threads took: 10.494ms
+I/.mci.mygame.p2e(21164): Background concurrent mark compact GC freed 2190KB AllocSpace bytes, 4(192KB) LOS objects, 49% free, 2324KB/4648KB, paused 17.860ms,2.193ms total 177.852ms
+D/ProfileInstaller(21164): Installing profile for ir.mci.mygame.p2e
+I/flutter (21164): 00:00 +0: Android address Details and Manual use actual keyboard insets and confirmed HTTP Save
+VMServiceFlutterDriver: Connected to Flutter application.
+I/Choreographer(21164): Skipped 334 frames!  The application may be doing too much work on its main thread.
+I/.mci.mygame.p2e(21164): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+I/WindowExtensionsImpl(21164): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+D/FlutterRenderer(21164): Width is zero. 0,0
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+I/Choreographer(21164): Skipped 265 frames!  The application may be doing too much work on its main thread.
+I/HWUI    (21164): Davey! duration=4486ms; Flags=1, FrameTimelineVsyncId=463510, IntendedVsync=87667066539342, Vsync=87671483205832, InputEventId=0, HandleInputStart=87671499071594, AnimationStart=87671499083794, PerformTraversalsStart=87671499101794, DrawStart=87671511268894, FrameDeadline=87667083206008, FrameStartTime=87671487062594, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=87671511994694, SyncStart=87671515482394, IssueDrawCommandsStart=87671515703594, SwapBuffers=87671544915394, FrameCompleted=87671556871394, DequeueBufferDuration=5320500, QueueBufferDuration=215900, GpuCompleted=87671551477294, SwapBuffersCompleted=87671556871394, DisplayPresentTime=929, CommandSubmissionCompleted=87671544915394, 
+D/WindowLayoutComponentImpl(21164): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@1598206, of which baseContext=android.app.ContextImpl@39aabb9
+I/.mci.mygame.p2e(21164): AssetManager2(0x72efe1deccd8) locale list changing from [] to [en-US]
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/InsetsController(21164): hide(ime(), fromIme=false)
+I/ImeTracker(21164): ir.mci.mygame.p2e:3562ebc: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/ImeTracker(21164): ir.mci.mygame.p2e:cfe928e1: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(21164): show(ime(), fromIme=false)
+D/InsetsController(21164): Setting requestedVisibleTypes to -1 (was -9)
+I/Choreographer(21164): Skipped 100 frames!  The application may be doing too much work on its main thread.
+D/InputConnectionAdaptor(21164): The input method toggled cursor monitoring on
+I/HWUI    (21164): Davey! duration=1715ms; Flags=0, FrameTimelineVsyncId=464043, IntendedVsync=87681133205446, Vsync=87682799872046, InputEventId=0, HandleInputStart=87682809991394, AnimationStart=87682810004894, PerformTraversalsStart=87682810024094, DrawStart=87682810853394, FrameDeadline=87681149872112, FrameStartTime=87682809219794, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=87682811270594, SyncStart=87682819644094, IssueDrawCommandsStart=87682821576194, SwapBuffers=87682827175894, FrameCompleted=87682856818394, DequeueBufferDuration=16743900, QueueBufferDuration=8119000, GpuCompleted=87682839970794, SwapBuffersCompleted=87682856818394, DisplayPresentTime=1071, CommandSubmissionCompleted=87682827175894, 
+I/AssistStructure(21164): Flattened final assist data: 472 bytes, containing 1 windows, 3 views
+W/InteractionJankMonitor(21164): Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=ir.mci.mygame.p2e
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+I/Choreographer(21164): Skipped 47 frames!  The application may be doing too much work on its main thread.
+I/ImeTracker(21164): ir.mci.mygame.p2e:cfe928e1: onShown
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+I/HWUI    (21164): Davey! duration=876ms; Flags=0, FrameTimelineVsyncId=464447, IntendedVsync=87685699871930, Vsync=87686483205232, InputEventId=0, HandleInputStart=87686511764194, AnimationStart=87686511803294, PerformTraversalsStart=87686568161194, DrawStart=87686570560294, FrameDeadline=87685799871926, FrameStartTime=87686494307194, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=87686570999994, SyncStart=87686571050194, IssueDrawCommandsStart=87686571761594, SwapBuffers=87686572942794, FrameCompleted=87686576403494, DequeueBufferDuration=21400, QueueBufferDuration=1483000, GpuCompleted=87686576299094, SwapBuffersCompleted=87686576403494, DisplayPresentTime=1635, CommandSubmissionCompleted=87686572942794, 
+W/FrameTracker(21164): Missed App frame:JANK_APPLICATION, 464387, 319188550, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:JANK_COMPOSER, 464447, 876494764, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+I/ImeTracker(21164): ir.mci.mygame.p2e:9ad64f16: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(21164): show(ime(), fromIme=false)
+I/ImeTracker(21164): ir.mci.mygame.p2e:9ad64f16: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InputConnectionAdaptor(21164): The input method toggled cursor monitoring on
+I/AssistStructure(21164): Flattened final assist data: 424 bytes, containing 1 windows, 3 views
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+I/ImeTracker(21164): ir.mci.mygame.p2e:fa8d6890: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController(21164): hide(ime(), fromIme=false)
+W/WindowOnBackDispatcher(21164): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@d6199c9
+D/InsetsController(21164): Setting requestedVisibleTypes to -9 (was -1)
+D/CompatChangeReporter(21164): Compat change id reported: 395521150; UID 10302; state: ENABLED
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+I/.mci.mygame.p2e(21164): Background concurrent mark compact GC freed 1405KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 3161KB/6322KB, paused 1.082ms,15.499ms total 276.478ms
+W/WindowOnBackDispatcher(21164): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@a5e619d
+I/Choreographer(21164): Skipped 41 frames!  The application may be doing too much work on its main thread.
+I/ImeTracker(21164): system_server:10538593: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+W/FrameTracker(21164): Missed App frame:JANK_APPLICATION, 464973, 65764414, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed App frame:UNKNOWN: 3, 464981, 151227916, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:UNKNOWN: 3, 464981, 151227916, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:JANK_COMPOSER, 465004, 386568888, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+V/PerfettoTrigger(21164): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-81
+I/flutter (21164): ADDRESS_KEYBOARD_NATIVE_DETAILS_POSTAL_REACHABLE_SAVE_ABOVE_REAL_IME_HTTP_CONFIRMED
+I/.mci.mygame.p2e(21164): AssetManager2(0x72efe1dfa158) locale list changing from [] to [en-US]
+I/ImeTracker(21164): ir.mci.mygame.p2e:12139ca2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(21164): show(ime(), fromIme=false)
+D/InsetsController(21164): Setting requestedVisibleTypes to -1 (was -9)
+D/InputConnectionAdaptor(21164): The input method toggled cursor monitoring on
+I/AssistStructure(21164): Flattened final assist data: 416 bytes, containing 1 windows, 3 views
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+I/ImeTracker(21164): ir.mci.mygame.p2e:12139ca2: onShown
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+W/FrameTracker(21164): Missed SF frame:JANK_COMPOSER, 465690, 72859684, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed App frame:UNKNOWN: 3, 465713, 83441352, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:UNKNOWN: 3, 465713, 83441352, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:JANK_COMPOSER, 465750, 71462454, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:JANK_COMPOSER, 465778, 81767822, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:JANK_COMPOSER, 465823, 302647924, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@ir.mci.mygame.p2e>
+V/PerfettoTrigger(21164): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-80
+I/ImeTracker(21164): ir.mci.mygame.p2e:78f56f26: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(21164): show(ime(), fromIme=false)
+I/ImeTracker(21164): ir.mci.mygame.p2e:78f56f26: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker(21164): ir.mci.mygame.p2e:d5cb3e93: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(21164): show(ime(), fromIme=false)
+I/ImeTracker(21164): ir.mci.mygame.p2e:d5cb3e93: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker(21164): ir.mci.mygame.p2e:d1840b94: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(21164): show(ime(), fromIme=false)
+I/ImeTracker(21164): ir.mci.mygame.p2e:d1840b94: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InputConnectionAdaptor(21164): The input method toggled cursor monitoring on
+I/AssistStructure(21164): Flattened final assist data: 416 bytes, containing 1 windows, 3 views
+I/ImeTracker(21164): ir.mci.mygame.p2e:9bf14d12: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(21164): show(ime(), fromIme=false)
+I/ImeTracker(21164): ir.mci.mygame.p2e:9bf14d12: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker(21164): ir.mci.mygame.p2e:9e1b3dee: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(21164): show(ime(), fromIme=false)
+I/ImeTracker(21164): ir.mci.mygame.p2e:9e1b3dee: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/AssistStructure(21164): Flattened final assist data: 416 bytes, containing 1 windows, 3 views
+D/InputConnectionAdaptor(21164): The input method toggled cursor monitoring on
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+I/ImeTracker(21164): ir.mci.mygame.p2e:5c11a530: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(21164): show(ime(), fromIme=false)
+I/ImeTracker(21164): ir.mci.mygame.p2e:5c11a530: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker(21164): ir.mci.mygame.p2e:7c830404: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController(21164): show(ime(), fromIme=false)
+I/ImeTracker(21164): ir.mci.mygame.p2e:7c830404: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/AssistStructure(21164): Flattened final assist data: 416 bytes, containing 1 windows, 3 views
+D/InputConnectionAdaptor(21164): The input method toggled cursor monitoring on
+I/ImeTracker(21164): ir.mci.mygame.p2e:9ac73efa: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+D/InsetsController(21164): hide(ime(), fromIme=false)
+W/WindowOnBackDispatcher(21164): sendCancelIfRunning: isInProgress=false callback=android.view.ImeBackAnimationController@d6199c9
+D/InsetsController(21164): Setting requestedVisibleTypes to -9 (was -1)
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+W/WindowOnBackDispatcher(21164): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@a5e619d
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+D/FlutterJNI(21164): Sending viewport metrics to the engine.
+I/ImeTracker(21164): system_server:863f1188: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+W/FrameTracker(21164): Missed App frame:UNKNOWN: 3, 466545, 217554354, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:UNKNOWN: 3, 466545, 217554354, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:JANK_COMPOSER, 466569, 38895128, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:JANK_COMPOSER, 466576, 57352262, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed App frame:UNKNOWN: 3, 466592, 177248964, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:UNKNOWN: 3, 466592, 177248964, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed App frame:UNKNOWN: 3, 466615, 490569270, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+W/FrameTracker(21164): Missed SF frame:UNKNOWN: 3, 466615, 490569270, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@ir.mci.mygame.p2e>
+V/PerfettoTrigger(21164): Not triggering com.android.telemetry.interaction-jank-monitor-81 - not enough time since last trigger
+I/flutter (21164): ADDRESS_KEYBOARD_NATIVE_MANUAL_ALL_FIELDS_SAVE_ABOVE_REAL_IME_HTTP_CALLER_SESSION_CONFIRMED
+I/flutter (21164): 00:41 +1: (tearDownAll)
+All tests passed.
+I/flutter (21164): 00:41 +2: All tests passed!
+Leaving the application running.

@@ -1,0 +1,44 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart
+00:00 +0: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: old Profile read cannot overwrite next-account response
+00:00 +1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: profile requires an authenticated account and reviews are isolated
+00:00 +2: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: account switch clears already displayed identity before replacement loads
+00:00 +3: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:00 +4: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: logout discards an in-flight Profile read without fetching another account
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+pumpAndSettle timed out
+
+When the exception was thrown, this was the stack:
+#0      WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:717:11)
+<asynchronous suspension>
+#1      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#2      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart:122:7)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  logout discards an in-flight Profile read without fetching another account
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +4 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=2.0
+00:02 +4 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: logout discards an in-flight Profile read without fetching another account [E]
+  Test failed. See exception logs above.
+  The test description was: logout discards an in-flight Profile read without fetching another account
+  
+00:02 +5 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=true scale=1.0
+00:03 +6 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=true scale=2.0
+00:03 +7 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=false scale=1.0
+00:03 +8 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=false scale=2.0
+00:03 +9 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=true scale=1.0
+00:03 +10 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=true scale=2.0
+00:03 +11 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: Profile Playtime opens and closes at 320px and 2x, RTL=false
+00:03 +12 -1: /D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: Profile Playtime opens and closes at 320px and 2x, RTL=true
+00:03 +13 -1: Some tests failed.
+
+Failing tests:
+  /D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: logout discards an in-flight Profile read without fetching another account
