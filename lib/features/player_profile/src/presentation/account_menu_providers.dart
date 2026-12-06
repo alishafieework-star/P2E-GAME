@@ -7,7 +7,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../../shared/session/session.dart';
 import '../../../../shared/platform/invite_gallery.dart';
 import '../../../../shared/platform/profile_photo.dart';
+import '../../../../shared/platform/profile_media_cache.dart';
 import '../../../../shared/backend/profile_avatar_media.dart';
+import '../../../../shared/backend/invite_media.dart';
+import '../../../../core/errors/app_failure.dart';
 import '../../../../core/errors/retry_policy.dart';
 import '../data/account_menu_content_provider.dart';
 import '../domain/account_menu_content.dart';
@@ -21,6 +24,7 @@ final accountPasswordGatewayProvider = Provider<AccountPasswordGateway?>(
   (_) => null,
 );
 final accountAvatarMediaProvider = Provider<ProfilePhotoPort?>((_) => null);
+final profileMediaCacheProvider = Provider<ProfileMediaCache?>((_) => null);
 
 final accountOperationsProvider = Provider<AccountOperations?>((_) => null);
 final addAccountSessionProvider = Provider.autoDispose<AddAccountSession?>(
@@ -65,17 +69,55 @@ final accountLogoutPendingProvider = FutureProvider.autoDispose<bool>(
 
 final accountMenuDataProvider = FutureProvider.autoDispose<AccountMenuData?>(
   retry: retryTransient,
-  (ref) {
-    ref.watch(sessionScopeProvider);
+  (ref) async {
+    final scope = ref.watch(sessionScopeProvider);
     if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
       return null;
     }
-    return ref.watch(accountMenuGatewayProvider)?.load();
+    final gateway = ref.watch(accountMenuGatewayProvider);
+    final cache = ref.watch(profileMediaCacheProvider);
+    final revision = cache?.revision;
+    final data = await gateway?.load();
+    bool current() =>
+        ref.mounted &&
+        ref.read(sessionScopeProvider) == scope &&
+        ref.read(sessionControllerProvider) == SessionStatus.signedIn;
+    if (data != null && cache != null && revision != null && current()) {
+      unawaited(
+        cache.recordAvatar(
+          data['avatarPhoto'],
+          revision: revision,
+          stillCurrent: current,
+        ),
+      );
+      unawaited(
+        cache.recordInvite(data, revision: revision, stillCurrent: current),
+      );
+    }
+    return data;
   },
 );
 
+final accountCachedProfileAvatarProvider =
+    FutureProvider.autoDispose<ProfileAvatarMedia?>((ref) async {
+      ref.watch(sessionScopeProvider);
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return null;
+      }
+      return ref.watch(profileMediaCacheProvider)?.readAvatar();
+    });
+
+final accountCachedInviteMediaProvider =
+    FutureProvider.autoDispose<InviteMedia?>((ref) async {
+      ref.watch(sessionScopeProvider);
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return null;
+      }
+      return ref.watch(profileMediaCacheProvider)?.readInvite();
+    });
+
 /// Share the confirmed media between Profile and Edit for the current session.
-/// A failed/refreshing response cannot publish a previously retained photo.
+/// A transient connection failure may use the verified account's disk cache.
 final accountProfileAvatarImageProvider =
     Provider.autoDispose<ImageProvider<Object>?>((ref) {
       ref.watch(sessionScopeProvider);
@@ -83,11 +125,17 @@ final accountProfileAvatarImageProvider =
         return null;
       }
       final state = ref.watch(accountMenuDataProvider);
-      if (state.isLoading || state.hasError) return null;
-      final raw = state.value?['avatarPhoto'];
-      if (raw == null) return null;
+      if (state.isLoading) return null;
       try {
-        final image = MemoryImage(ProfileAvatarMedia.fromJson(raw).bytes);
+        final raw = state.value?['avatarPhoto'];
+        final photo = switch (state.error) {
+          OfflineFailure() || NetworkFailure() || TimeoutFailure() =>
+            ref.watch(accountCachedProfileAvatarProvider).asData?.value,
+          null when raw != null => ProfileAvatarMedia.fromJson(raw),
+          _ => null,
+        };
+        if (photo == null) return null;
+        final image = MemoryImage(photo.bytes);
         ref.onDispose(() => unawaited(image.evict()));
         return image;
       } on FormatException {
@@ -100,9 +148,34 @@ final accountProfileAvatarImageProvider =
 final accountInviteDataProvider =
     Provider.autoDispose<AsyncValue<AccountInviteData?>>((ref) {
       ref.watch(sessionScopeProvider);
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return const AsyncData(null);
+      }
       final data = ref.watch(accountMenuDataProvider);
       if (data.isLoading) return const AsyncLoading();
-      if (data.hasError) return AsyncError(data.error!, data.stackTrace!);
+      if (data.error case final error?) {
+        if (error is OfflineFailure ||
+            error is NetworkFailure ||
+            error is TimeoutFailure) {
+          final saved = ref.watch(accountCachedInviteMediaProvider);
+          if (saved.isLoading) return const AsyncLoading();
+          if (saved.asData?.value case final media?) {
+            ref.onDispose(() => unawaited(MemoryImage(media.png).evict()));
+            return AsyncData(
+              AccountInviteData.from(
+                {
+                  'inviteSections': const ['invite'],
+                  'inviteLink': media.link.toString(),
+                  'inviteCode': media.code,
+                },
+                qrPng: media.png,
+                isCached: true,
+              ),
+            );
+          }
+        }
+        return AsyncError(error, data.stackTrace!);
+      }
       final decode = ref.watch(accountInviteDecoderProvider);
       return data.whenData((value) {
         if (value == null) return null;

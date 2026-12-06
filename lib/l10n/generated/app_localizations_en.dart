@@ -838,6 +838,24 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeReelsTitle => 'Event reels';
 
   @override
+  String get homeViewerClose => 'Close';
+
+  @override
+  String get homeViewerShare => 'Share';
+
+  @override
+  String get homeViewerLike => 'Like';
+
+  @override
+  String get homeViewerComment => 'Comment';
+
+  @override
+  String get homeViewerSave => 'Save';
+
+  @override
+  String get homeViewerMore => 'More';
+
+  @override
   String get homeViewAll => 'View All';
 
   @override
@@ -1680,6 +1698,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get gameInstallOpen => 'Open';
 
   @override
+  String get gameUninstall => 'Uninstall';
+
+  @override
+  String get gameDiscoverSimilar => 'Discover similar games';
+
+  @override
+  String get gameAdBadge => 'Ad';
+
+  @override
   String get gameInstallUpdate => 'Update';
 
   @override
@@ -2506,6 +2533,35 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get shopVerifyFirstTitle => 'Verify first';
+
+  @override
+  String get shopVerifyFirstSubtitle =>
+      'Physical prizes go only to verified players. Verify once in your profile, about 3 minutes.';
+
+  @override
+  String get shopVerifyFirstUnverified => 'Not verified';
+
+  @override
+  String get shopVerifyFirstDocument => 'Choose a document';
+
+  @override
+  String get shopVerifyFirstDocumentDetail =>
+      'National card, birth certificate or driving licence';
+
+  @override
+  String get shopVerifyFirstPhoto => 'Photograph it';
+
+  @override
+  String get shopVerifyFirstPhotoDetail => 'Front and back, in good light';
+
+  @override
+  String get shopVerifyFirstFace => 'Face check';
+
+  @override
+  String get shopVerifyFirstFaceDetail => 'A short selfie video';
+
+  @override
   String get shopPhysicalTitleIdentity => 'Verify your identity';
 
   @override
@@ -2984,6 +3040,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get missionAllGames => 'All games';
 
   @override
+  String get missionGamesFilter => 'Game Missions Filter';
+
+  @override
   String get missionOpenApp => 'Open app';
 
   @override
@@ -3296,6 +3355,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountEditSavingPhoto => 'Saving profile photo';
+
+  @override
+  String get accountEditPhotoTitle => 'Profile photo';
 
   @override
   String get accountEditChoosePhoto => 'Choose photo';
@@ -4880,6 +4942,20 @@ class AppLocalizationsEn extends AppLocalizations {
   String get accountStorageDataUsage => 'Data usage';
 
   @override
+  String get accountRequestFailedRetry =>
+      'The operation could not be completed. Please try again.';
+
+  @override
+  String get accountStorageDataScope =>
+      'MyGame network traffic since this device last restarted, across all networks and accounts. This is separate from cached storage.';
+
+  @override
+  String get accountStorageDataReceived => 'Received';
+
+  @override
+  String get accountStorageDataSent => 'Sent';
+
+  @override
   String get accountStorageAutomatic => 'Automatic downloads';
 
   @override
@@ -4915,6 +4991,17 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountStorageKeep => 'Keep media cache for';
+
+  @override
+  String get accountStorageMediaRetentionHint =>
+      'Apply the same retention to cached images and reels. Expired copies are removed from this device.';
+
+  @override
+  String get accountStorageMediaRetentionError =>
+      'Could not apply retention to all media. Try again to finish updating images and reels.';
+
+  @override
+  String get accountStorageSavingRetention => 'Saving cache retention';
 
   @override
   String get accountStorageMaximum => 'Maximum cache size';
@@ -4958,8 +5045,66 @@ class AppLocalizationsEn extends AppLocalizations {
       'Phone storage information is unavailable.';
 
   @override
+  String get accountStorageKeepNever => 'Never';
+
+  @override
+  String get accountStorageRetentionError =>
+      'Could not save image retention. Try again.';
+
+  @override
+  String get accountStorageKeepWeek => '1 week';
+
+  @override
+  String get accountStorageKeepMonth => '1 month';
+
+  @override
+  String get accountStorageImageRetentionHint =>
+      'Remove saved image cache after this time. Images download again when needed.';
+
+  @override
+  String get accountStorageDownloadRetentionHint =>
+      'Remove leftover game download files after this time. Installed games and progress are kept.';
+
+  @override
+  String get accountStorageDownloadRetentionError =>
+      'Could not save game download retention. Try again.';
+
+  @override
+  String get accountStorageReelRetentionHint =>
+      'Remove cached reels and videos after this time. Saved reels stay in your account.';
+
+  @override
+  String get accountStorageReelRetentionError =>
+      'Could not save video retention. Try again.';
+
+  @override
+  String get accountStorageCacheSizeHint =>
+      'Remove older cached images and game details to stay within this limit. Your games and progress are kept.';
+
+  @override
+  String get accountStorageCacheSizeError =>
+      'Could not apply the cache limit. Try again.';
+
+  @override
+  String accountStoragePhoneUsage(String percent) {
+    return 'My Game uses $percent of your phone storage.';
+  }
+
+  @override
+  String accountStoragePhoneBelow(String percent) {
+    return 'My Game uses less than $percent of your phone storage.';
+  }
+
+  @override
   String get accountStorageIncomplete =>
       'Some storage categories are unavailable. Measured categories can still be cleared.';
+
+  @override
+  String get accountInviteSavedOffline =>
+      'Showing your saved invitation. Reconnect to refresh it.';
+
+  @override
+  String get accountStorageMeasuredSubtotal => 'Measured storage';
 
   @override
   String get accountStorageMeasureError =>
@@ -5139,7 +5284,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get accountIdentityGallery => 'Upload from gallery';
 
   @override
-  String get accountIdentityReviewTitle => 'Is everything readable?';
+  String get accountIdentityReviewTitle => 'Reviewing your documents';
 
   @override
   String get accountIdentityReviewNote => 'Check the photo before we send it.';
@@ -5207,5 +5352,497 @@ class AppLocalizationsEn extends AppLocalizations {
       'Keep the barcode sharp and the whole card in the frame';
 
   @override
+  String get accountIdentityCameraAccessTitle => 'Camera access';
+
+  @override
+  String get accountIdentityCameraAccessNote =>
+      'Allow camera access to photograph your document and complete the face check.';
+
+  @override
+  String get accountIdentityCameraAccessDenied =>
+      'Camera access is off. Allow access to continue.';
+
+  @override
+  String get accountIdentityCameraSettings => 'Open device settings';
+
+  @override
   String get accountIdentityCameraFlash => 'Toggle camera light';
+
+  @override
+  String get accountIdentityFrontNationalCameraTitle =>
+      'Front of national card';
+
+  @override
+  String get accountIdentityBackNationalCameraTitle => 'Back of national card';
+
+  @override
+  String get accountIdentityNameTitle => 'What\'s your name?';
+
+  @override
+  String get accountIdentityNameNote =>
+      'We filled this in from your card scan. Fix anything that looks wrong.';
+
+  @override
+  String get accountIdentityManualNameNote =>
+      'Enter your name exactly as it appears on your document.';
+
+  @override
+  String get accountIdentityFirstName => 'First name';
+
+  @override
+  String get accountIdentityLastName => 'Last name';
+
+  @override
+  String get accountIdentityRequired => '(Required)';
+
+  @override
+  String get accountIdentityNameHelp =>
+      'Exactly as printed on your national card';
+
+  @override
+  String get accountIdentityDetailsTitle => 'Check your ID details';
+
+  @override
+  String get accountIdentityDetailsNote =>
+      'Your national ID and birth date must match your card.';
+
+  @override
+  String get accountIdentityNationalId => 'National ID';
+
+  @override
+  String accountIdentityIdHelp(int length) {
+    return '$length digits, no dashes';
+  }
+
+  @override
+  String get accountIdentityBirthDate => 'Date of birth';
+
+  @override
+  String get accountIdentityBirthNote =>
+      'Solar Hijri calendar, as on your card';
+
+  @override
+  String get accountIdentitySubmit => 'Submit';
+
+  @override
+  String get accountIdentityBirthDay => 'Day';
+
+  @override
+  String get accountIdentityBirthMonth => 'Month';
+
+  @override
+  String get accountIdentityBirthYear => 'Year';
+
+  @override
+  String get accountIdentityFormNameError =>
+      'Enter your first and last name as printed on your document.';
+
+  @override
+  String get accountIdentityFormDetailsError =>
+      'Check your document number and date of birth.';
+
+  @override
+  String get accountIdentitySolarMonth1 => 'Farvardin';
+
+  @override
+  String get accountIdentitySolarMonth2 => 'Ordibehesht';
+
+  @override
+  String get accountIdentitySolarMonth3 => 'Khordad';
+
+  @override
+  String get accountIdentitySolarMonth4 => 'Tir';
+
+  @override
+  String get accountIdentitySolarMonth5 => 'Mordad';
+
+  @override
+  String get accountIdentitySolarMonth6 => 'Shahrivar';
+
+  @override
+  String get accountIdentitySolarMonth7 => 'Mehr';
+
+  @override
+  String get accountIdentitySolarMonth8 => 'Aban';
+
+  @override
+  String get accountIdentitySolarMonth9 => 'Azar';
+
+  @override
+  String get accountIdentitySolarMonth10 => 'Dey';
+
+  @override
+  String get accountIdentitySolarMonth11 => 'Bahman';
+
+  @override
+  String get accountIdentitySolarMonth12 => 'Esfand';
+
+  @override
+  String get accountIdentityBirthDone => 'Done';
+
+  @override
+  String get accountIdentityBirthCancel => 'Cancel';
+
+  @override
+  String get accountIdentityCheckingTitle => 'Checking your details';
+
+  @override
+  String get accountIdentityVerifiedTitle => 'You\'re verified';
+
+  @override
+  String get accountIdentityRejectedTitle => 'We could not verify you';
+
+  @override
+  String get accountIdentityNowUnlocked => 'Now unlocked';
+
+  @override
+  String get accountIdentityFaceTitle => 'Face check';
+
+  @override
+  String get accountIdentityFaceSubtitle => 'Turn slowly';
+
+  @override
+  String get accountIdentityFaceCentre => 'Look straight at the camera';
+
+  @override
+  String get accountIdentityFaceLeft => 'Slowly turn your head to the left';
+
+  @override
+  String get accountIdentityFaceRight => 'Slowly turn your head to the right';
+
+  @override
+  String get accountIdentityFaceNote => 'Keep your face inside the oval';
+
+  @override
+  String get accountIdentityFaceOutside => 'Move your face inside the oval';
+
+  @override
+  String get accountIdentityFaceDistance =>
+      'Adjust your distance from the camera';
+
+  @override
+  String get accountIdentityFacePoseCentre => 'Centre';
+
+  @override
+  String get accountIdentityFacePoseLeft => 'Left';
+
+  @override
+  String get accountIdentityFacePoseRight => 'Right';
+
+  @override
+  String get accountIdentityFaceFinishing => 'Finishing capture';
+
+  @override
+  String get accountIdentityFaceSwitch => 'Switch camera';
+
+  @override
+  String accountIdentityFaceAuto(String progress) {
+    return 'Capturing automatically · $progress';
+  }
+
+  @override
+  String get accountIdentityFaceAdjustment =>
+      'Follow the guide and adjust your position';
+
+  @override
+  String get accountResponsibleSubtitle =>
+      'See how long you play and set limits that suit you.';
+
+  @override
+  String get accountResponsibleAverage => 'Daily average';
+
+  @override
+  String get accountResponsibleAverageLine => 'Avg';
+
+  @override
+  String get accountResponsibleWeek => 'This week';
+
+  @override
+  String get accountResponsibleToday => 'Today';
+
+  @override
+  String get accountResponsibleLimit => 'Daily play limit';
+
+  @override
+  String get accountResponsibleLimitOff => 'Off';
+
+  @override
+  String get accountResponsibleLimitExplanation =>
+      'We remind you when today’s play time reaches it.';
+
+  @override
+  String get accountResponsibleLimitDecrease => 'Decrease daily limit';
+
+  @override
+  String get accountResponsibleLimitIncrease => 'Increase daily limit';
+
+  @override
+  String get accountResponsibleLimitMinus => '−';
+
+  @override
+  String get accountResponsibleLimitPlus => '+';
+
+  @override
+  String get accountResponsibleLimitRemind => 'Remind me';
+
+  @override
+  String get accountResponsibleLimitRemindHint => 'Keep playing if you want';
+
+  @override
+  String get accountResponsibleLimitLock => 'Lock games until tomorrow';
+
+  @override
+  String get accountResponsibleLimitLockHint => 'Wallet and shop stay open';
+
+  @override
+  String get accountResponsibleWhenReached => 'When I reach it';
+
+  @override
+  String get accountResponsibleLimitsGroup => 'Limits';
+
+  @override
+  String get accountResponsibleBreakReminders => 'Break reminders';
+
+  @override
+  String accountResponsibleReminderInterval(String minutes) {
+    return 'Every $minutes min';
+  }
+
+  @override
+  String get accountResponsibleNightReminder => 'Late-night reminder';
+
+  @override
+  String get accountResponsibleNightReminderHint =>
+      'A nudge if you\'re still playing after 23:00';
+
+  @override
+  String get accountResponsibleBreakNudge => 'Time for a short break?';
+
+  @override
+  String get accountResponsibleNightNudge =>
+      'It’s after 23:00. Consider taking a break for the night.';
+
+  @override
+  String get accountResponsibleReportsWarnings => 'Reports & warnings';
+
+  @override
+  String get accountResponsibleWeeklyReport => 'Weekly report';
+
+  @override
+  String get accountResponsibleWeeklyReportHint =>
+      'Every Saturday in your notifications';
+
+  @override
+  String get accountResponsibleLongSession => 'Long session warning';
+
+  @override
+  String accountResponsibleLongHint(String duration) {
+    return 'When you play $duration without a break';
+  }
+
+  @override
+  String accountResponsibleWarningHours(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count hours',
+      one: '1 hour',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String accountResponsibleWarningMinutes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count minutes',
+      one: '1 minute',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get accountResponsibleUnusualPlay => 'Unusual play alert';
+
+  @override
+  String accountResponsibleUnusualHint(String percent) {
+    return 'When you play $percent% more than your average';
+  }
+
+  @override
+  String get accountResponsibleLongNudge =>
+      'You’ve been playing for a while without a break.';
+
+  @override
+  String get accountResponsibleUnusualNudge =>
+      'You’ve played more than usual today.';
+
+  @override
+  String get accountResponsibleLimitReachedTitle => 'Time for a break?';
+
+  @override
+  String accountResponsibleLimitReachedReminder(String minutes) {
+    return 'You’ve reached your daily limit of $minutes minutes.';
+  }
+
+  @override
+  String accountResponsibleLimitReachedLocked(String minutes) {
+    return 'You’ve reached your daily limit of $minutes minutes. Games open again tomorrow.';
+  }
+
+  @override
+  String get accountResponsibleLimitContinue => 'Play 15 more minutes';
+
+  @override
+  String get accountResponsibleDailyLockTomorrow =>
+      'Games open again tomorrow.';
+
+  @override
+  String get accountResponsibleSaveLimit => 'Save';
+
+  @override
+  String accountResponsibleLimitGuide(String limit) {
+    return 'Limit $limit';
+  }
+
+  @override
+  String accountResponsibleTodayOf(String time, String limit) {
+    return '$time of $limit';
+  }
+
+  @override
+  String get accountResponsibleUsageAccess => 'Open usage settings';
+
+  @override
+  String get accountResponsibleRequiresAccess =>
+      'Allow usage access in Android settings to see your MyGame activity.';
+
+  @override
+  String get accountResponsibleUsageUnavailable =>
+      'MyGame activity is unavailable right now.';
+
+  @override
+  String get accountResponsibleUsageUnsupported =>
+      'MyGame activity history is unavailable on this device.';
+
+  @override
+  String get accountResponsibleUsageEmpty =>
+      'No completed MyGame activity is available yet.';
+
+  @override
+  String get accountResponsibleMeasuredActivity =>
+      'Measured MyGame activity may be incomplete.';
+
+  @override
+  String get accountResponsibleMeasuredGameplay =>
+      'Recorded HTML5 play on this device.';
+
+  @override
+  String accountResponsibleTrendLess(String percent) {
+    return '$percent% less than last week';
+  }
+
+  @override
+  String accountResponsibleTrendMore(String percent) {
+    return '$percent% more than last week';
+  }
+
+  @override
+  String get accountResponsibleTrendSteady => 'About the same as last week';
+
+  @override
+  String get accountResponsibleMostPlayed => 'Most played this week';
+
+  @override
+  String get accountResponsibleBreakUnavailable =>
+      'Break status is unavailable. Try again.';
+
+  @override
+  String get accountResponsibleBreakBody =>
+      'Pause every game for a while. Your wallet, support and messages still work.';
+
+  @override
+  String get accountResponsibleBreakEntryHint =>
+      'Pause all games for 1 hour up to 7 days';
+
+  @override
+  String get accountResponsibleBreakCannotCancel =>
+      'You can\'t cancel a break once it starts.';
+
+  @override
+  String get accountResponsibleBreakCancel => 'Not now';
+
+  @override
+  String get accountResponsibleBreakHour => '1 hour';
+
+  @override
+  String get accountResponsibleBreakDay => '1 day';
+
+  @override
+  String accountResponsibleBreakHours(String count) {
+    return '$count hours';
+  }
+
+  @override
+  String get accountResponsibleBreakStartHour => 'Start a 1-hour break';
+
+  @override
+  String accountResponsibleBreakStartHours(String count) {
+    return 'Start a $count-hour break';
+  }
+
+  @override
+  String accountResponsibleBreakStartDays(String count) {
+    return 'Start a $count-day break';
+  }
+
+  @override
+  String accountResponsibleBreakUntil(String date) {
+    return 'Games are paused until $date.';
+  }
+
+  @override
+  String get accountResponsibleBreakActive => 'Your break is active';
+
+  @override
+  String get accountResponsibleNoGameplay => 'No game time recorded this week.';
+
+  @override
+  String get accountResponsibleGameplayUnavailable =>
+      'Recorded game time is unavailable right now.';
+
+  @override
+  String accountResponsibleDeviceToday(String time) {
+    return 'MyGame foreground activity today · $time';
+  }
+
+  @override
+  String accountResponsibleRemaining(String time) {
+    return 'Up to $time left before your daily limit';
+  }
+
+  @override
+  String get accountResponsibleReached => 'Daily limit reached';
+
+  @override
+  String get accountResponsibleNoLimit => 'No daily limit set';
+
+  @override
+  String accountResponsibleMinutes(String count) {
+    return '${count}m';
+  }
+
+  @override
+  String get accountResponsibleUnderMinute => '<1m';
+
+  @override
+  String accountResponsibleHours(String count) {
+    return '${count}h';
+  }
+
+  @override
+  String accountResponsibleHoursMinutes(String hours, String minutes) {
+    return '${hours}h ${minutes}m';
+  }
 }

@@ -5,6 +5,7 @@ import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.EventChannel
 import io.flutter.plugin.common.MethodChannel
+import io.flutter.plugin.common.StandardMethodCodec
 
 class MainActivity : FlutterActivity() {
     private var sms: SmsUserConsentHandler? = null
@@ -14,9 +15,31 @@ class MainActivity : FlutterActivity() {
     private var menuFeedback: MenuFeedbackHandler? = null
     private var gameAudioPolicy: GameAudioPolicyHandler? = null
     private var addressLocation: AddressLocationHandler? = null
+    private var responsibleUsage: MethodChannel? = null
+    private var deviceStorage: MethodChannel? = null
+    private var deviceDataUsage: MethodChannel? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        val messenger = flutterEngine.dartExecutor.binaryMessenger
+        responsibleUsage = MethodChannel(
+            messenger,
+            "ir.mci.mygame.p2e/responsible_usage",
+            StandardMethodCodec.INSTANCE,
+            messenger.makeBackgroundTaskQueue(),
+        ).also { it.setMethodCallHandler(ResponsibleUsageHandler(this)) }
+        deviceStorage = MethodChannel(
+            messenger,
+            "ir.mci.mygame.p2e/device_storage",
+            StandardMethodCodec.INSTANCE,
+            messenger.makeBackgroundTaskQueue(),
+        ).also { it.setMethodCallHandler(DeviceStorageHandler(applicationContext)) }
+        deviceDataUsage = MethodChannel(
+            messenger,
+            "ir.mci.mygame.p2e/device_data_usage",
+            StandardMethodCodec.INSTANCE,
+            messenger.makeBackgroundTaskQueue(),
+        ).also { it.setMethodCallHandler(DeviceDataUsageHandler()) }
         val location = AddressLocationHandler(this)
         addressLocation = location
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/address_location")
@@ -63,6 +86,16 @@ class MainActivity : FlutterActivity() {
                 result.notImplemented()
             }
         }
+    }
+
+    override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+        deviceStorage?.setMethodCallHandler(null)
+        deviceStorage = null
+        deviceDataUsage?.setMethodCallHandler(null)
+        deviceDataUsage = null
+        responsibleUsage?.setMethodCallHandler(null)
+        responsibleUsage = null
+        super.cleanUpFlutterEngine(flutterEngine)
     }
 
     override fun onRequestPermissionsResult(

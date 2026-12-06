@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import '../../../../../shared/widgets/reveal_focused_field.dart';
 import 'account_instance_identity.dart';
 
 /// Single-owner Edit Bio instance; its caller owns the account-scoped draft.
@@ -29,6 +30,7 @@ class ProfileBioField extends StatefulWidget {
 
 class _ProfileBioFieldState extends State<ProfileBioField> {
   final _focus = FocusNode();
+  final _editor = GlobalKey<EditableTextState>();
 
   @override
   void dispose() {
@@ -79,69 +81,77 @@ class _ProfileBioFieldState extends State<ProfileBioField> {
           ),
           ListenableBuilder(
             listenable: Listenable.merge([_focus, widget.controller]),
-            builder: (context, _) => DecoratedBox(
-              decoration: BoxDecoration(
-                color: roles.surfaceContainerBase,
-                borderRadius: BorderRadiusDirectional.circular(
-                  SettingsProfileInstanceMetrics.bioInputRadius,
-                ),
-                border: Border.all(
-                  width: SettingsProfileInstanceMetrics.bioInputBorder,
-                  color: _focus.hasFocus
-                      ? SettingsAccountInstanceColors.primary
-                      : roles.color('Outline/Variant'),
-                ),
-              ),
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(
-                  minHeight:
-                      SettingsProfileInstanceMetrics.bioInputMinimumHeight,
-                ),
-                child: Padding(
-                  padding: const EdgeInsetsDirectional.all(
-                    SettingsProfileInstanceMetrics.bioInputPadding,
+            builder: (context, _) => GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              excludeFromSemantics: true,
+              onTap: widget.readOnly
+                  ? null
+                  : () => _editor.currentState?.requestKeyboard(),
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: roles.surfaceContainerBase,
+                  borderRadius: BorderRadiusDirectional.circular(
+                    SettingsProfileInstanceMetrics.bioInputRadius,
                   ),
-                  child: Semantics(
-                    label: widget.label,
-                    child: Stack(
-                      children: [
-                        if (widget.controller.text.isEmpty)
-                          ExcludeSemantics(
-                            child: Text(
-                              widget.hint,
-                              style: inputStyle.copyWith(
-                                color: roles.color('On Surface/Muted'),
+                  border: Border.all(
+                    width: SettingsProfileInstanceMetrics.bioInputBorder,
+                    color: _focus.hasFocus
+                        ? SettingsAccountInstanceColors.primary
+                        : roles.color('Outline/Variant'),
+                  ),
+                ),
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    minHeight:
+                        SettingsProfileInstanceMetrics.bioInputMinimumHeight,
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsetsDirectional.all(
+                      SettingsProfileInstanceMetrics.bioInputPadding,
+                    ),
+                    child: Semantics(
+                      label: widget.label,
+                      child: Stack(
+                        children: [
+                          if (widget.controller.text.isEmpty)
+                            ExcludeSemantics(
+                              child: Text(
+                                widget.hint,
+                                style: inputStyle.copyWith(
+                                  color: roles.color('On Surface/Muted'),
+                                ),
                               ),
                             ),
+                          EditableText(
+                            key: _editor,
+                            controller: widget.controller,
+                            focusNode: _focus,
+                            style: inputStyle,
+                            cursorColor: SettingsAccountInstanceColors.primary,
+                            backgroundCursorColor: roles.onSurfaceVariant,
+                            selectionColor:
+                                SettingsAccountInstanceColors.primaryContainer,
+                            selectionControls:
+                                materialTextSelectionHandleControls,
+                            contextMenuBuilder: (context, state) =>
+                                AdaptiveTextSelectionToolbar.editableText(
+                                  editableTextState: state,
+                                ),
+                            readOnly: widget.readOnly,
+                            maxLines: null,
+                            keyboardType: TextInputType.multiline,
+                            inputFormatters: [
+                              LengthLimitingTextInputFormatter(widget.limit),
+                            ],
                           ),
-                        EditableText(
-                          controller: widget.controller,
-                          focusNode: _focus,
-                          style: inputStyle,
-                          cursorColor: SettingsAccountInstanceColors.primary,
-                          backgroundCursorColor: roles.onSurfaceVariant,
-                          selectionColor:
-                              SettingsAccountInstanceColors.primaryContainer,
-                          selectionControls:
-                              materialTextSelectionHandleControls,
-                          contextMenuBuilder: (context, state) =>
-                              AdaptiveTextSelectionToolbar.editableText(
-                                editableTextState: state,
-                              ),
-                          readOnly: widget.readOnly,
-                          maxLines: null,
-                          keyboardType: TextInputType.multiline,
-                          inputFormatters: [
-                            LengthLimitingTextInputFormatter(widget.limit),
-                          ],
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
                   ),
                 ),
               ),
             ),
-          ),
+          ).keepVisibleAboveKeyboard(),
           Padding(
             padding: const EdgeInsetsDirectional.symmetric(
               horizontal: SettingsProfileInstanceMetrics.bioLabelPadding,

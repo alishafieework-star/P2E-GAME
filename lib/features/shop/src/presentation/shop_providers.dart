@@ -10,6 +10,7 @@ final shopDeliveryAddressPickerProvider =
       (_) => null,
     );
 final shopDeliveryV2AvailableProvider = Provider<bool>((_) => false);
+final shopIdentityVerificationAvailableProvider = Provider<bool>((_) => false);
 final shopDeliveryAddressBookProvider =
     FutureProvider.autoDispose<ShopDeliveryBook?>((_) async => null);
 

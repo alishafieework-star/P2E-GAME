@@ -1,28 +1,32 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-/// Terminal destinations remain deferred; larger copy stacks without clipping.
+/// More Surveys returns to the survey list. Done closes the result (D-370).
+/// Larger copy stacks without clipping.
 class MissionSurveyTerminalActions extends StatelessWidget {
   const MissionSurveyTerminalActions({
     super.key,
     required this.moreLabel,
     required this.doneLabel,
+    required this.onMore,
+    required this.onDone,
   });
   final String moreLabel, doneLabel;
+  final VoidCallback onMore, onDone;
   @override
   Widget build(BuildContext context) {
     final more = AppButton(
       elementId: 'missions.survey.more',
       label: moreLabel,
       type: AppButtonType.tonal,
-      onPressed: null,
+      onPressed: onMore,
     );
     final done = AppButton(
       elementId: 'missions.survey.done',
       label: doneLabel,
       tone: AppButtonTone.accent,
       family: AppButtonFamily.fill,
-      onPressed: null,
+      onPressed: onDone,
     );
     return MediaQuery.textScalerOf(context).scale(1) > 1
         ? Column(

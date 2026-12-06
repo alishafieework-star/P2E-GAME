@@ -23,12 +23,29 @@ import '../shared/balance/balance.dart';
 import '../shared/balance/fake_balance.dart';
 import '../shared/profile/fake_profile.dart';
 import '../shared/profile/profile.dart';
+import '../shared/profile/avatar_image.dart';
+import '../shared/formatting/initials.dart';
 import '../shared/session/session.dart';
 import '../shared/platform/identity_camera.dart';
+import '../shared/platform/game_play_history.dart';
+import '../shared/platform/daily_play_limit.dart';
+import '../shared/platform/play_reminders.dart';
+import '../shared/platform/play_warnings.dart';
+import '../shared/platform/responsible_break.dart';
+import '../shared/platform/reel_media_cache.dart';
 import 'platform/identity_camera_adapter.dart';
 import 'config/app_config.dart';
 import 'platform/game_details_store.dart';
 import 'platform/account_managed_cache.dart';
+import 'platform/device_storage_adapter.dart';
+import 'platform/device_data_usage_adapter.dart';
+import 'platform/account_profile_media_cache.dart';
+import 'platform/account_download_cache.dart';
+import 'platform/account_reel_cache.dart';
+import 'platform/bounded_account_cache.dart';
+import 'platform/account_game_play_history.dart';
+import 'platform/responsible_usage_adapter.dart';
+import 'platform/http_responsible_break_gateway.dart';
 import 'platform/dev_account_deletion_gateway.dart';
 import 'platform/dev_add_account.dart';
 import 'platform/dev_account_sessions.dart';
@@ -70,6 +87,13 @@ final _devRememberedAccountSessionsProvider =
 /// development media origin and is never bundled (D-102).
 List<Override> homeBindings(AppConfig config) {
   return [
+    if (_useFake && config.backendMode == BackendMode.fake)
+      responsibleBreakGatewayProvider.overrideWith(
+        (ref) => HttpResponsibleBreakGateway(
+          ref.watch(jsonHttpTransportProvider),
+          Uri.parse(config.fakeApiBase),
+        ),
+      ),
     identityCameraPortProvider.overrideWith((ref) {
       final port = NativeIdentityCameraPort();
       ref.onDispose(() {
@@ -80,6 +104,91 @@ List<Override> homeBindings(AppConfig config) {
     accountStoragePortProvider.overrideWith(
       (ref) => ref.watch(accountManagedCacheProvider),
     ),
+    deviceStoragePortProvider.overrideWithValue(const SystemDeviceStorage()),
+    deviceDataUsagePortProvider.overrideWithValue(
+      const SystemDeviceDataUsage(),
+    ),
+    profileMediaCacheProvider.overrideWith(
+      (ref) => ref.watch(accountProfileMediaCacheProvider),
+    ),
+    profileAvatarImageProvider.overrideWith(
+      (ref) => ref.watch(accountProfileAvatarImageProvider),
+    ),
+    profileAvatarInitialProvider.overrideWith((ref) {
+      final data = ref.watch(accountMenuDataProvider);
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn ||
+          data.isLoading ||
+          data.hasError) {
+        return '';
+      }
+      final name = data.value?['username'];
+      return name is String ? profileInitial(name) : '';
+    }),
+    imageCacheRetentionPortProvider.overrideWith(
+      (ref) => ref.watch(accountProfileMediaCacheProvider),
+    ),
+    downloadCacheRetentionPortProvider.overrideWith(
+      (ref) => ref.watch(accountDownloadCacheProvider),
+    ),
+    reelCacheRetentionPortProvider.overrideWith(
+      (ref) => ref.watch(accountReelCacheProvider),
+    ),
+    reelMediaCacheProvider.overrideWith(
+      (ref) => ref.watch(accountReelCacheProvider),
+    ),
+    if (config.environment == AppEnvironment.dev)
+      reelDevelopmentOriginsProvider.overrideWithValue({
+        Uri.parse(config.fakeApiBase).origin,
+        Uri.parse(config.fakeMediaBase).origin,
+      }),
+    cacheSizeLimitPortProvider.overrideWith(
+      (ref) => ref.watch(boundedAccountCacheProvider),
+    ),
+    accountResponsibleUsagePortProvider.overrideWithValue(
+      const SystemResponsibleUsage(),
+    ),
+    gamePlayHistoryProvider.overrideWith(
+      (ref) => ref.watch(accountGamePlayHistoryProvider),
+    ),
+    dailyPlayLimitProvider.overrideWith((ref) {
+      final account = ref.watch(accountMenuDataProvider);
+      if (account.hasError) return null;
+      return DailyPlayLimitSettings.parse(account.value?['dailyPlayLimit'])
+          ?.value;
+    }),
+    playRemindersProvider.overrideWith((ref) {
+      final account = ref.watch(accountMenuDataProvider);
+      if (account.hasError) return null;
+      return parsePlayReminderSettings(account.value?['playReminders'])?.value;
+    }),
+    playWarningsProvider.overrideWith((ref) {
+      final account = ref.watch(accountMenuDataProvider);
+      if (account.hasError) return null;
+      return parsePlayWarningSettings(account.value?['playWarnings'])?.value;
+    }),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      readDailyPlayLimitProvider.overrideWith((ref) {
+        final gateway = ref.watch(accountMenuGatewayProvider);
+        if (gateway == null) return null;
+        return () async {
+          final account = await gateway.load();
+          return DailyPlayLimitSettings.parse(account['dailyPlayLimit'])?.value;
+        };
+      }),
+    accountResponsibleGameNamesProvider.overrideWith((ref, language) async {
+      final scope = ref.watch(sessionScopeProvider);
+      final status = ref.watch(sessionControllerProvider);
+      if (scope.userId == null || status != SessionStatus.signedIn) {
+        return const {};
+      }
+      final catalog = await ref.watch(gamesCatalogProvider(language).future);
+      if (!ref.mounted || ref.read(sessionScopeProvider) != scope) {
+        return const {};
+      }
+      return {
+        for (final game in catalog.games.values) game.game.id: game.game.name,
+      };
+    }),
     if (_useFake && config.backendMode == BackendMode.fake)
       startupSessionRecoveryProvider.overrideWith(
         (ref) => ref
@@ -123,6 +232,9 @@ List<Override> _homeBindings(AppConfig config) {
           : const RemoteProfileRepository(),
     ),
     gameDetailsRepositoryProvider.overrideWith((ref) {
+      // Storage usage must fence downloads from the same repository that
+      // started them, even after the details route releases its listeners.
+      ref.keepAlive();
       final store = ref.watch(gameDetailsCacheStoreProvider);
       final scope = ref.watch(sessionScopeProvider);
       return fake
@@ -133,7 +245,8 @@ List<Override> _homeBindings(AppConfig config) {
               ),
               store: scope.userId == null
                   ? MemoryJsonStore()
-                  : AccountJsonStore(store, scope.userId!),
+                  : ref.watch(boundedAccountCacheProvider) ??
+                        AccountJsonStore(store, scope.userId!),
             )
           : const RemoteGameDetailsRepository();
     }),
@@ -189,6 +302,7 @@ List<Override> _sampleHome(AppConfig config) {
       return account.tourAccountId();
     }),
     gameDetailsRepositoryProvider.overrideWith((ref) {
+      ref.keepAlive();
       final store = ref.watch(gameDetailsCacheStoreProvider);
       final scope = ref.watch(sessionScopeProvider);
       return CachedGameDetailsRepository(
@@ -198,7 +312,8 @@ List<Override> _sampleHome(AppConfig config) {
         ),
         store: scope.userId == null
             ? MemoryJsonStore()
-            : AccountJsonStore(store, scope.userId!),
+            : ref.watch(boundedAccountCacheProvider) ??
+                  AccountJsonStore(store, scope.userId!),
       );
     }),
     gamesCatalogRepositoryProvider.overrideWith(
@@ -314,6 +429,9 @@ List<Override> _missions(AppConfig config, {required bool http}) {
           Uri.parse(config.fakeApiBase),
         ),
       ),
+    shopIdentityVerificationAvailableProvider.overrideWith(
+      (ref) => ref.watch(identityVerificationGatewayProvider) != null,
+    ),
     shopDeliveryV2AvailableProvider.overrideWith(
       (ref) =>
           _useFake &&

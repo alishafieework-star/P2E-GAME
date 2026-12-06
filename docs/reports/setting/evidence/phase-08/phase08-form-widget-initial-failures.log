@@ -1,0 +1,392 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart
+00:00 +0: source name/details fields, keyboard and callbacks 1.0x RTL=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with widget matching predicate: []" (used in a call to "getTopLeft()")
+could not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2095:7)
+#1      WidgetController.getTopLeft (package:flutter_test/src/controller.dart:1963:12)
+#2      WidgetController.getRect (package:flutter_test/src/controller.dart:2347:23)
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart:96:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  source name/details fields, keyboard and callbacks 1.0x RTL=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -1: source name/details fields, keyboard and callbacks 1.0x RTL=false [E]
+  Test failed. See exception logs above.
+  The test description was: source name/details fields, keyboard and callbacks 1.0x RTL=false
+  
+00:00 +0 -1: source name/details fields, keyboard and callbacks 1.0x RTL=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart:114:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart line 114
+The test description was:
+  source name/details fields, keyboard and callbacks 1.0x RTL=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -2: source name/details fields, keyboard and callbacks 1.0x RTL=true [E]
+  Test failed. See exception logs above.
+  The test description was: source name/details fields, keyboard and callbacks 1.0x RTL=true
+  
+00:00 +0 -2: source name/details fields, keyboard and callbacks 2.0x RTL=false
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart:114:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart line 114
+The test description was:
+  source name/details fields, keyboard and callbacks 2.0x RTL=false
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -3: source name/details fields, keyboard and callbacks 2.0x RTL=false [E]
+  Test failed. See exception logs above.
+  The test description was: source name/details fields, keyboard and callbacks 2.0x RTL=false
+  
+00:01 +0 -3: source name/details fields, keyboard and callbacks 2.0x RTL=true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart:114:11)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart line 114
+The test description was:
+  source name/details fields, keyboard and callbacks 2.0x RTL=true
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -4: source name/details fields, keyboard and callbacks 2.0x RTL=true [E]
+  Test failed. See exception logs above.
+  The test description was: source name/details fields, keyboard and callbacks 2.0x RTL=true
+  
+00:01 +0 -4: flat Solar Hijri sheet retains local draft and full-sized text 1.0x
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+A SemanticsNode with action "increase" needs to be annotated with either both "value" and
+"increasedValue" or neither
+'package:flutter/src/semantics/semantics.dart':
+Failed assertion: line 3790 pos 7: '!_canPerformAction(SemanticsAction.increase) || (value == '') ==
+(increasedValue == '')'
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      SemanticsNode.updateWith (package:flutter/src/semantics/semantics.dart:3790:7)
+#3      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6302:12)
+#4      _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#5      _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#6      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#7      _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#8      _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#9      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#10     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#11     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#12     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#13     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#14     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#15     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#16     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#17     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#18     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#19     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#20     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#21     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#22     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#23     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#24     _RenderObjectSemantics.ensureSemanticsNode (package:flutter/src/rendering/object.dart:6194:7)
+#25     PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1636:18)
+#26     PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1653:15)
+#27     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2445:35)
+#28     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#29     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#30     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#31     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#34     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#35     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#36     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#39     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#40     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#41     main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart:180:22)
+#42     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#43     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from class _AssertionError, dart:async, and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+A SemanticsNode with action "increase" needs to be annotated with either both "value" and
+"increasedValue" or neither
+'package:flutter/src/semantics/semantics.dart':
+Failed assertion: line 3790 pos 7: '!_canPerformAction(SemanticsAction.increase) || (value == '') ==
+(increasedValue == '')'
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      SemanticsNode.updateWith (package:flutter/src/semantics/semantics.dart:3790:7)
+#3      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6302:12)
+#4      _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#5      _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#6      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#7      _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#8      _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#9      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#10     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#11     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#12     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#13     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#14     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#15     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#16     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#17     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#18     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#19     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#20     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#21     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#22     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#23     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#24     _RenderObjectSemantics.ensureSemanticsNode (package:flutter/src/rendering/object.dart:6194:7)
+#25     PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1636:18)
+#26     PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1653:15)
+#27     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2445:35)
+#28     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#29     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#30     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#31     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#34     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#35     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#36     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+#39     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#40     WidgetTester.pumpAndSettle (package:flutter_test/src/widget_tester.dart:712:27)
+#41     main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart:192:22)
+<asynchronous suspension>
+#42     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#43     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from class _AssertionError, dart:async, and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: 'Multiple exceptions (2) were detected during the running of the current test, and at
+least one was unexpected.'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart:193:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart line 193
+The test description was:
+  flat Solar Hijri sheet retains local draft and full-sized text 1.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -5: flat Solar Hijri sheet retains local draft and full-sized text 1.0x [E]
+  Test failed. See exception logs above.
+  The test description was: flat Solar Hijri sheet retains local draft and full-sized text 1.0x
+  
+00:01 +0 -5: flat Solar Hijri sheet retains local draft and full-sized text 2.0x
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+A SemanticsNode with action "increase" needs to be annotated with either both "value" and
+"increasedValue" or neither
+'package:flutter/src/semantics/semantics.dart':
+Failed assertion: line 3790 pos 7: '!_canPerformAction(SemanticsAction.increase) || (value == '') ==
+(increasedValue == '')'
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      SemanticsNode.updateWith (package:flutter/src/semantics/semantics.dart:3790:7)
+#3      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6302:12)
+#4      _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#5      _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#6      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#7      _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#8      _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#9      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#10     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#11     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#12     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#13     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#14     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#15     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#16     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#17     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#18     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#19     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#20     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#21     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#22     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#23     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#24     _RenderObjectSemantics.ensureSemanticsNode (package:flutter/src/rendering/object.dart:6194:7)
+#25     PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1636:18)
+#26     PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1653:15)
+#27     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2445:35)
+#28     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#29     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#30     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#31     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#34     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#35     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#36     WidgetTester.pumpWidget.<anonymous closure> (package:flutter_test/src/widget_tester.dart:598:22)
+#39     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#40     WidgetTester.pumpWidget (package:flutter_test/src/widget_tester.dart:595:27)
+#41     main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart:180:22)
+#42     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:29)
+<asynchronous suspension>
+#43     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from class _AssertionError, dart:async, and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY SCHEDULER LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during a scheduler callback:
+A SemanticsNode with action "increase" needs to be annotated with either both "value" and
+"increasedValue" or neither
+'package:flutter/src/semantics/semantics.dart':
+Failed assertion: line 3790 pos 7: '!_canPerformAction(SemanticsAction.increase) || (value == '') ==
+(increasedValue == '')'
+
+Either the assertion indicates an error in the framework itself, or we should provide substantially
+more information in this error message to help you determine and fix the underlying cause.
+In either case, please report this assertion by filing a bug on GitHub:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+When the exception was thrown, this was the stack:
+#2      SemanticsNode.updateWith (package:flutter/src/semantics/semantics.dart:3790:7)
+#3      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6302:12)
+#4      _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#5      _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#6      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#7      _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#8      _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#9      _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#10     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#11     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#12     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#13     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#14     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#15     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#16     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#17     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#18     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#19     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#20     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#21     _RenderObjectSemantics._buildSemanticsSubtree (package:flutter/src/rendering/object.dart:6263:13)
+#22     _RenderObjectSemantics._produceSemanticsNode (package:flutter/src/rendering/object.dart:6318:5)
+#23     _RenderObjectSemantics._buildSemantics (package:flutter/src/rendering/object.dart:6227:7)
+#24     _RenderObjectSemantics.ensureSemanticsNode (package:flutter/src/rendering/object.dart:6194:7)
+#25     PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1636:18)
+#26     PipelineOwner.flushSemantics (package:flutter/src/rendering/object.dart:1653:15)
+#27     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2445:35)
+#28     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#29     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#30     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#31     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#34     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#35     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#36     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+#39     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#40     WidgetTester.pumpAndSettle (package:flutter_test/src/widget_tester.dart:712:27)
+#41     main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart:192:22)
+<asynchronous suspension>
+#42     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#43     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 7 frames from class _AssertionError, dart:async, and package:stack_trace)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: 'Multiple exceptions (2) were detected during the running of the current test, and at
+least one was unexpected.'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart:193:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart line 193
+The test description was:
+  flat Solar Hijri sheet retains local draft and full-sized text 2.0x
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -6: flat Solar Hijri sheet retains local draft and full-sized text 2.0x [E]
+  Test failed. See exception logs above.
+  The test description was: flat Solar Hijri sheet retains local draft and full-sized text 2.0x
+  
+00:01 +0 -6: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: flat Solar Hijri sheet retains local draft and full-sized text 1.0x
+  D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: flat Solar Hijri sheet retains local draft and full-sized text 2.0x
+  D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+  D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=true
+  ... and 2 more

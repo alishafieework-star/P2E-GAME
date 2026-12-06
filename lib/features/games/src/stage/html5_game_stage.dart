@@ -13,6 +13,16 @@ import '../../../../shared/preferences/device_audio_processing.dart';
 import '../../../../shared/preferences/device_audio_playback.dart';
 import '../../../../shared/preferences/device_game_audio.dart';
 import '../../../../shared/platform/game_audio_policy.dart';
+import '../../../../shared/platform/game_play_history.dart';
+import '../../../../shared/platform/daily_play_limit.dart';
+import '../../../../shared/platform/play_reminders.dart';
+import '../../../../shared/platform/play_warnings.dart';
+import '../../../../shared/navigation/daily_limit_reached_sheet.dart';
+import '../../../../core/time/clock.dart';
+import '../../../../shared/platform/responsible_break.dart';
+import '../../../../shared/navigation/responsible_game_launch.dart';
+import '../../../../shared/session/session.dart';
+import '../../../../shared/widgets/confirmation_toast.dart';
 import '../../../../shared/platform/app_haptics.dart';
 import '../../../../shared/preferences/device_haptic_preferences.dart';
 import 'game_audio_bridge.dart';
@@ -20,6 +30,8 @@ import 'game_audio_host.dart';
 import 'game_bridge_controller.dart';
 import 'active_game_sessions.dart';
 import 'stage_hud.dart';
+
+enum _PlayNotice { interval, night, longSession, unusual }
 
 /// Fullscreen HTML5 Game Stage.
 ///
@@ -43,9 +55,10 @@ class Html5GameStage extends ConsumerStatefulWidget {
     required String gameId,
     required Uri url,
     required String gameName,
-  }) {
+  }) async {
+    if (!await allowResponsibleGameLaunch(context) || !context.mounted) return;
     final container = ProviderScope.containerOf(context);
-    return _findAppNavigator(context).push(
+    await _findAppNavigator(context).push<void>(
       PageRouteBuilder<void>(
         opaque: true,
         pageBuilder: (routeContext, _, _) => UncontrolledProviderScope(
@@ -103,12 +116,36 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
   bool _audioDocumentReady = false;
   int _audioRevision = 0;
   late final void Function() _unregisterSession;
+  late final GamePlayHistory? _playHistory;
+  late final SessionScope _stageScope;
+  ActiveGamePlay? _playing;
+  Future<void> _playWrites = Future.value();
+  bool _stageCurrent = false;
+  bool _checkingBreak = false;
+  bool _limitSheet = false;
+  bool _limitRetired = false;
+  Duration? _graceUntil;
+  DateTime? _limitDay;
+  Timer? _limitTimer;
+  int _limitGeneration = 0;
+  final _reminderElapsed = Stopwatch();
+  Duration? _reminderInterval;
+  DateTime? _lastLateNightReminder;
+  Timer? _reminderTimer;
+  _PlayNotice? _playNotice;
+  int _reminderSerial = 0;
+  final _continuousPlay = Stopwatch();
+  bool _longWarningShown = false;
+  Timer? _warningTimer;
+  int _warningGeneration = 0;
 
   @override
   void initState() {
     super.initState();
     _policyId = 'stage-${++_nextPolicy}';
     _policyPort = ref.read(gameAudioPolicyPortProvider);
+    _playHistory = ref.read(gamePlayHistoryProvider);
+    _stageScope = ref.read(sessionScopeProvider);
     _lifecycle =
         WidgetsBinding.instance.lifecycleState ?? AppLifecycleState.resumed;
     WidgetsBinding.instance.addObserver(this);
@@ -137,8 +174,294 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
   }
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _stageCurrent = ModalRoute.isCurrentOf(context) ?? true;
+    _syncPlay(ref.read(gameBridgeProvider));
+  }
+
+  void _syncPlay(GameSessionState state) {
+    if (_playHistory == null) return;
+    if (_acceptGameEvents &&
+        !_limitSheet &&
+        !_limitRetired &&
+        _stageCurrent &&
+        _lifecycle == AppLifecycleState.resumed &&
+        _audioDocumentReady &&
+        state.isReady &&
+        !state.isPaused &&
+        !state.isGameOver &&
+        !state.loadFailed) {
+      if (_playing == null) {
+        _playing = _playHistory.begin(widget.gameId);
+        if (_playing != null) _continuousPlay.start();
+        _scheduleLimit();
+        _scheduleReminders();
+        _scheduleWarnings();
+      }
+      return;
+    }
+    unawaited(_finishPlay());
+  }
+
+  Future<void> _finishPlay() {
+    _limitGeneration++;
+    _limitTimer?.cancel();
+    _limitTimer = null;
+    _reminderTimer?.cancel();
+    _reminderElapsed.stop();
+    _warningGeneration++;
+    _warningTimer?.cancel();
+    _continuousPlay
+      ..stop()
+      ..reset();
+    _longWarningShown = false;
+    final play = _playing;
+    _playing = null;
+    if (play != null) {
+      _playWrites = play.finish().catchError((Object _) {});
+    }
+    return _playWrites;
+  }
+
+  void _scheduleLimit() {
+    _limitTimer?.cancel();
+    final generation = ++_limitGeneration;
+    if (_playing == null || _limitSheet || _limitRetired) return;
+    final policy = ref.read(dailyPlayLimitProvider);
+    if (policy == null || policy.duration <= Duration.zero) return;
+    _limitTimer = Timer(
+      Duration.zero,
+      () => unawaited(_checkLimit(policy, generation)),
+    );
+  }
+
+  bool _currentLimit(int generation) =>
+      _acceptGameEvents &&
+      generation == _limitGeneration &&
+      _playing != null &&
+      ref.read(sessionScopeProvider) == _stageScope;
+
+  void _scheduleReminders() {
+    _reminderTimer?.cancel();
+    final settings = ref.read(playRemindersProvider);
+    if (_reminderInterval != settings?.interval) {
+      _reminderInterval = settings?.interval;
+      _reminderElapsed.reset();
+    }
+    _reminderElapsed.stop();
+    if (!_acceptGameEvents ||
+        _playing == null ||
+        settings == null ||
+        ref.read(sessionScopeProvider) != _stageScope) {
+      return;
+    }
+    final periodic = settings.interval > Duration.zero;
+    if (periodic) _reminderElapsed.start();
+    if (_playNotice != null) return;
+    final now = ref.read(clockProvider).now().toLocal();
+    final night = DateTime(now.year, now.month, now.day, 23);
+    final potentiallyLate =
+        settings.lateNight && _lastLateNightReminder != night;
+    final delays = [
+      if (periodic) settings.interval - _reminderElapsed.elapsed,
+      if (potentiallyLate) night.difference(now),
+      if (settings.lateNight) const Duration(minutes: 1),
+    ];
+    if (delays.isEmpty) return;
+    final delay = delays.reduce((a, b) => a < b ? a : b);
+    _reminderTimer = Timer(delay.isNegative ? Duration.zero : delay, () {
+      if (!_acceptGameEvents ||
+          _playNotice != null ||
+          _playing == null ||
+          ref.read(sessionScopeProvider) != _stageScope) {
+        return;
+      }
+      final time = ref.read(clockProvider).now().toLocal();
+      final localNight = DateTime(time.year, time.month, time.day, 23);
+      final late =
+          settings.lateNight &&
+          !time.isBefore(localNight) &&
+          _lastLateNightReminder != localNight;
+      final due = periodic && _reminderElapsed.elapsed >= settings.interval;
+      if (late) _lastLateNightReminder = localNight;
+      if (due) _reminderElapsed.reset();
+      if (late || due) {
+        _revealPlayNotice(late ? _PlayNotice.night : _PlayNotice.interval);
+      }
+      _scheduleReminders();
+    });
+  }
+
+  void _revealPlayNotice(_PlayNotice notice) {
+    setState(() {
+      _playNotice = notice;
+      _reminderSerial++;
+    });
+  }
+
+  void _dismissPlayNotice() {
+    setState(() => _playNotice = null);
+    _scheduleReminders();
+    _scheduleWarnings();
+  }
+
+  void _scheduleWarnings() {
+    _warningTimer?.cancel();
+    final generation = ++_warningGeneration;
+    if (!_acceptGameEvents || _playing == null || _playNotice != null) return;
+    final policy = ref.read(playWarningsProvider);
+    if (policy == null ||
+        (policy.longSession == null && policy.unusualPercent == null)) {
+      return;
+    }
+    _warningTimer = Timer(
+      Duration.zero,
+      () => unawaited(_checkWarnings(generation, policy)),
+    );
+  }
+
+  bool _canCheckWarnings(int generation) =>
+      _acceptGameEvents &&
+      generation == _warningGeneration &&
+      _playing != null &&
+      _playNotice == null &&
+      ref.read(sessionScopeProvider) == _stageScope;
+
+  Future<void> _checkWarnings(int generation, PlayWarnings policy) async {
+    if (!_canCheckWarnings(generation)) return;
+    final threshold = _longWarningShown ? null : policy.longSession;
+    final untilLongSession = threshold == null
+        ? null
+        : threshold - _continuousPlay.elapsed;
+    if (untilLongSession != null && untilLongSession <= Duration.zero) {
+      _longWarningShown = true;
+      _revealPlayNotice(_PlayNotice.longSession);
+      return;
+    }
+    final now = ref.read(clockProvider).now().toLocal();
+    final date = DateTime.utc(now.year, now.month, now.day);
+    final seen = ref.read(unusualPlayNoticeProvider);
+    Duration? unusualCheck;
+    if (policy.unusualPercent case final percent?) {
+      final untilMidnight = DateTime(
+        now.year,
+        now.month,
+        now.day + 1,
+      ).difference(now);
+      unusualCheck = untilMidnight;
+      if (seen.day != date) {
+        const retry = Duration(minutes: 1);
+        unusualCheck = retry < untilMidnight ? retry : untilMidnight;
+        Duration? remaining;
+        try {
+          final history = await _playHistory!.readRecent();
+          remaining = timeUntilUnusualPlay(history, date, percent);
+        } on Object {
+          // A failed observation is unknown and can be retried while playing.
+        }
+        if (!_canCheckWarnings(generation)) return;
+        if (remaining != null && remaining <= Duration.zero) {
+          seen.day = date;
+          _revealPlayNotice(_PlayNotice.unusual);
+          return;
+        }
+        if (remaining != null && remaining < unusualCheck) {
+          unusualCheck = remaining;
+        }
+      }
+    }
+    final delays = [?untilLongSession, ?unusualCheck];
+    if (delays.isEmpty) return;
+    _warningTimer = Timer(
+      delays.reduce((a, b) => a < b ? a : b),
+      () => unawaited(_checkWarnings(generation, policy)),
+    );
+  }
+
+  Future<void> _checkLimit(DailyPlayLimit policy, int generation) async {
+    if (!_currentLimit(generation)) return;
+    final now = ref.read(clockProvider).now().toLocal();
+    final day = DateTime(now.year, now.month, now.day);
+    if (_limitDay != day) {
+      _limitDay = day;
+      _graceUntil = null;
+    }
+    Duration? used;
+    try {
+      used = await readTodayGamePlay(_playHistory);
+    } on Object {
+      // Unknown time cannot become a measured threshold.
+    }
+    if (!_currentLimit(generation)) return;
+    final lock = policy.action == DailyPlayLimitAction.lock;
+    final budget = !lock && (_graceUntil ?? Duration.zero) > policy.duration
+        ? _graceUntil!
+        : policy.duration;
+    final remaining = used == null ? null : budget - used;
+    if (remaining == null || remaining > Duration.zero) {
+      final untilMidnight = DateTime(
+        now.year,
+        now.month,
+        now.day + 1,
+      ).difference(now);
+      final delay = [
+        const Duration(minutes: 1),
+        ?remaining,
+        untilMidnight,
+      ].reduce((a, b) => a < b ? a : b);
+      _limitTimer = Timer(
+        delay,
+        () => unawaited(_checkLimit(policy, generation)),
+      );
+      return;
+    }
+    await _onDailyLimit(policy, day, used!);
+  }
+
+  Future<void> _onDailyLimit(
+    DailyPlayLimit policy,
+    DateTime day,
+    Duration reachedAt,
+  ) async {
+    final lock = policy.action == DailyPlayLimitAction.lock;
+    setState(() {
+      _limitSheet = true;
+      _limitRetired = lock;
+      _playNotice = null;
+    });
+    final finished = _finishPlay();
+    if (!lock) _togglePause();
+    await finished;
+    if (!mounted ||
+        !_acceptGameEvents ||
+        ref.read(sessionScopeProvider) != _stageScope) {
+      return;
+    }
+    final extend = await showDailyLimitReached(
+      context,
+      limit: policy.duration,
+      canContinue: !lock,
+    );
+    if (!mounted ||
+        !_acceptGameEvents ||
+        ref.read(sessionScopeProvider) != _stageScope) {
+      return;
+    }
+    if (!extend || lock) {
+      if (ModalRoute.isCurrentOf(context) == true) _onExit();
+      return;
+    }
+    _graceUntil = reachedAt + const Duration(minutes: 15);
+    _limitDay = day;
+    setState(() => _limitSheet = false);
+    if (ref.read(gameBridgeProvider).isPaused) _togglePause();
+  }
+
+  @override
   void dispose() {
     _endingForAccountChange = true;
+    unawaited(_finishPlay());
     WidgetsBinding.instance.removeObserver(this);
     unawaited(_silentSubscription?.cancel());
     unawaited(
@@ -156,12 +479,14 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
   Future<void> _endForAccountChange() async {
     if (!mounted || _endingForAccountChange) return;
     _endingForAccountChange = true;
+    final finishPlay = _finishPlay();
     ref.read(gameBridgeProvider.notifier).reset();
     final route = ModalRoute.of(context);
     final navigator = Navigator.of(context);
     try {
       await _controller?.stopLoading();
     } finally {
+      await finishPlay;
       if (mounted && route != null && route.isActive) {
         navigator.removeRoute(route);
       }
@@ -174,9 +499,39 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
   void didChangeAppLifecycleState(AppLifecycleState state) {
     _lifecycle = state;
     if (_acceptGameEvents) {
+      _syncPlay(ref.read(gameBridgeProvider));
+      if (state == AppLifecycleState.resumed) unawaited(_recheckBreak());
       unawaited(
         _applyAudio(ref.read(gameAudioLevelsProvider(widget.gameId)).value),
       );
+    }
+  }
+
+  Future<void> _recheckBreak() async {
+    final gateway = ref.read(responsibleBreakGatewayProvider);
+    if (gateway == null || _checkingBreak || !_acceptGameEvents) return;
+    _checkingBreak = true;
+    try {
+      final restriction = await gateway.read();
+      if (restriction.activeUntil != null &&
+          _acceptGameEvents &&
+          _lifecycle == AppLifecycleState.resumed &&
+          ref.read(sessionScopeProvider) == _stageScope &&
+          identical(ref.read(responsibleBreakGatewayProvider), gateway)) {
+        await _endForAccountChange();
+      }
+    } on Object {
+      // An unconfirmed read cannot remove an already loaded game.
+    } finally {
+      _checkingBreak = false;
+    }
+  }
+
+  Future<void> _stopForConfirmedBreak() async {
+    try {
+      await _endForAccountChange();
+    } on Object {
+      // Native retirement removes the route even if stopLoading throws.
     }
   }
 
@@ -376,12 +731,24 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
   }
 
   void _onExit() {
+    unawaited(_finishPlay());
     Navigator.of(context).pop();
   }
 
   @override
   Widget build(BuildContext context) {
     ref.watch(deviceHapticSettingsProvider);
+    ref.listen(dailyPlayLimitProvider, (_, _) => _scheduleLimit());
+    ref.listen(playRemindersProvider, (_, _) => _scheduleReminders());
+    ref.listen(playWarningsProvider, (_, _) => _scheduleWarnings());
+    ref.listen(responsibleBreakStartedProvider, (_, until) {
+      if (until != null &&
+          _acceptGameEvents &&
+          ref.read(sessionScopeProvider) == _stageScope) {
+        unawaited(_stopForConfirmedBreak());
+      }
+    });
+    ref.listen(gameBridgeProvider, (_, state) => _syncPlay(state));
     ref.listen(gameAudioLevelsProvider(widget.gameId), (_, next) {
       unawaited(_applyAudio(next.value));
     });
@@ -432,7 +799,8 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
         fit: StackFit.expand,
         children: [
           // ── WebView ────────────────────────────────────────────────────────
-          if (!session.loadFailed &&
+          if (!_limitRetired &&
+              !session.loadFailed &&
               _playback != null &&
               !audioSupport.isLoading &&
               !audioSupport.hasError &&
@@ -491,6 +859,7 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
               onLoadStart: (_, _) {
                 _audioDocumentReady = false;
                 _audioRevision++;
+                unawaited(_finishPlay());
               },
               onLoadStop: (controller, url) {
                 if (!_acceptGameEvents) return;
@@ -524,6 +893,11 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
               onReceivedError: (_, request, _) {
                 if (!_acceptGameEvents) return;
                 if (request.isForMainFrame ?? false) {
+                  ref.read(gameBridgeProvider.notifier).markLoadFailed();
+                }
+              },
+              onReceivedHttpError: (_, request, _) {
+                if (_acceptGameEvents && request.isForMainFrame == true) {
                   ref.read(gameBridgeProvider.notifier).markLoadFailed();
                 }
               },
@@ -651,6 +1025,19 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
                   ),
                 ),
               ),
+            ),
+          if (_playNotice case final notice?)
+            ConfirmationToast(
+              key: ValueKey(_reminderSerial),
+              serial: _reminderSerial,
+              message: switch (notice) {
+                _PlayNotice.interval => strings.accountResponsibleBreakNudge,
+                _PlayNotice.night => strings.accountResponsibleNightNudge,
+                _PlayNotice.longSession => strings.accountResponsibleLongNudge,
+                _PlayNotice.unusual => strings.accountResponsibleUnusualNudge,
+              },
+              showCheck: false,
+              onDismiss: _dismissPlayNotice,
             ),
         ],
       ),

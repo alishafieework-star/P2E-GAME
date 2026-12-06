@@ -1,0 +1,11 @@
+{
+  "source": "23168:228720",
+  "input": "diagnostic measured-duration fixture, not production data",
+  "frame": "settled",
+  "weeklyFirstHeight": 79.16666666666667,
+  "todayWidth": 193.79999999999998,
+  "width": 374,
+  "height": 438,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

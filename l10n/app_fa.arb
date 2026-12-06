@@ -249,6 +249,12 @@
   "homeStoriesTitle": "استوری‌ها",
   "homeEventsTitle": "رویدادهای زنده",
   "homeReelsTitle": "ریل رویدادها",
+  "homeViewerClose": "بستن",
+  "homeViewerShare": "اشتراک",
+  "homeViewerLike": "پسندیدن",
+  "homeViewerComment": "نظر",
+  "homeViewerSave": "ذخیره",
+  "homeViewerMore": "بیشتر",
   "homeViewAll": "دیدن همه",
   "homeStreakTitle": "روند روزانه",
   "homeStreakDetails": "جزئیات روند",
@@ -488,6 +494,9 @@
   "gameCancelDownload": "لغو دانلود",
   "gameInstallInstalling": "در حال نصب",
   "gameInstallOpen": "اجرا",
+  "gameUninstall": "حذف نصب",
+  "gameDiscoverSimilar": "کشف بازی‌های مشابه",
+  "gameAdBadge": "تبلیغ",
   "gameInstallUpdate": "به‌روزرسانی",
   "gameInstallCancelled": "نصب لغو شد",
   "gameInstallPermission": "از اعلان اجازه نصب را بدهید و دوباره تلاش کنید",
@@ -722,6 +731,15 @@
   "shopPrizeInsufficient": "امتیاز کافی نیست",
   "shopPrizeSubtitle": "{details} · {delivery}",
   "shopPrizeModelValue": "{title} · {details}",
+  "shopVerifyFirstTitle": "اول هویتتان را تأیید کنید",
+  "shopVerifyFirstSubtitle": "جایزه‌های فیزیکی مخصوص بازیکنان تأییدشده‌اند. تأیید هویت را یک بار در پروفایل انجام دهید. حدود سه دقیقه طول می‌کشد.",
+  "shopVerifyFirstUnverified": "تأیید نشده",
+  "shopVerifyFirstDocument": "مدرک را انتخاب کنید",
+  "shopVerifyFirstDocumentDetail": "کارت ملی، شناسنامه یا گواهینامه",
+  "shopVerifyFirstPhoto": "از مدرک عکس بگیرید",
+  "shopVerifyFirstPhotoDetail": "از رو و پشت، در نور مناسب",
+  "shopVerifyFirstFace": "بررسی چهره",
+  "shopVerifyFirstFaceDetail": "یک ویدیوی سلفی کوتاه",
   "shopPhysicalTitleIdentity": "تأیید هویت",
   "@shopPhysicalTitleIdentity": {
     "description": "Physical prize redemption and inventory journey: TitleIdentity"
@@ -1347,6 +1365,10 @@
   "missionAllGames": "همه بازی‌ها",
   "@missionAllGames": {
     "description": "Games tab for the full server list"
+  },
+  "missionGamesFilter": "فیلتر مأموریت‌های بازی",
+  "@missionGamesFilter": {
+    "description": "Title of the Games filter sheet."
   },
   "missionOpenApp": "باز کردن برنامه",
   "@missionOpenApp": {

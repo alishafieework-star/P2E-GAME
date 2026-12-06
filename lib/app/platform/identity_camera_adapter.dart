@@ -4,6 +4,7 @@ import 'dart:typed_data';
 
 import 'package:camera/camera.dart';
 import 'package:flutter/widgets.dart';
+import 'package:flutter/services.dart' show DeviceOrientation;
 import 'package:permission_handler/permission_handler.dart';
 
 import '../../shared/platform/identity_camera.dart';
@@ -120,7 +121,8 @@ final class NativeIdentityCameraPort implements IdentityCameraPort {
   }
 }
 
-final class _NativeIdentityCameraSession implements IdentityCameraSession {
+final class _NativeIdentityCameraSession
+    implements IdentityCameraSession, IdentityCameraTorch {
   _NativeIdentityCameraSession(
     this.controller,
     this.configuration, {
@@ -133,6 +135,7 @@ final class _NativeIdentityCameraSession implements IdentityCameraSession {
   final _clock = Stopwatch()..start();
   final _ownedFiles = <String>{};
   final _operations = IdentityCameraOperations();
+  final _previewRetired = ValueNotifier<bool>(false);
   Future<void>? _stopping;
   bool _released = false, _encoding = false;
   int _generation = 0, _lastSample = -1, _sequence = 0;
@@ -145,7 +148,26 @@ final class _NativeIdentityCameraSession implements IdentityCameraSession {
   }
 
   @override
-  Widget buildPreview() => _IdentityNativePreview(controller: controller);
+  Widget buildPreview() => ValueListenableBuilder<bool>(
+    valueListenable: _previewRetired,
+    builder: (_, retired, preview) =>
+        retired ? const SizedBox.shrink() : preview!,
+    child: _IdentityNativePreview(controller: controller),
+  );
+
+  @override
+  Future<void> toggleTorch() => _operations.run(() async {
+    _active();
+    if (configuration.facing != IdentityCameraFacing.rear ||
+        !await Permission.camera.isGranted) {
+      throw const IdentityCameraFailure('torch_unavailable');
+    }
+    await controller.setFlashMode(
+      controller.value.flashMode == FlashMode.torch
+          ? FlashMode.off
+          : FlashMode.torch,
+    );
+  });
   Future<Uint8List> _consume(XFile file, int maximum) async {
     // These exact temporary paths originate only from this owned SDK session,
     // never from caller input. Never recursively delete an app/cache directory.
@@ -287,6 +309,9 @@ final class _NativeIdentityCameraSession implements IdentityCameraSession {
       _stopping ??= _stop().whenComplete(() => _stopping = null);
   Future<void> _stop() async {
     _released = true;
+    // A mounted preview can receive another frame during route exit or while
+    // the server acknowledges capture. Unmount it before disposing the SDK.
+    _previewRetired.value = true;
     _generation++;
     await _operations.retireAndDrain();
     try {
@@ -312,5 +337,31 @@ class _IdentityNativePreview extends StatelessWidget {
   const _IdentityNativePreview({required this.controller});
   final CameraController controller;
   @override
-  Widget build(BuildContext context) => CameraPreview(controller);
+  Widget build(BuildContext context) => ValueListenableBuilder<CameraValue>(
+    valueListenable: controller,
+    builder: (context, value, _) {
+      final size = value.previewSize;
+      if (!value.isInitialized || size == null) return const SizedBox.shrink();
+      final orientation = value.isRecordingVideo
+          ? value.recordingOrientation ?? value.deviceOrientation
+          : value.previewPauseOrientation ??
+                value.lockedCaptureOrientation ??
+                value.deviceOrientation;
+      final landscape =
+          orientation == DeviceOrientation.landscapeLeft ||
+          orientation == DeviceOrientation.landscapeRight;
+      // Preserve native aspect ratio and centre-crop the live preview. The SDK
+      // still owns its rotation/mirroring; the app never adds another flip.
+      return ClipRect(
+        child: FittedBox(
+          fit: BoxFit.cover,
+          child: SizedBox(
+            width: landscape ? size.width : size.height,
+            height: landscape ? size.height : size.width,
+            child: CameraPreview(controller),
+          ),
+        ),
+      );
+    },
+  );
 }

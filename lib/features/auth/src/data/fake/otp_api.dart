@@ -17,11 +17,15 @@ final class OtpApiRequest {
     required this.path,
     required this.body,
     this.authToken,
+    this.savedAddressCount,
   });
   final String method, path, body;
 
   /// Supplied only by the HTTP host's Cookie parser, never by a JSON body.
   final String? authToken;
+
+  /// Trusted server lookup whose argument is the authenticated user ID.
+  final int Function(String userId)? savedAddressCount;
 }
 
 final class OtpApiResponse {

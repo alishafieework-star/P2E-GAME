@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import 'account_avatar.dart';
+
 /// Shared player picture. Sizes follow the HTML avatar scale (D-140).
 enum PlayerAvatarSize {
   compact(
@@ -65,12 +67,25 @@ class PlayerAvatar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final index = character;
+    if (index == null) {
+      return AccountAvatar(
+        initial: letter.trim().isEmpty ? 'A' : letter,
+        theme: theme,
+        usage: switch (size) {
+          PlayerAvatarSize.compact => AccountAvatarUsage.chrome,
+          PlayerAvatarSize.small => AccountAvatarUsage.initialSmall,
+          PlayerAvatarSize.medium => AccountAvatarUsage.initialMedium,
+          PlayerAvatarSize.large => AccountAvatarUsage.initialLarge,
+          PlayerAvatarSize.hero => AccountAvatarUsage.initialHero,
+          PlayerAvatarSize.accountProfile =>
+            AccountAvatarUsage.initialAccountProfile,
+          PlayerAvatarSize.profile => AccountAvatarUsage.initialProfile,
+        },
+      );
+    }
     final themes = HtmlJourneyTokens.avatarThemes;
     final paint = themes[theme.clamp(0, themes.length - 1)];
-    final initial = letter.trim().isEmpty
-        ? 'A'
-        : letter.trim().characters.first.toUpperCase();
-    final index = character;
     return SizedBox.square(
       dimension: size.extent,
       child: DecoratedBox(
@@ -79,25 +94,11 @@ class PlayerAvatar extends StatelessWidget {
           shape: BoxShape.circle,
         ),
         child: ClipOval(
-          child: index == null
-              ? Center(
-                  child: Text(
-                    initial,
-                    style: AuthTextTokens
-                        .byName['English/Baseline/Headline-Small']!
-                        .copyWith(
-                          color: paint.onContainer,
-                          fontSize: size.letterSize,
-                          height: 1,
-                          letterSpacing: 0,
-                        ),
-                  ),
-                )
-              : SvgPicture.asset(
-                  'assets/images/avatars/${playerAvatarNames[index.clamp(0, playerAvatarNames.length - 1)]}.svg',
-                  fit: BoxFit.cover,
-                  excludeFromSemantics: true,
-                ),
+          child: SvgPicture.asset(
+            'assets/images/avatars/${playerAvatarNames[index.clamp(0, playerAvatarNames.length - 1)]}.svg',
+            fit: BoxFit.cover,
+            excludeFromSemantics: true,
+          ),
         ),
       ),
     );

@@ -199,3 +199,7 @@ Earlier attempts are retained separately: a duplicate cookie-store override stop
 Ten focused Legal/Auth widget cases pass, including the existing narrow EN/RTL links. Focused analysis, source format, architecture and36 generated-agent consistency checks pass. No product runtime, Design System, localization, asset, font, golden baseline or authentication behavior changed. Latest unchanged-product complete checks remain D-309 root1,839/10 existing skips, DS625, Viewer38 and clean analyses; they are retained evidence rather than newly rerun suites. [Focused10](evidence/phase-06/phase06-legal-preauth-widget-tests.log) · [Analysis](evidence/phase-06/phase06-legal-preauth-analysis.log) · [Coverage](evidence/phase-06/phase06-legal-preauth-coverage.json).
 
 The existing external flow238242 and Legal viewport entries now record actual native pre-authentication evidence without increasing the89-frame/78-flow inventory. Source raster acceptance, production provider/native-keyboard integration and iOS remain open; Phase06 stays IN_PROGRESS alongside Phase07. Figma access was strictly read-only. No phase gate, Light deferral or backend ownership changes; no Phase08, commit or push is introduced.
+
+## Owner feedback — shared Switch, D-326, 2026-12-05
+
+Privacy rows consume the shared AppSwitch transition. Motion and Reduced Motion are covered by the existing Design System component and its updated [verification](evidence/phase-04/d326-switch-tests.log). The animation follows the controlled Privacy draft state.

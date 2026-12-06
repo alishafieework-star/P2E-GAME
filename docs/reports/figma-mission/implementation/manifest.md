@@ -57,7 +57,7 @@ Shared rules for every active row: server data through the repository; loading, 
 | Survey intro | 6 | state before the attempt route | Figma `19171:19075` | Selected survey, not a fixed Gaming habits sample. Start calls the server. Do not add the HTML checkbox | Same |
 | Survey questions | 6 | `/missions/surveys/:attemptId`; a new question is not a new route | Figma `19171:19506` | Back and Next. Answers and position are kept. Next stays disabled until the required answer. No auto-advance | Same |
 | Survey leave | 6 | modal | Figma `19171:19754` | Keep Answering returns to the same question. Leave stays disabled. Question Back is not this modal | Same |
-| Survey results | 6 | states `completed` and `screenedOut` on the attempt | Figma `19171:20262` and `19171:20614` | The server chooses the outcome, including an early screen-out. Do not add the HTML Claim. Done and More Surveys stay disabled | Same |
+| Survey results | 6 | states `completed` and `screenedOut` on the attempt | Figma `19171:20262` and `19171:20614` | The server chooses the outcome, including an early screen-out. Do not add the HTML Claim. More Surveys opens `/missions/surveys`. Done opens `/missions` (D-370) | Same |
 | Platform | 7 | `/missions/platform` | Figma `19164:18593` | Quest, Invite, Play, Profile and Shop follow the approved HTML actions and the server action. Claim uses D-195. Filter uses the shared sheet with backend content | Same |
 | Invite | 7 | sheet | Figma where a frame exists, otherwise the HTML invite sheet | Copy code and explanation. Share stays disabled. Code, progress and times come from the server | Same |
 | Campaign | 4 | `/campaign/:id`, covers Navigator | Figma `19191:23569`, captured Join state | Join waits for the server, then D-195, then the CTA becomes Continue at content width. Continue launches the game. The visible help control stays disabled | Same |
@@ -73,7 +73,7 @@ Shared rules for every active row: server data through the repository; loading, 
 | View Streak, Spin, Share invite | deferred | Those controls stay disabled |
 | Games Suggested See All | deferred | That control stays disabled |
 | Surveys filter | deferred | That control stays disabled |
-| Done, More Surveys, Leave destinations | deferred | Those controls stay disabled |
+| Leave destination | deferred | Leave stays disabled. Done and More Surveys follow D-370 |
 | M02 and M03 old compositions | excluded | Not restored |
 | M18 game picker | excluded | Not added to the new filter |
 | M59–M62 as a Mission History product | excluded | Existing History only |

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "fileLabel": "MY P2E (Copy)",
+  "readOnly": true,
+  "scope": "Bounded source Name/ID external-label field instances and Solar Hijri date-sheet wheel; not a complete DS snapshot",
+  "sourceFrames": [
+    "23168:227242",
+    "23168:227259",
+    "23168:229477"
+  ],
+  "artworkCount": 5,
+  "decisions": [
+    "D-324"
+  ],
+  "changesLatest": false,
+  "implementationStatus": "SOURCE_COMPOSITIONS_AND_FORM_CONTROLLER_TESTED; complete KYC route/native keyboard/date sheet pending"
+}

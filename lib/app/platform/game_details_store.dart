@@ -11,8 +11,7 @@ final gameDetailsCacheStoreProvider = Provider<JsonStore>(
 );
 
 /// App cache files for game details and bookmarks (D-123).
-JsonStore openGameDetailsStore() => FileJsonStore(
-  getApplicationCacheDirectory().then(
-    (directory) => Directory('${directory.path}/p2e-json'),
-  ),
-);
+JsonStore openGameDetailsStore() => FileJsonStore.lazy(() async {
+  final directory = await getApplicationCacheDirectory();
+  return Directory('${directory.path}/p2e-json');
+});

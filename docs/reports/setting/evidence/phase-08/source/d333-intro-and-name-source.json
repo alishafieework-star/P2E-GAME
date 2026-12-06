@@ -1,0 +1,21 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "access": "READ_ONLY",
+  "introHero": {
+    "nodeId": "23168:227006",
+    "motions": [],
+    "staticContextAndScreenshotInspected": true,
+    "artworkNodes": ["23168:227007", "23168:227009", "23168:227011"]
+  },
+  "faceCamera": {
+    "nodeId": "23168:227241",
+    "motions": []
+  },
+  "nameFocus": {
+    "nodeId": "I23168:227286;18994:23903",
+    "width": 24,
+    "height": 24,
+    "originalFill": "#737373",
+    "sha256": "c6d4fc93a34721cd9e7b18630b929aaa30883ab4c0a39ec3847e1f30d4301185"
+  }
+}

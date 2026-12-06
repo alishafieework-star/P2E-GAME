@@ -1,0 +1,196 @@
+00:00 +0: loading D:/projects/My-Game/test/app/account_logout_binding_test.dart
+00:00 +0: D:/projects/My-Game/test/app/account_logout_binding_test.dart: development logout binding requires server confirmation before local cleanup
+00:00 +1: D:/projects/My-Game/test/app/account_logout_binding_test.dart: existing confirmation retains route/account on failure and allows Retry
+00:00 +2: D:/projects/My-Game/test/app/account_logout_binding_test.dart: offline retains account/client state until confirmed Retry
+00:00 +3: D:/projects/My-Game/test/app/account_logout_binding_test.dart: timeout retains account/client state until confirmed Retry
+00:00 +4: D:/projects/My-Game/test/app/account_logout_binding_test.dart: network retains account/client state until confirmed Retry
+00:00 +5: D:/projects/My-Game/test/app/account_logout_binding_test.dart: server retains account/client state until confirmed Retry
+00:00 +6: D:/projects/My-Game/test/app/account_logout_binding_test.dart: rejected envelope retains account/client state until confirmed Retry
+00:00 +7: D:/projects/My-Game/test/app/account_logout_binding_test.dart: malformed success retains account/client state until confirmed Retry
+00:02 +8: D:/projects/My-Game/test/app/design_system_dependency_test.dart: product consumes the shared package and bundled package fonts
+00:02 +9: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +10: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +11: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +12: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +13: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +14: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +15: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +16: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +17: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +18: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +19: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +20: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +21: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:03 +22: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +23: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +24: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +25: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +26: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +27: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +28: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +29: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +30: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +31: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +32: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +33: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +34: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +35: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:04 +36: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:05 +37: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:05 +38: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:05 +39: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:05 +40: D:/projects/My-Game/test/app/bootstrap_test.dart: release boots Auth Entry
+00:05 +41: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:05 +42: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:05 +43: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:05 +44: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:05 +45: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:05 +46: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:05 +47: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +48: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +49: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +50: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +51: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +52: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +53: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +54: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +55: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +56: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +57: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +58: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +59: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +60: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +61: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +62: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +63: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +64: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +65: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +66: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +67: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +68: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:05 +69: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:06 +70: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:06 +71: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:06 +72: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:06 +73: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:06 +74: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +75: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +76: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +77: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +78: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +79: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +80: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +81: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +82: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +83: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +84: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +85: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +86: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +87: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +88: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +89: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +90: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +91: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +92: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +93: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +94: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +95: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +96: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +97: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +98: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +99: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +100: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +101: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +102: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +103: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:07 +104: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:08 +105: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:08 +106: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:08 +107: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:08 +108: D:/projects/My-Game/test/app/neutral_frame_test.dart: existing neutral root wrapper preserves exact frame media
+00:08 +109: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Animated move waits for target coverage; reduced zoom clamps at backend bounds
+00:08 +110: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Animated move waits for target coverage; reduced zoom clamps at backend bounds
+00:08 +111: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Animated move waits for target coverage; reduced zoom clamps at backend bounds
+00:08 +112: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Animated move waits for target coverage; reduced zoom clamps at backend bounds
+00:08 +113: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Malformed tile dimensions fail instead of certifying a map
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+00:08 +114: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Late tiles from a retired account cannot make a new map ready
+00:08 +115: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Late tiles from a retired account cannot make a new map ready
+00:08 +116: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Late tiles from a retired account cannot make a new map ready
+00:08 +117: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: (setUpAll)
+00:08 +117: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: restored cookie is sent only to its host and rotates in the store
+00:08 +118: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: logout clears the jar and the store
+00:08 +119: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: a POST opening during logout aborts before attaching cookies or a body
+00:08 +120: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: 401 on a session cookie expires the session and clears the store
+00:08 +121: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: 401 without AuthToken keeps the registration cookie
+00:08 +122: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: (tearDownAll)
+00:09 +122: D:/projects/My-Game/test/app/platform/menu_feedback_adapter_test.dart: Native adapter prepares bundled PCM once and forwards app-local gain
+00:09 +123: D:/projects/My-Game/test/app/platform/profile_photo_adapter_test.dart: passes only the selected source and returns the system JPEG
+00:09 +124: D:/projects/My-Game/test/app/platform/profile_photo_adapter_test.dart: preserves cancellation and distinguishes camera denial
+00:09 +125: D:/projects/My-Game/test/app/platform/responsible_usage_adapter_test.dart: opening settings cannot report a grant; each read checks again
+00:09 +126: D:/projects/My-Game/test/app/platform/responsible_usage_adapter_test.dart: invalid native days cannot become measured screen time
+00:09 +127: D:/projects/My-Game/test/app/platform/responsible_usage_adapter_test.dart: an absent Android channel reports no data and no settings launch
+00:09 +128: D:/projects/My-Game/test/app/platform/responsible_usage_adapter_test.dart: iOS reports unsupported without calling the Android channel
+00:09 +129: D:/projects/My-Game/test/app/platform/session_adoption_test.dart: failed durable adoption never publishes candidate credentials in memory
+00:09 +130: D:/projects/My-Game/test/app/platform/session_adoption_test.dart: in-flight adoption cannot survive a revoked transition lease
+00:09 +131: D:/projects/My-Game/test/app/platform/session_adoption_test.dart: in-flight adoption cannot survive logout
+00:09 +132: D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:09 +133: D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel aborts old response without logging out; next authenticated request uses preserved identity
+00:09 +134: D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel drains an in-flight durable cookie write and restores previous jar before returning
+00:09 +135: D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: failed durable response-cookie write cannot publish replacement credentials in memory
+00:10 +136: D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel while verified adoption is writing rejects adoption and restores original credentials
+00:10 +137: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +138: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +139: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +140: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +141: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +142: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +143: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +144: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +145: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +146: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +147: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +148: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:10 +149: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:11 +150: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:12 +151: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:12 +152: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:12 +153: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:12 +154: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:12 +155: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:12 +156: D:/projects/My-Game/test/app/readiness_test.dart: D-044 retains nonlinear scaling and caps content at two
+00:13 +157: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:14 +158: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+00:14 +159: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+00:14 +160: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+00:15 +161: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Same-account readback retains source; rotating capability during Details preserves draft and typed return
+00:18 +162: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Cancel after source rotation restores usable Map; expired tile capability removes the binding
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+00:20 +163: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Attribution remains scrollable at2x and never truncates backend copy

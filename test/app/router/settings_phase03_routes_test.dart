@@ -21,6 +21,8 @@ import 'package:mygame_p2e/app/router/account_transition.dart';
 import 'package:mygame_p2e/app/router/app_router.dart';
 import 'package:mygame_p2e/app/startup/startup_controller.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
+import 'package:mygame_p2e/features/auth/auth_data.dart'
+    show DevIdentityVerificationApi, DevOtpApi;
 import 'package:mygame_p2e/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart'
     show LinkText;
 import 'package:mygame_p2e/features/missions/missions_data.dart';
@@ -29,12 +31,16 @@ import 'package:mygame_p2e/features/player_profile/player_profile_data.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/address_map_chrome.dart';
 import 'package:mygame_p2e/shared/widgets/settings_address_card.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_achievements_body.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/identity_face_capture_controller.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_linked_screen.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_language_body.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_inactivity_sheet.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_reference_pages.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_sheet_host.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_back_bar.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_play_rings.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_progress_track.dart';
+import 'package:mygame_p2e/shared/widgets/settings_request_feedback.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_edit_identity_fields.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_invite_card.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_page_heading.dart';
@@ -45,7 +51,9 @@ import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
+import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/platform/invite_gallery.dart';
+import 'package:mygame_p2e/shared/platform/identity_camera.dart';
 import 'package:mygame_p2e/shared/preferences/device_motion_preference.dart';
 import 'package:mygame_p2e/shared/preferences/device_audio_preferences.dart';
 import 'package:mygame_p2e/shared/preferences/device_audio_processing.dart';
@@ -61,6 +69,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../support/product_capture.dart';
 import '../../support/shop_identity_image.dart';
+import '../../features/player_profile/identity_verification_contract_test.dart'
+    as identity_fixture;
 import '../../support/auth_harness.dart' show ImmediateRepositories;
 
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/address_map_preview.dart';
@@ -268,6 +278,8 @@ class _AccountMock implements JsonHttpTransport {
   Completer<void>? delayNextAction;
   List<Map<String, Object?>>? privacyModules;
   final shopActions = <Map>[];
+  bool failNextShopRead = false;
+  Completer<void>? delayNextShopRead;
   bool loseNextShopAddress = false;
   Completer<void>? delayNextMenuRead;
   final selectionReadbacks = <String, List<Map<String, Object?>>>{};
@@ -290,11 +302,23 @@ class _AccountMock implements JsonHttpTransport {
     if (uri.path == '/v1/shop/physical') {
       final payload = body! as Map;
       shopActions.add(payload);
+      if (failNextShopRead && payload['action'] == 'read') {
+        failNextShopRead = false;
+        return const JsonHttpResponse(status: 503, body: '{}');
+      }
+      if (payload['action'] == 'read') {
+        final pending = delayNextShopRead;
+        delayNextShopRead = null;
+        if (pending != null) await pending.future;
+      }
       final response = DevShopApi.handle(
         ShopApiRequest(
           method: method.name.toUpperCase(),
           path: uri.path,
           accountKey: requestAccount,
+          verifiedIdentity: DevIdentityVerificationApi.verifiedUser(
+            requestAccount,
+          ),
           body: jsonEncode(body),
           resolveDeliveryAddress: (id) =>
               DevMissionsApi.deliveryAddress(requestAccount, id),
@@ -336,6 +360,9 @@ class _AccountMock implements JsonHttpTransport {
         accountKey: requestAccount,
         apiBase: Uri.parse('https://mock.test/'),
         accountUsername: 'route_player',
+        verifiedIdentity: DevIdentityVerificationApi.verifiedUser(
+          requestAccount,
+        ),
         body: body == null ? '' : jsonEncode(body),
       ),
     );
@@ -393,6 +420,8 @@ Future<({GoRouter router, _AccountMock backend})> _openMenu(
   DeviceHapticStore? hapticStore,
   DeviceBoolStore? homeBalanceStore,
   TourReplayStore? tourReplayStore,
+  IdentityVerificationGateway? identityGateway,
+  IdentityCameraPort? identityCamera,
 }) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
@@ -487,6 +516,12 @@ Future<({GoRouter router, _AccountMock backend})> _openMenu(
       ),
       accountMenuGatewayProvider.overrideWithValue(accountGateway),
       accountOperationsProvider.overrideWithValue(accountGateway),
+      if (identityGateway != null)
+        identityVerificationGatewayProvider.overrideWithValue(identityGateway),
+      if (identityGateway != null)
+        shopIdentityVerificationAvailableProvider.overrideWithValue(true),
+      if (identityCamera != null)
+        identityCameraPortProvider.overrideWithValue(identityCamera),
       profileProvider.overrideWith(
         (_) async => const Profile(
           displayName: 'Route player',
@@ -617,7 +652,590 @@ Future<({GoRouter router, _AccountMock backend})> _openInactivity(
   return app;
 }
 
+class _IdentityRouteCamera implements IdentityCameraPort {
+  final sessions = <_IdentityRouteCameraSession>[];
+  var permission = IdentityCameraAccess.denied;
+  var permissionRequests = 0;
+  var allow = false;
+
+  @override
+  Future<IdentityCameraAccess> access() async => permission;
+
+  @override
+  Future<IdentityCameraAccess> requestAccess() async {
+    permissionRequests++;
+    return permission = allow
+        ? IdentityCameraAccess.granted
+        : IdentityCameraAccess.denied;
+  }
+
+  @override
+  Future<bool> openSettings() async => true;
+
+  @override
+  Future<IdentityCameraSession> open(
+    IdentityCameraConfiguration configuration,
+  ) async {
+    final session = _IdentityRouteCameraSession(configuration.facing);
+    sessions.add(session);
+    return session;
+  }
+
+  @override
+  Future<void> stopAll() async {
+    for (final session in sessions) {
+      await session.stop();
+    }
+  }
+}
+
+class _IdentityRouteCameraSession implements IdentityCameraSession {
+  _IdentityRouteCameraSession(this.facing);
+  final IdentityCameraFacing facing;
+  final frames = StreamController<IdentityCameraSample>(
+    sync: true,
+    onCancel: () async {},
+  );
+  var recording = false;
+
+  @override
+  Widget buildPreview() =>
+      SizedBox.expand(key: ValueKey('identity-route-${facing.name}'));
+
+  @override
+  Stream<IdentityCameraSample> get samples => frames.stream;
+
+  @override
+  Future<Uint8List> captureJpeg() async =>
+      base64Decode(shopIdentityImageBase64);
+
+  @override
+  Future<void> startRecording() async => recording = true;
+
+  @override
+  Future<Uint8List> finishRecording() async {
+    recording = false;
+    return base64Decode(identity_fixture.clip['data']!);
+  }
+
+  @override
+  Future<void> stop() async {
+    recording = false;
+    if (!frames.isClosed) unawaited(frames.close());
+  }
+
+  void frame(int sequence) => frames.add(
+    IdentityCameraSample(
+      jpeg: base64Decode(identity_fixture.image['data']!),
+      width: 640,
+      height: 480,
+      sensorOrientation: 270,
+      deviceOrientation: 'portraitUp',
+      facing: facing,
+      sequence: sequence,
+    ),
+  );
+}
+
 void main() {
+  testWidgets(
+    'Profile and Achievements retain their mounted charts through same-account refresh',
+    (tester) async {
+      final app = await _openMenu(
+        tester,
+        'chart-refresh-regression',
+        reduced: false,
+      );
+      for (final destination in [
+        AccountDestination.profile,
+        AccountDestination.achievements,
+      ]) {
+        app.router.push<void>(
+          destination == AccountDestination.profile
+              ? AppLocations.profile
+              : AppLocations.accountDestination(destination.slug),
+        );
+        await tester.pumpAndSettle();
+        final chart = destination == AccountDestination.profile
+            ? find.byType(ProfilePlayRings)
+            : find.byType(ProfileProgressTrack).first;
+        expect(chart, findsOneWidget);
+        final mountedState = tester.state(chart);
+        final container = ProviderScope.containerOf(tester.element(chart));
+        final pending = Completer<void>();
+        app.backend.delayNextMenuRead = pending;
+        container.invalidate(accountMenuDataProvider);
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 100));
+        expect(tester.state(chart), same(mountedState));
+        expect(find.byType(CircularProgressIndicator), findsWidgets);
+        pending.complete();
+        await tester.pumpAndSettle();
+        expect(tester.state(chart), same(mountedState));
+        app.router.pop();
+        await tester.pumpAndSettle();
+      }
+      expect(tester.takeException(), isNull);
+    },
+  );
+  testWidgets(
+    'Linked loading keeps app Back active; pending disconnect can be dismissed without stale roster',
+    (tester) async {
+      final app = await _openMenu(
+        tester,
+        'linked-loading-regression',
+        reduced: true,
+      );
+      app.router.push<void>('/account/linked-accounts');
+      await tester.pumpAndSettle();
+      final container = ProviderScope.containerOf(
+        tester.element(find.byType(AccountLinkedScreen)),
+      );
+      final loading = Completer<void>();
+      app.backend.delayNextMenuRead = loading;
+      container.invalidate(accountMenuDataProvider);
+      await tester.pump();
+      expect(find.byType(CircularProgressIndicator), findsWidgets);
+      await tester.tap(
+        find.byKey(const ValueKey('account.linked-accounts.app-bar.back')),
+      );
+      await tester.pump();
+      expect(find.byType(AccountLinkedScreen), findsNothing);
+      loading.complete();
+      await tester.pumpAndSettle();
+      app.router.push<void>('/account/linked-accounts');
+      await tester.pumpAndSettle();
+      await tester.tap(
+        find.byKey(const ValueKey('account.linked.google.disconnect')),
+      );
+      await tester.pumpAndSettle();
+      final pending = Completer<void>();
+      app.backend.delayNextAction = pending;
+      await tester.tap(_button('account.linked.disconnect.primary'));
+      await tester.pump();
+      expect(
+        find.byWidgetPredicate((w) => w is SettingsRequestFeedback && w.busy),
+        findsOneWidget,
+      );
+      await Navigator.of(
+        tester.element(_button('account.linked.disconnect.primary')),
+      ).maybePop();
+      await tester.pumpAndSettle();
+      expect(_button('account.linked.disconnect.primary'), findsNothing);
+      pending.complete();
+      await tester.pumpAndSettle();
+      expect(
+        find.byKey(const ValueKey('account.linked.google.disconnect')),
+        findsNothing,
+      );
+      expect(tester.takeException(), isNull);
+    },
+  );
+  testWidgets(
+    'Shop Verify first returns to the same request and retries authenticated readback',
+    (tester) async {
+      DevOtpApi.debugReset();
+      addTearDown(DevOtpApi.debugReset);
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      final token = identity_fixture.login();
+      final server = await identity_fixture.host(token);
+      final account = DevOtpApi.identityForSession(token)!['id']!;
+      final (router: router, backend: backend) = await _openMenu(
+        tester,
+        account,
+        reduced: true,
+        identityGateway: server.gateway,
+        shopAddressBridge: true,
+      );
+      final prizeLocation = AppLocations.shopPrizeRedeem(
+        'iphone-18-pro',
+        cash: true,
+      );
+      unawaited(router.push<void>(prizeLocation));
+      await tester.pumpAndSettle();
+      expect(find.text('Verify first'), findsOneWidget);
+      expect(find.text('Not verified'), findsOneWidget);
+      final start = find.byKey(const ValueKey('shop.verify-first.start'));
+      final step = find.byKey(const ValueKey('shop.verify-first.step.1'));
+      final status = find.byKey(const ValueKey('shop.verify-first.status'));
+      expect(tester.getSize(step), const Size(370, 34));
+      expect(tester.getSize(status).height, 22);
+      expect(tester.getRect(start), const Rect.fromLTWH(16, 430, 370, 46));
+      await captureProductEvidence(
+        tester,
+        find.byKey(const ValueKey('phase03.route.capture')),
+        'phase08-shop-verify-first',
+        configuration: {
+          'sourceNode': '23168:218167',
+          'locale': 'en',
+          'theme': 'Dark',
+          'scale': 1,
+        },
+      );
+
+      Future<void> tap(Finder target) async {
+        await _tap(tester, target);
+        await tester.pumpAndSettle();
+      }
+
+      await tap(start);
+      expect(router.state.uri.path, AppLocations.identityVerification);
+      expect(router.state.extra, RouteOrigin.shop);
+      await tap(
+        find.byKey(const ValueKey('account.identity.intro.app-bar.back')),
+      );
+      expect(router.state.uri.toString(), prizeLocation);
+      expect(find.text('Verify first'), findsOneWidget);
+      expect(backend.shopActions.map((call) => call['action']), [
+        'start',
+        'read',
+      ]);
+      final originalRead = backend.shopActions.singleWhere(
+        (call) => call['action'] == 'read',
+      );
+      final reference = originalRead['reference'];
+      expect(reference, isNotEmpty);
+
+      await tap(start);
+      await tap(find.text('Start verification'));
+      final container = ProviderScope.containerOf(
+        tester.element(find.byType(IdentityVerificationFlow)),
+        listen: false,
+      );
+      final commands = container.read(
+        identityVerificationControllerProvider.notifier,
+      );
+      Future<void> send(
+        IdentityVerificationAction action, [
+        Map<String, Object?> values = const {},
+      ]) async {
+        expect(await commands.send(action, values), isTrue);
+      }
+
+      await send(IdentityVerificationAction.document, {
+        'country': 'IR',
+        'document': 'nationalCard',
+      });
+      await send(IdentityVerificationAction.continueStep);
+      await send(
+        IdentityVerificationAction.captureFront,
+        identity_fixture.image,
+      );
+      await send(IdentityVerificationAction.continueStep);
+      await send(
+        IdentityVerificationAction.captureBack,
+        identity_fixture.image,
+      );
+      await send(IdentityVerificationAction.continueStep);
+      for (var index = 0; index < 12; index++) {
+        await send(IdentityVerificationAction.frame, identity_fixture.image);
+      }
+      await send(IdentityVerificationAction.faceClip, identity_fixture.clip);
+      await send(IdentityVerificationAction.name, {
+        'firstName': 'Diagnostic',
+        'lastName': 'Player',
+      });
+      await send(IdentityVerificationAction.details, {
+        'documentNumber': '0012345678',
+        'birthDate': '2000-01-01',
+      });
+      await tester.pumpAndSettle();
+      for (var index = 0; index < 2; index++) {
+        await tester.pump(const Duration(milliseconds: 750));
+        await tester.pumpAndSettle();
+      }
+      expect(find.text("You're verified"), findsOneWidget);
+      backend.failNextShopRead = true;
+      await tap(find.text('Done'));
+      expect(router.state.uri.toString(), prizeLocation);
+      expect(find.text('Verify first'), findsOneWidget);
+      expect(
+        find.byKey(const ValueKey('shop.verify-first.start')),
+        findsNothing,
+      );
+      await tap(_button('shop.verify-first.error.retry'));
+      expect(_button('shop.physical.continue-redeem'), findsOneWidget);
+      expect(backend.shopActions.map((call) => call['action']), [
+        'start',
+        'read',
+        'read',
+        'read',
+      ]);
+      expect(
+        backend.shopActions.skip(1).map((call) => call['reference']),
+        everyElement(reference),
+      );
+      expect((backend.shopActions.first['fields'] as Map)['tender'], 'cash');
+    },
+  );
+
+  testWidgets('Shop Verify first remains scrollable at compact RTL 2x', (
+    tester,
+  ) async {
+    DevOtpApi.debugReset();
+    addTearDown(DevOtpApi.debugReset);
+    final token = identity_fixture.login('+989130001111');
+    final server = await identity_fixture.host(token);
+    final account = DevOtpApi.identityForSession(token)!['id']!;
+    final route = await _openMenu(
+      tester,
+      account,
+      reduced: false,
+      identityGateway: server.gateway,
+      size: const Size(320, 600),
+      locale: const Locale('fa'),
+      textScale: 2,
+    );
+    unawaited(
+      route.router.push<void>(AppLocations.shopPrizeRedeem('iphone-18-pro')),
+    );
+    await tester.pumpAndSettle();
+    final start = find.byKey(const ValueKey('shop.verify-first.start'));
+    expect(start, findsOneWidget);
+    final startContext = tester.element(start);
+    expect(Directionality.of(startContext), TextDirection.rtl);
+    await _tap(tester, start);
+    await tester.pumpAndSettle();
+    expect(find.byType(IdentityVerificationFlow), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('Shop Verify first retires a pending read on account change', (
+    tester,
+  ) async {
+    DevOtpApi.debugReset();
+    addTearDown(DevOtpApi.debugReset);
+    tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    final token = identity_fixture.login();
+    final server = await identity_fixture.host(token);
+    final account = DevOtpApi.identityForSession(token)!['id']!;
+    final (router: router, backend: backend) = await _openMenu(
+      tester,
+      account,
+      reduced: true,
+      identityGateway: server.gateway,
+    );
+    unawaited(router.push<void>(AppLocations.shopPrizeRedeem('iphone-18-pro')));
+    await tester.pumpAndSettle();
+    await _tap(tester, find.byKey(const ValueKey('shop.verify-first.start')));
+    await tester.pumpAndSettle();
+    final container = ProviderScope.containerOf(
+      tester.element(find.byType(IdentityVerificationFlow)),
+      listen: false,
+    );
+    final response = Completer<void>();
+    backend.delayNextShopRead = response;
+    await _tap(
+      tester,
+      find.byKey(const ValueKey('account.identity.intro.app-bar.back')),
+    );
+    for (var index = 0; index < 10 && backend.shopActions.length < 2; index++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+    expect(backend.shopActions.map((call) => call['action']), [
+      'start',
+      'read',
+    ]);
+    final nextToken = identity_fixture.login('+989130001111');
+    final nextAccount = DevOtpApi.identityForSession(nextToken)!['id']!;
+    backend.accountKey = nextAccount;
+    container.read(sessionScopeProvider.notifier).advance(nextAccount);
+    response.complete();
+    await tester.pumpAndSettle();
+    expect(find.text('Verify first'), findsNothing);
+    expect(_button('shop.physical.continue-redeem'), findsNothing);
+    expect(backend.shopActions.map((call) => call['action']), [
+      'start',
+      'read',
+    ]);
+  });
+
+  testWidgets(
+    'Removing the identity route retires its draft for the same account',
+    (tester) async {
+      DevOtpApi.debugReset();
+      addTearDown(DevOtpApi.debugReset);
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      final token = identity_fixture.login();
+      final server = await identity_fixture.host(token);
+      final camera = _IdentityRouteCamera();
+      final account = DevOtpApi.identityForSession(token)!['id']!;
+      final route = await _openMenu(
+        tester,
+        account,
+        reduced: false,
+        identityGateway: server.gateway,
+        identityCamera: camera,
+      );
+      await _tap(tester, find.text('Identity verification'));
+      await tester.pumpAndSettle();
+      await _tap(tester, find.text('Start verification'));
+      await tester.pumpAndSettle();
+      final container = ProviderScope.containerOf(
+        tester.element(find.byType(IdentityVerificationFlow)),
+        listen: false,
+      );
+      final draft = container
+          .read(identityVerificationControllerProvider)
+          .snapshot!;
+      expect(draft.step, IdentityVerificationStep.document);
+      route.router.go(AppLocations.accountMenu);
+      await tester.pumpAndSettle();
+      expect(find.byType(IdentityVerificationFlow), findsNothing);
+      expect(
+        container.read(identityVerificationControllerProvider).snapshot,
+        isNull,
+      );
+      final retired = await server.gateway.fetch(
+        draft.id,
+        IdentityVerificationRequest(),
+      );
+      expect(retired.step, IdentityVerificationStep.cancelled);
+      expect(find.text('Verify now'), findsOneWidget);
+    },
+  );
+  testWidgets(
+    'Account identity route denies early, then completes the server flow and refreshes its caller',
+    (tester) async {
+      DevOtpApi.debugReset();
+      addTearDown(DevOtpApi.debugReset);
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      const diagnosticPhone = '+989120001111';
+      final token = identity_fixture.login(diagnosticPhone);
+      final server = await identity_fixture.host(token);
+      final camera = _IdentityRouteCamera();
+      final account = DevOtpApi.identityForSession(token)!['id']!;
+      DevIdentityVerificationApi.debugResult[diagnosticPhone] = 'rejected';
+      final route = await _openMenu(
+        tester,
+        account,
+        reduced: true,
+        identityGateway: server.gateway,
+        identityCamera: camera,
+      );
+      Future<void> press(Finder finder) async {
+        await _tap(tester, finder);
+        await tester.pumpAndSettle();
+      }
+
+      Future<void> label(String label) => press(find.text(label));
+      await label('Identity verification');
+      expect(find.byType(IdentityVerificationFlow), findsOneWidget);
+      await label('Start verification');
+      await press(_button('account.identity.document.continue'));
+      await label('Take photo');
+      expect(camera.permissionRequests, 0);
+      expect(camera.sessions, isEmpty);
+      await label('Allow');
+      expect(camera.permissionRequests, 1);
+      expect(camera.sessions, isEmpty);
+      expect(
+        find.text('Camera access is off. Allow access to continue.'),
+        findsOneWidget,
+      );
+      camera.allow = true;
+      await label('Try again');
+      await label('Allow');
+      expect(camera.permissionRequests, 2);
+      expect(find.byKey(const ValueKey('identity-route-rear')), findsOneWidget);
+      expect(find.text('Front of national card'), findsOneWidget);
+      await press(
+        find.byKey(const ValueKey('account.identity.front-camera.capture')),
+      );
+      expect(camera.sessions.first.frames.isClosed, isTrue);
+      await label('Yes, continue');
+      expect(find.text('Back of national card'), findsOneWidget);
+      await press(
+        find.byKey(const ValueKey('account.identity.back-camera.capture')),
+      );
+      await label('Start selfie');
+      final face = camera.sessions.last;
+      expect(camera.sessions.map((session) => session.facing), [
+        IdentityCameraFacing.rear,
+        IdentityCameraFacing.rear,
+        IdentityCameraFacing.front,
+      ]);
+      expect(face.recording, isTrue);
+      final container = ProviderScope.containerOf(
+        tester.element(find.byType(IdentityVerificationFlow)),
+        listen: false,
+      );
+      IdentityVerificationSnapshot? snapshot() =>
+          container.read(identityVerificationControllerProvider).snapshot;
+      for (var index = 1; index <= 12; index++) {
+        face.frame(index);
+        for (
+          var tick = 0;
+          tick < 20 && (snapshot()?.feedback?.sequence ?? 0) < index;
+          tick++
+        ) {
+          await tester.pump(const Duration(milliseconds: 10));
+        }
+        expect(snapshot()?.feedback?.sequence, index);
+      }
+      expect(snapshot()?.feedback?.captureComplete, isTrue);
+      for (
+        var tick = 0;
+        tick < 20 && snapshot()?.step != IdentityVerificationStep.name;
+        tick++
+      ) {
+        await tester.pump(const Duration(milliseconds: 10));
+      }
+      expect(
+        snapshot()?.step,
+        IdentityVerificationStep.name,
+        reason:
+            'Face error ${container.read(identityFaceCaptureControllerProvider).error}, '
+            'protocol error ${container.read(identityVerificationControllerProvider).error}, '
+            'recording ${face.recording}, closed ${face.frames.isClosed}',
+      );
+      await tester.pumpAndSettle();
+      expect(face.frames.isClosed, isTrue);
+      expect(find.text("What's your name?"), findsOneWidget);
+      await label('Continue');
+      final date = find.byKey(
+        const ValueKey('account.identity.birth-date.plate'),
+      );
+      await press(date);
+      expect(find.text('Date of birth'), findsWidgets);
+      await label('Done');
+      await label('Submit');
+      Future<void> pollResult() async {
+        for (var index = 0; index < 2; index++) {
+          await tester.pump(const Duration(milliseconds: 750));
+          await tester.pumpAndSettle();
+        }
+      }
+
+      await pollResult();
+      final rejected = snapshot()!;
+      expect(rejected.step, IdentityVerificationStep.rejected);
+      await label('Retake back photo');
+      expect(find.text('Back of national card'), findsOneWidget);
+      expect(camera.sessions.length, 4);
+      final retake = snapshot()!;
+      expect(retake.attemptId, isNot(rejected.attemptId));
+      expect(retake.frontReference, rejected.frontReference);
+      expect(retake.videoReference, rejected.videoReference);
+      DevIdentityVerificationApi.debugResult[diagnosticPhone] = 'verified';
+      await press(
+        find.byKey(const ValueKey('account.identity.back-camera.capture')),
+      );
+      await pollResult();
+      expect(find.text("You're verified"), findsOneWidget);
+      await label('Done');
+      expect(find.byType(IdentityVerificationFlow), findsNothing);
+      expect(
+        route.router.routeInformationProvider.value.uri.path,
+        AppLocations.accountMenu,
+      );
+      expect(find.text('Verify now'), findsNothing);
+      expect(
+        camera.sessions.every((session) => session.frames.isClosed),
+        isTrue,
+      );
+    },
+  );
   testWidgets(
     'Device inactivity Cancel and Back discard draft and preserve Devices scroll',
     (tester) async {
@@ -2587,7 +3205,8 @@ void main() {
       );
       await Navigator.of(sheetContext).maybePop();
       await tester.pump();
-      expect(_button('account.linked.disconnect.primary'), findsOneWidget);
+      // Owner requested Back to remain available while the request is pending.
+      expect(_button('account.linked.disconnect.primary'), findsNothing);
       backend.accountKey = 'p06-linked-new';
       container.read(sessionScopeProvider.notifier).advance(backend.accountKey);
       await tester.pumpAndSettle();
@@ -2702,6 +3321,12 @@ void main() {
       await tester.pumpAndSettle();
       backend.loseNextActionResponse = true;
       await tester.tap(_button('account.linked.disconnect.primary'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 300));
+      expect(
+        find.text('The operation could not be completed. Please try again.'),
+        findsOneWidget,
+      );
       await tester.pumpAndSettle();
       expect(_button('account.linked.disconnect.primary'), findsOneWidget);
       expect(
@@ -3037,6 +3662,18 @@ void main() {
         s.accountDetailAppearance,
       );
       expect(tester.widget<SettingsRow>(appearance).onPressed, isNotNull);
+      expect(
+        tester
+            .widget<Text>(
+              find.descendant(
+                of: appearance,
+                matching: find.text(s.accountDetailAppearance),
+              ),
+            )
+            .style
+            ?.color,
+        productSkin.dark.onSurfaceEmphasis,
+      );
       final securityRow = find.widgetWithText(
         SettingsRow,
         s.accountDetailSecurity,
@@ -3845,15 +4482,17 @@ void main() {
         'phase07-addresses-d312',
         configuration: {
           'source': '23168:227315',
-          'mapEntry': 'temporarily inactive pending backend map capability',
+          'mapEntry':
+              'Add opens the existing manual form without map capability',
         },
       );
       expect(
         tester.widget<AppButton>(_button('account.addresses.add')).onPressed,
-        isNull,
+        isNotNull,
       );
-      unawaited(router.push('/account/address-manual'));
+      await _tap(tester, _button('account.addresses.add'));
       await tester.pumpAndSettle();
+      expect(router.state.uri.path, '/account/address-manual');
       await captureProductEvidence(
         tester,
         capture,

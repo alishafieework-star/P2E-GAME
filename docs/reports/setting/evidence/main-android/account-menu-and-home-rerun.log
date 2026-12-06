@@ -1,0 +1,26 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:01 +1: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: loading, offline, retry, missing data and reload do not retain identity
+00:01 +2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: approved destinations coalesce rapid taps and restore menu scroll
+00:01 +3: loading D:/projects/My-Game/test/features/home/home_screen_test.dart
+00:02 +3: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in en
+00:04 +4: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shelves scroll forward and back in fa
+00:04 +5: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home screenshot reference en
+00:04 +5 ~1: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home screenshot reference fa
+00:04 +5 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home follows the Figma Home Expand frame at 402 (Brightness.dark)
+00:05 +6 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home follows the Figma Home Expand frame at 402 (Brightness.light)
+00:05 +7 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home shows the source content and live countdown
+00:05 +8 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Persian Home mirrors and uses Persian digits
+00:05 +9 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Persian Home fits 320.0px at 2x (Brightness.dark)
+00:06 +10 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Persian Home fits 600.0px at 2x (Brightness.dark)
+00:06 +11 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Persian Home fits 840.0px at 2x (Brightness.dark)
+00:06 +12 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home lays out at text scale 2.0 (Brightness.dark)
+00:06 +13 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Persian Home fits 320.0px at 2x (Brightness.light)
+00:06 +14 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Persian Home fits 600.0px at 2x (Brightness.light)
+00:06 +15 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Persian Home fits 840.0px at 2x (Brightness.light)
+00:07 +16 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home lays out at text scale 2.0 (Brightness.light)
+00:07 +17 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: a failed feed shows a retry inside its section
+00:07 +18 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: status scrim appears only after the page scrolls
+00:07 +19 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: Home centers a 600 column from Medium upward
+00:07 +20 ~2: D:/projects/My-Game/test/features/home/home_screen_test.dart: hero foreground lags with scroll and stays still when reduced
+00:07 +21 ~2: All tests passed!

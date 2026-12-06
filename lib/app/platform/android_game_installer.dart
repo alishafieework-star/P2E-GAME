@@ -4,7 +4,8 @@ import 'dart:io';
 import 'package:crypto/crypto.dart';
 import 'package:flutter/services.dart';
 import 'package:mygame_p2e/features/games/games.dart';
-import 'package:path_provider/path_provider.dart';
+
+import 'account_download_cache.dart';
 
 /// PLATFORM(PE-006): Android PackageInstaller. iOS has no handler, so
 /// [isAvailable] stays false and the external link remains.
@@ -13,7 +14,8 @@ final class PlatformAndroidGameInstaller
         AndroidGameInstaller,
         AndroidControlledDownloader,
         GameDownloadStorageReader {
-  const PlatformAndroidGameInstaller();
+  const PlatformAndroidGameInstaller({this.downloadCache});
+  final AccountDownloadCache? downloadCache;
 
   static const _channel = MethodChannel(
     'ir.mci.mygame.p2e/android_game_install',
@@ -85,12 +87,16 @@ final class PlatformAndroidGameInstaller
     AndroidRelease release,
     AndroidDownloadControl control,
   ) async {
+    final owner = downloadCache;
+    if (owner == null) {
+      throw const AndroidInstallException(AndroidInstallFault.cancelled);
+    }
     Object? last;
     for (var attempt = 0; attempt < 2; attempt++) {
       try {
         await control.waitUntilRunning();
         control.reportBytes(0, release.fileSize);
-        return await _save(release, control);
+        return await _save(release, control, owner);
       } on AndroidInstallException {
         rethrow;
       } catch (error) {
@@ -110,6 +116,7 @@ final class PlatformAndroidGameInstaller
   Future<String> _save(
     AndroidRelease release,
     AndroidDownloadControl control,
+    AccountDownloadCache owner,
   ) async {
     final client = HttpClient();
     control.setAbortHandler(() => client.close(force: true));
@@ -121,9 +128,7 @@ final class PlatformAndroidGameInstaller
       if (response.statusCode != HttpStatus.ok) {
         throw const AndroidInstallException(AndroidInstallFault.network);
       }
-      final cache = await getTemporaryDirectory();
-      final directory = await cache.createTemp('mygame-apk-');
-      file = File('${directory.path}/game.apk');
+      file = await owner.createArchive();
       final digestSink = _DigestSink();
       final input = sha256.startChunkedConversion(digestSink);
       final output = file.openWrite();
@@ -158,15 +163,10 @@ final class PlatformAndroidGameInstaller
 
   @override
   Future<void> discardDownload(String path) async {
-    final file = File(path);
     try {
-      if (await FileSystemEntity.type(path, followLinks: false) ==
-          FileSystemEntityType.file) {
-        await file.delete();
-      }
-      await file.parent.delete();
+      await downloadCache?.discard(path);
     } on FileSystemException {
-      // Temporary storage cleanup is best-effort.
+      // The next Storage cleanup can retry the archive.
     }
   }
 

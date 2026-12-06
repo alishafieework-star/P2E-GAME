@@ -1,0 +1,43 @@
+{
+  "decision": "D-327",
+  "device": "emulator-5556",
+  "api": 28,
+  "status": "PASS",
+  "range": [
+    {
+      "screen": "details",
+      "plateBottom": 319.14285714285717,
+      "keyboardTop": 401.14285714285717,
+      "actualInset": 282.2857142857143
+    },
+    {
+      "screen": "details-postal",
+      "plateBottom": 359.33333333333337,
+      "keyboardTop": 445.33333333333337,
+      "actualInset": 238.0952380952381
+    },
+    {
+      "screen": "manual",
+      "plateBottom": 319.14285714285717,
+      "keyboardTop": 401.14285714285717,
+      "actualInset": 282.2857142857143
+    },
+    {
+      "screen": "manual-postal",
+      "plateBottom": 274.33333333333337,
+      "keyboardTop": 445.33333333333337,
+      "actualInset": 238.0952380952381
+    }
+  ],
+  "bio": {
+    "plateBottom": 221.42857142857144,
+    "keyboardTop": 401.14285714285717,
+    "focused": true,
+    "textEntryVerified": true
+  },
+  "contract": "Native OS keyboard metrics. Actual authenticated development HTTP address save/readback; no native KYC IME or iOS claim.",
+  "restoredApkSha256": "f1875d4fd90ca8ca077484ab16236e7a46fc3a9222c6c845c910f1fcdbccea4f",
+  "restorationLog": "d327-emulator5556-restore.log",
+  "initialLog": "d327-android-ime-initial-transition.log",
+  "finalLog": "d327-android-ime.log"
+}

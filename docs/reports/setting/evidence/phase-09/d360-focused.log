@@ -1,0 +1,62 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: first blue grows alone, then green, red, yellow and gray in sequence
+00:00 +1: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: real zero-byte slices are skipped without a stall or fabricated fill
+00:00 +2: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: Reduced Motion final progress and bounds show exact data proportions
+00:00 +3: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: absent measurements, negatives and invalid progress are rejected
+00:00 +4: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: partial inventory reveals only measured subtotal shares in color order
+00:00 +5: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: an entirely measured empty cache remains empty throughout entrance
+00:00 +6: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +7: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: first valid payload enters once; equal rebuild does not restart
+00:00 +8: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:00 +9: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:00 +10: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:00 +11: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:00 +12: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:01 +13: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: images retention discards Back and preserves draft on failed Save
+00:01 +14: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: downloads retention discards Back and preserves draft on failed Save
+00:01 +15: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: reels retention discards Back and preserves draft on failed Save
+00:02 +16: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: overview cache limit shows the applied value, discards Back and retries Save
+00:02 +17: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: phone footprint is independent of the cache and refreshes after clear
+00:02 +18: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial cache preserves independent capacity and labels small usage
+00:02 +19: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: measurement failure and Retry retain the mounted completed ring without replay
+00:02 +20: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:02 +21: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: TestFailure:<Expected: no matching candidates
+            Actual: _WidgetPredicateWidgetFinder:<Found 1 widget with widget matching predicate: [
+                      CustomPaint(renderObject: RenderCustomPaint#341ee),
+                    ]>
+             Which: means one was found but none were expected
+          >
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart:703:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart line 703
+The test description was:
+  actual FileJsonStore UI cleanup preserves protected and other-account files
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +21 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files [E]
+  Test failed. See exception logs above.
+  The test description was: actual FileJsonStore UI cleanup preserves protected and other-account files
+  
+00:03 +21 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:03 +22 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:03 +23 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:04 +24 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data overview remains reachable at narrow2x without unknown policy defaults
+00:04 +25 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial inventory draws measured subtotal and keeps unknown rows unavailable
+00:04 +26 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial clear shows actual remaining sizes and explicit Retry
+00:04 +27 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files

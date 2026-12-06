@@ -16,7 +16,13 @@ enum IdentityEntryStage {
   document,
   frontTips,
   frontReview,
-  selfieTips;
+  selfieTips,
+  name,
+  details,
+  checking,
+  verified,
+  inReview,
+  rejected;
 
   String get id => switch (this) {
     intro => 'intro',
@@ -24,6 +30,12 @@ enum IdentityEntryStage {
     frontTips => 'front-tips',
     frontReview => 'front-review',
     selfieTips => 'selfie-tips',
+    name => 'name',
+    details => 'details',
+    checking => 'checking',
+    verified => 'verified',
+    inReview => 'in-review',
+    rejected => 'rejected',
   };
   String get barSource => switch (this) {
     intro => '23168:227004',
@@ -31,6 +43,12 @@ enum IdentityEntryStage {
     frontTips => '23168:227087',
     frontReview => '23168:227135',
     selfieTips => '23168:227185',
+    name => '23168:227246',
+    details => '23168:227263',
+    checking => '23168:227479',
+    verified => '23168:227528',
+    inReview => '23168:227579',
+    rejected => '23168:227628',
   };
   String get titleSource => switch (this) {
     intro => '23168:227012',
@@ -38,26 +56,37 @@ enum IdentityEntryStage {
     frontTips => '23168:227093',
     frontReview => '23168:227142',
     selfieTips => '23168:227205',
+    name => '23168:227250',
+    details => '23168:227267',
+    checking => '23168:227488',
+    verified => '23168:227537',
+    inReview => '23168:227588',
+    rejected => '23168:227637',
   };
   String get checklistSource => switch (this) {
     intro => '23168:227017',
     frontTips => '23168:227098',
     frontReview => '23168:227147',
     selfieTips => '23168:227210',
-    document => throw StateError(
+    checking => '23168:227494',
+    verified => '23168:227543',
+    inReview => '23168:227594',
+    rejected => '23168:227643',
+    document || name || details => throw StateError(
       'Document choices have no instruction checklist',
     ),
   };
-  double get wizardHeight => this == intro
-      ? 0
-      : this == selfieTips
-      ? _M.kycSelfieStepHeaderHeight
-      : _M.kycStepHeaderHeight;
+  double get wizardHeight => switch (this) {
+    intro || checking || verified || inReview || rejected => 0,
+    selfieTips => _M.kycSelfieStepHeaderHeight,
+    _ => _M.kycStepHeaderHeight,
+  };
   SettingsAccountArtwork? get wizard => switch (this) {
-    intro => null,
+    intro || checking || verified || inReview || rejected => null,
     document => SettingsAccountArtwork.kycDocumentSteps,
     frontTips || frontReview => SettingsAccountArtwork.kycFrontSteps,
     selfieTips => SettingsAccountArtwork.kycSelfieSteps,
+    name || details => SettingsAccountArtwork.kycFormWizard,
   };
 }
 
@@ -156,8 +185,58 @@ class IdentityEntryLayout extends StatelessWidget {
   );
 }
 
-class IdentityIntroHero extends StatelessWidget {
+class IdentityIntroHero extends StatefulWidget {
   const IdentityIntroHero({super.key});
+
+  @override
+  State<IdentityIntroHero> createState() => _IdentityIntroHeroState();
+}
+
+class _IdentityIntroHeroState extends State<IdentityIntroHero>
+    with SingleTickerProviderStateMixin {
+  late final _entrance = AnimationController(
+    vsync: this,
+    duration: AccountMenuTokens.pagePush,
+  );
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (MediaQuery.disableAnimationsOf(context) ||
+        MediaQuery.accessibleNavigationOf(context)) {
+      _entrance.value = 1;
+    } else if (_entrance.isDismissed) {
+      _entrance.forward();
+    }
+  }
+
+  @override
+  void dispose() {
+    _entrance.dispose();
+    super.dispose();
+  }
+
+  Widget _reveal({
+    required String part,
+    required Interval interval,
+    required double rise,
+    required Widget child,
+  }) => AnimatedBuilder(
+    animation: _entrance,
+    child: child,
+    builder: (context, child) {
+      final progress = interval.transform(_entrance.value);
+      return Opacity(
+        key: ValueKey('account.identity.intro.$part.opacity'),
+        opacity: progress,
+        child: Transform.translate(
+          offset: Offset(0, (1 - progress) * rise),
+          child: child,
+        ),
+      );
+    },
+  );
+
   @override
   Widget build(BuildContext context) {
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
@@ -177,51 +256,76 @@ class IdentityIntroHero extends StatelessWidget {
             child: Stack(
               clipBehavior: Clip.hardEdge,
               children: [
-                const PositionedDirectional(
+                PositionedDirectional(
                   start: _M.kycHeroCardX,
                   top: _M.kycHeroCardY,
-                  child: AccountSourceArtwork(
-                    SettingsAccountArtwork.kycIntroCard,
-                  ),
-                ),
-                PositionedDirectional(
-                  start: _M.kycHeroFaceX,
-                  top: _M.kycHeroFaceY,
-                  child: Container(
-                    width: _M.kycHeroFaceSize,
-                    height: _M.kycHeroFaceSize,
-                    alignment: AlignmentDirectional.center,
-                    decoration: BoxDecoration(
-                      color: roles.color('Surface Container/Highest'),
-                      border: Border.all(
-                        color: roles.color('Surface/Base'),
-                        width: _M.kycHeroFaceStroke,
-                        strokeAlign: BorderSide.strokeAlignOutside,
-                      ),
-                      borderRadius: BorderRadiusDirectional.circular(
-                        _M.kycHeroFaceRadius,
-                      ),
+                  child: _reveal(
+                    part: 'card',
+                    interval: const Interval(
+                      0,
+                      SettingsIdentityIntroMotion.cardEnd,
+                      curve: AccountMenuTokens.enterCurve,
                     ),
+                    rise: SettingsIdentityIntroMotion.cardRise,
                     child: const AccountSourceArtwork(
-                      SettingsAccountArtwork.kycIntroFace,
+                      SettingsAccountArtwork.kycIntroCard,
                     ),
                   ),
                 ),
-                PositionedDirectional(
-                  start: _M.kycHeroCheckX,
-                  top: _M.kycHeroCheckY,
-                  child: Container(
-                    width: _M.kycHeroCheckSize,
-                    height: _M.kycHeroCheckSize,
-                    alignment: AlignmentDirectional.center,
-                    decoration: BoxDecoration(
-                      color: SettingsProfileInstanceColors.kycSuccess,
-                      borderRadius: BorderRadiusDirectional.circular(
-                        _M.kycHeroCheckRadius,
-                      ),
+                Positioned.fill(
+                  child: _reveal(
+                    part: 'badges',
+                    interval: const Interval(
+                      SettingsIdentityIntroMotion.badgesStart,
+                      1,
+                      curve: AccountMenuTokens.enterCurve,
                     ),
-                    child: const AccountSourceArtwork(
-                      SettingsAccountArtwork.kycIntroCheck,
+                    rise: SettingsIdentityIntroMotion.badgeRise,
+                    child: Stack(
+                      clipBehavior: Clip.none,
+                      children: [
+                        PositionedDirectional(
+                          start: _M.kycHeroFaceX,
+                          top: _M.kycHeroFaceY,
+                          child: Container(
+                            width: _M.kycHeroFaceSize,
+                            height: _M.kycHeroFaceSize,
+                            alignment: AlignmentDirectional.center,
+                            decoration: BoxDecoration(
+                              color: roles.color('Surface Container/Highest'),
+                              border: Border.all(
+                                color: roles.color('Surface/Base'),
+                                width: _M.kycHeroFaceStroke,
+                                strokeAlign: BorderSide.strokeAlignOutside,
+                              ),
+                              borderRadius: BorderRadiusDirectional.circular(
+                                _M.kycHeroFaceRadius,
+                              ),
+                            ),
+                            child: const AccountSourceArtwork(
+                              SettingsAccountArtwork.kycIntroFace,
+                            ),
+                          ),
+                        ),
+                        PositionedDirectional(
+                          start: _M.kycHeroCheckX,
+                          top: _M.kycHeroCheckY,
+                          child: Container(
+                            width: _M.kycHeroCheckSize,
+                            height: _M.kycHeroCheckSize,
+                            alignment: AlignmentDirectional.center,
+                            decoration: BoxDecoration(
+                              color: SettingsProfileInstanceColors.kycSuccess,
+                              borderRadius: BorderRadiusDirectional.circular(
+                                _M.kycHeroCheckRadius,
+                              ),
+                            ),
+                            child: const AccountSourceArtwork(
+                              SettingsAccountArtwork.kycIntroCheck,
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                 ),
@@ -297,8 +401,6 @@ class IdentityChecklist extends StatelessWidget {
   final IdentityEntryStage stage;
   @override
   Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    final persian = Directionality.of(context) == TextDirection.rtl;
     final icons = switch (stage) {
       IdentityEntryStage.intro => [
         SettingsAccountArtwork.kycRequiredDocument,
@@ -319,11 +421,39 @@ class IdentityChecklist extends StatelessWidget {
         SettingsAccountArtwork.kycRequiredFace,
         SettingsAccountArtwork.kycSelfieClock,
       ],
-      IdentityEntryStage.document => throw StateError(
-        'Document choices have no checklist',
+      IdentityEntryStage.document ||
+      IdentityEntryStage.name ||
+      IdentityEntryStage.details ||
+      IdentityEntryStage.checking ||
+      IdentityEntryStage.verified ||
+      IdentityEntryStage.inReview ||
+      IdentityEntryStage.rejected => throw StateError(
+        'This stage supplies its own checklist rows',
       ),
     };
-    final rows = [(document, icons[0]), (light, icons[1]), (face, icons[2])];
+    return IdentityChecklistContent(
+      stage: stage,
+      title: title,
+      rows: [(document, icons[0]), (light, icons[1]), (face, icons[2])],
+    );
+  }
+}
+
+class IdentityChecklistContent extends StatelessWidget {
+  const IdentityChecklistContent({
+    super.key,
+    required this.stage,
+    required this.rows,
+    this.title,
+  });
+  final IdentityEntryStage stage;
+  final List<(String, SettingsAccountArtwork)> rows;
+  final String? title;
+
+  @override
+  Widget build(BuildContext context) {
+    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
+    final persian = Directionality.of(context) == TextDirection.rtl;
     return accountInstanceIdentity(
       context,
       elementId: 'account.identity.${stage.id}.checklist',

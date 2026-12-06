@@ -12,10 +12,15 @@ import 'package:mygame_p2e/shared/platform/managed_cache.dart';
 class _Controlled implements ConditionalJsonStore {
   _Controlled(this.inner);
   final JsonStore inner;
-  String? failKey, replaceKey;
+  String? failKey, replaceKey, removeKey;
+  Future<void> Function()? beforeKeys;
   Future<void> Function(String)? afterRead;
   @override
-  Future<List<String>> keys() => inner.keys();
+  Future<List<String>> keys() async {
+    await beforeKeys?.call();
+    return inner.keys();
+  }
+
   @override
   Future<String?> read(String key) async {
     final value = await inner.read(key);
@@ -34,6 +39,10 @@ class _Controlled implements ConditionalJsonStore {
     }
     if (key == replaceKey) {
       await inner.write(key, 'new-server-cache');
+      return false;
+    }
+    if (key == removeKey) {
+      await inner.delete(key);
       return false;
     }
     if (await inner.read(key) != expected) return false;
@@ -155,6 +164,48 @@ void main() {
     },
   );
 
+  test(
+    'failed after-scan releases fenced readers and a later measure recovers',
+    () async {
+      final store = _Controlled(MemoryJsonStore());
+      await store.write('game/en/game', 'old');
+      var scans = 0;
+      var resumed = false;
+      store.beforeKeys = () async {
+        scans++;
+        if (scans == 2) {
+          expect(resumed, isFalse);
+          throw StateError('Cannot measure after cleanup');
+        }
+      };
+      final cache = AccountManagedJsonCache(
+        store,
+        current: () => true,
+        beforeClear: () async {},
+        onCleared: () => resumed = true,
+      );
+      await expectLater(
+        cache.clear({ManagedCacheCategory.cache}),
+        throwsStateError,
+      );
+      expect(resumed, isTrue);
+      expect((await cache.measure()).measuredBytes, 0);
+    },
+  );
+
+  test('concurrent removal completes without claiming its bytes', () async {
+    final store = _Controlled(MemoryJsonStore())..removeKey = 'game/en/game';
+    await store.write('game/en/game', 'old');
+    final result = await AccountManagedJsonCache(
+      store,
+      current: () => true,
+    ).clear({ManagedCacheCategory.cache});
+    expect(result.complete, isTrue);
+    expect(result.before.measuredBytes, 3);
+    expect(result.after.measuredBytes, 0);
+    expect(result.deletedBytes, 0);
+  });
+
   test('partial failure retains the failed file; explicit retry clears its real remaining bytes', () async {
     final store = _Controlled(MemoryJsonStore())..failKey = 'game/en/fail';
     await store.write('game/en/fail', 'failed');
@@ -208,6 +259,38 @@ void main() {
     ).clear({ManagedCacheCategory.cache});
     expect(result.issues.values, [ManagedCacheIssue.unavailable]);
     expect(await store.read('game/en/private'), 'keep');
+  });
+
+  test(
+    'disk directory resolution is lazy and can recover after an error',
+    () async {
+      final root = await _ownedRoot();
+      var opens = 0;
+      final disk = FileJsonStore.lazy(() async {
+        if (++opens == 1) throw StateError('Path temporarily unavailable');
+        return root;
+      });
+      expect(opens, 0);
+      await expectLater(disk.read('game/en/demo'), throwsStateError);
+      await disk.write('game/en/demo', 'restored');
+      expect(await disk.read('game/en/demo'), 'restored');
+      expect(opens, 2);
+    },
+  );
+
+  test('reads wait for earlier writes and deletions on disk', () async {
+    final root = await Directory.systemTemp.createTemp('p2e-cache-read-');
+    addTearDown(() => root.delete(recursive: true));
+    final store = FileJsonStore(Future.value(root));
+    await store.write('game/en/demo', 'old');
+    final update = store.write('game/en/demo', 'new');
+    final afterWrite = store.read('game/en/demo');
+    final removal = store.delete('game/en/demo');
+    final afterDelete = store.read('game/en/demo');
+    await update;
+    await removal;
+    expect(await afterWrite, 'new');
+    expect(await afterDelete, isNull);
   });
 
   test('real per-key queue preserves new data whether write precedes or follows conditional delete', () async {

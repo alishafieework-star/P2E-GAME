@@ -1,0 +1,2403 @@
+[
+  {
+    "id": "I23168:227241;20605:233",
+    "name": "Scrim",
+    "type": "BOOLEAN_OPERATION",
+    "x": 0,
+    "y": 0,
+    "width": 402,
+    "height": 874,
+    "renderBounds": {
+      "x": 35744,
+      "y": 3592,
+      "width": 402,
+      "height": 874
+    },
+    "bounds": {
+      "x": 35744,
+      "y": 3592,
+      "width": 402,
+      "height": 874
+    },
+    "cornerRadius": 0,
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 0.699999988079071,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0,
+          "g": 0,
+          "b": 0
+        },
+        "boundVariables": {}
+      }
+    ],
+    "children": [
+      {
+        "id": "I23168:227241;20605:232",
+        "name": "Rectangle",
+        "type": "RECTANGLE",
+        "x": 0,
+        "y": 0,
+        "width": 402,
+        "height": 874,
+        "renderBounds": null,
+        "bounds": {
+          "x": 35744,
+          "y": 3592,
+          "width": 402,
+          "height": 874
+        },
+        "cornerRadius": 0,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.8509804010391235,
+              "g": 0.8509804010391235,
+              "b": 0.8509804010391235
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "I23168:227241;20605:229",
+        "name": "Ellipse",
+        "type": "ELLIPSE",
+        "x": 71,
+        "y": 220.0048828125,
+        "width": 260,
+        "height": 340,
+        "renderBounds": null,
+        "bounds": {
+          "x": 35815,
+          "y": 3812.0048828125,
+          "width": 260,
+          "height": 340
+        },
+        "cornerRadius": 0,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.8509804010391235,
+              "g": 0.8509804010391235,
+              "b": 0.8509804010391235
+            },
+            "boundVariables": {}
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I23168:227241;20605:249",
+    "name": "Top Bar",
+    "type": "FRAME",
+    "x": 0,
+    "y": 54,
+    "width": 402,
+    "height": 56,
+    "renderBounds": {
+      "x": 35744,
+      "y": 3646,
+      "width": 402,
+      "height": 56
+    },
+    "bounds": {
+      "x": 35744,
+      "y": 3646,
+      "width": 402,
+      "height": 56
+    },
+    "paddingLeft": 16,
+    "paddingRight": 16,
+    "paddingTop": 12,
+    "paddingBottom": 12,
+    "itemSpacing": 0,
+    "cornerRadius": 0,
+    "fills": [],
+    "children": [
+      {
+        "id": "I23168:227241;20605:250",
+        "name": "Close Button",
+        "type": "FRAME",
+        "x": 16,
+        "y": 4,
+        "width": 48,
+        "height": 48,
+        "renderBounds": {
+          "x": 35760,
+          "y": 3650,
+          "width": 48,
+          "height": 48
+        },
+        "bounds": {
+          "x": 35760,
+          "y": 3650,
+          "width": 48,
+          "height": 48
+        },
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 24,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.14000000059604645,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ],
+        "children": [
+          {
+            "id": "I23168:227241;20605:251",
+            "name": "Close",
+            "type": "INSTANCE",
+            "x": 12,
+            "y": 12,
+            "width": 24,
+            "height": 24,
+            "renderBounds": {
+              "x": 35772,
+              "y": 3662,
+              "width": 24,
+              "height": 24
+            },
+            "bounds": {
+              "x": 35772,
+              "y": 3662,
+              "width": 24,
+              "height": 24
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20605:251;14466:1149",
+                "name": "Vector",
+                "type": "VECTOR",
+                "x": 5.424999713897705,
+                "y": 5.424999713897705,
+                "width": 13.15000057220459,
+                "height": 13.15000057220459,
+                "renderBounds": {
+                  "x": 35777.42578125,
+                  "y": 3667.425048828125,
+                  "width": 13.1484375,
+                  "height": 13.14990234375
+                },
+                "bounds": {
+                  "x": 35777.42578125,
+                  "y": 3667.425048828125,
+                  "width": 13.15000057220459,
+                  "height": 13.15000057220459
+                },
+                "cornerRadius": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "I23168:227241;20605:253",
+        "name": "Title",
+        "type": "FRAME",
+        "x": 164,
+        "y": 10,
+        "width": 74,
+        "height": 36,
+        "renderBounds": {
+          "x": 35908,
+          "y": 3656,
+          "width": 74,
+          "height": 36
+        },
+        "bounds": {
+          "x": 35908,
+          "y": 3656,
+          "width": 74,
+          "height": 36
+        },
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 2,
+        "cornerRadius": 0,
+        "fills": [],
+        "children": [
+          {
+            "id": "I23168:227241;20605:255",
+            "name": "Text Label",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 74,
+            "height": 20,
+            "renderBounds": {
+              "x": 35908,
+              "y": 3656,
+              "width": 74,
+              "height": 20
+            },
+            "bounds": {
+              "x": 35908,
+              "y": 3656,
+              "width": 74,
+              "height": 20
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20605:254",
+                "name": "Title",
+                "type": "TEXT",
+                "x": 0,
+                "y": 0,
+                "width": 74,
+                "height": 20,
+                "renderBounds": {
+                  "x": 35909.171875,
+                  "y": 3660.431884765625,
+                  "width": 72.76953125,
+                  "height": 11.72802734375
+                },
+                "bounds": {
+                  "x": 35908,
+                  "y": 3656,
+                  "width": 74,
+                  "height": 20
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:f9a8e21cd541f80e4405df238eee7b3cf4f5ca29/20034:27"
+                      }
+                    }
+                  }
+                ],
+                "characters": "Face check",
+                "fontSize": 16,
+                "fontName": {
+                  "family": "Outfit",
+                  "style": "SemiBold",
+                  "variationSettings": {
+                    "wght": 600
+                  }
+                },
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 20
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": -4
+                },
+                "textStyleId": "S:d52cd994591f9983d5a71af77699d5855867576a,18437:1302"
+              }
+            ]
+          },
+          {
+            "id": "I23168:227241;20605:257",
+            "name": "Text Label",
+            "type": "FRAME",
+            "x": 9.5,
+            "y": 22,
+            "width": 55,
+            "height": 14,
+            "renderBounds": {
+              "x": 35917.5,
+              "y": 3678,
+              "width": 55,
+              "height": 14
+            },
+            "bounds": {
+              "x": 35917.5,
+              "y": 3678,
+              "width": 55,
+              "height": 14
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20605:256",
+                "name": "Step",
+                "type": "TEXT",
+                "x": 0,
+                "y": 0,
+                "width": 55,
+                "height": 14,
+                "renderBounds": {
+                  "x": 35918.203125,
+                  "y": 3680.360107421875,
+                  "width": 53.75390625,
+                  "height": 11.039794921875
+                },
+                "bounds": {
+                  "x": 35917.5,
+                  "y": 3678,
+                  "width": 55,
+                  "height": 14
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.6313725709915161,
+                      "g": 0.6313725709915161,
+                      "b": 0.6313725709915161
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:9442e3bfd913fea1fc6dd1b118b735fecb0c9729/19475:275"
+                      }
+                    }
+                  }
+                ],
+                "characters": "Turn slowly",
+                "fontSize": 12,
+                "fontName": {
+                  "family": "Outfit",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 14
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": -4
+                },
+                "textStyleId": "S:3973c96735ecca669c101bdbe95dcb104f2fa0df,18563:181"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "I23168:227241;20605:258",
+        "name": "Cameraswitch Button",
+        "type": "FRAME",
+        "x": 338,
+        "y": 4,
+        "width": 48,
+        "height": 48,
+        "renderBounds": {
+          "x": 36082,
+          "y": 3650,
+          "width": 48,
+          "height": 48
+        },
+        "bounds": {
+          "x": 36082,
+          "y": 3650,
+          "width": 48,
+          "height": 48
+        },
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 24,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.14000000059604645,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ],
+        "children": [
+          {
+            "id": "I23168:227241;20605:259",
+            "name": "Cameraswitch",
+            "type": "INSTANCE",
+            "x": 12,
+            "y": 12,
+            "width": 24,
+            "height": 24,
+            "renderBounds": {
+              "x": 36094,
+              "y": 3662,
+              "width": 24,
+              "height": 24
+            },
+            "bounds": {
+              "x": 36094,
+              "y": 3662,
+              "width": 24,
+              "height": 24
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20605:259;20602:21",
+                "name": "Vector",
+                "type": "VECTOR",
+                "x": 0.11323511600494385,
+                "y": -1.7881393432617188e-7,
+                "width": 23.77426528930664,
+                "height": 24,
+                "renderBounds": {
+                  "x": 36094.11328125,
+                  "y": 3662,
+                  "width": 23.7734375,
+                  "height": 24
+                },
+                "bounds": {
+                  "x": 36094.11328125,
+                  "y": 3662,
+                  "width": 23.77426528930664,
+                  "height": 24
+                },
+                "cornerRadius": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I23168:227241;20740:413",
+    "name": "Wizard",
+    "type": "FRAME",
+    "x": 0,
+    "y": 110,
+    "width": 402,
+    "height": 20.010000228881836,
+    "renderBounds": {
+      "x": 35744,
+      "y": 3702,
+      "width": 402,
+      "height": 20.010009765625
+    },
+    "bounds": {
+      "x": 35744,
+      "y": 3702,
+      "width": 402,
+      "height": 20.010000228881836
+    },
+    "paddingLeft": 24,
+    "paddingRight": 24,
+    "paddingTop": 8,
+    "paddingBottom": 8,
+    "itemSpacing": 0,
+    "cornerRadius": 0,
+    "fills": [],
+    "children": [
+      {
+        "id": "I23168:227241;20634:147",
+        "name": "Step Wizard",
+        "type": "INSTANCE",
+        "x": 24,
+        "y": 8,
+        "width": 354,
+        "height": 4.010000228881836,
+        "renderBounds": {
+          "x": 35766,
+          "y": 3710,
+          "width": 358,
+          "height": 4.010009765625
+        },
+        "bounds": {
+          "x": 35768,
+          "y": 3710,
+          "width": 354,
+          "height": 4.010000228881836
+        },
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 2,
+        "paddingBottom": 2,
+        "itemSpacing": 6,
+        "cornerRadius": 0,
+        "fills": [],
+        "children": [
+          {
+            "id": "I23168:227241;20634:147;20632:203271",
+            "name": "Step 1",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 2,
+            "width": 66,
+            "height": 0.009999999776482582,
+            "renderBounds": {
+              "x": 35766,
+              "y": 3710.0048828125,
+              "width": 70,
+              "height": 4
+            },
+            "bounds": {
+              "x": 35768,
+              "y": 3712,
+              "width": 66,
+              "height": 0.009999999776482582
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20634:147;20632:203271;20027:283",
+                "name": "Caret Point",
+                "type": "VECTOR",
+                "x": 0,
+                "y": 0.004999999888241291,
+                "width": 66,
+                "height": 0,
+                "renderBounds": {
+                  "x": 35766,
+                  "y": 3710.0048828125,
+                  "width": 70,
+                  "height": 4
+                },
+                "bounds": {
+                  "x": 35768,
+                  "y": 3712.0048828125,
+                  "width": 66,
+                  "height": 0
+                },
+                "cornerRadius": 0
+              }
+            ]
+          },
+          {
+            "id": "I23168:227241;20634:147;20632:203273",
+            "name": "Step 2",
+            "type": "INSTANCE",
+            "x": 72,
+            "y": 2,
+            "width": 66,
+            "height": 0.009999999776482582,
+            "renderBounds": {
+              "x": 35838,
+              "y": 3710.0048828125,
+              "width": 70,
+              "height": 4
+            },
+            "bounds": {
+              "x": 35840,
+              "y": 3712,
+              "width": 66,
+              "height": 0.009999999776482582
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20634:147;20632:203273;20027:277",
+                "name": "Caret Point",
+                "type": "VECTOR",
+                "x": 0,
+                "y": 0.004999999888241291,
+                "width": 66,
+                "height": 0,
+                "renderBounds": {
+                  "x": 35838,
+                  "y": 3710.0048828125,
+                  "width": 70,
+                  "height": 4
+                },
+                "bounds": {
+                  "x": 35840,
+                  "y": 3712.0048828125,
+                  "width": 66,
+                  "height": 0
+                },
+                "cornerRadius": 0
+              }
+            ]
+          },
+          {
+            "id": "I23168:227241;20634:147;20632:203275",
+            "name": "Step 3",
+            "type": "INSTANCE",
+            "x": 144,
+            "y": 2,
+            "width": 66,
+            "height": 0.009999999776482582,
+            "renderBounds": {
+              "x": 35910,
+              "y": 3710.0048828125,
+              "width": 70,
+              "height": 4
+            },
+            "bounds": {
+              "x": 35912,
+              "y": 3712,
+              "width": 66,
+              "height": 0.009999999776482582
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20634:147;20632:203275;20027:280",
+                "name": "Caret Point",
+                "type": "VECTOR",
+                "x": 0,
+                "y": 0.004999999888241291,
+                "width": 66,
+                "height": 0,
+                "renderBounds": {
+                  "x": 35910,
+                  "y": 3710.0048828125,
+                  "width": 70,
+                  "height": 4
+                },
+                "bounds": {
+                  "x": 35912,
+                  "y": 3712.0048828125,
+                  "width": 66,
+                  "height": 0
+                },
+                "cornerRadius": 0
+              }
+            ]
+          },
+          {
+            "id": "I23168:227241;20634:147;20632:203277",
+            "name": "Step 4",
+            "type": "INSTANCE",
+            "x": 216,
+            "y": 2,
+            "width": 66,
+            "height": 0.009999999776482582,
+            "renderBounds": {
+              "x": 35982,
+              "y": 3710.0048828125,
+              "width": 70,
+              "height": 4
+            },
+            "bounds": {
+              "x": 35984,
+              "y": 3712,
+              "width": 66,
+              "height": 0.009999999776482582
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20634:147;20632:203277;20027:280",
+                "name": "Caret Point",
+                "type": "VECTOR",
+                "x": 0,
+                "y": 0.004999999888241291,
+                "width": 66,
+                "height": 0,
+                "renderBounds": {
+                  "x": 35982,
+                  "y": 3710.0048828125,
+                  "width": 70,
+                  "height": 4
+                },
+                "bounds": {
+                  "x": 35984,
+                  "y": 3712.0048828125,
+                  "width": 66,
+                  "height": 0
+                },
+                "cornerRadius": 0
+              }
+            ]
+          },
+          {
+            "id": "I23168:227241;20634:147;20632:203279",
+            "name": "Step 5",
+            "type": "INSTANCE",
+            "x": 288,
+            "y": 2,
+            "width": 66,
+            "height": 0.009999999776482582,
+            "renderBounds": {
+              "x": 36054,
+              "y": 3710.0048828125,
+              "width": 70,
+              "height": 4
+            },
+            "bounds": {
+              "x": 36056,
+              "y": 3712,
+              "width": 66,
+              "height": 0.009999999776482582
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20634:147;20632:203279;20027:280",
+                "name": "Caret Point",
+                "type": "VECTOR",
+                "x": 0,
+                "y": 0.004999999888241291,
+                "width": 66,
+                "height": 0,
+                "renderBounds": {
+                  "x": 36054,
+                  "y": 3710.0048828125,
+                  "width": 70,
+                  "height": 4
+                },
+                "bounds": {
+                  "x": 36056,
+                  "y": 3712.0048828125,
+                  "width": 66,
+                  "height": 0
+                },
+                "cornerRadius": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I23168:227241;20740:412",
+    "name": "Viewport",
+    "type": "FRAME",
+    "x": 0,
+    "y": 130.00999450683594,
+    "width": 402,
+    "height": 637.989990234375,
+    "renderBounds": {
+      "x": 35744,
+      "y": 3722.010009765625,
+      "width": 402,
+      "height": 637.989990234375
+    },
+    "bounds": {
+      "x": 35744,
+      "y": 3722.010009765625,
+      "width": 402,
+      "height": 637.989990234375
+    },
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "itemSpacing": 20,
+    "cornerRadius": 0,
+    "fills": [],
+    "children": [
+      {
+        "id": "I23168:227241;20740:411",
+        "name": "Guide Frame",
+        "type": "FRAME",
+        "x": 41,
+        "y": 59.9949951171875,
+        "width": 320,
+        "height": 400,
+        "renderBounds": {
+          "x": 35785,
+          "y": 3782.0048828125,
+          "width": 320,
+          "height": 400
+        },
+        "bounds": {
+          "x": 35785,
+          "y": 3782.0048828125,
+          "width": 320,
+          "height": 400
+        },
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 0,
+        "fills": [],
+        "children": [
+          {
+            "id": "I23168:227241;20743:187",
+            "name": "Face Map",
+            "type": "FRAME",
+            "x": 24,
+            "y": 24,
+            "width": 272,
+            "height": 352,
+            "renderBounds": {
+              "x": 35809,
+              "y": 3806.0048828125,
+              "width": 272,
+              "height": 352
+            },
+            "bounds": {
+              "x": 35809,
+              "y": 3806.0048828125,
+              "width": 272,
+              "height": 352
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20763:796",
+                "name": "Outline",
+                "type": "VECTOR",
+                "x": 37.019752502441406,
+                "y": 18.199996948242188,
+                "width": 197.9604949951172,
+                "height": 316,
+                "renderBounds": {
+                  "x": 35845.01953125,
+                  "y": 3823.204833984375,
+                  "width": 199.9609375,
+                  "height": 318.000244140625
+                },
+                "bounds": {
+                  "x": 35846.01953125,
+                  "y": 3824.204833984375,
+                  "width": 197.9604949951172,
+                  "height": 316
+                },
+                "cornerRadius": 0
+              },
+              {
+                "id": "I23168:227241;20763:797",
+                "name": "Measure · Width",
+                "type": "VECTOR",
+                "x": 60.099998474121094,
+                "y": 112.5,
+                "width": 151.8000030517578,
+                "height": 129.6999969482422,
+                "renderBounds": {
+                  "x": 35867.90234375,
+                  "y": 3917.304931640625,
+                  "width": 154.19921875,
+                  "height": 132.099853515625
+                },
+                "bounds": {
+                  "x": 35869.1015625,
+                  "y": 3918.5048828125,
+                  "width": 151.8000030517578,
+                  "height": 129.6999969482422
+                },
+                "cornerRadius": 0
+              },
+              {
+                "id": "I23168:227241;20763:798",
+                "name": "Measure · Height",
+                "type": "VECTOR",
+                "x": 136,
+                "y": 70.19999694824219,
+                "width": 0,
+                "height": 216.6999969482422,
+                "renderBounds": {
+                  "x": 35943.80078125,
+                  "y": 3875.0048828125,
+                  "width": 2.3984375,
+                  "height": 219.099853515625
+                },
+                "bounds": {
+                  "x": 35945,
+                  "y": 3876.204833984375,
+                  "width": 0,
+                  "height": 216.6999969482422
+                },
+                "cornerRadius": 0
+              },
+              {
+                "id": "I23168:227241;20763:799",
+                "name": "Point",
+                "type": "ELLIPSE",
+                "x": 60.70000076293945,
+                "y": 108.5199966430664,
+                "width": 8,
+                "height": 8,
+                "renderBounds": {
+                  "x": 35869.69921875,
+                  "y": 3914.52490234375,
+                  "width": 8,
+                  "height": 8
+                },
+                "bounds": {
+                  "x": 35869.69921875,
+                  "y": 3914.52490234375,
+                  "width": 8,
+                  "height": 8
+                },
+                "cornerRadius": 0,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0.7215686440467834,
+                      "b": 0.8588235378265381
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:35a7947039c2617418b15b123f6ef630d49cd952/19475:195"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "I23168:227241;20763:800",
+                "name": "Point",
+                "type": "ELLIPSE",
+                "x": 203.3000030517578,
+                "y": 108.5199966430664,
+                "width": 8,
+                "height": 8,
+                "renderBounds": {
+                  "x": 36012.30078125,
+                  "y": 3914.52490234375,
+                  "width": 8,
+                  "height": 8
+                },
+                "bounds": {
+                  "x": 36012.30078125,
+                  "y": 3914.52490234375,
+                  "width": 8,
+                  "height": 8
+                },
+                "cornerRadius": 0,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0.7215686440467834,
+                      "b": 0.8588235378265381
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:35a7947039c2617418b15b123f6ef630d49cd952/19475:195"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "I23168:227241;20763:801",
+                "name": "Point",
+                "type": "ELLIPSE",
+                "x": 56.099998474121094,
+                "y": 180.74000549316406,
+                "width": 8,
+                "height": 8,
+                "renderBounds": {
+                  "x": 35865.1015625,
+                  "y": 3986.744873046875,
+                  "width": 8,
+                  "height": 8
+                },
+                "bounds": {
+                  "x": 35865.1015625,
+                  "y": 3986.744873046875,
+                  "width": 8,
+                  "height": 8
+                },
+                "cornerRadius": 0,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0.7215686440467834,
+                      "b": 0.8588235378265381
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:35a7947039c2617418b15b123f6ef630d49cd952/19475:195"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "I23168:227241;20763:802",
+                "name": "Point",
+                "type": "ELLIPSE",
+                "x": 207.89999389648438,
+                "y": 180.74000549316406,
+                "width": 8,
+                "height": 8,
+                "renderBounds": {
+                  "x": 36016.8984375,
+                  "y": 3986.744873046875,
+                  "width": 8,
+                  "height": 8
+                },
+                "bounds": {
+                  "x": 36016.8984375,
+                  "y": 3986.744873046875,
+                  "width": 8,
+                  "height": 8
+                },
+                "cornerRadius": 0,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0.7215686440467834,
+                      "b": 0.8588235378265381
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:35a7947039c2617418b15b123f6ef630d49cd952/19475:195"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "I23168:227241;20763:803",
+                "name": "Point",
+                "type": "ELLIPSE",
+                "x": 69.9000015258789,
+                "y": 238.24000549316406,
+                "width": 8,
+                "height": 8,
+                "renderBounds": {
+                  "x": 35878.8984375,
+                  "y": 4044.244873046875,
+                  "width": 8,
+                  "height": 8
+                },
+                "bounds": {
+                  "x": 35878.8984375,
+                  "y": 4044.244873046875,
+                  "width": 8,
+                  "height": 8
+                },
+                "cornerRadius": 0,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0.7215686440467834,
+                      "b": 0.8588235378265381
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:35a7947039c2617418b15b123f6ef630d49cd952/19475:195"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "I23168:227241;20763:804",
+                "name": "Point",
+                "type": "ELLIPSE",
+                "x": 194.10000610351562,
+                "y": 238.24000549316406,
+                "width": 8,
+                "height": 8,
+                "renderBounds": {
+                  "x": 36003.1015625,
+                  "y": 4044.244873046875,
+                  "width": 8,
+                  "height": 8
+                },
+                "bounds": {
+                  "x": 36003.1015625,
+                  "y": 4044.244873046875,
+                  "width": 8,
+                  "height": 8
+                },
+                "cornerRadius": 0,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0,
+                      "g": 0.7215686440467834,
+                      "b": 0.8588235378265381
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:35a7947039c2617418b15b123f6ef630d49cd952/19475:195"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "I23168:227241;20763:805",
+                "name": "Point",
+                "type": "ELLIPSE",
+                "x": 132,
+                "y": 66.19999694824219,
+                "width": 8,
+                "height": 8,
+                "renderBounds": {
+                  "x": 35941,
+                  "y": 3872.204833984375,
+                  "width": 8,
+                  "height": 8
+                },
+                "bounds": {
+                  "x": 35941,
+                  "y": 3872.204833984375,
+                  "width": 8,
+                  "height": 8
+                },
+                "cornerRadius": 0,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.6509804129600525,
+                      "g": 0.5176470875740051,
+                      "b": 1
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:cea1018c83583f07bf3ac8bb451030518f351770/19475:210"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "I23168:227241;20763:806",
+                "name": "Point",
+                "type": "ELLIPSE",
+                "x": 132,
+                "y": 282.8599853515625,
+                "width": 8,
+                "height": 8,
+                "renderBounds": {
+                  "x": 35941,
+                  "y": 4088.86474609375,
+                  "width": 8,
+                  "height": 8
+                },
+                "bounds": {
+                  "x": 35941,
+                  "y": 4088.86474609375,
+                  "width": 8,
+                  "height": 8
+                },
+                "cornerRadius": 0,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.6509804129600525,
+                      "g": 0.5176470875740051,
+                      "b": 1
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:cea1018c83583f07bf3ac8bb451030518f351770/19475:210"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "I23168:227241;20763:3",
+            "name": "Ticks",
+            "type": "VECTOR",
+            "x": 8,
+            "y": 8,
+            "width": 237.5,
+            "height": 384,
+            "renderBounds": {
+              "x": 35791.5,
+              "y": 3788.5048828125,
+              "width": 240.5,
+              "height": 387
+            },
+            "bounds": {
+              "x": 35793,
+              "y": 3790.0048828125,
+              "width": 237.5,
+              "height": 384
+            },
+            "cornerRadius": 0
+          },
+          {
+            "id": "I23168:227241;20763:4",
+            "name": "Ticks · Turn right",
+            "type": "VECTOR",
+            "x": 250.39999389648438,
+            "y": 48,
+            "width": 67.5999984741211,
+            "height": 305.1000061035156,
+            "renderBounds": {
+              "x": 36033.8984375,
+              "y": 3828.5048828125,
+              "width": 70.6015625,
+              "height": 308.10009765625
+            },
+            "bounds": {
+              "x": 36035.3984375,
+              "y": 3830.0048828125,
+              "width": 67.5999984741211,
+              "height": 305.1000061035156
+            },
+            "cornerRadius": 0
+          }
+        ]
+      },
+      {
+        "id": "I23168:227241;20605:261",
+        "name": "Instruction",
+        "type": "FRAME",
+        "x": 0,
+        "y": 479.9949951171875,
+        "width": 402,
+        "height": 48,
+        "renderBounds": {
+          "x": 35744,
+          "y": 4202.0048828125,
+          "width": 402,
+          "height": 48
+        },
+        "bounds": {
+          "x": 35744,
+          "y": 4202.0048828125,
+          "width": 402,
+          "height": 48
+        },
+        "paddingLeft": 32,
+        "paddingRight": 32,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 6,
+        "cornerRadius": 0,
+        "fills": [],
+        "children": [
+          {
+            "id": "I23168:227241;20605:263",
+            "name": "Text Label",
+            "type": "FRAME",
+            "x": 32,
+            "y": 0,
+            "width": 338,
+            "height": 24,
+            "renderBounds": {
+              "x": 35776,
+              "y": 4202.0048828125,
+              "width": 338,
+              "height": 24
+            },
+            "bounds": {
+              "x": 35776,
+              "y": 4202.0048828125,
+              "width": 338,
+              "height": 24
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20605:262",
+                "name": "Instruction",
+                "type": "TEXT",
+                "x": 0,
+                "y": 0,
+                "width": 338,
+                "height": 24,
+                "renderBounds": {
+                  "x": 35822.96875,
+                  "y": 4207.99072265625,
+                  "width": 244.15625,
+                  "height": 16.8662109375
+                },
+                "bounds": {
+                  "x": 35776,
+                  "y": 4202.0048828125,
+                  "width": 338,
+                  "height": 24
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:f9a8e21cd541f80e4405df238eee7b3cf4f5ca29/20034:27"
+                      }
+                    }
+                  }
+                ],
+                "characters": "Slowly turn your head to the right",
+                "fontSize": 18,
+                "fontName": {
+                  "family": "Outfit",
+                  "style": "SemiBold",
+                  "variationSettings": {
+                    "wght": 600
+                  }
+                },
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 24
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": -4
+                },
+                "textStyleId": "S:2b5309e0ca625d542fd9849e0f649e351fd9a33e,18437:1309"
+              }
+            ]
+          },
+          {
+            "id": "I23168:227241;20605:265",
+            "name": "Text Label",
+            "type": "FRAME",
+            "x": 32,
+            "y": 30,
+            "width": 338,
+            "height": 18,
+            "renderBounds": {
+              "x": 35776,
+              "y": 4232.0048828125,
+              "width": 338,
+              "height": 18
+            },
+            "bounds": {
+              "x": 35776,
+              "y": 4232.0048828125,
+              "width": 338,
+              "height": 18
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20605:264",
+                "name": "Hint",
+                "type": "TEXT",
+                "x": 0,
+                "y": 0,
+                "width": 338,
+                "height": 18,
+                "renderBounds": {
+                  "x": 35862.3359375,
+                  "y": 4235.78466796875,
+                  "width": 165.53125,
+                  "height": 13.02001953125
+                },
+                "bounds": {
+                  "x": 35776,
+                  "y": 4232.0048828125,
+                  "width": 338,
+                  "height": 18
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.6313725709915161,
+                      "g": 0.6313725709915161,
+                      "b": 0.6313725709915161
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:9442e3bfd913fea1fc6dd1b118b735fecb0c9729/19475:275"
+                      }
+                    }
+                  }
+                ],
+                "characters": "Keep your face inside the oval",
+                "fontSize": 14,
+                "fontName": {
+                  "family": "Outfit",
+                  "style": "Medium",
+                  "variationSettings": {
+                    "wght": 500
+                  }
+                },
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 18
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": -4
+                },
+                "textStyleId": "S:259069471e77b9d36377a79e8f76bcb74db60644,18563:177"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "I23168:227241;20634:281",
+        "name": "Poses",
+        "type": "FRAME",
+        "x": 86,
+        "y": 547.9949951171875,
+        "width": 230,
+        "height": 30,
+        "renderBounds": {
+          "x": 35830,
+          "y": 4270.0048828125,
+          "width": 230,
+          "height": 30
+        },
+        "bounds": {
+          "x": 35830,
+          "y": 4270.0048828125,
+          "width": 230,
+          "height": 30
+        },
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 8,
+        "cornerRadius": 0,
+        "fills": [],
+        "children": [
+          {
+            "id": "I23168:227241;20634:282",
+            "name": "Pose · Centre",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 87,
+            "height": 30,
+            "renderBounds": {
+              "x": 35830,
+              "y": 4270.0048828125,
+              "width": 87,
+              "height": 30
+            },
+            "bounds": {
+              "x": 35830,
+              "y": 4270.0048828125,
+              "width": 87,
+              "height": 30
+            },
+            "paddingLeft": 12,
+            "paddingRight": 12,
+            "paddingTop": 6,
+            "paddingBottom": 6,
+            "itemSpacing": 6,
+            "cornerRadius": 20,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 0.10000000149011612,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0,
+                  "g": 0.7882353067398071,
+                  "b": 0.3176470696926117
+                },
+                "boundVariables": {}
+              }
+            ],
+            "children": [
+              {
+                "id": "I23168:227241;20634:283",
+                "name": "Outline",
+                "type": "INSTANCE",
+                "x": 12,
+                "y": 7,
+                "width": 16,
+                "height": 16,
+                "renderBounds": {
+                  "x": 35842,
+                  "y": 4277.0048828125,
+                  "width": 16,
+                  "height": 16
+                },
+                "bounds": {
+                  "x": 35842,
+                  "y": 4277.0048828125,
+                  "width": 16,
+                  "height": 16
+                },
+                "paddingLeft": 0,
+                "paddingRight": 0,
+                "paddingTop": 0,
+                "paddingBottom": 0,
+                "itemSpacing": 0,
+                "cornerRadius": 0,
+                "fills": [],
+                "children": [
+                  {
+                    "id": "I23168:227241;20634:283;19431:43",
+                    "name": "Vector",
+                    "type": "VECTOR",
+                    "x": 1.3333332538604736,
+                    "y": 1.3333332538604736,
+                    "width": 13.333333969116211,
+                    "height": 13.333333969116211,
+                    "renderBounds": {
+                      "x": 35843.33203125,
+                      "y": 4278.33837890625,
+                      "width": 13.33203125,
+                      "height": 13.33349609375
+                    },
+                    "bounds": {
+                      "x": 35843.33203125,
+                      "y": 4278.33837890625,
+                      "width": 13.333333969116211,
+                      "height": 13.333333969116211
+                    },
+                    "cornerRadius": 0
+                  }
+                ]
+              },
+              {
+                "id": "I23168:227241;20634:286",
+                "name": "Text Label",
+                "type": "FRAME",
+                "x": 34,
+                "y": 6,
+                "width": 41,
+                "height": 18,
+                "renderBounds": {
+                  "x": 35864,
+                  "y": 4276.0048828125,
+                  "width": 41,
+                  "height": 18
+                },
+                "bounds": {
+                  "x": 35864,
+                  "y": 4276.0048828125,
+                  "width": 41,
+                  "height": 18
+                },
+                "paddingLeft": 0,
+                "paddingRight": 0,
+                "paddingTop": 0,
+                "paddingBottom": 0,
+                "itemSpacing": 0,
+                "cornerRadius": 0,
+                "fills": [],
+                "children": [
+                  {
+                    "id": "I23168:227241;20634:285",
+                    "name": "Centre",
+                    "type": "TEXT",
+                    "x": 0,
+                    "y": 0,
+                    "width": 41,
+                    "height": 18,
+                    "renderBounds": {
+                      "x": 35864.51953125,
+                      "y": 4280.0087890625,
+                      "width": 39.78125,
+                      "height": 10.13623046875
+                    },
+                    "bounds": {
+                      "x": 35864,
+                      "y": 4276.0048828125,
+                      "width": 41,
+                      "height": 18
+                    },
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0,
+                          "g": 0.7882353067398071,
+                          "b": 0.3176470696926117
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:a890032b55d311be4d0d5cda63a56256d9d93cfd/20340:27"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "Centre",
+                    "fontSize": 14,
+                    "fontName": {
+                      "family": "Outfit",
+                      "style": "SemiBold",
+                      "variationSettings": {
+                        "wght": 600
+                      }
+                    },
+                    "lineHeight": {
+                      "unit": "PIXELS",
+                      "value": 18
+                    },
+                    "letterSpacing": {
+                      "unit": "PERCENT",
+                      "value": -4
+                    },
+                    "textStyleId": "S:ec01156b60c2df33ba08522dad3e740bece73804,18437:1303"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "I23168:227241;20634:287",
+            "name": "Pose · Right",
+            "type": "FRAME",
+            "x": 95,
+            "y": 0,
+            "width": 78,
+            "height": 30,
+            "renderBounds": {
+              "x": 35925,
+              "y": 4270.0048828125,
+              "width": 78,
+              "height": 30
+            },
+            "bounds": {
+              "x": 35925,
+              "y": 4270.0048828125,
+              "width": 78,
+              "height": 30
+            },
+            "paddingLeft": 12,
+            "paddingRight": 12,
+            "paddingTop": 6,
+            "paddingBottom": 6,
+            "itemSpacing": 6,
+            "cornerRadius": 20,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0,
+                  "g": 0.6509804129600525,
+                  "b": 0.95686274766922
+                },
+                "boundVariables": {
+                  "color": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:6a287a1cc591c82c5ed1451e29933de846b1e8d9/18828:5"
+                  }
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "I23168:227241;20634:291",
+                "name": "Text Label",
+                "type": "FRAME",
+                "x": 12,
+                "y": 6,
+                "width": 32,
+                "height": 18,
+                "renderBounds": {
+                  "x": 35937,
+                  "y": 4276.0048828125,
+                  "width": 32,
+                  "height": 18
+                },
+                "bounds": {
+                  "x": 35937,
+                  "y": 4276.0048828125,
+                  "width": 32,
+                  "height": 18
+                },
+                "paddingLeft": 0,
+                "paddingRight": 0,
+                "paddingTop": 0,
+                "paddingBottom": 0,
+                "itemSpacing": 0,
+                "cornerRadius": 0,
+                "fills": [],
+                "children": [
+                  {
+                    "id": "I23168:227241;20634:290",
+                    "name": "Right",
+                    "type": "TEXT",
+                    "x": 0,
+                    "y": 0,
+                    "width": 32,
+                    "height": 18,
+                    "renderBounds": {
+                      "x": 35938.0078125,
+                      "y": 4279.8828125,
+                      "width": 30.2890625,
+                      "height": 13.1181640625
+                    },
+                    "bounds": {
+                      "x": 35937,
+                      "y": 4276.0048828125,
+                      "width": 32,
+                      "height": 18
+                    },
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:f9a8e21cd541f80e4405df238eee7b3cf4f5ca29/20034:27"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "Right",
+                    "fontSize": 14,
+                    "fontName": {
+                      "family": "Outfit",
+                      "style": "SemiBold",
+                      "variationSettings": {
+                        "wght": 600
+                      }
+                    },
+                    "lineHeight": {
+                      "unit": "PIXELS",
+                      "value": 18
+                    },
+                    "letterSpacing": {
+                      "unit": "PERCENT",
+                      "value": -4
+                    },
+                    "textStyleId": "S:ec01156b60c2df33ba08522dad3e740bece73804,18437:1303"
+                  }
+                ]
+              },
+              {
+                "id": "I23168:227241;20634:288",
+                "name": "Chevron Right",
+                "type": "INSTANCE",
+                "x": 50,
+                "y": 7,
+                "width": 16,
+                "height": 16,
+                "renderBounds": {
+                  "x": 35975,
+                  "y": 4277.0048828125,
+                  "width": 16,
+                  "height": 16
+                },
+                "bounds": {
+                  "x": 35975,
+                  "y": 4277.0048828125,
+                  "width": 16,
+                  "height": 16
+                },
+                "paddingLeft": 0,
+                "paddingRight": 0,
+                "paddingTop": 0,
+                "paddingBottom": 0,
+                "itemSpacing": 0,
+                "cornerRadius": 0,
+                "fills": [],
+                "children": [
+                  {
+                    "id": "I23168:227241;20634:288;14466:1069",
+                    "name": "Vector",
+                    "type": "VECTOR",
+                    "x": 6.2833356857299805,
+                    "y": 4.2833356857299805,
+                    "width": 4.366666793823242,
+                    "height": 7.433333873748779,
+                    "renderBounds": {
+                      "x": 35981.28515625,
+                      "y": 4281.2880859375,
+                      "width": 4.3671875,
+                      "height": 7.43310546875
+                    },
+                    "bounds": {
+                      "x": 35981.28515625,
+                      "y": 4281.2880859375,
+                      "width": 4.366666793823242,
+                      "height": 7.433333873748779
+                    },
+                    "cornerRadius": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "I23168:227241;20634:292",
+            "name": "Pose · Left",
+            "type": "FRAME",
+            "x": 181,
+            "y": 0,
+            "width": 49,
+            "height": 30,
+            "renderBounds": {
+              "x": 36011,
+              "y": 4270.0048828125,
+              "width": 49,
+              "height": 30
+            },
+            "bounds": {
+              "x": 36011,
+              "y": 4270.0048828125,
+              "width": 49,
+              "height": 30
+            },
+            "paddingLeft": 12,
+            "paddingRight": 12,
+            "paddingTop": 6,
+            "paddingBottom": 6,
+            "itemSpacing": 6,
+            "cornerRadius": 20,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.14901961386203766,
+                  "g": 0.14901961386203766,
+                  "b": 0.14901961386203766
+                },
+                "boundVariables": {
+                  "color": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:5f0e6132c209a5b600f36c5741ff32aa93a66dee/19475:266"
+                  }
+                }
+              }
+            ],
+            "children": [
+              {
+                "id": "I23168:227241;20634:294",
+                "name": "Text Label",
+                "type": "FRAME",
+                "x": 12,
+                "y": 6,
+                "width": 25,
+                "height": 18,
+                "renderBounds": {
+                  "x": 36023,
+                  "y": 4276.0048828125,
+                  "width": 25,
+                  "height": 18
+                },
+                "bounds": {
+                  "x": 36023,
+                  "y": 4276.0048828125,
+                  "width": 25,
+                  "height": 18
+                },
+                "paddingLeft": 0,
+                "paddingRight": 0,
+                "paddingTop": 0,
+                "paddingBottom": 0,
+                "itemSpacing": 0,
+                "cornerRadius": 0,
+                "fills": [],
+                "children": [
+                  {
+                    "id": "I23168:227241;20634:293",
+                    "name": "Left",
+                    "type": "TEXT",
+                    "x": 0,
+                    "y": 0,
+                    "width": 25,
+                    "height": 18,
+                    "renderBounds": {
+                      "x": 36024.0078125,
+                      "y": 4279.72900390625,
+                      "width": 23.015625,
+                      "height": 10.416015625
+                    },
+                    "bounds": {
+                      "x": 36023,
+                      "y": 4276.0048828125,
+                      "width": 25,
+                      "height": 18
+                    },
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:f9a8e21cd541f80e4405df238eee7b3cf4f5ca29/20034:27"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "Left",
+                    "fontSize": 14,
+                    "fontName": {
+                      "family": "Outfit",
+                      "style": "SemiBold",
+                      "variationSettings": {
+                        "wght": 600
+                      }
+                    },
+                    "lineHeight": {
+                      "unit": "PIXELS",
+                      "value": 18
+                    },
+                    "letterSpacing": {
+                      "unit": "PERCENT",
+                      "value": -4
+                    },
+                    "textStyleId": "S:ec01156b60c2df33ba08522dad3e740bece73804,18437:1303"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I23168:227241;20605:266",
+    "name": "Controls",
+    "type": "FRAME",
+    "x": 0,
+    "y": 768,
+    "width": 402,
+    "height": 72,
+    "renderBounds": {
+      "x": 35744,
+      "y": 4360,
+      "width": 402,
+      "height": 72
+    },
+    "bounds": {
+      "x": 35744,
+      "y": 4360,
+      "width": 402,
+      "height": 72
+    },
+    "paddingLeft": 40,
+    "paddingRight": 40,
+    "paddingTop": 12,
+    "paddingBottom": 12,
+    "itemSpacing": 0,
+    "cornerRadius": 0,
+    "fills": [],
+    "children": [
+      {
+        "id": "I23168:227241;20605:267",
+        "name": "Auto Capture",
+        "type": "FRAME",
+        "x": 85.5,
+        "y": 17,
+        "width": 231,
+        "height": 38,
+        "renderBounds": {
+          "x": 35829.5,
+          "y": 4377,
+          "width": 231,
+          "height": 38
+        },
+        "bounds": {
+          "x": 35829.5,
+          "y": 4377,
+          "width": 231,
+          "height": 38
+        },
+        "paddingLeft": 16,
+        "paddingRight": 16,
+        "paddingTop": 10,
+        "paddingBottom": 10,
+        "itemSpacing": 8,
+        "cornerRadius": 24,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 0.14000000059604645,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {}
+          }
+        ],
+        "children": [
+          {
+            "id": "I23168:227241;20605:268",
+            "name": "Hourglass Top",
+            "type": "INSTANCE",
+            "x": 16,
+            "y": 10,
+            "width": 18,
+            "height": 18,
+            "renderBounds": {
+              "x": 35845.5,
+              "y": 4387,
+              "width": 18,
+              "height": 18
+            },
+            "bounds": {
+              "x": 35845.5,
+              "y": 4387,
+              "width": 18,
+              "height": 18
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20605:268;20602:18",
+                "name": "Vector",
+                "type": "VECTOR",
+                "x": 3,
+                "y": 1.4999998807907104,
+                "width": 12,
+                "height": 15,
+                "renderBounds": {
+                  "x": 35848.5,
+                  "y": 4388.5,
+                  "width": 12,
+                  "height": 15
+                },
+                "bounds": {
+                  "x": 35848.5,
+                  "y": 4388.5,
+                  "width": 12,
+                  "height": 15
+                },
+                "cornerRadius": 0
+              }
+            ]
+          },
+          {
+            "id": "I23168:227241;20605:271",
+            "name": "Text Label",
+            "type": "FRAME",
+            "x": 42,
+            "y": 10,
+            "width": 173,
+            "height": 18,
+            "renderBounds": {
+              "x": 35871.5,
+              "y": 4387,
+              "width": 173,
+              "height": 18
+            },
+            "bounds": {
+              "x": 35871.5,
+              "y": 4387,
+              "width": 173,
+              "height": 18
+            },
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "fills": [],
+            "children": [
+              {
+                "id": "I23168:227241;20605:270",
+                "name": "Label",
+                "type": "TEXT",
+                "x": 0,
+                "y": 0,
+                "width": 173,
+                "height": 18,
+                "renderBounds": {
+                  "x": 35872.01953125,
+                  "y": 4390.8779296875,
+                  "width": 171.62890625,
+                  "height": 13.1181640625
+                },
+                "bounds": {
+                  "x": 35871.5,
+                  "y": 4387,
+                  "width": 173,
+                  "height": 18
+                },
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:f9a8e21cd541f80e4405df238eee7b3cf4f5ca29/20034:27"
+                      }
+                    }
+                  }
+                ],
+                "characters": "Capturing automatically · 60%",
+                "fontSize": 14,
+                "fontName": {
+                  "family": "Outfit",
+                  "style": "SemiBold",
+                  "variationSettings": {
+                    "wght": 600
+                  }
+                },
+                "lineHeight": {
+                  "unit": "PIXELS",
+                  "value": 18
+                },
+                "letterSpacing": {
+                  "unit": "PERCENT",
+                  "value": -4
+                },
+                "textStyleId": "S:ec01156b60c2df33ba08522dad3e740bece73804,18437:1303"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I23168:227241;20740:414",
+    "name": "Home Indicator",
+    "type": "FRAME",
+    "x": 0,
+    "y": 840,
+    "width": 402,
+    "height": 34,
+    "renderBounds": {
+      "x": 35744,
+      "y": 4432,
+      "width": 402,
+      "height": 34
+    },
+    "bounds": {
+      "x": 35744,
+      "y": 4432,
+      "width": 402,
+      "height": 34
+    },
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "paddingTop": 21,
+    "paddingBottom": 8,
+    "itemSpacing": 0,
+    "cornerRadius": 0,
+    "fills": [],
+    "children": [
+      {
+        "id": "I23168:227241;20605:272",
+        "name": "Home Bar",
+        "type": "RECTANGLE",
+        "x": 134,
+        "y": 21,
+        "width": 134,
+        "height": 5,
+        "renderBounds": {
+          "x": 35878,
+          "y": 4453,
+          "width": 134,
+          "height": 5
+        },
+        "bounds": {
+          "x": 35878,
+          "y": 4453,
+          "width": 134,
+          "height": 5
+        },
+        "cornerRadius": 3,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:f9a8e21cd541f80e4405df238eee7b3cf4f5ca29/20034:27"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

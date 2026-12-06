@@ -125,12 +125,17 @@ void main() {
   );
 
   test(
-    'failed cleanup retires unconfirmed sizes and measurement Retry recovers',
+    'failed cleanup and remeasurement preserve only the original selection',
     () async {
-      final port = ControlledCache(inventory({ManagedCacheCategory.cache: 100}))
-        ..failClear = true;
+      final port = ControlledCache(
+        inventory({
+          ManagedCacheCategory.cache: 100,
+          ManagedCacheCategory.images: 40,
+        }),
+      )..failClear = true;
       final container = await start(port);
       final actions = container.read(accountStorageControllerProvider.notifier);
+      actions.toggle(ManagedCacheCategory.images);
       await actions.clearSelected();
       expect(
         container.read(accountStorageControllerProvider).inventory,
@@ -141,11 +146,17 @@ void main() {
         StorageProblem.cleanup,
       );
       port.failClear = false;
+      port.failMeasure = true;
+      await actions.refresh();
+      port.failMeasure = false;
       await actions.refresh();
       expect(
         container.read(accountStorageControllerProvider).selectedBytes,
         100,
       );
+      expect(container.read(accountStorageControllerProvider).selected, {
+        ManagedCacheCategory.cache,
+      });
     },
   );
 

@@ -1,0 +1,8 @@
+Analyzing My-Game...                                            
+
+   info - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor - lib\features\missions\src\presentation\widgets\mission_filter_button.dart:28:9 - use_key_in_widget_constructors
+   info - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor - lib\features\missions\src\presentation\widgets\mission_filter_button.dart:28:9 - use_key_in_widget_constructors
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_menu_providers.dart:114:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_menu_providers.dart:114:9 - curly_braces_in_flow_control_structures
+
+4 issues found. (ran in 40.4s)

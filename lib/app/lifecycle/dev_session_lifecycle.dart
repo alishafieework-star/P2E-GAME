@@ -19,6 +19,10 @@ import '../platform/webview_data_cleanup.dart';
 import '../platform/isolated_session_transport.dart';
 import '../platform/confirmed_logout_store.dart';
 import '../platform/game_details_store.dart';
+import '../platform/account_game_play_history.dart';
+import '../platform/account_profile_media_cache.dart';
+import '../platform/account_download_cache.dart';
+import '../platform/account_reel_cache.dart';
 import 'session_teardown.dart';
 
 /// Development contract only. Production Users/checkout/push APIs are not
@@ -57,9 +61,28 @@ final class DevSessionLifecycle {
       },
       rememberPushUnbindFailure: (scope) =>
           ref.read(pushUnbindRetryProvider).set(scope.userId!, true),
-      deleteAccountCache: (_) async {
+      deleteAccountCache: (scope) async {
+        final history = ref.read(accountGamePlayHistoryProvider);
+        final reels = ref.read(accountReelCacheProvider);
+        final media = ref.read(accountProfileMediaCacheProvider);
         await ref.read(gameDetailsRepositoryProvider).clear();
-        await ref.read(gameBookmarksProvider.notifier).clear();
+        final bookmarks = ref.read(gameBookmarkStoreProvider);
+        // A confirmed logout has already revoked the session. Initializing
+        // the bookmarks notifier can start a read with that revoked cookie.
+        // Server bookmark state is reset when the session transition commits.
+        if (_logoutReceipt == null || bookmarks is! ServerGameBookmarkStore) {
+          await ref.read(gameBookmarksProvider.notifier).clear();
+        }
+        await history?.clear();
+        await media?.clear();
+        if (scope.userId case final accountId?) {
+          bool current() =>
+              ref.mounted &&
+              ref.read(sessionScopeProvider) == scope &&
+              transport.sessionRevision == _credentialRevision;
+          await reels?.retire(canRemove: current);
+          await _retireDownloadCache(accountId, current, () async => current());
+        }
       },
       suspendPendingOperations: (scope) =>
           _pending(scope.userId!, suspend: true),
@@ -124,6 +147,19 @@ final class DevSessionLifecycle {
     );
   }
 
+  Future<void> _retireDownloadCache(
+    String userId,
+    bool Function() current,
+    Future<bool> Function() canRemove,
+  ) async {
+    final directory = ref.read(accountDownloadDirectoryProvider);
+    if (directory == null) return;
+    await AccountDownloadCache(
+      () => directory(userId),
+      current: current,
+    ).retireInactive(canRemove);
+  }
+
   Future<void> restore(DevSessionIdentity identity) async {
     final scope = ref.read(sessionScopeProvider);
     if (scope.userId == identity.id) return;
@@ -143,7 +179,31 @@ final class DevSessionLifecycle {
         ref.read(sessionScopeProvider) != scope) {
       throw const UnauthorizedFailure();
     }
+    ref.read(pendingOperationJournalProvider).activateVerified(identity.id);
     ref.read(sessionScopeProvider.notifier).advance(identity.id);
+  }
+
+  /// Publish the verified account before the entry route opens Home (D-354).
+  Future<bool> activateSignIn() async {
+    final scope = ref.read(sessionScopeProvider);
+    final status = ref.read(sessionControllerProvider);
+    final revision = transport.sessionRevision;
+    bool current() =>
+        ref.mounted &&
+        transport.sessionRevision == revision &&
+        ref.read(sessionControllerProvider) == status;
+    try {
+      final hasCredential = await transport.hasAuthCookie(base);
+      if (!current() || ref.read(sessionScopeProvider) != scope) return false;
+      // The existing credential-free development previews remain unscoped.
+      if (!hasCredential) return scope.userId == null;
+      final identity = await client.current();
+      if (!current() || ref.read(sessionScopeProvider) != scope) return false;
+      await restore(identity);
+      return current() && ref.read(sessionScopeProvider).userId == identity.id;
+    } on AppFailure {
+      return false;
+    }
   }
 
   Future<void> prepare({
@@ -493,6 +553,17 @@ final class DevSessionLifecycle {
           if (await retireIfSuperseded()) return;
           if (sameUserAlreadyActive()) break;
           await cache.delete(key);
+        }
+        if (await retireIfSuperseded()) return;
+        try {
+          await _retireDownloadCache(
+            record.userId,
+            guestUnchanged,
+            canClearGlobal,
+          );
+        } on StateError {
+          if (await retireIfSuperseded()) return;
+          rethrow;
         }
         if (await retireIfSuperseded()) return;
         if (!sameUserAlreadyActive()) {

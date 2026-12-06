@@ -1,0 +1,34 @@
+00:00 +0: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart
+00:00 +0: Account identity route denies early, then completes the server flow and refreshes its caller
+identity diagnostic entered capture finish
+identity diagnostic published busy
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: IdentityVerificationStep:<IdentityVerificationStep.name>
+  Actual: IdentityVerificationStep:<IdentityVerificationStep.faceCamera>
+Face error null, protocol error null, recording true, closed false
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:803:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart line 803
+The test description was:
+  Account identity route denies early, then completes the server flow and refreshes its caller
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: Account identity route denies early, then completes the server flow and refreshes its caller [E]
+  Test failed. See exception logs above.
+  The test description was: Account identity route denies early, then completes the server flow and refreshes its caller
+  
+identity diagnostic cancelled frames
+00:01 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Account identity route denies early, then completes the server flow and refreshes its caller

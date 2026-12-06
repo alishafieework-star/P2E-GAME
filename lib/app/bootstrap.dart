@@ -31,6 +31,8 @@ import 'home_bindings.dart';
 import 'startup/remote_session_probe.dart';
 
 import 'platform/android_game_installer.dart';
+import 'platform/account_download_cache.dart';
+import 'platform/cache_policy_store.dart';
 import 'platform/dev_fake_stack.dart';
 import 'platform/notification_permission_adapter.dart';
 import 'platform/invite_media_adapter.dart';
@@ -87,6 +89,7 @@ void bootstrap({
   List<Override> providerOverrides = const [],
 }) {
   WidgetsFlutterBinding.ensureInitialized();
+  unawaited(retireLegacyDownloadArchives());
   final config = AppConfig.fromEnvironment();
   if (_devCatalog || (_useFake && config.backendMode == BackendMode.fake)) {
     unawaited(startDevFakeStack(config));
@@ -142,8 +145,14 @@ void bootstrap({
         notificationPermissionPortProvider.overrideWith(
           (_) => const PermissionHandlerNotificationAdapter(),
         ),
-        androidGameInstallerProvider.overrideWithValue(
-          const PlatformAndroidGameInstaller(),
+        accountDownloadDirectoryProvider.overrideWithValue(
+          systemAccountDownloadDirectory,
+        ),
+        cachePolicyStoreProvider.overrideWithValue(openCachePolicyStore()),
+        androidGameInstallerProvider.overrideWith(
+          (ref) => PlatformAndroidGameInstaller(
+            downloadCache: ref.watch(accountDownloadCacheProvider),
+          ),
         ),
         receiptExportPortProvider.overrideWithValue(
           const SystemReceiptExport(),

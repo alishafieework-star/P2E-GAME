@@ -20,6 +20,7 @@ import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import java.io.ByteArrayOutputStream
 import java.io.File
+import java.nio.file.Files
 import java.util.concurrent.Executors
 
 class ProfilePhotoFileProvider : FileProvider()
@@ -32,7 +33,20 @@ internal class ProfilePhotoHandler(private val activity: Activity) : MethodChann
     private var captureUri: Uri? = null
 
     init {
-        directory.listFiles()?.forEach { it.delete() }
+        // A process interruption can leave a disposable camera capture.
+        // Only retire files created by this handler, outside the UI thread.
+        val openedAt = System.currentTimeMillis()
+        worker.execute {
+            if (!Files.isSymbolicLink(directory.toPath())) {
+                directory.listFiles()?.forEach { file ->
+                    if (file.name.startsWith("capture-") && file.extension == "jpg" &&
+                        file.isFile && !Files.isSymbolicLink(file.toPath()) &&
+                        file.lastModified() in 1 until openedAt) {
+                        file.delete()
+                    }
+                }
+            }
+        }
     }
 
     override fun onMethodCall(call: MethodCall, result: MethodChannel.Result) {

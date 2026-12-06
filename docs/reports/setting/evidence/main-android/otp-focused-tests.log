@@ -1,0 +1,25 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: root confirming refresh preserves the mounted code and rejection state
+00:01 +1: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: current password -> new password -> confirmed host toast, with retry after a lost response
+00:01 +2: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: real asynchronous loading keeps accessible progress label and blocks duplicate Continue
+00:01 +3: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: Email recovery, wrong code, manual verification and Back discard the flow without SMS
+00:02 +4: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:02 +5: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: Phone consent denial preserves manual entry and switching to Email stops capture
+00:02 +6: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: Phone consent denial preserves manual entry and switching to Email stops capture
+00:02 +7: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: real source routes render intro/contact/code; wrong code never opens Deleted
+00:02 +8: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: real source routes render intro/contact/code; wrong code never opens Deleted
+00:02 +9: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: an OS SMS stream error keeps manual verification available
+00:03 +10: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: uncertain confirmation retries immutable code/operation; route result requires server ACK
+00:03 +11: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: returning from a pending SMS explanation after Cancel sends no request
+00:03 +12: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: 2x RTL contact/code scroll safely; alternate delivery uncertainty has explicit Retry
+00:03 +13: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: 2x RTL contact/code scroll safely; alternate delivery uncertainty has explicit Retry
+00:03 +14: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: password sheets and new form fit 320px 2x fa
+00:04 +15: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: password sheets and new form fit 320px 2x fa
+00:04 +16: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: real loopback HTTP carries authenticated deletion protocol and server rejection
+00:04 +17: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:04 +18: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: request replay, per-channel cooldown, session binding and retirement reject stale codes
+00:04 +19: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: expired and locked challenges never revoke authentication
+00:04 +20: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: pending and unknown financial references block deletion; explicit terminal references survive in ACK
+00:04 +21: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: lost response retries exact operation using revoked credential without repeating deletion
+00:04 +22: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: malformed/unconfirmed receipts and duplicate options cannot become successful UI state
+00:04 +23: All tests passed!

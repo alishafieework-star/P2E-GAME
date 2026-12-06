@@ -1,0 +1,5 @@
+Analyzing My-Game...                                            
+
+   info - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor - lib\features\missions\src\presentation\widgets\mission_filter_button.dart:28:9 - use_key_in_widget_constructors
+
+1 issue found. (ran in 14.4s)

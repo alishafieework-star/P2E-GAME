@@ -20,30 +20,34 @@ typedef InviteStep = ({String title, String detail});
 
 /// A read-only projection of data delivered by the authenticated account API.
 final class AccountInviteData {
-  AccountInviteData.from(AccountMenuData data, {required this.qrPng})
-    : sections = _sections(data['inviteSections']),
-      code = _text(data['inviteCode']),
-      link = _link(data['inviteLink']),
-      invited = _count(data['invited']),
-      joined = _count(data['inviteJoined']),
-      earned = _count(data['inviteEarned']),
-      rewards = _rows(data['inviteRewardsV2']),
-      activity = _rows(data['inviteActivityV2']),
-      rewardNote = _text(data['inviteRewardNote']),
-      policyNote = _text(data['invitePolicyNote']),
-      steps = List.unmodifiable(
-        _list(data['inviteInstructions']).map(
-          (row) => (
-            title: _requiredText(row['title']),
-            detail: _requiredText(row['detail']),
-          ),
-        ),
-      );
+  AccountInviteData.from(
+    AccountMenuData data, {
+    required this.qrPng,
+    this.isCached = false,
+  }) : sections = _sections(data['inviteSections']),
+       code = _text(data['inviteCode']),
+       link = _link(data['inviteLink']),
+       invited = _count(data['invited']),
+       joined = _count(data['inviteJoined']),
+       earned = _count(data['inviteEarned']),
+       rewards = _rows(data['inviteRewardsV2']),
+       activity = _rows(data['inviteActivityV2']),
+       rewardNote = _text(data['inviteRewardNote']),
+       policyNote = _text(data['invitePolicyNote']),
+       steps = List.unmodifiable(
+         _list(data['inviteInstructions']).map(
+           (row) => (
+             title: _requiredText(row['title']),
+             detail: _requiredText(row['detail']),
+           ),
+         ),
+       );
 
   final List<InviteSection> sections;
   final String? code, rewardNote, policyNote;
   final Uri? link;
   final Uint8List? qrPng;
+  final bool isCached;
   final int? invited, joined, earned;
   final List<InviteRow> rewards, activity;
   final List<InviteStep> steps;

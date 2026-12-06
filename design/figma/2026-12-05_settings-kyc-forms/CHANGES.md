@@ -1,0 +1,3 @@
+# KYC form source supplement
+
+Five unchanged original wizard/field/support SVGs supplement the previous camera bundle, bringing the bounded Account registry from185 to190. External Base Label plates use source52px minimum height,14px padding,1.5px centered stroke and16px radius; their required/value/support styles retain full Figma style names. Date229477 uses three flat five-row columns,44px rows and source selected/neighbor/outer text rather than a platform cylindrical picker. Text with AUTO line height retains its measured source-instance text-box height; this is not an inferred global typography master. The source is EN/Dark, read-only; Light waits under D-231. No LATEST replacement, public DS master restyle, full-page raster or golden baseline.

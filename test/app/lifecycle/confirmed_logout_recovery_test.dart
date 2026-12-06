@@ -9,6 +9,8 @@ import 'package:mygame_p2e/app/config/app_config.dart';
 import 'package:mygame_p2e/app/home_bindings.dart';
 import 'package:mygame_p2e/app/lifecycle/dev_session_lifecycle.dart';
 import 'package:mygame_p2e/app/platform/confirmed_logout_store.dart';
+import 'package:mygame_p2e/app/platform/account_profile_media_cache.dart';
+import 'package:mygame_p2e/app/platform/account_download_cache.dart';
 import 'package:mygame_p2e/app/platform/game_details_store.dart';
 import 'package:mygame_p2e/app/platform/json_http_transport.dart';
 import 'package:mygame_p2e/app/platform/session_cookie_store.dart';
@@ -99,6 +101,7 @@ class _Host {
     this.cache,
     this.backend, {
     IdentityCameraPort? camera,
+    Future<Directory> Function(String)? downloadDirectory,
   }) {
     active = IoJsonTransport(
       cookies: cookies,
@@ -116,6 +119,8 @@ class _Host {
       sessionRecoveryStoreProvider.overrideWithValue(recovery),
       gameDetailsCacheStoreProvider.overrideWithValue(cache),
       webViewDataCleanupProvider.overrideWithValue(web),
+      if (downloadDirectory != null)
+        accountDownloadDirectoryProvider.overrideWithValue(downloadDirectory),
       if (camera != null) identityCameraPortProvider.overrideWithValue(camera),
     ];
     container = ProviderContainer(
@@ -147,6 +152,17 @@ class _Host {
     container.dispose();
     active.close();
   }
+}
+
+Future<Directory> _downloadDirectory(Directory root, String user) async {
+  return Directory('${root.path}/downloads/$user');
+}
+
+Future<File> _orphan(Directory root, String user) async {
+  final directory = await _downloadDirectory(root, user);
+  final transfer = await Directory('${directory.path}/transfer-orphan')
+      .create(recursive: true);
+  return File('${transfer.path}/game.apk').writeAsBytes([1, 2, 3]);
 }
 
 Future<Directory> _ownedDirectory() async {
@@ -290,6 +306,7 @@ void main() {
   });
 
   test('deletion ACK adopts durable cleanup; WebView Retry sends no further delete or logout', () async {
+    final root = await _ownedDirectory();
     final cookies = MemorySessionCookieStore();
     final token = _login(_first);
     await cookies.writeAll({
@@ -301,9 +318,16 @@ void main() {
       if (uri.path.endsWith('/delete/confirm')) deleteRequests++;
       if (uri.path.endsWith('/auth/logout')) logoutRequests++;
     };
-    final host = _Host(cookies, MemoryJsonStore(), MemoryJsonStore(), backend);
+    final host = _Host(
+      cookies,
+      MemoryJsonStore(),
+      MemoryJsonStore(),
+      backend,
+      downloadDirectory: (id) => _downloadDirectory(root, id),
+    );
     addTearDown(host.close);
     final user = await host.activate();
+    final archive = await _orphan(root, user.id);
     final gateway = host.container.read(accountDeletionGatewayProvider)!;
     final challenge = await gateway.requestCode(
       AccountDeletionReason.privacy,
@@ -329,8 +353,10 @@ void main() {
     );
     expect(host.container.read(sessionScopeProvider).userId, user.id);
     expect(deleteRequests, 1);
+    expect(await archive.exists(), isTrue);
     host.web.fail = false;
     await host.container.read(accountDeletionCleanupRetryProvider)!();
+    expect(await archive.exists(), isFalse);
     expect(deleteRequests, 1);
     expect(logoutRequests, 0);
     expect(
@@ -431,10 +457,18 @@ void main() {
           backend,
         );
         final identity = await first.activate();
+        final archive = await _orphan(root, identity.id);
+        final otherArchive = await _orphan(root, 'other-user');
         final oldCache = AccountJsonStore(cache, identity.id);
         final otherCache = AccountJsonStore(cache, 'other-user');
         await oldCache.write('game/en/private', 'old-private-cache');
         await otherCache.write('game/en/private', 'other-private-cache');
+        const avatarKey = AccountProfileMediaCache.avatarKey;
+        const inviteKey = AccountProfileMediaCache.inviteKey;
+        await oldCache.write(avatarKey, 'retired photo');
+        await otherCache.write(avatarKey, 'other photo');
+        await oldCache.write(inviteKey, 'retired invitation');
+        await otherCache.write(inviteKey, 'other invitation');
         await first.container
             .read(pendingOperationJournalProvider)
             .reconcile(
@@ -459,6 +493,7 @@ void main() {
           FileJsonStore(Future.value(root)),
           cache,
           backend,
+          downloadDirectory: (id) => _downloadDirectory(root, id),
         );
         addTearDown(second.close);
         await second.container.read(startupSessionRecoveryProvider.future);
@@ -467,6 +502,12 @@ void main() {
         expect(await second.receipts.load(_base), isNull);
         expect(await oldCache.read('game/en/private'), isNull);
         expect(await otherCache.read('game/en/private'), 'other-private-cache');
+        expect(await oldCache.read(avatarKey), isNull);
+        expect(await otherCache.read(avatarKey), 'other photo');
+        expect(await oldCache.read(inviteKey), isNull);
+        expect(await archive.exists(), isFalse);
+        expect(await otherArchive.exists(), isTrue);
+        expect(await otherCache.read(inviteKey), 'other invitation');
         final journal = second.container.read(pendingOperationJournalProvider);
         expect(await journal.references(identity.id), ['unresolved-payment']);
         expect(await journal.visible(identity.id), isEmpty);
@@ -527,6 +568,106 @@ void main() {
       'keep',
     );
     expect(await recovery.read(key), '{"version":999}');
+  });
+
+  test('confirmed logout retries archive cleanup and preserves the installer lease', () async {
+    final root = await _ownedDirectory();
+    final cookies = MemorySessionCookieStore();
+    await cookies.writeAll({
+      _base.host: {'AuthToken': _login(_first)},
+    });
+    final backend = DevSessionHttpBackend();
+    var logouts = 0;
+    backend.beforeResponse = (_, uri) async {
+      if (uri.path.endsWith('/logout')) logouts++;
+    };
+    var fail = false;
+    final host = _Host(
+      cookies,
+      MemoryJsonStore(),
+      MemoryJsonStore(),
+      backend,
+      downloadDirectory: (id) async {
+        if (fail) {
+          throw const FileSystemException('Controlled archive read failure');
+        }
+        return _downloadDirectory(root, id);
+      },
+    );
+    addTearDown(host.close);
+    final identity = await host.activate();
+    final archive = await _orphan(root, identity.id);
+    final other = await _orphan(root, 'other-user');
+    final installer = host.container.read(accountDownloadCacheProvider)!;
+    final active = await installer.createArchive();
+    await active.writeAsBytes([4, 5, 6]);
+    addTearDown(() => installer.discard(active.path));
+    fail = true;
+    await expectLater(
+      host.lifecycle.logout(),
+      throwsA(isA<FileSystemException>()),
+    );
+    expect(await host.receipts.load(_base), isNotNull);
+    expect(await archive.exists(), isTrue);
+    fail = false;
+    await host.lifecycle.logout();
+    expect(logouts, 1);
+    expect(await host.receipts.load(_base), isNull);
+    expect(await archive.exists(), isFalse);
+    expect(await other.exists(), isTrue);
+    expect(await active.readAsBytes(), [4, 5, 6]);
+    await installer.discard(active.path);
+    expect(await active.exists(), isFalse);
+  });
+
+  test('startup stops archive retirement after same-user replacement credentials arrive', () async {
+    final root = await _ownedDirectory();
+    final cookies = MemorySessionCookieStore();
+    await cookies.writeAll({
+      _base.host: {'AuthToken': _login(_first)},
+    });
+    final backend = DevSessionHttpBackend();
+    final recovery = MemoryJsonStore();
+    final old = _Host(cookies, recovery, MemoryJsonStore(), backend);
+    final identity = await old.activate();
+    old.web.fail = true;
+    await expectLater(old.lifecycle.logout(), throwsStateError);
+    old.close();
+    final entered = Completer<void>(), release = Completer<void>();
+    final fresh = _Host(
+      cookies,
+      recovery,
+      MemoryJsonStore(),
+      backend,
+      downloadDirectory: (id) async {
+        expect(id, identity.id);
+        entered.complete();
+        await release.future;
+        return _downloadDirectory(root, id);
+      },
+    );
+    addTearDown(fresh.close);
+    final replay = fresh.container.read(startupSessionRecoveryProvider.future);
+    await entered.future;
+    final newArchive = await _orphan(root, identity.id);
+    final token = _login(_first);
+    final replacement = MemorySessionCookieStore();
+    await replacement.writeAll({
+      _base.host: {'AuthToken': token},
+    });
+    expect(
+      await fresh.active.adoptDevelopmentSession(
+        _base,
+        replacement,
+        canCommit: () => true,
+      ),
+      isTrue,
+    );
+    release.complete();
+    await replay;
+    expect(await newArchive.exists(), isTrue);
+    expect((await cookies.readAll())[_base.host]?['AuthToken'], token);
+    expect(await fresh.receipts.load(_base), isNull);
   });
 
   test('new verified login to the same user keeps its fresh cache and active financial projection', () async {
@@ -643,15 +784,25 @@ void main() {
     backend.beforeResponse = (_, uri) async {
       if (uri.path.endsWith('/logout')) logouts++;
     };
-    final host = _Host(cookies, recovery, MemoryJsonStore(), backend);
+    final cache = MemoryJsonStore();
+    final host = _Host(cookies, recovery, cache, backend);
     addTearDown(host.close);
-    await host.activate();
+    final identity = await host.activate();
+    final avatarCache = AccountJsonStore(cache, identity.id);
+    const avatarKey = AccountProfileMediaCache.avatarKey;
+    const inviteKey = AccountProfileMediaCache.inviteKey;
+    await avatarCache.write(avatarKey, 'confirmed photo');
+    await avatarCache.write(inviteKey, 'confirmed invitation');
     await expectLater(host.lifecycle.logout(), throwsStateError);
     expect(logouts, 1);
     expect(host.web.calls, 0);
     expect(await host.receipts.load(_base), isNull);
+    expect(await avatarCache.read(avatarKey), 'confirmed photo');
+    expect(await avatarCache.read(inviteKey), 'confirmed invitation');
     recovery.failReceiptWrite = false;
     await host.lifecycle.logout();
+    expect(await avatarCache.read(avatarKey), isNull);
+    expect(await avatarCache.read(inviteKey), isNull);
     expect(logouts, 1);
     expect(host.web.calls, 1);
     expect(

@@ -11,9 +11,13 @@ final class HomeStory {
     required this.ctaLabel,
     required this.ringSegments,
     this.liveLabel,
+    this.headline,
   }) : assert(ringSegments > 0);
 
   final String id, title, publisher, timeLabel, meta, description, ctaLabel;
+
+  /// Viewer title when it differs from the ring label. Null uses [title].
+  final String? headline;
   final String? liveLabel;
   final int ringSegments;
   final Uri artwork;
@@ -54,11 +58,18 @@ final class HomeReelItem {
     required this.gameName,
     required this.studio,
     required this.viewLabel,
+    required this.likeLabel,
+    required this.commentLabel,
+    required this.played,
     required this.ctaLabel,
     required this.gameArtwork,
-  });
+  }) : assert(played >= 0 && played <= 1);
 
   final String id, caption, gameName, studio, viewLabel, ctaLabel;
+  final String likeLabel, commentLabel;
+
+  /// Read-only share of the progress track already played. There is no video.
+  final double played;
   final Uri poster, gameArtwork;
 }
 

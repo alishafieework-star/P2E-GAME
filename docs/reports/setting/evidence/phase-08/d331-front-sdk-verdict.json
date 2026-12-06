@@ -1,0 +1,40 @@
+{
+  "decision": "D-331",
+  "status": "PASS",
+  "scope": "Android SDK camera integration with simulated lenses and development HTTP; no physical liveness or full routed KYC verdict",
+  "device": {
+    "profile": "p2e_front_probe",
+    "serial": "emulator-5558",
+    "api": 36,
+    "lensSimulation": "Android Emulator emulated front and back",
+    "isolatedData": true
+  },
+  "permission": {
+    "initial": "denied",
+    "userInterfaceAction": "While using the app in the Android camera permission dialog",
+    "after": "granted",
+    "evidence": "d331-camera-prompt.xml"
+  },
+  "rear": {"nativeJpeg": [480, 640], "jpegBytes": 10352},
+  "front": {
+    "silentMp4Bytes": 510700,
+    "decodedSamples": 4,
+    "sampleSize": [720, 480],
+    "sensorOrientation": 270
+  },
+  "documentHttpCase": {
+    "localReviewBeforeUpload": true,
+    "frontAndBackAcknowledged": true,
+    "sourceGuide": true,
+    "finalStep": "selfieTips",
+    "grantedResult": false
+  },
+  "remaining": ["Routed native flow from Account and Shop", "Physical pose and mirroring calibration", "Native keyboard states", "iOS", "Production liveness and final acceptance"],
+  "testsPassed": 2,
+  "cleanup": {
+    "closedOnlyIsolatedEmulator": true,
+    "ordinaryDebugApkRegenerated": true,
+    "ordinaryDebugApkSha256": "0ba42fda0d4388cb8e5ed5218bf174beb8809a1d1eebcef1e37a72a5f538937b"
+  },
+  "source": "d331-native-camera.log"
+}

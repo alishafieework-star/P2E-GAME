@@ -76,6 +76,7 @@ class AccountSettingsV2Body extends StatelessWidget {
                       'account.$page.group.${_identitySegment(module.section)}',
                   sourceNode: '23168:${_section(module.section, s).node}',
                   title: _section(module.section, s).label,
+                  emphasizeText: !security,
                   rows: [
                     for (final row in module.rows)
                       _row(row, s, languageCode, page),
@@ -305,6 +306,7 @@ class AccountSettingsV2Body extends StatelessWidget {
         _ => null,
       },
       emphasizeIcon: row == _Row.notifications,
+      emphasizeText: !security,
       detail: detail,
       value: value,
       onPressed: actions[row],

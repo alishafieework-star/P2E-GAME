@@ -1,0 +1,7 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\games\src\stage\html5_game_stage.dart:316:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\games\src\stage\html5_game_stage.dart:369:11 - curly_braces_in_flow_control_structures
+   info - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor - lib\features\missions\src\presentation\widgets\mission_filter_button.dart:28:9 - use_key_in_widget_constructors
+
+3 issues found. (ran in 16.4s)

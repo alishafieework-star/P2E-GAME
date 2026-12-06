@@ -87,3 +87,4 @@ export 'src/tokens/generated/settings_menu_item.g.dart';
 export 'src/tokens/generated/settings_account_instances.g.dart';
 export 'src/tokens/generated/settings_account_artwork.g.dart';
 export 'src/tokens/generated/settings_profile_instances.g.dart';
+export 'src/tokens/generated/settings_face_guide.g.dart';

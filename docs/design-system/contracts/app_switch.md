@@ -2,7 +2,7 @@
 
 Status: provisional. Read-only current source: Games Downloads `23115:71541`, its generated Switch description and `implementation/source-20261128/downloads.context.txt` in the Games report.
 
-The visible On switch is 48×28, radius 14, inset 2, with a 24×24 white knob (radius 12), a 14 px check and a black 24% shadow (y=1, blur=3). Disabled opacity is 40%. The interaction envelope is at least 48×48. State changes have no invented animation duration; the caller supplies confirmed state.
+The visible On switch is 48×28, radius 14, inset 2, with a 24×24 white knob (radius 12), a 14 px check and a black 24% shadow (y=1, blur=3). Disabled opacity is 40%. The interaction envelope is at least 48×48. D-326 uses the generated shared 220ms easeInOutCubic change for the track, knob and check together. A reversal begins from the current visual position. Reduced Motion applies the endpoint immediately. The caller still supplies the controlled state, which accessibility reports immediately.
 
 The saved Figma Downloads Tour step 5 (`23115:82355`, Stage 48 source capture) confirms an accent-blue check glyph inside the white knob. Resolve its tint from the same source paint as the On track; it is not black.
 

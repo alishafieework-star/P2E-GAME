@@ -75,6 +75,9 @@ Future<HttpServer> bindDevApiServer({
           body: body,
           mediaBase: mediaBase.replaceAll(RegExp(r'/+$'), ''),
           accountKey: identity?['id'],
+          verifiedIdentity:
+              identity != null &&
+              DevIdentityVerificationApi.verifiedUser(identity['id']!),
           apiBase: request.requestedUri.replace(
             path: '/',
             query: '',
@@ -110,6 +113,9 @@ Future<HttpServer> bindDevApiServer({
           mediaBase: mediaBase.replaceAll(RegExp(r'/+$'), ''),
           body: body,
           accountKey: accountId,
+          verifiedIdentity:
+              accountId != null &&
+              DevIdentityVerificationApi.verifiedUser(accountId),
           resolveDeliveryAddress: accountId == null
               ? null
               : (id) => DevMissionsApi.deliveryAddress(accountId, id),
@@ -127,6 +133,7 @@ Future<HttpServer> bindDevApiServer({
         path: request.uri.path,
         body: body,
         authToken: _sessionToken(request),
+        savedAddressCount: DevMissionsApi.savedAddressCount,
       ),
     );
     if (response.deletedAccountId case final deleted?) {

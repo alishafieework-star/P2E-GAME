@@ -1,0 +1,616 @@
+00:00 +0: loading D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart
+00:00 +0: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: camera cleanup is awaited before WebView/credential teardown and retried after an ACK
+00:00 +1: D:/projects/My-Game/test/app/platform/account_download_cache_test.dart: active archive is measured and protected; completed operation discards its lease
+00:00 +2: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: delayed deletion response cannot tear down an independently adopted account
+00:00 +3: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: delayed deletion response cannot tear down an independently adopted account
+00:00 +4: D:/projects/My-Game/test/app/platform/account_download_cache_test.dart: account retirement rejects scans and cleanup while its active lease can finish
+00:00 +5: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: deletion ACK adopts durable cleanup; WebView Retry sends no further delete or logout
+00:00 +6: D:/projects/My-Game/test/app/platform/account_download_cache_test.dart: actual HTTP downloader uses the registered owner until install cleanup
+00:00 +7: D:/projects/My-Game/test/app/platform/account_download_cache_test.dart: actual HTTP downloader uses the registered owner until install cleanup
+00:00 +8: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=false
+00:00 +9: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=true
+lib/features/home/src/presentation/home_reel_screen.dart:75:38: Error: Member not found: 'viewerReelTopShade'.
+                  height: HomeTokens.viewerReelTopShade,
+                                     ^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:76:39: Error: Member not found: 'viewerReelTopOpacity'.
+                  opacity: HomeTokens.viewerReelTopOpacity,
+                                      ^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:79:38: Error: Member not found: 'viewerReelBottomShade'.
+                  height: HomeTokens.viewerReelBottomShade,
+                                     ^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:80:42: Error: Member not found: 'viewerReelBottomOpacity'.
+                  endOpacity: HomeTokens.viewerReelBottomOpacity,
+                                         ^^^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:102:50: Error: Member not found: 'viewerRailInfoGap'.
+                              bottom: HomeTokens.viewerRailInfoGap,
+                                                 ^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:127:56: Error: Member not found: 'viewerGameRadius'.
+                                            HomeTokens.viewerGameRadius,
+                                                       ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:134:57: Error: Member not found: 'viewerGameIcon'.
+                                      width: HomeTokens.viewerGameIcon,
+                                                        ^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:135:58: Error: Member not found: 'viewerGameIcon'.
+                                      height: HomeTokens.viewerGameIcon,
+                                                         ^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:141:60: Error: Member not found: 'viewerGameIcon'.
+                                                HomeTokens.viewerGameIcon,
+                                                           ^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:146:55: Error: Member not found: 'viewerGameGap'.
+                                    width: HomeTokens.viewerGameGap,
+                                                      ^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:161:59: Error: Member not found: 'mutedBodySmall'.
+                                          style: HomeText.mutedBodySmall
+                                                          ^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:170:52: Error: Member not found: 'viewerContentGap'.
+                                height: HomeTokens.viewerContentGap,
+                                                   ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:177:52: Error: Member not found: 'viewerContentGap'.
+                                height: HomeTokens.viewerContentGap,
+                                                   ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_reel_screen.dart:188:59: Error: Member not found: 'viewerContentGap'.
+                        const SizedBox(height: HomeTokens.viewerContentGap),
+                                                          ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:87:38: Error: Member not found: 'viewerStoryTopShade'.
+                  height: HomeTokens.viewerStoryTopShade,
+                                     ^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:88:39: Error: Member not found: 'viewerStoryTopOpacity'.
+                  opacity: HomeTokens.viewerStoryTopOpacity,
+                                      ^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:91:38: Error: Member not found: 'viewerStoryBottomShade'.
+                  height: HomeTokens.viewerStoryBottomShade,
+                                     ^^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:92:42: Error: Member not found: 'viewerStoryBottomOpacity'.
+                  endOpacity: HomeTokens.viewerStoryBottomOpacity,
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:93:35: Error: Member not found: 'viewerStoryBottomMid'.
+                  mid: HomeTokens.viewerStoryBottomMid,
+                                  ^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:94:42: Error: Member not found: 'viewerStoryBottomMidOpacity'.
+                  midOpacity: HomeTokens.viewerStoryBottomMidOpacity,
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:117:57: Error: Member not found: 'viewerStoryHeaderGap'.
+                      const SizedBox(height: HomeTokens.viewerStoryHeaderGap),
+                                                        ^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:138:52: Error: Member not found: 'viewerContentGap'.
+                                height: HomeTokens.viewerContentGap,
+                                                   ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:142:47: Error: Member not found: 'headlineMedium'.
+                              style: HomeText.headlineMedium.copyWith(
+                                              ^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:146:63: Error: Member not found: 'viewerContentGap'.
+                            const SizedBox(height: HomeTokens.viewerContentGap),
+                                                              ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:151:63: Error: Member not found: 'viewerContentGap'.
+                            const SizedBox(height: HomeTokens.viewerContentGap),
+                                                              ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:153:50: Error: Member not found: 'viewerCtaSpacer'.
+                              height: HomeTokens.viewerCtaSpacer,
+                                                 ^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:154:49: Error: Member not found: 'viewerContentGap'.
+                              width: HomeTokens.viewerContentGap,
+                                                ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:156:63: Error: Member not found: 'viewerContentGap'.
+                            const SizedBox(height: HomeTokens.viewerContentGap),
+                                                              ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:194:38: Error: Member not found: 'viewerTagRadius'.
+          Radius.circular(HomeTokens.viewerTagRadius),
+                                     ^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:199:34: Error: Member not found: 'viewerTagPadH'.
+          horizontal: HomeTokens.viewerTagPadH,
+                                 ^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:200:32: Error: Member not found: 'viewerTagPadV'.
+          vertical: HomeTokens.viewerTagPadV,
+                               ^^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:206:46: Error: Member not found: 'viewerTagGap'.
+            const SizedBox(width: HomeTokens.viewerTagGap),
+                                             ^^^^^^^^^^^^
+lib/features/home/src/presentation/home_story_screen.dart:207:40: Error: Member not found: 'bodySmall'.
+            Text(meta, style: HomeText.bodySmall.copyWith(color: ink)),
+                                       ^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:87:53: Error: Member not found: 'viewerProgressIdleOpacity'.
+    final idle = white.withValues(alpha: HomeTokens.viewerProgressIdleOpacity);
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:95:46: Error: Member not found: 'viewerStoryProgressGap'.
+            const SizedBox(width: HomeTokens.viewerStoryProgressGap),
+                                             ^^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:123:26: Error: Member not found: 'viewerProgressHeight'.
+      height: HomeTokens.viewerProgressHeight,
+                         ^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:128:40: Error: Member not found: 'viewerProgressRadius'.
+            Radius.circular(HomeTokens.viewerProgressRadius),
+                                       ^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:138:44: Error: Member not found: 'viewerProgressRadius'.
+                Radius.circular(HomeTokens.viewerProgressRadius),
+                                           ^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:157:32: Error: Member not found: 'viewerStoryProgressInset'.
+        horizontal: HomeTokens.viewerStoryProgressInset,
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:197:44: Error: Member not found: 'viewerContentGap'.
+          const SizedBox(width: HomeTokens.viewerContentGap),
+                                           ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:205:35: Error: Member not found: 'mutedBodySmall'.
+                  style: HomeText.mutedBodySmall.copyWith(color: muted),
+                                  ^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:210:44: Error: Member not found: 'viewerContentGap'.
+          const SizedBox(width: HomeTokens.viewerContentGap),
+                                           ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:214:30: Error: Member not found: 'viewerStoryShareIcon'.
+            size: HomeTokens.viewerStoryShareIcon,
+                             ^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:218:44: Error: Member not found: 'viewerContentGap'.
+          const SizedBox(width: HomeTokens.viewerContentGap),
+                                           ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:228:34: Error: Member not found: 'viewerStoryCloseIcon'.
+                size: HomeTokens.viewerStoryCloseIcon,
+                                 ^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:250:25: Error: Member not found: 'viewerStoryAvatarRing'.
+      width: HomeTokens.viewerStoryAvatarRing,
+                        ^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:251:26: Error: Member not found: 'viewerStoryAvatarRing'.
+      height: HomeTokens.viewerStoryAvatarRing,
+                         ^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:266:24: Error: Member not found: 'viewerStoryRingStopEnd'.
+            HomeTokens.viewerStoryRingStopEnd,
+                       ^^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:265:24: Error: Member not found: 'viewerStoryRingStopMid'.
+            HomeTokens.viewerStoryRingStopMid,
+                       ^^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:264:24: Error: Member not found: 'viewerStoryRingStopStart'.
+            HomeTokens.viewerStoryRingStopStart,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:272:60: Error: Member not found: 'viewerStoryAvatar'.
+          image: resizedCover(context, artwork, HomeTokens.viewerStoryAvatar),
+                                                           ^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:273:29: Error: Member not found: 'viewerStoryAvatar'.
+          width: HomeTokens.viewerStoryAvatar,
+                            ^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:274:30: Error: Member not found: 'viewerStoryAvatar'.
+          height: HomeTokens.viewerStoryAvatar,
+                             ^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:304:39: Error: Member not found: 'viewerScrimOpacity'.
+        .withValues(alpha: HomeTokens.viewerScrimOpacity);
+                                      ^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:321:48: Error: Member not found: 'viewerReelBackRadius'.
+                    Radius.circular(HomeTokens.viewerReelBackRadius),
+                                               ^^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:325:41: Error: Member not found: 'viewerReelBackSize'.
+                  dimension: HomeTokens.viewerReelBackSize,
+                                        ^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:330:40: Error: Member not found: 'viewerReelBackIcon'.
+                      size: HomeTokens.viewerReelBackIcon,
+                                       ^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:339:44: Error: Member not found: 'viewerReelHeaderGap'.
+          const SizedBox(width: HomeTokens.viewerReelHeaderGap),
+                                           ^^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:343:31: Error: Member not found: 'labelMedium'.
+              style: HomeText.labelMedium.copyWith(color: ink),
+                              ^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:352:32: Error: Member not found: 'viewerReelMoreIcon'.
+              size: HomeTokens.viewerReelMoreIcon,
+                               ^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:392:43: Error: Member not found: 'viewerRailGap'.
+        const SizedBox(height: HomeTokens.viewerRailGap),
+                                          ^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:400:43: Error: Member not found: 'viewerRailGap'.
+        const SizedBox(height: HomeTokens.viewerRailGap),
+                                          ^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:406:43: Error: Member not found: 'viewerRailGap'.
+        const SizedBox(height: HomeTokens.viewerRailGap),
+                                          ^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:434:39: Error: Member not found: 'viewerScrimOpacity'.
+        .withValues(alpha: HomeTokens.viewerScrimOpacity);
+                                      ^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:444:37: Error: Member not found: 'viewerRailCircle'.
+              dimension: HomeTokens.viewerRailCircle,
+                                    ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:449:36: Error: Member not found: 'viewerRailIcon'.
+                  size: HomeTokens.viewerRailIcon,
+                                   ^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:456:45: Error: Member not found: 'viewerRailLabelGap'.
+          const SizedBox(height: HomeTokens.viewerRailLabelGap),
+                                            ^^^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:457:41: Error: Member not found: 'bodySmall'.
+          Text(caption, style: HomeText.bodySmall.copyWith(color: ink)),
+                                        ^^^^^^^^^
+lib/features/home/src/presentation/home_streak_section.dart:35:41: Error: Member not found: 'streakClaimMs'.
+      Duration(milliseconds: HomeTokens.streakClaimMs.round()),
+                                        ^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:280:49: Error: Member not found: 'streakBarDelayMs'.
+                        _span(clock, HomeTokens.streakBarDelayMs, index),
+                                                ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:330:39: Error: Member not found: 'streakBarIdle'.
+        .withValues(alpha: HomeTokens.streakBarIdle);
+                                      ^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:335:44: Error: Member not found: 'streakStaggerMs'.
+  final start = delay + index * HomeTokens.streakStaggerMs;
+                                           ^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:336:43: Error: Member not found: 'streakPopMs'.
+  final t = ((clock - start) / HomeTokens.streakPopMs).clamp(0.0, 1.0);
+                                          ^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:344:25: Error: Member not found: 'streakStaggerMs'.
+      last * HomeTokens.streakStaggerMs +
+                        ^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:343:18: Error: Member not found: 'streakPopDelayMs'.
+      HomeTokens.streakPopDelayMs +
+                 ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:345:18: Error: Member not found: 'streakPopMs'.
+      HomeTokens.streakPopMs;
+                 ^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:348:25: Error: Member not found: 'streakStaggerMs'.
+      last * HomeTokens.streakStaggerMs +
+                        ^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:347:18: Error: Member not found: 'streakBarDelayMs'.
+      HomeTokens.streakBarDelayMs +
+                 ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:349:18: Error: Member not found: 'streakPopMs'.
+      HomeTokens.streakPopMs;
+                 ^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:379:31: Error: Member not found: 'streakPopDelayMs'.
+      _span(clock, HomeTokens.streakPopDelayMs, index),
+                              ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:388:59: Error: Member not found: 'streakPopFrom'.
+        scale: HomeTokens.streakPopFrom + (1 - HomeTokens.streakPopFrom) * pop,
+                                                          ^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:388:27: Error: Member not found: 'streakPopFrom'.
+        scale: HomeTokens.streakPopFrom + (1 - HomeTokens.streakPopFrom) * pop,
+                          ^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:490:51: Error: Member not found: 'streakBarMs'.
+      duration: Duration(milliseconds: HomeTokens.streakBarMs.round()),
+                                                  ^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:553:51: Error: Member not found: 'streakClaimMs'.
+      duration: Duration(milliseconds: HomeTokens.streakClaimMs.round()),
+                                                  ^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:571:33: Error: Member not found: 'streakClaimPeak'.
+        final peak = HomeTokens.streakClaimPeak;
+                                ^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:579:39: Error: Member not found: 'streakClaimScale'.
+        final scale = 1 + (HomeTokens.streakClaimScale - 1) * shaped;
+                                      ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:580:34: Error: Member not found: 'streakClaimTurn'.
+        final turn = -HomeTokens.streakClaimTurn * math.pi / 180 * shaped;
+                                 ^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:584:51: Error: Member not found: 'streakRingFrom'.
+            (HomeTokens.streakRingTo - HomeTokens.streakRingFrom) * ringT;
+                                                  ^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:584:25: Error: Member not found: 'streakRingTo'.
+            (HomeTokens.streakRingTo - HomeTokens.streakRingFrom) * ringT;
+                        ^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:583:24: Error: Member not found: 'streakRingFrom'.
+            HomeTokens.streakRingFrom +
+                       ^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:604:45: Error: Member not found: 'streakRingBorder'.
+                          width: HomeTokens.streakRingBorder,
+                                            ^^^^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:610:40: Error: Member not found: 'streakRingOut'.
+                            HomeTokens.streakRingOut * 2,
+                                       ^^^^^^^^^^^^^
+lib/features/home/src/presentation/widgets/home_streak_card.dart:653:51: Error: Member not found: 'streakSpinMs'.
+      duration: Duration(milliseconds: HomeTokens.streakSpinMs.round()),
+                                                  ^^^^^^^^^^^^
+lib/shared/widgets/html_coin_mark.dart:20:48: Error: Member not found: 'streakCoinGlyph'.
+            size: const Size.square(HomeTokens.streakCoinGlyph),
+                                               ^^^^^^^^^^^^^^^
+lib/shared/widgets/html_down_arrow.dart:24:51: Error: Member not found: 'streakBobMs'.
+      duration: Duration(milliseconds: HomeTokens.streakBobMs.round()),
+                                                  ^^^^^^^^^^^
+lib/shared/widgets/html_down_arrow.dart:53:66: Error: Member not found: 'streakBobDip'.
+        final dip = math.sin(clock.value * math.pi) * HomeTokens.streakBobDip;
+                                                                 ^^^^^^^^^^^^
+lib/shared/widgets/html_down_arrow.dart:58:22: Error: Member not found: 'streakArrowWidth'.
+          HomeTokens.streakArrowWidth,
+                     ^^^^^^^^^^^^^^^^
+lib/shared/widgets/html_down_arrow.dart:59:22: Error: Member not found: 'streakArrowHeight'.
+          HomeTokens.streakArrowHeight,
+                     ^^^^^^^^^^^^^^^^^
+00:00 +10: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: corrupt startup receipt cannot clear credentials, cache or call the server
+00:00 +11: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed logout retries archive cleanup and preserves the installer lease
+00:00 +12: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: startup stops archive retirement after same-user replacement credentials arrive
+00:00 +13: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new verified login to the same user keeps its fresh cache and active financial projection
+00:00 +14: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new same-user credentials adopted during cleanup preserve fresh unpublished data
+00:00 +15: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt write failure stops teardown; same-lifecycle Retry never logs out twice
+00:00 +16: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt removal failure after clear remains locally retryable
+00:00 +17: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=false
+00:00 +18: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=true
+00:00 +19: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: strict record parsing and write-once retries reject conflicting metadata
+00:00 +20 -1: loading D:/projects/My-Game/test/app/startup_logout_recovery_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/app/startup_logout_recovery_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: lib/features/home/src/presentation/home_reel_screen.dart:75:38: Error: Member not found: 'viewerReelTopShade'.
+                    height: HomeTokens.viewerReelTopShade,
+                                       ^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:76:39: Error: Member not found: 'viewerReelTopOpacity'.
+                    opacity: HomeTokens.viewerReelTopOpacity,
+                                        ^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:79:38: Error: Member not found: 'viewerReelBottomShade'.
+                    height: HomeTokens.viewerReelBottomShade,
+                                       ^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:80:42: Error: Member not found: 'viewerReelBottomOpacity'.
+                    endOpacity: HomeTokens.viewerReelBottomOpacity,
+                                           ^^^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:102:50: Error: Member not found: 'viewerRailInfoGap'.
+                                bottom: HomeTokens.viewerRailInfoGap,
+                                                   ^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:127:56: Error: Member not found: 'viewerGameRadius'.
+                                              HomeTokens.viewerGameRadius,
+                                                         ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:134:57: Error: Member not found: 'viewerGameIcon'.
+                                        width: HomeTokens.viewerGameIcon,
+                                                          ^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:135:58: Error: Member not found: 'viewerGameIcon'.
+                                        height: HomeTokens.viewerGameIcon,
+                                                           ^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:141:60: Error: Member not found: 'viewerGameIcon'.
+                                                  HomeTokens.viewerGameIcon,
+                                                             ^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:146:55: Error: Member not found: 'viewerGameGap'.
+                                      width: HomeTokens.viewerGameGap,
+                                                        ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:161:59: Error: Member not found: 'mutedBodySmall'.
+                                            style: HomeText.mutedBodySmall
+                                                            ^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:170:52: Error: Member not found: 'viewerContentGap'.
+                                  height: HomeTokens.viewerContentGap,
+                                                     ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:177:52: Error: Member not found: 'viewerContentGap'.
+                                  height: HomeTokens.viewerContentGap,
+                                                     ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_reel_screen.dart:188:59: Error: Member not found: 'viewerContentGap'.
+                          const SizedBox(height: HomeTokens.viewerContentGap),
+                                                            ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:87:38: Error: Member not found: 'viewerStoryTopShade'.
+                    height: HomeTokens.viewerStoryTopShade,
+                                       ^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:88:39: Error: Member not found: 'viewerStoryTopOpacity'.
+                    opacity: HomeTokens.viewerStoryTopOpacity,
+                                        ^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:91:38: Error: Member not found: 'viewerStoryBottomShade'.
+                    height: HomeTokens.viewerStoryBottomShade,
+                                       ^^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:92:42: Error: Member not found: 'viewerStoryBottomOpacity'.
+                    endOpacity: HomeTokens.viewerStoryBottomOpacity,
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:93:35: Error: Member not found: 'viewerStoryBottomMid'.
+                    mid: HomeTokens.viewerStoryBottomMid,
+                                    ^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:94:42: Error: Member not found: 'viewerStoryBottomMidOpacity'.
+                    midOpacity: HomeTokens.viewerStoryBottomMidOpacity,
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:117:57: Error: Member not found: 'viewerStoryHeaderGap'.
+                        const SizedBox(height: HomeTokens.viewerStoryHeaderGap),
+                                                          ^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:138:52: Error: Member not found: 'viewerContentGap'.
+                                  height: HomeTokens.viewerContentGap,
+                                                     ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:142:47: Error: Member not found: 'headlineMedium'.
+                                style: HomeText.headlineMedium.copyWith(
+                                                ^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:146:63: Error: Member not found: 'viewerContentGap'.
+                              const SizedBox(height: HomeTokens.viewerContentGap),
+                                                                ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:151:63: Error: Member not found: 'viewerContentGap'.
+                              const SizedBox(height: HomeTokens.viewerContentGap),
+                                                                ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:153:50: Error: Member not found: 'viewerCtaSpacer'.
+                                height: HomeTokens.viewerCtaSpacer,
+                                                   ^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:154:49: Error: Member not found: 'viewerContentGap'.
+                                width: HomeTokens.viewerContentGap,
+                                                  ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:156:63: Error: Member not found: 'viewerContentGap'.
+                              const SizedBox(height: HomeTokens.viewerContentGap),
+                                                                ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:194:38: Error: Member not found: 'viewerTagRadius'.
+            Radius.circular(HomeTokens.viewerTagRadius),
+                                       ^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:199:34: Error: Member not found: 'viewerTagPadH'.
+            horizontal: HomeTokens.viewerTagPadH,
+                                   ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:200:32: Error: Member not found: 'viewerTagPadV'.
+            vertical: HomeTokens.viewerTagPadV,
+                                 ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:206:46: Error: Member not found: 'viewerTagGap'.
+              const SizedBox(width: HomeTokens.viewerTagGap),
+                                               ^^^^^^^^^^^^
+  lib/features/home/src/presentation/home_story_screen.dart:207:40: Error: Member not found: 'bodySmall'.
+              Text(meta, style: HomeText.bodySmall.copyWith(color: ink)),
+                                         ^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:87:53: Error: Member not found: 'viewerProgressIdleOpacity'.
+      final idle = white.withValues(alpha: HomeTokens.viewerProgressIdleOpacity);
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:95:46: Error: Member not found: 'viewerStoryProgressGap'.
+              const SizedBox(width: HomeTokens.viewerStoryProgressGap),
+                                               ^^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:123:26: Error: Member not found: 'viewerProgressHeight'.
+        height: HomeTokens.viewerProgressHeight,
+                           ^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:128:40: Error: Member not found: 'viewerProgressRadius'.
+              Radius.circular(HomeTokens.viewerProgressRadius),
+                                         ^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:138:44: Error: Member not found: 'viewerProgressRadius'.
+                  Radius.circular(HomeTokens.viewerProgressRadius),
+                                             ^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:157:32: Error: Member not found: 'viewerStoryProgressInset'.
+          horizontal: HomeTokens.viewerStoryProgressInset,
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:197:44: Error: Member not found: 'viewerContentGap'.
+            const SizedBox(width: HomeTokens.viewerContentGap),
+                                             ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:205:35: Error: Member not found: 'mutedBodySmall'.
+                    style: HomeText.mutedBodySmall.copyWith(color: muted),
+                                    ^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:210:44: Error: Member not found: 'viewerContentGap'.
+            const SizedBox(width: HomeTokens.viewerContentGap),
+                                             ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:214:30: Error: Member not found: 'viewerStoryShareIcon'.
+              size: HomeTokens.viewerStoryShareIcon,
+                               ^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:218:44: Error: Member not found: 'viewerContentGap'.
+            const SizedBox(width: HomeTokens.viewerContentGap),
+                                             ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:228:34: Error: Member not found: 'viewerStoryCloseIcon'.
+                  size: HomeTokens.viewerStoryCloseIcon,
+                                   ^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:250:25: Error: Member not found: 'viewerStoryAvatarRing'.
+        width: HomeTokens.viewerStoryAvatarRing,
+                          ^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:251:26: Error: Member not found: 'viewerStoryAvatarRing'.
+        height: HomeTokens.viewerStoryAvatarRing,
+                           ^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:266:24: Error: Member not found: 'viewerStoryRingStopEnd'.
+              HomeTokens.viewerStoryRingStopEnd,
+                         ^^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:265:24: Error: Member not found: 'viewerStoryRingStopMid'.
+              HomeTokens.viewerStoryRingStopMid,
+                         ^^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:264:24: Error: Member not found: 'viewerStoryRingStopStart'.
+              HomeTokens.viewerStoryRingStopStart,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:272:60: Error: Member not found: 'viewerStoryAvatar'.
+            image: resizedCover(context, artwork, HomeTokens.viewerStoryAvatar),
+                                                             ^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:273:29: Error: Member not found: 'viewerStoryAvatar'.
+            width: HomeTokens.viewerStoryAvatar,
+                              ^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:274:30: Error: Member not found: 'viewerStoryAvatar'.
+            height: HomeTokens.viewerStoryAvatar,
+                               ^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:304:39: Error: Member not found: 'viewerScrimOpacity'.
+          .withValues(alpha: HomeTokens.viewerScrimOpacity);
+                                        ^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:321:48: Error: Member not found: 'viewerReelBackRadius'.
+                      Radius.circular(HomeTokens.viewerReelBackRadius),
+                                                 ^^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:325:41: Error: Member not found: 'viewerReelBackSize'.
+                    dimension: HomeTokens.viewerReelBackSize,
+                                          ^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:330:40: Error: Member not found: 'viewerReelBackIcon'.
+                        size: HomeTokens.viewerReelBackIcon,
+                                         ^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:339:44: Error: Member not found: 'viewerReelHeaderGap'.
+            const SizedBox(width: HomeTokens.viewerReelHeaderGap),
+                                             ^^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:343:31: Error: Member not found: 'labelMedium'.
+                style: HomeText.labelMedium.copyWith(color: ink),
+                                ^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:352:32: Error: Member not found: 'viewerReelMoreIcon'.
+                size: HomeTokens.viewerReelMoreIcon,
+                                 ^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:392:43: Error: Member not found: 'viewerRailGap'.
+          const SizedBox(height: HomeTokens.viewerRailGap),
+                                            ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:400:43: Error: Member not found: 'viewerRailGap'.
+          const SizedBox(height: HomeTokens.viewerRailGap),
+                                            ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:406:43: Error: Member not found: 'viewerRailGap'.
+          const SizedBox(height: HomeTokens.viewerRailGap),
+                                            ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:434:39: Error: Member not found: 'viewerScrimOpacity'.
+          .withValues(alpha: HomeTokens.viewerScrimOpacity);
+                                        ^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:444:37: Error: Member not found: 'viewerRailCircle'.
+                dimension: HomeTokens.viewerRailCircle,
+                                      ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:449:36: Error: Member not found: 'viewerRailIcon'.
+                    size: HomeTokens.viewerRailIcon,
+                                     ^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:456:45: Error: Member not found: 'viewerRailLabelGap'.
+            const SizedBox(height: HomeTokens.viewerRailLabelGap),
+                                              ^^^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:457:41: Error: Member not found: 'bodySmall'.
+            Text(caption, style: HomeText.bodySmall.copyWith(color: ink)),
+                                          ^^^^^^^^^
+  lib/features/home/src/presentation/home_streak_section.dart:35:41: Error: Member not found: 'streakClaimMs'.
+        Duration(milliseconds: HomeTokens.streakClaimMs.round()),
+                                          ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:280:49: Error: Member not found: 'streakBarDelayMs'.
+                          _span(clock, HomeTokens.streakBarDelayMs, index),
+                                                  ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:330:39: Error: Member not found: 'streakBarIdle'.
+          .withValues(alpha: HomeTokens.streakBarIdle);
+                                        ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:335:44: Error: Member not found: 'streakStaggerMs'.
+    final start = delay + index * HomeTokens.streakStaggerMs;
+                                             ^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:336:43: Error: Member not found: 'streakPopMs'.
+    final t = ((clock - start) / HomeTokens.streakPopMs).clamp(0.0, 1.0);
+                                            ^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:344:25: Error: Member not found: 'streakStaggerMs'.
+        last * HomeTokens.streakStaggerMs +
+                          ^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:343:18: Error: Member not found: 'streakPopDelayMs'.
+        HomeTokens.streakPopDelayMs +
+                   ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:345:18: Error: Member not found: 'streakPopMs'.
+        HomeTokens.streakPopMs;
+                   ^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:348:25: Error: Member not found: 'streakStaggerMs'.
+        last * HomeTokens.streakStaggerMs +
+                          ^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:347:18: Error: Member not found: 'streakBarDelayMs'.
+        HomeTokens.streakBarDelayMs +
+                   ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:349:18: Error: Member not found: 'streakPopMs'.
+        HomeTokens.streakPopMs;
+                   ^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:379:31: Error: Member not found: 'streakPopDelayMs'.
+        _span(clock, HomeTokens.streakPopDelayMs, index),
+                                ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:388:59: Error: Member not found: 'streakPopFrom'.
+          scale: HomeTokens.streakPopFrom + (1 - HomeTokens.streakPopFrom) * pop,
+                                                            ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:388:27: Error: Member not found: 'streakPopFrom'.
+          scale: HomeTokens.streakPopFrom + (1 - HomeTokens.streakPopFrom) * pop,
+                            ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:490:51: Error: Member not found: 'streakBarMs'.
+        duration: Duration(milliseconds: HomeTokens.streakBarMs.round()),
+                                                    ^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:553:51: Error: Member not found: 'streakClaimMs'.
+        duration: Duration(milliseconds: HomeTokens.streakClaimMs.round()),
+                                                    ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:571:33: Error: Member not found: 'streakClaimPeak'.
+          final peak = HomeTokens.streakClaimPeak;
+                                  ^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:579:39: Error: Member not found: 'streakClaimScale'.
+          final scale = 1 + (HomeTokens.streakClaimScale - 1) * shaped;
+                                        ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:580:34: Error: Member not found: 'streakClaimTurn'.
+          final turn = -HomeTokens.streakClaimTurn * math.pi / 180 * shaped;
+                                   ^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:584:51: Error: Member not found: 'streakRingFrom'.
+              (HomeTokens.streakRingTo - HomeTokens.streakRingFrom) * ringT;
+                                                    ^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:584:25: Error: Member not found: 'streakRingTo'.
+              (HomeTokens.streakRingTo - HomeTokens.streakRingFrom) * ringT;
+                          ^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:583:24: Error: Member not found: 'streakRingFrom'.
+              HomeTokens.streakRingFrom +
+                         ^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:604:45: Error: Member not found: 'streakRingBorder'.
+                            width: HomeTokens.streakRingBorder,
+                                              ^^^^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:610:40: Error: Member not found: 'streakRingOut'.
+                              HomeTokens.streakRingOut * 2,
+                                         ^^^^^^^^^^^^^
+  lib/features/home/src/presentation/widgets/home_streak_card.dart:653:51: Error: Member not found: 'streakSpinMs'.
+        duration: Duration(milliseconds: HomeTokens.streakSpinMs.round()),
+                                                    ^^^^^^^^^^^^
+  lib/shared/widgets/html_coin_mark.dart:20:48: Error: Member not found: 'streakCoinGlyph'.
+              size: const Size.square(HomeTokens.streakCoinGlyph),
+                                                 ^^^^^^^^^^^^^^^
+  lib/shared/widgets/html_down_arrow.dart:24:51: Error: Member not found: 'streakBobMs'.
+        duration: Duration(milliseconds: HomeTokens.streakBobMs.round()),
+                                                    ^^^^^^^^^^^
+  lib/shared/widgets/html_down_arrow.dart:53:66: Error: Member not found: 'streakBobDip'.
+          final dip = math.sin(clock.value * math.pi) * HomeTokens.streakBobDip;
+                                                                   ^^^^^^^^^^^^
+  lib/shared/widgets/html_down_arrow.dart:58:22: Error: Member not found: 'streakArrowWidth'.
+            HomeTokens.streakArrowWidth,
+                       ^^^^^^^^^^^^^^^^
+  lib/shared/widgets/html_down_arrow.dart:59:22: Error: Member not found: 'streakArrowHeight'.
+            HomeTokens.streakArrowHeight,
+                       ^^^^^^^^^^^^^^^^^
+  .
+00:00 +20 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: loading D:/projects/My-Game/test/app/startup_logout_recovery_test.dart

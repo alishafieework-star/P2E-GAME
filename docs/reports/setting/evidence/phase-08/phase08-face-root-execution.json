@@ -1,0 +1,22 @@
+{
+  "status": "LIVE_NOT_PASS",
+  "observedAt": "2026-12-05T07:11:02.358Z",
+  "unifiedExecSessionId": 2620,
+  "processIdsObserved": [
+    29460,
+    27400
+  ],
+  "startedAtLocal": "2026-12-05T07:57:55+01:00",
+  "log": "phase08-face-root-tests.log",
+  "lastPrintedSummary": "+1890 ~10 at01:42; no completion line",
+  "lastWriteLocal": "2026-12-05T07:59:43+01:00",
+  "observation": "Session2620 repeatedly returns Script running; exact dart/dartvm processes observed, no test worker in the bounded process snapshot. Cause of quiet output unproven.",
+  "action": "Poll exact2620 handle; do not kill/restart solely because quiet. Final root recheck still required after terminal because awaited-return repair followed its start.",
+  "followUp": {
+    "prior": "Handle no longer exists. PID29460 was reused by an unrelated svchost and original dartvm27400 no longer exists. Original partial log is not rated PASS.",
+    "status": "PASS_FRESH_FULL_ROOT",
+    "passed": 2026,
+    "existingSkips": 10,
+    "log": "d327-root-tests.log"
+  }
+}

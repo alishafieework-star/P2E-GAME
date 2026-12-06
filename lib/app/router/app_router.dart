@@ -632,6 +632,21 @@ GoRouter appRouter(Ref ref) {
         ),
       ),
       GoRoute(
+        path: AppLocations.identityVerification,
+        redirect: (_, state) =>
+            state.extra is RouteOrigin &&
+                ref.read(identityVerificationGatewayProvider) != null
+            ? null
+            : AppLocations.home,
+        pageBuilder: (context, state) => AccountContentPage(
+          key: state.pageKey,
+          child: UiIdentityScope(
+            routeName: 'account.identity-verification',
+            child: IdentityVerificationFlow(onExit: () => context.pop()),
+          ),
+        ),
+      ),
+      GoRoute(
         path: AppLocations.profile,
         pageBuilder: (_, state) => _accountOriginPage(
           state,
@@ -717,14 +732,19 @@ GoRouter appRouter(Ref ref) {
               barrierDismissible: true,
               barrierLabel: MaterialLocalizations.of(context)
                   .modalBarrierDismissLabel,
-              barrierColor:
-                  destination == AccountDestination.changePassword &&
-                      Theme.of(context).brightness == Brightness.dark
-                  ? SettingsProfileInstanceColors.passwordSheetScrim
-                  : SkinTheme.of(context)
-                        .valuesFor(Theme.of(context).brightness)
-                        .color('Alpha/Black')
-                        .withValues(alpha: ShopMetrics.modalScrimAlpha),
+              barrierColor: switch (destination) {
+                AccountDestination.changePassword
+                    when Theme.of(context).brightness == Brightness.dark =>
+                  SettingsProfileInstanceColors.passwordSheetScrim,
+                AccountDestination.takeBreak
+                    when Theme.of(context).brightness == Brightness.dark =>
+                  SettingsProfileInstanceColors.inviteSheetScrim,
+                _ =>
+                  SkinTheme.of(context)
+                      .valuesFor(Theme.of(context).brightness)
+                      .color('Alpha/Black')
+                      .withValues(alpha: ShopMetrics.modalScrimAlpha),
+              },
               transitionDuration: reduced
                   ? Duration.zero
                   : HtmlJourneyTokens.sheetEnter,

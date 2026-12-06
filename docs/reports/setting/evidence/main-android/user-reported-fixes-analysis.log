@@ -1,0 +1,10 @@
+Analyzing account_avatar.dart, settings_request_feedback.dart, confirmation_toast.dart, avatar_image.dart, authenticated_player_page.dart, account_destinations.dart, account_followups.dart, account_linked_screen.dart, account_reference_pages.dart, account_storage_screen.dart, account_menu_avatar.dart, home_bindings.dart, home_app_bar.dart...
+
+  error - lib\features\player_profile\src\presentation\account_destinations.dart:512:12 - A value of type 'Future<Object>' can't be returned from the method '_submit' because it has a return type of 'Future<bool>'. - return_of_invalid_type
+   info - lib\features\player_profile\src\presentation\account_destinations.dart:541:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\features\player_profile\src\presentation\account_destinations.dart:543:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\features\player_profile\src\presentation\account_destinations.dart:549:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\features\player_profile\src\presentation\account_destinations.dart:551:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\features\player_profile\src\presentation\account_destinations.dart:733:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+
+6 issues found.

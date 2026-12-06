@@ -1,0 +1,25 @@
+Running Gradle task 'assembleDebug'...                          
+"fa": 469 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Running Gradle task 'assembleDebug'...                             45.6s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...        2,849ms
+I/Choreographer( 4312): Skipped 134 frames!  The application may be doing too much work on its main thread.
+I/WindowExtensionsImpl( 4312): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+D/FlutterRenderer( 4312): Width is zero. 0,0
+D/FlutterJNI( 4312): Sending viewport metrics to the engine.
+D/WindowLayoutComponentImpl( 4312): Register WindowLayoutInfoListener on Context=ir.mci.mygame.p2e.MainActivity@1ceb135, of which baseContext=android.app.ContextImpl@3677171
+D/ProfileInstaller( 4312): Installing profile for ir.mci.mygame.p2e
+D/FlutterJNI( 4312): Sending viewport metrics to the engine.
+I/.mci.mygame.p2e( 4312): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+I/flutter ( 4312): LOGOUT_RESTART_CHECKPOINT_07e84815b96a4771b7cc7bb35c7b2b67:{"run":"07e84815b96a4771b7cc7bb35c7b2b67","port":43495,"user":"dev-account-dc0b750a6cb1dfab66328d32c765ea7a5a640506f0e76983879fc535fef2bf8a","originalPid":4312,"logoutRequests":1,"requestCount":5,"receiptWrittenByActualLogout":true,"archivePresentBeforeKill":true}
+D/InsetsController( 4312): hide(ime(), fromIme=false)
+I/ImeTracker( 4312): ir.mci.mygame.p2e:9c6eddf2: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+Leaving the application running.

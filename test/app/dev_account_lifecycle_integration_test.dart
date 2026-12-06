@@ -19,6 +19,7 @@ import 'package:mygame_p2e/app/platform/webview_data_cleanup.dart';
 import 'package:mygame_p2e/core/storage/account_json_store.dart';
 import 'package:mygame_p2e/core/storage/memory_json_store.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
+import 'package:mygame_p2e/features/auth/auth.dart';
 import 'package:mygame_p2e/features/auth/auth_session_data.dart';
 import 'package:mygame_p2e/features/games/games.dart';
 import 'package:mygame_p2e/features/games/games_data.dart';
@@ -72,7 +73,10 @@ final class _Host {
       return client;
     },
   );
-  Future<void> initialize() async {
+  Future<void> initialize({
+    bool publishSignedIn = true,
+    bool useServerBookmarks = false,
+  }) async {
     await cookies.writeAll({
       _base.host: {'AuthToken': _login(_first)},
     });
@@ -90,9 +94,10 @@ final class _Host {
       isolatedSessionTransportProvider.overrideWithValue(transport),
       gameDetailsCacheStoreProvider.overrideWithValue(cache),
       sessionRecoveryStoreProvider.overrideWithValue(recovery),
-      gameBookmarkStoreProvider.overrideWithValue(
-        JsonGameBookmarkStore(MemoryJsonStore()),
-      ),
+      if (!useServerBookmarks)
+        gameBookmarkStoreProvider.overrideWithValue(
+          JsonGameBookmarkStore(MemoryJsonStore()),
+        ),
       webViewDataCleanupProvider.overrideWithValue(webCleanup),
     ];
     container = ProviderContainer(
@@ -100,9 +105,11 @@ final class _Host {
           .values
           .toList(),
     );
-    container
-        .read(sessionControllerProvider.notifier)
-        .update(SessionStatus.signedIn);
+    if (publishSignedIn) {
+      container
+          .read(sessionControllerProvider.notifier)
+          .update(SessionStatus.signedIn);
+    }
     container.read(activeGameSessionsProvider).register(() async {
       expect(clients.first.closed, isTrue);
       events.add('game');
@@ -134,12 +141,81 @@ final class _Host {
 
 void main() {
   setUp(DevOtpApi.debugReset);
-  Future<_Host> host() async {
+  Future<_Host> host({
+    bool publishSignedIn = true,
+    bool useServerBookmarks = false,
+  }) async {
     final h = _Host();
-    await h.initialize();
+    await h.initialize(
+      publishSignedIn: publishSignedIn,
+      useServerBookmarks: useServerBookmarks,
+    );
     addTearDown(h.close);
     return h;
   }
+
+  test(
+    'the actual sign-in gate publishes the verified scope once before Home',
+    () async {
+      DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
+      final h = await host(publishSignedIn: false);
+      final started = Completer<void>();
+      final release = Completer<void>();
+      var lookups = 0;
+      h.backend.beforeResponse = (_, uri) async {
+        if (uri.path != '/auth/session') return;
+        lookups++;
+        if (!started.isCompleted) started.complete();
+        await release.future;
+      };
+      final gate = h.container.read(playerSessionCheckProvider);
+      final first = gate.allowsHome();
+      final second = gate.allowsHome();
+      await started.future;
+      expect(identical(first, second), isTrue);
+      expect(h.container.read(sessionScopeProvider).userId, isNull);
+      release.complete();
+      expect(await first, isTrue);
+      expect(lookups, 1);
+      expect(h.container.read(sessionScopeProvider).userId, h.first.id);
+      expect(
+        h.container.read(sessionControllerProvider),
+        SessionStatus.signedOut,
+      );
+      expect(
+        await h.container
+            .read(pendingOperationJournalProvider)
+            .visible(h.first.id),
+        ['payment-one'],
+      );
+    },
+  );
+
+  test(
+    'sign-in discards verification when the credential changes mid-request',
+    () async {
+      final h = await host(publishSignedIn: false);
+      final started = Completer<void>();
+      final release = Completer<void>();
+      h.backend.beforeResponse = (_, uri) async {
+        if (uri.path != '/auth/session') return;
+        started.complete();
+        await release.future;
+      };
+      final activation = h.container
+          .read(playerSessionCheckProvider)
+          .allowsHome();
+      await started.future;
+      await h.active.clearSession();
+      release.complete();
+      expect(await activation, isFalse);
+      expect(h.container.read(sessionScopeProvider).userId, isNull);
+      expect(
+        h.container.read(sessionControllerProvider),
+        SessionStatus.signedOut,
+      );
+    },
+  );
 
   test('actual composition switches both ways, purges only old cache and restores only owning pending references', () async {
     DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
@@ -282,6 +358,23 @@ void main() {
           .references(h.first.id),
       ['payment-one'],
     );
+  });
+
+  test('confirmed logout never initializes a server bookmark read', () async {
+    final h = await host(useServerBookmarks: true);
+    await h.load();
+    final requests = <String>[];
+    h.backend.beforeResponse = (_, uri) async => requests.add(uri.path);
+
+    await h.container.read(accountMenuLogoutProvider)!();
+
+    expect(requests, contains('/auth/session/logout'));
+    expect(requests, isNot(contains('/v1/games/account/bookmarks')));
+    expect(
+      h.container.read(sessionControllerProvider),
+      SessionStatus.signedOut,
+    );
+    expect(h.container.read(sessionScopeProvider).userId, isNull);
   });
 
   test('cleanup Retry cannot erase credentials installed by an independent newer session', () async {

@@ -18,14 +18,14 @@ class MissionFilterButton extends StatelessWidget {
     label: label,
     size: AppButtonSize.small,
     type: AppButtonType.tonal,
-    icon: const _FilterArtwork(),
+    icon: const MissionFilterArtwork(),
     iconMode: ButtonIconMode.fill,
     onPressed: onPressed,
   );
 }
 
-class _FilterArtwork extends AppIcon {
-  const _FilterArtwork();
+class MissionFilterArtwork extends AppIcon {
+  const MissionFilterArtwork();
   @override
   String get iconId => 'source.mission-filter';
   @override

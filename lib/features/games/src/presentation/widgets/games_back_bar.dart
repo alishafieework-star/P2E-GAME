@@ -8,12 +8,14 @@ class GamesBackBar extends StatelessWidget {
     required this.backLabel,
     required this.helpLabel,
     required this.onBack,
+    this.trailingArtwork,
   });
 
   final String elementId;
   final String backLabel;
   final String helpLabel;
   final VoidCallback onBack;
+  final AppIcon? trailingArtwork;
 
   @override
   Widget build(BuildContext context) {
@@ -27,6 +29,7 @@ class GamesBackBar extends StatelessWidget {
       configuration: BackAppBar(
         back: AppBarAction(label: backLabel, onPressed: onBack),
         help: AppBarAction(label: helpLabel, onPressed: null),
+        trailingArtwork: trailingArtwork,
       ),
     );
   }

@@ -1,0 +1,13 @@
+{
+  "verification": "PASS",
+  "androidApi": "36",
+  "fixture": "Scratch Android emulator and diagnostic account with no managed-cache inventory",
+  "result": {
+    "appBytes": 353771520,
+    "volumeBytes": 8000000000,
+    "renderedFraction": 0.04422656,
+    "renderedLabel": "My Game uses 4.4% of your phone storage.",
+    "cacheInventorySupplied": false,
+    "route": "/account/storage-usage"
+  }
+}

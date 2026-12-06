@@ -1,0 +1,26 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: authenticated complete server step machine; pose quality is independent of final result
+00:00 +0 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: authenticated complete server step machine; pose quality is independent of final result [E]
+  Expected: <200>
+    Actual: <400>
+  
+  package:matcher                                                              expect
+  package:flutter_test/src/widget_tester.dart 473:18                           expect
+  test\features\player_profile\identity_verification_contract_test.dart 124:7  main.<fn>.authenticate
+  
+Warning: At least one test in this suite creates an HttpClient. When running a test suite that uses
+TestWidgetsFlutterBinding, all HTTP requests will return status code 400, and no network request
+will actually be made. Any test expecting a real network connection and status code will fail.
+To test code that needs an HttpClient, provide your own HttpClient implementation to the code under
+test, so that your test can consistently provide a testable response to the code under test.
+00:00 +0 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: foreign account, unsupported transitions, revision conflict, retake and cancellation remain server controlled
+00:00 +1 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: adverse backend feedback never accepts a pose; cancelled/expired drafts cannot be resumed
+00:00 +2 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative inReview only from backend
+00:00 +3 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative rejected only from backend
+00:00 +4 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: controller keeps immutable operation through lost response and rejects late account options
+00:00 +5 -1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: strict options/snapshots reject impossible dates and unconfirmed result shortcuts
+00:00 +6 -1: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:02 +7 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: authenticated complete server step machine; pose quality is independent of final result

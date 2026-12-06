@@ -27,6 +27,9 @@ class GamePrimaryData extends StatelessWidget {
     required this.onBookmark,
     this.showMark = true,
     this.bookmarked = false,
+    this.installed = false,
+    this.uninstallLabel = '',
+    this.onUninstall,
     this.runtimeLocator,
   });
 
@@ -36,9 +39,9 @@ class GamePrimaryData extends StatelessWidget {
   final String ratingValue, reviewCount, reviewUnit, ratingCaption;
   final String downloadsValue, downloadsUnit, downloadsCaption;
   final String sizeValue, sizeUnit;
-  final String downloadLabel, bookmarkLabel, statsLabel;
-  final bool showMark, bookmarked;
-  final VoidCallback? onDownload, onBookmark;
+  final String downloadLabel, bookmarkLabel, statsLabel, uninstallLabel;
+  final bool showMark, bookmarked, installed;
+  final VoidCallback? onDownload, onBookmark, onUninstall;
   final UiRuntimeLocator? runtimeLocator;
 
   @override
@@ -86,13 +89,31 @@ class GamePrimaryData extends StatelessWidget {
             const SizedBox(height: GameDetailsTokens.primaryGap),
             Row(
               children: [
+                if (installed) ...[
+                  Expanded(
+                    child: AppButton(
+                      elementId: '$elementId.uninstall',
+                      label: uninstallLabel,
+                      family: AppButtonFamily.fill,
+                      size: AppButtonSize.medium,
+                      type: AppButtonType.tonal,
+                      onPressed: onUninstall,
+                    ),
+                  ),
+                  const SizedBox(width: GameDetailsTokens.ctaGap),
+                ],
                 Expanded(
                   child: AppButton(
                     elementId: '$elementId.download',
                     label: downloadLabel,
                     family: AppButtonFamily.fill,
                     size: AppButtonSize.medium,
-                    type: AppButtonType.tonal,
+                    type: installed
+                        ? AppButtonType.filled
+                        : AppButtonType.tonal,
+                    tone: installed
+                        ? AppButtonTone.accent
+                        : AppButtonTone.source,
                     onPressed: onDownload,
                   ),
                 ),

@@ -1,0 +1,25 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/device_data_usage_adapter_test.dart
+00:00 +0: D:/projects/My-Game/test/app/platform/device_data_usage_adapter_test.dart: native UID snapshot preserves zero and 64-bit counters
+00:00 +1: D:/projects/My-Game/test/app/platform/device_data_usage_adapter_test.dart: unavailable and malformed native replies remain unknown
+00:00 +2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:01 +3: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: images retention discards Back and preserves draft on failed Save
+00:01 +4: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: downloads retention discards Back and preserves draft on failed Save
+00:01 +5: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: reels retention discards Back and preserves draft on failed Save
+00:01 +6: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared media retention applies both owners and retries partial Save 1.0
+00:02 +7: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared media retention applies both owners and retries partial Save 2.0
+00:02 +8: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared retention stops before the next owner when the account changes
+00:02 +9: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data usage opens actual received/sent and refreshes on resume 1.0
+00:02 +10: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data usage opens actual received/sent and refreshes on resume 2.0
+00:02 +11: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: overview cache limit shows the applied value, discards Back and retries Save
+00:02 +12: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: phone footprint is independent of the cache and refreshes after clear
+00:02 +13: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial cache preserves independent capacity and labels small usage
+00:02 +14: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: measurement failure and Retry retain the mounted completed ring without replay
+00:03 +15: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:03 +16: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:03 +17: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:03 +18: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:03 +19: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:03 +20: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data overview remains reachable at narrow2x without unknown policy defaults
+00:03 +21: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial inventory draws measured subtotal and keeps unknown rows unavailable
+00:04 +22: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial clear shows actual remaining sizes and explicit Retry
+00:04 +23: All tests passed!

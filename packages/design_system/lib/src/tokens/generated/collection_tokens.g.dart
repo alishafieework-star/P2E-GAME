@@ -27,6 +27,7 @@ abstract final class CollectionTokens {
   static const double shelfGapRelaxed = 16;
   static const double sectionTitlePartGap = 6;
   static const double sectionMarkGap = 2;
+  static const double sectionBadgeGap = 8;
 }
 
 abstract final class CollectionRoles {

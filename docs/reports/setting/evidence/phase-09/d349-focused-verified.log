@@ -1,0 +1,38 @@
+00:00 +0: loading D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart
+00:00 +0: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: camera cleanup is awaited before WebView/credential teardown and retried after an ACK
+00:00 +1: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: delayed deletion response cannot tear down an independently adopted account
+00:00 +2: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: deletion ACK adopts durable cleanup; WebView Retry sends no further delete or logout
+00:00 +3: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: deletion ACK adopts durable cleanup; WebView Retry sends no further delete or logout
+00:00 +4: D:/projects/My-Game/test/app/platform/account_download_cache_test.dart: restart cleanup removes only owned orphan files and preserves unrelated data
+00:00 +5: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: lost deletion ACK retains one operation; another operation cannot release its lock
+00:00 +6: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: lost deletion ACK retains one operation; another operation cannot release its lock
+00:00 +7: D:/projects/My-Game/test/app/platform/account_download_cache_test.dart: actual HTTP downloader uses the registered owner until install cleanup
+00:00 +8: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=false
+00:00 +9: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed disk receipt reopens without auth replay; pushFailure=true
+00:00 +10: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: corrupt startup receipt cannot clear credentials, cache or call the server
+00:00 +11: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: confirmed logout retries archive cleanup and preserves the installer lease
+00:00 +12: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: startup stops archive retirement after same-user replacement credentials arrive
+00:00 +13: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new verified login to the same user keeps its fresh cache and active financial projection
+00:00 +14: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: new same-user credentials adopted during cleanup preserve fresh unpublished data
+00:00 +15: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt write failure stops teardown; same-lifecycle Retry never logs out twice
+00:00 +16: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: receipt removal failure after clear remains locally retryable
+00:00 +17: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=false
+00:00 +18: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: restart preserves newer credentials; duringCleanup=true
+00:00 +19: D:/projects/My-Game/test/app/lifecycle/confirmed_logout_recovery_test.dart: strict record parsing and write-once retries reject conflicting metadata
+00:00 +20: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:01 +21: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:01 +22: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:01 +23: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:01 +24: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:01 +25: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:01 +26: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=false
+00:02 +27: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:02 +28: D:/projects/My-Game/test/app/startup_logout_recovery_test.dart: startup cleanup blocks entry, fails visibly and retries rtl=true
+00:02 +29: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (fa)
+00:02 +30: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (fa)
+00:02 +31: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version null on first open (en)
+00:02 +32: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 1 on first open (en)
+00:02 +33: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 2 on first open (en)
+00:02 +34: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version null on first open (fa)
+00:03 +35: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Update all confirms packages in order and stops on cancellation
+00:03 +36: All tests passed!

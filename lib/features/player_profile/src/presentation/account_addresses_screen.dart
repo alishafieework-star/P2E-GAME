@@ -71,6 +71,10 @@ class _AccountAddressesScreenState
     final scope = ref.watch(sessionScopeProvider);
     final signedIn =
         ref.watch(sessionControllerProvider) == SessionStatus.signedIn;
+    final canSave = ref.watch(accountAddressActionsProvider) != null;
+    final mapAvailable =
+        ref.watch(addressMapRendererProvider) != null &&
+        ref.watch(addressMapGatewayProvider) != null;
     final state = ref.watch(accountMenuDataProvider);
     final route = GoRouter.maybeOf(context) == null
         ? null
@@ -258,7 +262,7 @@ class _AccountAddressesScreenState
         hasUnread: hasUnread,
       ),
       body: body,
-      // D-239: do not fabricate the source map entry while its backend renderer is absent.
+      // A working address book remains usable when the map provider is absent.
       footer: AppButton(
         elementId: 'account.addresses.add',
         label: s.accountAddressAdd,
@@ -266,12 +270,12 @@ class _AccountAddressesScreenState
         backgroundColor: SettingsAccountInstanceColors.primary,
         foregroundColor: SettingsAccountInstanceColors.onPrimary,
         onPressed:
-            signedIn &&
-                ref.watch(addressMapRendererProvider) != null &&
-                ref.watch(addressMapGatewayProvider) != null
+            signedIn && addresses != null && !manual && !details && canSave
             ? () => pushOnce<AccountAddress>(
                 context,
-                '/account/address-map',
+                mapAvailable
+                    ? '/account/address-map'
+                    : '/account/address-manual',
                 origin: RouteOrigin.account,
               )
             : null,

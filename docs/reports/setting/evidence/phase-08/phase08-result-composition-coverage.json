@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-05",
+  "decision": "D-328",
+  "figmaReadOnly": true,
+  "phaseStatus": "IN_PROGRESS",
+  "compositions": 15,
+  "requiredRepresentations": 17,
+  "exactSourceFrames": [
+    "23168:227475",
+    "23168:227524",
+    "23168:227575",
+    "23168:227624"
+  ],
+  "sourceArtworkCount": 15,
+  "registryArtworkCount": 213,
+  "liveEntryEnabled": false,
+  "phasePassClaimed": false,
+  "focusedTestsPassed": 21,
+  "serverOutcomeAuthority": "Existing protocol snapshot step selects the result; icons follow prepared assessment rows; no timer/business outcome is introduced by the screen",
+  "fixtureOnly": [
+    "Assessment labels and capability rows in visual test",
+    "Retake/Done/Back callbacks"
+  ],
+  "remaining": [
+    "Bind result rows and actions to server DTO and backend entitlement projection",
+    "Actual KYC/Account/Shop routing, checking status polling, cancellation and lifecycle",
+    "Rejected back-photo retry and real caller return",
+    "Native keyboard and front camera, iOS and final visual gates"
+  ],
+  "checks": {
+    "rootPassed": 2031,
+    "existingRootSkips": 10,
+    "designSystemPassed": 626,
+    "viewerPassed": 38,
+    "analysesClean": 3,
+    "architecturePassed": true,
+    "formatFiles": 1191,
+    "formatChanges": 0,
+    "sourceGeneratorsPassed": true
+  }
+}

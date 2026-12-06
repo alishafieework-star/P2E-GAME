@@ -233,6 +233,13 @@ void main() {
           -.96,
           '23168:224762',
         ),
+        AccountMenuAvatarUsage.identityResult => (
+          96.0,
+          46.0,
+          58.0,
+          -2.3,
+          '23168:227483',
+        ),
       };
       expect(
         tester.getSize(find.byType(AccountMenuAvatar)),

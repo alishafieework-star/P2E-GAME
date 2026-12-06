@@ -35,6 +35,7 @@ dependencies:
   flutter_map: 8.4.0
   latlong2: 0.9.1
   camera: 0.12.2
+  shamsi_date: ^1.1.1
 
 dev_dependencies:
   http: ^1.6.0
@@ -60,6 +61,7 @@ flutter:
     - assets/images/account_menu/
     - assets/images/missions/
     - assets/images/home/
+    - assets/images/games/
     - assets/images/profile/
     - assets/images/shop/figma/
     - assets/images/auth/

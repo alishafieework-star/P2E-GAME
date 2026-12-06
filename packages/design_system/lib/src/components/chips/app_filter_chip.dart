@@ -292,21 +292,11 @@ class AppFilterChip extends StatelessWidget {
           ),
           SizedBox(width: internalGap),
         ],
-        Flexible(
-          child: Padding(
-            padding: EdgeInsetsDirectional.symmetric(
-              horizontal: sourcePill
-                  ? GamesComponentMetrics.recentChipLabelInset
-                  : 0,
-            ),
-            child: Text(
-              label,
-              style: textStyle,
-              textAlign: TextAlign.start,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-            ),
-          ),
+        _ChipLabel(
+          expand: !chart,
+          label: label,
+          style: textStyle,
+          inset: sourcePill ? GamesComponentMetrics.recentChipLabelInset : 0,
         ),
         if (count != null) ...[
           SizedBox(width: internalGap),
@@ -579,5 +569,34 @@ class AppFilterBar extends StatelessWidget {
       status: 'provisional',
       child: barContent,
     );
+  }
+}
+
+class _ChipLabel extends StatelessWidget {
+  const _ChipLabel({
+    required this.expand,
+    required this.label,
+    required this.style,
+    required this.inset,
+  });
+
+  final bool expand;
+  final String label;
+  final TextStyle style;
+  final double inset;
+
+  @override
+  Widget build(BuildContext context) {
+    final text = Padding(
+      padding: EdgeInsetsDirectional.symmetric(horizontal: inset),
+      child: Text(
+        label,
+        style: style,
+        textAlign: TextAlign.start,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+      ),
+    );
+    return expand ? Flexible(child: text) : text;
   }
 }

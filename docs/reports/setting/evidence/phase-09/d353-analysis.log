@@ -1,0 +1,13 @@
+Analyzing My-Game...                                            
+
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart'. Try removing the import directive - integration_test\settings_phase09_reel_cache_test.dart:3:8 - unnecessary_import
+   info - Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?' - lib\app\platform\account_managed_cache.dart:67:11 - use_null_aware_elements
+   info - Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?' - lib\app\platform\account_managed_cache.dart:68:11 - use_null_aware_elements
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\platform\account_reel_cache.dart:193:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\platform\account_reel_cache.dart:200:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\platform\account_reel_cache.dart:321:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\games\src\presentation\widgets\games_reel_video.dart:49:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\games\src\presentation\widgets\games_reel_video.dart:56:7 - curly_braces_in_flow_control_structures
+   info - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor - lib\features\missions\src\presentation\widgets\mission_filter_button.dart:28:9 - use_key_in_widget_constructors
+
+9 issues found. (ran in 24.1s)

@@ -1,0 +1,168 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-08/source/kyc-result-original-exports.json",
+  "artworks": [
+    {
+      "id": "kycResultCheckingBadge",
+      "nodeId": "23168:227487",
+      "file": "kycresultcheckingbadge.svg",
+      "width": 20,
+      "height": 20,
+      "mirrorInRtl": false,
+      "sha256": "39faae2add3a42c76331dbc2b96079df6d65366088dc650a5b9c40da54352796"
+    },
+    {
+      "id": "kycResultCheckingRowFirst",
+      "nodeId": "23168:227497",
+      "file": "kycresultcheckingrow1.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "f012a7d71eed001700a4740fd4fb66dc1faad61a85b13f2189a73c65cbef0a71"
+    },
+    {
+      "id": "kycResultCheckingRowSecond",
+      "nodeId": "23168:227505",
+      "file": "kycresultcheckingrow2.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "f2e01e21080fd8495d623dd5a31cd39995c6d74cd6a1e7949ee29ca7d66294d4"
+    },
+    {
+      "id": "kycResultCheckingRowThird",
+      "nodeId": "23168:227513",
+      "file": "kycresultcheckingrow3.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "4d82f2cd6588b3006d154df1ccb164714fbe8bc834564bf79c4e170785c7fbad"
+    },
+    {
+      "id": "kycResultVerifiedBadge",
+      "nodeId": "23168:227536",
+      "file": "kycresultverifiedbadge.svg",
+      "width": 20,
+      "height": 20,
+      "mirrorInRtl": false,
+      "sha256": "cc5ee856ede073e674f8c22d0a5c62b7a41b5e3cd41ca268da8780dc2fe8d2c7"
+    },
+    {
+      "id": "kycResultVerifiedRowFirst",
+      "nodeId": "23168:227548",
+      "file": "kycresultverifiedrow1.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "76434434709dc31ba54fbabaf4a89f1b26d3426e9d9b0ddeb8f73bcb2de10886"
+    },
+    {
+      "id": "kycResultVerifiedRowSecond",
+      "nodeId": "23168:227556",
+      "file": "kycresultverifiedrow2.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "6ee1b069ff3ff716965b52febd1e20e79744dfbb563aa068b9cb3c473e1b4881"
+    },
+    {
+      "id": "kycResultVerifiedRowThird",
+      "nodeId": "23168:227564",
+      "file": "kycresultverifiedrow3.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "550518c0e40c8d3b1c2674ca3f0d3dd2d24f66354b227ff02991bb194d3527dc"
+    },
+    {
+      "id": "kycResultReviewRowFirst",
+      "nodeId": "23168:227597",
+      "file": "kycresultreviewrow1.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "90fd5d9a0f15a8109f6e299ef24ae62f86ffc5e12cce9a2f15603b5c817aede9"
+    },
+    {
+      "id": "kycResultReviewRowSecond",
+      "nodeId": "23168:227605",
+      "file": "kycresultreviewrow2.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "4f0f7a53351550fb7b704f144f0c1c66794386bcf9414e8022e9771066849b8d"
+    },
+    {
+      "id": "kycResultReviewRowThird",
+      "nodeId": "23168:227613",
+      "file": "kycresultreviewrow3.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "ccbd458be448ec38c494eb23304f8a6f4584289dbaba4d343d33d22fcd93f939"
+    },
+    {
+      "id": "kycResultRejectedBadge",
+      "nodeId": "23168:227636",
+      "file": "kycresultrejectedbadge.svg",
+      "width": 20,
+      "height": 20,
+      "mirrorInRtl": false,
+      "sha256": "33ab4a4e650cb493388844a5a5effd424a7ab500a9d0c7b5b660cf7efc5e61e3"
+    },
+    {
+      "id": "kycResultRejectedRowFirst",
+      "nodeId": "23168:227646",
+      "file": "kycresultrejectedrow1.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "6957ae197abb5979bdcba5b103f0921cc2c9927b191087d7aacbd2a903cffaa7"
+    },
+    {
+      "id": "kycResultRejectedRowSecond",
+      "nodeId": "23168:227654",
+      "file": "kycresultrejectedrow2.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "fe585c5cce829eae4affdd043cf93323ba3759bc32ac8b7777f23932074f7715"
+    },
+    {
+      "id": "kycResultRejectedRowThird",
+      "nodeId": "23168:227662",
+      "file": "kycresultrejectedrow3.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "f9e75c8997047db271c173d5fc48a7cb0ba7390477e73ca54fc6a0653136bd25"
+    }
+  ],
+  "bindings": {
+    "checking": {
+      "badge": "kycResultCheckingBadge",
+      "row1": "kycResultCheckingRowFirst",
+      "row2": "kycResultCheckingRowSecond",
+      "row3": "kycResultCheckingRowThird"
+    },
+    "verified": {
+      "badge": "kycResultVerifiedBadge",
+      "row1": "kycResultVerifiedRowFirst",
+      "row2": "kycResultVerifiedRowSecond",
+      "row3": "kycResultVerifiedRowThird"
+    },
+    "review": {
+      "badge": "kycResultCheckingBadge",
+      "row1": "kycResultReviewRowFirst",
+      "row2": "kycResultReviewRowSecond",
+      "row3": "kycResultReviewRowThird"
+    },
+    "rejected": {
+      "badge": "kycResultRejectedBadge",
+      "row1": "kycResultRejectedRowFirst",
+      "row2": "kycResultRejectedRowSecond",
+      "row3": "kycResultRejectedRowThird"
+    }
+  }
+}

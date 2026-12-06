@@ -485,10 +485,21 @@ final class CampaignDetail {
 enum MissionSelectionMode { single, multiple }
 
 final class MissionFilterOption {
-  const MissionFilterOption({required this.id, required this.title});
+  const MissionFilterOption({
+    required this.id,
+    required this.title,
+    this.resetsGroup = false,
+    this.iconId,
+  });
 
   final String id;
   final String title;
+
+  /// Selecting this option clears the group. An empty group matches every item.
+  final bool resetsGroup;
+
+  /// Optional registry icon id supplied by the server. Unknown ids are ignored.
+  final String? iconId;
 }
 
 final class MissionFilterGroup {

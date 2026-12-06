@@ -1,0 +1,165 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/identity_camera_operations_test.dart
+00:00 +0: D:/projects/My-Game/test/app/platform/identity_camera_operations_test.dart: retirement waits for late native file ownership and cleanup before allowing credential adoption
+00:00 +1: D:/projects/My-Game/test/app/platform/identity_camera_operations_test.dart: pending video start settles before stop can discover and dispose recording
+00:00 +2: D:/projects/My-Game/test/app/platform/identity_camera_operations_test.dart: concurrent SDK actions reject; an operation error still drains before disposal
+00:00 +3: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in en
+00:03 +4: D:/projects/My-Game/test/app/shell_test.dart: Home and Missions secondary game pages localize in fa
+00:04 +5: D:/projects/My-Game/test/app/shell_test.dart: Home Account menu opens Settings and returns to Home
+00:05 +6: D:/projects/My-Game/test/app/shell_test.dart: game details open over the Mission games list and return
+00:05 +7: D:/projects/My-Game/test/app/shell_test.dart: real Shop branch opens View All destinations above the shell and returns
+00:07 +8: D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in en
+00:07 +9: D:/projects/My-Game/test/app/shell_test.dart: sign-in opens Home inside the five-tab shell in fa
+00:07 +10: D:/projects/My-Game/test/app/shell_test.dart: a mouse drag pages the Home quest shelf
+00:08 +11: D:/projects/My-Game/test/app/shell_test.dart: D-240 Home View More stays unmapped; explicit tab navigation returns
+00:08 +12: D:/projects/My-Game/test/app/shell_test.dart: Games header and search results open registered screens
+00:09 +13: D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back
+══╡ EXCEPTION CAUGHT BY ANIMATION LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown while notifying listeners for AnimationController:
+A RenderAnimatedSize was mutated in its own performLayout implementation.
+A RenderObject must not re-dirty itself while still being laid out.
+The RenderObject being mutated was:
+  RenderAnimatedSize#35c9f relayoutBoundary=up7 NEEDS-LAYOUT NEEDS-PAINT
+  NEEDS-COMPOSITING-BITS-UPDATE
+Consider using the LayoutBuilder widget to dynamically change a subtree during layout.
+
+When the exception was thrown, this was the stack:
+#0      RenderObject._debugCanPerformMutations.<anonymous closure> (package:flutter/src/rendering/object.dart:2391:9)
+#1      RenderObject._debugCanPerformMutations (package:flutter/src/rendering/object.dart:2436:6)
+#2      RenderObject.markNeedsLayout (package:flutter/src/rendering/object.dart:2677:12)
+#3      RenderBox.markNeedsLayout (package:flutter/src/rendering/box.dart:2860:11)
+#4      new RenderAnimatedSize.<anonymous closure> (package:flutter/src/rendering/animated_size.dart:92:15)
+#5      AnimationLocalListenersMixin.notifyListeners (package:flutter/src/animation/listener_helpers.dart:160:19)
+#6      AnimationController._animateToInternal (package:flutter/src/animation/animation_controller.dart:675:9)
+#7      AnimationController.forward (package:flutter/src/animation/animation_controller.dart:490:12)
+#8      RenderAnimatedSize._layoutStable (package:flutter/src/rendering/animated_size.dart:338:19)
+#9      RenderAnimatedSize.performLayout (package:flutter/src/rendering/animated_size.dart:264:9)
+#10     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#11     ChildLayoutHelper.layoutChild (package:flutter/src/rendering/layout_helper.dart:62:11)
+#12     RenderFlex._computeSizes (package:flutter/src/rendering/flex.dart:1237:28)
+#13     RenderFlex.performLayout (package:flutter/src/rendering/flex.dart:1329:32)
+#14     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#15     ChildLayoutHelper.layoutChild (package:flutter/src/rendering/layout_helper.dart:62:11)
+#16     RenderFlex._computeSizes (package:flutter/src/rendering/flex.dart:1237:28)
+#17     RenderFlex.performLayout (package:flutter/src/rendering/flex.dart:1329:32)
+#18     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#19     RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#20     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#21     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#22     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#23     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#24     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#25     RenderSliverList.performLayout.advance (package:flutter/src/rendering/sliver_list.dart:249:18)
+#26     RenderSliverList.performLayout (package:flutter/src/rendering/sliver_list.dart:278:12)
+#27     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#28     RenderViewportBase.layoutChildSequence (package:flutter/src/rendering/viewport.dart:821:13)
+#29     RenderViewport._attemptLayout (package:flutter/src/rendering/viewport.dart:1831:12)
+#30     RenderViewport.performLayout (package:flutter/src/rendering/viewport.dart:1724:20)
+#31     RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#32     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#33     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#34     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2434:27)
+#35     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#36     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#37     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#38     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#41     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#42     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#43     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+<asynchronous suspension>
+#44     TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#45     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:654:7)
+<asynchronous suspension>
+#46     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#47     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The AnimationController notifying listeners was:
+  AnimationController#f5f31(⏮ 1.000; paused)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY ANIMATION LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown while notifying listeners for AnimationController:
+A RenderAnimatedSize was mutated in its own performLayout implementation.
+A RenderObject must not re-dirty itself while still being laid out.
+The RenderObject being mutated was:
+  RenderAnimatedSize#35c9f relayoutBoundary=up7 NEEDS-LAYOUT NEEDS-PAINT
+  NEEDS-COMPOSITING-BITS-UPDATE
+Consider using the LayoutBuilder widget to dynamically change a subtree during layout.
+
+When the exception was thrown, this was the stack:
+#0      RenderObject._debugCanPerformMutations.<anonymous closure> (package:flutter/src/rendering/object.dart:2391:9)
+#1      RenderObject._debugCanPerformMutations (package:flutter/src/rendering/object.dart:2436:6)
+#2      RenderObject.markNeedsLayout (package:flutter/src/rendering/object.dart:2677:12)
+#3      RenderBox.markNeedsLayout (package:flutter/src/rendering/box.dart:2860:11)
+#4      new RenderAnimatedSize.<anonymous closure> (package:flutter/src/rendering/animated_size.dart:92:15)
+#5      AnimationLocalListenersMixin.notifyListeners (package:flutter/src/animation/listener_helpers.dart:160:19)
+#6      AnimationController._animateToInternal (package:flutter/src/animation/animation_controller.dart:675:9)
+#7      AnimationController.forward (package:flutter/src/animation/animation_controller.dart:490:12)
+#8      RenderAnimatedSize._restartAnimation (package:flutter/src/rendering/animated_size.dart:311:17)
+#9      RenderAnimatedSize._layoutStable (package:flutter/src/rendering/animated_size.dart:332:7)
+#10     RenderAnimatedSize.performLayout (package:flutter/src/rendering/animated_size.dart:264:9)
+#11     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#12     ChildLayoutHelper.layoutChild (package:flutter/src/rendering/layout_helper.dart:62:11)
+#13     RenderFlex._computeSizes (package:flutter/src/rendering/flex.dart:1237:28)
+#14     RenderFlex.performLayout (package:flutter/src/rendering/flex.dart:1329:32)
+#15     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#16     ChildLayoutHelper.layoutChild (package:flutter/src/rendering/layout_helper.dart:62:11)
+#17     RenderFlex._computeSizes (package:flutter/src/rendering/flex.dart:1237:28)
+#18     RenderFlex.performLayout (package:flutter/src/rendering/flex.dart:1329:32)
+#19     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#20     RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#21     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#22     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#23     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#24     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#25     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#26     RenderSliverList.performLayout.advance (package:flutter/src/rendering/sliver_list.dart:249:18)
+#27     RenderSliverList.performLayout (package:flutter/src/rendering/sliver_list.dart:278:12)
+#28     RenderObject.layout (package:flutter/src/rendering/object.dart:2923:7)
+#29     RenderViewportBase.layoutChildSequence (package:flutter/src/rendering/viewport.dart:821:13)
+#30     RenderViewport._attemptLayout (package:flutter/src/rendering/viewport.dart:1831:12)
+#31     RenderViewport.performLayout (package:flutter/src/rendering/viewport.dart:1724:20)
+#32     RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2771:7)
+#33     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#34     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#35     AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2434:27)
+#36     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#37     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#38     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#39     AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#42     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#43     AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#44     WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:719:23)
+#47     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#48     WidgetTester.pumpAndSettle (package:flutter_test/src/widget_tester.dart:712:27)
+#49     main.<anonymous closure> (file:///D:/projects/My-Game/test/app/shell_test.dart:663:20)
+<asynchronous suspension>
+#50     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#51     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The AnimationController notifying listeners was:
+  AnimationController#f5f31(⏮ 1.000; paused)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +13 -1: D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back [E]
+  Test failed. See exception logs above.
+  The test description was: Games opens the ad sheet and preserves the chart filter on Back
+  
+00:10 +13 -1: D:/projects/My-Game/test/app/shell_test.dart: Games opens a Reel with the rail above the full-width overlay
+00:11 +14 -1: D:/projects/My-Game/test/app/shell_test.dart: a game card opens details inside the same tab
+00:12 +15 -1: D:/projects/My-Game/test/app/shell_test.dart: signing out from a tab returns to Entry
+00:12 +16 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/shell_test.dart: Games opens the ad sheet and preserves the chart filter on Back

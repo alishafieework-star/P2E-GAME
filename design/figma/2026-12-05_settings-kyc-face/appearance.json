@@ -1,0 +1,33 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "metrics": {
+    "kycFaceGuideWidth": 320,
+    "kycFaceGuideHeight": 400,
+    "kycFaceMapX": 24,
+    "kycFaceMapY": 24,
+    "kycFaceTicksX": 6.5,
+    "kycFaceTicksY": 6.5,
+    "kycFaceTurnTicksX": 248.9,
+    "kycFaceTurnTicksY": 46.5,
+    "kycFaceTickOpacity": 0.35,
+    "kycFaceStroke": 3,
+    "kycFaceOvalWidth": 260,
+    "kycFaceOvalHeight": 340,
+    "kycFaceViewportGap": 20,
+    "kycFacePoseGap": 8,
+    "kycFacePoseInline": 12,
+    "kycFacePoseBlock": 6,
+    "kycFacePoseRadius": 20,
+    "kycFaceCaptureInline": 16,
+    "kycFaceCaptureBlock": 10,
+    "kycFaceCaptureRadius": 24
+  },
+  "colors": {
+    "kycFaceAcceptedBackground": {
+      "argb": "ff00c951",
+      "opacity": 0.1,
+      "sourceName": "Pose accepted source Status/Success at10%"
+    }
+  }
+}

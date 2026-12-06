@@ -15,6 +15,7 @@ import 'games_destinations.dart';
 import 'games_navigation.dart';
 import 'widgets/games_component_identity.dart';
 import 'widgets/games_filter_options.dart';
+import 'widgets/games_search_icon.dart';
 
 class GameLeaderboardScreen extends ConsumerStatefulWidget {
   const GameLeaderboardScreen({super.key, required this.gameId});
@@ -91,6 +92,7 @@ class GameLeaderboardPreview extends ConsumerWidget {
                     : _RankingRows(
                         rows: featured,
                         scope: 'game.details.leaderboard',
+                        currentId: player?.id,
                       );
               },
             ),
@@ -197,6 +199,7 @@ class _GameLeaderboardScreenState extends ConsumerState<GameLeaderboardScreen> {
                                       .where((row) => row.rank > 3)
                                       .toList(),
                                   scope: 'game.leaderboard',
+                                  currentId: board.position?.player.id,
                                 ),
                               ],
                             ),
@@ -256,9 +259,9 @@ class _RankingPodium extends StatelessWidget {
                 ),
                 rank: formatCount(rank, languageCode: language),
                 tier: switch (rank) {
-                  1 => HtmlJourneyTokens.gold,
-                  2 => HtmlJourneyTokens.silver,
-                  _ => HtmlJourneyTokens.bronze,
+                  1 => GamesComponentPaints.rankGold.resolve(context),
+                  2 => GameDetailsRoles.body.resolve(context),
+                  _ => GamesComponentPaints.rankBronze.resolve(context),
                 },
                 points: formatCount(player.points, languageCode: language),
                 unit: strings.homePointsUnit,
@@ -374,48 +377,130 @@ class _PositionSheetState extends ConsumerState<_PositionSheet> {
           controller: _search,
           hint: strings.gameLeaderboardSearchPlayers,
           clearLabel: strings.gamesSearchClear,
+          leadingIcon: const GamesSearchIcon(),
           onChanged: (_) => setState(() {}),
         ),
-        if (matches.isEmpty) Text(strings.missionEmpty, style: statusStyle),
-        _RankingRows(rows: matches, scope: 'game.leaderboard.position'),
+        if (matches.isEmpty)
+          SizedBox(
+            height: MediaQuery.sizeOf(context).height * 0.3,
+            child: Center(
+              child: Text(
+                strings.missionEmpty,
+                textAlign: TextAlign.center,
+                style: statusStyle,
+              ),
+            ),
+          )
+        else
+          _RankingRows(
+            rows: matches,
+            scope: 'game.leaderboard.position',
+            currentId: position.player.id,
+          ),
       ],
     );
   }
 }
 
 class _RankingRows extends StatelessWidget {
-  const _RankingRows({required this.rows, required this.scope});
+  const _RankingRows({required this.rows, required this.scope, this.currentId});
 
   final List<GameLeaderboardPlayer> rows;
   final String scope;
+  final String? currentId;
 
   @override
   Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
     final language = Localizations.localeOf(context).languageCode;
-    final color = GameDetailsRoles.emphasis.resolve(context);
+    final gold = GamesComponentPaints.rankGold.resolve(context);
+    final bronze = GamesComponentPaints.rankBronze.resolve(context);
+    final muted = GameDetailsRoles.body.resolve(context);
+    final you = GamesComponentPaints.perkActive.resolve(context);
+    final scrim = GamesComponentPaints.studioLogoScrim.resolve(context);
     return Column(
       children: [
         for (final player in rows)
           Padding(
             key: ValueKey(gamesSlot(scope, 'player', player.id)),
-            padding: const EdgeInsetsDirectional.only(
-              bottom: GameDetailsTokens.cardGap,
+            padding: EdgeInsetsDirectional.only(
+              bottom:
+                  GameDetailsTokens.cardGap +
+                  (player.id == currentId
+                      ? GamesComponentMetrics.rankShadowDrop
+                      : 0),
             ),
-            child: LeaderboardRankRow(
-              rank: formatCount(player.rank, languageCode: language),
-              rankColor: color,
-              entry: LeaderboardEntry(
-                letter: profileInitial(player.name),
-                theme: player.avatarTheme,
-                nameWidth: 0,
+            child: _RaisedRank(
+              raised: player.id == currentId,
+              child: LeaderboardRankRow(
+                rank: formatCount(player.rank, languageCode: language),
+                rankColor: player.id == currentId
+                    ? you
+                    : switch (player.rank) {
+                        1 => gold,
+                        2 => muted,
+                        3 => bronze,
+                        _ => muted,
+                      },
+                border: player.id == currentId ? you : null,
+                shadows: player.id == currentId
+                    ? [
+                        BoxShadow(
+                          color: scrim.withValues(
+                            alpha: GamesComponentMetrics.rankShadowOpacity,
+                          ),
+                          offset: Offset(
+                            0,
+                            -GamesComponentMetrics.rankShadowRise,
+                          ),
+                          blurRadius: GamesComponentMetrics.rankShadowBlur,
+                        ),
+                        BoxShadow(
+                          color: scrim.withValues(
+                            alpha: GamesComponentMetrics.rankShadowOpacity,
+                          ),
+                          offset: Offset(
+                            0,
+                            GamesComponentMetrics.rankShadowDrop,
+                          ),
+                          blurRadius: GamesComponentMetrics.rankShadowBlur,
+                        ),
+                        BoxShadow(
+                          color: you.withValues(
+                            alpha: GamesComponentMetrics.rankHaloOpacity,
+                          ),
+                          spreadRadius: GamesComponentMetrics.rankHaloSpread,
+                        ),
+                      ]
+                    : const [],
+                entry: LeaderboardEntry(
+                  letter: profileInitial(player.name),
+                  theme: player.avatarTheme,
+                  nameWidth: 0,
+                ),
+                points: formatCount(player.points, languageCode: language),
+                unit: strings.homePointsUnit,
+                name: player.name,
               ),
-              points: formatCount(player.points, languageCode: language),
-              unit: strings.homePointsUnit,
-              name: player.name,
             ),
           ),
       ],
+    );
+  }
+}
+
+class _RaisedRank extends StatelessWidget {
+  const _RaisedRank({required this.raised, required this.child});
+
+  final bool raised;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    if (!raised) return child;
+    return Transform.translate(
+      offset: Offset(0, -GamesComponentMetrics.rankLift),
+      child: child,
     );
   }
 }

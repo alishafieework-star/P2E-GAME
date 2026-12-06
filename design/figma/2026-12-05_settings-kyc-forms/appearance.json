@@ -1,0 +1,28 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "scope": "Bounded EN Dark Name/ID details and Solar Hijri wheel source; no LATEST replacement",
+  "metrics": {
+    "kycFieldHeight": 52,
+    "kycFieldStroke": 1.5,
+    "kycFieldPadding": 14,
+    "kycFormFieldsGap": 16,
+    "kycFormFieldsTop": 8,
+    "kycFieldSupportGap": 4,
+    "kycWheelItemHeight": 44,
+    "kycWheelVisibleRows": 5,
+    "kycWheelPadding": 8,
+    "kycWheelRadius": 20,
+    "kycWheelSelectionRadius": 12,
+    "kycWheelSelectedFontSize": 20,
+    "kycWheelOuterOpacity": 0.5,
+    "kycWheelRowInline": 8
+  },
+  "text": {
+    "kycFieldValue": {"sourceName":"English/Baseline/Body-Large","size":16,"lineHeight":20,"weight":600,"trackingPercent":-4},
+    "kycFieldRequired": {"sourceName":"English/Muted/Label-Small","size":14,"lineHeight":18,"weight":400,"trackingPercent":-4},
+    "kycWheelSelected": {"sourceName":"KYC Date Wheel selected unstyled Outfit SemiBold20 AUTO; source229510/521","size":20,"lineHeight":25,"weight":600,"trackingPercent":0},
+    "kycWheelNeighbor": {"sourceName":"KYC Date Wheel neighbor unstyled Outfit Regular17 AUTO; source229508","size":17,"lineHeight":21,"weight":400,"trackingPercent":0},
+    "kycWheelOuter": {"sourceName":"KYC Date Wheel outer unstyled Outfit Regular15 AUTO; source229506","size":15,"lineHeight":19,"weight":400,"trackingPercent":0}
+  }
+}

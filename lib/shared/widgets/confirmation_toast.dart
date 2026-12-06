@@ -12,11 +12,13 @@ class ConfirmationToast extends StatefulWidget {
     required this.message,
     required this.serial,
     required this.onDismiss,
+    this.showCheck = true,
   });
 
   final String message;
   final int serial;
   final VoidCallback onDismiss;
+  final bool showCheck;
 
   static final _serial = ValueNotifier<int>(0);
   static OverlayEntry? _entry;
@@ -142,12 +144,14 @@ class _ConfirmationToastState extends State<ConfirmationToast>
                   ),
                   child: Row(
                     children: [
-                      AssetAppIcon(
-                        AppIconId.check,
-                        decorative: true,
-                        color: roles.surfaceBase,
-                      ),
-                      const SizedBox(width: MissionMotion.toastGap),
+                      if (widget.showCheck) ...[
+                        AssetAppIcon(
+                          AppIconId.check,
+                          decorative: true,
+                          color: roles.surfaceBase,
+                        ),
+                        const SizedBox(width: MissionMotion.toastGap),
+                      ],
                       Expanded(child: Text(widget.message)),
                     ],
                   ),

@@ -1,0 +1,45 @@
+{
+  "decision": "D-330",
+  "phaseStatus": "IN_PROGRESS",
+  "accountCaller": {
+    "enabledWithConfiguredDevelopmentGateway": true,
+    "flow": "23168:229881",
+    "test": "d330-routed-tests.log",
+    "routes": ["/account", "/account/identity-verification"],
+    "verified": [
+      "Permission explanation before request; denial opens no camera",
+      "Front review before upload, back capture and front-only Face recording with controlled port",
+      "Date sheet and acknowledged form submission",
+      "Rejected back-photo retry opens a fresh rear preview and retains accepted front/face references",
+      "Server-selected Verified and Account readback",
+      "Forced route removal cancels the active draft"
+    ]
+  },
+  "shopCaller": {
+    "flow": "23168:238231",
+    "source": "source/shop-verify-first-facts.json",
+    "implementation": "Pending"
+  },
+  "nativeInventory": [
+    {"serial": "emulator-5554", "api": 36, "cameraFacing": ["rear"]},
+    {"serial": "emulator-5556", "api": 28, "cameraFacing": ["rear"]}
+  ],
+  "routeNativeTestRun": false,
+  "productionIdentityServiceVerified": false,
+  "checks": {
+    "routedCasesPassed": 2,
+    "rootPassed": 2036,
+    "rootExistingSkips": 10,
+    "designSystemPassed": 626,
+    "viewerPassed": 38,
+    "cleanAnalyses": 3,
+    "sourceFormatFiles": 1199,
+    "architecturePassed": true,
+    "consistentGeneratedAgentFiles": 36
+  },
+  "sourceRepresentationsComposed": 15,
+  "sourceRepresentationsRequired": 17,
+  "auditedFrames": 89,
+  "auditedFlows": 78,
+  "auditSha256": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262"
+}

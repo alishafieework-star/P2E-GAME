@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import '../../../../../shared/widgets/reveal_focused_field.dart';
+
 import '../account_reference_pages.dart';
 import 'account_chrome.dart';
 
@@ -134,7 +136,7 @@ class _AccountEditFieldState extends State<AccountEditField> {
                 ),
               ),
             ),
-          ),
+          ).keepVisibleAboveKeyboard(),
         ),
         if (widget.note case final note?)
           Text(note, style: detailText(context, _T.badgeSize, color: muted)),

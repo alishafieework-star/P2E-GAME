@@ -164,6 +164,7 @@ void main() {
       matching: find.byType(ClipPath),
     );
     await tester.pumpWidget(frame(.85));
+    await tester.pump();
     expect(sourceArc, findsNothing);
     expect(clip, findsNothing);
     await tester.pump(const Duration(milliseconds: 200));

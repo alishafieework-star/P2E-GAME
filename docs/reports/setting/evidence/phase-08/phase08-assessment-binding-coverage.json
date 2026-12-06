@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-05",
+  "decision": "D-329",
+  "scope": "SERVER_ASSESSMENT_AND_PROJECTION_TESTED; ROUTED_FLOW_PENDING",
+  "phaseStatus": "IN_PROGRESS",
+  "sourceRepresentationsComposed": 15,
+  "requiredSourceRepresentations": 17,
+  "flowIds": ["23168:229840", "23168:229841", "23168:229842"],
+  "liveEntryEnabled": false,
+  "productionLivenessVerified": false,
+  "newNativeRun": false,
+  "figmaAccess": "Read-only source evidence retained from D-328; no new artwork or source geometry",
+  "coverage": {
+    "widget": "Foreground Checking polls at server cadence, suspends in background, waits for Retry after a network error, displays server Verified and exposes a return callback",
+    "protocol": "Checking and three server-owned outcomes, fresh attempt for a rejected back photo and preservation of accepted artifacts",
+    "loopback": "Authenticated development server exchanges through the real transport, account-local Account/Shop projection and rejection of a request-body verification claim"
+  },
+  "checks": {
+    "assessmentAndContractPassed": 8,
+    "rootPassed": 2032,
+    "rootExistingSkips": 10,
+    "designSystemPassed": 626,
+    "viewerPassed": 38,
+    "analysesClean": 3,
+    "architecturePassed": true,
+    "consistentAgentFiles": 36,
+    "scopedFormatFiles": 1194,
+    "scopedFormatChanges": 0
+  },
+  "auditSha256": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262",
+  "remaining": [
+    "Routed Account/Shop flow and return with visible eligibility refresh",
+    "Real permission, capture, background and retry integration including front camera",
+    "Native KYC IME and birth-date sheet, intro motion, iOS and final visual acceptance",
+    "Production identity provider and other phase gates"
+  ]
+}

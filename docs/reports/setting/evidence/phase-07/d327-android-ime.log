@@ -1,0 +1,296 @@
+Running Gradle task 'assembleDebug'...                          
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): share_plus
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Running Gradle task 'assembleDebug'...                             13.0s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           6.5s
+W/.mci.mygame.p2(19089): Accessing hidden method Landroid/content/ContextWrapper;->getDisplay()Landroid/view/Display; (light greylist, linking)
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:60435/[local-debug-token]
+VMServiceFlutterDriver: Isolate found with number: 8073303899226187
+D/OpenGLRenderer(19089): HWUI GL Pipeline
+VMServiceFlutterDriver: Waiting for isolate 8073303899226187 to be runnable.
+I/.mci.mygame.p2(19089): Rejecting re-init on previously-failed class java.lang.Class<io.flutter.view.AccessibilityBridge$$ExternalSyntheticLambda0>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/app/UiModeManager$ContrastChangeListener;
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterView.attachToFlutterEngine(io.flutter.embedding.engine.FlutterEngine) (FlutterView.java:1219)
+I/.mci.mygame.p2(19089):   at android.view.View io.flutter.embedding.android.FlutterActivityAndFragmentDelegate.onCreateView(android.view.LayoutInflater, android.view.ViewGroup, android.os.Bundle, int, boolean) (FlutterActivityAndFragmentDelegate.java:437)
+I/.mci.mygame.p2(19089):   at android.view.View io.flutter.embedding.android.FlutterActivity.createFlutterView() (FlutterActivity.java:802)
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterActivity.onCreate(android.os.Bundle) (FlutterActivity.java:652)
+I/.mci.mygame.p2(19089):   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+I/.mci.mygame.p2(19089):   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+I/.mci.mygame.p2(19089):   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+I/.mci.mygame.p2(19089):   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+I/.mci.mygame.p2(19089):   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+I/.mci.mygame.p2(19089):   at void android.os.Looper.loop() (Looper.java:193)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+I/.mci.mygame.p2(19089):   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+I/.mci.mygame.p2(19089): Caused by: java.lang.ClassNotFoundException: Didn't find class "android.app.UiModeManager$ContrastChangeListener" on path: DexPathList[[zip file "/data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/base.apk"],nativeLibraryDirectories=[/data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/lib/x86_64, /data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/base.apk!/lib/x86_64, /system/lib64]]
+I/.mci.mygame.p2(19089):   at java.lang.Class dalvik.system.BaseDexClassLoader.findClass(java.lang.String) (BaseDexClassLoader.java:134)
+I/.mci.mygame.p2(19089):   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String, boolean) (ClassLoader.java:379)
+I/.mci.mygame.p2(19089):   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String) (ClassLoader.java:312)
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterView.attachToFlutterEngine(io.flutter.embedding.engine.FlutterEngine) (FlutterView.java:1219)
+I/.mci.mygame.p2(19089):   at android.view.View io.flutter.embedding.android.FlutterActivityAndFragmentDelegate.onCreateView(android.view.LayoutInflater, android.view.ViewGroup, android.os.Bundle, int, boolean) (FlutterActivityAndFragmentDelegate.java:437)
+I/.mci.mygame.p2(19089):   at android.view.View io.flutter.embedding.android.FlutterActivity.createFlutterView() (FlutterActivity.java:802)
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterActivity.onCreate(android.os.Bundle) (FlutterActivity.java:652)
+I/.mci.mygame.p2(19089):   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+I/.mci.mygame.p2(19089):   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+I/.mci.mygame.p2(19089):   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+I/.mci.mygame.p2(19089):   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+I/.mci.mygame.p2(19089):   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+I/.mci.mygame.p2(19089):   at void android.os.Looper.loop() (Looper.java:193)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+I/.mci.mygame.p2(19089):   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+I/.mci.mygame.p2(19089): 
+I/.mci.mygame.p2(19089): Rejecting re-init on previously-failed class java.lang.Class<io.flutter.view.AccessibilityBridge$$ExternalSyntheticLambda0>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/app/UiModeManager$ContrastChangeListener;
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterView.attachToFlutterEngine(io.flutter.embedding.engine.FlutterEngine) (FlutterView.java:1219)
+I/.mci.mygame.p2(19089):   at android.view.View io.flutter.embedding.android.FlutterActivityAndFragmentDelegate.onCreateView(android.view.LayoutInflater, android.view.ViewGroup, android.os.Bundle, int, boolean) (FlutterActivityAndFragmentDelegate.java:437)
+I/.mci.mygame.p2(19089):   at android.view.View io.flutter.embedding.android.FlutterActivity.createFlutterView() (FlutterActivity.java:802)
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterActivity.onCreate(android.os.Bundle) (FlutterActivity.java:652)
+I/.mci.mygame.p2(19089):   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+I/.mci.mygame.p2(19089):   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+I/.mci.mygame.p2(19089):   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+I/.mci.mygame.p2(19089):   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+I/.mci.mygame.p2(19089):   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+I/.mci.mygame.p2(19089):   at void android.os.Looper.loop() (Looper.java:193)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+I/.mci.mygame.p2(19089):   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+I/.mci.mygame.p2(19089): Caused by: java.lang.ClassNotFoundException: Didn't find class "android.app.UiModeManager$ContrastChangeListener" on path: DexPathList[[zip file "/data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/base.apk"],nativeLibraryDirectories=[/data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/lib/x86_64, /data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/base.apk!/lib/x86_64, /system/lib64]]
+I/.mci.mygame.p2(19089):   at java.lang.Class dalvik.system.BaseDexClassLoader.findClass(java.lang.String) (BaseDexClassLoader.java:134)
+I/.mci.mygame.p2(19089):   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String, boolean) (ClassLoader.java:379)
+I/.mci.mygame.p2(19089):   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String) (ClassLoader.java:312)
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterView.attachToFlutterEngine(io.flutter.embedding.engine.FlutterEngine) (FlutterView.java:1219)
+I/.mci.mygame.p2(19089):   at android.view.View io.flutter.embedding.android.FlutterActivityAndFragmentDelegate.onCreateView(android.view.LayoutInflater, android.view.ViewGroup, android.os.Bundle, int, boolean) (FlutterActivityAndFragmentDelegate.java:437)
+I/.mci.mygame.p2(19089):   at android.view.View io.flutter.embedding.android.FlutterActivity.createFlutterView() (FlutterActivity.java:802)
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterActivity.onCreate(android.os.Bundle) (FlutterActivity.java:652)
+I/.mci.mygame.p2(19089):   at void android.app.Activity.performCreate(android.os.Bundle, android.os.PersistableBundle) (Activity.java:7136)
+I/.mci.mygame.p2(19089):   at void android.app.Activity.performCreate(android.os.Bundle) (Activity.java:7127)
+I/.mci.mygame.p2(19089):   at void android.app.Instrumentation.callActivityOnCreate(android.app.Activity, android.os.Bundle) (Instrumentation.java:1271)
+I/.mci.mygame.p2(19089):   at android.app.Activity android.app.ActivityThread.performLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.content.Intent) (ActivityThread.java:2893)
+I/.mci.mygame.p2(19089):   at android.app.Activity android.app.ActivityThread.handleLaunchActivity(android.app.ActivityThread$ActivityClientRecord, android.app.servertransaction.PendingTransactionActions, android.content.Intent) (ActivityThread.java:3048)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.LaunchActivityItem.execute(android.app.ClientTransactionHandler, android.os.IBinder, android.app.servertransaction.PendingTransactionActions) (LaunchActivityItem.java:78)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.TransactionExecutor.executeCallbacks(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:108)
+I/.mci.mygame.p2(19089):   at void android.app.servertransaction.TransactionExecutor.execute(android.app.servertransaction.ClientTransaction) (TransactionExecutor.java:68)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread$H.handleMessage(android.os.Message) (ActivityThread.java:1808)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:106)
+I/.mci.mygame.p2(19089):   at void android.os.Looper.loop() (Looper.java:193)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+I/.mci.mygame.p2(19089):   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+I/.mci.mygame.p2(19089): 
+W/.mci.mygame.p2(19089): Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (light greylist, reflection)
+W/.mci.mygame.p2(19089): Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (light greylist, reflection)
+W/.mci.mygame.p2(19089): Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (light greylist, reflection)
+W/.mci.mygame.p2(19089): Accessing hidden method Landroid/util/LongArray;->get(I)J (light greylist, reflection)
+D/AccessibilityBridge(19089): Setting not found: accessibility_display_inversion_enabled, using default: 0
+D/FlutterRenderer(19089): Width is zero. 0,0
+VMServiceFlutterDriver: Waiting for isolate 8073303899226187 to be runnable.
+I/Choreographer(19089): Skipped 300 frames!  The application may be doing too much work on its main thread.
+VMServiceFlutterDriver: Isolate 8073303899226187 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/.mci.mygame.p2(19089): Rejecting re-init on previously-failed class java.lang.Class<androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback>: java.lang.NoClassDefFoundError: Failed resolution of: Landroidx/window/sidecar/SidecarInterface$SidecarCallback;
+I/.mci.mygame.p2(19089):   at androidx.window.layout.adapter.sidecar.ExtensionInterfaceCompat androidx.window.layout.adapter.sidecar.SidecarWindowBackend$Companion.initAndVerifyExtension(android.content.Context) (SidecarWindowBackend.kt:207)
+I/.mci.mygame.p2(19089):   at androidx.window.layout.adapter.sidecar.SidecarWindowBackend androidx.window.layout.adapter.sidecar.SidecarWindowBackend$Companion.getInstance(android.content.Context) (SidecarWindowBackend.kt:191)
+I/.mci.mygame.p2(19089):   at androidx.window.layout.WindowInfoTracker androidx.window.layout.WindowInfoTracker$Companion.getOrCreate(android.content.Context) (WindowInfoTracker.kt:135)
+I/.mci.mygame.p2(19089):   at io.flutter.embedding.android.WindowInfoRepositoryCallbackAdapterWrapper io.flutter.embedding.android.FlutterView.createWindowInfoRepo() (FlutterView.java:547)
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterView.onAttachedToWindow() (FlutterView.java:568)
+I/.mci.mygame.p2(19089):   at void android.view.View.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (View.java:18347)
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3397)
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3404)
+I/chatty  (19089): uid=10098(ir.mci.mygame.p2e) identical 1 line
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3404)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl.performTraversals() (ViewRootImpl.java:1761)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl.doTraversal() (ViewRootImpl.java:1460)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl$TraversalRunnable.run() (ViewRootImpl.java:7183)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer$CallbackRecord.run(long) (Choreographer.java:949)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer.doCallbacks(int, long) (Choreographer.java:761)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer.doFrame(long, int) (Choreographer.java:696)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer$FrameDisplayEventReceiver.run() (Choreographer.java:935)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.handleCallback(android.os.Message) (Handler.java:873)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:99)
+I/.mci.mygame.p2(19089):   at void android.os.Looper.loop() (Looper.java:193)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+I/.mci.mygame.p2(19089):   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+I/.mci.mygame.p2(19089): Caused by: java.lang.ClassNotFoundException: Didn't find class "androidx.window.sidecar.SidecarInterface$SidecarCallback" on path: DexPathList[[zip file "/data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/base.apk"],nativeLibraryDirectories=[/data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/lib/x86_64, /data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/base.apk!/lib/x86_64, /system/lib64]]
+I/.mci.mygame.p2(19089):   at java.lang.Class dalvik.system.BaseDexClassLoader.findClass(java.lang.String) (BaseDexClassLoader.java:134)
+I/.mci.mygame.p2(19089):   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String, boolean) (ClassLoader.java:379)
+I/.mci.mygame.p2(19089):   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String) (ClassLoader.java:312)
+I/.mci.mygame.p2(19089):   at androidx.window.layout.adapter.sidecar.ExtensionInterfaceCompat androidx.window.layout.adapter.sidecar.SidecarWindowBackend$Companion.initAndVerifyExtension(android.content.Context) (SidecarWindowBackend.kt:207)
+I/.mci.mygame.p2(19089):   at androidx.window.layout.adapter.sidecar.SidecarWindowBackend androidx.window.layout.adapter.sidecar.SidecarWindowBackend$Companion.getInstance(android.content.Context) (SidecarWindowBackend.kt:191)
+I/.mci.mygame.p2(19089):   at androidx.window.layout.WindowInfoTracker androidx.window.layout.WindowInfoTracker$Companion.getOrCreate(android.content.Context) (WindowInfoTracker.kt:135)
+I/.mci.mygame.p2(19089):   at io.flutter.embedding.android.WindowInfoRepositoryCallbackAdapterWrapper io.flutter.embedding.android.FlutterView.createWindowInfoRepo() (FlutterView.java:547)
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterView.onAttachedToWindow() (FlutterView.java:568)
+I/.mci.mygame.p2(19089):   at void android.view.View.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (View.java:18347)
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3397)
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3404)
+I/chatty  (19089): uid=10098(ir.mci.mygame.p2e) identical 1 line
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3404)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl.performTraversals() (ViewRootImpl.java:1761)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl.doTraversal() (ViewRootImpl.java:1460)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl$TraversalRunnable.run() (ViewRootImpl.java:7183)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer$CallbackRecord.run(long) (Choreographer.java:949)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer.doCallbacks(int, long) (Choreographer.java:761)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer.doFrame(long, int) (Choreographer.java:696)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer$FrameDisplayEventReceiver.run() (Choreographer.java:935)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.handleCallback(android.os.Message) (Handler.java:873)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:99)
+I/.mci.mygame.p2(19089):   at void android.os.Looper.loop() (Looper.java:193)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+I/.mci.mygame.p2(19089):   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+I/.mci.mygame.p2(19089): 
+I/.mci.mygame.p2(19089): Rejecting re-init on previously-failed class java.lang.Class<androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback>: java.lang.NoClassDefFoundError: Failed resolution of: Landroidx/window/sidecar/SidecarInterface$SidecarCallback;
+I/.mci.mygame.p2(19089):   at androidx.window.layout.adapter.sidecar.ExtensionInterfaceCompat androidx.window.layout.adapter.sidecar.SidecarWindowBackend$Companion.initAndVerifyExtension(android.content.Context) (SidecarWindowBackend.kt:207)
+I/.mci.mygame.p2(19089):   at androidx.window.layout.adapter.sidecar.SidecarWindowBackend androidx.window.layout.adapter.sidecar.SidecarWindowBackend$Companion.getInstance(android.content.Context) (SidecarWindowBackend.kt:191)
+I/.mci.mygame.p2(19089):   at androidx.window.layout.WindowInfoTracker androidx.window.layout.WindowInfoTracker$Companion.getOrCreate(android.content.Context) (WindowInfoTracker.kt:135)
+I/.mci.mygame.p2(19089):   at io.flutter.embedding.android.WindowInfoRepositoryCallbackAdapterWrapper io.flutter.embedding.android.FlutterView.createWindowInfoRepo() (FlutterView.java:547)
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterView.onAttachedToWindow() (FlutterView.java:568)
+I/.mci.mygame.p2(19089):   at void android.view.View.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (View.java:18347)
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3397)
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3404)
+I/chatty  (19089): uid=10098(ir.mci.mygame.p2e) identical 1 line
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3404)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl.performTraversals() (ViewRootImpl.java:1761)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl.doTraversal() (ViewRootImpl.java:1460)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl$TraversalRunnable.run() (ViewRootImpl.java:7183)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer$CallbackRecord.run(long) (Choreographer.java:949)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer.doCallbacks(int, long) (Choreographer.java:761)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer.doFrame(long, int) (Choreographer.java:696)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer$FrameDisplayEventReceiver.run() (Choreographer.java:935)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.handleCallback(android.os.Message) (Handler.java:873)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:99)
+I/.mci.mygame.p2(19089):   at void android.os.Looper.loop() (Looper.java:193)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+I/.mci.mygame.p2(19089):   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+I/.mci.mygame.p2(19089): Caused by: java.lang.ClassNotFoundException: Didn't find class "androidx.window.sidecar.SidecarInterface$SidecarCallback" on path: DexPathList[[zip file "/data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/base.apk"],nativeLibraryDirectories=[/data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/lib/x86_64, /data/app/ir.mci.mygame.p2e-371jyqPO7i-NxaoTCJG3eA==/base.apk!/lib/x86_64, /system/lib64]]
+I/.mci.mygame.p2(19089):   at java.lang.Class dalvik.system.BaseDexClassLoader.findClass(java.lang.String) (BaseDexClassLoader.java:134)
+I/.mci.mygame.p2(19089):   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String, boolean) (ClassLoader.java:379)
+I/.mci.mygame.p2(19089):   at java.lang.Class java.lang.ClassLoader.loadClass(java.lang.String) (ClassLoader.java:312)
+I/.mci.mygame.p2(19089):   at androidx.window.layout.adapter.sidecar.ExtensionInterfaceCompat androidx.window.layout.adapter.sidecar.SidecarWindowBackend$Companion.initAndVerifyExtension(android.content.Context) (SidecarWindowBackend.kt:207)
+I/.mci.mygame.p2(19089):   at androidx.window.layout.adapter.sidecar.SidecarWindowBackend androidx.window.layout.adapter.sidecar.SidecarWindowBackend$Companion.getInstance(android.content.Context) (SidecarWindowBackend.kt:191)
+I/.mci.mygame.p2(19089):   at androidx.window.layout.WindowInfoTracker androidx.window.layout.WindowInfoTracker$Companion.getOrCreate(android.content.Context) (WindowInfoTracker.kt:135)
+I/.mci.mygame.p2(19089):   at io.flutter.embedding.android.WindowInfoRepositoryCallbackAdapterWrapper io.flutter.embedding.android.FlutterView.createWindowInfoRepo() (FlutterView.java:547)
+I/.mci.mygame.p2(19089):   at void io.flutter.embedding.android.FlutterView.onAttachedToWindow() (FlutterView.java:568)
+I/.mci.mygame.p2(19089):   at void android.view.View.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (View.java:18347)
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3397)
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3404)
+I/chatty  (19089): uid=10098(ir.mci.mygame.p2e) identical 1 line
+I/.mci.mygame.p2(19089):   at void android.view.ViewGroup.dispatchAttachedToWindow(android.view.View$AttachInfo, int) (ViewGroup.java:3404)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl.performTraversals() (ViewRootImpl.java:1761)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl.doTraversal() (ViewRootImpl.java:1460)
+I/.mci.mygame.p2(19089):   at void android.view.ViewRootImpl$TraversalRunnable.run() (ViewRootImpl.java:7183)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer$CallbackRecord.run(long) (Choreographer.java:949)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer.doCallbacks(int, long) (Choreographer.java:761)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer.doFrame(long, int) (Choreographer.java:696)
+I/.mci.mygame.p2(19089):   at void android.view.Choreographer$FrameDisplayEventReceiver.run() (Choreographer.java:935)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.handleCallback(android.os.Message) (Handler.java:873)
+I/.mci.mygame.p2(19089):   at void android.os.Handler.dispatchMessage(android.os.Message) (Handler.java:99)
+I/.mci.mygame.p2(19089):   at void android.os.Looper.loop() (Looper.java:193)
+I/.mci.mygame.p2(19089):   at void android.app.ActivityThread.main(java.lang.String[]) (ActivityThread.java:6669)
+I/.mci.mygame.p2(19089):   at java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[]) (Method.java:-2)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run() (RuntimeInit.java:493)
+I/.mci.mygame.p2(19089):   at void com.android.internal.os.ZygoteInit.main(java.lang.String[]) (ZygoteInit.java:858)
+I/.mci.mygame.p2(19089): 
+W/.mci.mygame.p2(19089): Accessing hidden method Landroid/content/Context;->getOpPackageName()Ljava/lang/String; (light greylist, linking)
+I/.mci.mygame.p2(19089): Background concurrent copying GC freed 12120(1909KB) AllocSpace objects, 3(60KB) LOS objects, 49% free, 2015KB/3MB, paused 5.566ms total 41.753ms
+D/FlutterRenderer(19089): Width is zero. 0,0
+I/OpenGLRenderer(19089): Initialized EGL, version 1.4
+D/OpenGLRenderer(19089): Swap behavior 1
+D/HostConnection(19089): HostConnection::get() New Host Connection established 0x7712cf446c20, tid 19166
+D/FlutterJNI(19089): Sending viewport metrics to the engine.
+D/HostConnection(19089): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2 
+D/eglCodecCommon(19089): setVertexArrayObject: set vao to 0 (0) 0 0
+D/EGL_emulation(19089): eglCreateContext: 0x7712cf446cc0: maj 2 min 0 rcv 2
+D/EGL_emulation(19089): eglMakeCurrent: 0x7712cf446cc0: ver 2 0 (tinfo 0x7712cf58fb40)
+D/HostConnection(19089): createUnique: call
+D/HostConnection(19089): createUnique: call
+D/HostConnection(19089): HostConnection::get() New Host Connection established 0x7712cf446e00, tid 19166
+D/HostConnection(19089): HostConnection::get() New Host Connection established 0x7712cf4464a0, tid 19139
+D/HostConnection(19089): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2 
+D/HostConnection(19089): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2 
+E/eglCodecCommon(19089): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+E/eglCodecCommon(19089): GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+D/HostConnection(19089): HostConnection::get() New Host Connection established 0x7712cf446540, tid 19139
+D/HostConnection(19089): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2 
+D/EGL_emulation(19089): eglMakeCurrent: 0x7712cdafc200: ver 2 0 (tinfo 0x7712c0290440)
+D/eglCodecCommon(19089): setVertexArrayObject: set vao to 0 (0) 0 0
+D/EGL_emulation(19089): eglCreateContext: 0x7712cf4465e0: maj 2 min 0 rcv 2
+D/EGL_emulation(19089): eglMakeCurrent: 0x7712cf4465e0: ver 2 0 (tinfo 0x7712c0290440)
+D/EGL_emulation(19089): eglMakeCurrent: 0x7712cdafc200: ver 2 0 (tinfo 0x7712c0290440)
+D/EGL_emulation(19089): eglMakeCurrent: 0x7712cdafc200: ver 2 0 (tinfo 0x7712c0290440)
+W/.mci.mygame.p2(19089): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (light greylist, reflection)
+W/.mci.mygame.p2(19089): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (light greylist, reflection)
+D/FlutterJNI(19089): Sending viewport metrics to the engine.
+W/.mci.mygame.p2(19089): Accessing hidden method Landroid/os/Trace;->traceCounter(JLjava/lang/String;I)V (light greylist, reflection)
+D/ProfileInstaller(19089): Installing profile for ir.mci.mygame.p2e
+VMServiceFlutterDriver: Flutter Driver extension is taking a long time to become available. Ensure your test app (often "lib/main.dart") imports "package:flutter_driver/driver_extension.dart" and calls enableFlutterDriverExtension() as the first call in main().
+I/Choreographer(19089): Skipped 106 frames!  The application may be doing too much work on its main thread.
+I/flutter (19089): 00:00 +0: Android address Details and Manual use actual keyboard insets and confirmed HTTP Save
+VMServiceFlutterDriver: Connected to Flutter application.
+I/Choreographer(19089): Skipped 34 frames!  The application may be doing too much work on its main thread.
+D/eglCodecCommon(19089): setVertexArrayObject: set vao to 0 (0) 0 0
+I/Choreographer(19089): Skipped 166 frames!  The application may be doing too much work on its main thread.
+I/Choreographer(19089): Skipped 74 frames!  The application may be doing too much work on its main thread.
+D/EGL_emulation(19089): eglMakeCurrent: 0x7712cf446cc0: ver 2 0 (tinfo 0x7712cf58fb40)
+I/OpenGLRenderer(19089): Davey! duration=1497ms; Flags=0, IntendedVsync=141489077173770, Vsync=141490310507054, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=141490310892300, AnimationStart=141490310948400, PerformTraversalsStart=141490310965400, DrawStart=141490319426700, SyncQueued=141490333360600, SyncStart=141490333962300, IssueDrawCommandsStart=141490334183000, SwapBuffers=141490510992100, FrameCompleted=141490575693400, DequeueBufferDuration=8919000, QueueBufferDuration=5005000, 
+I/Choreographer(19089): Skipped 61 frames!  The application may be doing too much work on its main thread.
+I/AssistStructure(19089): Flattened final assist data: 864 bytes, containing 1 windows, 3 views
+D/FlutterJNI(19089): Sending viewport metrics to the engine.
+W/.mci.mygame.p2(19089): Accessing hidden method Landroid/view/View;->getViewRootImpl()Landroid/view/ViewRootImpl; (light greylist, reflection)
+W/.mci.mygame.p2(19089): Accessing hidden field Landroid/view/View$AttachInfo;->mVisibleInsets:Landroid/graphics/Rect; (light greylist, reflection)
+W/.mci.mygame.p2(19089): Accessing hidden field Landroid/view/ViewRootImpl;->mAttachInfo:Landroid/view/View$AttachInfo; (light greylist, reflection)
+W/.mci.mygame.p2(19089): Accessing hidden field Landroid/graphics/Insets;->left:I (light greylist, linking)
+W/.mci.mygame.p2(19089): Accessing hidden field Landroid/graphics/Insets;->top:I (light greylist, linking)
+W/.mci.mygame.p2(19089): Accessing hidden field Landroid/graphics/Insets;->right:I (light greylist, linking)
+W/.mci.mygame.p2(19089): Accessing hidden field Landroid/graphics/Insets;->bottom:I (light greylist, linking)
+I/AssistStructure(19089): Flattened final assist data: 772 bytes, containing 1 windows, 3 views
+D/FlutterJNI(19089): Sending viewport metrics to the engine.
+D/FlutterJNI(19089): Sending viewport metrics to the engine.
+I/flutter (19089): ADDRESS_KEYBOARD_NATIVE_DETAILS_POSTAL_REACHABLE_SAVE_ABOVE_REAL_IME_HTTP_CONFIRMED
+I/AssistStructure(19089): Flattened final assist data: 752 bytes, containing 1 windows, 3 views
+D/FlutterJNI(19089): Sending viewport metrics to the engine.
+I/AssistStructure(19089): Flattened final assist data: 752 bytes, containing 1 windows, 3 views
+D/FlutterJNI(19089): Sending viewport metrics to the engine.
+I/AssistStructure(19089): Flattened final assist data: 752 bytes, containing 1 windows, 3 views
+I/AssistStructure(19089): Flattened final assist data: 752 bytes, containing 1 windows, 3 views
+D/FlutterJNI(19089): Sending viewport metrics to the engine.
+I/flutter (19089): ADDRESS_KEYBOARD_NATIVE_MANUAL_ALL_FIELDS_SAVE_ABOVE_REAL_IME_HTTP_CALLER_SESSION_CONFIRMED
+I/AssistStructure(19089): Flattened final assist data: 752 bytes, containing 1 windows, 3 views
+D/FlutterJNI(19089): Sending viewport metrics to the engine.
+I/flutter (19089): PROFILE_BIO_FULL_PLATE_ABOVE_NATIVE_IME bottom=221.42857142857144 imeTop=401.14285714285717
+I/flutter (19089): 00:42 +1: (tearDownAll)
+All tests passed.
+D/FlutterJNI(19089): Sending viewport metrics to the engine.
+I/flutter (19089): 00:43 +2: All tests passed!
+Leaving the application running.

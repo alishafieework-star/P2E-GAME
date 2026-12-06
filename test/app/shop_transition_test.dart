@@ -55,6 +55,31 @@ void main() {
     expect(catalog, findsNothing);
     expect(find.byKey(const Key('store')), findsOneWidget);
   });
+
+  testWidgets('a translucent sheet does not slide the shop page', (
+    tester,
+  ) async {
+    final context = await _pump(tester);
+    Navigator.of(context).push(
+      const ShopTransitionPage(child: SizedBox.expand(key: Key('catalog')))
+          .createRoute(context),
+    );
+    await tester.pumpAndSettle();
+    final catalog = find.byKey(const Key('catalog'));
+    expect(tester.getTopLeft(catalog).dx, 0);
+
+    Navigator.of(tester.element(catalog)).push(
+      PageRouteBuilder<void>(
+        opaque: false,
+        pageBuilder: (_, _, _) => const SizedBox.expand(key: Key('sheet')),
+        transitionDuration: const Duration(milliseconds: 400),
+      ),
+    );
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(tester.getTopLeft(catalog).dx, 0);
+    expect(find.byKey(const Key('sheet')), findsOneWidget);
+  });
 }
 
 Future<BuildContext> _pump(

@@ -1,0 +1,94 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+00:00 +0: D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: D-244 reveal and changed value continue from actual presentation
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: be in range from 0 (exclusive) to 0.75 (exclusive)
+  Actual: <0.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart:67:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart line 67
+The test description was:
+  D-244 reveal and changed value continue from actual presentation
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -1: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+00:00 +0 -1: D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: D-244 reveal and changed value continue from actual presentation [E]
+  Test failed. See exception logs above.
+  The test description was: D-244 reveal and changed value continue from actual presentation
+  
+00:00 +1 -1: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+00:00 +2 -1: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+00:00 +3 -1: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+00:00 +4 -1: D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: enabling Reduced Motion finishes current animation without replay
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: be in range from 0 (exclusive) to 0.8 (exclusive)
+  Actual: <0.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart:93:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart line 93
+The test description was:
+  enabling Reduced Motion finishes current animation without replay
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +4 -2: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: new values retarget from actual mid-entrance and completed frame
+00:00 +4 -2: D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: enabling Reduced Motion finishes current animation without replay [E]
+  Test failed. See exception logs above.
+  The test description was: enabling Reduced Motion finishes current animation without replay
+  
+00:00 +5 -2: D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: RTL fills from logical start and preserves the exact final ratio
+00:00 +6 -2: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: Reduced Motion completes immediately, including mid-motion
+00:00 +7 -2: D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: disposing an active reveal leaves no ticker
+00:00 +8 -2: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: temporary unavailable data hides ring and resumes same entrance
+00:00 +9 -2: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: unknown/invalid prepared proportions are rejected; true zero is valid
+00:05 +10 -2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:06 +11 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:06 +12 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:06 +13 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:06 +14 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:06 +15 -2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:06 +16 -2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:07 +17 -2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:07 +18 -2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:07 +19 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: reels retention discards Back and preserves draft on failed Save
+00:07 +20 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared media retention applies both owners and retries partial Save 1.0
+00:07 +21 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared media retention applies both owners and retries partial Save 2.0
+00:08 +22 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared retention stops before the next owner when the account changes
+00:08 +23 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data usage opens actual received/sent and refreshes on resume 1.0
+00:08 +24 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data usage opens actual received/sent and refreshes on resume 2.0
+00:08 +25 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: overview cache limit shows the applied value, discards Back and retries Save
+00:08 +26 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: phone footprint is independent of the cache and refreshes after clear
+00:08 +27 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial cache preserves independent capacity and labels small usage
+00:08 +28 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: measurement failure and Retry retain the mounted completed ring without replay
+00:09 +29 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:09 +30 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:09 +31 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:09 +32 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:09 +33 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:10 +34 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data overview remains reachable at narrow2x without unknown policy defaults
+00:10 +35 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial inventory draws measured subtotal and keeps unknown rows unavailable
+00:10 +36 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial clear shows actual remaining sizes and explicit Retry
+00:10 +37 -2: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: D-244 reveal and changed value continue from actual presentation
+  D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: enabling Reduced Motion finishes current animation without replay

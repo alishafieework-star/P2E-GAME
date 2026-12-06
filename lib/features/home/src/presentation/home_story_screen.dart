@@ -5,6 +5,7 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../domain/home_extras.dart';
 import 'home_extras_providers.dart';
+import 'widgets/home_viewer_chrome.dart';
 
 /// Full-screen story. Horizontal drag and side taps move through the list.
 class HomeStoryScreen extends ConsumerWidget {
@@ -62,95 +63,150 @@ class _StoryPagerState extends State<_StoryPager> {
   @override
   Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
-    final ink = HomeRoles.cardName.resolve(context);
-    return ColoredBox(
-      color: HomeRoles.featuredSurface.resolve(context),
-      child: Stack(
-        children: [
-          PageView.builder(
-            controller: _pages,
-            itemCount: widget.stories.length,
-            itemBuilder: (context, index) {
-              final story = widget.stories[index];
-              return Stack(
-                fit: StackFit.expand,
-                children: [
-                  Image(
-                    image: NetworkImage(story.artwork.toString()),
-                    fit: BoxFit.cover,
-                    semanticLabel: story.title,
-                    errorBuilder: (_, _, _) => const SizedBox.expand(),
-                  ),
-                  Row(
-                    children: [
-                      Expanded(
-                        child: GestureDetector(
-                          behavior: HitTestBehavior.translucent,
-                          onTap: () => _move(-1),
-                        ),
+    return Material(
+      type: MaterialType.transparency,
+      child: ColoredBox(
+        color: HomeRoles.featuredSurface.resolve(context),
+        child: PageView.builder(
+          controller: _pages,
+          itemCount: widget.stories.length,
+          itemBuilder: (context, index) {
+            final story = widget.stories[index];
+            final ink = HomeRoles.cardName.resolve(context);
+            final live = story.liveLabel;
+            return Stack(
+              fit: StackFit.expand,
+              children: [
+                Image(
+                  image: NetworkImage(story.artwork.toString()),
+                  fit: BoxFit.cover,
+                  semanticLabel: story.title,
+                  errorBuilder: (_, _, _) => const SizedBox.expand(),
+                ),
+                const HomeViewerShade.top(
+                  height: HomeTokens.viewerStoryTopShade,
+                  opacity: HomeTokens.viewerStoryTopOpacity,
+                ),
+                const HomeViewerShade.bottom(
+                  height: HomeTokens.viewerStoryBottomShade,
+                  endOpacity: HomeTokens.viewerStoryBottomOpacity,
+                  mid: HomeTokens.viewerStoryBottomMid,
+                  midOpacity: HomeTokens.viewerStoryBottomMidOpacity,
+                ),
+                Row(
+                  children: [
+                    Expanded(
+                      child: GestureDetector(
+                        behavior: HitTestBehavior.translucent,
+                        onTap: () => _move(-1),
                       ),
-                      Expanded(
-                        child: GestureDetector(
-                          behavior: HitTestBehavior.translucent,
-                          onTap: () => _move(1),
+                    ),
+                    Expanded(
+                      child: GestureDetector(
+                        behavior: HitTestBehavior.translucent,
+                        onTap: () => _move(1),
+                      ),
+                    ),
+                  ],
+                ),
+                SafeArea(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      HomeStoryProgress(segments: story.ringSegments),
+                      const SizedBox(height: HomeTokens.viewerStoryHeaderGap),
+                      HomeStoryHeader(
+                        name: story.title,
+                        meta: '${story.publisher} · ${story.timeLabel}',
+                        artwork: NetworkImage(story.artwork.toString()),
+                        shareLabel: strings.homeViewerShare,
+                        closeLabel: strings.homeViewerClose,
+                        onClose: () => Navigator.of(context).pop(),
+                      ),
+                      const Spacer(),
+                      Padding(
+                        padding: const EdgeInsetsDirectional.symmetric(
+                          horizontal: HomeTokens.v2PageInset,
+                        ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            if (live != null)
+                              _LiveTag(live: live, meta: story.meta),
+                            if (live != null)
+                              const SizedBox(
+                                height: HomeTokens.viewerContentGap,
+                              ),
+                            Text(
+                              story.headline ?? story.title,
+                              style: HomeText.headlineMedium.copyWith(
+                                color: ink,
+                              ),
+                            ),
+                            const SizedBox(height: HomeTokens.viewerContentGap),
+                            Text(
+                              story.description,
+                              style: HomeText.rewardUnit.copyWith(color: ink),
+                            ),
+                            const SizedBox(height: HomeTokens.viewerContentGap),
+                            const SizedBox(
+                              height: HomeTokens.viewerCtaSpacer,
+                              width: HomeTokens.viewerContentGap,
+                            ),
+                            const SizedBox(height: HomeTokens.viewerContentGap),
+                            AppButton(
+                              elementId: 'home.story.cta',
+                              label: story.ctaLabel,
+                              family: AppButtonFamily.fill,
+                              onPressed: () {},
+                            ),
+                          ],
                         ),
                       ),
                     ],
                   ),
-                  Align(
-                    alignment: AlignmentDirectional.bottomStart,
-                    child: Padding(
-                      padding: const EdgeInsetsDirectional.all(
-                        HomeTokens.v2PageInset,
-                      ),
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            story.title,
-                            style: HomeText.cardName.copyWith(color: ink),
-                          ),
-                          Text(
-                            story.description,
-                            style: HomeText.creator.copyWith(color: ink),
-                          ),
-                          AppButton(
-                            elementId: 'home.story.cta',
-                            label: story.ctaLabel,
-                            onPressed: () {},
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
-                ],
-              );
-            },
-          ),
-          Align(
-            alignment: AlignmentDirectional.topStart,
-            child: SafeArea(
-              child: PressAction(
-                onPressed: () => Navigator.of(context).pop(),
-                style: const ButtonStyle(
-                  padding: WidgetStatePropertyAll(EdgeInsets.zero),
-                  minimumSize: WidgetStatePropertyAll(Size.zero),
-                  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                 ),
-                child: Semantics(
-                  button: true,
-                  label: strings.shellBack,
-                  child: AssetAppIcon(
-                    AppIconId.arrowLeft,
-                    style: AppIconStyle.fill,
-                    color: ink,
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ],
+              ],
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+class _LiveTag extends StatelessWidget {
+  const _LiveTag({required this.live, required this.meta});
+
+  final String live;
+  final String meta;
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = HomeRoles.cardName.resolve(context);
+    final rose = SkinTheme.of(context)
+        .valuesFor(Theme.of(context).brightness)
+        .color('Rose/500');
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: rose,
+        borderRadius: const BorderRadiusDirectional.all(
+          Radius.circular(HomeTokens.viewerTagRadius),
+        ),
+      ),
+      child: Padding(
+        padding: const EdgeInsetsDirectional.symmetric(
+          horizontal: HomeTokens.viewerTagPadH,
+          vertical: HomeTokens.viewerTagPadV,
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(live, style: HomeText.countdownLabel.copyWith(color: ink)),
+            const SizedBox(width: HomeTokens.viewerTagGap),
+            Text(meta, style: HomeText.bodySmall.copyWith(color: ink)),
+          ],
+        ),
       ),
     );
   }

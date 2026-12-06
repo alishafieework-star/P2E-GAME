@@ -157,14 +157,18 @@ void main() {
       tester
           .widget<AppButton>(find.widgetWithText(AppButton, 'Done'))
           .onPressed,
-      isNull,
+      isNotNull,
     );
     expect(
       tester
           .widget<AppButton>(find.widgetWithText(AppButton, 'More surveys'))
           .onPressed,
-      isNull,
+      isNotNull,
     );
+    await tester.ensureVisible(find.text('More surveys'));
+    await tester.tap(find.text('More surveys'));
+    await tester.pumpAndSettle();
+    expect(router.state.uri.path, '/missions/surveys');
   });
 }
 

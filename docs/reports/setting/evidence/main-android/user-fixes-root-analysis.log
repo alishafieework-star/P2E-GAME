@@ -1,0 +1,24 @@
+Analyzing My-Game...                                            
+
+===== CRASH =====
+ExceptionCode=-1073741819, ExceptionFlags=0, ExceptionAddress=00007FF7153C99EC
+version=3.13.5 (stable) (Tue Sep 29 01:00:52 2026 -0700) on "windows_x64"
+pid=8320, thread=22300, isolate_group=main(000000EAD1B057A0), isolate=(nil)(0000000000000000)
+os=windows, arch=x64, comp=no, sim=no
+isolate_instructions=25415c18000, vm_instructions=0
+fp=5c, sp=ead13cf700, pc=7ff7153c99ec
+Stack dump aborted because GetAndValidateCurrentThreadStackBounds failed.
+  pc 0x00007ff7153c99ec fp 0x000000000000005c Dart_IsolateRunnableHeapSizeMetric+0x7c3dc
+analysis server exited with code -1073740791 and output:
+[stdout] {"id":1,"jsonrpc":"2.0","result":{"capabilities":{"callHierarchyProvider":true,"codeActionProvider":true,"codeLensProvider":{},"colorProvider":{"documentSelector":[{"language":"dart","scheme":"file"}]},"completionProvider":{"completionItem":{"labelDetailsSupport":true},"resolveProvider":true,"triggerCharacters":[".","=","(","$","\"","'","{","/",":"]},"definitionProvider":true,"documentFormattingProvider":true,"documentHighlightProvider":true,"documentLinkProvider":{"resolveProvider":false},"documentOnTypeFormattingProvider":{"firstTriggerCharacter":"}","moreTriggerCharacter":[";"]},"documentRangeFormattingProvider":true,"documentSymbolProvider":true,"executeCommandProvider":{"commands":["dart.edit.codeAction.apply","dart.edit.sortMembers","dart.edit.organizeImports","dart.edit.fixAll","dart.edit.fixAllInWorkspace.preview","dart.edit.fixAllInWorkspace","dart.edit.sendWorkspaceEdit","refactor.perform","refactor.validate","dart.logAction","dart.refactor.add_constructor_name","dart.refactor_add.import_prefix","dart.refactor.convert_all_formal_parameters_to_named","dart.refactor.convert_selected_formal_parameters_to_named","dart.refactor.move_selected_formal_parameters_left","dart.refactor.move_top_level_to_file","dart.refactor.remove_constructor_name","dart.refactor.remove_import_prefix"],"workDoneProgress":true},"experimental":{"updateDiagnosticInformation":{},"interactiveResolveProvider":{"kinds":["command"]},"textDocument":{"super":{},"augmented":{},"augmentation":{}}},"foldingRangeProvider":true,"hoverProvider":true,"implementationProvider":true,"inlayHintProvider":{"resolveProvider":false},"inlineValueProvider":true,"referencesProvider":true,"renameProvider":true,"selectionRangeProvider":true,"semanticTokensProvider":{"full":{"delta":false},"legend":{"tokenModifiers":["documentation","constructor","declaration","importPrefix","instance","static","escape","annotation","control","label","interpolation","source","void","wildcard"],"tokenTypes":["annotation","class","comment","method","variable","parameter","enum","enumMember","type","source","property","keyword","label","namespace","boolean","number","string","function","typeParameter"]},"range":true},"signatureHelpProvider":{"retriggerCharacters":[","],"triggerCharacters":["("]},"textDocumentSync":{"change":2,"openClose":true,"willSave":false,"willSaveWaitUntil":false},"typeDefinitionProvider":true,"typeHierarchyProvider":true,"workspace":{"fileOperations":{"willRename":{"filters":[{"pattern":{"glob":"**/*.dart","matches":"file"},"scheme":"file"},{"pattern":{"glob":"**/","matches":"folder"},"scheme":"file"}]}},"workspaceFolders":{"changeNotifications":true,"supported":true}},"workspaceSymbolProvider":true},"serverInfo":{"name":"Dart SDK LSP Analysis Server","version":"3.13.5"}}}
+[stdout] {"id":1,"jsonrpc":"2.0","method":"window/workDoneProgress/create","params":{"token":"ANALYZING"}}
+[stderr] 
+[stderr] ===== CRASH =====
+[stderr] ExceptionCode=-1073741819, ExceptionFlags=0, ExceptionAddress=00007FF7153C99EC
+[stderr] version=3.13.5 (stable) (Tue Sep 29 01:00:52 2026 -0700) on "windows_x64"
+[stderr] pid=8320, thread=22300, isolate_group=main(000000EAD1B057A0), isolate=(nil)(0000000000000000)
+[stderr] os=windows, arch=x64, comp=no, sim=no
+[stderr] isolate_instructions=25415c18000, vm_instructions=0
+[stderr] fp=5c, sp=ead13cf700, pc=7ff7153c99ec
+[stderr] Stack dump aborted because GetAndValidateCurrentThreadStackBounds failed.
+[stderr]   pc 0x00007ff7153c99ec fp 0x000000000000005c Dart_IsolateRunnableHeapSizeMetric+0x7c3dc

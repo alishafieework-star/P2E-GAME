@@ -1,0 +1,34 @@
+{
+  "node": "23168:218167",
+  "target": "23168:227000",
+  "connector": "23168:238231",
+  "figmaReadOnly": true,
+  "viewport": {"width": 402, "height": 874},
+  "topBar": {"node": "23168:218171", "y": 54, "height": 64},
+  "title": {
+    "node": "23168:218173",
+    "label": "Verify first",
+    "subtitle": "Physical prizes go only to verified players. Verify once in your profile, about 3 minutes."
+  },
+  "content": {
+    "node": "23168:218174",
+    "status": {"node": "23168:218175", "label": "Not verified", "width": 94, "height": 22},
+    "steps": [
+      {"node": "23168:218176", "title": "Choose a document", "subtitle": "National card, birth certificate or driving licence", "state": "Current"},
+      {"node": "23168:218177", "title": "Photograph it", "subtitle": "Front and back, in good light", "state": "Upcoming"},
+      {"node": "23168:218178", "title": "Face check", "subtitle": "A short selfie video", "state": "Upcoming"}
+    ]
+  },
+  "button": {
+    "node": "I23168:218180;19856:37750",
+    "visibleSourceLabel": "Text Label",
+    "erratum": "E-148",
+    "width": 370,
+    "height": 46,
+    "x": 16,
+    "y": 430,
+    "radius": 12,
+    "gradient": "Gradient/Brand"
+  },
+  "implementation": "Pending; external source frame does not expand the Settings inventory"
+}

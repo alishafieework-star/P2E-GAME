@@ -61,6 +61,7 @@ GamesCatalog decodeGamesCatalog(Map<String, dynamic> payload) {
           actionCaption: item['actionCaption'] as String?,
           installSizeBytes: item['installSizeBytes'] as int?,
           chartCategory: item['chartCategory'] as String?,
+          sampleInstalled: item['sampleInstalled'] == true,
           androidPackage: switch (item['androidPackage']) {
             {'name': String name, 'versionCode': int versionCode} &&
                     final Map package
@@ -86,6 +87,7 @@ GamesCatalog decodeGamesCatalog(Map<String, dynamic> payload) {
           logo: Uri.parse(item['logo'] as String),
           cover: Uri.parse(item['cover'] as String),
           wallpaper: _uri(item['wallpaper']),
+          summary: item['summary'] as String?,
           verified: item['verified'] == true,
           games: _ids(item['games']),
           action: _action(item['action']),
@@ -117,6 +119,8 @@ GamesCatalog decodeGamesCatalog(Map<String, dynamic> payload) {
             {'title': String title, 'description': String description} => (
               title: title,
               description: description,
+              activeDescription:
+                  (item['perk'] as Map)['activeDescription'] as String?,
             ),
             _ => null,
           },
@@ -134,6 +138,10 @@ GamesCatalog decodeGamesCatalog(Map<String, dynamic> payload) {
                   title: feature['title'] as String,
                   timing: feature['timing'] as String,
                   tag: feature['tag'] as String?,
+                  tagTone: feature['tagTone'] as String?,
+                  titleNote: feature['titleNote'] as String?,
+                  rewardDetail: feature['rewardDetail'] as String?,
+                  live: feature['live'] == true,
                   gameId: feature['gameId'] as String?,
                   artwork: Uri.parse(feature['artwork'] as String),
                   reward: (feature['reward'] as int?) ?? 0,

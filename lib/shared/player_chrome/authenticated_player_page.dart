@@ -7,8 +7,11 @@ import '../../l10n/generated/app_localizations.dart';
 import '../balance/balance.dart';
 import '../formatting/numbers.dart';
 import '../navigation/app_locations.dart';
+import '../navigation/push_once.dart';
 import '../profile/profile.dart';
 import '../widgets/player_avatar.dart';
+import '../widgets/account_avatar.dart';
+import '../profile/avatar_image.dart';
 import '../widgets/player_page_frame.dart';
 import '../widgets/player_header_artwork.dart';
 
@@ -40,6 +43,9 @@ class AuthenticatedPlayerPage extends ConsumerWidget {
     final wallet = ref.watch(balanceProvider).value;
     final profile = ref.watch(profileProvider).value;
     final name = profile?.displayName ?? '';
+    final initial =
+        ref.watch(profileAvatarInitialProvider) ??
+        (name.isEmpty ? '' : name.characters.first);
     final points = wallet == null
         ? strings.homeValueUnknown
         : formatCount(wallet.points, languageCode: language);
@@ -59,14 +65,22 @@ class AuthenticatedPlayerPage extends ConsumerWidget {
 
     final avatar = AppBarAvatar(
       content: root
-          ? PlayerAvatar(
-              letter: name.isEmpty ? '' : name.characters.first,
-              theme: profile?.avatar.theme ?? 0,
-              character: profile?.avatar.mode == PlayerAvatarMode.character
-                  ? profile!.avatar.character
-                  : null,
-              size: PlayerAvatarSize.compact,
-            )
+          ? ref.watch(profileAvatarImageProvider) != null ||
+                    profile?.avatar.mode != PlayerAvatarMode.character
+                ? AccountAvatar(
+                    initial: initial,
+                    usage: AccountAvatarUsage.chrome,
+                    image: ref.watch(profileAvatarImageProvider),
+                  )
+                : PlayerAvatar(
+                    letter: name.isEmpty ? '' : name.characters.first,
+                    theme: profile?.avatar.theme ?? 0,
+                    character:
+                        profile?.avatar.mode == PlayerAvatarMode.character
+                        ? profile!.avatar.character
+                        : null,
+                    size: PlayerAvatarSize.compact,
+                  )
           : const AssetAppIcon(AppIconId.arrowLeft, decorative: true),
     );
     final walletDisplay = AppBarWallet(
@@ -78,7 +92,9 @@ class AuthenticatedPlayerPage extends ConsumerWidget {
     );
     final profileAction = AppBarAction(
       label: root ? strings.homeProfile : strings.shellBack,
-      onPressed: root ? null : back,
+      onPressed: root
+          ? () => pushOnce<void>(context, AppLocations.accountMenu)
+          : back,
     );
     final history = AppBarAction(
       label: strings.shopHistory,

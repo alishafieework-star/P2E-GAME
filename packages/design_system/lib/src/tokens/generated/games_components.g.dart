@@ -150,6 +150,8 @@ abstract final class GamesComponentMetrics {
   static const double searchInset = 16;
   // Figma node 19265:24546.
   static const double searchGap = 8;
+  // Figma node 23168:196570.
+  static const double searchGlyph = 18;
   // Figma node 19393:24944.
   static const double searchIcon = 24;
   // Figma node 19265:24556.
@@ -256,6 +258,80 @@ abstract final class GamesComponentMetrics {
   static const double eventContentGap = 6;
   // Figma node 19397:24330.
   static const double eventTagInset = 10;
+  // Figma node 23168:200850.
+  static const double studioWallpaperHeight = 300;
+  // Figma node 23168:200946.
+  static const double studioWallpaperOpacity = 0.55;
+  // Figma node 23168:200947.
+  static const double studioWallpaperFadeEnd = 1;
+  // Figma node 23168:200850.
+  static const double studioStatStar = 12;
+  // Figma node 23168:198518.
+  static const double progressRing = 44;
+  // Figma node 23168:198518.
+  static const double progressGlyph = 20;
+  // Figma node 23168:198518.
+  static const double progressRingStroke = 3;
+  // Figma node 23168:198518.
+  static const double progressTrack = 6;
+  // Figma node 23168:198516.
+  static const double progressReveal = 800;
+  // Figma node 23168:196412.
+  static const double chartSwap = 320;
+  // Figma node 23168:198593.
+  static const double rankLift = 6;
+  // Figma node 23168:198593.
+  static const double rankShadowRise = 14;
+  // Figma node 23168:198593.
+  static const double rankShadowBlur = 26;
+  // Figma node 23168:198593.
+  static const double rankShadowOpacity = 0.6;
+  // Figma node 23168:198593.
+  static const double rankShadowDrop = 10;
+  // Figma node 23168:198593.
+  static const double rankHaloSpread = 4;
+  // Figma node 23168:198593.
+  static const double rankHaloOpacity = 0.14;
+  // Figma node 23168:200947.
+  static const double studioWallpaperFade = 0.45;
+  // Figma node 23168:200850.
+  static const double studioBarHeight = 64;
+  // Figma node 23168:200982.
+  static const double studioActionRadius = 12;
+  // Figma node 23168:200986.
+  static const double studioNotifyBorder = 2;
+  // Figma node 23168:200800.
+  static const double perkPillWidth = 58;
+  // Figma node 23168:200800.
+  static const double perkPillHeight = 28;
+  // Figma node 23168:200800.
+  static const double perkPillRadius = 8;
+  // Figma node 23168:200800.
+  static const double perkStatusOpacity = 0.1;
+  // Figma node 23168:200857.
+  static const double studioLogoRadius = 18;
+  // Figma node 23168:200857.
+  static const double studioLogoInset = 8;
+  // Figma node 23168:200857.
+  static const double studioLogoScrimOpacity = 0.5;
+  // Figma node 23168:200850.
+  static const double studioEventShade = 0.65;
+  // Figma node 23168:200850.
+  static const double studioRowDivider = 1;
+  // Figma node 23168:200898.
+  static const double perkIconPlate = 40;
+  // Figma node 23168:200850.
+  static const double newsCardRadius = 16;
+  // Figma node 23168:200850.
+  static const double newsCardInset = 12;
+  // Figma node 23168:200850.
+  static const double newsDividerInset = 64;
+  // Figma node 23168:178383.
+  static const double studioCardLogo = 48;
+  // Figma node 23168:178383.
+  static const double studioCardLogoRadius = 10;
+  // Figma node 23168:178383.
+  static const double studioListedIcon = 44;
   // Figma node 19397:24452.
   static const double comingSoonMediaHeight = 150;
   // Figma node 19397:24455.
@@ -517,15 +593,26 @@ abstract final class GamesComponentText {
       letterSpacing: -0.64,
     ),
   );
-  // Figma node 19397:24404.
+  // Figma node 23168:200899.
   static final perkTitle = BundledTypography.resolve(
     const TextStyle(
       fontFamily: 'Outfit',
       package: 'p2e_design_system',
-      fontSize: 15,
-      height: 20 / 15,
+      fontSize: 14,
+      height: 18 / 14,
       fontWeight: FontWeight.w600,
-      letterSpacing: 0,
+      letterSpacing: -0.56,
+    ),
+  );
+  // Figma node 23168:200850.
+  static final studioSectionLabel = BundledTypography.resolve(
+    const TextStyle(
+      fontFamily: 'Outfit',
+      package: 'p2e_design_system',
+      fontSize: 14,
+      height: 18 / 14,
+      fontWeight: FontWeight.w600,
+      letterSpacing: -0.56,
     ),
   );
   // Figma node 19397:24405.
@@ -753,6 +840,24 @@ abstract final class GamesComponentPaints {
     dark: RawPaint(Color(0xFFFE9A00), fallbackRole: 'Action/Accent'),
     light: RolePaint('Action/Accent'),
   );
+  // Figma node 23168:200800.
+  static const perkPlate = ThemedPaint(
+    dark: RawPaint(Color(0xFF7B3306), fallbackRole: 'Surface Container/High'),
+    light: RolePaint('Surface Container/High'),
+  );
+  // Figma node 23168:200800.
+  static const perkStatus = ThemedPaint(
+    dark: RawPaint(
+      Color(0xFF00C951),
+      fallbackRole: 'Actions/Success/On Surface',
+    ),
+    light: RolePaint('Actions/Success/On Surface'),
+  );
+  // Figma node 23168:200986.
+  static const studioNotifyPlate = ThemedPaint(
+    dark: RawPaint(Color(0xFFC0F0FF), fallbackRole: 'Countainer/Teal'),
+    light: RolePaint('Countainer/Teal'),
+  );
   // Figma node 19397:24330.
   static const eventTag = ThemedPaint(
     dark: RawPaint(
@@ -766,4 +871,59 @@ abstract final class GamesComponentPaints {
     dark: RawPaint(Color(0xFF00A6F4), fallbackRole: 'Action/Accent'),
     light: RolePaint('Action/Accent'),
   );
+  // Figma node 23168:200857.
+  static const studioLogoScrim = ThemedPaint(
+    dark: RawPaint(Color(0xFF000000), fallbackRole: 'Surface/Base'),
+    light: RolePaint('Surface/Base'),
+  );
+  // Figma node 23168:200850.
+  static const newsTagEvent = ThemedPaint(
+    dark: RawPaint(Color(0xFF59168B), fallbackRole: 'Surface Container/High'),
+    light: RolePaint('Surface Container/High'),
+  );
+  // Figma node 23168:200850.
+  static const newsTagEventInk = ThemedPaint(
+    dark: RawPaint(Color(0xFFDAB2FF), fallbackRole: 'On Surface/Emphasis'),
+    light: RolePaint('On Surface/Emphasis'),
+  );
+  // Figma node 23168:200850.
+  static const newsTagPatch = ThemedPaint(
+    dark: RawPaint(Color(0xFF004F3B), fallbackRole: 'Surface Container/High'),
+    light: RolePaint('Surface Container/High'),
+  );
+  // Figma node 23168:200850.
+  static const newsTagPatchInk = ThemedPaint(
+    dark: RawPaint(Color(0xFF5EE9B5), fallbackRole: 'On Surface/Emphasis'),
+    light: RolePaint('On Surface/Emphasis'),
+  );
+  // Figma node 23168:198518.
+  static const progressStart = ThemedPaint(
+    dark: RawPaint(Color(0xFF00A6F4), fallbackRole: 'Action/Accent'),
+    light: RolePaint('Action/Accent'),
+  );
+  // Figma node 23168:198518.
+  static const progressMid = ThemedPaint(
+    dark: RawPaint(Color(0xFFA78BFA), fallbackRole: 'On Surface/Emphasis'),
+    light: RolePaint('On Surface/Emphasis'),
+  );
+  // Figma node 23168:198518.
+  static const progressEnd = ThemedPaint(
+    dark: RawPaint(Color(0xFFF472B6), fallbackRole: 'On Surface/Emphasis'),
+    light: RolePaint('On Surface/Emphasis'),
+  );
+  // Figma node 23168:198553.
+  static const rankGold = ThemedPaint(
+    dark: RawPaint(Color(0xFFFFB900), fallbackRole: 'On Surface/Emphasis'),
+    light: RolePaint('On Surface/Emphasis'),
+  );
+  // Figma node 23168:198553.
+  static const rankBronze = ThemedPaint(
+    dark: RawPaint(Color(0xFFE17100), fallbackRole: 'On Surface/Emphasis'),
+    light: RolePaint('On Surface/Emphasis'),
+  );
+}
+
+abstract final class GamesComponentMotion {
+  // D-326: shared switch transition, independent of input acknowledgement.
+  static const switchChange = Duration(milliseconds: 220);
 }

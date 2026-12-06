@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "Android WebView, account-scoped game history, and chart projection",
+  "test": "integration_test/settings_phase09_game_play_test.dart",
+  "device": "Isolated Android 16 emulator",
+  "source": "23168:228799 (read-only)",
+  "recordedMilliseconds": 3562,
+  "fixtureChartLimitMinutes": 15,
+  "weeklyBarHeight": 0.5936666666666667,
+  "todayFillWidth": 1.5016939682539683,
+  "pauseAndCoverExcluded": true,
+  "dailyReminderAndGrace": true,
+  "dailyLockRetiredStageAndBlockedReentry": true,
+  "policyFixture": "Daily threshold injected for faster verification. Routed development policy readback is verified by d338-focused.log.",
+  "log": "d340-native.log"
+}

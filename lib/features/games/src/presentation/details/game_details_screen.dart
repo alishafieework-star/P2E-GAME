@@ -3,11 +3,13 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/navigation/responsible_game_launch.dart';
 import 'package:mygame_p2e/shared/formatting/dates.dart';
 import 'package:mygame_p2e/shared/formatting/initials.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/formatting/quantities.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
+import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/platform/external_links.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
@@ -24,8 +26,11 @@ import '../game_details_providers.dart';
 import '../game_leaderboard_screen.dart';
 import '../games_catalog_providers.dart';
 import '../game_labels.dart';
+import '../games_navigation.dart';
 import '../widgets/game_compact_card.dart';
 import '../widgets/games_back_bar.dart';
+import '../widgets/games_item_parts.dart';
+import '../widgets/sponsored_game_card.dart';
 import '../widgets/games_filter_options.dart';
 import 'game_about_section.dart';
 import 'game_events_section.dart';
@@ -253,7 +258,10 @@ class _GameDetailsBar extends ConsumerWidget {
           onPressed: () => _push(context, AppLocations.gamesDownloads),
         ),
         bookmark: AppBarAction(label: strings.gameBookmark, onPressed: null),
-        profile: AppBarAction(label: strings.homeProfile, onPressed: null),
+        profile: AppBarAction(
+          label: strings.homeProfile,
+          onPressed: () => pushOnce<void>(context, AppLocations.accountMenu),
+        ),
       ),
     );
   }
@@ -317,6 +325,14 @@ class _GameDetailsBody extends ConsumerWidget {
     final language = Localizations.localeOf(context).languageCode;
     final details = snapshot.details;
     final installView = ref.watch(androidInstallsProvider)[details.id];
+    final sampleInstalled =
+        ref
+            .watch(gamesCatalogProvider(language))
+            .value
+            ?.games[id]
+            ?.sampleInstalled ==
+        true;
+    final installed = installView?.isInstalled ?? sampleInstalled;
     final release = details.androidRelease;
     if (release != null && installView == null) {
       Future<void>(
@@ -405,11 +421,12 @@ class _GameDetailsBody extends ConsumerWidget {
                 downloadsCaption: strings.gameDownloads,
                 sizeValue: size.amount,
                 sizeUnit: size.unit,
-                downloadLabel: _androidDownloadLabel(
-                  strings,
-                  details,
-                  installView,
-                ),
+                downloadLabel: installed && installView == null
+                    ? strings.gameInstallOpen
+                    : _androidDownloadLabel(strings, details, installView),
+                installed: installed,
+                uninstallLabel: strings.gameUninstall,
+                onUninstall: installed ? () {} : null,
                 bookmarkLabel: saved
                     ? strings.gameBookmarked
                     : strings.gameBookmark,
@@ -470,7 +487,7 @@ class _GameDetailsBody extends ConsumerWidget {
                 ),
               ),
               GameEventsSection(gameId: id, events: details.events),
-              if (installView?.isInstalled == true)
+              if (installed)
                 GameMissionsSection(
                   gameId: id,
                   openPage: () => _push(
@@ -478,14 +495,14 @@ class _GameDetailsBody extends ConsumerWidget {
                     '${AppLocations.gameFrom(_path(context), id)}/missions',
                   ),
                 ),
-              if (installView?.isInstalled == true &&
+              if (installed &&
                   ref.watch(gamePlayProgressRepositoryProvider) != null)
                 GamePlayProgressSection(
                   gameId: id,
                   name: details.name,
                   icon: details.icon.url,
                 ),
-              if (installView?.isInstalled == true &&
+              if (installed &&
                   ref.watch(gameLeaderboardRepositoryProvider) != null)
                 GameLeaderboardPreview(
                   gameId: id,
@@ -494,12 +511,22 @@ class _GameDetailsBody extends ConsumerWidget {
                     '${AppLocations.gameFrom(_path(context), id)}/leaderboard',
                   ),
                 ),
+              if (installed && details.similar.isNotEmpty)
+                _DiscoverShelf(
+                  games: details.similar,
+                  adLabel:
+                      ref
+                          .watch(gamesCatalogProvider(language))
+                          .value
+                          ?.adLabel ??
+                      strings.gameAdBadge,
+                ),
               if (reviews.count > 0 ||
                   details.reviews.total > 0 ||
                   details.reviews.items.isNotEmpty ||
                   ref.watch(gameReviewAvailableProvider))
                 _Reviews(details: details),
-              if (details.similar.isNotEmpty)
+              if (!installed && details.similar.isNotEmpty)
                 _RelatedShelf(
                   elementId: 'game.details.similar',
                   lead: strings.gameMoreLikeLead,
@@ -781,6 +808,49 @@ class _ReviewsState extends State<_Reviews> {
   }
 }
 
+class _DiscoverShelf extends StatelessWidget {
+  const _DiscoverShelf({required this.games, required this.adLabel});
+
+  final List<RelatedGame> games;
+  final String adLabel;
+
+  @override
+  Widget build(BuildContext context) {
+    final strings = AppLocalizations.of(context);
+    final language = Localizations.localeOf(context).languageCode;
+    return CollectionSection(
+      elementId: 'game.details.discover',
+      header: AppSectionHeader(
+        elementId: 'game.details.discover.header',
+        title: strings.gameDiscoverSimilar,
+      ),
+      content: AppShelf(
+        elementId: 'game.details.discover.shelf',
+        children: [
+          for (final game in games)
+            SponsoredGameCard(
+              elementId: gamesElement('game.details.discover', game.id),
+              image: artwork(game.cover.url),
+              title: game.name,
+              detail: game.studioName,
+              detailContent: GamesRatingMetadata(
+                category: game.studioName,
+                rating: formatRating(game.rating, languageCode: language),
+                accessLabel:
+                    '${formatGain(game.rewardPoints, languageCode: language)} ${strings.homePointsUnit}',
+              ),
+              adLabel: adLabel,
+              onPressed: () => _push(
+                context,
+                AppLocations.gameFrom(_path(context), game.id),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
 class _RelatedShelf extends StatelessWidget {
   const _RelatedShelf({
     required this.elementId,
@@ -948,6 +1018,9 @@ Future<void> _startAndroidInstall(
   if (release != null && native) {
     final view = ref.read(androidInstallsProvider)[details.id];
     if (view?.canLaunch == true) {
+      if (!await allowResponsibleGameLaunch(context) || !context.mounted) {
+        return;
+      }
       await ref
           .read(androidInstallsProvider.notifier)
           .launch(release.packageName);

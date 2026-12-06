@@ -5,6 +5,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import '../../../../../shared/widgets/page_entrance_aware.dart';
+
 import 'account_source_artwork.dart';
 
 enum ProfilePlayRing {
@@ -55,13 +57,25 @@ class ProfilePlayRings extends StatefulWidget {
 }
 
 class _ProfilePlayRingsState extends State<ProfilePlayRings>
-    with SingleTickerProviderStateMixin {
+    with SingleTickerProviderStateMixin, PageEntranceAware {
   late final _motion = AnimationController(
     vsync: this,
     duration: AccountMenuTokens.pagePush,
   );
   Map<ProfilePlayRing, double> _from = const {};
   bool? _reduced;
+  bool _pending = false;
+  @override
+  void onPageEntered() => _play();
+  void _play() {
+    if (_reduced == true) {
+      _pending = false;
+      _motion.value = 1;
+    } else if (_pending && pageIsVisible) {
+      _pending = false;
+      _motion.forward(from: 0);
+    }
+  }
 
   double _at(ProfilePlayRing ring, Map<ProfilePlayRing, double> target) =>
       lerpDouble(
@@ -81,7 +95,8 @@ class _ProfilePlayRingsState extends State<ProfilePlayRings>
     if (reduced) {
       _motion.value = 1;
     } else if (first && widget.fractions.isNotEmpty) {
-      _motion.forward();
+      _pending = true;
+      _play();
     }
   }
 
@@ -96,7 +111,10 @@ class _ProfilePlayRingsState extends State<ProfilePlayRings>
     if (_reduced == true) {
       _motion.value = 1;
     } else {
-      _motion.forward(from: 0);
+      _motion.stop();
+      _motion.value = 0;
+      _pending = true;
+      _play();
     }
   }
 

@@ -1,0 +1,48 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: server enforces expiry, rejects collisions and never extends on retry
+00:00 +1: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: authenticated endpoint isolates the deadline and rejects a signed-out read
+00:00 +2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:00 +3: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:00 +4: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Your break is active": [
+            Text("Your break is active", inherit: true, color: Color(alpha: 1.0000, red: 0.3216,
+green: 0.3216, blue: 0.3216, colorSpace: ColorSpace.sRGB), family:
+packages/p2e_design_system/Outfit, familyFallback: [packages/p2e_design_system/Vazirmatn], size:
+12.0, weight: 400, letterSpacing: 0.0, height: 1.3x, dependencies: [DefaultSelectionStyle,
+DefaultTextStyle, MediaQuery]),
+            Text("Your break is active", debugLabel: (englishLike titleLarge
+2021).merge(((whiteMountainView titleLarge).apply).apply), inherit: false, color: Color(alpha:
+1.0000, red: 0.9020, green: 0.8784, blue: 0.9137, colorSpace: ColorSpace.sRGB), family: Roboto,
+familyFallback: [packages/p2e_design_system/Vazirmatn], size: 22.0, weight: 400, letterSpacing: 0.0,
+baseline: alphabetic, height: 1.3x, leadingDistribution: even, decoration: Color(alpha: 1.0000, red:
+0.9020, green: 0.8784, blue: 0.9137, colorSpace: ColorSpace.sRGB) TextDecoration.none, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart:232:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart line 232
+The test description was:
+  Settings break sheet cancels, retries and blocks actual HTML5 entry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +4 -1: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry [E]
+  Test failed. See exception logs above.
+  The test description was: Settings break sheet cancels, retries and blocks actual HTML5 entry
+  
+00:01 +4 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry

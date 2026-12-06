@@ -1,0 +1,1584 @@
+[
+  {
+    "id": "23168:227252",
+    "name": "Field · First name",
+    "type": "INSTANCE",
+    "x": 16,
+    "y": 8,
+    "width": 370,
+    "height": 82,
+    "itemSpacing": 12,
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "cornerRadius": 0,
+    "strokeWeight": 1,
+    "strokeAlign": "INSIDE",
+    "properties": {
+      "Required#16451:134": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Text Field Place Holder#16451:138": {
+        "type": "TEXT",
+        "value": "Text Field Place Holder"
+      },
+      "Multiline#19480:0": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Label#19477:7": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Leading Icon#19475:0": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Supporting Field#16451:144": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Icon Swap#19477:0": {
+        "type": "INSTANCE_SWAP",
+        "value": "23168:175803",
+        "preferredValues": [
+          {
+            "type": "COMPONENT_SET",
+            "key": "2eaeda80caa01ee8f2984a999624c135a8206e53"
+          },
+          {
+            "type": "COMPONENT_SET",
+            "key": "42e9a10969ae21f6583d23ee055fa7b3db359d15"
+          }
+        ]
+      },
+      "Written Text#16452:160": {
+        "type": "TEXT",
+        "value": "Ardeshir"
+      },
+      "Supporting Text Icon#16451:142": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Supporting Text#16451:140": {
+        "type": "TEXT",
+        "value": "Supporting text."
+      },
+      "Validation Indicator Label#16451:146": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Optional#16451:136": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Label Text#16451:130": {
+        "type": "TEXT",
+        "value": "First name"
+      },
+      "State": {
+        "value": "Written",
+        "type": "VARIANT",
+        "boundVariables": {}
+      }
+    },
+    "children": [
+      {
+        "id": "I23168:227252;18994:23754",
+        "name": "Label",
+        "type": "FRAME",
+        "x": 0,
+        "y": 0,
+        "width": 370,
+        "height": 18,
+        "itemSpacing": 6,
+        "paddingLeft": 8,
+        "paddingRight": 8,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "I23168:227252;18994:23755",
+            "name": "Label Text",
+            "type": "FRAME",
+            "x": 8,
+            "y": 0,
+            "width": 63,
+            "height": 18,
+            "itemSpacing": 10,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "I23168:227252;18994:23757",
+            "name": "Indicator",
+            "type": "FRAME",
+            "x": 77,
+            "y": 0,
+            "width": 59,
+            "height": 18,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      },
+      {
+        "id": "I23168:227252;18994:23762",
+        "name": "Text Input",
+        "type": "FRAME",
+        "x": 0,
+        "y": 30,
+        "width": 370,
+        "height": 52,
+        "itemSpacing": 10,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "I23168:227252;18994:23763",
+            "name": "Input Container",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 370,
+            "height": 52,
+            "itemSpacing": 12,
+            "paddingLeft": 14,
+            "paddingRight": 14,
+            "paddingTop": 14,
+            "paddingBottom": 14,
+            "cornerRadius": 16,
+            "strokeWeight": 1.5,
+            "strokeAlign": "CENTER",
+            "properties": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23168:227253",
+    "name": "Field · Last name",
+    "type": "INSTANCE",
+    "x": 16,
+    "y": 106,
+    "width": 370,
+    "height": 112,
+    "itemSpacing": 12,
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "cornerRadius": 0,
+    "strokeWeight": 1,
+    "strokeAlign": "INSIDE",
+    "properties": {
+      "Multiline#19480:0": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Label#19477:7": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Leading Icon#19475:0": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Icon Swap#19477:0": {
+        "type": "INSTANCE_SWAP",
+        "value": "23168:175803",
+        "preferredValues": [
+          {
+            "type": "COMPONENT_SET",
+            "key": "2eaeda80caa01ee8f2984a999624c135a8206e53"
+          },
+          {
+            "type": "COMPONENT_SET",
+            "key": "42e9a10969ae21f6583d23ee055fa7b3db359d15"
+          }
+        ]
+      },
+      "Written Text#16452:160": {
+        "type": "TEXT",
+        "value": "Rashidi"
+      },
+      "Supporting Field#16451:144": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Validation Indicator Label#16451:146": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Supporting Text#16451:140": {
+        "type": "TEXT",
+        "value": "Exactly as printed on your national card"
+      },
+      "Supporting Text Icon#16451:142": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Text Field Place Holder#16451:138": {
+        "type": "TEXT",
+        "value": "Text Field Place Holder"
+      },
+      "Required#16451:134": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Optional#16451:136": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Label Text#16451:130": {
+        "type": "TEXT",
+        "value": "Last name"
+      },
+      "State": {
+        "value": "Written",
+        "type": "VARIANT",
+        "boundVariables": {}
+      }
+    },
+    "children": [
+      {
+        "id": "I23168:227253;18994:23754",
+        "name": "Label",
+        "type": "FRAME",
+        "x": 0,
+        "y": 0,
+        "width": 370,
+        "height": 18,
+        "itemSpacing": 6,
+        "paddingLeft": 8,
+        "paddingRight": 8,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "I23168:227253;18994:23755",
+            "name": "Label Text",
+            "type": "FRAME",
+            "x": 8,
+            "y": 0,
+            "width": 62,
+            "height": 18,
+            "itemSpacing": 10,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "I23168:227253;18994:23757",
+            "name": "Indicator",
+            "type": "FRAME",
+            "x": 76,
+            "y": 0,
+            "width": 59,
+            "height": 18,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      },
+      {
+        "id": "I23168:227253;18994:23762",
+        "name": "Text Input",
+        "type": "FRAME",
+        "x": 0,
+        "y": 30,
+        "width": 370,
+        "height": 52,
+        "itemSpacing": 10,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "I23168:227253;18994:23763",
+            "name": "Input Container",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 370,
+            "height": 52,
+            "itemSpacing": 12,
+            "paddingLeft": 14,
+            "paddingRight": 14,
+            "paddingTop": 14,
+            "paddingBottom": 14,
+            "cornerRadius": 16,
+            "strokeWeight": 1.5,
+            "strokeAlign": "CENTER",
+            "properties": null
+          }
+        ]
+      },
+      {
+        "id": "I23168:227253;18994:23777",
+        "name": "Supporting Text (Optional)",
+        "type": "FRAME",
+        "x": 0,
+        "y": 94,
+        "width": 370,
+        "height": 18,
+        "itemSpacing": 4,
+        "paddingLeft": 8,
+        "paddingRight": 8,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "I23168:227253;18994:23778",
+            "name": "Icon (Required)",
+            "type": "FRAME",
+            "x": 8,
+            "y": 1,
+            "width": 16,
+            "height": 16,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "I23168:227253;18994:23780",
+            "name": "Container",
+            "type": "FRAME",
+            "x": 28,
+            "y": 0,
+            "width": 224,
+            "height": 18,
+            "itemSpacing": 10,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23168:227269",
+    "name": "Field · National ID",
+    "type": "INSTANCE",
+    "x": 16,
+    "y": 8,
+    "width": 370,
+    "height": 112,
+    "itemSpacing": 12,
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "cornerRadius": 0,
+    "strokeWeight": 1,
+    "strokeAlign": "INSIDE",
+    "properties": {
+      "Multiline#19480:0": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Label#19477:7": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Leading Icon#19475:0": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Icon Swap#19477:0": {
+        "type": "INSTANCE_SWAP",
+        "value": "23168:175745",
+        "preferredValues": [
+          {
+            "type": "COMPONENT_SET",
+            "key": "2eaeda80caa01ee8f2984a999624c135a8206e53"
+          },
+          {
+            "type": "COMPONENT_SET",
+            "key": "42e9a10969ae21f6583d23ee055fa7b3db359d15"
+          }
+        ]
+      },
+      "Written Text#16452:160": {
+        "type": "TEXT",
+        "value": "0012345678"
+      },
+      "Supporting Field#16451:144": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Validation Indicator Label#16451:146": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Supporting Text#16451:140": {
+        "type": "TEXT",
+        "value": "10 digits, no dashes"
+      },
+      "Supporting Text Icon#16451:142": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Text Field Place Holder#16451:138": {
+        "type": "TEXT",
+        "value": "Text Field Place Holder"
+      },
+      "Required#16451:134": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Optional#16451:136": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Label Text#16451:130": {
+        "type": "TEXT",
+        "value": "National ID"
+      },
+      "State": {
+        "value": "Written",
+        "type": "VARIANT",
+        "boundVariables": {}
+      }
+    },
+    "children": [
+      {
+        "id": "I23168:227269;18994:23754",
+        "name": "Label",
+        "type": "FRAME",
+        "x": 0,
+        "y": 0,
+        "width": 370,
+        "height": 18,
+        "itemSpacing": 6,
+        "paddingLeft": 8,
+        "paddingRight": 8,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "I23168:227269;18994:23755",
+            "name": "Label Text",
+            "type": "FRAME",
+            "x": 8,
+            "y": 0,
+            "width": 67,
+            "height": 18,
+            "itemSpacing": 10,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "I23168:227269;18994:23757",
+            "name": "Indicator",
+            "type": "FRAME",
+            "x": 81,
+            "y": 0,
+            "width": 59,
+            "height": 18,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      },
+      {
+        "id": "I23168:227269;18994:23762",
+        "name": "Text Input",
+        "type": "FRAME",
+        "x": 0,
+        "y": 30,
+        "width": 370,
+        "height": 52,
+        "itemSpacing": 10,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "I23168:227269;18994:23763",
+            "name": "Input Container",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 370,
+            "height": 52,
+            "itemSpacing": 12,
+            "paddingLeft": 14,
+            "paddingRight": 14,
+            "paddingTop": 14,
+            "paddingBottom": 14,
+            "cornerRadius": 16,
+            "strokeWeight": 1.5,
+            "strokeAlign": "CENTER",
+            "properties": null
+          }
+        ]
+      },
+      {
+        "id": "I23168:227269;18994:23777",
+        "name": "Supporting Text (Optional)",
+        "type": "FRAME",
+        "x": 0,
+        "y": 94,
+        "width": 370,
+        "height": 18,
+        "itemSpacing": 4,
+        "paddingLeft": 8,
+        "paddingRight": 8,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "I23168:227269;18994:23778",
+            "name": "Icon (Required)",
+            "type": "FRAME",
+            "x": 8,
+            "y": 1,
+            "width": 16,
+            "height": 16,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "I23168:227269;18994:23780",
+            "name": "Container",
+            "type": "FRAME",
+            "x": 28,
+            "y": 0,
+            "width": 109,
+            "height": 18,
+            "itemSpacing": 10,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23168:227270",
+    "name": "Field · Date of birth",
+    "type": "INSTANCE",
+    "x": 16,
+    "y": 136,
+    "width": 370,
+    "height": 82,
+    "itemSpacing": 12,
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "paddingTop": 0,
+    "paddingBottom": 0,
+    "cornerRadius": 0,
+    "strokeWeight": 1,
+    "strokeAlign": "INSIDE",
+    "properties": {
+      "Required#16451:134": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Text Field Place Holder#16451:138": {
+        "type": "TEXT",
+        "value": "Text Field Place Holder"
+      },
+      "Multiline#19480:0": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Label#19477:7": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Leading Icon#19475:0": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Supporting Field#16451:144": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Icon Swap#19477:0": {
+        "type": "INSTANCE_SWAP",
+        "value": "23168:176013",
+        "preferredValues": [
+          {
+            "type": "COMPONENT_SET",
+            "key": "2eaeda80caa01ee8f2984a999624c135a8206e53"
+          },
+          {
+            "type": "COMPONENT_SET",
+            "key": "42e9a10969ae21f6583d23ee055fa7b3db359d15"
+          }
+        ]
+      },
+      "Written Text#16452:160": {
+        "type": "TEXT",
+        "value": "1374/06/21"
+      },
+      "Supporting Text Icon#16451:142": {
+        "type": "BOOLEAN",
+        "value": true
+      },
+      "Supporting Text#16451:140": {
+        "type": "TEXT",
+        "value": "Supporting text."
+      },
+      "Validation Indicator Label#16451:146": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Optional#16451:136": {
+        "type": "BOOLEAN",
+        "value": false
+      },
+      "Label Text#16451:130": {
+        "type": "TEXT",
+        "value": "Date of birth"
+      },
+      "State": {
+        "value": "Written",
+        "type": "VARIANT",
+        "boundVariables": {}
+      }
+    },
+    "children": [
+      {
+        "id": "I23168:227270;18994:23754",
+        "name": "Label",
+        "type": "FRAME",
+        "x": 0,
+        "y": 0,
+        "width": 370,
+        "height": 18,
+        "itemSpacing": 6,
+        "paddingLeft": 8,
+        "paddingRight": 8,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "I23168:227270;18994:23755",
+            "name": "Label Text",
+            "type": "FRAME",
+            "x": 8,
+            "y": 0,
+            "width": 75,
+            "height": 18,
+            "itemSpacing": 10,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "I23168:227270;18994:23757",
+            "name": "Indicator",
+            "type": "FRAME",
+            "x": 89,
+            "y": 0,
+            "width": 59,
+            "height": 18,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      },
+      {
+        "id": "I23168:227270;18994:23762",
+        "name": "Text Input",
+        "type": "FRAME",
+        "x": 0,
+        "y": 30,
+        "width": 370,
+        "height": 52,
+        "itemSpacing": 10,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "I23168:227270;18994:23763",
+            "name": "Input Container",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 370,
+            "height": 52,
+            "itemSpacing": 12,
+            "paddingLeft": 14,
+            "paddingRight": 14,
+            "paddingTop": 14,
+            "paddingBottom": 14,
+            "cornerRadius": 16,
+            "strokeWeight": 1.5,
+            "strokeAlign": "CENTER",
+            "properties": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23168:229495",
+    "name": "Sheet",
+    "type": "FRAME",
+    "x": 0,
+    "y": 376,
+    "width": 402,
+    "height": 498,
+    "itemSpacing": 16,
+    "paddingLeft": 24,
+    "paddingRight": 24,
+    "paddingTop": 12,
+    "paddingBottom": 8,
+    "strokeWeight": 1,
+    "strokeAlign": "INSIDE",
+    "properties": null,
+    "children": [
+      {
+        "id": "23168:229496",
+        "name": "Grabber Row",
+        "type": "FRAME",
+        "x": 24,
+        "y": 12,
+        "width": 354,
+        "height": 4,
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "23168:229497",
+            "name": "Grabber",
+            "type": "FRAME",
+            "x": 157,
+            "y": 0,
+            "width": 40,
+            "height": 4,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 2,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      },
+      {
+        "id": "23168:229498",
+        "name": "Sheet Title",
+        "type": "FRAME",
+        "x": 24,
+        "y": 32,
+        "width": 118,
+        "height": 28,
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "23168:229499",
+            "name": "Sheet Title",
+            "type": "TEXT",
+            "x": 0,
+            "y": 0,
+            "width": 118,
+            "height": 28,
+            "strokeWeight": 1,
+            "strokeAlign": "OUTSIDE",
+            "properties": null,
+            "text": {
+              "characters": "Date of birth",
+              "fontSize": 22,
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 28
+              },
+              "letterSpacing": {
+                "unit": "PERCENT",
+                "value": -4
+              },
+              "fontName": {
+                "family": "Outfit",
+                "style": "SemiBold",
+                "variationSettings": {
+                  "wght": 600
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "23168:229500",
+        "name": "Sheet Text",
+        "type": "FRAME",
+        "x": 24,
+        "y": 76,
+        "width": 354,
+        "height": 18,
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "23168:229501",
+            "name": "Sheet Text",
+            "type": "TEXT",
+            "x": 0,
+            "y": 0,
+            "width": 354,
+            "height": 18,
+            "strokeWeight": 1,
+            "strokeAlign": "OUTSIDE",
+            "properties": null,
+            "text": {
+              "characters": "Solar Hijri calendar, as on your card",
+              "fontSize": 14,
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 18
+              },
+              "letterSpacing": {
+                "unit": "PERCENT",
+                "value": -4
+              },
+              "fontName": {
+                "family": "Outfit",
+                "style": "Medium",
+                "variationSettings": {
+                  "wght": 500
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "23168:229502",
+        "name": "Date Wheel",
+        "type": "FRAME",
+        "x": 24,
+        "y": 110,
+        "width": 354,
+        "height": 236,
+        "itemSpacing": 0,
+        "paddingLeft": 8,
+        "paddingRight": 8,
+        "paddingTop": 8,
+        "paddingBottom": 8,
+        "cornerRadius": 20,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "23168:229503",
+            "name": "Selection",
+            "type": "RECTANGLE",
+            "x": 8,
+            "y": 96,
+            "width": 338,
+            "height": 44,
+            "cornerRadius": 12,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229504",
+            "name": "Wheel · Day",
+            "type": "FRAME",
+            "x": 8,
+            "y": 8,
+            "width": 112.66666412353516,
+            "height": 220,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229515",
+            "name": "Wheel · Month",
+            "type": "FRAME",
+            "x": 120.66666412353516,
+            "y": 8,
+            "width": 112.66667175292969,
+            "height": 220,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229526",
+            "name": "Wheel · Year",
+            "type": "FRAME",
+            "x": 233.33334350585938,
+            "y": 8,
+            "width": 112.66667175292969,
+            "height": 220,
+            "itemSpacing": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      },
+      {
+        "id": "23168:229537",
+        "name": "CTA",
+        "type": "FRAME",
+        "x": 24,
+        "y": 362,
+        "width": 354,
+        "height": 100,
+        "itemSpacing": 8,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "23168:229538",
+            "name": "Medium Fill Button",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 354,
+            "height": 46,
+            "itemSpacing": 8,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "paddingTop": 16,
+            "paddingBottom": 16,
+            "cornerRadius": 12,
+            "strokeWeight": 1.5,
+            "strokeAlign": "INSIDE",
+            "properties": {
+              "Outline Icon#16448:58": {
+                "type": "BOOLEAN",
+                "value": true
+              },
+              "Fill Icon#16433:5": {
+                "type": "BOOLEAN",
+                "value": true
+              },
+              "Icon#16481:14": {
+                "type": "BOOLEAN",
+                "value": false
+              },
+              "Label#16433:4": {
+                "type": "TEXT",
+                "value": "Done"
+              },
+              "Button": {
+                "value": "Filled",
+                "type": "VARIANT",
+                "boundVariables": {}
+              }
+            }
+          },
+          {
+            "id": "23168:229539",
+            "name": "Medium Fill Button",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 54,
+            "width": 354,
+            "height": 46,
+            "itemSpacing": 8,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "paddingTop": 16,
+            "paddingBottom": 16,
+            "cornerRadius": 12,
+            "strokeWeight": 1.5,
+            "strokeAlign": "INSIDE",
+            "properties": {
+              "Outline Icon#16448:58": {
+                "type": "BOOLEAN",
+                "value": true
+              },
+              "Fill Icon#16433:5": {
+                "type": "BOOLEAN",
+                "value": true
+              },
+              "Icon#16481:14": {
+                "type": "BOOLEAN",
+                "value": false
+              },
+              "Label#16433:4": {
+                "type": "TEXT",
+                "value": "Cancel"
+              },
+              "Button": {
+                "value": "Text",
+                "type": "VARIANT",
+                "boundVariables": {}
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "23168:229540",
+        "name": "Home Slider",
+        "type": "FRAME",
+        "x": 24,
+        "y": 478,
+        "width": 354,
+        "height": 12,
+        "itemSpacing": 10,
+        "paddingLeft": 150,
+        "paddingRight": 150,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "23168:229541",
+            "name": "Home Bar",
+            "type": "VECTOR",
+            "x": 150,
+            "y": 6,
+            "width": 54,
+            "height": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 5,
+            "strokeAlign": "CENTER",
+            "properties": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23168:229502",
+    "name": "Date Wheel",
+    "type": "FRAME",
+    "x": 24,
+    "y": 110,
+    "width": 354,
+    "height": 236,
+    "itemSpacing": 0,
+    "paddingLeft": 8,
+    "paddingRight": 8,
+    "paddingTop": 8,
+    "paddingBottom": 8,
+    "cornerRadius": 20,
+    "strokeWeight": 1,
+    "strokeAlign": "INSIDE",
+    "properties": null,
+    "children": [
+      {
+        "id": "23168:229503",
+        "name": "Selection",
+        "type": "RECTANGLE",
+        "x": 8,
+        "y": 96,
+        "width": 338,
+        "height": 44,
+        "cornerRadius": 12,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null
+      },
+      {
+        "id": "23168:229504",
+        "name": "Wheel · Day",
+        "type": "FRAME",
+        "x": 8,
+        "y": 8,
+        "width": 112.66666412353516,
+        "height": 220,
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "23168:229505",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 112.66666412353516,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229507",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 44,
+            "width": 112.66666412353516,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229509",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 88,
+            "width": 112.66666412353516,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229511",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 132,
+            "width": 112.66666412353516,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229513",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 176,
+            "width": 112.66666412353516,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      },
+      {
+        "id": "23168:229515",
+        "name": "Wheel · Month",
+        "type": "FRAME",
+        "x": 120.66666412353516,
+        "y": 8,
+        "width": 112.66667175292969,
+        "height": 220,
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "23168:229516",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 112.66667175292969,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229518",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 44,
+            "width": 112.66667175292969,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229520",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 88,
+            "width": 112.66667175292969,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229522",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 132,
+            "width": 112.66667175292969,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229524",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 176,
+            "width": 112.66667175292969,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      },
+      {
+        "id": "23168:229526",
+        "name": "Wheel · Year",
+        "type": "FRAME",
+        "x": 233.33334350585938,
+        "y": 8,
+        "width": 112.66667175292969,
+        "height": 220,
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "cornerRadius": 0,
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "properties": null,
+        "children": [
+          {
+            "id": "23168:229527",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 0,
+            "width": 112.66667175292969,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229529",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 44,
+            "width": 112.66667175292969,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229531",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 88,
+            "width": 112.66667175292969,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229533",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 132,
+            "width": 112.66667175292969,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          },
+          {
+            "id": "23168:229535",
+            "name": "Item",
+            "type": "FRAME",
+            "x": 0,
+            "y": 176,
+            "width": 112.66667175292969,
+            "height": 44,
+            "itemSpacing": 0,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "cornerRadius": 0,
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "properties": null
+          }
+        ]
+      }
+    ]
+  }
+]

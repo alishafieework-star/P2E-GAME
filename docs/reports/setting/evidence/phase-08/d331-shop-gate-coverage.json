@@ -1,0 +1,45 @@
+{
+  "decision": "D-331",
+  "phaseStatus": "IN_PROGRESS",
+  "sourceNode": "23168:218167",
+  "flowId": "23168:238231",
+  "targetNode": "23168:227000",
+  "figmaReadOnly": true,
+  "sourceImageSha256": "f1bcd2952ba291aa399c005ec363d8e0baaae5bfcb191815d48409757dbd60c0",
+  "sourceImage": "source/shop-verify-first-218167.png",
+  "widgetImage": "runtime/phase08-shop-verify-first.png",
+  "gates": {
+    "viewport": [402, 874],
+    "firstStepSize": [370, 34],
+    "statusHeight": 22,
+    "ctaRect": [16, 430, 370, 46],
+    "sampledRgbMaximumDelta": 2,
+    "sourceGlyphs": "Two original SVGs plus the byte-identical existing unread icon",
+    "copy": "E-148 replaces the source placeholder with Start verification",
+    "visualCarry": "Native system chrome and low text raster differences are outside the sampled color measurements"
+  },
+  "interaction": {
+    "shopEntryVerified": true,
+    "backend": "Cookie-backed development identity handler and scoped prize handler fixture",
+    "returnBehavior": "Same prize reference and tender; exactly one automatic authenticated read per return; Retry preserves the reference",
+    "accountIsolation": "Async readback from the retired account cannot restore its Shop state",
+    "rtl": "320x600 at text scale 2.0 with real push motion; CTA reached by scroll",
+    "nativeShopRouteTested": false,
+    "productionIdentityVerified": false
+  },
+  "checks": {
+    "shopFocused": 3,
+    "rootPassed": 2039,
+    "existingRootSkips": 10,
+    "designSystemPassed": 626,
+    "viewerPassed": 38,
+    "cleanAnalyses": 3,
+    "sourceFormatFiles": 1201,
+    "sourceSvgInstances": 215,
+    "architecturePassed": true,
+    "consistentGeneratedAgentFiles": 36
+  },
+  "auditedFrames": 89,
+  "auditedFlows": 78,
+  "auditSha256": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262"
+}

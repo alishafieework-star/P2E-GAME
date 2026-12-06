@@ -28,6 +28,7 @@ typedef CatalogGame = ({
   String? actionCaption,
   int? installSizeBytes,
   String? chartCategory,
+  bool sampleInstalled,
   CatalogAndroidPackage? androidPackage,
 });
 
@@ -73,11 +74,12 @@ typedef CatalogStudio = ({
   Uri logo,
   Uri cover,
   Uri? wallpaper,
+  String? summary,
   bool verified,
   List<String> games,
   GamesAction action,
   List<({String label, String value, String? icon})> stats,
-  ({String title, String description})? perk,
+  ({String title, String description, String? activeDescription})? perk,
   List<StudioFeatureItem> features,
   List<StudioCatalogSection> sections,
 });
@@ -108,6 +110,10 @@ typedef StudioFeatureItem = ({
   String title,
   String timing,
   String? tag,
+  String? tagTone,
+  String? titleNote,
+  String? rewardDetail,
+  bool live,
   String? gameId,
   Uri artwork,
   int reward,

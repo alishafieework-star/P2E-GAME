@@ -9,6 +9,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:image/image.dart' as image;
+import 'package:mygame_p2e/app/platform/account_managed_cache.dart';
+import 'package:mygame_p2e/app/platform/account_download_cache.dart';
+import 'package:mygame_p2e/app/platform/account_profile_media_cache.dart';
+import 'package:mygame_p2e/app/platform/game_details_store.dart';
+import 'package:mygame_p2e/core/errors/app_failure.dart';
+import 'package:mygame_p2e/core/storage/json_store.dart';
 import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/src/data/account_menu_content_codec.dart';
@@ -18,6 +24,7 @@ import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/prof
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_invite_groups.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/platform/invite_gallery.dart';
+import 'package:mygame_p2e/shared/platform/managed_cache.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:qr/qr.dart';
@@ -50,6 +57,46 @@ class _Gallery implements InviteGalleryPort {
   Future<void> savePng(Uint8List bytes) async => saved.add(bytes);
 }
 
+class _RouteGateway implements AccountMenuGateway {
+  const _RouteGateway(this._load);
+
+  final Future<AccountMenuData> Function() _load;
+
+  @override
+  Future<AccountMenuData> load() => _load();
+
+  @override
+  Future<AccountMenuData> save(AccountMenuData values) =>
+      throw UnimplementedError();
+}
+
+class _MediaFixtureStore implements ConditionalJsonStore {
+  final _entries = <String, String>{};
+
+  @override
+  Future<String?> read(String key) async => _entries[key];
+
+  @override
+  Future<void> write(String key, String value) async {
+    _entries[key] = value;
+  }
+
+  @override
+  Future<void> delete(String key) async {
+    _entries.remove(key);
+  }
+
+  @override
+  Future<List<String>> keys() async => _entries.keys.toList();
+
+  @override
+  Future<bool> deleteIfUnchanged(String key, String expected) async {
+    if (_entries[key] != expected) return false;
+    _entries.remove(key);
+    return true;
+  }
+}
+
 Future<({ProviderContainer container, GoRouter router})> _mount(
   WidgetTester tester,
   Future<AccountMenuData> Function(SessionScope) load, {
@@ -62,6 +109,7 @@ Future<({ProviderContainer container, GoRouter router})> _mount(
   Future<void> Function(Uri, Rect?)? share,
   Future<void> Function(Uint8List, Rect?)? shareImage,
   InviteGalleryPort? gallery,
+  ConditionalJsonStore? mediaStore,
 }) async {
   tester.view.physicalSize = Size(width, height);
   tester.view.devicePixelRatio = 1;
@@ -69,9 +117,19 @@ Future<({ProviderContainer container, GoRouter router})> _mount(
   const root = ValueKey('invite.capture');
   final container = ProviderContainer(
     overrides: [
-      accountMenuDataProvider.overrideWith(
-        (ref) => load(ref.watch(sessionScopeProvider)),
-      ),
+      if (mediaStore != null) ...[
+        accountDownloadCacheProvider.overrideWithValue(null),
+        gameDetailsCacheStoreProvider.overrideWithValue(mediaStore),
+        profileMediaCacheProvider.overrideWith(
+          (ref) => ref.watch(accountProfileMediaCacheProvider),
+        ),
+        accountMenuGatewayProvider.overrideWith(
+          (ref) => _RouteGateway(() => load(ref.read(sessionScopeProvider))),
+        ),
+      ] else
+        accountMenuDataProvider.overrideWith(
+          (ref) => load(ref.watch(sessionScopeProvider)),
+        ),
       accountInviteShareProvider.overrideWithValue(share),
       accountInviteShareImageProvider.overrideWithValue(shareImage),
       accountInviteGalleryProvider.overrideWithValue(gallery),
@@ -176,6 +234,73 @@ Future<void> _decode(WidgetTester tester, Finder qr) async {
 }
 
 void main() {
+  testWidgets(
+    'verified account opens its saved QR offline and Images cleanup closes the sheet',
+    (tester) async {
+      final online = await _data('first');
+      var offline = false;
+      final galleryAccess = Completer<bool>();
+      final gallery = _Gallery(() => galleryAccess.future);
+      final host = await _mount(
+        tester,
+        (_) async {
+          if (offline) throw const OfflineFailure();
+          return online;
+        },
+        mediaStore: _MediaFixtureStore(),
+        gallery: gallery,
+      );
+      final cache = host.container.read(accountProfileMediaCacheProvider)!;
+      final original = (await cache.readInvite())!;
+      offline = true;
+      host.container.invalidate(accountMenuDataProvider);
+      for (var step = 0; step < 6; step++) {
+        await tester.pump(const Duration(seconds: 2));
+      }
+      await tester.pumpAndSettle();
+      expect(
+        find.text('Showing your saved invitation. Reconnect to refresh it.'),
+        findsOneWidget,
+      );
+      expect(find.byType(ProfileInviteStats), findsNothing);
+      await tester.tap(_button('account.invite.show-qr'));
+      await tester.pumpAndSettle();
+      final sheet = find.byType(ProfileInviteQrSheet);
+      expect(sheet, findsOneWidget);
+      expect(
+        (tester.widget<ProfileInviteQrSheet>(sheet).image as MemoryImage).bytes,
+        original.png,
+      );
+      await _decode(
+        tester,
+        find.descendant(of: sheet, matching: find.byType(ProfileInviteQr)),
+      );
+      await captureProductEvidence(
+        tester,
+        find.byKey(const ValueKey('invite.capture')),
+        'phase03-invite-cache-qr-d345',
+        configuration: {
+          'source': '23168:225620',
+          'scope': 'Last confirmed mock invitation and PNG while offline',
+        },
+      );
+
+      await tester.tap(_button('account.invite.qr.save'));
+      await tester.pump();
+      final managed = host.container.read(accountManagedCacheProvider)!;
+      final result = await managed.clear({ManagedCacheCategory.images});
+      expect(result.deletedFiles, 1);
+      await tester.pumpAndSettle();
+      galleryAccess.complete(true);
+      await tester.pumpAndSettle();
+      expect(sheet, findsNothing);
+      expect(gallery.saved, isEmpty);
+      expect(_button('account.invite.show-qr'), findsNothing);
+      expect(await cache.readInvite(), isNull);
+      await tester.pumpWidget(const SizedBox.shrink());
+      host.container.dispose();
+    },
+  );
   test('mock PNG encodes the exact account link with a quiet zone', () async {
     final first = decodeAccountInviteData(await _data('qr-contract-one'));
     final second = decodeAccountInviteData(

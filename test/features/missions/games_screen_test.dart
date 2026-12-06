@@ -77,7 +77,7 @@ void main() {
     await tester.tap(find.text('Filter'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Offer'));
-    await tester.tap(find.text('Apply'));
+    await tester.tap(find.widgetWithText(AppButton, 'Filter').last);
     await tester.pumpAndSettle();
     expect(repository.applies, 1);
     expect(find.text('Pool quest'), findsOneWidget);

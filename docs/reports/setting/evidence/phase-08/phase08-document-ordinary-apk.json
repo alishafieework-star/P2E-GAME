@@ -1,0 +1,13 @@
+{
+  "sha256": "c76c7298b1bee8e1a0692ae3195be2f0335fbf1b3d3407be8dbe02bd75b807b0",
+  "installedHash": "c76c7298b1bee8e1a0692ae3195be2f0335fbf1b3d3407be8dbe02bd75b807b0",
+  "userDataPreservationClaimed": false,
+  "device": "emulator-5554",
+  "cameraPermission": "compare phase08-capture-package-before.txt and phase08-guide-package-restored.txt; actual OS prompt, no pm grant",
+  "ordinaryApk": "D:\\projects\\My-Game\\build\\settings\\phase08-guide-ordinary-c76c7298b1bee8e1a0692ae3195be2f0335fbf1b3d3407be8dbe02bd75b807b0.apk",
+  "testApkReplaced": true,
+  "date": "2026-12-05T06:00:39.1579964Z",
+  "launchWait": "am start -W timed out; exact installed ordinary APK hash verified, process2455 and resumed MainActivity observed subsequently; actual Onboarding frame retained",
+  "startupEvidence": "runtime/phase08-guide-ordinary-startup.png",
+  "cameraPermissionRestoration": "original denied state; current default denied record may be omitted by PackageManager after test-runner reinstall; no pm grant/revoke or broad reset used"
+}

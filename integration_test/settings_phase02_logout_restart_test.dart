@@ -13,6 +13,7 @@ import 'package:mygame_p2e/app/config/app_config.dart';
 import 'package:mygame_p2e/app/home_bindings.dart';
 import 'package:mygame_p2e/app/lifecycle/dev_session_lifecycle.dart';
 import 'package:mygame_p2e/app/platform/confirmed_logout_store.dart';
+import 'package:mygame_p2e/app/platform/account_download_cache.dart';
 import 'package:mygame_p2e/app/platform/game_details_store.dart';
 import 'package:mygame_p2e/app/platform/json_http_transport.dart';
 import 'package:mygame_p2e/app/platform/session_cookie_store.dart';
@@ -49,10 +50,20 @@ void main() {
     tester,
   ) async {
     const run = String.fromEnvironment('SETTINGS_LOGOUT_RESTART_RUN');
+    const verifyArchives = bool.fromEnvironment(
+      'SETTINGS_LOGOUT_ARCHIVE_PROBE',
+    );
     expect(RegExp(r'^[a-f0-9]{32}$').hasMatch(run), isTrue);
     final support = await getApplicationSupportDirectory();
     final root = Directory('${support.path}/settings-logout-restart-$run');
     final metadata = File('${root.path}/checkpoint.json');
+    Future<Directory> downloads(String user) async =>
+        Directory('${root.path}/downloads/$user');
+    Future<File> archive(String user) async {
+      final folder = await downloads(user);
+      return File('${folder.path}/transfer-interrupted/game.apk');
+    }
+
     final after = await metadata.exists();
     if (!after) {
       expect(await root.exists(), isFalse);
@@ -116,6 +127,8 @@ void main() {
       jsonHttpTransportProvider.overrideWithValue(transport),
       sessionRecoveryStoreProvider.overrideWithValue(recovery),
       gameDetailsCacheStoreProvider.overrideWithValue(cache),
+      if (verifyArchives)
+        accountDownloadDirectoryProvider.overrideWithValue(downloads),
       webViewDataCleanupProvider.overrideWithValue(cleanup),
       devicePreferencesRepositoryProvider.overrideWithValue(
         EphemeralDevicePreferences()..value = const DevicePreferences(),
@@ -157,6 +170,13 @@ void main() {
         cache,
         'other-fixture',
       ).write('game/en/private', 'other-private');
+      if (verifyArchives) {
+        for (final owner in [user, 'other-fixture']) {
+          final file = await archive(owner);
+          await file.parent.create(recursive: true);
+          await file.writeAsBytes([1, 2, 3], flush: true);
+        }
+      }
       await expectLater(lifecycle.logout(), throwsStateError);
       expect(logoutRequests, 1);
       final record = (await receipts.load(base))!;
@@ -176,6 +196,8 @@ void main() {
         'logoutRequests': logoutRequests,
         'requestCount': requests,
         'receiptWrittenByActualLogout': true,
+        if (verifyArchives)
+          'archivePresentBeforeKill': await (await archive(user)).exists(),
       };
       await metadata.writeAsString(jsonEncode(checkpoint), flush: true);
       debugPrint('LOGOUT_RESTART_CHECKPOINT_$run:${jsonEncode(checkpoint)}');
@@ -266,6 +288,10 @@ void main() {
     expect(cleanup.calls, 2);
     expect(await receipts.load(base), isNull);
     expect(await AccountJsonStore(cache, user).read('game/en/private'), isNull);
+    if (verifyArchives) {
+      expect(await (await archive(user)).exists(), isFalse);
+      expect(await (await archive('other-fixture')).readAsBytes(), [1, 2, 3]);
+    }
     expect(
       await AccountJsonStore(cache, 'other-fixture').read('game/en/private'),
       'other-private',
@@ -295,6 +321,8 @@ void main() {
       'actualStartupFailureAndRetry': true,
       'oldCacheRemoved': true,
       'otherAccountCachePreserved': true,
+      if (verifyArchives) 'oldArchiveRemoved': true,
+      if (verifyArchives) 'otherArchivePreserved': true,
       'pendingReferencePreservedAndHidden': true,
       'pushRetryPreserved': true,
       'receiptRemovedAfterSuccess': true,

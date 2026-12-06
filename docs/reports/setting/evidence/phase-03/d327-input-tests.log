@@ -1,0 +1,21 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo save is authenticated, validated atomically and isolated by account
+00:00 +1: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:00 +2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:00 +3: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:01 +4: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:01 +5: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-expand-en-402-1x
+00:01 +6: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=true
+00:01 +7: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-fa-320-2x
+00:01 +8: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 2.0x RTL=false
+00:01 +9: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: focused name remains editable above the simulated keyboard
+00:01 +10: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: focused name remains editable above the simulated keyboard
+00:01 +11: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: flat Solar Hijri sheet retains local draft and full-sized text 1.0x
+00:01 +12: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: confirmed photo is shared on Profile and Edit and cleared when account changes
+00:01 +13: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: confirmed photo is shared on Profile and Edit and cleared when account changes
+00:02 +14: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: opening and resizing the keyboard reveals the full Bio plate
+00:02 +15: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:03 +16: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo Save waits for confirmation and retains a failed draft for retry
+00:03 +17: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: late selection cannot attach the prior account photo to replacement
+00:03 +18: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: old photo confirmation cannot exit or change the replacement account
+00:04 +19: All tests passed!

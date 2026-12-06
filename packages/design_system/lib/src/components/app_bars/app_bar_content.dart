@@ -423,14 +423,19 @@ class _AppBarPresentation extends StatelessWidget {
       spec.textStyle(role, persian: persian),
       scaler,
     );
-    Widget currency(String role, String artwork) => surface(
-      role,
-      SizedBox(
-        width: spec.metric(role, 'width'),
-        height: spec.metric(role, 'height'),
-        child: Center(child: icon(artwork)),
-      ),
-    );
+    Widget currency(String role, String artwork, {AppIcon? replacement}) =>
+        surface(
+          role,
+          SizedBox(
+            width: spec.metric(role, 'width'),
+            height: spec.metric(role, 'height'),
+            child: Center(
+              child: replacement == null
+                  ? icon(artwork)
+                  : FittedBox(child: replacement),
+            ),
+          ),
+        );
     final points = Semantics(
       label: home.wallet.pointsSemanticLabel,
       excludeSemantics: true,
@@ -487,7 +492,13 @@ class _AppBarPresentation extends StatelessWidget {
                   padding: spec.padding('coins'),
                   child: Row(
                     children: [
-                      currency('coinsIcon', 'currency'),
+                      currency(
+                        'coinsIcon',
+                        'currency',
+                        replacement: home is HomeAppBar
+                            ? home.coinArtwork
+                            : null,
+                      ),
                       SizedBox(width: spec.metric('coins', 'itemSpacing')),
                       Expanded(
                         child: value(
@@ -706,7 +717,16 @@ class _AppBarPresentation extends StatelessWidget {
             (_, hovered) => backArtwork(context, hovered),
           ),
           const Spacer(),
-          action('help', bar.help, (_, _) => icon('help')),
+          action(
+            'help',
+            bar.help,
+            (_, _) => bar.trailingArtwork == null
+                ? icon('help')
+                : SizedBox.square(
+                    dimension: spec.iconExtent('help'),
+                    child: bar.trailingArtwork,
+                  ),
+          ),
         ],
       },
     ),

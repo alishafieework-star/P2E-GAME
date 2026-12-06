@@ -1,0 +1,12 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/play_warnings_test.dart
+00:00 +0: D:/projects/My-Game/test/app/platform/play_warnings_test.dart: unusual play uses only measured previous dates and separates today
+00:00 +1: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:00 +2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: first-time player sees an empty week with the chosen limit
+00:00 +3: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: first-time player sees an empty week with the chosen limit
+00:00 +4: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: first-time player sees an empty week with the chosen limit
+00:00 +5: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: daily policy validates the step and rejects stale differing revisions
+00:01 +6: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Saturday starts a new empty week despite Friday history
+00:01 +7: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:01 +8: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:02 +9: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:02 +10: All tests passed!

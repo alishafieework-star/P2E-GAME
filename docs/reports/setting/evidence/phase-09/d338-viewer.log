@@ -1,0 +1,53 @@
+00:00 +0: loading D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart
+00:00 +0: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: en App Bar catalog, source counts, selection, actions, inspector and filters
+00:04 +1: D:/projects/My-Game/apps/design_system_viewer/test/app_bar_browser_test.dart: fa App Bar catalog, source counts, selection, actions, inspector and filters
+00:06 +2: loading D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart
+00:06 +2: D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart: en collections catalog shows the primitives
+00:08 +3: D:/projects/My-Game/apps/design_system_viewer/test/collections_gallery_test.dart: fa collections catalog shows the primitives
+00:09 +4: loading D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart
+00:10 +4: D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart: detached live preview retains editing state and reports its own geometry
+00:11 +5: D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart: textField filters and source counts are scoped to its tab
+00:11 +6: D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart: password filters and source counts are scoped to its tab
+00:12 +7: D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart: otp filters and source counts are scoped to its tab
+00:12 +8: D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart: radio filters and source counts are scoped to its tab
+00:12 +9: D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart: en fields source count, filtering, editing and safe Inspector
+00:13 +10: D:/projects/My-Game/apps/design_system_viewer/test/field_browser_test.dart: fa fields source count, filtering, editing and safe Inspector
+00:13 +11: loading D:/projects/My-Game/apps/design_system_viewer/test/games_gallery_test.dart
+00:13 +11: D:/projects/My-Game/apps/design_system_viewer/test/games_gallery_test.dart: Games gallery mounts the new families
+00:15 +12: loading D:/projects/My-Game/apps/design_system_viewer/test/icon_browser_test.dart
+00:16 +12: D:/projects/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: en Icons search, styles, tint, physical-left selection and inspector
+00:19 +13: D:/projects/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: fa Icons search, styles, tint, physical-left selection and inspector
+00:21 +14: D:/projects/My-Game/apps/design_system_viewer/test/icon_browser_test.dart: Buttons source glyph links, icon-only none and 90 base identities
+00:22 +15: loading D:/projects/My-Game/apps/design_system_viewer/test/identity_wiring_test.dart
+00:23 +15: D:/projects/My-Game/apps/design_system_viewer/test/identity_wiring_test.dart: Badge publication reads mounted metadata on same-size changes
+00:23 +16: D:/projects/My-Game/apps/design_system_viewer/test/identity_wiring_test.dart: Button source identity never publishes the previous same-size variant
+00:23 +17: D:/projects/My-Game/apps/design_system_viewer/test/identity_wiring_test.dart: all 50 reference cards and fixed child slots have mounted identities
+00:24 +18: D:/projects/My-Game/apps/design_system_viewer/test/identity_wiring_test.dart: two real screen instances never share effective occurrence keys
+00:24 +19: loading D:/projects/My-Game/apps/design_system_viewer/test/inspector_copy_test.dart
+00:25 +19: D:/projects/My-Game/apps/design_system_viewer/test/inspector_copy_test.dart: en Inspector copies a single value and the complete formatted report
+00:25 +20: D:/projects/My-Game/apps/design_system_viewer/test/inspector_copy_test.dart: fa Inspector copies a single value and the complete formatted report
+00:26 +21: loading D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart
+00:26 +21: D:/projects/My-Game/apps/design_system_viewer/test/motion_work_test.dart: selected control motion does not rebuild the catalog
+00:31 +22: loading D:/projects/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart
+00:31 +22: D:/projects/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart: en navigation source counts, controlled live state, host measurements and inspector
+00:38 +23: D:/projects/My-Game/apps/design_system_viewer/test/navigation_browser_test.dart: fa navigation source counts, controlled live state, host measurements and inspector
+00:42 +24: loading D:/projects/My-Game/apps/design_system_viewer/test/page_scaffold_gallery_test.dart
+00:42 +24: D:/projects/My-Game/apps/design_system_viewer/test/page_scaffold_gallery_test.dart: en adaptive catalog has three distinct width fixtures
+00:44 +25: D:/projects/My-Game/apps/design_system_viewer/test/page_scaffold_gallery_test.dart: fa adaptive catalog has three distinct width fixtures
+00:45 +26: loading D:/projects/My-Game/apps/design_system_viewer/test/persian_font_test.dart
+00:46 +26: D:/projects/My-Game/apps/design_system_viewer/test/persian_font_test.dart: Viewer-visible Persian paragraphs use one bundled family prefix
+00:48 +27: loading D:/projects/My-Game/apps/design_system_viewer/test/readiness_controls_test.dart
+00:48 +27: D:/projects/My-Game/apps/design_system_viewer/test/readiness_controls_test.dart: loading toggle and independent product/test skin control
+00:53 +28: loading D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart
+00:53 +28: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: ARB key parity and generated inspector field translations are complete
+00:54 +29: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: en shell, physical board order, 90 identities and inspector
+00:56 +30: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: fa shell, physical board order, 90 identities and inspector
+00:58 +31: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: combined filters, counts, reset, empty state and selection clearing
+01:01 +32: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: all nine tabs isolate field families and keep localized states
+01:04 +33: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: selection survives preview changes and keeps exact inspector data
+01:06 +34: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: none icon, bounded Fill and unstretched Hug use real fonts
+01:07 +35: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: en narrow inspector and long localized 1.3 preview
+01:09 +36: D:/projects/My-Game/apps/design_system_viewer/test/viewer_shell_test.dart: fa narrow inspector and long localized 1.3 preview
+01:11 +37: loading D:/projects/My-Game/apps/design_system_viewer/test/window_minimum_test.dart
+01:11 +37: D:/projects/My-Game/apps/design_system_viewer/test/window_minimum_test.dart: Windows minimum client viewport fits scale1 chrome
+01:13 +38: All tests passed!

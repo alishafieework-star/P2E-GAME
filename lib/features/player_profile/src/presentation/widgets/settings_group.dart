@@ -55,12 +55,14 @@ class SettingsGroup extends StatelessWidget {
     required this.elementId,
     required this.sourceNode,
     this.title,
+    this.emphasizeText = false,
     required this.rows,
   });
 
   final String elementId, sourceNode;
   final String? title;
   final List<Widget> rows;
+  final bool emphasizeText;
 
   @override
   Widget build(BuildContext context) {
@@ -85,8 +87,11 @@ class SettingsGroup extends StatelessWidget {
                 header: true,
                 child: Text(
                   heading,
-                  style: _Text.inviteSection(persian: persian)
-                      .copyWith(color: roles.color('On Surface/Variant')),
+                  style: _Text.inviteSection(persian: persian).copyWith(
+                    color: emphasizeText
+                        ? roles.onSurfaceEmphasis
+                        : roles.onSurfaceVariant,
+                  ),
                 ),
               ),
             ),
@@ -126,6 +131,7 @@ class SettingsRow extends StatelessWidget {
     required this.label,
     this.icon,
     this.emphasizeIcon = false,
+    this.emphasizeText = false,
     this.destructive = false,
     this.showChevron = true,
     this.selected,
@@ -143,6 +149,7 @@ class SettingsRow extends StatelessWidget {
   final String elementId, sourceNode, label;
   final AppIcon? icon;
   final bool emphasizeIcon,
+      emphasizeText,
       hasSwitch,
       destructive,
       showChevron,
@@ -221,15 +228,24 @@ class SettingsRow extends StatelessWidget {
                   children: [
                     Text(
                       label,
-                      style: _Text.summaryLabel(
-                        persian: persian || labelUsesPersian,
-                      ).copyWith(color: labelPaint),
+                      style:
+                          _Text.summaryLabel(
+                            persian: persian || labelUsesPersian,
+                          ).copyWith(
+                            color: emphasizeText && !destructive
+                                ? roles.onSurfaceEmphasis
+                                : labelPaint,
+                          ),
                     ),
                     if (detail case final detail?)
                       Text(
                         detail,
                         style: _Text.settingsRowDetail(persian: persian)
-                            .copyWith(color: roles.color('On Surface/Muted')),
+                            .copyWith(
+                              color: emphasizeText
+                                  ? roles.onSurfaceBase
+                                  : roles.onSurfaceMuted,
+                            ),
                       ),
                   ],
                 ),

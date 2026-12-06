@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/tour/tour_target.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
+import 'package:mygame_p2e/shared/widgets/mission_reward_feedback.dart';
 import 'package:mygame_p2e/shared/widgets/section_error.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -11,11 +12,39 @@ import 'home_extras_providers.dart';
 import 'widgets/home_streak_card.dart';
 import 'widgets/home_streak_sheet.dart';
 
-class HomeStreakSection extends ConsumerWidget {
+class HomeStreakSection extends ConsumerStatefulWidget {
   const HomeStreakSection({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<HomeStreakSection> createState() => _HomeStreakSectionState();
+}
+
+class _HomeStreakSectionState extends ConsumerState<HomeStreakSection> {
+  var _busy = false;
+  var _claimed = false;
+
+  void _claim() {
+    if (_busy || _claimed) return;
+    if (MediaQuery.disableAnimationsOf(context)) {
+      setState(() => _claimed = true);
+      return;
+    }
+    setState(() => _busy = true);
+    showMissionConfetti(context);
+    Future<void>.delayed(
+      Duration(milliseconds: HomeTokens.streakClaimMs.round()),
+      () {
+        if (!mounted) return;
+        setState(() {
+          _busy = false;
+          _claimed = true;
+        });
+      },
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
     final feed = ref.watch(homeExtrasProvider);
     final streak = feed.value?.streak;
@@ -68,8 +97,11 @@ class HomeStreakSection extends ConsumerWidget {
           claimLabel: strings.homeClaimReward,
           onDetails: () =>
               _details(context, strings, streak.sheetExplanation, days),
-          // Press stays local. No balance is changed here.
-          onClaim: streak.claimAvailable ? () {} : null,
+          // The HTML also adds 10 coins locally. The balance stays on the
+          // server, so this press only plays the claim motion.
+          onClaim: streak.claimAvailable && !_claimed && !_busy ? _claim : null,
+          claiming: _busy,
+          claimed: _claimed,
         ),
       ),
     );

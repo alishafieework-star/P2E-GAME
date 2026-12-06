@@ -1,0 +1,13 @@
+{
+  "decision": "D-337",
+  "status": "PASS",
+  "device": "isolated p2e_play_probe Android 16 emulator",
+  "contract": "Cookie-authenticated embedded development HTTP API",
+  "observations": {
+    "authenticatedBreakRetiredNativeStage": true,
+    "activeBreakBlockedReentry": true,
+    "pauseAndCoverExcluded": true
+  },
+  "test": "integration_test/settings_phase09_game_play_test.dart",
+  "limits": "Exercises native HTML5 Stage and MyGame's launch gate. It uses the test confirmation event after the HTTP receipt. The Settings submit/cancel/retry surface is verified by the separate routed widget test."
+}

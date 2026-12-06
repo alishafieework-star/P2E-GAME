@@ -9,6 +9,15 @@ abstract final class DevIdentityVerificationApi {
       <(String, String), ({String fingerprint, Map<String, Object?> body})>{};
   static final debugResult = <String, String>{};
   static final debugFaceScenario = <String, String>{};
+
+  /// Diagnostic scan output supplied by this server, never a client OCR result.
+  /// An empty override intentionally exercises a manual-entry form.
+  static final debugScan = <String, Map<String, String>>{};
+  static final debugSavedAddresses = <String, int>{};
+  static final _verifiedUsers = <String>{};
+
+  /// Development backend projection. This value is never written by a client.
+  static bool verifiedUser(String userId) => _verifiedUsers.contains(userId);
   static const _documents = [
     'nationalCard',
     'birthCertificate',
@@ -20,18 +29,22 @@ abstract final class DevIdentityVerificationApi {
     _replays.clear();
     debugResult.clear();
     debugFaceScenario.clear();
+    debugScan.clear();
+    debugSavedAddresses.clear();
+    _verifiedUsers.clear();
   }
 
   static void eraseAccount(String account) {
-    final ids = _sessions.values
-        .where((d) => d.account == account)
-        .map((d) => d.id)
-        .toSet();
+    final drafts = _sessions.values.where((d) => d.account == account).toList();
+    final ids = drafts.map((draft) => draft.id).toSet();
+    _verifiedUsers.removeAll(drafts.map((draft) => draft.user));
     _sessions.removeWhere((_, draft) => ids.contains(draft.id));
     _starts.removeWhere((key, _) => key.$1 == account);
     _replays.removeWhere((key, _) => ids.contains(key.$1));
     debugResult.remove(account);
     debugFaceScenario.remove(account);
+    debugScan.remove(account);
+    debugSavedAddresses.remove(account);
   }
 
   static bool _nonce(Object? value) =>
@@ -90,8 +103,10 @@ abstract final class DevIdentityVerificationApi {
         'minimumBirthDate': '1900-01-01',
         'maximumBirthDate': now.toIso8601String().substring(0, 10),
         'initialBirthDate': '2000-01-01',
+        'birthCalendar': 'solarHijri',
         'maximumImageBytes': 3000000,
         'maximumClipBytes': 20000000,
+        'maximumFaceDurationMs': 60000,
         'imageContentTypes': ['image/jpeg', 'image/png'],
         'sampleIntervalMs': 250,
         'maximumNameLength': 120,
@@ -127,6 +142,14 @@ abstract final class DevIdentityVerificationApi {
         }
         draft.step = result;
         draft.result = _id();
+        if (result == 'verified') {
+          _verifiedUsers.add(user);
+          final count =
+              request.savedAddressCount?.call(user) ??
+              debugSavedAddresses[account] ??
+              0;
+          draft.savedAddresses = count.clamp(0, 1000);
+        }
         draft.revision++;
       }
       return _ok(draft.json());
@@ -173,6 +196,7 @@ abstract final class DevIdentityVerificationApi {
         'frontReview': 'backCamera',
         'selfieTips': 'faceCamera',
       }[draft.step]!;
+      if (draft.step == 'faceCamera') draft.recording = true;
     } else if (command == 'retake' && draft.step == 'frontReview') {
       draft.front = null;
       draft.step = 'frontCamera';
@@ -183,7 +207,34 @@ abstract final class DevIdentityVerificationApi {
     } else if (command == 'captureBack' && draft.step == 'backCamera') {
       if (!_media(values, video: false)) return _error(422, 'invalid_media');
       draft.back = _id();
-      draft.step = 'selfieTips';
+      draft.step = draft.retakingBack ? 'checking' : 'selfieTips';
+      draft.retakingBack = false;
+    } else if (command == 'retakeBack' && draft.step == 'rejected') {
+      if (values['resultReference'] != draft.result ||
+          draft.front == null ||
+          draft.video == null ||
+          !draft.complete) {
+        return _error(409, 'assessment_changed');
+      }
+      draft.attempt = _id();
+      draft.back = null;
+      draft.result = null;
+      draft.retakingBack = true;
+      draft.checkingPolls = 0;
+      draft.step = 'backCamera';
+    } else if (command == 'restartFace' && draft.step == 'faceCamera') {
+      // D-325: an interrupted clip cannot inherit accepted poses from an old
+      // recording. The server creates a fresh attempt, retaining documents.
+      draft.attempt = _id();
+      draft.feedbackSequence = 0;
+      draft.samples = 0;
+      draft.quality = 'invalid';
+      draft.reason = 'face_outside_frame';
+      draft.fraction = 0;
+      draft.complete = false;
+      draft.recording = true;
+      draft.video = null;
+      draft.accepted.clear();
     } else if (command == 'frame' &&
         draft.step == 'faceCamera' &&
         !draft.complete) {
@@ -212,15 +263,31 @@ abstract final class DevIdentityVerificationApi {
         draft.complete) {
       if (!_media(values, video: true)) return _error(422, 'invalid_media');
       draft.video = _id();
+      final scan =
+          debugScan[account] ??
+          const {
+            'firstName': 'Ardeshir',
+            'lastName': 'Rashidi',
+            'documentNumber': '0012345678',
+            'birthDate': '1995-09-12',
+          };
+      draft.firstName = scan['firstName'];
+      draft.lastName = scan['lastName'];
+      draft.number = scan['documentNumber'];
+      draft.birth = scan['birthDate'];
       draft.step = 'name';
     } else if (command == 'name' && draft.step == 'name') {
-      final name = values['name'];
-      if (name is! String ||
-          name.trim().runes.length < 2 ||
-          name.length > 120) {
+      final first = values['firstName'], last = values['lastName'];
+      bool valid(Object? value) =>
+          value is String &&
+          value.trim().isNotEmpty &&
+          value.runes.length <= 120 &&
+          !value.runes.any((c) => c < 32 || c == 127);
+      if (!valid(first) || !valid(last)) {
         return _error(422, 'invalid_name');
       }
-      draft.name = name.trim();
+      draft.firstName = (first as String).trim();
+      draft.lastName = (last as String).trim();
       draft.step = 'details';
     } else if (command == 'details' && draft.step == 'details') {
       final birth = values['birthDate'], number = values['documentNumber'];
@@ -291,7 +358,8 @@ abstract final class DevIdentityVerificationApi {
 
 final class _IdentityDraft {
   _IdentityDraft(this.id, this.attempt, this.account, this.user, this.expires);
-  final String id, attempt, account, user;
+  final String id, account, user;
+  String attempt;
   final DateTime expires;
   var revision = 0, feedbackSequence = 0, samples = 0, checkingPolls = 0;
   var step = 'document',
@@ -301,14 +369,77 @@ final class _IdentityDraft {
   String? front,
       back,
       video,
-      name,
+      firstName,
+      lastName,
       birth,
       number,
       result,
       reason = 'face_outside_frame';
   double fraction = 0;
   bool recording = false, complete = false;
+  bool retakingBack = false;
+  int savedAddresses = 0;
   final accepted = <String>[];
+
+  Map<String, Object?>? get assessment {
+    final saved = savedAddresses;
+    final (note, label, action, rows) = switch (step) {
+      'checking' => (
+        'This usually takes a few seconds. Keep the app open.',
+        'Please wait…',
+        'wait',
+        [
+          ('documentReceived', 'Document photos received'),
+          ('faceMatched', 'Face matched to your document'),
+          ('comparing', 'Comparing with official records'),
+        ],
+      ),
+      'verified' => (
+        'Thanks, $firstName. Your identity is confirmed.',
+        'Done',
+        'returnToCaller',
+        [
+          ('orderCard', 'Order a physical card'),
+          ('claimPrize', 'Claim physical prizes'),
+          if (saved == 1) ('savedAddresses', '1 saved address ready to use'),
+          if (saved > 1)
+            ('savedAddresses', '$saved saved addresses ready to use'),
+        ],
+      ),
+      'inReview' => (
+        'A person checks some documents by hand. Usually within 1 business day; we will notify you.',
+        'Back to profile',
+        'returnToCaller',
+        [
+          ('documentsAndSelfie', 'Documents and selfie received'),
+          ('manualReview', 'Manual review in progress'),
+          ('notification', 'Result by notification'),
+        ],
+      ),
+      'rejected' => (
+        'Only one step needs another try.',
+        'Retake back photo',
+        'retakeBack',
+        [
+          ('frontClear', 'Front of card is clear'),
+          ('backRetake', 'Back of card was blurry · retake it'),
+          ('facePassed', 'Face check passed'),
+        ],
+      ),
+      _ => ('', '', '', const <(String, String)>[]),
+    };
+    if (action.isEmpty) return null;
+    return {
+      'note': note,
+      'actionLabel': label,
+      'action': action,
+      'rows': [
+        for (final (kind, label) in rows) {'kind': kind, 'label': label},
+      ],
+      if (step == 'checking') 'pollAfterMs': 750,
+    };
+  }
+
   Map<String, Object?> json() => {
     'sessionId': id,
     'userId': user,
@@ -321,10 +452,12 @@ final class _IdentityDraft {
     'frontReference': front,
     'backReference': back,
     'videoReference': video,
-    'name': name,
+    'firstName': firstName,
+    'lastName': lastName,
     'birthDate': birth,
     'documentNumber': number,
     'resultReference': result,
+    'assessment': ?assessment,
     if (step == 'faceCamera' || video != null)
       'feedback': {
         'sessionId': id,

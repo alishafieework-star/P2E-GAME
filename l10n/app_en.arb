@@ -954,6 +954,30 @@
   "@homeReelsTitle": {
     "description": "Home event-reels section title."
   },
+  "homeViewerClose": "Close",
+  "@homeViewerClose": {
+    "description": "Closes the full-screen Story viewer."
+  },
+  "homeViewerShare": "Share",
+  "@homeViewerShare": {
+    "description": "Share action on a Story or Reel. It does not open a destination."
+  },
+  "homeViewerLike": "Like",
+  "@homeViewerLike": {
+    "description": "Like action on a Reel. It does not open a destination."
+  },
+  "homeViewerComment": "Comment",
+  "@homeViewerComment": {
+    "description": "Comment action on a Reel. It does not open a destination."
+  },
+  "homeViewerSave": "Save",
+  "@homeViewerSave": {
+    "description": "Save caption on the Reel action rail."
+  },
+  "homeViewerMore": "More",
+  "@homeViewerMore": {
+    "description": "More action on the Reel header. It does not open a destination."
+  },
   "homeViewAll": "View All",
   "@homeViewAll": {
     "description": "Event reels header action with no approved destination yet."
@@ -2136,6 +2160,18 @@
   "@gameInstallOpen": {
     "description": "Launches an Android game that is already installed."
   },
+  "gameUninstall": "Uninstall",
+  "@gameUninstall": {
+    "description": "Shown beside Open after a game is installed."
+  },
+  "gameDiscoverSimilar": "Discover similar games",
+  "@gameDiscoverSimilar": {
+    "description": "Title of the installed-game advertisement shelf."
+  },
+  "gameAdBadge": "Ad",
+  "@gameAdBadge": {
+    "description": "Badge on a similar-game advertisement card."
+  },
   "gameInstallUpdate": "Update",
   "@gameInstallUpdate": {
     "description": "Replaces an older Android build that has the same signature."
@@ -2714,6 +2750,24 @@
       }
     }
   },
+  "shopVerifyFirstTitle": "Verify first",
+  "@shopVerifyFirstTitle": {"description": "Title of the physical-prize identity gate."},
+  "shopVerifyFirstSubtitle": "Physical prizes go only to verified players. Verify once in your profile, about 3 minutes.",
+  "@shopVerifyFirstSubtitle": {"description": "Source description of identity verification for physical prizes."},
+  "shopVerifyFirstUnverified": "Not verified",
+  "@shopVerifyFirstUnverified": {"description": "Status for a prize request that still requires verification."},
+  "shopVerifyFirstDocument": "Choose a document",
+  "@shopVerifyFirstDocument": {"description": "First step in the identity verification preview."},
+  "shopVerifyFirstDocumentDetail": "National card, birth certificate or driving licence",
+  "@shopVerifyFirstDocumentDetail": {"description": "Documents listed in the source verification preview. The flow reads actual choices from the server."},
+  "shopVerifyFirstPhoto": "Photograph it",
+  "@shopVerifyFirstPhoto": {"description": "Second step in the identity verification preview."},
+  "shopVerifyFirstPhotoDetail": "Front and back, in good light",
+  "@shopVerifyFirstPhotoDetail": {"description": "Source guidance for photographing a document."},
+  "shopVerifyFirstFace": "Face check",
+  "@shopVerifyFirstFace": {"description": "Third step in the identity verification preview."},
+  "shopVerifyFirstFaceDetail": "A short selfie video",
+  "@shopVerifyFirstFaceDetail": {"description": "Source description of the face check."},
   "shopPhysicalTitleIdentity": "Verify your identity",
   "@shopPhysicalTitleIdentity": {
     "description": "Physical prize redemption and inventory journey: TitleIdentity"
@@ -3343,6 +3397,10 @@
   "@missionAllGames": {
     "description": "Games tab for the full server list"
   },
+  "missionGamesFilter": "Game Missions Filter",
+  "@missionGamesFilter": {
+    "description": "Title of the Games filter sheet."
+  },
   "missionOpenApp": "Open app",
   "@missionOpenApp": {
     "description": "Opens an installed partner app"
@@ -3733,6 +3791,10 @@
   "accountEditSavingPhoto": "Saving profile photo",
   "@accountEditSavingPhoto": {
     "description": "Accessible status while the profile photo and draft are being saved."
+  },
+  "accountEditPhotoTitle": "Profile photo",
+  "@accountEditPhotoTitle": {
+    "description": "Heading of the Edit Profile photo source sheet."
   },
   "accountEditChoosePhoto": "Choose photo",
   "@accountEditChoosePhoto": {
@@ -5492,6 +5554,14 @@
     "description": "Settings Storage usage entry detail."
   },
   "accountStorageDataUsage": "Data usage",
+  "accountRequestFailedRetry": "The operation could not be completed. Please try again.",
+  "@accountRequestFailedRetry": {"description": "Shared Settings request failure notification requested by the owner."},
+  "accountStorageDataScope": "MyGame network traffic since this device last restarted, across all networks and accounts. This is separate from cached storage.",
+  "@accountStorageDataScope": {"description": "Scope of the OS app UID network counters in the provisional Data usage sheet."},
+  "accountStorageDataReceived": "Received",
+  "@accountStorageDataReceived": {"description": "App network bytes received since boot."},
+  "accountStorageDataSent": "Sent",
+  "@accountStorageDataSent": {"description": "App network bytes sent since boot."},
   "@accountStorageDataUsage": {
     "description": "Settings Data usage row."
   },
@@ -5540,6 +5610,12 @@
     "description": "Settings high-definition reels explanation."
   },
   "accountStorageKeep": "Keep media cache for",
+  "accountStorageMediaRetentionHint": "Apply the same retention to cached images and reels. Expired copies are removed from this device.",
+  "@accountStorageMediaRetentionHint": {"description": "Provisional shared media retention picker explanation under D-361."},
+  "accountStorageMediaRetentionError": "Could not apply retention to all media. Try again to finish updating images and reels.",
+  "accountStorageSavingRetention": "Saving cache retention",
+  "@accountStorageSavingRetention": {"description": "Accessibility label while applying cache retention."},
+  "@accountStorageMediaRetentionError": {"description": "Partial or complete failure when applying shared media retention."},
   "@accountStorageKeep": {
     "description": "Settings retention entry."
   },
@@ -5593,10 +5669,46 @@
     "description": "Settings Storage retention row."
   },
   "accountStorageCapacityUnknown": "Phone storage information is unavailable.",
+  "accountStorageKeepNever": "Never",
+  "accountStorageRetentionError": "Could not save image retention. Try again.",
+  "@accountStorageRetentionError": {"description": "Local image retention preference or cleanup failed. The draft stays available for retry."},
+  "@accountStorageKeepNever": {"description": "Keep cached images until manual cleanup or account teardown."},
+  "accountStorageKeepWeek": "1 week",
+  "@accountStorageKeepWeek": {"description": "Remove cached images after seven days."},
+  "accountStorageKeepMonth": "1 month",
+  "@accountStorageKeepMonth": {"description": "Remove cached images after thirty days."},
+  "accountStorageImageRetentionHint": "Remove saved image cache after this time. Images download again when needed.",
+  "@accountStorageImageRetentionHint": {"description": "Provisional image cache retention picker explanation."},
+  "accountStorageDownloadRetentionHint": "Remove leftover game download files after this time. Installed games and progress are kept.",
+  "@accountStorageDownloadRetentionHint": {"description": "Explains the game download cache retention picker."},
+  "accountStorageDownloadRetentionError": "Could not save game download retention. Try again.",
+  "@accountStorageDownloadRetentionError": {"description": "The game download cache preference or cleanup failed and can be retried."},
+  "accountStorageReelRetentionHint": "Remove cached reels and videos after this time. Saved reels stay in your account.",
+  "@accountStorageReelRetentionHint": {"description": "Explains local reel media retention in Storage usage."},
+  "accountStorageReelRetentionError": "Could not save video retention. Try again.",
+  "@accountStorageReelRetentionError": {"description": "The local reel media retention change failed and can be retried."},
+  "accountStorageCacheSizeHint": "Remove older cached images and game details to stay within this limit. Your games and progress are kept.",
+  "@accountStorageCacheSizeHint": {"description": "Explains which registered cache entries use the device cache limit."},
+  "accountStorageCacheSizeError": "Could not apply the cache limit. Try again.",
+  "@accountStorageCacheSizeError": {"description": "The cache size preference or cleanup failed and can be retried."},
   "@accountStorageCapacityUnknown": {
     "description": "D-318 provisional missing device-capacity state; no fabricated phone percentage."
   },
+  "accountStoragePhoneUsage": "My Game uses {percent} of your phone storage.",
+  "@accountStoragePhoneUsage": {
+    "description": "Share of the phone storage volume used by the installed app and its data.",
+    "placeholders": {"percent": {"type": "String"}}
+  },
+  "accountStoragePhoneBelow": "My Game uses less than {percent} of your phone storage.",
+  "@accountStoragePhoneBelow": {
+    "description": "Positive app footprint below the smallest displayed percentage.",
+    "placeholders": {"percent": {"type": "String"}}
+  },
   "accountStorageIncomplete": "Some storage categories are unavailable. Measured categories can still be cleared.",
+  "accountInviteSavedOffline": "Showing your saved invitation. Reconnect to refresh it.",
+  "@accountInviteSavedOffline": {"description": "Shown when Invite Friends uses the verified account's saved invitation while the network is unavailable."},
+  "accountStorageMeasuredSubtotal": "Measured storage",
+  "@accountStorageMeasuredSubtotal": {"description": "Storage summary title when some app-owned categories have no measurements."},
   "@accountStorageIncomplete": {
     "description": "D-318 provisional partial-measurement explanation."
   },
@@ -5906,8 +6018,365 @@
   "@accountIdentityBackCameraNote": {
     "description": "KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result."
   },
+  "accountIdentityCameraAccessTitle": "Camera access",
+  "@accountIdentityCameraAccessTitle": {
+    "description": "Title of the identity verification camera explanation sheet."
+  },
+  "accountIdentityCameraAccessNote": "Allow camera access to photograph your document and complete the face check.",
+  "@accountIdentityCameraAccessNote": {
+    "description": "Explanation shown before the OS camera permission request."
+  },
+  "accountIdentityCameraAccessDenied": "Camera access is off. Allow access to continue.",
+  "@accountIdentityCameraAccessDenied": {
+    "description": "Recovery message when the camera permission is denied or revoked."
+  },
+  "accountIdentityCameraSettings": "Open device settings",
+  "@accountIdentityCameraSettings": {
+    "description": "Opens system settings to manage camera access."
+  },
   "accountIdentityCameraFlash": "Toggle camera light",
   "@accountIdentityCameraFlash": {
     "description": "KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result."
-  }
+  },
+  "accountIdentityFrontNationalCameraTitle": "Front of national card",
+  "@accountIdentityFrontNationalCameraTitle": {
+    "description": "Document-front correction of source Face check wording for a backend-selected national card."
+  },
+  "accountIdentityBackNationalCameraTitle": "Back of national card",
+  "@accountIdentityBackNationalCameraTitle": {
+    "description": "Exact source back-camera title when the backend-selected document is nationalCard."
+  },
+  "accountIdentityNameTitle": "What's your name?",
+  "@accountIdentityNameTitle": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityNameNote": "We filled this in from your card scan. Fix anything that looks wrong.",
+  "@accountIdentityNameNote": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityManualNameNote": "Enter your name exactly as it appears on your document.",
+  "@accountIdentityManualNameNote": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityFirstName": "First name",
+  "@accountIdentityFirstName": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityLastName": "Last name",
+  "@accountIdentityLastName": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityRequired": "(Required)",
+  "@accountIdentityRequired": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityNameHelp": "Exactly as printed on your national card",
+  "@accountIdentityNameHelp": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityDetailsTitle": "Check your ID details",
+  "@accountIdentityDetailsTitle": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityDetailsNote": "Your national ID and birth date must match your card.",
+  "@accountIdentityDetailsNote": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityNationalId": "National ID",
+  "@accountIdentityNationalId": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityIdHelp": "{length} digits, no dashes",
+  "@accountIdentityIdHelp": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.",
+    "placeholders": {
+      "length": {
+        "type": "int"
+      }
+    }
+  },
+  "accountIdentityBirthDate": "Date of birth",
+  "@accountIdentityBirthDate": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityBirthNote": "Solar Hijri calendar, as on your card",
+  "@accountIdentityBirthNote": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentitySubmit": "Submit",
+  "@accountIdentitySubmit": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityBirthDay": "Day",
+  "@accountIdentityBirthDay": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityBirthMonth": "Month",
+  "@accountIdentityBirthMonth": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityBirthYear": "Year",
+  "@accountIdentityBirthYear": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityFormNameError": "Enter your first and last name as printed on your document.",
+  "@accountIdentityFormNameError": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentityFormDetailsError": "Check your document number and date of birth.",
+  "@accountIdentityFormDetailsError": {
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy."
+  },
+  "accountIdentitySolarMonth1": "Farvardin",
+  "@accountIdentitySolarMonth1": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth2": "Ordibehesht",
+  "@accountIdentitySolarMonth2": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth3": "Khordad",
+  "@accountIdentitySolarMonth3": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth4": "Tir",
+  "@accountIdentitySolarMonth4": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth5": "Mordad",
+  "@accountIdentitySolarMonth5": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth6": "Shahrivar",
+  "@accountIdentitySolarMonth6": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth7": "Mehr",
+  "@accountIdentitySolarMonth7": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth8": "Aban",
+  "@accountIdentitySolarMonth8": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth9": "Azar",
+  "@accountIdentitySolarMonth9": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth10": "Dey",
+  "@accountIdentitySolarMonth10": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth11": "Bahman",
+  "@accountIdentitySolarMonth11": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentitySolarMonth12": "Esfand",
+  "@accountIdentitySolarMonth12": {
+    "description": "English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release."
+  },
+  "accountIdentityBirthDone": "Done",
+  "@accountIdentityBirthDone": {
+    "description": "Confirm the local KYC birth-date draft; no server write."
+  },
+  "accountIdentityBirthCancel": "Cancel",
+  "@accountIdentityBirthCancel": {
+    "description": "Dismisses the KYC birth date sheet without changing the form."
+  },
+  "accountIdentityCheckingTitle": "Checking your details",
+  "@accountIdentityCheckingTitle": {
+    "description": "Heading while the server checks identity details."
+  },
+  "accountIdentityVerifiedTitle": "You're verified",
+  "@accountIdentityVerifiedTitle": {
+    "description": "Heading after the identity server verifies the player."
+  },
+  "accountIdentityReviewTitle": "Reviewing your documents",
+  "@accountIdentityReviewTitle": {
+    "description": "Heading for the server's manual-review decision."
+  },
+  "accountIdentityRejectedTitle": "We could not verify you",
+  "@accountIdentityRejectedTitle": {
+    "description": "Heading for the server's rejected identity result."
+  },
+  "accountIdentityNowUnlocked": "Now unlocked",
+  "@accountIdentityNowUnlocked": {
+    "description": "Heading above capabilities supplied by the server after identity verification."
+  },
+  "accountIdentityFaceTitle": "Face check",
+  "@accountIdentityFaceTitle": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFaceSubtitle": "Turn slowly",
+  "@accountIdentityFaceSubtitle": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFaceCentre": "Look straight at the camera",
+  "@accountIdentityFaceCentre": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFaceLeft": "Slowly turn your head to the left",
+  "@accountIdentityFaceLeft": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFaceRight": "Slowly turn your head to the right",
+  "@accountIdentityFaceRight": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFaceNote": "Keep your face inside the oval",
+  "@accountIdentityFaceNote": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFaceOutside": "Move your face inside the oval",
+  "@accountIdentityFaceOutside": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFaceDistance": "Adjust your distance from the camera",
+  "@accountIdentityFaceDistance": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFacePoseCentre": "Centre",
+  "@accountIdentityFacePoseCentre": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFacePoseLeft": "Left",
+  "@accountIdentityFacePoseLeft": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFacePoseRight": "Right",
+  "@accountIdentityFacePoseRight": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFaceFinishing": "Finishing capture",
+  "@accountIdentityFaceFinishing": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFaceSwitch": "Switch camera",
+  "@accountIdentityFaceSwitch": {
+    "description": "English KYC Face check interface; physical left/right follow D315, not preview mirroring."
+  },
+  "accountIdentityFaceAuto": "Capturing automatically · {progress}",
+  "@accountIdentityFaceAuto": {
+    "description": "Source automatic face recording status with server-assessed ring percentage; no client acceptance.",
+    "placeholders": {
+      "progress": {
+        "type": "String"
+      }
+    }
+  },
+  "accountIdentityFaceAdjustment": "Follow the guide and adjust your position",
+  "@accountIdentityFaceAdjustment": {
+    "description": "Provisional generic KYC assessment instruction when the backend reason is unsupported; never relabels it as success."
+  },
+  "accountResponsibleSubtitle": "See how long you play and set limits that suit you.",
+  "accountResponsibleAverage": "Daily average",
+  "accountResponsibleAverageLine": "Avg",
+  "accountResponsibleWeek": "This week",
+  "accountResponsibleToday": "Today",
+  "accountResponsibleLimit": "Daily play limit",
+  "accountResponsibleLimitOff": "Off",
+  "accountResponsibleLimitExplanation": "We remind you when today’s play time reaches it.",
+  "accountResponsibleLimitDecrease": "Decrease daily limit",
+  "accountResponsibleLimitIncrease": "Increase daily limit",
+  "accountResponsibleLimitMinus": "−",
+  "accountResponsibleLimitPlus": "+",
+  "accountResponsibleLimitRemind": "Remind me",
+  "accountResponsibleLimitRemindHint": "Keep playing if you want",
+  "accountResponsibleLimitLock": "Lock games until tomorrow",
+  "accountResponsibleLimitLockHint": "Wallet and shop stay open",
+  "accountResponsibleWhenReached": "When I reach it",
+  "accountResponsibleLimitsGroup": "Limits",
+  "accountResponsibleBreakReminders": "Break reminders",
+  "accountResponsibleReminderInterval": "Every {minutes} min",
+  "@accountResponsibleReminderInterval": {"placeholders": {"minutes": {"type": "String"}}},
+  "accountResponsibleNightReminder": "Late-night reminder",
+  "accountResponsibleNightReminderHint": "A nudge if you're still playing after 23:00",
+  "accountResponsibleBreakNudge": "Time for a short break?",
+  "accountResponsibleNightNudge": "It’s after 23:00. Consider taking a break for the night.",
+  "accountResponsibleReportsWarnings": "Reports & warnings",
+  "accountResponsibleWeeklyReport": "Weekly report",
+  "accountResponsibleWeeklyReportHint": "Every Saturday in your notifications",
+  "accountResponsibleLongSession": "Long session warning",
+  "accountResponsibleLongHint": "When you play {duration} without a break",
+  "@accountResponsibleLongHint": {"placeholders": {"duration": {"type": "String"}}},
+  "accountResponsibleWarningHours": "{count, plural, one{1 hour} other{{count} hours}}",
+  "@accountResponsibleWarningHours": {"placeholders": {"count": {"type": "int"}}},
+  "accountResponsibleWarningMinutes": "{count, plural, one{1 minute} other{{count} minutes}}",
+  "@accountResponsibleWarningMinutes": {"placeholders": {"count": {"type": "int"}}},
+  "accountResponsibleUnusualPlay": "Unusual play alert",
+  "accountResponsibleUnusualHint": "When you play {percent}% more than your average",
+  "@accountResponsibleUnusualHint": {"placeholders": {"percent": {"type": "String"}}},
+  "accountResponsibleLongNudge": "You’ve been playing for a while without a break.",
+  "accountResponsibleUnusualNudge": "You’ve played more than usual today.",
+  "accountResponsibleLimitReachedTitle": "Time for a break?",
+  "accountResponsibleLimitReachedReminder": "You’ve reached your daily limit of {minutes} minutes.",
+  "@accountResponsibleLimitReachedReminder": {"placeholders": {"minutes": {"type": "String"}}},
+  "accountResponsibleLimitReachedLocked": "You’ve reached your daily limit of {minutes} minutes. Games open again tomorrow.",
+  "@accountResponsibleLimitReachedLocked": {"placeholders": {"minutes": {"type": "String"}}},
+  "accountResponsibleLimitContinue": "Play 15 more minutes",
+  "accountResponsibleDailyLockTomorrow": "Games open again tomorrow.",
+  "accountResponsibleSaveLimit": "Save",
+  "accountResponsibleLimitGuide": "Limit {limit}",
+  "@accountResponsibleLimitGuide": {"placeholders": {"limit": {"type": "String"}}},
+  "accountResponsibleTodayOf": "{time} of {limit}",
+  "@accountResponsibleTodayOf": {"placeholders": {"time": {"type": "String"}, "limit": {"type": "String"}}},
+  "accountResponsibleUsageAccess": "Open usage settings",
+  "accountResponsibleRequiresAccess": "Allow usage access in Android settings to see your MyGame activity.",
+  "accountResponsibleUsageUnavailable": "MyGame activity is unavailable right now.",
+  "accountResponsibleUsageUnsupported": "MyGame activity history is unavailable on this device.",
+  "accountResponsibleUsageEmpty": "No completed MyGame activity is available yet.",
+  "accountResponsibleMeasuredActivity": "Measured MyGame activity may be incomplete.",
+  "accountResponsibleMeasuredGameplay": "Recorded HTML5 play on this device.",
+  "accountResponsibleTrendLess": "{percent}% less than last week",
+  "@accountResponsibleTrendLess": {
+    "description": "Drop in recorded game time for comparable completed weekdays.",
+    "placeholders": {"percent": {"type": "String"}}
+  },
+  "accountResponsibleTrendMore": "{percent}% more than last week",
+  "@accountResponsibleTrendMore": {
+    "description": "Increase in recorded game time for comparable completed weekdays.",
+    "placeholders": {"percent": {"type": "String"}}
+  },
+  "accountResponsibleTrendSteady": "About the same as last week",
+  "@accountResponsibleTrendSteady": {
+    "description": "Comparison of recorded game time when the change rounds to zero percent."
+  },
+  "accountResponsibleMostPlayed": "Most played this week",
+  "accountResponsibleBreakUnavailable": "Break status is unavailable. Try again.",
+  "accountResponsibleBreakBody": "Pause every game for a while. Your wallet, support and messages still work.",
+  "accountResponsibleBreakEntryHint": "Pause all games for 1 hour up to 7 days",
+  "accountResponsibleBreakCannotCancel": "You can't cancel a break once it starts.",
+  "accountResponsibleBreakCancel": "Not now",
+  "accountResponsibleBreakHour": "1 hour",
+  "accountResponsibleBreakDay": "1 day",
+  "accountResponsibleBreakHours": "{count} hours",
+  "@accountResponsibleBreakHours": {"placeholders": {"count": {"type": "String"}}},
+  "accountResponsibleBreakStartHour": "Start a 1-hour break",
+  "accountResponsibleBreakStartHours": "Start a {count}-hour break",
+  "@accountResponsibleBreakStartHours": {"placeholders": {"count": {"type": "String"}}},
+  "accountResponsibleBreakStartDays": "Start a {count}-day break",
+  "@accountResponsibleBreakStartDays": {"placeholders": {"count": {"type": "String"}}},
+  "accountResponsibleBreakUntil": "Games are paused until {date}.",
+  "@accountResponsibleBreakUntil": {"placeholders": {"date": {"type": "String"}}},
+  "accountResponsibleBreakActive": "Your break is active",
+  "accountResponsibleNoGameplay": "No game time recorded this week.",
+  "accountResponsibleGameplayUnavailable": "Recorded game time is unavailable right now.",
+  "accountResponsibleDeviceToday": "MyGame foreground activity today · {time}",
+  "@accountResponsibleDeviceToday": {
+    "description": "Separate Android app-usage observation, independent of the gameplay charts.",
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "accountResponsibleRemaining": "Up to {time} left before your daily limit",
+  "@accountResponsibleRemaining": {"placeholders": {"time": {"type": "String"}}},
+  "accountResponsibleReached": "Daily limit reached",
+  "accountResponsibleNoLimit": "No daily limit set",
+  "accountResponsibleMinutes": "{count}m",
+  "accountResponsibleUnderMinute": "<1m",
+  "@accountResponsibleMinutes": {"placeholders": {"count": {"type": "String"}}},
+  "accountResponsibleHours": "{count}h",
+  "@accountResponsibleHours": {"placeholders": {"count": {"type": "String"}}},
+  "accountResponsibleHoursMinutes": "{hours}h {minutes}m",
+  "@accountResponsibleHoursMinutes": {"placeholders": {"hours": {"type": "String"}, "minutes": {"type": "String"}}}
 }

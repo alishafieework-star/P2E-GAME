@@ -57,6 +57,16 @@ for (const [name, { node, hex, fallbackRole, lightRole }] of Object.entries(sour
   );
 }
 lines.push('}', '');
+const switchMs = source.switchMotion?.durationMs;
+if (!Number.isInteger(switchMs) || switchMs <= 0) {
+  throw new Error('Invalid approved Switch duration');
+}
+lines.push(
+  'abstract final class GamesComponentMotion {',
+  '  // D-326: shared switch transition, independent of input acknowledgement.',
+  `  static const switchChange = Duration(milliseconds: ${switchMs});`,
+  '}',
+);
 const executable = process.platform === 'win32' ? 'dart.exe' : 'dart';
 const dartCandidates = (process.env.PATH || '').split(path.delimiter).flatMap(dir => [
   path.join(dir, executable), path.join(dir, 'cache/dart-sdk/bin', executable),

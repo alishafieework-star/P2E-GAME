@@ -1,0 +1,14 @@
+Analyzing My-Game...                                            
+
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\app\platform\http_responsible_break_gateway.dart:32:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\games\src\presentation\details\game_details_screen.dart:953:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\games\src\presentation\games_destinations.dart:339:9 - curly_braces_in_flow_control_structures
+  error - A value of type 'Future<Object?>' can't be returned from the method 'open' because it has a return type of 'Future<void>' - lib\features\games\src\stage\html5_game_stage.dart:51:12 - return_of_invalid_type
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\missions\src\data\dev_responsible_break.dart:46:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\missions\src\data\missions_api.dart:252:9 - curly_braces_in_flow_control_structures
+   info - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor - lib\features\missions\src\presentation\widgets\mission_filter_button.dart:28:9 - use_key_in_widget_constructors
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_take_break_sheet.dart:23:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\account_take_break_sheet.dart:77:9 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\shared\navigation\responsible_game_launch.dart:79:23 - curly_braces_in_flow_control_structures
+
+10 issues found. (ran in 11.5s)

@@ -10,6 +10,7 @@ import 'settings_privacy_address_fixture.dart';
 import 'address_fixture_actions.dart';
 import 'linked_authorization_fixture.dart';
 import 'address_raster_fixture.dart';
+import 'dev_responsible_break.dart';
 
 /// Temporary development contract for `/v1/missions/*` (D-197).
 ///
@@ -28,6 +29,7 @@ final class MissionsApiRequest {
     this.accountUsername,
     this.accountContact,
     this.accountPasswordChangedAt,
+    this.verifiedIdentity = false,
     this.apiBase,
   });
 
@@ -42,6 +44,7 @@ final class MissionsApiRequest {
   /// Trusted host metadata after authentication, never accepted from JSON.
   final String? accountUsername, accountContact;
   final String? accountPasswordChangedAt;
+  final bool verifiedIdentity;
   final Uri? apiBase;
 }
 
@@ -69,6 +72,13 @@ abstract final class DevMissionsApi {
   /// operation that accepts a caller-supplied account id.
   static void eraseDeletedAccount(String accountId) =>
       _accounts.remove(accountId);
+
+  static int savedAddressCount(String account) {
+    final actor = _accounts[account];
+    if (actor == null || actor.deleted) return 0;
+    final rows = actor.accountMenu['addresses'];
+    return rows is List ? rows.length : 0;
+  }
 
   /// Trusted development-host bridge. Never exposed as a client-supplied body.
   static Map<String, String>? deliveryAddress(String account, String id) {
@@ -236,6 +246,24 @@ abstract final class DevMissionsApi {
       }
       return const MissionsApiResponse(404, '{"code":"not_found"}');
     }
+    if (request.path == '/v1/missions/responsible-break') {
+      final now = DateTime.now();
+      if (request.method == 'GET') {
+        return _ok(account.responsibleBreak.read(now));
+      }
+      if (request.method != 'POST') {
+        return const MissionsApiResponse(405, '{"code":"method"}');
+      }
+      try {
+        final result = account.responsibleBreak.start(
+          jsonDecode(request.body),
+          now,
+        );
+        return MissionsApiResponse(result.status, jsonEncode(result.body));
+      } on FormatException {
+        return const MissionsApiResponse(400, '{"code":"invalid_break"}');
+      }
+    }
     if (request.path == '/v1/missions/account-actions' &&
         request.method == 'POST') {
       return account.accountAction(request.body, DateTime.now());
@@ -244,13 +272,17 @@ abstract final class DevMissionsApi {
       if (request.method == 'GET') {
         return _ok({
           ...account.accountMenuPayload,
+          if (request.verifiedIdentity) 'verificationNeeded': false,
           'addressMapRendering': DevAddressRasterFixture.capability(token),
         });
       }
       if (request.method != 'POST') {
         return const MissionsApiResponse(405, '{"code":"method"}');
       }
-      return account.updateAccountMenu(request.body);
+      final response = account.updateAccountMenu(request.body);
+      if (response.status != 200 || !request.verifiedIdentity) return response;
+      final payload = jsonDecode(response.body) as Map<String, dynamic>;
+      return _ok({...payload, 'verificationNeeded': false});
     }
     if (request.path == '/v1/missions/profile') {
       if (request.method == 'GET') return _ok(account.profilePage());
@@ -628,12 +660,15 @@ const _filters = {
     'groups': [
       {
         'id': 'type',
-        'title': 'Type',
+        'title': 'Mission Type',
         'mode': 'multiple',
         'defaultOptionIds': <String>[],
         'options': [
+          {'id': 'all_types', 'title': 'All Types', 'resetsGroup': true},
+          {'id': 'daily', 'title': 'Daily'},
+          {'id': 'weekly', 'title': 'Weekly'},
+          {'id': 'one_time', 'title': 'One-time'},
           {'id': 'quest', 'title': 'Quest'},
-          {'id': 'offer', 'title': 'Offer'},
         ],
       },
       {
@@ -642,8 +677,10 @@ const _filters = {
         'mode': 'multiple',
         'defaultOptionIds': <String>[],
         'options': [
-          {'id': 'ready', 'title': 'Ready'},
-          {'id': 'active', 'title': 'Active'},
+          {'id': 'all_status', 'title': 'All', 'resetsGroup': true},
+          {'id': 'ready', 'title': 'Ready to claim'},
+          {'id': 'in_progress', 'title': 'In progress'},
+          {'id': 'new', 'title': 'New'},
         ],
       },
       {
@@ -652,8 +689,9 @@ const _filters = {
         'mode': 'single',
         'defaultOptionIds': <String>[],
         'options': [
-          {'id': 'points', 'title': 'Points'},
-          {'id': 'coins', 'title': 'Coins'},
+          {'id': 'all_rewards', 'title': 'All Rewards', 'resetsGroup': true},
+          {'id': 'points', 'title': 'Points', 'icon': 'crown'},
+          {'id': 'tokens', 'title': 'Tokens'},
         ],
       },
     ],
@@ -678,16 +716,28 @@ const _filters = {
 const _filterItems = {
   'task-ready': {'type': 'quest', 'status': 'ready', 'reward': 'points'},
   'task-letter': {'type': 'quest', 'status': 'ready', 'reward': 'points'},
-  'task-railway': {'type': 'quest', 'status': 'active', 'reward': 'points'},
-  'task-offer': {'type': 'offer', 'status': 'active', 'reward': 'coins'},
-  'backgammon': {'type': 'quest', 'status': 'active', 'reward': 'points'},
-  'chess': {'type': 'quest', 'status': 'active', 'reward': 'points'},
-  'grabby_crab': {'type': 'quest', 'status': 'active', 'reward': 'points'},
+  'task-railway': {
+    'type': 'quest',
+    'status': 'in_progress',
+    'reward': 'points',
+  },
+  'task-offer': {'type': 'daily', 'status': 'new', 'reward': 'tokens'},
+  'backgammon': {'type': 'daily', 'status': 'in_progress', 'reward': 'points'},
+  'chess': {'type': 'weekly', 'status': 'in_progress', 'reward': 'points'},
+  'grabby_crab': {
+    'type': 'one_time',
+    'status': 'in_progress',
+    'reward': 'points',
+  },
   'letter_burp': {'type': 'quest', 'status': 'ready', 'reward': 'points'},
-  'oh_snack': {'type': 'quest', 'status': 'active', 'reward': 'points'},
-  'poker': {'type': 'quest', 'status': 'active', 'reward': 'points'},
-  'railway_canyon': {'type': 'quest', 'status': 'active', 'reward': 'points'},
-  'eight_ball_pool': {'type': 'offer', 'status': 'active', 'reward': 'coins'},
+  'oh_snack': {'type': 'quest', 'status': 'in_progress', 'reward': 'points'},
+  'poker': {'type': 'quest', 'status': 'in_progress', 'reward': 'points'},
+  'railway_canyon': {
+    'type': 'quest',
+    'status': 'in_progress',
+    'reward': 'points',
+  },
+  'eight_ball_pool': {'type': 'one_time', 'status': 'new', 'reward': 'tokens'},
   'task-play': {'action': 'play'},
   'task-invite': {'action': 'invite'},
 };
@@ -787,6 +837,7 @@ final class _Account {
 
   final String id;
   final _Fixture fixture;
+  final responsibleBreak = DevResponsibleBreak();
   static int _inviteSerial = 0;
   late final Map<String, Object?> invite = inviteFixture(
     'MG-${(++_inviteSerial).toRadixString(36).padLeft(6, '0')}',
@@ -1137,8 +1188,30 @@ final class _Account {
     'twoStepVerification': true,
     'twoStepRecoveryEmailDisplay': 'a•••r@gmail.com',
     'twoStepHasHint': true,
-    'playLimits': [0, 1, 2, 4],
+    'playLimits': [0, 1, 2, 3, 4],
+    'dailyPlayLimit': <String, Object?>{
+      'minutes': 0,
+      'action': 'remind',
+      'minimumMinutes': 15,
+      'maximumMinutes': 720,
+      'stepMinutes': 15,
+      'quickMinutes': [60, 120, 180, 240, 0],
+      'revision': 0,
+    },
     'spendingLimits': [0, 100000, 250000, 500000],
+    'playReminders': <String, Object?>{
+      'minutes': 0,
+      'lateNight': false,
+      'options': [0, 30, 45, 60, 90],
+      'revision': 0,
+    },
+    'playWarnings': <String, Object?>{
+      'longSession': false,
+      'unusual': false,
+      'longMinutes': 120,
+      'unusualPercent': 50,
+      'revision': 0,
+    },
     'breakDurations': [1, 7, 30],
     'playLimit': 0,
     'spendingLimit': 0,
@@ -1341,14 +1414,111 @@ final class _Account {
         };
         if (!valid) return invalid;
         accountMenu[key as String] = value;
+        if (key == 'playLimit') {
+          final daily = accountMenu['dailyPlayLimit'] as Map<String, Object?>;
+          final minutes = (value as int) * Duration.minutesPerHour;
+          if (daily['minutes'] != minutes) {
+            daily['minutes'] = minutes;
+            daily['revision'] = (daily['revision'] as int) + 1;
+          }
+        }
+        if (key == 'breakReminders' || key == 'nightMode') {
+          final reminders =
+              accountMenu['playReminders'] as Map<String, Object?>;
+          final field = key == 'breakReminders' ? 'minutes' : 'lateNight';
+          final next = field == 'minutes' ? (value == true ? 45 : 0) : value;
+          if (reminders[field] != next) {
+            reminders[field] = next;
+            reminders['revision'] = (reminders['revision'] as int) + 1;
+          }
+        }
+      case 'playReminders':
+        final minutes = values['minutes'];
+        final night = values['lateNight'];
+        final revision = values['revision'];
+        final reminders = accountMenu['playReminders'] as Map<String, Object?>;
+        if (values.length != 3 ||
+            minutes is! int ||
+            night is! bool ||
+            revision is! int ||
+            !(reminders['options'] as List).contains(minutes)) {
+          return invalid;
+        }
+        if (reminders['minutes'] == minutes &&
+            reminders['lateNight'] == night) {
+          break;
+        }
+        if (reminders['revision'] != revision) {
+          return const MissionsApiResponse(
+            409,
+            '{"code":"play_reminders_changed"}',
+          );
+        }
+        reminders['minutes'] = minutes;
+        reminders['lateNight'] = night;
+        reminders['revision'] = revision + 1;
+        accountMenu['breakReminders'] = minutes > 0;
+        accountMenu['nightMode'] = night;
+      case 'playWarnings':
+        final long = values['longSession'];
+        final unusual = values['unusual'];
+        final revision = values['revision'];
+        final warnings = accountMenu['playWarnings'] as Map<String, Object?>;
+        if (values.length != 3 ||
+            long is! bool ||
+            unusual is! bool ||
+            revision is! int) {
+          return invalid;
+        }
+        if (warnings['longSession'] == long && warnings['unusual'] == unusual) {
+          break;
+        }
+        if (warnings['revision'] != revision) {
+          return const MissionsApiResponse(
+            409,
+            '{"code":"play_warnings_changed"}',
+          );
+        }
+        warnings['longSession'] = long;
+        warnings['unusual'] = unusual;
+        warnings['revision'] = revision + 1;
+      case 'dailyPlayLimit':
+        final minutes = values['minutes'];
+        final action = values['action'];
+        final revision = values['revision'];
+        final daily = accountMenu['dailyPlayLimit'] as Map<String, Object?>;
+        final minimum = daily['minimumMinutes'] as int;
+        final maximum = daily['maximumMinutes'] as int;
+        final step = daily['stepMinutes'] as int;
+        if (values.length != 3 ||
+            minutes is! int ||
+            revision is! int ||
+            (action != 'remind' && action != 'lock') ||
+            (minutes != 0 &&
+                (minutes < minimum ||
+                    minutes > maximum ||
+                    (minutes - minimum).remainder(step) != 0))) {
+          return invalid;
+        }
+        if (daily['minutes'] == minutes && daily['action'] == action) break;
+        if (daily['revision'] != revision) {
+          return const MissionsApiResponse(
+            409,
+            '{"code":"daily_limit_changed"}',
+          );
+        }
+        daily['minutes'] = minutes;
+        daily['action'] = action;
+        daily['revision'] = revision + 1;
+        accountMenu['playLimit'] = minutes ~/ Duration.minutesPerHour;
       case 'takeBreak':
         final days = values['days'];
         if (days is! int ||
             !(accountMenu['breakDurations'] as List).contains(days)) {
           return invalid;
         }
-        accountMenu['breakUntil'] = now
-            .add(Duration(days: days))
+        accountMenu['breakUntil'] = responsibleBreak
+            .startLegacy(days, now)
             .toIso8601String();
       case 'deleteAccount':
         return const MissionsApiResponse(
@@ -1628,9 +1798,13 @@ final class _Account {
           : tags.containsKey('type');
       if (!surfaceMatch) continue;
       final matches = selection.entries.every((group) {
-        if (group.value.isEmpty) return true;
+        final selected = [
+          for (final id in group.value)
+            if (!id.startsWith('all')) id,
+        ];
+        if (selected.isEmpty) return true;
         final tag = tags[group.key];
-        return tag != null && group.value.contains(tag);
+        return tag != null && selected.contains(tag);
       });
       if (matches) ids.add(entry.key);
     }

@@ -791,4 +791,54 @@ INFO         | Warning: Retrying to obtain clipboard. (:0, )
 WARNING      | ClipboardPipe: the clipboard is too large (37866), ignoring.
 INFO         | Warning: Retrying to obtain clipboard. (:0, )
 WARNING      | ClipboardPipe: the clipboard is too large (662790), ignoring.
-INFO         | Warn
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (644102), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (662790), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (644102), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (37866), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (644102), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (1306892), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (37866), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (1306892), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (37866), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (37866), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+WARNING      | ClipboardPipe: the clipboard is too large (1306892), ignoring.
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+ERROR        | bad color buffer handle 2964
+ERROR        | bad color buffer handle 3017
+ERROR        | bad color buffer handle 3058
+ERROR        | bad color buffer handle 3315
+ERROR        | bad color buffer handle 3424
+ERROR        | DisplaySurfaceGlContextHelper context was preempted by others, current=0000000000000003, needed=0000000000000003, thread=00000101108D2598
+ERROR        | Failed to restore previous context: 12297
+INFO         | Wait for emulator (pid 41016) 20 seconds to shutdown gracefully before kill;you can set environment variable ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL(in seconds) to change the default value (20 seconds)
+
+WARNING      | Not saving state: RAM not mapped as shared
+INFO         | Saving snapshot 'default_boot' took 1 ms
+INFO         | Wait for emulator (pid 41016) 20 seconds to shutdown gracefully before kill;you can set environment variable ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL(in seconds) to change the default value (20 seconds)
+
+INFO         | removeAll
+INFO         | Destroyed VkDevice:0000010051858C50
+INFO         | Destroyed VkInstance:00000100516980A0 for application:'Chromium' engine:''.
+WARNING      | Netsim Wifi dns:///localhost:56117 is gone due to Stream removed (CANCELLED)

@@ -166,10 +166,36 @@ host(
 
 void main() {
   testWidgets(
-    'Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map',
+    'The address book opens manual entry without tiles and uses Map after a supported capability arrives',
     (tester) async {
       final app = await host(tester, ready: false);
-      expect(tester.widget<AccountMenuItem>(addresses()).onPressed, isNull);
+      expect(tester.widget<AccountMenuItem>(addresses()).onPressed, isNotNull);
+      await tester.ensureVisible(addresses());
+      await tester.tap(addresses());
+      await until(
+        tester,
+        () =>
+            button('account.addresses.add').evaluate().isNotEmpty &&
+            tester
+                    .widget<AppButton>(button('account.addresses.add'))
+                    .onPressed !=
+                null,
+      );
+      await tester.tap(button('account.addresses.add'));
+      await until(
+        tester,
+        () => app.router.state.uri.path == '/account/address-manual',
+      );
+      expect(find.byType(FlutterMap), findsNothing);
+      await until(
+        tester,
+        () => button('account.address.save').evaluate().isNotEmpty,
+      );
+      await tester.binding.handlePopRoute();
+      await until(
+        tester,
+        () => app.router.state.uri.path == '/account/addresses',
+      );
       DevAddressRasterFixture.install(
         app.account,
         app.fixture.configuration,
@@ -180,14 +206,8 @@ void main() {
       await until(
         tester,
         () =>
-            addresses().evaluate().isNotEmpty &&
-            tester.widget<AccountMenuItem>(addresses()).onPressed != null,
-      );
-      await tester.ensureVisible(addresses());
-      await tester.tap(addresses());
-      await until(
-        tester,
-        () => button('account.addresses.add').evaluate().isNotEmpty,
+            app.container.read(addressMapRendererProvider) != null &&
+            button('account.addresses.add').evaluate().isNotEmpty,
       );
       await tester.tap(button('account.addresses.add'));
       await until(

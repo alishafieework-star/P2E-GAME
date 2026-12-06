@@ -22,6 +22,11 @@ const folders = [
   'design/figma/2026-12-05_settings-kyc-instances',
   'design/figma/2026-12-05_settings-kyc-capture',
   'design/figma/2026-12-05_settings-kyc-camera',
+  'design/figma/2026-12-05_settings-kyc-forms',
+  'design/figma/2026-12-05_settings-kyc-face',
+  'design/figma/2026-12-05_settings-kyc-results',
+  'design/figma/2026-12-05_settings-shop-gate',
+  'design/figma/2026-12-05_settings-responsible-play',
 ];
 const sources = folders.flatMap(folder => {
   const manifest = JSON.parse(fs.readFileSync(path.join(root, folder, 'artwork.json'), 'utf8'));

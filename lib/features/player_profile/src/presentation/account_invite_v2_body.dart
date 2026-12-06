@@ -14,6 +14,7 @@ import 'widgets/profile_invite_card.dart';
 import 'widgets/profile_invite_groups.dart';
 import 'widgets/account_sheet_host.dart';
 import 'widgets/account_source_artwork.dart';
+import 'widgets/settings_group.dart';
 
 class AccountInviteV2Body extends ConsumerStatefulWidget {
   const AccountInviteV2Body({super.key});
@@ -174,6 +175,14 @@ class _InviteBodyState extends ConsumerState<AccountInviteV2Body> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         spacing: SettingsProfileInstanceMetrics.bioGap,
         children: [
+          if (data.isCached) ...[
+            SettingsGroupNote(s.accountInviteSavedOffline),
+            AppButton(
+              elementId: 'account.invite.offline-refresh',
+              label: s.accountDetailRetry,
+              onPressed: () => ref.invalidate(accountMenuDataProvider),
+            ),
+          ],
           for (final section in data.sections)
             switch (section) {
               InviteSection.invite => ProfileInviteCard(
@@ -340,7 +349,12 @@ class _InviteQrState extends ConsumerState<_InviteQrContent> {
           : () => _run(() async {
               final route = ModalRoute.of(context);
               final allowed = await gallery.ensureAccess();
-              if (!_sameAccount || route?.isCurrent != true) {
+              if (!_sameAccount ||
+                  route?.isCurrent != true ||
+                  !identical(
+                    ref.read(accountInviteDataProvider).asData?.value?.qrPng,
+                    png,
+                  )) {
                 return;
               }
               if (!allowed) {

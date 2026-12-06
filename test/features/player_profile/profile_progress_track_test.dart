@@ -48,6 +48,7 @@ Future<void> _show(
       ),
     ),
   );
+  await tester.pump();
 }
 
 double _value(WidgetTester tester) => tester

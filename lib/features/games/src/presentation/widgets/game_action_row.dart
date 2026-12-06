@@ -28,6 +28,7 @@ class GameActionRow extends StatelessWidget {
     this.onAction,
     this.adLabel,
     this.bookmarkLabel,
+    this.actionAccent = false,
     this.isBookmarked = false,
     this.onBookmark,
     this.runtimeLocator,
@@ -64,7 +65,7 @@ class GameActionRow extends StatelessWidget {
   final ImageProvider image;
   final String? rank, actionLabel, actionCaption, adLabel, bookmarkLabel;
   final AppIcon? rankMark;
-  final bool isBookmarked;
+  final bool isBookmarked, actionAccent;
   final VoidCallback? onAction, onBookmark;
   final UiRuntimeLocator? runtimeLocator;
 
@@ -95,7 +96,6 @@ class GameActionRow extends StatelessWidget {
         ),
       GameActionRowPresentation.studioCatalog =>
         const EdgeInsetsDirectional.symmetric(
-          horizontal: GameDetailsTokens.cardPadding,
           vertical: GameDetailsTokens.cardGap,
         ),
       GameActionRowPresentation.searchResult ||
@@ -115,9 +115,17 @@ class GameActionRow extends StatelessWidget {
             else
               Text(
                 label,
-                style: GamesComponentText.rowTitle.copyWith(
-                  color: GameDetailsRoles.emphasis.resolve(context),
-                ),
+                style:
+                    (presentation == GameActionRowPresentation.studioCatalog
+                            ? GamesComponentText.perkTitle
+                            : GamesComponentText.rowTitle)
+                        .copyWith(
+                          color:
+                              presentation ==
+                                  GameActionRowPresentation.studioCatalog
+                              ? GameDetailsRoles.variant.resolve(context)
+                              : GameDetailsRoles.emphasis.resolve(context),
+                        ),
               ),
             SizedBox(width: gap),
           ],
@@ -140,6 +148,10 @@ class GameActionRow extends StatelessWidget {
               title: title,
               detail: detail,
               detailContent: metadata,
+              titleStyle:
+                  presentation == GameActionRowPresentation.studioCatalog
+                  ? GamesComponentText.perkTitle
+                  : null,
             ),
           ),
           SizedBox(width: gap),
@@ -184,11 +196,36 @@ class GameActionRow extends StatelessWidget {
                     runtimeLocator: runtimeLocator?.slot('action'),
                     label: actionLabel!,
                     size: AppButtonSize.small,
-                    type: AppButtonType.tonal,
-                    backgroundColor: chart && onAction != null
+                    type:
+                        actionAccent ||
+                            presentation ==
+                                GameActionRowPresentation.studioCatalog
+                        ? AppButtonType.filled
+                        : AppButtonType.tonal,
+                    tone: actionAccent
+                        ? AppButtonTone.accent
+                        : AppButtonTone.source,
+                    backgroundColor: actionAccent
+                        ? null
+                        : presentation ==
+                              GameActionRowPresentation.studioCatalog
+                        ? const ThemedRole(
+                            dark: 'Surface Container/High',
+                            light: 'Surface Container/High',
+                          ).resolve(context)
+                        : chart && onAction != null
                         ? const ThemedRole(
                             dark: 'Surface Container/Highest',
                             light: 'Surface Container/Highest',
+                          ).resolve(context)
+                        : null,
+                    foregroundColor:
+                        presentation ==
+                                GameActionRowPresentation.studioCatalog &&
+                            !actionAccent
+                        ? const ThemedRole(
+                            dark: 'Alpha/White',
+                            light: 'Alpha/White',
                           ).resolve(context)
                         : null,
                     onPressed: onAction,

@@ -1,0 +1,13 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: authenticated complete server step machine; pose quality is independent of final result
+00:00 +1: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: foreign account, unsupported transitions, revision conflict, retake and cancellation remain server controlled
+00:00 +2: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: adverse backend feedback never accepts a pose; cancelled/expired drafts cannot be resumed
+00:00 +3: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative inReview only from backend
+00:00 +4: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative rejected only from backend
+00:00 +5: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: controller keeps immutable operation through lost response and rejects late account options
+00:00 +6: D:/projects/My-Game/test/features/player_profile/identity_form_controller_test.dart: server scan seeds separate names; dirty corrections survive refresh
+00:00 +7: D:/projects/My-Game/test/features/player_profile/identity_form_controller_test.dart: server scan seeds separate names; dirty corrections survive refresh
+00:00 +8: D:/projects/My-Game/test/features/player_profile/identity_form_controller_test.dart: missing scan requires manual fields; combined name never substitutes
+00:00 +9: D:/projects/My-Game/test/features/player_profile/identity_form_controller_test.dart: lost name ACK locks editing and retries identical accepted correction
+00:00 +10: D:/projects/My-Game/test/features/player_profile/identity_form_controller_test.dart: late name ACK cannot repopulate a changed account
+00:00 +11: All tests passed!

@@ -44,7 +44,7 @@ class ComingSoonCard extends StatelessWidget {
     final reward = RewardBadge(
       elementId: '$elementId.reward',
       runtimeLocator: locator?.slot('reward'),
-      appearance: RewardBadgeAppearance.overlay,
+      appearance: RewardBadgeAppearance.pill,
       amount: rewardAmount,
       unit: rewardUnit,
     );
@@ -53,6 +53,8 @@ class ComingSoonCard extends StatelessWidget {
       runtimeLocator: locator?.slot('action'),
       label: actionLabel,
       family: AppButtonFamily.fill,
+      size: AppButtonSize.large,
+      tone: AppButtonTone.accent,
       onPressed: onAction,
     );
     return gamesComponentIdentity(

@@ -548,8 +548,8 @@
         "OPEN-03",
         "OPEN-16"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "source_live_preview_composition_and_widget_geometry_verified; native_guide_shutter_HTTP_probe_passed; complete_route_pending",
+      "routeContract": "D323 actual native rear guide/shutter diagnostic; Account/Shop activation and routed transition still pending"
     },
     {
       "phase": "08",
@@ -576,8 +576,8 @@
         "OPEN-03",
         "OPEN-16"
       ],
-      "implementation": "not_migrated",
-      "routeContract": "proposed family mapping; no new URI or return behavior approved by this ledger"
+      "implementation": "source_live_preview_composition_and_widget_geometry_verified; native_guide_shutter_HTTP_probe_passed; complete_route_pending",
+      "routeContract": "D323 actual native rear guide/shutter diagnostic; Account/Shop activation and routed transition still pending"
     },
     {
       "phase": "08",
@@ -2556,6 +2556,122 @@
       "Automatic document-quality detection is not implemented by manual capture/mock envelopes",
       "Intro motion, iOS, production contract and final visual/flow gates",
       "Earlier incomplete phase obligations remain unchanged"
+    ],
+    "latestSupplement": "identityNationalCardGuide / phase08-national-card-guide-coverage.json"
+  },
+  "identityNationalCardGuide": {
+    "decision": "D-323",
+    "status": "IN_PROGRESS_SEVEN_SOURCE_COMPOSITIONS_NATIVE_CARD_GUIDE_SHUTTER_HTTP_VERIFIED",
+    "evidence": "evidence/phase-08/phase08-national-card-guide-coverage.json",
+    "native": "evidence/phase-08/phase08-source-camera-native-verdict.json",
+    "liveEntryEnabled": false,
+    "phasePassClaimed": false,
+    "compositions": 7,
+    "artwork": 185,
+    "remaining": [
+      "Complete route/transition/lifecycle coordinator and Account/Shop entry activation",
+      "Visible permission explanation/error/offline/Retry/settings states and native flash/gallery/Close integration",
+      "Actual permission Deny/revocation/background/retake/native Profile Photo regression",
+      "Front-camera hardware and physical centre-left-right calibration",
+      "Face streaming, authoritative quality/ring/head motion and clip ACK",
+      "Split first/last name server and form contract; ID/keyboard/Solar Hijri date sheet",
+      "Checking/results, backend-owned Account/Shop eligibility refresh and real caller return",
+      "Automatic document quality assessment, production provider/iOS/final visual acceptance",
+      "Earlier phase carries; full89-frame/78-flow gate remains required"
+    ],
+    "latestSupplement": "identityForms / phase08-form-coverage.json"
+  },
+  "identityForms": {
+    "decision": "D-324",
+    "status": "IN_PROGRESS_TEN_SOURCE_COMPOSITIONS_FORM_PROTOCOL_AND_SOURCE_SHEET_TESTED",
+    "evidence": "evidence/phase-08/phase08-form-coverage.json",
+    "liveEntryEnabled": false,
+    "phasePassClaimed": false,
+    "compositions": 10,
+    "artwork": 190,
+    "layer": "Layer3 field/wheel/source compositions; feature form controller; shared pure civil-date formatter; original generated tokens/artwork",
+    "remaining": [
+      "Complete Account/Shop route, transitions, lifecycle, back/cancel and entry activation",
+      "Face stream/quality/ring/head motion, actual front-camera capture and clip ACK",
+      "Checking and three server-selected results, backend eligibility refresh and actual caller return",
+      "Native permission/error/Retry/settings/flash/gallery and Profile Photo regression",
+      "Native Name/ID IME and actual DOB route/barrier/Cancel integration",
+      "Full source visual acceptance, production contract, iOS and earlier phase carries"
+    ],
+    "latestSupplement": "identityFaceCheck / phase08-face-coverage.json"
+  },
+  "identityFaceCheck": {
+    "decision": "D-325",
+    "status": "IN_PROGRESS_ELEVEN_SOURCE_COMPOSITIONS_FRONT_CAMERA_PORT_CONTROLLER_AND_GUIDE_PROTOTYPE_TESTED",
+    "evidence": "evidence/phase-08/phase08-face-coverage.json",
+    "liveEntryEnabled": false,
+    "phasePassClaimed": false,
+    "compositions": 11,
+    "artwork": 198,
+    "originalTickCount": 72,
+    "rootGate": "PASS_FRESH_RECHECK_2026_10_SKIPS",
+    "layer": "Layer3 source Face/guide; feature capture controller; shared camera port/app-platform adapter; generated source artwork/tick masks and engineering projection tokens",
+    "remaining": [
+      "Complete Account/Shop route, transitions, lifecycle and back/cancel/error/Retry/settings binding",
+      "Checking and three source result representations, server eligibility refresh and actual caller return",
+      "Actual native front capture/clip and physical yaw/mirroring/readability acceptance; existing emulators rear-only",
+      "Native permission/revocation/background/flash/gallery/switch capabilities and Profile Photo regression",
+      "Both native IME representations and real DOB Sheet route/barrier integration",
+      "Intro motion, full final source/flow visual acceptance, production contract/iOS and earlier phase carries"
     ]
+  },
+  "ownerVisualAndInputFeedback": {
+    "decisions": [
+      "D-326",
+      "D-327"
+    ],
+    "settings": "Emphasis on main Hub text, base support, existing blue values",
+    "switch": "Shared 220ms Switch and immediate Reduced Motion",
+    "photo": "Provisional two-action AppSheet, read-only Figma source inspection",
+    "keyboard": "Focused field reveal covers Bio, address, postal, National ID and related Settings native editors",
+    "evidence": "evidence/phase-03/d327-input-tests.log; evidence/phase-04/d326-switch-tests.log",
+    "phasePassClaimed": false
+  },
+  "identityResults": {
+    "decision": "D-329",
+    "status": "SOURCE_COMPOSITION_AND_AUTHENTICATED_ASSESSMENT_TESTED",
+    "compositions": 15,
+    "requiredRepresentations": 17,
+    "liveEntryEnabled": false,
+    "phasePassClaimed": false,
+    "evidence": "evidence/phase-08/phase08-assessment-binding-coverage.json",
+    "remaining": [
+      "Actual KYC/Account/Shop routing, integrated lifecycle and live caller refresh",
+      "Integrated rejected back-photo capture and return to the caller",
+      "Native keyboard and front camera, iOS and final visual gates"
+    ]
+  },
+  "identityAccountRoute": {
+    "decision": "D-330",
+    "route": "/account/identity-verification",
+    "entry": "Account Menu arrow 23168:229881 when the development gateway is configured and the authenticated payload requires verification",
+    "behavior": "Account caller readback after complete server assessment; native camera port invoked through source screens and draft retired on exit",
+    "evidence": "evidence/phase-08/d330-routed-tests.log",
+    "status": "IN_PROGRESS",
+    "shopEntryEnabled": true,
+    "productionEntryEnabled": false
+  },
+  "identityShopRoute": {
+    "decision": "D-331",
+    "route": "/account/identity-verification",
+    "entry": "Shop Verify first arrow 23168:238231 when the authenticated prize requires identity verification and the development gateway is configured",
+    "behavior": "Resume the same prize reference and tender with one authenticated readback; Retry and account retirement verified",
+    "evidence": "evidence/phase-08/d331-shop-gate-coverage.json",
+    "status": "IN_PROGRESS",
+    "productionEntryEnabled": false
+  },
+  "identityNativeAndroid": {
+    "decision": "D-332",
+    "route": "/account/identity-verification",
+    "entries": ["23168:229881", "23168:238231"],
+    "status": "ANDROID_API36_ROUTED_MOCK_HTTP_PASS; PHASE_IN_PROGRESS",
+    "keyboardRepresentations": ["23168:227276", "23168:227295"],
+    "evidence": "evidence/phase-08/d332-routed-native-verdict.json",
+    "remaining": ["Native lifecycle and permission variants", "Physical direction and mirroring", "iOS", "Production and final visual acceptance"]
   }
 }

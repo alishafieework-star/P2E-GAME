@@ -1,0 +1,17 @@
+00:00 +0: loading D:/projects/My-Game/test/shared/formatting/solar_birth_date_test.dart
+00:00 +0: D:/projects/My-Game/test/shared/formatting/solar_birth_date_test.dart: source birth date converts as a civil day, with leading zeroes
+00:00 +1: D:/projects/My-Game/test/shared/formatting/solar_birth_date_test.dart: Nowruz and leap Esfand round-trip without timezone changes
+00:00 +2: D:/projects/My-Game/test/shared/formatting/solar_birth_date_test.dart: changing month or leap year clamps only an impossible day
+00:00 +3: D:/projects/My-Game/test/shared/formatting/solar_birth_date_test.dart: partial server bounds determine all available wheel values
+00:00 +4: D:/projects/My-Game/test/features/player_profile/identity_form_controller_test.dart: server scan seeds separate names; dirty corrections survive refresh
+00:00 +5: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: authenticated complete server step machine; pose quality is independent of final result
+00:00 +6: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: authenticated complete server step machine; pose quality is independent of final result
+00:00 +7: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: authenticated complete server step machine; pose quality is independent of final result
+00:00 +8: D:/projects/My-Game/test/features/player_profile/identity_form_controller_test.dart: late name ACK cannot repopulate a changed account
+00:00 +9: D:/projects/My-Game/test/features/player_profile/identity_form_controller_test.dart: late name ACK cannot repopulate a changed account
+00:00 +10: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: adverse backend feedback never accepts a pose; cancelled/expired drafts cannot be resumed
+00:00 +11: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative inReview only from backend
+00:00 +12: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: Checking selects alternative rejected only from backend
+00:00 +13: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: controller keeps immutable operation through lost response and rejects late account options
+00:00 +14: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: strict options/snapshots reject impossible dates and unconfirmed result shortcuts
+00:00 +15: All tests passed!

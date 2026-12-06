@@ -6,6 +6,7 @@ import 'package:p2e_design_system/design_system.dart';
 import '../../../../core/errors/app_failure.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/session/session.dart';
+import '../../../../shared/widgets/settings_request_feedback.dart';
 import '../domain/account_linked_data.dart';
 import '../domain/account_link_authorization.dart';
 import 'account_linked_actions.dart';
@@ -36,6 +37,8 @@ class _AccountLinkedScreenState extends ConsumerState<AccountLinkedScreen> {
   bool sheetOpen = false;
   String? linkedName;
   SessionScope? linkedScope;
+  SessionScope? dataScope;
+  List<LinkedAccountService>? retainedServices;
   Future<void> showSheet(
     List<LinkedAccountService> services, {
     LinkedAccountService? disconnect,
@@ -89,12 +92,17 @@ class _AccountLinkedScreenState extends ConsumerState<AccountLinkedScreen> {
     final data = ref.watch(accountMenuDataProvider);
     final signedIn =
         ref.watch(sessionControllerProvider) == SessionStatus.signedIn;
-    ref.watch(sessionScopeProvider);
-    List<LinkedAccountService>? services;
-    Object? failure = data.error;
+    final scope = ref.watch(sessionScopeProvider);
+    if (scope != dataScope || !signedIn) {
+      dataScope = scope;
+      retainedServices = null;
+    }
+    List<LinkedAccountService>? services = retainedServices;
+    Object? failure = data.isLoading ? null : data.error;
     if (!data.isLoading && !data.hasError && signedIn) {
       try {
         services = LinkedAccountService.read(data.value?['linkedAccounts']);
+        retainedServices = services;
       } on FormatException catch (error) {
         failure = error;
       }
@@ -105,84 +113,90 @@ class _AccountLinkedScreenState extends ConsumerState<AccountLinkedScreen> {
       title: strings.accountLinkedTitle,
       subtitle: strings.accountLinkedSubtitle,
     );
-    return PageScaffold(
-      elementId: 'account.linked.page',
-      layout: PageScaffoldLayout.viewport,
-      appBar: ProfileBackBar(
-        elementId: 'account.linked-accounts.app-bar',
-        sourceNode: '23168:226218',
-        backLabel: strings.shellBack,
-        notificationsLabel: strings.accountDetailNotifications,
-        onBack: (GoRouter.maybeOf(context)?.canPop() ?? false)
-            ? () => context.pop()
-            : null,
-        onNotifications: null,
-        hasUnread:
-            signedIn &&
-            !data.isLoading &&
-            !data.hasError &&
-            data.value?['hasUnreadNotifications'] == true,
-      ),
-      child: Stack(
-        fit: StackFit.expand,
-        children: [
-          SafeArea(
-            top: false,
-            child: Align(
-              alignment: AlignmentDirectional.topCenter,
-              child: ConstrainedBox(
-                constraints: BoxConstraints(
-                  maxWidth: SizeClass.of(context) == SizeClass.compact
-                      ? double.infinity
-                      : AdaptiveTokens.contentMaxWidth,
-                ),
-                child: SingleChildScrollView(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      heading,
-                      if (services == null) ...[
-                        SettingsGroupNote(
-                          failure == null
-                              ? strings.accountMenuLoading
-                              : failure is OfflineFailure
-                              ? strings.shopOffline
-                              : strings.accountDetailError,
-                        ),
-                        if (failure != null)
-                          AppButton(
-                            elementId: 'account.linked.retry',
-                            label: strings.accountDetailRetry,
-                            onPressed: () =>
-                                ref.invalidate(accountMenuDataProvider),
+    return SettingsRequestFeedback(
+      layout: SettingsRequestLayout.page,
+      busy: signedIn && data.isLoading,
+      failed: failure != null,
+      loadingLabel: strings.accountMenuLoading,
+      failureMessage: strings.accountRequestFailedRetry,
+      child: PageScaffold(
+        elementId: 'account.linked.page',
+        layout: PageScaffoldLayout.viewport,
+        appBar: ProfileBackBar(
+          elementId: 'account.linked-accounts.app-bar',
+          sourceNode: '23168:226218',
+          backLabel: strings.shellBack,
+          notificationsLabel: strings.accountDetailNotifications,
+          onBack: (GoRouter.maybeOf(context)?.canPop() ?? false)
+              ? () => context.pop()
+              : null,
+          onNotifications: null,
+          hasUnread:
+              signedIn &&
+              !data.isLoading &&
+              !data.hasError &&
+              data.value?['hasUnreadNotifications'] == true,
+        ),
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            SafeArea(
+              top: false,
+              child: Align(
+                alignment: AlignmentDirectional.topCenter,
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(
+                    maxWidth: SizeClass.of(context) == SizeClass.compact
+                        ? double.infinity
+                        : AdaptiveTokens.contentMaxWidth,
+                  ),
+                  child: SingleChildScrollView(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        heading,
+                        if (services == null) ...[
+                          SettingsGroupNote(
+                            failure == null
+                                ? strings.accountMenuLoading
+                                : failure is OfflineFailure
+                                ? strings.shopOffline
+                                : strings.accountDetailError,
                           ),
-                      ] else
-                        Padding(
-                          padding: const EdgeInsetsDirectional.all(
-                            _M.sectionPadding,
-                          ),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.stretch,
-                            spacing: _M.bioGap,
-                            children: [
-                              if (services.every((row) => !row.connected))
-                                SettingsGroupNote(strings.accountLinkedEmpty),
-                              Column(
-                                spacing: _M.themeOptionGap,
-                                children: [
-                                  for (final row in services.where(
-                                    (row) => row.connected,
-                                  ))
-                                    SettingsLinkedCard(
-                                      id: row.id,
-                                      name: row.name,
-                                      accountLabel: row.accountLabel,
-                                      connectedLabel:
-                                          strings.accountFlowConnected,
-                                      disconnectLabel:
-                                          strings.accountFlowDisconnect,
-                                      icon: AccountSourceArtwork(
-                                        switch (row.artwork) {
+                          if (failure != null)
+                            AppButton(
+                              elementId: 'account.linked.retry',
+                              label: strings.accountDetailRetry,
+                              onPressed: () =>
+                                  ref.invalidate(accountMenuDataProvider),
+                            ),
+                        ] else
+                          Padding(
+                            padding: const EdgeInsetsDirectional.all(
+                              _M.sectionPadding,
+                            ),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              spacing: _M.bioGap,
+                              children: [
+                                if (services.every((row) => !row.connected))
+                                  SettingsGroupNote(strings.accountLinkedEmpty),
+                                Column(
+                                  spacing: _M.themeOptionGap,
+                                  children: [
+                                    for (final row in services.where(
+                                      (row) => row.connected,
+                                    ))
+                                      SettingsLinkedCard(
+                                        id: row.id,
+                                        name: row.name,
+                                        accountLabel: row.accountLabel,
+                                        connectedLabel:
+                                            strings.accountFlowConnected,
+                                        disconnectLabel:
+                                            strings.accountFlowDisconnect,
+                                        icon: AccountSourceArtwork(switch (row
+                                            .artwork) {
                                           LinkedAccountArtwork.link =>
                                             SettingsAccountArtwork.linkedGoogle,
                                           LinkedAccountArtwork.xbox =>
@@ -190,66 +204,66 @@ class _AccountLinkedScreenState extends ConsumerState<AccountLinkedScreen> {
                                           LinkedAccountArtwork.controller =>
                                             SettingsAccountArtwork
                                                 .linkedController,
-                                        },
+                                        }),
+                                        onDisconnect:
+                                            ref.watch(
+                                                  accountLinkedActionsProvider,
+                                                ) ==
+                                                null
+                                            ? null
+                                            : () => showSheet(
+                                                services!,
+                                                disconnect: row,
+                                              ),
                                       ),
-                                      onDisconnect:
-                                          ref.watch(
-                                                accountLinkedActionsProvider,
-                                              ) ==
-                                              null
-                                          ? null
-                                          : () => showSheet(
-                                              services!,
-                                              disconnect: row,
-                                            ),
-                                    ),
-                                ],
-                              ),
-                              AppButton(
-                                elementId: 'account.linked.add',
-                                label: strings.accountLinkedAdd,
-                                foregroundColor: SkinTheme.of(context)
-                                    .valuesFor(Theme.of(context).brightness)
-                                    .onSurfaceEmphasis,
-                                backgroundColor: SkinTheme.of(context)
-                                    .valuesFor(Theme.of(context).brightness)
-                                    .surfaceContainerHigh,
-                                icon: const AccountSourceArtwork(
-                                  SettingsAccountArtwork.linkedAdd,
+                                  ],
                                 ),
-                                iconMode: ButtonIconMode.outline,
-                                family: AppButtonFamily.fill,
-                                onPressed:
-                                    services.every((row) => row.connected)
-                                    ? null
-                                    : () => showSheet(
-                                        services!
-                                            .where((row) => !row.connected)
-                                            .toList(),
-                                      ),
-                              ),
-                            ],
+                                AppButton(
+                                  elementId: 'account.linked.add',
+                                  label: strings.accountLinkedAdd,
+                                  foregroundColor: SkinTheme.of(context)
+                                      .valuesFor(Theme.of(context).brightness)
+                                      .onSurfaceEmphasis,
+                                  backgroundColor: SkinTheme.of(context)
+                                      .valuesFor(Theme.of(context).brightness)
+                                      .surfaceContainerHigh,
+                                  icon: const AccountSourceArtwork(
+                                    SettingsAccountArtwork.linkedAdd,
+                                  ),
+                                  iconMode: ButtonIconMode.outline,
+                                  family: AppButtonFamily.fill,
+                                  onPressed:
+                                      services.every((row) => row.connected)
+                                      ? null
+                                      : () => showSheet(
+                                          services!
+                                              .where((row) => !row.connected)
+                                              .toList(),
+                                        ),
+                                ),
+                              ],
+                            ),
                           ),
-                        ),
-                    ],
+                      ],
+                    ),
                   ),
                 ),
               ),
             ),
-          ),
-          if (linkedName != null &&
-              linkedScope == ref.watch(sessionScopeProvider) &&
-              signedIn)
-            SettingsPasswordToast(
-              key: ValueKey((linkedScope, linkedName)),
-              kind: SettingsSourceToastKind.linked,
-              message: strings.accountLinkedSuccess(linkedName!),
-              closeLabel: strings.authHelpClose,
-              onDismiss: () {
-                if (mounted) setState(() => linkedName = null);
-              },
-            ),
-        ],
+            if (linkedName != null &&
+                linkedScope == ref.watch(sessionScopeProvider) &&
+                signedIn)
+              SettingsPasswordToast(
+                key: ValueKey((linkedScope, linkedName)),
+                kind: SettingsSourceToastKind.linked,
+                message: strings.accountLinkedSuccess(linkedName!),
+                closeLabel: strings.authHelpClose,
+                onDismiss: () {
+                  if (mounted) setState(() => linkedName = null);
+                },
+              ),
+          ],
+        ),
       ),
     );
   }
@@ -292,6 +306,7 @@ class _LinkedSheetState extends ConsumerState<_LinkedSheet> {
     final actions = ref.read(accountLinkedActionsProvider);
     final authorization = ref.read(accountLinkAuthorizationProvider);
     final gateway = ref.read(accountMenuGatewayProvider);
+    final accountIsCurrent = actions?.current ?? () => current;
     if (widget.disconnect != null
         ? actions == null
         : authorization == null || gateway == null || selected == null) {
@@ -308,13 +323,9 @@ class _LinkedSheetState extends ConsumerState<_LinkedSheet> {
         confirmed = await actions!.disconnect(service.id);
       } else {
         await authorization!.authorize(selected!);
-        if (!current ||
-            ref.read(accountLinkAuthorizationProvider) != authorization ||
-            ref.read(accountMenuGatewayProvider) != gateway) {
-          return;
-        }
+        if (!accountIsCurrent()) return;
         final readback = await gateway!.load();
-        if (!current) return;
+        if (!accountIsCurrent()) return;
         final matching = LinkedAccountService.read(readback['linkedAccounts'])
             .where((row) => row.id == selected);
         if (matching.length != 1 || !matching.single.connected) {
@@ -322,10 +333,13 @@ class _LinkedSheetState extends ConsumerState<_LinkedSheet> {
         }
         confirmedName = matching.single.name;
         authorization.acknowledge(selected!);
+        actions?.onConfirmed?.call();
         confirmed = true;
       }
       if (!mounted || !current || !confirmed) return;
-      ref.invalidate(accountMenuDataProvider);
+      if (widget.disconnect == null && actions == null) {
+        ref.invalidate(accountMenuDataProvider);
+      }
       if (ModalRoute.of(context)?.isCurrent == true) {
         Navigator.of(context).pop(confirmedName);
       }
@@ -364,78 +378,85 @@ class _LinkedSheetState extends ConsumerState<_LinkedSheet> {
             : ref.watch(accountLinkAuthorizationProvider) != null &&
                   selected != null);
     return PopScope(
-      canPop: !busy,
-      child: AccountSheetHost(
-        child: AccountSheetSurface(
-          elementId: service == null
-              ? 'account.linked.choose'
-              : 'account.linked.disconnect',
-          usage: service == null
-              ? AccountSheetUsage.linkAccount
-              : AccountSheetUsage.disconnectAccount,
-          title: service == null
-              ? strings.accountLinkedChooseTitle
-              : strings.accountLinkedDisconnectTitle(service.name),
-          subtitle: service == null
-              ? strings.accountLinkedChooseNote
-              : strings.accountLinkedDisconnectNote(service.name),
-          primaryLabel: failure != null
-              ? strings.accountDetailRetry
-              : service == null
-              ? strings.authContinue
-              : strings.accountFlowDisconnect,
-          secondaryLabel: strings.accountDevicesCancel,
-          onPrimary: enabled ? confirm : null,
-          onSecondary: busy ? null : () => Navigator.of(context).pop(),
-          loading: busy,
-          loadingLabel: strings.accountMenuLoading,
-          body: service == null || failure != null
-              ? Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    if (service == null &&
-                        ref.watch(accountLinkAuthorizationProvider) == null)
-                      SettingsGroupNote(strings.accountLinkedUnavailable),
-                    if (service == null)
-                      Padding(
-                        padding: const EdgeInsetsDirectional.only(
-                          start: _M.sectionPadding,
-                          end: _M.sectionPadding,
-                          bottom: _M.inviteSheetBottom,
+      canPop: true,
+      child: SettingsRequestFeedback(
+        busy: busy,
+        failed: failure != null,
+        blockInteraction: false,
+        loadingLabel: strings.accountMenuLoading,
+        failureMessage: strings.accountRequestFailedRetry,
+        child: AccountSheetHost(
+          child: AccountSheetSurface(
+            elementId: service == null
+                ? 'account.linked.choose'
+                : 'account.linked.disconnect',
+            usage: service == null
+                ? AccountSheetUsage.linkAccount
+                : AccountSheetUsage.disconnectAccount,
+            title: service == null
+                ? strings.accountLinkedChooseTitle
+                : strings.accountLinkedDisconnectTitle(service.name),
+            subtitle: service == null
+                ? strings.accountLinkedChooseNote
+                : strings.accountLinkedDisconnectNote(service.name),
+            primaryLabel: failure != null
+                ? strings.accountDetailRetry
+                : service == null
+                ? strings.authContinue
+                : strings.accountFlowDisconnect,
+            secondaryLabel: strings.accountDevicesCancel,
+            onPrimary: enabled ? confirm : null,
+            onSecondary: () => Navigator.of(context).pop(),
+            loading: busy,
+            loadingLabel: strings.accountMenuLoading,
+            body: service == null || failure != null
+                ? Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (service == null &&
+                          ref.watch(accountLinkAuthorizationProvider) == null)
+                        SettingsGroupNote(strings.accountLinkedUnavailable),
+                      if (service == null)
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(
+                            start: _M.sectionPadding,
+                            end: _M.sectionPadding,
+                            bottom: _M.inviteSheetBottom,
+                          ),
+                          child: Column(
+                            children: [
+                              for (final row in widget.services)
+                                LinkedServiceChoice(
+                                  id: row.id,
+                                  name: row.name,
+                                  detail: row.detail,
+                                  selected: selected == row.id,
+                                  onPressed:
+                                      busy ||
+                                          (pendingProvider != null &&
+                                              pendingProvider != row.id)
+                                      ? null
+                                      : () => setState(() {
+                                          selected = row.id;
+                                          failure = null;
+                                        }),
+                                ),
+                            ],
+                          ),
                         ),
-                        child: Column(
-                          children: [
-                            for (final row in widget.services)
-                              LinkedServiceChoice(
-                                id: row.id,
-                                name: row.name,
-                                detail: row.detail,
-                                selected: selected == row.id,
-                                onPressed:
-                                    busy ||
-                                        (pendingProvider != null &&
-                                            pendingProvider != row.id)
-                                    ? null
-                                    : () => setState(() {
-                                        selected = row.id;
-                                        failure = null;
-                                      }),
-                              ),
-                          ],
+                      if (failure != null)
+                        Semantics(
+                          liveRegion: true,
+                          child: SettingsGroupNote(
+                            failure is OfflineFailure
+                                ? strings.shopOffline
+                                : strings.accountDetailError,
+                          ),
                         ),
-                      ),
-                    if (failure != null)
-                      Semantics(
-                        liveRegion: true,
-                        child: SettingsGroupNote(
-                          failure is OfflineFailure
-                              ? strings.shopOffline
-                              : strings.accountDetailError,
-                        ),
-                      ),
-                  ],
-                )
-              : null,
+                    ],
+                  )
+                : null,
+          ),
         ),
       ),
     );

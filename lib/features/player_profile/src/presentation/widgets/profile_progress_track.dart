@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'account_instance_identity.dart';
+import '../../../../../shared/widgets/page_entrance_aware.dart';
 
 enum ProfileProgressKind { aggregate, achievement }
 
@@ -24,7 +25,7 @@ class ProfileProgressTrack extends StatefulWidget {
 }
 
 class _ProfileProgressTrackState extends State<ProfileProgressTrack>
-    with SingleTickerProviderStateMixin {
+    with SingleTickerProviderStateMixin, PageEntranceAware {
   late final _controller = AnimationController(
     vsync: this,
     duration: AccountMenuTokens.pagePush,
@@ -36,6 +37,20 @@ class _ProfileProgressTrackState extends State<ProfileProgressTrack>
   Tween<double> _tween = Tween(begin: 0, end: 0);
   bool _initialized = false;
   bool _reduced = false;
+  bool _pending = false;
+
+  @override
+  void onPageEntered() => _play();
+
+  void _play() {
+    if (_reduced) {
+      _pending = false;
+      _controller.value = 1;
+    } else if (_pending && pageIsVisible) {
+      _pending = false;
+      _controller.forward(from: 0);
+    }
+  }
 
   @override
   void didChangeDependencies() {
@@ -67,7 +82,9 @@ class _ProfileProgressTrackState extends State<ProfileProgressTrack>
     if (_reduced || start == widget.value) {
       _controller.value = 1;
     } else {
-      _controller.forward(from: 0);
+      _controller.value = 0;
+      _pending = true;
+      _play();
     }
   }
 

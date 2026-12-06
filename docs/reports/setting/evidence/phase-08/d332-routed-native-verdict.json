@@ -1,0 +1,36 @@
+{
+  "decision": "D-332",
+  "phaseStatus": "IN_PROGRESS",
+  "androidRouteGate": "PASS",
+  "device": "API36 isolated Android Emulator with virtual front and rear lenses",
+  "passedCases": ["Account complete native route", "Shop complete native route"],
+  "verificationBackend": "Authenticated loopback development handler with synthetic pose outcomes",
+  "cameraPreviewRegression": "A prior routed test hit the disposed SDK preview during a transition; both cases pass after preview retirement became observable",
+  "forms": [
+    {
+      "source": "23168:227276",
+      "editor": "first-name",
+      "keyboardInsetDp": 336.3809523809524,
+      "keyboardTopDp": 577.9047619047619,
+      "plateBottomDp": 320.7719049907866,
+      "focusAndSourceOutlineVerified": true,
+      "actionAboveIme": true,
+      "appSurface": "runtime/phase08-first-name-native-ime-d332.png"
+    },
+    {
+      "source": "23168:227295",
+      "editor": "document-number",
+      "keyboardInsetDp": 292.1904761904762,
+      "keyboardTopDp": 622.0952380952381,
+      "plateBottomDp": 300.7719049907866,
+      "focusAndSourceOutlineVerified": true,
+      "actionAboveIme": true,
+      "appSurface": "runtime/phase08-document-number-native-ime-d332.png"
+    }
+  ],
+  "ordinaryApkSha256": "8b91f0cf2764e57c4b8246d4e8b4f19eb5a1750f60ab41bf4e89b46ed3943290",
+  "ownedDeviceClosed": true,
+  "checks": {"rootPassed": 2040, "rootExistingSkips": 10, "designSystemPassed": 626, "viewerPassed": 38, "sourceFilesFormatted": 1202},
+  "retainedPhysicalAndVisualGates": ["Physical front-camera pose direction and mirroring", "Production identity", "iOS", "Full source visual acceptance including Intro motion"],
+  "source": "d332-native-final.log"
+}

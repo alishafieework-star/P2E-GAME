@@ -1,0 +1,308 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following ArgumentError was thrown building ProfileProgressTrack(dirty, dependencies:
+[InheritedCupertinoTheme, MediaQuery, _InheritedTheme, _LocalizationsScope-[GlobalKey#30a04],
+_ModalScopeStatus, _RouteIdentity], state: _ProfileProgressTrackState#8af02(ticker active)):
+Invalid argument (elementId): Invalid v1.1 UI identity syntax: "lifecycle"
+
+The relevant error-causing widget was:
+  ProfileProgressTrack
+  ProfileProgressTrack:file:///D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart:36:27
+
+When the exception was thrown, this was the stack:
+#0      UiIdentitySyntax.check (package:p2e_design_system/src/identity/element_identity.dart:15:7)
+#1      UiIdentitySyntax.element (package:p2e_design_system/src/identity/element_identity.dart:23:40)
+#2      new ElementIdentity (package:p2e_design_system/src/identity/element_identity.dart:195:22)
+#3      accountInstanceIdentity (package:mygame_p2e/shared/widgets/settings_source_identity.dart:19:10)
+#4      _ProfileProgressTrackState.build (package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_progress_track.dart:101:12)
+#5      StatefulElement.build (package:flutter/src/widgets/framework.dart:5944:27)
+#6      ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5830:15)
+#7      StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#8      Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#9      ComponentElement._firstBuild (package:flutter/src/widgets/framework.dart:5812:5)
+#10     StatefulElement._firstBuild (package:flutter/src/widgets/framework.dart:5986:11)
+#11     ComponentElement.mount (package:flutter/src/widgets/framework.dart:5806:5)
+#12     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#13     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#14     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (33 frames)
+#47     Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#48     MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#49     MultiChildRenderObjectElement.mount (package:flutter/src/widgets/framework.dart:7292:32)
+...     Normal element mounting (273 frames)
+#322    Element.inflateWidget (package:flutter/src/widgets/framework.dart:4600:20)
+#323    MultiChildRenderObjectElement.inflateWidget (package:flutter/src/widgets/framework.dart:7277:36)
+#324    Element.updateChild (package:flutter/src/widgets/framework.dart:4072:18)
+#325    Element.updateChildren (package:flutter/src/widgets/framework.dart:4268:32)
+#326    MultiChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7308:17)
+#327    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#328    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#329    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#330    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#331    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#332    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#333    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#334    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#335    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#336    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#337    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#338    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#339    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#340    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#341    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#342    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#343    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#344    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#345    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#346    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#347    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#348    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#349    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#350    _InheritedNotifierElement.update (package:flutter/src/widgets/inherited_notifier.dart:108:11)
+#351    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#352    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#353    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#354    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#355    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#356    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#357    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#358    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#359    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#360    StatefulElement.update (package:flutter/src/widgets/framework.dart:6020:5)
+#361    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#362    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#363    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#364    SingleChildRenderObjectElement.update (package:flutter/src/widgets/framework.dart:7135:14)
+#365    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#366    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#367    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#368    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#369    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#370    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#371    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#372    ProxyElement.update (package:flutter/src/widgets/framework.dart:6162:5)
+#373    Element.updateChild (package:flutter/src/widgets/framework.dart:4050:15)
+#374    ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5854:16)
+#375    StatefulElement.performRebuild (package:flutter/src/widgets/framework.dart:5995:11)
+#376    Element.rebuild (package:flutter/src/widgets/framework.dart:5542:7)
+#377    BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2763:15)
+#378    BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2820:11)
+#379    BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3124:18)
+#380    AutomatedTestWidgetsFlutterBinding.drawFrame (package:flutter_test/src/binding.dart:2432:19)
+#381    RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:558:5)
+#382    SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#383    SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#384    AutomatedTestWidgetsFlutterBinding.pump.<anonymous closure> (package:flutter_test/src/binding.dart:2261:9)
+#387    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#388    AutomatedTestWidgetsFlutterBinding.pump (package:flutter_test/src/binding.dart:2250:27)
+#389    WidgetTester.pump.<anonymous closure> (package:flutter_test/src/widget_tester.dart:652:53)
+#392    TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#393    WidgetTester.pump (package:flutter_test/src/widget_tester.dart:652:27)
+#394    main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart:70:20)
+<asynchronous suspension>
+#395    testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#396    TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 99760 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart:34:39
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#927f0 relayoutBoundary=up1 OVERFLOWING:
+  needs compositing
+  creator: Column ← ValueListenableBuilder<int> ← KeyedSubtree-[GlobalKey#5285d] ← _BodyBuilder ←
+    MediaQuery ← LayoutId-[<_ScaffoldSlot.body>] ← CustomMultiChildLayout ← _ActionsScope ← Actions ←
+    Builder ← DefaultTextStyle ← AnimatedDefaultTextStyle ← ⋯
+  parentData: offset=Offset(0.0, 0.0); id=_ScaffoldSlot.body (can use size)
+  constraints: BoxConstraints(0.0<=w<=800.0, 0.0<=h<=600.0)
+  size: Size(800.0, 600.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: center
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:828:30)
+#2      main.<anonymous closure>.track (file:///D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart:61:12)
+#3      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart:72:14)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  all Settings charts wait for route entrance and never replay on rebuild or child return
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (3) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -1: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return [E]
+  Test failed. See exception logs above.
+  The test description was: all Settings charts wait for route entrance and never replay on rebuild or child return
+  
+00:00 +0 -1: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:01 +1 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:01 +2 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:01 +3 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:01 +4 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:01 +5 -1: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:02 +6 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+
+Warning: A call to tap() with finder "Found 1 widget with widget matching predicate: [
+  AppButton(dependencies: [Directionality, InheritedCupertinoTheme, _InheritedTheme, _LocalizationsScope-[GlobalKey#4b57d], _RouteIdentity, _ScrollableScope], state: _AppButtonState#939c0),
+]" derived an Offset (Offset(201.0, 781.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+The finder corresponds to this RenderBox: _RenderButtonTapExtent#bc8a0 relayoutBoundary=up20
+The hit test result at that offset is: HitTestResult(_RenderColoredBox#3f9a6@Offset(201.0, 663.0), RenderIgnorePointer#b2c66@Offset(201.0, 663.0), RenderStack#72127@Offset(201.0, 781.0), RenderSemanticsAnnotations#43b5c@Offset(201.0, 781.0), RenderRepaintBoundary#2cfbb@Offset(201.0, 781.0), RenderIgnorePointer#81a73@Offset(201.0, 781.0), RenderRepaintBoundary#bcbb0@Offset(201.0, 781.0), RenderSemanticsAnnotations#2bca1@Offset(201.0, 781.0), RenderOffstage#9347d@Offset(201.0, 781.0), RenderSemanticsAnnotations#49c97@Offset(201.0, 781.0), _RenderTheater#55285@Offset(201.0, 781.0), RenderAbsorbPointer#9dbf0@Offset(201.0, 781.0), RenderPointerListener#4751a@Offset(201.0, 781.0), RenderRepaintBoundary#56334@Offset(201.0, 781.0), RenderSemanticsAnnotations#aa1d6@Offset(201.0, 781.0), RenderSemanticsAnnotations#24d8f@Offset(201.0, 781.0), RenderSemanticsAnnotations#bdefb@Offset(201.0, 781.0), RenderTapRegionSurface#e9ecd@Offset(201.0, 781.0), RenderSemanticsAnnotations#5b529@Offset(201.0, 781.0), RenderSemanticsAnnotations#babe4@Offset(201.0, 781.0), HitTestEntry<HitTestTarget>#d2fd7(_ReusableRenderView#bddc6), HitTestEntry<HitTestTarget>#e6d8c(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2165:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart:315:22)
+<asynchronous suspension>
+#4      _AsyncCompleter.complete (dart:async/future_impl.dart:96:3)
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart:313:7)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+#8      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "tap()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+pumpAndSettle timed out
+
+When the exception was thrown, this was the stack:
+#0      WidgetTester.pumpAndSettle.<anonymous closure> (package:flutter_test/src/widget_tester.dart:717:11)
+<asynchronous suspension>
+#1      TestAsyncUtils.guard.<anonymous closure> (package:flutter_test/src/test_async_utils.dart:130:27)
+<asynchronous suspension>
+#2      _mount (file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart:219:3)
+<asynchronous suspension>
+#3      main.<anonymous closure>.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart:297:9)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart:285:7)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _TypeError was thrown while running async test code:
+Null check operator used on a null value
+
+When the exception was thrown, this was the stack:
+#0      main.<anonymous closure>.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart:316:30)
+<asynchronous suspension>
+<asynchronous suspension>
+#2      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart:313:7)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following message was thrown:
+Multiple exceptions (2) were detected during the running of the current test, and at least one was
+unexpected.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +6 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data [E]
+  Test failed. See exception logs above.
+  The test description was: Storage measures and clears an actual orphan APK through Games data
+  
+00:03 +6 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: images retention discards Back and preserves draft on failed Save
+00:04 +7 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: downloads retention discards Back and preserves draft on failed Save
+00:04 +8 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: reels retention discards Back and preserves draft on failed Save
+00:04 +9 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared media retention applies both owners and retries partial Save 1.0
+00:04 +10 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared media retention applies both owners and retries partial Save 2.0
+00:05 +11 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared retention stops before the next owner when the account changes
+00:05 +12 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data usage opens actual received/sent and refreshes on resume 1.0
+00:05 +13 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data usage opens actual received/sent and refreshes on resume 2.0
+00:05 +14 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: overview cache limit shows the applied value, discards Back and retries Save
+00:05 +15 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: phone footprint is independent of the cache and refreshes after clear
+00:05 +16 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial cache preserves independent capacity and labels small usage
+00:05 +17 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: measurement failure and Retry retain the mounted completed ring without replay
+00:05 +18 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:06 +19 -2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<pumpAndSettle timed out>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart:945:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart line 945
+The test description was:
+  actual FileJsonStore UI cleanup preserves protected and other-account files
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +19 -3: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files [E]
+  Test failed. See exception logs above.
+  The test description was: actual FileJsonStore UI cleanup preserves protected and other-account files
+  
+00:07 +19 -3: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:08 +20 -3: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:08 +21 -3: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:08 +22 -3: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data overview remains reachable at narrow2x without unknown policy defaults
+00:08 +23 -3: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial inventory draws measured subtotal and keeps unknown rows unavailable
+00:08 +24 -3: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial clear shows actual remaining sizes and explicit Retry
+00:08 +25 -3: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+  D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+  D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return

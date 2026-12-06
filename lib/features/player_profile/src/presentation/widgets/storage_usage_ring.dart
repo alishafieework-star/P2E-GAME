@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'account_instance_identity.dart';
+import '../../../../../shared/widgets/page_entrance_aware.dart';
 
 enum StorageRingSlice {
   gamesData(SettingsProfileInstanceColors.storageGames),
@@ -69,7 +70,7 @@ class StorageUsageRing extends StatefulWidget {
 }
 
 class _StorageUsageRingState extends State<StorageUsageRing>
-    with SingleTickerProviderStateMixin {
+    with SingleTickerProviderStateMixin, PageEntranceAware {
   late final _motion = AnimationController(
     vsync: this,
     duration: AccountMenuTokens.pagePush,
@@ -83,6 +84,22 @@ class _StorageUsageRingState extends State<StorageUsageRing>
   bool _entered = false;
   bool _sequential = true;
   bool _reduced = false;
+  bool _hasStarted = false;
+  bool _pending = false;
+  @override
+  void onPageEntered() => _playWhenVisible();
+
+  void _playWhenVisible() {
+    if (_reduced) {
+      _pending = false;
+      _hasStarted = true;
+      _motion.value = 1;
+    } else if (_pending && pageIsVisible) {
+      _pending = false;
+      _hasStarted = true;
+      _motion.forward(from: 0);
+    }
+  }
 
   double get _progress => AccountMenuTokens.enterCurve.transform(_motion.value);
 
@@ -111,25 +128,29 @@ class _StorageUsageRingState extends State<StorageUsageRing>
       return;
     }
     if (_entered && mapEquals(values.fractions, _target)) {
+      if (_pending) {
+        _playWhenVisible();
+        return;
+      }
       if (_motion.value < 1 && !_motion.isAnimating) {
         if (_reduced) {
           _motion.value = 1;
-        } else {
+        } else if (pageIsVisible) {
           _motion.forward();
+        } else {
+          _pending = true;
         }
       }
       return;
     }
     _fromVisible = _visible;
     _fromLayout = _layout;
-    _sequential = !_entered;
+    _sequential = !_hasStarted;
     _entered = true;
     _target = values.fractions;
-    if (_reduced) {
-      _motion.value = 1;
-    } else {
-      _motion.forward(from: 0);
-    }
+    _motion.value = 0;
+    _pending = true;
+    _playWhenVisible();
   }
 
   @override
@@ -140,6 +161,7 @@ class _StorageUsageRingState extends State<StorageUsageRing>
         MediaQuery.accessibleNavigationOf(context);
     if (!_entered) _acceptValues();
     if (_reduced) _motion.value = 1;
+    _playWhenVisible();
   }
 
   @override

@@ -1,0 +1,18 @@
+Analyzing My-Game...                                            
+
+  error - The getter 'accountFlowCancel' isn't defined for the type 'AppLocalizations'. Try importing the library that defines 'accountFlowCancel', correcting the name to the name of an existing getter, or defining a getter or field named 'accountFlowCancel' - lib\features\player_profile\src\presentation\identity_birth_date_sheet.dart:63:19 - undefined_getter
+  error - The getter 'accountFlowCancel' isn't defined for the type 'AppLocalizations'. Try importing the library that defines 'accountFlowCancel', correcting the name to the name of an existing getter, or defining a getter or field named 'accountFlowCancel' - lib\features\player_profile\src\presentation\identity_birth_date_sheet.dart:63:19 - undefined_getter
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_form_controller.dart:94:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_form_controller.dart:94:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_form_controller.dart:101:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_form_controller.dart:101:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_form_controller.dart:110:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_form_controller.dart:110:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_form_controller.dart:113:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_form_controller.dart:113:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_form_controller.dart:134:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\features\player_profile\src\presentation\identity_form_controller.dart:134:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\shared\formatting\solar_birth_date.dart:27:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - lib\shared\formatting\solar_birth_date.dart:27:7 - curly_braces_in_flow_control_structures
+
+14 issues found. (ran in 28.5s)

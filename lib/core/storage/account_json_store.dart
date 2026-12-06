@@ -35,3 +35,18 @@ final class AccountJsonStore implements ConditionalJsonStore {
       if (key.startsWith(_prefix)) key.substring(_prefix.length),
   ];
 }
+
+final class MeasuredAccountJsonStore extends AccountJsonStore
+    implements MeasuredJsonStore {
+  MeasuredAccountJsonStore(this._measured, String accountId)
+    : super(_measured, accountId);
+
+  final MeasuredJsonStore _measured;
+
+  @override
+  Future<JsonFileInfo?> fileInfo(String key) => _measured.fileInfo(_key(key));
+
+  @override
+  Future<bool> deleteIfFileUnchanged(String key, JsonFileInfo expected) =>
+      _measured.deleteIfFileUnchanged(_key(key), expected);
+}

@@ -146,6 +146,10 @@ void main() {
       initialLocation: AppLocations.shop,
       routes: [
         GoRoute(
+          path: AppLocations.accountMenu,
+          builder: (_, _) => const Text('Account'),
+        ),
+        GoRoute(
           path: AppLocations.shop,
           builder: (_, _) =>
               const UiIdentityScope(routeName: 'shop', child: ShopScreen()),
@@ -221,6 +225,12 @@ void main() {
         ),
       ),
     );
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.byKey(const ValueKey('shop.app-bar.profile.hit')));
+    await tester.pumpAndSettle();
+    expect(find.text('Account'), findsOneWidget);
+    router.pop();
     await tester.pumpAndSettle();
 
     await tester.dragUntilVisible(

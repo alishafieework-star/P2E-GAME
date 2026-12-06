@@ -36,7 +36,12 @@ IdentityVerificationOptions serverOptions() {
   return IdentityVerificationOptions.fromJson(jsonDecode(response.body));
 }
 
-Widget host(Widget child, {double scale = 1, bool rtl = false}) => MaterialApp(
+Widget host(
+  Widget child, {
+  double scale = 1,
+  bool rtl = false,
+  bool reducedMotion = false,
+}) => MaterialApp(
   debugShowCheckedModeBanner: false,
   theme: AppThemeFactory.build(brightness: Brightness.dark, skin: productSkin),
   locale: const Locale('en'),
@@ -46,6 +51,7 @@ Widget host(Widget child, {double scale = 1, bool rtl = false}) => MaterialApp(
     data: MediaQueryData(
       padding: const EdgeInsets.fromLTRB(0, 54, 0, 12),
       textScaler: TextScaler.linear(scale),
+      disableAnimations: reducedMotion,
     ),
     child: Directionality(
       textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
@@ -65,6 +71,83 @@ Finder button(String id) =>
 
 void main() {
   setUp(DevOtpApi.debugReset);
+  testWidgets(
+    'Intro artwork reveals once, retains source geometry and honours Reduced Motion',
+    (tester) async {
+      tester.view.physicalSize = const Size(402, 874);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      var starts = 0;
+      final hero = IdentityIntroScreen(
+        onBack: null,
+        onStart: () => starts++,
+        hasUnread: true,
+      );
+      Finder layer(String part) =>
+          find.byKey(ValueKey('account.identity.intro.$part.opacity'));
+      double opacity(String part) =>
+          tester.widget<Opacity>(layer(part)).opacity;
+
+      await tester.pumpWidget(host(hero));
+      expect(opacity('card'), 0);
+      expect(opacity('badges'), 0);
+      final heroRect = tester.getRect(find.byType(IdentityIntroHero));
+      final action = button('account.identity.intro.start');
+      final actionRect = tester.getRect(action);
+      await tester.runAsync(
+        () => precacheImage(
+          AssetImage(
+            SettingsAccountArtwork.kycIntroCard.rasterAssetPath!,
+            package: 'p2e_design_system',
+          ),
+          tester.element(find.byType(IdentityIntroHero)),
+        ),
+      );
+
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(opacity('card'), greaterThan(0));
+      expect(opacity('badges'), 0);
+      expect(tester.getRect(action), actionRect);
+      expect(tester.getRect(find.byType(IdentityIntroHero)), heroRect);
+      await captureProductEvidence(
+        tester,
+        find.byKey(const ValueKey('identity.capture')),
+        'phase08-identity-intro-card-d333',
+        configuration: {
+          'source': '23168:227006',
+          'elapsedMs': 100,
+          'scope': 'engineering Intro entrance; card first',
+        },
+      );
+
+      await tester.pump(const Duration(milliseconds: 120));
+      expect(opacity('badges'), allOf(greaterThan(0), lessThan(1)));
+      await tester.tap(action);
+      expect(starts, 1);
+      await captureProductEvidence(
+        tester,
+        find.byKey(const ValueKey('identity.capture')),
+        'phase08-identity-intro-badges-d333',
+        configuration: {
+          'source': '23168:227006',
+          'elapsedMs': 220,
+          'scope': 'engineering Intro entrance; badges reveal together',
+        },
+      );
+
+      await tester.pump(AccountMenuTokens.pagePush);
+      expect(opacity('card'), 1);
+      expect(opacity('badges'), 1);
+      await tester.pumpWidget(host(hero));
+      expect(opacity('card'), 1);
+      expect(opacity('badges'), 1);
+      await tester.pumpWidget(const SizedBox.shrink());
+      await tester.pumpWidget(host(hero, reducedMotion: true));
+      expect(opacity('card'), 1);
+      expect(opacity('badges'), 1);
+      expect(tester.getRect(action), actionRect);
+    },
+  );
   for (final scale in [1.0, 2.0]) {
     for (final rtl in [false, true]) {
       testWidgets(

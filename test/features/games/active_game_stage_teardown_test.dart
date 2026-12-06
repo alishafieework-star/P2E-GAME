@@ -8,6 +8,7 @@ import 'package:mygame_p2e/features/games/src/stage/active_game_sessions.dart';
 import 'package:mygame_p2e/features/games/src/stage/game_bridge_controller.dart';
 import 'package:mygame_p2e/features/games/src/stage/html5_game_stage.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/platform/responsible_break.dart';
 
 // Native WebView boundary only; the mounted Stage, Navigator, bridge and
 // account-change registry below are the product implementations.
@@ -50,9 +51,16 @@ final class _WebController extends PlatformInAppWebViewController {
 }
 
 void main() {
-  for (final failStop in [false, true]) {
-    testWidgets('account teardown closes mounted Stage and rejects late events '
-        '(native stop fails: $failStop)', (tester) async {
+  for (final (startBreak, failStop) in [
+    (false, false),
+    (false, true),
+    (true, false),
+    (true, true),
+  ]) {
+    testWidgets('mounted Stage rejects late events '
+        '(confirmed break: $startBreak, native stop fails: $failStop)', (
+      tester,
+    ) async {
       final previousPlatform = InAppWebViewPlatform.instance;
       InAppWebViewPlatform.instance = _WebPlatform();
       if (previousPlatform != null) {
@@ -101,8 +109,15 @@ void main() {
       expect(container.read(gameBridgeProvider).score, 42);
       expect(container.read(gameBridgeProvider).rewardPoints, 7);
 
-      final ending = container.read(activeGameSessionsProvider).endAll();
-      final outcome = failStop ? expectLater(ending, throwsStateError) : ending;
+      Future<void>? outcome;
+      if (startBreak) {
+        container
+            .read(responsibleBreakStartedProvider.notifier)
+            .publish(DateTime.utc(2026, 12, 5, 15));
+      } else {
+        final ending = container.read(activeGameSessionsProvider).endAll();
+        outcome = failStop ? expectLater(ending, throwsStateError) : ending;
+      }
       await tester.pump();
       expect(native.stopping.isCompleted, isTrue);
       expect(find.byType(Html5GameStage), findsOneWidget);

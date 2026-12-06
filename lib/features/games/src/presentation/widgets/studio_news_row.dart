@@ -4,6 +4,8 @@ import 'package:p2e_design_system/design_system.dart';
 import 'games_component_identity.dart';
 import 'games_item_parts.dart';
 
+enum StudioNewsTagTone { update, event, patch }
+
 class StudioNewsRow extends StatelessWidget {
   const StudioNewsRow({
     super.key,
@@ -12,6 +14,7 @@ class StudioNewsRow extends StatelessWidget {
     required this.title,
     required this.timeLabel,
     this.tag,
+    this.tagTone = StudioNewsTagTone.update,
     this.onPressed,
     this.runtimeLocator,
   });
@@ -21,10 +24,25 @@ class StudioNewsRow extends StatelessWidget {
   final ImageProvider thumbnail;
   final String title, timeLabel;
   final String? tag;
+  final StudioNewsTagTone tagTone;
   final VoidCallback? onPressed;
 
   @override
   Widget build(BuildContext context) {
+    final (background, foreground) = switch (tagTone) {
+      StudioNewsTagTone.update => (
+        GamesComponentPaints.newsTag,
+        GamesComponentPaints.newsTagInk,
+      ),
+      StudioNewsTagTone.event => (
+        GamesComponentPaints.newsTagEvent,
+        GamesComponentPaints.newsTagEventInk,
+      ),
+      StudioNewsTagTone.patch => (
+        GamesComponentPaints.newsTagPatch,
+        GamesComponentPaints.newsTagPatchInk,
+      ),
+    };
     return gamesComponentIdentity(
       context,
       elementId: elementId,
@@ -37,7 +55,7 @@ class StudioNewsRow extends StatelessWidget {
         onPressed: onPressed,
         child: Padding(
           padding: const EdgeInsetsDirectional.symmetric(
-            vertical: GameDetailsTokens.cardPadding,
+            vertical: GamesComponentMetrics.newsCardInset,
           ),
           child: Row(
             children: [
@@ -59,9 +77,7 @@ class StudioNewsRow extends StatelessWidget {
                         if (tag case final String label)
                           DecoratedBox(
                             decoration: BoxDecoration(
-                              color: GamesComponentPaints.newsTag.resolve(
-                                context,
-                              ),
+                              color: background.resolve(context),
                               borderRadius: const BorderRadiusDirectional.all(
                                 Radius.circular(
                                   GamesComponentMetrics.newsTagInset,
@@ -84,8 +100,7 @@ class StudioNewsRow extends StatelessWidget {
                                   child: Text(
                                     label,
                                     style: GamesComponentText.newsTag.copyWith(
-                                      color: GamesComponentPaints.newsTagInk
-                                          .resolve(context),
+                                      color: foreground.resolve(context),
                                     ),
                                   ),
                                 ),

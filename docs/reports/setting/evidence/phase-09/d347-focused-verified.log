@@ -1,0 +1,44 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart
+00:00 +0: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: retention persists and expires unchanged confirmed media at the boundary
+00:00 +1: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: legacy media receives an age and Never retains it across long intervals
+00:00 +2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:01 +3: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:01 +4: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:01 +5: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:01 +6: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:02 +7: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:04 +8: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:05 +9: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:05 +10: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:05 +11: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:05 +12: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:06 +13: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:06 +14: D:/projects/My-Game/test/app/platform/account_managed_cache_test.dart: actual files measure UTF8 and selected clear preserves bookmarks, other accounts and recovery
+00:06 +15: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +16: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +17: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +18: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +19: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +20: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +21: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +22: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +23: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +24: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +25: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +26: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:06 +27: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data overview remains reachable at narrow2x without unknown policy defaults
+00:06 +28: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:06 +29: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial clear shows actual remaining sizes and explicit Retry
+00:07 +30: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: verified account opens its saved QR offline and Images cleanup closes the sheet
+00:08 +31: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: mock PNG encodes the exact account link with a quiet zone
+00:08 +32: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: unsupported composition, unsafe link and malformed QR are rejected
+00:08 +33: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:08 +34: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-expand-en-402-1x
+00:08 +35: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-320-2x
+00:09 +36: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-fa-320-2x
+00:09 +37: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: copy and both share actions use server values; See all stays inactive
+00:09 +38: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: missing link and image disables actions without fake media
+00:09 +39: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: a truncated server QR stays unavailable until a successful retry
+00:10 +40: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: gallery denial keeps QR open and a retry saves only the server PNG
+00:10 +41: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: permission completing after account switch cannot export previous PNG
+00:10 +42: All tests passed!

@@ -261,6 +261,19 @@ abstract final class SettingsProfileInstanceMetrics {
   static const double storageMarkExtent = 24;
   static const double storageMarkRadius = 12;
   static const double storageMarkIconExtent = 14;
+  static const double responsiblePlotHeight = 166;
+  static const double responsibleGuideInset = 16;
+  static const double responsibleBarWidth = 30;
+  static const double responsibleBarRadius = 8;
+  static const double responsibleDayGap = 8;
+  static const double responsibleTodayGap = 10;
+  static const double responsibleTrackHeight = 8;
+  static const double responsibleTrackRadius = 4;
+  static const double responsibleChipRadius = 18;
+  static const double responsibleMetaGap = 2;
+  static const double responsibleTrendGap = 4;
+  static const double responsibleLimitBadgeInset = 14;
+  static const double responsibleLimitBadgeRadius = 20;
   static const double deletionResultTitleMinimumHeight = 30;
   static const double deletionHeaderGap = 8;
   static const double deletionOtpSupportGap = 8;
@@ -317,6 +330,56 @@ abstract final class SettingsProfileInstanceMetrics {
   static const double kycCameraViewportGap = 28;
   static const double kycCameraInstructionInline = 32;
   static const double kycCameraInstructionGap = 6;
+  static const double kycFieldHeight = 52;
+  static const double kycFieldStroke = 1.5;
+  static const double kycFieldPadding = 14;
+  static const double kycFormFieldsGap = 16;
+  static const double kycFormFieldsTop = 8;
+  static const double kycFieldSupportGap = 4;
+  static const double kycWheelItemHeight = 44;
+  static const double kycWheelVisibleRows = 5;
+  static const double kycWheelPadding = 8;
+  static const double kycWheelRadius = 20;
+  static const double kycWheelSelectionRadius = 12;
+  static const double kycWheelSelectedFontSize = 20;
+  static const double kycWheelOuterOpacity = 0.5;
+  static const double kycWheelRowInline = 8;
+  static const double kycFaceGuideWidth = 320;
+  static const double kycFaceGuideHeight = 400;
+  static const double kycFaceMapX = 24;
+  static const double kycFaceMapY = 24;
+  static const double kycFaceTicksX = 6.5;
+  static const double kycFaceTicksY = 6.5;
+  static const double kycFaceTurnTicksX = 248.9;
+  static const double kycFaceTurnTicksY = 46.5;
+  static const double kycFaceTickOpacity = 0.35;
+  static const double kycFaceStroke = 3;
+  static const double kycFaceOvalWidth = 260;
+  static const double kycFaceOvalHeight = 340;
+  static const double kycFaceViewportGap = 20;
+  static const double kycFacePoseGap = 8;
+  static const double kycFacePoseInline = 12;
+  static const double kycFacePoseBlock = 6;
+  static const double kycFacePoseRadius = 20;
+  static const double kycFaceCaptureInline = 16;
+  static const double kycFaceCaptureBlock = 10;
+  static const double kycFaceCaptureRadius = 24;
+  static const double kycResultHeroTop = 48;
+  static const double kycResultBadgeSize = 34;
+  static const double kycResultBadgeRadius = 24;
+  static const double kycResultBadgeStroke = 4;
+  static const double shopGateListGap = 10;
+  static const double shopGateStepGap = 12;
+  static const double shopGateCopyGap = 2;
+  static const double shopGateStepSize = 28;
+  static const double shopGateStepRadius = 8;
+  static const double shopGateStatusRadius = 6;
+  static const double shopGateStatusInline = 8;
+  static const double shopGateStatusBlock = 4;
+  static const double shopGateStatusGap = 4;
+  static const double shopGateCtaGap = 8;
+  static const double shopGateCtaHeight = 46;
+  static const double shopGateCtaRadius = 12;
 }
 
 abstract final class SettingsProfileInstanceText {
@@ -1050,6 +1113,102 @@ abstract final class SettingsProfileInstanceText {
         ),
       );
 
+  /// 228732 / Outfit SemiBold
+  static TextStyle responsibleAverage({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 32,
+          height: 40 / 32,
+          fontWeight: FontWeight.w600,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// 228731 / Outfit Regular
+  static TextStyle responsibleCaption({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 12,
+          height: 16 / 12,
+          fontWeight: FontWeight.w400,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// 228753 / Outfit SemiBold
+  static TextStyle responsibleSelectedDay({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 12,
+          height: 16 / 12,
+          fontWeight: FontWeight.w600,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// 228738 / Outfit Medium
+  static TextStyle responsibleChip({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 14,
+          height: 18 / 14,
+          fontWeight: FontWeight.w500,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// 228760 / Outfit Medium
+  static TextStyle responsibleTodayTitle({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 16,
+          height: 20 / 16,
+          fontWeight: FontWeight.w500,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// 228761 / Outfit Regular
+  static TextStyle responsibleTodayValue({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 14,
+          height: 18 / 14,
+          fontWeight: FontWeight.w400,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// 228755 / Outfit Medium
+  static TextStyle responsibleGuide({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 11,
+          height: 14 / 11,
+          fontWeight: FontWeight.w500,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// 228735 / Outfit Medium
+  static TextStyle responsibleTrend({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 12,
+          height: 16 / 12,
+          fontWeight: FontWeight.w500,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
   /// English/Variant/Body-Medium
   static TextStyle kycBodyMedium({required bool persian}) =>
       BundledTypography.resolve(
@@ -1083,6 +1242,150 @@ abstract final class SettingsProfileInstanceText {
           height: 24 / 18,
           fontWeight: FontWeight.w600,
           letterSpacing: persian ? null : -0.72,
+        ),
+      );
+
+  /// English/Baseline/Body-Large
+  static TextStyle kycFieldValue({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 16,
+          height: 20 / 16,
+          fontWeight: FontWeight.w600,
+          letterSpacing: persian ? null : -0.64,
+        ),
+      );
+
+  /// English/Muted/Label-Small
+  static TextStyle kycFieldRequired({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 14,
+          height: 18 / 14,
+          fontWeight: FontWeight.w400,
+          letterSpacing: persian ? null : -0.56,
+        ),
+      );
+
+  /// KYC Date Wheel selected unstyled Outfit SemiBold20 AUTO; source229510/521
+  static TextStyle kycWheelSelected({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 20,
+          height: 25 / 20,
+          fontWeight: FontWeight.w600,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// KYC Date Wheel neighbor unstyled Outfit Regular17 AUTO; source229508
+  static TextStyle kycWheelNeighbor({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 17,
+          height: 21 / 17,
+          fontWeight: FontWeight.w400,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// KYC Date Wheel outer unstyled Outfit Regular15 AUTO; source229506
+  static TextStyle kycWheelOuter({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 15,
+          height: 19 / 15,
+          fontWeight: FontWeight.w400,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// EN/Dark Headline source227490/227539/227590/227639
+  static TextStyle kycResultTitle({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 28,
+          height: 36 / 28,
+          fontWeight: FontWeight.w600,
+          letterSpacing: persian ? null : -1.12,
+        ),
+      );
+
+  /// Result avatar Outfit SemiBold46 AUTO measured58; source227484
+  static TextStyle kycResultInitial({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 46,
+          height: 58 / 46,
+          fontWeight: FontWeight.w600,
+          letterSpacing: persian ? null : -2.3,
+        ),
+      );
+
+  /// Help Step · English/Baseline/Label-Small · 23168:180362
+  static TextStyle shopGateTitle({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 14,
+          height: 18 / 14,
+          fontWeight: FontWeight.w600,
+          letterSpacing: persian ? null : -0.56,
+        ),
+      );
+
+  /// Help Step · English/Variant/Body-Small · 23168:180364
+  static TextStyle shopGateDetail({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 12,
+          height: 14 / 12,
+          fontWeight: FontWeight.w500,
+          letterSpacing: persian ? null : -0.48,
+        ),
+      );
+
+  /// Help Step · English/Baseline/Number-Small · 23168:180359
+  static TextStyle shopGateNumber({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 12,
+          height: 14 / 12,
+          fontWeight: FontWeight.w600,
+          letterSpacing: persian ? null : 0,
+        ),
+      );
+
+  /// Verify Status · English/Baseline/Status-Large · 23168:180332
+  static TextStyle shopGateStatus({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 12,
+          height: 14 / 12,
+          fontWeight: FontWeight.w600,
+          letterSpacing: persian ? null : -0.48,
+        ),
+      );
+
+  /// Medium Fill Button · English/Baseline/Button-Medium · I23168:218180;19856:37750;19889:53893
+  static TextStyle shopGateCta({required bool persian}) =>
+      BundledTypography.resolve(
+        TextStyle(
+          fontFamily: BundledTypography.family(persian: persian),
+          fontSize: 16,
+          height: 20 / 16,
+          fontWeight: FontWeight.w600,
+          letterSpacing: persian ? null : -0.64,
         ),
       );
 }
@@ -1169,6 +1472,9 @@ abstract final class SettingsProfileInstanceColors {
   /// On-Surface/Muted · 23168:228191
   static const storageOther = Color(0xff525252);
 
+  /// Status/Success · 23168:228735
+  static const responsibleTrendSuccess = Color(0xff00c951);
+
   /// Status/Success; source23168:227010
   static const kycSuccess = Color(0xff00c951);
 
@@ -1177,6 +1483,17 @@ abstract final class SettingsProfileInstanceColors {
 
   /// Camera control white14%
   static final kycCameraControl = Color(0xffffffff).withValues(alpha: 0.14);
+
+  /// Pose accepted source Status/Success at10%
+  static final kycFaceAcceptedBackground = Color(0xff00c951)
+      .withValues(alpha: 0.1);
+
+  /// Status/Warning · 23168:180332
+  static const shopGateWarning = Color(0xfffe9a00);
+
+  /// Status/Warning Container · 23168:180329
+  static final shopGateWarningContainer = Color(0xfffe9a00)
+      .withValues(alpha: 0.1);
 }
 
 abstract final class SettingsProfileInstanceShadows {
@@ -1213,4 +1530,18 @@ abstract final class SettingsProfileInstanceGradients {
     colors: [Color(0xff00a6f4), Color(0xff8a38f5), Color(0xffff2056)],
     stops: [0, 0.5, 1],
   );
+  static const shopGateBrand = LinearGradient(
+    begin: AlignmentDirectional.centerStart,
+    end: AlignmentDirectional.centerEnd,
+    colors: [Color(0xff00a6f4), Color(0xff8a38f5), Color(0xffff2056)],
+    stops: [0, 0.5, 1],
+  );
+}
+
+/// Delegated Intro entrance D-333. This does not represent verification progress.
+abstract final class SettingsIdentityIntroMotion {
+  static const double cardRise = 10;
+  static const double badgeRise = 6;
+  static const double cardEnd = 0.8;
+  static const double badgesStart = 0.22;
 }

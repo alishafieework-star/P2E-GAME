@@ -1,0 +1,13 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart
+00:00 +0: photo save is authenticated, validated atomically and isolated by account
+00:00 +1: source identity fields and avatar edit-identity-en-402-1x
+00:01 +2: source identity fields and avatar edit-identity-expand-en-402-1x
+00:01 +3: source identity fields and avatar edit-identity-fa-320-2x
+00:01 +4: focused name remains editable above the simulated keyboard
+00:01 +5: confirmed photo is shared on Profile and Edit and cleared when account changes
+00:02 +6: opening and resizing the keyboard reveals the full Bio plate
+00:02 +7: photo remains a draft through cancellation, denial and Back
+00:03 +8: photo Save waits for confirmation and retains a failed draft for retry
+00:03 +9: late selection cannot attach the prior account photo to replacement
+00:03 +10: old photo confirmation cannot exit or change the replacement account
+00:04 +11: All tests passed!

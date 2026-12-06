@@ -7,6 +7,7 @@ import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/balance/fake_balance.dart';
 import 'package:mygame_p2e/shared/profile/fake_profile.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
+import 'package:mygame_p2e/shared/profile/avatar_image.dart';
 import 'package:mygame_p2e/shared/preferences/home_balance_visibility.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -20,6 +21,7 @@ void main() {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
+          profileAvatarInitialProvider.overrideWithValue('p'),
           balanceRepositoryProvider.overrideWithValue(
             const FakeBalanceRepository(),
           ),
@@ -50,6 +52,8 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
+    expect(find.text('P'), findsOneWidget);
+    expect(find.text('A'), findsNothing);
     final bar = tester.element(find.byType(HomeAppBarContent));
     expect(Navigator.of(bar).canPop(), isFalse);
 

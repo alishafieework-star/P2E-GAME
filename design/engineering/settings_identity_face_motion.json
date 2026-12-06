@@ -1,0 +1,14 @@
+{
+  "decision": "D-325",
+  "authority": "Owner D315 motion brief and delegated implementation choices D255",
+  "origin": "Engineering prototype, not Figma keyframes",
+  "maximumYawDegrees": 20,
+  "perspective": 0.0018,
+  "timing": "AccountMenuTokens.pagePush / enterCurve; Reduced Motion immediate",
+  "physicalOrder": [
+    "centre",
+    "left",
+    "right"
+  ],
+  "scope": "Project only original Face Map as a guide; leave camera crop and ring fixed. No synthetic tracking or acceptance. Native direction and qualitative guide review remain required."
+}

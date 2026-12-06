@@ -26,6 +26,7 @@ import 'package:flutter/animation.dart';
 abstract final class MissionMotion {
   static const pageSlide = Duration(milliseconds: ${data['pageSlideMilliseconds']});
   static const gamesTabCrossfade = Duration(milliseconds: ${data['gamesTabCrossfadeMilliseconds']});
+  static const gamesPageEnter = Duration(milliseconds: ${data['gamesPageEnterMilliseconds']});
   static const sheetEnter = Duration(milliseconds: ${data['sheetEnterMilliseconds']});
   static const sheetExit = Duration(milliseconds: ${data['sheetExitMilliseconds']});
   static const dialogEnter = Duration(milliseconds: ${data['dialogEnterMilliseconds']});

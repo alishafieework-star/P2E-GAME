@@ -134,9 +134,13 @@ void main() {
       expect(find.text(s.accountMenuVerifyNow), findsNothing);
       expect(find.text(s.accountMenuHistory), findsNothing);
       expect(find.text(s.accountMenuLanguage), findsNothing);
+      final addressBook = find.byWidgetPredicate(
+        (w) => w is AccountMenuItem && w.kind == AccountMenuItemKind.addresses,
+      );
+      await tester.scrollUntilVisible(addressBook, 100);
+      expect(tester.widget<AccountMenuItem>(addressBook).onPressed, isNotNull);
       for (final kind in [
         AccountMenuItemKind.help,
-        AccountMenuItemKind.addresses,
         AccountMenuItemKind.verification,
       ]) {
         final finder = find.byWidgetPredicate(

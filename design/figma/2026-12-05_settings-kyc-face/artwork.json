@@ -1,0 +1,79 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-08/source/kyc-face-instance-facts.json",
+  "artworks": [
+    {
+      "id": "kycFaceMap",
+      "nodeId": "I23168:227241;20743:187",
+      "file": "kycfacemap.svg",
+      "width": 272,
+      "height": 352,
+      "mirrorInRtl": false,
+      "sha256": "9f806e76103514e68907cc489bfebb8d1656eeb1d28d263ba276db9ce74e58e3"
+    },
+    {
+      "id": "kycFaceTicks",
+      "nodeId": "I23168:227241;20763:3",
+      "file": "kycfaceticks.svg",
+      "width": 241,
+      "height": 387,
+      "mirrorInRtl": false,
+      "sha256": "5ee042e17b2736c76be162d57b206b8388c0ec527e411fbf0a939bc6cdd6a3a7"
+    },
+    {
+      "id": "kycFaceTurnTicks",
+      "nodeId": "I23168:227241;20763:4",
+      "file": "kycfaceturnticks.svg",
+      "width": 71,
+      "height": 309,
+      "mirrorInRtl": false,
+      "sha256": "f2f6a40b46116d02e9f64c3b7416f42ea138e581c5d6bc5208d3067b490adc3a"
+    },
+    {
+      "id": "kycFaceWizard",
+      "nodeId": "I23168:227241;20740:413",
+      "file": "kycfacewizard.svg",
+      "width": 402,
+      "height": 21,
+      "mirrorInRtl": false,
+      "sha256": "c2075087939912645ba9cbdf11be39be6fc2c7a4660cd978fa16820dc21926ff"
+    },
+    {
+      "id": "kycFaceSwitch",
+      "nodeId": "I23168:227241;20605:259",
+      "file": "kycfaceswitch.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "92dfa088e704661fa5d426c11221a092a184feaaf7a47f5d509b72a3000cada3"
+    },
+    {
+      "id": "kycFacePoseDone",
+      "nodeId": "I23168:227241;20634:283",
+      "file": "kycfaceposedone.svg",
+      "width": 16,
+      "height": 16,
+      "mirrorInRtl": false,
+      "sha256": "cae1277a4004f768640cddc0d928b20f20b6bdc84dd2fe58f47f6120bf1da3a7"
+    },
+    {
+      "id": "kycFacePoseArrow",
+      "nodeId": "I23168:227241;20634:288",
+      "file": "kycfaceposearrow.svg",
+      "width": 16,
+      "height": 16,
+      "mirrorInRtl": false,
+      "sha256": "b8a4f006d984fd5acb35916e54d26f235c4952422ebabf579c527a7507cbead3"
+    },
+    {
+      "id": "kycFaceHourglass",
+      "nodeId": "I23168:227241;20605:268",
+      "file": "kycfacehourglass.svg",
+      "width": 18,
+      "height": 18,
+      "mirrorInRtl": false,
+      "sha256": "9159c4fd954f2d700410c8c94baf051fc996ba2f816f13a861220768062861fb"
+    }
+  ]
+}

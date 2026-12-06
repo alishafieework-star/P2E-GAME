@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-05",
+  "decision": "D-324",
+  "status": "IN_PROGRESS_TEN_SOURCE_COMPOSITIONS_FORM_PROTOCOL_AND_SOURCE_SHEET_TESTED",
+  "figmaAccess": "strictly read-only",
+  "auditSha256": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262",
+  "totalRequiredFrames": 89,
+  "totalRequiredFlows": 78,
+  "requiredPhaseFrames": 17,
+  "compositions": 10,
+  "newCompositions": [
+    "23168:227242",
+    "23168:227259",
+    "23168:229477"
+  ],
+  "keyboardFrames": [
+    "23168:227276",
+    "23168:227295"
+  ],
+  "keyboardStatus": "Shared native editor/layout exists; Name mock IME/focus/inset tested, actual native IME and both source keyboard frames not certified",
+  "liveEntryEnabled": false,
+  "phasePassClaimed": false,
+  "artwork": 190,
+  "newPublicDsWidgets": 0,
+  "layer": "Layer3 field/wheel/source compositions; feature form controller; shared pure civil-date formatter; original generated tokens/artwork",
+  "behavior": {
+    "names": "Distinct server-scan firstName/lastName with manual correction; dirty groups persist on refresh",
+    "ownership": "Actor/draft replacement discards private values; unknown mutation locks edits and retries identical body/key",
+    "date": "Declared solarHijri presentation, Gregorian yyyy-MM-dd civil-date wire; server bounds/default only",
+    "wheel": "Flat snapping five-row columns; exact source1x; full-sized accessible text/scroll at2x; Done local commit, Cancel no mutation"
+  },
+  "checks": {
+    "protocolCalendarAndFormCasesPassed": 15,
+    "sourceWidgetCasesPassed": 6,
+    "rootTestsPassed": 2004,
+    "rootExistingSkips": 10,
+    "dsTestsPassed": 625,
+    "viewerTestsPassed": 38,
+    "analysesClean": 3,
+    "architecturePassed": true,
+    "sourceFormattedFiles": 1168,
+    "formatChanges": 0,
+    "agentFilesChecked": 36,
+    "tokenGeneratorsVerified": true,
+    "logs": [
+      "phase08-form-protocol-tests.log",
+      "phase08-form-widget-tests.log",
+      "phase08-form-root-tests.log",
+      "phase08-form-ds-tests.log",
+      "phase08-form-viewer-tests.log",
+      "phase08-form-analysis.log",
+      "phase08-form-ds-analysis.log",
+      "phase08-form-viewer-analysis.log",
+      "phase08-form-architecture.log",
+      "phase08-form-source-format.log",
+      "phase08-form-agent-check.log",
+      "phase08-form-artwork-check.log",
+      "phase08-form-token-check.log"
+    ],
+    "retainedFailures": [
+      "phase08-form-initial-analysis.log",
+      "phase08-form-widget-initial-failures.log",
+      "phase08-form-analysis-before-import-cleanup.log"
+    ]
+  },
+  "visual": {
+    "name": "runtime/phase08-identity-name.png",
+    "details": "runtime/phase08-identity-details.png",
+    "birth": "runtime/phase08-identity-birth-date.png",
+    "verdict": "Source layout inspected; final native/whole-flow source acceptance pending",
+    "residual": "Low heavier font raster remains unaccepted beyond D236 separate row; fixture excludes OS chrome and actual backdrop"
+  },
+  "native": "No new native run/build/install in D324; ordinary c76c7298 installed by D323 remains the last observed APK; previous actual rear-guide/HTTP probe remains valid in its bounded scope",
+  "remaining": [
+    "Complete Account/Shop route, transitions, lifecycle, back/cancel and entry activation",
+    "Face stream/quality/ring/head motion, actual front-camera capture and clip ACK",
+    "Checking and three server-selected results, backend eligibility refresh and actual caller return",
+    "Native permission/error/Retry/settings/flash/gallery and Profile Photo regression",
+    "Native Name/ID IME and actual DOB route/barrier/Cancel integration",
+    "Full source visual acceptance, production contract, iOS and earlier phase carries"
+  ]
+}

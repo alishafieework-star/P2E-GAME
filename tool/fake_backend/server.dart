@@ -115,6 +115,9 @@ Future<void> main() async {
             port: mediaPort,
           ),
           accountKey: identity?['id'],
+          verifiedIdentity:
+              identity != null &&
+              DevIdentityVerificationApi.verifiedUser(identity['id']!),
           apiBase: request.requestedUri.replace(
             path: '/',
             query: '',
@@ -154,6 +157,9 @@ Future<void> main() async {
           path: request.uri.path,
           query: request.uri.queryParameters,
           accountKey: accountId,
+          verifiedIdentity:
+              accountId != null &&
+              DevIdentityVerificationApi.verifiedUser(accountId),
           resolveDeliveryAddress: accountId == null
               ? null
               : (id) => DevMissionsApi.deliveryAddress(accountId, id),
@@ -182,6 +188,7 @@ Future<void> main() async {
             .where((cookie) => cookie.name == 'AuthToken')
             .firstOrNull
             ?.value,
+        savedAddressCount: DevMissionsApi.savedAddressCount,
       ),
     );
     if (response.deletedAccountId case final deleted?) {

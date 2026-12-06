@@ -140,6 +140,49 @@ abstract final class HomeTokens {
   static const double v2ReelViewsPadV = 4;
   static const double v2ReelViewsRadius = 6;
   static const double v2ReelIcon = 14;
+  static const double viewerStoryTopShade = 220;
+  static const double viewerStoryTopOpacity = 0.7;
+  static const double viewerStoryBottomShade = 520;
+  static const double viewerStoryBottomMid = 0.45;
+  static const double viewerStoryBottomMidOpacity = 0.75;
+  static const double viewerStoryBottomOpacity = 0.95;
+  static const double viewerReelTopShade = 200;
+  static const double viewerReelTopOpacity = 0.6;
+  static const double viewerReelBottomShade = 420;
+  static const double viewerReelBottomOpacity = 0.9;
+  static const double viewerScrimOpacity = 0.35;
+  static const double viewerProgressHeight = 3;
+  static const double viewerProgressRadius = 2;
+  static const double viewerProgressIdleOpacity = 0.4;
+  static const double viewerStoryProgressInset = 12;
+  static const double viewerStoryProgressGap = 4;
+  static const double viewerStoryHeaderGap = 9;
+  static const double viewerStoryAvatarRing = 36;
+  static const double viewerStoryAvatar = 32;
+  static const double viewerStoryRingStopStart = 0.14286;
+  static const double viewerStoryRingStopMid = 0.5;
+  static const double viewerStoryRingStopEnd = 0.85714;
+  static const double viewerStoryShareIcon = 24;
+  static const double viewerStoryCloseIcon = 26;
+  static const double viewerContentGap = 10;
+  static const double viewerCtaSpacer = 6;
+  static const double viewerTagRadius = 8;
+  static const double viewerTagPadH = 8;
+  static const double viewerTagPadV = 4;
+  static const double viewerTagGap = 6;
+  static const double viewerReelBackSize = 32;
+  static const double viewerReelBackRadius = 10;
+  static const double viewerReelBackIcon = 16;
+  static const double viewerReelHeaderGap = 12;
+  static const double viewerReelMoreIcon = 24;
+  static const double viewerRailCircle = 44;
+  static const double viewerRailIcon = 22;
+  static const double viewerRailGap = 18;
+  static const double viewerRailLabelGap = 4;
+  static const double viewerRailInfoGap = 39;
+  static const double viewerGameIcon = 40;
+  static const double viewerGameRadius = 10;
+  static const double viewerGameGap = 10;
   static const double v2StreakRadius = 18;
   static const double v2StreakPad = 12;
   static const double v2StreakGap = 12;
@@ -150,12 +193,62 @@ abstract final class HomeTokens {
   static const double v2StreakIcon = 28;
   static const double v2StreakIconRadius = 8;
   static const double v2StreakBarHeight = 8;
-  static const double v2StreakBarRadius = 4;
+  static const double v2StreakBarRadius = 0;
   static const double v2StreakMuted = 0.3;
   static const double v2StreakCtaGap = 8;
   static const double v2StreakPillRadius = 14;
   static const double v2StreakCoin = 20;
   static const double rewardPillRadius = 12;
+  static const double streakClaimMs = 650;
+  static const double streakBarMs = 500;
+  static const double streakClaimPeak = 0.4;
+  static const double streakClaimScale = 1.35;
+  static const double streakClaimTurn = 8;
+  static const double streakRingFrom = 0.8;
+  static const double streakRingTo = 1.6;
+  static const double streakRingOut = 6;
+  static const double streakRingBorder = 2;
+  static const double streakConfettiMs = 4600;
+  static const double streakConfettiFadeMs = 900;
+  static const double streakConfettiGravity = 0.28;
+  static const double streakConfettiDrag = 0.965;
+  static const double streakConfettiSway = 0.9;
+  static const double streakConfettiSide = 70;
+  static const double streakConfettiTop = 60;
+  static const double streakConfettiLow = 0.72;
+  static const double streakConfettiHigh = 0.3;
+  static const double streakConfettiSpread = 15;
+  static const double streakConfettiFan = 35;
+  static const double streakConfettiSpeed = 9;
+  static const double streakConfettiSpeedRange = 9;
+  static const double streakConfettiCap = 3.2;
+  static const double streakConfettiCapScale = 0.25;
+  static const double streakConfettiPaperW = 6;
+  static const double streakConfettiPaperWRange = 6;
+  static const double streakConfettiPaperH = 3;
+  static const double streakConfettiPaperHRange = 4;
+  static const double streakConfettiRound = 0.25;
+  static const double streakConfettiTopVx = 0.6;
+  static const double streakConfettiTopVy = 0.7;
+  static const double streakConfettiSpin = 0.25;
+  static const double streakConfettiFlip = 0.06;
+  static const double streakConfettiFlipRange = 0.08;
+  static const double streakConfettiCircle = 0.7;
+  static const double streakConfettiSquash = 0.8;
+  static const double streakConfettiSquashFloor = 0.2;
+  static const double streakConfettiFrame = 16.667;
+  static const double streakPopMs = 450;
+  static const double streakPopDelayMs = 100;
+  static const double streakStaggerMs = 120;
+  static const double streakBarDelayMs = 150;
+  static const double streakPopFrom = 0.4;
+  static const double streakSpinMs = 6000;
+  static const double streakBobMs = 1400;
+  static const double streakBobDip = 3;
+  static const double streakBarIdle = 0.7;
+  static const double streakArrowWidth = 8;
+  static const double streakArrowHeight = 6;
+  static const double streakCoinGlyph = 14;
 }
 
 abstract final class HomeRoles {
@@ -517,6 +610,55 @@ abstract final class HomeText {
       fontWeight: FontWeight.w600,
       height: 13 / 10,
       letterSpacing: -0.4,
+    ),
+  );
+
+  /// English/Baseline/Headline-Medium. The 2026-10-24 style evidence does not
+  /// include it; the Story viewer title uses the live frame 23168:186169.
+  static final headlineMedium = BundledTypography.resolve(
+    const TextStyle(
+      fontFamily: 'Outfit',
+      package: 'p2e_design_system',
+      fontSize: 28,
+      fontWeight: FontWeight.w600,
+      height: 36 / 28,
+      letterSpacing: -1.12,
+    ),
+  );
+
+  /// English/Baseline/Label-Medium from the Reel header 23168:186186.
+  static final labelMedium = BundledTypography.resolve(
+    const TextStyle(
+      fontFamily: 'Outfit',
+      package: 'p2e_design_system',
+      fontSize: 16,
+      fontWeight: FontWeight.w600,
+      height: 20 / 16,
+      letterSpacing: -0.64,
+    ),
+  );
+
+  /// English/Muted/Body-Small from the viewer meta lines.
+  static final mutedBodySmall = BundledTypography.resolve(
+    const TextStyle(
+      fontFamily: 'Outfit',
+      package: 'p2e_design_system',
+      fontSize: 12,
+      fontWeight: FontWeight.w400,
+      height: 14 / 12,
+      letterSpacing: -0.48,
+    ),
+  );
+
+  /// English/Baseline/Body-Small from the Reel action captions.
+  static final bodySmall = BundledTypography.resolve(
+    const TextStyle(
+      fontFamily: 'Outfit',
+      package: 'p2e_design_system',
+      fontSize: 12,
+      fontWeight: FontWeight.w600,
+      height: 14 / 12,
+      letterSpacing: -0.48,
     ),
   );
 }

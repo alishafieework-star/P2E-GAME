@@ -14,6 +14,7 @@ import 'package:mygame_p2e/features/player_profile/src/data/http_account_menu_ga
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_avatar.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_edit_avatar.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_edit_identity_fields.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_bio_field.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 import 'package:mygame_p2e/shared/backend/profile_avatar_media.dart';
@@ -280,7 +281,9 @@ Future<void> _captureEdit(
   name,
   configuration: {
     'source': frame,
-    'keyboardInsets': keyboard ? 'simulated331px' : 'none',
+    'keyboardInsets': keyboard
+        ? 'simulated ${tester.view.viewInsets.bottom / tester.view.devicePixelRatio} logical px'
+        : 'none',
     if (photoDraft) 'photo': 'draft from injected native selection result',
     'incomplete': [
       'P03-SVG-02 groups',
@@ -515,6 +518,53 @@ void main() {
     },
   );
 
+  testWidgets('opening and resizing the keyboard reveals the full Bio plate', (
+    tester,
+  ) async {
+    final data = await _get('edit-bio-keyboard');
+    await _open(tester, (_) async => {...data, 'bio': ''});
+    final field = find.byType(ProfileBioField);
+    final plate = find.descendant(
+      of: field,
+      matching: find.byWidgetPredicate(
+        (widget) =>
+            widget is DecoratedBox &&
+            widget.decoration is BoxDecoration &&
+            (widget.decoration as BoxDecoration).border != null,
+      ),
+    );
+    final editor = find.descendant(
+      of: field,
+      matching: find.byType(EditableText),
+    );
+    await tester.ensureVisible(plate);
+    final plateRect = tester.getRect(plate);
+    final tapped = Offset(plateRect.center.dx, plateRect.bottom - 12);
+    expect(tester.getRect(editor).contains(tapped), isFalse);
+    await tester.tapAt(tapped);
+    await tester.pumpAndSettle();
+    expect(tester.widget<EditableText>(editor).focusNode.hasFocus, isTrue);
+    for (final inset in [331.0, 420.0]) {
+      tester.view.viewInsets = FakeViewPadding(bottom: inset);
+      tester.view.padding = const FakeViewPadding(top: 54);
+      await tester.pumpAndSettle();
+      expect(tester.getRect(plate).bottom, lessThanOrEqualTo(874 - inset - 8));
+      expect(tester.widget<EditableText>(editor).focusNode.hasFocus, isTrue);
+    }
+    await tester.enterText(editor, 'A short profile bio.');
+    await tester.pumpAndSettle();
+    expect(
+      tester.widget<EditableText>(editor).controller.text,
+      'A short profile bio.',
+    );
+    await _captureEdit(
+      tester,
+      'edit-bio-keyboard-d327',
+      '23168:224692',
+      keyboard: true,
+    );
+  });
+
   testWidgets('photo remains a draft through cancellation, denial and Back', (
     tester,
   ) async {
@@ -540,6 +590,14 @@ void main() {
     expect(_avatarImage(tester), isNull);
     await _tapAvatar(tester, source: null);
     expect(choices, isEmpty);
+    expect(find.text('Profile photo'), findsOneWidget);
+    for (final label in ['Choose photo', 'Take photo']) {
+      final button = tester.widget<AppButton>(
+        find.widgetWithText(AppButton, label),
+      );
+      expect(button.icon, isA<AssetAppIcon>());
+      expect(button.backgroundColor, productSkin.dark.surfaceContainerHigh);
+    }
     await captureProductEvidence(
       tester,
       find.byKey(_capture),

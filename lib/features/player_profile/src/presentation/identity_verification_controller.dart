@@ -28,6 +28,7 @@ class IdentityVerificationController
     extends Notifier<IdentityVerificationState> {
   int _generation = 0;
   IdentityVerificationRequest? _request;
+  int? _statusReadGeneration;
   String? _startNonce;
   ({
     String session,
@@ -38,6 +39,7 @@ class IdentityVerificationController
   })?
   _pending;
   FaceCheckFeedbackTracker? _feedback;
+  Object? _routeOwner;
   @override
   IdentityVerificationState build() {
     ref.watch(sessionScopeProvider);
@@ -45,10 +47,20 @@ class IdentityVerificationController
     ref.watch(identityVerificationGatewayProvider);
     _generation++;
     _pending = null;
+    _statusReadGeneration = null;
     _startNonce = null;
     _feedback = null;
+    _routeOwner = null;
     ref.onDispose(() => _request?.cancel());
     return const IdentityVerificationState();
+  }
+
+  void bindRoute(Object owner) => _routeOwner = owner;
+
+  bool releaseRoute(Object owner) {
+    if (!ref.mounted || !identical(_routeOwner, owner)) return false;
+    _routeOwner = null;
+    return true;
   }
 
   IdentityVerificationGateway? get _gateway =>
@@ -133,6 +145,8 @@ class IdentityVerificationController
     IdentityVerificationSnapshot next,
     SessionScope scope, {
     bool newDraft = false,
+    bool newFaceAttempt = false,
+    bool backRetake = false,
   }) {
     if (next.userId != scope.userId ||
         (!newDraft && state.snapshot?.id != next.id)) {
@@ -144,10 +158,39 @@ class IdentityVerificationController
         attemptId: next.attemptId,
       );
     }
-    final tracker = _feedback;
-    if (tracker != null && tracker.attemptId != next.attemptId) {
-      throw const FormatException('Foreign identity attempt');
+    if (_feedback != null && _feedback!.attemptId != next.attemptId) {
+      final previous = state.snapshot;
+      final faceRestart =
+          newFaceAttempt &&
+          previous?.step == IdentityVerificationStep.faceCamera &&
+          next.step == IdentityVerificationStep.faceCamera &&
+          next.backReference == previous?.backReference;
+      final documentRetry =
+          backRetake &&
+          previous?.step == IdentityVerificationStep.rejected &&
+          next.step == IdentityVerificationStep.backCamera &&
+          next.backReference == null &&
+          next.videoReference == previous?.videoReference &&
+          next.feedback?.captureComplete == true &&
+          next.document == previous?.document &&
+          next.country == previous?.country &&
+          next.firstName == previous?.firstName &&
+          next.lastName == previous?.lastName &&
+          next.documentNumber == previous?.documentNumber &&
+          next.birthDate == previous?.birthDate &&
+          next.resultReference == null;
+      if ((!faceRestart && !documentRetry) ||
+          previous == null ||
+          next.revision <= previous.revision ||
+          next.frontReference != previous.frontReference) {
+        throw const FormatException('Foreign identity attempt');
+      }
+      _feedback = FaceCheckFeedbackTracker(
+        sessionId: next.id,
+        attemptId: next.attemptId,
+      );
     }
+    final tracker = _feedback;
     final packet = next.feedback, previous = tracker?.latest;
     if (packet != null && tracker != null && !tracker.accept(packet)) {
       final same =
@@ -208,7 +251,13 @@ class IdentityVerificationController
       if (!_current(generation, scope)) return false;
       final before = state.snapshot;
       if (before == null || snapshot.revision >= before.revision) {
-        _validate(snapshot, scope);
+        _validate(
+          snapshot,
+          scope,
+          newFaceAttempt:
+              pending.action == IdentityVerificationAction.restartFace,
+          backRetake: pending.action == IdentityVerificationAction.retakeBack,
+        );
         state = _copy(snapshot: snapshot, uncertain: false);
       } else {
         // A replay cannot rewind a newer authoritative resume snapshot.
@@ -233,6 +282,7 @@ class IdentityVerificationController
     final gateway = _gateway, id = state.snapshot?.id;
     if (gateway == null || id == null) return false;
     final scope = ref.read(sessionScopeProvider), generation = ++_generation;
+    _statusReadGeneration = generation;
     state = _copy(busy: true);
     try {
       final snapshot = await gateway.fetch(id, _next());
@@ -241,7 +291,13 @@ class IdentityVerificationController
         state = _copy(error: 'stale_snapshot');
         return false;
       }
-      _validate(snapshot, scope);
+      _validate(
+        snapshot,
+        scope,
+        newFaceAttempt:
+            _pending?.action == IdentityVerificationAction.restartFace,
+        backRetake: _pending?.action == IdentityVerificationAction.retakeBack,
+      );
       state = _copy(snapshot: snapshot);
       return true;
     } on Object catch (error) {
@@ -253,6 +309,44 @@ class IdentityVerificationController
         );
       }
       return false;
+    } finally {
+      if (_statusReadGeneration == generation) _statusReadGeneration = null;
+    }
+  }
+
+  /// Suspend a read without hiding or replacing an uncertain upload/retake.
+  void suspendStatusRead() {
+    if (!ref.mounted || _statusReadGeneration != _generation) return;
+    _statusReadGeneration = null;
+    _generation++;
+    _request?.cancel();
+    state = _copy(error: state.error);
+  }
+
+  /// Retire the private local draft immediately. If still authenticated, tell
+  /// the server to cancel that exact draft. A late reply cannot repopulate it.
+  Future<void> cancelDraft() async {
+    if (!ref.mounted) return;
+    final gateway = _gateway, snapshot = state.snapshot;
+    discard();
+    if (gateway == null ||
+        snapshot == null ||
+        snapshot.userId != ref.read(sessionScopeProvider).userId ||
+        snapshot.step.result ||
+        snapshot.step == IdentityVerificationStep.cancelled) {
+      return;
+    }
+    try {
+      await gateway.command(
+        snapshot.id,
+        IdentityVerificationAction.cancel.wire,
+        snapshot.revision,
+        _nonce(),
+        const {},
+        IdentityVerificationRequest(),
+      );
+    } on Object {
+      // Local cancellation is complete. An inaccessible server draft expires.
     }
   }
 
@@ -271,6 +365,7 @@ class IdentityVerificationController
     _request?.cancel();
     _generation++;
     _pending = null;
+    _statusReadGeneration = null;
     _startNonce = null;
     _feedback = null;
     state = const IdentityVerificationState();

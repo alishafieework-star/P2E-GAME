@@ -1,6 +1,9 @@
 import 'face_check_feedback.dart';
+import 'identity_assessment.dart';
 
 enum IdentityDocumentKind { nationalCard, birthCertificate, drivingLicence }
+
+enum IdentityBirthCalendar { solarHijri }
 
 enum IdentityVerificationAction {
   document,
@@ -10,6 +13,8 @@ enum IdentityVerificationAction {
   captureBack,
   frame,
   faceClip,
+  restartFace,
+  retakeBack,
   name,
   details,
   cancel;
@@ -95,6 +100,8 @@ final class IdentityVerificationOptions {
     this.maximumNameLength,
     this.idLength,
     this.sampleInterval,
+    this.birthCalendar,
+    this.maximumFaceDuration,
   );
   final List<IdentityCountry> countries;
   final List<IdentityDocumentOption> documents;
@@ -104,6 +111,8 @@ final class IdentityVerificationOptions {
   final int maximumImageBytes, maximumClipBytes, maximumNameLength, idLength;
   final List<String> imageContentTypes;
   final Duration sampleInterval;
+  final IdentityBirthCalendar birthCalendar;
+  final Duration maximumFaceDuration;
   factory IdentityVerificationOptions.fromJson(Object? json) {
     if (json is! Map) throw const FormatException('Invalid identity options');
     final rawCountries = json['countries'], rawDocuments = json['documents'];
@@ -188,6 +197,8 @@ final class IdentityVerificationOptions {
       positive('maximumNameLength', 512),
       positive('idLength', 128),
       Duration(milliseconds: positive('sampleIntervalMs', 10000)),
+      _enum(json['birthCalendar'], IdentityBirthCalendar.values),
+      Duration(milliseconds: positive('maximumFaceDurationMs', 300000)),
     );
   }
 }
@@ -206,10 +217,12 @@ final class IdentityVerificationSnapshot {
     this.backReference,
     this.videoReference,
     this.feedback,
-    this.name,
+    this.firstName,
+    this.lastName,
     this.birthDate,
     this.documentNumber,
     this.resultReference,
+    this.assessment,
   });
   final String id, userId, attemptId, country;
   final int revision;
@@ -219,11 +232,13 @@ final class IdentityVerificationSnapshot {
   final String? frontReference,
       backReference,
       videoReference,
-      name,
+      firstName,
+      lastName,
       documentNumber,
       resultReference;
   final DateTime? birthDate;
   final FaceCheckFeedback? feedback;
+  final IdentityAssessment? assessment;
   factory IdentityVerificationSnapshot.fromJson(Object? json) {
     if (json is! Map) throw const FormatException('Invalid identity snapshot');
     final id = _text(json['sessionId'], 256),
@@ -236,6 +251,10 @@ final class IdentityVerificationSnapshot {
       throw const FormatException('Invalid identity revision/expiry');
     }
     final step = _enum(json['step'], IdentityVerificationStep.values);
+    final assessed = step == IdentityVerificationStep.checking || step.result;
+    if (!assessed && json['assessment'] != null) {
+      throw const FormatException('Unexpected identity assessment');
+    }
     final country = _text(json['country'], 2);
     if (!RegExp(r'^[A-Z]{2}$').hasMatch(country)) {
       throw const FormatException('Invalid identity country');
@@ -265,7 +284,7 @@ final class IdentityVerificationSnapshot {
         throw const FormatException('Missing accepted face capture');
       }
       if (step.index >= IdentityVerificationStep.details.index &&
-          optional('name') == null) {
+          (optional('firstName') == null || optional('lastName') == null)) {
         throw const FormatException('Missing identity name');
       }
       if (step.index >= IdentityVerificationStep.checking.index &&
@@ -289,12 +308,16 @@ final class IdentityVerificationSnapshot {
       backReference: back,
       videoReference: video,
       feedback: feedback,
-      name: optional('name'),
+      firstName: optional('firstName'),
+      lastName: optional('lastName'),
       documentNumber: optional('documentNumber'),
       birthDate: json['birthDate'] == null
           ? null
           : identityWireDate(json['birthDate']),
       resultReference: optional('resultReference'),
+      assessment: assessed
+          ? IdentityAssessment.fromJson(json['assessment'], stage: step.name)
+          : null,
     );
   }
 }

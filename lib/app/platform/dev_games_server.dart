@@ -61,6 +61,7 @@ Future<void> serveDevReel(HttpRequest request, Uint8List? bytes) async {
   }
   response.headers
     ..contentType = ContentType('video', 'mp4')
+    ..set(HttpHeaders.cacheControlHeader, 'public, max-age=604800')
     ..set(HttpHeaders.acceptRangesHeader, 'bytes')
     ..contentLength = end - start + 1;
   if (range != null) {
@@ -408,7 +409,44 @@ Future<String> buildDevGamesCatalog(
       'hokm',
       'poker',
     }.contains(id);
-    final actionLabel = language == 'fa'
+    final sample = switch (id) {
+      'clash_of_clans' => (
+        installed: true,
+        megabytes: 573,
+        category: language == 'fa' ? 'استراتژی' : 'Strategy',
+      ),
+      'clash_royal' => (
+        installed: false,
+        megabytes: 412,
+        category: language == 'fa' ? 'کارتی' : 'Card',
+      ),
+      'brawl_stars' => (
+        installed: false,
+        megabytes: 524,
+        category: language == 'fa' ? 'اکشن' : 'Action',
+      ),
+      'hay_day' => (
+        installed: false,
+        megabytes: 298,
+        category: language == 'fa' ? 'پازل' : 'Puzzle',
+      ),
+      'boom_beach' => (
+        installed: false,
+        megabytes: 410,
+        category: language == 'fa' ? 'استراتژی' : 'Strategy',
+      ),
+      'eight_ball_pool' => (
+        installed: false,
+        megabytes: 0,
+        category: language == 'fa' ? 'ورزشی' : 'Sports',
+      ),
+      _ => null,
+    };
+    final actionLabel = sample?.installed == true
+        ? (language == 'fa' ? 'باز کردن' : 'Open')
+        : sample != null && !instant
+        ? (language == 'fa' ? 'نصب' : 'Install')
+        : language == 'fa'
         ? (instant ? 'بازی' : 'دریافت')
         : (instant ? 'Play' : 'Get');
     final logo = studio['logo'] as Map?;
@@ -436,6 +474,16 @@ Future<String> buildDevGamesCatalog(
         'logo': logo?['url'] ?? icon['url'],
         'cover': cover?['url'] ?? icon['url'],
         'verified': studio['registeredMark'] == true,
+        'summary': switch (studioId) {
+          'miniclip' =>
+            language == 'fa' ? '۱ بازی · ۸ بال پول' : '1 game · 8 Ball Pool',
+          'chess_com' => language == 'fa' ? '۱ بازی · شطرنج' : '1 game · Chess',
+          'tepes' =>
+            language == 'fa'
+                ? '۳ بازی · بازی‌های آنی کوتاه'
+                : '3 games · Snackable instant games',
+          _ => null,
+        },
         'games': <String>[],
         'action': {
           'kind': 'studio',
@@ -453,7 +501,9 @@ Future<String> buildDevGamesCatalog(
       'icon': icon['url'],
       if (banner != null) 'banner': banner['url'],
       if (id == 'monopoly') 'banner': '$media/home/monopoly_banner.jpg',
-      if (!instant)
+      if (sample != null && sample.megabytes > 0)
+        'installSizeBytes': sample.megabytes * 1024 * 1024
+      else if (!instant)
         'installSizeBytes':
             metadata['installSizeBytes'] ?? game['installSizeBytes'],
       if (game['androidRelease'] case final Map release
@@ -465,10 +515,13 @@ Future<String> buildDevGamesCatalog(
           if (release['fileSize'] case final int bytes when bytes > 0)
             'fileSize': bytes,
         },
-      if (chartCategories[id] case final String category)
+      if (chartCategories[id] ?? sample?.category case final String category)
         'chartCategory': category,
       'rating': metadata['rating'] ?? (game['rating'] as Map?)?['average'] ?? 0,
-      'rewardPoints': 0,
+      'sampleInstalled': sample?.installed == true,
+      if (sample?.installed == true)
+        'actionCaption': language == 'fa' ? 'نصب‌شده' : 'Installed',
+      'rewardPoints': sample != null && sample.megabytes > 0 ? 250 : 0,
       'registeredMark': studio['registeredMark'] ?? false,
       'access': game['access'],
       'instant': instant,
@@ -482,48 +535,150 @@ Future<String> buildDevGamesCatalog(
       {
         'label': fa ? 'بازی‌ها' : 'Games',
         'value': (supercell['games'] as List).length.toString(),
-        'icon': 'sportsEsports',
+      },
+      {
+        'label': fa ? 'دنبال‌کننده' : 'Followers',
+        'value': fa ? '۲٫۴ میلیون' : '2.4M',
+      },
+      {
+        'label': fa ? 'میانگین امتیاز' : 'Avg rating',
+        'value': '4.4',
+        'icon': 'star',
       },
     ];
+    final studioGameIds = (supercell['games'] as List<String>);
+    const studioOrder = [
+      'clash_of_clans',
+      'clash_royal',
+      'brawl_stars',
+      'hay_day',
+      'boom_beach',
+    ];
+    studioGameIds.sort((a, b) {
+      final aIndex = studioOrder.indexOf(a);
+      final bIndex = studioOrder.indexOf(b);
+      return (aIndex < 0 ? studioOrder.length : aIndex).compareTo(
+        bIndex < 0 ? studioOrder.length : bIndex,
+      );
+    });
     supercell['wallpaper'] = supercell['cover'];
     supercell['perk'] = {
-      'title': fa ? 'مزیت دنبال‌کننده' : 'Follower perk',
+      'title': fa
+          ? '+۱۰٪ امتیاز در مأموریت‌های سوپرسل'
+          : '+10% points on Supercell missions',
       'description': fa
-          ? 'با دنبال کردن استودیو فعال می‌شود'
-          : 'Available to followers of this studio',
+          ? 'برای باز کردن این امتیاز، دنبال کنید'
+          : 'Follow to unlock this perk',
+      'activeDescription': fa
+          ? 'چون سوپرسل را دنبال می‌کنید، فعال است'
+          : 'Active because you follow Supercell',
+    };
+    Map<String, Object?> event({
+      required String id,
+      required String title,
+      String? titleNote,
+      required String gameId,
+      required String timing,
+      required String tag,
+      required bool live,
+      required int reward,
+      required String action,
+      required String artwork,
+    }) => {
+      'id': id,
+      'kind': 'event',
+      'title': title,
+      'titleNote': ?titleNote,
+      'gameId': gameId,
+      'timing': timing,
+      'tag': tag,
+      'live': live,
+      'reward': reward,
+      'artwork': artwork,
+      'action': {'kind': 'game', 'id': gameId, 'label': action},
     };
     supercell['features'] = [
+      event(
+        id: 'clan_war',
+        title: fa ? 'آخر هفتهٔ جنگ قبیله' : 'Clan War Weekend',
+        gameId: 'clash_of_clans',
+        timing: fa ? '۲ روز و ۱۴ ساعت مانده' : 'Ends in 2d 14h',
+        tag: fa ? 'زنده' : 'Live',
+        live: true,
+        reward: 1500,
+        action: fa ? 'پیوستن' : 'Join',
+        artwork: '$media/home/hero_background.jpg',
+      ),
+      event(
+        id: 'royale_cup',
+        title: fa ? 'جام رویال' : 'Royale Cup',
+        titleNote: fa ? 'فصل ۳' : 'Season 3',
+        gameId: 'clash_royal',
+        timing: fa ? '۵ ساعت دیگر' : 'Starts in 5h',
+        tag: fa ? '۵ ساعت دیگر' : 'Starts in 5h',
+        live: false,
+        reward: 800,
+        action: fa ? 'یادآوری' : 'Remind me',
+        artwork: '$media/home/hero_object.png',
+      ),
+      event(
+        id: 'brawl_ball',
+        title: fa ? 'هجوم براول بال' : 'Brawl Ball Rush',
+        gameId: 'brawl_stars',
+        timing: fa ? 'جمعه شروع می‌شود' : 'Starts Fri',
+        tag: fa ? 'جمعه شروع می‌شود' : 'Starts Fri',
+        live: false,
+        reward: 500,
+        action: fa ? 'یادآوری' : 'Remind me',
+        artwork: '$media/home/quest_icon_2.png',
+      ),
       {
-        'id': 'community',
-        'kind': 'event',
-        'title': fa ? 'رویداد انجمن' : 'Community event',
-        'gameId': 'clash_of_clans',
-        'timing': fa ? 'این هفته' : 'This week',
-        'tag': fa ? 'زنده' : 'Live',
-        'artwork': '$media/home/hero_background.jpg',
-        'action': {
-          'kind': 'game',
-          'id': 'clash_of_clans',
-          'label': fa ? 'نمایش بازی' : 'View game',
-        },
-      },
-      {
-        'id': 'studio_update',
+        'id': 'season_news',
         'kind': 'news',
-        'title': fa ? 'تازه‌های استودیو' : 'Studio update',
-        'timing': fa ? 'امروز' : 'Today',
-        'tag': fa ? 'خبر' : 'News',
+        'title': fa
+            ? 'فصل ۳ در Clash of Clans فعال شد'
+            : 'Season 3 is live in Clash of Clans',
+        'timing': fa ? '۲ ساعت پیش' : '2h ago',
+        'tag': fa ? 'به‌روزرسانی' : 'Update',
+        'tagTone': 'update',
         'artwork': '$media/home/featured_icon.png',
       },
       {
-        'id': 'new_release',
-        'kind': 'comingSoon',
-        'title': fa ? 'انتشار بعدی' : 'Upcoming release',
-        'timing': fa ? 'به‌زودی' : 'Coming soon',
+        'id': 'harvest_news',
+        'kind': 'news',
+        'title': fa
+            ? 'جشنوارهٔ برداشت به Hay Day برگشت'
+            : 'Harvest festival returns to Hay Day',
+        'timing': fa ? 'دیروز' : 'Yesterday',
+        'tag': fa ? 'رویداد' : 'Event',
+        'tagTone': 'event',
+        'artwork': '$media/home/quest_icon_2.png',
+      },
+      {
+        'id': 'capital_news',
+        'kind': 'news',
+        'title': fa
+            ? 'رفع اشکال یورش پایتخت قبیله'
+            : 'Clan Capital raid fixes for Clash of Clans',
+        'timing': fa ? '۳ روز پیش' : '3 days ago',
+        'tag': fa ? 'وصله' : 'Patch',
+        'tagTone': 'patch',
         'artwork': '$media/home/hero_background.jpg',
+      },
+      {
+        'id': 'squad_busters',
+        'kind': 'comingSoon',
+        'title': 'Squad Busters 2',
+        'timing': fa ? '۱۲ دسامبر' : 'Launches Dec 12',
+        'tag': fa ? 'به‌زودی' : 'Coming soon',
+        'reward': 200,
+        'rewardDetail': fa
+            ? 'برای پیش‌ثبت‌نام، در روز انتشار'
+            : 'for pre-registering, on launch day',
+        'artwork': '$media/home/monopoly_banner.jpg',
         'action': {
           'kind': 'disabled',
-          'id': 'new_release',
+          'id': 'squad_busters',
           'label': fa ? 'پیش‌ثبت‌نام' : 'Pre-register',
         },
       },

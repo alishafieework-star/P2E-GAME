@@ -1,0 +1,5 @@
+# Original Face guide source supplement
+
+Eight exact original SVG exports add Face Map, both tick groups, wizard, switch, pose done/arrow and hourglass; bounded Account artwork190→198. Original bytes/root dimensions/hashes and qualified source IDs are retained. Scene/portrait/OS chrome are excluded. Figma vector segment bounds supply72 rectangular clip masks, not replacement artwork. Ticks retain source neutral opacity; a scoped renderer normalizes original monochrome opacity only when applying server-selected quality ink. Head/ring/native preview remain separate. Source layout is EN/Dark and read-only; no LATEST replacement or Figma writes.
+
+The source is a static frontal Face Map. D315/D325 authorizes an engineering guide projection prototype: max20-degree yaw, existing560ms Account motion and bounded perspective. It projects the original SVG without altering its paths or animating the real preview; physical calibration and qualitative/native motion acceptance remain open. Source motion context227241 still has no animated nodes. No result is inferred from this demonstration.

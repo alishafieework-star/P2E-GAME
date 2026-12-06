@@ -1,0 +1,9 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/settings_phase06_07_data_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/settings_phase06_07_data_test.dart: Address create/edit are server-confirmed, idempotent and account scoped
+00:00 +1: D:/projects/My-Game/test/features/player_profile/settings_phase06_07_data_test.dart: Privacy server updates are validated and isolated by authenticated account
+00:00 +2: D:/projects/My-Game/test/features/player_profile/settings_phase06_07_data_test.dart: Typed privacy rejects incomplete or unsupported server data
+00:00 +3: D:/projects/My-Game/test/features/player_profile/settings_phase06_07_data_test.dart: Server addresses preserve absent coordinates and validate list identities
+00:00 +4: loading D:/projects/My-Game/test/features/shop/shop_revision_test.dart
+00:00 +4: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: catalog round trip retains module order, variants, products and media
+00:00 +5: D:/projects/My-Game/test/features/shop/shop_revision_test.dart: revised Shop routes, two-column cards, body hit areas and media
+00:03 +6: All tests passed!

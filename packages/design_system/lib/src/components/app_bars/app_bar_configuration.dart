@@ -77,6 +77,7 @@ class HomeAppBar extends WalletAppBarConfiguration {
     required this.addCoins,
     this.leadingArtwork,
     this.trailingArtwork,
+    this.coinArtwork,
   });
   @override
   final AppBarAvatar avatar;
@@ -87,7 +88,7 @@ class HomeAppBar extends WalletAppBarConfiguration {
   final AppBarAction help;
 
   /// Detached Figma instances may replace source artwork in the existing slots.
-  final AppIcon? leadingArtwork, trailingArtwork;
+  final AppIcon? leadingArtwork, trailingArtwork, coinArtwork;
   @override
   AppBarCategory get category => AppBarCategory.home;
   @override
@@ -195,8 +196,13 @@ class DownloadableGameAppBar extends AppBarConfiguration {
 }
 
 class BackAppBar extends AppBarConfiguration {
-  const BackAppBar({required this.back, required this.help});
+  const BackAppBar({
+    required this.back,
+    required this.help,
+    this.trailingArtwork,
+  });
   final AppBarAction back, help;
+  final AppIcon? trailingArtwork;
   @override
   AppBarCategory get category => AppBarCategory.back;
   @override

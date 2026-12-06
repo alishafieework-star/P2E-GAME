@@ -1,0 +1,5 @@
+Analyzing device_data_usage_adapter.dart, account_data_usage.dart, account_storage_screen.dart, home_bindings.dart, device_data_usage_adapter_test.dart, settings_phase09_data_usage_test.dart...
+
+   info - lib\features\player_profile\src\presentation\account_data_usage.dart:13:9 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+
+1 issue found.

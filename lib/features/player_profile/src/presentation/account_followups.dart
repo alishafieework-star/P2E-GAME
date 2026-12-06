@@ -1,14 +1,22 @@
 import 'package:flutter/material.dart';
-import 'package:intl/intl.dart';
+import 'package:intl/intl.dart' hide TextDirection;
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../../../../shared/formatting/digits.dart';
+import '../../../../shared/platform/daily_play_limit.dart';
+import '../../../../shared/platform/play_reminders.dart';
+import '../../../../shared/platform/play_warnings.dart';
 import '../domain/account_destination_models.dart';
 import '../domain/account_menu_data.dart';
 import 'account_destinations.dart';
+import 'account_responsible_usage.dart';
+import 'account_daily_limit_sheet.dart';
+import 'account_take_break_sheet.dart';
 import 'widgets/account_status_parts.dart';
+import 'widgets/account_source_artwork.dart';
+import 'widgets/settings_group.dart';
 
 typedef _Tokens = AccountMenuTokens;
 typedef AccountSubmit = Future<bool> Function(
@@ -16,6 +24,118 @@ typedef AccountSubmit = Future<bool> Function(
   AccountMenuData values, {
   bool close,
 });
+
+class _PlayDurationChoices extends StatefulWidget {
+  const _PlayDurationChoices({
+    required this.choices,
+    required this.confirmed,
+    required this.title,
+    required this.elementId,
+    this.commit,
+  });
+
+  final Map<int, String> choices;
+  final int? confirmed;
+  final String title, elementId;
+  final Future<bool> Function(int)? commit;
+
+  @override
+  State<_PlayDurationChoices> createState() => _PlayDurationChoicesState();
+}
+
+class _PlayDurationChoicesState extends State<_PlayDurationChoices> {
+  late int? _draft = widget.confirmed;
+  bool _saving = false;
+  bool _failed = false;
+
+  Future<void> _save(int selected) async {
+    final navigator = Navigator.of(context);
+    final route = ModalRoute.of(context);
+    if (widget.commit case final commit?) {
+      setState(() => _saving = true);
+      final saved = await commit(selected);
+      if (!mounted) return;
+      if (!saved) {
+        setState(() {
+          _saving = false;
+          _failed = true;
+        });
+        return;
+      }
+    }
+    if (route?.isCurrent == true) navigator.pop(selected);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final s = AppLocalizations.of(context);
+    final navigator = Navigator.of(context);
+    final route = ModalRoute.of(context);
+    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
+    final selected = widget.choices.containsKey(_draft) ? _draft : null;
+    return PopScope(
+      canPop: !_saving,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        spacing: AccountMenuTokens.detailPanelPadding,
+        children: [
+          Semantics(
+            header: true,
+            child: Text(
+              widget.title,
+              style: SettingsProfileInstanceText.inviteSheetTitle(
+                persian: Directionality.of(context) == TextDirection.rtl,
+              ).copyWith(color: roles.onSurfaceEmphasis),
+            ),
+          ),
+          Wrap(
+            spacing: AccountMenuTokens.sectionGap,
+            runSpacing: AccountMenuTokens.sectionGap,
+            children: [
+              for (final option in widget.choices.entries)
+                AccountLimitOption(
+                  elementId: '${widget.elementId}.option:${option.key}',
+                  label: option.value,
+                  selected: selected == option.key,
+                  onSelected: (value) {
+                    if (value && !_saving) {
+                      setState(() {
+                        _draft = option.key;
+                        _failed = false;
+                      });
+                    }
+                  },
+                ),
+            ],
+          ),
+          AppButton(
+            elementId: '${widget.elementId}.save',
+            label: _failed
+                ? s.accountDetailRetry
+                : s.accountResponsibleSaveLimit,
+            tone: AppButtonTone.accent,
+            onPressed:
+                _saving || selected == null || selected == widget.confirmed
+                ? null
+                : () => _save(selected),
+          ),
+          if (_failed)
+            Semantics(liveRegion: true, child: Text(s.accountDetailError)),
+          AppButton(
+            elementId: '${widget.elementId}.cancel',
+            label: s.accountDevicesCancel,
+            type: AppButtonType.text,
+            onPressed: _saving
+                ? null
+                : () {
+                    if (route?.isCurrent == true) navigator.pop();
+                  },
+          ),
+        ],
+      ),
+    );
+  }
+}
 
 class AccountFollowups extends StatefulWidget {
   const AccountFollowups({
@@ -54,7 +174,9 @@ class _AccountFollowupsState extends State<AccountFollowups> {
 
   AppLocalizations get s => AppLocalizations.of(context);
   AccountMenuData get data => widget.data;
-  bool get available => widget.submit != null && !widget.busy;
+  bool get available =>
+      widget.submit != null &&
+      (widget.destination == AccountDestination.responsible || !widget.busy);
   String number(int value) => formatCount(
     value,
     languageCode: Localizations.localeOf(context).languageCode,
@@ -334,7 +456,277 @@ class _AccountFollowupsState extends State<AccountFollowups> {
   ];
 
   List<Widget> _responsible() => [
-    Text(s.accountFlowLimitsIntro),
+    if (Theme.of(context).brightness == Brightness.dark)
+      SettingsGroupsLayout(
+        children: [
+          AccountResponsibleUsage(limit: _limitValue),
+          SettingsGroup(
+            elementId: 'account.responsible-play.limits',
+            sourceNode: '23168:228767',
+            title: s.accountResponsibleLimitsGroup,
+            rows: [
+              SettingsRow(
+                elementId: 'account.responsible-play.daily-limit',
+                sourceNode: '23168:228768',
+                label: s.accountResponsibleLimit,
+                valueLayout: SettingsValueLayout.sourceIntrinsic,
+                value: switch (_limitValue) {
+                  final value? => dailyLimitLabel(context, value),
+                  null => s.homeValueUnknown,
+                },
+                icon: const AccountSourceArtwork(
+                  SettingsAccountArtwork.responsibleDailyTimer,
+                ),
+                onPressed:
+                    available &&
+                        (_dailySettings != null ||
+                            _options('playLimits').isNotEmpty)
+                    ? _chooseDailyLimit
+                    : null,
+              ),
+              if (_dailySettings case final settings?)
+                SettingsRow(
+                  elementId: 'account.responsible-play.limit-action',
+                  sourceNode: '23168:228770',
+                  label: s.accountResponsibleWhenReached,
+                  valueLayout: SettingsValueLayout.sourceIntrinsic,
+                  value: settings.value.action == DailyPlayLimitAction.remind
+                      ? s.accountResponsibleLimitRemind
+                      : s.accountResponsibleLimitLock,
+                  icon: const AccountSourceArtwork(
+                    SettingsAccountArtwork.responsibleLimitHourglass,
+                  ),
+                  onPressed: available ? _chooseDailyLimit : null,
+                ),
+              ..._playReminderRows(),
+            ],
+          ),
+          _reportWarnings(),
+          const AccountResponsibleGameRows(),
+          AccountTakeBreakEntry(
+            onOpen: () => widget.open(AccountDestination.takeBreak),
+          ),
+        ],
+      )
+    else ...[
+      Text(s.accountFlowLimitsIntro),
+      ..._responsibleLimits(),
+    ],
+  ];
+
+  DailyPlayLimitSettings? get _dailySettings =>
+      DailyPlayLimitSettings.parse(data['dailyPlayLimit']);
+
+  Duration? get _limitValue =>
+      _dailySettings?.value.duration ??
+      switch (data['playLimit']) {
+        final int hours when hours >= 0 => Duration(hours: hours),
+        _ => null,
+      };
+
+  String _playLimitLabel(int hours) => hours == 0
+      ? s.accountResponsibleLimitOff
+      : s.accountResponsibleHours(number(hours));
+
+  Future<void> _chooseDailyLimit() async {
+    if (_dailySettings case final settings?) {
+      await AppSheet.show<void>(
+        context: context,
+        elementId: 'account.responsible-play.daily-limit.sheet',
+        child: AccountDailyLimitSheet(
+          settings: settings,
+          save: (value) async {
+            if (!mounted) return false;
+            return await widget.submit?.call(AccountOperation.dailyPlayLimit, {
+                  'minutes': value.duration.inMinutes,
+                  'action': value.action.name,
+                  'revision': settings.revision,
+                }) ==
+                true;
+          },
+        ),
+      );
+      return;
+    }
+    final hours = _options(
+      'playLimits',
+    ).where((value) => value >= 0).toSet().toList()..sort();
+    if (hours.isEmpty) return;
+    final confirmed = data['playLimit'];
+    final labels = {for (final value in hours) value: _playLimitLabel(value)};
+    final chosen = await AppSheet.show<int>(
+      context: context,
+      elementId: 'account.responsible-play.daily-limit.sheet',
+      child: _PlayDurationChoices(
+        choices: labels,
+        confirmed: confirmed is int ? confirmed : null,
+        title: s.accountResponsibleLimit,
+        elementId: 'account.responsible-play.daily-limit',
+      ),
+    );
+    if (chosen == null ||
+        !mounted ||
+        !available ||
+        data['playLimit'] != confirmed) {
+      return;
+    }
+    await _run(AccountOperation.responsiblePlay, {
+      'key': 'playLimit',
+      'value': chosen,
+    });
+  }
+
+  String _reminderInterval(int minutes) => minutes == 0
+      ? s.accountResponsibleLimitOff
+      : s.accountResponsibleReminderInterval(number(minutes));
+
+  Iterable<SettingsRow> _playReminderRows() sync* {
+    final settings = parsePlayReminderSettings(data['playReminders']);
+    final enabled = available && settings != null;
+    yield SettingsRow(
+      elementId: 'account.responsible-play.break-reminders',
+      sourceNode: '23168:228772',
+      label: s.accountResponsibleBreakReminders,
+      valueLayout: SettingsValueLayout.sourceIntrinsic,
+      value: settings == null
+          ? s.homeValueUnknown
+          : _reminderInterval(settings.value.interval.inMinutes),
+      icon: const AccountSourceArtwork(
+        SettingsAccountArtwork.responsibleBreakReminder,
+      ),
+      onPressed: !enabled
+          ? null
+          : () => AppSheet.show<int>(
+              context: context,
+              elementId: 'account.responsible-play.break-reminders.sheet',
+              child: _PlayDurationChoices(
+                choices: {
+                  for (final minutes in settings.options)
+                    minutes: _reminderInterval(minutes),
+                },
+                confirmed: settings.value.interval.inMinutes,
+                title: s.accountResponsibleBreakReminders,
+                elementId: 'account.responsible-play.break-reminders',
+                commit: (minutes) => _saveReminders(settings, minutes: minutes),
+              ),
+            ),
+    );
+    yield SettingsRow(
+      elementId: 'account.responsible-play.late-night',
+      sourceNode: '23168:228774',
+      label: s.accountResponsibleNightReminder,
+      detail: s.accountResponsibleNightReminderHint,
+      icon: const AccountSourceArtwork(
+        SettingsAccountArtwork.responsibleLateNight,
+      ),
+      hasSwitch: true,
+      switchState: switch (settings?.value.lateNight) {
+        true => AppSwitchState.on,
+        false => AppSwitchState.off,
+        null => null,
+      },
+      onChanged: !enabled
+          ? null
+          : (next) =>
+                _saveReminders(settings, lateNight: next == AppSwitchState.on),
+    );
+  }
+
+  Future<bool> _saveReminders(
+    PlayReminderSettings settings, {
+    int? minutes,
+    bool? lateNight,
+  }) async =>
+      mounted &&
+      await widget.submit?.call(AccountOperation.playReminders, {
+            'minutes': minutes ?? settings.value.interval.inMinutes,
+            'lateNight': lateNight ?? settings.value.lateNight,
+            'revision': settings.revision,
+            '_changed': lateNight != null ? 'lateNight' : 'minutes',
+          }) ==
+          true;
+
+  Widget _reportWarnings() {
+    final settings = parsePlayWarningSettings(data['playWarnings']);
+    final duration = Duration(minutes: settings?.longMinutes ?? 0);
+    final longDetail = settings == null
+        ? null
+        : s.accountResponsibleLongHint(
+            duration.inMinutes % Duration.minutesPerHour == 0
+                ? s.accountResponsibleWarningHours(duration.inHours)
+                : s.accountResponsibleWarningMinutes(duration.inMinutes),
+          );
+    final enabled = available && settings != null;
+    void submit({bool? long, bool? unusual}) {
+      _run(AccountOperation.playWarnings, {
+        'longSession': long ?? (settings!.value.longSession != null),
+        'unusual': unusual ?? (settings!.value.unusualPercent != null),
+        'revision': settings!.revision,
+        '_changed': long != null ? 'longSession' : 'unusual',
+      });
+    }
+
+    return SettingsGroup(
+      elementId: 'account.responsible-play.reports-and-warnings',
+      sourceNode: '23168:228777',
+      title: s.accountResponsibleReportsWarnings,
+      rows: [
+        SettingsRow(
+          elementId: 'account.responsible-play.weekly-report',
+          sourceNode: '23168:228778',
+          label: s.accountResponsibleWeeklyReport,
+          detail: s.accountResponsibleWeeklyReportHint,
+          icon: const AccountSourceArtwork(
+            SettingsAccountArtwork.responsibleWeeklyReport,
+          ),
+          hasSwitch: true,
+          switchState: AppSwitchState.off,
+        ),
+        SettingsRow(
+          elementId: 'account.responsible-play.long-session',
+          sourceNode: '23168:228780',
+          label: s.accountResponsibleLongSession,
+          detail: longDetail,
+          icon: const AccountSourceArtwork(
+            SettingsAccountArtwork.responsibleLongSession,
+          ),
+          hasSwitch: true,
+          switchState: settings == null
+              ? null
+              : settings.value.longSession == null
+              ? AppSwitchState.off
+              : AppSwitchState.on,
+          onChanged: !enabled
+              ? null
+              : (next) => submit(long: next == AppSwitchState.on),
+        ),
+        SettingsRow(
+          elementId: 'account.responsible-play.unusual-play',
+          sourceNode: '23168:228782',
+          label: s.accountResponsibleUnusualPlay,
+          detail: settings == null
+              ? null
+              : s.accountResponsibleUnusualHint(
+                  number(settings.unusualPercent),
+                ),
+          icon: const AccountSourceArtwork(
+            SettingsAccountArtwork.responsibleUnusualPlay,
+          ),
+          hasSwitch: true,
+          switchState: settings == null
+              ? null
+              : settings.value.unusualPercent == null
+              ? AppSwitchState.off
+              : AppSwitchState.on,
+          onChanged: !enabled
+              ? null
+              : (next) => submit(unusual: next == AppSwitchState.on),
+        ),
+      ],
+    );
+  }
+
+  List<Widget> _responsibleLimits() => [
     _limit(
       'playLimit',
       s.accountFlowDailyTime,
@@ -342,6 +734,11 @@ class _AccountFollowupsState extends State<AccountFollowups> {
       (value) =>
           value == 0 ? s.accountFlowNone : s.accountFlowHours(number(value)),
     ),
+    ..._otherResponsibleOptions(),
+    _takeBreakAction(),
+  ];
+
+  List<Widget> _otherResponsibleOptions() => [
     _limit(
       'spendingLimit',
       s.accountFlowSpending,
@@ -363,13 +760,14 @@ class _AccountFollowupsState extends State<AccountFollowups> {
                 })
               : null,
         ),
-    _button(
-      'take-break',
-      s.accountFlowTakeBreak,
-      () => widget.open(AccountDestination.takeBreak),
-      tonal: true,
-    ),
   ];
+
+  Widget _takeBreakAction() => _button(
+    'take-break',
+    s.accountFlowTakeBreak,
+    () => widget.open(AccountDestination.takeBreak),
+    tonal: true,
+  );
 
   Widget _limit<T>(
     String key,

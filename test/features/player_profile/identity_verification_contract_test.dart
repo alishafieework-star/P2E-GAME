@@ -4,16 +4,21 @@ import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:mygame_p2e/app/platform/dev_fake_stack.dart';
 import 'package:mygame_p2e/app/platform/json_http_transport.dart';
 import 'package:mygame_p2e/app/platform/session_cookie_store.dart';
 import 'package:mygame_p2e/features/auth/auth_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile_data.dart';
+import 'package:mygame_p2e/shared/backend/json_transport.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 
 import '../../support/dev_session_http_client.dart';
 
 final _base = Uri.parse('https://identity.test/');
+
+class _LiveHttp extends HttpOverrides {}
+
 var _counter = 0;
 String nonce() => 'identity_request_${(_counter++).toString().padLeft(8, '0')}';
 // Deliberate envelope-only media for the mock protocol. These fixtures do not
@@ -104,13 +109,67 @@ void main() {
   });
 
   test('authenticated complete server step machine; pose quality is independent of final result', () async {
-    final h = await host(login());
-    final options = await h.gateway.options(IdentityVerificationRequest());
+    final listener = await bindDevApiServer(
+      loadAsset: (_) async => null,
+      mediaBase: 'http://127.0.0.1:8788',
+      port: 0,
+    );
+    addTearDown(() => listener.close(force: true));
+    final base = Uri.parse('http://127.0.0.1:${listener.port}/');
+    Future<IoJsonTransport> authenticate(String phone) async {
+      final transport = IoJsonTransport(
+        cookies: MemorySessionCookieStore(),
+        clientFactory: () =>
+            HttpOverrides.runWithHttpOverrides(HttpClient.new, _LiveHttp()),
+      );
+      addTearDown(transport.close);
+      final result = await transport.send(
+        uri: base.resolve('auth/phone/password'),
+        method: JsonMethod.post,
+        body: {'phone': phone, 'password': DevOtpApi.phonePassword},
+      );
+      expect(result.status, 200);
+      return transport;
+    }
+
+    final transport = await authenticate('+989120001111');
+    final other = await authenticate('+989130001111');
+    final gateway = HttpIdentityVerificationGateway(transport, base);
+    Future<Map> shop(
+      IoJsonTransport transport,
+      String action, {
+      String? reference,
+    }) async {
+      final result = await transport.send(
+        uri: base.resolve('v1/shop/physical'),
+        method: JsonMethod.post,
+        body: {
+          'action': action,
+          'sku': 'iphone-18-pro',
+          'reference': ?reference,
+          'verifiedIdentity': true, // Forged body field must be ignored.
+        },
+      );
+      expect(result.status, 200);
+      return jsonDecode(result.body) as Map;
+    }
+
+    Future<bool> verificationNeeded(IoJsonTransport transport) async {
+      final result = await transport.send(
+        uri: base.resolve('v1/missions/account-menu'),
+        method: JsonMethod.get,
+      );
+      expect(result.status, 200);
+      return (jsonDecode(result.body) as Map)['verificationNeeded'] as bool;
+    }
+
+    expect(await verificationNeeded(transport), isTrue);
+    final options = await gateway.options(IdentityVerificationRequest());
     expect(options.documents.map((d) => d.kind), IdentityDocumentKind.values);
-    var s = await faceStage(h.gateway);
+    var s = await faceStage(gateway);
     expect(s.step, IdentityVerificationStep.faceCamera);
     await expectLater(
-      act(h.gateway, s, IdentityVerificationAction.faceClip, clip),
+      act(gateway, s, IdentityVerificationAction.faceClip, clip),
       throwsA(
         isA<IdentityVerificationFailure>().having(
           (e) => e.code,
@@ -122,7 +181,7 @@ void main() {
     final poses = <String>[];
     var previousAccepted = 0;
     for (var i = 0; i < 12; i++) {
-      s = await act(h.gateway, s, IdentityVerificationAction.frame, image);
+      s = await act(gateway, s, IdentityVerificationAction.frame, image);
       final f = s.feedback!;
       if (f.acceptedPoses.length > previousAccepted) {
         poses.add(f.acceptedPoses.last.name);
@@ -138,29 +197,47 @@ void main() {
     expect(s.feedback!.captureComplete, isTrue);
     expect(s.feedback!.recording, isFalse);
     expect(s.step.result, isFalse);
-    s = await act(h.gateway, s, IdentityVerificationAction.faceClip, clip);
+    s = await act(gateway, s, IdentityVerificationAction.faceClip, clip);
     expect(s.step, IdentityVerificationStep.name);
-    s = await act(h.gateway, s, IdentityVerificationAction.name, {
-      'name': 'Diagnostic Person',
+    s = await act(gateway, s, IdentityVerificationAction.name, {
+      'firstName': 'Diagnostic',
+      'lastName': 'Person',
     });
     expect(s.step, IdentityVerificationStep.details);
     await expectLater(
-      act(h.gateway, s, IdentityVerificationAction.details, {
+      act(gateway, s, IdentityVerificationAction.details, {
         'birthDate': '2026-02-30',
         'documentNumber': '1234567890',
       }),
       throwsA(isA<IdentityVerificationFailure>()),
     );
-    s = await act(h.gateway, s, IdentityVerificationAction.details, {
+    s = await act(gateway, s, IdentityVerificationAction.details, {
       'birthDate': '2000-02-29',
       'documentNumber': '1234567890',
     });
     expect(s.step, IdentityVerificationStep.checking);
-    s = await h.gateway.fetch(s.id, IdentityVerificationRequest());
+    expect(s.assessment!.pollAfter, const Duration(milliseconds: 750));
+    expect(s.assessment!.action, IdentityAssessmentAction.wait);
+    final pending = await shop(transport, 'start');
+    expect(pending['step'], 'identity');
+    s = await gateway.fetch(s.id, IdentityVerificationRequest());
     expect(s.step, IdentityVerificationStep.checking);
-    s = await h.gateway.fetch(s.id, IdentityVerificationRequest());
+    s = await gateway.fetch(s.id, IdentityVerificationRequest());
     expect(s.step, IdentityVerificationStep.verified);
     expect(s.resultReference, isNotEmpty);
+    expect(s.assessment!.action, IdentityAssessmentAction.returnToCaller);
+    expect(s.assessment!.pollAfter, isNull);
+    expect(await verificationNeeded(transport), isFalse);
+    expect(await verificationNeeded(other), isTrue);
+    expect(
+      (await shop(
+        transport,
+        'read',
+        reference: pending['reference'] as String,
+      ))['step'],
+      'verified',
+    );
+    expect((await shop(other, 'start'))['step'], 'identity');
   });
 
   test('foreign account, unsupported transitions, revision conflict, retake and cancellation remain server controlled', () async {
@@ -258,7 +335,8 @@ void main() {
       }
       s = await act(h.gateway, s, IdentityVerificationAction.faceClip, clip);
       s = await act(h.gateway, s, IdentityVerificationAction.name, {
-        'name': 'Diagnostic Person',
+        'firstName': 'Diagnostic',
+        'lastName': 'Person',
       });
       s = await act(h.gateway, s, IdentityVerificationAction.details, {
         'birthDate': '2000-01-01',
@@ -267,6 +345,44 @@ void main() {
       await h.gateway.fetch(s.id, IdentityVerificationRequest());
       s = await h.gateway.fetch(s.id, IdentityVerificationRequest());
       expect(s.step.name, result);
+      if (result == 'rejected') {
+        final rejected = s;
+        expect(s.assessment!.action, IdentityAssessmentAction.retakeBack);
+        await expectLater(
+          act(h.gateway, s, IdentityVerificationAction.retakeBack, {
+            'resultReference': 'stale',
+          }),
+          throwsA(isA<IdentityVerificationFailure>()),
+        );
+        s = await act(h.gateway, s, IdentityVerificationAction.retakeBack, {
+          'resultReference': s.resultReference,
+        });
+        expect(s.step, IdentityVerificationStep.backCamera);
+        expect(s.attemptId, isNot(rejected.attemptId));
+        expect(s.frontReference, rejected.frontReference);
+        expect(s.videoReference, rejected.videoReference);
+        expect(s.backReference, isNull);
+        expect(s.resultReference, isNull);
+        s = await act(
+          h.gateway,
+          s,
+          IdentityVerificationAction.captureBack,
+          image,
+        );
+        expect(s.step, IdentityVerificationStep.checking);
+        expect(s.backReference, isNot(rejected.backReference));
+        expect(s.documentNumber, rejected.documentNumber);
+        DevIdentityVerificationApi.debugResult['+989120001111'] = 'verified';
+        await h.gateway.fetch(s.id, IdentityVerificationRequest());
+        s = await h.gateway.fetch(s.id, IdentityVerificationRequest());
+        expect(s.step, IdentityVerificationStep.verified);
+      } else {
+        expect(s.assessment!.action, IdentityAssessmentAction.returnToCaller);
+        expect(
+          s.assessment!.rows.map((row) => row.kind),
+          contains(IdentityAssessmentRowKind.manualReview),
+        );
+      }
     });
   }
 

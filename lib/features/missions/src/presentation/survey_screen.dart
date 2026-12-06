@@ -3,6 +3,7 @@ import '../../../../shared/navigation/push_once.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -542,6 +543,8 @@ class _SurveyAttemptScreenState extends ConsumerState<SurveyAttemptScreen> {
                 child: MissionSurveyTerminalActions(
                   moreLabel: strings.missionMoreSurveys,
                   doneLabel: strings.missionDone,
+                  onMore: () => context.go(AppLocations.missionSurveys),
+                  onDone: () => context.go(AppLocations.missions),
                 ),
               )
             else if (_steps.isNotEmpty)

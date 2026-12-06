@@ -28,7 +28,8 @@ class GamesScreen extends ConsumerStatefulWidget {
   ConsumerState<GamesScreen> createState() => _GamesScreenState();
 }
 
-class _GamesScreenState extends ConsumerState<GamesScreen> {
+class _GamesScreenState extends ConsumerState<GamesScreen>
+    with TickerProviderStateMixin {
   final _offsets = [0.0, 0.0];
   var _tabVersion = 0;
   var _tab = 0;
@@ -37,6 +38,17 @@ class _GamesScreenState extends ConsumerState<GamesScreen> {
   Result<MissionPage>? _all;
   Map<String, List<String>> _applied = const {};
   Set<String>? _visibleIds;
+  late final AnimationController _handoff = AnimationController(
+    vsync: this,
+    duration: MissionMotion.gamesPageEnter,
+    value: 1,
+  );
+
+  @override
+  void dispose() {
+    _handoff.dispose();
+    super.dispose();
+  }
 
   @override
   void initState() {
@@ -45,6 +57,26 @@ class _GamesScreenState extends ConsumerState<GamesScreen> {
       await _load('games');
       await _load('games-all');
     });
+  }
+
+  Duration _enter(BuildContext context) =>
+      MediaQuery.disableAnimationsOf(context)
+      ? Duration.zero
+      : MissionMotion.gamesPageEnter;
+
+  bool _pageHasSlider(Result<MissionPage>? result) =>
+      result is Success<MissionPage> &&
+      result.value.modules.any((module) => module is MissionSliderModule);
+
+  void _selectTab(int index) {
+    if (_tab == index) return;
+    setState(() {
+      _tab = index;
+      _tabVersion++;
+    });
+    final target = _pageHasSlider(index == 0 ? _forYou : _all) ? 1.0 : 0.0;
+    _handoff.duration = _enter(context);
+    _handoff.animateTo(target);
   }
 
   Future<void> _load(String placement) async {
@@ -97,11 +129,61 @@ class _GamesScreenState extends ConsumerState<GamesScreen> {
     final result = _tab == 0 ? _forYou : _all;
     final selectedTab = _tab;
     final version = _tabVersion;
+    final page = result is Success<MissionPage> ? result.value : null;
+    final list = _GamesList(
+      key: ValueKey(_tab),
+      storageKey: _tab == 0 ? 'for-you' : 'all',
+      result: result,
+      initialOffset: _offsets[_tab],
+      onOffset: (value) {
+        if (version == _tabVersion) _offsets[selectedTab] = value;
+      },
+      visibleIds: _visibleIds,
+      claiming: _claiming,
+      onClaim: _claim,
+      onRetry: () => _load(_tab == 0 ? 'games' : 'games-all'),
+    );
     return MissionPageFrame(
       elementId: 'missions.games',
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          if (page != null)
+            Padding(
+              padding: const EdgeInsetsDirectional.symmetric(
+                horizontal: MissionMetrics.pageInset,
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  MissionHeading(
+                    spacing: MissionHeadingSpacing.tabs,
+                    title: page.title,
+                    subtitle: page.subtitle,
+                    action: MissionFilterButton(
+                      elementId: 'missions.games.filter-open',
+                      label: strings.shopFilter,
+                      onPressed: _filter,
+                    ),
+                  ),
+                  _GamesSliderSlot(
+                    animation: _handoff,
+                    module: _forYou is Success<MissionPage>
+                        ? _sliderOf(_forYou as Success<MissionPage>)
+                        : null,
+                  ),
+                  MissionGamesTabs(
+                    selected: _tab == 0
+                        ? MissionGamesTab.forYou
+                        : MissionGamesTab.all,
+                    forYouLabel: strings.missionForYou,
+                    allLabel: strings.missionAllGames,
+                    onChanged: (tab) => _selectTab(tab.index),
+                  ),
+                  const SizedBox(height: MissionMetrics.pageInset),
+                ],
+              ),
+            ),
           Expanded(
             child: AnimatedSwitcher(
               layoutBuilder: (current, previous) => Stack(
@@ -110,38 +192,50 @@ class _GamesScreenState extends ConsumerState<GamesScreen> {
                   ?current,
                 ],
               ),
-              duration: MediaQuery.disableAnimationsOf(context)
-                  ? Duration.zero
-                  : MissionMotion.gamesTabCrossfade,
-              child: _GamesList(
-                key: ValueKey(_tab),
-                storageKey: _tab == 0 ? 'for-you' : 'all',
-                result: result,
-                initialOffset: _offsets[_tab],
-                onOffset: (value) {
-                  if (version == _tabVersion) _offsets[selectedTab] = value;
-                },
-                visibleIds: _visibleIds,
-                claiming: _claiming,
-                onClaim: _claim,
-                onRetry: () => _load(_tab == 0 ? 'games' : 'games-all'),
-                onFilter: _filter,
-                tabs: MissionGamesTabs(
-                  selected: _tab == 0
-                      ? MissionGamesTab.forYou
-                      : MissionGamesTab.all,
-                  forYouLabel: strings.missionForYou,
-                  allLabel: strings.missionAllGames,
-                  onChanged: (tab) => setState(() {
-                    if (_tab != tab.index) {
-                      _tab = tab.index;
-                      _tabVersion++;
-                    }
-                  }),
-                ),
-              ),
+              duration: _enter(context),
+              child: list,
             ),
           ),
+        ],
+      ),
+    );
+  }
+}
+
+MissionSliderModule? _sliderOf(Success<MissionPage> page) {
+  for (final module in page.value.modules) {
+    if (module is MissionSliderModule) return module;
+  }
+  return null;
+}
+
+class _GamesSliderSlot extends StatelessWidget {
+  const _GamesSliderSlot({required this.animation, required this.module});
+
+  final Animation<double> animation;
+  final MissionSliderModule? module;
+
+  @override
+  Widget build(BuildContext context) {
+    final module = this.module;
+    if (module == null) return const SizedBox.shrink();
+    return AnimatedBuilder(
+      animation: animation,
+      builder: (context, child) {
+        final factor = animation.value;
+        return ClipRect(
+          child: Align(
+            alignment: AlignmentDirectional.topStart,
+            heightFactor: factor,
+            child: Opacity(opacity: factor, child: child),
+          ),
+        );
+      },
+      child: Column(
+        children: [
+          const SizedBox(height: MissionMetrics.pageInset),
+          missionSlider(context, module),
+          const SizedBox(height: MissionMetrics.pageInset),
         ],
       ),
     );
@@ -159,8 +253,6 @@ class _GamesList extends ConsumerStatefulWidget {
     required this.claiming,
     required this.onClaim,
     required this.onRetry,
-    required this.onFilter,
-    required this.tabs,
   });
 
   final String storageKey;
@@ -171,8 +263,6 @@ class _GamesList extends ConsumerStatefulWidget {
   final Set<String> claiming;
   final Future<void> Function(MissionTask) onClaim;
   final VoidCallback onRetry;
-  final VoidCallback onFilter;
-  final Widget tabs;
 
   @override
   ConsumerState<_GamesList> createState() => _GamesListState();
@@ -196,8 +286,6 @@ class _GamesListState extends ConsumerState<_GamesList> {
   Set<String> get claiming => widget.claiming;
   Future<void> Function(MissionTask) get onClaim => widget.onClaim;
   VoidCallback get onRetry => widget.onRetry;
-  VoidCallback get onFilter => widget.onFilter;
-  Widget get tabs => widget.tabs;
   @override
   Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
@@ -231,24 +319,6 @@ class _GamesListState extends ConsumerState<_GamesList> {
       ),
       controller: controller,
       children: [
-        MissionHeading(
-          spacing: result.value.modules.any((m) => m is MissionSliderModule)
-              ? MissionHeadingSpacing.content
-              : MissionHeadingSpacing.tabs,
-          title: result.value.title,
-          subtitle: result.value.subtitle,
-          action: MissionFilterButton(
-            elementId: 'missions.games.filter-open',
-            label: strings.shopFilter,
-            onPressed: onFilter,
-          ),
-        ),
-        for (final module in result.value.modules)
-          if (module is MissionSliderModule) missionSlider(context, module),
-        if (result.value.modules.any((m) => m is MissionSliderModule))
-          const SizedBox(height: MissionMetrics.pageInset),
-        tabs,
-        const SizedBox(height: MissionMetrics.pageInset),
         for (final module
             in result.value.modules.whereType<MissionTaskModule>())
           if (module.title.isNotEmpty) ...[

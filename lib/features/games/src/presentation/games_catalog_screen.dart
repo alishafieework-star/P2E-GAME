@@ -6,6 +6,8 @@ import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/formatting/quantities.dart';
+import 'package:mygame_p2e/shared/navigation/app_locations.dart';
+import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/tour/tour_layout_scope.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
@@ -25,6 +27,7 @@ import 'games_navigation.dart';
 import 'widgets/ad_explanation_content.dart';
 import 'widgets/game_action_row.dart';
 import 'widgets/games_item_parts.dart';
+import 'widgets/games_search_icon.dart';
 import 'widgets/game_compact_card.dart';
 import 'widgets/game_expand_card.dart';
 import 'widgets/games_filter_options.dart';
@@ -77,12 +80,16 @@ class GamesCatalogContent extends ConsumerWidget {
     this.home = false,
     this.header,
     this.surfaceRole,
+    this.backdrop,
+    this.loading,
   });
 
   final GamesSectionsBuilder builder;
   final bool home;
   final Widget? header;
   final ThemedRole? surfaceRole;
+  final ImageProvider? backdrop;
+  final Widget? loading;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -90,10 +97,11 @@ class GamesCatalogContent extends ConsumerWidget {
     final feed = ref.watch(gamesCatalogProvider(locale));
     final strings = AppLocalizations.of(context);
     final catalog = feed.value;
-    return Material(
-      color:
-          surfaceRole?.resolve(context) ??
-          Theme.of(context).scaffoldBackgroundColor,
+    final canvas =
+        surfaceRole?.resolve(context) ??
+        Theme.of(context).scaffoldBackgroundColor;
+    final page = Material(
+      color: backdrop == null ? canvas : canvas.withValues(alpha: 0),
       child: SafeArea(
         bottom: !home,
         child: Align(
@@ -146,7 +154,7 @@ class GamesCatalogContent extends ConsumerWidget {
                                     gamesCatalogProvider(locale),
                                   ),
                                 )
-                              : Text(strings.authLoading),
+                              : loading ?? Text(strings.authLoading),
                         ),
                 ),
               ],
@@ -154,6 +162,135 @@ class GamesCatalogContent extends ConsumerWidget {
           ),
         ),
       ),
+    );
+    final image = backdrop;
+    if (image == null) return page;
+    final base = const ThemedRole(
+      dark: 'Surface/Base',
+      light: 'Surface/Base',
+    ).resolve(context);
+    final topInset =
+        MediaQuery.paddingOf(context).top +
+        GamesComponentMetrics.studioBarHeight;
+    return Material(
+      color: canvas,
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          Align(
+            alignment: AlignmentDirectional.topCenter,
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(
+                maxWidth: AdaptiveTokens.contentMaxWidth,
+              ),
+              child: catalog == null
+                  ? Center(
+                      child: feed.hasError
+                          ? SectionError(
+                              elementId: 'games.catalog.error',
+                              message:
+                                  feed.error is OfflineFailure ||
+                                      feed.error is NetworkFailure
+                                  ? strings.gameOffline
+                                  : strings.homeSectionError,
+                              retryLabel: strings.homeRetry,
+                              retrying: feed.isLoading,
+                              onRetry: () =>
+                                  ref.invalidate(gamesCatalogProvider(locale)),
+                            )
+                          : loading ?? Text(strings.authLoading),
+                    )
+                  : CustomScrollView(
+                      scrollCacheExtent: TourLayoutScope.cacheExtentOf(context),
+                      key: PageStorageKey(GoRouterState.of(context).uri.path),
+                      slivers: [
+                        SliverToBoxAdapter(
+                          child: Stack(
+                            children: [
+                              PositionedDirectional(
+                                top: 0,
+                                start: 0,
+                                end: 0,
+                                height:
+                                    GamesComponentMetrics.studioWallpaperHeight,
+                                child: _StudioWallpaper(
+                                  image: image,
+                                  base: base,
+                                ),
+                              ),
+                              Padding(
+                                padding: EdgeInsetsDirectional.only(
+                                  top: topInset,
+                                  bottom: MediaQuery.paddingOf(context).bottom,
+                                ),
+                                child: Column(
+                                  children: builder(context, catalog),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+            ),
+          ),
+          PositionedDirectional(
+            top: MediaQuery.paddingOf(context).top,
+            start: 0,
+            end: 0,
+            child: Align(
+              alignment: AlignmentDirectional.topCenter,
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(
+                  maxWidth: AdaptiveTokens.contentMaxWidth,
+                ),
+                child: header ?? const SizedBox.shrink(),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _StudioWallpaper extends StatelessWidget {
+  const _StudioWallpaper({required this.image, required this.base});
+
+  final ImageProvider image;
+  final Color base;
+
+  @override
+  Widget build(BuildContext context) {
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        Opacity(
+          opacity: GamesComponentMetrics.studioWallpaperOpacity,
+          child: Image(
+            image: image,
+            fit: BoxFit.cover,
+            excludeFromSemantics: true,
+            errorBuilder: (_, _, _) => const SizedBox.expand(),
+          ),
+        ),
+        DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [
+                base.withValues(
+                  alpha: GamesComponentMetrics.studioWallpaperFade,
+                ),
+                base.withValues(
+                  alpha: GamesComponentMetrics.studioWallpaperFadeEnd,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ],
     );
   }
 }
@@ -182,6 +319,7 @@ class _GamesBar extends ConsumerWidget {
       label: catalog.chrome[id]?.label ?? fallback,
       onPressed: gamesAction(context, catalog, catalog.chrome[id]),
     );
+    final profileChrome = catalog.chrome['profile'];
     return AppBarContent(
       elementId: 'games.app-bar',
       configuration: GamesAppBar(
@@ -197,14 +335,19 @@ class _GamesBar extends ConsumerWidget {
               : null,
         ),
         wallet: gamesWallet(context, balance),
-        profile: action('profile', strings.homeProfile),
+        profile: AppBarAction(
+          label: profileChrome?.label ?? strings.homeProfile,
+          onPressed:
+              gamesAction(context, catalog, profileChrome) ??
+              () => pushOnce<void>(context, AppLocations.accountMenu),
+        ),
         addCoins: action('addCoins', strings.homeAddCoins),
         bookmark: action('bookmark', strings.gameBookmark),
         search: action(
           'search',
           MaterialLocalizations.of(context).searchFieldLabel,
         ),
-        searchArtwork: const AssetAppIcon(AppIconId.imageSearch),
+        searchArtwork: const GamesSearchIcon(),
         bookmarkCount: count == null ? null : number(count),
       ),
     );
@@ -501,10 +644,14 @@ class _GamesSectionState extends State<_GamesSection> {
                     selected: charts.indexWhere(
                       (chart) => chart.id == activeFilter,
                     ),
+                    revealSelection: true,
                     onSelect: (index) =>
                         setState(() => _chartFilter = charts[index].id),
                   ),
-                gamesChartRows(context, cards),
+                GamesChartList(
+                  chartId: activeFilter ?? module.id,
+                  child: gamesChartRows(context, cards),
+                ),
               ],
             )
           : AppShelf(
@@ -531,6 +678,45 @@ class _GamesSectionState extends State<_GamesSection> {
               ),
             )
           : null,
+    );
+  }
+}
+
+class GamesChartList extends StatelessWidget {
+  const GamesChartList({super.key, required this.chartId, required this.child});
+
+  final String chartId;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    final reduced =
+        MediaQuery.disableAnimationsOf(context) ||
+        MediaQuery.accessibleNavigationOf(context);
+    // D-362: Reduced motion displays the target directly. A zero-duration AnimatedSize
+    // can re-dirty its own layout while switching between chart heights.
+    if (reduced) return child;
+    final motion = Duration(
+      milliseconds: GamesComponentMetrics.chartSwap.round(),
+    );
+    return AnimatedSize(
+      duration: motion,
+      curve: Curves.easeOutCubic,
+      alignment: AlignmentDirectional.topStart,
+      child: AnimatedSwitcher(
+        duration: motion,
+        switchInCurve: Curves.easeOut,
+        switchOutCurve: Curves.easeOut,
+        layoutBuilder: (current, previous) => Stack(
+          alignment: AlignmentDirectional.topStart,
+          children: [
+            for (final fading in previous)
+              PositionedDirectional(top: 0, start: 0, end: 0, child: fading),
+            ?current,
+          ],
+        ),
+        child: KeyedSubtree(key: ValueKey(chartId), child: child),
+      ),
     );
   }
 }
@@ -664,7 +850,7 @@ Widget? catalogStudioCard(
       cover: artwork(card.cover ?? studio.cover),
       logo: artwork(studio.logo),
       name: studio.name,
-      tagline: studio.tagline,
+      tagline: studio.summary ?? studio.tagline,
       presentation: switch (card.variant) {
         CatalogStudioVariant.iconRow => StudioCardPresentation.iconRow,
         CatalogStudioVariant.labeledRow => StudioCardPresentation.labeledRow,
@@ -678,13 +864,28 @@ Widget? catalogStudioCard(
       onAction: ad ? null : action,
       games: [
         for (final item in items)
-          if (single)
+          if (ad)
             catalogGameRow(
               context,
               catalog,
               item,
               key,
               GameActionRowPresentation.playIcon,
+            )
+          else if (single)
+            StudioListedGame(
+              image: artwork(item.game.icon ?? item.game.cover),
+              name: item.game.name,
+              detail: GamesRatingMetadata(
+                category: item.chartCategory ?? item.game.creator,
+                rating: formatRating(
+                  item.game.rating,
+                  languageCode: Localizations.localeOf(context).languageCode,
+                ),
+                accessLabel: item.instant
+                    ? AppLocalizations.of(context).gamesFilterInstant
+                    : null,
+              ),
             )
           else
             StudioCard.gamePreview(
@@ -705,6 +906,7 @@ Widget catalogGameRow(
   String prefix,
   GameActionRowPresentation presentation, {
   int? rank,
+  bool installed = false,
   VoidCallback? onBookmark,
   String? adLabel,
   VoidCallback? Function(GamesAction)? resolveAction,
@@ -717,10 +919,10 @@ Widget catalogGameRow(
       ? null
       : formatBytes(bytes, languageCode: language);
   const bytesPerMegabyte = 1024 * 1024;
-  final sizeLabel =
-      presentation == GameActionRowPresentation.chart &&
-          bytes != null &&
-          bytes >= bytesPerMegabyte
+  final sized =
+      presentation == GameActionRowPresentation.chart ||
+      presentation == GameActionRowPresentation.studioCatalog;
+  final sizeLabel = sized && bytes != null && bytes >= bytesPerMegabyte
       ? '${formatCount((bytes / bytesPerMegabyte).round(), languageCode: language)} MB'
       : size == null
       ? null
@@ -732,13 +934,18 @@ Widget catalogGameRow(
     image: artwork(game.icon ?? game.cover),
     title: game.name,
     detail: game.creator,
-    metadata:
-        presentation == GameActionRowPresentation.chart &&
-            item.chartCategory != null
+    metadata: item.chartCategory == null
+        ? null
+        : presentation == GameActionRowPresentation.chart ||
+              presentation == GameActionRowPresentation.studioCatalog
         ? GamesRatingMetadata(
             category: item.chartCategory!,
             rating: formatRating(game.rating, languageCode: language),
-            accessLabel: item.instant ? strings.gamesFilterInstant : sizeLabel,
+            accessLabel: presentation == GameActionRowPresentation.studioCatalog
+                ? sizeLabel
+                : item.instant
+                ? strings.gamesFilterInstant
+                : sizeLabel,
           )
         : null,
     rank: rank == null ? null : formatCount(rank, languageCode: language),
@@ -753,6 +960,7 @@ Widget catalogGameRow(
     actionCaption: presentation == GameActionRowPresentation.studioCatalog
         ? item.actionCaption ?? sizeLabel
         : null,
+    actionAccent: installed,
     adLabel: adLabel,
     bookmarkLabel: presentation == GameActionRowPresentation.bookmark
         ? strings.gameBookmarked

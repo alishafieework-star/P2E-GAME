@@ -1,12 +1,13 @@
-import 'dart:convert';
 import 'dart:ui' show PointerDeviceKind;
 
 import 'package:flutter/material.dart';
-import 'package:flutter_inappwebview/flutter_inappwebview.dart';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
+import 'package:mygame_p2e/shared/platform/reel_media_cache.dart';
+import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../domain/games_catalog.dart';
@@ -17,6 +18,7 @@ import 'games_destinations.dart';
 import 'widgets/reel_action_rail.dart';
 import 'widgets/reel_chrome.dart';
 import 'widgets/reel_game_overlay.dart';
+import 'widgets/games_reel_video.dart';
 
 class GamesReelScreen extends ConsumerWidget {
   const GamesReelScreen({super.key, required this.id, this.moduleId});
@@ -27,6 +29,7 @@ class GamesReelScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final language = Localizations.localeOf(context).languageCode;
+    final scope = ref.watch(sessionScopeProvider);
     final catalog = ref.watch(gamesCatalogProvider(language)).value;
     final module = catalog?.modules
         .where(
@@ -37,7 +40,7 @@ class GamesReelScreen extends ConsumerWidget {
         )
         .firstOrNull;
     if (catalog == null || module == null) {
-      return _ReelPage(id: id, active: true);
+      return _ReelPage(key: ValueKey((scope, id)), id: id, active: true);
     }
 
     final ids = module.items
@@ -49,10 +52,15 @@ class GamesReelScreen extends ConsumerWidget {
         .toList();
     final initialPage = ids.indexOf(id);
     if (initialPage < 0) {
-      return _ReelPage(id: id, title: module.title, active: true);
+      return _ReelPage(
+        key: ValueKey((scope, id)),
+        id: id,
+        title: module.title,
+        active: true,
+      );
     }
     return _ReelPager(
-      key: ValueKey((id, module.id)),
+      key: ValueKey((scope, id, module.id)),
       ids: ids,
       title: module.title,
       initialPage: initialPage,
@@ -246,8 +254,9 @@ class _ReelPageState extends ConsumerState<_ReelPage>
             if (current &&
                 !_mediaFailed &&
                 const {'http', 'https'}.contains(reel.media.scheme))
-              _ReelVideo(
+              GamesReelVideo(
                 key: ValueKey((reel.media, attempt)),
+                cache: ref.watch(reelMediaCacheProvider),
                 uri: reel.media,
                 poster: reel.poster,
                 caption: reel.description ?? reel.caption,
@@ -413,115 +422,6 @@ class _ReelPageState extends ConsumerState<_ReelPage>
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-class _ReelVideo extends StatefulWidget {
-  const _ReelVideo({
-    super.key,
-    required this.uri,
-    required this.poster,
-    required this.caption,
-    required this.playLabel,
-    required this.onError,
-    required this.onProgress,
-  });
-
-  final Uri uri;
-  final Uri poster;
-  final String caption;
-  final String playLabel;
-  final VoidCallback onError;
-  final ValueChanged<double> onProgress;
-
-  @override
-  State<_ReelVideo> createState() => _ReelVideoState();
-}
-
-class _ReelVideoState extends State<_ReelVideo> {
-  void _reportError() {
-    if (mounted) widget.onError();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    const escape = HtmlEscape(HtmlEscapeMode.attribute);
-    final source = escape.convert(widget.uri.toString());
-    final poster = const {'http', 'https'}.contains(widget.poster.scheme)
-        ? escape.convert(widget.poster.toString())
-        : '';
-    final label = escape.convert(widget.caption);
-    final play = const HtmlEscape().convert(widget.playLabel);
-    return InAppWebView(
-      onWebViewCreated: (controller) {
-        controller.addJavaScriptHandler(
-          handlerName: 'reelMediaError',
-          callback: (_) => _reportError(),
-        );
-        controller.addJavaScriptHandler(
-          handlerName: 'reelMediaProgress',
-          callback: (arguments) {
-            final value = arguments.firstOrNull;
-            if (mounted && value is num && value.isFinite) {
-              widget.onProgress(value.toDouble().clamp(0.0, 1.0));
-            }
-          },
-        );
-      },
-      onReceivedError: (_, request, _) {
-        if (request.isForMainFrame == true) _reportError();
-      },
-      initialSettings: InAppWebViewSettings(
-        transparentBackground: true,
-        allowsInlineMediaPlayback: true,
-        mediaPlaybackRequiresUserGesture: true,
-        allowFileAccess: false,
-        allowContentAccess: false,
-        verticalScrollBarEnabled: false,
-        horizontalScrollBarEnabled: false,
-        disableVerticalScroll: true,
-        disableHorizontalScroll: true,
-      ),
-      initialData: InAppWebViewInitialData(
-        data:
-            '''
-<!doctype html>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<style>
-html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; }
-video { width: 100%; height: 100%; object-fit: cover; }
-main { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
-button { pointer-events: auto; }
-</style>
-<video playsinline preload="metadata" poster="$poster" aria-label="$label" data-source="$source"></video>
-<main><button type="button">$play</button></main>
-<script>
-const video = document.querySelector('video');
-const play = document.querySelector('button');
-function failed() {
-  const report = () => window.flutter_inappwebview.callHandler('reelMediaError');
-  if (window.flutter_inappwebview?.callHandler) report();
-  else addEventListener('flutterInAppWebViewPlatformReady', report, {once: true});
-}
-video.addEventListener('error', failed);
-function progress() {
-  const bridge = window.flutter_inappwebview;
-  if (bridge?.callHandler && Number.isFinite(video.duration) && video.duration > 0) {
-    bridge.callHandler('reelMediaProgress', video.currentTime / video.duration);
-  }
-}
-video.addEventListener('loadedmetadata', progress);
-video.addEventListener('timeupdate', progress);
-video.addEventListener('ended', progress);
-play.addEventListener('click', () => video.play().catch(failed));
-video.addEventListener('playing', () => play.hidden = true);
-video.addEventListener('pause', () => play.hidden = false);
-video.addEventListener('click', () => video.pause());
-video.src = video.dataset.source;
-</script>
-''',
       ),
     );
   }

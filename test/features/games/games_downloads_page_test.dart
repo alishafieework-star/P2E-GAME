@@ -4,11 +4,11 @@ import 'dart:io';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/app/platform/android_game_installer.dart';
+import 'package:mygame_p2e/app/platform/account_download_cache.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/features/games/games.dart';
 import 'package:mygame_p2e/features/games/games_data.dart';
@@ -25,22 +25,17 @@ void main() {
       'APK transport ${cancel ? 'cleans an aborted file' : 'verifies a complete file'}',
       () async {
         final temp = await Directory('.dart_tool').createTemp('download-test-');
-        const pathProvider = MethodChannel('plugins.flutter.io/path_provider');
-        final messenger =
-            TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
-        messenger.setMockMethodCallHandler(
-          pathProvider,
-          (_) async => temp.path,
-        );
-        addTearDown(() async {
-          messenger.setMockMethodCallHandler(pathProvider, null);
-          await temp.delete(recursive: true);
-        });
+        addTearDown(() => temp.delete(recursive: true));
 
         final transport = _ApkTransfer();
         final progress = <int>[];
         final control = AndroidDownloadControl()..onProgress = progress.add;
-        const installer = PlatformAndroidGameInstaller();
+        final installer = PlatformAndroidGameInstaller(
+          downloadCache: AccountDownloadCache(
+            () async => temp,
+            current: () => true,
+          ),
+        );
         final apk = [1, 2, 3];
         final release = AndroidRelease(
           packageName: 'com.example.fixture',

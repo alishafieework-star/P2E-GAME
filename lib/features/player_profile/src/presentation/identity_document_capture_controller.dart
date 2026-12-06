@@ -252,6 +252,9 @@ class IdentityDocumentCaptureController
         : IdentityDocumentSide.front;
     _publish(busy: true);
     try {
+      if (_camera != null) await _camera!.stop();
+      if (!_current(generation, scope, draft)) return false;
+      _camera = null;
       final result = await ref
           .read(imageSelectionPortProvider)
           .choose(maxBytes: options.maximumImageBytes, typeLabel: typeLabel);
@@ -270,9 +273,6 @@ class IdentityDocumentCaptureController
         return false;
       }
       final photograph = Uint8List.fromList(chosen.bytes).asUnmodifiableView();
-      if (_camera != null) await _camera!.stop();
-      if (!_current(generation, scope, draft)) return false;
-      _camera = null;
       _side = side;
       _photo = photograph;
       _publish();
@@ -333,7 +333,8 @@ class IdentityDocumentCaptureController
       if (!_current(generation, scope, draft)) return false;
       final accepted = _side == IdentityDocumentSide.front
           ? _protocol.snapshot!.step == IdentityVerificationStep.backCamera
-          : _protocol.snapshot!.step == IdentityVerificationStep.selfieTips;
+          : _protocol.snapshot!.step == IdentityVerificationStep.selfieTips ||
+                _protocol.snapshot!.step == IdentityVerificationStep.checking;
       if (accepted) {
         _photo = null;
         _side = null;

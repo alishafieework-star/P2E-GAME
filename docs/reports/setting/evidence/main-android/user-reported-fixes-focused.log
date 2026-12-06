@@ -1,0 +1,146 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart
+lib/features/player_profile/src/presentation/account_destinations.dart:512:12: Error: A value of type 'Future<Object>' can't be returned from a function with return type 'Future<bool>'.
+ - 'Future' is from 'dart:async'.
+ - 'Object' is from 'dart:core'.
+    return result;
+           ^
+00:00 +0 -1: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: lib/features/player_profile/src/presentation/account_destinations.dart:512:12: Error: A value of type 'Future<Object>' can't be returned from a function with return type 'Future<bool>'.
+   - 'Future' is from 'dart:async'.
+   - 'Object' is from 'dart:core'.
+      return result;
+             ^
+  .
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 34:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1024:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/zone_root.dart 48:47                  _rootRunUnary
+  dart:async/zone.dart 816:35                      _CustomZone.runUnary
+  dart:async/future_impl.dart 948:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 977:13               Future._propagateToListeners
+  dart:async/future_impl.dart 862:9                Future._propagateToListeners
+  dart:async/future_impl.dart 720:5                Future._completeWithValue
+  dart:async/future_impl.dart 804:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone_root.dart 35:13                  _rootRun
+  dart:async/zone.dart 810:35                      _CustomZone.run
+  dart:async/zone.dart 702:7                       _CustomZone.runGuarded
+  dart:async/zone.dart 743:23                      _CustomZone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+  
+00:00 +0 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:00 +1 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: first valid payload enters once; equal rebuild does not restart
+00:00 +2 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: new values retarget from actual mid-entrance and completed frame
+00:00 +3 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: Reduced Motion completes immediately, including mid-motion
+00:00 +4 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: temporary unavailable data hides ring and resumes same entrance
+00:00 +5 -1: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: unknown/invalid prepared proportions are rejected; true zero is valid
+lib/features/player_profile/src/presentation/account_destinations.dart:512:12: Error: A value of type 'Future<Object>' can't be returned from a function with return type 'Future<bool>'.
+ - 'Future' is from 'dart:async'.
+ - 'Object' is from 'dart:core'.
+    return result;
+           ^
+00:04 +6 -2: loading D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: lib/features/player_profile/src/presentation/account_destinations.dart:512:12: Error: A value of type 'Future<Object>' can't be returned from a function with return type 'Future<bool>'.
+   - 'Future' is from 'dart:async'.
+   - 'Object' is from 'dart:core'.
+      return result;
+             ^
+  .
+00:04 +6 -2: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart [E]
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 34:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1024:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/zone_root.dart 48:47                  _rootRunUnary
+  dart:async/zone.dart 816:35                      _CustomZone.runUnary
+  dart:async/future_impl.dart 948:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 977:13               Future._propagateToListeners
+  dart:async/future_impl.dart 862:9                Future._propagateToListeners
+  dart:async/future_impl.dart 720:5                Future._completeWithValue
+  dart:async/future_impl.dart 804:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone_root.dart 35:13                  _rootRun
+  dart:async/zone.dart 810:35                      _CustomZone.run
+  dart:async/zone.dart 702:7                       _CustomZone.runGuarded
+  dart:async/zone.dart 743:23                      _CustomZone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+  
+lib/features/player_profile/src/presentation/account_destinations.dart:512:12: Error: A value of type 'Future<Object>' can't be returned from a function with return type 'Future<bool>'.
+ - 'Future' is from 'dart:async'.
+ - 'Object' is from 'dart:core'.
+    return result;
+           ^
+00:09 +6 -3: loading D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: lib/features/player_profile/src/presentation/account_destinations.dart:512:12: Error: A value of type 'Future<Object>' can't be returned from a function with return type 'Future<bool>'.
+   - 'Future' is from 'dart:async'.
+   - 'Object' is from 'dart:core'.
+      return result;
+             ^
+  .
+00:09 +6 -3: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart [E]
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 34:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1024:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/zone_root.dart 48:47                  _rootRunUnary
+  dart:async/zone.dart 816:35                      _CustomZone.runUnary
+  dart:async/future_impl.dart 948:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 977:13               Future._propagateToListeners
+  dart:async/future_impl.dart 862:9                Future._propagateToListeners
+  dart:async/future_impl.dart 720:5                Future._completeWithValue
+  dart:async/future_impl.dart 804:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone_root.dart 35:13                  _rootRun
+  dart:async/zone.dart 810:35                      _CustomZone.run
+  dart:async/zone.dart 702:7                       _CustomZone.runGuarded
+  dart:async/zone.dart 743:23                      _CustomZone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+  
+lib/features/player_profile/src/presentation/account_destinations.dart:512:12: Error: A value of type 'Future<Object>' can't be returned from a function with return type 'Future<bool>'.
+ - 'Future' is from 'dart:async'.
+ - 'Object' is from 'dart:core'.
+    return result;
+           ^
+00:43 +6 -4: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: lib/features/player_profile/src/presentation/account_destinations.dart:512:12: Error: A value of type 'Future<Object>' can't be returned from a function with return type 'Future<bool>'.
+   - 'Future' is from 'dart:async'.
+   - 'Object' is from 'dart:core'.
+      return result;
+             ^
+  .
+00:44 +6 -4: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart [E]
+  Error: The Dart compiler exited unexpectedly.
+  package:flutter_tools/src/base/common.dart 34:3  throwToolExit
+  package:flutter_tools/src/compile.dart 1024:11   DefaultResidentCompiler._compile.<fn>
+  dart:async/zone_root.dart 48:47                  _rootRunUnary
+  dart:async/zone.dart 816:35                      _CustomZone.runUnary
+  dart:async/future_impl.dart 948:45               Future._propagateToListeners.handleValueCallback
+  dart:async/future_impl.dart 977:13               Future._propagateToListeners
+  dart:async/future_impl.dart 862:9                Future._propagateToListeners
+  dart:async/future_impl.dart 720:5                Future._completeWithValue
+  dart:async/future_impl.dart 804:7                Future._asyncCompleteWithValue.<fn>
+  dart:async/zone_root.dart 35:13                  _rootRun
+  dart:async/zone.dart 810:35                      _CustomZone.run
+  dart:async/zone.dart 702:7                       _CustomZone.runGuarded
+  dart:async/zone.dart 743:23                      _CustomZone.bindCallbackGuarded.<fn>
+  dart:async/schedule_microtask.dart 40:35         _microtaskLoop
+  dart:async/schedule_microtask.dart 49:5          _startMicrotaskLoop
+  dart:isolate-patch/isolate_patch.dart 127:13     _runPendingImmediateCallback
+  dart:isolate-patch/isolate_patch.dart 193:5      _RawReceivePort._handleMessage
+  
+00:49 +6 -4: D:/projects/My-Game/test/features/home/home_app_bar_test.dart: Home header actions press in place and do not open a page
+00:50 +7 -4: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart
+  D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: loading D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart
+  D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: loading D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart
+  D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart

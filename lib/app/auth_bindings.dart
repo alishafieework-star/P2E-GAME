@@ -172,7 +172,10 @@ List<Override> authBindings(AppConfig config) => [
   }),
   playerSessionCheckProvider.overrideWith((ref) {
     if (_useFake && config.backendMode == BackendMode.fake) {
-      return const LocalPlayerSessionCheck();
+      final base = Uri.parse(config.fakeApiBase);
+      return _DevelopmentPlayerSessionCheck(
+        ref.watch(devSessionLifecycleProvider(base)),
+      );
     }
     if (_remote(config)) {
       return RemotePlayerSessionCheck(
@@ -213,3 +216,19 @@ bool _remote(AppConfig config) =>
 
 UsersApiBind _bind(AppConfig config) =>
     UsersApiBind(config.remoteApiBase, config.remoteApiOrigin);
+
+final class _DevelopmentPlayerSessionCheck implements PlayerSessionCheck {
+  _DevelopmentPlayerSessionCheck(this.lifecycle);
+
+  final DevSessionLifecycle lifecycle;
+  Future<bool>? _activation;
+
+  @override
+  Future<bool> allowsHome() => _activation ??= lifecycle
+      .activateSignIn()
+      .whenComplete(() => _activation = null);
+
+  @override
+  Future<Result<String>?> publicName({AuthCancellation? cancellation}) async =>
+      null;
+}

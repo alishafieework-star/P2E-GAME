@@ -1,0 +1,32 @@
+{
+  "figmaFile": "fIJ70UuEUkL93YMFsNeket",
+  "sourceNodes": ["23168:228720", "23168:228799"],
+  "metrics": {
+    "responsiblePlotHeight": 166,
+    "responsibleGuideInset": 16,
+    "responsibleBarWidth": 30,
+    "responsibleBarRadius": 8,
+    "responsibleDayGap": 8,
+    "responsibleTodayGap": 10,
+    "responsibleTrackHeight": 8,
+    "responsibleTrackRadius": 4,
+    "responsibleChipRadius": 18,
+    "responsibleMetaGap": 2,
+    "responsibleTrendGap": 4,
+    "responsibleLimitBadgeInset": 14,
+    "responsibleLimitBadgeRadius": 20
+  },
+  "text": {
+    "responsibleAverage": { "sourceName": "228732 / Outfit SemiBold", "size": 32, "lineHeight": 40, "weight": 600, "trackingPercent": 0 },
+    "responsibleCaption": { "sourceName": "228731 / Outfit Regular", "size": 12, "lineHeight": 16, "weight": 400, "trackingPercent": 0 },
+    "responsibleSelectedDay": { "sourceName": "228753 / Outfit SemiBold", "size": 12, "lineHeight": 16, "weight": 600, "trackingPercent": 0 },
+    "responsibleChip": { "sourceName": "228738 / Outfit Medium", "size": 14, "lineHeight": 18, "weight": 500, "trackingPercent": 0 },
+    "responsibleTodayTitle": { "sourceName": "228760 / Outfit Medium", "size": 16, "lineHeight": 20, "weight": 500, "trackingPercent": 0 },
+    "responsibleTodayValue": { "sourceName": "228761 / Outfit Regular", "size": 14, "lineHeight": 18, "weight": 400, "trackingPercent": 0 },
+    "responsibleGuide": { "sourceName": "228755 / Outfit Medium", "size": 11, "lineHeight": 14, "weight": 500, "trackingPercent": 0 },
+    "responsibleTrend": { "sourceName": "228735 / Outfit Medium", "size": 12, "lineHeight": 16, "weight": 500, "trackingPercent": 0 }
+  },
+  "colors": {
+    "responsibleTrendSuccess": { "sourceName": "Status/Success · 23168:228735", "argb": "ff00c951" }
+  }
+}

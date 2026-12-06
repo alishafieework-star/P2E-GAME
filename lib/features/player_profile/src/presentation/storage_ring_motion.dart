@@ -11,18 +11,14 @@ const storageRingRevealOrder = [
   ManagedCacheCategory.other, // gray, completes after the requested colors
 ];
 
-/// A measured zero is supported; a missing category is unknown and must render
-/// the separate unavailable state rather than a fabricated zero/percentage.
+/// D-360: fractions describe the measured subtotal. Missing owners contribute
+/// no visible sector and retain unknown values in the separate category rows.
 final class StorageRingReveal {
   StorageRingReveal(Map<ManagedCacheCategory, int> measuredBytes)
     : bytes = Map.unmodifiable(measuredBytes) {
-    if (storageRingRevealOrder.any(
-          (category) => !bytes.containsKey(category),
-        ) ||
-        bytes.length != storageRingRevealOrder.length ||
-        bytes.values.any((value) => value < 0)) {
+    if (bytes.isEmpty || bytes.values.any((value) => value < 0)) {
       throw const FormatException(
-        'Complete nonnegative storage measurements required',
+        'Nonempty nonnegative storage measurements required',
       );
     }
   }
@@ -36,7 +32,7 @@ final class StorageRingReveal {
     final total = totalBytes;
     return sequentialStorageRingFractions(storageRingRevealOrder, {
       for (final category in storageRingRevealOrder)
-        category: total == 0 ? 0.0 : bytes[category]! / total,
+        category: total == 0 ? 0.0 : (bytes[category] ?? 0) / total,
     }, progress);
   }
 }

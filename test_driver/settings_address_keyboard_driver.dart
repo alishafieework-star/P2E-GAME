@@ -6,7 +6,9 @@ import 'package:integration_test/integration_test_driver.dart';
 Future<void> main() => integrationDriver(
   timeout: const Duration(minutes: 3),
   responseDataCallback: (data) async {
-    const folder = 'docs/reports/setting/evidence/phase-07/runtime';
+    final folder =
+        Platform.environment['SETTINGS_KEYBOARD_EVIDENCE'] ??
+        'docs/reports/setting/evidence/phase-07/runtime';
     final captures = data?['addressKeyboardCaptures'];
     if (captures is! Map || captures.length != 4) {
       throw StateError('Missing native address keyboard captures');

@@ -1,0 +1,39 @@
+{
+  "checkpoint": {
+    "run": "07e84815b96a4771b7cc7bb35c7b2b67",
+    "port": 43495,
+    "user": "dev-account-dc0b750a6cb1dfab66328d32c765ea7a5a640506f0e76983879fc535fef2bf8a",
+    "originalPid": 4312,
+    "logoutRequests": 1,
+    "requestCount": 5,
+    "receiptWrittenByActualLogout": true,
+    "archivePresentBeforeKill": true
+  },
+  "status": "PASS",
+  "plannedApplicationProcessKill": true,
+  "device": "emulator-5560",
+  "result": {
+    "run": "07e84815b96a4771b7cc7bb35c7b2b67",
+    "originalPid": 4312,
+    "newPid": 4584,
+    "receiptWrittenByActualHttpLogout": true,
+    "priorLogoutRequests": 1,
+    "recoveryRequests": 0,
+    "freshProcessAndFiles": true,
+    "actualStartupFailureAndRetry": true,
+    "oldCacheRemoved": true,
+    "otherAccountCachePreserved": true,
+    "oldArchiveRemoved": true,
+    "otherArchivePreserved": true,
+    "pendingReferencePreservedAndHidden": true,
+    "pushRetryPreserved": true,
+    "receiptRemovedAfterSuccess": true,
+    "guestPreserved": true,
+    "realNativeWebViewCleanupClaimed": false,
+    "productionCookiePersistenceClaimed": false,
+    "iosVerified": false
+  },
+  "modifiedDevice": "dedicated scratch emulator",
+  "avd": "p2e_logout_d349",
+  "api": 36
+}

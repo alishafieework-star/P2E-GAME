@@ -1,0 +1,1041 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: server totals remain independent from loaded rows and completion ratio
+00:00 +1: D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: absent data does not fabricate sections, rewards or dates
+00:00 +2: D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: section reorder/omission is authoritative and lists are immutable
+00:00 +3: D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: invalid recognized fields and unsupported sections are rejected
+00:00 +4: D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: status cannot be inferred and duplicate ids/ranges are rejected
+00:00 +5: D:/projects/My-Game/test/features/player_profile/account_achievements_data_test.dart: authenticated development response supplies the complete source contract
+00:00 +6: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: real loopback HTTP carries authenticated deletion protocol and server rejection
+00:00 +7: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: shared authenticated transport confirms once, revokes all owner sessions and preserves other users
+00:00 +8: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: request replay, per-channel cooldown, session binding and retirement reject stale codes
+00:00 +9: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: expired and locked challenges never revoke authentication
+00:00 +10: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: pending and unknown financial references block deletion; explicit terminal references survive in ACK
+00:00 +11: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: lost response retries exact operation using revoked credential without repeating deletion
+00:00 +12: D:/projects/My-Game/test/features/player_profile/account_deletion_contract_test.dart: malformed/unconfirmed receipts and duplicate options cannot become successful UI state
+00:01 +13: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: root confirming refresh preserves the mounted code and rejection state
+00:01 +14: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: root confirming refresh preserves the mounted code and rejection state
+00:01 +15: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: root confirming refresh preserves the mounted code and rejection state
+00:02 +16: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: root confirming refresh preserves the mounted code and rejection state
+00:02 +17: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: root confirming refresh preserves the mounted code and rejection state
+00:02 +18: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: root confirming refresh preserves the mounted code and rejection state
+00:02 +19: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: root confirming refresh preserves the mounted code and rejection state
+00:02 +20: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game roster distinguishes loading, Retry, empty and unavailable
+00:02 +21: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game roster distinguishes loading, Retry, empty and unavailable
+00:03 +22: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game roster distinguishes loading, Retry, empty and unavailable
+00:03 +23: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game roster distinguishes loading, Retry, empty and unavailable
+00:03 +24: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +25: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +26: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +27: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +28: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +29: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +30: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +31: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +32: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +33: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +34: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:03 +35: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: Cancel/Back preserve caller; returning to a valid challenge does not resend
+00:04 +36: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game editor Cancel Retry Save reset and2x layout rtl=false
+00:04 +37: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game editor Cancel Retry Save reset and2x layout rtl=false
+00:04 +38: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game editor Cancel Retry Save reset and2x layout rtl=false
+00:04 +39: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: real source routes render intro/contact/code; wrong code never opens Deleted
+00:04 +40: D:/projects/My-Game/test/features/player_profile/account_game_audio_test.dart: per-game editor Cancel Retry Save reset and2x layout rtl=true
+00:04 +41: D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: failed pending check requires explicit Retry before Exit
+00:04 +42: D:/projects/My-Game/test/features/player_profile/account_logout_policy_test.dart: failed pending check requires explicit Retry before Exit
+00:05 +43: D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: identity preserves source geometry and both expanded hit controls
+00:05 +44: D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: identity preserves source geometry and both expanded hit controls
+00:05 +45: D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: identity preserves source geometry and both expanded hit controls
+00:05 +46: D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: identity preserves source geometry and both expanded hit controls
+00:05 +47: D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: identity preserves source geometry and both expanded hit controls
+00:05 +48: D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: identity preserves source geometry and both expanded hit controls
+00:05 +49: D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: identity preserves source geometry and both expanded hit controls
+00:05 +50: D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: identity preserves source geometry and both expanded hit controls
+00:05 +51: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: 2x RTL contact/code scroll safely; alternate delivery uncertainty has explicit Retry
+00:05 +52: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: 2x RTL contact/code scroll safely; alternate delivery uncertainty has explicit Retry
+00:05 +53: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: 2x RTL contact/code scroll safely; alternate delivery uncertainty has explicit Retry
+00:05 +54: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: 2x RTL contact/code scroll safely; alternate delivery uncertainty has explicit Retry
+00:05 +55: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: 2x RTL contact/code scroll safely; alternate delivery uncertainty has explicit Retry
+00:05 +56: D:/projects/My-Game/test/features/player_profile/account_menu_composition_parts_test.dart: Close40px paint retains a48px target in its source top bar
+00:05 +57: D:/projects/My-Game/test/features/player_profile/account_deletion_flow_test.dart: direct code/result links cannot bypass verification prerequisites
+00:05 +58: D:/projects/My-Game/test/features/player_profile/account_menu_contract_test.dart: confirmed follow-ups update only the authenticated development account
+00:05 +59: D:/projects/My-Game/test/features/player_profile/account_menu_contract_test.dart: confirmed follow-ups update only the authenticated development account
+00:05 +60: D:/projects/My-Game/test/features/player_profile/account_menu_contract_test.dart: confirmed follow-ups update only the authenticated development account
+00:05 +61: D:/projects/My-Game/test/features/player_profile/account_menu_contract_test.dart: confirmed follow-ups update only the authenticated development account
+00:05 +62: D:/projects/My-Game/test/features/player_profile/account_menu_contract_test.dart: confirmed follow-ups update only the authenticated development account
+00:05 +63: D:/projects/My-Game/test/features/player_profile/account_menu_contract_test.dart: confirmed follow-ups update only the authenticated development account
+00:05 +63: D:/projects/My-Game/test/features/player_profile/account_menu_font_probe_test.dart: Settings font probe is opt-in
+  Skip: Capture output required.
+00:05 +63 ~1: D:/projects/My-Game/test/features/player_profile/account_menu_contract_test.dart: confirmed follow-ups update only the authenticated development account
+00:05 +64 ~1: D:/projects/My-Game/test/features/player_profile/account_menu_contract_test.dart: account menu requires a session and isolates edits by account
+00:06 +65 ~1: D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: stat tile keeps90px source height and14px artwork slot
+00:06 +65 ~1: D:/projects/My-Game/test/features/player_profile/account_menu_item_capture_test.dart: Settings row image capture is opt-in
+  Skip: Run tool/settings/run_phase01_checks.ps1 to capture evidence.
+00:06 +65 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_instances_test.dart: stat tile keeps90px source height and14px artwork slot
+00:06 +66 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +67 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +68 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +69 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +70 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +71 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +72 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +73 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +74 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +75 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +76 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +77 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:06 +78 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:07 +79 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_item_test.dart: standard row keeps source height and directional geometry
+00:07 +80 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:07 +81 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:07 +82 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:07 +83 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:07 +84 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:07 +85 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:08 +86 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.dark at 402.0px and 1.0x
+00:08 +87 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:08 +88 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:08 +89 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:08 +90 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:08 +91 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:08 +92 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:08 +93 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:08 +94 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:08 +95 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:08 +96 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: server content and shared balance render without source sample defaults
+00:08 +97 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_view_test.dart: full source composition 1130.0 en 1.0
+00:08 +98 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits en Brightness.dark at 402.0px and 1.0x
+00:08 +99 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: loading, offline, retry, missing data and reload do not retain identity
+00:08 +100 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: loading, offline, retry, missing data and reload do not retain identity
+00:08 +101 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: loading, offline, retry, missing data and reload do not retain identity
+00:08 +102 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: loading, offline, retry, missing data and reload do not retain identity
+00:08 +103 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:09 +104 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:09 +105 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:09 +106 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:09 +107 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:09 +108 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:09 +109 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:09 +110 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:09 +111 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:09 +112 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:09 +113 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: approved destinations coalesce rapid taps and restore menu scroll
+00:09 +114 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_v2_screen_test.dart: approved destinations coalesce rapid taps and restore menu scroll
+00:09 +115 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: profile fits en Brightness.dark at 402.0px and 1.0x
+00:09 +116 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: authenticated endpoint isolates the deadline and rejects a signed-out read
+00:09 +117 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: achievements fits en Brightness.dark at 402.0px and 1.0x
+00:09 +118 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: daily policy validates the step and rejects stale differing revisions
+00:09 +119 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: daily policy validates the step and rejects stale differing revisions
+00:09 +120 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: security fits en Brightness.dark at 402.0px and 1.0x
+00:09 +121 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +122 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +123 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +124 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +125 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +126 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +127 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +128 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +129 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +130 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +131 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +132 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +133 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +134 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +135 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:10 +136 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +137 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +138 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +139 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +140 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +141 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +142 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +143 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +144 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +145 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +146 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +147 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +148 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +149 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +150 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +151 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:11 +152 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:11 +153 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:11 +154 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +155 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +156 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +157 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +158 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +159 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +160 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +161 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +162 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +163 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +164 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +165 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +166 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +167 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +168 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +169 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +170 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +171 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +172 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +173 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +174 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:12 +175 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:13 +176 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:13 +177 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:13 +178 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:13 +179 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:13 +180 ~2: D:/projects/My-Game/test/features/player_profile/account_responsible_usage_test.dart: Settings push reveals synchronized fills and preserves confirmed inputs
+00:13 +181 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +182 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +183 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +184 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +185 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +186 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +187 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +188 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +189 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +190 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +191 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +192 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +193 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +194 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +195 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:13 +196 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +197 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +198 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +199 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +200 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +201 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +202 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +203 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +204 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +205 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +206 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +207 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +208 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +209 ~2: D:/projects/My-Game/test/features/player_profile/account_source_artwork_test.dart: every original Account artwork paints at native geometry with its canonical SVG retained
+00:14 +210 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:14 +211 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:14 +212 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:14 +213 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:14 +214 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:14 +215 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:15 +216 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:15 +217 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:15 +218 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:15 +219 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:15 +220 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:15 +221 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:15 +222 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:15 +223 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:15 +224 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:15 +225 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_list_test.dart: server-prepared roster slots 1 1.0 TextDirection.ltr
+00:15 +226 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:15 +227 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:15 +228 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:15 +229 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:15 +230 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:15 +231 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:15 +232 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:15 +233 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:15 +234 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:15 +235 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:15 +236 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:15 +237 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:15 +238 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:16 +239 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:16 +240 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:16 +241 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:16 +242 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:16 +243 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:16 +244 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:16 +245 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:16 +246 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:16 +247 ~2: D:/projects/My-Game/test/features/player_profile/account_switcher_sheet_test.dart: loading then server roster, pending lock, offline Retry and one completion
+00:16 +248 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:16 +249 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:16 +250 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:16 +251 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:16 +252 ~2: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:16 +253 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:16 +254 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:16 +255 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:16 +256 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:16 +257 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:16 +258 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:16 +259 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:16 +260 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:16 +261 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:16 +262 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +263 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +264 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +265 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +266 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +267 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +268 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +269 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +270 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +271 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +272 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +273 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +274 ~2: D:/projects/My-Game/test/features/player_profile/address_input_source_states_test.dart: address and postal code plates stay above a resized IME
+00:17 +275 ~2: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP Shop resolves only its authenticated saved address and retries without confirming redemption
+00:17 +276 ~2: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP Shop resolves only its authenticated saved address and retries without confirming redemption
+00:17 +277 ~2: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP Shop resolves only its authenticated saved address and retries without confirming redemption
+00:17 +278 ~2: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP Shop resolves only its authenticated saved address and retries without confirming redemption
+00:17 +279 ~2: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP Shop resolves only its authenticated saved address and retries without confirming redemption
+00:17 +280 ~2: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP Shop resolves only its authenticated saved address and retries without confirming redemption
+00:17 +281 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: delete-account fits fa Brightness.light at 320.0px and 2.0x
+00:17 +282 ~2: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP map lookup requires authentication and returns only account-bound fixture selections
+00:17 +283 ~2: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP map lookup requires authentication and returns only account-bound fixture selections
+00:17 +284 ~2: D:/projects/My-Game/test/features/player_profile/address_map_http_test.dart: Real HTTP map lookup requires authentication and returns only account-bound fixture selections
+00:17 +285 ~2: D:/projects/My-Game/test/features/player_profile/address_map_selection_test.dart: server selection is account-bound; saved coordinate matches selected point and Retry stays idempotent
+00:17 +286 ~2: D:/projects/My-Game/test/features/player_profile/address_map_selection_test.dart: server selection is account-bound; saved coordinate matches selected point and Retry stays idempotent
+00:17 +287 ~2: D:/projects/My-Game/test/features/player_profile/address_map_selection_test.dart: server selection is account-bound; saved coordinate matches selected point and Retry stays idempotent
+00:17 +288 ~2: D:/projects/My-Game/test/features/player_profile/address_map_selection_test.dart: server selection is account-bound; saved coordinate matches selected point and Retry stays idempotent
+00:17 +289 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: support-chat fits fa Brightness.light at 320.0px and 2.0x
+00:17 +290 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: edit fits en Brightness.light at 744.0px and 1.0x
+00:18 +291 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: plus fits en Brightness.light at 744.0px and 1.0x
+00:18 +292 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: wallet fits en Brightness.light at 744.0px and 1.0x
+00:18 +293 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: games fits en Brightness.light at 744.0px and 1.0x
+00:18 +294 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: invite fits en Brightness.light at 744.0px and 1.0x
+00:18 +295 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: settings fits en Brightness.light at 744.0px and 1.0x
+00:18 +296 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Capability supports only bounded XYZ data and typed attribution, never URLs/keys
+00:18 +297 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: language fits en Brightness.light at 744.0px and 1.0x
+00:18 +298 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Source coalesces tile requests and rejects late bytes after dispose
+00:18 +299 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: appearance fits en Brightness.light at 744.0px and 1.0x
+00:18 +300 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: appearance fits en Brightness.light at 744.0px and 1.0x
+00:18 +301 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: appearance fits en Brightness.light at 744.0px and 1.0x
+00:18 +302 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: appearance fits en Brightness.light at 744.0px and 1.0x
+00:18 +303 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: appearance fits en Brightness.light at 744.0px and 1.0x
+00:18 +304 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: appearance fits en Brightness.light at 744.0px and 1.0x
+00:18 +305 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: appearance fits en Brightness.light at 744.0px and 1.0x
+00:18 +306 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Invalid indexes never send a request and expired rendering asks for capability refresh
+00:18 +307 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: sound fits en Brightness.light at 744.0px and 1.0x
+00:18 +308 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Capability survives same-account refresh/error, rotates on new data and clears on account change
+00:18 +309 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Capability survives same-account refresh/error, rotates on new data and clears on account change
+00:18 +310 ~2: D:/projects/My-Game/test/features/player_profile/account_menu_test.dart: storage-usage fits en Brightness.light at 744.0px and 1.0x
+00:18 +311 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Real HTTP authenticates tiles, separates owners, rotates IDs and rejects client configuration injection
+00:18 +312 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Real HTTP authenticates tiles, separates owners, rotates IDs and rejects client configuration injection
+00:18 +313 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Real HTTP authenticates tiles, separates owners, rotates IDs and rejects client configuration injection
+00:18 +314 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Real HTTP authenticates tiles, separates owners, rotates IDs and rejects client configuration injection
+00:18 +315 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Real HTTP authenticates tiles, separates owners, rotates IDs and rejects client configuration injection
+00:18 +316 ~2: D:/projects/My-Game/test/features/player_profile/address_raster_backend_test.dart: Real HTTP authenticates tiles, separates owners, rotates IDs and rejects client configuration injection
+00:18 +317 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:18 +318 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:18 +319 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:18 +320 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:18 +321 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:18 +322 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +323 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +324 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +325 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +326 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +327 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +328 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +329 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +330 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +331 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +332 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +333 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +334 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +335 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +336 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +337 ~2: D:/projects/My-Game/test/features/player_profile/identity_assessment_screen_test.dart: assessment pauses in background, stops on network error, and follows a later server result
+00:19 +338 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: private review image leaves the shared image cache when the view is removed
+00:19 +339 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: private review image leaves the shared image cache when the view is removed
+00:19 +340 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.front at 1.0x RTL=false
+00:20 +341 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.front at 1.0x RTL=false
+00:20 +342 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.front at 1.0x RTL=false
+00:20 +343 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.front at 1.0x RTL=false
+00:20 +344 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.front at 1.0x RTL=false
+00:20 +345 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.front at 1.0x RTL=false
+00:20 +346 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-tips source geometry, actions and scrolling at 2.0x RTL=false
+00:20 +347 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.front at 1.0x RTL=true
+00:20 +348 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-tips source geometry, actions and scrolling at 2.0x RTL=true
+00:20 +349 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.front at 2.0x RTL=false
+00:20 +350 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 1.0x RTL=false
+00:20 +351 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 1.0x RTL=false
+00:20 +352 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_capture_controller_test.dart: background stops preview, blocks capture and rechecks authoritative state before reuse
+00:20 +353 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.back at 1.0x RTL=false
+00:20 +354 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.back at 1.0x RTL=false
+00:20 +355 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_capture_controller_test.dart: background preserves reviewed media but never uploads before explicit resume/confirmation
+00:20 +356 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 2.0x RTL=false
+00:20 +357 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 2.0x RTL=false
+00:20 +358 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 2.0x RTL=false
+00:20 +359 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 2.0x RTL=false
+00:20 +360 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.back at 2.0x RTL=false
+00:20 +361 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.back at 2.0x RTL=false
+00:20 +362 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.back at 2.0x RTL=false
+00:20 +363 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.back at 2.0x RTL=false
+00:20 +364 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 2.0x RTL=true
+00:20 +365 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 2.0x RTL=true
+00:20 +366 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 2.0x RTL=true
+00:20 +367 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 2.0x RTL=true
+00:20 +368 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: front-review source geometry, actions and scrolling at 2.0x RTL=true
+00:20 +369 ~2: D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: source document camera IdentityCameraDocumentVisual.back at 2.0x RTL=true
+00:20 +370 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: selfie-tips source geometry, actions and scrolling at 1.0x RTL=false
+00:20 +371 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: selfie-tips source geometry, actions and scrolling at 1.0x RTL=true
+00:20 +372 ~2: D:/projects/My-Game/test/features/player_profile/identity_capture_screens_test.dart: selfie-tips source geometry, actions and scrolling at 2.0x RTL=false
+00:20 +373 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +374 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +375 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +376 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +377 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +378 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +379 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +380 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +381 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +382 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +383 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +384 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +385 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro artwork reveals once, retains source geometry and honours Reduced Motion
+00:21 +386 ~2: D:/projects/My-Game/test/features/player_profile/identity_face_camera_screen_test.dart: Face original guide, source geometry and physical pose order 1.0x RTL=false
+00:21 +387 ~2: D:/projects/My-Game/test/features/player_profile/identity_face_camera_screen_test.dart: Face original guide, source geometry and physical pose order 1.0x RTL=false
+00:21 +388 ~2: D:/projects/My-Game/test/features/player_profile/identity_face_camera_screen_test.dart: Face original guide, source geometry and physical pose order 1.0x RTL=false
+00:22 +389 ~2: D:/projects/My-Game/test/features/player_profile/identity_face_camera_screen_test.dart: Face original guide, source geometry and physical pose order 1.0x RTL=false
+00:22 +390 ~2: D:/projects/My-Game/test/features/player_profile/identity_face_camera_screen_test.dart: Face original guide, source geometry and physical pose order 1.0x RTL=false
+00:22 +391 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro and document choice source surfaces at 1.0x RTL=false
+00:22 +392 ~2: D:/projects/My-Game/test/features/player_profile/identity_face_camera_screen_test.dart: Face original guide, source geometry and physical pose order 1.0x RTL=true
+00:22 +393 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro and document choice source surfaces at 1.0x RTL=true
+00:22 +394 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro and document choice source surfaces at 1.0x RTL=true
+00:22 +395 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro and document choice source surfaces at 1.0x RTL=true
+00:22 +396 ~2: D:/projects/My-Game/test/features/player_profile/identity_face_camera_screen_test.dart: ring retargets current paint downward, switches ink without granting a pose and honors Reduced Motion
+00:22 +397 ~2: D:/projects/My-Game/test/features/player_profile/identity_entry_screens_test.dart: Intro and document choice source surfaces at 2.0x RTL=false
+00:22 +398 ~2: D:/projects/My-Game/test/features/player_profile/identity_face_camera_screen_test.dart: original head projection demonstrates left then crosses centre to right; Reduced Motion snaps
+00:22 +399 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:22 +400 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:23 +401 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:23 +402 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:23 +403 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:23 +404 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:23 +405 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:23 +406 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:23 +407 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:23 +408 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:23 +409 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=false
+00:23 +410 ~2: D:/projects/My-Game/test/features/player_profile/identity_verification_contract_test.dart: authenticated complete server step machine; pose quality is independent of final result
+00:23 +411 ~2: D:/projects/My-Game/test/features/player_profile/inactivity_policy_test.dart: Real authenticated HTTP validates supported options, rejects injection and isolates accounts
+00:23 +412 ~2: D:/projects/My-Game/test/features/player_profile/inactivity_policy_test.dart: Real authenticated HTTP validates supported options, rejects injection and isolates accounts
+00:23 +413 ~2: D:/projects/My-Game/test/features/player_profile/inactivity_policy_test.dart: Real authenticated HTTP validates supported options, rejects injection and isolates accounts
+00:23 +414 ~2: D:/projects/My-Game/test/features/player_profile/inactivity_policy_test.dart: Real authenticated HTTP validates supported options, rejects injection and isolates accounts
+00:23 +415 ~2: D:/projects/My-Game/test/features/player_profile/inactivity_policy_test.dart: Real authenticated HTTP validates supported options, rejects injection and isolates accounts
+00:23 +416 ~2: D:/projects/My-Game/test/features/player_profile/inactivity_policy_test.dart: Real authenticated HTTP validates supported options, rejects injection and isolates accounts
+00:24 +417 ~2: D:/projects/My-Game/test/features/player_profile/inactivity_policy_test.dart: Real authenticated HTTP validates supported options, rejects injection and isolates accounts
+00:24 +418 ~2: D:/projects/My-Game/test/features/player_profile/inactivity_policy_test.dart: Real authenticated HTTP validates supported options, rejects injection and isolates accounts
+00:24 +419 ~2: D:/projects/My-Game/test/features/player_profile/inactivity_policy_test.dart: Real authenticated HTTP validates supported options, rejects injection and isolates accounts
+00:24 +420 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 1.0x RTL=true
+00:24 +421 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 2.0x RTL=false
+00:24 +422 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: source name/details fields, keyboard and callbacks 2.0x RTL=true
+00:24 +423 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: flat Solar Hijri sheet retains local draft and full-sized text 1.0x
+00:24 +424 ~2: D:/projects/My-Game/test/features/player_profile/identity_form_screens_test.dart: flat Solar Hijri sheet retains local draft and full-sized text 2.0x
+00:24 +425 ~2: D:/projects/My-Game/test/features/player_profile/invite_qr_decode_http_test.dart: independent decoder reads each authenticated HTTP account QR as its own link
+00:24 +426 ~2: D:/projects/My-Game/test/features/player_profile/invite_qr_decode_http_test.dart: independent decoder reads each authenticated HTTP account QR as its own link
+00:24 +427 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: old Profile read cannot overwrite next-account response
+00:25 +428 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: old Profile read cannot overwrite next-account response
+00:25 +429 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: old Profile read cannot overwrite next-account response
+00:25 +430 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_account_scope_test.dart: old Profile read cannot overwrite next-account response
+00:25 +431 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +432 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:25 +433 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.dark rtl=false scale=1.0
+00:26 +434 ~2: D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:26 +435 ~2: D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:26 +436 ~2: D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:26 +437 ~2: D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: source Achievements and text growth 402.0 false 1.0
+00:26 +438 ~2: D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 402.0 RTL=false scale=1.0
+00:26 +439 ~2: D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 402.0 RTL=false scale=1.0
+00:26 +440 ~2: D:/projects/My-Game/test/features/player_profile/profile_back_bar_test.dart: source Back bar 402.0 RTL=false scale=1.0
+00:26 +441 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:26 +442 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:26 +443 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:26 +444 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:26 +445 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:26 +446 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:27 +447 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:27 +448 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:27 +449 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:27 +450 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:27 +451 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:27 +452 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-402-1x
+00:27 +453 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=false scale=1.0
+00:27 +454 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=false scale=1.0
+00:27 +455 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-expand-en-402-1x
+00:27 +456 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-expand-en-402-1x
+00:27 +457 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=false scale=2.0
+00:27 +458 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=false scale=2.0
+00:27 +459 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-en-320-2x
+00:27 +460 ~2: D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: Expand source and server-count labels independent from row count
+00:27 +461 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: HTML Profile is scrollable at320 Brightness.light rtl=true scale=1.0
+00:27 +462 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: actual Profile activity profile-activity-fa-320-2x
+00:27 +463 ~2: D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: actual Profile caller and Back retain their route
+00:28 +464 ~2: D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: actual Profile caller and Back retain their route
+00:28 +465 ~2: D:/projects/My-Game/test/features/player_profile/profile_bio_field_test.dart: source Bio geometry and text growth edit-bio-en-402-1x
+00:28 +466 ~2: D:/projects/My-Game/test/features/player_profile/profile_bio_field_test.dart: source Bio geometry and text growth edit-bio-en-402-1x
+00:28 +467 ~2: D:/projects/My-Game/test/features/player_profile/profile_bio_field_test.dart: source Bio geometry and text growth edit-bio-en-402-1x
+00:28 +468 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: server range selection and horizontal game details keep their destinations
+00:28 +469 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: server range selection and horizontal game details keep their destinations
+00:28 +470 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: server range selection and horizontal game details keep their destinations
+00:28 +471 ~2: D:/projects/My-Game/test/features/player_profile/profile_bio_field_test.dart: source Bio geometry and text growth edit-bio-en-402-2x
+00:28 +472 ~2: D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: account replacement and sign-out remove old achievements immediately
+00:28 +473 ~2: D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: account replacement and sign-out remove old achievements immediately
+00:28 +474 ~2: D:/projects/My-Game/test/features/player_profile/profile_achievements_v2_test.dart: account replacement and sign-out remove old achievements immediately
+00:28 +475 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: Profile Playtime opens and closes at 320px and 2x, RTL=true
+00:28 +476 ~2: D:/projects/My-Game/test/features/player_profile/player_hub_test.dart: Profile Playtime opens and closes at 320px and 2x, RTL=true
+00:28 +477 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: account replacement clears retained activity and selects the new account default
+00:28 +478 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: account replacement clears retained activity and selects the new account default
+00:28 +479 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: account replacement clears retained activity and selects the new account default
+00:28 +480 ~2: D:/projects/My-Game/test/features/player_profile/profile_activity_v2_test.dart: account replacement clears retained activity and selects the new account default
+00:28 +481 ~2: D:/projects/My-Game/test/features/player_profile/profile_bio_field_test.dart: multiline draft respects graphemes and remains editable
+00:28 +482 ~2: D:/projects/My-Game/test/features/player_profile/profile_bio_field_test.dart: pending Save leaves the Bio control read-only
+00:28 +483 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo save is authenticated, validated atomically and isolated by account
+00:29 +484 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-1x
+00:29 +485 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-1x
+00:29 +486 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_selection_test.dart: source selection parts and interactions edit-selection-en-402-1x
+00:29 +487 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:29 +488 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:30 +489 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:30 +490 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: source identity fields and avatar edit-identity-en-402-1x
+00:30 +491 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +492 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +493 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +494 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +495 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +496 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +497 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +498 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +499 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +500 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +501 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +502 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +503 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +504 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-402-1x
+00:30 +505 ~2: D:/projects/My-Game/test/features/player_profile/profile_games_v2_test.dart: actual library source body and launch my-games-fa-320-1x
+00:30 +506 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: confirmed photo is shared on Profile and Edit and cleared when account changes
+00:31 +507 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: confirmed photo is shared on Profile and Edit and cleared when account changes
+00:31 +508 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: confirmed photo is shared on Profile and Edit and cleared when account changes
+00:31 +509 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: confirmed photo is shared on Profile and Edit and cleared when account changes
+00:31 +510 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-320-2x
+00:31 +511 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-320-2x
+00:31 +512 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-320-2x
+00:31 +513 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-en-320-2x
+00:31 +514 ~2: D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: D-244 reveal and changed value continue from actual presentation
+00:31 +515 ~2: D:/projects/My-Game/test/features/player_profile/profile_progress_track_test.dart: D-244 reveal and changed value continue from actual presentation
+00:31 +516 ~2: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: render and QR sheet invite-fa-320-2x
+00:31 +517 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:31 +518 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:31 +519 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:31 +520 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:31 +521 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +522 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +523 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +524 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +525 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +526 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +527 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +528 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +529 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +530 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +531 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +532 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +533 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +534 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo remains a draft through cancellation, denial and Back
+00:32 +535 ~2: D:/projects/My-Game/test/features/player_profile/profile_summary_groups_test.dart: source groups and readable text profile-summary-en-402-1x
+00:33 +536 ~2: D:/projects/My-Game/test/features/player_profile/profile_summary_groups_test.dart: source groups and readable text profile-summary-en-402-1x
+00:33 +537 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: photo Save waits for confirmation and retains a failed draft for retry
+00:33 +538 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:33 +539 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:33 +540 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:33 +541 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:33 +542 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:33 +543 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:33 +544 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:34 +545 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:34 +546 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:34 +547 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:34 +548 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile retries a rejected summary contract
+00:34 +549 ~2: D:/projects/My-Game/test/features/player_profile/responsible_usage_charts_test.dart: weekly bars and Today share an entrance and retarget in place
+00:34 +550 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: old photo confirmation cannot exit or change the replacement account
+00:34 +551 ~2: D:/projects/My-Game/test/features/player_profile/profile_edit_identity_v2_test.dart: old photo confirmation cannot exit or change the replacement account
+00:34 +552 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile renders source parts and server-positioned Edit
+00:34 +553 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: actual Profile renders source parts and server-positioned Edit
+00:34 +554 ~2: D:/projects/My-Game/test/features/player_profile/settings_phase06_07_data_test.dart: Address create/edit are server-confirmed, idempotent and account scoped
+00:34 +555 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: module order/presence comes from data; Light retains its existing identity
+00:34 +556 ~2: D:/projects/My-Game/test/features/player_profile/settings_phase06_07_data_test.dart: Privacy server updates are validated and isolated by authenticated account
+00:34 +557 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: Profile hides retained identity while the replacement account loads
+00:35 +558 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: Profile hides retained identity while the replacement account loads
+00:35 +559 ~2: D:/projects/My-Game/test/features/player_profile/profile_v2_parts_integration_test.dart: Profile hides retained identity while the replacement account loads
+00:35 +560 ~2: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: first blue grows alone, then green, red, yellow and gray in sequence
+00:35 +561 ~2: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: real zero-byte slices are skipped without a stall or fabricated fill
+00:35 +562 ~2: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: Reduced Motion final progress and bounds show exact data proportions
+00:35 +563 ~2: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: unknown measurements, negatives and invalid progress do not become a fake chart
+00:35 +564 ~2: D:/projects/My-Game/test/features/player_profile/storage_ring_motion_test.dart: an entirely measured empty cache remains empty throughout entrance
+00:35 +565 ~2: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:35 +566 ~2: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:35 +567 ~2: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: real controller paints only blue, then green, red, yellow, gray
+00:35 +568 ~2: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: first valid payload enters once; equal rebuild does not restart
+00:35 +569 ~2: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: new values retarget from actual mid-entrance and completed frame
+00:35 +570 ~2: D:/projects/My-Game/test/features/player_profile/storage_usage_ring_test.dart: Reduced Motion completes immediately, including mid-motion
+00:35 +571 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:35 +572 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:35 +573 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:35 +574 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:35 +575 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:35 +576 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:35 +577 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:35 +578 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:36 +579 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:36 +580 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:36 +581 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:36 +582 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:36 +583 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:36 +584 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:36 +585 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:36 +586 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:36 +587 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: false)
+00:36 +588 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: true)
+00:36 +589 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: false, native stop fails: true)
+00:36 +590 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: APK transport cleans an aborted file
+00:36 +591 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: true, native stop fails: false)
+00:36 +592 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Paused APK transfer can resume
+00:36 +593 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: true, native stop fails: true)
+00:36 +594 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: true, native stop fails: true)
+00:36 +595 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: true, native stop fails: true)
+00:36 +596 ~2: D:/projects/My-Game/test/features/games/active_game_stage_teardown_test.dart: mounted Stage rejects late events (confirmed break: true, native stop fails: true)
+00:36 +597 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:36 +598 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:36 +599 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:36 +600 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:36 +601 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:36 +602 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:36 +603 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:37 +604 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:37 +605 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:37 +606 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:37 +607 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads Wi-Fi preference confirms server state and preserves it on failure (en)
+00:37 +608 ~2: D:/projects/My-Game/test/features/games/game_about_page_test.dart: About exposes all four Tour targets and grows at 2× in RTL
+00:37 +609 ~2: D:/projects/My-Game/test/features/games/game_audio_host_test.dart: Unreliable browser never starts unmanaged game audio and Retry rechecks
+00:37 +610 ~2: D:/projects/My-Game/test/features/games/game_audio_host_test.dart: Unreliable browser never starts unmanaged game audio and Retry rechecks
+00:37 +611 ~2: D:/projects/My-Game/test/features/games/game_audio_host_test.dart: Unreliable browser never starts unmanaged game audio and Retry rechecks
+00:37 +612 ~2: D:/projects/My-Game/test/features/games/game_audio_host_test.dart: Unreliable browser never starts unmanaged game audio and Retry rechecks
+00:37 +613 ~2: D:/projects/My-Game/test/features/games/game_audio_host_test.dart: Unreliable browser never starts unmanaged game audio and Retry rechecks
+00:38 +614 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version null on first open (en)
+00:38 +615 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version null on first open (en)
+00:38 +616 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 1 on first open (en)
+00:38 +617 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 1 on first open (en)
+00:38 +618 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 1 on first open (en)
+00:38 +619 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 1 on first open (en)
+00:38 +620 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 1 on first open (en)
+00:38 +621 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 1 on first open (en)
+00:38 +622 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 1 on first open (en)
+00:38 +623 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 1 on first open (en)
+00:38 +624 ~2: D:/projects/My-Game/test/features/games/games_downloads_page_test.dart: Downloads checks device version 2 on first open (en)
+00:38 +625 ~2: D:/projects/My-Game/test/features/games/game_details_screen_test.dart: the entrance finishes before a late payload replaces loading
+00:38 +626 ~2: D:/projects/My-Game/test/features/games/game_details_screen_test.dart: the entrance finishes before a late payload replaces loading
+00:38 +627 ~2: D:/projects/My-Game/test/features/games/game_details_screen_test.dart: the entrance finishes before a late payload replaces loading
+00:38 +628 ~2: D:/projects/My-Game/test/features/games/game_details_screen_test.dart: the entrance finishes before a late payload replaces loading
+00:38 +629 ~2: D:/projects/My-Game/test/features/games/game_details_screen_test.dart: the entrance finishes before a late payload replaces loading
+00:39 +630 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level en dark 1.0×
+00:39 +631 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level en dark 1.0×
+00:39 +632 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level en dark 1.0×
+00:39 +633 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level en dark 1.0×
+00:40 +634 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:40 +635 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:40 +636 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:40 +637 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:40 +638 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:40 +639 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:40 +640 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:41 +641 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:41 +642 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:41 +643 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 1.0×
+00:41 +644 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level fa dark 1.0×
+00:41 +645 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level fa dark 1.0×
+00:41 +646 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level fa dark 1.0×
+00:41 +647 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en dark 2.0×
+00:41 +648 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level fa dark 2.0×
+00:41 +649 ~2: D:/projects/My-Game/test/features/games/game_leaderboard_page_test.dart: Leaderboard filters and searches with keyboard en light 1.0×
+00:41 +650 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level fa light 1.0×
+00:41 +651 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level fa light 1.0×
+00:41 +652 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level fa light 1.0×
+00:41 +653 ~2: D:/projects/My-Game/test/features/games/game_installed_page_test.dart: Installed opens game and Play Level fa light 1.0×
+00:42 +654 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:42 +655 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:42 +656 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:42 +657 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:42 +658 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:42 +659 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:43 +660 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:43 +661 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:43 +662 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Game Details opens Reviews and publishes the first review
+00:43 +663 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games wrapped filters keep non-dismissible chips intrinsic
+00:44 +664 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games wrapped filters keep non-dismissible chips intrinsic
+00:44 +665 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games wrapped filters keep non-dismissible chips intrinsic
+00:44 +666 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games wrapped filters keep non-dismissible chips intrinsic
+00:44 +667 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games wrapped filters keep non-dismissible chips intrinsic
+00:44 +668 ~2: D:/projects/My-Game/test/app/platform/account_game_play_history_test.dart: checkpoint persists completed minutes and retirement stops the timer
+00:44 +669 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +670 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +671 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +672 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +673 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +674 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +675 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +676 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +677 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +678 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +679 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +680 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +681 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +682 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +683 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +684 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +685 ~2: D:/projects/My-Game/test/features/games/game_review_page_test.dart: Reviews keeps the draft and retries with keyboard en dark 2.0×
+00:44 +686 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:44 +687 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:45 +688 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:45 +689 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:45 +690 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:45 +691 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:45 +692 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:45 +693 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:45 +694 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:45 +695 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:45 +696 ~2: D:/projects/My-Game/test/features/games/widgets/games_component_previews_test.dart: Games widget previews at dark rtl
+00:45 +697 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:45 +698 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:45 +699 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +700 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +701 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +702 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +703 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +704 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +705 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +706 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +707 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +708 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +709 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +710 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +711 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +712 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:46 +713 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:47 +714 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:47 +715 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:47 +715 ~2: D:/projects/My-Game/test/app/platform/address_raster_renderer_test.dart: Malformed tile dimensions fail instead of certifying a map
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+00:47 +716 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:47 +717 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:47 +718 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:47 +719 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:48 +720 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: Images measures exact file bytes and clears only the selected account photo
+00:48 +721 ~2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: late photo responses and a server-confirmed removal cannot revive a cleared photo
+00:49 +722 ~2: D:/projects/My-Game/test/app/platform/dev_fake_stack_test.dart: media serves the bundled home and game-details artwork
+00:49 +723 ~2: D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: validated candidate awaits real shutdown before adopting and rejects rapid duplicate verification
+00:49 +724 ~2: D:/projects/My-Game/test/app/platform/dev_fake_stack_test.dart: media rejects unknown names and wrong depths
+00:49 +725 ~2: D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: invalid OTP and network failure preserve active identity; retry can succeed
+00:49 +726 ~2: D:/projects/My-Game/test/app/platform/dev_fake_stack_test.dart: shop artwork media has GET, HEAD and safe path behavior
+00:49 +727 ~2: D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: OTP acknowledgement followed by rejected candidate identity never starts shutdown
+00:49 +728 ~2: D:/projects/My-Game/test/app/platform/dev_fake_stack_test.dart: api serves the OTP fake endpoints
+00:49 +729 ~2: D:/projects/My-Game/test/app/platform/dev_fake_stack_test.dart: api serves the OTP fake endpoints
+00:49 +730 ~2: D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: dispose during awaited shutdown cannot adopt a late candidate
+00:49 +731 ~2: D:/projects/My-Game/test/app/platform/dev_fake_stack_test.dart: api serves the game catalog with etag revalidation
+00:49 +732 ~2: D:/projects/My-Game/test/app/platform/dev_fake_stack_test.dart: api serves the game catalog with etag revalidation
+00:49 +733 ~2: D:/projects/My-Game/test/app/platform/dev_fake_stack_test.dart: api serves the game catalog with etag revalidation
+00:49 +734 ~2: D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: runtime home binding awaits registered game shutdown before credential exchange
+00:49 +735 ~2: D:/projects/My-Game/test/app/platform/dev_add_account_test.dart: runtime home binding awaits registered game shutdown before credential exchange
+00:49 +736 ~2: D:/projects/My-Game/test/app/platform/game_audio_policy_adapter_test.dart: Native policy acknowledgement is strict and stage release is scoped
+00:49 +737 ~2: D:/projects/My-Game/test/app/platform/game_audio_policy_adapter_test.dart: Native policy acknowledgement is strict and stage release is scoped
+00:49 +738 ~2: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: three-plane padded YUV and two-plane UV preserve grayscale without stride padding artifacts
+00:49 +739 ~2: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: NV21 interleaved VU produces the same encoded pixels as planar YUV
+00:49 +740 ~2: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: padded BGRA retains channel order and source dimensions
+00:49 +741 ~2: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: copied planes and JPEG pass-through do not alias native buffers
+00:49 +742 ~2: D:/projects/My-Game/test/app/platform/identity_camera_encoding_test.dart: malformed buffers/dimensions/strides fail rather than send fabricated black frames
+00:49 +743 ~2: D:/projects/My-Game/test/app/platform/identity_camera_operations_test.dart: retirement waits for late native file ownership and cleanup before allowing credential adoption
+00:49 +744 ~2: D:/projects/My-Game/test/app/platform/identity_camera_operations_test.dart: pending video start settles before stop can discover and dispose recording
+00:49 +745 ~2: D:/projects/My-Game/test/app/platform/identity_camera_operations_test.dart: concurrent SDK actions reject; an operation error still drains before disposal
+00:49 +746 ~2: D:/projects/My-Game/test/app/platform/image_selection_adapter_test.dart: selection provides bytes/name and a shared Android/iOS image filter
+00:49 +747 ~2: D:/projects/My-Game/test/app/platform/image_selection_adapter_test.dart: cancellation does not fabricate a file or failure
+00:49 +748 ~2: D:/projects/My-Game/test/app/platform/image_selection_adapter_test.dart: empty/oversized images and picker failures return typed failures
+00:50 +749 ~2: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: (setUpAll)
+00:50 +749 ~2: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: restored cookie is sent only to its host and rotates in the store
+00:50 +750 ~2: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: restored cookie is sent only to its host and rotates in the store
+00:50 +751 ~2: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: restored cookie is sent only to its host and rotates in the store
+00:50 +752 ~2: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: logout clears the jar and the store
+00:50 +753 ~2: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: a POST opening during logout aborts before attaching cookies or a body
+00:50 +754 ~2: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: 401 on a session cookie expires the session and clears the store
+00:50 +755 ~2: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: 401 without AuthToken keeps the registration cookie
+00:50 +756 ~2: D:/projects/My-Game/test/app/platform/json_http_transport_test.dart: (tearDownAll)
+00:50 +756 ~2: D:/projects/My-Game/test/app/platform/menu_feedback_adapter_test.dart: Native adapter prepares bundled PCM once and forwards app-local gain
+00:50 +757 ~2: D:/projects/My-Game/test/app/platform/play_warnings_test.dart: unusual play uses only measured previous dates and separates today
+00:50 +758 ~2: D:/projects/My-Game/test/app/platform/profile_photo_adapter_test.dart: passes only the selected source and returns the system JPEG
+00:50 +759 ~2: D:/projects/My-Game/test/app/platform/profile_photo_adapter_test.dart: preserves cancellation and distinguishes camera denial
+00:50 +760 ~2: D:/projects/My-Game/test/app/platform/responsible_usage_adapter_test.dart: opening settings cannot report a grant; each read checks again
+00:50 +761 ~2: D:/projects/My-Game/test/app/platform/responsible_usage_adapter_test.dart: invalid native days cannot become measured screen time
+00:50 +762 ~2: D:/projects/My-Game/test/app/platform/responsible_usage_adapter_test.dart: an absent Android channel reports no data and no settings launch
+00:50 +763 ~2: D:/projects/My-Game/test/app/platform/responsible_usage_adapter_test.dart: iOS reports unsupported without calling the Android channel
+00:51 +764 ~2: D:/projects/My-Game/test/app/platform/session_adoption_test.dart: failed durable adoption never publishes candidate credentials in memory
+00:51 +765 ~2: D:/projects/My-Game/test/app/platform/session_adoption_test.dart: in-flight adoption cannot survive a revoked transition lease
+00:51 +766 ~2: D:/projects/My-Game/test/app/platform/session_adoption_test.dart: in-flight adoption cannot survive logout
+00:51 +767 ~2: D:/projects/My-Game/test/app/platform/session_adoption_test.dart: logout during initial durable restore cannot resurrect an earlier cookie jar
+00:51 +768 ~2: D:/projects/My-Game/test/app/platform/session_request_cancellation_test.dart: cancel aborts old response without logging out; next authenticated request uses preserved identity
+00:51 +769 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +770 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +771 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +772 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +773 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +774 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +775 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +776 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +777 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +778 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +779 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +780 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +781 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +782 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +783 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:51 +784 ~2: D:/projects/My-Game/test/app/platform/shop_media_roundtrip_test.dart: every catalog coin URL serves the original Figma PNG bytes over HTTP
+00:52 +785 ~2: D:/projects/My-Game/test/app/router/account_transition_test.dart: source-specific surface reuses shared Sheet motion reduced=false
+00:52 +786 ~2: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:52 +787 ~2: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:52 +788 ~2: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:52 +789 ~2: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:52 +790 ~2: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:52 +791 ~2: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:53 +791 ~2: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following MissingPluginException was thrown running a test:
+MissingPluginException(No implementation found for method getApplicationCacheDirectory on channel
+plugins.flutter.io/path_provider)
+
+When the exception was thrown, this was the stack:
+#0      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:364:7)
+<asynchronous suspension>
+#1      getApplicationCacheDirectory (package:path_provider/path_provider.dart:134:24)
+<asynchronous suspension>
+#2      openGameDetailsStore.<anonymous closure> (package:mygame_p2e/app/platform/game_details_store.dart:16:5)
+<asynchronous suspension>
+
+The test description was:
+  Backend unavailable keeps public entry inactive; a supported authenticated capability activates
+  actual Add/Map
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:53 +791 ~2 -1: D:/projects/My-Game/test/app/router/account_v2_sheet_host_test.dart: real router keeps new menu/scroll beneath source sheets reduced=false
+00:53 +791 ~2 -1: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map [E]
+  Test failed. See exception logs above.
+  The test description was: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+  
+00:53 +792 ~2 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Verify first returns to the same request and retries authenticated readback
+00:54 +793 ~2 -1: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Verify first returns to the same request and retries authenticated readback
+00:55 +794 ~2 -1: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: current password -> new password -> confirmed host toast, with retry after a lost response
+00:55 +794 ~2 -1: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Same-account readback retains source; rotating capability during Details preserves draft and typed return
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following MissingPluginException was thrown running a test:
+MissingPluginException(No implementation found for method getApplicationCacheDirectory on channel
+plugins.flutter.io/path_provider)
+
+When the exception was thrown, this was the stack:
+#0      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:364:7)
+<asynchronous suspension>
+#1      getApplicationCacheDirectory (package:path_provider/path_provider.dart:134:24)
+<asynchronous suspension>
+#2      openGameDetailsStore.<anonymous closure> (package:mygame_p2e/app/platform/game_details_store.dart:16:5)
+<asynchronous suspension>
+
+The test description was:
+  Same-account readback retains source; rotating capability during Details preserves draft and typed
+  return
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:55 +794 ~2 -2: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: current password -> new password -> confirmed host toast, with retry after a lost response
+00:55 +794 ~2 -2: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Same-account readback retains source; rotating capability during Details preserves draft and typed return [E]
+  Test failed. See exception logs above.
+  The test description was: Same-account readback retains source; rotating capability during Details preserves draft and typed return
+  
+00:55 +795 ~2 -2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Verify first remains scrollable at compact RTL 2x
+00:55 +796 ~2 -2: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: Email recovery, wrong code, manual verification and Back discard the flow without SMS
+00:55 +797 ~2 -2: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: Email recovery, wrong code, manual verification and Back discard the flow without SMS
+00:55 +798 ~2 -2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Removing the identity route retires its draft for the same account
+00:55 +799 ~2 -2: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: Phone consent denial preserves manual entry and switching to Email stops capture
+00:56 +800 ~2 -2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Account identity route denies early, then completes the server flow and refreshes its caller
+00:56 +801 ~2 -2: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Account identity route denies early, then completes the server flow and refreshes its caller
+00:56 +801 ~2 -2: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Cancel after source rotation restores usable Map; expired tile capability removes the binding
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following MissingPluginException was thrown running a test:
+MissingPluginException(No implementation found for method getApplicationCacheDirectory on channel
+plugins.flutter.io/path_provider)
+
+When the exception was thrown, this was the stack:
+#0      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:364:7)
+<asynchronous suspension>
+#1      getApplicationCacheDirectory (package:path_provider/path_provider.dart:134:24)
+<asynchronous suspension>
+#2      openGameDetailsStore.<anonymous closure> (package:mygame_p2e/app/platform/game_details_store.dart:16:5)
+<asynchronous suspension>
+
+The test description was:
+  Cancel after source rotation restores usable Map; expired tile capability removes the binding
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:56 +801 ~2 -3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Account identity route denies early, then completes the server flow and refreshes its caller
+00:56 +801 ~2 -3: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Cancel after source rotation restores usable Map; expired tile capability removes the binding [E]
+  Test failed. See exception logs above.
+  The test description was: Cancel after source rotation restores usable Map; expired tile capability removes the binding
+  
+00:56 +802 ~2 -3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Account identity route denies early, then completes the server flow and refreshes its caller
+00:56 +803 ~2 -3: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: returning from a pending SMS explanation after Cancel sends no request
+00:57 +804 ~2 -3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity Cancel and Back discard draft and preserve Devices scroll
+00:57 +805 ~2 -3: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: password sheets and new form fit 320px 2x en
+00:57 +806 ~2 -3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Device inactivity lost-response Retry retains draft and confirms server assignment
+00:57 +806 ~2 -3: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Cancel after source rotation restores usable Map; expired tile capability removes the binding
+Bad state: Map tile unavailable
+00:57 +807 ~2 -3: D:/projects/My-Game/test/app/router/settings_phase05_password_test.dart: password sheets and new form fit 320px 2x fa
+00:57 +807 ~2 -3: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Cancel after source rotation restores usable Map; expired tile capability removes the binding
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+00:57 +808 ~2 -3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Pending inactivity Save blocks duplicate submission, Cancel and Back
+00:57 +809 ~2 -3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Inactivity server option changes retain valid draft and require replacing a removed choice
+00:57 +810 ~2 -3: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Withdrawal of inactivity editing while the Sheet is open disables choices and Save
+00:58 +810 ~2 -3: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Attribution remains scrollable at2x and never truncates backend copy
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following MissingPluginException was thrown running a test:
+MissingPluginException(No implementation found for method getApplicationCacheDirectory on channel
+plugins.flutter.io/path_provider)
+
+When the exception was thrown, this was the stack:
+#0      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:364:7)
+<asynchronous suspension>
+#1      getApplicationCacheDirectory (package:path_provider/path_provider.dart:134:24)
+<asynchronous suspension>
+#2      openGameDetailsStore.<anonymous closure> (package:mygame_p2e/app/platform/game_details_store.dart:16:5)
+<asynchronous suspension>
+
+The test description was:
+  Attribution remains scrollable at2x and never truncates backend copy
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:58 +810 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Withdrawal of inactivity editing while the Sheet is open disables choices and Save
+00:58 +810 ~2 -4: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Attribution remains scrollable at2x and never truncates backend copy [E]
+  Test failed. See exception logs above.
+  The test description was: Attribution remains scrollable at2x and never truncates backend copy
+  
+00:58 +811 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Unwritable inactivity capability keeps its source row inactive
+00:58 +812 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Account replacement retires the pending inactivity draft and leaves the new policy untouched
+00:58 +813 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Inactivity provisional selector scrolls at en 1.0x
+00:58 +814 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Inactivity provisional selector scrolls at en 2.0x
+00:58 +815 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Inactivity provisional selector scrolls at fa 2.0x
+00:59 +816 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: An unanswered location completed after background cannot publish Me or Confirm
+00:59 +817 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Me exists only after explicit location and clears on background/account replacement
+00:59 +818 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map camera movement retires Confirm before an old lookup can finish
+00:59 +819 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Real raster renderer drives Map and independent Details preview through actual routes
+01:00 +820 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery source selection and Add return preserve caller until explicit Continue
+01:01 +821 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery selects an existing address without requiring a map renderer
+01:01 +822 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery already-verified start shows selection and Back preserves parent
+01:01 +823 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Shop Delivery ignores a Map address returned after account replacement
+01:01 +824 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 en 1.0x
+01:01 +825 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 en 2.0x
+01:01 +826 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 fa 1.0x
+01:02 +827 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 320.0 fa 2.0x
+01:02 +828 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 en 1.0x
+01:02 +829 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 en 2.0x
+01:02 +830 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 fa 1.0x
+01:02 +831 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Delivery layout 402.0 fa 2.0x
+01:02 +832 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Manual action cancels a location request before opening its form
+01:03 +833 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Back cancels a pending native-location port without accepting a point
+01:03 +834 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Manual Save forwards the server address to its original caller
+01:03 +835 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable remains truthful and Manual Back restores the map caller
+01:03 +836 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Confirm routes through backend Details and returns the saved typed address to caller
+01:03 +837 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map Search uses server matches, moves renderer, and zoom controls dispatch to it
+01:03 +838 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map new point rejects late old resolution and account replacement disposes renderer
+01:04 +839 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map location requests only on tap and denial keeps manual entry available
+01:04 +840 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map renderer failure Retry replaces the renderer and ignores its old callbacks
+01:04 +841 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map ready at320 2x keeps selected address readable in footer without callout overflow
+01:04 +842 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map list Add requires capability and Details Cancel restores selection
+01:04 +843 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable at320 2x rtl=false keeps Manual accessible
+01:04 +844 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Map unavailable at320 2x rtl=true keeps Manual accessible
+01:05 +845 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details preview readiness, Retry, disposal and text correction
+01:05 +846 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details Edit map Cancel preserves draft and Confirm remains unsaved until Save
+01:05 +847 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details Edit map Manual Save forwards one confirmed address through its caller
+01:05 +848 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details draft survives same-account reload and clears on account replacement
+01:06 +849 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details changed point uses explicit mock readback and clears old dependent fields
+01:06 +850 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details Edit map rejects confirmation readback after account replacement
+01:06 +851 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Hidden Map and Details preview retire immediately on account replacement
+01:06 +852 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address Details keeps normalized server point and returns the confirmed saved address
+01:06 +853 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Details edited address clears obsolete point and foreign selection cannot resolve
+01:06 +854 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address Details at 320px 2x rtl=false keeps fields and keyboard Save scrollable
+01:07 +855 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address Details at 320px 2x rtl=true keeps fields and keyboard Save scrollable
+01:07 +856 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked confirmed consent creates source success toast without changing account session
+01:07 +857 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked disconnect drops stale completion on account replacement
+01:07 +858 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked Accounts source page, choice draft and confirmed disconnect Retry
+01:07 +859 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked Accounts 320px 2x and unavailable authorization en
+01:07 +860 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Linked Accounts 320px 2x and unavailable authorization fa
+01:07 +861 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Legal pre-authentication route returns without authenticating
+01:08 +862 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Legal actual Settings and Menu callers retain tab and scroll on Back
+01:08 +863 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=false
+01:09 +864 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Profile routes and shared page motion reduced=true
+01:09 +865 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Profile starts at the top for a replacement session
+01:10 +866 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Edit returns to Profile or Manage account and saves only on confirmation
+01:10 +867 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase04 and Phase05 source hubs share Settings rows on the real router
+01:11 +868 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings opens Language and the selection preview changes only inside its test frame
+01:11 +869 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices confirms a single server session and sends current device to shared Log Out
+01:11 +870 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound sliders persist locally and reset on the real Settings route
+01:12 +871 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound Expand renders source row geometry and Back chrome
+01:12 +872 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound haptics choices persist, dismiss safely and reset
+01:12 +873 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound processing switches persist coupled choices and Reset
+01:12 +874 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Sound playback switches persist and Reset restores source policy
+01:13 +875 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy caller, draft Cancel, server failure Retry and switches
+01:13 +876 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy pending write cannot lock or overwrite replacement account
+01:13 +877 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy module order and row presence follow server composition
+01:13 +878 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy full source canvas retains all source groups
+01:14 +879 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy compact 2x remains scrollable en
+01:14 +880 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Privacy compact 2x remains scrollable fa
+01:14 +881 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address list and manual input save through server with lost-response Retry
+01:14 +882 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address manual keyboard and 2x layout en
+01:14 +883 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address manual keyboard and 2x layout fa
+01:14 +884 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Address draft disappears on account replacement while save is pending
+01:14 +885 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings arms account-scoped replay through the real router
+01:15 +886 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Appearance persists its motion choice and applies it through the real app root
+01:16 +887 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Two-step routes show password keyboard, and confirmed turn-off keeps the original page
+01:16 +888 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Devices full source canvas includes every session and policy
+01:16 +889 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings full source canvas retains all groups and footer actions
+01:16 +890 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x en
+01:17 +891 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Settings/Security destinations remain reachable at compact 2x fa
+01:17 +892 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: real Invite QR preserves the page and restores its scroll and menu
+01:17 +893 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet medium-portrait
+01:18 +894 ~2 -4: D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: Phase03 real routes on a tablet expanded-landscape
+01:18 +895 ~2 -4: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Attribution remains scrollable at2x and never truncates backend copy
+  D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+  D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Cancel after source rotation restores usable Map; expired tile capability removes the binding
+  D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Same-account readback retains source; rotating capability during Details preserves draft and typed return

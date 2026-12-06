@@ -304,6 +304,24 @@ class StudioCard extends StatelessWidget {
                           excludeFromSemantics: true,
                           errorBuilder: (_, _, _) => const SizedBox.expand(),
                         ),
+                        DecoratedBox(
+                          decoration: BoxDecoration(
+                            gradient: LinearGradient(
+                              begin: Alignment.topCenter,
+                              end: Alignment.bottomCenter,
+                              colors: [
+                                const ThemedRole(
+                                  dark: 'Surface Container/Base',
+                                  light: 'Surface Container/Base',
+                                ).resolve(context).withValues(alpha: 0),
+                                const ThemedRole(
+                                  dark: 'Surface Container/Base',
+                                  light: 'Surface Container/Base',
+                                ).resolve(context),
+                              ],
+                            ),
+                          ),
+                        ),
                         if (sponsorLabel case final String label)
                           PositionedDirectional(
                             top: GameDetailsTokens.cardGap,
@@ -336,10 +354,25 @@ class StudioCard extends StatelessWidget {
                     children: [
                       Row(
                         children: [
-                          GamesItemImage(
-                            image: logo,
-                            extent: GameDetailsTokens.studioLogo,
-                            fit: BoxFit.contain,
+                          ClipRRect(
+                            borderRadius: const BorderRadiusDirectional.all(
+                              Radius.circular(
+                                GamesComponentMetrics.studioCardLogoRadius,
+                              ),
+                            ),
+                            child: ColoredBox(
+                              color: GamesComponentPaints.studioLogoScrim
+                                  .resolve(context)
+                                  .withValues(
+                                    alpha: GamesComponentMetrics
+                                        .studioLogoScrimOpacity,
+                                  ),
+                              child: GamesItemImage(
+                                image: logo,
+                                extent: GamesComponentMetrics.studioCardLogo,
+                                fit: BoxFit.cover,
+                              ),
+                            ),
                           ),
                           const SizedBox(
                             width: GameDetailsTokens.studioInfoGap,
@@ -378,13 +411,14 @@ class StudioCard extends StatelessWidget {
                           label: label,
                           family: AppButtonFamily.fill,
                           size: AppButtonSize.small,
-                          type: AppButtonType.tonal,
-                          backgroundColor: onAction == null
-                              ? null
-                              : const ThemedRole(
-                                  dark: 'Surface Container/Highest',
-                                  light: 'Surface Container/Highest',
-                                ).resolve(context),
+                          backgroundColor: const ThemedRole(
+                            dark: 'Surface Container/Highest',
+                            light: 'Surface Container/Highest',
+                          ).resolve(context),
+                          foregroundColor: const ThemedRole(
+                            dark: 'On Surface/Base',
+                            light: 'On Surface/Base',
+                          ).resolve(context),
                           onPressed: onAction,
                         ),
                       ],
@@ -398,4 +432,59 @@ class StudioCard extends StatelessWidget {
       ),
     );
   }
+}
+
+class StudioListedGame extends StatelessWidget {
+  const StudioListedGame({
+    super.key,
+    required this.image,
+    required this.name,
+    required this.detail,
+  });
+
+  final ImageProvider image;
+  final String name;
+  final Widget detail;
+
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: BoxDecoration(
+      color: const ThemedRole(
+        dark: 'Surface Container/High',
+        light: 'Surface Container/High',
+      ).resolve(context),
+      borderRadius: const BorderRadiusDirectional.all(
+        Radius.circular(GameDetailsTokens.studioLogoRadius),
+      ),
+    ),
+    child: Padding(
+      padding: const EdgeInsetsDirectional.all(GameDetailsTokens.cardGap),
+      child: Row(
+        children: [
+          GamesItemImage(
+            image: image,
+            extent: GamesComponentMetrics.studioListedIcon,
+            radius: GamesComponentMetrics.studioCardLogoRadius,
+          ),
+          const SizedBox(width: GameDetailsTokens.cardGap),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  name,
+                  style: GamesComponentText.rowTitle.copyWith(
+                    color: GameDetailsRoles.emphasis.resolve(context),
+                  ),
+                ),
+                detail,
+              ],
+            ),
+          ),
+          const AssetAppIcon(AppIconId.chevronRight),
+        ],
+      ),
+    ),
+  );
 }

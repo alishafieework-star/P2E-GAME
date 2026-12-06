@@ -4,6 +4,51 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
+  testWidgets(
+    'Switch interpolates, reverses from the current position and honors Reduced Motion',
+    (tester) async {
+      var state = AppSwitchState.off;
+      Widget host({required bool reduced}) => MaterialApp(
+        theme: AppThemeFactory.build(
+          brightness: Brightness.dark,
+          skin: productSkin,
+        ),
+        home: MediaQuery(
+          data: MediaQueryData(disableAnimations: reduced),
+          child: UiIdentityScope(
+            routeName: 'test.switch',
+            child: Center(
+              child: AppSwitch(
+                elementId: 'test.switch.motion',
+                label: 'Wi-Fi',
+                state: state,
+                onChanged: (next) => state = next,
+              ),
+            ),
+          ),
+        ),
+      );
+      final knob = find.byKey(const ValueKey('test.switch.motion.knob'));
+      double knobPosition() => tester.getCenter(knob).dx;
+      await tester.pumpWidget(host(reduced: false));
+      final start = knobPosition();
+      await tester.tap(find.byType(AppSwitch));
+      await tester.pumpWidget(host(reduced: false));
+      await tester.pump(const Duration(milliseconds: 110));
+      final middle = knobPosition();
+      expect(middle, greaterThan(start));
+      expect(middle, lessThan(start + 20));
+      await tester.tap(find.byType(AppSwitch));
+      await tester.pumpWidget(host(reduced: false));
+      expect(knobPosition(), closeTo(middle, .01));
+      await tester.pumpAndSettle();
+      expect(knobPosition(), start);
+      await tester.tap(find.byType(AppSwitch));
+      await tester.pumpWidget(host(reduced: true));
+      expect(knobPosition(), start + 20);
+    },
+  );
+
   for (final brightness in Brightness.values) {
     for (final direction in TextDirection.values) {
       testWidgets(

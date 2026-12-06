@@ -16,6 +16,9 @@ import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile_data.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/identity_document_capture_controller.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/identity_capture_screens.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/identity_document_camera_screen.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 import 'package:mygame_p2e/shared/platform/identity_camera.dart';
@@ -186,10 +189,13 @@ void main() {
       final identity = await HttpDevSessionClient(transport, base).current();
       final port = NativeIdentityCameraPort();
       addTearDown(port.stopAll);
+      final initialCameraAccess = await port.access();
       expect(
-        await port.access(),
+        initialCameraAccess == IdentityCameraAccess.granted
+            ? initialCameraAccess
+            : await port.requestAccess().timeout(const Duration(seconds: 90)),
         IdentityCameraAccess.granted,
-        reason: 'The preceding native OS prompt must grant access; this test does not pm-grant permission.',
+        reason: 'Actual OS camera permission; no pm-grant shortcut.',
       );
       final gateway = HttpIdentityVerificationGateway(transport, base);
       final c = ProviderContainer(
@@ -215,11 +221,48 @@ void main() {
       );
       expect(await capture.open(), isTrue);
       final camera = c.read(identityDocumentCaptureControllerProvider).camera!;
+      Future<bool>? taking;
+      Widget cameraHost(
+        IdentityCameraDocumentVisual kind,
+        IdentityCameraSession active,
+      ) => MaterialApp(
+        key: ValueKey('native.document-camera.${kind.name}'),
+        themeAnimationDuration: Duration.zero,
+        theme: AppThemeFactory.build(
+          brightness: Brightness.dark,
+          skin: productSkin,
+        ),
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: UiIdentityScope(
+          routeName: 'identity.native-camera.probe',
+          child: IdentityDocumentCameraScreen(
+            kind: kind,
+            document: IdentityDocumentVisual.nationalCard,
+            preview: active.buildPreview(),
+            onClose: () {},
+            onCapture: () {
+              taking = capture.capture();
+            },
+            onGallery: null,
+            onFlash: null,
+          ),
+        ),
+      );
       await tester.pumpWidget(
-        MaterialApp(home: Scaffold(body: camera.buildPreview())),
+        cameraHost(IdentityCameraDocumentVisual.front, camera),
       );
       await tester.pumpAndSettle();
-      expect(await capture.capture(), isTrue);
+      expect(
+        find.byKey(const ValueKey('identity.camera.guide')),
+        findsOneWidget,
+      );
+      await tester.tap(
+        find.byKey(const ValueKey('account.identity.front-camera.capture')),
+      );
+      await tester.pump();
+      expect(taking, isNotNull);
+      expect(await taking!.timeout(const Duration(seconds: 25)), isTrue);
       final photo = c
           .read(identityDocumentCaptureControllerProvider)
           .photograph!;
@@ -280,18 +323,24 @@ void main() {
       );
       await tester.pumpWidget(const SizedBox.shrink());
       expect(await capture.open(), isTrue);
+      taking = null;
       await tester.pumpWidget(
-        MaterialApp(
-          home: Scaffold(
-            body: c
-                .read(identityDocumentCaptureControllerProvider)
-                .camera!
-                .buildPreview(),
-          ),
+        cameraHost(
+          IdentityCameraDocumentVisual.back,
+          c.read(identityDocumentCaptureControllerProvider).camera!,
         ),
       );
       await tester.pumpAndSettle();
-      expect(await capture.capture(), isTrue);
+      expect(
+        find.byKey(const ValueKey('identity.camera.guide')),
+        findsOneWidget,
+      );
+      await tester.tap(
+        find.byKey(const ValueKey('account.identity.back-camera.capture')),
+      );
+      await tester.pump();
+      expect(taking, isNotNull);
+      expect(await taking!.timeout(const Duration(seconds: 25)), isTrue);
       final finalServer = await gateway.fetch(
         draft.id,
         IdentityVerificationRequest(),
@@ -305,7 +354,7 @@ void main() {
       expect(await capture.stop(), isTrue);
       await port.stopAll();
       debugPrint(
-        'KYC_NATIVE_DOCUMENT_HTTP_PROBE localReviewBeforeUpload=true frontAck=true backAck=true serverStep=selfieTips resultGranted=false',
+        'KYC_NATIVE_DOCUMENT_HTTP_PROBE localReviewBeforeUpload=true frontAck=true backAck=true serverStep=selfieTips resultGranted=false sourceCameraGuide=true nativeShutterPressed=true',
       );
       expect(tester.takeException(), isNull);
     },

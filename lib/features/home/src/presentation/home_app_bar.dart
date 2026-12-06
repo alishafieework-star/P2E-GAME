@@ -1,13 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
+import 'package:mygame_p2e/shared/profile/avatar_image.dart';
 import 'package:mygame_p2e/shared/preferences/home_balance_visibility.dart';
 import 'package:mygame_p2e/shared/widgets/player_avatar.dart';
+import 'package:mygame_p2e/shared/widgets/account_avatar.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 /// Home App Bar content over the hero. The avatar opens Account (D-202).
@@ -23,6 +26,10 @@ class HomeAppBarContent extends ConsumerWidget {
     final profile = ref.watch(profileProvider).value;
     final name = profile?.displayName.trim() ?? '';
     final avatar = profile?.avatar;
+    final photo = ref.watch(profileAvatarImageProvider);
+    final initial =
+        ref.watch(profileAvatarInitialProvider) ??
+        (name.isEmpty ? '' : name.characters.first);
     final unknown = strings.homeValueUnknown;
     final points = !showBalance
         ? strings.homeBalanceMasked
@@ -38,8 +45,14 @@ class HomeAppBarContent extends ConsumerWidget {
       elementId: 'home.app-bar',
       configuration: HomeAppBar(
         avatar: AppBarAvatar(
-          text: name.isEmpty ? unknown : name.characters.first.toUpperCase(),
-          content: avatar?.mode == PlayerAvatarMode.character
+          text: initial.isEmpty ? unknown : initial.toUpperCase(),
+          content: photo != null
+              ? AccountAvatar(
+                  initial: initial,
+                  usage: AccountAvatarUsage.chrome,
+                  image: photo,
+                )
+              : avatar?.mode == PlayerAvatarMode.character
               ? PlayerAvatar(
                   letter: name.isEmpty
                       ? 'A'
@@ -48,7 +61,10 @@ class HomeAppBarContent extends ConsumerWidget {
                   character: avatar.character,
                   size: PlayerAvatarSize.compact,
                 )
-              : null,
+              : AccountAvatar(
+                  initial: initial,
+                  usage: AccountAvatarUsage.chrome,
+                ),
         ),
         wallet: AppBarWallet(
           points: points,
@@ -61,12 +77,17 @@ class HomeAppBarContent extends ConsumerWidget {
               ? strings.homeCoinsLabel(coins)
               : strings.homeBalanceHidden,
         ),
+        coinArtwork: const _HeaderCoinArtwork(),
+        trailingArtwork: const AssetAppIcon(
+          AppIconId.notifications,
+          style: AppIconStyle.outline,
+        ),
         profile: AppBarAction(
           label: strings.homeProfile,
           onPressed: () => pushOnce<void>(context, AppLocations.accountMenu),
         ),
         help: AppBarAction(
-          label: strings.homeHelp,
+          label: strings.accountDetailNotifications,
           onPressed: _pressWithoutRoute,
         ),
         addCoins: AppBarAction(
@@ -78,5 +99,25 @@ class HomeAppBarContent extends ConsumerWidget {
   }
 }
 
-/// D-133: the control is pressable before a destination exists.
+/// D-240: the bell stays pressable and has no destination yet.
 void _pressWithoutRoute() {}
+
+/// Frame `23168:184705` coin. The registry glyph is still the older chip.
+class _HeaderCoinArtwork extends AppIcon {
+  const _HeaderCoinArtwork();
+
+  @override
+  String get iconId => 'source.home-header-coin';
+
+  @override
+  AppIcon withStyle(AppIconStyle style) => this;
+
+  @override
+  AppIcon forControl(AppIconStyle style) => this;
+
+  @override
+  Widget build(BuildContext context) => SvgPicture.asset(
+    'assets/images/home/header_coin.svg',
+    excludeFromSemantics: true,
+  );
+}

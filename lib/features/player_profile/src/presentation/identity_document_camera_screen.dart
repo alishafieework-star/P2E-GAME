@@ -2,11 +2,13 @@ import 'package:flutter/material.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
 import 'widgets/identity_document_camera_surface.dart';
+import 'widgets/identity_entry_surfaces.dart';
 
 class IdentityDocumentCameraScreen extends StatelessWidget {
   const IdentityDocumentCameraScreen({
     super.key,
     required this.kind,
+    required this.document,
     required this.preview,
     required this.onClose,
     required this.onCapture,
@@ -15,6 +17,7 @@ class IdentityDocumentCameraScreen extends StatelessWidget {
     this.busy = false,
   });
   final IdentityCameraDocumentVisual kind;
+  final IdentityDocumentVisual document;
   final Widget preview;
   final VoidCallback? onClose, onCapture, onGallery, onFlash;
   final bool busy;
@@ -25,9 +28,13 @@ class IdentityDocumentCameraScreen extends StatelessWidget {
     return IdentityDocumentCameraSurface(
       kind: kind,
       preview: preview,
-      title: front
-          ? s.accountIdentityFrontCameraTitle
-          : s.accountIdentityBackCameraTitle,
+      title: document == IdentityDocumentVisual.nationalCard
+          ? (front
+                ? s.accountIdentityFrontNationalCameraTitle
+                : s.accountIdentityBackNationalCameraTitle)
+          : (front
+                ? s.accountIdentityFrontCameraTitle
+                : s.accountIdentityBackCameraTitle),
       subtitle: s.accountIdentityCameraHold,
       instruction: front
           ? s.accountIdentityFrontCameraInstruction

@@ -8,12 +8,13 @@ class GamesCardArtwork extends StatelessWidget {
     required this.height,
     this.tagLabel,
     this.live = false,
+    this.shade = false,
   });
 
   final ImageProvider image;
   final double height;
   final String? tagLabel;
-  final bool live;
+  final bool live, shade;
 
   @override
   Widget build(BuildContext context) {
@@ -32,6 +33,29 @@ class GamesCardArtwork extends StatelessWidget {
             excludeFromSemantics: true,
             errorBuilder: (_, _, _) => const SizedBox.expand(),
           ),
+          if (shade)
+            DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    const ThemedRole(
+                      dark: 'Surface/Base',
+                      light: 'Surface/Base',
+                    ).resolve(context).withValues(alpha: 0),
+                    const ThemedRole(
+                          dark: 'Surface/Base',
+                          light: 'Surface/Base',
+                        )
+                        .resolve(context)
+                        .withValues(
+                          alpha: GamesComponentMetrics.studioEventShade,
+                        ),
+                  ],
+                ),
+              ),
+            ),
           if (tagLabel case final String label)
             PositionedDirectional(
               start: GamesComponentMetrics.eventTagInset,
@@ -57,9 +81,30 @@ class GamesCardArtwork extends StatelessWidget {
                       alignment: AlignmentDirectional.center,
                       widthFactor: 1,
                       heightFactor: 1,
-                      child: Text(
-                        label,
-                        style: GamesComponentText.reelView.copyWith(color: ink),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          if (live) ...[
+                            DecoratedBox(
+                              decoration: BoxDecoration(
+                                color: ink,
+                                shape: BoxShape.circle,
+                              ),
+                              child: const SizedBox.square(
+                                dimension: GamesComponentMetrics.reelViewRadius,
+                              ),
+                            ),
+                            const SizedBox(
+                              width: GamesComponentMetrics.reelViewGap,
+                            ),
+                          ],
+                          Text(
+                            label,
+                            style: GamesComponentText.reelView.copyWith(
+                              color: ink,
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                   ),

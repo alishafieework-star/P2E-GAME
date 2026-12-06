@@ -5,6 +5,7 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'account_instance_identity.dart';
 import 'account_source_artwork.dart';
+import 'identity_camera_source_action.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 typedef _T = SettingsProfileInstanceText;
@@ -60,243 +61,260 @@ class IdentityDocumentCameraSurface extends StatelessWidget {
           ? '23168:227129'
           : '23168:227179',
       rawName: 'Camera View',
-      child: ColoredBox(
-        color: roles.surfaceBase,
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            Positioned.fill(
-              child: ExcludeSemantics(child: ClipRect(child: preview)),
-            ),
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                ColoredBox(
-                  color: _C.kycCameraScrim,
-                  child: SafeArea(
-                    bottom: false,
-                    child: SizedBox(
-                      height: _M.kycCameraHeaderHeight,
-                      child: Padding(
-                        padding: const EdgeInsetsDirectional.symmetric(
-                          horizontal: _M.sectionPadding,
+      child: Material(
+        type: MaterialType.transparency,
+        child: ColoredBox(
+          color: roles.surfaceBase,
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              Positioned.fill(
+                child: ExcludeSemantics(child: ClipRect(child: preview)),
+              ),
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  ColoredBox(
+                    color: _C.kycCameraScrim,
+                    child: SafeArea(
+                      bottom: false,
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(
+                          minHeight: _M.kycCameraHeaderHeight,
                         ),
-                        child: Row(
-                          children: [
-                            _CameraAction(
-                              id: '$_id.close',
-                              label: closeLabel,
-                              artwork: SettingsAccountArtwork.kycCameraClose,
-                              onPressed: onClose,
-                            ),
-                            Expanded(
-                              child: Column(
-                                mainAxisAlignment: MainAxisAlignment.center,
-                                children: [
-                                  Text(
-                                    title,
-                                    textAlign: TextAlign.center,
-                                    style: _T
-                                        .gameTitle(persian: persian)
-                                        .copyWith(
-                                          color: roles.onSurfaceEmphasis,
-                                        ),
-                                  ),
-                                  SizedBox(height: _M.kycDocumentTextGap),
-                                  Text(
-                                    subtitle,
-                                    textAlign: TextAlign.center,
-                                    style: _T
-                                        .kycBodySmall(persian: persian)
-                                        .copyWith(color: roles.onSurfaceBase),
-                                  ),
-                                ],
-                              ),
-                            ),
-                            _CameraAction(
-                              id: '$_id.flash',
-                              label: flashLabel,
-                              artwork: SettingsAccountArtwork.kycCameraFlash,
-                              onPressed: busy ? null : onFlash,
-                            ),
-                          ],
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-                ColoredBox(
-                  color: _C.kycCameraScrim,
-                  child: SizedBox(
-                    height: _M.kycCameraWizardHeight,
-                    child: const FittedBox(
-                      fit: BoxFit.fitWidth,
-                      alignment: AlignmentDirectional.topCenter,
-                      child: AccountSourceArtwork(
-                        SettingsAccountArtwork.kycCameraWizard,
-                      ),
-                    ),
-                  ),
-                ),
-                Expanded(
-                  child: LayoutBuilder(
-                    builder: (context, bounds) {
-                      final scale = math.min(
-                        1.0,
-                        math.max(
-                          0.0,
-                          (bounds.maxWidth -
-                                  _M.kycCameraInstructionInline * 2) /
-                              _M.kycCameraGuideWidth,
-                        ),
-                      );
-                      return SingleChildScrollView(
-                        child: ConstrainedBox(
-                          constraints: BoxConstraints(
-                            minHeight: bounds.maxHeight,
+                        child: Padding(
+                          padding: const EdgeInsetsDirectional.symmetric(
+                            horizontal: _M.sectionPadding,
+                            vertical:
+                                (_M.kycCameraHeaderHeight -
+                                    _M.kycCameraControlSize) /
+                                2,
                           ),
-                          child: IntrinsicHeight(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.stretch,
-                              children: [
-                                const Expanded(
-                                  child: ColoredBox(color: _C.kycCameraScrim),
+                          child: Row(
+                            children: [
+                              IdentityCameraSourceAction(
+                                id: '$_id.close',
+                                label: closeLabel,
+                                artwork: SettingsAccountArtwork.kycCameraClose,
+                                onPressed: onClose,
+                              ),
+                              Expanded(
+                                child: Column(
+                                  mainAxisAlignment: MainAxisAlignment.center,
+                                  children: [
+                                    Text(
+                                      title,
+                                      textAlign: TextAlign.center,
+                                      style: _T
+                                          .gameTitle(persian: persian)
+                                          .copyWith(
+                                            color: roles.onSurfaceEmphasis,
+                                          ),
+                                    ),
+                                    SizedBox(height: _M.kycDocumentTextGap),
+                                    Text(
+                                      subtitle,
+                                      textAlign: TextAlign.center,
+                                      style: _T
+                                          .kycBodySmall(persian: persian)
+                                          .copyWith(color: roles.onSurfaceBase),
+                                    ),
+                                  ],
                                 ),
-                                SizedBox(
-                                  height: _M.kycCameraGuideHeight * scale,
-                                  child: Stack(
-                                    clipBehavior: Clip.none,
-                                    children: [
-                                      Positioned.fill(
-                                        child: Row(
-                                          children: [
-                                            const Expanded(
-                                              child: ColoredBox(
-                                                color: _C.kycCameraScrim,
+                              ),
+                              IdentityCameraSourceAction(
+                                id: '$_id.flash',
+                                label: flashLabel,
+                                artwork: SettingsAccountArtwork.kycCameraFlash,
+                                onPressed: busy ? null : onFlash,
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                  ColoredBox(
+                    color: _C.kycCameraScrim,
+                    child: SizedBox(
+                      height: _M.kycCameraWizardHeight,
+                      child: const FittedBox(
+                        fit: BoxFit.fitWidth,
+                        alignment: AlignmentDirectional.topCenter,
+                        child: AccountSourceArtwork(
+                          SettingsAccountArtwork.kycCameraWizard,
+                        ),
+                      ),
+                    ),
+                  ),
+                  Expanded(
+                    child: LayoutBuilder(
+                      builder: (context, bounds) {
+                        final scale = math.min(
+                          1.0,
+                          math.max(
+                            0.0,
+                            (bounds.maxWidth -
+                                    _M.kycCameraInstructionInline * 2) /
+                                _M.kycCameraGuideWidth,
+                          ),
+                        );
+                        return SingleChildScrollView(
+                          child: ConstrainedBox(
+                            constraints: BoxConstraints(
+                              minHeight: bounds.maxHeight,
+                            ),
+                            child: IntrinsicHeight(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.stretch,
+                                children: [
+                                  Expanded(
+                                    child: ColoredBox(color: _C.kycCameraScrim),
+                                  ),
+                                  SizedBox(
+                                    height: _M.kycCameraGuideHeight * scale,
+                                    child: Stack(
+                                      clipBehavior: Clip.none,
+                                      children: [
+                                        Positioned.fill(
+                                          child: Row(
+                                            crossAxisAlignment:
+                                                CrossAxisAlignment.stretch,
+                                            children: [
+                                              Expanded(
+                                                child: ColoredBox(
+                                                  color: _C.kycCameraScrim,
+                                                ),
                                               ),
-                                            ),
-                                            CustomPaint(
-                                              size: Size(
-                                                _M.kycCameraGuideWidth * scale,
-                                                _M.kycCameraGuideHeight * scale,
+                                              CustomPaint(
+                                                size: Size(
+                                                  _M.kycCameraGuideWidth *
+                                                      scale,
+                                                  _M.kycCameraGuideHeight *
+                                                      scale,
+                                                ),
+                                                painter: _CameraHoleCorners(
+                                                  radius:
+                                                      _M.kycCameraGuideRadius *
+                                                      scale,
+                                                ),
                                               ),
-                                              painter: _CameraHoleCorners(
-                                                radius:
-                                                    _M.kycCameraGuideRadius *
-                                                    scale,
+                                              Expanded(
+                                                child: ColoredBox(
+                                                  color: _C.kycCameraScrim,
+                                                ),
                                               ),
-                                            ),
-                                            const Expanded(
-                                              child: ColoredBox(
-                                                color: _C.kycCameraScrim,
-                                              ),
-                                            ),
-                                          ],
-                                        ),
-                                      ),
-                                      Center(
-                                        child: SizedBox(
-                                          width: _M.kycCameraGuideWidth * scale,
-                                          height:
-                                              _M.kycCameraGuideHeight * scale,
-                                          child: FittedBox(
-                                            child: SizedBox(
-                                              width: _M.kycCameraGuideWidth,
-                                              height: _M.kycCameraGuideHeight,
-                                              child: const _DocumentGuide(),
-                                            ),
+                                            ],
                                           ),
                                         ),
-                                      ),
-                                    ],
-                                  ),
-                                ),
-                                ColoredBox(
-                                  color: _C.kycCameraScrim,
-                                  child: Padding(
-                                    padding:
-                                        const EdgeInsetsDirectional.fromSTEB(
-                                          _M.kycCameraInstructionInline,
-                                          _M.kycCameraViewportGap,
-                                          _M.kycCameraInstructionInline,
-                                          0,
-                                        ),
-                                    child: Column(
-                                      spacing: _M.kycCameraInstructionGap,
-                                      children: [
-                                        Text(
-                                          instruction,
-                                          textAlign: TextAlign.center,
-                                          style: _T
-                                              .kycCameraInstruction(
-                                                persian: persian,
-                                              )
-                                              .copyWith(
-                                                color: roles.onSurfaceEmphasis,
+                                        Center(
+                                          child: SizedBox(
+                                            width:
+                                                _M.kycCameraGuideWidth * scale,
+                                            height:
+                                                _M.kycCameraGuideHeight * scale,
+                                            child: FittedBox(
+                                              child: SizedBox(
+                                                width: _M.kycCameraGuideWidth,
+                                                height: _M.kycCameraGuideHeight,
+                                                child: const _DocumentGuide(),
                                               ),
-                                        ),
-                                        Text(
-                                          note,
-                                          textAlign: TextAlign.center,
-                                          style: _T
-                                              .kycBodyMedium(persian: persian)
-                                              .copyWith(
-                                                color: roles.onSurfaceBase,
-                                              ),
+                                            ),
+                                          ),
                                         ),
                                       ],
                                     ),
                                   ),
-                                ),
-                                const Expanded(
-                                  child: ColoredBox(color: _C.kycCameraScrim),
-                                ),
-                              ],
+                                  ColoredBox(
+                                    color: _C.kycCameraScrim,
+                                    child: Padding(
+                                      padding:
+                                          const EdgeInsetsDirectional.fromSTEB(
+                                            _M.kycCameraInstructionInline,
+                                            _M.kycCameraViewportGap,
+                                            _M.kycCameraInstructionInline,
+                                            0,
+                                          ),
+                                      child: Column(
+                                        spacing: _M.kycCameraInstructionGap,
+                                        children: [
+                                          Text(
+                                            instruction,
+                                            textAlign: TextAlign.center,
+                                            style: _T
+                                                .kycCameraInstruction(
+                                                  persian: persian,
+                                                )
+                                                .copyWith(
+                                                  color:
+                                                      roles.onSurfaceEmphasis,
+                                                ),
+                                          ),
+                                          Text(
+                                            note,
+                                            textAlign: TextAlign.center,
+                                            style: _T
+                                                .kycBodyMedium(persian: persian)
+                                                .copyWith(
+                                                  color: roles.onSurfaceBase,
+                                                ),
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                  ),
+                                  Expanded(
+                                    child: ColoredBox(color: _C.kycCameraScrim),
+                                  ),
+                                ],
+                              ),
                             ),
                           ),
-                        ),
-                      );
-                    },
+                        );
+                      },
+                    ),
                   ),
-                ),
-                ColoredBox(
-                  color: _C.kycCameraScrim,
-                  child: SafeArea(
-                    top: false,
-                    child: SizedBox(
-                      height: _M.kycCameraControlsHeight,
-                      child: Padding(
-                        padding: const EdgeInsetsDirectional.symmetric(
-                          horizontal: _M.kycCameraControlsInline,
-                        ),
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                          children: [
-                            _CameraAction(
-                              id: '$_id.gallery',
-                              label: galleryLabel,
-                              artwork: SettingsAccountArtwork.kycCameraGallery,
-                              onPressed: busy ? null : onGallery,
-                            ),
-                            _CameraAction(
-                              id: '$_id.capture',
-                              label: captureLabel,
-                              artwork: SettingsAccountArtwork.kycCameraShutter,
-                              onPressed: busy ? null : onCapture,
-                              shutter: true,
-                            ),
-                            const SizedBox.square(
-                              dimension: _M.kycCameraControlSize,
-                            ),
-                          ],
+                  ColoredBox(
+                    color: _C.kycCameraScrim,
+                    child: SafeArea(
+                      top: false,
+                      child: SizedBox(
+                        height: _M.kycCameraControlsHeight,
+                        child: Padding(
+                          padding: const EdgeInsetsDirectional.symmetric(
+                            horizontal: _M.kycCameraControlsInline,
+                          ),
+                          child: Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                            children: [
+                              IdentityCameraSourceAction(
+                                id: '$_id.gallery',
+                                label: galleryLabel,
+                                artwork:
+                                    SettingsAccountArtwork.kycCameraGallery,
+                                onPressed: busy ? null : onGallery,
+                              ),
+                              IdentityCameraSourceAction(
+                                id: '$_id.capture',
+                                label: captureLabel,
+                                artwork:
+                                    SettingsAccountArtwork.kycCameraShutter,
+                                onPressed: busy ? null : onCapture,
+                                shutter: true,
+                              ),
+                              const SizedBox.square(
+                                dimension: _M.kycCameraControlSize,
+                              ),
+                            ],
+                          ),
                         ),
                       ),
                     ),
                   ),
-                ),
-              ],
-            ),
-          ],
+                ],
+              ),
+            ],
+          ),
         ),
       ),
     );
@@ -326,85 +344,46 @@ class _CameraHoleCorners extends CustomPainter {
 class _DocumentGuide extends StatelessWidget {
   const _DocumentGuide();
   @override
-  Widget build(BuildContext context) => Stack(
-    key: const ValueKey('identity.camera.guide'),
-    clipBehavior: Clip.none,
-    children: [
-      const PositionedDirectional(
-        start: -_M.kycCameraGuideOverflow,
-        top: -_M.kycCameraGuideOverflow,
-        child: AccountSourceArtwork(SettingsAccountArtwork.kycCameraGuide),
-      ),
-      for (final (artwork, x, y) in [
-        (
-          SettingsAccountArtwork.kycCornerTopStart,
-          -_M.kycCameraGuideOverflow,
-          -_M.kycCameraGuideOverflow,
+  // PHYSICAL: corner artwork has camera-frame coordinates, independent of locale.
+  Widget build(BuildContext context) => Directionality(
+    textDirection: TextDirection.ltr,
+    child: Stack(
+      key: const ValueKey('identity.camera.guide'),
+      clipBehavior: Clip.none,
+      children: [
+        const PositionedDirectional(
+          start: -_M.kycCameraGuideOverflow,
+          top: -_M.kycCameraGuideOverflow,
+          child: AccountSourceArtwork(SettingsAccountArtwork.kycCameraGuide),
         ),
-        (
-          SettingsAccountArtwork.kycCornerTopEnd,
-          _M.kycCameraCornerStart - _M.kycCameraGuideOverflow,
-          -_M.kycCameraGuideOverflow,
-        ),
-        (
-          SettingsAccountArtwork.kycCornerBottomStart,
-          -_M.kycCameraGuideOverflow,
-          _M.kycCameraCornerBottom - _M.kycCameraGuideOverflow,
-        ),
-        (
-          SettingsAccountArtwork.kycCornerBottomEnd,
-          _M.kycCameraCornerStart - _M.kycCameraGuideOverflow,
-          _M.kycCameraCornerBottom - _M.kycCameraGuideOverflow,
-        ),
-      ])
-        PositionedDirectional(
-          start: x,
-          top: y,
-          child: AccountSourceArtwork(artwork),
-        ),
-    ],
-  );
-}
-
-class _CameraAction extends StatelessWidget {
-  const _CameraAction({
-    required this.id,
-    required this.label,
-    required this.artwork,
-    required this.onPressed,
-    this.shutter = false,
-  });
-  final String id, label;
-  final SettingsAccountArtwork artwork;
-  final VoidCallback? onPressed;
-  final bool shutter;
-  @override
-  Widget build(BuildContext context) => Semantics(
-    button: true,
-    label: label,
-    enabled: onPressed != null,
-    child: PressAction(
-      key: ValueKey('account.identity.$id'),
-      onPressed: onPressed,
-      style: const ButtonStyle(
-        minimumSize: WidgetStatePropertyAll(Size.zero),
-        padding: WidgetStatePropertyAll(EdgeInsetsDirectional.zero),
-        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-      ),
-      child: shutter
-          ? AccountSourceArtwork(artwork)
-          : Container(
-              width: _M.kycCameraControlSize,
-              height: _M.kycCameraControlSize,
-              alignment: AlignmentDirectional.center,
-              decoration: BoxDecoration(
-                color: _C.kycCameraControl,
-                borderRadius: BorderRadiusDirectional.circular(
-                  _M.kycCameraControlRadius,
-                ),
-              ),
-              child: AccountSourceArtwork(artwork),
-            ),
+        for (final (artwork, x, y) in [
+          (
+            SettingsAccountArtwork.kycCornerTopStart,
+            -_M.kycCameraGuideOverflow,
+            -_M.kycCameraGuideOverflow,
+          ),
+          (
+            SettingsAccountArtwork.kycCornerTopEnd,
+            _M.kycCameraCornerStart - _M.kycCameraGuideOverflow,
+            -_M.kycCameraGuideOverflow,
+          ),
+          (
+            SettingsAccountArtwork.kycCornerBottomStart,
+            -_M.kycCameraGuideOverflow,
+            _M.kycCameraCornerBottom - _M.kycCameraGuideOverflow,
+          ),
+          (
+            SettingsAccountArtwork.kycCornerBottomEnd,
+            _M.kycCameraCornerStart - _M.kycCameraGuideOverflow,
+            _M.kycCameraCornerBottom - _M.kycCameraGuideOverflow,
+          ),
+        ])
+          PositionedDirectional(
+            start: x,
+            top: y,
+            child: AccountSourceArtwork(artwork),
+          ),
+      ],
     ),
   );
 }

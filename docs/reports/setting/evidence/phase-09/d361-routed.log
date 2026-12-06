@@ -1,0 +1,20 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart
+00:00 +0: Storage measures and clears an actual orphan APK through Games data
+00:00 +1: images retention discards Back and preserves draft on failed Save
+00:01 +2: downloads retention discards Back and preserves draft on failed Save
+00:01 +3: reels retention discards Back and preserves draft on failed Save
+00:01 +4: shared media retention applies both owners and retries partial Save 1.0
+00:02 +5: shared media retention applies both owners and retries partial Save 2.0
+00:02 +6: overview cache limit shows the applied value, discards Back and retries Save
+00:02 +7: phone footprint is independent of the cache and refreshes after clear
+00:02 +8: partial cache preserves independent capacity and labels small usage
+00:02 +9: measurement failure and Retry retain the mounted completed ring without replay
+00:02 +10: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:03 +11: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:03 +12: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:03 +13: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:04 +14: real overview route opens Storage; Back preserves overview position
+00:04 +15: Data overview remains reachable at narrow2x without unknown policy defaults
+00:04 +16: partial inventory draws measured subtotal and keeps unknown rows unavailable
+00:04 +17: partial clear shows actual remaining sizes and explicit Retry
+00:04 +18: All tests passed!

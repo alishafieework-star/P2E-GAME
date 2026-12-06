@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-05",
+  "decision": "D-323",
+  "status": "IN_PROGRESS_SEVEN_SOURCE_COMPOSITIONS_NATIVE_CARD_GUIDE_SHUTTER_HTTP_VERIFIED",
+  "phasePassClaimed": false,
+  "sourceAccess": "strictly read-only; reconnection succeeded; original guide/controls exported",
+  "sourceFrames": 89,
+  "sourceFlows": 78,
+  "phase08RequiredFrames": 17,
+  "phase08SourceCompositionsImplemented": 7,
+  "newFrames": [
+    "23168:227129",
+    "23168:227179"
+  ],
+  "liveAccountShopEntryEnabled": false,
+  "originalAccountArtworksVerified": 185,
+  "newOriginalCameraSvgs": 10,
+  "guide": {
+    "sourceWidth": 338,
+    "sourceHeight": 214,
+    "sourceRadius": 18,
+    "sourcePosition": [
+      32,
+      304.005
+    ],
+    "sourceShutter": [
+      165,
+      768,
+      72,
+      72
+    ],
+    "behavior": "real rear camera underneath, original outline/corners, original source70% scrim around responsive rounded cutout; no source sample card/scene",
+    "narrow": "fit frame down and scroll viewport as needed",
+    "textScale2": "header expands; capture/close/gallery/flash slots remain reachable",
+    "rtl": "camera-corner geometry remains physical; controls/layout directional",
+    "preview": "aspect-preserving SDK rotation/mirroring and centre-crop; no added flip",
+    "authority": "alignment aid only; no local sharpness/verification outcome"
+  },
+  "checks": {
+    "cameraSurfaceWidgetCases": 8,
+    "pixelRegression": "outside mask darker than half inside preview channel values; catches transparent full-width strip",
+    "sourceGeometryVerified": true,
+    "analysesClean": 3,
+    "dsTestsPassed": 625,
+    "viewerTestsPassed": 38,
+    "rootStatus": "PASS_AFTER_RECHECK",
+    "incompleteAuthFilesRecheck": 286,
+    "architecturePassed": true,
+    "sourceFormattedFiles": 1159,
+    "formatChanges": 0,
+    "agentFilesChecked": 36,
+    "tokenGeneratorsVerified": true,
+    "nativeGuideAndHttpCasesPassed": 1,
+    "rootTestsPassed": 1990,
+    "rootExistingSkips": 10,
+    "originalIncompleteRun": "phase08-guide-root-incomplete-first-run.log; cause unproven; two files286 pass separately"
+  },
+  "native": "phase08-source-camera-native-verdict.json",
+  "ordinaryRestoration": "phase08-document-ordinary-apk.json",
+  "visual": {
+    "front": "runtime/phase08-front-camera.png",
+    "back": "runtime/phase08-back-camera.png",
+    "scope": "isolated original overlay on explicit solid diagnostic preview; actual native rear camera verified separately; no synthetic runtime camera image",
+    "verdict": "source layout inspected, final native text raster/source acceptance unproven",
+    "residual": "low font raster unaccepted; native probe predates national-card-title refinement"
+  },
+  "remaining": [
+    "Complete route/transition/lifecycle coordinator and Account/Shop entry activation",
+    "Visible permission explanation/error/offline/Retry/settings states and native flash/gallery/Close integration",
+    "Actual permission Deny/revocation/background/retake/native Profile Photo regression",
+    "Front-camera hardware and physical centre-left-right calibration",
+    "Face streaming, authoritative quality/ring/head motion and clip ACK",
+    "Split first/last name server and form contract; ID/keyboard/Solar Hijri date sheet",
+    "Checking/results, backend-owned Account/Shop eligibility refresh and real caller return",
+    "Automatic document quality assessment, production provider/iOS/final visual acceptance",
+    "Earlier phase carries; full89-frame/78-flow gate remains required"
+  ],
+  "auditSha256": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262",
+  "prdSha256": "a3636bfc3628e07d9f27baea4641fb08bf754ddf4f7ce923885d2b47559a2ae7",
+  "checkedAt": "2026-12-05T06:03:31.899Z"
+}

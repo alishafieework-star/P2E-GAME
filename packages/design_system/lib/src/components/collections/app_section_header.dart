@@ -166,6 +166,7 @@ class AppSectionHeader extends StatelessWidget {
     );
     if (badge == null) return label;
     return Wrap(
+      spacing: CollectionTokens.sectionBadgeGap,
       crossAxisAlignment: WrapCrossAlignment.center,
       children: [label, badge!],
     );

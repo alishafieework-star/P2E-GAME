@@ -2,6 +2,7 @@ import 'package:mygame_p2e/features/games/games.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
+import 'package:mygame_p2e/shared/navigation/responsible_game_launch.dart';
 
 import 'app_navigator.dart';
 import 'partner_web_app_page.dart';
@@ -47,6 +48,8 @@ final class Html5MissionLaunch implements MissionLaunchPort {
     final installed = await installer.installed(target.packageName!);
     if (!context.mounted || !isSignedIn() || accountEpoch() != epoch) return;
     if (installed == null) throw const BusinessFailure('app_not_installed');
+    if (!await allowResponsibleGameLaunch(context) || !context.mounted) return;
+    if (!isSignedIn() || accountEpoch() != epoch) return;
     await installer.launch(target.packageName!);
   }
 }

@@ -5,6 +5,7 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../domain/home_extras.dart';
 import 'home_extras_providers.dart';
+import 'widgets/home_viewer_chrome.dart';
 
 /// Full-screen reel. A vertical drag moves one server-ordered item (D-216).
 class HomeReelScreen extends ConsumerWidget {
@@ -48,87 +49,161 @@ class _ReelPagerState extends State<_ReelPager> {
   Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
     final ink = HomeRoles.cardName.resolve(context);
-    return ColoredBox(
-      color: HomeRoles.featuredSurface.resolve(context),
-      child: PageView.builder(
-        scrollDirection: Axis.vertical,
-        controller: _pages,
-        itemCount: widget.reels.length,
-        itemBuilder: (context, index) {
-          final reel = widget.reels[index];
-          return Stack(
-            fit: StackFit.expand,
-            children: [
-              Image(
-                image: NetworkImage(reel.poster.toString()),
-                fit: BoxFit.cover,
-                semanticLabel: reel.caption,
-                errorBuilder: (_, _, _) => const SizedBox.expand(),
-              ),
-              Align(
-                alignment: AlignmentDirectional.topStart,
-                child: SafeArea(
-                  child: PressAction(
-                    onPressed: () => Navigator.of(context).pop(),
-                    style: const ButtonStyle(
-                      padding: WidgetStatePropertyAll(EdgeInsets.zero),
-                      minimumSize: WidgetStatePropertyAll(Size.zero),
-                      tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+    final muted = SkinTheme.of(context)
+        .valuesFor(Theme.of(context).brightness)
+        .color('On Surface/Base');
+    return Material(
+      type: MaterialType.transparency,
+      child: ColoredBox(
+        color: HomeRoles.featuredSurface.resolve(context),
+        child: PageView.builder(
+          scrollDirection: Axis.vertical,
+          controller: _pages,
+          itemCount: widget.reels.length,
+          itemBuilder: (context, index) {
+            final reel = widget.reels[index];
+            return Stack(
+              fit: StackFit.expand,
+              children: [
+                Image(
+                  image: NetworkImage(reel.poster.toString()),
+                  fit: BoxFit.cover,
+                  semanticLabel: reel.caption,
+                  errorBuilder: (_, _, _) => const SizedBox.expand(),
+                ),
+                const HomeViewerShade.top(
+                  height: HomeTokens.viewerReelTopShade,
+                  opacity: HomeTokens.viewerReelTopOpacity,
+                ),
+                const HomeViewerShade.bottom(
+                  height: HomeTokens.viewerReelBottomShade,
+                  endOpacity: HomeTokens.viewerReelBottomOpacity,
+                ),
+                SafeArea(
+                  child: Padding(
+                    padding: const EdgeInsetsDirectional.only(
+                      bottom: HomeTokens.v2PageInset,
                     ),
-                    child: Semantics(
-                      button: true,
-                      label: strings.shellBack,
-                      child: AssetAppIcon(
-                        AppIconId.arrowLeft,
-                        style: AppIconStyle.fill,
-                        color: ink,
-                      ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        HomeReelHeader(
+                          title: strings.homeReelsTitle,
+                          backLabel: strings.shellBack,
+                          moreLabel: strings.homeViewerMore,
+                          onBack: () => Navigator.of(context).pop(),
+                        ),
+                        const Spacer(),
+                        Align(
+                          alignment: AlignmentDirectional.centerEnd,
+                          child: Padding(
+                            padding: const EdgeInsetsDirectional.only(
+                              end: HomeTokens.v2PageInset,
+                              bottom: HomeTokens.viewerRailInfoGap,
+                            ),
+                            child: HomeReelRail(
+                              likeLabel: strings.homeViewerLike,
+                              likeCaption: reel.likeLabel,
+                              commentLabel: strings.homeViewerComment,
+                              commentCaption: reel.commentLabel,
+                              saveLabel: strings.homeViewerSave,
+                              shareLabel: strings.homeViewerShare,
+                            ),
+                          ),
+                        ),
+                        Padding(
+                          padding: const EdgeInsetsDirectional.symmetric(
+                            horizontal: HomeTokens.v2PageInset,
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Row(
+                                children: [
+                                  ClipRRect(
+                                    borderRadius:
+                                        const BorderRadiusDirectional.all(
+                                          Radius.circular(
+                                            HomeTokens.viewerGameRadius,
+                                          ),
+                                        ),
+                                    child: Image(
+                                      image: NetworkImage(
+                                        reel.gameArtwork.toString(),
+                                      ),
+                                      width: HomeTokens.viewerGameIcon,
+                                      height: HomeTokens.viewerGameIcon,
+                                      fit: BoxFit.cover,
+                                      semanticLabel: reel.gameName,
+                                      errorBuilder: (_, _, _) =>
+                                          const SizedBox.square(
+                                            dimension:
+                                                HomeTokens.viewerGameIcon,
+                                          ),
+                                    ),
+                                  ),
+                                  const SizedBox(
+                                    width: HomeTokens.viewerGameGap,
+                                  ),
+                                  Expanded(
+                                    child: Column(
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                      children: [
+                                        Text(
+                                          reel.gameName,
+                                          style: HomeText.creator.copyWith(
+                                            color: ink,
+                                          ),
+                                        ),
+                                        Text(
+                                          reel.studio,
+                                          style: HomeText.mutedBodySmall
+                                              .copyWith(color: muted),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ],
+                              ),
+                              const SizedBox(
+                                height: HomeTokens.viewerContentGap,
+                              ),
+                              Text(
+                                reel.caption,
+                                style: HomeText.rewardUnit.copyWith(color: ink),
+                              ),
+                              const SizedBox(
+                                height: HomeTokens.viewerContentGap,
+                              ),
+                              AppButton(
+                                elementId: 'home.reel.cta',
+                                label: reel.ctaLabel,
+                                family: AppButtonFamily.fill,
+                                onPressed: () {},
+                              ),
+                            ],
+                          ),
+                        ),
+                        const SizedBox(height: HomeTokens.viewerContentGap),
+                        Padding(
+                          padding: const EdgeInsetsDirectional.symmetric(
+                            horizontal: HomeTokens.v2PageInset,
+                          ),
+                          child: HomeViewerProgress(
+                            key: const ValueKey('home.reel.progress'),
+                            segments: 1,
+                            played: reel.played,
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                 ),
-              ),
-              Align(
-                alignment: AlignmentDirectional.bottomStart,
-                child: Padding(
-                  padding: const EdgeInsetsDirectional.all(
-                    HomeTokens.v2PageInset,
-                  ),
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        reel.gameName,
-                        style: HomeText.cardName.copyWith(color: ink),
-                      ),
-                      Text(
-                        reel.caption,
-                        style: HomeText.creator.copyWith(color: ink),
-                      ),
-                      AppButton(
-                        elementId: 'home.reel.save',
-                        label: strings.gamesReelSave,
-                        type: AppButtonType.tonal,
-                        onPressed: null,
-                      ),
-                      AppButton(
-                        elementId: 'home.reel.share',
-                        label: strings.gamesReelShare,
-                        type: AppButtonType.tonal,
-                        onPressed: null,
-                      ),
-                      AppButton(
-                        elementId: 'home.reel.cta',
-                        label: reel.ctaLabel,
-                        onPressed: () {},
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ],
-          );
-        },
+              ],
+            );
+          },
+        ),
       ),
     );
   }

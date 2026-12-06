@@ -1,0 +1,56 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart
+lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:162:39: Error: Constant evaluation error:
+                                const Expanded(
+                                      ^
+lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:163:63: Context: The invocation of 'kycCameraScrim' is not allowed in a constant expression.
+                                  child: ColoredBox(color: _C.kycCameraScrim),
+                                                              ^
+lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:173:51: Error: Constant evaluation error:
+                                            const Expanded(
+                                                  ^
+lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:175:59: Context: The invocation of 'kycCameraScrim' is not allowed in a constant expression.
+                                                color: _C.kycCameraScrim,
+                                                          ^
+lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:189:51: Error: Constant evaluation error:
+                                            const Expanded(
+                                                  ^
+lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:191:59: Context: The invocation of 'kycCameraScrim' is not allowed in a constant expression.
+                                                color: _C.kycCameraScrim,
+                                                          ^
+lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:251:39: Error: Constant evaluation error:
+                                const Expanded(
+                                      ^
+lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:252:63: Context: The invocation of 'kycCameraScrim' is not allowed in a constant expression.
+                                  child: ColoredBox(color: _C.kycCameraScrim),
+                                                              ^
+00:00 +0 -1: loading D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart [E]
+  Failed to load "D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart":
+  Compilation failed for testPath=D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:162:39: Error: Constant evaluation error:
+                                  const Expanded(
+                                        ^
+  lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:163:63: Context: The invocation of 'kycCameraScrim' is not allowed in a constant expression.
+                                    child: ColoredBox(color: _C.kycCameraScrim),
+                                                                ^
+  lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:173:51: Error: Constant evaluation error:
+                                              const Expanded(
+                                                    ^
+  lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:175:59: Context: The invocation of 'kycCameraScrim' is not allowed in a constant expression.
+                                                  color: _C.kycCameraScrim,
+                                                            ^
+  lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:189:51: Error: Constant evaluation error:
+                                              const Expanded(
+                                                    ^
+  lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:191:59: Context: The invocation of 'kycCameraScrim' is not allowed in a constant expression.
+                                                  color: _C.kycCameraScrim,
+                                                            ^
+  lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:251:39: Error: Constant evaluation error:
+                                  const Expanded(
+                                        ^
+  lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:252:63: Context: The invocation of 'kycCameraScrim' is not allowed in a constant expression.
+                                    child: ColoredBox(color: _C.kycCameraScrim),
+                                                                ^
+  .
+00:00 +0 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart: loading D:/projects/My-Game/test/features/player_profile/identity_document_camera_screen_test.dart

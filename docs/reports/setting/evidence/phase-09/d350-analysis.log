@@ -1,0 +1,6 @@
+Analyzing My-Game...                                            
+
+   info - The import of 'dart:async' is unnecessary because all of the used elements are also provided by the import of 'package:flutter_test/flutter_test.dart'. Try removing the import directive - integration_test\settings_phase09_install_archive_test.dart:1:8 - unnecessary_import
+   info - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor - lib\features\missions\src\presentation\widgets\mission_filter_button.dart:28:9 - use_key_in_widget_constructors
+
+2 issues found. (ran in 21.3s)

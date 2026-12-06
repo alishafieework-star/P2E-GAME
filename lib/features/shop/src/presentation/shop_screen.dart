@@ -5,6 +5,7 @@ import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
+import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/player_avatar.dart';
@@ -109,7 +110,10 @@ class _ShopAppBar extends ConsumerWidget {
           pointsSemanticLabel: strings.homePointsLabel(points),
           coinsSemanticLabel: strings.homeCoinsLabel(coins),
         ),
-        profile: AppBarAction(label: strings.homeProfile, onPressed: null),
+        profile: AppBarAction(
+          label: strings.homeProfile,
+          onPressed: () => pushOnce<void>(context, AppLocations.accountMenu),
+        ),
         help: AppBarAction(
           label: strings.shopHistory,
           onPressed: () => openShopHistory(context),

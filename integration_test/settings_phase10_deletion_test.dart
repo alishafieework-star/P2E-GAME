@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
@@ -127,10 +127,12 @@ void main() {
       await _tap(tester, 'account.deletion.intro.primary');
       await _tap(tester, 'account.deletion.reason.continue');
       await _tap(tester, 'account.deletion.send');
-      final editor = find.byKey(const ValueKey('account.deletion.code.editor'));
+      final editor = find.descendant(
+        of: find.byKey(const ValueKey('account.deletion.code.editor')),
+        matching: find.byType(EditableText),
+      );
       await tester.tap(find.byType(SettingsPasswordOtp));
       await tester.pumpAndSettle();
-      await SystemChannels.textInput.invokeMethod<void>('TextInput.show');
       for (
         var i = 0;
         i < 40 && View.of(tester.element(editor)).viewInsets.bottom == 0;

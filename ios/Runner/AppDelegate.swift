@@ -12,6 +12,7 @@ import UniformTypeIdentifiers
   private var menuFeedback: AVAudioPlayer?
   private let gameAudioPolicy = GameAudioPolicyController()
   private let addressLocation = AddressLocationController()
+  private let deviceStorage = DeviceStorageController()
   override func application(
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
@@ -26,6 +27,11 @@ import UniformTypeIdentifiers
       binaryMessenger: engineBridge.applicationRegistrar.messenger()
     )
     location.setMethodCallHandler(addressLocation.handle)
+    let storage = FlutterMethodChannel(
+      name: "ir.mci.mygame.p2e/device_storage",
+      binaryMessenger: engineBridge.applicationRegistrar.messenger()
+    )
+    storage.setMethodCallHandler(deviceStorage.handle)
     let gamePolicy = FlutterMethodChannel(
       name: "ir.mci.mygame.p2e/game_audio_policy",
       binaryMessenger: engineBridge.applicationRegistrar.messenger()

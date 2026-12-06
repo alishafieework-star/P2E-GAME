@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-05",
+  "device": "emulator-5554",
+  "api": 36,
+  "status": "PASS_SOURCE_GUIDE_REAL_REAR_CAMERA_SHUTTER_HTTP",
+  "nativeCasesPassed": 1,
+  "log": "phase08-source-camera-native-android.log",
+  "testApkSha256": "e1fddda9e5b95e339f76a243908c9368d50502718d546fc6ca28bae9b4afe512",
+  "actualOSPermission": true,
+  "preview": "NativeIdentityCameraPort rear preview, aspect-preserving centre crop, original national-card guide and corners; no sample card or scene",
+  "controls": "Actual Front and Back source shutter widgets pressed; unsupported flash/gallery inactive in this probe",
+  "review": "Actual rear JPEG, source Yes continue pressed; server front ref null before confirmation, front/back ACK then Selfie tips; result remains null",
+  "sourceTitleRevision": "native probe precedes required selected-document visual/National-card title refinement; final copy and geometry covered by widget tests, not claimed as native final raster",
+  "publicAccountShopRouteVerified": false,
+  "frontFaceCameraVerified": false,
+  "finalVisualAccepted": false,
+  "iOSVerified": false,
+  "ordinaryRestored": "phase08-document-ordinary-apk.json"
+}

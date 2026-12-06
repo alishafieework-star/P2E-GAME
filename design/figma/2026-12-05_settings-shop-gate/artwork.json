@@ -1,0 +1,25 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-08/source/shop-verify-first-facts.json",
+  "artworks": [
+    {
+      "id": "shopGateBack",
+      "nodeId": "23168:176348",
+      "file": "shopgateback.svg",
+      "width": 16,
+      "height": 16,
+      "mirrorInRtl": true,
+      "sha256": "0a9d61591127ccf608d0e37b5cb57b8c6fff1fdf7fd6efcd78e844d1445d75ef"
+    },
+    {
+      "id": "shopGateWarning",
+      "nodeId": "23168:180330",
+      "file": "shopgatewarning.svg",
+      "width": 14,
+      "height": 14,
+      "mirrorInRtl": false,
+      "sha256": "b685a63dbfe16d220cdea7c0f453806f2f1fb0e4f53eb03772d804bb78214196"
+    }
+  ]
+}

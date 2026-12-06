@@ -1,0 +1,57 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart
+00:00 +0: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: <0>
+  Actual: <0.22193138487637043>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart:72:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart line 72
+The test description was:
+  all Settings charts wait for route entrance and never replay on rebuild or child return
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +0 -1: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: limit reached displays the continuation only in reminder mode
+00:00 +0 -1: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return [E]
+  Test failed. See exception logs above.
+  The test description was: all Settings charts wait for route entrance and never replay on rebuild or child return
+  
+00:00 +1 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:00 +2 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:00 +3 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:01 +4 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: selection removes sectors and renormalizes the remaining measured shares
+00:01 +5 -1: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:01 +6 -1: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:01 +7 -1: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:02 +8 -1: D:/projects/My-Game/test/features/player_profile/account_responsible_break_test.dart: Settings break sheet cancels, retries and blocks actual HTML5 entry
+00:02 +9 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: reels retention discards Back and preserves draft on failed Save
+00:02 +10 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared media retention applies both owners and retries partial Save 1.0
+00:02 +11 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared media retention applies both owners and retries partial Save 2.0
+00:03 +12 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: shared retention stops before the next owner when the account changes
+00:03 +13 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data usage opens actual received/sent and refreshes on resume 1.0
+00:03 +14 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data usage opens actual received/sent and refreshes on resume 2.0
+00:03 +15 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: overview cache limit shows the applied value, discards Back and retries Save
+00:03 +16 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: phone footprint is independent of the cache and refreshes after clear
+00:03 +17 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial cache preserves independent capacity and labels small usage
+00:03 +18 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: measurement failure and Retry retain the mounted completed ring without replay
+00:03 +19 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:04 +20 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:04 +21 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:04 +22 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:04 +23 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:05 +24 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data overview remains reachable at narrow2x without unknown policy defaults
+00:05 +25 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial inventory draws measured subtotal and keeps unknown rows unavailable
+00:05 +26 -1: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial clear shows actual remaining sizes and explicit Retry
+00:05 +27 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return

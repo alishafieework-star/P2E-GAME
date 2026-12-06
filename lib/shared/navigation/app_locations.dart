@@ -6,6 +6,7 @@ abstract final class AppLocations {
   static const missions = '/missions';
   static const profile = '/profile';
   static const accountMenu = '/account';
+  static const identityVerification = '$accountMenu/identity-verification';
   static String accountDestination(String destination) =>
       '$accountMenu/$destination';
   static const missionReady = '/missions/ready';

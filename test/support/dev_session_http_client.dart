@@ -34,6 +34,9 @@ class DevSessionHttpBackend {
           body: body,
           query: uri.queryParameters,
           accountKey: identity?['id'],
+          verifiedIdentity:
+              identity != null &&
+              DevIdentityVerificationApi.verifiedUser(identity['id']!),
           accountUsername: identity?['username'],
           accountContact: identity?['contact'],
           accountPasswordChangedAt: token == null
@@ -54,6 +57,9 @@ class DevSessionHttpBackend {
           body: body,
           query: uri.queryParameters,
           accountKey: identity?['id'],
+          verifiedIdentity:
+              identity != null &&
+              DevIdentityVerificationApi.verifiedUser(identity['id']!),
         ),
       );
       return OtpApiResponse(response.status, response.body);
@@ -64,6 +70,7 @@ class DevSessionHttpBackend {
         path: uri.path,
         body: body,
         authToken: token,
+        savedAddressCount: DevMissionsApi.savedAddressCount,
       ),
     );
     if (response.deletedAccountId case final deleted?) {

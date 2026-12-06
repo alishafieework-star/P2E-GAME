@@ -19,7 +19,11 @@ import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/formatting/initials.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../../../../shared/profile/profile.dart';
+import '../../../../shared/widgets/settings_request_feedback.dart';
 import '../../../../shared/platform/profile_photo.dart';
+import '../../../../shared/platform/daily_play_limit.dart';
+import '../../../../shared/platform/play_reminders.dart';
+import '../../../../shared/platform/play_warnings.dart';
 import '../../../../shared/widgets/player_avatar.dart';
 import '../../../../shared/widgets/confirmation_toast.dart';
 import '../domain/account_menu_data.dart';
@@ -56,6 +60,7 @@ import 'account_sound_body.dart';
 import 'account_two_step_body.dart';
 import 'account_privacy_body.dart';
 import 'account_storage_screen.dart';
+import 'account_take_break_sheet.dart';
 import 'account_deletion_flow.dart';
 import 'account_addresses_screen.dart';
 import 'account_address_map_screen.dart';
@@ -245,6 +250,7 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
   AccountMenuData? _editData;
   AccountMenuData? _devicesData;
   AccountMenuData? _privacyData;
+  AccountMenuData? _displayData;
   int _editGeneration = 0;
   bool _choosingAvatar = false;
   ({MemoryImage preview, AccountMenuData payload})? _avatarDraft;
@@ -338,7 +344,7 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
       }
       if (photo != null) _discardAvatarDraft();
       ref.invalidate(accountMenuDataProvider);
-      if (close && ModalRoute.of(context)?.isCurrent == true) {
+      if (mounted && close && ModalRoute.of(context)?.isCurrent == true) {
         _back(force: true);
       }
     }, isCurrent: isCurrent);
@@ -399,7 +405,8 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
         AccountDestination.twoStep ||
         AccountDestination.appearance ||
         AccountDestination.sound ||
-        AccountDestination.language => _path(AccountDestination.settings),
+        AccountDestination.language ||
+        AccountDestination.responsible => _path(AccountDestination.settings),
         AccountDestination.takeBreak => _path(AccountDestination.responsible),
         AccountDestination.deleteAccount => _path(AccountDestination.settings),
         AccountDestination.supportChat => _path(AccountDestination.help),
@@ -482,25 +489,122 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
     }
   }
 
+  Future<void> _responsibleWrites = Future.value();
+  int _responsiblePending = 0;
+
   Future<bool> _submit(
+    AccountOperation operation,
+    AccountMenuData values, {
+    bool close = false,
+  }) {
+    if (operation != AccountOperation.playReminders &&
+        operation != AccountOperation.playWarnings) {
+      return _submitNow(operation, values, close: close);
+    }
+    final scope = ref.read(sessionScopeProvider);
+    final queued = _responsiblePending > 0;
+    _responsiblePending++;
+    final result = _responsibleWrites.then<bool>((_) {
+      if (!mounted || ref.read(sessionScopeProvider) != scope) return false;
+      return _submitNow(operation, {
+        ...values,
+        '_rebase': queued,
+      }, close: close);
+    });
+    final finished = result.whenComplete(() => _responsiblePending--);
+    _responsibleWrites = finished.then<void>(
+      (_) {},
+      onError: (Object _, StackTrace _) {},
+    );
+    return finished;
+  }
+
+  Future<bool> _submitNow(
     AccountOperation operation,
     AccountMenuData values, {
     bool close = false,
   }) async {
     final service = ref.read(accountOperationsProvider);
     if (_busy || service == null) return false;
+    final scope = ref.read(sessionScopeProvider);
+    bool current() =>
+        mounted &&
+        ref.read(sessionScopeProvider) == scope &&
+        ref.read(sessionControllerProvider) == SessionStatus.signedIn &&
+        identical(ref.read(accountOperationsProvider), service);
     final logout = ref.read(accountMenuLogoutProvider);
     var confirmed = false;
     await _run(() async {
-      await service.submit(operation, values);
-      if (!mounted) return;
+      final request = {...values};
+      final changed = request.remove('_changed');
+      final rebase = request.remove('_rebase') == true;
+      if (rebase && changed != null) {
+        final latest = await ref.read(accountMenuGatewayProvider)?.load();
+        if (!current()) return;
+        if (operation == AccountOperation.playWarnings) {
+          final policy = parsePlayWarningSettings(latest?['playWarnings']);
+          if (policy == null) throw StateError('Play warnings unavailable');
+          request['revision'] = policy.revision;
+          if (changed != 'longSession') {
+            request['longSession'] = policy.value.longSession != null;
+          }
+          if (changed != 'unusual') {
+            request['unusual'] = policy.value.unusualPercent != null;
+          }
+        } else if (operation == AccountOperation.playReminders) {
+          final policy = parsePlayReminderSettings(latest?['playReminders']);
+          if (policy == null) throw StateError('Play reminders unavailable');
+          request['revision'] = policy.revision;
+          if (changed != 'minutes') {
+            request['minutes'] = policy.value.interval.inMinutes;
+          }
+          if (changed != 'lateNight') {
+            request['lateNight'] = policy.value.lateNight;
+          }
+        }
+      }
+      await service.submit(operation, request);
+      if (!current()) return;
+      if (operation == AccountOperation.dailyPlayLimit) {
+        if (!current()) return;
+        final loaded = await ref.read(accountMenuGatewayProvider)?.load();
+        if (!current()) return;
+        final policy = DailyPlayLimitSettings.parse(loaded?['dailyPlayLimit']);
+        if (policy == null ||
+            policy.value.duration.inMinutes != request['minutes'] ||
+            policy.value.action.name != request['action']) {
+          throw StateError('Daily limit was not confirmed');
+        }
+      }
+      if (operation == AccountOperation.playReminders) {
+        if (!current()) return;
+        final loaded = await ref.read(accountMenuGatewayProvider)?.load();
+        if (!current()) return;
+        final policy = parsePlayReminderSettings(loaded?['playReminders']);
+        if (policy == null ||
+            policy.value.interval.inMinutes != request['minutes'] ||
+            policy.value.lateNight != request['lateNight']) {
+          throw StateError('Play reminders were not confirmed');
+        }
+      }
+      if (operation == AccountOperation.playWarnings) {
+        if (!current()) return;
+        final loaded = await ref.read(accountMenuGatewayProvider)?.load();
+        if (!current()) return;
+        final policy = parsePlayWarningSettings(loaded?['playWarnings']);
+        if (policy == null ||
+            (policy.value.longSession != null) != request['longSession'] ||
+            (policy.value.unusualPercent != null) != request['unusual']) {
+          throw StateError('Play warnings were not confirmed');
+        }
+      }
       confirmed = true;
       if (operation == AccountOperation.deleteAccount) {
         await logout?.call();
         return;
       }
       ref.invalidate(accountMenuDataProvider);
-      if (close && ModalRoute.of(context)?.isCurrent == true) {
+      if (mounted && close && ModalRoute.of(context)?.isCurrent == true) {
         ConfirmationToast.show(
           context,
           message: s.accountFlowDone,
@@ -524,6 +628,8 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
           return const AccountDeletionConfirmPage();
         case AccountDestination.deleteCode:
           return const AccountDeletionCodePage();
+        case AccountDestination.takeBreak:
+          return const AccountTakeBreakSheet();
         default:
           break;
       }
@@ -616,6 +722,8 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
             AccountDestination.sound => ProfilePageHeadingKind.sound,
             AccountDestination.twoStep => ProfilePageHeadingKind.twoStep,
             AccountDestination.privacy => ProfilePageHeadingKind.privacy,
+            AccountDestination.responsible =>
+              ProfilePageHeadingKind.responsiblePlay,
             _ => null,
           }
         : null;
@@ -631,6 +739,10 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
       _editData = null;
       _devicesData = null;
       _privacyData = null;
+      _displayData = null;
+    }
+    if (signedIn && !state.isLoading && !state.hasError) {
+      _displayData = state.value;
     }
     if (destination == AccountDestination.edit &&
         signedIn &&
@@ -658,8 +770,8 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
       AccountDestination.profile ||
       AccountDestination.games ||
       AccountDestination.invite ||
-      AccountDestination.achievements when state.isLoading || state.hasError =>
-        null,
+      AccountDestination.achievements ||
+      AccountDestination.responsible => _displayData,
       AccountDestination.settings ||
       AccountDestination.security ||
       AccountDestination.twoStep ||
@@ -684,11 +796,14 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
             destination == AccountDestination.achievements ||
             destination == AccountDestination.devices ||
             destination == AccountDestination.privacy ||
+            destination == AccountDestination.responsible ||
             destination == AccountDestination.twoStep ||
             sourceSettingsBody) &&
         !signedIn) {
       // The app router takes over authentication; never project retained data.
       body = const SizedBox.shrink();
+    } else if (sourceHeading == ProfilePageHeadingKind.invite) {
+      body = AccountInviteV2Body(key: ValueKey(scope));
     } else if (needsData && values == null && state.isLoading) {
       body = const Center(child: CircularProgressIndicator());
     } else if (needsData && values == null && state.hasError) {
@@ -748,6 +863,7 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
               AccountDestination.sound => s.accountAudioSubtitle,
               AccountDestination.twoStep => s.accountTwoStepSubtitle,
               AccountDestination.privacy => s.accountPrivacySubtitle,
+              AccountDestination.responsible => s.accountResponsibleSubtitle,
               _ => null,
             },
           ),
@@ -830,6 +946,7 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
                   AccountDestination.sound,
                   AccountDestination.twoStep,
                   AccountDestination.privacy,
+                  AccountDestination.responsible,
                 }.contains(destination)
             ? ProfileBackBar(
                 elementId: 'account.${destination.slug}.app-bar',
@@ -845,6 +962,7 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
                   AccountDestination.sound => '23168:227806',
                   AccountDestination.twoStep => '23168:228391',
                   AccountDestination.privacy => '23168:228571',
+                  AccountDestination.responsible => '23168:228802',
                   _ => '23168:224890',
                 },
                 // D-245: temporarily disabled; never open the old Help route.
@@ -918,12 +1036,24 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
         ),
       ),
     );
+    final feedbackPage = SettingsRequestFeedback(
+      layout: SettingsRequestLayout.page,
+      busy:
+          needsData &&
+          state.isLoading &&
+          (destination != AccountDestination.responsible ||
+              _displayData == null),
+      failed: _failed || (needsData && state.hasError && !state.isLoading),
+      loadingLabel: s.accountMenuLoading,
+      failureMessage: s.accountRequestFailedRetry,
+      child: page,
+    );
     if (destination == AccountDestination.security &&
         theme.brightness == Brightness.dark) {
       final success = ref.watch(accountPasswordSuccessProvider);
       return Stack(
         children: [
-          page,
+          feedbackPage,
           if (success > 0)
             SettingsPasswordToast(
               key: ValueKey(success),
@@ -935,7 +1065,7 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
         ],
       );
     }
-    return page;
+    return feedbackPage;
   }
 
   Widget _sourceSettingsBody(AccountMenuData data) {
@@ -1709,6 +1839,9 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
         return Text(s.accountFlowUnavailable);
       default:
         return AccountFollowups(
+          key: destination == AccountDestination.responsible
+              ? ValueKey(ref.watch(sessionScopeProvider))
+              : null,
           destination: destination,
           data: data,
           open: _open,

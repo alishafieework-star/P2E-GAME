@@ -12,9 +12,10 @@ import '../../../../shared/formatting/numbers.dart';
 import '../../../../shared/navigation/app_locations.dart';
 import '../../../../shared/navigation/push_once.dart';
 import '../../../../shared/profile/profile.dart';
+import '../../../../shared/session/session.dart';
 import 'account_destinations.dart';
 import 'account_menu_providers.dart';
-import 'address_map_ports.dart';
+import 'identity_verification_controller.dart';
 import 'widgets/account_menu_action.dart';
 import 'widgets/account_menu_badge.dart';
 import 'widgets/account_menu_close.dart';
@@ -47,8 +48,9 @@ class AccountMenuV2Screen extends ConsumerWidget {
         ? null
         : balanceState.value;
     final data = state.isLoading || state.hasError ? null : state.value;
-    final rendererAvailable = ref.watch(addressMapRendererProvider) != null;
-    final lookupAvailable = ref.watch(addressMapGatewayProvider) != null;
+    final addressBookAvailable = ref.watch(accountMenuGatewayProvider) != null;
+    final verificationAvailable =
+        ref.watch(identityVerificationGatewayProvider) != null;
     void open(String path) =>
         pushOnce<void>(context, path, origin: RouteOrigin.account);
     void close() {
@@ -77,6 +79,18 @@ class AccountMenuV2Screen extends ConsumerWidget {
         onRetry: () => ref.invalidate(accountMenuDataProvider),
       );
     }
+    Future<void> verifyIdentity() async {
+      final scope = ref.read(sessionScopeProvider);
+      await pushOnce<void>(
+        context,
+        AppLocations.identityVerification,
+        origin: RouteOrigin.account,
+      );
+      if (context.mounted && scope == ref.read(sessionScopeProvider)) {
+        ref.invalidate(accountMenuDataProvider);
+      }
+    }
+
     final unknown = s.homeValueUnknown;
     String amount(int? value) =>
         value == null ? unknown : formatCount(value, languageCode: language);
@@ -107,11 +121,14 @@ class AccountMenuV2Screen extends ConsumerWidget {
         AppLocations.accountDestination('signout'),
       ),
       AccountMenuItemKind.addresses =>
-        rendererAvailable && lookupAvailable
+        addressBookAvailable && data.savedAddressCount != null
             ? () => open(AppLocations.accountDestination('addresses'))
             : null,
-      // D-235/D-239: real destinations will be activated in their owning phases.
-      AccountMenuItemKind.help || AccountMenuItemKind.verification => null,
+      AccountMenuItemKind.verification =>
+        verificationAvailable && data.verificationNeeded == true
+            ? verifyIdentity
+            : null,
+      AccountMenuItemKind.help => null,
     };
     final labels = <AccountMenuItemKind, String>{
       AccountMenuItemKind.profile: s.accountMenuProfile,

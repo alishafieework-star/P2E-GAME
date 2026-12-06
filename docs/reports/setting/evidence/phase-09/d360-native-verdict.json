@@ -1,0 +1,12 @@
+{
+  "entrypoint": "lib/main.dart",
+  "appEnv": "dev",
+  "backendMode": "fake",
+  "device": "Android API36 scratch AVD",
+  "sha256": "28A26A408AB472A3135457014EF5B71E09037E8A6E4B2095DC6D988CAF8CF0B1",
+  "source": "D-360 measured subtotal",
+  "observedBeforeBytes": "11.2 KB",
+  "observedAfterBytes": "0 B",
+  "unknownOther": true,
+  "overviewReadback": true
+}

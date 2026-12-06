@@ -1,0 +1,14 @@
+{
+  "decision": "D-334",
+  "test": "integration_test/settings_phase09_usage_access_test.dart",
+  "device": "isolated p2e_front_probe, emulator-5558",
+  "androidApi": 36,
+  "status": "PASS",
+  "permissionInteractions": "Android Settings UI, grant and revoke",
+  "initial": "accessRequired",
+  "returned": "ready",
+  "bands": 7,
+  "todayMilliseconds": 2110,
+  "revoked": "accessRequired",
+  "scope": "Platform channel, device-scoped foreground history for MyGame. No game-only, iOS, chart-rendering or policy enforcement verdict."
+}

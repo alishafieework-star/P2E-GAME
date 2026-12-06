@@ -13,24 +13,76 @@ class ShopTransitionPage extends Page<void> {
   @override
   Route<void> createRoute(BuildContext context) {
     final reduced = MediaQuery.disableAnimationsOf(context);
-    late final PageRouteBuilder<void> route;
-    route = PageRouteBuilder<void>(
-      settings: this,
-      transitionDuration: reduced ? Duration.zero : duration,
-      reverseTransitionDuration: reduced ? Duration.zero : duration,
-      pageBuilder: (_, _, _) =>
-          Semantics(scopesRoute: true, explicitChildNodes: true, child: child),
-      transitionsBuilder: (context, animation, secondaryAnimation, child) {
-        if (MediaQuery.disableAnimationsOf(context)) return child;
-        return sharedAuthPageTransitions.buildTransitions(
-          route,
-          context,
-          animation,
-          secondaryAnimation,
-          child,
-        );
-      },
+    return _ShopTransitionRoute(this, reduced: reduced);
+  }
+}
+
+class _ShopTransitionRoute extends PageRoute<void> {
+  _ShopTransitionRoute(ShopTransitionPage page, {required this.reduced})
+    : super(settings: page);
+
+  final bool reduced;
+
+  ShopTransitionPage get page => settings as ShopTransitionPage;
+
+  @override
+  bool get maintainState => true;
+
+  @override
+  bool get opaque => true;
+
+  @override
+  bool get barrierDismissible => false;
+
+  @override
+  Color? get barrierColor => null;
+
+  @override
+  String? get barrierLabel => null;
+
+  @override
+  Duration get transitionDuration =>
+      reduced ? Duration.zero : ShopTransitionPage.duration;
+
+  @override
+  Duration get reverseTransitionDuration => transitionDuration;
+
+  /// A sheet route is translucent. It must not run the Cupertino parallax
+  /// that slides this page sideways.
+  @override
+  bool canTransitionTo(TransitionRoute<dynamic> nextRoute) {
+    return nextRoute is PageRoute<dynamic> &&
+        nextRoute.opaque &&
+        !nextRoute.fullscreenDialog;
+  }
+
+  @override
+  Widget buildPage(
+    BuildContext context,
+    Animation<double> animation,
+    Animation<double> secondaryAnimation,
+  ) {
+    return Semantics(
+      scopesRoute: true,
+      explicitChildNodes: true,
+      child: page.child,
     );
-    return route;
+  }
+
+  @override
+  Widget buildTransitions(
+    BuildContext context,
+    Animation<double> animation,
+    Animation<double> secondaryAnimation,
+    Widget child,
+  ) {
+    if (reduced || MediaQuery.disableAnimationsOf(context)) return child;
+    return sharedAuthPageTransitions.buildTransitions(
+      this,
+      context,
+      animation,
+      secondaryAnimation,
+      child,
+    );
   }
 }

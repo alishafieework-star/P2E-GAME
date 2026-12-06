@@ -48,6 +48,14 @@ final class IoJsonTransport implements JsonHttpTransport {
   /// Stale work guard for the composition root; never authentication authority.
   int get sessionRevision => _sessionRevision;
 
+  /// Detects whether the current transport has an authentication cookie for
+  /// this host. The server still has to verify the session.
+  Future<bool> hasAuthCookie(Uri base) async {
+    await _ready;
+    await _credentialWrites;
+    return _jar[base.host]?['AuthToken']?.isNotEmpty ?? false;
+  }
+
   /// D-311: an opaque local fence, never authentication proof. No token leaves
   /// this transport or is written into the cleanup receipt.
   String _credentialFingerprint() {

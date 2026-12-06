@@ -1,0 +1,61 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart
+00:00 +0: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: retention persists and expires unchanged confirmed media at the boundary
+00:00 +1: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: legacy media receives an age and Never retains it across long intervals
+00:00 +2: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: confirmed download repairs a corrupt cache and sweep removes corrupt owned media
+00:00 +3: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:01 +4: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:01 +5: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:01 +6: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:01 +7: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:02 +8: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: a confirmed account photo survives provider rebuild and can be reused offline
+00:03 +9: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:03 +10: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:03 +11: D:/projects/My-Game/test/app/platform/account_profile_avatar_cache_test.dart: late photo responses and a server-confirmed removal cannot revive a cleared photo
+00:03 +12: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:03 +13: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:03 +14: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:03 +15: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:04 +16: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data overview remains reachable at narrow2x without unknown policy defaults
+00:04 +17: D:/projects/My-Game/test/app/platform/account_managed_cache_test.dart: actual files measure UTF8 and selected clear preserves bookmarks, other accounts and recovery
+00:04 +18: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +19: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +20: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +21: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +22: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +23: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +24: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +25: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +26: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +27: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +28: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +29: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:04 +30: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial clear shows actual remaining sizes and explicit Retry
+00:04 +31: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: verified account opens its saved QR offline and Images cleanup closes the sheet
+00:06 +32: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+00:06 +33: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+00:06 +34: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+00:07 +35: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+00:07 +36: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+00:07 +37: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+00:08 +38: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Backend unavailable keeps public entry inactive; a supported authenticated capability activates actual Add/Map
+00:08 +39: D:/projects/My-Game/test/features/player_profile/profile_invite_v2_test.dart: copy and both share actions use server values; See all stays inactive
+00:08 +40: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Same-account readback retains source; rotating capability during Details preserves draft and typed return
+00:08 +41: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Same-account readback retains source; rotating capability during Details preserves draft and typed return
+00:09 +42: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Same-account readback retains source; rotating capability during Details preserves draft and typed return
+00:09 +43: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Same-account readback retains source; rotating capability during Details preserves draft and typed return
+00:09 +44: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Same-account readback retains source; rotating capability during Details preserves draft and typed return
+00:10 +45: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Cancel after source rotation restores usable Map; expired tile capability removes the binding
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+Bad state: Map tile unavailable
+00:11 +46: D:/projects/My-Game/test/app/router/settings_address_backend_binding_test.dart: Attribution remains scrollable at2x and never truncates backend copy
+00:12 +47: All tests passed!

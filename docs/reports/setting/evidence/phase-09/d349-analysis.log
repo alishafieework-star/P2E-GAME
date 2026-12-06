@@ -1,0 +1,6 @@
+Analyzing My-Game...                                            
+
+   info - Constructors for public widgets should have a named 'key' parameter. Try adding a named parameter to the constructor - lib\features\missions\src\presentation\widgets\mission_filter_button.dart:28:9 - use_key_in_widget_constructors
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\app\lifecycle\confirmed_logout_recovery_test.dart:592:11 - curly_braces_in_flow_control_structures
+
+2 issues found. (ran in 13.9s)

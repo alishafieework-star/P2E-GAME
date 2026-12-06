@@ -20,7 +20,8 @@ class StudioEventCard extends StatelessWidget {
     required this.rewardUnit,
     required this.actionLabel,
     this.tagLabel,
-
+    this.titleNote,
+    this.live = false,
     this.onAction,
     this.runtimeLocator,
   });
@@ -31,7 +32,8 @@ class StudioEventCard extends StatelessWidget {
       rewardAmount,
       rewardUnit,
       actionLabel;
-  final String? tagLabel;
+  final String? tagLabel, titleNote;
+  final bool live;
   final ImageProvider artwork;
   final ImageProvider gameIcon;
   final String gameName;
@@ -47,7 +49,7 @@ class StudioEventCard extends StatelessWidget {
     final reward = RewardBadge(
       elementId: '$elementId.reward',
       runtimeLocator: locator?.slot('reward'),
-      appearance: RewardBadgeAppearance.overlay,
+      appearance: RewardBadgeAppearance.pill,
       amount: rewardAmount,
       unit: rewardUnit,
     );
@@ -56,7 +58,14 @@ class StudioEventCard extends StatelessWidget {
       runtimeLocator: locator?.slot('action'),
       label: actionLabel,
       size: AppButtonSize.small,
-      type: AppButtonType.tonal,
+      backgroundColor: const ThemedRole(
+        dark: 'Surface Container/High',
+        light: 'Surface Container/High',
+      ).resolve(context),
+      foregroundColor: const ThemedRole(
+        dark: 'Alpha/White',
+        light: 'Alpha/White',
+      ).resolve(context),
       onPressed: onAction,
     );
     final scaledText =
@@ -84,7 +93,8 @@ class StudioEventCard extends StatelessWidget {
                   image: artwork,
                   height: GamesComponentMetrics.eventMediaHeight,
                   tagLabel: tagLabel,
-                  live: true,
+                  live: live,
+                  shade: true,
                 ),
                 Padding(
                   padding: const EdgeInsetsDirectional.fromSTEB(
@@ -111,8 +121,14 @@ class StudioEventCard extends StatelessWidget {
                           Expanded(child: Text(gameName, style: meta)),
                         ],
                       ),
-                      Text(
-                        title,
+                      Text.rich(
+                        TextSpan(
+                          text: title,
+                          children: [
+                            if (titleNote case final String note)
+                              TextSpan(text: ' · $note', style: meta),
+                          ],
+                        ),
                         style: GamesComponentText.eventTitle.copyWith(
                           color: GameDetailsRoles.emphasis.resolve(context),
                         ),

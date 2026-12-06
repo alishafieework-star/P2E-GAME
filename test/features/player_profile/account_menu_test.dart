@@ -153,6 +153,7 @@ void main() {
               AccountDestination.sound => '23168:227806',
               AccountDestination.dataStorage => '23168:228014',
               AccountDestination.storageUsage => '23168:228102',
+              AccountDestination.responsible => '23168:228802',
               AccountDestination.deleteReason => '23168:229197',
               AccountDestination.deleteConfirm => '23168:229229',
               AccountDestination.deleteCode => '23168:229250',

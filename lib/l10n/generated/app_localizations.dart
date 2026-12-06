@@ -1593,6 +1593,42 @@ abstract class AppLocalizations {
   /// **'Event reels'**
   String get homeReelsTitle;
 
+  /// Closes the full-screen Story viewer.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get homeViewerClose;
+
+  /// Share action on a Story or Reel. It does not open a destination.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get homeViewerShare;
+
+  /// Like action on a Reel. It does not open a destination.
+  ///
+  /// In en, this message translates to:
+  /// **'Like'**
+  String get homeViewerLike;
+
+  /// Comment action on a Reel. It does not open a destination.
+  ///
+  /// In en, this message translates to:
+  /// **'Comment'**
+  String get homeViewerComment;
+
+  /// Save caption on the Reel action rail.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get homeViewerSave;
+
+  /// More action on the Reel header. It does not open a destination.
+  ///
+  /// In en, this message translates to:
+  /// **'More'**
+  String get homeViewerMore;
+
   /// Event reels header action with no approved destination yet.
   ///
   /// In en, this message translates to:
@@ -3038,6 +3074,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Open'**
   String get gameInstallOpen;
+
+  /// Shown beside Open after a game is installed.
+  ///
+  /// In en, this message translates to:
+  /// **'Uninstall'**
+  String get gameUninstall;
+
+  /// Title of the installed-game advertisement shelf.
+  ///
+  /// In en, this message translates to:
+  /// **'Discover similar games'**
+  String get gameDiscoverSimilar;
+
+  /// Badge on a similar-game advertisement card.
+  ///
+  /// In en, this message translates to:
+  /// **'Ad'**
+  String get gameAdBadge;
 
   /// Replaces an older Android build that has the same signature.
   ///
@@ -4524,6 +4578,60 @@ abstract class AppLocalizations {
   /// **'{title} · {details}'**
   String shopPrizeModelValue(String title, String details);
 
+  /// Title of the physical-prize identity gate.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify first'**
+  String get shopVerifyFirstTitle;
+
+  /// Source description of identity verification for physical prizes.
+  ///
+  /// In en, this message translates to:
+  /// **'Physical prizes go only to verified players. Verify once in your profile, about 3 minutes.'**
+  String get shopVerifyFirstSubtitle;
+
+  /// Status for a prize request that still requires verification.
+  ///
+  /// In en, this message translates to:
+  /// **'Not verified'**
+  String get shopVerifyFirstUnverified;
+
+  /// First step in the identity verification preview.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a document'**
+  String get shopVerifyFirstDocument;
+
+  /// Documents listed in the source verification preview. The flow reads actual choices from the server.
+  ///
+  /// In en, this message translates to:
+  /// **'National card, birth certificate or driving licence'**
+  String get shopVerifyFirstDocumentDetail;
+
+  /// Second step in the identity verification preview.
+  ///
+  /// In en, this message translates to:
+  /// **'Photograph it'**
+  String get shopVerifyFirstPhoto;
+
+  /// Source guidance for photographing a document.
+  ///
+  /// In en, this message translates to:
+  /// **'Front and back, in good light'**
+  String get shopVerifyFirstPhotoDetail;
+
+  /// Third step in the identity verification preview.
+  ///
+  /// In en, this message translates to:
+  /// **'Face check'**
+  String get shopVerifyFirstFace;
+
+  /// Source description of the face check.
+  ///
+  /// In en, this message translates to:
+  /// **'A short selfie video'**
+  String get shopVerifyFirstFaceDetail;
+
   /// Physical prize redemption and inventory journey: TitleIdentity
   ///
   /// In en, this message translates to:
@@ -5406,6 +5514,12 @@ abstract class AppLocalizations {
   /// **'All games'**
   String get missionAllGames;
 
+  /// Title of the Games filter sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Game Missions Filter'**
+  String get missionGamesFilter;
+
   /// Opens an installed partner app
   ///
   /// In en, this message translates to:
@@ -5975,6 +6089,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Saving profile photo'**
   String get accountEditSavingPhoto;
+
+  /// Heading of the Edit Profile photo source sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile photo'**
+  String get accountEditPhotoTitle;
 
   /// Action to choose an existing profile photo using the system picker.
   ///
@@ -8794,6 +8914,30 @@ abstract class AppLocalizations {
   /// **'Data usage'**
   String get accountStorageDataUsage;
 
+  /// Shared Settings request failure notification requested by the owner.
+  ///
+  /// In en, this message translates to:
+  /// **'The operation could not be completed. Please try again.'**
+  String get accountRequestFailedRetry;
+
+  /// Scope of the OS app UID network counters in the provisional Data usage sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'MyGame network traffic since this device last restarted, across all networks and accounts. This is separate from cached storage.'**
+  String get accountStorageDataScope;
+
+  /// App network bytes received since boot.
+  ///
+  /// In en, this message translates to:
+  /// **'Received'**
+  String get accountStorageDataReceived;
+
+  /// App network bytes sent since boot.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent'**
+  String get accountStorageDataSent;
+
   /// Settings Automatic downloads group.
   ///
   /// In en, this message translates to:
@@ -8865,6 +9009,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Keep media cache for'**
   String get accountStorageKeep;
+
+  /// Provisional shared media retention picker explanation under D-361.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply the same retention to cached images and reels. Expired copies are removed from this device.'**
+  String get accountStorageMediaRetentionHint;
+
+  /// Partial or complete failure when applying shared media retention.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not apply retention to all media. Try again to finish updating images and reels.'**
+  String get accountStorageMediaRetentionError;
+
+  /// Accessibility label while applying cache retention.
+  ///
+  /// In en, this message translates to:
+  /// **'Saving cache retention'**
+  String get accountStorageSavingRetention;
 
   /// Settings maximum cache entry.
   ///
@@ -8938,11 +9100,101 @@ abstract class AppLocalizations {
   /// **'Phone storage information is unavailable.'**
   String get accountStorageCapacityUnknown;
 
+  /// Keep cached images until manual cleanup or account teardown.
+  ///
+  /// In en, this message translates to:
+  /// **'Never'**
+  String get accountStorageKeepNever;
+
+  /// Local image retention preference or cleanup failed. The draft stays available for retry.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not save image retention. Try again.'**
+  String get accountStorageRetentionError;
+
+  /// Remove cached images after seven days.
+  ///
+  /// In en, this message translates to:
+  /// **'1 week'**
+  String get accountStorageKeepWeek;
+
+  /// Remove cached images after thirty days.
+  ///
+  /// In en, this message translates to:
+  /// **'1 month'**
+  String get accountStorageKeepMonth;
+
+  /// Provisional image cache retention picker explanation.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove saved image cache after this time. Images download again when needed.'**
+  String get accountStorageImageRetentionHint;
+
+  /// Explains the game download cache retention picker.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove leftover game download files after this time. Installed games and progress are kept.'**
+  String get accountStorageDownloadRetentionHint;
+
+  /// The game download cache preference or cleanup failed and can be retried.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not save game download retention. Try again.'**
+  String get accountStorageDownloadRetentionError;
+
+  /// Explains local reel media retention in Storage usage.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove cached reels and videos after this time. Saved reels stay in your account.'**
+  String get accountStorageReelRetentionHint;
+
+  /// The local reel media retention change failed and can be retried.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not save video retention. Try again.'**
+  String get accountStorageReelRetentionError;
+
+  /// Explains which registered cache entries use the device cache limit.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove older cached images and game details to stay within this limit. Your games and progress are kept.'**
+  String get accountStorageCacheSizeHint;
+
+  /// The cache size preference or cleanup failed and can be retried.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not apply the cache limit. Try again.'**
+  String get accountStorageCacheSizeError;
+
+  /// Share of the phone storage volume used by the installed app and its data.
+  ///
+  /// In en, this message translates to:
+  /// **'My Game uses {percent} of your phone storage.'**
+  String accountStoragePhoneUsage(String percent);
+
+  /// Positive app footprint below the smallest displayed percentage.
+  ///
+  /// In en, this message translates to:
+  /// **'My Game uses less than {percent} of your phone storage.'**
+  String accountStoragePhoneBelow(String percent);
+
   /// D-318 provisional partial-measurement explanation.
   ///
   /// In en, this message translates to:
   /// **'Some storage categories are unavailable. Measured categories can still be cleared.'**
   String get accountStorageIncomplete;
+
+  /// Shown when Invite Friends uses the verified account's saved invitation while the network is unavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Showing your saved invitation. Reconnect to refresh it.'**
+  String get accountInviteSavedOffline;
+
+  /// Storage summary title when some app-owned categories have no measurements.
+  ///
+  /// In en, this message translates to:
+  /// **'Measured storage'**
+  String get accountStorageMeasuredSubtotal;
 
   /// D-318 provisional storage measurement failure.
   ///
@@ -9262,10 +9514,10 @@ abstract class AppLocalizations {
   /// **'Upload from gallery'**
   String get accountIdentityGallery;
 
-  /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
+  /// Heading for the server's manual-review decision.
   ///
   /// In en, this message translates to:
-  /// **'Is everything readable?'**
+  /// **'Reviewing your documents'**
   String get accountIdentityReviewTitle;
 
   /// Settings KYC source instruction/capture interface. Selfie pose order follows owner D315; fixed English interface, not server product content.
@@ -9388,11 +9640,821 @@ abstract class AppLocalizations {
   /// **'Keep the barcode sharp and the whole card in the frame'**
   String get accountIdentityBackCameraNote;
 
+  /// Title of the identity verification camera explanation sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera access'**
+  String get accountIdentityCameraAccessTitle;
+
+  /// Explanation shown before the OS camera permission request.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow camera access to photograph your document and complete the face check.'**
+  String get accountIdentityCameraAccessNote;
+
+  /// Recovery message when the camera permission is denied or revoked.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera access is off. Allow access to continue.'**
+  String get accountIdentityCameraAccessDenied;
+
+  /// Opens system settings to manage camera access.
+  ///
+  /// In en, this message translates to:
+  /// **'Open device settings'**
+  String get accountIdentityCameraSettings;
+
   /// KYC document camera interface. Front document-specific copy corrects source Face wording under D322/E147; no automatic quality result.
   ///
   /// In en, this message translates to:
   /// **'Toggle camera light'**
   String get accountIdentityCameraFlash;
+
+  /// Document-front correction of source Face check wording for a backend-selected national card.
+  ///
+  /// In en, this message translates to:
+  /// **'Front of national card'**
+  String get accountIdentityFrontNationalCameraTitle;
+
+  /// Exact source back-camera title when the backend-selected document is nationalCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Back of national card'**
+  String get accountIdentityBackNationalCameraTitle;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'What\'s your name?'**
+  String get accountIdentityNameTitle;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'We filled this in from your card scan. Fix anything that looks wrong.'**
+  String get accountIdentityNameNote;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your name exactly as it appears on your document.'**
+  String get accountIdentityManualNameNote;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'First name'**
+  String get accountIdentityFirstName;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Last name'**
+  String get accountIdentityLastName;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'(Required)'**
+  String get accountIdentityRequired;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Exactly as printed on your national card'**
+  String get accountIdentityNameHelp;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Check your ID details'**
+  String get accountIdentityDetailsTitle;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Your national ID and birth date must match your card.'**
+  String get accountIdentityDetailsNote;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'National ID'**
+  String get accountIdentityNationalId;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'{length} digits, no dashes'**
+  String accountIdentityIdHelp(int length);
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Date of birth'**
+  String get accountIdentityBirthDate;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Solar Hijri calendar, as on your card'**
+  String get accountIdentityBirthNote;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit'**
+  String get accountIdentitySubmit;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Day'**
+  String get accountIdentityBirthDay;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Month'**
+  String get accountIdentityBirthMonth;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Year'**
+  String get accountIdentityBirthYear;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your first and last name as printed on your document.'**
+  String get accountIdentityFormNameError;
+
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  ///
+  /// In en, this message translates to:
+  /// **'Check your document number and date of birth.'**
+  String get accountIdentityFormDetailsError;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Farvardin'**
+  String get accountIdentitySolarMonth1;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Ordibehesht'**
+  String get accountIdentitySolarMonth2;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Khordad'**
+  String get accountIdentitySolarMonth3;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Tir'**
+  String get accountIdentitySolarMonth4;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Mordad'**
+  String get accountIdentitySolarMonth5;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Shahrivar'**
+  String get accountIdentitySolarMonth6;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Mehr'**
+  String get accountIdentitySolarMonth7;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Aban'**
+  String get accountIdentitySolarMonth8;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Azar'**
+  String get accountIdentitySolarMonth9;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Dey'**
+  String get accountIdentitySolarMonth10;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Bahman'**
+  String get accountIdentitySolarMonth11;
+
+  /// English transliteration of Solar Hijri month in the source KYC date wheel, not a Persian locale release.
+  ///
+  /// In en, this message translates to:
+  /// **'Esfand'**
+  String get accountIdentitySolarMonth12;
+
+  /// Confirm the local KYC birth-date draft; no server write.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get accountIdentityBirthDone;
+
+  /// Dismisses the KYC birth date sheet without changing the form.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get accountIdentityBirthCancel;
+
+  /// Heading while the server checks identity details.
+  ///
+  /// In en, this message translates to:
+  /// **'Checking your details'**
+  String get accountIdentityCheckingTitle;
+
+  /// Heading after the identity server verifies the player.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'re verified'**
+  String get accountIdentityVerifiedTitle;
+
+  /// Heading for the server's rejected identity result.
+  ///
+  /// In en, this message translates to:
+  /// **'We could not verify you'**
+  String get accountIdentityRejectedTitle;
+
+  /// Heading above capabilities supplied by the server after identity verification.
+  ///
+  /// In en, this message translates to:
+  /// **'Now unlocked'**
+  String get accountIdentityNowUnlocked;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Face check'**
+  String get accountIdentityFaceTitle;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn slowly'**
+  String get accountIdentityFaceSubtitle;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Look straight at the camera'**
+  String get accountIdentityFaceCentre;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Slowly turn your head to the left'**
+  String get accountIdentityFaceLeft;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Slowly turn your head to the right'**
+  String get accountIdentityFaceRight;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep your face inside the oval'**
+  String get accountIdentityFaceNote;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Move your face inside the oval'**
+  String get accountIdentityFaceOutside;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Adjust your distance from the camera'**
+  String get accountIdentityFaceDistance;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Centre'**
+  String get accountIdentityFacePoseCentre;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Left'**
+  String get accountIdentityFacePoseLeft;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Right'**
+  String get accountIdentityFacePoseRight;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Finishing capture'**
+  String get accountIdentityFaceFinishing;
+
+  /// English KYC Face check interface; physical left/right follow D315, not preview mirroring.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch camera'**
+  String get accountIdentityFaceSwitch;
+
+  /// Source automatic face recording status with server-assessed ring percentage; no client acceptance.
+  ///
+  /// In en, this message translates to:
+  /// **'Capturing automatically · {progress}'**
+  String accountIdentityFaceAuto(String progress);
+
+  /// Provisional generic KYC assessment instruction when the backend reason is unsupported; never relabels it as success.
+  ///
+  /// In en, this message translates to:
+  /// **'Follow the guide and adjust your position'**
+  String get accountIdentityFaceAdjustment;
+
+  /// No description provided for @accountResponsibleSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'See how long you play and set limits that suit you.'**
+  String get accountResponsibleSubtitle;
+
+  /// No description provided for @accountResponsibleAverage.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily average'**
+  String get accountResponsibleAverage;
+
+  /// No description provided for @accountResponsibleAverageLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Avg'**
+  String get accountResponsibleAverageLine;
+
+  /// No description provided for @accountResponsibleWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'This week'**
+  String get accountResponsibleWeek;
+
+  /// No description provided for @accountResponsibleToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get accountResponsibleToday;
+
+  /// No description provided for @accountResponsibleLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily play limit'**
+  String get accountResponsibleLimit;
+
+  /// No description provided for @accountResponsibleLimitOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get accountResponsibleLimitOff;
+
+  /// No description provided for @accountResponsibleLimitExplanation.
+  ///
+  /// In en, this message translates to:
+  /// **'We remind you when today’s play time reaches it.'**
+  String get accountResponsibleLimitExplanation;
+
+  /// No description provided for @accountResponsibleLimitDecrease.
+  ///
+  /// In en, this message translates to:
+  /// **'Decrease daily limit'**
+  String get accountResponsibleLimitDecrease;
+
+  /// No description provided for @accountResponsibleLimitIncrease.
+  ///
+  /// In en, this message translates to:
+  /// **'Increase daily limit'**
+  String get accountResponsibleLimitIncrease;
+
+  /// No description provided for @accountResponsibleLimitMinus.
+  ///
+  /// In en, this message translates to:
+  /// **'−'**
+  String get accountResponsibleLimitMinus;
+
+  /// No description provided for @accountResponsibleLimitPlus.
+  ///
+  /// In en, this message translates to:
+  /// **'+'**
+  String get accountResponsibleLimitPlus;
+
+  /// No description provided for @accountResponsibleLimitRemind.
+  ///
+  /// In en, this message translates to:
+  /// **'Remind me'**
+  String get accountResponsibleLimitRemind;
+
+  /// No description provided for @accountResponsibleLimitRemindHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep playing if you want'**
+  String get accountResponsibleLimitRemindHint;
+
+  /// No description provided for @accountResponsibleLimitLock.
+  ///
+  /// In en, this message translates to:
+  /// **'Lock games until tomorrow'**
+  String get accountResponsibleLimitLock;
+
+  /// No description provided for @accountResponsibleLimitLockHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet and shop stay open'**
+  String get accountResponsibleLimitLockHint;
+
+  /// No description provided for @accountResponsibleWhenReached.
+  ///
+  /// In en, this message translates to:
+  /// **'When I reach it'**
+  String get accountResponsibleWhenReached;
+
+  /// No description provided for @accountResponsibleLimitsGroup.
+  ///
+  /// In en, this message translates to:
+  /// **'Limits'**
+  String get accountResponsibleLimitsGroup;
+
+  /// No description provided for @accountResponsibleBreakReminders.
+  ///
+  /// In en, this message translates to:
+  /// **'Break reminders'**
+  String get accountResponsibleBreakReminders;
+
+  /// No description provided for @accountResponsibleReminderInterval.
+  ///
+  /// In en, this message translates to:
+  /// **'Every {minutes} min'**
+  String accountResponsibleReminderInterval(String minutes);
+
+  /// No description provided for @accountResponsibleNightReminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Late-night reminder'**
+  String get accountResponsibleNightReminder;
+
+  /// No description provided for @accountResponsibleNightReminderHint.
+  ///
+  /// In en, this message translates to:
+  /// **'A nudge if you\'re still playing after 23:00'**
+  String get accountResponsibleNightReminderHint;
+
+  /// No description provided for @accountResponsibleBreakNudge.
+  ///
+  /// In en, this message translates to:
+  /// **'Time for a short break?'**
+  String get accountResponsibleBreakNudge;
+
+  /// No description provided for @accountResponsibleNightNudge.
+  ///
+  /// In en, this message translates to:
+  /// **'It’s after 23:00. Consider taking a break for the night.'**
+  String get accountResponsibleNightNudge;
+
+  /// No description provided for @accountResponsibleReportsWarnings.
+  ///
+  /// In en, this message translates to:
+  /// **'Reports & warnings'**
+  String get accountResponsibleReportsWarnings;
+
+  /// No description provided for @accountResponsibleWeeklyReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly report'**
+  String get accountResponsibleWeeklyReport;
+
+  /// No description provided for @accountResponsibleWeeklyReportHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Every Saturday in your notifications'**
+  String get accountResponsibleWeeklyReportHint;
+
+  /// No description provided for @accountResponsibleLongSession.
+  ///
+  /// In en, this message translates to:
+  /// **'Long session warning'**
+  String get accountResponsibleLongSession;
+
+  /// No description provided for @accountResponsibleLongHint.
+  ///
+  /// In en, this message translates to:
+  /// **'When you play {duration} without a break'**
+  String accountResponsibleLongHint(String duration);
+
+  /// No description provided for @accountResponsibleWarningHours.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 hour} other{{count} hours}}'**
+  String accountResponsibleWarningHours(int count);
+
+  /// No description provided for @accountResponsibleWarningMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 minute} other{{count} minutes}}'**
+  String accountResponsibleWarningMinutes(int count);
+
+  /// No description provided for @accountResponsibleUnusualPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Unusual play alert'**
+  String get accountResponsibleUnusualPlay;
+
+  /// No description provided for @accountResponsibleUnusualHint.
+  ///
+  /// In en, this message translates to:
+  /// **'When you play {percent}% more than your average'**
+  String accountResponsibleUnusualHint(String percent);
+
+  /// No description provided for @accountResponsibleLongNudge.
+  ///
+  /// In en, this message translates to:
+  /// **'You’ve been playing for a while without a break.'**
+  String get accountResponsibleLongNudge;
+
+  /// No description provided for @accountResponsibleUnusualNudge.
+  ///
+  /// In en, this message translates to:
+  /// **'You’ve played more than usual today.'**
+  String get accountResponsibleUnusualNudge;
+
+  /// No description provided for @accountResponsibleLimitReachedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Time for a break?'**
+  String get accountResponsibleLimitReachedTitle;
+
+  /// No description provided for @accountResponsibleLimitReachedReminder.
+  ///
+  /// In en, this message translates to:
+  /// **'You’ve reached your daily limit of {minutes} minutes.'**
+  String accountResponsibleLimitReachedReminder(String minutes);
+
+  /// No description provided for @accountResponsibleLimitReachedLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'You’ve reached your daily limit of {minutes} minutes. Games open again tomorrow.'**
+  String accountResponsibleLimitReachedLocked(String minutes);
+
+  /// No description provided for @accountResponsibleLimitContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Play 15 more minutes'**
+  String get accountResponsibleLimitContinue;
+
+  /// No description provided for @accountResponsibleDailyLockTomorrow.
+  ///
+  /// In en, this message translates to:
+  /// **'Games open again tomorrow.'**
+  String get accountResponsibleDailyLockTomorrow;
+
+  /// No description provided for @accountResponsibleSaveLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get accountResponsibleSaveLimit;
+
+  /// No description provided for @accountResponsibleLimitGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Limit {limit}'**
+  String accountResponsibleLimitGuide(String limit);
+
+  /// No description provided for @accountResponsibleTodayOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{time} of {limit}'**
+  String accountResponsibleTodayOf(String time, String limit);
+
+  /// No description provided for @accountResponsibleUsageAccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Open usage settings'**
+  String get accountResponsibleUsageAccess;
+
+  /// No description provided for @accountResponsibleRequiresAccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow usage access in Android settings to see your MyGame activity.'**
+  String get accountResponsibleRequiresAccess;
+
+  /// No description provided for @accountResponsibleUsageUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'MyGame activity is unavailable right now.'**
+  String get accountResponsibleUsageUnavailable;
+
+  /// No description provided for @accountResponsibleUsageUnsupported.
+  ///
+  /// In en, this message translates to:
+  /// **'MyGame activity history is unavailable on this device.'**
+  String get accountResponsibleUsageUnsupported;
+
+  /// No description provided for @accountResponsibleUsageEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No completed MyGame activity is available yet.'**
+  String get accountResponsibleUsageEmpty;
+
+  /// No description provided for @accountResponsibleMeasuredActivity.
+  ///
+  /// In en, this message translates to:
+  /// **'Measured MyGame activity may be incomplete.'**
+  String get accountResponsibleMeasuredActivity;
+
+  /// No description provided for @accountResponsibleMeasuredGameplay.
+  ///
+  /// In en, this message translates to:
+  /// **'Recorded HTML5 play on this device.'**
+  String get accountResponsibleMeasuredGameplay;
+
+  /// Drop in recorded game time for comparable completed weekdays.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% less than last week'**
+  String accountResponsibleTrendLess(String percent);
+
+  /// Increase in recorded game time for comparable completed weekdays.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% more than last week'**
+  String accountResponsibleTrendMore(String percent);
+
+  /// Comparison of recorded game time when the change rounds to zero percent.
+  ///
+  /// In en, this message translates to:
+  /// **'About the same as last week'**
+  String get accountResponsibleTrendSteady;
+
+  /// No description provided for @accountResponsibleMostPlayed.
+  ///
+  /// In en, this message translates to:
+  /// **'Most played this week'**
+  String get accountResponsibleMostPlayed;
+
+  /// No description provided for @accountResponsibleBreakUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Break status is unavailable. Try again.'**
+  String get accountResponsibleBreakUnavailable;
+
+  /// No description provided for @accountResponsibleBreakBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause every game for a while. Your wallet, support and messages still work.'**
+  String get accountResponsibleBreakBody;
+
+  /// No description provided for @accountResponsibleBreakEntryHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause all games for 1 hour up to 7 days'**
+  String get accountResponsibleBreakEntryHint;
+
+  /// No description provided for @accountResponsibleBreakCannotCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'You can\'t cancel a break once it starts.'**
+  String get accountResponsibleBreakCannotCancel;
+
+  /// No description provided for @accountResponsibleBreakCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Not now'**
+  String get accountResponsibleBreakCancel;
+
+  /// No description provided for @accountResponsibleBreakHour.
+  ///
+  /// In en, this message translates to:
+  /// **'1 hour'**
+  String get accountResponsibleBreakHour;
+
+  /// No description provided for @accountResponsibleBreakDay.
+  ///
+  /// In en, this message translates to:
+  /// **'1 day'**
+  String get accountResponsibleBreakDay;
+
+  /// No description provided for @accountResponsibleBreakHours.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} hours'**
+  String accountResponsibleBreakHours(String count);
+
+  /// No description provided for @accountResponsibleBreakStartHour.
+  ///
+  /// In en, this message translates to:
+  /// **'Start a 1-hour break'**
+  String get accountResponsibleBreakStartHour;
+
+  /// No description provided for @accountResponsibleBreakStartHours.
+  ///
+  /// In en, this message translates to:
+  /// **'Start a {count}-hour break'**
+  String accountResponsibleBreakStartHours(String count);
+
+  /// No description provided for @accountResponsibleBreakStartDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Start a {count}-day break'**
+  String accountResponsibleBreakStartDays(String count);
+
+  /// No description provided for @accountResponsibleBreakUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'Games are paused until {date}.'**
+  String accountResponsibleBreakUntil(String date);
+
+  /// No description provided for @accountResponsibleBreakActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Your break is active'**
+  String get accountResponsibleBreakActive;
+
+  /// No description provided for @accountResponsibleNoGameplay.
+  ///
+  /// In en, this message translates to:
+  /// **'No game time recorded this week.'**
+  String get accountResponsibleNoGameplay;
+
+  /// No description provided for @accountResponsibleGameplayUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Recorded game time is unavailable right now.'**
+  String get accountResponsibleGameplayUnavailable;
+
+  /// Separate Android app-usage observation, independent of the gameplay charts.
+  ///
+  /// In en, this message translates to:
+  /// **'MyGame foreground activity today · {time}'**
+  String accountResponsibleDeviceToday(String time);
+
+  /// No description provided for @accountResponsibleRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to {time} left before your daily limit'**
+  String accountResponsibleRemaining(String time);
+
+  /// No description provided for @accountResponsibleReached.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily limit reached'**
+  String get accountResponsibleReached;
+
+  /// No description provided for @accountResponsibleNoLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'No daily limit set'**
+  String get accountResponsibleNoLimit;
+
+  /// No description provided for @accountResponsibleMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{count}m'**
+  String accountResponsibleMinutes(String count);
+
+  /// No description provided for @accountResponsibleUnderMinute.
+  ///
+  /// In en, this message translates to:
+  /// **'<1m'**
+  String get accountResponsibleUnderMinute;
+
+  /// No description provided for @accountResponsibleHours.
+  ///
+  /// In en, this message translates to:
+  /// **'{count}h'**
+  String accountResponsibleHours(String count);
+
+  /// No description provided for @accountResponsibleHoursMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{hours}h {minutes}m'**
+  String accountResponsibleHoursMinutes(String hours, String minutes);
 }
 
 class _AppLocalizationsDelegate

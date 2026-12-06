@@ -42,6 +42,8 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
       'story_royale.jpeg',
       live: 'LIVE',
       ringSegments: 3,
+      headline: 'Royale Weekend Cup',
+      description: 'Play Clash Royale this weekend. The top 100 players share 50,000 pts, and everyone who joins gets +150 pts.',
     ),
     _story('points', '2× Points', 'story_points.png'),
     _story('new-game', 'New game', 'story_new.png', ringSegments: 2),
@@ -56,6 +58,8 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
     String artwork, {
     String? live,
     int ringSegments = 1,
+    String? headline,
+    String? description,
   }) => HomeStory(
     id: id,
     title: title,
@@ -65,8 +69,11 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
     liveLabel: live,
     ringSegments: ringSegments,
     meta: 'Tournament · ends Sunday 23:59',
-    description: 'Play this weekend. The top 100 players share the prize pool.',
+    description:
+        description ??
+        'Play this weekend. The top 100 players share the prize pool.',
     ctaLabel: 'Join tournament',
+    headline: headline,
   );
 
   List<HomeEventSlide> get _events => [
@@ -109,12 +116,15 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
   List<HomeReelItem> get _reels => [
     HomeReelItem(
       id: 'royale',
-      caption: 'Royale Cup finals: last 10 seconds',
+      caption: 'Royale Cup finals: the last 10 seconds of the final round.',
       poster: _art('reel_royale.jpg'),
       gameArtwork: _art('story_royale.jpeg'),
       gameName: 'Clash Royale',
       studio: 'Supercell',
       viewLabel: '24.1K',
+      likeLabel: '2.4K',
+      commentLabel: '186',
+      played: 140 / 370,
       ctaLabel: 'Install · +520 pts',
     ),
     HomeReelItem(
@@ -125,6 +135,9 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
       gameName: 'MONOPOLY',
       studio: 'Marmalade Game',
       viewLabel: '9.8K',
+      likeLabel: '9.8K',
+      commentLabel: '64',
+      played: 0.22,
       ctaLabel: 'Install · +520 pts',
     ),
     HomeReelItem(
@@ -135,6 +148,9 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
       gameName: 'Chess',
       studio: 'Chess.com',
       viewLabel: '12.4K',
+      likeLabel: '12.4K',
+      commentLabel: '41',
+      played: 0.48,
       ctaLabel: 'Install · +520 pts',
     ),
     HomeReelItem(
@@ -145,6 +161,9 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
       gameName: 'Sifu',
       studio: 'Kepler Interactive',
       viewLabel: '6.3K',
+      likeLabel: '6.3K',
+      commentLabel: '28',
+      played: 0.15,
       ctaLabel: 'Install · +520 pts',
     ),
   ];

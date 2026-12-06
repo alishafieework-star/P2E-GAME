@@ -9,6 +9,77 @@ import 'package:p2e_design_system/design_system.dart';
 import '../../support/product_capture.dart';
 
 void main() {
+  testWidgets('address and postal code plates stay above a resized IME', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(402, 700);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final address = TextEditingController(), postal = TextEditingController();
+    addTearDown(address.dispose);
+    addTearDown(postal.dispose);
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: AppThemeFactory.build(
+          brightness: Brightness.dark,
+          skin: productSkin,
+        ),
+        home: Scaffold(
+          body: UiIdentityScope(
+            routeName: 'account.address-manual',
+            child: SingleChildScrollView(
+              child: Column(
+                children: [
+                  const SizedBox(height: 420),
+                  AddressInputField(
+                    kind: AddressInputKind.address,
+                    label: 'Address',
+                    requiredLabel: '(Required)',
+                    hint: 'Street',
+                    controller: address,
+                  ),
+                  AddressInputField(
+                    kind: AddressInputKind.postalCode,
+                    label: 'Postal code',
+                    requiredLabel: '(Required)',
+                    hint: 'Postal code',
+                    controller: postal,
+                  ),
+                  const SizedBox(height: 110),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    for (final field in find.byType(AddressInputField).evaluate().toList()) {
+      final instance = find.byWidget(field.widget);
+      final editor = find.descendant(
+        of: instance,
+        matching: find.byType(EditableText),
+      );
+      final plate = find.descendant(
+        of: instance,
+        matching: find.byWidgetPredicate(
+          (w) =>
+              w is DecoratedBox &&
+              w.decoration is BoxDecoration &&
+              (w.decoration as BoxDecoration).border != null,
+        ),
+      );
+      await tester.ensureVisible(editor);
+      await tester.showKeyboard(editor);
+      await tester.pumpAndSettle();
+      tester.view.viewInsets = const FakeViewPadding(bottom: 330);
+      await tester.pumpAndSettle();
+      expect(tester.getRect(plate).bottom, lessThanOrEqualTo(362));
+      expect(tester.widget<EditableText>(editor).focusNode.hasFocus, isTrue);
+      tester.view.resetViewInsets();
+      await tester.pumpAndSettle();
+    }
+  });
+
   testWidgets(
     'address source states paint centered strokes without moving input',
     (tester) async {

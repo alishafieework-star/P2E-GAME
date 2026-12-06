@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import '../../../../../shared/widgets/reveal_focused_field.dart';
 import 'account_instance_identity.dart';
 import 'account_source_artwork.dart';
 
@@ -225,7 +226,7 @@ class _AddressInputFieldState extends State<AddressInputField> {
                 ),
               ),
             ),
-          ),
+          ).keepVisibleAboveKeyboard(),
           if (widget.error case final message?)
             Semantics(
               liveRegion: true,

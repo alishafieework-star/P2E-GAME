@@ -1,0 +1,88 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-09/source",
+  "artworks": [
+    {
+      "id": "responsibleTrendDown",
+      "nodeId": "23168:228734",
+      "file": "responsibletrenddown.svg",
+      "width": 16,
+      "height": 16,
+      "mirrorInRtl": true,
+      "sha256": "173b7b6f3368f1bc316fd2da506314d2dd42a688585f8de28344ae9e92b5e14e"
+    },
+    {
+      "id": "responsibleBreakCup",
+      "nodeId": "23168:229002",
+      "file": "responsiblebreakcup.svg",
+      "width": 28,
+      "height": 28,
+      "mirrorInRtl": false,
+      "sha256": "1b67cdc804f57303b11aee00969f2237c3d727640e5d3ad59eed93fec053294f"
+    },
+    {
+      "id": "responsibleDailyTimer",
+      "nodeId": "I23168:228768;20686:198682",
+      "file": "responsibledailytimer.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "4be06e84d620bf1520c8d09da72a1db1334924e782109a75bfee35e8a8c6dcb0"
+    },
+    {
+      "id": "responsibleLimitHourglass",
+      "nodeId": "I23168:228770;20686:198682",
+      "file": "responsiblelimithourglass.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "c4327f231c1db46f362851e5388f03a6de726f067e4bcaff60bf7df9de7a1e41"
+    },
+    {
+      "id": "responsibleBreakReminder",
+      "nodeId": "I23168:228772;20686:198682",
+      "file": "responsiblebreakreminder.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "144e8ed3fcc2c7072743ac722022a0a90ee46c517bc427cbd9bfc3e69ccc02f8"
+    },
+    {
+      "id": "responsibleLateNight",
+      "nodeId": "I23168:228774;20686:198706",
+      "file": "responsiblelatenight.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "1d9da2aa463df571d802becdece324a9e39ebb87d2e5cd624971b8df5b3f9ab1"
+    },
+    {
+      "id": "responsibleWeeklyReport",
+      "nodeId": "I23168:228778;20686:198706",
+      "file": "responsibleweeklyreport.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "c03d0ff848ca4aa898d1575832083000992cbcb9126b7f9f9d0337e987933d6d"
+    },
+    {
+      "id": "responsibleLongSession",
+      "nodeId": "I23168:228780;20686:198706",
+      "file": "responsiblelongsession.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "635b7352152657426143b51a3afebf5df08d96c2c4414a07ca28503f11106715"
+    },
+    {
+      "id": "responsibleUnusualPlay",
+      "nodeId": "I23168:228782;20686:198706",
+      "file": "responsibleunusualplay.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "2ae5f5b1aa94f7c4a566f65b03035e07f556713794302eec70160afea2955f92"
+    }
+  ]
+}

@@ -462,6 +462,8 @@ abstract final class MissionCodec {
                   MissionFilterOption(
                     id: _string(_map(option)['id']),
                     title: _string(_map(option)['title']),
+                    resetsGroup: _map(option)['resetsGroup'] == true,
+                    iconId: _map(option)['icon'] as String?,
                   ),
               ],
             ),

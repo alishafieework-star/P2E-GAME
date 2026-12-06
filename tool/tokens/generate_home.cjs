@@ -314,6 +314,8 @@ ${numbers([
   // D-121: two-tone section titles on Game Details. Home keeps one title.
   ['sectionTitlePartGap', 6],
   ['sectionMarkGap', 2],
+  // Home Discover header 23168:184650: 8px between the title and the AD badge.
+  ['sectionBadgeGap', 8],
 ])}}
 
 abstract final class CollectionRoles {
@@ -761,6 +763,49 @@ ${numbers([
     'v2ReelViewsPadV',
     'v2ReelViewsRadius',
     'v2ReelIcon',
+    'viewerStoryTopShade',
+    'viewerStoryTopOpacity',
+    'viewerStoryBottomShade',
+    'viewerStoryBottomMid',
+    'viewerStoryBottomMidOpacity',
+    'viewerStoryBottomOpacity',
+    'viewerReelTopShade',
+    'viewerReelTopOpacity',
+    'viewerReelBottomShade',
+    'viewerReelBottomOpacity',
+    'viewerScrimOpacity',
+    'viewerProgressHeight',
+    'viewerProgressRadius',
+    'viewerProgressIdleOpacity',
+    'viewerStoryProgressInset',
+    'viewerStoryProgressGap',
+    'viewerStoryHeaderGap',
+    'viewerStoryAvatarRing',
+    'viewerStoryAvatar',
+    'viewerStoryRingStopStart',
+    'viewerStoryRingStopMid',
+    'viewerStoryRingStopEnd',
+    'viewerStoryShareIcon',
+    'viewerStoryCloseIcon',
+    'viewerContentGap',
+    'viewerCtaSpacer',
+    'viewerTagRadius',
+    'viewerTagPadH',
+    'viewerTagPadV',
+    'viewerTagGap',
+    'viewerReelBackSize',
+    'viewerReelBackRadius',
+    'viewerReelBackIcon',
+    'viewerReelHeaderGap',
+    'viewerReelMoreIcon',
+    'viewerRailCircle',
+    'viewerRailIcon',
+    'viewerRailGap',
+    'viewerRailLabelGap',
+    'viewerRailInfoGap',
+    'viewerGameIcon',
+    'viewerGameRadius',
+    'viewerGameGap',
     'v2StreakRadius',
     'v2StreakPad',
     'v2StreakGap',
@@ -777,6 +822,56 @@ ${numbers([
     'v2StreakPillRadius',
     'v2StreakCoin',
     'rewardPillRadius',
+    'streakClaimMs',
+    'streakBarMs',
+    'streakClaimPeak',
+    'streakClaimScale',
+    'streakClaimTurn',
+    'streakRingFrom',
+    'streakRingTo',
+    'streakRingOut',
+    'streakRingBorder',
+    'streakConfettiMs',
+    'streakConfettiFadeMs',
+    'streakConfettiGravity',
+    'streakConfettiDrag',
+    'streakConfettiSway',
+    'streakConfettiSide',
+    'streakConfettiTop',
+    'streakConfettiLow',
+    'streakConfettiHigh',
+    'streakConfettiSpread',
+    'streakConfettiFan',
+    'streakConfettiSpeed',
+    'streakConfettiSpeedRange',
+    'streakConfettiCap',
+    'streakConfettiCapScale',
+    'streakConfettiPaperW',
+    'streakConfettiPaperWRange',
+    'streakConfettiPaperH',
+    'streakConfettiPaperHRange',
+    'streakConfettiRound',
+    'streakConfettiTopVx',
+    'streakConfettiTopVy',
+    'streakConfettiSpin',
+    'streakConfettiFlip',
+    'streakConfettiFlipRange',
+    'streakConfettiCircle',
+    'streakConfettiSquash',
+    'streakConfettiSquashFloor',
+    'streakConfettiFrame',
+    'streakPopMs',
+    'streakPopDelayMs',
+    'streakStaggerMs',
+    'streakBarDelayMs',
+    'streakPopFrom',
+    'streakSpinMs',
+    'streakBobMs',
+    'streakBobDip',
+    'streakBarIdle',
+    'streakArrowWidth',
+    'streakArrowHeight',
+    'streakCoinGlyph',
   ].map((name) => [name, engineeringNumber(name)]),
 ])}}
 
@@ -831,6 +926,19 @@ abstract final class HomeText {
   /// E-102: the source caption has no text style; measured from node ${textStyles.unstyledCaption.id}.
   /// Its AUTO line height is the measured caption box height.
   static final caption = ${textStyle(captionStyle)};
+
+  /// English/Baseline/Headline-Medium. The 2026-10-24 style evidence does not
+  /// include it; the Story viewer title uses the live frame 23168:186169.
+  static final headlineMedium = ${textStyle({ family: 'Outfit', style: 'SemiBold', fontSize: 28, lineHeight: { unit: 'PIXELS', value: 36 }, letterSpacing: { unit: 'PERCENT', value: -4 } })};
+
+  /// English/Baseline/Label-Medium from the Reel header 23168:186186.
+  static final labelMedium = ${textStyle({ family: 'Outfit', style: 'SemiBold', fontSize: 16, lineHeight: { unit: 'PIXELS', value: 20 }, letterSpacing: { unit: 'PERCENT', value: -4 } })};
+
+  /// English/Muted/Body-Small from the viewer meta lines.
+  static final mutedBodySmall = ${textStyle({ family: 'Outfit', style: 'Regular', fontSize: 12, lineHeight: { unit: 'PIXELS', value: 14 }, letterSpacing: { unit: 'PERCENT', value: -4 } })};
+
+  /// English/Baseline/Body-Small from the Reel action captions.
+  static final bodySmall = ${textStyle({ family: 'Outfit', style: 'SemiBold', fontSize: 12, lineHeight: { unit: 'PIXELS', value: 14 }, letterSpacing: { unit: 'PERCENT', value: -4 } })};
 }
 `;
 

@@ -61,4 +61,9 @@ abstract interface class IdentityCameraPort {
   Future<void> stopAll();
 }
 
+/// Optional document camera capability. Face sessions never use the torch.
+abstract interface class IdentityCameraTorch {
+  Future<void> toggleTorch();
+}
+
 final identityCameraPortProvider = Provider<IdentityCameraPort?>((_) => null);

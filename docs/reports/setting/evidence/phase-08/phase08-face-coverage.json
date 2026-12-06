@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-05",
+  "decision": "D-325",
+  "status": "IN_PROGRESS_ELEVEN_SOURCE_COMPOSITIONS_FRONT_CAMERA_PORT_CONTROLLER_AND_GUIDE_PROTOTYPE_TESTED",
+  "figmaAccess": "strictly read-only; recursive227241 motion nodes:[]",
+  "auditSha256": "310d51040588116715fd9b3d2e95f0f624be9ba914fabffc5eb6977bf0c5d262",
+  "totalRequiredFrames": 89,
+  "totalRequiredFlows": 78,
+  "requiredPhaseFrames": 17,
+  "compositions": 11,
+  "newFrame": "23168:227240",
+  "artwork": 198,
+  "originalTickCount": 72,
+  "newPublicDsWidgets": 0,
+  "liveEntryEnabled": false,
+  "phasePassClaimed": false,
+  "layer": "Layer3 source Face/guide; feature capture controller; shared camera port/app-platform adapter; generated source artwork/tick masks and engineering projection tokens",
+  "behavior": {
+    "authority": "Server recording/captureComplete and final clip ACK; no local face/pose/quality acceptance",
+    "backpressure": "one in-flight frame, drop excess samples",
+    "interruption": "discard partial clip; reconcile unknown command then server restartFace creates fresh attempt retaining documents",
+    "completedClipRetry": "same immutable command/body/key; no new recording",
+    "resourceDeadline": "server-supplied maximumFaceDurationMs only aborts",
+    "motion": "Retarget whole source ticks and original Face Map20-degree projection with shared560ms motion; current server copy immediate; Reduced Motion immediate",
+    "scope": "Projection is an engineering guide prototype, not validated anatomical/biometric reconstruction or Figma-authored motion"
+  },
+  "checks": {
+    "finalFocusedCasesPassed": 36,
+    "faceControllerCases": 10,
+    "faceSourceMotionCases": 7,
+    "documentCameraRegressionCases": 8,
+    "protocolCases": 7,
+    "formControllerCases": 4,
+    "dsTestsPassed": 625,
+    "viewerTestsPassed": 38,
+    "analysesClean": 3,
+    "architecturePassed": true,
+    "sourceFormattedFiles": 1176,
+    "formatChanges": 0,
+    "agentFilesChecked": 36,
+    "generatorsVerified": 3,
+    "rootStatus": "PASS_FRESH_RECHECK",
+    "rootExecution": "phase08-face-root-execution.json",
+    "logs": [
+      "phase08-face-final-focused-tests.log",
+      "phase08-face-analysis.log",
+      "phase08-face-ds-analysis.log",
+      "phase08-face-ds-tests.log",
+      "phase08-face-viewer-analysis.log",
+      "phase08-face-viewer-tests.log",
+      "phase08-face-architecture.log",
+      "phase08-face-source-format.log",
+      "phase08-face-artwork-check.log",
+      "phase08-face-token-check.log",
+      "phase08-face-geometry-check.log",
+      "phase08-face-agent-check.log"
+    ],
+    "rootTestsPassed": 2026,
+    "rootExistingSkips": 10
+  },
+  "visual": {
+    "tracking": "runtime/phase08-face-tracking.png",
+    "invalid": "runtime/phase08-face-invalid.png",
+    "scope": "Original source assets over explicit solid diagnostic preview; no sample portrait/camera-image substitution",
+    "verdict": "Geometry inspected; complete native/qualitative motion/final source acceptance pending",
+    "residual": "Low font raster unaccepted beyond D236 separate row; real OS chrome not rendered by fixture",
+    "headMotion": [
+      "runtime/phase08-face-head-centre.png",
+      "runtime/phase08-face-head-left.png",
+      "runtime/phase08-face-head-crossing-centre.png",
+      "runtime/phase08-face-head-right.png"
+    ]
+  },
+  "native": "No new native build/install in D325; ordinary c76c7298 remains last observed APK. Real front hardware absent on existing emulators; no front/liveness claim.",
+  "remaining": [
+    "Complete Account/Shop route, transitions, lifecycle and back/cancel/error/Retry/settings binding",
+    "Checking and three source result representations, server eligibility refresh and actual caller return",
+    "Actual native front capture/clip and physical yaw/mirroring/readability acceptance; existing emulators rear-only",
+    "Native permission/revocation/background/flash/gallery/switch capabilities and Profile Photo regression",
+    "Both native IME representations and real DOB Sheet route/barrier integration",
+    "Intro motion, full final source/flow visual acceptance, production contract/iOS and earlier phase carries"
+  ]
+}

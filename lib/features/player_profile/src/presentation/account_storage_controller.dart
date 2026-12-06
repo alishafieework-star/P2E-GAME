@@ -2,24 +2,64 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../shared/platform/device_storage.dart';
 import '../../../../shared/platform/managed_cache.dart';
 import '../../../../shared/session/session.dart';
 
 final accountStoragePortProvider = Provider<ManagedCache?>((_) => null);
+final imageCacheRetentionPortProvider = Provider<CacheRetentionPort?>(
+  (_) => null,
+);
+final downloadCacheRetentionPortProvider = Provider<CacheRetentionPort?>(
+  (_) => null,
+);
+final reelCacheRetentionPortProvider = Provider<CacheRetentionPort?>(
+  (_) => null,
+);
+final cacheRetentionProvider = FutureProvider.autoDispose
+    .family<CacheRetention?, Provider<CacheRetentionPort?>>((ref, provider) {
+      ref.watch(sessionScopeProvider);
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return null;
+      }
+      return ref.watch(provider)?.readRetention();
+    });
+final deviceStoragePortProvider = Provider<DeviceStoragePort?>((_) => null);
+final cacheSizeLimitPortProvider = Provider<CacheSizeLimitPort?>((_) => null);
+final cacheSizeLimitProvider = FutureProvider.autoDispose<CacheSizeLimit?>((
+  ref,
+) {
+  ref.watch(sessionScopeProvider);
+  if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+    return null;
+  }
+  return ref.watch(cacheSizeLimitPortProvider)?.readLimit();
+});
+
+final accountDeviceStorageProvider =
+    FutureProvider.autoDispose<DeviceStorageUsage?>((ref) async {
+      ref.watch(sessionScopeProvider);
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return null;
+      }
+      return ref.watch(deviceStoragePortProvider)?.readUsage();
+    });
 
 enum StorageProblem { unavailable, measurement, partialCleanup, cleanup }
 
 final class AccountStorageState {
   AccountStorageState({
     this.inventory,
-    Set<ManagedCacheCategory> selected = const {},
+    Set<ManagedCacheCategory>? selected,
     this.loading = false,
     this.clearing = false,
     this.problem,
-  }) : selected = Set.unmodifiable(selected);
+  }) : selected = Set.unmodifiable(selected ?? const {}),
+       hasSelection = selected != null;
 
   final ManagedCacheInventory? inventory;
   final Set<ManagedCacheCategory> selected;
+  final bool hasSelection;
   final bool loading, clearing;
   final StorageProblem? problem;
   bool get busy => loading || clearing;
@@ -92,7 +132,7 @@ class AccountStorageController extends Notifier<AccountStorageState> {
     final previous = state;
     state = AccountStorageState(
       inventory: previous.inventory,
-      selected: previous.selected,
+      selected: previous.hasSelection ? previous.selected : null,
       loading: true,
     );
     try {
@@ -100,13 +140,16 @@ class AccountStorageController extends Notifier<AccountStorageState> {
       if (!_current(generation, scope, port)) return;
       state = AccountStorageState(
         inventory: inventory,
-        selected: previous.inventory == null
+        selected: !previous.hasSelection
             ? inventory.measuredCategories
             : previous.selected.intersection(inventory.measuredCategories),
       );
     } on Object {
       if (!_current(generation, scope, port)) return;
-      state = AccountStorageState(problem: StorageProblem.measurement);
+      state = AccountStorageState(
+        selected: previous.hasSelection ? previous.selected : null,
+        problem: StorageProblem.measurement,
+      );
     }
   }
 
@@ -139,7 +182,14 @@ class AccountStorageController extends Notifier<AccountStorageState> {
       if (!_current(generation, scope, port)) return;
       // The port may have removed a subset before failing. Never retain the old
       // inventory as a claimed current measurement. Retry measures afresh.
-      state = AccountStorageState(problem: StorageProblem.cleanup);
+      state = AccountStorageState(
+        selected: previous.selected,
+        problem: StorageProblem.cleanup,
+      );
+    } finally {
+      if (_current(generation, scope, port)) {
+        ref.invalidate(accountDeviceStorageProvider);
+      }
     }
   }
 }

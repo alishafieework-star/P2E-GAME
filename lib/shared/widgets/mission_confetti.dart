@@ -155,10 +155,16 @@ final class MissionConfettiField {
 
 /// Paints the Mission burst. It does not know why a reward succeeded.
 class MissionConfetti extends StatefulWidget {
-  const MissionConfetti({super.key, required this.width, required this.height});
+  const MissionConfetti({
+    super.key,
+    required this.width,
+    required this.height,
+    this.onDone,
+  });
 
   final double width;
   final double height;
+  final VoidCallback? onDone;
 
   @override
   State<MissionConfetti> createState() => _MissionConfettiState();
@@ -196,6 +202,9 @@ class _MissionConfettiState extends State<MissionConfetti>
     if (elapsed >= MissionMotion.confettiDuration) {
       _ticker.stop();
       if (mounted) setState(() => _done = true);
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) widget.onDone?.call();
+      });
       return;
     }
     for (final particle in _field.particles) {

@@ -63,8 +63,23 @@ void main() {
         expect(catalog.games['sifu']!.installSizeBytes, 1240 * 1024 * 1024);
         expect(
           catalog.games['brawl_stars']!.installSizeBytes,
-          296 * 1024 * 1024,
+          524 * 1024 * 1024,
         );
+        expect(
+          catalog.games['clash_of_clans']!.action.label,
+          language == 'fa' ? 'باز کردن' : 'Open',
+        );
+        expect(
+          catalog.games['hay_day']!.action.label,
+          language == 'fa' ? 'نصب' : 'Install',
+        );
+        expect(catalog.studios['supercell']!.games, [
+          'clash_of_clans',
+          'clash_royal',
+          'brawl_stars',
+          'hay_day',
+          'boom_beach',
+        ]);
         expect(catalog.search.suggestions.first.gameId, 'clash_of_clans');
         expect(catalog.search.suggestions.last.gameId, 'hokm');
         expect(catalog.games['chess']!.game.cover.host, '10.0.2.2');
@@ -119,7 +134,18 @@ void main() {
       expect(catalog.games['sifu']?.installSizeBytes, 1240 * 1024 * 1024);
       expect(catalog.games['chess']?.game.rating, 4.9);
       expect(catalog.games['clash_royal']?.game.name, 'Clash Royale');
-      expect(catalog.studios['supercell']?.features.length, 3);
+      expect(catalog.studios['supercell']?.features.length, 7);
+      expect(catalog.studios['supercell']?.perk?.title, contains('Supercell'));
+      expect(
+        catalog.studios['supercell']?.features
+            .where((item) => item.kind.name == 'event' && item.live)
+            .single
+            .title,
+        'Clan War Weekend',
+      );
+      expect(catalog.games['clash_of_clans']?.sampleInstalled, isTrue);
+      expect(catalog.games['clash_of_clans']?.chartCategory, 'Strategy');
+      expect(catalog.studios['miniclip']?.summary, '1 game · 8 Ball Pool');
       expect(
         catalog.studios['supercell']?.sections.map(
           (section) => section.kind.name,

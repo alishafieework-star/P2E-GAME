@@ -1,7 +1,11 @@
 import 'dart:convert';
 import 'dart:async';
+import 'dart:io';
 
 import 'package:mygame_p2e/core/storage/json_store.dart';
+import 'package:mygame_p2e/app/platform/account_managed_cache.dart';
+import 'package:mygame_p2e/core/storage/file_json_store.dart';
+import 'package:mygame_p2e/shared/platform/managed_cache.dart';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
@@ -11,6 +15,47 @@ import 'package:mygame_p2e/features/games/games_data.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 
 void main() {
+  test('Storage cleanup excludes old fetches and the next request rebuilds disk cache', () async {
+    final directory = await Directory.systemTemp.createTemp('p2e-redownload-');
+    addTearDown(() => directory.delete(recursive: true));
+    final store = FileJsonStore(Future.value(directory));
+    await store.write(
+      'game/en/sample',
+      jsonEncode({'body': _body, 'etag': 'old'}),
+    );
+    final pending = _PendingTransport();
+    final base = Uri.parse('https://example.test/');
+    final old = CachedGameDetailsRepository(
+      source: HttpGameDetailsSource(transport: pending, base: base),
+      store: store,
+    );
+    final oldRead = old.details('sample', languageCode: 'en');
+    await pending.entered.future;
+    final cache = AccountManagedJsonCache(
+      store,
+      current: () => true,
+      beforeClear: old.drainForStorageCleanup,
+    );
+    expect(
+      (await cache.clear({ManagedCacheCategory.cache})).after.measuredBytes,
+      0,
+    );
+    pending.response.complete(const JsonHttpResponse(status: 200, body: _body));
+    expect((await oldRead as Failure).error, isA<UnauthorizedFailure>());
+    expect(await store.keys(), isEmpty);
+    final source = _ScriptedTransport()
+      ..enqueue(const JsonHttpResponse(status: 200, body: _body));
+    final fresh = CachedGameDetailsRepository(
+      source: HttpGameDetailsSource(transport: source, base: base),
+      store: store,
+    );
+    expect(
+      await fresh.details('sample', languageCode: 'en'),
+      isA<Success<GameDetailsSnapshot>>(),
+    );
+    expect(source.lastEtag, isNull);
+    expect((await cache.measure()).measuredBytes, greaterThan(0));
+  });
   test('offline completion after clear cannot return a previously read private cache', () async {
     final store = MemoryJsonStore();
     await store.write(

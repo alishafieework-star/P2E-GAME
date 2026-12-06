@@ -1,0 +1,17 @@
+{
+  "source": "23168:228098",
+  "measured": {
+    "cache": 321
+  },
+  "unknown": [
+    "gamesData",
+    "reelsAndVideos",
+    "images",
+    "other"
+  ],
+  "presentation": "D-360 measured subtotal, provisional partial state",
+  "width": 402,
+  "height": 1096,
+  "dpr": 1,
+  "visualVerdict": "requires source comparison; not a golden baseline"
+}

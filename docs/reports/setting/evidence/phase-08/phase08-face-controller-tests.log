@@ -1,0 +1,10 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/identity_face_capture_controller_test.dart
+00:00 +0: front recording submits real port samples; server completion then clip ACK advances to Name
+00:00 +1: adverse server frames never finish recording or grant a pose
+00:00 +2: lost frame response aborts partial clip and retries into a fresh server attempt retaining documents
+00:00 +3: lost final clip ACK retries its immutable operation without recording or resetting accepted poses
+00:00 +4: permission explanation precedes OS request; denied or missing front hardware is explicit
+00:00 +5: late recording start is retired when account changes
+00:00 +6: rear samples cannot masquerade as front liveness capture
+00:00 +7: server-supplied recording deadline only aborts, never completes capture
+00:00 +8: All tests passed!

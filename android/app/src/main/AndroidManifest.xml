@@ -2,6 +2,8 @@
     xmlns:tools="http://schemas.android.com/tools">
     <!-- D-320/PE-017: KYC records silent video; camera SDK audio is unused. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" tools:node="remove"/>
+    <!-- PE-018: Responsible play reads foreground time after Usage Access is granted in Settings. -->
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" tools:ignore="ProtectedPermissions"/>
     <uses-feature android:name="android.hardware.camera.any" android:required="false" tools:node="replace"/>
     <!-- D-150: the in-app loopback fake stack (127.0.0.1) needs sockets; the
          network security config keeps cleartext limited to loopback origins. -->

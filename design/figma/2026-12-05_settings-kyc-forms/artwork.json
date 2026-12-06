@@ -1,0 +1,61 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "evidence": "docs/reports/setting/evidence/phase-08/source/2026-12-05-227242-form-context.txt;227259/229477 form contexts, original subtree SVG exports",
+  "artworks": [
+    {
+      "id": "kycFormWizard",
+      "nodeId": "23168:227247",
+      "file": "kycformwizard.svg",
+      "width": 402,
+      "height": 17,
+      "mirrorInRtl": false,
+      "sha256": "9a1f178b2f0375e3b206377c6e3250538c26d799867be94afdecfe683202c10c"
+    },
+    {
+      "id": "kycNameFieldIcon",
+      "nodeId": "I23168:227252;18994:23903",
+      "file": "kycnamefieldicon.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "16651872d5127fcc24a54e99edd6491fd991c26593e8cf07dfc56eed02a8d299"
+    },
+    {
+      "id": "kycNameFieldFocused",
+      "nodeId": "I23168:227286;18994:23903",
+      "file": "kycnamefieldfocused.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "c6d4fc93a34721cd9e7b18630b929aaa30883ab4c0a39ec3847e1f30d4301185"
+    },
+    {
+      "id": "kycIdFieldIcon",
+      "nodeId": "I23168:227269;18994:23903",
+      "file": "kycidfieldicon.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "91bd7ea5400806bc8fa4e23f1eb7f4a45c9d0d62e97bf01b509147d99d49efb9"
+    },
+    {
+      "id": "kycBirthFieldIcon",
+      "nodeId": "I23168:227270;18994:23903",
+      "file": "kycbirthfieldicon.svg",
+      "width": 24,
+      "height": 24,
+      "mirrorInRtl": false,
+      "sha256": "a998d9de887a16be0ef649174129a8452a20dcf29e7af200b866ecb9276d4d7c"
+    },
+    {
+      "id": "kycFieldSupport",
+      "nodeId": "I23168:227253;18994:23779",
+      "file": "kycfieldsupport.svg",
+      "width": 16,
+      "height": 16,
+      "mirrorInRtl": false,
+      "sha256": "94ac50c764ca531796fc8376dc9a535d8d643e85a8f5ecb420988c4eb7149f2b"
+    }
+  ]
+}

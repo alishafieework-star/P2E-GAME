@@ -1,0 +1,32 @@
+Analyzing My-Game...                                            
+
+===== CRASH =====
+ExceptionCode=-1073741819, ExceptionFlags=0, ExceptionAddress=00007FF67FA299EC
+version=3.13.5 (stable) (Tue Sep 29 01:00:52 2026 -0700) on "windows_x64"
+pid=47856, thread=33784, isolate_group=main(00000097A7F14180), isolate=(nil)(0000000000000000)
+os=windows, arch=x64, comp=no, sim=no
+isolate_instructions=22c20090000, vm_instructions=0
+fp=58, sp=97abbaf550, pc=7ff67fa299ec
+Stack dump aborted because GetAndValidateCurrentThreadStackBounds failed.
+  pc 0x00007ff67fa299ec fp 0x0000000000000058 Dart_IsolateRunnableHeapSizeMetric+0x7c3dc
+analysis server exited with code -1073740791 and output:
+[stdout] {"jsonrpc":"2.0","method":"textDocument/publishDiagnostics","params":{"diagnostics":[{"code":"curly_braces_in_flow_control_structures","message":"Statements in an if should be enclosed in a block.\nTry wrapping the statement in a block.","range":{"end":{"character":20,"line":100},"start":{"character":8,"line":100}},"severity":3,"source":"dart"}],"uri":"file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/account_menu_providers.dart"}}
+[stdout] {"jsonrpc":"2.0","method":"textDocument/publishDiagnostics","params":{"diagnostics":[{"code":"prefer_initializing_formals","message":"Use an initializing formal to assign a parameter to a field.\nTry using an initialing formal ('this._current') to initialize the field.","range":{"end":{"character":24,"line":30},"start":{"character":6,"line":30}},"severity":3,"source":"dart"}],"uri":"file:///D:/projects/My-Game/lib/app/platform/account_profile_avatar_cache.dart"}}
+[stdout] {"jsonrpc":"2.0","method":"textDocument/publishDiagnostics","params":{"diagnostics":[{"code":"use_key_in_widget_constructors","message":"Constructors for public widgets should have a named 'key' parameter.\nTry adding a named parameter to the constructor.","range":{"end":{"character":28,"line":27},"start":{"character":8,"line":27}},"severity":3,"source":"dart"}],"uri":"file:///D:/projects/My-Game/lib/features/missions/src/presentation/widgets/mission_filter_button.dart"}}
+[stdout] {"jsonrpc":"2.0","method":"textDocument/publishDiagnostics","params":{"diagnostics":[{"code":"curly_braces_in_flow_control_structures","message":"Statements in an if should be enclosed in a block.\nTry wrapping the statement in a block.","range":{"end":{"character":20,"line":100},"start":{"character":8,"line":100}},"severity":3,"source":"dart"}],"uri":"file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/account_menu_providers.dart"}}
+[stdout] {"jsonrpc":"2.0","method":"textDocument/publishDiagnostics","params":{"diagnostics":[],"uri":"file:///D:/projects/My-Game/lib/app/platform/account_profile_avatar_cache.dart"}}
+[stdout] {"jsonrpc":"2.0","method":"textDocument/publishDiagnostics","params":{"diagnostics":[],"uri":"file:///D:/projects/My-Game/lib/features/missions/src/presentation/widgets/mission_filter_button.dart"}}
+[stdout] {"jsonrpc":"2.0","method":"textDocument/publishDiagnostics","params":{"diagnostics":[],"uri":"file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/account_menu_providers.dart"}}
+[stdout] {"jsonrpc":"2.0","method":"textDocument/publishDiagnostics","params":{"diagnostics":[{"code":"prefer_initializing_formals","message":"Use an initializing formal to assign a parameter to a field.\nTry using an initialing formal ('this._current') to initialize the field.","range":{"end":{"character":24,"line":30},"start":{"character":6,"line":30}},"severity":3,"source":"dart"}],"uri":"file:///D:/projects/My-Game/lib/app/platform/account_profile_avatar_cache.dart"}}
+[stdout] {"jsonrpc":"2.0","method":"textDocument/publishDiagnostics","params":{"diagnostics":[{"code":"use_key_in_widget_constructors","message":"Constructors for public widgets should have a named 'key' parameter.\nTry adding a named parameter to the constructor.","range":{"end":{"character":28,"line":27},"start":{"character":8,"line":27}},"severity":3,"source":"dart"}],"uri":"file:///D:/projects/My-Game/lib/features/missions/src/presentation/widgets/mission_filter_button.dart"}}
+[stdout] {"jsonrpc":"2.0","method":"textDocument/publishDiagnostics","params":{"diagnostics":[{"code":"curly_braces_in_flow_control_structures","message":"Statements in an if should be enclosed in a block.\nTry wrapping the statement in a block.","range":{"end":{"character":20,"line":100},"start":{"character":8,"line":100}},"severity":3,"source":"dart"}],"uri":"file:///D:/projects/My-Game/lib/features/player_profile/src/presentation/account_menu_providers.dart"}}
+[stderr] 
+[stderr] ===== CRASH =====
+[stderr] ExceptionCode=-1073741819, ExceptionFlags=0, ExceptionAddress=00007FF67FA299EC
+[stderr] version=3.13.5 (stable) (Tue Sep 29 01:00:52 2026 -0700) on "windows_x64"
+[stderr] pid=47856, thread=33784, isolate_group=main(00000097A7F14180), isolate=(nil)(0000000000000000)
+[stderr] os=windows, arch=x64, comp=no, sim=no
+[stderr] isolate_instructions=22c20090000, vm_instructions=0
+[stderr] fp=58, sp=97abbaf550, pc=7ff67fa299ec
+[stderr] Stack dump aborted because GetAndValidateCurrentThreadStackBounds failed.
+[stderr]   pc 0x00007ff67fa299ec fp 0x0000000000000058 Dart_IsolateRunnableHeapSizeMetric+0x7c3dc

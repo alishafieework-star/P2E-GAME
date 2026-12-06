@@ -1,0 +1,2229 @@
+[
+  {
+    "id": "227475",
+    "text": [
+      [
+        "23168:227484",
+        "A",
+        "A",
+        46,
+        {
+          "family": "Outfit",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        {
+          "unit": "AUTO"
+        },
+        {
+          "unit": "PERCENT",
+          "value": -5
+        }
+      ],
+      [
+        "23168:227490",
+        "Checking your details",
+        "Checking your details",
+        28,
+        {
+          "family": "Outfit",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 36
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227493",
+        "Subtitle",
+        "This usually takes a few seconds. Keep the app open.",
+        16,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227502",
+        "Text",
+        "Document photos received",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227510",
+        "Text",
+        "Face matched to your document",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227518",
+        "Text",
+        "Comparing with official records",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ]
+    ],
+    "body": {
+      "id": "23168:227480",
+      "name": "Body",
+      "type": "FRAME",
+      "x": 0,
+      "y": 118,
+      "w": 402,
+      "h": 674,
+      "gap": 0,
+      "children": [
+        {
+          "id": "23168:227481",
+          "name": "Activate Notification Header",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "w": 402,
+          "h": 248,
+          "gap": 24,
+          "children": [
+            {
+              "id": "23168:227482",
+              "name": "Trailing Avatar",
+              "type": "FRAME",
+              "x": 153,
+              "y": 48,
+              "w": 96,
+              "h": 96,
+              "gap": 8,
+              "children": [
+                {
+                  "id": "23168:227483",
+                  "name": "Avatar",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 96,
+                  "h": 96,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "23168:227484",
+                      "name": "A",
+                      "type": "TEXT",
+                      "x": 31.5,
+                      "y": 19,
+                      "w": 33,
+                      "h": 58,
+                      "chars": "A"
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227485",
+                  "name": "Small Icon Badge",
+                  "type": "FRAME",
+                  "x": 62,
+                  "y": 62,
+                  "w": 34,
+                  "h": 34,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "23168:227486",
+                      "name": "Icon",
+                      "type": "FRAME",
+                      "x": 7,
+                      "y": 7,
+                      "w": 20,
+                      "h": 20,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227487",
+                          "name": "Hourglass Top",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 0,
+                          "w": 20,
+                          "h": 20,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "23168:227488",
+              "name": "Title Container",
+              "type": "FRAME",
+              "x": 24,
+              "y": 168,
+              "w": 354,
+              "h": 56,
+              "gap": 0,
+              "children": [
+                {
+                  "id": "23168:227489",
+                  "name": "Title",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 354,
+                  "h": 36,
+                  "gap": 10,
+                  "children": [
+                    {
+                      "id": "23168:227490",
+                      "name": "Checking your details",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 36,
+                      "chars": "Checking your details"
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227491",
+                  "name": "Subtitle",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 36,
+                  "w": 354,
+                  "h": 20,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "23168:227492",
+                      "name": "Text Label",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 20,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227493",
+                          "name": "Subtitle",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 354,
+                          "h": 20,
+                          "chars": "This usually takes a few seconds. Keep the app open."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "23168:227494",
+          "name": "Checklist",
+          "type": "FRAME",
+          "x": 0,
+          "y": 248,
+          "w": 402,
+          "h": 194,
+          "gap": 12,
+          "children": [
+            {
+              "id": "23168:227495",
+              "name": "Group",
+              "type": "FRAME",
+              "x": 24,
+              "y": 16,
+              "w": 354,
+              "h": 170,
+              "gap": 0,
+              "children": [
+                {
+                  "id": "23168:227496",
+                  "name": "Item · Document photos received",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227497",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227498",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227500",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227501",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227503",
+                  "name": "Divider",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 56,
+                  "w": 354,
+                  "h": 1,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "I23168:227503;20246:140051",
+                      "name": "Line",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227504",
+                  "name": "Item · Face matched to your doc",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 57,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227505",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227506",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227508",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227509",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227511",
+                  "name": "Divider",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 113,
+                  "w": 354,
+                  "h": 1,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "I23168:227511;20246:140051",
+                      "name": "Line",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227512",
+                  "name": "Item · Comparing with official ",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 114,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227513",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227514",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227516",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227517",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "id": "23168:227520",
+      "name": "CTA",
+      "type": "FRAME",
+      "x": 0,
+      "y": 0,
+      "w": 402,
+      "h": 70,
+      "gap": 8,
+      "children": [
+        {
+          "id": "23168:227521",
+          "name": "Primary Button",
+          "type": "INSTANCE",
+          "x": 16,
+          "y": 12,
+          "w": 370,
+          "h": 46,
+          "gap": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "227524",
+    "text": [
+      [
+        "23168:227533",
+        "A",
+        "A",
+        46,
+        {
+          "family": "Outfit",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        {
+          "unit": "AUTO"
+        },
+        {
+          "unit": "PERCENT",
+          "value": -5
+        }
+      ],
+      [
+        "23168:227539",
+        "You're verified",
+        "You're verified",
+        28,
+        {
+          "family": "Outfit",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 36
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227542",
+        "Subtitle",
+        "Thanks, Ardeshir. Your identity is confirmed.",
+        16,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227545",
+        "Label",
+        "Now unlocked",
+        14,
+        {
+          "family": "Outfit",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227553",
+        "Text",
+        "Order a physical card",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227561",
+        "Text",
+        "Claim physical prizes",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227569",
+        "Text",
+        "2 saved addresses ready to use",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ]
+    ],
+    "body": {
+      "id": "23168:227529",
+      "name": "Body",
+      "type": "FRAME",
+      "x": 0,
+      "y": 118,
+      "w": 402,
+      "h": 674,
+      "gap": 0,
+      "children": [
+        {
+          "id": "23168:227530",
+          "name": "Activate Notification Header",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "w": 402,
+          "h": 248,
+          "gap": 24,
+          "children": [
+            {
+              "id": "23168:227531",
+              "name": "Trailing Avatar",
+              "type": "FRAME",
+              "x": 153,
+              "y": 48,
+              "w": 96,
+              "h": 96,
+              "gap": 8,
+              "children": [
+                {
+                  "id": "23168:227532",
+                  "name": "Avatar",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 96,
+                  "h": 96,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "23168:227533",
+                      "name": "A",
+                      "type": "TEXT",
+                      "x": 31.5,
+                      "y": 19,
+                      "w": 33,
+                      "h": 58,
+                      "chars": "A"
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227534",
+                  "name": "Small Icon Badge",
+                  "type": "FRAME",
+                  "x": 62,
+                  "y": 62,
+                  "w": 34,
+                  "h": 34,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "23168:227535",
+                      "name": "Icon",
+                      "type": "FRAME",
+                      "x": 7,
+                      "y": 7,
+                      "w": 20,
+                      "h": 20,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227536",
+                          "name": "Verified",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 0,
+                          "w": 20,
+                          "h": 20,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "23168:227537",
+              "name": "Title Container",
+              "type": "FRAME",
+              "x": 24,
+              "y": 168,
+              "w": 354,
+              "h": 56,
+              "gap": 0,
+              "children": [
+                {
+                  "id": "23168:227538",
+                  "name": "Title",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 354,
+                  "h": 36,
+                  "gap": 10,
+                  "children": [
+                    {
+                      "id": "23168:227539",
+                      "name": "You're verified",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 36,
+                      "chars": "You're verified"
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227540",
+                  "name": "Subtitle",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 36,
+                  "w": 354,
+                  "h": 20,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "23168:227541",
+                      "name": "Text Label",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 20,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227542",
+                          "name": "Subtitle",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 354,
+                          "h": 20,
+                          "chars": "Thanks, Ardeshir. Your identity is confirmed."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "23168:227543",
+          "name": "Checklist",
+          "type": "FRAME",
+          "x": 0,
+          "y": 248,
+          "w": 402,
+          "h": 224,
+          "gap": 12,
+          "children": [
+            {
+              "id": "23168:227544",
+              "name": "Text Label",
+              "type": "FRAME",
+              "x": 24,
+              "y": 16,
+              "w": 82,
+              "h": 18,
+              "gap": 0,
+              "children": [
+                {
+                  "id": "23168:227545",
+                  "name": "Label",
+                  "type": "TEXT",
+                  "x": 0,
+                  "y": 0,
+                  "w": 82,
+                  "h": 18,
+                  "chars": "Now unlocked"
+                }
+              ]
+            },
+            {
+              "id": "23168:227546",
+              "name": "Group",
+              "type": "FRAME",
+              "x": 24,
+              "y": 46,
+              "w": 354,
+              "h": 170,
+              "gap": 0,
+              "children": [
+                {
+                  "id": "23168:227547",
+                  "name": "Item · Order a physical card",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227548",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227549",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227551",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227552",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227554",
+                  "name": "Divider",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 56,
+                  "w": 354,
+                  "h": 1,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "I23168:227554;20246:140051",
+                      "name": "Line",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227555",
+                  "name": "Item · Claim physical prizes",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 57,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227556",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227557",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227559",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227560",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227562",
+                  "name": "Divider",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 113,
+                  "w": 354,
+                  "h": 1,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "I23168:227562;20246:140051",
+                      "name": "Line",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227563",
+                  "name": "Item · 2 saved addresses ready ",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 114,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227564",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227565",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227567",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227568",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "id": "23168:227571",
+      "name": "CTA",
+      "type": "FRAME",
+      "x": 0,
+      "y": 0,
+      "w": 402,
+      "h": 70,
+      "gap": 8,
+      "children": [
+        {
+          "id": "23168:227572",
+          "name": "Primary Button",
+          "type": "INSTANCE",
+          "x": 16,
+          "y": 12,
+          "w": 370,
+          "h": 46,
+          "gap": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "227575",
+    "text": [
+      [
+        "23168:227584",
+        "A",
+        "A",
+        46,
+        {
+          "family": "Outfit",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        {
+          "unit": "AUTO"
+        },
+        {
+          "unit": "PERCENT",
+          "value": -5
+        }
+      ],
+      [
+        "23168:227590",
+        "Reviewing your documents",
+        "Reviewing your documents",
+        28,
+        {
+          "family": "Outfit",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 36
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227593",
+        "Subtitle",
+        "A person checks some documents by hand. Usually within 1 business day; we will notify you.",
+        16,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227602",
+        "Text",
+        "Documents and selfie received",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227610",
+        "Text",
+        "Manual review in progress",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227618",
+        "Text",
+        "Result by notification",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ]
+    ],
+    "body": {
+      "id": "23168:227580",
+      "name": "Body",
+      "type": "FRAME",
+      "x": 0,
+      "y": 118,
+      "w": 402,
+      "h": 674,
+      "gap": 0,
+      "children": [
+        {
+          "id": "23168:227581",
+          "name": "Activate Notification Header",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "w": 402,
+          "h": 268,
+          "gap": 24,
+          "children": [
+            {
+              "id": "23168:227582",
+              "name": "Trailing Avatar",
+              "type": "FRAME",
+              "x": 153,
+              "y": 48,
+              "w": 96,
+              "h": 96,
+              "gap": 8,
+              "children": [
+                {
+                  "id": "23168:227583",
+                  "name": "Avatar",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 96,
+                  "h": 96,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "23168:227584",
+                      "name": "A",
+                      "type": "TEXT",
+                      "x": 31.5,
+                      "y": 19,
+                      "w": 33,
+                      "h": 58,
+                      "chars": "A"
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227585",
+                  "name": "Small Icon Badge",
+                  "type": "FRAME",
+                  "x": 62,
+                  "y": 62,
+                  "w": 34,
+                  "h": 34,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "23168:227586",
+                      "name": "Icon",
+                      "type": "FRAME",
+                      "x": 7,
+                      "y": 7,
+                      "w": 20,
+                      "h": 20,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227587",
+                          "name": "Hourglass Top",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 0,
+                          "w": 20,
+                          "h": 20,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "23168:227588",
+              "name": "Title Container",
+              "type": "FRAME",
+              "x": 24,
+              "y": 168,
+              "w": 354,
+              "h": 76,
+              "gap": 0,
+              "children": [
+                {
+                  "id": "23168:227589",
+                  "name": "Title",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 354,
+                  "h": 36,
+                  "gap": 10,
+                  "children": [
+                    {
+                      "id": "23168:227590",
+                      "name": "Reviewing your documents",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 36,
+                      "chars": "Reviewing your documents"
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227591",
+                  "name": "Subtitle",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 36,
+                  "w": 354,
+                  "h": 40,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "23168:227592",
+                      "name": "Text Label",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 40,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227593",
+                          "name": "Subtitle",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 354,
+                          "h": 40,
+                          "chars": "A person checks some documents by hand. Usually within 1 business day; we will notify you."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "23168:227594",
+          "name": "Checklist",
+          "type": "FRAME",
+          "x": 0,
+          "y": 268,
+          "w": 402,
+          "h": 194,
+          "gap": 12,
+          "children": [
+            {
+              "id": "23168:227595",
+              "name": "Group",
+              "type": "FRAME",
+              "x": 24,
+              "y": 16,
+              "w": 354,
+              "h": 170,
+              "gap": 0,
+              "children": [
+                {
+                  "id": "23168:227596",
+                  "name": "Item · Documents and selfie rec",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227597",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227598",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227600",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227601",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227603",
+                  "name": "Divider",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 56,
+                  "w": 354,
+                  "h": 1,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "I23168:227603;20246:140051",
+                      "name": "Line",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227604",
+                  "name": "Item · Manual review in progres",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 57,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227605",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227606",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227608",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227609",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227611",
+                  "name": "Divider",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 113,
+                  "w": 354,
+                  "h": 1,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "I23168:227611;20246:140051",
+                      "name": "Line",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227612",
+                  "name": "Item · Result by notification",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 114,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227613",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227614",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227616",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227617",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "id": "23168:227620",
+      "name": "CTA",
+      "type": "FRAME",
+      "x": 0,
+      "y": 0,
+      "w": 402,
+      "h": 70,
+      "gap": 8,
+      "children": [
+        {
+          "id": "23168:227621",
+          "name": "Primary Button",
+          "type": "INSTANCE",
+          "x": 16,
+          "y": 12,
+          "w": 370,
+          "h": 46,
+          "gap": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "227624",
+    "text": [
+      [
+        "23168:227633",
+        "A",
+        "A",
+        46,
+        {
+          "family": "Outfit",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        {
+          "unit": "AUTO"
+        },
+        {
+          "unit": "PERCENT",
+          "value": -5
+        }
+      ],
+      [
+        "23168:227639",
+        "We could not verify you",
+        "We could not verify you",
+        28,
+        {
+          "family": "Outfit",
+          "style": "SemiBold",
+          "variationSettings": {
+            "wght": 600
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 36
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227642",
+        "Subtitle",
+        "Only one step needs another try.",
+        16,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227651",
+        "Text",
+        "Front of card is clear",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227659",
+        "Text",
+        "Back of card was blurry · retake it",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ],
+      [
+        "23168:227667",
+        "Text",
+        "Face check passed",
+        14,
+        {
+          "family": "Outfit",
+          "style": "Medium",
+          "variationSettings": {
+            "wght": 500
+          }
+        },
+        {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        {
+          "unit": "PERCENT",
+          "value": -4
+        }
+      ]
+    ],
+    "body": {
+      "id": "23168:227629",
+      "name": "Body",
+      "type": "FRAME",
+      "x": 0,
+      "y": 118,
+      "w": 402,
+      "h": 674,
+      "gap": 0,
+      "children": [
+        {
+          "id": "23168:227630",
+          "name": "Activate Notification Header",
+          "type": "FRAME",
+          "x": 0,
+          "y": 0,
+          "w": 402,
+          "h": 248,
+          "gap": 24,
+          "children": [
+            {
+              "id": "23168:227631",
+              "name": "Trailing Avatar",
+              "type": "FRAME",
+              "x": 153,
+              "y": 48,
+              "w": 96,
+              "h": 96,
+              "gap": 8,
+              "children": [
+                {
+                  "id": "23168:227632",
+                  "name": "Avatar",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 96,
+                  "h": 96,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "23168:227633",
+                      "name": "A",
+                      "type": "TEXT",
+                      "x": 31.5,
+                      "y": 19,
+                      "w": 33,
+                      "h": 58,
+                      "chars": "A"
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227634",
+                  "name": "Small Icon Badge",
+                  "type": "FRAME",
+                  "x": 62,
+                  "y": 62,
+                  "w": 34,
+                  "h": 34,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "23168:227635",
+                      "name": "Icon",
+                      "type": "FRAME",
+                      "x": 7,
+                      "y": 7,
+                      "w": 20,
+                      "h": 20,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227636",
+                          "name": "Error",
+                          "type": "INSTANCE",
+                          "x": 0,
+                          "y": 0,
+                          "w": 20,
+                          "h": 20,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "23168:227637",
+              "name": "Title Container",
+              "type": "FRAME",
+              "x": 24,
+              "y": 168,
+              "w": 354,
+              "h": 56,
+              "gap": 0,
+              "children": [
+                {
+                  "id": "23168:227638",
+                  "name": "Title",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 354,
+                  "h": 36,
+                  "gap": 10,
+                  "children": [
+                    {
+                      "id": "23168:227639",
+                      "name": "We could not verify you",
+                      "type": "TEXT",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 36,
+                      "chars": "We could not verify you"
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227640",
+                  "name": "Subtitle",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 36,
+                  "w": 354,
+                  "h": 20,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "23168:227641",
+                      "name": "Text Label",
+                      "type": "FRAME",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 20,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227642",
+                          "name": "Subtitle",
+                          "type": "TEXT",
+                          "x": 0,
+                          "y": 0,
+                          "w": 354,
+                          "h": 20,
+                          "chars": "Only one step needs another try."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "23168:227643",
+          "name": "Checklist",
+          "type": "FRAME",
+          "x": 0,
+          "y": 248,
+          "w": 402,
+          "h": 194,
+          "gap": 12,
+          "children": [
+            {
+              "id": "23168:227644",
+              "name": "Group",
+              "type": "FRAME",
+              "x": 24,
+              "y": 16,
+              "w": 354,
+              "h": 170,
+              "gap": 0,
+              "children": [
+                {
+                  "id": "23168:227645",
+                  "name": "Item · Front of card is clear",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 0,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227646",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227647",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227649",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227650",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227652",
+                  "name": "Divider",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 56,
+                  "w": 354,
+                  "h": 1,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "I23168:227652;20246:140051",
+                      "name": "Line",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227653",
+                  "name": "Item · Back of card was blurry ",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 57,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227654",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227655",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227657",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227658",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227660",
+                  "name": "Divider",
+                  "type": "INSTANCE",
+                  "x": 0,
+                  "y": 113,
+                  "w": 354,
+                  "h": 1,
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "I23168:227660;20246:140051",
+                      "name": "Line",
+                      "type": "RECTANGLE",
+                      "x": 0,
+                      "y": 0,
+                      "w": 354,
+                      "h": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "23168:227661",
+                  "name": "Item · Face check passed",
+                  "type": "FRAME",
+                  "x": 0,
+                  "y": 114,
+                  "w": 354,
+                  "h": 56,
+                  "gap": 14,
+                  "children": [
+                    {
+                      "id": "23168:227662",
+                      "name": "Trilling Icon",
+                      "type": "FRAME",
+                      "x": 16,
+                      "y": 16,
+                      "w": 24,
+                      "h": 24,
+                      "gap": 0,
+                      "children": [
+                        {
+                          "id": "23168:227663",
+                          "name": "Icon",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 24,
+                          "h": 24,
+                          "gap": 10
+                        }
+                      ]
+                    },
+                    {
+                      "id": "23168:227665",
+                      "name": "Context",
+                      "type": "FRAME",
+                      "x": 54,
+                      "y": 19,
+                      "w": 284,
+                      "h": 18,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "23168:227666",
+                          "name": "Text Label",
+                          "type": "FRAME",
+                          "x": 0,
+                          "y": 0,
+                          "w": 284,
+                          "h": 18,
+                          "gap": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "id": "23168:227669",
+      "name": "CTA",
+      "type": "FRAME",
+      "x": 0,
+      "y": 0,
+      "w": 402,
+      "h": 70,
+      "gap": 8,
+      "children": [
+        {
+          "id": "23168:227670",
+          "name": "Primary Button",
+          "type": "INSTANCE",
+          "x": 16,
+          "y": 12,
+          "w": 370,
+          "h": 46,
+          "gap": 8
+        }
+      ]
+    }
+  }
+]

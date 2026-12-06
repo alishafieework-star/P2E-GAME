@@ -1,0 +1,243 @@
+[
+  {
+    "id": "I23168:227252;18994:23763",
+    "name": "Input Container",
+    "type": "FRAME",
+    "width": 370,
+    "height": 52,
+    "paddingLeft": 14,
+    "paddingRight": 14,
+    "paddingTop": 14,
+    "paddingBottom": 14,
+    "itemSpacing": 12,
+    "cornerRadius": 16,
+    "strokeWeight": 1.5,
+    "strokeAlign": "CENTER",
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.09019608050584793,
+          "g": 0.09019608050584793,
+          "b": 0.09019608050584793
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:40b705fbad7b482ce5c99daa79dbc7aed0f5564f/19475:265"
+          }
+        }
+      }
+    ],
+    "strokes": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.250980406999588,
+          "g": 0.250980406999588,
+          "b": 0.250980406999588
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1ec8845f31cc67f4a6b2846a107bad3c27ed5004/19475:269"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "23168:229506",
+    "name": "19",
+    "type": "TEXT",
+    "width": 14,
+    "height": 19,
+    "strokeWeight": 1,
+    "strokeAlign": "OUTSIDE",
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.32156863808631897,
+          "g": 0.32156863808631897,
+          "b": 0.32156863808631897
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:69bbbf431b0698ab9805d54421ddb3ba3f90232d/19475:273"
+          }
+        }
+      }
+    ],
+    "strokes": [],
+    "text": {
+      "characters": "19",
+      "fontSize": 15,
+      "fontName": {
+        "family": "Outfit",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    }
+  },
+  {
+    "id": "23168:229508",
+    "name": "20",
+    "type": "TEXT",
+    "width": 21,
+    "height": 21,
+    "strokeWeight": 1,
+    "strokeAlign": "OUTSIDE",
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.6313725709915161,
+          "g": 0.6313725709915161,
+          "b": 0.6313725709915161
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:9442e3bfd913fea1fc6dd1b118b735fecb0c9729/19475:275"
+          }
+        }
+      }
+    ],
+    "strokes": [],
+    "text": {
+      "characters": "20",
+      "fontSize": 17,
+      "fontName": {
+        "family": "Outfit",
+        "style": "Regular",
+        "variationSettings": {
+          "wght": 400
+        }
+      },
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    }
+  },
+  {
+    "id": "23168:229510",
+    "name": "21",
+    "type": "TEXT",
+    "width": 19,
+    "height": 25,
+    "strokeWeight": 1,
+    "strokeAlign": "OUTSIDE",
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:f9a8e21cd541f80e4405df238eee7b3cf4f5ca29/20034:27"
+          }
+        }
+      }
+    ],
+    "strokes": [],
+    "text": {
+      "characters": "21",
+      "fontSize": 20,
+      "fontName": {
+        "family": "Outfit",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    }
+  },
+  {
+    "id": "23168:229521",
+    "name": "Shahrivar",
+    "type": "TEXT",
+    "width": 90,
+    "height": 25,
+    "strokeWeight": 1,
+    "strokeAlign": "OUTSIDE",
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:f9a8e21cd541f80e4405df238eee7b3cf4f5ca29/20034:27"
+          }
+        }
+      }
+    ],
+    "strokes": [],
+    "text": {
+      "characters": "Shahrivar",
+      "fontSize": 20,
+      "fontName": {
+        "family": "Outfit",
+        "style": "SemiBold",
+        "variationSettings": {
+          "wght": 600
+        }
+      },
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    }
+  }
+]

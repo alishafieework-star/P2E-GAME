@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -8,6 +10,7 @@ import 'package:mygame_p2e/shared/formatting/digits.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/formatting/quantities.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
+import 'package:mygame_p2e/shared/navigation/responsible_game_launch.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/player_header_artwork.dart';
 import 'package:mygame_p2e/shared/widgets/section_error.dart';
@@ -31,6 +34,7 @@ import 'widgets/games_back_bar.dart';
 import 'widgets/games_component_identity.dart';
 import 'widgets/games_filter_options.dart';
 import 'widgets/games_page_intro.dart';
+import 'widgets/games_search_icon.dart';
 import 'widgets/search_category_tile.dart';
 import 'widgets/search_suggestion_row.dart';
 import 'widgets/studio_hero.dart';
@@ -41,10 +45,13 @@ import 'widgets/studio_search_result_row.dart';
 Widget gamesBackBar(
   BuildContext context, {
   String elementId = 'games.back-bar',
+  AppIcon? trailingArtwork,
+  String? trailingLabel,
 }) => GamesBackBar(
   elementId: elementId,
   backLabel: MaterialLocalizations.of(context).backButtonTooltip,
-  helpLabel: AppLocalizations.of(context).homeHelp,
+  helpLabel: trailingLabel ?? AppLocalizations.of(context).homeHelp,
+  trailingArtwork: trailingArtwork,
   onBack: () => context.pop(),
 );
 
@@ -334,6 +341,9 @@ class _GamesDownloadsScreenState extends ConsumerState<GamesDownloadsScreen>
     String packageName,
   ) async {
     try {
+      if (!await allowResponsibleGameLaunch(context) || !context.mounted) {
+        return;
+      }
       await ref.read(androidInstallsProvider.notifier).launch(packageName);
     } catch (_) {
       if (context.mounted) showGamesError(context);
@@ -773,21 +783,25 @@ class _GamesChartsScreenState extends State<GamesChartsScreen> {
           labels: catalog.charts.map((chart) => chart.title).toList(),
           itemIds: catalog.charts.map((chart) => chart.id).toList(),
           selected: selected,
+          revealSelection: true,
           onSelect: (index) =>
               setState(() => _filter = catalog.charts[index].id),
         ),
         const SizedBox(height: GamesComponentMetrics.chartListVertical),
-        gamesChartRows(context, [
-          for (final (index, item) in games.indexed)
-            catalogGameRow(
-              context,
-              catalog,
-              item,
-              'games.charts',
-              GameActionRowPresentation.chart,
-              rank: catalog.charts[selected].ranks[item.game.id] ?? index + 1,
-            ),
-        ]),
+        GamesChartList(
+          chartId: catalog.charts[selected].id,
+          child: gamesChartRows(context, [
+            for (final (index, item) in games.indexed)
+              catalogGameRow(
+                context,
+                catalog,
+                item,
+                'games.charts',
+                GameActionRowPresentation.chart,
+                rank: catalog.charts[selected].ranks[item.game.id] ?? index + 1,
+              ),
+          ]),
+        ),
       ];
     },
   );
@@ -805,6 +819,8 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
   String _query = '';
   String? _category;
   bool _historyPending = false;
+  bool _waiting = false;
+  Timer? _settle;
 
   Future<void> _updateHistory(String query, bool enabled) async {
     if (_historyPending) return;
@@ -824,8 +840,34 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
 
   @override
   void dispose() {
+    _settle?.cancel();
     _controller.dispose();
     super.dispose();
+  }
+
+  void _scheduleQuery(String value) {
+    final next = value.trim().toLowerCase();
+    final reduced = MediaQuery.disableAnimationsOf(context);
+    _settle?.cancel();
+    if (reduced || next == _query) {
+      setState(() {
+        _category = null;
+        _query = next;
+        _waiting = false;
+      });
+      return;
+    }
+    setState(() {
+      _category = null;
+      _waiting = true;
+    });
+    _settle = Timer(GamesComponentMotion.switchChange, () {
+      if (!mounted) return;
+      setState(() {
+        _query = next;
+        _waiting = false;
+      });
+    });
   }
 
   @override
@@ -842,6 +884,7 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
         SizeClass.of(context) == SizeClass.compact;
     return GamesCatalogContent(
       surfaceRole: GameDetailsRoles.page,
+      loading: const _SearchWait(),
       header: Padding(
         padding: const EdgeInsetsDirectional.symmetric(
           horizontal: GameDetailsTokens.cardPadding,
@@ -879,11 +922,8 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
                   controller: _controller,
                   hint: strings.gamesSearchHint,
                   clearLabel: material.deleteButtonTooltip,
-                  leadingIcon: const AssetAppIcon(AppIconId.imageSearch),
-                  onChanged: (value) => setState(() {
-                    _category = null;
-                    _query = value.trim().toLowerCase();
-                  }),
+                  leadingIcon: const GamesSearchIcon(),
+                  onChanged: _scheduleQuery,
                   onSubmitted: (value) {
                     final query = value.trim();
                     if (query.isNotEmpty) _updateHistory(query, true);
@@ -929,7 +969,7 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
         final sponsoredCards = discover && sponsored != null
             ? catalogSponsoredCards(context, catalog, sponsored, sponsoredId)
             : const <Widget>[];
-        return [
+        final sections = <Widget>[
           if (discover && recents.isNotEmpty) ...[
             Padding(
               padding: compactDark
@@ -1181,15 +1221,81 @@ class _GamesSearchScreenState extends ConsumerState<GamesSearchScreen> {
                 ),
               ),
             ),
-          if (!discover && games.isEmpty && (_query.isEmpty || studios.isEmpty))
-            Text(
-              strings.gamesNoSearchResults,
-              style: GamesComponentText.introBody.copyWith(
-                color: GameDetailsRoles.body.resolve(context),
+        ];
+        final empty =
+            !discover && games.isEmpty && (_query.isEmpty || studios.isEmpty);
+        final motion = MediaQuery.disableAnimationsOf(context)
+            ? Duration.zero
+            : GamesComponentMotion.switchChange;
+        final body = _waiting
+            ? const _SearchStage(child: _SearchWait())
+            : empty
+            ? _SearchStage(
+                child: Text(
+                  strings.gamesNoSearchResults,
+                  textAlign: TextAlign.center,
+                  style: GamesComponentText.introBody.copyWith(
+                    color: GameDetailsRoles.body.resolve(context),
+                  ),
+                ),
+              )
+            : Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: sections,
+              );
+        return [
+          AnimatedSwitcher(
+            duration: motion,
+            switchInCurve: Curves.easeOut,
+            switchOutCurve: Curves.easeOut,
+            child: KeyedSubtree(
+              key: ValueKey(
+                _waiting
+                    ? 'wait'
+                    : empty
+                    ? 'empty'
+                    : discover
+                    ? 'discover'
+                    : 'results:$_query:${category?.id ?? ''}',
               ),
+              child: body,
             ),
+          ),
         ];
       },
+    );
+  }
+}
+
+class _SearchWait extends StatelessWidget {
+  const _SearchWait();
+
+  @override
+  Widget build(BuildContext context) {
+    return CircularProgressIndicator(
+      color: const ThemedRole(
+        dark: 'Primary/Purple',
+        light: 'Primary/Purple',
+      ).resolve(context),
+    );
+  }
+}
+
+class _SearchStage extends StatelessWidget {
+  const _SearchStage({required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    final media = MediaQuery.of(context);
+    final height =
+        media.size.height -
+        media.padding.vertical -
+        GamesComponentMetrics.searchBarHeight;
+    return SizedBox(
+      height: height > 0 ? height : 0,
+      child: Center(child: child),
     );
   }
 }
@@ -1231,6 +1337,10 @@ class _GamesStudioScreenState extends ConsumerState<GamesStudioScreen> {
     final eligible =
         !perks.isReloading && (perks.value?.contains(widget.id) ?? false);
     final strings = AppLocalizations.of(context);
+    final pageStudio = ref
+        .watch(gamesCatalogProvider(language))
+        .value
+        ?.studios[widget.id];
     final followLabel = following
         ? strings.gamesFollowing
         : strings.gamesFollow;
@@ -1238,7 +1348,18 @@ class _GamesStudioScreenState extends ConsumerState<GamesStudioScreen> {
         ? null
         : () => _follow(!following);
     return GamesCatalogContent(
-      header: gamesBackBar(context),
+      surfaceRole: GameDetailsRoles.page,
+      header: gamesBackBar(
+        context,
+        trailingArtwork: const AssetAppIcon(
+          AppIconId.notifications,
+          style: AppIconStyle.outline,
+        ),
+        trailingLabel: strings.accountDetailNotifications,
+      ),
+      backdrop: pageStudio?.wallpaper == null
+          ? null
+          : artwork(pageStudio!.wallpaper!),
       builder: (context, catalog) {
         final studio = catalog.studios[widget.id];
         if (studio == null) {
@@ -1248,9 +1369,7 @@ class _GamesStudioScreenState extends ConsumerState<GamesStudioScreen> {
           StudioHero(
             elementId: gamesElement('games.studio.hero', studio.id),
             logo: artwork(studio.logo),
-            wallpaper: studio.wallpaper == null
-                ? null
-                : artwork(studio.wallpaper!),
+            showMark: studio.verified,
             name: studio.name,
             tagline: studio.tagline,
             stats: [
@@ -1281,6 +1400,10 @@ class _GamesStudioScreenState extends ConsumerState<GamesStudioScreen> {
               eligible: eligible,
               followLabel: followLabel,
               onFollow: onFollow,
+              installed: (item) {
+                final view = ref.watch(androidInstallsProvider)[item.game.id];
+                return view != null ? view.isInstalled : item.sampleInstalled;
+              },
             ),
         ];
       },
@@ -1297,6 +1420,7 @@ Widget? _studioTourSection(
   required bool eligible,
   required String followLabel,
   required VoidCallback? onFollow,
+  required bool Function(CatalogGame item) installed,
 }) {
   final id = gamesSlot(
     gamesElement('games.studio', studio.id),
@@ -1306,15 +1430,29 @@ Widget? _studioTourSection(
   if (section.kind == StudioSectionKind.perk) {
     final perk = studio.perk;
     if (perk == null) return null;
-    return FollowerPerk(
-      key: const ValueKey('tour.studio.perk'),
-      elementId: id,
-      state: eligible ? FollowerPerkState.active : FollowerPerkState.locked,
-      title: perk.title,
-      description: perk.description,
-      icon: const AssetAppIcon(AppIconId.star),
-      followLabel: eligible || following ? null : followLabel,
-      onFollow: eligible || following ? null : onFollow,
+    final unlocked = eligible || following;
+    return Padding(
+      padding: const EdgeInsetsDirectional.symmetric(
+        horizontal: GameDetailsTokens.cardPadding,
+      ),
+      child: FollowerPerk(
+        key: const ValueKey('tour.studio.perk'),
+        elementId: id,
+        state: unlocked ? FollowerPerkState.active : FollowerPerkState.locked,
+        title: perk.title,
+        description: unlocked
+            ? perk.activeDescription ?? perk.description
+            : perk.description,
+        icon: unlocked
+            ? AssetAppIcon(
+                AppIconId.workspacePremium_1,
+                style: AppIconStyle.fill,
+                color: GamesComponentPaints.perkActive.resolve(context),
+              )
+            : const StudioPerkLockIcon(),
+        followLabel: unlocked ? null : followLabel,
+        onFollow: unlocked ? null : onFollow,
+      ),
     );
   }
   final games = section.items.map((id) => catalog.games[id]).nonNulls;
@@ -1329,6 +1467,7 @@ Widget? _studioTourSection(
           id,
           GameActionRowPresentation.studioCatalog,
           rank: index + 1,
+          installed: installed(item),
         ),
     ],
     StudioSectionKind.popular => [
@@ -1352,9 +1491,20 @@ Widget? _studioTourSection(
     StudioSectionKind.popular,
     StudioSectionKind.otherStudios,
   }.contains(section.kind);
-  final content = shelf
-      ? AppShelf(elementId: '$id.shelf', children: children)
-      : Column(children: children);
+  final content = switch (section.kind) {
+    StudioSectionKind.games => _studioGroup(
+      children,
+      radius: GamesComponentMetrics.eventRadius,
+      dividerInset: 0,
+    ),
+    StudioSectionKind.news => _studioGroup(
+      children,
+      radius: GamesComponentMetrics.newsCardRadius,
+      dividerInset: GamesComponentMetrics.newsDividerInset,
+    ),
+    _ when shelf => AppShelf(elementId: '$id.shelf', children: children),
+    _ => Column(children: children),
+  };
   final title = section.title;
   if (title == null || title.isEmpty) return content;
   return CollectionSection(
@@ -1362,10 +1512,63 @@ Widget? _studioTourSection(
         ? null
         : ValueKey('tour.studio.${section.kind.name}'),
     elementId: id,
-    header: AppSectionHeader(elementId: '$id.header', title: title),
+    header:
+        section.kind == StudioSectionKind.otherStudios ||
+            section.kind == StudioSectionKind.games
+        ? Text(
+            title,
+            style: GamesComponentText.studioSectionLabel.copyWith(
+              color: section.kind == StudioSectionKind.games
+                  ? GameDetailsRoles.variant.resolve(context)
+                  : GameDetailsRoles.emphasis.resolve(context),
+            ),
+          )
+        : AppSectionHeader(elementId: '$id.header', title: title),
     content: section.kind == StudioSectionKind.games
         ? KeyedSubtree(key: const ValueKey('tour.studio.games'), child: content)
         : content,
+  );
+}
+
+Widget _studioGroup(
+  List<Widget> children, {
+  required double radius,
+  required double dividerInset,
+}) {
+  final line = const ThemedRole(
+    dark: 'Outline/Variant',
+    light: 'Outline/Variant',
+  );
+  return Padding(
+    padding: const EdgeInsetsDirectional.symmetric(
+      horizontal: GameDetailsTokens.cardPadding,
+    ),
+    child: GameSurface(
+      radius: radius,
+      padding: const EdgeInsetsDirectional.symmetric(
+        horizontal: GamesComponentMetrics.newsCardInset,
+      ),
+      child: Column(
+        children: [
+          for (final (index, child) in children.indexed) ...[
+            if (index > 0)
+              Padding(
+                padding: EdgeInsetsDirectional.only(start: dividerInset),
+                child: Builder(
+                  builder: (context) => ColoredBox(
+                    color: line.resolve(context),
+                    child: const SizedBox(
+                      height: GamesComponentMetrics.studioRowDivider,
+                      width: double.infinity,
+                    ),
+                  ),
+                ),
+              ),
+            child,
+          ],
+        ],
+      ),
+    ),
   );
 }
 
@@ -1388,6 +1591,8 @@ Widget _studioFeature(
       elementId: id,
       artwork: artwork(feature.artwork),
       title: feature.title,
+      titleNote: feature.titleNote,
+      live: feature.live,
       countdown: feature.timing,
       tagLabel: feature.tag,
       gameIcon: artwork(game.cover),
@@ -1403,6 +1608,11 @@ Widget _studioFeature(
       title: feature.title,
       timeLabel: feature.timing,
       tag: feature.tag,
+      tagTone: switch (feature.tagTone) {
+        'event' => StudioNewsTagTone.event,
+        'patch' => StudioNewsTagTone.patch,
+        _ => StudioNewsTagTone.update,
+      },
       onPressed: action,
     ),
     StudioFeatureKind.comingSoon => ComingSoonCard(
@@ -1413,8 +1623,9 @@ Widget _studioFeature(
       tagLabel: feature.tag,
       rewardAmount: reward,
       rewardUnit: strings.homePointsUnit,
+      rewardDetail: feature.rewardDetail,
       actionLabel: feature.action?.label ?? strings.authContinue,
-      onAction: action,
+      onAction: action ?? () {},
     ),
     _ => const SizedBox.shrink(),
   };

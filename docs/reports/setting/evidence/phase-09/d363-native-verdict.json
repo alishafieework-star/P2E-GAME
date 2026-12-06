@@ -1,0 +1,12 @@
+{
+  "entrypoint": "lib/main.dart",
+  "appEnv": "dev",
+  "backendMode": "fake",
+  "device": "Android API36 scratch AVD",
+  "sha256": "1619952255DBAD73354041356F02ED9A58E41AC232E7BE814F73E918EED6B5B1",
+  "selectedSharedRetention": "1 month",
+  "beforeReinstall": "1 month",
+  "afterReinstallAndNewSignIn": "1 month",
+  "supportDirectoryPolicyFilesObserved": true,
+  "persistenceVerified": true
+}

@@ -63,11 +63,8 @@ void main() {
       );
     },
   );
-  test('unknown measurements, negatives and invalid progress do not become a fake chart', () {
-    expect(
-      () => StorageRingReveal({ManagedCacheCategory.cache: 1}),
-      throwsFormatException,
-    );
+  test('absent measurements, negatives and invalid progress are rejected', () {
+    expect(() => StorageRingReveal({}), throwsFormatException);
     expect(
       () => StorageRingReveal({..._bytes, ManagedCacheCategory.images: -1}),
       throwsFormatException,
@@ -77,6 +74,26 @@ void main() {
       throwsFormatException,
     );
   });
+  test(
+    'partial inventory reveals only measured subtotal shares in color order',
+    () {
+      final reveal = StorageRingReveal({
+        ManagedCacheCategory.images: 30,
+        ManagedCacheCategory.cache: 10,
+      });
+      expect(reveal.totalBytes, 40);
+      expect(reveal.bytes.containsKey(ManagedCacheCategory.other), isFalse);
+      expect(reveal.fractions(.5), {
+        ManagedCacheCategory.gamesData: 0,
+        ManagedCacheCategory.reelsAndVideos: 0,
+        ManagedCacheCategory.images: .5,
+        ManagedCacheCategory.cache: 0,
+        ManagedCacheCategory.other: 0,
+      });
+      expect(reveal.fractions(1)[ManagedCacheCategory.images], .75);
+      expect(reveal.fractions(1)[ManagedCacheCategory.cache], .25);
+    },
+  );
   test(
     'an entirely measured empty cache remains empty throughout entrance',
     () {

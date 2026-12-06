@@ -128,6 +128,13 @@ final class CachedGameDetailsRepository implements GameDetailsRepository {
       }
     });
   }
+
+  /// Prevent old fetches from repopulating a cache cleared by Storage usage.
+  /// The caller owns the selection and the conditional file deletions.
+  Future<void> drainForStorageCleanup() {
+    _epoch++;
+    return _cacheMutations;
+  }
 }
 
 final class _CacheRecord {

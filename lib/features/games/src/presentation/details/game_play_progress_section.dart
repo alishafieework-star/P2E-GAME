@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
@@ -61,61 +63,66 @@ class GamePlayProgressSection extends ConsumerWidget {
               if (data == null) return Text(strings.missionEmpty);
               final next = data.nextLevel;
               final achievements = data.achievements;
-              return IntrinsicHeight(
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    Expanded(
-                      child: _ProgressCard(
-                        elementId: playLevelOnly
-                            ? 'game.missions.play-level'
-                            : 'game.progress.play-level',
-                        node: '23115:72757',
-                        title: strings.gamePlayLevel,
-                        value: data.level.title,
-                        detail: next == null
-                            ? strings.gameProgressMinutes(
-                                count(data.minutesPlayed),
-                              )
-                            : strings.gameProgressCardNext(
-                                count(data.minutesPlayed),
-                                next.title,
-                              ),
-                        fraction: data.levelFraction,
-                        glyph: AppIconId.star,
-                        onPressed: () => AppSheet.show<void>(
-                          context: context,
-                          elementId: 'game.play-level',
-                          scrim: AppSheetScrim.strong,
-                          child: _PlayLevelSheet(
-                            query: query,
-                            name: name,
-                            icon: icon,
-                          ),
-                        ),
-                      ),
-                    ),
-                    if (!playLevelOnly && achievements != null) ...[
-                      const SizedBox(width: GameDetailsTokens.cardGap),
+              return _ProgressReveal(
+                builder: (context, shown) => IntrinsicHeight(
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
                       Expanded(
                         child: _ProgressCard(
-                          elementId: 'game.progress.achievements',
-                          node: '23115:72767',
-                          title: strings.gameProgressAchievements,
-                          value:
-                              '${count(achievements.earned)}/${count(achievements.total)}',
-                          detail: strings.gameProgressEarned(
-                            count(
-                              (achievements.earned * 100 / achievements.total)
-                                  .round(),
+                          elementId: playLevelOnly
+                              ? 'game.missions.play-level'
+                              : 'game.progress.play-level',
+                          node: '23115:72757',
+                          title: strings.gamePlayLevel,
+                          value: data.level.title,
+                          detail: next == null
+                              ? strings.gameProgressMinutes(
+                                  count(data.minutesPlayed),
+                                )
+                              : strings.gameProgressCardNext(
+                                  count(data.minutesPlayed),
+                                  next.title,
+                                ),
+                          fraction: data.levelFraction * shown,
+                          glyph: AppIconId.star,
+                          onPressed: () => AppSheet.show<void>(
+                            context: context,
+                            elementId: 'game.play-level',
+                            scrim: AppSheetScrim.strong,
+                            child: _PlayLevelSheet(
+                              query: query,
+                              name: name,
+                              icon: icon,
                             ),
                           ),
-                          fraction: achievements.earned / achievements.total,
-                          glyph: AppIconId.trophy,
                         ),
                       ),
+                      if (!playLevelOnly && achievements != null) ...[
+                        const SizedBox(width: GameDetailsTokens.cardGap),
+                        Expanded(
+                          child: _ProgressCard(
+                            elementId: 'game.progress.achievements',
+                            node: '23115:72767',
+                            title: strings.gameProgressAchievements,
+                            value:
+                                '${count(achievements.earned)}/${count(achievements.total)}',
+                            detail: strings.gameProgressEarned(
+                              count(
+                                (achievements.earned * 100 / achievements.total)
+                                    .round(),
+                              ),
+                            ),
+                            fraction:
+                                achievements.earned /
+                                achievements.total *
+                                shown,
+                            glyph: AppIconId.trophy,
+                          ),
+                        ),
+                      ],
                     ],
-                  ],
+                  ),
                 ),
               );
             },
@@ -153,40 +160,38 @@ class _ProgressCard extends StatelessWidget {
     child: GamesItemAction(
       onPressed: onPressed,
       child: GameSurface(
+        radius: GamesComponentMetrics.eventRadius,
         padding: const EdgeInsetsDirectional.all(
           GameDetailsTokens.eventBodyPadding,
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            ExcludeSemantics(
-              child: SizedBox.square(
-                dimension: GameDetailsTokens.studioLogo,
-                child: Stack(
-                  fit: StackFit.expand,
-                  children: [
-                    CircularProgressIndicator(value: fraction),
-                    Center(
-                      child: SizedBox.square(
-                        dimension: GameDetailsTokens.star,
-                        child: AssetAppIcon(glyph),
-                      ),
-                    ),
-                  ],
-                ),
+            _ProgressRing(fraction: fraction, glyph: glyph),
+            const SizedBox(height: GamesComponentMetrics.eventContentGap),
+            Text(
+              title,
+              style: GameDetailsText.histogram.copyWith(
+                fontWeight: FontWeight.w400,
+                color: GameDetailsRoles.variant.resolve(context),
               ),
             ),
-            const SizedBox(height: GameDetailsTokens.eventBodyGap),
-            Text(title, style: GameDetailsText.mutedLabel),
-            Text(value, style: GameDetailsText.labelMedium),
-            const SizedBox(height: GameDetailsTokens.eventBodyGap),
-            AppProgressBar(
-              elementId: '$elementId.track',
-              value: fraction,
-              height: AppProgressHeight.sm,
+            Text(
+              value,
+              style: GameDetailsText.labelMedium.copyWith(
+                color: GameDetailsRoles.emphasis.resolve(context),
+              ),
             ),
-            const SizedBox(height: GameDetailsTokens.eventBodyGap),
-            Text(detail, style: GameDetailsText.body),
+            const SizedBox(height: GamesComponentMetrics.eventContentGap),
+            _ProgressTrack(fraction: fraction),
+            const SizedBox(height: GamesComponentMetrics.eventContentGap),
+            Text(
+              detail,
+              style: GameDetailsText.histogram.copyWith(
+                fontWeight: FontWeight.w400,
+                color: GameDetailsRoles.variant.resolve(context),
+              ),
+            ),
           ],
         ),
       ),
@@ -400,6 +405,218 @@ class _PlayLevelSheet extends ConsumerWidget {
             onPressed: () => Navigator.of(context).pop(),
           ),
         ],
+      ),
+    );
+  }
+}
+
+class _ProgressReveal extends StatefulWidget {
+  const _ProgressReveal({required this.builder});
+
+  final Widget Function(BuildContext context, double shown) builder;
+
+  @override
+  State<_ProgressReveal> createState() => _ProgressRevealState();
+}
+
+class _ProgressRevealState extends State<_ProgressReveal>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _clock = AnimationController(
+    vsync: this,
+    duration: Duration(
+      milliseconds: GamesComponentMetrics.progressReveal.round(),
+    ),
+  );
+  ScrollPosition? _position;
+  var _played = false;
+  var _frameQueued = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _queueCheck();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final next = Scrollable.maybeOf(context)?.position;
+    if (!identical(next, _position)) {
+      _position?.removeListener(_onScroll);
+      _position = next;
+      _position?.addListener(_onScroll);
+    }
+    _queueCheck();
+  }
+
+  @override
+  void dispose() {
+    _position?.removeListener(_onScroll);
+    _clock.dispose();
+    super.dispose();
+  }
+
+  void _onScroll() => _queueCheck();
+
+  void _queueCheck() {
+    if (_played || _frameQueued || !mounted) return;
+    _frameQueued = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _frameQueued = false;
+      _startIfVisible();
+    });
+  }
+
+  void _startIfVisible() {
+    if (_played || !mounted) return;
+    final box = context.findRenderObject();
+    if (box is! RenderBox || !box.hasSize || !box.attached) return;
+    if (Scrollable.maybeOf(context) != null) {
+      final top = box.localToGlobal(Offset.zero).dy;
+      final bottom = top + box.size.height;
+      final height = MediaQuery.sizeOf(context).height;
+      if (bottom <= 0 || top >= height) return;
+    }
+    _played = true;
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _clock.value = 1;
+    } else {
+      _clock.forward();
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedBuilder(
+      animation: _clock,
+      builder: (context, _) =>
+          widget.builder(context, Curves.easeOutCubic.transform(_clock.value)),
+    );
+  }
+}
+
+class _ProgressRing extends StatelessWidget {
+  const _ProgressRing({required this.fraction, required this.glyph});
+
+  final double fraction;
+  final AppIconId glyph;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = [
+      GamesComponentPaints.progressStart.resolve(context),
+      GamesComponentPaints.progressMid.resolve(context),
+      GamesComponentPaints.progressEnd.resolve(context),
+    ];
+    return ExcludeSemantics(
+      child: SizedBox.square(
+        dimension: GamesComponentMetrics.progressRing,
+        child: CustomPaint(
+          painter: _ProgressRingPainter(
+            fraction: fraction,
+            colors: colors,
+            track: GameDetailsRoles.histogramFill.resolve(context),
+            stroke: GamesComponentMetrics.progressRingStroke,
+          ),
+          child: Center(
+            child: AssetAppIcon(
+              glyph,
+              style: AppIconStyle.fill,
+              size: GamesComponentMetrics.progressGlyph,
+              color: colors[1],
+              decorative: true,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _ProgressRingPainter extends CustomPainter {
+  const _ProgressRingPainter({
+    required this.fraction,
+    required this.colors,
+    required this.track,
+    required this.stroke,
+  });
+
+  final double fraction;
+  final List<Color> colors;
+  final Color track;
+  final double stroke;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final center = size.center(Offset.zero);
+    final radius = (size.shortestSide - stroke) / 2;
+    canvas.drawCircle(
+      center,
+      radius,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = stroke
+        ..color = track,
+    );
+    final sweep = fraction.clamp(0, 1) * math.pi * 2;
+    if (sweep == 0) return;
+    canvas.drawArc(
+      Rect.fromCircle(center: center, radius: radius),
+      -math.pi / 2,
+      sweep,
+      false,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = stroke
+        ..strokeCap = StrokeCap.round
+        ..shader = SweepGradient(
+          startAngle: -math.pi / 2,
+          endAngle: math.pi * 1.5,
+          colors: colors,
+        ).createShader(Offset.zero & size),
+    );
+  }
+
+  @override
+  bool shouldRepaint(_ProgressRingPainter oldDelegate) =>
+      oldDelegate.fraction != fraction ||
+      oldDelegate.track != track ||
+      oldDelegate.stroke != stroke ||
+      oldDelegate.colors != colors;
+}
+
+class _ProgressTrack extends StatelessWidget {
+  const _ProgressTrack({required this.fraction});
+
+  final double fraction;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = [
+      GamesComponentPaints.progressStart.resolve(context),
+      GamesComponentPaints.progressMid.resolve(context),
+      GamesComponentPaints.progressEnd.resolve(context),
+    ];
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(GamesComponentMetrics.progressTrack),
+      child: SizedBox(
+        height: GamesComponentMetrics.progressTrack,
+        width: double.infinity,
+        child: ColoredBox(
+          color: GameDetailsRoles.histogramFill.resolve(context),
+          child: Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: FractionallySizedBox(
+              widthFactor: fraction.clamp(0, 1).toDouble(),
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(colors: colors),
+                ),
+                child: const SizedBox.expand(),
+              ),
+            ),
+          ),
+        ),
       ),
     );
   }

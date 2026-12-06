@@ -1,0 +1,33 @@
+{
+  "fileKey": "fIJ70UuEUkL93YMFsNeket",
+  "readOnly": true,
+  "sourceNode": "23168:218167",
+  "metrics": {
+    "shopGateListGap": 10,
+    "shopGateStepGap": 12,
+    "shopGateCopyGap": 2,
+    "shopGateStepSize": 28,
+    "shopGateStepRadius": 8,
+    "shopGateStatusRadius": 6,
+    "shopGateStatusInline": 8,
+    "shopGateStatusBlock": 4,
+    "shopGateStatusGap": 4,
+    "shopGateCtaGap": 8,
+    "shopGateCtaHeight": 46,
+    "shopGateCtaRadius": 12
+  },
+  "text": {
+    "shopGateTitle": {"sourceName": "Help Step · English/Baseline/Label-Small · 23168:180362", "size": 14, "lineHeight": 18, "weight": 600, "trackingPercent": -4},
+    "shopGateDetail": {"sourceName": "Help Step · English/Variant/Body-Small · 23168:180364", "size": 12, "lineHeight": 14, "weight": 500, "trackingPercent": -4},
+    "shopGateNumber": {"sourceName": "Help Step · English/Baseline/Number-Small · 23168:180359", "size": 12, "lineHeight": 14, "weight": 600, "trackingPercent": 0},
+    "shopGateStatus": {"sourceName": "Verify Status · English/Baseline/Status-Large · 23168:180332", "size": 12, "lineHeight": 14, "weight": 600, "trackingPercent": -4},
+    "shopGateCta": {"sourceName": "Medium Fill Button · English/Baseline/Button-Medium · I23168:218180;19856:37750;19889:53893", "size": 16, "lineHeight": 20, "weight": 600, "trackingPercent": -4}
+  },
+  "colors": {
+    "shopGateWarning": {"sourceName": "Status/Warning · 23168:180332", "argb": "fffe9a00"},
+    "shopGateWarningContainer": {"sourceName": "Status/Warning Container · 23168:180329", "argb": "fffe9a00", "opacity": 0.1}
+  },
+  "gradients": {
+    "shopGateBrand": {"sourceName": "Gradient/Brand · I23168:218180;19856:37750", "colors": ["ff00a6f4", "ff8a38f5", "ffff2056"], "stops": [0, 0.5, 1]}
+  }
+}

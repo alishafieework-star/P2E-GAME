@@ -1,0 +1,11 @@
+{
+  "decision": "D-333",
+  "sourceNode": "23168:227006",
+  "origin": "Delegated entrance choreography; read-only Figma motion context has no keyframes",
+  "cardRise": 10,
+  "badgeRise": 6,
+  "cardEnd": 0.8,
+  "badgesStart": 0.22,
+  "timing": "One entrance using AccountMenuTokens.pagePush and enterCurve; Reduced Motion immediately displays the settled source",
+  "scope": "Rise and fade the original card, then reveal the face and decorative check together. Motion has no effect on the flow or result."
+}

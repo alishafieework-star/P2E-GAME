@@ -7,6 +7,7 @@ import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/widgets/confirmation_toast.dart';
 import '../domain/mission_flow.dart';
 import 'providers.dart';
+import 'widgets/mission_filter_button.dart';
 
 /// One draft/apply policy for the backend-defined Mission filter schema.
 Future<MissionFilterResult?> openMissionFilter(
@@ -31,9 +32,11 @@ Future<MissionFilterResult?> openMissionFilter(
   final next = await AppFilterSheet.show(
     context: context,
     elementId: 'missions.$surface.filter',
-    title: strings.shopFilter,
+    title: surface == 'games' ? strings.missionGamesFilter : strings.shopFilter,
     clearLabel: strings.shopFilterClear,
-    applyLabel: strings.shopApply,
+    applyLabel: surface == 'games' ? strings.shopFilter : strings.shopApply,
+    clearIcon: const AssetAppIcon(AppIconId.close),
+    applyIcon: const MissionFilterArtwork(),
     initialSelection: selection,
     groups: [
       for (final group in schema.value.groups)
@@ -44,7 +47,12 @@ Future<MissionFilterResult?> openMissionFilter(
           defaultOptionIds: group.defaultOptionIds,
           options: [
             for (final option in group.options)
-              AppFilterOption(id: option.id, label: option.title),
+              AppFilterOption(
+                id: option.id,
+                label: option.title,
+                resetsGroup: option.resetsGroup,
+                icon: _optionIcon(context, option.iconId),
+              ),
           ],
         ),
     ],
@@ -58,4 +66,12 @@ Future<MissionFilterResult?> openMissionFilter(
   if (result case Success(:final value)) return value;
   failed();
   return null;
+}
+
+AppIcon? _optionIcon(BuildContext context, String? id) {
+  if (id != 'crown') return null;
+  return AssetAppIcon(
+    AppIconId.crown,
+    color: GamesComponentPaints.chartSelectedLabel.resolve(context),
+  );
 }

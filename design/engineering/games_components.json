@@ -1,4 +1,5 @@
 {
+  "switchMotion": {"decision": "D-326", "durationMs": 220},
   "fileKey": "fIJ70UuEUkL93YMFsNeket",
   "metrics": {
     "tourTipPadding": {"node": "23115:80785", "value": 12},
@@ -105,6 +106,10 @@
     "searchGap": {
       "node": "19265:24546",
       "value": 8
+    },
+    "searchGlyph": {
+      "node": "23168:196570",
+      "value": 18
     },
     "searchIcon": {
       "node": "19393:24944",
@@ -272,6 +277,154 @@
     "eventTagInset": {
       "node": "19397:24330",
       "value": 10
+    },
+    "studioWallpaperHeight": {
+      "node": "23168:200850",
+      "value": 300
+    },
+    "studioWallpaperOpacity": {
+      "node": "23168:200946",
+      "value": 0.55
+    },
+    "studioWallpaperFadeEnd": {
+      "node": "23168:200947",
+      "value": 1
+    },
+    "studioStatStar": {
+      "node": "23168:200850",
+      "value": 12
+    },
+    "progressRing": {
+      "node": "23168:198518",
+      "value": 44
+    },
+    "progressGlyph": {
+      "node": "23168:198518",
+      "value": 20
+    },
+    "progressRingStroke": {
+      "node": "23168:198518",
+      "value": 3
+    },
+    "progressTrack": {
+      "node": "23168:198518",
+      "value": 6
+    },
+    "progressReveal": {
+      "node": "23168:198516",
+      "value": 800
+    },
+    "chartSwap": {
+      "node": "23168:196412",
+      "value": 320
+    },
+    "rankLift": {
+      "node": "23168:198593",
+      "value": 6
+    },
+    "rankShadowRise": {
+      "node": "23168:198593",
+      "value": 14
+    },
+    "rankShadowBlur": {
+      "node": "23168:198593",
+      "value": 26
+    },
+    "rankShadowOpacity": {
+      "node": "23168:198593",
+      "value": 0.6
+    },
+    "rankShadowDrop": {
+      "node": "23168:198593",
+      "value": 10
+    },
+    "rankHaloSpread": {
+      "node": "23168:198593",
+      "value": 4
+    },
+    "rankHaloOpacity": {
+      "node": "23168:198593",
+      "value": 0.14
+    },
+    "studioWallpaperFade": {
+      "node": "23168:200947",
+      "value": 0.45
+    },
+    "studioBarHeight": {
+      "node": "23168:200850",
+      "value": 64
+    },
+    "studioActionRadius": {
+      "node": "23168:200982",
+      "value": 12
+    },
+    "studioNotifyBorder": {
+      "node": "23168:200986",
+      "value": 2
+    },
+    "perkPillWidth": {
+      "node": "23168:200800",
+      "value": 58
+    },
+    "perkPillHeight": {
+      "node": "23168:200800",
+      "value": 28
+    },
+    "perkPillRadius": {
+      "node": "23168:200800",
+      "value": 8
+    },
+    "perkStatusOpacity": {
+      "node": "23168:200800",
+      "value": 0.1
+    },
+    "studioLogoRadius": {
+      "node": "23168:200857",
+      "value": 18
+    },
+    "studioLogoInset": {
+      "node": "23168:200857",
+      "value": 8
+    },
+    "studioLogoScrimOpacity": {
+      "node": "23168:200857",
+      "value": 0.5
+    },
+    "studioEventShade": {
+      "node": "23168:200850",
+      "value": 0.65
+    },
+    "studioRowDivider": {
+      "node": "23168:200850",
+      "value": 1
+    },
+    "perkIconPlate": {
+      "node": "23168:200898",
+      "value": 40
+    },
+    "newsCardRadius": {
+      "node": "23168:200850",
+      "value": 16
+    },
+    "newsCardInset": {
+      "node": "23168:200850",
+      "value": 12
+    },
+    "newsDividerInset": {
+      "node": "23168:200850",
+      "value": 64
+    },
+    "studioCardLogo": {
+      "node": "23168:178383",
+      "value": 48
+    },
+    "studioCardLogoRadius": {
+      "node": "23168:178383",
+      "value": 10
+    },
+    "studioListedIcon": {
+      "node": "23168:178383",
+      "value": 44
     },
     "comingSoonMediaHeight": {
       "node": "19397:24452",
@@ -508,11 +661,18 @@
       "tracking": -0.64
     },
     "perkTitle": {
-      "node": "19397:24404",
-      "size": 15,
-      "lineHeight": 20,
+      "node": "23168:200899",
+      "size": 14,
+      "lineHeight": 18,
       "weight": 600,
-      "tracking": 0
+      "tracking": -0.56
+    },
+    "studioSectionLabel": {
+      "node": "23168:200850",
+      "size": 14,
+      "lineHeight": 18,
+      "weight": 600,
+      "tracking": -0.56
     },
     "perkBody": {
       "node": "19397:24405",
@@ -661,6 +821,24 @@
       "fallbackRole": "Action/Accent",
       "lightRole": "Action/Accent"
     },
+    "perkPlate": {
+      "node": "23168:200800",
+      "hex": "7b3306",
+      "fallbackRole": "Surface Container/High",
+      "lightRole": "Surface Container/High"
+    },
+    "perkStatus": {
+      "node": "23168:200800",
+      "hex": "00c951",
+      "fallbackRole": "Actions/Success/On Surface",
+      "lightRole": "Actions/Success/On Surface"
+    },
+    "studioNotifyPlate": {
+      "node": "23168:200986",
+      "hex": "c0f0ff",
+      "fallbackRole": "Countainer/Teal",
+      "lightRole": "Countainer/Teal"
+    },
     "eventTag": {
       "node": "19397:24330",
       "hex": "e7000b",
@@ -672,6 +850,66 @@
       "hex": "00a6f4",
       "fallbackRole": "Action/Accent",
       "lightRole": "Action/Accent"
+    },
+    "studioLogoScrim": {
+      "node": "23168:200857",
+      "hex": "000000",
+      "fallbackRole": "Surface/Base",
+      "lightRole": "Surface/Base"
+    },
+    "newsTagEvent": {
+      "node": "23168:200850",
+      "hex": "59168B",
+      "fallbackRole": "Surface Container/High",
+      "lightRole": "Surface Container/High"
+    },
+    "newsTagEventInk": {
+      "node": "23168:200850",
+      "hex": "DAB2FF",
+      "fallbackRole": "On Surface/Emphasis",
+      "lightRole": "On Surface/Emphasis"
+    },
+    "newsTagPatch": {
+      "node": "23168:200850",
+      "hex": "004F3B",
+      "fallbackRole": "Surface Container/High",
+      "lightRole": "Surface Container/High"
+    },
+    "newsTagPatchInk": {
+      "node": "23168:200850",
+      "hex": "5EE9B5",
+      "fallbackRole": "On Surface/Emphasis",
+      "lightRole": "On Surface/Emphasis"
+    },
+    "progressStart": {
+      "node": "23168:198518",
+      "hex": "00A6F4",
+      "fallbackRole": "Action/Accent",
+      "lightRole": "Action/Accent"
+    },
+    "progressMid": {
+      "node": "23168:198518",
+      "hex": "A78BFA",
+      "fallbackRole": "On Surface/Emphasis",
+      "lightRole": "On Surface/Emphasis"
+    },
+    "progressEnd": {
+      "node": "23168:198518",
+      "hex": "F472B6",
+      "fallbackRole": "On Surface/Emphasis",
+      "lightRole": "On Surface/Emphasis"
+    },
+    "rankGold": {
+      "node": "23168:198553",
+      "hex": "FFB900",
+      "fallbackRole": "On Surface/Emphasis",
+      "lightRole": "On Surface/Emphasis"
+    },
+    "rankBronze": {
+      "node": "23168:198553",
+      "hex": "E17100",
+      "fallbackRole": "On Surface/Emphasis",
+      "lightRole": "On Surface/Emphasis"
     }
   }
 }

@@ -1275,12 +1275,25 @@ class AccountPlusBody extends StatelessWidget {
                       padding: WidgetStatePropertyAll(EdgeInsets.zero),
                     ),
                     onPressed: () => onChanged(index),
-                    child: DecoratedBox(
+                    child: AnimatedContainer(
+                      duration:
+                          MediaQuery.disableAnimationsOf(context) ||
+                              MediaQuery.accessibleNavigationOf(context)
+                          ? Duration.zero
+                          : GamesComponentMotion.switchChange,
+                      curve: Curves.easeInOutCubic,
                       decoration: BoxDecoration(
-                        color: selected == index
-                            ? null
-                            : _role(context, 'Outline/Variant'),
-                        gradient: selected == index ? _actionGradient : null,
+                        gradient: LinearGradient(
+                          begin: _actionGradient.begin,
+                          end: _actionGradient.end,
+                          colors: _actionGradient.colors
+                              .map(
+                                (color) => selected == index
+                                    ? color
+                                    : _role(context, 'Outline/Variant'),
+                              )
+                              .toList(),
+                        ),
                         borderRadius: const BorderRadiusDirectional.all(
                           Radius.circular(_T.cardPadding),
                         ),
@@ -1340,15 +1353,29 @@ class AccountPlusBody extends StatelessWidget {
                                     ),
                                   ], gap: _T.badgeVertical),
                                 ),
-                                if (selected == index)
-                                  AccountGlyph(
-                                    'check_circle',
-                                    size: _T.detailGlyph,
-                                    color: _role(
-                                      context,
-                                      'On Surface/Emphasis',
+                                SizedBox.square(
+                                  dimension: _T.detailGlyph,
+                                  child: AnimatedOpacity(
+                                    opacity: selected == index ? 1 : 0,
+                                    duration:
+                                        MediaQuery.disableAnimationsOf(
+                                              context,
+                                            ) ||
+                                            MediaQuery.accessibleNavigationOf(
+                                              context,
+                                            )
+                                        ? Duration.zero
+                                        : GamesComponentMotion.switchChange,
+                                    child: AccountGlyph(
+                                      'check_circle',
+                                      size: _T.detailGlyph,
+                                      color: _role(
+                                        context,
+                                        'On Surface/Emphasis',
+                                      ),
                                     ),
                                   ),
+                                ),
                               ],
                             ),
                           ),

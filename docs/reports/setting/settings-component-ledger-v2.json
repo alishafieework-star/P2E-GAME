@@ -1,6 +1,89 @@
 {
   "schemaVersion": "1.0",
   "date": "2026-12-05",
+  "accountProfileAvatarCachePhase09": {
+    "decision": "D-344",
+    "sourceNodes": ["23168:224761", "23168:228178"],
+    "status": "CONFIRMED_AVATAR_DISK_CACHE_AND_SELECTIVE_RECLAMATION_VERIFIED",
+    "evidence": ["evidence/phase-09/d344-final-focused.log", "evidence/phase-09/d344-logout.log", "evidence/phase-09/runtime/phase09-storage-avatar-cache-d344.png"],
+    "remaining": "Other image and video owners, QR persistence, device capacity and final visual acceptance",
+    "phaseGate": "IN_PROGRESS"
+  },
+  "responsiblePlayWarningsPhase09": {
+    "decision": "D-343",
+    "sourceNodes": ["23168:228777", "23168:228778", "23168:228780", "23168:228782"],
+    "reused": ["SettingsGroup", "SettingsRow", "AppSwitch", "ConfirmationToast"],
+    "status": "DEVELOPMENT_READBACK_AND_NATIVE_HTML5_WARNINGS_VERIFIED",
+    "evidence": ["evidence/phase-09/d343-native.log", "evidence/phase-09/d343-focused.log", "evidence/phase-09/runtime/phase09-responsible-warnings-d343.png"],
+    "remaining": "Weekly report delivery, iOS and full visual acceptance",
+    "phaseGate": "IN_PROGRESS"
+  },
+  "responsiblePlayRemindersPhase09": {
+    "decision": "D-342",
+    "status": "DEVELOPMENT_READBACK_AND_STAGE_REMINDERS",
+    "sourceNodes": ["23168:228767", "23168:228772", "23168:228774"],
+    "layer": "Responsible play settings composition, shared reminder policy and existing HTML5 Stage lifecycle",
+    "reused": ["SettingsGroup", "SettingsRow", "AppSwitch", "AppSheet", "ConfirmationToast"],
+    "evidence": ["evidence/phase-09/d342-focused.log", "evidence/phase-09/runtime/phase09-responsible-reminders-d342.png"],
+    "phaseGate": "IN_PROGRESS"
+  },
+  "responsiblePlayDailyLimitPhase09": {
+    "decision": "D-338",
+    "status": "DEVELOPMENT_READBACK_AND_NATIVE_STAGE_THRESHOLD_VERIFIED",
+    "layer": "Responsible play feature sheet and controls, shared limit contract and launch guard, authenticated development adapter",
+    "sourceNodes": ["23168:228878", "23168:228996"],
+    "reused": ["AppSheet", "AppButton", "SettingsRow"],
+    "evidence": ["evidence/phase-09/d338-focused.log", "evidence/phase-09/d338-native.log", "evidence/phase-09/runtime/phase09-limit-reached-d341.png"],
+    "phaseGate": "IN_PROGRESS"
+  },
+  "responsiblePlayBreakPhase09": {
+    "decision": "D-337",
+    "status": "AUTHENTICATED_BREAK_AND_NATIVE_HTML5_STAGE_GATE_VERIFIED",
+    "sourceNodes": ["23168:229090", "23168:229848"],
+    "layer": "Account feature sheet, shared break gateway and launch guard, authenticated development adapter",
+    "reused": ["AppSheet", "AppButton", "SettingsRow", "SettingsChoiceMark"],
+    "production": "Remote gateway awaits contract",
+    "evidence": [
+      "evidence/phase-09/d337-route.log",
+      "evidence/phase-09/d337-native-verdict.json",
+      "evidence/phase-09/runtime/phase09-take-break-d337.png"
+    ],
+    "phaseGate": "IN_PROGRESS"
+  },
+  "responsiblePlayGameHistoryPhase09": {
+    "decision": "D-336",
+    "status": "ANDROID_NATIVE_STAGE_AND_ACCOUNT_SCOPED_TIME_VERIFIED",
+    "layer": "Existing HTML5 Stage and Settings feature rows, shared game history port, app adapter",
+    "sourceNodes": ["23168:228720", "23168:228785"],
+    "reused": ["SettingsGroup", "SettingsRow", "AppIcon"],
+    "evidence": [
+      "evidence/phase-09/d336-focused.log",
+      "evidence/phase-09/d336-native-verdict.json",
+      "evidence/phase-09/runtime/phase09-responsible-most-played.png"
+    ],
+    "phaseGate": "IN_PROGRESS"
+  },
+  "responsiblePlayChartsPhase09": {
+    "decisions": ["D-334", "D-335", "D-339", "D-340", "D-341"],
+    "status": "ROUTED_SYNCHRONIZED_CHARTS_AND_ANDROID_FOREGROUND_USAGE_VERIFIED",
+    "layer": "Feature chart cards with one motion controller, shared Usage Access port, app/platform Android adapter",
+    "sourceNodes": ["23168:228720", "23168:228799", "23168:228878"],
+    "layer2Reuse": ["ProfilePageHeading", "ProfileBackBar", "SettingsGroup", "AppSheet", "AppButton", "AppFilterChip"],
+    "evidence": [
+      "evidence/phase-09/d335-charts-tests.log",
+      "evidence/phase-09/d334-native-verdict.json",
+      "evidence/phase-09/runtime/phase09-responsible-route.png",
+      "evidence/phase-09/d339-focused.log",
+      "evidence/phase-09/runtime/phase09-responsible-route-zero-d339.png",
+      "evidence/phase-09/runtime/phase09-responsible-route-animating-d339.png",
+      "evidence/phase-09/runtime/phase09-responsible-route-settled-d339.png",
+      "evidence/phase-09/d340-focused.log",
+      "evidence/phase-09/runtime/phase09-responsible-empty-week-d340.png",
+      "evidence/phase-09/runtime/phase09-responsible-week-trend-d341.png"
+    ],
+    "remaining": "External game measurement, remaining source controls, production policy, full visual and device gates",
+    "phaseGate": "IN_PROGRESS"
+  },
   "rasterRendererPhase07": {
     "decision": "D-286",
     "status": "REAL_FLUTTER_RENDERER_AND_ANDROID_HTTP_FIXTURE_VERIFIED_BACKEND_AND_SOURCE_GATES_PENDING",
@@ -2328,6 +2411,224 @@
       "Automatic document-quality detection is not implemented by manual capture/mock envelopes",
       "Intro motion, iOS, production contract and final visual/flow gates",
       "Earlier incomplete phase obligations remain unchanged"
+    ],
+    "latestSupplement": "identityNationalCardGuide / phase08-national-card-guide-coverage.json"
+  },
+  "identityNationalCardGuide": {
+    "decision": "D-323",
+    "status": "IN_PROGRESS_SEVEN_SOURCE_COMPOSITIONS_NATIVE_CARD_GUIDE_SHUTTER_HTTP_VERIFIED",
+    "evidence": "evidence/phase-08/phase08-national-card-guide-coverage.json",
+    "native": "evidence/phase-08/phase08-source-camera-native-verdict.json",
+    "liveEntryEnabled": false,
+    "phasePassClaimed": false,
+    "compositions": 7,
+    "artwork": 185,
+    "remaining": [
+      "Complete route/transition/lifecycle coordinator and Account/Shop entry activation",
+      "Visible permission explanation/error/offline/Retry/settings states and native flash/gallery/Close integration",
+      "Actual permission Deny/revocation/background/retake/native Profile Photo regression",
+      "Front-camera hardware and physical centre-left-right calibration",
+      "Face streaming, authoritative quality/ring/head motion and clip ACK",
+      "Split first/last name server and form contract; ID/keyboard/Solar Hijri date sheet",
+      "Checking/results, backend-owned Account/Shop eligibility refresh and real caller return",
+      "Automatic document quality assessment, production provider/iOS/final visual acceptance",
+      "Earlier phase carries; full89-frame/78-flow gate remains required"
+    ],
+    "latestSupplement": "identityForms / phase08-form-coverage.json"
+  },
+  "identityForms": {
+    "decision": "D-324",
+    "status": "IN_PROGRESS_TEN_SOURCE_COMPOSITIONS_FORM_PROTOCOL_AND_SOURCE_SHEET_TESTED",
+    "evidence": "evidence/phase-08/phase08-form-coverage.json",
+    "liveEntryEnabled": false,
+    "phasePassClaimed": false,
+    "compositions": 10,
+    "artwork": 190,
+    "layer": "Layer3 field/wheel/source compositions; feature form controller; shared pure civil-date formatter; original generated tokens/artwork",
+    "remaining": [
+      "Complete Account/Shop route, transitions, lifecycle, back/cancel and entry activation",
+      "Face stream/quality/ring/head motion, actual front-camera capture and clip ACK",
+      "Checking and three server-selected results, backend eligibility refresh and actual caller return",
+      "Native permission/error/Retry/settings/flash/gallery and Profile Photo regression",
+      "Native Name/ID IME and actual DOB route/barrier/Cancel integration",
+      "Full source visual acceptance, production contract, iOS and earlier phase carries"
+    ],
+    "latestSupplement": "identityFaceCheck / phase08-face-coverage.json"
+  },
+  "identityFaceCheck": {
+    "decision": "D-325",
+    "status": "IN_PROGRESS_ELEVEN_SOURCE_COMPOSITIONS_FRONT_CAMERA_PORT_CONTROLLER_AND_GUIDE_PROTOTYPE_TESTED",
+    "evidence": "evidence/phase-08/phase08-face-coverage.json",
+    "liveEntryEnabled": false,
+    "phasePassClaimed": false,
+    "compositions": 11,
+    "artwork": 198,
+    "originalTickCount": 72,
+    "rootGate": "PASS_FRESH_RECHECK_2026_10_SKIPS",
+    "layer": "Layer3 source Face/guide; feature capture controller; shared camera port/app-platform adapter; generated source artwork/tick masks and engineering projection tokens",
+    "remaining": [
+      "Complete Account/Shop route, transitions, lifecycle and back/cancel/error/Retry/settings binding",
+      "Checking and three source result representations, server eligibility refresh and actual caller return",
+      "Actual native front capture/clip and physical yaw/mirroring/readability acceptance; existing emulators rear-only",
+      "Native permission/revocation/background/flash/gallery/switch capabilities and Profile Photo regression",
+      "Both native IME representations and real DOB Sheet route/barrier integration",
+      "Intro motion, full final source/flow visual acceptance, production contract/iOS and earlier phase carries"
     ]
+  },
+  "ownerVisualAndInputFeedback": {
+    "decisions": [
+      "D-326",
+      "D-327"
+    ],
+    "settings": "Emphasis on main Hub text, base support, existing blue values",
+    "switch": "Shared 220ms Switch and immediate Reduced Motion",
+    "photo": "Provisional two-action AppSheet, read-only Figma source inspection",
+    "keyboard": "Focused field reveal covers Bio, address, postal, National ID and related Settings native editors",
+    "evidence": "evidence/phase-03/d327-input-tests.log; evidence/phase-04/d326-switch-tests.log",
+    "phasePassClaimed": false
+  },
+  "identityResults": {
+    "decision": "D-329",
+    "status": "SOURCE_COMPOSITION_AND_AUTHENTICATED_ASSESSMENT_TESTED",
+    "compositions": 15,
+    "requiredRepresentations": 17,
+    "liveEntryEnabled": false,
+    "phasePassClaimed": false,
+    "evidence": "evidence/phase-08/phase08-assessment-binding-coverage.json",
+    "remaining": [
+      "Actual KYC/Account/Shop routing, integrated lifecycle and live caller refresh",
+      "Integrated rejected back-photo capture and return to the caller",
+      "Native keyboard and front camera, iOS and final visual gates"
+    ]
+  },
+  "identityAccountRoute": {
+    "decision": "D-330",
+    "status": "DEVELOPMENT_ACCOUNT_ROUTE_VERIFIED_WITH_CAMERA_PORT_FIXTURE",
+    "layer": "Layer3 coordinator for existing source compositions; app route and native camera port",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "evidence": "evidence/phase-08/d330-routed-tests.log",
+    "sourceRepresentationsComposed": 15,
+    "phasePassClaimed": false,
+    "remaining": ["Native integration and final acceptance"]
+  },
+  "identityShopGate": {
+    "decision": "D-331",
+    "status": "ROUTED_DEVELOPMENT_SHOP_GATE_WITH_SOURCE_ARTWORK",
+    "layer": "Shop feature composition with shared Back and Page Header; original source icons through AppIcon",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 2,
+    "externalSourceFrame": "23168:218167",
+    "evidence": "evidence/phase-08/d331-shop-gate-coverage.json",
+    "phasePassClaimed": false
+  },
+  "identityNativePreviewAndFormFocus": {
+    "decision": "D-332",
+    "status": "NATIVE_ANDROID_PREVIEW_AND_IME_VERIFIED",
+    "layer": "Existing native adapter and Layer3 identity field",
+    "evidence": "evidence/phase-08/d332-routed-native-verdict.json",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "accountInviteMediaCachePhase03And09": {
+    "decision": "D-345",
+    "status": "CONFIRMED_ACCOUNT_MEDIA_OFFLINE_AND_SELECTIVE_CLEANUP_TESTED",
+    "layer": "App account storage owner, shared media contract and existing Layer3 Invite route",
+    "sourceNodes": ["23168:224992", "23168:225306", "23168:225620", "23168:228178"],
+    "evidence": "evidence/phase-09/d345-focused-final.log",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "deviceStorageMeterPhase09": {
+    "decision": "D-346",
+    "platformException": "PE-019",
+    "status": "INSTALLED_PACKAGE_FOOTPRINT_ANDROID_ROUTED_VERIFIED_IOS_PENDING",
+    "layer": "App native adapter, shared display contract and existing Layer3 StorageSummary",
+    "sourceNodes": ["23168:228098", "23168:228178"],
+    "evidence": "evidence/phase-09/d346-native-verdict.json",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "imageRetentionPhase09": {
+    "decision": "D-347",
+    "status": "ACCOUNT_IMAGE_RETENTION_WITH_PROVISIONAL_PICKER",
+    "layer": "App cache ownership, shared preference port and Layer3 sheet composition",
+    "sourceNodes": ["23168:228169"],
+    "evidence": "evidence/phase-09/d347-focused-final.log",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "temporaryDownloadCachePhase09": {
+    "decision": "D-348",
+    "status": "ACCOUNT_ARCHIVE_OWNER_AND_DOWNLOADER_BOUND",
+    "layer": "App platform file owner and composite managed cache",
+    "sourceNodes": ["23168:228098", "23168:228178"],
+    "evidence": "evidence/phase-09/d348-focused-final-verified.log",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "temporaryDownloadRetirementPhase09And10": {
+    "decision": "D-349",
+    "status": "CONFIRMED_LOGOUT_DELETION_AND_STARTUP_RECOVERY_TESTED",
+    "layer": "App account lifecycle and existing archive owner",
+    "evidence": "evidence/phase-09/d349-native-verdict.json",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "nativeArchiveProtectionAndLegacyMigrationPhase09": {
+    "decision": "D-350",
+    "status": "ANDROID_NATIVE_CONSENT_ARCHIVE_PROTECTION_AND_LEGACY_MIGRATION_VERIFIED",
+    "layer": "App startup and native installer with existing Storage controller",
+    "sourceNodes": ["23168:228098", "23168:228178"],
+    "evidence": "evidence/phase-09/d350-native-verdict.json",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "downloadRetentionPhase09": {
+    "decision": "D-351",
+    "status": "ACCOUNT_DOWNLOAD_RETENTION_WITH_PROVISIONAL_PICKER",
+    "layer": "Existing AppSheet and Layer3 Settings rows, shared retention contract and platform archive owner",
+    "sourceNodes": ["23168:228171", "23168:228251"],
+    "evidence": "evidence/phase-09/d351-focused.log",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "maximumCacheSizePhase09": {
+    "decision": "D-352",
+    "status": "ACCOUNT_CACHE_BUDGET_WITH_PROVISIONAL_PICKER",
+    "layer": "App file-store policy, shared limit port, existing Settings rows and AppSheet",
+    "sourceNodes": ["23168:228045", "23168:228089"],
+    "evidence": "evidence/phase-09/d352-focused.log",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "reelMediaCachePhase09": {
+    "decision": "D-353",
+    "status": "ACCOUNT_REEL_CACHE_AND_ANDROID_OFFLINE_PLAYBACK_VERIFIED",
+    "layer": "App media owner and budget, existing Games WebView, Settings rows and AppSheet",
+    "sourceNodes": ["23168:228167"],
+    "evidence": "evidence/phase-09/d353-native-verdict.json",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "identityIntroMotionAndNameGlyph": {
+    "decision": "D-333",
+    "status": "INTRO_ENTRANCE_AND_FOCUSED_NAME_ARTWORK_TESTED",
+    "layer": "Existing Layer3 Intro illustration and source Name field",
+    "sourceNodes": ["23168:227006", "I23168:227286;18994:23903"],
+    "evidence": "evidence/phase-08/d333-focused.log",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 1,
+    "phasePassClaimed": false
   }
 }

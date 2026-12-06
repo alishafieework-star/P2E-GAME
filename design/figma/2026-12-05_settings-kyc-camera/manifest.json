@@ -2,8 +2,12 @@
   "date": "2026-12-05",
   "fileKey": "fIJ70UuEUkL93YMFsNeket",
   "readOnly": true,
-  "scope": "Bounded retained source controls; camera overlay remains incomplete and is not activated",
-  "artworkCount": 4,
-  "implementationStatus": "CONTROLS_DOWNLOADED_NOT_INTEGRATED; guide pieces await read-only source reconnection",
+  "scope": "Bounded original document-camera controls, guide outline/corners and wizard; simulated scene/card excluded",
+  "artworkCount": 10,
+  "implementationStatus": "SOURCE_COMPOSITION_IMPLEMENTED_NATIVE_GUIDE_SHUTTER_HTTP_PROBE_VERIFIED; complete route pending",
+  "decisions": [
+    "D-322",
+    "D-323"
+  ],
   "changesLatest": false
 }

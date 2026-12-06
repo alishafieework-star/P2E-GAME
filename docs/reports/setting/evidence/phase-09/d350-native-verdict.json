@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "api": "36",
+  "device": "emulator-5560",
+  "diagnosticHost": "Settings controller and product installer with existing test APK and HTTP loopback",
+  "realAndroidConsent": true,
+  "result": {
+    "run": "d45ca2c0a8444d9792da5f64ab32917d",
+    "package": "com.example.p2esample",
+    "installedVersion": 2,
+    "activeArchiveBytes": 8595,
+    "orphanRemovedBytes": 37,
+    "remainingArchiveBytes": 0,
+    "protectedDuringNativeConsent": true,
+    "installedPackageSurvivedCleanup": true,
+    "legacyArchiveRemoved": true,
+    "unrelatedArchivePreserved": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "decision": "D-336",
+  "device": "isolated p2e_play_probe Android 16 emulator",
+  "status": "PASS",
+  "fixture": "loopback HTML5 page rendered by the actual native WebView",
+  "observations": {
+    "firstMilliseconds": 951,
+    "resumedMilliseconds": 1036,
+    "afterCoverMilliseconds": 1304,
+    "persistedMilliseconds": 3291,
+    "pauseAndCoverExcluded": true,
+    "reopenedFileMatches": true
+  },
+  "limitations": "Android API 36, synthetic HTML5 content, device-local scope. No external app, iOS or real background duration verdict."
+}

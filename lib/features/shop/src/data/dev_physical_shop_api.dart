@@ -36,11 +36,20 @@ abstract final class DevPhysicalShopApi {
       final action = ShopPhysicalAction.values.byName(body['action'] as String);
       final fields = Map<String, String>.from(body['fields'] as Map? ?? {});
       final actor = _accounts.putIfAbsent(account, _Account.new);
+      final identityVerified = request.verifiedIdentity || actor.verified;
       final requestedRef = body['reference'] as String?;
       _Redemption? flow = requestedRef == null
           ? null
           : actor.flows[requestedRef];
       if (requestedRef != null && flow == null) return _invalid();
+      if (request.verifiedIdentity &&
+          action == ShopPhysicalAction.read &&
+          flow != null &&
+          !flow.confirmed &&
+          (flow.step == ShopPhysicalStep.identity ||
+              flow.step == ShopPhysicalStep.rejected)) {
+        flow.step = ShopPhysicalStep.verified;
+      }
       if (action == ShopPhysicalAction.uploadIdentityPhoto) {
         if (flow == null ||
             flow.confirmed ||
@@ -90,7 +99,9 @@ abstract final class DevPhysicalShopApi {
         flow = _Redemption(
           'R-${++_serial}',
           prize,
-          actor.verified ? ShopPhysicalStep.address : ShopPhysicalStep.identity,
+          identityVerified
+              ? ShopPhysicalStep.address
+              : ShopPhysicalStep.identity,
         );
         flow.cash = fields['tender'] == 'cash';
         actor.flows[flow.reference] = flow;
@@ -252,10 +263,10 @@ abstract final class DevPhysicalShopApi {
               ? ShopPhysicalStep.verified
               : ShopPhysicalStep.rejected;
         case ShopPhysicalAction.address:
-          if (!actor.verified) return _invalid();
+          if (!identityVerified) return _invalid();
           flow.step = ShopPhysicalStep.address;
         case ShopPhysicalAction.saveAddress:
-          if (!actor.verified || flow.confirmed) return _invalid();
+          if (!identityVerified || flow.confirmed) return _invalid();
           if (fields.containsKey('addressId')) {
             if (fields.length != 1 ||
                 !{
@@ -308,7 +319,7 @@ abstract final class DevPhysicalShopApi {
           flow.address = fields;
           flow.step = ShopPhysicalStep.review;
         case ShopPhysicalAction.confirm:
-          if (!actor.verified || flow.address.isEmpty) return _invalid();
+          if (!identityVerified || flow.address.isEmpty) return _invalid();
           if (!flow.confirmed) {
             if (!flow.cash) {
               if (actor.points < flow.prize.points) return _invalid();

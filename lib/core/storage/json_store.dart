@@ -12,6 +12,14 @@ abstract interface class ConditionalJsonStore implements JsonStore {
   Future<bool> deleteIfUnchanged(String key, String expected);
 }
 
+typedef JsonFileInfo = ({int bytes, DateTime modified});
+
+/// Measures file-backed cache entries without reading their payloads.
+abstract interface class MeasuredJsonStore implements ConditionalJsonStore {
+  Future<JsonFileInfo?> fileInfo(String key);
+  Future<bool> deleteIfFileUnchanged(String key, JsonFileInfo expected);
+}
+
 final _key = RegExp(r'^[a-z0-9][a-z0-9_./-]{0,160}$');
 
 String requireStoreKey(String key) {

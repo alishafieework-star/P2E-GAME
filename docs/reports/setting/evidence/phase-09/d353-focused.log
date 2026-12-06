@@ -1,0 +1,36 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/account_reel_cache_test.dart
+00:00 +0: D:/projects/My-Game/test/app/platform/account_reel_cache_test.dart: replays admitted media, measures real disk bytes, and clears just this account
+00:00 +1: D:/projects/My-Game/test/app/platform/bounded_account_cache_test.dart: file metadata measures the published UTF-8 bytes and rejects an outdated stamp
+00:00 +2: D:/projects/My-Game/test/app/platform/account_reel_cache_test.dart: rejects no-store, unbounded, and expired HTTP responses
+00:00 +3: D:/projects/My-Game/test/app/platform/bounded_account_cache_test.dart: Save trims oldest registered files and stores the preference only for that account
+00:00 +4: D:/projects/My-Game/test/app/platform/bounded_account_cache_test.dart: Save trims oldest registered files and stores the preference only for that account
+00:00 +5: D:/projects/My-Game/test/app/platform/account_reel_cache_test.dart: native file age prunes across restarts and retention stays account local
+00:00 +6: D:/projects/My-Game/test/app/platform/bounded_account_cache_test.dart: concurrent admission serializes cache writes and protects a replacement
+00:01 +7: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:01 +8: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:01 +9: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:01 +10: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:02 +11: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:02 +12: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:02 +13: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:02 +14: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:02 +15: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:02 +16: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:02 +17: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:02 +18: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Storage measures and clears an actual orphan APK through Games data
+00:02 +19: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: images retention discards Back and preserves draft on failed Save
+00:02 +20: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: downloads retention discards Back and preserves draft on failed Save
+00:03 +21: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: reels retention discards Back and preserves draft on failed Save
+00:03 +22: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: overview cache limit shows the applied value, discards Back and retries Save
+00:03 +23: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: phone footprint is independent of the cache and refreshes after clear
+00:04 +24: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial cache preserves independent capacity and labels small usage
+00:04 +25: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: measurement failure and Retry retain the mounted completed ring without replay
+00:04 +26: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual Settings trigger reaches overview and Storage; two source Backs restore caller
+00:04 +27: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: actual FileJsonStore UI cleanup preserves protected and other-account files
+00:05 +28: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 1.0x RTLfalse
+00:05 +29: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: source Storage selection/clear and full scroll 2.0x RTLtrue
+00:05 +30: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: real overview route opens Storage; Back preserves overview position
+00:05 +31: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: Data overview remains reachable at narrow2x without unknown policy defaults
+00:05 +32: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial real-port inventory does not draw a fake complete ring
+00:06 +33: D:/projects/My-Game/test/features/player_profile/account_storage_screen_test.dart: partial clear shows actual remaining sizes and explicit Retry
+00:06 +34: All tests passed!

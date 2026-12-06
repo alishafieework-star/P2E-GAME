@@ -39,7 +39,7 @@ Drop stale sequence packets and packets from a different session/attempt. On dis
 
 ## Implementation order
 
-1. Capture all source states and original asset identities; define layer2 guide/ring/status contracts and tokens. Retain Intro motion as a separate design item; the Face Check brief does not specify an Intro-card animation.
+1. Capture all source states and original asset identities; define layer2 guide/ring/status contracts and tokens. The scoped Intro entrance is documented separately under D-333 and is independent of Face Check feedback.
 2. Implement strict feedback decoding and sequence/attempt filtering, with no timer-driven acceptance.
 3. Add mock-server session/start/frame-or-clip/status/cancel scenarios and an account-scoped controller. Verify bad→orange→blue→green, quality regression, pose order, stale/out-of-order packets, disconnection and retry.
 4. Integrate real camera permission/preview/capture lifecycle through lib/app/platform and the shared port; use the original guide assets on top. Camera denial/revocation/background must never leave a working unauthorized preview.
@@ -56,3 +56,11 @@ Drop stale sequence packets and packets from a different session/attempt. On dis
 - Reduced Motion, compact2x, native system Back, retake and source/Shop callers preserve the same protocol and cleanup semantics.
 
 Evidence is recorded in settings-phase-08-report.md and evidence/phase-08/. This plan does not waive backend, camera, animation or final source acceptance gates.
+
+## Implementation checkpoint — D-325,2026-12-05
+
+The strict feedback/attempt protocol, authenticated development gateway and real camera-port/controller binding now exist. Face capture starts only from a server-requested recording state after native access. One sampled frame mutation is in flight at a time; excess samples are dropped rather than queued. Server captureComplete finishes the silent clip; native cleanup precedes faceClip upload, and only its ACK advances to Name. Lost final clip ACK replays the exact mutation. Interrupted partial media is discarded; after reconciling any uncertain operation, restartFace obtains a new server attempt with empty accepted poses while retaining the documents. A bounded server-supplied recording deadline only aborts. Current controller cases cover adverse feedback, lost frame/clip response, permission/missing-front, account races, wrong-facing data, backpressure and deadline cleanup; they use explicit envelope-only camera-port seams, not production liveness.
+
+Face227240 is composed from original source SVGs over a supplied live preview.72 original stroke bounds form whole-tick masks; quality ink and ring retargeting are independent of accepted-pose markers. The head guide is an engineering projection prototype of the original frontal Face Map: centre→minus20-degree yaw→plus20-degree yaw, passing through centre with the existing560ms curve. Ring/camera stay registered. No source paths are altered and no new anatomy/portrait/tracking is invented. Reduced Motion snaps pose and fraction. Fresh recursive source227241 motion still returns nodes:[]; this prototype must not be described as Figma-authored or qualitatively/native approved.
+
+The current source/adaptive widget suite verifies geometry, physical pose order/arrows, decreasing fill, retargeting, projection direction and Reduced Motion. Full route/lifecycle/back/error/result/caller integration, actual native front preview/recording, physical mirroring/readability review and final frame/flow acceptance remain mandatory. Existing emulators expose rear hardware only; the product adapter fails camera_unavailable for Face rather than substituting rear data. Intro illustration motion remains separate and unfinished.

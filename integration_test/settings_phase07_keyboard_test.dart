@@ -20,6 +20,8 @@ import 'package:mygame_p2e/features/auth/auth_data.dart';
 import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile_data.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/address_input_field.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_bio_field.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
@@ -136,6 +138,15 @@ void main() {
 
       double keyboardInset() =>
           tester.view.viewInsets.bottom / tester.view.devicePixelRatio;
+      Finder plate(Type fieldType, Finder editor) => find.descendant(
+        of: find.ancestor(of: editor, matching: find.byType(fieldType)),
+        matching: find.byWidgetPredicate(
+          (w) =>
+              w is DecoratedBox &&
+              w.decoration is BoxDecoration &&
+              (w.decoration as BoxDecoration).border != null,
+        ),
+      );
       Future<void> capture(String kind, String source) async {
         // Platform IME replies can arrive after pumpAndSettle sees an idle
         // Flutter frame. Require stable actual metrics before measuring, and
@@ -164,6 +175,12 @@ void main() {
         );
         final save = tester.getRect(_button('account.address.save'));
         final availableBottom = measuredSize.height - measuredInset;
+        final editor = _field(
+          kind.endsWith('-postal') ? 'postal-code' : 'address',
+        );
+        final inputPlate = tester.getRect(plate(AddressInputField, editor));
+        expect(tester.widget<EditableText>(editor).focusNode.hasFocus, isTrue);
+        expect(inputPlate.bottom, lessThanOrEqualTo(availableBottom));
         expect(save.bottom, lessThanOrEqualTo(availableBottom));
         expect(save.height, greaterThan(0));
         expect(_button('account.address.save').hitTestable(), findsOneWidget);
@@ -187,6 +204,7 @@ void main() {
             'pixelRatio': 1,
             'sourceNode': source,
             'actualKeyboardInset': measuredInset,
+            'inputPlateBottom': inputPlate.bottom,
             'viewWidth': measuredSize.width,
             'viewHeight': measuredSize.height,
             'saveTop': save.top,
@@ -315,6 +333,37 @@ void main() {
       expect(tester.takeException(), isNull);
       debugPrint(
         'ADDRESS_KEYBOARD_NATIVE_MANUAL_ALL_FIELDS_SAVE_ABOVE_REAL_IME_HTTP_CALLER_SESSION_CONFIRMED',
+      );
+
+      // Exercise the owner-reported case on the same real router and OS IME.
+      await until(() => keyboardInset() == 0);
+      router.go('/account/edit');
+      final bio = find.byType(ProfileBioField);
+      await until(() => bio.evaluate().isNotEmpty);
+      await tester.pumpAndSettle();
+      final bioEditor = find.descendant(
+        of: bio,
+        matching: find.byType(EditableText),
+      );
+      await tester.ensureVisible(bioEditor);
+      await tester.pumpAndSettle();
+      expect(bioEditor.hitTestable(), findsOneWidget);
+      await tap(bioEditor);
+      await until(() => keyboardInset() > 100);
+      await tester.pumpAndSettle();
+      final bioPlate = tester.getRect(plate(ProfileBioField, bioEditor));
+      final keyboardTop =
+          tester.view.physicalSize.height / tester.view.devicePixelRatio -
+          keyboardInset();
+      expect(bioPlate.bottom, lessThanOrEqualTo(keyboardTop));
+      expect(tester.widget<EditableText>(bioEditor).focusNode.hasFocus, isTrue);
+      await tester.enterText(bioEditor, 'Keyboard visibility check');
+      expect(
+        tester.widget<EditableText>(bioEditor).controller.text,
+        'Keyboard visibility check',
+      );
+      debugPrint(
+        'PROFILE_BIO_FULL_PLATE_ABOVE_NATIVE_IME bottom=${bioPlate.bottom} imeTop=$keyboardTop',
       );
     },
     timeout: const Timeout(Duration(minutes: 2)),

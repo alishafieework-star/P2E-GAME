@@ -10,6 +10,7 @@ import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/formatting/digits.dart';
 import 'package:mygame_p2e/shared/platform/external_links.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
+import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -17,6 +18,7 @@ import '../domain/shop_physical.dart';
 import 'shop_browse_page.dart';
 import 'shop_providers.dart';
 import 'shop_delivery_page.dart';
+import 'shop_verify_first_page.dart';
 import 'widgets/shop_identity.dart';
 import 'widgets/shop_marks.dart';
 import 'widgets/shop_physical_content.dart';
@@ -71,6 +73,7 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
   bool? wasCurrent;
   VoidCallback? localRecovery;
   bool _deliveryActive = false;
+  bool _identityActive = false;
   String? _deliveryAddressId;
   bool get _deliveryRetryPending =>
       failure != null && retryFields.containsKey('addressId');
@@ -103,6 +106,7 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
         mounted &&
         data != null &&
         !busy &&
+        !_identityActive &&
         !_deliveryActive &&
         !_deliveryRetryPending &&
         (ModalRoute.of(context)?.isCurrent ?? true)) {
@@ -192,10 +196,14 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
         wasCurrent == false &&
         data != null &&
         !busy &&
+        !_identityActive &&
         !_deliveryActive &&
         !_deliveryRetryPending) {
       Future.microtask(() {
-        if (mounted && !_deliveryActive && !_deliveryRetryPending) {
+        if (mounted &&
+            !_identityActive &&
+            !_deliveryActive &&
+            !_deliveryRetryPending) {
           _request(ShopPhysicalAction.read, navigate: false);
         }
       });
@@ -250,6 +258,7 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
     Map<String, String> values = const {},
     bool navigate = true,
     bool replace = false,
+    String? verificationReference,
   }) async {
     if (!mounted || busy) return;
     final requestScope = ref.read(sessionScopeProvider);
@@ -289,11 +298,24 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
                 : values,
           )
         : const Failure<ShopPhysicalSnapshot>(VersionUnsupportedFailure());
-    if (!mounted) return;
-    if (values.containsKey('addressId') &&
-        (ref.read(sessionScopeProvider) != requestScope ||
-            ref.read(sessionControllerProvider) != SessionStatus.signedIn)) {
-      _discardDeliveryContext();
+    if (!mounted || ref.read(sessionScopeProvider) != requestScope) return;
+    if ((values.containsKey('addressId') || verificationReference != null) &&
+        ref.read(sessionControllerProvider) != SessionStatus.signedIn) {
+      _discardPhysicalContext();
+      return;
+    }
+    if (verificationReference != null &&
+        (result is Failure<ShopPhysicalSnapshot> ||
+            (result is Success<ShopPhysicalSnapshot> &&
+                result.value.reference != verificationReference))) {
+      setState(() {
+        busy = false;
+        failure = result is Failure<ShopPhysicalSnapshot>
+            ? result.error
+            : const UnknownFailure();
+        localRecovery = () =>
+            unawaited(_readVerification(verificationReference));
+      });
       return;
     }
     if (values.containsKey('addressId') &&
@@ -334,6 +356,38 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
     }
   }
 
+  Future<void> _readVerification(String reference) {
+    if (data?.reference != reference) return Future<void>.value();
+    return _request(
+      ShopPhysicalAction.read,
+      navigate: false,
+      verificationReference: reference,
+    );
+  }
+
+  Future<void> _verifyFromShop(String reference) async {
+    if (busy || _identityActive || data?.reference != reference) return;
+    final scope = ref.read(sessionScopeProvider);
+    setState(() => _identityActive = true);
+    try {
+      await pushOnce<void>(
+        context,
+        AppLocations.identityVerification,
+        origin: RouteOrigin.shop,
+      );
+      if (mounted &&
+          scope == ref.read(sessionScopeProvider) &&
+          ref.read(sessionControllerProvider) == SessionStatus.signedIn) {
+        // This return has its own scoped readback. The route's inherited
+        // current notification can arrive after the push future resolves.
+        wasCurrent = true;
+        await _readVerification(reference);
+      }
+    } finally {
+      if (mounted) setState(() => _identityActive = false);
+    }
+  }
+
   Future<void> _chooseDeliveryAddress() async {
     final picker = ref.read(shopDeliveryAddressPickerProvider);
     if (busy || _deliveryActive || picker == null || data == null) return;
@@ -350,7 +404,7 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
       if (ref.read(sessionScopeProvider) != scope ||
           ref.read(sessionControllerProvider) != SessionStatus.signedIn ||
           data?.reference != reference) {
-        _discardDeliveryContext();
+        _discardPhysicalContext();
         return;
       }
       if (selected != null) {
@@ -378,7 +432,7 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
     }
   }
 
-  void _discardDeliveryContext() {
+  void _discardPhysicalContext() {
     for (final controller in fields.values) {
       controller.clear();
     }
@@ -472,13 +526,35 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
   @override
   Widget build(BuildContext context) {
     ref.listen(sessionScopeProvider, (_, _) {
-      if (_deliveryActive ||
-          _deliveryRetryPending ||
-          (data?.step == ShopPhysicalStep.address &&
-              ref.read(shopDeliveryV2AvailableProvider))) {
-        _discardDeliveryContext();
-      }
+      _discardPhysicalContext();
     });
+    final snapshot = data;
+    if (snapshot?.step == ShopPhysicalStep.identity &&
+        Theme.of(context).brightness == Brightness.dark &&
+        ref.watch(shopIdentityVerificationAvailableProvider)) {
+      final book = ref.watch(shopDeliveryAddressBookProvider);
+      final s = AppLocalizations.of(context);
+      return ShopVerifyFirstPage(
+        hasUnread: !book.isLoading && (book.asData?.value?.hasUnread ?? false),
+        busy: busy || _identityActive,
+        onBack: () {
+          if (context.canPop()) {
+            context.pop();
+          } else {
+            context.go(AppLocations.shop);
+          }
+        },
+        onStart: () => unawaited(_verifyFromShop(snapshot!.reference)),
+        error: failure == null
+            ? null
+            : failure is OfflineFailure
+            ? s.shopOffline
+            : s.shopError,
+        onRetry:
+            localRecovery ??
+            () => unawaited(_readVerification(snapshot!.reference)),
+      );
+    }
     if (data?.step == ShopPhysicalStep.address &&
         Theme.of(context).brightness == Brightness.dark &&
         ref.watch(shopDeliveryV2AvailableProvider)) {

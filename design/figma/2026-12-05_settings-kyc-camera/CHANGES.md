@@ -1,3 +1,3 @@
-# Camera controls, incomplete overlay
+# Original live-camera framing overlay
 
-Four original source SVG controls downloaded without changes from the retained high-fidelity context. Hashes/root dimensions are recorded. No Figma example card/portrait is used for preview. Full guide/scrim integration is flagged pending: live read-only export returned requires reauthentication on2026-12-05. Existing product entries remain disabled; no placeholder camera route is activated. This bounded retained bundle does not replace LATEST or certify a screen.
+Figma reconnection succeeded. Ten original SVGs provide controls, complete step wrapper, dashed guide rectangle and four corners. Bytes/root dimensions/hashes are retained unchanged. No simulated document, scene or sample portrait is used. Scrim layout follows the responsive source338x214/radius18 hole with source black70% paint; the runtime camera image is independently supplied by the native port. Scoped EN/Dark source bundle, no LATEST update or Figma writes. Native framing/shutter and HTTP document probe pass; full routing and Face/iOS/final visual acceptance remain pending.

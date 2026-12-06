@@ -18,6 +18,7 @@ class ProfileBackBar extends StatelessWidget implements PreferredSizeWidget {
     required this.hasUnread,
     this.actions = ProfileBackBarActions.backAndNotifications,
     this.sourceNode = '23168:224890',
+    this.backArtwork,
     this.unreadArtwork = const AccountSourceArtwork(
       SettingsAccountArtwork.profileUnread,
     ),
@@ -27,7 +28,7 @@ class ProfileBackBar extends StatelessWidget implements PreferredSizeWidget {
   final VoidCallback? onBack, onNotifications;
   final bool hasUnread;
   final ProfileBackBarActions actions;
-  final AppIcon? unreadArtwork;
+  final AppIcon? backArtwork, unreadArtwork;
 
   @override
   Size get preferredSize =>
@@ -99,13 +100,15 @@ class ProfileBackBar extends StatelessWidget implements PreferredSizeWidget {
                                   dimension: SettingsProfileInstanceMetrics
                                       .backBarPlate,
                                   child: Center(
-                                    child: AssetAppIcon(
-                                      AppIconId.arrowLeft,
-                                      size: SettingsProfileInstanceMetrics
-                                          .backBarIcon,
-                                      color: roles.onSurfaceEmphasis,
-                                      decorative: true,
-                                    ),
+                                    child:
+                                        backArtwork ??
+                                        AssetAppIcon(
+                                          AppIconId.arrowLeft,
+                                          size: SettingsProfileInstanceMetrics
+                                              .backBarIcon,
+                                          color: roles.onSurfaceEmphasis,
+                                          decorative: true,
+                                        ),
                                   ),
                                 ),
                               ),

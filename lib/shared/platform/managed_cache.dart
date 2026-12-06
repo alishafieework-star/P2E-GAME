@@ -2,6 +2,42 @@
 /// represented as zero bytes and essential state is never an implicit category.
 enum ManagedCacheCategory { gamesData, reelsAndVideos, images, cache, other }
 
+enum CacheRetention {
+  never(null),
+  week(Duration(days: 7)),
+  month(Duration(days: 30));
+
+  const CacheRetention(this.age);
+  final Duration? age;
+
+  static CacheRetention fromStored(String? value) =>
+      values.firstWhere((choice) => choice.name == value, orElse: () => never);
+}
+
+abstract interface class CacheRetentionPort {
+  Future<CacheRetention> readRetention();
+  Future<void> saveRetention(CacheRetention value);
+}
+
+enum CacheSizeLimit {
+  halfGigabyte(500000000),
+  gigabyte(1000000000),
+  twoGigabytes(2000000000);
+
+  const CacheSizeLimit(this.bytes);
+  final int bytes;
+
+  static CacheSizeLimit fromStored(String? value) => values.firstWhere(
+    (choice) => choice.name == value,
+    orElse: () => gigabyte,
+  );
+}
+
+abstract interface class CacheSizeLimitPort {
+  Future<CacheSizeLimit> readLimit();
+  Future<void> saveLimit(CacheSizeLimit value);
+}
+
 final class ManagedCacheUsage {
   const ManagedCacheUsage({
     required this.category,

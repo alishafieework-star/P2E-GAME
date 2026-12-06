@@ -6,10 +6,16 @@ import '../domain/account_menu_data.dart';
 import 'account_menu_providers.dart';
 
 final class AccountLinkedActions {
-  AccountLinkedActions(this.operations, this.gateway, this.current);
+  AccountLinkedActions(
+    this.operations,
+    this.gateway,
+    this.current, {
+    this.onConfirmed,
+  });
   final AccountOperations operations;
   final AccountMenuGateway gateway;
   final bool Function() current;
+  final void Function()? onConfirmed;
 
   Future<bool> disconnect(String id) async {
     if (!current()) return false;
@@ -25,6 +31,7 @@ final class AccountLinkedActions {
     if (rows.length != 1 || rows.single.connected) {
       throw const FormatException('Disconnect was not confirmed');
     }
+    onConfirmed?.call();
     return true;
   }
 }
@@ -44,6 +51,15 @@ final accountLinkedActionsProvider = Provider<AccountLinkedActions?>((ref) {
     () =>
         ref.mounted &&
         ref.read(sessionScopeProvider) == scope &&
+        identical(ref.read(accountMenuGatewayProvider), gateway) &&
+        identical(ref.read(accountOperationsProvider), operations) &&
         ref.read(sessionControllerProvider) == SessionStatus.signedIn,
+    onConfirmed: () {
+      if (ref.mounted &&
+          ref.read(sessionScopeProvider) == scope &&
+          ref.read(sessionControllerProvider) == SessionStatus.signedIn) {
+        ref.invalidate(accountMenuDataProvider);
+      }
+    },
   );
 });
