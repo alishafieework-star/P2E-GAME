@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-06",
+  "decision": "D-376",
+  "device": "emulator-5560",
+  "driverStatus": "COMPLETED",
+  "observations": [
+    {
+      "stage": "preview",
+      "actualNativeShade": true,
+      "inactiveAndCleanupObserved": true,
+      "actualNativeCollapse": true,
+      "resumedExplicitActionObserved": true
+    },
+    {
+      "stage": "review",
+      "actualNativeShade": true,
+      "inactiveAndCleanupObserved": true,
+      "actualNativeCollapse": true,
+      "resumedExplicitActionObserved": true
+    }
+  ],
+  "permissionAcceptedInOwnedFixture": true,
+  "scope": "Native focus/preview/review with real SDK and local authenticated mock; final test exit recorded separately"
+}

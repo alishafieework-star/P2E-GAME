@@ -1,5 +1,10 @@
 # Settings v2 — Phase02 implementation report
 
+## Shared avatar and request feedback — D-365/D-369 — 2026-12-06
+
+See [the current owner-reported repair checkpoint](settings-user-reported-repairs-2026-12-06.md) for implementation, terminal tests and native evidence. It takes precedence over older descriptions of the repaired behavior. Full phase acceptance remains separate; no phase PASS is inferred.
+
+
 Date:2026-11-30  
 Overall: CLOSED_WITH_VERIFICATION_EXCEPTIONS — owner-requested implementation closure D-242; technical verification exceptions remain open  
 Predecessor: [Phase01 PASS](settings-phase-01-report.md), verified against its reviewed acceptance report hash. See [entry hashes](evidence/phase-02/entry-source-hashes.json).  

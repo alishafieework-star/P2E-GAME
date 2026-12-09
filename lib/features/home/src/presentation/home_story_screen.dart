@@ -7,6 +7,8 @@ import '../domain/home_extras.dart';
 import 'home_extras_providers.dart';
 import 'widgets/home_viewer_chrome.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+
 /// Full-screen story. Horizontal drag and side taps move through the list.
 class HomeStoryScreen extends ConsumerWidget {
   const HomeStoryScreen({super.key, required this.id});

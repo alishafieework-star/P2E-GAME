@@ -18,6 +18,7 @@ import 'package:mygame_p2e/app/router/games_tour_destination.dart';
 import 'package:mygame_p2e/features/tour/tour.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -211,7 +212,7 @@ void main() {
         );
         if (page == GamesTourPage.missions) {
           await tester.pump(const Duration(milliseconds: 200));
-          expect(find.byType(GamesTourSpotlight), findsNothing);
+          expect(find.byType(TourSpotlight), findsNothing);
         }
         if (installer != null) {
           await tester.pump(const Duration(milliseconds: 400));
@@ -224,7 +225,7 @@ void main() {
             ),
             findsOneWidget,
           );
-          expect(find.byType(GamesTourSpotlight), findsNothing);
+          expect(find.byType(TourSpotlight), findsNothing);
           installer.inventoryReady.complete();
         }
         for (var frame = 0; frame < 12; frame++) {
@@ -258,8 +259,8 @@ void main() {
                 ? id.startsWith(target.substring(0, target.length - 1))
                 : id == target;
           });
-          final light = tester.widget<GamesTourSpotlight>(
-            find.byType(GamesTourSpotlight),
+          final light = tester.widget<TourSpotlight>(
+            find.byType(TourSpotlight),
           );
           final hole = light.hole!.shift(
             tester.getTopLeft(find.byType(GamesTour)),

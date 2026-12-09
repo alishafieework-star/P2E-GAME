@@ -9,7 +9,7 @@ import 'package:mygame_p2e/features/games/games.dart';
 import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/src/domain/account_profile_play_stats.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_source_artwork.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_play_rings.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_play_stats.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_recent_games.dart';
@@ -20,6 +20,10 @@ import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 Future<AccountMenuData> _data(String id, {bool alternate = false}) async {
   final response = await DevMissionsApi.handle(

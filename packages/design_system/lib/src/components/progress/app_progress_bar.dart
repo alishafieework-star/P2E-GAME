@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../theme/bundled_typography.dart';
 import '../../theme/themed_role.dart';
-import '../../tokens/generated/games_components.g.dart';
+import '../../tokens/generated/components/control_tokens.g.dart';
+import '../../tokens/progress_brand.dart';
 
 /// Heights for [AppProgressBar].
 enum AppProgressHeight { sm, md, lg }
@@ -11,7 +13,11 @@ enum AppProgressHeight { sm, md, lg }
 enum AppProgressPresentation { standard, reel }
 
 /// Color tones for [AppProgressBar].
-enum AppProgressTone { primary, emerald, amber, teal, purple }
+///
+/// [brand] is the Master Progress Bar (19882:62): 6px track, Gradient/Brand
+/// fill with rounded ends. It is additive; the other tones keep the legacy
+/// flat fills until their call sites migrate (P4/FAM-04).
+enum AppProgressTone { primary, emerald, amber, teal, purple, brand }
 
 /// Semantic role mappings for [AppProgressBar] per brightness.
 abstract final class _ProgressRoles {
@@ -35,6 +41,11 @@ abstract final class _ProgressRoles {
     AppProgressTone.purple => const ThemedRole(
       dark: 'Primary/Purple',
       light: 'Primary/Purple',
+    ),
+    // Unused for painting: brand draws ProgressBrandTokens' gradient.
+    AppProgressTone.brand => const ThemedRole(
+      dark: 'Action/Accent',
+      light: 'Action/Accent',
     ),
   };
 
@@ -148,16 +159,19 @@ class AppProgressBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final reel = presentation == AppProgressPresentation.reel;
+    final brand = !reel && tone == AppProgressTone.brand;
+    final persianLanguage =
+        Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
     final trackHeight = reel
-        ? GamesComponentMetrics.reelProgressHeight
+        ? ProgressBarTokens.reelHeight
+        : brand
+        ? ProgressBrandTokens.height
         : switch (height) {
             AppProgressHeight.sm => 6.0,
             AppProgressHeight.md => 8.0,
             AppProgressHeight.lg => 12.0,
           };
-    final radius = reel
-        ? GamesComponentMetrics.reelProgressRadius
-        : trackHeight / 2;
+    final radius = reel ? ProgressBarTokens.reelRadius : trackHeight / 2;
 
     final fillColor = reel
         ? const ThemedRole(
@@ -166,9 +180,7 @@ class AppProgressBar extends StatelessWidget {
           ).resolve(context)
         : _ProgressRoles.fillFor(tone).resolve(context);
     final trackColor = reel
-        ? fillColor.withValues(
-            alpha: GamesComponentMetrics.reelProgressTrackOpacity,
-          )
+        ? fillColor.withValues(alpha: ProgressBarTokens.reelTrackOpacity)
         : _ProgressRoles.track.resolve(context);
     final isIndeterminate = value == null;
 
@@ -198,7 +210,23 @@ class AppProgressBar extends StatelessWidget {
             alignment: AlignmentDirectional.centerStart,
             child: FractionallySizedBox(
               widthFactor: progress.clamp(0.0, 1.0),
-              child: Container(height: trackHeight, color: fillColor),
+              child: brand
+                  ? Container(
+                      key: const ValueKey('progress-brand-fill'),
+                      height: trackHeight,
+                      decoration: BoxDecoration(
+                        // PHYSICAL: Master Gradient/Brand is drawn left to
+                        // right in both EN and FA frames (19882:40, 21032:113473).
+                        gradient: const LinearGradient(
+                          begin: Alignment.centerLeft,
+                          end: Alignment.centerRight,
+                          colors: ProgressBrandTokens.gradientColors,
+                          stops: ProgressBrandTokens.gradientStops,
+                        ),
+                        borderRadius: BorderRadius.circular(radius),
+                      ),
+                    )
+                  : Container(height: trackHeight, color: fillColor),
             ),
           ),
         ),
@@ -280,11 +308,27 @@ class AppProgressBar extends StatelessWidget {
       ),
       componentId: 'progress.bar',
       structureRef: 'progress.bar',
-      fileKey: reel ? 'fIJ70UuEUkL93YMFsNeket' : '7BurKbCwclcabEGJ7cLcKz',
-      variantId: reel ? '19347:23898' : '1:7706',
-      componentSetId: null,
+      fileKey: reel
+          ? DesignSource.legacyGamesFileKey
+          : brand
+          ? DesignSource.masterFileKey
+          : DesignSource.legacyLibraryFileKey,
+      variantId: reel
+          ? '19347:23898'
+          : brand && value != null
+          ? ProgressBrandTokens.variantId(
+              percent: (value! * 100).round(),
+              persian: persianLanguage,
+            )
+          : '1:7706',
+      componentSetId: brand ? ProgressBrandTokens.setId : null,
       rawSetName: reel ? 'Video Progress' : 'Progress Bar',
-      rawVariantName: reel ? 'Reel' : tone.name,
+      rawVariantName: reel
+          ? 'Reel'
+          : brand && value != null
+          ? 'Value=${((value! * 100).round() / ProgressBrandTokens.valueStep).round() * ProgressBrandTokens.valueStep}, '
+                'Language=${persianLanguage ? 'FA' : 'EN'}'
+          : tone.name,
       variants: {
         if (!reel) 'height': height.name,
         if (!reel) 'tone': tone.name,
@@ -299,7 +343,7 @@ class AppProgressBar extends StatelessWidget {
         'trailingLabel': trailingLabel,
       },
       resolved: {'source': reel ? '19347:23898' : '1:7706', 'progress': value},
-      status: 'provisional',
+      status: brand && value != null ? 'final' : 'provisional',
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,

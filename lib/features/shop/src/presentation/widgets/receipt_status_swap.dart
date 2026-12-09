@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/widgets.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// HTML .st.sw: fade/translate for 180ms, replace content after 120ms,
 /// then reverse to the resting state. The reward beside it does not move.

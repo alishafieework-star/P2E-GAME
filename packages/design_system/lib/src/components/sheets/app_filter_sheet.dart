@@ -4,9 +4,9 @@ import '../../components/buttons/app_button.dart';
 import '../../components/chips/app_filter_chip.dart';
 import '../../icons/app_icon.dart';
 import '../../theme/skin_theme.dart';
-import '../../tokens/generated/mission_components.g.dart';
-import '../../tokens/generated/mission_motion.g.dart';
-import '../../tokens/generated/shop_components_tokens.g.dart';
+import '../../tokens/generated/components/dialog_tokens.g.dart';
+import '../../tokens/generated/components/filter_sheet_tokens.g.dart';
+import '../../tokens/generated/components/modal_field_tokens.g.dart';
 import 'app_sheet.dart';
 
 /// One selectable filter option. [id] is the server option id.
@@ -164,16 +164,19 @@ class _AppFilterSheetState extends State<AppFilterSheet> {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(widget.title, style: ShopText.sheet.copyWith(color: emphasis)),
-        const SizedBox(height: MissionMetrics.pageInset),
+        Text(
+          widget.title,
+          style: ModalSheetTokens.title.copyWith(color: emphasis),
+        ),
+        const SizedBox(height: FilterSheetTokens.pageInset),
         for (var index = 0; index < widget.groups.length; index++) ...[
           Text(
             widget.groups[index].title,
-            style: MissionText.sponsoredDescription.copyWith(color: label),
+            style: FilterSheetTokens.description.copyWith(color: label),
           ),
-          const SizedBox(height: MissionMetrics.gap),
+          const SizedBox(height: FilterSheetTokens.gap),
           Wrap(
-            spacing: MissionMetrics.innerGap,
+            spacing: FilterSheetTokens.innerGap,
             alignment: WrapAlignment.start,
             children: [
               for (var i = 0; i < widget.groups[index].options.length; i++)
@@ -197,9 +200,9 @@ class _AppFilterSheetState extends State<AppFilterSheet> {
             ],
           ),
           if (index < widget.groups.length - 1)
-            const SizedBox(height: MissionMotion.dialogGap / 2),
+            const SizedBox(height: DialogTokens.gap / 2),
         ],
-        const SizedBox(height: MissionMetrics.pageInset),
+        const SizedBox(height: FilterSheetTokens.pageInset),
         Row(
           children: [
             AppButton(
@@ -215,7 +218,7 @@ class _AppFilterSheetState extends State<AppFilterSheet> {
               foregroundColor: roles.color('Alpha/White'),
               onPressed: _clear,
             ),
-            const SizedBox(width: MissionMetrics.gap),
+            const SizedBox(width: FilterSheetTokens.gap),
             Expanded(
               child: AppButton(
                 elementId: 'filter.sheet.apply',

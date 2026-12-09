@@ -2,8 +2,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_motion.g.dart';
 import 'package:mygame_p2e/shared/widgets/mission_confetti.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 void main() {
   test('the mission burst is 200 particles from three zones', () {

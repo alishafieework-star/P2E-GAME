@@ -17,13 +17,20 @@ class AppBadge extends StatelessWidget {
     this.appearance = BadgeAppearance.filled,
     this.iconMode = BadgeIconMode.none,
     this.icon,
-  });
+    this.tone = BadgeTone.source,
+  }) : assert(
+         tone == BadgeTone.source || appearance == BadgeAppearance.tonal,
+         'Master colours only Tonal badges by tone (D-398)',
+       );
   final String elementId, label;
   final UiRuntimeLocator? runtimeLocator;
   final BadgeSize size;
   final BadgeAppearance appearance;
   final BadgeIconMode iconMode;
   final AppIcon? icon;
+
+  /// Master instance colour override; [BadgeTone.source] keeps the set paint.
+  final BadgeTone tone;
   @override
   Widget build(BuildContext context) {
     final spec = BadgeSpec.lookup(
@@ -32,6 +39,11 @@ class AppBadge extends StatelessWidget {
       Theme.of(context).brightness,
     ).withSkin(SkinTheme.of(context));
     final persian = Directionality.of(context) == TextDirection.rtl;
+    final toneRoles = tone.roles;
+    final skinValues = SkinTheme.of(context)
+        .valuesFor(Theme.of(context).brightness);
+    final toneFill = toneRoles == null ? null : skinValues.color(toneRoles.$1);
+    final toneInk = toneRoles == null ? null : skinValues.color(toneRoles.$2);
     final labelBorder = spec.border(spec.labelFrame),
         outerBorder = spec.border(spec.body);
     final text = DecoratedBox(
@@ -46,7 +58,9 @@ class AppBadge extends StatelessWidget {
           label: label,
           // ENGINEERING(D-029): Light disabled foreground readability remap;
           // source paint stays surfaced in spec.resolved().
-          style: spec.labelStyle(persian: persian),
+          style: toneInk == null
+              ? spec.labelStyle(persian: persian)
+              : spec.labelStyle(persian: persian).copyWith(color: toneInk),
         ),
       ),
     );
@@ -64,7 +78,7 @@ class AppBadge extends StatelessWidget {
           child: IconTheme.merge(
             data: IconThemeData(
               size: spec.iconWidth,
-              color: spec.effectiveIconColor(iconMode),
+              color: toneInk ?? spec.effectiveIconColor(iconMode),
             ),
             child:
                 icon?.forControl(style) ??
@@ -72,7 +86,7 @@ class AppBadge extends StatelessWidget {
                   spec.icon(iconMode).id,
                   style: style,
                   size: spec.iconWidth,
-                  color: spec.effectiveIconColor(iconMode),
+                  color: toneInk ?? spec.effectiveIconColor(iconMode),
                 ),
           ),
         ),
@@ -95,6 +109,7 @@ class AppBadge extends StatelessWidget {
         'size': size.name,
         'appearance': appearance.name,
         'iconMode': iconMode.name,
+        'tone': tone.name,
       },
       declared: {'iconOverride': icon?.iconId, 'iconMode': iconMode.name},
       resolved: {
@@ -108,7 +123,7 @@ class AppBadge extends StatelessWidget {
         child: DecoratedBox(
           key: const ValueKey('badge-surface'),
           decoration: BoxDecoration(
-            color: spec.paint(spec.body, 'fills'),
+            color: toneFill ?? spec.paint(spec.body, 'fills'),
             border: Border.fromBorderSide(outerBorder),
             borderRadius: BorderRadiusDirectional.all(
               Radius.circular(spec.radius),

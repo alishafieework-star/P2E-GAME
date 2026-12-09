@@ -5,6 +5,11 @@ import '../../l10n/generated/app_localizations.dart';
 import '../formatting/numbers.dart';
 import '../widgets/settings_source_artwork.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
+
 /// Returns true only for the explicit 15-minute continuation.
 Future<bool> showDailyLimitReached(
   BuildContext context, {

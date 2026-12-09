@@ -1,7 +1,11 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/player_profile.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 enum AccountAvatarUsage {
   identityCard,

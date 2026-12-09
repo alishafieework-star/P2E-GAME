@@ -35,6 +35,6 @@ for(const [language,index] of [['en',0],['fa',1]]) {
   }).join(' ')+` other{${language==='fa'?'آیکون':'Icon'}}}`;
   arb['@iconLabel']={description:'Localized accessible icon concept names; technical IDs stay unchanged.',placeholders:{icon:{type:'String'}}};
   const output=JSON.stringify(arb,null,2)+'\n';
-  if(process.argv.includes('--check')) {if(fs.readFileSync(file,'utf8')!==output)throw Error('Stale icon strings: '+file);}
+  if(process.argv.includes('--check')) {if(fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n')!==output)throw Error('Stale icon strings: '+file);}
   else fs.writeFileSync(file,output);
 }

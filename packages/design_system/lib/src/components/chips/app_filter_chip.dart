@@ -2,18 +2,23 @@ import 'package:flutter/material.dart';
 
 import '../../icons/app_icon.dart';
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../interaction/press_action.dart';
 import '../../theme/bundled_typography.dart';
 import '../../theme/themed_role.dart';
 import '../../tokens/button_motion.dart';
-import '../../tokens/generated/games_components.g.dart';
+import '../../tokens/chip_master.dart';
+import '../../tokens/generated/components/control_tokens.g.dart';
 
 /// Size variants for [AppFilterChip].
 enum AppFilterChipSize { small, medium }
 
 enum AppFilterChipDismissPlacement { adjacent, inline }
 
-enum AppFilterChipPresentation { standard, gamesChart, gamesRecent }
+/// [master] is the Master Chip (19862:42707): 36px pill, Sky selected fill,
+/// optional icon and `· count`. It is additive (P4/FAM-07); the other
+/// presentations keep their legacy look until call sites migrate.
+enum AppFilterChipPresentation { standard, gamesChart, gamesRecent, master }
 
 /// Roles for [AppFilterChip] per brightness.
 abstract final class _FilterChipRoles {
@@ -128,6 +133,11 @@ class AppFilterChip extends StatelessWidget {
                  count == null &&
                  onDismiss == null),
          'Games Recent Search 23115:70291 only has a medium unselected label without icon, count or dismiss.',
+       ),
+       assert(
+         presentation != AppFilterChipPresentation.master ||
+             (size == AppFilterChipSize.medium && onDismiss == null && enabled),
+         'Master Chip 19862:42707 has no small, dismiss or disabled variant.',
        );
 
   /// Identity contract v1.1 identifier.
@@ -174,6 +184,8 @@ class AppFilterChip extends StatelessWidget {
     final isSmall = size == AppFilterChipSize.small;
     final chart = presentation == AppFilterChipPresentation.gamesChart;
     final recent = presentation == AppFilterChipPresentation.gamesRecent;
+    final master = presentation == AppFilterChipPresentation.master;
+    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
     final sourcePill = chart || recent;
     final inlineDismiss =
         onDismiss != null &&
@@ -185,7 +197,18 @@ class AppFilterChip extends StatelessWidget {
     final Color foregroundColor;
     final BorderSide borderSide;
 
-    if (recent) {
+    if (master) {
+      backgroundColor = selected
+          ? ChipMasterTokens.selectedFill
+          : const ThemedRole(
+              dark: 'Surface Container/High',
+              light: 'Surface Container/High',
+            ).resolve(context);
+      foregroundColor = selected
+          ? ChipMasterTokens.selectedLabel
+          : _FilterChipRoles.unselectedForeground.resolve(context);
+      borderSide = BorderSide.none;
+    } else if (recent) {
       backgroundColor = const ThemedRole(
         dark: 'Surface Container/High',
         light: 'Surface Container/High',
@@ -197,7 +220,7 @@ class AppFilterChip extends StatelessWidget {
         context,
       );
       backgroundColor = enabled && selected
-          ? GamesComponentPaints.chartSelected.resolve(context)
+          ? FilterChipTokens.chartSelected.resolve(context)
           : enabled && Theme.of(context).brightness == Brightness.dark
           ? const ThemedRole(
               dark: 'Surface Container/High',
@@ -205,7 +228,7 @@ class AppFilterChip extends StatelessWidget {
             ).resolve(context)
           : inactiveFill.withValues(alpha: 0);
       foregroundColor = enabled && selected
-          ? GamesComponentPaints.chartSelectedLabel.resolve(context)
+          ? FilterChipTokens.chartSelectedLabel.resolve(context)
           : const ThemedRole(
               dark: 'On Surface/Base',
               light: 'On Surface/Base',
@@ -240,15 +263,19 @@ class AppFilterChip extends StatelessWidget {
     }
 
     final TextStyle textStyle;
-    if (recent) {
-      textStyle = GamesComponentText.recentChipLabel.copyWith(
+    if (master) {
+      textStyle = _FilterChipText.mediumUnselected.copyWith(
+        fontFamily: BundledTypography.family(persian: persian),
+        letterSpacing: persian ? 0 : -0.56,
         color: foregroundColor,
       );
+    } else if (recent) {
+      textStyle = FilterChipTokens.recentLabel.copyWith(color: foregroundColor);
     } else if (chart) {
       textStyle =
           (selected
-                  ? GamesComponentText.chartChipSelected
-                  : GamesComponentText.chartChipUnselected)
+                  ? FilterChipTokens.chartSelectedText
+                  : FilterChipTokens.chartUnselectedText)
               .copyWith(color: foregroundColor);
     } else if (isSmall) {
       textStyle =
@@ -264,17 +291,21 @@ class AppFilterChip extends StatelessWidget {
               .copyWith(color: foregroundColor);
     }
 
-    final hPadding = sourcePill
-        ? GamesComponentMetrics.chartChipInset
+    final hPadding = master
+        ? ChipMasterTokens.startInset
+        : sourcePill
+        ? FilterChipTokens.chartInset
         : (isSmall ? 10.0 : 14.0);
     final vPadding = chart && leadingIcon != null
-        ? GamesComponentMetrics.chartChipIconVertical
+        ? FilterChipTokens.chartIconVertical
         : sourcePill
-        ? GamesComponentMetrics.chartChipVertical
+        ? FilterChipTokens.chartVertical
         : (isSmall ? 4.0 : 7.0);
-    final internalGap = isSmall ? 4.0 : 6.0;
-    final iconSize = chart
-        ? GamesComponentMetrics.chartChipIcon
+    final internalGap = master ? ChipMasterTokens.gap : (isSmall ? 4.0 : 6.0);
+    final iconSize = master
+        ? ChipMasterTokens.iconExtent
+        : chart
+        ? FilterChipTokens.chartIcon
         : isSmall
         ? 14.0
         : 16.0;
@@ -285,20 +316,58 @@ class AppFilterChip extends StatelessWidget {
       children: [
         if (leadingIcon != null) ...[
           IconTheme.merge(
-            data: IconThemeData(size: iconSize, color: foregroundColor),
+            data: IconThemeData(
+              size: iconSize,
+              color: master
+                  ? (selected
+                        ? ChipMasterTokens.selectedIcon
+                        : ChipMasterTokens.defaultIcon)
+                  : foregroundColor,
+            ),
             child: leadingIcon!.forControl(
-              selected ? AppIconStyle.fill : AppIconStyle.outline,
+              master || selected ? AppIconStyle.fill : AppIconStyle.outline,
             ),
           ),
           SizedBox(width: internalGap),
         ],
-        _ChipLabel(
-          expand: !chart,
-          label: label,
-          style: textStyle,
-          inset: sourcePill ? GamesComponentMetrics.recentChipLabelInset : 0,
-        ),
-        if (count != null) ...[
+        if (master)
+          // Master Text Label: 2px inset around Meta = label, `·`, count.
+          Padding(
+            padding: const EdgeInsetsDirectional.symmetric(
+              horizontal: ChipMasterTokens.labelInset,
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Flexible(
+                  child: Text(
+                    label,
+                    style: textStyle,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                ),
+                if (count != null) ...[
+                  const SizedBox(width: ChipMasterTokens.metaGap),
+                  Text(ChipMasterTokens.countDivider, style: textStyle),
+                  const SizedBox(width: ChipMasterTokens.metaGap),
+                  Text(
+                    count.toString(),
+                    key: const ValueKey('chip-count'),
+                    style: textStyle,
+                  ),
+                ],
+              ],
+            ),
+          )
+        else
+          _ChipLabel(
+            expand: !chart,
+            label: label,
+            style: textStyle,
+            inset: sourcePill ? FilterChipTokens.recentLabelInset : 0,
+          ),
+        if (count != null && !master) ...[
           SizedBox(width: internalGap),
           () {
             final countLabel = '($count)';
@@ -319,7 +388,11 @@ class AppFilterChip extends StatelessWidget {
       color: backgroundColor,
       borderRadius: BorderRadiusDirectional.all(
         Radius.circular(
-          sourcePill ? GamesComponentMetrics.chartChipRadius : 100,
+          master
+              ? ChipMasterTokens.radius
+              : sourcePill
+              ? FilterChipTokens.chartRadius
+              : 100,
         ),
       ),
       border: borderSide != BorderSide.none
@@ -328,21 +401,34 @@ class AppFilterChip extends StatelessWidget {
     );
     final visualPill = DecoratedBox(
       decoration: decoration,
-      child: Padding(
-        padding: EdgeInsetsDirectional.fromSTEB(
-          hPadding,
-          vPadding,
-          sourcePill ? GamesComponentMetrics.chartChipEndInset : hPadding,
-          vPadding,
-        ),
-        child: chipContent,
-      ),
+      child: master
+          ? SizedBox(
+              key: const ValueKey('chip-master-frame'),
+              height: ChipMasterTokens.height,
+              child: Padding(
+                padding: const EdgeInsetsDirectional.only(
+                  start: ChipMasterTokens.startInset,
+                  end: ChipMasterTokens.endInset,
+                ),
+                child: Center(widthFactor: 1, child: chipContent),
+              ),
+            )
+          : Padding(
+              padding: EdgeInsetsDirectional.fromSTEB(
+                hPadding,
+                vPadding,
+                sourcePill ? FilterChipTokens.chartEndInset : hPadding,
+                vPadding,
+              ),
+              child: chipContent,
+            ),
     );
 
     final touchBoundary = ConstrainedBox(
       constraints: const BoxConstraints(minHeight: target, minWidth: target),
       child: Center(
-        widthFactor: inlineDismiss ? 1 : null,
+        // Master chips hug their content inside loose parents (Wrap/Row).
+        widthFactor: inlineDismiss || master ? 1 : null,
         heightFactor: inlineDismiss ? 1 : null,
         child: inlineDismiss
             ? Padding(
@@ -423,9 +509,10 @@ class AppFilterChip extends StatelessWidget {
               dismiss,
             ],
           );
-    const inlineInset =
-        (target - GamesComponentMetrics.searchRecentChipHeight) / 2;
-    final source = recent
+    const inlineInset = (target - FilterChipTokens.recentHeight) / 2;
+    final source = master
+        ? ChipMasterTokens.variantId(selected: selected, persian: persian)
+        : recent
         ? '23115:70291'
         : chart
         ? (selected ? '23115:71639' : '23115:71640')
@@ -440,13 +527,20 @@ class AppFilterChip extends StatelessWidget {
       ),
       componentId: 'chip.filter-chip',
       structureRef: 'chip.filter-chip',
-      fileKey: inlineDismiss || sourcePill
-          ? 'fIJ70UuEUkL93YMFsNeket'
-          : '7BurKbCwclcabEGJ7cLcKz',
+      fileKey: master
+          ? DesignSource.masterFileKey
+          : inlineDismiss || sourcePill
+          ? DesignSource.legacyGamesFileKey
+          : DesignSource.legacyLibraryFileKey,
       variantId: source,
-      componentSetId: null,
-      rawSetName: 'Filter Chips',
-      rawVariantName: selected ? 'selected' : 'unselected',
+      componentSetId: master ? ChipMasterTokens.setId : null,
+      rawSetName: master ? 'Chip' : 'Filter Chips',
+      rawVariantName: master
+          ? 'State=${selected ? 'Selected' : 'Default'}, '
+                'Language=${persian ? 'FA' : 'EN'}'
+          : selected
+          ? 'selected'
+          : 'unselected',
       variants: {
         'size': size.name,
         'selected': selected.toString(),
@@ -459,7 +553,7 @@ class AppFilterChip extends StatelessWidget {
       },
       declared: {'label': label, 'count': count},
       resolved: {'source': source, 'selected': selected},
-      status: 'provisional',
+      status: master ? 'final' : 'provisional',
       child: inlineDismiss
           ? Stack(
               children: [
@@ -554,7 +648,7 @@ class AppFilterBar extends StatelessWidget {
       ),
       componentId: 'chip.filter-bar',
       structureRef: 'chip.filter-bar',
-      fileKey: '7BurKbCwclcabEGJ7cLcKz',
+      fileKey: DesignSource.legacyLibraryFileKey,
       variantId: '1:4363',
       componentSetId: null,
       rawSetName: 'Filter Chips',

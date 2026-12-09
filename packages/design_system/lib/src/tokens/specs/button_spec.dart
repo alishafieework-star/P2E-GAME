@@ -12,7 +12,15 @@ enum AppButtonSize { small, medium, large }
 enum AppButtonType { filled, tonal, outlined, text, disabled }
 
 /// D-056: accent is a provisional screen-instance color role, not a new source row.
-enum AppButtonTone { source, accent }
+/// quiet (FAM-01, F-030): the neutral Surface Container/High fill with
+/// On Surface/Emphasis label that screens used to pass as free colours. It is a
+/// role pair, not a Figma variant, so it is provisional like accent.
+/// gradient: Master `Button=Gradient` (Small/Medium Fill): Gradient/Brand fill
+/// and Alpha/White label. Filled only; disabled falls back to the disabled look.
+/// primary (D-406): the Master Small Fill Tonal instance on Create Username
+/// (`20433:178875`): Palette/Primary Container fill and Palette/Primary label.
+/// Tonal only; disabled keeps the disabled look.
+enum AppButtonTone { source, accent, quiet, gradient, primary }
 
 /// D-136. Play Now keeps the Figma rest paint and uses the HTML hover and press.
 enum AppButtonFeedback { standard, playNow }

@@ -1,0 +1,146 @@
+{
+  "18422:11154": {
+    "name": "FIG-037 AppNavigationItem active [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "80.0x68.0",
+    "mismatchPct": 0.29,
+    "worstDeltaE": 19.42,
+    "interiorMismatchPct": 0.0
+  },
+  "18422:11156": {
+    "name": "FIG-037 AppNavigationItem inactive [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "80.0x68.0",
+    "mismatchPct": 0.29,
+    "worstDeltaE": 19.81,
+    "interiorMismatchPct": 0.0
+  },
+  "18422:11474": {
+    "name": "FIG-036 AppNavigationBar home selected [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "402.0x68.0",
+    "mismatchPct": 0.12,
+    "worstDeltaE": 19.32,
+    "interiorMismatchPct": 0.0
+  },
+  "18562:5888": {
+    "name": "FIG-013 AppTextField default [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x102.0",
+    "mismatchPct": 1.37,
+    "worstDeltaE": 27.14,
+    "interiorMismatchPct": 0.05
+  },
+  "18563:6478": {
+    "name": "FIG-013 AppTextField success written [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x106.0",
+    "mismatchPct": 2.02,
+    "worstDeltaE": 27.14,
+    "interiorMismatchPct": 0.23
+  },
+  "18563:6508": {
+    "name": "FIG-013 AppTextField error written [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x106.0",
+    "mismatchPct": 2.05,
+    "worstDeltaE": 27.14,
+    "interiorMismatchPct": 0.27
+  },
+  "18618:13169": {
+    "name": "FIG-035 AppBarContent back + notifications [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "402.0x64.0",
+    "mismatchPct": 0.1,
+    "worstDeltaE": 12.42,
+    "interiorMismatchPct": 0.02
+  },
+  "18675:14622": {
+    "name": "FIG-015 AppPasswordField default visibility on [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x102.0",
+    "mismatchPct": 1.44,
+    "worstDeltaE": 27.14,
+    "interiorMismatchPct": 0.05
+  },
+  "18832:8032": {
+    "name": "FIG-016 AppOtpField default [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x104.0",
+    "mismatchPct": 0.17,
+    "worstDeltaE": 24.35,
+    "interiorMismatchPct": 0.1
+  },
+  "18832:8109": {
+    "name": "FIG-016 AppOtpField error filled [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x104.0",
+    "mismatchPct": 0.2,
+    "worstDeltaE": 24.35,
+    "interiorMismatchPct": 0.13
+  },
+  "18994:23695": {
+    "name": "FIG-014 AppTextField.labeled default multiline [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x164.0",
+    "mismatchPct": 1.1,
+    "worstDeltaE": 32.14,
+    "interiorMismatchPct": 0.29
+  },
+  "20119:658": {
+    "name": "FIG-062 AppThumbnail icon [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "46.0x46.0",
+    "mismatchPct": 0.0,
+    "worstDeltaE": 0.0,
+    "interiorMismatchPct": 0.0
+  },
+  "21033:127242": {
+    "name": "FIG-036 AppNavigationBar home selected [fa]",
+    "dw": 0,
+    "dh": 3,
+    "codeSize": "402.0x71.0",
+    "mismatchPct": 0.21,
+    "worstDeltaE": 83.01,
+    "interiorMismatchPct": 0.01
+  },
+  "21035:142": {
+    "name": "FIG-035 AppBarContent back + notifications [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "402.0x64.0",
+    "mismatchPct": 0.08,
+    "worstDeltaE": 7.42,
+    "interiorMismatchPct": 0.03
+  },
+  "21056:1383": {
+    "name": "FIG-014 AppTextField.labeled default multiline [fa]",
+    "dw": 0,
+    "dh": -4,
+    "codeSize": "370.0x164.0",
+    "mismatchPct": 0.69,
+    "worstDeltaE": 86.44,
+    "interiorMismatchPct": 0.3
+  },
+  "21056:710": {
+    "name": "FIG-013 AppTextField default [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x102.0",
+    "mismatchPct": 0.65,
+    "worstDeltaE": 45.06,
+    "interiorMismatchPct": 0.04
+  }
+}

@@ -1,0 +1,25 @@
+kind,file,from,to,detail,rule
+IMPORT,lib/features/games/src/presentation/details/game_events_section.dart,feature:games,feature:missions,../../../../missions/missions.dart,Local->other feature
+IMPORT,lib/features/home/src/presentation/home_screen.dart,feature:home,feature:games,package:mygame_p2e/features/games/games.dart,Local->other feature
+IMPORT,lib/features/home/src/presentation/home_screen.dart,feature:home,feature:missions,package:mygame_p2e/features/missions/missions.dart,Local->other feature
+WIDGET_EDGE,lib/features/games/src/presentation/details/game_events_section.dart,Local:games,Local:missions,GameMissionsSection → QuestBoardEntry (lib/features/missions/src/presentation/quest_home_section.dart),Local->other feature
+WIDGET_EDGE,lib/features/home/src/presentation/home_screen.dart,Local:home,Local:games,HomeScreen → GameShelfSection (lib/features/games/src/presentation/game_shelf_section.dart),Local->other feature
+WIDGET_EDGE,lib/features/home/src/presentation/home_screen.dart,Local:home,Local:missions,HomeScreen → QuestHomeSection (lib/features/missions/src/presentation/quest_home_section.dart),Local->other feature
+TOKEN_COUPLING,packages/design_system/lib/src/adaptive/page_motion.dart,L1,feature tokens:html_journey,html_journey_tokens,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/app_bars/app_bar_content.dart,L1,feature tokens:games,games_components,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/buttons/app_button.dart,L1,feature tokens:html_journey,html_journey_tokens,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/chips/app_filter_chip.dart,L1,feature tokens:games,games_components,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/fields/app_checkbox.dart,L1,feature tokens:html_journey,html_journey_tokens,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/fields/app_otp_field.dart,L1,feature tokens:html_journey,html_journey_tokens,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/fields/app_search_field.dart,L1,feature tokens:game_details,game_details_tokens,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/fields/app_search_field.dart,L1,feature tokens:games,games_components,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/fields/app_switch.dart,L1,feature tokens:games,games_components,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/fields/app_text_field.dart,L1,feature tokens:auth,auth_entry_tokens,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/fields/app_text_field.dart,L1,feature tokens:shop,shop_components_tokens,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/progress/app_progress_bar.dart,L1,feature tokens:games,games_components,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/sheets/app_dialog.dart,L1,feature tokens:mission,mission_motion,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/sheets/app_filter_sheet.dart,L1,feature tokens:mission,mission_components,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/sheets/app_filter_sheet.dart,L1,feature tokens:mission,mission_motion,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/sheets/app_filter_sheet.dart,L1,feature tokens:shop,shop_components_tokens,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/sheets/app_sheet.dart,L1,feature tokens:html_journey,html_journey_tokens,L1 component depends on a feature-named generated token file (F-003)
+TOKEN_COUPLING,packages/design_system/lib/src/components/sheets/app_sheet.dart,L1,feature tokens:shop,shop_components_tokens,L1 component depends on a feature-named generated token file (F-003)

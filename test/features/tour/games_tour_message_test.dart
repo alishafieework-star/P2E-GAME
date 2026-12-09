@@ -65,7 +65,8 @@ void main() {
               );
               expect(progress.overlaps(actions), isFalse);
               if (language == 'en' && width == 402 && scale == 1) {
-                expect(progress.size, const Size(212, 4));
+                // Master Tour Step Dot Compact: 12 + 12x4 + 12 gaps of 6 (D-403).
+                expect(progress.size, const Size(132, 4));
                 expect(progress.center.dy, closeTo(actions.center.dy, .01));
                 final message = tester.getRect(find.byType(GamesTourMessage));
                 expect(message.size, const Size(370, 136));

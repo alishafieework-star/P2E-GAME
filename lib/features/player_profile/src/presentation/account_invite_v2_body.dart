@@ -13,8 +13,15 @@ import 'account_menu_providers.dart';
 import 'widgets/profile_invite_card.dart';
 import 'widgets/profile_invite_groups.dart';
 import 'widgets/account_sheet_host.dart';
-import 'widgets/account_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'widgets/settings_group.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 class AccountInviteV2Body extends ConsumerStatefulWidget {
   const AccountInviteV2Body({super.key});

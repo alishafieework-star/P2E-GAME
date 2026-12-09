@@ -11,21 +11,25 @@ import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/navigation/push_once.dart';
 import '../../../../shared/session/session.dart';
+import '../../../../shared/widgets/reveal_focused_field.dart';
 import '../domain/account_deletion.dart';
 import 'account_deletion_controller.dart';
 import 'account_deletion_reason_screen.dart';
 import 'account_menu_providers.dart';
 import 'widgets/account_sheet_host.dart';
 import 'widgets/account_sheet_surface.dart';
-import 'widgets/account_source_artwork.dart';
-import 'widgets/deletion_code_message.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'widgets/deletion_page_layout.dart';
 import 'widgets/deletion_result_surface.dart';
-import 'widgets/profile_page_heading.dart';
-import 'widgets/profile_back_bar.dart';
 import 'widgets/settings_group.dart';
-import 'widgets/settings_password_otp.dart';
+import 'widgets/prefixed_code_controller.dart';
 import 'widgets/settings_password_text_link.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 
@@ -192,7 +196,6 @@ class AccountDeletionConfirmPage extends ConsumerWidget {
       canPop: state.canLeave,
       child: DeletionPageLayout(
         elementId: 'account.delete-confirm',
-        barNode: '23168:229229',
         backLabel: s.shellBack,
         notificationsLabel: s.accountDetailNotifications,
         hasUnread:
@@ -206,9 +209,8 @@ class AccountDeletionConfirmPage extends ConsumerWidget {
         top: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            ProfilePageHeading(
+            AppPageHeader(
               elementId: 'account.deletion.confirm.heading',
-              kind: ProfilePageHeadingKind.deleteConfirm,
               title: s.accountDeletionConfirmTitle,
               subtitle: s.accountDeletionConfirmNote,
             ),
@@ -299,7 +301,7 @@ class AccountDeletionCodePage extends ConsumerStatefulWidget {
 }
 
 class _CodePageState extends ConsumerState<AccountDeletionCodePage> {
-  final _code = TextEditingController();
+  final _code = PrefixedCodeController();
   final _focus = FocusNode();
   String? _rejected;
   @override
@@ -369,8 +371,7 @@ class _CodePageState extends ConsumerState<AccountDeletionCodePage> {
       canPop: state.canLeave,
       child: DeletionPageLayout(
         elementId: 'account.delete-code',
-        actions: ProfileBackBarActions.backOnly,
-        barNode: '23168:229250',
+        showNotifications: false,
         backLabel: s.shellBack,
         notificationsLabel: s.accountDetailNotifications,
         hasUnread:
@@ -384,9 +385,8 @@ class _CodePageState extends ConsumerState<AccountDeletionCodePage> {
         top: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            ProfilePageHeading(
+            AppPageHeader(
               elementId: 'account.deletion.code.heading',
-              kind: ProfilePageHeadingKind.deleteCode,
               title: s.accountDeletionCodeTitle,
               subtitle: challenge == null
                   ? null
@@ -403,23 +403,27 @@ class _CodePageState extends ConsumerState<AccountDeletionCodePage> {
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       spacing: _M.deletionOtpSupportGap,
                       children: [
-                        SettingsPasswordOtp(
+                        AppOtpField(
                           elementId: 'account.deletion.code',
                           label: s.authOtpLabel,
                           controller: _code,
                           focusNode: _focus,
-                          formatter: DeletionCodeFormatter(challenge.prefix),
-                          phone:
-                              challenge.channel == AccountDeletionChannel.phone,
+                          inputFormatters: [
+                            DeletionCodeFormatter(challenge.prefix),
+                          ],
                           enabled: canEdit && !expired,
-                          usage: SettingsOtpUsage.accountDeletion,
-                          validation: wrong
-                              ? FieldValidation.error
-                              : FieldValidation.neutral,
-                          onChanged: (_) => setState(() {}),
-                        ),
-                        if (wrong)
-                          DeletionCodeMessage(text: s.accountDeletionWrongCode),
+                          sourceDivider: true,
+                          feedback: wrong
+                              ? FieldFeedback.error(s.accountDeletionWrongCode)
+                              : const FieldFeedback.neutral(),
+                          onChanged: (_) {
+                            ControlFeedback.emit(
+                              context,
+                              ControlFeedbackEvent.textEdit,
+                            );
+                            setState(() {});
+                          },
+                        ).keepVisibleAboveKeyboard(),
                       ],
                     ),
                   Wrap(

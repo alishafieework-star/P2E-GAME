@@ -14,7 +14,6 @@ import 'package:mygame_p2e/features/auth/auth_data.dart';
 import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile_data.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_password_field.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_group.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/platform/one_time_code.dart';
@@ -26,7 +25,6 @@ import '../../support/dev_session_http_client.dart';
 import '../../support/product_capture.dart';
 
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_password_text_link.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_password_otp.dart';
 
 class _Ready extends StartupController {
   @override
@@ -193,7 +191,7 @@ Future<void> _tap(WidgetTester tester, String id) async {
 
 Future<void> _edit(WidgetTester tester, String id, String value) async {
   final field = find.byWidgetPredicate(
-    (w) => w is SettingsPasswordField && w.elementId == id,
+    (w) => w is AppPasswordField && w.elementId == id,
   );
   await tester.ensureVisible(field);
   await tester.tap(field);
@@ -221,7 +219,7 @@ void main() {
     (tester) async {
       final h = await _open(tester);
       await _capture(tester, 'phase05-password-current', '23168:229543');
-      await tester.tap(find.byType(SettingsPasswordField));
+      await tester.tap(find.byType(AppPasswordField));
       await tester.pumpAndSettle();
       tester.view.viewInsets = const FakeViewPadding(bottom: 331);
       await tester.pumpAndSettle();
@@ -259,7 +257,7 @@ void main() {
         AccountPasswordLocations.newPassword,
       );
       expect(h.container.read(accountPasswordSuccessProvider), 0);
-      expect(find.byType(SettingsPasswordField), findsNWidgets(2));
+      expect(find.byType(AppPasswordField), findsNWidgets(2));
       await _tap(tester, 'account.password.submit');
       tester.view.viewInsets = const FakeViewPadding();
       await tester.pumpAndSettle();
@@ -289,9 +287,7 @@ void main() {
       expect(h.sms.requests, 0);
       tester.view.viewInsets = const FakeViewPadding(bottom: 331);
       await tester.pumpAndSettle();
-      final otp = tester.widget<SettingsPasswordOtp>(
-        find.byType(SettingsPasswordOtp),
-      );
+      final otp = tester.widget<AppOtpField>(find.byType(AppOtpField));
       await tester.enterText(find.byType(EditableText), 'P46883');
       await tester.pumpAndSettle();
       await _capture(tester, 'phase05-password-email', '23168:229685');
@@ -305,7 +301,7 @@ void main() {
         DevAccountPasswordApi.code,
       );
       await tester.pumpAndSettle();
-      expect(otp.controller.text, DevAccountPasswordApi.code);
+      expect(otp.controller!.text, DevAccountPasswordApi.code);
       var lostVerification = false;
       h.backend.afterResponse = (uri, response) async {
         if (uri.path.endsWith('/verify') &&
@@ -390,20 +386,14 @@ void main() {
       h.sms.events.add(const OneTimeCodeMessage('MyGame code: P12345'));
       await tester.pumpAndSettle();
       expect(
-        tester
-            .widget<SettingsPasswordOtp>(find.byType(SettingsPasswordOtp))
-            .controller
-            .text,
+        tester.widget<AppOtpField>(find.byType(AppOtpField)).controller!.text,
         'P12345',
       );
       await _tap(tester, 'account.password.alternate');
       h.sms.events.add(const OneTimeCodeMessage('MyGame code: P99999'));
       await tester.pumpAndSettle();
       expect(
-        tester
-            .widget<SettingsPasswordOtp>(find.byType(SettingsPasswordOtp))
-            .controller
-            .text,
+        tester.widget<AppOtpField>(find.byType(AppOtpField)).controller!.text,
         'P',
       );
       expect(h.sms.cancelled, 1);
@@ -421,8 +411,8 @@ void main() {
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
     final codeController = tester
-        .widget<SettingsPasswordOtp>(find.byType(SettingsPasswordOtp))
-        .controller;
+        .widget<AppOtpField>(find.byType(AppOtpField))
+        .controller!;
     await tester.tap(find.byType(AppOtpCell).first);
     await tester.pumpAndSettle();
     expect(codeController.selection.extentOffset, 1);

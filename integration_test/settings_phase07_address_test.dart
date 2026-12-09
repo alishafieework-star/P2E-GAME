@@ -84,8 +84,9 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      final field = find.byKey(
-        const ValueKey('account.address.address.editable'),
+      final field = find.descendant(
+        of: find.byKey(const ValueKey('account.address.address.editor')),
+        matching: find.byType(EditableText),
       );
       await tester.ensureVisible(field);
       await tester.tap(field);
@@ -114,8 +115,9 @@ void main() {
         'unit': '7',
         'postal-code': '1234567890',
       }.entries) {
-        final input = find.byKey(
-          ValueKey('account.address.${entry.key}.editable'),
+        final input = find.descendant(
+          of: find.byKey(ValueKey('account.address.${entry.key}.editor')),
+          matching: find.byType(EditableText),
         );
         await tester.ensureVisible(input);
         await tester.pumpAndSettle();

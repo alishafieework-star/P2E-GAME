@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:p2e_design_system/src/tokens/generated/components/button_master_tokens.g.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 const source = '../../docs/snapshots/2026-10-19_development-buttons';
@@ -128,9 +129,13 @@ void main() {
             ),
           );
           expect(actual.padding!.resolve(states), spec.visualPadding);
+          // OD-03: Filled paints the Master palette, not the legacy source twin.
+          final masterFilled = spec.type == AppButtonType.filled;
           expect(
             actual.backgroundColor!.resolve(states),
-            expectedPaint(raw['fills']['raw'] as List),
+            masterFilled
+                ? ButtonMasterTokens.filledFill
+                : expectedPaint(raw['fills']['raw'] as List),
           );
           final text = (raw['children'] as List)
               .where((n) => n['type'] == 'TEXT')
@@ -141,7 +146,9 @@ void main() {
           );
           expect(
             actual.foregroundColor!.resolve(states),
-            disabled && brightness == Brightness.light
+            masterFilled
+                ? ButtonMasterTokens.filledLabel
+                : disabled && brightness == Brightness.light
                 ? ButtonThemeTokens.forBrightness(brightness)
                       .color('On Surface/Emphasis')
                 : expectedPaint(
@@ -178,9 +185,23 @@ void main() {
           final identity = tester.widget<ElementIdentity>(
             find.byType(ElementIdentity),
           );
-          expect(identity.variantId, spec.id);
-          expect(identity.componentSetId, spec.setId);
-          expect(identity.rawVariantName, raw['name']);
+          // ADR-DS-04: the design reference resolves to the Master file; the
+          // legacy id the spec recorded stays traceable in the descriptor.
+          final master = ComponentSource.resolveLegacy(spec.id)!;
+          expect(identity.fileKey, DesignSource.masterFileKey);
+          expect(identity.variantId, master.nodeId);
+          expect(identity.componentSetId, master.setId);
+          expect(identity.rawSetName, master.setName);
+          expect(identity.rawVariantName, master.variantName);
+          expect(
+            identity.rawVariantName,
+            startsWith(raw['name'] as String),
+            reason: 'Master variant keeps the legacy Button=<type> axis',
+          );
+          expect(
+            (identity.resolved['figmaLegacyVariantId']! as Map)['value'],
+            spec.id,
+          );
           expect(identity.elementId, 'test.button.control');
           expect(identity.descriptor()['schemaVersion'], '1.1.0');
           expect(

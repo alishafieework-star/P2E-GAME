@@ -19,8 +19,18 @@ abstract final class AppThemeFactory {
       fontFamilyFallback: BundledTypography.persianFallback,
       extensions: [source, SkinTheme(skin)],
     );
-    if (identical(skin, productSkin)) return product;
     final roles = skin.valuesFor(brightness);
+    if (identical(skin, productSkin)) {
+      // D-452: Master binds the page to `Surface/Base` (Dark #0a0a0a). Without
+      // this the Material default (#141218 in Dark) shows through every
+      // screen that does not paint its own background.
+      final page = roles.color('Surface/Base');
+      return product.copyWith(
+        colorScheme: product.colorScheme.copyWith(surface: page),
+        scaffoldBackgroundColor: page,
+        canvasColor: page,
+      );
+    }
     final foreground = roles.color('On Surface/Emphasis');
     final background = roles.color('Surface/Base');
     return product.copyWith(

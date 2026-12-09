@@ -8,6 +8,7 @@ import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 import 'package:mygame_p2e/shared/tour/tour_target.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 /// Slots on a scrolling page, like Home. [featuredHeight] stands for "today's
 /// game is different": the frame must follow the slot, not the content.
@@ -136,7 +137,10 @@ Future<void> _pump(
           brightness: Brightness.dark,
           skin: productSkin,
         ),
-        home: Scaffold(body: page),
+        home: UiIdentityScope(
+          routeName: 'shell',
+          child: Scaffold(body: page),
+        ),
       ),
     ),
   );

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../icons/app_icon.dart';
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../interaction/press_action.dart';
 import '../../theme/bundled_typography.dart';
 import '../../theme/themed_role.dart';
@@ -261,7 +262,7 @@ class AppStatusChip extends StatelessWidget {
       ),
       componentId: 'badge.status-chip',
       structureRef: 'badge.status-chip',
-      fileKey: '7BurKbCwclcabEGJ7cLcKz',
+      fileKey: DesignSource.legacyLibraryFileKey,
       variantId: variantFigmaId,
       componentSetId: null,
       rawSetName: 'Status Badge',

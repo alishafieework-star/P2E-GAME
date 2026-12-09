@@ -10,6 +10,9 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_face_guide.g.dart';
+
 FaceCheckFeedback feedback({
   double fraction = .6,
   String quality = 'tracking',

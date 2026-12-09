@@ -5,11 +5,11 @@ import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/tour/tour_target.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
+import 'package:mygame_p2e/shared/widgets/reel_card.dart';
 import 'package:mygame_p2e/shared/widgets/section_error.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'home_extras_providers.dart';
-import 'widgets/home_reel_tile.dart';
 
 class HomeReelsSection extends ConsumerWidget {
   const HomeReelsSection({super.key});
@@ -50,12 +50,14 @@ class HomeReelsSection extends ConsumerWidget {
           layout: AppShelfLayout.scroll,
           children: [
             for (final reel in reels)
-              HomeReelTile(
+              ReelCard(
+                key: ValueKey(reel.id),
+                elementId: 'home.reels.${reel.id}',
                 caption: reel.caption,
-                viewLabel: reel.viewLabel,
+                viewCount: reel.viewLabel,
                 gameName: reel.gameName,
                 poster: NetworkImage(reel.poster.toString()),
-                gameArtwork: NetworkImage(reel.gameArtwork.toString()),
+                gameIcon: NetworkImage(reel.gameArtwork.toString()),
                 onPressed: () =>
                     pushOnce<void>(context, AppLocations.homeReel(reel.id)),
               ),

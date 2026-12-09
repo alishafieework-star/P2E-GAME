@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_menu_item.g.dart';
 
 /// Bounded diagnostic: compare the existing multi-face test family with exactly
 /// one real500 face. No product font/style or baseline is changed.

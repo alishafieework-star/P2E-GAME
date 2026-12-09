@@ -8,6 +8,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 /// Words for the DCB sheet. The screen owns localization.
 class ShopBillVerifyCopy {
   const ShopBillVerifyCopy({
@@ -297,8 +299,7 @@ class _ShopBillVerificationState extends State<ShopBillVerification> {
                 label: copy.cancel,
                 onPressed: () => Navigator.of(context).pop(false),
                 family: AppButtonFamily.hug,
-                backgroundColor: ShopRoles.surfaceHigh.resolve(context),
-                foregroundColor: ShopRoles.emphasis.resolve(context),
+                tone: AppButtonTone.quiet,
               ),
               SizedBox(width: ShopMetrics.gapXl),
               Expanded(

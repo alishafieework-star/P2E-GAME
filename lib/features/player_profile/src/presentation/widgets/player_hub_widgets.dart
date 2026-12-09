@@ -5,6 +5,10 @@ import 'package:p2e_design_system/design_system.dart';
 import '../../../../../shared/widgets/game_info_row.dart';
 import 'account_chrome.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/player_profile.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 /// Prepared presentation input. The widget layer does not import a domain model.
 enum PlayerHubBadgeArt { summary, medal, arc }
 

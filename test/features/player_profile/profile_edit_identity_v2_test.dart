@@ -30,7 +30,7 @@ import '../../support/product_capture.dart';
 const _capture = ValueKey('profile.edit.capture');
 const _name = ValueKey('account.edit.name.editor');
 const _badge = ValueKey('account.edit.avatar.source-badge');
-const _status = ValueKey('account.edit.username.source-status');
+const _status = ValueKey('field-validation-indicator');
 
 Future<MissionsApiResponse> _request(
   String? account, [
@@ -393,19 +393,17 @@ void main() {
         );
         expect(tester.getSize(find.byType(ProfileUsernameField)).height, 112);
         expect(find.text('Available'), findsOneWidget);
-        final display = find.byKey(
-          const ValueKey('account.edit.name.source-plate'),
-        );
+        final display = find.byKey(const ValueKey('account.edit.name.visual'));
         final username = find.byKey(
-          const ValueKey('account.edit.username.source-plate'),
+          const ValueKey('account.edit.username.visual'),
         );
-        final readout = find.descendant(
-          of: username,
-          matching: find.byType(SelectableText),
+        // D-417: the read-only username is the same Base Label input.
+        final readout = find.byKey(
+          const ValueKey('account.edit.username.editor'),
         );
         for (final style in [
           tester.widget<TextField>(find.byKey(_name)).style!,
-          tester.widget<SelectableText>(readout).style!,
+          tester.widget<TextField>(readout).style!,
         ]) {
           expect(style.fontFamily, BundledTypography.outfitFamily);
           expect(style.fontSize, 16);

@@ -21,7 +21,6 @@ import 'package:mygame_p2e/core/storage/memory_json_store.dart';
 import 'package:mygame_p2e/features/auth/auth_data.dart';
 import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_password_otp.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
@@ -131,7 +130,7 @@ void main() {
         of: find.byKey(const ValueKey('account.deletion.code.editor')),
         matching: find.byType(EditableText),
       );
-      await tester.tap(find.byType(SettingsPasswordOtp));
+      await tester.tap(find.byType(AppOtpField));
       await tester.pumpAndSettle();
       for (
         var i = 0;

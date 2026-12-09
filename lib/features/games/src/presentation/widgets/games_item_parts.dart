@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:mygame_p2e/shared/widgets/cover_image.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 /// Chart place mark. Leaves stay a physical mirrored pair (same as leaderboard).
 class ChartRankMark extends StatelessWidget {
@@ -120,20 +123,29 @@ class GamesItemText extends StatelessWidget {
   );
 }
 
+/// Master meta line sizes: Top Chart Row (medium, 14) and Studio Game Row
+/// (small, 12). The rating star keeps its source yellow paint.
+enum GamesRatingMetadataSize { medium, small }
+
 class GamesRatingMetadata extends StatelessWidget {
   const GamesRatingMetadata({
     super.key,
     required this.category,
     required this.rating,
     this.accessLabel,
+    this.size = GamesRatingMetadataSize.medium,
   });
 
   final String category, rating;
   final String? accessLabel;
+  final GamesRatingMetadataSize size;
 
   @override
   Widget build(BuildContext context) {
-    final color = GameDetailsRoles.body.resolve(context);
+    final small = size == GamesRatingMetadataSize.small;
+    final color = small
+        ? GameDetailsRoles.variant.resolve(context)
+        : GameDetailsRoles.body.resolve(context);
     return Text.rich(
       TextSpan(
         children: [
@@ -143,8 +155,10 @@ class GamesRatingMetadata extends StatelessWidget {
             child: AssetAppIcon(
               AppIconId.star,
               style: AppIconStyle.fill,
-              size: GameDetailsTokens.star,
-              color: color,
+              size: small
+                  ? GamesComponentMetrics.metaStarSmall
+                  : GamesComponentMetrics.metaStarMedium,
+              color: GameDetailsPaints.star.resolve(context),
               decorative: true,
             ),
           ),
@@ -152,7 +166,9 @@ class GamesRatingMetadata extends StatelessWidget {
             TextSpan(text: ' · $access'),
         ],
       ),
-      style: GamesComponentText.rowBody.copyWith(color: color),
+      style:
+          (small ? GamesComponentText.studioMeta : GamesComponentText.rowBody)
+              .copyWith(color: color),
     );
   }
 }

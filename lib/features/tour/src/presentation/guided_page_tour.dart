@@ -9,6 +9,7 @@ import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:mygame_p2e/shared/tour/tour_layout_scope.dart';
 import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 import 'package:p2e_design_system/design_system.dart';
@@ -16,10 +17,15 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'page_tour_plan.dart';
 import 'widgets/source_tour_placement.dart';
-import 'widgets/games_tour_spotlight.dart';
+import 'widgets/games_tour_focus_shape.dart';
+import 'widgets/tour_spotlight.dart';
 import 'widgets/games_tour_message.dart';
 
-export 'widgets/games_tour_spotlight.dart' show GamesTourSpotlight;
+export 'widgets/tour_spotlight.dart' show TourSpotlight;
+
+import 'package:mygame_p2e/features/tour/src/presentation/tokens/generated/games_tour_motion.g.dart';
+import 'package:mygame_p2e/features/tour/src/presentation/tokens/generated/mission_tours.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 final gamesTourAccountProvider = FutureProvider<String?>((ref) async {
   if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
@@ -587,14 +593,18 @@ class _TourOverlay extends StatelessWidget {
             child: RepaintBoundary(
               child: AnimatedBuilder(
                 animation: Listenable.merge([hole, movement]),
-                builder: (_, _) => GamesTourSpotlight(
-                  hole: hole.value,
-                  elementPrefix: plan.elementPrefix,
-                  sourceNodeId: source?.focusNodeId,
-                  shape: focusTo,
-                  fromShape: focusFrom,
-                  progress: GamesTourMotion.curve.transform(movement.value),
-                ),
+                builder: (_, _) {
+                  final t = GamesTourMotion.curve.transform(movement.value);
+                  // Shared Master focus ring (D-403); the scrim hole is the
+                  // grey frame, 4 inside the measured outer bounds.
+                  return TourSpotlight(
+                    elementId: '${plan.elementPrefix}.focus',
+                    hole: hole.value?.deflate(TourSpotlight.ringGap),
+                    radius:
+                        focusFrom.greyRadius +
+                        (focusTo.greyRadius - focusFrom.greyRadius) * t,
+                  );
+                },
               ),
             ),
           ),

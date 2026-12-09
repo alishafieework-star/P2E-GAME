@@ -1,6 +1,9 @@
 {
   "shelfPageDurationMs": 250,
   "shelfPageCurve": "easeOut",
+  "tourStepDotMs": 450,
+  "tourStepDotCurve": [0.22, 1.0, 0.36, 1.0],
+  "tourStepDotDecision": "D-403 keeps the HTML tour-n width ease (D-135 legalIndicator) on AppPageIndicator tour steps.",
   "heroParallaxBackground": 0.25,
   "heroParallaxForeground": 0.55,
   "heroParallaxMax": 48,

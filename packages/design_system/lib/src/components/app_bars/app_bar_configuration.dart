@@ -195,16 +195,44 @@ class DownloadableGameAppBar extends AppBarConfiguration {
   };
 }
 
+/// Trailing slot of Master Page=Back (18618:13169). Master shows
+/// "Trailing Icon · Notifications"; [help] is the earlier source swap and
+/// [none] hides the slot (D-409).
+enum BackAppBarTrailing { help, notifications, none }
+
 class BackAppBar extends AppBarConfiguration {
   const BackAppBar({
     required this.back,
-    required this.help,
+    required AppBarAction this.help,
     this.trailingArtwork,
-  });
-  final AppBarAction back, help;
+  }) : trailing = BackAppBarTrailing.help;
+
+  /// Master trailing slot. [artwork] carries the unread state, e.g. the
+  /// 48px source export with its dot, or the 24px Outline bell.
+  const BackAppBar.notifications({
+    required this.back,
+    required AppBarAction notifications,
+    required AppIcon artwork,
+  }) : help = notifications,
+       trailingArtwork = artwork,
+       trailing = BackAppBarTrailing.notifications;
+
+  const BackAppBar.backOnly({required this.back})
+    : help = null,
+      trailingArtwork = null,
+      trailing = BackAppBarTrailing.none;
+
+  final AppBarAction back;
+
+  /// The trailing action; its role follows [trailing].
+  final AppBarAction? help;
   final AppIcon? trailingArtwork;
+  final BackAppBarTrailing trailing;
   @override
   AppBarCategory get category => AppBarCategory.back;
   @override
-  Map<String, AppBarAction> get actions => {'back': back, 'help': help};
+  Map<String, AppBarAction> get actions => {
+    'back': back,
+    if (help case final AppBarAction action) trailing.name: action,
+  };
 }

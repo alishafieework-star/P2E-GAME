@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 /// D-260 provisional choice surface inside the existing AppSheet.
 class HapticStrengthChoices<T> extends StatefulWidget {

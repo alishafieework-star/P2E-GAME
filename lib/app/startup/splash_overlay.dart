@@ -4,10 +4,11 @@ import 'package:mygame_p2e/core/diagnostics/agent_debug_log.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import 'animated_logo.dart';
 import 'startup_controller.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 /// Covers the router until the logo hole reveals the next page (D-137).
 class SplashOverlay extends ConsumerStatefulWidget {

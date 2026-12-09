@@ -155,6 +155,17 @@ class NavigationItemSpec extends NavigationSourceSpec {
     final n = part(role),
         font = metric(role, 'fontSize'),
         spacing = n['letterSpacing'] as Map;
+    // Master Persian Body-Small / Status-Medium (P4/FAM-15): line height +4
+    // (label 18) and +2 (badge 14), no tracking.
+    final line =
+        (n['lineHeight']['value'] as num).toDouble() +
+        (persian
+            ? (role == 'label'
+                  ? 4
+                  : role == 'badgeLabel'
+                  ? 2
+                  : 0)
+            : 0);
     return TextStyle(
       inherit: false,
       decoration: TextDecoration.none,
@@ -162,10 +173,11 @@ class NavigationItemSpec extends NavigationSourceSpec {
       fontSize: font,
       fontWeight:
           FontWeight.values[(n['fontWeight'] as num).toInt() ~/ 100 - 1],
-      height: (n['lineHeight']['value'] as num).toDouble() / font,
-      letterSpacing:
-          (spacing['value'] as num).toDouble() *
-          (spacing['unit'] == 'PERCENT' ? font / 100 : 1),
+      height: line / font,
+      letterSpacing: persian
+          ? 0
+          : (spacing['value'] as num).toDouble() *
+                (spacing['unit'] == 'PERCENT' ? font / 100 : 1),
       color: color(role),
     );
   }

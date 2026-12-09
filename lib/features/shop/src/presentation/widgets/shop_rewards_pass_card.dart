@@ -5,7 +5,8 @@ import 'package:flutter/widgets.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
-import 'shop_marks.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Display-ready numeric runs; no parsing or localization inside the artwork.
 class ShopRewardTextParts {
@@ -204,11 +205,13 @@ class ShopRewardsPassCard extends StatelessWidget {
                 ),
               ),
               SizedBox(height: ShopMetrics.gapXl),
-              ShopGradientButton(
+              AppButton(
+                elementId: 'shop.rewards.cta',
                 label: ctaLabel,
+                family: AppButtonFamily.fill,
+                size: AppButtonSize.medium,
+                tone: AppButtonTone.gradient,
                 onPressed: onCta,
-                gradient: ShopGradient.rewards,
-                size: ShopGradientButtonSize.medium,
               ),
             ],
           ),

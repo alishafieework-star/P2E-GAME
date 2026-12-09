@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/formatting/dates.dart';
 import 'package:mygame_p2e/shared/formatting/quantities.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../domain/game_details.dart';

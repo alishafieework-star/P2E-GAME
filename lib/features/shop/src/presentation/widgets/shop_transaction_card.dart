@@ -5,7 +5,11 @@ import 'package:p2e_design_system/design_system.dart';
 import 'shop_identity.dart';
 import 'shop_source_artwork.dart';
 
-/// History row. Properties and 370×68 frame are the wireframe instance (D-164).
+import 'package:mygame_p2e/shared/tokens/shop_card_tokens.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
+/// History row: Master Transaction Card `18994:23130` (D-423). One price row
+/// and one status give the 370×68 Master frame.
 enum ShopTransactionStatus { success, failed }
 
 class ShopTransactionCard extends StatelessWidget {
@@ -36,10 +40,31 @@ class ShopTransactionCard extends StatelessWidget {
   final String subtitle;
   final String amount;
   final String? amountUnit, titleEmphasis;
-  final AppIcon amountIcon;
+
+  /// Null for a cash price: the Master Cash Price row has no icon (D-423).
+  final AppIcon? amountIcon;
   final ShopTransactionStatus? status;
   final String? statusLabel;
   final VoidCallback? onPressed;
+
+  /// Master Payment Status: the L1 Large Badge (ADR-DS-07), success or error
+  /// tone (D-421) with the supplied status artwork.
+  Widget _status() {
+    final success = status == ShopTransactionStatus.success;
+    return AppBadge(
+      elementId: '$elementId.status',
+      label: statusLabel!,
+      size: BadgeSize.large,
+      appearance: BadgeAppearance.tonal,
+      tone: success ? BadgeTone.success : BadgeTone.error,
+      iconMode: BadgeIconMode.fill,
+      icon: SourceShopIcon(
+        success
+            ? ShopSourceArtwork.statusSuccess
+            : ShopSourceArtwork.statusFailure,
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -168,10 +193,12 @@ class ShopTransactionCard extends StatelessWidget {
                                   crossAxisAlignment: WrapCrossAlignment.center,
                                   spacing: ShopMetrics.gapXs,
                                   children: [
-                                    SizedBox.square(
-                                      dimension: ShopMetrics.notch,
-                                      child: amountIcon,
-                                    ),
+                                    if (amountIcon != null)
+                                      SizedBox.square(
+                                        dimension:
+                                            ShopTransactionTokens.priceIcon,
+                                        child: amountIcon,
+                                      ),
                                     Text.rich(
                                       TextSpan(
                                         style: shopText(
@@ -201,10 +228,7 @@ class ShopTransactionCard extends StatelessWidget {
                                 padding: EdgeInsetsDirectional.only(
                                   top: ShopMetrics.gapXs,
                                 ),
-                                child: _TransactionStatus(
-                                  status: status!,
-                                  label: statusLabel!,
-                                ),
+                                child: _status(),
                               ),
                           ],
                         ),
@@ -249,59 +273,6 @@ class ShopTransactionCard extends StatelessWidget {
               onTap: onPressed,
               child: row,
             ),
-    );
-  }
-}
-
-class _TransactionStatus extends StatelessWidget {
-  const _TransactionStatus({required this.status, required this.label});
-  final ShopTransactionStatus status;
-  final String label;
-  @override
-  Widget build(BuildContext context) {
-    final success = status == ShopTransactionStatus.success;
-    final paint = (success ? ShopPaints.statusSuccess : ShopPaints.plusHeroEnd)
-        .resolve(context);
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: success
-            ? ShopPaints.statusSuccessBackground.resolve(context)
-            : paint.withValues(alpha: ShopMetrics.statusFailureBackgroundAlpha),
-        borderRadius: BorderRadiusDirectional.all(
-          Radius.circular(ShopMetrics.gapSm),
-        ),
-      ),
-      child: Padding(
-        padding: EdgeInsetsDirectional.symmetric(
-          horizontal: ShopMetrics.gapXs,
-          vertical:
-              (ShopMetrics.transactionStatusHeight -
-                  ShopText.summaryLabel.fontSize! *
-                      ShopText.summaryLabel.height!) /
-              2,
-        ),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            SizedBox.square(
-              dimension: ShopMetrics.transactionStatusIcon,
-              child: SourceShopIcon(
-                success
-                    ? ShopSourceArtwork.statusSuccess
-                    : ShopSourceArtwork.statusFailure,
-              ),
-            ),
-            SizedBox(width: ShopMetrics.transactionStatusGap),
-            Text(
-              label,
-              style: ShopText.summaryLabel.copyWith(
-                color: paint,
-                fontWeight: FontWeight.w600,
-              ),
-            ),
-          ],
-        ),
-      ),
     );
   }
 }

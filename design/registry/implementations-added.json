@@ -1,0 +1,498 @@
+{
+  "schema": "p2e.implementations-added/1",
+  "note": "Design System components created after the final audit (implementation-registry-final.csv is evidence and is never edited). tool/registry/build.dart merges these into components.json as IMP-ADD-###.",
+  "implementations": [
+    {
+      "name": "AppIconButton",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/buttons/app_icon_button.dart",
+      "level": "L1 (DS package)",
+      "figIds": [
+        "FIG-007",
+        "FIG-008",
+        "FIG-009"
+      ],
+      "decision": "ADR-DS-07 / FAM-02 CR-01: thin facade over AppButton family=icon; draws no appearance."
+    },
+    {
+      "name": "AppDivider",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/dividers/app_divider.dart",
+      "level": "L1 (DS package)",
+      "figIds": [
+        "FIG-052"
+      ],
+      "decision": "ADR-DS-07 / FAM-05 CR-02: Master Divider (20246:140050), 1px Outline/Variant."
+    },
+    {
+      "name": "AppThumbnail",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/media/app_thumbnail.dart",
+      "level": "L1 (DS package)",
+      "figIds": [
+        "FIG-062"
+      ],
+      "decision": "ADR-DS-07 / FAM-08 CR-03: Master Thumbnail (20119:661), 46x46 image or icon tile."
+    },
+    {
+      "name": "AppPageHeader",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/headers/app_page_header.dart",
+      "level": "L1 (DS package)",
+      "figIds": [
+        "FIG-038"
+      ],
+      "decision": "ADR-DS-07 / FAM-16 CR-07: Master Page Header (21056:26), title and optional subtitle."
+    },
+    {
+      "name": "AdExplanationContent",
+      "kind": "class",
+      "file": "lib/shared/widgets/ad_explanation_content.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "Why This Ad sheet content (D-240); no Master set."
+    },
+    {
+      "name": "BottomCta",
+      "kind": "class",
+      "file": "lib/shared/widgets/bottom_cta.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-046"
+      ],
+      "decision": "P5 FAM-18 Bottom CTA."
+    },
+    {
+      "name": "CompleteTapEnvelope",
+      "kind": "class",
+      "file": "lib/shared/widgets/complete_tap_envelope.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "Interaction helper (whole-item tap target); draws nothing."
+    },
+    {
+      "name": "DetailsCard",
+      "kind": "class",
+      "file": "lib/shared/widgets/details_card.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-045"
+      ],
+      "decision": "P5 FAM-18 Details Card."
+    },
+    {
+      "name": "ReceiptCard",
+      "kind": "class",
+      "file": "lib/shared/widgets/details_card.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-106"
+      ],
+      "decision": "P5 FAM-18 Receipt Card."
+    },
+    {
+      "name": "GameListRow",
+      "kind": "class",
+      "file": "lib/shared/widgets/game_list_row.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-078"
+      ],
+      "decision": "P5 FAM-23 Master Game List Row (19914:397)."
+    },
+    {
+      "name": "HtmlDownArrow",
+      "kind": "class",
+      "file": "lib/shared/widgets/html_down_arrow.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "HTML journey artwork (D-135); no Master set."
+    },
+    {
+      "name": "JourneyConfetti",
+      "kind": "class",
+      "file": "lib/shared/widgets/journey_confetti.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "HTML journey motion (D-135); no Master set."
+    },
+    {
+      "name": "LeaderboardPodiumPlayer",
+      "kind": "class",
+      "file": "lib/shared/widgets/leaderboard_board.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "D-162 podium; Master has the row only."
+    },
+    {
+      "name": "LeaderboardRow",
+      "kind": "class",
+      "file": "lib/shared/widgets/leaderboard_row.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-101"
+      ],
+      "decision": "P5 FAM-27 Master Leaderboard Row."
+    },
+    {
+      "name": "ChoiceRow",
+      "kind": "class",
+      "file": "lib/shared/widgets/choice_row.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-127"
+      ],
+      "decision": "P6 W2 row 31 Master Choice Row (20604:175), D-435."
+    },
+    {
+      "name": "StepWizard",
+      "kind": "class",
+      "file": "lib/shared/widgets/step_wizard.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-040"
+      ],
+      "decision": "P6 W2 row 46 Master Step Wizard (20632:203392) over L1 AppPageIndicator.stepWizard, D-438."
+    },
+    {
+      "name": "ListRow",
+      "kind": "class",
+      "file": "lib/shared/widgets/list_row.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-044"
+      ],
+      "decision": "P5 FAM-17 Master Settings Row (20686:198749)."
+    },
+    {
+      "name": "MissionConfetti",
+      "kind": "class",
+      "file": "lib/shared/widgets/mission_confetti.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "Claim celebration motion (D-195); no Master set."
+    },
+    {
+      "name": "AppParallaxCanvas",
+      "kind": "class",
+      "file": "lib/shared/widgets/parallax/app_parallax_canvas.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "Parallax host (D-129/D-130); no Master set."
+    },
+    {
+      "name": "PlayerPageFrame",
+      "kind": "class",
+      "file": "lib/shared/widgets/player_page_frame.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "Page frame layout; no Master set."
+    },
+    {
+      "name": "PriceTag",
+      "kind": "class",
+      "file": "lib/shared/widgets/price_tag.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-029",
+        "FIG-030"
+      ],
+      "decision": "P5 FAM-11 Master Price Tag (20078:366); Token type and Glass on cards (D-395, D-396)."
+    },
+    {
+      "name": "RatingBadge",
+      "kind": "class",
+      "file": "lib/shared/widgets/rating_badge.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "Game rating mark inside Master cards; no standalone set."
+    },
+    {
+      "name": "SectionError",
+      "kind": "class",
+      "file": "lib/shared/widgets/section_error.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "Provisional retry row (D-103); no Master set."
+    },
+    {
+      "name": "SettingsRequestFeedback",
+      "kind": "class",
+      "file": "lib/shared/widgets/settings_request_feedback.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "Settings request feedback (D-229); no Master set."
+    },
+    {
+      "name": "SignedInAccountCard",
+      "kind": "class",
+      "file": "lib/shared/widgets/signed_in_account_card.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-157"
+      ],
+      "decision": "P5 FAM-32 Signed-in Account."
+    },
+    {
+      "name": "StatTile",
+      "kind": "class",
+      "file": "lib/shared/widgets/stat_tile.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-123"
+      ],
+      "decision": "P5 FAM-30 Stat Tile."
+    },
+    {
+      "name": "VerifyStatus",
+      "kind": "class",
+      "file": "lib/shared/widgets/verify_status.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-128"
+      ],
+      "decision": "P5 FAM-30 Verify Status."
+    },
+    {
+      "name": "PageBarMotion",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/adaptive/page_motion.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Page motion infrastructure (D-073); no Master set."
+    },
+    {
+      "name": "PageBodyMotion",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/adaptive/page_motion.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Page motion infrastructure (D-073); no Master set."
+    },
+    {
+      "name": "PageMotionScope",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/adaptive/page_motion.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Page motion infrastructure (D-073); no Master set."
+    },
+    {
+      "name": "PageScaffold",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/adaptive/page_scaffold.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Adaptive page scaffold (D-037..D-042); no Master set."
+    },
+    {
+      "name": "AppBarScaffoldAdapter",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/app_bars/app_bar_scaffold_adapter.dart",
+      "level": "L1 (DS package)",
+      "figIds": [
+        "FIG-035"
+      ],
+      "decision": "FAM-14 App Bar adapter for PageScaffold."
+    },
+    {
+      "name": "ButtonHitRegion",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/buttons/app_button.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "FAM-01 hit-target helper (48dp); draws nothing."
+    },
+    {
+      "name": "ButtonHitTarget",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/buttons/app_button.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "FAM-01 hit-target helper (48dp); draws nothing."
+    },
+    {
+      "name": "AppFilterBar",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/chips/app_filter_chip.dart",
+      "level": "L1 (DS package)",
+      "figIds": [
+        "FIG-025"
+      ],
+      "decision": "FAM-07 row of Chips."
+    },
+    {
+      "name": "AppShelf",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/collections/app_shelf.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Provisional collection primitive (D-101); no Master set."
+    },
+    {
+      "name": "AppCheckbox",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/fields/app_checkbox.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Provisional; Master has no Checkbox set."
+    },
+    {
+      "name": "AppDialog",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/sheets/app_dialog.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Provisional; no Master Dialog set."
+    },
+    {
+      "name": "AppFilterSheet",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/sheets/app_filter_sheet.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Provisional (D-167); no Master set."
+    },
+    {
+      "name": "AppSheet",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/sheets/app_sheet.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Provisional sheet (D-140); no Master set."
+    },
+    {
+      "name": "ElementIdentity",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/identity/element_identity.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Identity contract v1.1 infrastructure."
+    },
+    {
+      "name": "UiIdentityScope",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/identity/element_identity.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Identity contract v1.1 infrastructure."
+    },
+    {
+      "name": "PressAction",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/interaction/press_action.dart",
+      "level": "L1 (DS package)",
+      "figIds": [],
+      "decision": "Press motion infrastructure (D-136)."
+    },
+    {
+      "name": "AccountAvatar",
+      "kind": "class",
+      "file": "lib/shared/widgets/account_avatar.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [],
+      "decision": "D-365 single account image/initial renderer; Master avatar lives inside composites (Signed-in Account FIG-157), no standalone set."
+    },
+    {
+      "name": "ReelCard",
+      "kind": "class",
+      "file": "lib/shared/widgets/reel_card.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-055"
+      ],
+      "decision": "P6 W1 D-400: merges games ReelTile and home HomeReelTile on Master Reel Card."
+    },
+    {
+      "name": "SponsoredGameCard",
+      "kind": "class",
+      "file": "lib/shared/widgets/sponsored_game_card.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-088"
+      ],
+      "decision": "P6 W1 D-402: merges games SponsoredGameCard and home HomeSponsoredCard on Master Sponsored Game Card."
+    },
+    {
+      "name": "GameCompactCard",
+      "kind": "class",
+      "file": "lib/shared/widgets/game_compact_card.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-068"
+      ],
+      "decision": "P6 W1 D-404: promoted from games (Local) to L2 so the onboarding wall can use it (ADR-DS-02); games re-exports it."
+    },
+    {
+      "name": "AppRadioMark",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/fields/app_radio.dart",
+      "level": "L1 (DS package)",
+      "figIds": [
+        "FIG-026"
+      ],
+      "decision": "P6 W1 D-405: the Master Radio Icon alone, for rows that own selection (Shop payment rows); AppRadio master rows draw the same mark."
+    },
+    {
+      "name": "AppFieldStatus",
+      "kind": "class",
+      "file": "packages/design_system/lib/src/components/fields/app_field_status.dart",
+      "level": "L1 (DS package)",
+      "figIds": [
+        "FIG-013"
+      ],
+      "decision": "P6 W1 D-406: Master Base Text Field Trailing Status (success/error), used by the Auth username status."
+    },
+    {
+      "name": "PriceTagIcon",
+      "kind": "class",
+      "file": "lib/shared/widgets/price_tag_icon.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-030"
+      ],
+      "decision": "P6 W2 D-407: Master Price Tag / Icon (Type x Size); replaces ShopMoneyIcon and HtmlCoinMark, used inside PriceTag."
+    },
+    {
+      "name": "PageBackAppBar",
+      "kind": "class",
+      "file": "lib/shared/widgets/page_back_app_bar.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-035"
+      ],
+      "decision": "P6 W1 D-409, promoted to L2 by D-418: Master App Bar Page=Back 18618:13169 via AppBarContent/BackAppBar for player_profile, Shop and Legal; replaces AccountSubpageBar, AccountBackAppBar and ProfileBackBar."
+    },
+    {
+      "name": "ShopCardProgress",
+      "kind": "class",
+      "file": "lib/features/shop/src/presentation/widgets/shop_card_progress.dart",
+      "level": "Local (shop)",
+      "figIds": [
+        "FIG-102"
+      ],
+      "decision": "P6 W2 D-420: Master Shop Card progress strip (MCI Pack 20122:222, Physical Prize 20122:83); replaces _DataProgress and the AppProgressBar inside ShopPhysicalPrizeCard (D-405)."
+    },
+    {
+      "name": "Countdown",
+      "kind": "class",
+      "file": "lib/shared/widgets/countdown.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-063"
+      ],
+      "decision": "P6 W2 D-426: Master Timer 21032:113452 (EN 20119:704, FA 21032:113410), promoted from missions; Home and Mission quest cards. Replaces the Local missions Countdown (IMP-160)."
+    },
+    {
+      "name": "QuestProgress",
+      "kind": "class",
+      "file": "lib/shared/widgets/quest_progress.dart",
+      "level": "L2 (shared/widgets)",
+      "figIds": [
+        "FIG-058",
+        "FIG-059"
+      ],
+      "decision": "P6 W2 D-427: Master Quest Node 19882:108 + Quest Segment 19882:118 (Mission Item Type=Quest 19882:149), promoted from missions; Home and Mission quest cards. Replaces the Local missions QuestProgress."
+    }
+  ]
+}

@@ -13,6 +13,7 @@ import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:mygame_p2e/shared/widgets/journey_confetti.dart';
 import 'package:mygame_p2e/shared/widgets/player_avatar.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../domain/identifier.dart';
@@ -22,6 +23,9 @@ import 'auth_entry_controller.dart';
 import 'auth_flow.dart';
 import 'journey_support.dart';
 import 'widgets/journey_layout.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 export 'avatar_screen.dart' show AvatarScreen;
 export 'journey_support.dart' show showAuthHelp;
@@ -462,10 +466,14 @@ class _CountUp extends StatefulWidget {
     required this.fromOffer,
     required this.style,
     required this.delay,
+    this.builder,
   });
   final bool fromOffer;
   final TextStyle style;
   final Duration delay;
+
+  /// Renders the counted text in a canonical part instead of a [Text].
+  final Widget Function(String text)? builder;
 
   @override
   State<_CountUp> createState() => _CountUpState();
@@ -518,10 +526,13 @@ class _CountUpState extends State<_CountUp>
       builder: (context, _) {
         final shown = (target * HtmlJourneyTokens.ease.transform(clock.value))
             .round();
+        final text = widget.fromOffer
+            ? formatGain(shown, languageCode: language)
+            : formatCount(shown, languageCode: language);
+        final builder = widget.builder;
+        if (builder != null) return builder(text);
         return Text(
-          widget.fromOffer
-              ? formatGain(shown, languageCode: language)
-              : formatCount(shown, languageCode: language),
+          text,
           style: widget.style.copyWith(
             fontFeatures: const [FontFeature.tabularFigures()],
           ),
@@ -626,66 +637,23 @@ class _Reward extends StatelessWidget {
   }
 }
 
-/// HTML `.chip` on Welcome Back: crown disc, count and "pts".
+/// Welcome Back balance: Master Price Tag (Points, Small, Pill) inside the
+/// "Wallet" frame `20433:178667` (D-406). The HTML count-up still drives it.
 class _PointsPill extends StatelessWidget {
   const _PointsPill();
 
   @override
   Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
-    final roles = _roles(context);
-    final amount = _text('English/Baseline/Number-Large').copyWith(
-      color: roles.onSurfaceEmphasis,
-      fontSize: HtmlJourneyTokens.jlBody,
-      height: HtmlJourneyTokens.jlBodyLine / HtmlJourneyTokens.jlBody,
-      fontWeight: FontWeight.w600,
-      letterSpacing: 0,
-    );
-    final unit = _text('English/Baseline/Label-Small').copyWith(
-      color: roles.onSurfaceVariant,
-      fontSize: HtmlJourneyTokens.jlRewardSub,
-      height: HtmlJourneyTokens.jlRewardSubLine / HtmlJourneyTokens.jlRewardSub,
-      fontWeight: FontWeight.w400,
-    );
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: roles.surfaceContainerBase,
-        borderRadius: BorderRadius.circular(HtmlJourneyTokens.jlChipH / 2),
-      ),
-      child: SizedBox(
-        height: HtmlJourneyTokens.jlChipH,
-        child: Padding(
-          padding: const EdgeInsetsDirectional.only(start: 4, end: 8),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            spacing: 6,
-            children: [
-              DecoratedBox(
-                decoration: BoxDecoration(
-                  color: roles.containerPink,
-                  shape: BoxShape.circle,
-                ),
-                child: SizedBox.square(
-                  dimension: HtmlJourneyTokens.jlChipIc,
-                  child: Center(
-                    child: AssetAppIcon(
-                      AppIconId.crown,
-                      style: AppIconStyle.fill,
-                      size: HtmlJourneyTokens.cardRadius,
-                      color: roles.primaryPink,
-                    ),
-                  ),
-                ),
-              ),
-              _CountUp(
-                fromOffer: false,
-                style: amount,
-                delay: HtmlJourneyTokens.softInDelay * 2,
-              ),
-              Text(strings.authAllSetPts, style: unit),
-            ],
-          ),
-        ),
+    return _CountUp(
+      fromOffer: false,
+      style: const TextStyle(),
+      delay: HtmlJourneyTokens.softInDelay * 2,
+      builder: (amount) => PriceTag(
+        elementId: 'auth.welcome.points',
+        amount: amount,
+        unit: strings.authAllSetPts,
+        size: PriceTagSize.small,
       ),
     );
   }

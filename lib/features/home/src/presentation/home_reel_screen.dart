@@ -7,6 +7,8 @@ import '../domain/home_extras.dart';
 import 'home_extras_providers.dart';
 import 'widgets/home_viewer_chrome.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+
 /// Full-screen reel. A vertical drag moves one server-ordered item (D-216).
 class HomeReelScreen extends ConsumerWidget {
   const HomeReelScreen({super.key, required this.id});

@@ -10420,6 +10420,24 @@ abstract class AppLocalizations {
   /// **'Up to {time} left before your daily limit'**
   String accountResponsibleRemaining(String time);
 
+  /// Face check requires a real front-facing camera; no rear-camera or fake preview substitute.
+  ///
+  /// In en, this message translates to:
+  /// **'The front camera is unavailable. Check your camera connection and try again.'**
+  String get accountIdentityFrontCameraUnavailable;
+
+  /// Recoverable identity-camera opening, recording or stream failure.
+  ///
+  /// In en, this message translates to:
+  /// **'The camera could not be opened. Please try again.'**
+  String get accountIdentityCameraFailed;
+
+  /// Identity camera was retired after loss of app focus; foreground return never silently restarts capture.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera paused. Try again when you are ready.'**
+  String get accountIdentityCameraPaused;
+
   /// No description provided for @accountResponsibleReached.
   ///
   /// In en, this message translates to:

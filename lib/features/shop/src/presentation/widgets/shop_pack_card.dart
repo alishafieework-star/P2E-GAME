@@ -6,10 +6,15 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
-import 'shop_marks.dart';
 import 'shop_pack_divider.dart';
-import 'shop_money_icon.dart';
+import 'shop_card_progress.dart';
+
+import 'package:mygame_p2e/shared/tokens/shop_card_tokens.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
+
 import 'shop_artwork_image.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// The two published pack components share one widget (D-163, D-164).
 enum ShopPackKind { coin, data }
@@ -190,6 +195,10 @@ class _CoinPackContents extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final copy = card.coinText!;
+    // D-419: the inline card is Master Shop Card Type=Coin Pack (20122:156).
+    // The stacked card is the server-selected revision variant (D-186/D-187)
+    // and keeps its source layout.
+    final master = card.presentation == ShopCoinCardPresentation.inline;
     return ClipRRect(
       borderRadius: BorderRadiusDirectional.all(
         Radius.circular(ShopMetrics.radiusMd),
@@ -199,14 +208,19 @@ class _CoinPackContents extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           _CoinArt(
-            inline: card.presentation == ShopCoinCardPresentation.inline,
+            inline: master,
             image: card.image,
             copy: copy,
             tokenLabel: card.tokenLabel,
             retryLabel: card.imageRetryLabel,
           ),
+          if (master) const SizedBox(height: ShopCardTokens.sectionGap),
           Padding(
-            padding: EdgeInsetsDirectional.all(ShopMetrics.coinInfoPad),
+            padding: master
+                ? const EdgeInsetsDirectional.symmetric(
+                    horizontal: ShopCardTokens.infoInline,
+                  )
+                : EdgeInsetsDirectional.all(ShopMetrics.coinInfoPad),
             child: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -265,29 +279,36 @@ class _CoinPackContents extends StatelessWidget {
                           card.presentation == ShopCoinCardPresentation.inline,
                     ),
                     _CoinPrice(
-                      icon: card.cashIcon!,
+                      // Master Cash Price has no Price Tag Icon.
+                      icon: master ? null : card.cashIcon!,
                       amount: card.cashAmount!,
                       unit: card.cashUnit!,
-                      inline:
-                          card.presentation == ShopCoinCardPresentation.inline,
+                      inline: master,
                     ),
                   ],
                 ),
               ],
             ),
           ),
+          if (master) const SizedBox(height: ShopCardTokens.sectionGap),
+          if (master && !card.showCta)
+            const SizedBox(height: ShopCardTokens.ctaInset * 2),
           if (card.showCta)
             Padding(
-              padding: EdgeInsetsDirectional.only(
-                start: ShopMetrics.padSm,
-                end: ShopMetrics.padSm,
-                bottom: ShopMetrics.padSm,
-              ),
-              child: ShopGradientButton(
+              padding: master
+                  ? const EdgeInsetsDirectional.all(ShopCardTokens.ctaInset)
+                  : EdgeInsetsDirectional.only(
+                      start: ShopMetrics.padSm,
+                      end: ShopMetrics.padSm,
+                      bottom: ShopMetrics.padSm,
+                    ),
+              child: AppButton(
+                elementId: 'shop.pack.cta',
                 label: card.ctaLabel!,
+                family: AppButtonFamily.fill,
+                size: AppButtonSize.small,
+                tone: AppButtonTone.gradient,
                 onPressed: card.onCta,
-                gradient: ShopGradient.coin,
-                size: ShopGradientButtonSize.compact,
               ),
             ),
         ],
@@ -307,7 +328,8 @@ class _InlineCoinValue extends StatelessWidget {
       children: [
         TextSpan(
           text: copy.amount,
-          style: shopText(context, ShopText.packNumber),
+          // D-419: Master Pack Value is Number-Medium 14/18.
+          style: shopText(context, ShopText.numberMedium),
         ),
         TextSpan(text: ' ${copy.unit}', style: unitStyle),
         TextSpan(
@@ -439,7 +461,9 @@ class _CoinPrice extends StatelessWidget {
     required this.unit,
     this.inline = false,
   });
-  final AppIcon icon;
+
+  /// Null for the Master Cash Price row, which has no Price Tag Icon.
+  final AppIcon? icon;
   final String amount, unit;
   final bool inline;
   @override
@@ -447,8 +471,10 @@ class _CoinPrice extends StatelessWidget {
     minHeight: ShopMetrics.coinPriceRow,
     child: Row(
       children: [
-        SizedBox.square(dimension: ShopMetrics.notch, child: icon),
-        SizedBox(width: ShopMetrics.gapXs),
+        if (icon != null) ...[
+          SizedBox.square(dimension: ShopMetrics.notch, child: icon),
+          SizedBox(width: ShopMetrics.gapXs),
+        ],
         Expanded(
           child: inline
               ? _FittedPackLine(
@@ -529,95 +555,122 @@ class _CoinArt extends StatelessWidget {
   final String? tokenLabel;
   final String? retryLabel;
   @override
-  Widget build(BuildContext context) => ColoredBox(
-    color: ShopRoles.surfaceHigh.resolve(context),
-    child: SizedBox(
-      height: inline
-          ? ShopMetrics.coinInlineArtHeight
-          : ShopMetrics.coinArtHeight,
-      child: Stack(
+  Widget build(BuildContext context) {
+    final coin = Center(
+      child: SizedBox.square(
+        dimension: inline
+            ? ShopMetrics.coinInlineArtSize
+            : ShopMetrics.coinArtSize,
+        child: image == null
+            ? null
+            : ShopArtworkImage(
+                image: image!,
+                fit: BoxFit.contain,
+                retryLabel: retryLabel,
+              ),
+      ),
+    );
+    final hasToken = copy.tokenAmount != null && copy.tokenUnit != null;
+    if (inline) {
+      // D-419: Master Pack Image, a radius-10 Image Frame inset 6; the Token
+      // Badge sits 8 from the section's top-end corner.
+      return Stack(
         children: [
-          Center(
-            child: SizedBox.square(
-              dimension: inline
-                  ? ShopMetrics.coinInlineArtSize
-                  : ShopMetrics.coinArtSize,
-              child: image == null
-                  ? null
-                  : ShopArtworkImage(
-                      image: image!,
-                      fit: BoxFit.contain,
-                      retryLabel: retryLabel,
-                    ),
-            ),
-          ),
-          if (copy.tokenAmount != null && copy.tokenUnit != null)
-            PositionedDirectional(
-              top: ShopMetrics.gapXs,
-              end: ShopMetrics.gapXs,
-              child: Semantics(
-                label: tokenLabel,
-                child: ExcludeSemantics(
-                  child: ClipRRect(
-                    borderRadius: BorderRadiusDirectional.all(
-                      Radius.circular(ShopMetrics.radiusSm),
-                    ),
-                    child: BackdropFilter(
-                      filter: ui.ImageFilter.blur(
-                        sigmaX: ShopMetrics.coinRewardBlur,
-                        sigmaY: ShopMetrics.coinRewardBlur,
-                      ),
-                      child: ColoredBox(
-                        color: ShopRoles.ink
-                            .resolve(context)
-                            .withValues(alpha: ShopMetrics.coinRewardAlpha),
-                        child: Padding(
-                          padding: EdgeInsetsDirectional.only(
-                            start: ShopMetrics.gapXs,
-                            end: ShopMetrics.padSm,
-                          ),
-                          child: ConstrainedBox(
-                            constraints: BoxConstraints(
-                              minHeight: ShopMetrics.coinRewardHeight,
-                            ),
-                            child: Row(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                const SizedBox.square(
-                                  dimension: ShopMetrics.notch,
-                                  child: ShopMoneyIcon(
-                                    ShopCurrency.token,
-                                    presentation: ShopMoneyPresentation.reward,
-                                  ),
-                                ),
-                                SizedBox(width: ShopMetrics.gapXs),
-                                Text(
-                                  copy.tokenAmount!,
-                                  style: shopText(
-                                    context,
-                                    ShopText.packRewardNumber,
-                                  ),
-                                ),
-                                SizedBox(width: ShopMetrics.coinUnitGap),
-                                Text(
-                                  copy.tokenUnit!,
-                                  style: shopText(
-                                    context,
-                                    ShopText.body,
-                                    muted: true,
-                                  ).copyWith(fontWeight: FontWeight.w600),
-                                ),
-                              ],
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
+          Padding(
+            padding: const EdgeInsetsDirectional.all(ShopCardTokens.imageInset),
+            child: ClipRRect(
+              borderRadius: const BorderRadiusDirectional.all(
+                Radius.circular(ShopCardTokens.imageRadius),
+              ),
+              child: ColoredBox(
+                color: ShopRoles.surfaceHigh.resolve(context),
+                child: SizedBox(
+                  height: ShopCardTokens.imageHeight,
+                  child: coin,
                 ),
               ),
             ),
+          ),
+          if (hasToken)
+            PositionedDirectional(
+              top: ShopCardTokens.tokenInset,
+              end: ShopCardTokens.tokenInset,
+              child: _badge(context),
+            ),
         ],
+      );
+    }
+    return ColoredBox(
+      color: ShopRoles.surfaceHigh.resolve(context),
+      child: SizedBox(
+        height: ShopMetrics.coinArtHeight,
+        child: Stack(
+          children: [
+            coin,
+            if (hasToken)
+              PositionedDirectional(
+                top: ShopMetrics.gapXs,
+                end: ShopMetrics.gapXs,
+                child: _badge(context),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _badge(BuildContext context) => Semantics(
+    label: tokenLabel,
+    child: ExcludeSemantics(
+      child: ClipRRect(
+        borderRadius: BorderRadiusDirectional.all(
+          Radius.circular(ShopMetrics.radiusSm),
+        ),
+        child: BackdropFilter(
+          filter: ui.ImageFilter.blur(
+            sigmaX: ShopMetrics.coinRewardBlur,
+            sigmaY: ShopMetrics.coinRewardBlur,
+          ),
+          child: ColoredBox(
+            color: ShopRoles.ink
+                .resolve(context)
+                .withValues(alpha: ShopMetrics.coinRewardAlpha),
+            child: Padding(
+              padding: EdgeInsetsDirectional.only(
+                start: ShopMetrics.gapXs,
+                end: ShopMetrics.padSm,
+              ),
+              child: ConstrainedBox(
+                constraints: BoxConstraints(
+                  minHeight: ShopMetrics.coinRewardHeight,
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const SizedBox.square(
+                      dimension: ShopMetrics.notch,
+                      child: PriceTagIcon(PriceTagIconType.token),
+                    ),
+                    SizedBox(width: ShopMetrics.gapXs),
+                    Text(
+                      copy.tokenAmount!,
+                      style: shopText(context, ShopText.packRewardNumber),
+                    ),
+                    SizedBox(width: ShopMetrics.coinUnitGap),
+                    Text(
+                      copy.tokenUnit!,
+                      style: shopText(
+                        context,
+                        ShopText.body,
+                        muted: true,
+                      ).copyWith(fontWeight: FontWeight.w600),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
       ),
     ),
   );
@@ -691,20 +744,32 @@ class _DataPackContents extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ColoredBox(
-          color: ShopRoles.surfaceHigh.resolve(context),
-          child: SizedBox(
-            height: ShopMetrics.dataImageHeight,
-            child: Center(
-              child: SizedBox.square(
-                dimension: ShopMetrics.dataIconSize,
-                child: card.icon,
+        // D-419: Master Shop Card Type=MCI Pack (20122:224) Pack Image.
+        Padding(
+          padding: const EdgeInsetsDirectional.all(ShopCardTokens.imageInset),
+          child: ClipRRect(
+            borderRadius: const BorderRadiusDirectional.all(
+              Radius.circular(ShopCardTokens.imageRadius),
+            ),
+            child: ColoredBox(
+              color: ShopRoles.surfaceHigh.resolve(context),
+              child: SizedBox(
+                height: ShopCardTokens.imageHeight,
+                child: Center(
+                  child: SizedBox.square(
+                    dimension: ShopMetrics.dataIconSize,
+                    child: card.icon,
+                  ),
+                ),
               ),
             ),
           ),
         ),
+        const SizedBox(height: ShopCardTokens.sectionGap),
         Padding(
-          padding: EdgeInsetsDirectional.all(ShopMetrics.dataInfoInset),
+          padding: const EdgeInsetsDirectional.symmetric(
+            horizontal: ShopCardTokens.infoInline,
+          ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -745,27 +810,33 @@ class _DataPackContents extends StatelessWidget {
                         ),
                       ),
                     ),
+                    // D-419: Master Pack Header gap 2; Pack Details row 16.
+                    const SizedBox(height: ShopCardTokens.headerGap),
                     Semantics(
                       label: card.detailLabel,
                       child: ExcludeSemantics(
-                        child: Text.rich(
-                          TextSpan(
-                            text: copy?.days ?? card.detailLabel,
-                            style: ShopText.packRewardNumber.copyWith(
-                              color: ShopRoles.onSurfaceMuted.resolve(context),
-                            ),
-                            children: copy == null
-                                ? null
-                                : [
-                                    TextSpan(
-                                      text: ' ${copy.durationUnit}',
-                                      style: ShopText.dataDuration.copyWith(
-                                        color: ShopRoles.onSurfaceMuted.resolve(
-                                          context,
+                        child: _SourceRow(
+                          minHeight: ShopCardTokens.detailsRow,
+                          child: Text.rich(
+                            TextSpan(
+                              text: copy?.days ?? card.detailLabel,
+                              style: ShopText.packRewardNumber.copyWith(
+                                color: ShopRoles.onSurfaceMuted.resolve(
+                                  context,
+                                ),
+                              ),
+                              children: copy == null
+                                  ? null
+                                  : [
+                                      TextSpan(
+                                        text: ' ${copy.durationUnit}',
+                                        style: ShopText.dataDuration.copyWith(
+                                          color: ShopRoles.onSurfaceMuted
+                                              .resolve(context),
                                         ),
                                       ),
-                                    ),
-                                  ],
+                                    ],
+                            ),
                           ),
                         ),
                       ),
@@ -783,18 +854,7 @@ class _DataPackContents extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    if (card.priceCaption != null)
-                      ConstrainedBox(
-                        constraints: BoxConstraints(
-                          minHeight: ShopMetrics.prizeCaptionRow,
-                        ),
-                        child: Text(
-                          card.priceCaption!,
-                          style: ShopText.packCaption.copyWith(
-                            color: ShopRoles.onSurfaceMuted.resolve(context),
-                          ),
-                        ),
-                      ),
+                    if (card.priceCaption != null) _Caption(card.priceCaption!),
                     ConstrainedBox(
                       constraints: BoxConstraints(
                         minHeight: ShopMetrics.dataPriceHeight,
@@ -849,8 +909,9 @@ class _DataPackContents extends StatelessWidget {
                       ),
                     ),
                     if (card.cashAmount != null && card.cashUnit != null)
+                      // Master Cash Price has no Price Tag Icon.
                       _CoinPrice(
-                        icon: card.cashIcon!,
+                        icon: null,
                         amount: card.cashAmount!,
                         unit: card.cashUnit!,
                       ),
@@ -860,106 +921,28 @@ class _DataPackContents extends StatelessWidget {
             ],
           ),
         ),
+        const SizedBox(height: ShopCardTokens.sectionGap),
+        // Master keeps the CTA Section inset when it has no child.
+        if (!card.showCta && !card.inProgress)
+          const SizedBox(height: ShopCardTokens.ctaInset * 2),
         if (card.showCta || card.inProgress)
           Padding(
-            padding: EdgeInsetsDirectional.fromSTEB(
-              ShopMetrics.padSm,
-              0,
-              ShopMetrics.padSm,
-              ShopMetrics.padSm,
-            ),
+            padding: const EdgeInsetsDirectional.all(ShopCardTokens.ctaInset),
             child: card.inProgress
-                ? _DataProgress(
+                ? ShopCardProgress(
                     value: card.progress!,
                     label: card.progressLabel,
                   )
-                : ShopGradientButton(
+                : AppButton(
+                    elementId: 'shop.pack.data-cta',
                     label: card.ctaLabel!,
+                    family: AppButtonFamily.fill,
+                    size: AppButtonSize.small,
+                    tone: AppButtonTone.gradient,
                     onPressed: card.onCta,
-                    gradient: ShopGradient.data,
-                    size: ShopGradientButtonSize.compact,
                   ),
           ),
       ],
     );
   }
-}
-
-class _DataProgress extends StatelessWidget {
-  const _DataProgress({required this.value, this.label});
-  final double value;
-  final String? label;
-  @override
-  Widget build(BuildContext context) => Semantics(
-    value: label,
-    child: SizedBox(
-      height: ShopMetrics.coinCompactCtaHeight,
-      child: ClipRRect(
-        borderRadius: BorderRadiusDirectional.all(
-          Radius.circular(ShopMetrics.gapLg),
-        ),
-        child: Stack(
-          children: [
-            Positioned.fill(
-              child: ColoredBox(color: ShopRoles.surfaceHigh.resolve(context)),
-            ),
-            Positioned.fill(
-              child: Align(
-                alignment: AlignmentDirectional.centerStart,
-                child: FractionallySizedBox(
-                  // D-182 / E-129: represent server progress, not sample padding.
-                  widthFactor: value.clamp(0, 1),
-                  child: Opacity(
-                    opacity: ShopMetrics.dataProgressAlpha,
-                    child: DecoratedBox(
-                      decoration: BoxDecoration(
-                        borderRadius: BorderRadiusDirectional.all(
-                          Radius.circular(ShopMetrics.gapLg),
-                        ),
-                        gradient: shopLinearGradient(
-                          context,
-                          ShopGradient.data,
-                        ),
-                      ),
-                      child: const SizedBox.expand(),
-                    ),
-                  ),
-                ),
-              ),
-            ),
-            if (label != null)
-              PositionedDirectional(
-                end: ShopMetrics.gapXs,
-                top:
-                    (ShopMetrics.coinCompactCtaHeight -
-                        ShopText.bodyStrong.fontSize! *
-                            ShopText.bodyStrong.height! -
-                        ShopMetrics.dataProgressLabelPadVertical * 2) /
-                    2,
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    color: ShopRoles.canvas
-                        .resolve(context)
-                        .withValues(alpha: ShopMetrics.dataProgressAlpha),
-                    borderRadius: BorderRadiusDirectional.all(
-                      Radius.circular(ShopMetrics.dataProgressLabelRadius),
-                    ),
-                  ),
-                  child: Padding(
-                    padding: EdgeInsetsDirectional.symmetric(
-                      horizontal: ShopMetrics.padSm,
-                      vertical: ShopMetrics.dataProgressLabelPadVertical,
-                    ),
-                    child: Text(
-                      label!,
-                      style: shopText(context, ShopText.bodyStrong),
-                    ),
-                  ),
-                ),
-              ),
-          ],
-        ),
-      ),
-    ),
-  );
 }

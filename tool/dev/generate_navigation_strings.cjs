@@ -18,5 +18,5 @@ for(const [locale,i]of [['en',0],['fa',1]]){
  a['@navCount'].placeholders={bars:{type:'int'},items:{type:'int'}};
  a['@navFeedback'].placeholders={id:{type:'String'},count:{type:'int'}};
  a['@navBadgeMeaning'].placeholders={destination:{type:'String'},badge:{type:'String'}};
- const data=JSON.stringify(a,null,2)+'\n';if(process.argv.includes('--check')){if(fs.readFileSync(p,'utf8')!==data)throw Error('Stale '+p);}else fs.writeFileSync(p,data);
+ const data=JSON.stringify(a,null,2)+'\n';if(process.argv.includes('--check')){if(fs.readFileSync(p,'utf8').replace(/\r\n/g,'\n')!==data)throw Error('Stale '+p);}else fs.writeFileSync(p,data);
 }

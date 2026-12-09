@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:p2e_design_system/testing.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 
 Widget host(
   Widget child, {

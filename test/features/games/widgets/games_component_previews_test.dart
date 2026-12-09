@@ -9,13 +9,12 @@ import 'package:mygame_p2e/features/games/src/presentation/widgets/follower_perk
 import 'package:mygame_p2e/features/games/src/presentation/widgets/game_action_row.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/games_item_parts.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/games_filter_options.dart';
-import 'package:mygame_p2e/features/games/src/presentation/widgets/games_page_intro.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/reel_action_rail.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/reel_game_overlay.dart';
-import 'package:mygame_p2e/features/games/src/presentation/widgets/reel_tile.dart';
+import 'package:mygame_p2e/shared/widgets/reel_card.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/search_category_tile.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/search_suggestion_row.dart';
-import 'package:mygame_p2e/features/games/src/presentation/widgets/sponsored_game_card.dart';
+import 'package:mygame_p2e/shared/widgets/sponsored_game_card.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/studio_event_card.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/studio_hero.dart';
 import 'package:mygame_p2e/features/games/src/presentation/widgets/studio_news_row.dart';
@@ -101,8 +100,8 @@ Iterable<Widget> _samples() sync* {
     elementId: 'test.sponsored',
     image: _artwork,
     title: 'Game name',
-    detail: 'Creator and rating',
-    detailContent: GamesRatingMetadata(category: 'Chess.com', rating: '4.9'),
+    publisher: 'Chess.com',
+    rating: '4.9',
     adLabel: 'AD',
   );
   for (final presentation in GameActionRowPresentation.values) {
@@ -146,14 +145,6 @@ Iterable<Widget> _samples() sync* {
     summary: 'Studio summary',
     verificationMark: _icon,
   );
-  for (final presentation in GamesPageIntroPresentation.values) {
-    yield GamesPageIntro(
-      elementId: 'test.intro',
-      presentation: presentation,
-      title: 'Title',
-      description: 'Description',
-    );
-  }
   for (final following in [false, true]) {
     yield StudioHero(
       elementId: 'test.studio-hero',
@@ -205,13 +196,12 @@ Iterable<Widget> _samples() sync* {
   );
   yield const Align(
     alignment: AlignmentDirectional.centerStart,
-    child: ReelTile(
+    child: ReelCard(
       elementId: 'test.reel-tile',
       poster: _artwork,
       gameIcon: _artwork,
       gameName: 'Game',
       caption: 'Highlight from the game',
-      title: 'A highlight with a long game title',
       viewCount: '24',
     ),
   );

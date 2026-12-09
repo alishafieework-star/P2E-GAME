@@ -1575,6 +1575,12 @@ abstract class ViewerLocalizations {
   /// **'Detached Shop field'**
   String get fieldPresentationDetached;
 
+  /// No description provided for @fieldPresentationLabeled.
+  ///
+  /// In en, this message translates to:
+  /// **'Base Label Text Field'**
+  String get fieldPresentationLabeled;
+
   /// No description provided for @fieldDetachedNotice.
   ///
   /// In en, this message translates to:

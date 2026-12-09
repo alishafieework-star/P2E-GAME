@@ -13,6 +13,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+
 Future<AccountMenuData> _source() async {
   final response = await DevMissionsApi.handle(
     const MissionsApiRequest(

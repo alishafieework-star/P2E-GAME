@@ -130,7 +130,7 @@ void main() {
         (w) => w is ShopPackCard && w.kind == ShopPackKind.coin,
       );
       final a = tester.getRect(cards.at(0)), b = tester.getRect(cards.at(1));
-      expect(a.size, const Size(180, 278));
+      expect(a.size, const Size(180, 274));
       expect(a.top, b.top);
       expect(b.left - a.right, 10);
       // D-217: long values fit while all six cards share a height.

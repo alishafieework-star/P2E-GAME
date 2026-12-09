@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../details/widgets/game_surface.dart';
 import 'games_component_identity.dart';
 import 'games_item_parts.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 enum DownloadGameRowState { downloading, update, installed }
 

@@ -3,6 +3,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 enum ShopCategoryKind { calls, message, internet, combo }
 
 /// Original two-line MCI category tile and its source count badge.

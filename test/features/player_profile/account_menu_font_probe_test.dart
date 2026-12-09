@@ -5,6 +5,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_menu_item.g.dart';
 
 /// Diagnostic label-only renders. These are not alternate product styles.
 /// Never change the source500 token merely to select the closest probe image.

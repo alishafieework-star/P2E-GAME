@@ -2,11 +2,14 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mygame_p2e/features/games/src/presentation/widgets/game_compact_card.dart';
+import 'package:mygame_p2e/shared/widgets/game_compact_card.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
+import 'package:mygame_p2e/shared/tokens/price_tag_tokens.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag.dart';
 import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 /// A 1×1 transparent PNG, so the test does not depend on product artwork.
 final _pixel = MemoryImage(
@@ -194,11 +197,11 @@ void main() {
         Brightness.dark,
         const Column(
           children: [
-            RewardBadge(
+            PriceTag(
               elementId: 'games.reward.overlay',
-              appearance: RewardBadgeAppearance.overlay,
               amount: '+520',
               unit: 'pts',
+              size: PriceTagSize.small,
             ),
             RewardBadge(
               elementId: 'missions.reward.total',
@@ -249,27 +252,34 @@ void main() {
     );
   });
 
-  testWidgets('light overlay keeps the source white scrim', (tester) async {
-    await tester.pumpWidget(
-      _host(
-        Brightness.light,
-        const RewardBadge(
-          elementId: 'games.reward.overlay',
-          appearance: RewardBadgeAppearance.overlay,
-          amount: '+520',
-          unit: 'pts',
+  testWidgets(
+    'media rewards are the Master Glass Price Tag on the scrim (D-396)',
+    (tester) async {
+      await tester.pumpWidget(
+        _host(
+          Brightness.light,
+          const PriceTag(
+            elementId: 'games.reward.overlay',
+            amount: '+520',
+            unit: 'pts',
+            size: PriceTagSize.small,
+            style: PriceTagStyle.glass,
+          ),
         ),
-      ),
-    );
-    final scrim = tester
-        .widgetList<DecoratedBox>(find.byType(DecoratedBox))
-        .map((box) => box.decoration)
-        .whereType<BoxDecoration>()
-        .firstWhere((decoration) => decoration.shape == BoxShape.rectangle);
-    expect(scrim.color, (HomePaints.overlayScrim.light as RawPaint).color);
-  });
+      );
+      final pill = tester
+          .widgetList<DecoratedBox>(find.byType(DecoratedBox))
+          .map((box) => box.decoration)
+          .whereType<BoxDecoration>()
+          .firstWhere((decoration) => decoration.shape == BoxShape.rectangle);
+      expect(pill.color, (HomePaints.overlayScrim.light as RawPaint).color);
+      expect(find.byType(BackdropFilter), findsNothing);
+    },
+  );
 
-  testWidgets('compact card reward is a solid highest pill', (tester) async {
+  testWidgets('compact card reward is a translucent highest pill (D-452)', (
+    tester,
+  ) async {
     await tester.pumpWidget(
       _host(
         Brightness.dark,
@@ -293,7 +303,12 @@ void main() {
         .whereType<Color>();
     expect(
       colors,
-      contains(role(Brightness.dark, 'Surface Container/Highest')),
+      contains(
+        role(
+          Brightness.dark,
+          'Surface Container/Highest',
+        ).withValues(alpha: PriceTagTokens.overlayAlpha),
+      ),
     );
     expect(
       colors,

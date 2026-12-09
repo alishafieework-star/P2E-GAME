@@ -1,6 +1,6 @@
 ---
 name: p2e-build-ds-component
-description: Implement or change a P2E Design System widget in lib/ui (AppButton, AppTextField, AppBadge, AppIcon, overlays, patterns) from its component contract, using generated tokens, enum parameters, ElementIdentity, Gallery entries, golden tests and the Inspector spec. Use whenever creating, modifying, restyling or fixing a widget under lib/ui/components, lib/ui/overlays or lib/ui/patterns.
+description: Implement or change a P2E Design System widget in packages/design_system/lib/src (AppButton, AppTextField, AppBadge, AppIcon, sheets, patterns) from its component contract, using generated tokens, enum parameters, ElementIdentity, Gallery entries, golden tests and the Inspector spec. Use whenever creating, modifying, restyling or fixing a widget under packages/design_system/lib/src/components or lib/shared/widgets (L2).
 ---
 
 # Build a Design System component
@@ -9,7 +9,7 @@ Status of this skill: v0.9 draft. Refine it after AppButton and AppTextField.
 
 ## Preconditions
 - A contract exists in `docs/design-system/contracts/`. If not, run `p2e-component-contract` first.
-- The tokens it references exist in `lib/ui/tokens/generated/`. If not, regenerate from the snapshot; do not add tokens by hand.
+- The tokens it references exist in `packages/design_system/lib/src/tokens/generated/`. If not, regenerate from the snapshot; do not add tokens by hand.
 
 ## Steps
 1. **API.** Enums and parameters exactly as the contract's API table. No visual parameters (AGENTS.md rule 4).

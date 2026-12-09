@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 /// HTML durations play 1.45 times slower (D-138).
 Duration slowed(Duration base) => Duration(

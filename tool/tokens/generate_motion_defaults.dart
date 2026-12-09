@@ -17,6 +17,8 @@ Future<void> main(List<String> args) async {
   final text = await helpers.format('''
 // GENERATED – do not edit
 // Source: $source. D-136; HTML prototype, NOT Figma-extracted.
+// Snapshot: engineering file (D-136)
+// Layer: foundation (L1 core)
 import 'package:flutter/animation.dart';
 abstract final class ButtonMotion {
   static const pressedScale = ${data['pressedScale']};
@@ -45,7 +47,8 @@ abstract final class ButtonMotion {
     'packages/design_system/lib/src/tokens/generated/button_motion.g.dart',
   );
   if (args.contains('--check')) {
-    if (!file.existsSync() || file.readAsStringSync() != text) {
+    if (!file.existsSync() ||
+        file.readAsStringSync().replaceAll('\r\n', '\n') != text) {
       throw StateError('Stale engineering motion tokens');
     }
   } else {

@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'games_component_identity.dart';
@@ -81,8 +83,9 @@ class GameActionRow extends StatelessWidget {
     final search = presentation == GameActionRowPresentation.searchResult;
     final play = presentation == GameActionRowPresentation.playIcon;
     final chart = presentation == GameActionRowPresentation.chart;
+    final studio = presentation == GameActionRowPresentation.studioCatalog;
     final compactAction =
-        chart || presentation == GameActionRowPresentation.bookmark;
+        chart || studio || presentation == GameActionRowPresentation.bookmark;
     final gap = chart
         ? GamesComponentMetrics.chartRowGap
         : GameDetailsTokens.cardGap;
@@ -187,8 +190,11 @@ class GameActionRow extends StatelessWidget {
                 ConstrainedBox(
                   constraints: compactAction
                       ? BoxConstraints(
-                          maxHeight: MediaQuery.textScalerOf(context)
-                              .scale(GamesComponentMetrics.chartActionHeight),
+                          maxHeight: MediaQuery.textScalerOf(context).scale(
+                            studio
+                                ? GamesComponentMetrics.studioRowActionHeight
+                                : GamesComponentMetrics.chartActionHeight,
+                          ),
                         )
                       : const BoxConstraints(),
                   child: AppButton(
@@ -232,7 +238,13 @@ class GameActionRow extends StatelessWidget {
                   ),
                 ),
                 if (actionCaption case final String caption)
-                  Text(caption, style: GameDetailsText.labelSmall),
+                  // Master Studio Game Row 20229:132405 (Muted/Status-Medium).
+                  Text(
+                    caption,
+                    style: GamesComponentText.studioRowCaption.copyWith(
+                      color: GameDetailsRoles.variant.resolve(context),
+                    ),
+                  ),
               ],
             ),
           if (bookmarkLabel case final String label)

@@ -6,6 +6,9 @@ import 'package:mygame_p2e/shared/formatting/text_direction.dart';
 
 import 'cover_image.dart';
 
+import 'package:mygame_p2e/shared/tokens/game_row_tokens.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+
 /// Three source geometries of the same row (E-106).
 enum GameInfoLayout { featured, card, quest }
 
@@ -41,15 +44,16 @@ class GameInfoRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final spec = switch (layout) {
+      // Master Game Row 19864:50100 (Game Hero Card instance), D-401.
       GameInfoLayout.featured => (
-        icon: HomeTokens.infoFeaturedIcon,
+        icon: GameRowTokens.icon,
         padding: HomeTokens.infoFeaturedPadding,
         gap: HomeTokens.infoFeaturedGap,
         textGap: HomeTokens.infoFeaturedTextGap,
         minHeight: HomeTokens.infoFeaturedHeight,
         nameStyle: HomeText.featuredName,
         nameRole: HomeRoles.featuredName,
-        source: '18533:4252',
+        source: '19864:50100',
       ),
       GameInfoLayout.card => (
         icon: HomeTokens.infoCardIcon,
@@ -73,6 +77,8 @@ class GameInfoRow extends StatelessWidget {
       ),
     };
     final supporting = HomeRoles.infoSupporting.resolve(context);
+    final master = layout != GameInfoLayout.quest;
+    final persian = Directionality.of(context) == TextDirection.rtl;
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final direction = Directionality.of(context);
     final nameDirection = contentTextDirection(name, direction);
@@ -137,15 +143,13 @@ class GameInfoRow extends StatelessWidget {
               size: AppButtonSize.small,
               type: AppButtonType.tonal,
               backgroundColor: switch (layout) {
-                // v2 Games Expand Card Play Now is Surface Container/Low.
-                GameInfoLayout.card => roles.color('Surface Container/Low'),
+                // Master Game Row and Games Expand Card: Surface Container/Low.
+                GameInfoLayout.card ||
+                GameInfoLayout.featured => roles.color('Surface Container/Low'),
                 // v2 Mission Card Continue is Surface Container/High.
                 GameInfoLayout.quest => roles.color('Surface Container/High'),
-                GameInfoLayout.featured => null,
               },
-              foregroundColor: layout == GameInfoLayout.featured
-                  ? null
-                  : roles.color('On Surface/Emphasis'),
+              foregroundColor: roles.color('On Surface/Emphasis'),
               feedback: layout == GameInfoLayout.quest
                   ? AppButtonFeedback.standard
                   : AppButtonFeedback.playNow,
@@ -155,7 +159,9 @@ class GameInfoRow extends StatelessWidget {
           () {
             final captionText = Text(
               caption!,
-              style: HomeText.caption.copyWith(color: supporting),
+              style: layout == GameInfoLayout.quest
+                  ? HomeText.caption.copyWith(color: supporting)
+                  : _masterCaption(context, supporting),
             );
             final anchor = captionAnchorId;
             if (anchor == null) return captionText;
@@ -206,6 +212,8 @@ class GameInfoRow extends StatelessWidget {
               borderRadius: const BorderRadiusDirectional.all(
                 Radius.circular(HomeTokens.infoFeaturedRadius),
               ),
+              // Light-only legacy source shadow; Master Game Row is Dark only
+              // (no shadow in Dark), so the Light twin is kept until designed.
               boxShadow: HomeShadows.featured.of(Theme.of(context).brightness),
             ),
             child: row,
@@ -219,15 +227,49 @@ class GameInfoRow extends StatelessWidget {
       ),
       componentId: 'game.info-row',
       structureRef: 'game.info-row',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
-      variantId: spec.source,
-      componentSetId: null,
-      rawSetName: 'Game Card',
-      rawVariantName: layout.name,
+      fileKey: master
+          ? DesignSource.masterFileKey
+          : DesignSource.legacyDevelopmentFileKey,
+      variantId: switch (layout) {
+        GameInfoLayout.featured => persian ? '21058:43856' : '19864:50100',
+        GameInfoLayout.card => persian ? '21035:28313' : '18457:12229',
+        GameInfoLayout.quest => spec.source,
+      },
+      componentSetId: switch (layout) {
+        GameInfoLayout.featured => '21058:43878',
+        GameInfoLayout.card => '18457:14486',
+        GameInfoLayout.quest => null,
+      },
+      rawSetName: switch (layout) {
+        GameInfoLayout.featured => 'Game Row',
+        GameInfoLayout.card => 'Games Expand Card',
+        GameInfoLayout.quest => 'Game Card',
+      },
+      rawVariantName: master
+          ? 'Language=${persian ? 'FA' : 'EN'}'
+          : layout.name,
       variants: {'layout': layout.name},
       resolved: {'source': spec.source},
       declared: const {},
       child: child,
     );
   }
+}
+
+/// Master Game Row caption (Baseline/Status-Medium SemiBold 10, D-401).
+TextStyle _masterCaption(BuildContext context, Color color) {
+  final persian = Directionality.of(context) == TextDirection.rtl;
+  return BundledTypography.resolve(
+    TextStyle(
+      fontFamily: BundledTypography.family(persian: persian),
+      fontSize: GameRowTokens.captionSize,
+      fontWeight: FontWeight.w600,
+      height:
+          GameRowTokens.captionLine(persian: persian) /
+          GameRowTokens.captionSize,
+      letterSpacing: GameRowTokens.captionTracking(persian: persian),
+      color: color,
+      decoration: TextDecoration.none,
+    ),
+  );
 }

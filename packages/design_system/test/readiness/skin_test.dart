@@ -14,7 +14,9 @@ void main() {
       final source = productSkin.valuesFor(brightness).byName;
       final target = testSkin.valuesFor(brightness).byName;
       expect(target.keys, unorderedEquals(source.keys));
-      expect(target.length, 37);
+      // 37 legacy roles + 4 Master Container roles (D-398) + 3 Auth roles
+      // (D-406) + 2 Price Tag roles + 6 Master Status roles (D-421).
+      expect(target.length, 52);
       expect(target.keys, containsAll(['Action/Accent', 'Action/OnAccent']));
       for (final role in source.keys) {
         expect(target[role], isNot(source[role]), reason: role);

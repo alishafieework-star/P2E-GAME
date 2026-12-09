@@ -13,13 +13,17 @@ import 'shop_providers.dart';
 import 'widgets/shop_category_card.dart';
 import 'widgets/shop_catalog_content.dart';
 import 'widgets/shop_pack_card.dart';
-import 'widgets/shop_money_icon.dart';
+
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
+
 import 'widgets/shop_points_inventory.dart';
 import 'widgets/shop_rewards_pass_card.dart';
 import 'widgets/shop_source_artwork.dart';
 import 'widgets/shop_mci_header.dart';
 import 'widgets/shop_mci_categories.dart';
 import 'widgets/shop_inventory_coin_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// MCI Packages. `106:29652` is the phone viewport and `106:29787` is the
 /// same page scrolled through the rewards pass.
@@ -224,7 +228,7 @@ class ShopMciPackagesScreen extends ConsumerWidget {
     }
 
     return ShopPackCard.data(
-      pointsIcon: const ShopMoneyIcon(ShopCurrency.points),
+      pointsIcon: const PriceTagIcon(PriceTagIconType.points),
       elementId: 'shop.packages.pack-$index',
       dataText: ShopDataCardText(
         amount: amount,

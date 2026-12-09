@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_reference_pages.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:mygame_p2e/shared/widgets/account_avatar.dart';
 import 'package:mygame_p2e/shared/widgets/player_avatar.dart';
 import 'package:mygame_p2e/shared/widgets/settings_request_feedback.dart';

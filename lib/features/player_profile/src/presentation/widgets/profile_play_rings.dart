@@ -3,11 +3,15 @@ import 'dart:ui' show lerpDouble;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../../shared/widgets/page_entrance_aware.dart';
 
-import 'account_source_artwork.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 enum ProfilePlayRing {
   action(

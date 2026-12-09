@@ -12,6 +12,8 @@ import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/platform/external_links.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/scroll_debug_log.dart';
 import 'package:mygame_p2e/shared/widgets/section_error.dart';
@@ -27,10 +29,13 @@ import '../game_leaderboard_screen.dart';
 import '../games_catalog_providers.dart';
 import '../game_labels.dart';
 import '../games_navigation.dart';
-import '../widgets/game_compact_card.dart';
+
+import 'package:mygame_p2e/shared/widgets/game_compact_card.dart';
+
 import '../widgets/games_back_bar.dart';
-import '../widgets/games_item_parts.dart';
-import '../widgets/sponsored_game_card.dart';
+
+import 'package:mygame_p2e/shared/widgets/sponsored_game_card.dart';
+
 import '../widgets/games_filter_options.dart';
 import 'game_about_section.dart';
 import 'game_events_section.dart';
@@ -832,13 +837,8 @@ class _DiscoverShelf extends StatelessWidget {
               elementId: gamesElement('game.details.discover', game.id),
               image: artwork(game.cover.url),
               title: game.name,
-              detail: game.studioName,
-              detailContent: GamesRatingMetadata(
-                category: game.studioName,
-                rating: formatRating(game.rating, languageCode: language),
-                accessLabel:
-                    '${formatGain(game.rewardPoints, languageCode: language)} ${strings.homePointsUnit}',
-              ),
+              publisher: game.studioName,
+              rating: formatRating(game.rating, languageCode: language),
               adLabel: adLabel,
               onPressed: () => _push(
                 context,

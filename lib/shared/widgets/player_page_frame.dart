@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Pure player frame. Authenticated data and routing are supplied by its owner.
 class PlayerPageFrame extends StatelessWidget {

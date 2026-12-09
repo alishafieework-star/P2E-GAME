@@ -4,6 +4,8 @@ import 'package:p2e_design_system/design_system.dart';
 import 'shop_identity.dart';
 import 'shop_physical_content.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 /// Read-only owned voucher/code field, source19180:22330. The caller owns copy.
 class ShopOwnedCode extends StatelessWidget {
   const ShopOwnedCode({

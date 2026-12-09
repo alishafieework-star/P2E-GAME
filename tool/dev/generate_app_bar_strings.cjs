@@ -21,5 +21,5 @@ for(const [locale,index] of [['en',0],['fa',1]]){
   for(const key of ['appBarFeedback','appBarCoinsMeaning'])a['@'+key].placeholders={value:{type:'String'}};
   a['@appBarPointsMeaning'].placeholders={value:{type:'String'},unit:{type:'String'}};
   const data=JSON.stringify(a,null,2)+'\n';
-  if(process.argv.includes('--check')){if(fs.readFileSync(p,'utf8')!==data)throw Error('Stale '+p);}else fs.writeFileSync(p,data);
+  if(process.argv.includes('--check')){if(fs.readFileSync(p,'utf8').replace(/\r\n/g,'\n')!==data)throw Error('Stale '+p);}else fs.writeFileSync(p,data);
 }

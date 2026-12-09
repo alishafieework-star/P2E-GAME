@@ -11,14 +11,16 @@ import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_achievements_body.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_achievements_list.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_progress_track.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_back_bar.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
 
 import '../../support/product_capture.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
 
 class _Gateway implements AccountMenuGateway {
   _Gateway(this.read);
@@ -257,12 +259,12 @@ void main() {
     await tester.pumpAndSettle();
     expect(host.router.state.uri.path, '/account/achievements');
     expect(find.byType(ProfileAchievementRow), findsNWidgets(6));
-    final header = tester.widget<ProfileBackBar>(
-      find.byType(ProfileBackBar).last,
+    final header = tester.widget<PageBackAppBar>(
+      find.byType(PageBackAppBar).last,
     );
-    expect(header.onNotifications, isNull);
+    expect(header.configuration.actions['notifications']!.onPressed, isNull);
     await tester.tap(
-      find.byKey(const ValueKey('account.achievements.app-bar.back')),
+      find.byKey(const ValueKey('account.achievements.app-bar.back.hit')),
     );
     await tester.pumpAndSettle();
     expect(host.router.state.uri.path, '/profile');

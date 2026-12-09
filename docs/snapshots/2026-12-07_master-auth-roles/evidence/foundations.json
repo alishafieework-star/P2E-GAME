@@ -1,0 +1,59 @@
+{
+  "source": {
+    "fileKey": "7P9rKyX2Qketzjwwah4peT",
+    "node": "20433:178862 (Create Username - Not Available), 18563:6478 (Base Text Field Success)",
+    "tool": "get_variable_defs (read-only)",
+    "date": "2026-12-07",
+    "mode": "Dark (Theme). Green/500 is a palette primitive. Palette/Primary roles are applied to both modes like the D-398 Container roles; Light twin pending"
+  },
+  "collections": [
+    {
+      "id": "master-auth",
+      "name": "Master Auth roles"
+    }
+  ],
+  "variables": [
+    {
+      "name": "Green/500",
+      "collectionId": "master-auth",
+      "resolvedType": "COLOR",
+      "hex": "#00c951",
+      "valuesByMode": {
+        "m": {
+          "r": 0,
+          "g": 0.788235294117647,
+          "b": 0.3176470588235294,
+          "a": 1
+        }
+      }
+    },
+    {
+      "name": "Palette/Primary",
+      "collectionId": "master-auth",
+      "resolvedType": "COLOR",
+      "hex": "#00a6f4",
+      "valuesByMode": {
+        "m": {
+          "r": 0,
+          "g": 0.6509803921568628,
+          "b": 0.9568627450980393,
+          "a": 1
+        }
+      }
+    },
+    {
+      "name": "Palette/Primary Container",
+      "collectionId": "master-auth",
+      "resolvedType": "COLOR",
+      "hex": "#00a6f41a",
+      "valuesByMode": {
+        "m": {
+          "r": 0,
+          "g": 0.6509803921568628,
+          "b": 0.9568627450980393,
+          "a": 0.10196078431372549
+        }
+      }
+    }
+  ]
+}

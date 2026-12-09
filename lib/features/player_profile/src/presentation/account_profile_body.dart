@@ -19,7 +19,12 @@ import 'widgets/profile_identity_block.dart';
 import 'widgets/profile_recent_games.dart';
 import 'widgets/profile_stats_card.dart';
 import 'widgets/profile_summary_group.dart';
-import 'widgets/account_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _Tokens = AccountMenuTokens;
 

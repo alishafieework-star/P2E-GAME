@@ -4,7 +4,10 @@ import 'package:mygame_p2e/features/missions/src/presentation/widgets/mission_ca
 import 'package:mygame_p2e/features/missions/src/presentation/widgets/mission_ready_card.dart';
 import 'package:mygame_p2e/features/missions/src/presentation/widgets/mission_task_carousel.dart';
 import 'package:mygame_p2e/features/missions/src/presentation/widgets/mission_receipt.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/quest_progress.dart'
+    show QuestStepReward;
 
 void main() {
   testWidgets('four-row source receipt is190px and values align to the end', (

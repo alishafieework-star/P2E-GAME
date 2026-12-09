@@ -1,5 +1,10 @@
 # Settings v2 — Phase07 implementation report
 
+## Location-first address flow — D-373 — 2026-12-06
+
+See [the current owner-reported repair checkpoint](settings-user-reported-repairs-2026-12-06.md) for implementation, terminal tests and native evidence. It takes precedence over older descriptions of the repaired behavior. Full phase acceptance remains separate; no phase PASS is inferred.
+
+
 D-356 keeps the authenticated address book available when the backend supplies addresses without a raster capability. Add opens the source manual form in that state and still opens Map when the renderer and lookup are available. Existing address actions keep server-confirmed readback. The focused app-router test exercises both paths against the authenticated development service. The production map provider and postcode service remain backend dependencies. [APK verification](settings-main-android-verification-2026-12-06.md) · [Focused checks](evidence/main-android/addresses-fallback-focused.log).
 
 Started: 2026-12-02

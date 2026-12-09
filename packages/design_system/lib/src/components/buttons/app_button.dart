@@ -11,9 +11,11 @@ import '../../tokens/specs/button_spec.dart';
 import '../../tokens/specs/generated/app_button_spec.g.dart';
 import '../../interaction/press_action.dart';
 import '../../tokens/button_motion.dart';
-import '../../tokens/generated/html_journey_tokens.g.dart';
+import '../../tokens/generated/components/button_master_tokens.g.dart';
+import '../../tokens/generated/components/interaction_tokens.g.dart';
 import '../../tokens/generated/readiness_tokens.g.dart';
 import '../../tokens/field_spec.dart' show FieldMotion;
+import '../../tokens/progress_brand.dart';
 
 export '../../tokens/specs/button_spec.dart'
     show
@@ -25,6 +27,26 @@ export '../../tokens/specs/button_spec.dart'
         AppButtonFeedback;
 
 class AppButton extends StatefulWidget {
+  /// Master `Button=Gradient`: Gradient/Brand behind the label, clipped by the
+  /// button shape. Only a live (enabled or loading) button paints it.
+  ButtonStyle _withGradient(ButtonStyle base, bool live) {
+    if (tone != AppButtonTone.gradient || !live) return base;
+    return base.copyWith(
+      backgroundBuilder: (context, states, child) => DecoratedBox(
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(
+            // PHYSICAL: Master Gradient/Brand runs left to right in EN and FA.
+            begin: Alignment.centerLeft,
+            end: Alignment.centerRight,
+            colors: ProgressBrandTokens.gradientColors,
+            stops: ProgressBrandTokens.gradientStops,
+          ),
+        ),
+        child: child,
+      ),
+    );
+  }
+
   const AppButton({
     super.key,
     required this.elementId,
@@ -45,8 +67,20 @@ class AppButton extends StatefulWidget {
     this.loading = false,
     this.loadingSemanticsLabel,
   }) : assert(
-         tone == AppButtonTone.source || type == AppButtonType.filled,
-         'Accent tone is supported only for Filled Button',
+         tone == AppButtonTone.source ||
+             tone == AppButtonTone.primary ||
+             type == AppButtonType.filled ||
+             (tone == AppButtonTone.accent && type == AppButtonType.text),
+         'Accent tone is supported only for Filled and Text Button',
+       ),
+       assert(
+         tone != AppButtonTone.primary || type == AppButtonType.tonal,
+         'Primary tone exists in Master only on a Tonal Button (D-406)',
+       ),
+       assert(
+         tone != AppButtonTone.gradient ||
+             (type == AppButtonType.filled && size != AppButtonSize.large),
+         'Gradient exists in Master only for Small and Medium Filled Button',
        ),
        assert(
          family != AppButtonFamily.icon || iconMode != ButtonIconMode.none,
@@ -99,33 +133,79 @@ class AppButton extends StatefulWidget {
     }
     final enabled = onPressed != null && type != AppButtonType.disabled;
     final retainedDisabledFocus = !enabled && state.focusNode.hasFocus;
-    ResolvedButtonStyle resolve(AppButtonType appearance) =>
-        ButtonSpec.lookup(
-          family: family,
-          size: size,
-          type: appearance,
-          brightness: theme.brightness,
-        ).resolve(
-          tokens,
-          iconMode: iconMode,
-          backgroundColor:
-              tone == AppButtonTone.accent &&
-                  appearance != AppButtonType.disabled
-              ? roles.actionAccent
-              : backgroundColor,
-          foregroundColor:
-              tone == AppButtonTone.accent &&
-                  appearance != AppButtonType.disabled
-              ? roles.actionOnAccent
-              : foregroundColor,
-          borderColor: borderColor,
-        );
+    // OD-03 (2026-12-07): the Figma Master wins for Filled. Master binds the
+    // theme-independent Palette/Primary and Palette/On Primary, so Filled paints
+    // them in Light and Dark. Other skins keep their own accent roles, like the
+    // existing tone=accent. Caller overrides still win.
+    final skin = SkinTheme.of(context);
+    Color masterFill() => skinPaint(
+      skin,
+      theme.brightness,
+      ButtonMasterTokens.filledFill,
+      role: 'Action/Accent',
+    );
+    Color masterLabel() => skinPaint(
+      skin,
+      theme.brightness,
+      ButtonMasterTokens.filledLabel,
+      role: 'Action/OnAccent',
+    );
+    ResolvedButtonStyle resolve(AppButtonType appearance) {
+      final accent =
+          tone == AppButtonTone.accent && appearance != AppButtonType.disabled;
+      // Like the free colours it replaces, quiet also paints the disabled state.
+      final quiet = tone == AppButtonTone.quiet;
+      final masterFilled = appearance == AppButtonType.filled;
+      // Text + accent keeps the transparent Text surface and only inks the
+      // label/icon with the Master accent (Palette/Primary).
+      final accentInk = accent && appearance == AppButtonType.text;
+      final gradientFill =
+          tone == AppButtonTone.gradient && appearance == AppButtonType.filled;
+      final primaryTonal =
+          tone == AppButtonTone.primary && appearance == AppButtonType.tonal;
+      return ButtonSpec.lookup(
+        family: family,
+        size: size,
+        type: appearance,
+        brightness: theme.brightness,
+      ).resolve(
+        tokens,
+        iconMode: iconMode,
+        backgroundColor: gradientFill
+            ? roles.actionAccent.withValues(alpha: 0)
+            : primaryTonal
+            ? roles.color('Palette/Primary Container')
+            : accentInk
+            ? backgroundColor
+            : accent
+            ? roles.actionAccent
+            : quiet
+            ? roles.surfaceContainerHigh
+            : backgroundColor ?? (masterFilled ? masterFill() : null),
+        foregroundColor: gradientFill
+            ? masterLabel()
+            : primaryTonal
+            ? roles.color('Palette/Primary')
+            : accentInk
+            ? (foregroundColor ?? masterFill())
+            : accent
+            ? roles.actionOnAccent
+            : quiet
+            ? roles.onSurfaceEmphasis
+            : foregroundColor ?? (masterFilled ? masterLabel() : null),
+        borderColor: borderColor,
+      );
+    }
+
     final hoverBackground = !enabled || loading
         ? null
         : feedback == AppButtonFeedback.playNow
-        ? HtmlJourneyTokens.playNowHover
-        : type == AppButtonType.filled && backgroundColor == null
-        ? HtmlJourneyTokens.primaryPress
+        ? ButtonStateTokens.hoverInverse
+        : type == AppButtonType.filled &&
+              backgroundColor == null &&
+              tone != AppButtonTone.quiet &&
+              tone != AppButtonTone.gradient
+        ? ButtonStateTokens.pressPrimary
         : null;
     final normal = resolve(enabled ? type : AppButtonType.disabled)
         .copyWith(hoverBackground: hoverBackground);
@@ -194,7 +274,7 @@ class AppButton extends StatefulWidget {
           : null,
       focusNode: state.focusNode,
       interactionSuppressed: loading || !enabled,
-      style: style.material,
+      style: _withGradient(style.material, enabled || loading),
       statesController: statesController,
       child: Stack(
         alignment: AlignmentDirectional.center,
@@ -230,7 +310,7 @@ class AppButton extends StatefulWidget {
         ? null
         : label;
     return ButtonHitTarget(
-      child: ElementIdentity(
+      child: ElementIdentity.resolved(
         elementId: elementId,
         runtimeLocator: UiIdentityScope.resolve(
           context,
@@ -238,11 +318,12 @@ class AppButton extends StatefulWidget {
         ),
         componentId: 'button.base',
         structureRef: 'button.${family.name}.base',
-        fileKey: appButtonSpecData['fileKey'] as String,
-        variantId: spec.id,
-        componentSetId: spec.setId,
-        rawSetName: spec.setName,
-        rawVariantName: spec.rawName,
+        legacyFileKey: appButtonSpecData['fileKey'] as String,
+        legacyVariantId: spec.id,
+        legacySetId: spec.setId,
+        legacySetName: spec.setName,
+        legacyVariantName: spec.rawName,
+        persian: Localizations.maybeLocaleOf(context)?.languageCode == 'fa',
         variants: {
           'family': family.name,
           'size': size.name,

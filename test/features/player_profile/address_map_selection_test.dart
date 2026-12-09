@@ -83,13 +83,8 @@ void main() {
       }, 'wrong-point')).status,
       400,
     );
-    expect(
-      (await save('details-a', {
-        ...payload,
-        'address': 'Changed address',
-      }, 'wrong-address')).status,
-      400,
-    );
+    // D-373: the chosen point and the user's written address are independent.
+    payload['address'] = 'Changed address';
     expect((await save('details-a', payload, 'selected-address')).status, 200);
     expect((await save('details-a', payload, 'selected-address')).status, 200);
     final after = await read('details-a');
@@ -99,6 +94,7 @@ void main() {
       (row) => row['lastRequestId'] == 'selected-address',
     );
     expect(result['coordinate'], raw['coordinate']);
+    expect(result['address'], 'Changed address');
     expect(result['selectionId'], selection.id);
     expect(rows.where((row) => row['isDefault'] == true), hasLength(1));
     expect((await read('details-b'))['addresses'], hasLength(2));

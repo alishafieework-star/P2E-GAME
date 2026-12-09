@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_motion.g.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Campaign slide. The image and title come from the server.
 class MissionCampaignBanner extends StatelessWidget {

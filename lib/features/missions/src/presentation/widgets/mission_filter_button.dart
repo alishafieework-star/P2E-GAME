@@ -25,7 +25,7 @@ class MissionFilterButton extends StatelessWidget {
 }
 
 class MissionFilterArtwork extends AppIcon {
-  const MissionFilterArtwork();
+  const MissionFilterArtwork({super.key});
   @override
   String get iconId => 'source.mission-filter';
   @override

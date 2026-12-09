@@ -5,6 +5,7 @@ import 'package:mygame_p2e/shared/widgets/parallax/app_parallax_canvas.dart';
 import 'package:mygame_p2e/shared/widgets/parallax/parallax_layer.dart';
 import 'package:mygame_p2e/shared/widgets/scroll_debug_log.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 /// Foreground artwork box inside the hero reference frame (402×343). The box
 /// belongs to the artwork: each source theme places different sample art.
@@ -120,7 +121,7 @@ class HomeHeroBanner extends StatelessWidget {
       ),
       componentId: 'game.hero-banner',
       structureRef: 'game.hero-banner',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: '18533:4246',
       componentSetId: null,
       rawSetName: 'Hero Section Banner',

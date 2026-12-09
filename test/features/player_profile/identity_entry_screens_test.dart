@@ -12,6 +12,9 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+
 IdentityVerificationOptions serverOptions() {
   final login = DevOtpApi.handle(
     OtpApiRequest(
@@ -89,6 +92,7 @@ void main() {
           tester.widget<Opacity>(layer(part)).opacity;
 
       await tester.pumpWidget(host(hero));
+      await tester.pump();
       expect(opacity('card'), 0);
       expect(opacity('badges'), 0);
       final heroRect = tester.getRect(find.byType(IdentityIntroHero));
@@ -277,7 +281,7 @@ void main() {
           expect(continues, 1);
           await tester.tap(
             find.byKey(
-              const ValueKey('account.identity.document.app-bar.back'),
+              const ValueKey('account.identity.document.app-bar.back.hit'),
             ),
           );
           expect(backs, 1);

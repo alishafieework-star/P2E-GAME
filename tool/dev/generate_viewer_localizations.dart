@@ -50,7 +50,8 @@ Future<void> main(List<String> args) async {
         '$viewer/lib/l10n/generated/${file.uri.pathSegments.last}',
       );
       if (!target.existsSync() ||
-          target.readAsStringSync() != file.readAsStringSync()) {
+          target.readAsStringSync().replaceAll('\r\n', '\n') !=
+              file.readAsStringSync().replaceAll('\r\n', '\n')) {
         throw StateError('Stale localization output: ${target.path}');
       }
       count++;

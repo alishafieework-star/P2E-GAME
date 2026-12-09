@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_motion.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
@@ -31,6 +33,10 @@ import 'widgets/mission_sponsored_quest.dart';
 import 'widgets/mission_source_tag.dart';
 import 'widgets/mission_progress_panel.dart';
 import 'widgets/mission_panel.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+import 'package:mygame_p2e/shared/widgets/quest_progress.dart'
+    show QuestStepReward;
 
 /// Mission tab and its drill-down placements.
 ///

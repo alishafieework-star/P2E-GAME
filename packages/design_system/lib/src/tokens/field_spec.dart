@@ -179,9 +179,11 @@ class FieldSpec {
       fontWeight:
           FontWeight.values[((node['fontWeight'] as num).toInt() ~/ 100) - 1],
       height: (line['value'] as num).toDouble() / size,
-      letterSpacing:
-          (spacing['value'] as num).toDouble() *
-          (spacing['unit'] == 'PERCENT' ? size / 100 : 1),
+      // Master Persian text styles carry no tracking (P4/FAM-04).
+      letterSpacing: persian
+          ? 0
+          : (spacing['value'] as num).toDouble() *
+                (spacing['unit'] == 'PERCENT' ? size / 100 : 1),
       color: paint(node, 'fills', role: name),
     );
   }
@@ -305,4 +307,17 @@ abstract final class FieldMotion {
       MediaQuery.disableAnimationsOf(context) ? Duration.zero : duration;
   static Map<String, dynamic> get otpComposition =>
       fieldSourceData['otpComposition'] as Map<String, dynamic>;
+}
+
+/// Master OTP Field `18832:8031` geometry (D-415). The generated
+/// `otpComposition` is an older 362×78 padded frame; Master is 370×62 with no
+/// padding, six cells that share the remaining width, an 8px gap and a 12px
+/// divider whose 4px "Caret Point" stroke has rounded ends.
+abstract final class OtpMasterGeometry {
+  static const double width = 370;
+  static const double height = 62;
+  static const double gap = 8;
+  static const double dividerWidth = 12;
+  static const double dividerStroke = 4;
+  static const int dividerAfter = 1;
 }

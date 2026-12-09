@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/quest_progress.dart'
+    show QuestStepReward;
+import 'package:mygame_p2e/shared/widgets/countdown.dart' show CountdownUnit;
 
 const _locator = UiRuntimeLocator(
   routeName: 'test-quest-card',

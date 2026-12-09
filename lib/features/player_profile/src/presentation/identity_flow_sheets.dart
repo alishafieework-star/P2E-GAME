@@ -5,6 +5,10 @@ import '../../../../l10n/generated/app_localizations.dart';
 import '../domain/identity_verification.dart';
 import 'identity_birth_date_sheet.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
+
 Future<String?> chooseIdentityCountry(
   BuildContext context,
   List<IdentityCountry> countries,

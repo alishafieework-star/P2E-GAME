@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart' show Listenable;
 import 'package:flutter/rendering.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// One CSS particle from Payment Machine.html. Random draw order is part of
 /// the contract: changing it changes every subsequent shape and trajectory.

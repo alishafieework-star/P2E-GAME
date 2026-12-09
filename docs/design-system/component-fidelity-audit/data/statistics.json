@@ -1,0 +1,336 @@
+{
+ "generatedAt": "2026-12-06T12:53:46.846Z",
+ "figma": {
+  "fileKey": "7P9rKyX2Qketzjwwah4peT",
+  "pagesInScope": 25,
+  "mainComponentsTotal": 157,
+  "componentSets": 148,
+  "standaloneComponents": 9,
+  "variantsTotal": 1023,
+  "byPage": {
+   "- Wallet": 22,
+   "- Games": 19,
+   "- Common": 16,
+   "- Support": 15,
+   "- Profile": 13,
+   "- Mission": 10,
+   "- Button System": 9,
+   "- Social": 8,
+   "- Text Field System": 6,
+   "- Store": 5,
+   "- Selection Control System": 4,
+   "- Home": 4,
+   "- Ads": 4,
+   "- Badge System": 3,
+   "- Tab System": 3,
+   "- Campaign": 3,
+   "- Toast & Notification System": 2,
+   "- Price Tag System": 2,
+   "- Tour Guide System": 2,
+   "- Navigator Bar": 2,
+   "- Media System": 1,
+   "- Progress Bar System": 1,
+   "- Icon Button System": 1,
+   "- App Bar": 1,
+   "- Auth": 1
+  }
+ },
+ "mapping": {
+  "denominator": 157,
+  "byEvidence": {
+   "NODE_ID_IN_CODE": 23,
+   "NONE": 49,
+   "CONTRACT": 30,
+   "NAME_ONLY": 55
+  },
+  "byPrimaryStatus": {
+   "PARTIAL_MATCH": 26,
+   "MISSING_IN_FLUTTER": 52,
+   "UNUSED_COMPONENT": 4,
+   "INCORRECT_LEVEL": 2,
+   "DUPLICATE_IMPLEMENTATION": 16,
+   "VISUAL_MISMATCH": 3,
+   "UNVERIFIED": 53,
+   "MISSING_STATE": 1
+  },
+  "statusOccurrences": {
+   "PARTIAL_MATCH": 26,
+   "MISSING_VARIANT": 7,
+   "TOKEN_MISMATCH": 3,
+   "FIGMA_INCONSISTENCY": 12,
+   "UNVERIFIED": 146,
+   "MISSING_IN_FLUTTER": 52,
+   "MISSING_IN_DOCUMENTATION": 5,
+   "MISSING_STATE": 3,
+   "UNUSED_COMPONENT": 5,
+   "COMPONENT_NOT_REUSED": 3,
+   "INCORRECT_LEVEL": 6,
+   "DUPLICATE_IMPLEMENTATION": 22,
+   "VISUAL_MISMATCH": 4,
+   "INCORRECT_LOCATION": 2,
+   "MISSING_ID": 8
+  },
+  "variantsInMissingSets": 332
+ },
+ "flutter": {
+  "dartFilesScanned": 866,
+  "widgetClassesTotal": 838,
+  "publicWidgets": 574,
+  "privateWidgets": 264,
+  "publicByLevel": {
+   "app": 14,
+   "Local (screen/other)": 148,
+   "Local (widget)": 310,
+   "shared/other": 3,
+   "Global L2": 27,
+   "Global L1": 42,
+   "Viewer (dev)": 30
+  },
+  "publicUnusedInProduct": {
+   "app": 1,
+   "Local (screen/other)": 3,
+   "Local (widget)": 9,
+   "shared/other": 1,
+   "Global L1": 6
+  },
+  "publicWithoutIdentityInFile": {
+   "app": 9,
+   "Local (widget)": 75,
+   "Local (screen/other)": 20,
+   "shared/other": 2,
+   "Global L2": 15,
+   "Global L1": 7
+  },
+  "sharedWithSingleConsumerLayer": [
+   "AuthIntro",
+   "CompleteTapEnvelope",
+   "HtmlCoinMark",
+   "HtmlDownArrow",
+   "AppParallaxCanvas",
+   "PlayerPageFrame",
+   "RewardPill",
+   "SettingsRequestFeedback"
+  ]
+ },
+ "patternScan": {
+  "rawColorHex": {
+   "total": 7,
+   "files": 3,
+   "byLayer": {
+    "app": 5,
+    "feature:auth": 1,
+    "DS(package)": 1
+   }
+  },
+  "materialColors": {
+   "total": 5,
+   "files": 2,
+   "byLayer": {
+    "DS(package)": 5
+   }
+  },
+  "iconsMaterial": {
+   "total": 0,
+   "files": 0,
+   "byLayer": {}
+  },
+  "literalFontSize": {
+   "total": 41,
+   "files": 15,
+   "byLayer": {
+    "DS(package)": 18,
+    "viewer": 23
+   }
+  },
+  "literalEdgeInsets": {
+   "total": 50,
+   "files": 25,
+   "byLayer": {
+    "feature:auth": 4,
+    "DS(package)": 8,
+    "viewer": 38
+   }
+  },
+  "literalRadius": {
+   "total": 17,
+   "files": 9,
+   "byLayer": {
+    "app": 3,
+    "feature:tour": 2,
+    "DS(package)": 5,
+    "viewer": 7
+   }
+  },
+  "literalDuration": {
+   "total": 58,
+   "files": 43,
+   "byLayer": {
+    "app": 13,
+    "core": 2,
+    "feature:auth": 12,
+    "feature:games": 7,
+    "feature:missions": 4,
+    "feature:onboarding": 1,
+    "feature:player_profile": 10,
+    "feature:shop": 2,
+    "shared/other": 1,
+    "DS(package)": 6
+   }
+  },
+  "literalSizedBox": {
+   "total": 100,
+   "files": 27,
+   "byLayer": {
+    "app": 3,
+    "feature:auth": 3,
+    "feature:shop": 3,
+    "DS(package)": 11,
+    "viewer": 80
+   }
+  },
+  "physicalEdgeInsets": {
+   "total": 0,
+   "files": 0,
+   "byLayer": {}
+  },
+  "physicalAlignment": {
+   "total": 8,
+   "files": 5,
+   "byLayer": {
+    "feature:home": 4,
+    "feature:onboarding": 2,
+    "feature:player_profile": 1,
+    "feature:shop": 1
+   }
+  },
+  "physicalTextAlign": {
+   "total": 1,
+   "files": 1,
+   "byLayer": {
+    "feature:auth": 1
+   }
+  },
+  "positionedPhysical": {
+   "total": 16,
+   "files": 8,
+   "byLayer": {
+    "app": 3,
+    "feature:missions": 1,
+    "feature:onboarding": 7,
+    "feature:shop": 1,
+    "feature:tour": 2,
+    "shared/widgets": 2
+   }
+  },
+  "platformBranch": {
+   "total": 10,
+   "files": 7,
+   "byLayer": {
+    "app": 9,
+    "core": 1
+   }
+  },
+  "bannedMaterial": {
+   "total": 84,
+   "files": 55,
+   "byLayer": {
+    "feature:auth": 11,
+    "feature:games": 3,
+    "feature:missions": 8,
+    "feature:player_profile": 10,
+    "feature:shop": 16,
+    "other": 2,
+    "shared/widgets": 1,
+    "DS(package)": 10,
+    "viewer": 23
+   }
+  },
+  "overrideTag": {
+   "total": 3,
+   "files": 3,
+   "byLayer": {
+    "feature:auth": 1,
+    "shared/widgets": 1,
+    "DS(package)": 1
+   }
+  },
+  "physicalTag": {
+   "total": 44,
+   "files": 35,
+   "byLayer": {
+    "app": 1,
+    "feature:auth": 5,
+    "feature:games": 3,
+    "feature:missions": 3,
+    "feature:onboarding": 1,
+    "feature:player_profile": 10,
+    "feature:shop": 5,
+    "feature:tour": 2,
+    "shared/widgets": 4,
+    "DS(package)": 5,
+    "viewer": 5
+   }
+  },
+  "boxShadow": {
+   "total": 16,
+   "files": 11,
+   "byLayer": {
+    "feature:games": 3,
+    "feature:legal": 1,
+    "feature:onboarding": 7,
+    "feature:shop": 2,
+    "feature:tour": 1,
+    "DS(package)": 2
+   }
+  },
+  "gestureDetector": {
+   "total": 48,
+   "files": 40,
+   "byLayer": {
+    "feature:auth": 7,
+    "feature:games": 10,
+    "feature:home": 2,
+    "feature:legal": 2,
+    "feature:player_profile": 10,
+    "feature:shop": 6,
+    "feature:tour": 2,
+    "shared/widgets": 1,
+    "DS(package)": 5,
+    "viewer": 3
+   }
+  },
+  "dsSrcImport": {
+   "total": 0,
+   "files": 0,
+   "byLayer": {}
+  },
+  "crossFeatureSrcImport": {
+   "total": 0,
+   "files": 0,
+   "byLayer": {}
+  }
+ },
+ "findings": {
+  "total": 49,
+  "bySeverity": {
+   "P0": 4,
+   "P1": 16,
+   "P2": 21,
+   "P3": 8
+  },
+  "byScope": {
+   "ARCHITECTURE": 6,
+   "TOKEN": 10,
+   "DEFINITION": 11,
+   "ID": 4,
+   "PROCESS": 2,
+   "USAGE": 6,
+   "FIGMA": 8,
+   "DOCS": 2
+  },
+  "byConfidence": {
+   "High": 40,
+   "Medium": 9
+  }
+ }
+}

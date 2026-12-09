@@ -85,7 +85,8 @@ class AccountSwitcherSheet extends ConsumerWidget {
                   selected:
                       value.roster.accounts[i].id == value.roster.activeId,
                   image: value.roster.accounts[i].id == value.roster.activeId
-                      ? ref.watch(accountProfileAvatarImageProvider) : null,
+                      ? ref.watch(accountProfileAvatarImageProvider)
+                      : null,
                   onPressed: busy
                       ? null
                       : () => select(value.roster.accounts[i].id),

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../tokens/generated/collection_tokens.g.dart';
 
 enum AppShelfLayout { scroll, paged }
@@ -149,8 +150,8 @@ class _AppShelfState extends State<AppShelf> {
       componentId: 'collection.shelf',
       structureRef: 'collection.shelf',
       fileKey: widget.spacing == AppShelfSpacing.tight
-          ? 'zfeAauxjuQsZW3ymibOIFi'
-          : '7PGTHT5CQzbTsWZQnPIQce',
+          ? DesignSource.legacyIconsFileKey
+          : DesignSource.legacyDevelopmentFileKey,
       variantId: source,
       componentSetId: null,
       rawSetName: widget.spacing == AppShelfSpacing.tight

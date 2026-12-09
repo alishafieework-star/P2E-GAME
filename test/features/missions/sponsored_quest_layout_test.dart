@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/missions/src/presentation/widgets/mission_sponsored_quest.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {

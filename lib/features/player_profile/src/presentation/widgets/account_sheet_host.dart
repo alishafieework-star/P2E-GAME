@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Source-independent host plumbing. Route barrier and shared AppSheet motion
 /// remain in the app router; each supplied source surface owns its identity.

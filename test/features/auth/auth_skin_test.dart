@@ -9,6 +9,8 @@ import 'package:p2e_design_system/testing.dart';
 
 import 'auth_entry_widget_fixture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+
 // D-056: only these original brand paints/artwork bypass semantic skins.
 const brandPaintExclusions = ['Blue/700', 'Green/600', 'Alpha/White'];
 

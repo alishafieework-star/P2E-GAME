@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mygame_p2e/features/games/src/presentation/widgets/ad_explanation_content.dart';
+import 'package:mygame_p2e/shared/widgets/ad_explanation_content.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {

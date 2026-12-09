@@ -15,8 +15,14 @@ import 'account_responsible_usage.dart';
 import 'account_daily_limit_sheet.dart';
 import 'account_take_break_sheet.dart';
 import 'widgets/account_status_parts.dart';
-import 'widgets/account_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'widgets/settings_group.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _Tokens = AccountMenuTokens;
 typedef AccountSubmit = Future<bool> Function(
@@ -362,6 +368,7 @@ class _AccountFollowupsState extends State<AccountFollowups> {
     ),
     if (data['passwordChangedAt'] is String) Text(s.accountFlowPasswordChanged),
     AccountToggleRow(
+      elementId: 'account.security.two-step',
       s.accountFlowTwoStep,
       data['twoStepVerification'] == true,
       data['twoStepVerification'] is! bool ||
@@ -372,6 +379,7 @@ class _AccountFollowupsState extends State<AccountFollowups> {
     ),
     if (data['signInAlerts'] case final bool alerts)
       AccountToggleRow(
+        elementId: 'account.security.sign-in-alerts',
         s.accountFlowSignInAlerts,
         alerts,
         widget.saveSettings == null || widget.busy
@@ -745,12 +753,13 @@ class _AccountFollowupsState extends State<AccountFollowups> {
       _options('spendingLimits'),
       (value) => value == 0 ? s.accountFlowNone : number(value),
     ),
-    for (final (key, label) in [
-      ('breakReminders', s.accountFlowBreakReminders),
-      ('nightMode', s.accountFlowNightMode),
+    for (final (key, id, label) in [
+      ('breakReminders', 'break-reminders', s.accountFlowBreakReminders),
+      ('nightMode', 'night-mode', s.accountFlowNightMode),
     ])
       if (data[key] case final bool value)
         AccountToggleRow(
+          elementId: 'account.responsible.$id',
           label,
           value,
           available

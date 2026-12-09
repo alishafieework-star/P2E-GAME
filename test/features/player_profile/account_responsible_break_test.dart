@@ -21,6 +21,9 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
+
 class _Transport implements JsonHttpTransport {
   _Transport(this.account);
   final String? account;

@@ -4,5 +4,5 @@ for(const [locale,index]of [['en',0],['fa',1]]){
  const file=`apps/design_system_viewer/l10n/viewer/viewer_${locale}.arb`,a=JSON.parse(fs.readFileSync(file));
  for(const [key,values]of Object.entries(strings)){a[key]=values[index];a['@'+key]={description:'Badge Viewer: '+key};}
  a['@badgeCount'].placeholders={count:{type:'int'},total:{type:'int'}};
- const data=JSON.stringify(a,null,2)+'\n';if(process.argv.includes('--check')){if(fs.readFileSync(file,'utf8')!==data)throw Error('Stale Badge strings '+locale);}else fs.writeFileSync(file,data);
+ const data=JSON.stringify(a,null,2)+'\n';if(process.argv.includes('--check')){if(fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n')!==data)throw Error('Stale Badge strings '+locale);}else fs.writeFileSync(file,data);
 }

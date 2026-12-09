@@ -1,6 +1,6 @@
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/tour/tour_replay.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/features/tour/src/presentation/tokens/generated/mission_tours.g.dart';
 
 typedef PageTourStop = (String target, String title, String body);
 

@@ -1,13 +1,12 @@
 ---
 paths:
-  - "lib/ui/**"
   - "packages/design_system/lib/src/**"
 ---
 <!-- GENERATED from docs/agents/rules/ui-components.md by tool/agents/sync_agent_files.dart. Do not edit; edit the source. -->
 
-# Design System widgets (`lib/ui`)
+# Design System widgets (`packages/design_system/lib/src`)
 
-- `lib/ui` is plain Flutter. It must not import Riverpod, `lib/shared`, `lib/features`, `lib/app` or `lib/dev`.
+- The Design System (L1) is plain Flutter. It must not import Riverpod, `lib/shared`, `lib/features`, `lib/app` or `lib/dev`.
 - Start from the component contract in `docs/design-system/contracts/<component>.md`. No contract → run the
   `p2e-component-contract` skill first. Never read values from a screenshot by eye when the contract or snapshot has them.
 - Public API = semantic parameters only:

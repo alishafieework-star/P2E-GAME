@@ -1,10 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/choice_row.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
+import 'package:mygame_p2e/shared/widgets/step_wizard.dart';
 
-import 'account_instance_identity.dart';
-import 'account_source_artwork.dart';
-import 'profile_back_bar.dart';
-import 'settings_group.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
+import '../../../../../shared/widgets/page_entrance_aware.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 typedef _T = SettingsProfileInstanceText;
@@ -81,12 +89,14 @@ enum IdentityEntryStage {
     selfieTips => _M.kycSelfieStepHeaderHeight,
     _ => _M.kycStepHeaderHeight,
   };
-  SettingsAccountArtwork? get wizard => switch (this) {
+
+  /// Master Step Wizard position (D-438): 5 steps, 1-based current.
+  int? get wizardStep => switch (this) {
     intro || checking || verified || inReview || rejected => null,
-    document => SettingsAccountArtwork.kycDocumentSteps,
-    frontTips || frontReview => SettingsAccountArtwork.kycFrontSteps,
-    selfieTips => SettingsAccountArtwork.kycSelfieSteps,
-    name || details => SettingsAccountArtwork.kycFormWizard,
+    document => 1,
+    frontTips || frontReview => 2,
+    selfieTips => 4,
+    name || details => 5,
   };
 }
 
@@ -128,23 +138,28 @@ class IdentityEntryLayout extends StatelessWidget {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          ProfileBackBar(
+          PageBackAppBar.notifications(
             elementId: 'account.identity.${stage.id}.app-bar',
-            sourceNode: stage.barSource,
             backLabel: backLabel,
             notificationsLabel: notificationsLabel,
-            hasUnread: hasUnread,
             onBack: onBack,
-            onNotifications: null,
+            hasUnread: hasUnread,
           ),
-          if (stage.wizard case final artwork?)
+          if (stage.wizardStep case final step?)
             SizedBox(
               width: double.infinity,
               height: stage.wizardHeight,
-              child: FittedBox(
-                fit: BoxFit.fitWidth,
-                alignment: AlignmentDirectional.topCenter,
-                child: AccountSourceArtwork(artwork),
+              child: Align(
+                // Selfie tips centre the bar in their taller slot; the others
+                // start it at the slot top (source layout).
+                alignment: stage == IdentityEntryStage.selfieTips
+                    ? AlignmentDirectional.center
+                    : AlignmentDirectional.topCenter,
+                child: StepWizard(
+                  elementId: 'account.identity.${stage.id}.steps',
+                  steps: 5,
+                  current: step,
+                ),
               ),
             ),
         ],
@@ -193,21 +208,34 @@ class IdentityIntroHero extends StatefulWidget {
 }
 
 class _IdentityIntroHeroState extends State<IdentityIntroHero>
-    with SingleTickerProviderStateMixin {
+    with SingleTickerProviderStateMixin, PageEntranceAware {
   late final _entrance = AnimationController(
     vsync: this,
     duration: AccountMenuTokens.pagePush,
   );
+  bool _started = false;
+  bool _reduced = false;
+
+  @override
+  void onPageEntered() => _start();
+
+  void _start() {
+    if (_reduced) {
+      _started = true;
+      _entrance.value = 1;
+    } else if (!_started && pageIsVisible) {
+      _started = true;
+      _entrance.forward();
+    }
+  }
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    if (MediaQuery.disableAnimationsOf(context) ||
-        MediaQuery.accessibleNavigationOf(context)) {
-      _entrance.value = 1;
-    } else if (_entrance.isDismissed) {
-      _entrance.forward();
-    }
+    _reduced =
+        MediaQuery.disableAnimationsOf(context) ||
+        MediaQuery.accessibleNavigationOf(context);
+    _start();
   }
 
   @override
@@ -643,91 +671,27 @@ class IdentityDocumentChoices extends StatelessWidget {
             ),
           ),
           for (final option in documents)
-            _IdentityChoice(
-              elementId: _documentIdentity(option.kind),
-              sourceNode: switch (option.kind) {
-                IdentityDocumentVisual.nationalCard => '23168:227071',
-                IdentityDocumentVisual.birthCertificate => '23168:227072',
-                IdentityDocumentVisual.drivingLicence => '23168:227073',
-              },
+            ChoiceRow(
+              key: ValueKey(
+                'account.identity.document.${_documentIdentity(option.kind)}',
+              ),
+              elementId:
+                  'account.identity.document.${_documentIdentity(option.kind)}',
+              title: option.label,
+              subtitle: option.detail,
+              badgeLabel: option.recommended ? recommended : null,
+              artwork: AccountSourceArtwork(switch (option.kind) {
+                IdentityDocumentVisual.nationalCard =>
+                  SettingsAccountArtwork.kycNationalCard,
+                IdentityDocumentVisual.birthCertificate =>
+                  SettingsAccountArtwork.kycBirthCertificate,
+                IdentityDocumentVisual.drivingLicence =>
+                  SettingsAccountArtwork.kycDrivingLicence,
+              }),
               selected: document == option.kind,
               onPressed: onDocument == null
                   ? null
                   : () => onDocument!(option.kind),
-              child: Container(
-                padding: const EdgeInsetsDirectional.all(_M.sectionPadding),
-                decoration: BoxDecoration(
-                  color: roles.color('Surface Container/High'),
-                  border: document == option.kind
-                      ? Border.all(
-                          color: SettingsAccountInstanceColors.primary,
-                          width: _M.kycDocumentStroke,
-                        )
-                      : null,
-                  borderRadius: BorderRadiusDirectional.circular(
-                    _M.kycDocumentRadius,
-                  ),
-                ),
-                child: Row(
-                  spacing: _M.bioGap,
-                  children: [
-                    Container(
-                      width: _M.kycDocumentTile,
-                      height: _M.kycDocumentTile,
-                      alignment: AlignmentDirectional.center,
-                      decoration: BoxDecoration(
-                        color: roles.color('Surface Container/Highest'),
-                        borderRadius: BorderRadiusDirectional.circular(
-                          _M.kycDocumentTileRadius,
-                        ),
-                      ),
-                      child: AccountSourceArtwork(switch (option.kind) {
-                        IdentityDocumentVisual.nationalCard =>
-                          SettingsAccountArtwork.kycNationalCard,
-                        IdentityDocumentVisual.birthCertificate =>
-                          SettingsAccountArtwork.kycBirthCertificate,
-                        IdentityDocumentVisual.drivingLicence =>
-                          SettingsAccountArtwork.kycDrivingLicence,
-                      }),
-                    ),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        spacing: _M.kycDocumentTextGap,
-                        children: [
-                          Wrap(
-                            spacing: _M.kycTrustGap,
-                            crossAxisAlignment: WrapCrossAlignment.center,
-                            children: [
-                              Text(
-                                option.label,
-                                style: _T
-                                    .gameTitle(persian: persian)
-                                    .copyWith(color: roles.onSurfaceEmphasis),
-                              ),
-                              if (option.recommended)
-                                AppBadge(
-                                  elementId:
-                                      'account.identity.document.recommended.${_documentIdentity(option.kind)}',
-                                  label: recommended,
-                                  size: BadgeSize.medium,
-                                  appearance: BadgeAppearance.tonal,
-                                ),
-                            ],
-                          ),
-                          Text(
-                            option.detail,
-                            style: _T
-                                .kycBodySmall(persian: persian)
-                                .copyWith(color: roles.onSurfaceVariant),
-                          ),
-                        ],
-                      ),
-                    ),
-                    SettingsChoiceMark(selected: document == option.kind),
-                  ],
-                ),
-              ),
             ),
         ],
       ),
@@ -741,12 +705,10 @@ class _IdentityChoice extends StatelessWidget {
     required this.sourceNode,
     required this.child,
     this.onPressed,
-    this.selected,
   });
   final String elementId, sourceNode;
   final Widget child;
   final VoidCallback? onPressed;
-  final bool? selected;
   @override
   Widget build(BuildContext context) => accountInstanceIdentity(
     context,
@@ -755,9 +717,7 @@ class _IdentityChoice extends StatelessWidget {
     sourceNode: sourceNode,
     rawName: 'Document Choice',
     child: Semantics(
-      button: selected == null ? true : null,
-      checked: selected,
-      inMutuallyExclusiveGroup: selected == null ? null : true,
+      button: true,
       enabled: onPressed != null,
       child: PressAction(
         onPressed: onPressed,

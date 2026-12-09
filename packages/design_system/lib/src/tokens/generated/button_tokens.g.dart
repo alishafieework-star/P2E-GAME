@@ -1,6 +1,8 @@
 // GENERATED – do not edit
 // Source: docs/snapshots/2026-10-19_development-buttons (DEVELOPMENT; version lock unverified).
 // Reproduce: dart run tool/tokens/generate_buttons.dart
+// Snapshot: 2026-10-19_development-buttons
+// Layer: foundation (L1 core)
 import 'package:flutter/painting.dart';
 
 import '../button_token_types.dart';

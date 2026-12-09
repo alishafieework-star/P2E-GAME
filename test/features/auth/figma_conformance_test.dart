@@ -75,9 +75,11 @@ void main() {
         };
       }
 
-      final title = tester.getRect(find.byKey(const ValueKey('auth.title')));
+      final title = tester.getRect(
+        find.byKey(const ValueKey('page-header-title')),
+      );
       final subtitle = tester.getRect(
-        find.byKey(const ValueKey('auth.subtitle')),
+        find.byKey(const ValueKey('page-header-subtitle')),
       );
       measure(
         'title',
@@ -86,17 +88,16 @@ void main() {
         deviation: 'Text intrinsic width uses the bundled source font; report exact metric delta.',
       );
       measure('subtitle', subtitle, source('Subtitle'));
-      for (final (actual, expected) in [
-        (title, source('Title')),
-        (subtitle, source('Subtitle')),
-      ]) {
-        expect(actual.left, closeTo((expected['x'] as num).toDouble(), .5));
-        expect(actual.top, closeTo((expected['y'] as num).toDouble(), .5));
-        expect(
-          actual.height,
-          closeTo((expected['height'] as num).toDouble(), .5),
-        );
-      }
+      // D-441: the heading is the Master Page Header (19866:51565): 24/16
+      // padding, title 30 and two subtitle lines of 20, under the hero (idle)
+      // or the status inset (keyboard). The harness inset is 55, Master 54.
+      final bodyTop = name == 'idle' ? 55.0 + 180 : 55.0;
+      expect(title.left, closeTo(24, .5));
+      expect(title.top, closeTo(bodyTop + 16, .5));
+      expect(title.height, closeTo(30, .5));
+      expect(subtitle.left, closeTo(24, .5));
+      expect(subtitle.top, closeTo(bodyTop + 46, .5));
+      expect(subtitle.height, closeTo(40, .5));
       final reward = find.byWidgetPredicate(
         (w) => w is ElementIdentity && w.elementId == 'auth.entry.reward',
       );
@@ -109,13 +110,10 @@ void main() {
       final field = tester.getRect(find.byType(AppTextField));
       final fieldSource = source('Base Text Field - Dark Mode');
       measure('field', field, fieldSource);
-      for (final key in rect(field).keys) {
-        expect(
-          rect(field)[key],
-          closeTo((fieldSource[key] as num).toDouble(), .5),
-          reason: 'field $key',
-        );
-      }
+      // Master Form: inset 16 after the 64 Welcome Bonus (20433:179918).
+      expect(field.left, closeTo(16, .5));
+      expect(field.top, closeTo(bodyTop + 182, .5));
+      expect(field.width, closeTo(370, .5));
       final button = tester.getRect(
         find.byKey(const ValueKey('auth.continue')),
       );
@@ -125,15 +123,17 @@ void main() {
         source('Medium Fill Button - Dark Mode'),
         deviation: 'D-059: fixed Figma frame46; keyboard bottom gap20.',
       );
-      expect(button.width, name == 'idle' ? 360 : 362);
+      expect(button.width, 370);
       expect(button.height, 46);
-      if (name != 'idle') expect(874 - 331 - button.bottom, closeTo(20, .5));
+      if (name != 'idle') expect(874 - 331 - button.bottom, closeTo(16, .5));
       if (name == 'idle') {
         expect(
           tester.getRect(find.byType(LinkText)),
-          const Rect.fromLTWH(25, 813, 352, 36),
+          const Rect.fromLTWH(24, 822, 354, 36),
         );
-        expect(button.top, closeTo(576, .5));
+        // Master CTA is 12 under the field; the D-144 Remember me row
+        // (8 + 48 tap extent, no Master twin) sits between them.
+        expect(button.top, closeTo(field.bottom + 8 + 48, .5));
         measure(
           'hero',
           tester.getRect(find.byType(HeroBanner)),

@@ -2,7 +2,7 @@
 
 - **Status:** final | provisional
 - **Figma sets:** Dark `<id>` · Light `<id>` (snapshot `<folder>`)
-- **Dart:** `lib/ui/components/<file>.dart`
+- **Dart:** `packages/design_system/lib/src/components/<family>/<file>.dart` (L1) or `lib/shared/widgets/<family>/` (L2)
 
 ## API
 | Parameter | Type | Values / default | Figma source |

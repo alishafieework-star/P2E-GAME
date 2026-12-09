@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:intl/intl.dart' show DateFormat, NumberFormat;
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
@@ -10,6 +11,8 @@ import '../domain/account_destination_models.dart';
 import '../domain/account_menu_data.dart';
 import 'widgets/account_chrome.dart';
 import 'widgets/profile_games_list.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
 
 typedef _T = AccountMenuTokens;
 

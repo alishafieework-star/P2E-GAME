@@ -4,7 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/app/startup/animated_logo.dart';
 import 'package:mygame_p2e/app/startup/splash_overlay.dart';
 import 'package:mygame_p2e/app/startup/startup_controller.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 void main() {
   testWidgets('splash holds the next route until the logo collapses', (

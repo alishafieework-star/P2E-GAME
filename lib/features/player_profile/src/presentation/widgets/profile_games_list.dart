@@ -3,7 +3,9 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'account_instance_identity.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef ProfileLibraryEntry = ({
   String title,
@@ -187,29 +189,15 @@ class ProfileGameRow extends StatelessWidget {
             ) +
             SettingsProfileInstanceMetrics.gameBadgePaddingInline * 2,
     ].fold(0.0, math.max);
-    final action = PressAction(
+    // Master Small Button Tonal `18436:1680` paints Surface Container/High;
+    // the generated L1 Tonal still carries the older Base fill (E-156), so the
+    // quiet role pair (Surface Container/High + Emphasis) gives the Master look.
+    final action = AppButton(
+      elementId: '$elementId.action',
+      label: game.action,
       onPressed: game.onOpen,
-      style: ButtonStyle(
-        minimumSize: const WidgetStatePropertyAll(
-          Size(0, SettingsProfileInstanceMetrics.gameActionHeight),
-        ),
-        padding: const WidgetStatePropertyAll(
-          EdgeInsetsDirectional.symmetric(
-            horizontal: SettingsProfileInstanceMetrics.gameActionPadding,
-            vertical: SettingsProfileInstanceMetrics.gameActionPaddingBlock,
-          ),
-        ),
-        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-        backgroundColor: WidgetStatePropertyAll(roles.surfaceContainerHigh),
-        shape: const WidgetStatePropertyAll(
-          RoundedRectangleBorder(
-            borderRadius: BorderRadiusDirectional.all(
-              Radius.circular(SettingsProfileInstanceMetrics.gameActionRadius),
-            ),
-          ),
-        ),
-      ),
-      child: Text(game.action, style: actionStyle),
+      size: AppButtonSize.small,
+      tone: AppButtonTone.quiet,
     );
     return accountInstanceIdentity(
       context,
@@ -340,37 +328,14 @@ class ProfileGameRow extends StatelessWidget {
                                   ),
                               ],
                             ),
+                            // Master Status Badge: Large, Status/Success.
                             if (game.status case final status?)
-                              DecoratedBox(
-                                decoration: BoxDecoration(
-                                  color: SettingsProfileInstanceColors
-                                      .installedContainer,
-                                  borderRadius:
-                                      BorderRadiusDirectional.circular(
-                                        SettingsProfileInstanceMetrics
-                                            .gameBadgeRadius,
-                                      ),
-                                ),
-                                child: Padding(
-                                  padding:
-                                      const EdgeInsetsDirectional.symmetric(
-                                        horizontal:
-                                            SettingsProfileInstanceMetrics
-                                                .gameBadgePaddingInline,
-                                        vertical: SettingsProfileInstanceMetrics
-                                            .gameBadgePaddingBlock,
-                                      ),
-                                  child: Text(
-                                    status,
-                                    style:
-                                        SettingsProfileInstanceText.gameStatus(
-                                          persian: persian,
-                                        ).copyWith(
-                                          color: SettingsProfileInstanceColors
-                                              .installed,
-                                        ),
-                                  ),
-                                ),
+                              AppBadge(
+                                elementId: '$elementId.status',
+                                label: status,
+                                size: BadgeSize.large,
+                                appearance: BadgeAppearance.tonal,
+                                tone: BadgeTone.success,
                               ),
                           ],
                         ),

@@ -9,6 +9,7 @@ import '../../core/time/clock.dart';
 import '../../shared/platform/game_play_history.dart';
 import '../../shared/session/session.dart';
 import 'game_details_store.dart';
+import 'game_play_history_store.dart';
 
 final accountGamePlayHistoryProvider = Provider<AccountGamePlayHistory?>((ref) {
   final scope = ref.watch(sessionScopeProvider);
@@ -16,8 +17,14 @@ final accountGamePlayHistoryProvider = Provider<AccountGamePlayHistory?>((ref) {
   final user = scope.userId;
   if (user == null || status != SessionStatus.signedIn) return null;
   final monotonic = Stopwatch()..start();
+  final durable = ref.watch(gamePlayHistoryStoreProvider);
+  final legacy = AccountJsonStore(
+    ref.watch(gameDetailsCacheStoreProvider),
+    user,
+  );
   final history = AccountGamePlayHistory(
-    AccountJsonStore(ref.watch(gameDetailsCacheStoreProvider), user),
+    durable == null ? legacy : AccountJsonStore(durable, user),
+    legacy: durable == null ? null : legacy,
     clock: ref.watch(clockProvider),
     elapsed: () => monotonic.elapsed,
     current: () =>
@@ -37,6 +44,7 @@ final class AccountGamePlayHistory implements GamePlayHistory {
     required this._clock,
     required this._elapsed,
     required this._current,
+    this._legacy,
   });
 
   static const storageKey = 'responsible-html5-play';
@@ -44,6 +52,7 @@ final class AccountGamePlayHistory implements GamePlayHistory {
   static const _checkpoint = Duration(minutes: 1);
 
   final JsonStore _store;
+  final JsonStore? _legacy;
   final Clock _clock;
   final Duration Function() _elapsed;
   final bool Function() _current;
@@ -86,7 +95,8 @@ final class AccountGamePlayHistory implements GamePlayHistory {
   }
 
   Future<Map<String, Map<String, int>>> _read() async {
-    final raw = await _store.read(storageKey);
+    final saved = await _store.read(storageKey);
+    final raw = saved ?? await _legacy?.read(storageKey);
     if (raw == null) return {};
     final decoded = jsonDecode(raw);
     if (decoded is! Map<String, dynamic>) {
@@ -108,6 +118,14 @@ final class AccountGamePlayHistory implements GamePlayHistory {
         throw const FormatException('Invalid stored game durations');
       }
       result[entry.key] = Map<String, int>.from(games);
+    }
+    // Migration shares the history queue with recording, flush and erasure.
+    // A surviving legacy file must never replace a newer durable observation.
+    if (saved == null && _legacy != null) {
+      if (!_current()) throw StateError('Game history account changed');
+      await _store.write(storageKey, jsonEncode(result));
+      if (!_current()) throw StateError('Game history account changed');
+      await _legacy.delete(storageKey);
     }
     return result;
   }
@@ -179,12 +197,26 @@ final class AccountGamePlayHistory implements GamePlayHistory {
     });
   }
 
-  /// Called during the existing account-cache teardown, after Stage shutdown.
-  Future<void> clear() => _serialize(() async {
-    if (!_current()) return;
-    _pending.clear();
-    await _store.delete(storageKey);
-  });
+  /// D-375: persist before normal logout/switch; only confirmed deletion erases.
+  Future<void> flushForSessionEnd() async {
+    await _active?.finish();
+    await _serialize(() async {
+      if (!_current()) throw StateError('Game history account changed');
+      await _flush();
+    });
+  }
+
+  /// Called only after confirmed account deletion, after Stage shutdown.
+  Future<void> clear() async {
+    await _active?.finish();
+    await _serialize(() async {
+      if (!_current()) return;
+      _pending.clear();
+      await _store.delete(storageKey);
+      if (!_current()) throw StateError('Game history account changed');
+      await _legacy?.delete(storageKey);
+    });
+  }
 
   Future<void> retire() async {
     try {

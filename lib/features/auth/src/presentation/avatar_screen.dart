@@ -8,6 +8,9 @@ import 'package:p2e_design_system/design_system.dart';
 import 'auth_flow.dart';
 import 'journey_support.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 /// HTML `QUICK`: the initial plus four characters (indexes into the 12).
 const _quick = <int?>[null, 0, 1, 5, 6];
 

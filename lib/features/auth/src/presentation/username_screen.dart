@@ -14,6 +14,9 @@ import 'auth_flow.dart';
 import 'journey_support.dart';
 import 'widgets/journey_layout.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 enum _NameState { empty, invalid, short, checking, available, taken, unknown }
 
 /// Choose a Username (HTML `screens.username`, D-140).
@@ -220,7 +223,6 @@ class UsernameIdeas extends StatelessWidget {
     final strings = AppLocalizations.of(context);
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final label = AuthTextTokens.byName['English/Baseline/Label-Medium']!;
-    final chip = AuthTextTokens.byName['English/Baseline/Button-Medium']!;
     return Padding(
       padding: const EdgeInsetsDirectional.symmetric(
         vertical: HtmlJourneyTokens.unIdeasPadV,
@@ -246,18 +248,16 @@ class UsernameIdeas extends StatelessWidget {
                 Expanded(
                   child: JourneyRise(
                     delay: Duration(milliseconds: 50 * i),
-                    child: _IdeaPill(
+                    // D-406: Master Small Fill Button (Tonal, primary).
+                    child: AppButton(
+                      key: ValueKey('auth.username.idea$i'),
                       elementId: 'auth.username.idea$i',
-                      text: idea,
-                      style: chip.copyWith(
-                        color: HtmlJourneyTokens.splashGradientMid,
-                        fontSize: HtmlJourneyTokens.unChipText,
-                        height:
-                            HtmlJourneyTokens.unChipLine /
-                            HtmlJourneyTokens.unChipText,
-                        fontWeight: FontWeight.w600,
-                      ),
-                      onTap: () => onPick(idea),
+                      family: AppButtonFamily.fill,
+                      size: AppButtonSize.small,
+                      type: AppButtonType.tonal,
+                      tone: AppButtonTone.primary,
+                      label: idea,
+                      onPressed: () => onPick(idea),
                     ),
                   ),
                 ),
@@ -265,70 +265,6 @@ class UsernameIdeas extends StatelessWidget {
             ],
           ),
         ],
-      ),
-    );
-  }
-}
-
-class _IdeaPill extends StatefulWidget {
-  const _IdeaPill({
-    required this.elementId,
-    required this.text,
-    required this.style,
-    required this.onTap,
-  });
-  final String elementId, text;
-  final TextStyle style;
-  final VoidCallback onTap;
-
-  @override
-  State<_IdeaPill> createState() => _IdeaPillState();
-}
-
-class _IdeaPillState extends State<_IdeaPill> {
-  var down = false;
-
-  @override
-  Widget build(BuildContext context) {
-    return Semantics(
-      button: true,
-      label: widget.text,
-      excludeSemantics: true,
-      onTap: widget.onTap,
-      child: GestureDetector(
-        key: ValueKey(widget.elementId),
-        behavior: HitTestBehavior.opaque,
-        onTapDown: (_) => setState(() => down = true),
-        onTapUp: (_) => setState(() => down = false),
-        onTapCancel: () => setState(() => down = false),
-        onTap: widget.onTap,
-        child: AnimatedScale(
-          scale: down ? 0.95 : 1,
-          duration: HtmlJourneyTokens.badgePop ~/ 2,
-          curve: HtmlJourneyTokens.ease,
-          child: DecoratedBox(
-            decoration: BoxDecoration(
-              color: HtmlJourneyTokens.splashGradientMid.withValues(alpha: 0.1),
-              borderRadius: BorderRadius.circular(
-                HtmlJourneyTokens.unChipRadius,
-              ),
-            ),
-            child: SizedBox(
-              height: HtmlJourneyTokens.unChipH,
-              child: Center(
-                child: Padding(
-                  padding: const EdgeInsetsDirectional.symmetric(horizontal: 6),
-                  child: Text(
-                    widget.text,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: widget.style,
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ),
       ),
     );
   }
@@ -382,7 +318,6 @@ class _UsernameStatusBadgeState extends State<UsernameStatusBadge>
   Widget build(BuildContext context) {
     final strings = AppLocalizations.of(context);
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    final style = AuthTextTokens.byName['English/Baseline/Label-Small']!;
     if (_checking) {
       return Padding(
         padding: const EdgeInsetsDirectional.symmetric(
@@ -400,46 +335,17 @@ class _UsernameStatusBadgeState extends State<UsernameStatusBadge>
       );
     }
     final ok = widget.state == UsernameBadgeState.available;
-    final tone = ok ? HtmlJourneyTokens.success : HtmlJourneyTokens.jlRose;
     return AnimatedBuilder(
       animation: clock,
       builder: (context, child) => Transform.scale(
         scale: HtmlJourneyTokens.spring.transform(clock.value.clamp(0.0, 1.0)),
         child: child,
       ),
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          color: tone.withValues(alpha: 0.12),
-          borderRadius: BorderRadius.circular(HtmlJourneyTokens.unBadgeRadius),
-        ),
-        child: Padding(
-          padding: const EdgeInsetsDirectional.symmetric(
-            horizontal: HtmlJourneyTokens.unBadgePadH,
-            vertical: HtmlJourneyTokens.unBadgePadV,
-          ),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              AssetAppIcon(
-                ok ? AppIconId.check : AppIconId.close,
-                size: HtmlJourneyTokens.unBadgeLine,
-                color: tone,
-              ),
-              Text(
-                ok ? strings.authUsernameAvailable : strings.authUsernameTaken,
-                maxLines: 1,
-                style: style.copyWith(
-                  color: tone,
-                  fontSize: HtmlJourneyTokens.unBadgeText,
-                  height:
-                      HtmlJourneyTokens.unBadgeLine /
-                      HtmlJourneyTokens.unBadgeText,
-                  fontWeight: FontWeight.w500,
-                ),
-              ),
-            ],
-          ),
-        ),
+      // D-406: Master Base Text Field Trailing Status.
+      child: AppFieldStatus(
+        elementId: 'auth.username.status',
+        label: ok ? strings.authUsernameAvailable : strings.authUsernameTaken,
+        tone: ok ? AppFieldStatusTone.success : AppFieldStatusTone.error,
       ),
     );
   }

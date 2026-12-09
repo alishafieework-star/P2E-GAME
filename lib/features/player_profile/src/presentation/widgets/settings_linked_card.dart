@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'account_instance_identity.dart';
-import 'settings_group.dart';
+import 'package:mygame_p2e/shared/widgets/list_row.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 
@@ -41,28 +44,13 @@ class SettingsLinkedCard extends StatelessWidget {
               style: SettingsProfileInstanceText.gameTitle(persian: persian)
                   .copyWith(color: roles.onSurfaceEmphasis),
             ),
-            DecoratedBox(
-              decoration: BoxDecoration(
-                color: SettingsProfileInstanceColors.linkedConnectedContainer,
-                borderRadius: BorderRadiusDirectional.circular(
-                  _M.linkedBadgeRadius,
-                ),
-              ),
-              child: Padding(
-                padding: const EdgeInsetsDirectional.symmetric(
-                  horizontal: _M.linkedBadgeInline,
-                  vertical: _M.linkedBadgeBlock,
-                ),
-                child: Text(
-                  connectedLabel,
-                  style:
-                      SettingsProfileInstanceText.gameStatus(
-                        persian: persian,
-                      ).copyWith(
-                        color: SettingsProfileInstanceColors.linkedConnected,
-                      ),
-                ),
-              ),
+            // Master Status Badge: Large Badge, Status/Success (D-434).
+            AppBadge(
+              elementId: 'account.linked.$id.status',
+              label: connectedLabel,
+              size: BadgeSize.large,
+              appearance: BadgeAppearance.tonal,
+              tone: BadgeTone.success,
             ),
           ],
         ),
@@ -160,6 +148,8 @@ class SettingsLinkedCard extends StatelessWidget {
   }
 }
 
+/// Provider picker row: Master Settings Row Trailing=Radio through the L2
+/// [ListRow] (D-434).
 class LinkedServiceChoice extends StatelessWidget {
   const LinkedServiceChoice({
     super.key,
@@ -173,55 +163,13 @@ class LinkedServiceChoice extends StatelessWidget {
   final bool selected;
   final VoidCallback? onPressed;
   @override
-  Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    final persian = Directionality.of(context) == TextDirection.rtl;
-    return Semantics(
-      checked: selected,
-      inMutuallyExclusiveGroup: true,
-      enabled: onPressed != null,
-      child: PressAction(
-        key: ValueKey('account.linked.choice.$id'),
-        onPressed: onPressed,
-        style: const ButtonStyle(
-          minimumSize: WidgetStatePropertyAll(Size.zero),
-          padding: WidgetStatePropertyAll(EdgeInsets.zero),
-          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-        ),
-        child: Padding(
-          padding: const EdgeInsetsDirectional.symmetric(
-            horizontal: _M.preferencePaddingInline,
-            vertical: _M.preferencePaddingBlock,
-          ),
-          child: Row(
-            spacing: _M.preferenceGap,
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  spacing: _M.statGap,
-                  children: [
-                    Text(
-                      name,
-                      style: SettingsProfileInstanceText.summaryLabel(
-                        persian: persian,
-                      ).copyWith(color: roles.onSurfaceBase),
-                    ),
-                    Text(
-                      detail,
-                      style: SettingsProfileInstanceText.linkedChoiceDetail(
-                        persian: persian,
-                      ).copyWith(color: roles.onSurfaceMuted),
-                    ),
-                  ],
-                ),
-              ),
-              // Original source Radio geometry is reused from the local registry.
-              SettingsChoiceMark(selected: selected),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => ListRow(
+    key: ValueKey('account.linked.choice.$id'),
+    elementId: 'account.linked.choice.$id',
+    label: name,
+    detail: detail,
+    trailing: ListRowTrailing.radio,
+    selected: selected,
+    onPressed: onPressed,
+  );
 }

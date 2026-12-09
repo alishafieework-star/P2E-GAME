@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:p2e_design_system/src/tokens/generated/components/control_tokens.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
@@ -199,9 +200,7 @@ void main() {
             (decoration) => decoration.color,
             'color',
             dark
-                ? GamesComponentPaints.chartSelected.resolve(
-                    tester.element(chip),
-                  )
+                ? FilterChipTokens.chartSelected.resolve(tester.element(chip))
                 : fill,
           ),
         ),

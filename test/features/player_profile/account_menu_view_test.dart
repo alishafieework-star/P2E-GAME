@@ -1,20 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_action.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_badge.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_close.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_group.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_identity_card.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_item.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_legal_links.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_stat.dart';
+import 'package:mygame_p2e/shared/tokens/stat_verify_tokens.dart';
+import 'package:mygame_p2e/shared/widgets/stat_tile.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_view.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_source_artwork.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/formatting/digits.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
 
 /// Isolated source rendering fixture, never a product-data fallback. Server
 /// requests, routes, roster and logout are verified by separate integration tests.
@@ -65,12 +68,7 @@ class _SourceComposition extends StatelessWidget {
             }.contains(kind)
             ? null
             : action(kind.name),
-        trailing: badge == null
-            ? null
-            : AccountMenuBadge(
-                elementId: 'fixture.badge.${kind.name}',
-                label: badge,
-              ),
+        badge: badge,
       );
     }
 
@@ -96,24 +94,33 @@ class _SourceComposition extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           spacing: SettingsAccountInstanceMetrics.accountGap,
           children: [
-            for (final (kind, value, label) in [
+            for (final (tone, artwork, value, label) in [
               (
-                AccountMenuStatistic.points,
+                StatTileTone.pink,
+                SettingsAccountArtwork.points,
                 digits('12,450'),
                 s.accountMenuPoints,
               ),
-              (AccountMenuStatistic.coins, digits('1,450'), s.accountMenuCoins),
-              (AccountMenuStatistic.level, digits('11'), s.accountMenuLevel),
+              (
+                StatTileTone.emerald,
+                SettingsAccountArtwork.coins,
+                digits('1,450'),
+                s.accountMenuCoins,
+              ),
+              (
+                StatTileTone.purple,
+                SettingsAccountArtwork.level,
+                digits('11'),
+                s.accountMenuLevel,
+              ),
             ])
               Expanded(
-                child: AccountMenuStat(
-                  elementId: 'fixture.stat.${kind.name}',
-                  statistic: kind,
+                child: StatTile(
+                  elementId: 'fixture.stat.${artwork.name}',
+                  tone: tone,
+                  artwork: AccountSourceArtwork(artwork),
                   value: value,
                   label: label,
-                  icon: AccountSourceArtwork(
-                    SettingsAccountArtwork.values.byName(kind.name),
-                  ),
                 ),
               ),
           ],
@@ -207,7 +214,7 @@ void main() {
           const Rect.fromLTWH(14, 118, 374, 76),
         );
         expect(
-          tester.getRect(find.byType(AccountMenuStat).first),
+          tester.getRect(find.byType(StatTile).first),
           const Rect.fromLTWH(14, 204, 118, 90),
         );
         expect(controller.position.maxScrollExtent, height == 1130 ? 0 : 256);

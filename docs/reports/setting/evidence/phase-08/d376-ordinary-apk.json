@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06",
+  "decision": "D-376",
+  "entry": "lib/main.dart",
+  "environment": "dev",
+  "backend": "authenticated in-process mock",
+  "artifact": "build/mygame-settings-android-debug.apk",
+  "hostSha256": "7EF1CF71E99CEB6D3A7126BED179C5E991EAA982EB9EF094DF44360D9F5FE4C9",
+  "installedSha256": "7EF1CF71E99CEB6D3A7126BED179C5E991EAA982EB9EF094DF44360D9F5FE4C9",
+  "installedPackage": "ir.mci.mygame.p2e",
+  "device": "Android API36 owned scratch emulator with front and rear virtual cameras",
+  "integrationHostReplaced": true,
+  "nativeFocusResult": "d376-native.log and d376-native-driver.json",
+  "phaseGate": "IN_PROGRESS",
+  "iOSVerified": false,
+  "physicalLivenessVerified": false,
+  "fullVisualAcceptance": false,
+  "ordinaryJourney": "Interactive email sign-in, Home avatar, Account, Identity Intro/Document, native rear preview, actual notification shade pause/Retry, front Review and retained Yes/Retake after second shade return",
+  "ordinaryScreenshots": [
+    "../main-android/44-d376-final-camera-paused.png",
+    "../main-android/45-d376-final-front-review.png",
+    "../main-android/46-d376-final-review-after-focus.png"
+  ],
+  "reviewCaptureBeforeAndAfterIdentical": true,
+  "finalPausedCopyVerified": true,
+  "rootPasses": 2131,
+  "existingRootSkips": 10,
+  "rootEvidence": "d376-root.log",
+  "designSystemPasses": 626,
+  "viewerPasses": 38,
+  "rootAnalysis": "Exit1: one pre-existing Mission key-constructor info; no errors or warnings. Scoped and independent package analyses clean."
+}

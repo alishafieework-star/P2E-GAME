@@ -28,10 +28,15 @@ final class HomeEventSlide {
     required this.id,
     required this.image,
     this.destination,
+    this.displayFor,
   });
 
   final String id;
   final Uri image;
+
+  /// Server-owned dwell time before the slider advances (D-453). Null lets the
+  /// client use its provisional default.
+  final Duration? displayFor;
 
   /// Opaque server key. Null means the slide is not tappable.
   final String? destination;

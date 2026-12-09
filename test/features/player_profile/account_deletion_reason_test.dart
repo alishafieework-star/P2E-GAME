@@ -76,7 +76,7 @@ void main() {
         await tester.pumpAndSettle();
         expect(selected, AccountDeletionReason.privacy);
         final backAction = find.byKey(
-          const ValueKey('account.deletion.reason.back.back'),
+          const ValueKey('account.deletion.reason.back.back.hit'),
         );
         await tester.tap(backAction);
         expect(back, 1);

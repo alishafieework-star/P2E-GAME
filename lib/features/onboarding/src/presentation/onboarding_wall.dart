@@ -3,10 +3,11 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
-import 'package:mygame_p2e/shared/widgets/rating_badge.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/game_compact_card.dart';
 
 import 'onboarding_timing.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 const _rowOne = ['sifu', 'kings', 'dome', 'snack', 'railway', 'letter'];
 const _rowTwo = ['chess', 'grabby', 'hokm', 'backgammon', 'poker', 'letter'];
@@ -414,7 +415,7 @@ class _WallRow extends StatelessWidget {
   }
 }
 
-/// Game Compact Card layout (detailed), drawn with its Home tokens. The art
+/// One wall card: sample game copy for the L2 Game Compact Card. The art
 /// already carries the reward chip, so no second overlay is added.
 class _GameCard extends StatelessWidget {
   const _GameCard({required this.id});
@@ -479,86 +480,19 @@ class _GameCard extends StatelessWidget {
       _ => (strings.onboardingGameLetter, strings.onboardingStudioOlivia, 4.4),
     };
     final shown = formatRating(rating, languageCode: language);
-    final supporting = HomeRoles.infoSupporting.resolve(context);
-    return SizedBox(
-      width: HtmlJourneyTokens.cardExtent,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          DecoratedBox(
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(HtmlJourneyTokens.cardRadius),
-              boxShadow: [
-                BoxShadow(
-                  color: HtmlJourneyTokens.playNowHover.withValues(
-                    alpha: HtmlJourneyTokens.obCardShadowAlpha,
-                  ),
-                  offset: const Offset(0, HtmlJourneyTokens.obCardShadowY),
-                  blurRadius: HtmlJourneyTokens.obCardShadowBlur,
-                ),
-              ],
-            ),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(HtmlJourneyTokens.cardRadius),
-              child: Image.asset(
-                'assets/images/onboarding/cards/$id.jpg',
-                width: HtmlJourneyTokens.cardExtent,
-                height: HtmlJourneyTokens.cardExtent,
-                fit: BoxFit.cover,
-                excludeFromSemantics: true,
-              ),
-            ),
-          ),
-          const SizedBox(height: HtmlJourneyTokens.obCardGap),
-          Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: HomeTokens.compactInfoPadHorizontal,
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  name,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: HomeText.cardName.copyWith(
-                    color: HomeRoles.cardName.resolve(context),
-                  ),
-                ),
-                Row(
-                  children: [
-                    Flexible(
-                      child: Text(
-                        studio,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: HomeText.creator.copyWith(color: supporting),
-                      ),
-                    ),
-                    const SizedBox(width: HomeTokens.infoMarkGap),
-                    Text(
-                      strings.onboardingRegisteredMark,
-                      style: HomeText.creator.copyWith(color: supporting),
-                    ),
-                  ],
-                ),
-                Padding(
-                  padding: const EdgeInsetsDirectional.symmetric(
-                    vertical: HomeTokens.ratingInsetVertical,
-                  ),
-                  child: RatingBadge(
-                    value: shown,
-                    semanticLabel: shown,
-                    appearance: RatingBadgeAppearance.detailed,
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
+    // Master Game Compact Card (FIG-068, Detailed) through the L2 card, D-404.
+    return GameCompactCard(
+      elementId: 'onboarding.wall.$id',
+      appearance: GameCompactCardAppearance.detailed,
+      image: AssetImage('assets/images/onboarding/cards/$id.jpg'),
+      name: name,
+      creator: studio,
+      rating: shown,
+      ratingLabel: shown,
+      rewardAmount: '',
+      rewardUnit: '',
+      // The onboarding art already carries its reward chip; no second tag.
+      rewardOverlay: const SizedBox.shrink(),
     );
   }
 }

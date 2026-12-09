@@ -1,5 +1,9 @@
 # Settings v2 — Phase10 implementation report
 
+## Deletion versus normal-exit history cleanup — D-375, 2026-12-06
+
+Confirmed-exit recovery now carries an explicit local cleanup marker for account deletion. It is not a credential or permission to authenticate, and older normal-exit receipt encoding remains readable. Live deletion Retry and cold-start deletion recovery erase only the owning account's durable and legacy observed play history. Normal logout preserves/migrates that history instead. Existing scope, credential-revision/fingerprint and independently newer-sign-in guards remain in force. [Phase09 persistence checkpoint](settings-phase-09-report.md#durable-observed-play-history--d-375-2026-12-06) · [34 focused lifecycle/history regressions](evidence/phase-09/d375-history-session-tests.log). Full Phase10 acceptance remains IN_PROGRESS.
+
 ## Ordinary APK verification — D-357–D-359, 2026-12-06
 
 The ordinary Android API36 app opened Settings through interactive sign-in and the Home avatar. Touch on the OTP plate now opens the native keyboard itself. The flow rejected an invalid code, accepted the mock deletion receipt, completed device cleanup and returned to sign-in from Back to start. Shared cleanup avoids starting a server bookmark read after revocation. A new sign-in in the same process opened Account Menu again and returned to authentication through ordinary Log Out. Production delivery and deletion, iOS and the remaining phase acceptance criteria are open. [Ordinary APK and screenshots](settings-main-android-verification-2026-12-06.md).

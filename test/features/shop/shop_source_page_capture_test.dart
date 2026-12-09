@@ -122,8 +122,10 @@ void main() {
       expect(
         tester.getSize(find.byWidget(card)),
         card.kind == ShopPackKind.coin
-            ? const Size(180, 278)
-            : const Size(180, 256),
+            ? const Size(180, 274)
+            : (card.progress != null
+                  ? const Size(180, 274)
+                  : const Size(180, 278)),
       );
     }
     final console = find.byWidgetPredicate(
@@ -147,7 +149,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
     for (final e in find.byType(ShopPackCard).evaluate()) {
-      expect(tester.getSize(find.byWidget(e.widget)), const Size(180, 278));
+      expect(tester.getSize(find.byWidget(e.widget)), const Size(180, 274));
     }
     expect(tester.getTopLeft(find.text('Coin Packs')).dy, 126);
     expect(
@@ -159,7 +161,7 @@ void main() {
     await tester.pumpAndSettle();
     // D-217 fits the long coin amount into one source-height line, removing
     // the old18px accidental wrap from the preceding card row.
-    expect(tester.getTopLeft(find.byType(ShopPaymentNote)).dy, 1102);
+    expect(tester.getTopLeft(find.byType(ShopPaymentNote)).dy, 1090);
     expect(tester.getSize(find.byType(ShopPaymentNote)), const Size(370, 56));
     await capture('coin-packs-source-expand-current');
     container.read(appRouterProvider).pop();
@@ -182,37 +184,37 @@ void main() {
     expect(tester.getRect(calls), const Rect.fromLTWH(16, 290, 180, 60));
     expect(
       tester.getRect(find.byType(ShopPackCard).first),
-      const Rect.fromLTWH(16, 500, 180, 232),
+      const Rect.fromLTWH(16, 500, 180, 254),
     );
     await capture('mci-packs-source-viewport-current');
-    tester.view.physicalSize = const Size(402, 1074);
+    tester.view.physicalSize = const Size(402, 1084);
     await tester.pumpAndSettle();
     expect(
       tester.getRect(find.byType(ShopRewardsPassCard)),
-      const Rect.fromLTWH(16, 764, 370, 282),
+      const Rect.fromLTWH(16, 786, 370, 288),
     );
     await capture('mci-packs-source-expand-current');
     container.read(appRouterProvider).push('/shop/packages/internet');
-    tester.view.physicalSize = const Size(402, 922);
+    tester.view.physicalSize = const Size(402, 930);
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
     final internetCards = find.byType(ShopPackCard);
     expect(internetCards, findsNWidgets(6));
     expect(
       tester.getRect(internetCards.at(0)),
-      const Rect.fromLTWH(16, 178, 180, 232),
+      const Rect.fromLTWH(16, 178, 180, 254),
     );
     expect(
       tester.getRect(internetCards.at(1)),
-      const Rect.fromLTWH(206, 178, 180, 232),
+      const Rect.fromLTWH(206, 178, 180, 254),
     );
     expect(
       tester.getRect(internetCards.at(2)),
-      const Rect.fromLTWH(16, 420, 180, 232),
+      const Rect.fromLTWH(16, 442, 180, 250),
     );
     expect(
       tester.getRect(internetCards.at(4)),
-      const Rect.fromLTWH(16, 662, 180, 232),
+      const Rect.fromLTWH(16, 702, 180, 250),
     );
     await capture('internet-packs-source-current');
     await tester.pumpWidget(const SizedBox.shrink());

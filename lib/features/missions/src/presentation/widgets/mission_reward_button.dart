@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 enum MissionRewardButtonAdornment { none, gift }
 
@@ -30,7 +33,7 @@ class MissionRewardButton extends StatelessWidget {
       runtimeLocator: UiIdentityScope.resolve(context),
       componentId: 'mission.reward-button',
       structureRef: 'mission.reward-button',
-      fileKey: '6j6P4U7CuCpb2veyJfXKoW',
+      fileKey: DesignSource.legacyMissionFileKey,
       variantId: '19007:33691',
       componentSetId: null,
       rawSetName: 'Small Fill Button - Dark Mode',

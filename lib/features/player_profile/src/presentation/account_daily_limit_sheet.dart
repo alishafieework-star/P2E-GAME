@@ -4,9 +4,15 @@ import 'package:p2e_design_system/design_system.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../../../../shared/platform/daily_play_limit.dart';
-import 'widgets/account_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'widgets/daily_limit_controls.dart';
 import 'widgets/settings_group.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 typedef _T = SettingsProfileInstanceText;

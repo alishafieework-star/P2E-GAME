@@ -1,7 +1,8 @@
 import 'package:flutter/widgets.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Keeps the source slot intact while HTTP artwork loads or is retried.
 class ShopArtworkImage extends StatefulWidget {

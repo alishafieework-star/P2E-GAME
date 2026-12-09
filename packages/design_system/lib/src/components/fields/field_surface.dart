@@ -20,6 +20,7 @@ class AppFieldSurface extends StatelessWidget {
     this.showSupporting = true,
     this.showSupportingIcon = true,
     this.trailing,
+    this.trailingSlot,
     this.visualKey,
     this.onTap,
   });
@@ -32,8 +33,21 @@ class AppFieldSurface extends StatelessWidget {
   final FieldFeedback feedback;
   final String? supportingText;
   final Widget? trailing;
+
+  /// Layout extent reserved for [trailing] in the body row (the Master
+  /// trailing frame). When set, [trailing] (for example a 48px touch target)
+  /// is laid over that slot, centred, so it does not grow the body (D-447).
+  final double? trailingSlot;
   final Key? visualKey;
   final VoidCallback? onTap;
+  Widget _row(Widget content) => Row(
+    children: [
+      Expanded(child: content),
+      if (trailing case final Widget t)
+        trailingSlot == null ? t : SizedBox.square(dimension: trailingSlot),
+    ],
+  );
+
   @override
   Widget build(BuildContext context) {
     final spec = this.spec.withSkin(SkinTheme.of(context));
@@ -78,11 +92,16 @@ class AppFieldSurface extends StatelessWidget {
         ),
       ),
     );
+    final padding = spec.padding('body');
     final content = Column(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         labelRow,
+        // Master Base Text Field FA frames (21056:727..801) are 4px taller:
+        // 4px gap between the label row and the input row (P4/FAM-04).
+        if (persian && floating && spec.family == FieldFamily.textField)
+          const SizedBox(key: ValueKey('field-fa-label-gap'), height: 4),
         Offstage(offstage: !floating, child: input),
       ],
     );
@@ -118,15 +137,23 @@ class AppFieldSurface extends StatelessWidget {
                 duration: FieldMotion.effective(context, FieldMotion.label),
                 curve: FieldMotion.curve,
                 alignment: AlignmentDirectional.centerStart,
-                child: Padding(
-                  padding: spec.padding('body'),
-                  child: Row(
-                    children: [
-                      Expanded(child: content),
-                      ?trailing,
-                    ],
-                  ),
-                ),
+                child: trailingSlot == null || trailing == null
+                    ? Padding(padding: padding, child: _row(content))
+                    : Stack(
+                        children: [
+                          Padding(padding: padding, child: _row(content)),
+                          // The touch target overhangs the Master slot
+                          // equally on both sides and stays inside the body.
+                          PositionedDirectional(
+                            top: 0,
+                            bottom: 0,
+                            end:
+                                padding.end -
+                                (FieldMotion.tapExtent - trailingSlot!) / 2,
+                            child: Center(child: trailing),
+                          ),
+                        ],
+                      ),
               ),
             ),
           ),

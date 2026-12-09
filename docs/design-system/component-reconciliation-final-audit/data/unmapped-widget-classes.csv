@@ -1,0 +1,456 @@
+name,file,line,layer,productCallSites,lines,children,primitives
+_RasterSurface,lib/app/platform/address_raster_renderer.dart,77,app,1,24,_TileCoverage,AnimationController Duration IgnorePointer
+_TileCoverage,lib/app/platform/address_raster_renderer.dart,530,app,1,13,,
+_IdentityNativePreview,lib/app/platform/identity_camera_adapter.dart,333,app,1,35,,ValueListenableBuilder FittedBox SizedBox
+AppSystemChrome,lib/app/platform/system_chrome.dart,5,app,1,18,,
+_Placeholder,lib/app/router/app_router.dart,873,app,0,6,PageScaffold,SizedBox
+_AuthPlaceholder,lib/app/router/app_router.dart,890,app,0,26,PageScaffold AppButton,Column Text
+GamesTourDestination,lib/app/router/games_tour_destination.dart,7,app,0,36,GamesTour,
+_Squeeze,lib/app/router/game_detail_transition.dart,98,app,0,14,,CurvedAnimation AnimatedBuilder Transform
+_SlideIn,lib/app/router/game_detail_transition.dart,162,app,1,9,,CurvedAnimation AnimatedBuilder
+GameMissionsDestination,lib/app/router/game_missions_destination.dart,7,app,0,27,GamesTour GameFollowUpScreen,
+MissionTourDestination,lib/app/router/mission_tour_destination.dart,7,app,0,15,MissionHubTour,
+_SoftOut,lib/app/router/onboarding_transition.dart,87,app,1,31,,AnimatedBuilder Opacity Transform
+_SoftIn,lib/app/router/onboarding_transition.dart,119,app,0,34,,AnimatedBuilder Opacity Transform
+TabPlaceholder,lib/app/shell/shell_placeholders.dart,7,app,0,20,PageScaffold,Text
+DetailPlaceholder,lib/app/shell/shell_placeholders.dart,30,app,0,27,PageScaffold AppButton,Column Text
+ShopMissionBranchMotion,lib/app/shell/shop_mission_branch_motion.dart,4,app,0,13,,AnimationController AnimatedBuilder Stack Offstage IgnorePointer Opacity
+AnimatedLogo,lib/app/startup/animated_logo.dart,36,app,1,104,_HoleClipper _Glow _LoadBar,LayoutBuilder Stack Positioned Transform
+_Glow,lib/app/startup/animated_logo.dart,249,app,1,44,,Align Opacity Transform SizedBox DecoratedBox BoxDecoration RadialGradient
+_LoadBar,lib/app/startup/animated_logo.dart,294,app,1,122,,Opacity SizedBox Stack Align FractionallySizedBox DecoratedBox BoxDecoration BorderRadius RadialGradient Color
+RemoteSessionRestore,lib/app/startup/remote_session_probe.dart,12,app,0,17,,
+StartupSessionRecoverySurface,lib/app/startup/session_recovery_surface.dart,7,app,1,98,UiIdentityScope PageScaffold AppButton SectionError AppProgressBar,Text Center Padding Column Align
+SplashOverlay,lib/app/startup/splash_overlay.dart,12,app,1,8,AnimatedLogo,AnimationController Stack IgnorePointer Positioned AnimatedBuilder
+_JourneyAvatar,lib/features/auth/src/presentation/account_journey_screens.dart,372,feature:auth,2,24,PlayerAvatar _Pop,
+_Pop,lib/features/auth/src/presentation/account_journey_screens.dart,397,feature:auth,3,17,,AnimationController AnimatedBuilder Opacity Transform
+_CountUp,lib/features/auth/src/presentation/account_journey_screens.dart,459,feature:auth,2,14,,AnimationController AnimatedBuilder Text
+_Reward,lib/features/auth/src/presentation/account_journey_screens.dart,534,feature:auth,1,94,_Pop _CountUp,DecoratedBox BoxDecoration BorderRadius Padding Row SizedBox Center Expanded Column Flexible
+_VerifiedBadge,lib/features/auth/src/presentation/account_journey_screens.dart,694,feature:auth,1,34,_Pop,DecoratedBox BoxDecoration Border SizedBox Center
+_Bell,lib/features/auth/src/presentation/account_journey_screens.dart,729,feature:auth,1,7,_PulseRing JourneyCircle,AnimationController Duration SizedBox AnimatedBuilder Stack Transform
+_PulseRing,lib/features/auth/src/presentation/account_journey_screens.dart,814,feature:auth,2,22,,Transform Opacity DecoratedBox BoxDecoration Border
+_Reveal,lib/features/auth/src/presentation/auth_entry_screen.dart,536,feature:auth,3,23,,Align Opacity
+_AvatarChoice,lib/features/auth/src/presentation/avatar_screen.dart,245,feature:auth,2,20,_Ring,Stack ClipOval FittedBox Semantics MouseRegion GestureDetector SizedBox
+_Ring,lib/features/auth/src/presentation/avatar_screen.dart,322,feature:auth,2,35,,TweenAnimationBuilder Tween Transform Opacity DecoratedBox BoxDecoration Border Padding EdgeInsets
+_MoreButton,lib/features/auth/src/presentation/avatar_screen.dart,358,feature:auth,1,37,,Semantics GestureDetector DecoratedBox BoxDecoration SizedBox Center
+_ThemeDot,lib/features/auth/src/presentation/avatar_screen.dart,396,feature:auth,1,15,_Ring,Semantics GestureDetector SizedBox Stack Positioned DecoratedBox BoxDecoration
+_EditBadge,lib/features/auth/src/presentation/avatar_screen.dart,461,feature:auth,1,8,,AnimationController MouseRegion GestureDetector Transform ScaleTransition CurvedAnimation DecoratedBox BoxDecoration SizedBox Center
+AuthEntryBodyFrame,lib/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart,126,feature:auth,1,23,,Padding
+LinkText,lib/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart,150,feature:auth,1,81,PressAction,Text TextSpan Semantics TextButton Opacity
+HeroBanner,lib/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart,232,feature:auth,2,51,,ShaderMask Image
+SocialAuthTile,lib/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart,314,feature:auth,1,14,,Transform DecoratedBox BoxDecoration Radius SizedBox Center Listener TextButton Column Text
+_ContinueTap,lib/features/auth/src/presentation/entry/widgets/continue_as_card.dart,118,feature:auth,1,16,,Semantics Listener InkWell
+JourneyStep,lib/features/auth/src/presentation/journey_support.dart,96,feature:auth,2,122,AppBarScaffoldAdapter AppBarContent PageScaffold AppButton,Padding EdgeInsetsDirectional Column Expanded Text SizedBox
+OtpPromptRow,lib/features/auth/src/presentation/otp/widgets/otp_prompt_row.dart,4,feature:auth,2,49,,Row Text SizedBox TextButton
+_RowPress,lib/features/auth/src/presentation/password/widgets/password_account_card.dart,98,feature:auth,1,6,,Listener
+PasswordActionRow,lib/features/auth/src/presentation/password/widgets/password_action_row.dart,4,feature:auth,1,44,AppCheckbox,Row Expanded TextButton Text
+PasswordStrength,lib/features/auth/src/presentation/password/widgets/password_strength.dart,6,feature:auth,1,123,,Color Column Row Text Spacer SizedBox Expanded DecoratedBox BoxDecoration BorderRadius
+UsernameIdeas,lib/features/auth/src/presentation/username_screen.dart,212,feature:auth,1,60,JourneyRise _IdeaPill,Padding Column Text SizedBox Row Expanded Duration
+JourneyCircle,lib/features/auth/src/presentation/widgets/journey_layout.dart,11,feature:auth,1,17,,SizedBox DecoratedBox BoxDecoration Center
+JourneyItem,lib/features/auth/src/presentation/widgets/journey_layout.dart,104,feature:auth,3,62,,BorderRadius Row SizedBox DecoratedBox BoxDecoration Center Expanded Padding Text
+JourneyItems,lib/features/auth/src/presentation/widgets/journey_layout.dart,167,feature:auth,2,23,,Padding EdgeInsetsDirectional Column SizedBox
+JourneyRise,lib/features/auth/src/presentation/widgets/journey_layout.dart,253,feature:auth,2,13,,AnimationController Duration AnimatedBuilder Opacity Transform
+GameAboutPageContent,lib/features/games/src/presentation/details/game_about_section.dart,12,feature:games,1,94,AppSectionHeader GameAboutCard _AboutGroup _AboutBullet _AboutFact,Padding Column Text
+_AboutGroup,lib/features/games/src/presentation/details/game_about_section.dart,107,feature:games,3,28,AppSectionHeader GameSurface,Column
+_AboutBullet,lib/features/games/src/presentation/details/game_about_section.dart,136,feature:games,2,19,,Row Expanded Text
+GameAboutSection,lib/features/games/src/presentation/details/game_about_section.dart,177,feature:games,1,81,AppSectionHeader GameAboutCard GameFactCard,Padding Column SizedBox Row Expanded
+_ViewerFade,lib/features/games/src/presentation/details/game_details_screen.dart,206,feature:games,1,11,,CurvedAnimation FadeTransition
+_GameDetailsMessage,lib/features/games/src/presentation/details/game_details_screen.dart,270,feature:games,1,40,AppButton,Center Padding Column Text SizedBox
+_Reviews,lib/features/games/src/presentation/details/game_details_screen.dart,622,feature:games,2,8,AppSectionHeader RatingSummary AiSummaryCard GameReviewAction ReviewTile AppButton,Padding Column Align Text SizedBox Row Expanded DecoratedBox BoxDecoration Border
+_DiscoverShelf,lib/features/games/src/presentation/details/game_details_screen.dart,811,feature:games,1,42,CollectionSection AppSectionHeader AppShelf SponsoredGameCard GamesRatingMetadata,
+_RelatedShelf,lib/features/games/src/presentation/details/game_details_screen.dart,854,feature:games,1,61,CollectionSection AppSectionHeader AppShelf GameCompactCard,
+_Studio,lib/features/games/src/presentation/details/game_details_screen.dart,916,feature:games,1,63,AppSectionHeader StudioCard GameCompactCard,Padding Column SizedBox
+GameEventsSection,lib/features/games/src/presentation/details/game_events_section.dart,19,feature:games,1,14,CollectionSection AppSectionHeader AppShelf EventOfferCard AppPageIndicator,
+GameMissionsSection,lib/features/games/src/presentation/details/game_events_section.dart,34,feature:games,2,10,AppSectionHeader SectionError QuestBoardEntry,Column Text Padding
+_PlayLevelSheet,lib/features/games/src/presentation/details/game_play_progress_section.dart,202,feature:games,1,210,GamesItemImage AppButton,Text Column Align Padding Semantics Row SizedBox Flexible LinearProgressIndicator Radius
+_ProgressReveal,lib/features/games/src/presentation/details/game_play_progress_section.dart,413,feature:games,1,8,,AnimationController Duration AnimatedBuilder
+_ReviewComposer,lib/features/games/src/presentation/details/game_review_composer.dart,72,feature:games,1,15,AppButton AppSectionHeader _ReviewStars _ReviewEditor,Column Text Semantics Row Flexible Expanded
+_ReviewEditor,lib/features/games/src/presentation/details/game_review_composer.dart,289,feature:games,1,88,GameSurface,Column Wrap Text GestureDetector ConstrainedBox Stack IgnorePointer Semantics
+GameAboutCard,lib/features/games/src/presentation/details/widgets/game_about_card.dart,7,feature:games,2,49,ElementIdentity UiIdentityScope GameSurface,Text
+GameFactCard,lib/features/games/src/presentation/details/widgets/game_about_card.dart,57,feature:games,2,68,ElementIdentity UiIdentityScope GameSurface PlatformGlyph,Column Text SizedBox Row Flexible
+GamePrimaryData,lib/features/games/src/presentation/details/widgets/game_primary_data.dart,5,feature:games,1,138,ElementIdentity UiIdentityScope _Headline _Stats AppButton,Padding Column SizedBox Row Expanded
+_Headline,lib/features/games/src/presentation/details/widgets/game_primary_data.dart,144,feature:games,1,81,,Row ClipRRect Radius SizedBox Image Expanded Column Text Flexible
+_Stats,lib/features/games/src/presentation/details/widgets/game_primary_data.dart,226,feature:games,1,144,_Divider,Semantics Row Expanded Column Text SizedBox Wrap Padding
+StarRating,lib/features/games/src/presentation/details/widgets/game_ratings.dart,7,feature:games,2,56,,Semantics Row Transform
+GameSurface,lib/features/games/src/presentation/details/widgets/game_surface.dart,4,feature:games,20,33,,BorderRadiusDirectional Radius DecoratedBox BoxDecoration Padding
+GamesCatalogContent,lib/features/games/src/presentation/games_catalog_screen.dart,76,feature:games,6,180,_GamesBar TourLayoutScope SectionError _StudioWallpaper,Material Align ConstrainedBox Column Expanded CustomScrollView SliverList Center Text Stack
+_StudioWallpaper,lib/features/games/src/presentation/games_catalog_screen.dart,257,feature:games,1,40,,Stack Opacity Image DecoratedBox BoxDecoration LinearGradient
+_DownloadStorageCard,lib/features/games/src/presentation/games_destinations.dart,581,feature:games,1,73,GameSurface AppProgressBar,Padding Column Row Expanded Text Flexible
+_GamesWalletHeader,lib/features/games/src/presentation/games_destinations.dart,655,feature:games,0,89,AppBarContent,Stack Padding EdgeInsetsDirectional PositionedDirectional Semantics Center
+_SearchWait,lib/features/games/src/presentation/games_destinations.dart,1270,feature:games,2,13,,CircularProgressIndicator
+_SearchStage,lib/features/games/src/presentation/games_destinations.dart,1284,feature:games,2,18,,SizedBox Center
+_ReelPager,lib/features/games/src/presentation/games_reel_screen.dart,72,feature:games,1,15,_ReelPage,PageView
+GameLeaderboardPreview,lib/features/games/src/presentation/game_leaderboard_screen.dart,30,feature:games,1,75,AppSectionHeader SectionError _RankingRows,Padding Column SizedBox Text
+_RankingPodium,lib/features/games/src/presentation/game_leaderboard_screen.dart,236,feature:games,1,39,LeaderboardPodiumPlayer,Wrap Semantics
+_PositionSheet,lib/features/games/src/presentation/game_leaderboard_screen.dart,276,feature:games,1,8,AppSectionHeader SectionError AppSearchField _RankingRows,Column Text Wrap SizedBox Center
+GameShelfSection,lib/features/games/src/presentation/game_shelf_section.dart,21,feature:games,3,9,AppSectionHeader CollectionSection SectionError AppShelf GameExpandCard GameCompactCard AppPageIndicator,
+DownloadPreferenceRow,lib/features/games/src/presentation/widgets/download_preference_row.dart,6,feature:games,2,101,AppSwitch,Padding Column DecoratedBox BoxDecoration BorderSide Row Container BorderRadiusDirectional Center Expanded
+GamesCardArtwork,lib/features/games/src/presentation/widgets/games_card_artwork.dart,4,feature:games,2,115,,SizedBox Stack Image DecoratedBox BoxDecoration LinearGradient PositionedDirectional Radius ConstrainedBox Padding
+GamesItemText,lib/features/games/src/presentation/widgets/games_item_parts.dart,61,feature:games,10,61,,Column Row Flexible Text SizedBox
+GamesRatingMetadata,lib/features/games/src/presentation/widgets/games_item_parts.dart,123,feature:games,1,36,,Text TextSpan
+GamesReelVideo,lib/features/games/src/presentation/widgets/games_reel_video.dart,8,feature:games,1,23,,
+_HoverCover,lib/features/games/src/presentation/widgets/game_expand_card.dart,140,feature:games,1,7,,MouseRegion
+ReelActionRail,lib/features/games/src/presentation/widgets/reel_action_rail.dart,20,feature:games,2,110,PressAction,Column Semantics TextButton Container BoxDecoration SizedBox Text
+ReelHeader,lib/features/games/src/presentation/widgets/reel_chrome.dart,9,feature:games,2,106,PressAction,SizedBox Stack Padding Row Expanded Semantics Text PositionedDirectional TextButton DecoratedBox
+ReelShades,lib/features/games/src/presentation/widgets/reel_chrome.dart,116,feature:games,1,49,,IgnorePointer Stack Align SizedBox DecoratedBox BoxDecoration LinearGradient
+ReelGameOverlay,lib/features/games/src/presentation/widgets/reel_game_overlay.dart,7,feature:games,2,78,GamesItemImage GamesItemText AppButton,Padding Column Row SizedBox Expanded Text ConstrainedBox
+SearchCategoryTile,lib/features/games/src/presentation/widgets/search_category_tile.dart,10,feature:games,2,97,GamesItemAction GameSurface GamesItemText,Padding Row SizedBox DecoratedBox BoxDecoration Radius Center Expanded
+SearchSuggestionRow,lib/features/games/src/presentation/widgets/search_suggestion_row.dart,7,feature:games,2,86,GamesItemAction GamesItemImage GamesItemText,DecoratedBox BoxDecoration BorderSide Padding Row ConstrainedBox Text SizedBox Center Expanded
+StudioHero,lib/features/games/src/presentation/widgets/studio_hero.dart,15,feature:games,3,223,GamesItemImage AppButton,Padding Column DecoratedBox BoxDecoration Radius SizedBox Text TextSpan Row Expanded
+StudioSearchResultRow,lib/features/games/src/presentation/widgets/studio_search_result_row.dart,7,feature:games,2,61,GamesItemAction GamesItemImage GamesItemText,Padding Row SizedBox Expanded
+Html5GameStage,lib/features/games/src/stage/html5_game_stage.dart,36,feature:games,1,64,UiIdentityScope StageHud AppButton ConfirmationToast,FadeTransition Duration Stack Align Padding Semantics GestureDetector DecoratedBox BoxDecoration Center
+StageHud,lib/features/games/src/stage/stage_hud.dart,8,feature:games,1,117,_CircleIconButton,Padding Column Row SizedBox Spacer DecoratedBox BoxDecoration Radius Text
+HomeEventBannerSection,lib/features/home/src/presentation/home_event_banner_section.dart,13,feature:home,1,48,CollectionSection AppSectionHeader SectionError TourTarget HomeEventBanner,
+HomeReelsSection,lib/features/home/src/presentation/home_reels_section.dart,14,feature:home,1,54,AppSectionHeader CollectionSection SectionError TourTarget AppShelf HomeReelTile,
+_ReelPager,lib/features/home/src/presentation/home_reel_screen.dart,27,feature:home,1,9,HomeReelHeader HomeReelRail AppButton HomeViewerProgress,Material PageView Stack Image Padding Column Spacer Align Row ClipRRect
+_StatusBarScrim,lib/features/home/src/presentation/home_screen.dart,86,feature:home,1,15,,SizedBox
+HomeStoriesSection,lib/features/home/src/presentation/home_stories_section.dart,14,feature:home,1,61,TourTarget HomeStoryTile CollectionSection AppSectionHeader SectionError,SizedBox ListView
+_StoryPager,lib/features/home/src/presentation/home_story_screen.dart,27,feature:home,1,9,HomeStoryProgress HomeStoryHeader _LiveTag AppButton,Material PageView Stack Image Row Expanded GestureDetector Column SizedBox Spacer
+_LiveTag,lib/features/home/src/presentation/home_story_screen.dart,178,feature:home,1,36,,DecoratedBox BoxDecoration Radius Padding Row Text SizedBox
+_Missing,lib/features/home/src/presentation/home_story_screen.dart,215,feature:home,1,6,,Center Text
+HomeStreakSection,lib/features/home/src/presentation/home_streak_section.dart,15,feature:home,1,6,AppSectionHeader CollectionSection SectionError TourTarget HomeStreakCard AppSheet HomeStreakSheet,Duration Padding
+_LiveTag,lib/features/home/src/presentation/widgets/home_story_tile.dart,101,feature:home,1,34,,DecoratedBox BoxDecoration Radius Border Padding Text
+_TodayClaim,lib/features/home/src/presentation/widgets/home_streak_card.dart,534,feature:home,1,9,_Dash,AnimationController Duration AnimatedBuilder Transform Stack Opacity DecoratedBox BoxDecoration Radius Border
+_Dash,lib/features/home/src/presentation/widgets/home_streak_card.dart,637,feature:home,2,7,,AnimationController Duration AnimatedBuilder Transform SvgPicture
+HomeStreakSheet,lib/features/home/src/presentation/widgets/home_streak_sheet.dart,6,feature:home,1,37,AppButton,Column Text
+HomeViewerShade,lib/features/home/src/presentation/widgets/home_viewer_chrome.dart,8,feature:home,0,63,,IgnorePointer Align SizedBox DecoratedBox BoxDecoration LinearGradient
+HomeViewerProgress,lib/features/home/src/presentation/widgets/home_viewer_chrome.dart,72,feature:home,2,36,_Track,Row SizedBox Expanded
+_Track,lib/features/home/src/presentation/widgets/home_viewer_chrome.dart,109,feature:home,2,38,,SizedBox DecoratedBox BoxDecoration Radius FractionallySizedBox
+HomeStoryProgress,lib/features/home/src/presentation/widgets/home_viewer_chrome.dart,148,feature:home,1,18,HomeViewerProgress,Padding
+HomeStoryHeader,lib/features/home/src/presentation/widgets/home_viewer_chrome.dart,167,feature:home,1,72,_Avatar PressAction,Padding Row SizedBox Expanded Column Text Semantics
+_Avatar,lib/features/home/src/presentation/widgets/home_viewer_chrome.dart,240,feature:home,1,43,,Container BoxDecoration LinearGradient ClipOval Image
+HomeReelHeader,lib/features/home/src/presentation/widgets/home_viewer_chrome.dart,284,feature:home,1,78,PressAction,Padding Row Semantics DecoratedBox BoxDecoration Radius SizedBox Center Expanded Text
+HomeReelRail,lib/features/home/src/presentation/widgets/home_viewer_chrome.dart,363,feature:home,1,53,_RailAction,Column SizedBox
+_RailAction,lib/features/home/src/presentation/widgets/home_viewer_chrome.dart,417,feature:home,4,46,,Semantics Column DecoratedBox BoxDecoration SizedBox Center Text
+HomeWhyAdSheet,lib/features/home/src/presentation/widgets/home_why_ad_sheet.dart,4,feature:home,1,32,AppButton,Column Text
+_Footer,lib/features/legal/src/presentation/legal_reader_screen.dart,426,feature:legal,1,101,AppButton,DecoratedBox BoxDecoration LinearGradient Padding EdgeInsetsDirectional Row AnimatedContainer AnimatedOpacity IgnorePointer Expanded
+SourceLegalReader,lib/features/legal/src/presentation/source_legal_reader.dart,12,feature:legal,1,14,PageScaffold ProfileBackBar ProfilePageHeading SourceLegalTabs SourceLegalDocument,Column Expanded Align ConstrainedBox AnimatedSwitcher
+LegalDocument,lib/features/legal/src/presentation/widgets/legal_document.dart,9,feature:legal,1,24,_Meta _KeyCard _Contents _Section _End,AnimationController CurvedAnimation FadeTransition AnimatedBuilder Transform Column
+_Meta,lib/features/legal/src/presentation/widgets/legal_document.dart,203,feature:legal,1,39,,Padding Row Flexible Text SizedBox DecoratedBox BoxDecoration
+_KeyCard,lib/features/legal/src/presentation/widgets/legal_document.dart,243,feature:legal,1,117,_CheckBadge,Padding DecoratedBox BoxDecoration BorderRadius LinearGradient Border Column Row Text SizedBox
+_CheckBadge,lib/features/legal/src/presentation/widgets/legal_document.dart,361,feature:legal,1,12,_CheckBadgePainter,CustomPaint
+_Contents,lib/features/legal/src/presentation/widgets/legal_document.dart,407,feature:legal,1,63,_TocRow,Padding DecoratedBox BoxDecoration BorderRadius Column Text
+_TocRow,lib/features/legal/src/presentation/widgets/legal_document.dart,471,feature:legal,1,19,,Semantics MouseRegion GestureDetector AnimatedContainer BoxDecoration BorderRadius Row DecoratedBox SizedBox Center
+_Section,lib/features/legal/src/presentation/widgets/legal_document.dart,595,feature:legal,1,120,,Padding Stack Column Row Text SizedBox Expanded PositionedDirectional AnimatedBuilder Opacity
+_End,lib/features/legal/src/presentation/widgets/legal_document.dart,716,feature:legal,1,33,,Padding DecoratedBox BoxDecoration Border BorderSide Text
+SourceLegalDocument,lib/features/legal/src/presentation/widgets/source_legal_document.dart,11,feature:legal,1,15,PressAction,Column Padding DecoratedBox BoxDecoration BorderRadiusDirectional Text Row Expanded ClipRRect SizedBox
+_GamesSliderSlot,lib/features/missions/src/presentation/games_screen.dart,212,feature:missions,1,32,,AnimatedBuilder Align Opacity Column SizedBox
+_GamesList,lib/features/missions/src/presentation/games_screen.dart,245,feature:missions,1,25,AppButton AppSectionHeader MissionGameRow MissionTaskCard,Center CircularProgressIndicator Column Text ListView SizedBox DecoratedBox BoxDecoration BorderRadiusDirectional Divider
+MissionLoadFailure,lib/features/missions/src/presentation/mission_page.dart,38,feature:missions,10,20,AppButton,Center Column Text SizedBox
+_MissionMessage,lib/features/missions/src/presentation/mission_screen.dart,546,feature:missions,2,23,AppButton,Column Text
+_TaskDetailLoader,lib/features/missions/src/presentation/mission_screen.dart,570,feature:missions,1,8,MissionTaskSheet,Padding EdgeInsetsDirectional CircularProgressIndicator
+QuestHomeSection,lib/features/missions/src/presentation/quest_home_section.dart,20,feature:missions,1,8,AppSectionHeader CollectionSection SectionError AppShelf QuestVisibility QuestBoardEntry AppPageIndicator,
+QuestBoardEntry,lib/features/missions/src/presentation/quest_home_section.dart,106,feature:missions,2,99,QuestCard _LiveQuestCountdown,
+MissionCarousel,lib/features/missions/src/presentation/widgets/mission_carousel.dart,4,feature:missions,1,12,AppPageIndicator,Column SizedBox PageView
+MissionCategoryTile,lib/features/missions/src/presentation/widgets/mission_category_tile.dart,8,feature:missions,1,161,MissionRewardRow PressAction MissionProgressLine,ConstrainedBox Row Flexible Text SizedBox DecoratedBox BoxDecoration BorderRadiusDirectional Padding Center
+MissionFilterButton,lib/features/missions/src/presentation/widgets/mission_filter_button.dart,5,feature:missions,5,21,AppButton,
+MissionSection,lib/features/missions/src/presentation/widgets/mission_panel.dart,235,feature:missions,1,95,,Padding EdgeInsetsDirectional Column Text DecoratedBox BoxDecoration BorderRadiusDirectional Row Expanded SizedBox
+MissionProgressPanel,lib/features/missions/src/presentation/widgets/mission_progress_panel.dart,6,feature:missions,2,78,MissionProgressLine,DecoratedBox BoxDecoration BorderRadiusDirectional Padding Column ConstrainedBox Align Text SizedBox Wrap
+MissionQuestTerminalActions,lib/features/missions/src/presentation/widgets/mission_quest_terminal_actions.dart,4,feature:missions,1,54,AppButton,Padding Column SizedBox Row Expanded
+_CampaignReward,lib/features/missions/src/presentation/widgets/mission_receipt.dart,148,feature:missions,1,43,MissionRewardRow _ReceiptValue,Wrap Row SizedBox DecoratedBox BoxDecoration Center FractionallySizedBox Flexible
+_ReceiptRule,lib/features/missions/src/presentation/widgets/mission_receipt.dart,216,feature:missions,1,20,,
+MissionRewardButton,lib/features/missions/src/presentation/widgets/mission_reward_button.dart,6,feature:missions,4,103,MissionInactiveAction ElementIdentity UiIdentityScope PressAction,TextButton RoundedRectangleBorder BorderRadiusDirectional DecoratedBox BoxDecoration LinearGradient ConstrainedBox Padding Row SizedBox
+MissionInactiveAction,lib/features/missions/src/presentation/widgets/mission_reward_button.dart,110,feature:missions,4,72,,Semantics DecoratedBox BoxDecoration BorderRadiusDirectional ConstrainedBox Padding Row SizedBox Center Flexible
+_Reward,lib/features/missions/src/presentation/widgets/mission_sponsored_quest.dart,121,feature:missions,1,49,,DecoratedBox BoxDecoration BorderRadiusDirectional Padding Row SizedBox Text
+MissionSurveyChoice,lib/features/missions/src/presentation/widgets/mission_survey_choice.dart,5,feature:missions,1,107,PressAction AppRadioPresentation,BorderRadiusDirectional Padding Semantics TextButton DecoratedBox BoxDecoration LinearGradient Row SvgPicture SizedBox
+MissionSurveyInstructions,lib/features/missions/src/presentation/widgets/mission_survey_instructions.dart,5,feature:missions,0,25,MissionInstructions,
+MissionInstructions,lib/features/missions/src/presentation/widgets/mission_survey_instructions.dart,40,feature:missions,1,69,,Column Padding Text ClipRRect BorderRadiusDirectional Divider Row SvgPicture SizedBox Expanded
+MissionSurveyResult,lib/features/missions/src/presentation/widgets/mission_survey_result.dart,9,feature:missions,2,68,MissionReceipt,Column Padding SizedBox SvgPicture Text
+MissionSurveyTerminalActions,lib/features/missions/src/presentation/widgets/mission_survey_terminal_actions.dart,4,feature:missions,1,45,AppButton,Column SizedBox Row Expanded
+MissionTapSurface,lib/features/missions/src/presentation/widgets/mission_tap_surface.dart,4,feature:missions,0,15,PressAction,TextButton
+MissionTaskCarousel,lib/features/missions/src/presentation/widgets/mission_task_carousel.dart,9,feature:missions,1,14,_HeightTransition _MeasuredHeight AppPageIndicator,Column SizedBox PageView
+_HeightTransition,lib/features/missions/src/presentation/widgets/mission_task_carousel.dart,100,feature:missions,1,19,,
+_MeasuredHeight,lib/features/missions/src/presentation/widgets/mission_task_carousel.dart,120,feature:missions,1,10,,
+MissionTaskSheet,lib/features/missions/src/presentation/widgets/mission_task_sheet.dart,15,feature:missions,2,81,MissionQuestSteps MissionReceipt AppButton,Column Padding Text SizedBox Row Expanded
+_BottomRule,lib/features/missions/src/presentation/widgets/quest_card.dart,160,feature:missions,1,19,,
+QuestPanel,lib/features/missions/src/presentation/widgets/quest_card.dart,180,feature:missions,2,128,_BottomRule QuestProgress RewardBadge,ClipRRect Radius Column CustomPaint Padding EdgeInsetsDirectional Wrap Text Row Expanded
+QuestEntrance,lib/features/missions/src/presentation/widgets/quest_entrance.dart,6,feature:missions,1,8,,AnimationController AnimatedBuilder Opacity Transform
+_RingPaint,lib/features/missions/src/presentation/widgets/quest_progress.dart,439,feature:missions,1,21,,Radius
+QuestVisibility,lib/features/missions/src/presentation/widgets/quest_visibility.dart,3,feature:missions,2,8,,SizedBox
+OnboardingClimb,lib/features/onboarding/src/presentation/onboarding_climb.dart,14,feature:onboarding,1,17,LeaderboardPodiumPlayer LeaderboardRankRow PlayerAvatar,Stack Padding EdgeInsetsDirectional LayoutBuilder Align FittedBox SizedBox AnimatedBuilder Positioned Opacity
+OnboardingQuests,lib/features/onboarding/src/presentation/onboarding_quests.dart,14,feature:onboarding,1,10,QuestRing RewardBadge QuestSteps,Duration Padding EdgeInsetsDirectional LayoutBuilder Center FittedBox SizedBox AnimatedBuilder Stack Column
+QuestRing,lib/features/onboarding/src/presentation/onboarding_ring.dart,10,feature:onboarding,1,158,_RingPainter Odometer _Colon,SizedBox Stack Positioned Opacity Transform DecoratedBox BoxDecoration RadialGradient CustomPaint Semantics
+_Colon,lib/features/onboarding/src/presentation/onboarding_ring.dart,169,feature:onboarding,1,22,,SizedBox Transform Text
+Odometer,lib/features/onboarding/src/presentation/onboarding_ring.dart,192,feature:onboarding,3,30,_DigitColumn,Row
+_DigitColumn,lib/features/onboarding/src/presentation/onboarding_ring.dart,223,feature:onboarding,1,56,,TextSpan TweenAnimationBuilder Tween SizedBox Transform Column Text
+_Slide,lib/features/onboarding/src/presentation/onboarding_screen.dart,188,feature:onboarding,1,61,_Rise,LayoutBuilder Column Expanded ConstrainedBox Text SizedBox
+_Rise,lib/features/onboarding/src/presentation/onboarding_screen.dart,250,feature:onboarding,2,11,,AnimationController AnimatedBuilder Opacity Transform
+QuestSteps,lib/features/onboarding/src/presentation/onboarding_steps.dart,44,feature:onboarding,1,120,_StepCard _Segment _Node _Sparks,SizedBox Stack PositionedDirectional Opacity Transform
+_StepCard,lib/features/onboarding/src/presentation/onboarding_steps.dart,165,feature:onboarding,1,157,_Bar _SpinBorderPainter,BorderRadius Stack Positioned Opacity DecoratedBox BoxDecoration BoxShadow Padding Row SizedBox
+_Bar,lib/features/onboarding/src/presentation/onboarding_steps.dart,355,feature:onboarding,1,73,,BorderRadius ClipRRect SizedBox DecoratedBox BoxDecoration Align FractionallySizedBox LayoutBuilder LinearGradient Stack
+_Sparks,lib/features/onboarding/src/presentation/onboarding_steps.dart,646,feature:onboarding,1,43,,Stack Builder PositionedDirectional Opacity DecoratedBox BoxDecoration SizedBox
+_Tick,lib/features/onboarding/src/presentation/onboarding_steps.dart,690,feature:onboarding,1,12,_TickPainter,CustomPaint
+OnboardingWall,lib/features/onboarding/src/presentation/onboarding_wall.dart,14,feature:onboarding,1,10,_Glows _WallRow _EdgeFade,AnimatedBuilder Stack Opacity PositionedDirectional LayoutBuilder Padding Transform SizedBox Column
+_EdgeFade,lib/features/onboarding/src/presentation/onboarding_wall.dart,187,feature:onboarding,1,58,,IgnorePointer LayoutBuilder Stack DecoratedBox BoxDecoration LinearGradient
+_Glows,lib/features/onboarding/src/presentation/onboarding_wall.dart,246,feature:onboarding,1,77,_Glow,LayoutBuilder Stack Positioned Transform
+_Glow,lib/features/onboarding/src/presentation/onboarding_wall.dart,324,feature:onboarding,3,43,,SizedBox FittedBox DecoratedBox BoxDecoration RadialGradient
+_WallRow,lib/features/onboarding/src/presentation/onboarding_wall.dart,368,feature:onboarding,2,48,_GameCard,Transform Padding Row SizedBox
+_ManualAddressForm,lib/features/player_profile/src/presentation/account_addresses_screen.dart,282,feature:player_profile,3,15,AddressInputField AddressPageLayout ProfileBackBar AddressSteps ProfilePageHeading AccountAddressPreview AppButton AddressKindChoices,Column Padding Row Expanded Semantics
+AccountAddressPreview,lib/features/player_profile/src/presentation/account_address_preview.dart,12,feature:player_profile,1,35,_PreviewRenderer,
+_PreviewRenderer,lib/features/player_profile/src/presentation/account_address_preview.dart,48,feature:player_profile,1,15,AddressMapPreview,LayoutBuilder
+AccountCacheRetentionSheet,lib/features/player_profile/src/presentation/account_cache_retention_sheet.dart,37,feature:player_profile,2,16,SettingsGroupsLayout SettingsGroupNote SettingsGroup SettingsRow AppButton,
+AccountCacheSizeSheet,lib/features/player_profile/src/presentation/account_cache_size_sheet.dart,12,feature:player_profile,1,14,SettingsGroupsLayout SettingsGroupNote SettingsGroup SettingsRow AppButton,
+AccountDailyLimitSheet,lib/features/player_profile/src/presentation/account_daily_limit_sheet.dart,36,feature:player_profile,1,13,DailyLimitStepButton DailyLimitQuickPick SettingsGroup SettingsRow AppButton,Duration Padding Column Semantics Text DecoratedBox BoxDecoration BorderRadiusDirectional Row Expanded
+AccountDeletionSheet,lib/features/player_profile/src/presentation/account_deletion_flow.dart,61,feature:player_profile,1,5,AccountSheetHost AccountSheetSurface SettingsGroupNote,
+_ReasonRow,lib/features/player_profile/src/presentation/account_deletion_reason_screen.dart,151,feature:player_profile,1,72,PressAction SettingsChoiceMark,Semantics ConstrainedBox Padding Row Expanded Text
+_AddAccountForm,lib/features/player_profile/src/presentation/account_destinations.dart,2048,feature:player_profile,1,9,AppTextField AppButton,Text
+_EditProfile,lib/features/player_profile/src/presentation/account_destinations.dart,2219,feature:player_profile,1,20,ProfileEditAvatar PlayerAvatar AccountMenuAvatar PressAction ProfileDisplayNameField AppTextField ProfileUsernameField ProfileBioField,Padding EdgeInsetsDirectional Column Semantics Stack DecoratedBox BoxDecoration Border Center Text
+_PlayDurationChoices,lib/features/player_profile/src/presentation/account_followups.dart,28,feature:player_profile,2,17,AccountLimitOption AppButton,Column Semantics Text Wrap
+AccountFollowups,lib/features/player_profile/src/presentation/account_followups.dart,140,feature:player_profile,2,23,AppProgressBar AccountStatus AppButton AccountToggleRow AppPasswordField SettingsGroupsLayout AccountResponsibleUsage SettingsGroup,Text Column Semantics LayoutBuilder Wrap SizedBox Duration Container BoxDecoration BorderRadiusDirectional
+AccountGameAudioSheet,lib/features/player_profile/src/presentation/account_game_audio.dart,19,feature:player_profile,1,7,SettingsGroupsLayout SettingsGroupNote AppButton SettingsGroup SettingsRow SettingsVolumeRow,Center CircularProgressIndicator
+AccountHelpSheet,lib/features/player_profile/src/presentation/account_help_sheet.dart,10,feature:player_profile,1,28,AccountSheetHost AccountSheetSurface,
+AccountInactivitySheet,lib/features/player_profile/src/presentation/account_inactivity_sheet.dart,14,feature:player_profile,1,12,AccountSheetHost AccountChoiceSheetSurface AppRadioGroup AppRadio,Column
+_PendingInviteLabel,lib/features/player_profile/src/presentation/account_invite_v2_body.dart,275,feature:player_profile,1,10,,Text
+_InviteQrContent,lib/features/player_profile/src/presentation/account_invite_v2_body.dart,286,feature:player_profile,1,7,ProfileInviteQrSheet ConfirmationToast,Text
+_LinkedSheet,lib/features/player_profile/src/presentation/account_linked_screen.dart,272,feature:player_profile,1,12,SettingsRequestFeedback AccountSheetHost AccountSheetSurface SettingsGroupNote LinkedServiceChoice,Column Padding Semantics
+_IdentityCard,lib/features/player_profile/src/presentation/account_menu_screen.dart,400,feature:player_profile,1,128,_Panel PlayerAvatar _Plate,Padding Row Stack PositionedDirectional GestureDetector DecoratedBox BoxDecoration Border SizedBox Center
+_Plate,lib/features/player_profile/src/presentation/account_menu_screen.dart,529,feature:player_profile,3,15,,SizedBox DecoratedBox BoxDecoration Center
+_Panel,lib/features/player_profile/src/presentation/account_menu_screen.dart,608,feature:player_profile,5,28,,DecoratedBox BoxDecoration Radius Column Divider
+_AccountArtwork,lib/features/player_profile/src/presentation/account_menu_screen.dart,745,feature:player_profile,8,11,,SvgPicture
+AccountPasswordSheet,lib/features/player_profile/src/presentation/account_password_flow.dart,82,feature:player_profile,1,7,AccountSheetHost SettingsPasswordSheetSurface SettingsPasswordActions SettingsPasswordTextLink SettingsRecoveryOption SettingsPasswordField SettingsPasswordMessage AppButton,Padding EdgeInsetsDirectional Column Semantics
+AccountPrivacySheet,lib/features/player_profile/src/presentation/account_privacy_sheet.dart,18,feature:player_profile,1,14,AccountSheetHost SettingsRow,
+_InviteCodeBorder,lib/features/player_profile/src/presentation/account_reference_pages.dart,1118,feature:player_profile,1,33,,
+AccountResponsibleUsage,lib/features/player_profile/src/presentation/account_responsible_usage.dart,194,feature:player_profile,1,9,AppButton ResponsibleUsageCharts SettingsGroupNote,Column
+AccountResponsibleGameRows,lib/features/player_profile/src/presentation/account_responsible_usage.dart,354,feature:player_profile,1,60,SettingsGroup SettingsRow,
+AccountSettingsConfirmationSheet,lib/features/player_profile/src/presentation/account_settings_confirmation_sheet.dart,13,feature:player_profile,2,21,AccountSheetHost SettingsConfirmationSurface,
+AccountSignoutSheet,lib/features/player_profile/src/presentation/account_signout_sheet.dart,13,feature:player_profile,1,8,AccountSheetHost AccountSheetSurface SectionError,Semantics
+_Storage,lib/features/player_profile/src/presentation/account_storage_screen.dart,123,feature:player_profile,1,206,StorageSummary SettingsGroupsLayout SettingsGroupNote AppButton SettingsGroup StorageCategoryRow SettingsRow AppSheet,Column Padding Text
+_Overview,lib/features/player_profile/src/presentation/account_storage_screen.dart,330,feature:player_profile,1,241,SettingsRow ProfilePageHeading SettingsGroupsLayout SettingsGroup AppSheet SettingsGroupNote AccountCacheRetentionSheet AccountCacheSizeSheet,Column
+AccountSwitcherSheet,lib/features/player_profile/src/presentation/account_switcher_sheet.dart,14,feature:player_profile,1,119,SectionError AccountSwitcherList AccountSwitcherRow AccountSwitcherAdd AccountSheetHost AccountSheetSurface,Semantics Center CircularProgressIndicator Column
+AccountTakeBreakEntry,lib/features/player_profile/src/presentation/account_take_break_sheet.dart,29,feature:player_profile,1,33,SettingsGroup SettingsRow,
+AccountTakeBreakSheet,lib/features/player_profile/src/presentation/account_take_break_sheet.dart,63,feature:player_profile,1,7,AppSheet UiIdentityScope _BreakChoice AppButton,Padding Column Semantics Text Center CircularProgressIndicator Divider
+_BreakChoice,lib/features/player_profile/src/presentation/account_take_break_sheet.dart,276,feature:player_profile,1,54,SettingsChoiceMark,Semantics Material InkWell ConstrainedBox Padding Row Expanded Text
+AccountTwoStepPasswordSheet,lib/features/player_profile/src/presentation/account_two_step_password_sheet.dart,9,feature:player_profile,1,33,AccountSheetHost SettingsTwoStepPasswordSurface,
+IdentityBirthDateSheet,lib/features/player_profile/src/presentation/identity_birth_date_sheet.dart,9,feature:player_profile,0,17,AccountSheetHost IdentityBirthDateSheetSurface,
+IdentityVerificationFlow,lib/features/player_profile/src/presentation/identity_verification_flow.dart,29,feature:player_profile,0,10,AccountMenuStatusView AccountMenuClose PageBodyMotion PageMotionScope IdentityIntroScreen IdentityFrontReviewScreen IdentityDocumentScreen IdentityCaptureInstructionScreen,TweenAnimationBuilder Tween
+_PhotoSources,lib/features/player_profile/src/presentation/profile_photo_source_sheet.dart,23,feature:player_profile,0,21,ProfilePhotoSourceOptions,
+AccountChoiceSheetSurface,lib/features/player_profile/src/presentation/widgets/account_choice_sheet_surface.dart,11,feature:player_profile,1,145,SettingsGroup SettingsGroupNote ButtonHitRegion AppButton ElementIdentity UiIdentityScope,Material Padding EdgeInsetsDirectional Column Center Container BoxDecoration BorderRadiusDirectional Text Semantics
+AccountGlyph,lib/features/player_profile/src/presentation/widgets/account_chrome.dart,7,feature:player_profile,19,25,,SvgPicture
+AccountControlIdentity,lib/features/player_profile/src/presentation/widgets/account_chrome.dart,96,feature:player_profile,4,29,ElementIdentity UiIdentityScope,
+AccountAction,lib/features/player_profile/src/presentation/widgets/account_chrome.dart,126,feature:player_profile,2,56,AccountControlIdentity PressAction,DecoratedBox BoxDecoration BorderRadiusDirectional EdgeInsetsDirectional Wrap Text
+AccountEditField,lib/features/player_profile/src/presentation/widgets/account_edit_field.dart,12,feature:player_profile,1,25,AccountControlIdentity,Column Text DecoratedBox BoxDecoration BorderRadiusDirectional Border ConstrainedBox Padding Semantics Stack
+AccountMenuAction,lib/features/player_profile/src/presentation/widgets/account_menu_action.dart,9,feature:player_profile,2,87,PressAction,DecoratedBox BoxDecoration Radius ConstrainedBox Padding Row SizedBox Center Expanded Text
+AccountMenuAvatar,lib/features/player_profile/src/presentation/widgets/account_menu_avatar.dart,14,feature:player_profile,5,38,AccountAvatar,
+AccountMenuGroup,lib/features/player_profile/src/presentation/widgets/account_menu_group.dart,8,feature:player_profile,2,55,,ClipRRect Radius Column SizedBox
+AccountMenuIdentityCard,lib/features/player_profile/src/presentation/widgets/account_menu_identity_card.dart,10,feature:player_profile,1,198,ButtonHitRegion ButtonHitTarget PressAction AccountMenuAvatar,DecoratedBox BoxDecoration Radius Padding Row SizedBox Semantics Stack PositionedDirectional Border
+AccountMenuLegalLinks,lib/features/player_profile/src/presentation/widgets/account_menu_legal_links.dart,6,feature:player_profile,1,61,ButtonHitTarget PressAction,Text Wrap
+AccountSheetHost,lib/features/player_profile/src/presentation/widgets/account_sheet_host.dart,4,feature:player_profile,12,39,AppSheet,EdgeInsetsDirectional Align ConstrainedBox ClipRRect Radius
+AccountSheetSurface,lib/features/player_profile/src/presentation/widgets/account_sheet_surface.dart,21,feature:player_profile,5,146,AppButton ButtonHitRegion,Material Radius Column SizedBox Padding Text EdgeInsetsDirectional Row ConstrainedBox Expanded
+AccountSwitcherList,lib/features/player_profile/src/presentation/widgets/account_switcher_list.dart,8,feature:player_profile,1,52,,Padding ClipRRect Radius Column SizedBox
+AccountSwitcherAdd,lib/features/player_profile/src/presentation/widgets/account_switcher_list.dart,149,feature:player_profile,1,65,PressAction,Padding Row Container BoxDecoration Radius Center Expanded Text
+AddressKindChoices,lib/features/player_profile/src/presentation/widgets/address_kind_choices.dart,9,feature:player_profile,1,90,PressAction,Wrap Semantics EdgeInsetsDirectional RoundedRectangleBorder BorderRadiusDirectional Radius Row Padding Text
+AddressMapAttribution,lib/features/player_profile/src/presentation/widgets/address_map_attribution.dart,4,feature:player_profile,2,49,ElementIdentity UiIdentityScope,ConstrainedBox Padding Text
+AddressMapSearch,lib/features/player_profile/src/presentation/widgets/address_map_chrome.dart,9,feature:player_profile,1,98,AddressMapIconAction,Padding ConstrainedBox Row Expanded DecoratedBox BoxDecoration BorderRadiusDirectional Border TextField
+AddressPageLayout,lib/features/player_profile/src/presentation/widgets/address_page_layout.dart,4,feature:player_profile,2,47,PageScaffold ButtonHitRegion,Align ConstrainedBox Column Expanded Padding
+DailyLimitStepButton,lib/features/player_profile/src/presentation/widgets/daily_limit_controls.dart,7,feature:player_profile,2,52,,Semantics Material CircleBorder InkWell SizedBox Center Text
+DailyLimitQuickPick,lib/features/player_profile/src/presentation/widgets/daily_limit_controls.dart,60,feature:player_profile,1,50,,BorderRadiusDirectional Semantics Material InkWell Padding Text
+DeletionCodeMessage,lib/features/player_profile/src/presentation/widgets/deletion_code_message.dart,7,feature:player_profile,1,53,,Semantics DecoratedBox BoxDecoration BorderRadiusDirectional Padding Row SizedBox Expanded Text
+DeletionPageLayout,lib/features/player_profile/src/presentation/widgets/deletion_page_layout.dart,6,feature:player_profile,2,66,PageScaffold ProfileBackBar,LayoutBuilder Align ConstrainedBox Column Padding
+DeletionResultSurface,lib/features/player_profile/src/presentation/widgets/deletion_result_surface.dart,10,feature:player_profile,1,129,SettingsGroupNote AppButton,LayoutBuilder Align ConstrainedBox Column Padding Text
+HapticStrengthChoices,lib/features/player_profile/src/presentation/widgets/haptic_strength_choices.dart,4,feature:player_profile,1,16,AppRadioGroup AppRadio,Column Semantics Text
+IdentityBirthDateSheetSurface,lib/features/player_profile/src/presentation/widgets/identity_birth_wheel.dart,12,feature:player_profile,1,218,_BirthWheelColumn AppButton,Material Padding EdgeInsetsDirectional Column Center Container BoxDecoration BorderRadiusDirectional Text SizedBox
+_BirthWheelColumn,lib/features/player_profile/src/presentation/widgets/identity_birth_wheel.dart,231,feature:player_profile,3,19,,Semantics PageView Padding Center Opacity Text
+IdentityCameraSourceAction,lib/features/player_profile/src/presentation/widgets/identity_camera_source_action.dart,9,feature:player_profile,6,43,PressAction,Semantics Container BoxDecoration BorderRadiusDirectional
+IdentityFrontTipsHero,lib/features/player_profile/src/presentation/widgets/identity_capture_surfaces.dart,13,feature:player_profile,1,38,,SizedBox FittedBox Stack PositionedDirectional
+IdentitySelfieTipsHero,lib/features/player_profile/src/presentation/widgets/identity_capture_surfaces.dart,52,feature:player_profile,1,18,,SizedBox FittedBox
+IdentityCapturedPhoto,lib/features/player_profile/src/presentation/widgets/identity_capture_surfaces.dart,71,feature:player_profile,1,13,,Padding SizedBox Align Image
+_CameraHoleCorners,lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart,324,feature:player_profile,1,19,,Radius
+IdentityEntryLayout,lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart,107,feature:player_profile,7,81,PageScaffold ProfileBackBar,Column SizedBox FittedBox LayoutBuilder Align ConstrainedBox Padding
+IdentityIntroHero,lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart,189,feature:player_profile,1,6,,AnimationController AnimatedBuilder Opacity Transform SizedBox FittedBox Stack PositionedDirectional Positioned Container
+IdentityChecklist,lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart,404,feature:player_profile,3,51,IdentityChecklistContent,
+IdentityChecklistContent,lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart,456,feature:player_profile,2,85,,Padding Column Text ClipRRect BorderRadiusDirectional Divider Row Expanded
+IdentityTrustNote,lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart,542,feature:player_profile,2,33,,Padding Row Flexible Text
+_FaceScrim,lib/features/player_profile/src/presentation/widgets/identity_face_camera_surface.dart,342,feature:player_profile,1,22,,
+_PosePill,lib/features/player_profile/src/presentation/widgets/identity_face_camera_surface.dart,365,feature:player_profile,1,56,,Semantics Container BoxDecoration BorderRadiusDirectional Row Text Transform
+IdentityFaceGuide,lib/features/player_profile/src/presentation/widgets/identity_face_guide.dart,40,feature:player_profile,1,93,_TickLayer _TickMask,SizedBox Stack PositionedDirectional TweenAnimationBuilder Tween Transform
+_TickMask,lib/features/player_profile/src/presentation/widgets/identity_face_guide.dart,134,feature:player_profile,1,15,,
+_TickLayer,lib/features/player_profile/src/presentation/widgets/identity_face_guide.dart,150,feature:player_profile,2,23,,SizedBox Stack PositionedDirectional
+IdentityFormFields,lib/features/player_profile/src/presentation/widgets/identity_form_field.dart,288,feature:player_profile,2,18,,Padding Column
+IdentityResultHero,lib/features/player_profile/src/presentation/widgets/identity_result_surfaces.dart,44,feature:player_profile,1,104,AccountMenuAvatar,Padding Column Stack PositionedDirectional Container BoxDecoration BorderRadiusDirectional Border Text
+_BadgeDecor,lib/features/player_profile/src/presentation/widgets/player_hub_achievement.dart,159,feature:player_profile,1,61,,
+PlayerHubPillAction,lib/features/player_profile/src/presentation/widgets/player_hub_installed_game.dart,6,feature:player_profile,2,47,PressAction,TextButton DecoratedBox BoxDecoration Border BorderRadiusDirectional ConstrainedBox Padding Center Text
+PlayerHubPlaytimeHeading,lib/features/player_profile/src/presentation/widgets/player_hub_playtime.dart,7,feature:player_profile,1,20,,Row Image SizedBox Flexible Text
+PlayerHubPlaytimeHero,lib/features/player_profile/src/presentation/widgets/player_hub_playtime.dart,28,feature:player_profile,1,54,,DecoratedBox BoxDecoration Border BorderSide Padding Column SvgPicture Text SizedBox
+PlayerHubLevelRow,lib/features/player_profile/src/presentation/widgets/player_hub_playtime.dart,83,feature:player_profile,1,93,,Stack PositionedDirectional Container BoxDecoration BorderRadiusDirectional Padding Row SizedBox Center SvgPicture
+PlayerHubArtwork,lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart,13,feature:player_profile,2,24,,ClipRRect BorderRadiusDirectional Image SizedBox
+PlayerHubReviewLink,lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart,38,feature:player_profile,2,51,AccountControlIdentity PressAction,Semantics Text
+PlayerHubGallery,lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart,119,feature:player_profile,1,33,,SizedBox ListView ClipRRect BorderRadiusDirectional ConstrainedBox Image
+PlayerHubReviewMark,lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart,153,feature:player_profile,1,21,,SizedBox DecoratedBox BoxDecoration Center
+PlayerHubTapSurface,lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart,175,feature:player_profile,2,15,PressAction,TextButton
+PlayerHubRatingStar,lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart,239,feature:player_profile,1,50,PressAction,Semantics TextButton SizedBox Center
+PlayerHubBox,lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart,348,feature:player_profile,7,47,,DecoratedBox BoxDecoration BorderRadiusDirectional Padding EdgeInsetsDirectional
+PlayerHubGame,lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart,396,feature:player_profile,1,161,PressAction PlayerHubProgress GameInfoRow AppButton,ClipRRect BorderRadiusDirectional Column TextButton SizedBox Stack Image Align Padding DecoratedBox
+PlayerHubPlaytime,lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart,558,feature:player_profile,1,78,PressAction PlayerHubBox PlayerHubProgress,TextButton Row SizedBox Column SvgPicture Text Expanded Wrap
+ProfileAchievementsList,lib/features/player_profile/src/presentation/widgets/profile_achievements_list.dart,23,feature:player_profile,1,84,ProfileAchievementOverview ProfileAchievementRow,Column Padding Text
+ProfileAchievementOverview,lib/features/player_profile/src/presentation/widgets/profile_achievements_list.dart,108,feature:player_profile,1,102,ProfileProgressTrack,DecoratedBox BoxDecoration BorderRadiusDirectional Padding Column ConstrainedBox Align Text Wrap
+ProfileAchievementReward,lib/features/player_profile/src/presentation/widgets/profile_achievements_list.dart,482,feature:player_profile,1,91,,Opacity DecoratedBox BoxDecoration BorderRadiusDirectional Padding Wrap Center Text
+ProfileBioField,lib/features/player_profile/src/presentation/widgets/profile_bio_field.dart,8,feature:player_profile,1,22,,Column Padding Wrap Text GestureDetector DecoratedBox BoxDecoration BorderRadiusDirectional Border ConstrainedBox
+ProfileEditAvatar,lib/features/player_profile/src/presentation/widgets/profile_edit_avatar.dart,8,feature:player_profile,1,95,PressAction,Padding Column Semantics Stack PositionedDirectional SizedBox DecoratedBox BoxDecoration Border Center
+ProfileUsernameField,lib/features/player_profile/src/presentation/widgets/profile_edit_identity_fields.dart,90,feature:player_profile,1,130,_InputPlate _FieldFrame,Row Expanded Semantics Flexible Text LayoutBuilder TextSpan Column Align IntrinsicHeight
+_FieldFrame,lib/features/player_profile/src/presentation/widgets/profile_edit_identity_fields.dart,221,feature:player_profile,2,45,,EdgeInsetsDirectional Column Padding Text
+_InputPlate,lib/features/player_profile/src/presentation/widgets/profile_edit_identity_fields.dart,267,feature:player_profile,3,23,,DecoratedBox BoxDecoration BorderRadiusDirectional Border ConstrainedBox Padding
+ProfileFavouriteGames,lib/features/player_profile/src/presentation/widgets/profile_favourite_games.dart,6,feature:player_profile,1,109,PressAction,Column Padding Text Wrap Semantics EdgeInsetsDirectional RoundedRectangleBorder BorderRadiusDirectional Radius
+ProfileGamesList,lib/features/player_profile/src/presentation/widgets/profile_games_list.dart,19,feature:player_profile,1,127,ProfileGameRow,Column Padding Text DecoratedBox BoxDecoration BorderRadiusDirectional Row Expanded
+ProfileIdentityBlock,lib/features/player_profile/src/presentation/widgets/profile_identity_block.dart,6,feature:player_profile,1,55,,Padding Column Text
+ProfileInviteQr,lib/features/player_profile/src/presentation/widgets/profile_invite_card.dart,12,feature:player_profile,2,48,,SizedBox ClipRRect BorderRadiusDirectional Center Text Image
+ProfileInviteCard,lib/features/player_profile/src/presentation/widgets/profile_invite_card.dart,61,feature:player_profile,1,148,ProfileInviteQr PressAction AppButton,DecoratedBox BoxDecoration BorderRadiusDirectional Padding Column Semantics Row Expanded Text Builder
+ProfileInviteQrSheet,lib/features/player_profile/src/presentation/widgets/profile_invite_card.dart,210,feature:player_profile,1,113,ProfileInviteQr AppButton,Material Padding Column DecoratedBox BoxDecoration BorderRadiusDirectional SizedBox Text Builder
+ProfileInviteGroup,lib/features/player_profile/src/presentation/widgets/profile_invite_groups.dart,17,feature:player_profile,2,102,ProfileInviteCaption _InviteLineRow,Column DecoratedBox BoxDecoration BorderRadiusDirectional Padding Text Divider Semantics
+_InviteLineRow,lib/features/player_profile/src/presentation/widgets/profile_invite_groups.dart,120,feature:player_profile,2,72,,ConstrainedBox Padding LayoutBuilder Column Row SizedBox Expanded Text Align
+ProfileInviteCaption,lib/features/player_profile/src/presentation/widgets/profile_invite_groups.dart,193,feature:player_profile,4,26,,Padding Text
+ProfileInviteInstructions,lib/features/player_profile/src/presentation/widgets/profile_invite_groups.dart,293,feature:player_profile,1,95,ProfileInviteCaption,Column DecoratedBox BoxDecoration BorderRadiusDirectional Padding Row Container Text Expanded
+ProfileInviteReward,lib/features/player_profile/src/presentation/widgets/profile_invite_groups.dart,391,feature:player_profile,3,86,,DecoratedBox BoxDecoration SizedBox Center Wrap Text BorderRadiusDirectional Padding EdgeInsetsDirectional
+ProfilePhotoSourceOptions,lib/features/player_profile/src/presentation/widgets/profile_photo_source_options.dart,4,feature:player_profile,1,50,AppButton,Column Semantics Text
+ProfilePlayRings,lib/features/player_profile/src/presentation/widgets/profile_play_rings.dart,50,feature:player_profile,1,8,_Ring,AnimationController AnimatedBuilder Stack
+_Ring,lib/features/player_profile/src/presentation/widgets/profile_play_rings.dart,144,feature:player_profile,1,27,_ClockwiseClip,SizedBox Stack
+_ClockwiseClip,lib/features/player_profile/src/presentation/widgets/profile_play_rings.dart,172,feature:player_profile,1,23,,
+ProfilePlayStats,lib/features/player_profile/src/presentation/widgets/profile_play_stats.dart,43,feature:player_profile,1,58,_Filter _TimeByCategory _Highlights,Column Text Wrap
+_Filter,lib/features/player_profile/src/presentation/widgets/profile_play_stats.dart,102,feature:player_profile,1,61,PressAction,Semantics DecoratedBox BoxDecoration BorderRadiusDirectional Padding Text
+_TimeByCategory,lib/features/player_profile/src/presentation/widgets/profile_play_stats.dart,164,feature:player_profile,1,158,ProfilePlayRings,SizedBox Stack Center Column Text LayoutBuilder DecoratedBox BoxDecoration BorderRadiusDirectional Row
+_Highlights,lib/features/player_profile/src/presentation/widgets/profile_play_stats.dart,323,feature:player_profile,1,82,,DecoratedBox BoxDecoration BorderRadiusDirectional ConstrainedBox Padding Column Text LayoutBuilder IntrinsicHeight Row
+ProfileRecentGames,lib/features/player_profile/src/presentation/widgets/profile_recent_games.dart,10,feature:player_profile,1,65,,Padding Column Text Row
+ProfileRecentReward,lib/features/player_profile/src/presentation/widgets/profile_recent_games.dart,76,feature:player_profile,1,25,ProfileInviteReward,PositionedDirectional Align
+ProfileStatsCard,lib/features/player_profile/src/presentation/widgets/profile_stats_card.dart,8,feature:player_profile,1,114,,Column Text TextSpan DecoratedBox BoxDecoration Radius Padding LayoutBuilder SizedBox Row
+ProfileSummaryGroup,lib/features/player_profile/src/presentation/widgets/profile_summary_group.dart,16,feature:player_profile,2,69,ProfileSummaryRow,Column Padding Text DecoratedBox BoxDecoration BorderRadiusDirectional
+ResponsibleUsageCharts,lib/features/player_profile/src/presentation/widgets/responsible_usage_charts.dart,37,feature:player_profile,1,17,_UsageCard _Guide,AnimationController Column Row Expanded Text Flexible DecoratedBox BoxDecoration BorderRadiusDirectional Padding
+_UsageCard,lib/features/player_profile/src/presentation/widgets/responsible_usage_charts.dart,421,feature:player_profile,2,44,,DecoratedBox BoxDecoration BorderRadiusDirectional Padding Column
+_Guide,lib/features/player_profile/src/presentation/widgets/responsible_usage_charts.dart,466,feature:player_profile,2,26,_DashedGuide,Align Row Expanded CustomPaint Text
+_DashedGuide,lib/features/player_profile/src/presentation/widgets/responsible_usage_charts.dart,493,feature:player_profile,1,22,,
+SettingsConfirmationSurface,lib/features/player_profile/src/presentation/widgets/settings_confirmation_surface.dart,16,feature:player_profile,1,108,ButtonHitRegion AppButton,Material Padding EdgeInsetsDirectional Column Center Container BoxDecoration BorderRadiusDirectional Text Semantics
+SettingsGroupsLayout,lib/features/player_profile/src/presentation/widgets/settings_group.dart,12,feature:player_profile,14,19,,Padding Column
+SettingsGroupNote,lib/features/player_profile/src/presentation/widgets/settings_group.dart,32,feature:player_profile,39,20,,Padding Text
+SettingsGroup,lib/features/player_profile/src/presentation/widgets/settings_group.dart,53,feature:player_profile,33,75,,Column Padding Semantics Text Material BorderRadiusDirectional Divider
+SettingsPasswordSheetSurface,lib/features/player_profile/src/presentation/widgets/settings_password_surfaces.dart,13,feature:player_profile,2,126,ButtonHitRegion,BorderRadiusDirectional Radius Material Column SizedBox Padding Text DecoratedBox BoxDecoration Border
+SettingsPasswordActions,lib/features/player_profile/src/presentation/widgets/settings_password_surfaces.dart,140,feature:player_profile,2,54,AppButton,Row Flexible Expanded
+SettingsPasswordStrength,lib/features/player_profile/src/presentation/widgets/settings_password_surfaces.dart,297,feature:player_profile,1,155,,Expanded Row SizedBox DecoratedBox BoxDecoration Border Text Column Padding LayoutBuilder
+SettingsPasswordMessage,lib/features/player_profile/src/presentation/widgets/settings_password_text_link.dart,10,feature:player_profile,5,17,,Text
+SettingsPasswordPrompt,lib/features/player_profile/src/presentation/widgets/settings_password_text_link.dart,28,feature:player_profile,4,26,,Text
+SettingsPasswordTextLink,lib/features/player_profile/src/presentation/widgets/settings_password_text_link.dart,55,feature:player_profile,6,73,PressAction,EdgeInsetsDirectional RoundedRectangleBorder BorderRadiusDirectional Text
+SettingsTwoStepPasswordSurface,lib/features/player_profile/src/presentation/widgets/settings_two_step_password_surface.dart,8,feature:player_profile,1,31,SettingsPasswordSheetSurface SettingsPasswordActions SettingsPasswordTextLink SettingsPasswordField,Padding EdgeInsetsDirectional
+SettingsTwoStepStatus,lib/features/player_profile/src/presentation/widgets/settings_two_step_status.dart,10,feature:player_profile,1,72,,DecoratedBox BoxDecoration BorderRadiusDirectional Padding Row EdgeInsetsDirectional Expanded Column Text
+StorageCategoryRow,lib/features/player_profile/src/presentation/widgets/storage_category_row.dart,11,feature:player_profile,1,128,PressAction,Semantics ConstrainedBox Padding Row Container BoxDecoration Border BorderRadiusDirectional Expanded Wrap
+StorageSummary,lib/features/player_profile/src/presentation/widgets/storage_summary.dart,10,feature:player_profile,1,113,StorageUsageRing,SizedBox FittedBox Column Text Padding Stack ClipRRect BorderRadiusDirectional Align FractionallySizedBox
+StorageUsageRing,lib/features/player_profile/src/presentation/widgets/storage_usage_ring.dart,60,feature:player_profile,1,11,StorageRingPainter,AnimationController SizedBox AnimatedBuilder CustomPaint Center
+_Ready,lib/features/shop/src/presentation/shop_screen.dart,154,feature:shop,1,326,_Promo CollectionSection AppSectionHeader AppShelf ShopPackCard ShopPhysicalPrizeCard,ListView EdgeInsetsDirectional Padding ConstrainedBox Align Text
+_Promo,lib/features/shop/src/presentation/shop_screen.dart,483,feature:shop,2,14,ShopPromoBanner AppShelf AppPageIndicator,Padding EdgeInsetsDirectional Column SizedBox
+_Status,lib/features/shop/src/presentation/shop_screen.dart,583,feature:shop,2,19,,Center Padding EdgeInsetsDirectional Text
+_Failure,lib/features/shop/src/presentation/shop_screen.dart,603,feature:shop,2,25,SectionError,Center
+_VerificationStep,lib/features/shop/src/presentation/shop_verify_first_page.dart,182,feature:shop,3,84,,Row DecoratedBox BoxDecoration BorderRadiusDirectional ConstrainedBox Center Text Expanded Column
+_VerificationAction,lib/features/shop/src/presentation/shop_verify_first_page.dart,267,feature:shop,1,67,PressAction,BorderRadiusDirectional Radius RoundedRectangleBorder BoxDecoration ConstrainedBox Padding Center Text
+ReceiptSpinner,lib/features/shop/src/presentation/widgets/receipt_spinner.dart,6,feature:shop,1,6,_SpinnerPainter,AnimationController Duration SizedBox CustomPaint
+ReceiptStatusSwap,lib/features/shop/src/presentation/widgets/receipt_status_swap.dart,6,feature:shop,1,13,,TweenAnimationBuilder Tween Opacity Transform
+ShopArtworkImage,lib/features/shop/src/presentation/widgets/shop_artwork_image.dart,6,feature:shop,6,20,,Image AnimatedOpacity SizedBox Center GestureDetector Semantics Text
+ShopBillVerification,lib/features/shop/src/presentation/widgets/shop_bill_verification.dart,40,feature:shop,1,53,ShopSheet ShopFrame AppOtpField ShopSizeTransition AppButton,Padding EdgeInsetsDirectional Duration Column Text SizedBox TextSpan Row GestureDetector Semantics
+ShopCatalogContent,lib/features/shop/src/presentation/widgets/shop_catalog_content.dart,7,feature:shop,3,38,SectionError,Center Text
+ShopCatalogGrid,lib/features/shop/src/presentation/widgets/shop_catalog_grid.dart,4,feature:shop,2,24,,LayoutBuilder Wrap SizedBox
+_CategoryCount,lib/features/shop/src/presentation/widgets/shop_category_card.dart,133,feature:shop,1,36,,DecoratedBox BoxDecoration BorderRadiusDirectional Radius ConstrainedBox Padding EdgeInsetsDirectional Center Text
+ShopCoinPacksHeader,lib/features/shop/src/presentation/widgets/shop_coin_packs_header.dart,6,feature:shop,2,20,ShopCatalogHeaderFrame,Text
+ShopHistoryFilterSheet,lib/features/shop/src/presentation/widgets/shop_history_filter.dart,94,feature:shop,1,35,ShopSheet ShopFrame _TenderMark AppButton ShopSizeTransition ShopFilterChip,Padding EdgeInsetsDirectional Column Text SizedBox Row Expanded Wrap
+_TenderMark,lib/features/shop/src/presentation/widgets/shop_history_filter.dart,338,feature:shop,3,26,,DecoratedBox BoxDecoration SizedBox Padding EdgeInsets
+ShopHistoryFilters,lib/features/shop/src/presentation/widgets/shop_history_filters.dart,10,feature:shop,1,86,_FilterAction ShopFilterChip,Column ConstrainedBox Row Expanded Padding EdgeInsetsDirectional Text SizedBox Wrap
+_FilterAction,lib/features/shop/src/presentation/widgets/shop_history_filters.dart,97,feature:shop,1,53,ShopFrame PressAction,TextButton EdgeInsetsDirectional RoundedRectangleBorder BorderRadiusDirectional Radius Row SizedBox Flexible Text
+ShopFrame,lib/features/shop/src/presentation/widgets/shop_identity.dart,8,feature:shop,28,50,ElementIdentity UiIdentityScope,
+ShopSizeTransition,lib/features/shop/src/presentation/widgets/shop_identity.dart,102,feature:shop,7,13,,
+ShopIdentityAttachment,lib/features/shop/src/presentation/widgets/shop_identity_attachment.dart,4,feature:shop,1,44,PressAction AppTextField,Semantics TextButton IgnorePointer
+ShopInternetHeader,lib/features/shop/src/presentation/widgets/shop_internet_header.dart,7,feature:shop,1,33,,Padding EdgeInsetsDirectional ConstrainedBox Row SizedBox Expanded Text
+ShopSurfaceButton,lib/features/shop/src/presentation/widgets/shop_marks.dart,141,feature:shop,0,38,PressAction,BorderRadiusDirectional Radius TextButton RoundedRectangleBorder DecoratedBox BoxDecoration Padding EdgeInsetsDirectional Center Text
+_Hole,lib/features/shop/src/presentation/widgets/shop_marks.dart,222,feature:shop,2,14,,DecoratedBox BoxDecoration SizedBox
+ShopMciCategories,lib/features/shop/src/presentation/widgets/shop_mci_categories.dart,6,feature:shop,1,35,ShopFrame,Padding EdgeInsetsDirectional Column SizedBox Wrap
+ShopMciHeader,lib/features/shop/src/presentation/widgets/shop_mci_header.dart,7,feature:shop,1,38,ShopCatalogHeaderFrame,Semantics Text TextSpan
+ShopOwnedCode,lib/features/shop/src/presentation/widgets/shop_owned_code.dart,7,feature:shop,1,91,PressAction ShopSizeTransition,DecoratedBox Border Padding EdgeInsetsDirectional Row SizedBox Expanded Text TextButton ConstrainedBox
+_OwnedItemCut,lib/features/shop/src/presentation/widgets/shop_owned_item_card.dart,210,feature:shop,1,47,,
+_CoinPackContents,lib/features/shop/src/presentation/widgets/shop_pack_card.dart,187,feature:shop,1,111,_CoinArt _Caption _InlineCoinValue _CoinValue _SourceRow _CoinDivider _CoinPrice ShopGradientButton,ClipRRect BorderRadiusDirectional Radius Column Padding EdgeInsetsDirectional Text SizedBox
+_InlineCoinValue,lib/features/shop/src/presentation/widgets/shop_pack_card.dart,299,feature:shop,1,33,_FittedPackLine,TextSpan Semantics
+_FittedPackLine,lib/features/shop/src/presentation/widgets/shop_pack_card.dart,334,feature:shop,2,36,,SizedBox FittedBox RichText
+_SourceRow,lib/features/shop/src/presentation/widgets/shop_pack_card.dart,371,feature:shop,4,14,,ConstrainedBox Align
+_Caption,lib/features/shop/src/presentation/widgets/shop_pack_card.dart,386,feature:shop,2,14,_SourceRow,Text
+_CoinValue,lib/features/shop/src/presentation/widgets/shop_pack_card.dart,401,feature:shop,2,33,_SourceRow,Semantics Wrap Text
+_CoinPrice,lib/features/shop/src/presentation/widgets/shop_pack_card.dart,435,feature:shop,3,56,_SourceRow _FittedPackLine _CoinPriceRuns,Row SizedBox Expanded TextSpan Text
+_CoinPriceRuns,lib/features/shop/src/presentation/widgets/shop_pack_card.dart,492,feature:shop,1,25,,Wrap LayoutBuilder
+_CoinArt,lib/features/shop/src/presentation/widgets/shop_pack_card.dart,518,feature:shop,1,107,ShopArtworkImage,SizedBox Stack Center PositionedDirectional Semantics ClipRRect BorderRadiusDirectional Radius BackdropFilter Padding
+_DataPackContents,lib/features/shop/src/presentation/widgets/shop_pack_card.dart,684,feature:shop,1,203,ShopPackDivider _CoinPrice _DataProgress ShopGradientButton,Column SizedBox Center Padding EdgeInsetsDirectional Text Semantics TextSpan ConstrainedBox Row
+ShopPaymentNote,lib/features/shop/src/presentation/widgets/shop_payment_note.dart,6,feature:shop,1,80,ShopFrame,ConstrainedBox DecoratedBox Row SizedBox Center Expanded Padding EdgeInsetsDirectional Column Text
+_PhysicalMediaPaint,lib/features/shop/src/presentation/widgets/shop_physical_content.dart,37,feature:shop,1,60,,Radius
+ShopPhysicalContent,lib/features/shop/src/presentation/widgets/shop_physical_content.dart,144,feature:shop,1,192,_PhysicalSubtitleSlot ShopSizeTransition AppButton ShopPhysicalActions,Padding EdgeInsetsDirectional Column SizedBox ConstrainedBox Align Text AnimatedSwitcher LinearProgressIndicator CustomScrollView
+ShopPhysicalActions,lib/features/shop/src/presentation/widgets/shop_physical_content.dart,337,feature:shop,2,31,,Column SizedBox Row Expanded
+_PhysicalSubtitleSlot,lib/features/shop/src/presentation/widgets/shop_physical_content.dart,369,feature:shop,1,47,,LayoutBuilder TextSpan ConstrainedBox SizedBox
+ShopPhysicalDetails,lib/features/shop/src/presentation/widgets/shop_physical_content.dart,417,feature:shop,2,64,,DecoratedBox Padding EdgeInsetsDirectional Column SizedBox Row Flexible Text TextSpan
+_PhysicalReceiptCut,lib/features/shop/src/presentation/widgets/shop_physical_content.dart,567,feature:shop,1,24,,
+ShopPhysicalNoticeGroup,lib/features/shop/src/presentation/widgets/shop_physical_content.dart,674,feature:shop,5,26,,ClipRRect BorderRadiusDirectional Radius Column
+_PrizePress,lib/features/shop/src/presentation/widgets/shop_physical_prize_card.dart,316,feature:shop,1,23,PressAction,TextButton RoundedRectangleBorder BorderRadiusDirectional Radius
+ShopPlusBenefit,lib/features/shop/src/presentation/widgets/shop_plus_benefit.dart,6,feature:shop,0,57,ShopFrame,ConstrainedBox Row SizedBox Expanded Column Text
+ShopPlusHero,lib/features/shop/src/presentation/widgets/shop_plus_hero.dart,6,feature:shop,0,65,ShopFrame,ConstrainedBox DecoratedBox BoxDecoration LinearGradient BorderRadiusDirectional Radius Padding EdgeInsetsDirectional Column Text
+ShopPlusPlan,lib/features/shop/src/presentation/widgets/shop_plus_plan.dart,6,feature:shop,0,66,ShopFrame,ConstrainedBox DecoratedBox Padding EdgeInsetsDirectional Column Text GestureDetector
+ShopPrizeDetailContent,lib/features/shop/src/presentation/widgets/shop_prize_detail_content.dart,16,feature:shop,1,375,ShopArtworkImage ShopPackDivider ShopPrizeMediaSlider AppButton,ListView EdgeInsetsDirectional Padding ClipRRect BorderRadiusDirectional Radius SizedBox Column Text ConstrainedBox
+ShopPromoBanner,lib/features/shop/src/presentation/widgets/shop_promo_banner.dart,9,feature:shop,1,214,PressAction ShopFrame ShopArtworkImage,BorderRadiusDirectional Radius Padding EdgeInsetsDirectional Column Semantics Text Stack SizedBox Wrap
+_Total,lib/features/shop/src/presentation/widgets/shop_receipt.dart,307,feature:shop,2,33,,Row SizedBox Text TextSpan
+ShopReceiptMachine,lib/features/shop/src/presentation/widgets/shop_receipt_machine.dart,25,feature:shop,2,80,ShopSheet UiIdentityScope PageMotionScope PageBodyMotion ShopFrame ReceiptConfettiPainter _MachineRule ReceiptStatusSwap,Material LayoutBuilder ConstrainedBox AnimationController Duration Stack Column Padding EdgeInsetsDirectional SizedBox
+_MachineRule,lib/features/shop/src/presentation/widgets/shop_receipt_machine.dart,791,feature:shop,1,14,,
+_PaperRule,lib/features/shop/src/presentation/widgets/shop_receipt_paper.dart,155,feature:shop,1,20,,
+ShopRedeemSheet,lib/features/shop/src/presentation/widgets/shop_redeem_sheet.dart,33,feature:shop,0,42,ShopSheet ShopFrame ShopHairline ShopSizeTransition AppButton,Padding EdgeInsetsDirectional Column Row SizedBox Expanded Text DecoratedBox Semantics
+ShopRewardsPassCard,lib/features/shop/src/presentation/widgets/shop_rewards_pass_card.dart,16,feature:shop,1,204,ShopFrame _PassSourceRow _PassSeason _PassDays _PassAmount _RewardsTrack ShopGradientButton,ConstrainedBox DecoratedBox Padding EdgeInsetsDirectional Column Text SizedBox ClipRRect BorderRadiusDirectional Radius
+_PassSourceRow,lib/features/shop/src/presentation/widgets/shop_rewards_pass_card.dart,221,feature:shop,4,15,,ConstrainedBox Align
+_PassSeason,lib/features/shop/src/presentation/widgets/shop_rewards_pass_card.dart,237,feature:shop,1,29,,DecoratedBox BoxDecoration BorderRadiusDirectional Radius ConstrainedBox Padding EdgeInsetsDirectional Center Text
+_PassDays,lib/features/shop/src/presentation/widgets/shop_rewards_pass_card.dart,267,feature:shop,1,54,,Semantics Row SizedBox Flexible Text Wrap
+_PassAmount,lib/features/shop/src/presentation/widgets/shop_rewards_pass_card.dart,322,feature:shop,2,35,,Semantics Text Wrap
+_RewardsTrack,lib/features/shop/src/presentation/widgets/shop_rewards_pass_card.dart,358,feature:shop,1,9,_RewardsTrackPainter,AnimationController Duration SizedBox CustomPaint
+ShopSheet,lib/features/shop/src/presentation/widgets/shop_sheet.dart,4,feature:shop,6,43,AppSheet,Column SizedBox Center DecoratedBox BoxDecoration BorderRadiusDirectional Radius
+_TransactionNotches,lib/features/shop/src/presentation/widgets/shop_transaction_card.dart,309,feature:shop,1,29,,
+GamesTour,lib/features/tour/src/presentation/games_tour.dart,10,feature:tour,2,30,GuidedPageTour,
+GuidedPageTour,lib/features/tour/src/presentation/guided_page_tour.dart,31,feature:tour,2,15,TourLayoutScope UiIdentityScope _TourOverlay,AnimationController Stack
+_TourOverlay,lib/features/tour/src/presentation/guided_page_tour.dart,517,feature:tour,1,103,GamesTourMessage GamesTourSpotlight,AnimatedBuilder IgnorePointer FadeTransition Semantics Stack
+HomeTour,lib/features/tour/src/presentation/home_tour.dart,98,feature:tour,1,32,_HomeTourCycle,
+_HomeTourCycle,lib/features/tour/src/presentation/home_tour.dart,131,feature:tour,1,13,TourTarget TourSpotlight _Tip,AnimationController LayoutBuilder AnimatedBuilder Opacity Material Stack Positioned GestureDetector
+_Tip,lib/features/tour/src/presentation/home_tour.dart,501,feature:tour,1,169,_Progress _TourButton,Positioned Opacity Transform Stack DecoratedBox BoxDecoration BorderRadius BoxShadow Padding Column
+_TourButton,lib/features/tour/src/presentation/home_tour.dart,714,feature:tour,2,17,,Semantics GestureDetector DecoratedBox BoxDecoration BorderRadius ConstrainedBox Center Padding Text
+MissionHubTour,lib/features/tour/src/presentation/mission_tour.dart,10,feature:tour,1,26,GuidedPageTour,
+_ProgressPaint,lib/features/tour/src/presentation/widgets/games_tour_message.dart,178,feature:tour,1,22,,Radius
+_LimitReachedBadge,lib/shared/navigation/daily_limit_reached_sheet.dart,90,shared/other,0,19,,DecoratedBox BoxDecoration BorderRadiusDirectional Padding EdgeInsetsDirectional
+TourTarget,lib/shared/tour/tour_target.dart,3,shared/other,9,19,,
+AccountAvatar,lib/shared/widgets/account_avatar.dart,21,shared/widgets,5,116,,Center Text SizedBox DecoratedBox BoxDecoration ClipOval Image
+AdExplanationContent,lib/shared/widgets/ad_explanation_content.dart,13,shared/widgets,2,132,UiIdentityScope ElementIdentity AppButton,Column Padding Semantics Text ClipRRect Radius Divider Row SizedBox Center
+CompleteTapEnvelope,lib/shared/widgets/complete_tap_envelope.dart,6,shared/widgets,1,9,,LayoutBuilder
+HtmlDownArrow,lib/shared/widgets/html_down_arrow.dart,6,shared/widgets,1,8,_DownTriangle,AnimationController Duration AnimatedBuilder Transform CustomPaint
+_DownTriangle,lib/shared/widgets/html_down_arrow.dart,67,shared/widgets,1,18,,
+JourneyConfetti,lib/shared/widgets/journey_confetti.dart,17,shared/widgets,2,15,_ConfettiPainter,IgnorePointer CustomPaint
+_Leaf,lib/shared/widgets/leaderboard_board.dart,119,shared/widgets,4,31,,SvgPicture Transform
+_PodiumLaurel,lib/shared/widgets/leaderboard_board.dart,151,shared/widgets,1,36,_Leaf,SizedBox Row
+_RankLaurel,lib/shared/widgets/leaderboard_board.dart,188,shared/widgets,1,50,_Leaf,SizedBox Row ConstrainedBox Text
+LeaderboardPodiumPlayer,lib/shared/widgets/leaderboard_board.dart,268,shared/widgets,3,113,_PodiumLaurel PlayerAvatar _NameSkeleton LeaderboardPointsTag,SizedBox Transform Column Stack Positioned Opacity DecoratedBox BoxDecoration BorderRadius Center
+MissionConfetti,lib/shared/widgets/mission_confetti.dart,156,shared/widgets,1,16,_MissionConfettiPainter,IgnorePointer CustomPaint SizedBox
+_MissionRewardBurst,lib/shared/widgets/mission_reward_feedback.dart,28,shared/widgets,0,17,MissionConfetti,IgnorePointer
+AppParallaxCanvas,lib/shared/widgets/parallax/app_parallax_canvas.dart,8,shared/widgets,1,54,,Transform SizedBox LayoutBuilder Stack MouseRegion Positioned
+PlayerPageFrame,lib/shared/widgets/player_page_frame.dart,4,shared/widgets,2,50,PageMotionScope AppBarContent,Material Column Expanded
+RatingBadge,lib/shared/widgets/rating_badge.dart,7,shared/widgets,2,66,,Semantics DecoratedBox BoxDecoration Radius Padding Row Text SizedBox
+_RevealFocusedField,lib/shared/widgets/reveal_focused_field.dart,12,shared/widgets,0,8,,
+_Crown,lib/shared/widgets/reward_badge.dart,253,shared/widgets,3,23,,DecoratedBox BoxDecoration SizedBox Center
+SectionError,lib/shared/widgets/section_error.dart,4,shared/widgets,24,46,AppButton,Padding Row Expanded Text SizedBox
+SettingsRequestFeedback,lib/shared/widgets/settings_request_feedback.dart,8,shared/widgets,4,21,ConfirmationToast,Stack PositionedDirectional IgnorePointer Center Semantics CircularProgressIndicator
+PageBodyMotion,packages/design_system/lib/src/adaptive/page_motion.dart,104,DS,6,51,PageMotionScope,AnimatedBuilder IgnorePointer Opacity Transform
+PageBarMotion,packages/design_system/lib/src/adaptive/page_motion.dart,156,DS,3,26,PageMotionScope,AnimatedBuilder Visibility
+PageScaffold,packages/design_system/lib/src/adaptive/page_scaffold.dart,11,DS,35,82,PageMotionScope ElementIdentity UiIdentityScope PageBarMotion PageBodyMotion,Color Align ConstrainedBox SizedBox
+_OverflowCanvas,packages/design_system/lib/src/components/app_bars/app_bar_content.dart,140,DS,1,7,,Scrollbar SizedBox
+_AppBarPresentation,packages/design_system/lib/src/components/app_bars/app_bar_content.dart,168,DS,1,567,ElementIdentity PressAction,DecoratedBox BoxDecoration BorderRadiusDirectional Radius SizedBox ClipOval FittedBox Text RoundedRectangleBorder BorderSide
+AppBarScaffoldAdapter,packages/design_system/lib/src/components/app_bars/app_bar_scaffold_adapter.dart,6,DS,5,11,,
+_BadgeLabel,packages/design_system/lib/src/components/badges/app_badge.dart,138,DS,1,36,,LayoutBuilder TextSpan SizedBox Text
+ButtonHitRegion,packages/design_system/lib/src/components/buttons/app_button.dart,343,DS,13,10,,
+ButtonHitTarget,packages/design_system/lib/src/components/buttons/app_button.dart,409,DS,5,9,,
+AppFilterBar,packages/design_system/lib/src/components/chips/app_filter_chip.dart,481,DS,4,93,ElementIdentity UiIdentityScope,SizedBox Row Padding Wrap
+_ChipLabel,packages/design_system/lib/src/components/chips/app_filter_chip.dart,575,DS,1,28,,Padding EdgeInsetsDirectional Text Flexible
+_Dot,packages/design_system/lib/src/components/collections/app_page_indicator.dart,63,DS,1,26,,IgnorePointer SizedBox Center DecoratedBox BoxDecoration
+_SplitTitle,packages/design_system/lib/src/components/collections/app_section_header.dart,176,DS,1,43,,Row Text SizedBox Flexible
+_SectionAction,packages/design_system/lib/src/components/collections/app_section_header.dart,220,DS,1,65,PressAction,TextButton EdgeInsetsDirectional RoundedRectangleBorder BorderRadiusDirectional Radius Row Text SizedBox
+AppShelf,packages/design_system/lib/src/components/collections/app_shelf.dart,12,DS,20,33,ElementIdentity UiIdentityScope,LayoutBuilder SizedBox Row
+AppCheckbox,packages/design_system/lib/src/components/fields/app_checkbox.dart,12,DS,2,26,ElementIdentity UiIdentityScope _Box,AnimationController Semantics GestureDetector ConstrainedBox Row Padding AnimatedBuilder Flexible Text
+_Box,packages/design_system/lib/src/components/fields/app_checkbox.dart,181,DS,1,95,_TickPainter,Stack PositionedDirectional DecoratedBox BoxDecoration BorderRadius Border AnimatedContainer Opacity CustomPaint
+_RadioPolicy,packages/design_system/lib/src/components/fields/app_radio.dart,139,DS,1,7,,
+_EditableField,packages/design_system/lib/src/components/fields/app_text_field.dart,132,DS,2,19,UiIdentityScope AppFieldSurface,Semantics TextField Text GestureDetector SizedBox Center AnimatedContainer EdgeInsetsDirectional BoxDecoration BorderRadiusDirectional
+_FieldSizeTransition,packages/design_system/lib/src/components/fields/field_surface.dart,197,DS,2,18,,
+_NavigationBadge,packages/design_system/lib/src/components/navigation/navigation_item.dart,326,DS,1,43,,Align Container BoxDecoration BorderRadiusDirectional Radius Padding EdgeInsetsDirectional Center Text
+_IndeterminateProgressBar,packages/design_system/lib/src/components/progress/app_progress_bar.dart,312,DS,1,17,,AnimationController Duration AnimatedBuilder ClipRRect BorderRadiusDirectional Radius Container Align FractionallySizedBox
+AppDialog,packages/design_system/lib/src/components/sheets/app_dialog.dart,7,DS,3,149,UiIdentityScope ElementIdentity,CurvedAnimation FadeTransition AnimatedBuilder Transform Semantics Center ConstrainedBox Listener Material BorderRadius
+AppFilterSheet,packages/design_system/lib/src/components/sheets/app_filter_sheet.dart,46,DS,1,53,AppSheet AppFilterChip AppButton,Column Text SizedBox Wrap IntrinsicWidth Row Expanded
+AppSheet,packages/design_system/lib/src/components/sheets/app_sheet.dart,12,DS,28,165,_SheetMotion _SheetSlide UiIdentityScope ElementIdentity,CurvedAnimation EdgeInsetsDirectional Align Material Radius ConstrainedBox Column SizedBox Center DecoratedBox
+_SheetMotion,packages/design_system/lib/src/components/sheets/app_sheet.dart,178,DS,2,13,,
+_SheetSlide,packages/design_system/lib/src/components/sheets/app_sheet.dart,192,DS,2,32,,AnimatedBuilder SlideTransition Tween
+ElementIdentity,packages/design_system/lib/src/identity/element_identity.dart,170,DS,53,157,,
+PressAction,packages/design_system/lib/src/interaction/press_action.dart,6,DS,95,25,,TweenAnimationBuilder Tween Transform TextButton

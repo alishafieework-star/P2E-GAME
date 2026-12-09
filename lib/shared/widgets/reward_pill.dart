@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 
 /// Product composition: display numbers are already localized by the caller.
 class RewardPill extends StatelessWidget {
@@ -20,7 +21,7 @@ class RewardPill extends StatelessWidget {
         runtimeLocator: UiIdentityScope.resolve(context),
         componentId: 'reward.pill',
         structureRef: 'reward.pill',
-        fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+        fileKey: DesignSource.legacyDevelopmentFileKey,
         variantId: '18618:11749',
         componentSetId: null,
         rawSetName: '',

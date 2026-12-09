@@ -15,7 +15,8 @@ const textOnlyExamples = ${helpers.literal(rows)};
     'apps/design_system_viewer/lib/verification/generated/text_only_examples.g.dart',
   );
   if (args.contains('--check')) {
-    if (!file.existsSync() || file.readAsStringSync() != code) {
+    if (!file.existsSync() ||
+        file.readAsStringSync().replaceAll('\r\n', '\n') != code) {
       throw StateError('Stale text-only examples');
     }
   } else {

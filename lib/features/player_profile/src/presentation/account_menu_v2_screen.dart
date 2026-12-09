@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../core/errors/app_failure.dart';
 import '../../../../l10n/generated/app_localizations.dart';
@@ -13,20 +12,25 @@ import '../../../../shared/navigation/app_locations.dart';
 import '../../../../shared/navigation/push_once.dart';
 import '../../../../shared/profile/profile.dart';
 import '../../../../shared/session/session.dart';
+import '../../../../shared/tokens/stat_verify_tokens.dart';
+import '../../../../shared/widgets/stat_tile.dart';
 import 'account_destinations.dart';
 import 'account_menu_providers.dart';
 import 'identity_verification_controller.dart';
 import 'widgets/account_menu_action.dart';
-import 'widgets/account_menu_badge.dart';
 import 'widgets/account_menu_close.dart';
 import 'widgets/account_menu_group.dart';
 import 'widgets/account_menu_identity_card.dart';
 import 'widgets/account_menu_item.dart';
 import 'widgets/account_menu_legal_links.dart';
-import 'widgets/account_menu_stat.dart';
+
 import 'widgets/account_menu_status_view.dart';
 import 'widgets/account_menu_view.dart';
-import 'widgets/account_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
 
 /// Dark v2 composition. Legacy Light remains in AccountMenuScreen (D-231).
 /// Prepared user values come only from current server-backed read models.
@@ -166,12 +170,7 @@ class AccountMenuV2Screen extends ConsumerWidget {
           SettingsAccountArtwork.values.byName(kind.name),
         ),
         onPressed: destination(kind),
-        trailing: badge == null
-            ? null
-            : AccountMenuBadge(
-                elementId: 'account.menu.${kind.name.toLowerCase()}.badge',
-                label: badge,
-              ),
+        badge: badge,
       );
     }
 
@@ -192,24 +191,34 @@ class AccountMenuV2Screen extends ConsumerWidget {
           spacing: SettingsAccountInstanceMetrics.accountGap,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            for (final (kind, value, label) in [
+            // D-412: Master Stats `20433:222668`, three Stat Tile instances.
+            for (final (tone, artwork, value, label) in [
               (
-                AccountMenuStatistic.points,
+                StatTileTone.pink,
+                SettingsAccountArtwork.points,
                 balance?.points,
                 s.accountMenuPoints,
               ),
-              (AccountMenuStatistic.coins, balance?.coins, s.accountMenuCoins),
-              (AccountMenuStatistic.level, data.level, s.accountMenuLevel),
+              (
+                StatTileTone.emerald,
+                SettingsAccountArtwork.coins,
+                balance?.coins,
+                s.accountMenuCoins,
+              ),
+              (
+                StatTileTone.purple,
+                SettingsAccountArtwork.level,
+                data.level,
+                s.accountMenuLevel,
+              ),
             ])
               Expanded(
-                child: AccountMenuStat(
-                  elementId: 'account.menu.stat.${kind.name}',
-                  statistic: kind,
+                child: StatTile(
+                  elementId: 'account.menu.stat.${artwork.name}',
+                  tone: tone,
+                  artwork: AccountSourceArtwork(artwork),
                   value: amount(value),
                   label: label,
-                  icon: AccountSourceArtwork(
-                    SettingsAccountArtwork.values.byName(kind.name),
-                  ),
                 ),
               ),
           ],

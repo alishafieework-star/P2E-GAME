@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../icons/app_icon.dart';
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../interaction/press_action.dart';
 import '../../theme/bundled_typography.dart';
 import '../../theme/themed_role.dart';
@@ -291,7 +292,7 @@ class AppKeyValueRow extends StatelessWidget {
       ),
       componentId: 'collection.key-value-row',
       structureRef: 'collection.key-value-row',
-      fileKey: '7BurKbCwclcabEGJ7cLcKz',
+      fileKey: DesignSource.legacyLibraryFileKey,
       variantId: variant == AppKeyValueVariant.total ? '1:2001' : '1:1981',
       componentSetId: null,
       rawSetName: 'Data Row',

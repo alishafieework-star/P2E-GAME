@@ -993,6 +993,9 @@ class ViewerLocalizationsEn extends ViewerLocalizations {
   String get fieldPresentationDetached => 'Detached Shop field';
 
   @override
+  String get fieldPresentationLabeled => 'Base Label Text Field';
+
+  @override
   String get fieldDetachedNotice =>
       'Engineering layout preview with representative registry artwork. The consuming feature owns its label, feedback, Apply action and product artwork; source catalog counts do not change.';
 

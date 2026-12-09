@@ -11,6 +11,8 @@ import 'package:p2e_design_system/design_system.dart';
 import 'home_extras_providers.dart';
 import 'widgets/home_story_tile.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+
 class HomeStoriesSection extends ConsumerWidget {
   const HomeStoriesSection({super.key});
 

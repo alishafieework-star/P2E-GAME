@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:p2e_design_system/src/tokens/generated/components/control_tokens.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
@@ -118,9 +119,7 @@ void main() {
                 );
                 expect(
                   check.color,
-                  GamesComponentPaints.switchOn.resolve(
-                    tester.element(control),
-                  ),
+                  SwitchTokens.on.resolve(tester.element(control)),
                 );
                 final onPosition = tester.getRect(knob).center.dx;
                 expect(
@@ -150,6 +149,69 @@ void main() {
           semantics.dispose();
         },
       );
+    }
+  }
+
+  // P4/FAM-06: Master Switch 19875:27 identity (State x Disabled x Language).
+  for (final fa in [false, true]) {
+    for (final on in [true, false]) {
+      for (final enabled in [true, false]) {
+        testWidgets(
+          'Master identity on=$on enabled=$enabled ${fa ? "FA" : "EN"}',
+          (tester) async {
+            await tester.pumpWidget(
+              MaterialApp(
+                theme: AppThemeFactory.build(
+                  brightness: Brightness.dark,
+                  skin: productSkin,
+                ),
+                home: UiIdentityScope(
+                  routeName: 'test.switch',
+                  child: Localizations(
+                    locale: Locale(fa ? 'fa' : 'en'),
+                    delegates: const [DefaultWidgetsLocalizations.delegate],
+                    child: Directionality(
+                      textDirection: fa ? TextDirection.rtl : TextDirection.ltr,
+                      child: Center(
+                        child: AppSwitch(
+                          elementId: 'test.switch.master',
+                          label: 'Wi-Fi',
+                          state: on ? AppSwitchState.on : AppSwitchState.off,
+                          onChanged: enabled ? (_) {} : null,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            );
+            await tester.pump();
+            final id = tester.widget<ElementIdentity>(
+              find.byType(ElementIdentity),
+            );
+            expect(id.fileKey, DesignSource.masterFileKey);
+            expect(id.componentSetId, '19875:27');
+            expect(
+              id.rawVariantName,
+              'State=${on ? 'On' : 'Off'}, Disabled=${enabled ? 'No' : 'Yes'}, '
+              'Language=${fa ? 'FA' : 'EN'}',
+            );
+            expect(id.variantId, isNotEmpty);
+            expect(
+              tester.getSize(
+                find.byKey(const ValueKey('test.switch.master.track')),
+              ),
+              const Size(48, 28),
+            );
+            expect(
+              tester.getSize(
+                find.byKey(const ValueKey('test.switch.master.knob')),
+              ),
+              const Size(24, 24),
+            );
+          },
+        );
+      }
     }
   }
 }

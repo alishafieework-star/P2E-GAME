@@ -3,6 +3,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'player_hub_widgets.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/player_profile.g.dart';
+
 class PlayerHubPillAction extends StatelessWidget {
   const PlayerHubPillAction({super.key, required this.label, this.onPressed});
   final String label;

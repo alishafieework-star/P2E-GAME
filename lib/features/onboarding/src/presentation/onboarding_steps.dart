@@ -6,6 +6,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'onboarding_timing.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 /// Everything one quest step shows at a given moment of the scene.
 class QuestStepView {
   const QuestStepView({

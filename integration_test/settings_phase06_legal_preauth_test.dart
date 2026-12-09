@@ -174,7 +174,7 @@ void main() {
         findsOneWidget,
       );
       if (doc == 'terms') {
-        await tap(find.byKey(const ValueKey('legal.back-bar.back')));
+        await tap(find.byKey(const ValueKey('legal.back-bar.back.hit')));
       } else {
         // D-310: the host observes the actual app Activity before native Back.
         debugPrint('LEGAL_PREAUTH_NATIVE_BACK_$runId');

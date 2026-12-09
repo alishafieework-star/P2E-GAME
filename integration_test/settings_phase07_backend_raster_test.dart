@@ -147,8 +147,9 @@ void main() {
       debugPrint('BFF_NATIVE_AUTHENTICATED_TILES_AND_PUBLIC_ENTRY_READY');
       await tester.pumpAndSettle();
       await tester.tap(button('account.address-map.confirm'));
-      final plaque = find.byKey(
-        const ValueKey('account.address.plaque.editable'),
+      final plaque = find.descendant(
+        of: find.byKey(const ValueKey('account.address.plaque.editor')),
+        matching: find.byType(EditableText),
       );
       await until(() => plaque.evaluate().isNotEmpty);
       await tester.pumpAndSettle();

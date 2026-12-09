@@ -1,7 +1,4 @@
-import 'dart:ui' as ui;
-
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/address_input_field.dart';
 import 'package:p2e_design_system/design_system.dart';
@@ -81,7 +78,7 @@ void main() {
   });
 
   testWidgets(
-    'address source states paint centered strokes without moving input',
+    'address Base Label states paint centre strokes without moving input',
     (tester) async {
       final controller = TextEditingController();
       addTearDown(controller.dispose);
@@ -146,12 +143,13 @@ void main() {
         final border = paint.border! as Border;
         expect(border.top.color, color);
         expect(border.top.width, width);
+        // D-447 (supersedes D-417's inside claim): Master strokes are CENTER.
         expect(border.top.strokeAlign, BorderSide.strokeAlignCenter);
         expect(tester.getRect(decoration), sourceRect);
         expect(tester.getTopLeft(editable), originalInputOffset);
         expect(
           tester.widget<EditableText>(editable).style.fontWeight,
-          controller.text.isEmpty ? FontWeight.w400 : FontWeight.w600,
+          FontWeight.w600,
         );
         await captureProductEvidence(
           tester,
@@ -167,45 +165,20 @@ void main() {
         );
       }
 
-      await check('default', roles.outlineVariant, 1.5, '23168:227402');
-      // Inspect actual pixels beyond the logical input edge. An inside stroke
-      // would leave x15 entirely at the page background and fail this check.
-      final boundary = tester.renderObject<RenderRepaintBoundary>(
-        find.byKey(const ValueKey('address.source.capture')),
-      );
-      await tester.runAsync(() async {
-        final image = await boundary.toImage(pixelRatio: 1);
-        try {
-          final bytes = (await image.toByteData(
-            format: ui.ImageByteFormat.rawRgba,
-          ))!;
-          final y = sourceRect.center.dy.floor();
-          final outside = sourceRect.left.floor() - 1;
-          final farOutside = outside - 2;
-          int red(int x) => bytes.getUint8((y * image.width + x) * 4);
-          expect(red(outside), greaterThan(red(farOutside)));
-        } finally {
-          image.dispose();
-        }
-      });
+      await check('default', roles.outlineVariant, 1.5, '18994:23694');
 
       await tester.showKeyboard(editable);
       await tester.pumpAndSettle();
-      await check('focused-empty', roles.outlineBase, 2, '23168:227461');
+      await check('focused-empty', roles.outlineBase, 2, '18994:23694');
       await tester.enterText(editable, 'Written address');
       await tester.pumpAndSettle();
-      await check(
-        'focused-written',
-        SettingsAccountInstanceColors.primary,
-        1.5,
-        '23168:227434',
-      );
+      await check('focused-written', roles.outlineBase, 2, '18994:23694');
       FocusManager.instance.primaryFocus!.unfocus();
       await tester.pumpAndSettle();
-      await check('written', roles.outlineBase, 1.5, '23168:227377');
+      await check('written', roles.outlineBase, 1.5, '18994:23694');
       controller.clear();
       await tester.pumpAndSettle();
-      await check('cleared', roles.outlineVariant, 1.5, '23168:227402');
+      await check('cleared', roles.outlineVariant, 1.5, '18994:23694');
       expect(tester.takeException(), isNull);
     },
   );

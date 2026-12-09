@@ -1,0 +1,158 @@
+figId,component,family,status,currentLevels,targetLevel,why,canonical,parallelCount,migrationCallSites,risk,figmaSections,codeFeatures
+FIG-001,Small Fill Button,FAM-01,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-001 AppButton,1,5,HIGH,Authentication Home Mission Shop,app auth games home legal missions onboarding player_profile shop tour shared/other shared/widgets DS
+FIG-002,Medium Fill Button,FAM-01,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-001 AppButton,1,5,HIGH,Onboarding Authentication Home First Mission Games Social Shop Settings Help Wallet Notifications,app auth games home legal missions onboarding player_profile shop tour shared/other shared/widgets DS
+FIG-003,Large Fill Button,FAM-01,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-001 AppButton,0,0,HIGH,,app auth games home legal missions onboarding player_profile shop tour shared/other shared/widgets DS
+FIG-004,Small Button,FAM-01,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-001 AppButton,1,5,HIGH,Onboarding Authentication Home First Mission Games Social Shop Settings Help Wallet Notifications,app auth games home legal missions onboarding player_profile shop tour shared/other shared/widgets DS
+FIG-005,Medium Button,FAM-01,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-001 AppButton,1,5,HIGH,Mission Social Shop Settings Wallet,app auth games home legal missions onboarding player_profile shop tour shared/other shared/widgets DS
+FIG-006,Large Button,FAM-01,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-001 AppButton,0,0,HIGH,,app auth games home legal missions onboarding player_profile shop tour shared/other shared/widgets DS
+FIG-007,Small Icon Button,FAM-02,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-001 AppButton,0,0,HIGH,,app auth games home legal missions onboarding player_profile shop tour shared/other shared/widgets DS
+FIG-008,Medium Icon Button,FAM-02,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-001 AppButton,0,0,HIGH,Games,app auth games home legal missions onboarding player_profile shop tour shared/other shared/widgets DS
+FIG-009,Large Icon Button,FAM-02,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-001 AppButton,0,0,HIGH,Wallet,app auth games home legal missions onboarding player_profile shop tour shared/other shared/widgets DS
+FIG-010,Small Badge Base,FAM-03,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-003 AppBadge,5,8,HIGH,Home Games,games home missions player_profile shop
+FIG-011,Medium Badge Base,FAM-03,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-003 AppBadge,1,1,HIGH,Mission Shop Settings Wallet,games home missions player_profile
+FIG-012,Large Badge Base,FAM-03,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-003 AppBadge,1,3,HIGH,Home Mission Games Shop Settings Help Wallet,games home missions player_profile auth
+FIG-013,Base Text Field,FAM-04,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-010 AppTextField,0,0,HIGH,Authentication First,auth player_profile shop DS
+FIG-014,Base Label Text Field,FAM-04,EXISTS_PARTIALLY,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-010 AppTextField,4,7,HIGH,Mission Games Social Shop Settings Help Wallet,auth player_profile shop
+FIG-015,Base Password Field,FAM-04,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-016 AppPasswordField,1,4,MEDIUM,Authentication Settings,auth player_profile
+FIG-016,OTP Field,FAM-04,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-018 AppOtpField,1,2,HIGH,Authentication Shop Settings,auth shop player_profile DS
+FIG-017,Radio Button,FAM-05,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-021 AppRadio,0,0,HIGH,Authentication,player_profile missions DS
+FIG-018,Chat Composer,FAM-04,NOT_FOUND_AFTER_DEEP_SEARCH,,L2,used in 3 Figma sections / 0 code features — not built,,0,0,N/A,Mission Social Help,
+FIG-019,Media Thumbnail,FAM-08,EXISTS_AS_LOCAL_COMPONENT,Local,L1,domain-free image slot reused by 6+ composites,IMP-025 GameMediaTile,2,3,MEDIUM,Shop,games shop
+FIG-020,Toast,FAM-09,EXISTS_AS_SHARED_COMPONENT,L2 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-029 ConfirmationToast,2,6,HIGH,Social Settings Notifications,games missions player_profile shared/widgets auth
+FIG-021,Notification,FAM-09,EXISTS_PARTIALLY,,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),,0,0,LOW,,shop
+FIG-022,Tabs,FAM-10,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-033 AppSegmentedTabs,4,4,HIGH,Mission Games Social Shop Settings,player_profile missions shop legal
+FIG-023,Tab Item,FAM-10,EXISTS_EMBEDDED,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-033 AppSegmentedTabs,2,2,MEDIUM,Mission Games Social Shop Settings,player_profile legal
+FIG-024,Segmented Control,FAM-10,EXISTS_DS_NONSTANDARD_IDENTITY,,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),,0,0,LOW,,player_profile
+FIG-025,Chip,FAM-07,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-040 AppFilterChip,3,7,HIGH,Mission Games Social Shop Settings Help Wallet Notifications,games player_profile DS shop auth
+FIG-026,Radio,FAM-05,EXISTS_AS_DS_COMPONENT,L1 L2 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-023 AppRadioPresentation,2,10,HIGH,Authentication Shop Settings Wallet Notifications,missions DS player_profile shop shared/widgets
+FIG-027,Switch,FAM-06,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-046 AppSwitch,0,0,MEDIUM,Games Settings Wallet Notifications,games player_profile
+FIG-028,Radio Box,FAM-05,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 2 Figma sections / 1 code features,IMP-047 SettingsRecoveryOption,2,3,LOW,Settings Wallet,player_profile
+FIG-029,Price Tag / Points,FAM-11,EXISTS_AS_SHARED_COMPONENT,L2 Local,L2,currency/points semantics = product domain; used in every section (owner rule: domain-bearing → not L1),IMP-050 RewardPill,7,20,HIGH,Onboarding Authentication Home Mission Games Social Shop Settings Wallet,auth games missions onboarding shared/widgets home
+FIG-030,Price Tag / Icon,FAM-11,EXISTS_AS_SHARED_COMPONENT,L2 Local L1,L2,currency/points semantics = product domain; used in every section (owner rule: domain-bearing → not L1),IMP-058 HtmlCoinMark,1,17,MEDIUM,Onboarding Authentication Home First Mission Games Social Shop Settings Wallet,home shop
+FIG-031,Progress Bar,FAM-12,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-061 AppProgressBar,5,9,HIGH,Games Settings,app games missions player_profile shop
+FIG-032,Icon Button,FAM-02,EXISTS_AS_LOCAL_COMPONENT,Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-067 AddressMapIconAction,5,22,HIGH,Games,player_profile games
+FIG-034,Tour Focus Ring,FAM-13,EXISTS_AS_LOCAL_COMPONENT,Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-073 TourSpotlight,1,1,LOW,Home Mission Games Social Shop Help Wallet,tour
+FIG-033,Tour Step Dot,FAM-13,EXISTS_AS_PRIVATE_WIDGET,Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-077 _Progress,1,1,LOW,,tour
+FIG-035,App Bar Container,FAM-14,EXISTS_AS_DS_COMPONENT,L1 Local L2,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-079 AppBarContent,8,22,HIGH,Authentication Home,app auth games home player_profile shop shared/widgets legal
+FIG-036,Navigator Bar Container,FAM-15,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-088 AppNavigationBar,0,0,LOW,Home Shop Settings Help Wallet Notifications,app
+FIG-037,Vertical Navigation Item,FAM-15,EXISTS_AS_DS_COMPONENT,L1,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-090 AppNavigationItem,0,0,LOW,Home,DS
+FIG-038,Page Header,FAM-16,EXISTS_AS_SHARED_COMPONENT,L2 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-092 ProfilePageHeading,5,21,HIGH,Authentication First Mission Games Social Shop Settings Help Wallet Notifications,legal player_profile shop games missions auth
+FIG-039,Section Header,FAM-16,EXISTS_AS_DS_COMPONENT,Local L1 L2,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-098 AppSectionHeader,1,10,HIGH,Home Mission Games Shop Settings Help Wallet,missions games home shop
+FIG-040,Step Wizard,FAM-13,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 3 Figma sections / 1 code features,IMP-100 AddressSteps,0,0,LOW,Shop Settings Wallet,player_profile
+FIG-041,List Item,FAM-17,EXISTS_NONSTANDARD,,L2,used in 5 Figma sections / 1 code features,,0,0,LOW,Mission Games Social Shop Notifications,player_profile
+FIG-042,List Item / Toggle,FAM-06,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-105 AccountToggleRow,2,40,HIGH,Games,player_profile
+FIG-043,List Item / Radio,FAM-05,EXISTS_INLINE,L1,Local,single section (—) / 1 code feature(s),IMP-021 AppRadio,0,0,LOW,,player_profile
+FIG-052,Divider,FAM-17,EXISTS_AS_LOCAL_COMPONENT,Local,L1,Divider is listed as L1 by the owner rule,IMP-113 LabeledDivider,8,10,HIGH,Settings Help Wallet Notifications,shop auth games
+FIG-044,Settings Row,FAM-17,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 2 Figma sections / 1 code features,IMP-102 SettingsRow,3,13,MEDIUM,Settings Notifications,player_profile
+FIG-045,Details Card,FAM-18,EXISTS_AS_DS_COMPONENT,Local,L2,used in 3 Figma sections / 3 code features,IMP-121 _SummaryValue,2,8,HIGH,Mission Games Shop,shop missions games
+FIG-046,Bottom CTA,FAM-18,EXISTS_AS_DS_COMPONENT,Local,L2,used in 7 Figma sections / 1 code features,IMP-126 SettingsActions,2,5,LOW,Mission Games Social Shop Settings Help Wallet,player_profile
+FIG-047,Theme Option,FAM-05,EXISTS_EMBEDDED,Local,Local,single section (Settings) / 1 code feature(s),IMP-128 SettingsThemePicker,0,0,LOW,Settings,player_profile
+FIG-048,Theme Picker,FAM-05,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Settings) / 1 code feature(s),IMP-128 SettingsThemePicker,0,0,LOW,Settings,player_profile
+FIG-053,Map,FAM-19,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Settings) / 1 code feature(s),IMP-130 AccountAddressMapScreen,1,1,LOW,Settings,player_profile
+FIG-049,Map Marker,FAM-19,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Settings) / 1 code feature(s),IMP-133 AddressMapPin,0,0,LOW,Settings,player_profile
+FIG-050,Map Control,FAM-19,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Settings) / 1 code feature(s),IMP-134 AddressMapControls,0,0,LOW,Settings,player_profile
+FIG-051,Map Callout,FAM-19,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Settings) / 1 code feature(s) — not built,,0,0,N/A,Settings,player_profile
+FIG-054,Story,FAM-20,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Home) / 1 code feature(s),IMP-136 HomeStoryTile,0,0,LOW,Home,home
+FIG-055,Reel Card,FAM-20,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 2 Figma sections / 2 code features,IMP-138 HomeReelTile,1,1,MEDIUM,Home Games,home games
+FIG-056,Event Card,FAM-20,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Home) / 1 code feature(s),IMP-140 HomeEventBanner,0,0,LOW,Home,home
+FIG-057,Daily Streak,FAM-20,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Home) / 1 code feature(s),IMP-142 HomeStreakCard,0,0,LOW,Home,home
+FIG-058,Quest Node,FAM-21,EXISTS_EMBEDDED,Local,L2,used in 1 Figma sections / 2 code features,IMP-146 QuestProgress,2,3,MEDIUM,Home,missions onboarding
+FIG-059,Quest Segment,FAM-21,EXISTS_EMBEDDED,Local,L2,used in 1 Figma sections / 2 code features,IMP-146 QuestProgress,1,2,MEDIUM,Home,missions onboarding
+FIG-060,Mission Card,FAM-21,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 3 Figma sections / 1 code features,IMP-152 QuestCard,4,7,MEDIUM,Home Mission Games,missions
+FIG-061,Mission Item,FAM-21,EXISTS_EMBEDDED,,L2,used in 3 Figma sections / 1 code features,,0,0,LOW,Home Mission Games,missions
+FIG-062,Thumbnail,FAM-08,EXISTS_NONSTANDARD,,L1,domain-free image slot reused by 6+ composites,,0,0,LOW,Home Mission Games,games
+FIG-063,Timer,FAM-21,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 2 Figma sections / 1 code features,IMP-160 Countdown,1,1,LOW,Home Games,missions
+FIG-064,Requirements Card,FAM-21,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Mission) / 0 code feature(s) — not built,,0,0,N/A,Mission,
+FIG-065,Requirement Row,FAM-21,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Mission) / 0 code feature(s) — not built,,0,0,N/A,Mission,
+FIG-066,Report Row,FAM-21,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Mission) / 0 code feature(s) — not built,,0,0,N/A,Mission,
+FIG-067,Mission History Row,FAM-21,OUT_OF_SCOPE_BY_DECISION,,Local,single section (Mission) / 0 code feature(s) — not built,,0,0,N/A,Mission,
+FIG-068,Game Compact Card,FAM-22,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 4 Figma sections / 3 code features,IMP-164 GameCompactCard,1,1,HIGH,Onboarding Home Games Settings,app games onboarding
+FIG-069,Games Expand Card,FAM-22,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 2 Figma sections / 1 code features,IMP-166 GameExpandCard,0,0,LOW,Home Games,games
+FIG-070,Game Studio Block,FAM-22,EXISTS_AS_COMPOSITION,,Local,single section (Games) / 1 code feature(s),,0,0,LOW,Games,games
+FIG-071,Live Event Card,FAM-22,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-169 StudioEventCard,0,0,LOW,Games,games
+FIG-072,Coming Soon Card,FAM-22,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-170 ComingSoonCard,0,0,LOW,Games,games
+FIG-073,Perk Card,FAM-22,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-171 FollowerPerk,0,0,LOW,Games,games
+FIG-074,Game Hero Card,FAM-22,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-173 HomeHeroBanner,1,0,LOW,Games,games
+FIG-075,Game Level Card,FAM-22,EXISTS_AS_PRIVATE_WIDGET,Local,Local,single section (Games) / 1 code feature(s),IMP-175 GamePlayProgressSection,0,0,LOW,Games,games
+FIG-076,Studio Card,FAM-22,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-167 StudioCard,0,0,LOW,Games,games
+FIG-077,Game Row,FAM-23,EXISTS_AS_LOCAL_COMPONENT,Local L2,L2,used in 1 Figma sections / 3 code features,IMP-180 GameInfoRow,1,1,HIGH,Games,games missions player_profile
+FIG-078,Game List Row,FAM-23,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 1 Figma sections / 3 code features,IMP-182 DownloadGameRow,3,4,HIGH,Games,games player_profile missions
+FIG-079,Studio News Row,FAM-23,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-186 StudioNewsRow,0,0,LOW,Games,games
+FIG-080,Studio Game Row,FAM-23,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-178 StudioListedGame,1,1,LOW,Games,games
+FIG-081,Top Chart Row,FAM-23,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-179 GameActionRow,0,0,LOW,Games,games
+FIG-082,Bookmark Row,FAM-23,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-179 GameActionRow,0,0,LOW,Games,games
+FIG-083,Comment,FAM-24,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-189 ReviewTile,0,0,LOW,Games,games
+FIG-084,Rating Summary,FAM-24,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-190 RatingSummary,0,0,LOW,Games,games
+FIG-085,AI Review Summary,FAM-24,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-192 AiSummaryCard,0,0,LOW,Games,games
+FIG-086,Rate This Game,FAM-24,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-193 GameReviewAction,0,0,LOW,Games,games
+FIG-087,Ad Section Header,FAM-16,EXISTS_AS_COMPOSITION,L1 Local,L2,used in 3 Figma sections / 4 code features,IMP-098 AppSectionHeader,0,0,HIGH,Home Mission Games,games home missions shop
+FIG-088,Sponsored Game Card,FAM-22,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 2 Figma sections / 2 code features,IMP-196 SponsoredGameCard,1,1,MEDIUM,Home Games,games home
+FIG-089,Sponsored Studio Card,FAM-22,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Games) / 1 code feature(s),IMP-167 StudioCard,0,0,LOW,Games,games
+FIG-090,Sponsored Quest,FAM-21,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Mission) / 1 code feature(s),IMP-198 MissionSponsoredQuest,0,0,LOW,Mission,missions
+FIG-091,Mission Campaign Card,FAM-25,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Mission) / 1 code feature(s),IMP-200 MissionCampaignBanner,0,0,LOW,Mission,missions
+FIG-092,Campaign List Card,FAM-25,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Social) / 1 code feature(s) — not built,,0,0,N/A,Social,app
+FIG-093,Event and Offer Card,FAM-25,EXISTS_AS_SHARED_COMPONENT,L2,L2,used in 1 Figma sections / 2 code features,IMP-202 EventOfferCard,0,0,MEDIUM,Games,games missions
+FIG-094,Clan Chat Message,FAM-26,NOT_IMPLEMENTED_YET,,Local,single section (Social) / 0 code feature(s) — not built,,0,0,N/A,Social,
+FIG-095,Post Card,FAM-26,NOT_IMPLEMENTED_YET,,Local,single section (Social) / 0 code feature(s) — not built,,0,0,N/A,Social,
+FIG-096,Channel Row,FAM-26,NOT_IMPLEMENTED_YET,,Local,single section (Social) / 0 code feature(s) — not built,,0,0,N/A,Social,
+FIG-097,Server Item,FAM-26,NOT_IMPLEMENTED_YET,,Local,single section (Social) / 0 code feature(s) — not built,,0,0,N/A,Social,
+FIG-098,Friend Avatar,FAM-26,NOT_IMPLEMENTED_YET,L2,L2,used in 1 Figma sections / 8 code features — not built,,0,0,N/A,Social,auth games home onboarding player_profile shop shared/other shared/widgets
+FIG-099,Clan Card,FAM-26,NOT_IMPLEMENTED_YET,,Local,single section (Social) / 0 code feature(s) — not built,,0,0,N/A,Social,
+FIG-100,Member Row,FAM-26,NOT_IMPLEMENTED_YET,,Local,single section (Social) / 0 code feature(s) — not built,,0,0,N/A,Social,
+FIG-101,Leaderboard Row,FAM-27,EXISTS_AS_SHARED_COMPONENT,L2 Local,L2,used in 3 Figma sections / 3 code features,IMP-204 LeaderboardRankRow,2,4,HIGH,Onboarding Games Social,games onboarding shared/widgets
+FIG-102,Shop Card,FAM-28,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Shop) / 1 code feature(s),IMP-208 ShopPackCard,1,3,LOW,Shop,shop
+FIG-103,Inventory Item,FAM-28,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Shop) / 1 code feature(s),IMP-211 ShopOwnedItemCard,1,1,LOW,Shop,shop
+FIG-104,Payment Method,FAM-28,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Shop) / 1 code feature(s),IMP-214 ShopPaymentMethodRow,0,0,LOW,Shop,shop
+FIG-105,Transaction Card,FAM-28,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Wallet) / 1 code feature(s),IMP-215 ShopTransactionCard,0,0,LOW,Wallet,shop
+FIG-106,Receipt Card,FAM-18,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 2 Figma sections / 2 code features,IMP-217 ShopReceipt,3,7,MEDIUM,Shop Wallet,shop missions
+FIG-107,Help Tab,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-108,Help Island,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-109,Help Search Bar,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 1 code feature(s) — not built,,0,0,N/A,Help,games
+FIG-110,Help Quick Card,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-111,Help Message Row,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-112,Help Step,FAM-29,NOT_IMPLEMENTED_YET,,L2,used in 2 Figma sections / 0 code features — not built,,0,0,N/A,Shop Help,
+FIG-113,Help Contact Row,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-114,FAQ Row,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-115,Answer Step,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-116,Helpful Prompt,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-117,Ticket Row,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-118,Department Card,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-119,Topic Row,FAM-29,NOT_IMPLEMENTED_YET,,Local,single section (Help) / 0 code feature(s) — not built,,0,0,N/A,Help,
+FIG-120,Chat Message / Short,FAM-29,EXISTS_AS_LOCAL_COMPONENT,,Local,single section (Social) / 1 code feature(s),,0,0,LOW,Social,shop
+FIG-121,Chat Message / Long,FAM-29,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 2 Figma sections / 1 code features,IMP-222 ShopPhysicalMessageBubble,0,0,LOW,Mission Social,shop
+FIG-122,Menu Item,FAM-17,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 2 Figma sections / 1 code features,IMP-223 AccountMenuItem,1,11,MEDIUM,Settings Wallet,player_profile
+FIG-123,Stat Tile,FAM-30,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 1 Figma sections / 2 code features,IMP-224 AccountMenuStat,4,7,MEDIUM,Settings,player_profile games
+FIG-124,Achievement Row,FAM-30,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Settings) / 1 code feature(s),IMP-230 ProfileAchievementRow,1,1,LOW,Settings,player_profile
+FIG-125,My Game Row,FAM-23,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Settings) / 1 code feature(s),IMP-183 ProfileGameRow,1,1,LOW,Settings,player_profile
+FIG-132,Device Row,FAM-17,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (—) / 1 code feature(s),IMP-232 SettingsDeviceCard,0,0,LOW,,player_profile
+FIG-126,Linked Account Row,FAM-17,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Settings) / 1 code feature(s),IMP-233 SettingsLinkedCard,1,1,LOW,Settings,player_profile
+FIG-133,Wallet Card (Legacy),FAM-31,EXISTS_INLINE,Local,Local,single section (Wallet) / 1 code feature(s),IMP-234 AccountWalletBody,0,0,LOW,Wallet,player_profile
+FIG-134,Wallet Row (Legacy),FAM-31,EXISTS_EMBEDDED,,Local,single section (—) / 1 code feature(s),,0,0,LOW,,player_profile
+FIG-127,Choice Row,FAM-05,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 3 Figma sections / 2 code features,IMP-235 IdentityDocumentChoices,1,2,MEDIUM,Shop Settings Wallet,player_profile shop
+FIG-128,Verify Status,FAM-30,EXISTS_AS_PRIVATE_WIDGET,,L2,used in 2 Figma sections / 2 code features,,0,0,MEDIUM,Shop Wallet,player_profile shop
+FIG-129,Address Card,FAM-19,EXISTS_AS_SHARED_COMPONENT,L2,L2,used in 3 Figma sections / 2 code features,IMP-241 AddressSavedCard,0,0,MEDIUM,Shop Settings Wallet,player_profile shop
+FIG-130,Camera View,FAM-30,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Settings) / 1 code feature(s),IMP-242 IdentityDocumentCameraSurface,1,1,LOW,Settings,player_profile
+FIG-131,ID Card,FAM-30,EXISTS_PARTIALLY,,Local,single section (Settings) / 1 code feature(s),,0,0,LOW,Settings,player_profile
+FIG-135,Wallet Card,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-136,Bill Card,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-137,Card Option,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-138,Design Tile,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-139,Card Editor,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-140,Method Option,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-141,Chip Swatch,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (—) / 0 code feature(s) — not built,,0,0,N/A,,
+FIG-142,Wallet Action,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-143,Wallet Transaction,FAM-28,EXISTS_NONSTANDARD,,Local,single section (Wallet) / 1 code feature(s),,0,0,LOW,Wallet,shop
+FIG-144,Feature Row,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-145,Detail Row,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-146,Balance Split,FAM-31,EXISTS_PARTIALLY,,Local,single section (Wallet) / 1 code feature(s),,0,0,LOW,Wallet,player_profile
+FIG-147,Wallet Insight,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-148,Wallet Promo,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-149,Card Wordmark,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-150,Logo Tile,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-155,Platform Mark,FAM-31,EXISTS_AS_LOCAL_COMPONENT,Local,Local,single section (Wallet) / 1 code feature(s),IMP-245 PlatformGlyph,0,0,LOW,Wallet,games
+FIG-151,Pager Dots,FAM-13,EXISTS_AS_DS_COMPONENT,L1 Local,L1,domain-free base control (owner rule: Button/TextField/Badge/Switch/Radio/Progress/Toast/Divider/IconButton class),IMP-246 AppPageIndicator,3,3,HIGH,Wallet,games home missions shop onboarding player_profile
+FIG-156,Shetab Tile,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-152,Tier Badge,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-153,Catalog Header,FAM-31,EXISTS_PARTIALLY,,Local,single section (Wallet) / 1 code feature(s),,0,0,LOW,Wallet,shop
+FIG-154,Colour Swatch,FAM-31,NOT_FOUND_AFTER_DEEP_SEARCH,,Local,single section (Wallet) / 0 code feature(s) — not built,,0,0,N/A,Wallet,
+FIG-157,Signed-in Account,FAM-32,EXISTS_AS_LOCAL_COMPONENT,Local,L2,used in 1 Figma sections / 2 code features,IMP-251 PasswordAccountCard,2,2,MEDIUM,Authentication First,auth player_profile

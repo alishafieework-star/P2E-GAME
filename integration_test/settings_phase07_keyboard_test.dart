@@ -36,8 +36,10 @@ class _Ready extends StartupController {
 
 Finder _button(String id) =>
     find.byWidgetPredicate((w) => w is AppButton && w.elementId == id);
-Finder _field(String id) =>
-    find.byKey(ValueKey('account.address.$id.editable'));
+Finder _field(String id) => find.descendant(
+  of: find.byKey(ValueKey('account.address.$id.editor')),
+  matching: find.byType(EditableText),
+);
 
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();

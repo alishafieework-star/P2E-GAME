@@ -5823,6 +5823,18 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get accountIdentityFrontCameraUnavailable =>
+      'The front camera is unavailable. Check your camera connection and try again.';
+
+  @override
+  String get accountIdentityCameraFailed =>
+      'The camera could not be opened. Please try again.';
+
+  @override
+  String get accountIdentityCameraPaused =>
+      'Camera paused. Try again when you are ready.';
+
+  @override
   String get accountResponsibleReached => 'Daily limit reached';
 
   @override

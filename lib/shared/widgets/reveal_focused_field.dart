@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 /// Reveals the field's whole plate after the keyboard resizes its scroll view.
 /// The native editor continues to reveal the caret when the plate is taller

@@ -1,0 +1,101 @@
+{
+  "source": {
+    "fileKey": "7P9rKyX2Qketzjwwah4peT",
+    "node": "20366:802 (Inventory Item)",
+    "tool": "get_variable_defs (read-only)",
+    "date": "2026-12-08",
+    "mode": "Dark (Theme). Status roles are applied to both modes like the D-398 Container roles; Light twin pending. Palette/Primary roles already exist (D-406)"
+  },
+  "collections": [
+    {
+      "id": "master-status",
+      "name": "Master Status roles"
+    }
+  ],
+  "variables": [
+    {
+      "name": "Status/Success",
+      "collectionId": "master-status",
+      "resolvedType": "COLOR",
+      "hex": "#00c951",
+      "valuesByMode": {
+        "m": {
+          "r": 0,
+          "g": 0.788235294117647,
+          "b": 0.3176470588235294,
+          "a": 1
+        }
+      }
+    },
+    {
+      "name": "Status/Success Container",
+      "collectionId": "master-status",
+      "resolvedType": "COLOR",
+      "hex": "#00c9511a",
+      "valuesByMode": {
+        "m": {
+          "r": 0,
+          "g": 0.788235294117647,
+          "b": 0.3176470588235294,
+          "a": 0.10196078431372549
+        }
+      }
+    },
+    {
+      "name": "Status/Warning",
+      "collectionId": "master-status",
+      "resolvedType": "COLOR",
+      "hex": "#fe9a00",
+      "valuesByMode": {
+        "m": {
+          "r": 0.996078431372549,
+          "g": 0.6039215686274509,
+          "b": 0,
+          "a": 1
+        }
+      }
+    },
+    {
+      "name": "Status/Warning Container",
+      "collectionId": "master-status",
+      "resolvedType": "COLOR",
+      "hex": "#fe9a001a",
+      "valuesByMode": {
+        "m": {
+          "r": 0.996078431372549,
+          "g": 0.6039215686274509,
+          "b": 0,
+          "a": 0.10196078431372549
+        }
+      }
+    },
+    {
+      "name": "Status/Error",
+      "collectionId": "master-status",
+      "resolvedType": "COLOR",
+      "hex": "#ff2056",
+      "valuesByMode": {
+        "m": {
+          "r": 1,
+          "g": 0.12549019607843137,
+          "b": 0.33725490196078434,
+          "a": 1
+        }
+      }
+    },
+    {
+      "name": "Status/Error Container",
+      "collectionId": "master-status",
+      "resolvedType": "COLOR",
+      "hex": "#ff20561a",
+      "valuesByMode": {
+        "m": {
+          "r": 1,
+          "g": 0.12549019607843137,
+          "b": 0.33725490196078434,
+          "a": 0.10196078431372549
+        }
+      }
+    }
+  ]
+}

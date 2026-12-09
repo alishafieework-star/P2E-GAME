@@ -6,8 +6,9 @@ import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/acco
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_group.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_identity_card.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_item.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_source_artwork.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
 
 Future<void> mount(
   WidgetTester tester,

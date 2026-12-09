@@ -17,17 +17,20 @@ Future<void> main(List<String> args) async {
           label.value['defaultValue'] as String;
     }
   }
-  final code = await helpers.format('''
+  final code = await helpers.format(
+    helpers.designSourceRefs('''
 // GENERATED – do not edit
 // Source: docs/design-system/contracts/app_button.spec.json; source text only.
 const buttonReferenceLabels = <String,String>${helpers.literal(labels)};
 const buttonCatalogFileKey = ${helpers.literal(source['fileKey'])};
-''');
+''', 'package:p2e_design_system/design_system.dart'),
+  );
   final output = File(
     'apps/design_system_viewer/lib/catalog/generated/button_reference_labels.g.dart',
   );
   if (args.contains('--check')) {
-    if (!output.existsSync() || output.readAsStringSync() != code) {
+    if (!output.existsSync() ||
+        output.readAsStringSync().replaceAll('\r\n', '\n') != code) {
       throw StateError('Stale viewer source labels');
     }
   } else {

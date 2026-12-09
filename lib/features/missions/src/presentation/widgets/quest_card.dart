@@ -1,15 +1,16 @@
 import 'quest_entrance.dart';
 
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
 import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'countdown.dart';
-import 'quest_progress.dart';
+import 'package:mygame_p2e/shared/widgets/countdown.dart';
 
-export 'countdown.dart' show CountdownUnit;
-export 'quest_progress.dart' show QuestStepReward;
+import 'package:mygame_p2e/shared/widgets/quest_progress.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 /// One piece of the localized quest status. Numbers use the number style.
 @immutable
@@ -89,7 +90,7 @@ class QuestCard extends StatelessWidget {
         ),
         componentId: 'quest.card',
         structureRef: 'quest.card',
-        fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+        fileKey: DesignSource.legacyDevelopmentFileKey,
         variantId: dark ? '18457:13272' : '18457:15685',
         componentSetId: null,
         rawSetName: 'Game Card',
@@ -144,6 +145,7 @@ class QuestCard extends StatelessWidget {
                   child:
                       countdownChild ??
                       Countdown(
+                        elementId: '$elementId.countdown',
                         units: countdown,
                         semanticLabel: countdownLabel,
                       ),

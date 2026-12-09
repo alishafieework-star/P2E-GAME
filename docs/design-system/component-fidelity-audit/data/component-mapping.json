@@ -1,0 +1,3216 @@
+[
+ {
+  "figmaComponentId": "FIG-001",
+  "pageName": "- Button System",
+  "setId": "18436:1611",
+  "setName": "Small Fill Button",
+  "variantCount": 12,
+  "flutterCandidates": [
+   "AppButton"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_button.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "MISSING_VARIANT",
+   "TOKEN_MISMATCH"
+  ],
+  "findings": [
+   "F-008",
+   "F-009",
+   "F-010",
+   "F-020"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18436-1611"
+ },
+ {
+  "figmaComponentId": "FIG-002",
+  "pageName": "- Button System",
+  "setId": "18437:1809",
+  "setName": "Medium Fill Button",
+  "variantCount": 12,
+  "flutterCandidates": [
+   "AppButton"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_button.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "MISSING_VARIANT",
+   "TOKEN_MISMATCH"
+  ],
+  "findings": [
+   "F-008",
+   "F-009",
+   "F-010",
+   "F-020"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18437-1809"
+ },
+ {
+  "figmaComponentId": "FIG-003",
+  "pageName": "- Button System",
+  "setId": "18437:2005",
+  "setName": "Large Fill Button",
+  "variantCount": 5,
+  "flutterCandidates": [
+   "AppButton"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_button.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "FIGMA_INCONSISTENCY"
+  ],
+  "findings": [
+   "F-009",
+   "F-020",
+   "F-041"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18437-2005"
+ },
+ {
+  "figmaComponentId": "FIG-004",
+  "pageName": "- Button System",
+  "setId": "18436:1673",
+  "setName": "Small Button",
+  "variantCount": 12,
+  "flutterCandidates": [
+   "AppButton"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_button.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "MISSING_VARIANT"
+  ],
+  "findings": [
+   "F-008",
+   "F-009",
+   "F-020"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18436-1673"
+ },
+ {
+  "figmaComponentId": "FIG-005",
+  "pageName": "- Button System",
+  "setId": "18437:1871",
+  "setName": "Medium Button",
+  "variantCount": 12,
+  "flutterCandidates": [
+   "AppButton"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_button.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "MISSING_VARIANT"
+  ],
+  "findings": [
+   "F-008",
+   "F-009",
+   "F-020"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18437-1871"
+ },
+ {
+  "figmaComponentId": "FIG-006",
+  "pageName": "- Button System",
+  "setId": "18437:2067",
+  "setName": "Large Button",
+  "variantCount": 5,
+  "flutterCandidates": [
+   "AppButton"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_button.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "FIGMA_INCONSISTENCY"
+  ],
+  "findings": [
+   "F-009",
+   "F-020",
+   "F-041"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18437-2067"
+ },
+ {
+  "figmaComponentId": "FIG-007",
+  "pageName": "- Button System",
+  "setId": "18436:1735",
+  "setName": "Small Icon Button",
+  "variantCount": 5,
+  "flutterCandidates": [
+   "AppButton(family: icon)"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_button.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "FIGMA_INCONSISTENCY"
+  ],
+  "findings": [
+   "F-009",
+   "F-041"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18436-1735"
+ },
+ {
+  "figmaComponentId": "FIG-008",
+  "pageName": "- Button System",
+  "setId": "18437:1933",
+  "setName": "Medium Icon Button",
+  "variantCount": 12,
+  "flutterCandidates": [
+   "AppButton(family: icon)"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_button.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "MISSING_VARIANT"
+  ],
+  "findings": [
+   "F-008",
+   "F-009"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18437-1933"
+ },
+ {
+  "figmaComponentId": "FIG-009",
+  "pageName": "- Button System",
+  "setId": "18437:2129",
+  "setName": "Large Icon Button",
+  "variantCount": 10,
+  "flutterCandidates": [
+   "AppButton(family: icon)"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_button.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "FIGMA_INCONSISTENCY"
+  ],
+  "findings": [
+   "F-009",
+   "F-041"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18437-2129"
+ },
+ {
+  "figmaComponentId": "FIG-010",
+  "pageName": "- Badge System",
+  "setId": "16448:1663",
+  "setName": "Small Badge Base",
+  "variantCount": 10,
+  "flutterCandidates": [
+   "AppBadge"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_badge.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-009",
+   "F-042"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=16448-1663"
+ },
+ {
+  "figmaComponentId": "FIG-011",
+  "pageName": "- Badge System",
+  "setId": "18437:2201",
+  "setName": "Medium Badge Base",
+  "variantCount": 10,
+  "flutterCandidates": [
+   "AppBadge"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_badge.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-009",
+   "F-042"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18437-2201"
+ },
+ {
+  "figmaComponentId": "FIG-012",
+  "pageName": "- Badge System",
+  "setId": "18437:2275",
+  "setName": "Large Badge Base",
+  "variantCount": 10,
+  "flutterCandidates": [
+   "AppBadge"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_badge.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-009",
+   "F-042"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18437-2275"
+ },
+ {
+  "figmaComponentId": "FIG-013",
+  "pageName": "- Text Field System",
+  "setId": "18562:5887",
+  "setName": "Base Text Field",
+  "variantCount": 10,
+  "flutterCandidates": [
+   "AppTextField"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/text_field_system.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-009"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18562-5887"
+ },
+ {
+  "figmaComponentId": "FIG-014",
+  "pageName": "- Text Field System",
+  "setId": "18994:23694",
+  "setName": "Base Label Text Field",
+  "variantCount": 12,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "MISSING_IN_DOCUMENTATION",
+   "MISSING_STATE",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-011"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18994-23694"
+ },
+ {
+  "figmaComponentId": "FIG-015",
+  "pageName": "- Text Field System",
+  "setId": "18675:14621",
+  "setName": "Base Password Field",
+  "variantCount": 20,
+  "flutterCandidates": [
+   "AppPasswordField"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/text_field_system.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-009"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18675-14621"
+ },
+ {
+  "figmaComponentId": "FIG-016",
+  "pageName": "- Text Field System",
+  "setId": "18832:8031",
+  "setName": "OTP Field",
+  "variantCount": 10,
+  "flutterCandidates": [
+   "AppOtpField"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/text_field_system.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-005"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18832-8031"
+ },
+ {
+  "figmaComponentId": "FIG-017",
+  "pageName": "- Text Field System",
+  "setId": "16481:4815",
+  "setName": "Radio Button",
+  "variantCount": 8,
+  "flutterCandidates": [
+   "AppRadio",
+   "AppRadioGroup",
+   "AppRadioPresentation"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/text_field_system.md",
+  "primaryStatus": "UNUSED_COMPONENT",
+  "statuses": [
+   "UNUSED_COMPONENT",
+   "COMPONENT_NOT_REUSED",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-016"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=16481-4815"
+ },
+ {
+  "figmaComponentId": "FIG-018",
+  "pageName": "- Text Field System",
+  "setId": "21059:4014",
+  "setName": "Chat Composer",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "MISSING_IN_DOCUMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21059-4014"
+ },
+ {
+  "figmaComponentId": "FIG-019",
+  "pageName": "- Media System",
+  "setId": "16432:9017",
+  "setName": "Media Thumbnail",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "GameMediaTile"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "INCORRECT_LEVEL",
+  "statuses": [
+   "INCORRECT_LEVEL",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=16432-9017"
+ },
+ {
+  "figmaComponentId": "FIG-020",
+  "pageName": "- Toast & Notification System",
+  "setId": "19845:288",
+  "setName": "Toast",
+  "variantCount": 16,
+  "flutterCandidates": [
+   "ConfirmationToast",
+   "AppToast",
+   "SettingsPasswordToast"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "INCORRECT_LEVEL",
+   "VISUAL_MISMATCH",
+   "MISSING_IN_DOCUMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-013"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19845-288"
+ },
+ {
+  "figmaComponentId": "FIG-021",
+  "pageName": "- Toast & Notification System",
+  "setId": "19845:289",
+  "setName": "Notification",
+  "variantCount": 11,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "MISSING_IN_DOCUMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19845-289"
+ },
+ {
+  "figmaComponentId": "FIG-022",
+  "pageName": "- Tab System",
+  "setId": "19875:200",
+  "setName": "Tabs",
+  "variantCount": 8,
+  "flutterCandidates": [
+   "AppSegmentedTabs",
+   "MissionGamesTabs",
+   "ShopInventoryTabs",
+   "SourceLegalTabs"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/app_segmented_tabs.md (cites wireframe nodes 1:1644)",
+  "primaryStatus": "VISUAL_MISMATCH",
+  "statuses": [
+   "VISUAL_MISMATCH",
+   "DUPLICATE_IMPLEMENTATION",
+   "TOKEN_MISMATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-014",
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19875-200"
+ },
+ {
+  "figmaComponentId": "FIG-023",
+  "pageName": "- Tab System",
+  "setId": "19875:44",
+  "setName": "Tab Item",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "AppSegmentedTabs (internal tab)"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/app_segmented_tabs.md",
+  "primaryStatus": "VISUAL_MISMATCH",
+  "statuses": [
+   "VISUAL_MISMATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-014"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19875-44"
+ },
+ {
+  "figmaComponentId": "FIG-024",
+  "pageName": "- Tab System",
+  "setId": "19866:51343",
+  "setName": "Segmented Control (standalone component)",
+  "variantCount": 1,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19866-51343"
+ },
+ {
+  "figmaComponentId": "FIG-025",
+  "pageName": "- Selection Control System",
+  "setId": "19862:42707",
+  "setName": "Chip",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "AppFilterChip",
+   "ShopFilterChip"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/app_filter_chip.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015",
+   "F-017"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19862-42707"
+ },
+ {
+  "figmaComponentId": "FIG-026",
+  "pageName": "- Selection Control System",
+  "setId": "19875:20",
+  "setName": "Radio",
+  "variantCount": 3,
+  "flutterCandidates": [
+   "AppRadio",
+   "SettingsChoiceMark",
+   "ShopSelectionMark"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNUSED_COMPONENT",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-016"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19875-20"
+ },
+ {
+  "figmaComponentId": "FIG-027",
+  "pageName": "- Selection Control System",
+  "setId": "19875:27",
+  "setName": "Switch",
+  "variantCount": 8,
+  "flutterCandidates": [
+   "AppSwitch"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/app_switch.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "INCORRECT_LOCATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-017"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19875-27"
+ },
+ {
+  "figmaComponentId": "FIG-028",
+  "pageName": "- Selection Control System",
+  "setId": "20303:76",
+  "setName": "Radio Box",
+  "variantCount": 12,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "reference/components/global_component_layer_matrix.md (AppSelectionTile, not implemented)",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20303-76"
+ },
+ {
+  "figmaComponentId": "FIG-029",
+  "pageName": "- Price Tag System",
+  "setId": "20078:366",
+  "setName": "Price Tag / Points",
+  "variantCount": 72,
+  "flutterCandidates": [
+   "RewardBadge",
+   "RewardPill",
+   "LeaderboardPointsTag",
+   "MissionRewardRow",
+   "ShopPriceLine"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/reward_badge.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "INCORRECT_LEVEL",
+   "MISSING_VARIANT",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015",
+   "F-019"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20078-366"
+ },
+ {
+  "figmaComponentId": "FIG-030",
+  "pageName": "- Price Tag System",
+  "setId": "20078:314",
+  "setName": "Price Tag / Icon",
+  "variantCount": 20,
+  "flutterCandidates": [
+   "AppIcon artwork (coin/points marks)",
+   "HtmlCoinMark"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "DUPLICATE_IMPLEMENTATION"
+  ],
+  "findings": [
+   "F-019"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20078-314"
+ },
+ {
+  "figmaComponentId": "FIG-031",
+  "pageName": "- Progress Bar System",
+  "setId": "19882:62",
+  "setName": "Progress Bar",
+  "variantCount": 42,
+  "flutterCandidates": [
+   "AppProgressBar",
+   "MissionProgressLine",
+   "ProfileProgressTrack",
+   "PlayerHubProgress"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/app_progress_bar.md",
+  "primaryStatus": "VISUAL_MISMATCH",
+  "statuses": [
+   "VISUAL_MISMATCH",
+   "DUPLICATE_IMPLEMENTATION",
+   "INCORRECT_LOCATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015",
+   "F-018",
+   "F-017"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19882-62"
+ },
+ {
+  "figmaComponentId": "FIG-032",
+  "pageName": "- Icon Button System",
+  "setId": "19914:240",
+  "setName": "Icon Button",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "ProfileBackBar (plate)",
+   "AddressMapIconAction",
+   "AccountMenuClose"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/settings_back_bar_instance.md",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012",
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19914-240"
+ },
+ {
+  "figmaComponentId": "FIG-033",
+  "pageName": "- Tour Guide System",
+  "setId": "20027:285",
+  "setName": "Tour Step Dot",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "TourSpotlight",
+   "GamesTourSpotlight",
+   "GuidedPageTour"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/games_tour.md, mission_tours.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "MISSING_IN_DOCUMENTATION"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20027-285"
+ },
+ {
+  "figmaComponentId": "FIG-034",
+  "pageName": "- Tour Guide System",
+  "setId": "20047:302",
+  "setName": "Tour Focus Ring (standalone component)",
+  "variantCount": 1,
+  "flutterCandidates": [
+   "TourSpotlight"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/games_tour.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20047-302"
+ },
+ {
+  "figmaComponentId": "FIG-035",
+  "pageName": "- App Bar",
+  "setId": "18422:12447",
+  "setName": "App Bar Container",
+  "variantCount": 14,
+  "flutterCandidates": [
+   "AppBarContent",
+   "HomeAppBarContent",
+   "ProfileBackBar",
+   "GamesBackBar",
+   "AccountSubpageBar"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/app_bar.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "MISSING_VARIANT",
+   "DUPLICATE_IMPLEMENTATION"
+  ],
+  "findings": [
+   "F-021",
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18422-12447"
+ },
+ {
+  "figmaComponentId": "FIG-036",
+  "pageName": "- Navigator Bar",
+  "setId": "18422:11475",
+  "setName": "Navigator Bar Container",
+  "variantCount": 10,
+  "flutterCandidates": [
+   "AppNavigationBar"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/navigation_bar.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-021"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18422-11475"
+ },
+ {
+  "figmaComponentId": "FIG-037",
+  "pageName": "- Navigator Bar",
+  "setId": "18422:11155",
+  "setName": "Vertical Navigation Item",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "AppNavigationItem",
+   "NavigationItemPresentation"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/navigation_bar.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "MISSING_STATE"
+  ],
+  "findings": [
+   "F-021"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18422-11155"
+ },
+ {
+  "figmaComponentId": "FIG-038",
+  "pageName": "- Common",
+  "setId": "21056:26",
+  "setName": "Page Header",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "ProfilePageHeading",
+   "GamesPageIntro",
+   "MissionHeading"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/settings_*",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "INCORRECT_LEVEL",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21056-26"
+ },
+ {
+  "figmaComponentId": "FIG-039",
+  "pageName": "- Common",
+  "setId": "21031:373",
+  "setName": "Section Header",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "AppSectionHeader",
+   "MissionHeading"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/section_header.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "INCORRECT_LEVEL",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-017",
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21031-373"
+ },
+ {
+  "figmaComponentId": "FIG-040",
+  "pageName": "- Common",
+  "setId": "20632:203392",
+  "setName": "Step Wizard",
+  "variantCount": 40,
+  "flutterCandidates": [
+   "AddressSteps",
+   "IdentityFlowForm steps"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "reports/setting/settings-implementation-prd-v2.md",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20632-203392"
+ },
+ {
+  "figmaComponentId": "FIG-041",
+  "pageName": "- Common",
+  "setId": "21056:55",
+  "setName": "List Item",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21056-55"
+ },
+ {
+  "figmaComponentId": "FIG-042",
+  "pageName": "- Common",
+  "setId": "19866:26",
+  "setName": "List Item / Toggle",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "AccountToggleRow",
+   "ProfilePreferenceRow"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/settings_preferences_instances.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19866-26"
+ },
+ {
+  "figmaComponentId": "FIG-043",
+  "pageName": "- Common",
+  "setId": "19875:449",
+  "setName": "List Item / Radio",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "SettingsChoiceMark rows"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-016"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19875-449"
+ },
+ {
+  "figmaComponentId": "FIG-044",
+  "pageName": "- Common",
+  "setId": "20686:198749",
+  "setName": "Settings Row",
+  "variantCount": 14,
+  "flutterCandidates": [
+   "SettingsRow",
+   "AccountToggleRow",
+   "SettingsVolumeRow"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/settings_menu_item_instance.md",
+  "primaryStatus": "INCORRECT_LEVEL",
+  "statuses": [
+   "INCORRECT_LEVEL",
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015",
+   "F-022"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20686-198749"
+ },
+ {
+  "figmaComponentId": "FIG-045",
+  "pageName": "- Common",
+  "setId": "20207:2683",
+  "setName": "Details Card",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "AppKeyValueRow (unused)",
+   "ShopReceipt"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/app_key_value_row.md",
+  "primaryStatus": "UNUSED_COMPONENT",
+  "statuses": [
+   "UNUSED_COMPONENT",
+   "COMPONENT_NOT_REUSED",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-016"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20207-2683"
+ },
+ {
+  "figmaComponentId": "FIG-046",
+  "pageName": "- Common",
+  "setId": "21056:320",
+  "setName": "Bottom CTA",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "AppStickyActionBar (unused)",
+   "IdentityActionFooter"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/app_sticky_action_bar.md",
+  "primaryStatus": "UNUSED_COMPONENT",
+  "statuses": [
+   "UNUSED_COMPONENT",
+   "COMPONENT_NOT_REUSED",
+   "FIGMA_INCONSISTENCY",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-016",
+   "F-041"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21056-320"
+ },
+ {
+  "figmaComponentId": "FIG-047",
+  "pageName": "- Common",
+  "setId": "19875:292",
+  "setName": "Theme Option",
+  "variantCount": 12,
+  "flutterCandidates": [
+   "SettingsThemePicker"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/settings_preferences_instances.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19875-292"
+ },
+ {
+  "figmaComponentId": "FIG-048",
+  "pageName": "- Common",
+  "setId": "19875:431",
+  "setName": "Theme Picker",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "SettingsThemePicker"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/settings_preferences_instances.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19875-431"
+ },
+ {
+  "figmaComponentId": "FIG-049",
+  "pageName": "- Common",
+  "setId": "20607:279",
+  "setName": "Map Marker",
+  "variantCount": 7,
+  "flutterCandidates": [
+   "AddressMapPin",
+   "filtered marker PNG"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/settings_filtered_marker_rendering.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20607-279"
+ },
+ {
+  "figmaComponentId": "FIG-050",
+  "pageName": "- Common",
+  "setId": "20607:296",
+  "setName": "Map Control",
+  "variantCount": 3,
+  "flutterCandidates": [
+   "AddressMapControls"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/settings_address_map_instances.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20607-296"
+ },
+ {
+  "figmaComponentId": "FIG-051",
+  "pageName": "- Common",
+  "setId": "21056:621",
+  "setName": "Map Callout",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21056-621"
+ },
+ {
+  "figmaComponentId": "FIG-052",
+  "pageName": "- Common",
+  "setId": "20246:140050",
+  "setName": "Divider (standalone component)",
+  "variantCount": 1,
+  "flutterCandidates": [
+   "ShopHairline",
+   "ShopPackDivider",
+   "LabeledDivider"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20246-140050"
+ },
+ {
+  "figmaComponentId": "FIG-053",
+  "pageName": "- Common",
+  "setId": "20606:271",
+  "setName": "Map (standalone component)",
+  "variantCount": 1,
+  "flutterCandidates": [
+   "AccountAddressMapScreen"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/settings_address_map_*.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20606-271"
+ },
+ {
+  "figmaComponentId": "FIG-054",
+  "pageName": "- Home",
+  "setId": "20247:142744",
+  "setName": "Story",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "HomeStoryTile"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/home.md (file fIJ70...)",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "MISSING_ID"
+  ],
+  "findings": [
+   "F-004",
+   "F-024"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20247-142744"
+ },
+ {
+  "figmaComponentId": "FIG-055",
+  "pageName": "- Home",
+  "setId": "21032:122459",
+  "setName": "Reel Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "HomeReelTile",
+   "ReelTile"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/home.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21032-122459"
+ },
+ {
+  "figmaComponentId": "FIG-056",
+  "pageName": "- Home",
+  "setId": "21035:21184",
+  "setName": "Event Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "HomeEventBanner"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/home.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-004"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21035-21184"
+ },
+ {
+  "figmaComponentId": "FIG-057",
+  "pageName": "- Home",
+  "setId": "21035:21310",
+  "setName": "Daily Streak",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "HomeStreakCard"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/home.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-004"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21035-21310"
+ },
+ {
+  "figmaComponentId": "FIG-058",
+  "pageName": "- Mission",
+  "setId": "19882:108",
+  "setName": "Quest Node",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "QuestProgress",
+   "MissionQuestSteps"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/quest_progress.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-004"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19882-108"
+ },
+ {
+  "figmaComponentId": "FIG-059",
+  "pageName": "- Mission",
+  "setId": "19882:118",
+  "setName": "Quest Segment",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "QuestProgress"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/quest_progress.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-004"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19882-118"
+ },
+ {
+  "figmaComponentId": "FIG-060",
+  "pageName": "- Mission",
+  "setId": "19893:55162",
+  "setName": "Mission Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "MissionTaskCard",
+   "QuestCard",
+   "MissionReadyQuestCard"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/quest_card.md, mission_feature_cards.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-004"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19893-55162"
+ },
+ {
+  "figmaComponentId": "FIG-061",
+  "pageName": "- Mission",
+  "setId": "19882:242",
+  "setName": "Mission Item",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "MissionPanelCard",
+   "MissionSurfaceCard"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/mission_feature_cards.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "MISSING_ID"
+  ],
+  "findings": [
+   "F-024"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19882-242"
+ },
+ {
+  "figmaComponentId": "FIG-062",
+  "pageName": "- Mission",
+  "setId": "20119:661",
+  "setName": "Thumbnail",
+  "variantCount": 4,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20119-661"
+ },
+ {
+  "figmaComponentId": "FIG-063",
+  "pageName": "- Mission",
+  "setId": "21032:113452",
+  "setName": "Timer",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "Countdown"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/countdown.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "MISSING_ID"
+  ],
+  "findings": [
+   "F-024"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21032-113452"
+ },
+ {
+  "figmaComponentId": "FIG-064",
+  "pageName": "- Mission",
+  "setId": "20208:297",
+  "setName": "Requirements Card",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "MissionInstructions?"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20208-297"
+ },
+ {
+  "figmaComponentId": "FIG-065",
+  "pageName": "- Mission",
+  "setId": "20208:190",
+  "setName": "Requirement Row",
+  "variantCount": 8,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20208-190"
+ },
+ {
+  "figmaComponentId": "FIG-066",
+  "pageName": "- Mission",
+  "setId": "21058:1757",
+  "setName": "Report Row",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "MissionReceipt"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "MISSING_ID"
+  ],
+  "findings": [
+   "F-024"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-1757"
+ },
+ {
+  "figmaComponentId": "FIG-067",
+  "pageName": "- Mission",
+  "setId": "20247:140425",
+  "setName": "Mission History Row",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "MissionReceipt"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20247-140425"
+ },
+ {
+  "figmaComponentId": "FIG-068",
+  "pageName": "- Games",
+  "setId": "18457:14096",
+  "setName": "Game Compact Card",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "GameCompactCard"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/game_compact_card.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-004"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18457-14096"
+ },
+ {
+  "figmaComponentId": "FIG-069",
+  "pageName": "- Games",
+  "setId": "18457:14486",
+  "setName": "Games Expand Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "GameExpandCard"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "contracts/game_expand_card.md",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "FIGMA_INCONSISTENCY",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-043"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18457-14486"
+ },
+ {
+  "figmaComponentId": "FIG-070",
+  "pageName": "- Games",
+  "setId": "21058:44519",
+  "setName": "Game Studio Block",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "StudioHero"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44519"
+ },
+ {
+  "figmaComponentId": "FIG-071",
+  "pageName": "- Games",
+  "setId": "21058:44609",
+  "setName": "Live Event Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "StudioEventCard"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44609"
+ },
+ {
+  "figmaComponentId": "FIG-072",
+  "pageName": "- Games",
+  "setId": "21058:44708",
+  "setName": "Coming Soon Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "ComingSoonCard"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44708"
+ },
+ {
+  "figmaComponentId": "FIG-073",
+  "pageName": "- Games",
+  "setId": "21058:44622",
+  "setName": "Perk Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "FollowerPerk"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44622"
+ },
+ {
+  "figmaComponentId": "FIG-074",
+  "pageName": "- Games",
+  "setId": "21059:333",
+  "setName": "Game Hero Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "HomeHeroBanner",
+   "FeaturedGameHero (unused)"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/home_hero_banner.md",
+  "primaryStatus": "UNUSED_COMPONENT",
+  "statuses": [
+   "UNUSED_COMPONENT",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-016"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21059-333"
+ },
+ {
+  "figmaComponentId": "FIG-075",
+  "pageName": "- Games",
+  "setId": "21058:44563",
+  "setName": "Game Level Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "GamePlayProgressSection"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44563"
+ },
+ {
+  "figmaComponentId": "FIG-076",
+  "pageName": "- Games",
+  "setId": "20231:133188",
+  "setName": "Studio Card",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "StudioCard"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "-",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20231-133188"
+ },
+ {
+  "figmaComponentId": "FIG-077",
+  "pageName": "- Games",
+  "setId": "21058:43878",
+  "setName": "Game Row",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "DownloadGameRow",
+   "GameActionRow"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-43878"
+ },
+ {
+  "figmaComponentId": "FIG-078",
+  "pageName": "- Games",
+  "setId": "19914:397",
+  "setName": "Game List Row",
+  "variantCount": 10,
+  "flutterCandidates": [
+   "DownloadGameRow",
+   "ProfileGameRow",
+   "PlayerHubInstalledGame"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19914-397"
+ },
+ {
+  "figmaComponentId": "FIG-079",
+  "pageName": "- Games",
+  "setId": "21058:44664",
+  "setName": "Studio News Row",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "StudioNewsRow"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44664"
+ },
+ {
+  "figmaComponentId": "FIG-080",
+  "pageName": "- Games",
+  "setId": "21058:44653",
+  "setName": "Studio Game Row",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "StudioListedGame"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44653"
+ },
+ {
+  "figmaComponentId": "FIG-081",
+  "pageName": "- Games",
+  "setId": "21058:43911",
+  "setName": "Top Chart Row",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "GamesChartList"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-43911"
+ },
+ {
+  "figmaComponentId": "FIG-082",
+  "pageName": "- Games",
+  "setId": "21058:44080",
+  "setName": "Bookmark Row",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "GamesBookmarksScreen rows"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44080"
+ },
+ {
+  "figmaComponentId": "FIG-083",
+  "pageName": "- Games",
+  "setId": "18526:11914",
+  "setName": "Comment",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "ReviewTile"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "-",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "FIGMA_INCONSISTENCY",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-043"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18526-11914"
+ },
+ {
+  "figmaComponentId": "FIG-084",
+  "pageName": "- Games",
+  "setId": "21058:44134",
+  "setName": "Rating Summary",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "RatingSummary"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44134"
+ },
+ {
+  "figmaComponentId": "FIG-085",
+  "pageName": "- Games",
+  "setId": "21058:44159",
+  "setName": "AI Review Summary",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "AiSummaryCard"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44159"
+ },
+ {
+  "figmaComponentId": "FIG-086",
+  "pageName": "- Games",
+  "setId": "21058:44190",
+  "setName": "Rate This Game",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "GameReviewAction"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-44190"
+ },
+ {
+  "figmaComponentId": "FIG-087",
+  "pageName": "- Ads",
+  "setId": "21033:135736",
+  "setName": "Ad Section Header",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "AppSectionHeader (Why this ad action)"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/home.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21033-135736"
+ },
+ {
+  "figmaComponentId": "FIG-088",
+  "pageName": "- Ads",
+  "setId": "21033:135766",
+  "setName": "Sponsored Game Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "SponsoredGameCard",
+   "HomeSponsoredCard"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/home.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21033-135766"
+ },
+ {
+  "figmaComponentId": "FIG-089",
+  "pageName": "- Ads",
+  "setId": "21058:1280",
+  "setName": "Sponsored Studio Card",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-1280"
+ },
+ {
+  "figmaComponentId": "FIG-090",
+  "pageName": "- Ads",
+  "setId": "21058:1216",
+  "setName": "Sponsored Quest",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "MissionSponsoredQuest"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/mission_feature_cards.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-1216"
+ },
+ {
+  "figmaComponentId": "FIG-091",
+  "pageName": "- Campaign",
+  "setId": "21058:288",
+  "setName": "Mission Campaign Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "MissionCampaignBanner"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "MISSING_ID"
+  ],
+  "findings": [
+   "F-024"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-288"
+ },
+ {
+  "figmaComponentId": "FIG-092",
+  "pageName": "- Campaign",
+  "setId": "21058:414",
+  "setName": "Campaign List Card",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "CampaignScreen cards"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-414"
+ },
+ {
+  "figmaComponentId": "FIG-093",
+  "pageName": "- Campaign",
+  "setId": "18526:11872",
+  "setName": "Event and Offer Card",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "EventOfferCard"
+  ],
+  "evidence": "NODE_ID_IN_CODE",
+  "doc": "-",
+  "primaryStatus": "PARTIAL_MATCH",
+  "statuses": [
+   "PARTIAL_MATCH",
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18526-11872"
+ },
+ {
+  "figmaComponentId": "FIG-094",
+  "pageName": "- Social",
+  "setId": "21058:265",
+  "setName": "Clan Chat Message",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-265"
+ },
+ {
+  "figmaComponentId": "FIG-095",
+  "pageName": "- Social",
+  "setId": "21058:171",
+  "setName": "Post Card",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-171"
+ },
+ {
+  "figmaComponentId": "FIG-096",
+  "pageName": "- Social",
+  "setId": "21058:134",
+  "setName": "Channel Row",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-134"
+ },
+ {
+  "figmaComponentId": "FIG-097",
+  "pageName": "- Social",
+  "setId": "20247:141851",
+  "setName": "Server Item",
+  "variantCount": 4,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20247-141851"
+ },
+ {
+  "figmaComponentId": "FIG-098",
+  "pageName": "- Social",
+  "setId": "21058:274",
+  "setName": "Friend Avatar",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-274"
+ },
+ {
+  "figmaComponentId": "FIG-099",
+  "pageName": "- Social",
+  "setId": "21058:236",
+  "setName": "Clan Card",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-236"
+ },
+ {
+  "figmaComponentId": "FIG-100",
+  "pageName": "- Social",
+  "setId": "21058:251",
+  "setName": "Member Row",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-251"
+ },
+ {
+  "figmaComponentId": "FIG-101",
+  "pageName": "- Social",
+  "setId": "20247:143755",
+  "setName": "Leaderboard Row",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "LeaderboardRankRow"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "reference/components/global_component_layer_matrix.md",
+  "primaryStatus": "MISSING_STATE",
+  "statuses": [
+   "MISSING_STATE",
+   "MISSING_ID",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-024"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20247-143755"
+ },
+ {
+  "figmaComponentId": "FIG-102",
+  "pageName": "- Store",
+  "setId": "20122:322",
+  "setName": "Shop Card",
+  "variantCount": 8,
+  "flutterCandidates": [
+   "ShopPackCard",
+   "ShopPhysicalPrizeCard",
+   "ShopCategoryCard"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/shop_fidelity.md (file 6j6P4...)",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-004"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20122-322"
+ },
+ {
+  "figmaComponentId": "FIG-103",
+  "pageName": "- Store",
+  "setId": "20366:802",
+  "setName": "Inventory Item",
+  "variantCount": 48,
+  "flutterCandidates": [
+   "ShopOwnedItemCard",
+   "ShopPointsInventory"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/shop_fidelity.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "MISSING_ID"
+  ],
+  "findings": [
+   "F-004",
+   "F-024"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20366-802"
+ },
+ {
+  "figmaComponentId": "FIG-104",
+  "pageName": "- Store",
+  "setId": "19862:43237",
+  "setName": "Payment Method",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "ShopPaymentMethodRow"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/shop_fidelity.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-004"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19862-43237"
+ },
+ {
+  "figmaComponentId": "FIG-105",
+  "pageName": "- Store",
+  "setId": "18994:23130",
+  "setName": "Transaction Card",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "ShopTransactionCard"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/shop_fidelity.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-004"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=18994-23130"
+ },
+ {
+  "figmaComponentId": "FIG-106",
+  "pageName": "- Store",
+  "setId": "20278:86",
+  "setName": "Receipt Card",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "ShopReceipt",
+   "ShopReceiptPaper"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/shop_fidelity.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "MISSING_ID"
+  ],
+  "findings": [
+   "F-004",
+   "F-024"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20278-86"
+ },
+ {
+  "figmaComponentId": "FIG-107",
+  "pageName": "- Support",
+  "setId": "20444:31",
+  "setName": "Help Tab",
+  "variantCount": 4,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20444-31"
+ },
+ {
+  "figmaComponentId": "FIG-108",
+  "pageName": "- Support",
+  "setId": "20444:138",
+  "setName": "Help Island",
+  "variantCount": 6,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20444-138"
+ },
+ {
+  "figmaComponentId": "FIG-109",
+  "pageName": "- Support",
+  "setId": "21058:39353",
+  "setName": "Help Search Bar",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "AppSearchField (generic)"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/search_field.md",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-39353"
+ },
+ {
+  "figmaComponentId": "FIG-110",
+  "pageName": "- Support",
+  "setId": "20444:215",
+  "setName": "Help Quick Card",
+  "variantCount": 8,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20444-215"
+ },
+ {
+  "figmaComponentId": "FIG-111",
+  "pageName": "- Support",
+  "setId": "20446:208",
+  "setName": "Help Message Row",
+  "variantCount": 16,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20446-208"
+ },
+ {
+  "figmaComponentId": "FIG-112",
+  "pageName": "- Support",
+  "setId": "20446:270",
+  "setName": "Help Step",
+  "variantCount": 6,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20446-270"
+ },
+ {
+  "figmaComponentId": "FIG-113",
+  "pageName": "- Support",
+  "setId": "21058:39709",
+  "setName": "Help Contact Row",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-39709"
+ },
+ {
+  "figmaComponentId": "FIG-114",
+  "pageName": "- Support",
+  "setId": "21058:39590",
+  "setName": "FAQ Row",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-39590"
+ },
+ {
+  "figmaComponentId": "FIG-115",
+  "pageName": "- Support",
+  "setId": "21058:39600",
+  "setName": "Answer Step",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-39600"
+ },
+ {
+  "figmaComponentId": "FIG-116",
+  "pageName": "- Support",
+  "setId": "20446:339",
+  "setName": "Helpful Prompt",
+  "variantCount": 6,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20446-339"
+ },
+ {
+  "figmaComponentId": "FIG-117",
+  "pageName": "- Support",
+  "setId": "20446:388",
+  "setName": "Ticket Row",
+  "variantCount": 6,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20446-388"
+ },
+ {
+  "figmaComponentId": "FIG-118",
+  "pageName": "- Support",
+  "setId": "20125:146373",
+  "setName": "Department Card",
+  "variantCount": 48,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20125-146373"
+ },
+ {
+  "figmaComponentId": "FIG-119",
+  "pageName": "- Support",
+  "setId": "21058:40135",
+  "setName": "Topic Row",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-40135"
+ },
+ {
+  "figmaComponentId": "FIG-120",
+  "pageName": "- Support",
+  "setId": "21058:39267",
+  "setName": "Chat Message / Short",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "ShopPhysicalMessageBubble"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-39267"
+ },
+ {
+  "figmaComponentId": "FIG-121",
+  "pageName": "- Support",
+  "setId": "21058:39257",
+  "setName": "Chat Message / Long",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "ShopPhysicalMessageBubble"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-39257"
+ },
+ {
+  "figmaComponentId": "FIG-122",
+  "pageName": "- Profile",
+  "setId": "21058:74580",
+  "setName": "Menu Item",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "AccountMenuItem"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/settings_menu_item_instance.md (file fIJ70...)",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-004"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-74580"
+ },
+ {
+  "figmaComponentId": "FIG-123",
+  "pageName": "- Profile",
+  "setId": "21058:74563",
+  "setName": "Stat Tile",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "AccountMenuStat",
+   "ProfileStatsCard"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/settings_profile_instances.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-74563"
+ },
+ {
+  "figmaComponentId": "FIG-124",
+  "pageName": "- Profile",
+  "setId": "20213:90",
+  "setName": "Achievement Row",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "ProfileAchievementRow",
+   "PlayerHubAchievement"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/settings_achievements_instances.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20213-90"
+ },
+ {
+  "figmaComponentId": "FIG-125",
+  "pageName": "- Profile",
+  "setId": "20213:180",
+  "setName": "My Game Row",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "ProfileGameRow",
+   "PlayerHubInstalledGame"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/settings_my_games_instances.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20213-180"
+ },
+ {
+  "figmaComponentId": "FIG-126",
+  "pageName": "- Profile",
+  "setId": "20213:135",
+  "setName": "Linked Account Row",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "SettingsLinkedCard",
+   "LinkedServiceChoice"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/settings_linked_instances.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20213-135"
+ },
+ {
+  "figmaComponentId": "FIG-127",
+  "pageName": "- Profile",
+  "setId": "20604:175",
+  "setName": "Choice Row",
+  "variantCount": 4,
+  "flutterCandidates": [
+   "IdentityDocumentChoices",
+   "AccountLimitOption"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/settings_identity_verification_flow.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-016"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20604-175"
+ },
+ {
+  "figmaComponentId": "FIG-128",
+  "pageName": "- Profile",
+  "setId": "20604:196",
+  "setName": "Verify Status",
+  "variantCount": 8,
+  "flutterCandidates": [
+   "AppStatusChip?",
+   "IdentityResultHero"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20604-196"
+ },
+ {
+  "figmaComponentId": "FIG-129",
+  "pageName": "- Profile",
+  "setId": "20604:268",
+  "setName": "Address Card",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "AddressSavedCard"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/settings_address_instances.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20604-268"
+ },
+ {
+  "figmaComponentId": "FIG-130",
+  "pageName": "- Profile",
+  "setId": "20605:273",
+  "setName": "Camera View",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "IdentityDocumentCameraSurface",
+   "IdentityFaceCameraSurface"
+  ],
+  "evidence": "CONTRACT",
+  "doc": "contracts/settings_identity_verification_flow.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20605-273"
+ },
+ {
+  "figmaComponentId": "FIG-131",
+  "pageName": "- Profile",
+  "setId": "20756:203189",
+  "setName": "ID Card",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20756-203189"
+ },
+ {
+  "figmaComponentId": "FIG-132",
+  "pageName": "- Profile",
+  "setId": "19864:50301",
+  "setName": "Device Row (standalone component)",
+  "variantCount": 1,
+  "flutterCandidates": [
+   "SettingsDeviceCard"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/settings_security_instances.md",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19864-50301"
+ },
+ {
+  "figmaComponentId": "FIG-133",
+  "pageName": "- Profile",
+  "setId": "19866:54178",
+  "setName": "Wallet Card (standalone component, Legacy Wallet section)",
+  "variantCount": 1,
+  "flutterCandidates": [
+   "AccountWalletBody"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "FIGMA_INCONSISTENCY"
+  ],
+  "findings": [
+   "F-044"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=19866-54178"
+ },
+ {
+  "figmaComponentId": "FIG-134",
+  "pageName": "- Profile",
+  "setId": "20133:210",
+  "setName": "Wallet Row (standalone component, Legacy Wallet section)",
+  "variantCount": 1,
+  "flutterCandidates": [
+   "AccountWalletBody"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED",
+   "FIGMA_INCONSISTENCY"
+  ],
+  "findings": [
+   "F-044"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20133-210"
+ },
+ {
+  "figmaComponentId": "FIG-135",
+  "pageName": "- Wallet",
+  "setId": "20502:113",
+  "setName": "Wallet Card",
+  "variantCount": 6,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "FIGMA_INCONSISTENCY",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012",
+   "F-044"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20502-113"
+ },
+ {
+  "figmaComponentId": "FIG-136",
+  "pageName": "- Wallet",
+  "setId": "20502:335",
+  "setName": "Bill Card",
+  "variantCount": 6,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20502-335"
+ },
+ {
+  "figmaComponentId": "FIG-137",
+  "pageName": "- Wallet",
+  "setId": "20506:778",
+  "setName": "Card Option",
+  "variantCount": 12,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20506-778"
+ },
+ {
+  "figmaComponentId": "FIG-138",
+  "pageName": "- Wallet",
+  "setId": "20506:779",
+  "setName": "Design Tile",
+  "variantCount": 20,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20506-779"
+ },
+ {
+  "figmaComponentId": "FIG-139",
+  "pageName": "- Wallet",
+  "setId": "20506:780",
+  "setName": "Card Editor",
+  "variantCount": 6,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20506-780"
+ },
+ {
+  "figmaComponentId": "FIG-140",
+  "pageName": "- Wallet",
+  "setId": "20520:1135",
+  "setName": "Method Option",
+  "variantCount": 8,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20520-1135"
+ },
+ {
+  "figmaComponentId": "FIG-141",
+  "pageName": "- Wallet",
+  "setId": "20573:197734",
+  "setName": "Chip Swatch",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20573-197734"
+ },
+ {
+  "figmaComponentId": "FIG-142",
+  "pageName": "- Wallet",
+  "setId": "20507:849",
+  "setName": "Wallet Action",
+  "variantCount": 8,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20507-849"
+ },
+ {
+  "figmaComponentId": "FIG-143",
+  "pageName": "- Wallet",
+  "setId": "20552:900",
+  "setName": "Wallet Transaction",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "ShopTransactionCard"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "FIGMA_INCONSISTENCY",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012",
+   "F-044"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20552-900"
+ },
+ {
+  "figmaComponentId": "FIG-144",
+  "pageName": "- Wallet",
+  "setId": "20507:851",
+  "setName": "Feature Row",
+  "variantCount": 8,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20507-851"
+ },
+ {
+  "figmaComponentId": "FIG-145",
+  "pageName": "- Wallet",
+  "setId": "20507:855",
+  "setName": "Detail Row",
+  "variantCount": 4,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20507-855"
+ },
+ {
+  "figmaComponentId": "FIG-146",
+  "pageName": "- Wallet",
+  "setId": "21058:76300",
+  "setName": "Balance Split",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-76300"
+ },
+ {
+  "figmaComponentId": "FIG-147",
+  "pageName": "- Wallet",
+  "setId": "20558:1013",
+  "setName": "Wallet Insight",
+  "variantCount": 4,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20558-1013"
+ },
+ {
+  "figmaComponentId": "FIG-148",
+  "pageName": "- Wallet",
+  "setId": "21058:75900",
+  "setName": "Wallet Promo",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21058-75900"
+ },
+ {
+  "figmaComponentId": "FIG-149",
+  "pageName": "- Wallet",
+  "setId": "20495:275",
+  "setName": "Card Wordmark",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20495-275"
+ },
+ {
+  "figmaComponentId": "FIG-150",
+  "pageName": "- Wallet",
+  "setId": "20502:459",
+  "setName": "Logo Tile",
+  "variantCount": 3,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20502-459"
+ },
+ {
+  "figmaComponentId": "FIG-151",
+  "pageName": "- Wallet",
+  "setId": "20490:43",
+  "setName": "Pager Dots",
+  "variantCount": 6,
+  "flutterCandidates": [
+   "AppPageIndicator"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/page_indicator.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED",
+   "FIGMA_INCONSISTENCY"
+  ],
+  "findings": [
+   "F-045"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20490-43"
+ },
+ {
+  "figmaComponentId": "FIG-152",
+  "pageName": "- Wallet",
+  "setId": "20603:1063",
+  "setName": "Tier Badge",
+  "variantCount": 10,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20603-1063"
+ },
+ {
+  "figmaComponentId": "FIG-153",
+  "pageName": "- Wallet",
+  "setId": "21059:1766",
+  "setName": "Catalog Header",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21059-1766"
+ },
+ {
+  "figmaComponentId": "FIG-154",
+  "pageName": "- Wallet",
+  "setId": "20603:1082",
+  "setName": "Colour Swatch",
+  "variantCount": 2,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20603-1082"
+ },
+ {
+  "figmaComponentId": "FIG-155",
+  "pageName": "- Wallet",
+  "setId": "20509:715",
+  "setName": "Platform Mark (standalone component)",
+  "variantCount": 1,
+  "flutterCandidates": [
+   "PlatformGlyph"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "-",
+  "primaryStatus": "UNVERIFIED",
+  "statuses": [
+   "UNVERIFIED"
+  ],
+  "findings": [],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20509-715"
+ },
+ {
+  "figmaComponentId": "FIG-156",
+  "pageName": "- Wallet",
+  "setId": "20520:1025",
+  "setName": "Shetab Tile (standalone component)",
+  "variantCount": 1,
+  "flutterCandidates": [],
+  "evidence": "NONE",
+  "doc": "-",
+  "primaryStatus": "MISSING_IN_FLUTTER",
+  "statuses": [
+   "MISSING_IN_FLUTTER",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-012"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=20520-1025"
+ },
+ {
+  "figmaComponentId": "FIG-157",
+  "pageName": "- Auth",
+  "setId": "21056:1607",
+  "setName": "Signed-in Account",
+  "variantCount": 2,
+  "flutterCandidates": [
+   "AccountSwitcherRow",
+   "ContinueAsCard",
+   "PasswordAccountCard"
+  ],
+  "evidence": "NAME_ONLY",
+  "doc": "contracts/auth_entry_primitives.md",
+  "primaryStatus": "DUPLICATE_IMPLEMENTATION",
+  "statuses": [
+   "DUPLICATE_IMPLEMENTATION",
+   "UNVERIFIED"
+  ],
+  "findings": [
+   "F-015"
+  ],
+  "link": "https://www.figma.com/design/7P9rKyX2Qketzjwwah4peT/?node-id=21056-1607"
+ }
+]

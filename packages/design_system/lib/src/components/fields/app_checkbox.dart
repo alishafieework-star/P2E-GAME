@@ -6,7 +6,7 @@ import 'package:flutter/services.dart';
 import '../../identity/element_identity.dart';
 import '../../theme/skin_theme.dart';
 import '../../tokens/button_motion.dart';
-import '../../tokens/generated/html_journey_tokens.g.dart';
+import '../../tokens/generated/components/interaction_tokens.g.dart';
 import '../../tokens/field_spec.dart' show FieldMotion;
 
 /// Provisional checkbox from the HTML prototype (D-144). Figma only has the
@@ -46,7 +46,7 @@ class _AppCheckboxState extends State<AppCheckbox>
   void initState() {
     super.initState();
     node = widget.focusNode ?? FocusNode();
-    pop = AnimationController(vsync: this, duration: HtmlJourneyTokens.cbPopMs)
+    pop = AnimationController(vsync: this, duration: CheckboxTokens.pop)
       ..value = 1;
   }
 
@@ -83,8 +83,8 @@ class _AppCheckboxState extends State<AppCheckbox>
     final label = Theme.of(context).textTheme.bodyLarge!;
     final style = label.copyWith(
       color: roles.color('On Surface/Base'),
-      fontSize: HtmlJourneyTokens.cbLabelSize,
-      height: HtmlJourneyTokens.cbLabelLine / HtmlJourneyTokens.cbLabelSize,
+      fontSize: CheckboxTokens.labelSize,
+      height: CheckboxTokens.labelLine / CheckboxTokens.labelSize,
       fontWeight: FontWeight.w400,
     );
     return ElementIdentity(
@@ -140,7 +140,7 @@ class _AppCheckboxState extends State<AppCheckbox>
                   children: [
                     Padding(
                       padding: const EdgeInsetsDirectional.all(
-                        HtmlJourneyTokens.cbPad,
+                        CheckboxTokens.pad,
                       ),
                       child: AnimatedBuilder(
                         animation: pop,
@@ -152,17 +152,17 @@ class _AppCheckboxState extends State<AppCheckbox>
                           pop: pop.value,
                           accent: accent,
                           outline: roles.color('Outline/Base'),
-                          mark: HtmlJourneyTokens.obWhite,
+                          mark: CheckboxTokens.tick,
                           duration: reduced
                               ? Duration.zero
-                              : HtmlJourneyTokens.cbMs,
+                              : CheckboxTokens.change,
                         ),
                       ),
                     ),
                     Flexible(
                       child: Padding(
                         padding: const EdgeInsetsDirectional.symmetric(
-                          horizontal: HtmlJourneyTokens.cbLabelPad,
+                          horizontal: CheckboxTokens.labelPad,
                         ),
                         child: Text(widget.label, style: style),
                       ),
@@ -204,41 +204,31 @@ class _Box extends StatelessWidget {
         : pop < 0.6
         ? 0.88 + (1.08 - 0.88) * (pop / 0.6)
         : 1.08 + (1 - 1.08) * ((pop - 0.6) / 0.4);
-    final tick = HtmlJourneyTokens.spring.transform(pop.clamp(0.0, 1.0));
+    final tick = ControlCurves.spring.transform(pop.clamp(0.0, 1.0));
     final scale = pressed ? ButtonMotion.togglePressedScale : boxPop;
     return AnimatedScale(
       scale: scale,
-      duration: pressed || pop >= 1
-          ? HtmlJourneyTokens.cbPressMs
-          : Duration.zero,
-      curve: HtmlJourneyTokens.ease,
+      duration: pressed || pop >= 1 ? CheckboxTokens.press : Duration.zero,
+      curve: ControlCurves.ease,
       child: Stack(
         clipBehavior: Clip.none,
         children: [
           if (focused)
             PositionedDirectional(
-              start:
-                  -(HtmlJourneyTokens.cbFocusGap +
-                      HtmlJourneyTokens.cbFocusRing),
-              end:
-                  -(HtmlJourneyTokens.cbFocusGap +
-                      HtmlJourneyTokens.cbFocusRing),
-              top:
-                  -(HtmlJourneyTokens.cbFocusGap +
-                      HtmlJourneyTokens.cbFocusRing),
-              bottom:
-                  -(HtmlJourneyTokens.cbFocusGap +
-                      HtmlJourneyTokens.cbFocusRing),
+              start: -(CheckboxTokens.focusGap + CheckboxTokens.focusRing),
+              end: -(CheckboxTokens.focusGap + CheckboxTokens.focusRing),
+              top: -(CheckboxTokens.focusGap + CheckboxTokens.focusRing),
+              bottom: -(CheckboxTokens.focusGap + CheckboxTokens.focusRing),
               child: DecoratedBox(
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(
-                    HtmlJourneyTokens.cbRadius +
-                        HtmlJourneyTokens.cbFocusGap +
-                        HtmlJourneyTokens.cbFocusRing,
+                    CheckboxTokens.radius +
+                        CheckboxTokens.focusGap +
+                        CheckboxTokens.focusRing,
                   ),
                   border: Border.all(
                     color: accent,
-                    width: HtmlJourneyTokens.cbFocusRing,
+                    width: CheckboxTokens.focusRing,
                   ),
                 ),
               ),
@@ -246,14 +236,14 @@ class _Box extends StatelessWidget {
           AnimatedContainer(
             duration: duration,
             curve: Curves.ease,
-            width: HtmlJourneyTokens.cbBox,
-            height: HtmlJourneyTokens.cbBox,
+            width: CheckboxTokens.box,
+            height: CheckboxTokens.box,
             decoration: BoxDecoration(
               color: checked ? accent : null,
-              borderRadius: BorderRadius.circular(HtmlJourneyTokens.cbRadius),
+              borderRadius: BorderRadius.circular(CheckboxTokens.radius),
               border: Border.all(
                 color: checked ? accent : outline,
-                width: HtmlJourneyTokens.cbBorder,
+                width: CheckboxTokens.border,
               ),
             ),
             child: checked
@@ -284,16 +274,13 @@ class _TickPainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
-    const w = HtmlJourneyTokens.cbTickW;
-    const h = HtmlJourneyTokens.cbTickH;
-    const stroke = HtmlJourneyTokens.cbTickStroke;
+    const w = CheckboxTokens.tickW;
+    const h = CheckboxTokens.tickH;
+    const stroke = CheckboxTokens.tickStroke;
     canvas.save();
     canvas.translate(size.width / 2, size.height / 2);
     canvas.rotate(-math.pi / 4);
-    canvas.translate(
-      HtmlJourneyTokens.cbTickNudge,
-      -HtmlJourneyTokens.cbTickNudge,
-    );
+    canvas.translate(CheckboxTokens.tickNudge, -CheckboxTokens.tickNudge);
     canvas.scale(scale);
     canvas.translate(-(w + stroke) / 2, -(h + stroke) / 2);
     final paint = Paint()

@@ -5,6 +5,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 /// Words for the Internet pack confirmation. The screen owns localization.
 class ShopRedeemCopy {
   const ShopRedeemCopy({
@@ -141,7 +143,7 @@ class _ShopRedeemSheetState extends State<ShopRedeemSheet> {
                   SizedBox(height: ShopMetrics.gapMd),
                   _pair(context, copy.durationLabel, copy.duration),
                   SizedBox(height: ShopMetrics.gapMd),
-                  const ShopHairline(),
+                  const AppDivider(elementId: 'shop.redeem.divider'),
                   SizedBox(height: ShopMetrics.gapMd),
                   _pair(context, copy.totalLabel, copy.total),
                 ],
@@ -168,8 +170,7 @@ class _ShopRedeemSheetState extends State<ShopRedeemSheet> {
                 label: copy.cancel,
                 onPressed: () => Navigator.of(context).pop(false),
                 family: AppButtonFamily.hug,
-                backgroundColor: ShopRoles.surfaceHigh.resolve(context),
-                foregroundColor: ShopRoles.emphasis.resolve(context),
+                tone: AppButtonTone.quiet,
               ),
               SizedBox(width: ShopMetrics.gapXl),
               Expanded(

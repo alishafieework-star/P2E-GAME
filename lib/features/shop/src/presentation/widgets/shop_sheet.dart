@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Source handle strip; content owns its source padding instead of AppSheet.
 class ShopSheet extends StatelessWidget {

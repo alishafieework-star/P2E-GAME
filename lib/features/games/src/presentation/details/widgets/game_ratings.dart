@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'game_surface.dart';
@@ -92,7 +93,7 @@ class RatingSummary extends StatelessWidget {
       ),
       componentId: 'game.rating-summary',
       structureRef: 'game.rating-summary',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: '18526:12106',
       componentSetId: null,
       rawSetName: 'Ratings',
@@ -243,7 +244,7 @@ class AiSummaryCard extends StatelessWidget {
       ),
       componentId: 'game.ai-summary',
       structureRef: 'game.ai-summary',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: '18526:12149',
       componentSetId: null,
       rawSetName: 'Summarized by AI',
@@ -334,7 +335,7 @@ class ReviewTile extends StatelessWidget {
       ),
       componentId: 'game.review',
       structureRef: 'game.review',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: '18526:11913',
       componentSetId: '18526:11914',
       rawSetName: 'Comment',

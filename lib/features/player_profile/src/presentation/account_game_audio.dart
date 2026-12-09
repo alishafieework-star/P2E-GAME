@@ -10,6 +10,9 @@ import '../../../../shared/session/session.dart';
 import 'widgets/settings_group.dart';
 import 'widgets/settings_volume_row.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+
 typedef AudioGameChoice = ({String id, String name});
 
 /// Root projects current server catalog; this feature invents no game roster.

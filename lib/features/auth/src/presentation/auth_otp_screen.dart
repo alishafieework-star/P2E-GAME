@@ -24,6 +24,8 @@ import 'otp/player_otp_input.dart';
 import 'otp/widgets/otp_prompt_row.dart';
 import 'otp/sms_access_sheet.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+
 class AuthOtpScreen extends ConsumerStatefulWidget {
   const AuthOtpScreen({super.key});
   @override
@@ -223,42 +225,12 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Padding(
-              padding: const EdgeInsetsDirectional.symmetric(
-                horizontal: AuthEntryTokens.pageInset,
-                vertical: AuthEntryTokens.headingGap,
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    strings.authOtpTitle,
-                    style: AuthTextTokens
-                        .byName['English/Baseline/Headline-Small']!
-                        .copyWith(color: roles.color('On Surface/Emphasis')),
-                  ),
-                  SizedBox(height: AuthEntryTokens.headingGap),
-                  Text.rich(
-                    TextSpan(
-                      style: AuthTextTokens
-                          .byName['English/Variant/Button-Medium']!
-                          .copyWith(color: roles.color('On Surface/Base')),
-                      children: [
-                        TextSpan(text: strings.authOtpSubtitleLead),
-                        TextSpan(
-                          text: '\u2066$shownDestination\u2069',
-                          style: AuthTextTokens
-                              .byName['English/Baseline/Label-Small']!
-                              .copyWith(
-                                color: roles.color('On Surface/Emphasis'),
-                              ),
-                        ),
-                        TextSpan(text: strings.authOtpSubtitleEnd),
-                      ],
-                    ),
-                  ),
-                ],
-              ),
+            // D-406: Master Page Header (FIG-038).
+            AppPageHeader(
+              elementId: 'auth.otp.header',
+              title: strings.authOtpTitle,
+              subtitle:
+                  '${strings.authOtpSubtitleLead}\u2066$shownDestination\u2069${strings.authOtpSubtitleEnd}',
             ),
             Expanded(
               child: Padding(

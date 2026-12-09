@@ -1,0 +1,35 @@
+00:00 +0: loading D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart
+00:00 +0: D:/projects/My-Game/test/app/router/account_transition_test.dart: source-specific surface reuses shared Sheet motion reduced=false
+00:00 +1: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+00:00 +2: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+00:00 +3: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+00:00 +4: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+00:00 +5: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+00:00 +6: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      main.<anonymous closure> (file:///D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart:78:16)
+<asynchronous suspension>
+#3      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#4      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  all Settings charts wait for route entrance and never replay on rebuild or child return
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:00 +6 -1: D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return [E]
+  Test failed. See exception logs above.
+  The test description was: all Settings charts wait for route entrance and never replay on rebuild or child return
+  
+00:00 +6 -1: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/features/player_profile/settings_chart_route_lifecycle_test.dart: all Settings charts wait for route entrance and never replay on rebuild or child return

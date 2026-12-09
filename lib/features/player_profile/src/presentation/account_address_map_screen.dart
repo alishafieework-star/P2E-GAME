@@ -15,11 +15,16 @@ import '../domain/address_map_edit_result.dart';
 import 'account_menu_providers.dart';
 import 'account_map_rendering_providers.dart';
 import 'address_map_ports.dart';
-import 'widgets/account_instance_identity.dart';
-import 'widgets/account_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'widgets/address_map_chrome.dart';
 import 'widgets/address_map_attribution.dart';
 import 'widgets/settings_group.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 /// Source map page; production activation still requires a real renderer.
 class AccountAddressMapScreen extends ConsumerWidget {
@@ -34,13 +39,17 @@ class AccountAddressMapScreen extends ConsumerWidget {
     final editSelection = GoRouter.maybeOf(context) == null
         ? null
         : GoRouterState.of(context).uri.queryParameters['editSelection'];
+    final pickOnly =
+        GoRouter.maybeOf(context) != null &&
+        GoRouterState.of(context).uri.queryParameters['pickOnly'] == 'true';
     return _MapPage(
-      key: ValueKey((scope, status, editSelection)),
+      key: ValueKey((scope, status, editSelection, pickOnly)),
       scope: scope,
       factory: factory,
       gateway: gateway,
       location: location,
       editSelection: editSelection,
+      pickOnly: pickOnly,
     );
   }
 }
@@ -53,12 +62,14 @@ class _MapPage extends ConsumerStatefulWidget {
     required this.gateway,
     required this.location,
     this.editSelection,
+    this.pickOnly = false,
   });
   final SessionScope scope;
   final AddressMapRenderer Function()? factory;
   final AddressMapGateway? gateway;
   final AddressCurrentLocation? location;
   final String? editSelection;
+  final bool pickOnly;
   @override
   ConsumerState<_MapPage> createState() => _MapPageState();
 }
@@ -420,6 +431,9 @@ class _MapPageState extends ConsumerState<_MapPage>
       return;
     }
     generation++;
+    if (widget.factory == null || widget.gateway == null) {
+      ref.invalidate(accountMenuDataProvider);
+    }
     renderer?.dispose();
     setState(() {
       renderer = widget.factory?.call();
@@ -531,7 +545,7 @@ class _MapPageState extends ConsumerState<_MapPage>
         throw const FormatException('Unconfirmed map selection');
       }
       setState(() => confirming = false);
-      if (widget.editSelection != null) {
+      if (widget.editSelection != null || widget.pickOnly) {
         context.pop(AddressMapEditedSelection(matching.single));
         return;
       }
@@ -785,8 +799,9 @@ class _MapPageState extends ConsumerState<_MapPage>
                             onConfirm: controls && selection != null
                                 ? _confirm
                                 : null,
-                            onManual: () =>
-                                _continue('/account/address-manual'),
+                            onManual: controls && selection != null
+                                ? _confirm
+                                : null,
                           ),
                         ),
                       ),

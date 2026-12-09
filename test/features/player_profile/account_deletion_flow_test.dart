@@ -267,21 +267,21 @@ void main() {
       await tester.pumpAndSettle();
       await toCode(tester);
       await tester.tap(
-        find.byKey(const ValueKey('account.delete-code.app-bar.back')),
+        find.byKey(const ValueKey('account.delete-code.app-bar.back.hit')),
       );
       await tester.pumpAndSettle();
       await tapButton(tester, 'account.deletion.send');
       expect(g.sends, 1);
       await tester.tap(
-        find.byKey(const ValueKey('account.delete-code.app-bar.back')),
+        find.byKey(const ValueKey('account.delete-code.app-bar.back.hit')),
       );
       await tester.pumpAndSettle();
       await tester.tap(
-        find.byKey(const ValueKey('account.delete-confirm.app-bar.back')),
+        find.byKey(const ValueKey('account.delete-confirm.app-bar.back.hit')),
       );
       await tester.pumpAndSettle();
       await tester.tap(
-        find.byKey(const ValueKey('account.delete-reason.app-bar.back')),
+        find.byKey(const ValueKey('account.delete-reason.app-bar.back.hit')),
       );
       await tester.pumpAndSettle();
       expect(

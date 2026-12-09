@@ -7,6 +7,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart' show NumberFormat;
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/list_row.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
 
 import '../../../../core/errors/app_failure.dart';
 import '../../../../core/time/clock.dart';
@@ -39,14 +41,17 @@ import '../domain/account_destination_models.dart';
 import 'widgets/account_chrome.dart';
 import 'widgets/account_edit_field.dart';
 import 'widgets/account_menu_avatar.dart';
-import 'widgets/account_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'widgets/profile_edit_avatar.dart';
 import 'widgets/profile_edit_identity_fields.dart';
 import 'widgets/profile_bio_field.dart';
 import 'widgets/profile_favourite_games.dart';
 import 'widgets/profile_preference_row.dart';
-import 'widgets/profile_page_heading.dart';
-import 'widgets/profile_back_bar.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_page_heading.dart';
+
 import 'account_followups.dart';
 import 'account_linked_screen.dart';
 import 'account_profile_body.dart';
@@ -82,6 +87,12 @@ import '../domain/account_achievements_data.dart';
 import '../domain/account_device_session.dart';
 import '../domain/account_profile_summary_data.dart';
 import '../domain/account_settings_sections.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef RecentProfileGame = ({
   String id,
@@ -848,10 +859,9 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
           ? _T.sheetContentGap
           : _T.sectionGap,
       children: [
-        if (sourceHeading case final heading?)
-          ProfilePageHeading(
+        if (sourceHeading != null)
+          AppPageHeader(
             elementId: 'account.${destination.slug}.heading',
-            kind: heading,
             title: destination.title(s),
             subtitle: switch (destination) {
               AccountDestination.games => s.accountGamesSubtitleV2,
@@ -930,92 +940,39 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
             ? PageStorageKey((destination, scope))
             : null,
         elementId: 'account.${destination.slug}.page',
+        // Master App Bar Page=Back 18618:13169 (D-409); Light has no Back
+        // source (D-175), so PageBackAppBar renders nothing there.
         appBar:
-            theme.brightness == Brightness.dark &&
-                const {
-                  AccountDestination.profile,
-                  AccountDestination.edit,
-                  AccountDestination.games,
-                  AccountDestination.achievements,
-                  AccountDestination.invite,
-                  AccountDestination.settings,
-                  AccountDestination.security,
-                  AccountDestination.language,
-                  AccountDestination.devices,
-                  AccountDestination.appearance,
-                  AccountDestination.sound,
-                  AccountDestination.twoStep,
-                  AccountDestination.privacy,
-                  AccountDestination.responsible,
-                }.contains(destination)
-            ? ProfileBackBar(
+            const {
+              AccountDestination.profile,
+              AccountDestination.edit,
+              AccountDestination.games,
+              AccountDestination.achievements,
+              AccountDestination.invite,
+              AccountDestination.settings,
+              AccountDestination.security,
+              AccountDestination.language,
+              AccountDestination.devices,
+              AccountDestination.appearance,
+              AccountDestination.sound,
+              AccountDestination.twoStep,
+              AccountDestination.privacy,
+              AccountDestination.responsible,
+            }.contains(destination)
+            ? PageBackAppBar.notifications(
                 elementId: 'account.${destination.slug}.app-bar',
                 backLabel: s.shellBack,
                 notificationsLabel: s.accountDetailNotifications,
                 onBack: _back,
-                sourceNode: switch (destination) {
-                  AccountDestination.settings => '23168:227742',
-                  AccountDestination.security => '23168:226187',
-                  AccountDestination.language => '23168:229456',
-                  AccountDestination.devices => '23168:228263',
-                  AccountDestination.appearance => '23168:229428',
-                  AccountDestination.sound => '23168:227806',
-                  AccountDestination.twoStep => '23168:228391',
-                  AccountDestination.privacy => '23168:228571',
-                  AccountDestination.responsible => '23168:228802',
-                  _ => '23168:224890',
-                },
-                // D-245: temporarily disabled; never open the old Help route.
-                onNotifications: null,
                 hasUnread: values?['hasUnreadNotifications'] == true,
               )
-            : AppBarSpec.lookup(AppBarCategory.back, theme.brightness) != null
-            ? AppBarScaffoldAdapter(
-                content: AppBarContent(
-                  elementId: 'account.${destination.slug}.app-bar',
-                  configuration: BackAppBar(
-                    back: AppBarAction(label: s.shellBack, onPressed: _back),
-                    help: AppBarAction(
-                      label: s.accountMenuHelp,
-                      onPressed: () => _open(AccountDestination.help),
-                    ),
-                  ),
-                ),
-              )
-            : PreferredSize(
-                preferredSize: const Size.fromHeight(
-                  _T.closeTarget + _T.topInset,
-                ),
-                child: Material(
-                  color: roles.color('Surface/Base'),
-                  child: SafeArea(
-                    bottom: false,
-                    child: Center(
-                      child: ConstrainedBox(
-                        constraints: BoxConstraints(
-                          maxWidth: SizeClass.of(context) == SizeClass.compact
-                              ? double.infinity
-                              : AdaptiveTokens.contentMaxWidth,
-                        ),
-                        child: Padding(
-                          padding: const EdgeInsetsDirectional.fromSTEB(
-                            _T.detailInset,
-                            _T.topInset,
-                            _T.detailInset,
-                            0,
-                          ),
-                          child: AccountSubpageBar(
-                            backLabel: s.shellBack,
-                            helpLabel: s.accountMenuHelp,
-                            onBack: _back,
-                            onHelp: () => pushOnce<void>(
-                              context,
-                              AppLocations.accountDestination('help'),
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
+            : PageBackAppBar(
+                elementId: 'account.${destination.slug}.app-bar',
+                configuration: BackAppBar(
+                  back: AppBarAction(label: s.shellBack, onPressed: _back),
+                  help: AppBarAction(
+                    label: s.accountMenuHelp,
+                    onPressed: () => _open(AccountDestination.help),
                   ),
                 ),
               ),
@@ -1504,14 +1461,23 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
           _settingsSection(
             s.accountDetailNotifications,
             _card([
-              for (final (index, (key, label)) in [
-                ('missionAlerts', s.accountDetailMissionAlerts),
-                ('newQuests', s.accountDetailNewQuests),
-                ('friendMessages', s.accountDetailFriendMessages),
-                ('offers', s.accountDetailOffers),
+              for (final (index, (key, id, label)) in [
+                (
+                  'missionAlerts',
+                  'mission-alerts',
+                  s.accountDetailMissionAlerts,
+                ),
+                ('newQuests', 'new-quests', s.accountDetailNewQuests),
+                (
+                  'friendMessages',
+                  'friend-messages',
+                  s.accountDetailFriendMessages,
+                ),
+                ('offers', 'offers', s.accountDetailOffers),
               ].indexed) ...[
                 if (index > 0) _divider(),
                 AccountToggleRow(
+                  elementId: 'account.notifications.$id',
                   label,
                   data[key] == true,
                   _busy || data[key] is! bool
@@ -2131,82 +2097,31 @@ class _AddAccountFormState extends State<_AddAccountForm> {
   }
 }
 
+/// Account settings toggle. Re-based on the L2 [ListRow] Trailing=Toggle
+/// (Master Settings Row `20686:198749`, D-429): base label and the real
+/// [AppSwitch] replace the hand-drawn switch.
 class AccountToggleRow extends StatelessWidget {
-  const AccountToggleRow(this.label, this.value, this.onChanged, {super.key});
+  const AccountToggleRow(
+    this.label,
+    this.value,
+    this.onChanged, {
+    super.key,
+    required this.elementId,
+  });
+  final String elementId;
   final String label;
   final bool value;
   final ValueChanged<bool>? onChanged;
 
   @override
-  Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    final shape = BorderRadiusDirectional.circular(
-      AccountMenuTokens.toggleRadius,
-    );
-    return Semantics(
-      toggled: value,
-      child: PressAction(
-        onPressed: onChanged == null ? null : () => onChanged!(!value),
-        style: const ButtonStyle(
-          minimumSize: WidgetStatePropertyAll(
-            Size(0, AccountMenuTokens.settingsRowHeight),
-          ),
-          padding: WidgetStatePropertyAll(EdgeInsets.zero),
-        ),
-        child: Container(
-          constraints: const BoxConstraints(minHeight: _T.settingsRowHeight),
-          alignment: AlignmentDirectional.centerStart,
-          padding: const EdgeInsetsDirectional.symmetric(
-            horizontal: _T.detailPanelPadding,
-            vertical: _T.sectionGap,
-          ),
-          child: Row(
-            spacing: AccountMenuTokens.sectionGap,
-            children: [
-              Expanded(
-                child: Text(
-                  label,
-                  style: detailText(
-                    context,
-                    _T.bodySize,
-                    color: roles.color('On Surface/Emphasis'),
-                    weight: FontWeight.w700,
-                  ),
-                ),
-              ),
-              Container(
-                width: AccountMenuTokens.toggleWidth,
-                height: AccountMenuTokens.toggleHeight,
-                padding: const EdgeInsetsDirectional.all(
-                  AccountMenuTokens.toggleInset,
-                ),
-                decoration: BoxDecoration(
-                  color: value
-                      ? AccountMenuTokens.languageInk
-                      : roles.color('Surface Container/Highest'),
-                  borderRadius: shape,
-                ),
-                child: Align(
-                  alignment: value
-                      ? AlignmentDirectional.centerEnd
-                      : AlignmentDirectional.centerStart,
-                  child: AspectRatio(
-                    aspectRatio: 1,
-                    child: DecoratedBox(
-                      decoration: BoxDecoration(
-                        color: _T.walletHeroInk,
-                        shape: BoxShape.circle,
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => ListRow(
+    elementId: elementId,
+    label: label,
+    trailing: ListRowTrailing.toggle,
+    toggled: value,
+    onPressed: onChanged == null ? null : () => onChanged!(!value),
+    onToggle: onChanged,
+  );
 }
 
 class _EditProfile extends StatefulWidget {
@@ -2560,6 +2475,7 @@ class _EditProfileState extends State<_EditProfile> {
             )
           else
             AccountToggleRow(
+              elementId: 'account.edit.leaderboard',
               s.accountDetailLeaderboard,
               _leaderboard,
               submit == null ? null : (v) => setState(() => _leaderboard = v),
@@ -2584,6 +2500,7 @@ class _EditProfileState extends State<_EditProfile> {
               )
             else
               AccountToggleRow(
+                elementId: 'account.edit.discoverable',
                 s.accountFlowDiscoverable,
                 value,
                 submit == null ? null : _setDiscoverable,

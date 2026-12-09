@@ -485,11 +485,13 @@ void main() {
                 if (step == ShopPhysicalStep.inventory) {
                   expect(
                     tester.getRect(find.byType(ShopOwnedItemCard).first).top,
-                    234,
+                    // Master Tabs row is 44 (36 item + 4 padding), D-405.
+                    242,
                   );
                   expect(
+                    // Master Inventory Item 20366:802 row is 104 (D-421).
                     tester.getSize(find.byType(ShopOwnedItemCard).first),
-                    const Size(370, 68),
+                    const Size(370, 104),
                   );
                 }
                 if (step == ShopPhysicalStep.identity) {
@@ -755,7 +757,20 @@ void main() {
       }
 
       Future<void> press(String id) async {
-        final f = id == 'confirm'
+        // Inventory tabs are Master Tabs (D-405): tap the segment label.
+        final tab = switch (id) {
+          'active' => 0,
+          'used' => 1,
+          _ => null,
+        };
+        final f = tab != null
+            ? find
+                  .descendant(
+                    of: find.byType(AppSegmentedTabs),
+                    matching: find.byType(Text),
+                  )
+                  .at(tab)
+            : id == 'confirm'
             ? find.byKey(const ValueKey('shop.physical.confirm'))
             : find
                   .byWidgetPredicate(
@@ -840,9 +855,10 @@ void main() {
       final usedCards = find.byType(ShopOwnedItemCard);
       expect(usedCards, findsNWidgets(3));
       for (var i = 0; i < 3; i++) {
-        expect(tester.getSize(usedCards.at(i)), const Size(370, 68));
+        expect(tester.getSize(usedCards.at(i)), const Size(370, 104));
         // The isolated source body begins after the118px status/header chrome.
-        expect(tester.getRect(usedCards.at(i)).top, 180 + 78 * i);
+        // Master Tabs row is 44 (D-405), 8 taller than the old chips.
+        expect(tester.getRect(usedCards.at(i)).top, 188 + 114 * i);
       }
       expect(find.textContaining('Items move to'), findsNothing);
       await press('active');

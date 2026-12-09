@@ -7,6 +7,8 @@ import 'widgets/identity_capture_surfaces.dart';
 import 'widgets/identity_entry_surfaces.dart';
 import 'widgets/identity_result_surfaces.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
+
 typedef IdentityResultRow = ({IdentityResultRowVisual visual, String label});
 
 /// Source result presentation. The surrounding coordinator supplies the server

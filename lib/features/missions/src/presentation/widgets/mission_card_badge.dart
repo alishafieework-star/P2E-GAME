@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-/// Detached source badge19164:17555. Copy is an input, never a fixed timer.
+/// Mission status badge on the Master Badge (Large, Tonal, Cyan tone,
+/// D-398). Copy is an input, never a fixed timer.
 enum MissionBadgeArtwork { timer, full, warning, download }
 
 class MissionCardBadge extends StatelessWidget {
@@ -14,46 +15,38 @@ class MissionCardBadge extends StatelessWidget {
   final String label;
   final MissionBadgeArtwork artwork;
   @override
+  Widget build(BuildContext context) => AppBadge(
+    elementId: 'mission.card.badge',
+    label: label,
+    size: BadgeSize.large,
+    appearance: BadgeAppearance.tonal,
+    tone: BadgeTone.cyan,
+    iconMode: BadgeIconMode.fill,
+    icon: _MissionStatusArtwork(artwork),
+  );
+}
+
+/// Original monochrome status glyph, tinted with the badge ink (D-023).
+class _MissionStatusArtwork extends AppIcon {
+  const _MissionStatusArtwork(this.artwork);
+  final MissionBadgeArtwork artwork;
+  @override
+  String get iconId => 'source.mission-status-${artwork.name}';
+  @override
+  AppIcon withStyle(AppIconStyle style) => this;
+  @override
+  AppIcon forControl(AppIconStyle style) => this;
+  @override
   Widget build(BuildContext context) {
-    final color = MissionPaints.statusInfo.resolve(context);
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: color.withValues(alpha: MissionMetrics.statusOpacity),
-        borderRadius: BorderRadiusDirectional.circular(
-          MissionMetrics.actionRadius,
-        ),
-      ),
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(
-          minHeight: MissionMetrics.actionHeight,
-        ),
-        child: Padding(
-          padding: const EdgeInsetsDirectional.symmetric(
-            horizontal: MissionMetrics.statusPadding,
-          ),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              SvgPicture.asset(
-                'assets/images/missions/status_${artwork.name}.svg',
-                width: MissionMetrics.rewardIcon,
-                height: MissionMetrics.rewardIcon,
-                excludeFromSemantics: true,
-              ),
-              const SizedBox(width: MissionMetrics.rewardPadding),
-              Padding(
-                padding: const EdgeInsetsDirectional.symmetric(
-                  horizontal: MissionMetrics.statusLabelPadding,
-                ),
-                child: Text(
-                  label,
-                  style: ShopText.bodyStrong.copyWith(color: color),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
+    final theme = IconTheme.of(context);
+    return SvgPicture.asset(
+      'assets/images/missions/status_${artwork.name}.svg',
+      width: theme.size,
+      height: theme.size,
+      colorFilter: theme.color == null
+          ? null
+          : ColorFilter.mode(theme.color!, BlendMode.srcIn),
+      excludeFromSemantics: true,
     );
   }
 }

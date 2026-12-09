@@ -1,9 +1,13 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'account_instance_identity.dart';
-import 'account_source_artwork.dart';
-import 'settings_group.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 typedef _S = SettingsAccountInstanceMetrics;
@@ -284,7 +288,11 @@ class SettingsRecoveryOption extends StatelessWidget {
                   ),
                 ),
                 // Same source radio indicator as Language; the whole option owns focus.
-                SettingsChoiceMark(selected: selected),
+                AppRadioMark(
+                  elementId:
+                      'account.password.recovery.${email ? 'email' : 'phone'}.mark',
+                  selected: selected,
+                ),
               ],
             ),
           ),

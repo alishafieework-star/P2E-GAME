@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 
 /// One shared OS overlay policy. The hero paints under real system chrome;
 /// no fake status-bar widget or platform branch is introduced.

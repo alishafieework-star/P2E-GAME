@@ -12,6 +12,9 @@ import '../../features/player_profile/player_profile.dart';
 import '../../features/player_profile/player_profile_data.dart';
 import '../../shared/maps/raster_map_source.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+
 /// D-286: shared Flutter renderer; provider/network/authentication stay behind
 /// an account-owned backend source. No SDK key, URL or default tile server.
 final class AddressRasterRenderer extends AddressMapRenderer {

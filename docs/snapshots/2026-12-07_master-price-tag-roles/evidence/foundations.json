@@ -1,0 +1,45 @@
+{
+  "source": {
+    "fileKey": "7P9rKyX2Qketzjwwah4peT",
+    "node": "20078:314 (Price Tag / Icon)",
+    "tool": "get_variable_defs (read-only)",
+    "date": "2026-12-07",
+    "mode": "Dark (Theme). On Container roles are applied to both modes like the D-398 Container roles; Light twin pending. Container/Pink, Emerald, Purple and Teal equal the existing Countainer/* roles and are not duplicated"
+  },
+  "collections": [
+    {
+      "id": "master-price-tag",
+      "name": "Master Price Tag roles"
+    }
+  ],
+  "variables": [
+    {
+      "name": "On Container/Purple",
+      "collectionId": "master-price-tag",
+      "resolvedType": "COLOR",
+      "hex": "#604598",
+      "valuesByMode": {
+        "m": {
+          "r": 0.3764705882352941,
+          "g": 0.27058823529411763,
+          "b": 0.596078431372549,
+          "a": 1
+        }
+      }
+    },
+    {
+      "name": "On Container/Teal",
+      "collectionId": "master-price-tag",
+      "resolvedType": "COLOR",
+      "hex": "#014f5a",
+      "valuesByMode": {
+        "m": {
+          "r": 0.00392156862745098,
+          "g": 0.30980392156862746,
+          "b": 0.35294117647058826,
+          "a": 1
+        }
+      }
+    }
+  ]
+}

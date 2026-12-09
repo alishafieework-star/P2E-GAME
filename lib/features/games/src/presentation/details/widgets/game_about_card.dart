@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'game_surface.dart';
@@ -28,7 +29,7 @@ class GameAboutCard extends StatelessWidget {
       ),
       componentId: 'game.about-card',
       structureRef: 'game.about-card',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: '18526:12068',
       componentSetId: null,
       rawSetName: 'About',
@@ -78,7 +79,7 @@ class GameFactCard extends StatelessWidget {
       ),
       componentId: 'game.fact-card',
       structureRef: 'game.fact-card',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: '18526:12071',
       componentSetId: null,
       rawSetName: 'About fact',

@@ -3,9 +3,15 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'account_instance_identity.dart';
-import 'account_source_artwork.dart';
+import 'package:mygame_p2e/shared/tokens/price_tag_tokens.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'profile_progress_track.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef ProfileAchievementEntry = ({
   String id,
@@ -192,7 +198,6 @@ class ProfileAchievementOverview extends StatelessWidget {
               if (value case final value?)
                 ProfileProgressTrack(
                   elementId: 'account.achievements.overview.track',
-                  kind: ProfileProgressKind.aggregate,
                   value: value,
                   label: title,
                   valueLabel: [
@@ -242,33 +247,34 @@ class ProfileAchievementRow extends StatelessWidget {
       return result;
     }
 
+    // Master Price Tag Points Small Pill; Locked shows it at 60 %.
     final reward = entry.reward == null
         ? null
-        : ProfileAchievementReward(
-            elementId: '$elementId.reward',
-            amount: entry.reward!,
-            unit: entry.rewardUnit,
-            locked: !entry.earned,
+        : Opacity(
+            opacity: entry.earned
+                ? 1
+                : SettingsProfileInstanceMetrics.achievementLockedRewardOpacity,
+            child: PriceTag(
+              elementId: '$elementId.reward',
+              amount: entry.reward!,
+              unit: entry.rewardUnit,
+              size: PriceTagSize.small,
+            ),
           );
+    TextStyle rewardText(FontWeight weight) => TextStyle(
+      fontFamily: BundledTypography.family(persian: persian),
+      fontSize: PriceTagTokens.fontSize(PriceTagSize.small, persian: persian),
+      fontWeight: weight,
+    );
     final rewardWidth = entry.reward == null
         ? 0.0
-        : SettingsProfileInstanceMetrics.achievementRewardStart +
-              SettingsProfileInstanceMetrics.achievementRewardEnd +
-              SettingsProfileInstanceMetrics.achievementRewardPlate +
-              SettingsProfileInstanceMetrics.achievementRewardGap +
-              SettingsProfileInstanceMetrics.achievementRewardAmountGap +
-              width(
-                entry.reward!,
-                SettingsProfileInstanceText.achievementRewardAmount(
-                  persian: persian,
-                ),
-              ) +
-              width(
-                entry.rewardUnit,
-                SettingsProfileInstanceText.achievementRewardUnit(
-                  persian: persian,
-                ),
-              );
+        : PriceTagTokens.pillNearPad +
+              PriceTagTokens.iconFarPad(PriceTagSize.small) +
+              PriceTagIconTokens.plate(PriceTagIconSize.small) +
+              PriceTagTokens.iconGap +
+              PriceTagTokens.amountUnitGap +
+              width(entry.reward!, rewardText(FontWeight.w600)) +
+              width(entry.rewardUnit, rewardText(FontWeight.w500));
     final minimumContent = [
       for (final word in entry.title.split(RegExp(r'\s+')))
         width(word, titleStyle),
@@ -365,38 +371,14 @@ class ProfileAchievementRow extends StatelessWidget {
                                     SettingsProfileInstanceMetrics.gameMetaGap,
                                 crossAxisAlignment: WrapCrossAlignment.center,
                                 children: [
-                                  DecoratedBox(
-                                    decoration: BoxDecoration(
-                                      color: SettingsProfileInstanceColors
-                                          .installedContainer,
-                                      borderRadius:
-                                          BorderRadiusDirectional.circular(
-                                            SettingsProfileInstanceMetrics
-                                                .gameBadgeRadius,
-                                          ),
-                                    ),
-                                    child: Padding(
-                                      padding:
-                                          const EdgeInsetsDirectional.symmetric(
-                                            horizontal:
-                                                SettingsProfileInstanceMetrics
-                                                    .gameBadgePaddingInline,
-                                            vertical:
-                                                SettingsProfileInstanceMetrics
-                                                    .gameBadgePaddingBlock,
-                                          ),
-                                      child: Text(
-                                        entry.status,
-                                        style:
-                                            SettingsProfileInstanceText.gameStatus(
-                                              persian: persian,
-                                            ).copyWith(
-                                              color:
-                                                  SettingsProfileInstanceColors
-                                                      .installed,
-                                            ),
-                                      ),
-                                    ),
+                                  // Master Status Badge: Large Badge,
+                                  // Status/Success tonal (D-432).
+                                  AppBadge(
+                                    elementId: '$elementId.status',
+                                    label: entry.status,
+                                    size: BadgeSize.large,
+                                    appearance: BadgeAppearance.tonal,
+                                    tone: BadgeTone.success,
                                   ),
                                   Wrap(
                                     spacing: SettingsProfileInstanceMetrics
@@ -426,7 +408,6 @@ class ProfileAchievementRow extends StatelessWidget {
                                 builder: (context, constraints) {
                                   final track = ProfileProgressTrack(
                                     elementId: '$elementId.progress',
-                                    kind: ProfileProgressKind.achievement,
                                     value: entry.progress!,
                                     label: entry.title,
                                     valueLabel: entry.progressLabel ?? '',
@@ -472,98 +453,6 @@ class ProfileAchievementRow extends StatelessWidget {
                 ],
               );
             },
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class ProfileAchievementReward extends StatelessWidget {
-  const ProfileAchievementReward({
-    super.key,
-    required this.elementId,
-    required this.amount,
-    required this.unit,
-    required this.locked,
-  });
-  final String elementId, amount, unit;
-  final bool locked;
-
-  @override
-  Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    final persian = Directionality.of(context) == TextDirection.rtl;
-    return accountInstanceIdentity(
-      context,
-      elementId: elementId,
-      componentId: 'account.achievement-reward',
-      sourceNode: locked ? '23168:224947' : '23168:224933',
-      rawName: 'Reward',
-      variants: {'locked': locked.toString()},
-      child: Opacity(
-        opacity: locked
-            ? SettingsProfileInstanceMetrics.achievementLockedRewardOpacity
-            : 1,
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            color: roles.surfaceContainerHighest,
-            borderRadius: BorderRadiusDirectional.circular(
-              SettingsProfileInstanceMetrics.achievementRewardRadius,
-            ),
-          ),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.only(
-              start: SettingsProfileInstanceMetrics.achievementRewardStart,
-              end: SettingsProfileInstanceMetrics.achievementRewardEnd,
-              top: SettingsProfileInstanceMetrics.achievementRewardBlock,
-              bottom: SettingsProfileInstanceMetrics.achievementRewardBlock,
-            ),
-            child: Wrap(
-              spacing: SettingsProfileInstanceMetrics.achievementRewardGap,
-              crossAxisAlignment: WrapCrossAlignment.center,
-              children: [
-                DecoratedBox(
-                  decoration: const BoxDecoration(
-                    color: SettingsAccountInstanceColors.pointsContainer,
-                    shape: BoxShape.circle,
-                  ),
-                  child: const SizedBox.square(
-                    dimension:
-                        SettingsProfileInstanceMetrics.achievementRewardPlate,
-                    child: Center(
-                      child: AssetAppIcon(
-                        AppIconId.crown,
-                        size: SettingsProfileInstanceMetrics
-                            .achievementRewardIcon,
-                        color: SettingsAccountInstanceColors.pointsInk,
-                        decorative: true,
-                      ),
-                    ),
-                  ),
-                ),
-                Wrap(
-                  spacing:
-                      SettingsProfileInstanceMetrics.achievementRewardAmountGap,
-                  crossAxisAlignment: WrapCrossAlignment.center,
-                  children: [
-                    Text(
-                      amount,
-                      style:
-                          SettingsProfileInstanceText.achievementRewardAmount(
-                            persian: persian,
-                          ).copyWith(color: roles.onSurfaceEmphasis),
-                    ),
-                    Text(
-                      unit,
-                      style: SettingsProfileInstanceText.achievementRewardUnit(
-                        persian: persian,
-                      ).copyWith(color: roles.onSurfaceBase),
-                    ),
-                  ],
-                ),
-              ],
-            ),
           ),
         ),
       ),

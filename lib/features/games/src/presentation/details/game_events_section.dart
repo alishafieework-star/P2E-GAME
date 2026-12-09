@@ -6,6 +6,8 @@ import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/platform/external_links.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/section_error.dart';
 import 'package:p2e_design_system/design_system.dart';
@@ -14,7 +16,8 @@ import '../../../../missions/missions.dart';
 import '../../domain/game_details.dart';
 import '../game_labels.dart';
 import '../widgets/games_filter_options.dart';
-import 'widgets/event_offer_card.dart';
+
+import 'package:mygame_p2e/shared/widgets/event_offer_card.dart';
 
 /// Events from the game payload, with this game's quests first (D-124).
 class GameEventsSection extends ConsumerStatefulWidget {

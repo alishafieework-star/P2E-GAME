@@ -6,6 +6,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/app/router/game_detail_transition.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart' show Override;
 import 'package:mygame_p2e/features/games/games.dart';
 import 'package:mygame_p2e/features/games/src/presentation/details/widgets/game_media_tile.dart';

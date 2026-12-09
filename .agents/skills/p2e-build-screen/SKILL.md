@@ -12,12 +12,12 @@ Status of this skill: v0.9 draft. Refine it after the pilot screen "Login with E
    scroll content. A missing theme → note it (R-001), build from tokens, mark provisional.
 2. **Read the design.** `get_screenshot` for the visual, `get_metadata` / `component_set_spec.js` / `instance_usage.js` for structure.
    `get_design_context` returns web code: use its values and structure only.
-3. **Map every element** to a `lib/ui` component, a `lib/shared/widgets` widget or a layout widget. Write the mapping in the PR.
+3. **Map every element** to a Design System component (`packages/design_system`), a `lib/shared/widgets` widget or a layout widget. Write the mapping in the PR.
    Anything unmapped → stop and propose a component (contract first). Never hand-style inside the feature.
 4. **Layout.** `PageScaffold` / `SafeArea`; spacing tokens; directional APIs; scroll behaviour from the app (PE-001).
    Compact first. Medium/Expanded: max content width and `AdaptiveGrid` only.
 5. **Strings** into `l10n/app_en.arb` with descriptions. No literals in widgets.
-6. **States.** Loading, empty, error, offline and success. Use `lib/ui/patterns`; missing designs → provisional + R-009.
+6. **States.** Loading, empty, error, offline and success. Use the Design System state patterns; missing designs → provisional + R-009.
 7. **State and routing** per Architecture v1.3 (Riverpod providers in the feature, routes via `app/router`).
 8. **Verify.** Run on `main_dev.dart`; compare with the Figma screenshot in both themes; Inspector check on every component;
    Compact1.0/2.0 × en/fa × Light/Dark; content scrolls and never clips (D-044).

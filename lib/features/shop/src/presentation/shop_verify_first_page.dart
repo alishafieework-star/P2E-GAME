@@ -1,13 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../../../../shared/widgets/section_error.dart';
-import '../../../../shared/widgets/settings_back_bar.dart';
-import '../../../../shared/widgets/settings_page_heading.dart';
 import '../../../../shared/widgets/settings_source_artwork.dart';
 import '../../../../shared/widgets/settings_source_identity.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _Metrics = SettingsProfileInstanceMetrics;
 typedef _Text = SettingsProfileInstanceText;
@@ -37,17 +40,12 @@ class ShopVerifyFirstPage extends StatelessWidget {
     return PageScaffold(
       elementId: 'shop.verify-first.page',
       layout: PageScaffoldLayout.viewport,
-      appBar: ProfileBackBar(
+      appBar: PageBackAppBar.notifications(
         elementId: 'shop.verify-first.app-bar',
-        sourceNode: '23168:218171',
-        backArtwork: const AccountSourceArtwork(
-          SettingsAccountArtwork.shopGateBack,
-        ),
         backLabel: s.shellBack,
         notificationsLabel: s.accountDetailNotifications,
         hasUnread: hasUnread,
         onBack: onBack,
-        onNotifications: null,
       ),
       child: SafeArea(
         top: false,
@@ -63,9 +61,8 @@ class ShopVerifyFirstPage extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  ProfilePageHeading(
+                  AppPageHeader(
                     elementId: 'shop.verify-first.heading',
-                    kind: ProfilePageHeadingKind.shopVerifyFirst,
                     title: s.shopVerifyFirstTitle,
                     subtitle: s.shopVerifyFirstSubtitle,
                   ),

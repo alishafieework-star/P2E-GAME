@@ -4,6 +4,9 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'player_hub_widgets.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/player_profile.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 class PlayerHubPlaytimeHeading extends StatelessWidget {
   const PlayerHubPlaytimeHeading({super.key, required this.item});
   final PlayerHubTileData item;

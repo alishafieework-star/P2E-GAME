@@ -10,15 +10,17 @@ import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/formatting/rewards.dart';
 import '../../../../shared/preferences/device_preferences.dart';
 import '../../../../shared/platform/external_links.dart';
-import '../../../../shared/widgets/auth_intro.dart';
 import '../../../../shared/widgets/complete_tap_envelope.dart';
 import '../../../../shared/widgets/reward_pill.dart';
+import '../../../../shared/widgets/signed_in_account_card.dart';
 import '../domain/identifier.dart';
 import '../domain/models.dart';
 import 'auth_entry_controller.dart';
 import 'auth_flow.dart';
 import 'auth_messages.dart';
 import 'entry/widgets/auth_entry_widgets.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 
 class AuthEntryScreen extends ConsumerStatefulWidget {
   const AuthEntryScreen({super.key});
@@ -192,82 +194,88 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
       ),
       SizedBox(
         height:
-            AuthEntryTokens.formGap -
+            AuthEntryMasterTokens.formGap -
             (FieldMotion.tapExtent - AuthEntryTokens.radioVisualHeight),
       ),
       button(semantics: semantics),
     ];
-    List<Widget> idleFooter() => [
+    // D-441: Master Legal Section sits at the body bottom (the Social Auth
+    // Gateway flexes), so the settled idle page pins it to the viewport bottom.
+    Widget legal() => Padding(
+      padding: const EdgeInsetsDirectional.symmetric(
+        horizontal: AuthEntryMasterTokens.legalInset,
+        vertical: AuthEntryMasterTokens.legalVertical,
+      ),
+      child: LinkText(
+        enabled: !state.busy,
+        elementId: 'auth.entry.legal',
+        segments: [
+          LinkTextSegment(strings.authLegalStart),
+          LinkTextSegment(
+            strings.authTerms,
+            onTap: () => openLink(ExternalLink.terms),
+          ),
+          LinkTextSegment(strings.authLegalAnd),
+          LinkTextSegment(
+            strings.authPrivacy,
+            onTap: () => openLink(ExternalLink.privacy),
+          ),
+          LinkTextSegment(strings.authLegalEnd),
+        ],
+      ),
+    );
+    List<Widget> idleFooter({bool withLegal = true}) => [
       LabeledDivider(
         elementId: 'auth.entry.divider',
         label: strings.authDivider,
       ),
-      ConstrainedBox(
-        constraints: const BoxConstraints(
-          minHeight: AuthEntryTokens.socialSectionHeight,
-        ),
-        child: Padding(
-          padding: const EdgeInsetsDirectional.all(AuthEntryTokens.pageInset),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              for (final brand in SocialAuthBrand.values) ...[
-                if (brand != SocialAuthBrand.playStation)
-                  const SizedBox(width: AuthEntryTokens.socialGap),
-                Expanded(
-                  child: SocialAuthTile(
-                    elementId: 'auth.entry.social.${brand.name.toLowerCase()}',
-                    brand: brand,
-                    label: switch (brand) {
-                      SocialAuthBrand.playStation => strings.authPlayStation,
-                      SocialAuthBrand.xbox => strings.authXbox,
-                      SocialAuthBrand.google => strings.authGoogle,
-                    },
-                    onPressed: state.busy
-                        ? null
-                        : () => unawaited(
-                            controller.socialRequested(
-                              SocialProvider.values.byName(brand.name),
-                            ),
-                          ),
-                  ),
-                ),
-              ],
-            ],
-          ),
-        ),
-      ),
       Padding(
-        padding: const EdgeInsetsDirectional.all(AuthEntryTokens.pageInset),
-        child: LinkText(
-          enabled: !state.busy,
-          elementId: 'auth.entry.legal',
-          segments: [
-            LinkTextSegment(strings.authLegalStart),
-            LinkTextSegment(
-              strings.authTerms,
-              onTap: () => openLink(ExternalLink.terms),
-            ),
-            LinkTextSegment(strings.authLegalAnd),
-            LinkTextSegment(
-              strings.authPrivacy,
-              onTap: () => openLink(ExternalLink.privacy),
-            ),
-            LinkTextSegment(strings.authLegalEnd),
+        padding: const EdgeInsetsDirectional.all(
+          AuthEntryMasterTokens.socialInset,
+        ),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            for (final brand in SocialAuthBrand.values) ...[
+              if (brand != SocialAuthBrand.playStation)
+                const SizedBox(width: AuthEntryTokens.socialGap),
+              Expanded(
+                child: SocialAuthTile(
+                  elementId: 'auth.entry.social.${brand.name.toLowerCase()}',
+                  brand: brand,
+                  label: switch (brand) {
+                    SocialAuthBrand.playStation => strings.authPlayStation,
+                    SocialAuthBrand.xbox => strings.authXbox,
+                    SocialAuthBrand.google => strings.authGoogle,
+                  },
+                  onPressed: state.busy
+                      ? null
+                      : () => unawaited(
+                          controller.socialRequested(
+                            SocialProvider.values.byName(brand.name),
+                          ),
+                        ),
+                ),
+              ),
+            ],
           ],
         ),
       ),
+      if (withLegal) legal(),
     ];
     Widget top({required bool idleChrome}) => Column(
       key: formKey,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        AuthIntro(title: strings.authTitle, subtitle: strings.authSubtitle),
+        AppPageHeader(
+          elementId: 'auth.entry.heading',
+          title: strings.authTitle,
+          subtitle: strings.authSubtitle,
+        ),
         if (offer != null)
           Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: AuthEntryTokens.formInset,
-              vertical: AuthEntryTokens.bonusInset,
+            padding: const EdgeInsetsDirectional.all(
+              AuthEntryMasterTokens.sectionInset,
             ),
             child: RewardPill(
               amount: amount,
@@ -276,7 +284,9 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
             ),
           ),
         Padding(
-          padding: const EdgeInsetsDirectional.all(AuthEntryTokens.formInset),
+          padding: const EdgeInsetsDirectional.all(
+            AuthEntryMasterTokens.sectionInset,
+          ),
           child: ButtonHitRegion(
             child: AutofillGroup(
               onDisposeAction: AutofillContextAction.cancel,
@@ -288,17 +298,24 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
                       padding: const EdgeInsetsDirectional.only(
                         bottom: AuthEntryTokens.fieldGap,
                       ),
-                      child: ContinueAsCard(
-                        label: rememberedLabel,
-                        continueLabel: strings.authContinueAs,
-                        notYouLabel: strings.authNotYou,
-                        onContinue: state.busy
+                      child: SignedInAccountCard(
+                        elementId: 'auth.entry.continue-as',
+                        initial: rememberedLabel.isEmpty
+                            ? 'A'
+                            : String.fromCharCode(rememberedLabel.runes.first),
+                        label: strings.authContinueAs,
+                        identifier: rememberedLabel,
+                        changeLabel: strings.authNotYou,
+                        identifierKey: const ValueKey('auth.continue-as.label'),
+                        changeKey: const ValueKey('auth.not-you'),
+                        tapLabel: strings.authContinueAs,
+                        onTap: state.busy
                             ? null
                             : () {
                                 controller.identifierChanged(remembered);
                                 unawaited(controller.submit());
                               },
-                        onNotYou: state.busy
+                        onChange: state.busy
                             ? null
                             : () async {
                                 final current =
@@ -370,7 +387,7 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
             ),
           ),
         ),
-        if (idleChrome && !animating) ...idleFooter(),
+        if (idleChrome && !animating) ...idleFooter(withLegal: false),
         if (idleChrome && animating)
           revealed(
             (shown) => _Reveal(
@@ -387,7 +404,10 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
     Widget keyboardBar({bool semantics = true}) => SafeArea(
       top: false,
       child: Padding(
-        padding: const EdgeInsetsDirectional.all(AuthEntryTokens.keyboardGap),
+        // D-441: Master Login with Phone CTA sits 16 from the sides and keyboard.
+        padding: const EdgeInsetsDirectional.all(
+          AuthEntryMasterTokens.sectionInset,
+        ),
         child: ButtonHitRegion(
           child: Align(
             alignment: AlignmentDirectional.topCenter,
@@ -406,7 +426,7 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
       runtimeLocator: UiIdentityScope.resolve(context),
       componentId: 'screen.auth-entry',
       structureRef: 'screen.auth-entry',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: node,
       componentSetId: null,
       rawSetName: '',
@@ -425,80 +445,101 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
               Column(
                 children: [
                   Expanded(
-                    child: SingleChildScrollView(
-                      key: const ValueKey('auth.scroll'),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                          if (!animating && !keyboard)
-                            SizedBox(
-                              height:
-                                  MediaQuery.paddingOf(context).top +
-                                  AuthEntryTokens.heroHeight,
-                              child: Stack(
-                                clipBehavior: Clip.none,
+                    child: LayoutBuilder(
+                      builder: (context, viewport) => SingleChildScrollView(
+                        key: const ValueKey('auth.scroll'),
+                        child: ConstrainedBox(
+                          constraints: BoxConstraints(
+                            minHeight: viewport.maxHeight,
+                          ),
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              Column(
+                                crossAxisAlignment: CrossAxisAlignment.stretch,
                                 children: [
-                                  PositionedDirectional(
-                                    top: 0,
-                                    start: 0,
-                                    end: 0,
-                                    child: const HeroBanner(
-                                      elementId: 'auth.entry.hero',
+                                  if (!animating && !keyboard)
+                                    SizedBox(
+                                      height:
+                                          MediaQuery.paddingOf(context).top +
+                                          AuthEntryTokens.heroHeight,
+                                      child: Stack(
+                                        clipBehavior: Clip.none,
+                                        children: [
+                                          PositionedDirectional(
+                                            top: 0,
+                                            start: 0,
+                                            end: 0,
+                                            child: const HeroBanner(
+                                              elementId: 'auth.entry.hero',
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                  if (!animating && keyboard)
+                                    SizedBox(
+                                      height: MediaQuery.paddingOf(context).top,
+                                    ),
+                                  if (animating)
+                                    revealed(
+                                      (shown) => SizedBox(
+                                        height:
+                                            MediaQuery.paddingOf(context).top +
+                                            AuthEntryTokens.heroHeight * shown,
+                                        child: Stack(
+                                          clipBehavior: Clip.none,
+                                          children: [
+                                            PositionedDirectional(
+                                              top: 0,
+                                              start: 0,
+                                              end: 0,
+                                              child: Opacity(
+                                                opacity: shown.clamp(0.0, 1.0),
+                                                child: const HeroBanner(
+                                                  elementId: 'auth.entry.hero',
+                                                ),
+                                              ),
+                                            ),
+                                          ],
+                                        ),
+                                      ),
+                                    ),
+                                  Align(
+                                    alignment: AlignmentDirectional.topCenter,
+                                    child: ConstrainedBox(
+                                      constraints: const BoxConstraints(
+                                        maxWidth:
+                                            AdaptiveTokens.contentMaxWidth,
+                                      ),
+                                      child: animating
+                                          ? revealed(
+                                              (_) => top(idleChrome: true),
+                                            )
+                                          : keyboard
+                                          ? top(idleChrome: false)
+                                          : AuthEntryBodyFrame(
+                                              elementId: 'auth.entry.body',
+                                              child: top(idleChrome: true),
+                                            ),
                                     ),
                                   ),
                                 ],
                               ),
-                            ),
-                          if (!animating && keyboard)
-                            SizedBox(height: MediaQuery.paddingOf(context).top),
-                          if (animating)
-                            revealed(
-                              (shown) => SizedBox(
-                                height:
-                                    MediaQuery.paddingOf(context).top +
-                                    AuthEntryTokens.heroHeight * shown,
-                                child: Stack(
-                                  clipBehavior: Clip.none,
-                                  children: [
-                                    PositionedDirectional(
-                                      top: 0,
-                                      start: 0,
-                                      end: 0,
-                                      child: Opacity(
-                                        opacity: shown.clamp(0.0, 1.0),
-                                        child: const HeroBanner(
-                                          elementId: 'auth.entry.hero',
-                                        ),
-                                      ),
+                              if (!animating && !keyboard)
+                                Align(
+                                  alignment: AlignmentDirectional.bottomCenter,
+                                  child: ConstrainedBox(
+                                    constraints: const BoxConstraints(
+                                      maxWidth: AdaptiveTokens.contentMaxWidth,
                                     ),
-                                  ],
+                                    child: legal(),
+                                  ),
                                 ),
-                              ),
-                            ),
-                          Align(
-                            alignment: AlignmentDirectional.topCenter,
-                            child: ConstrainedBox(
-                              constraints: const BoxConstraints(
-                                maxWidth: AdaptiveTokens.contentMaxWidth,
-                              ),
-                              child: animating
-                                  ? revealed(
-                                      (shown) => Padding(
-                                        padding: EdgeInsetsDirectional.all(
-                                          AuthEntryTokens.bodyStroke * shown,
-                                        ),
-                                        child: top(idleChrome: true),
-                                      ),
-                                    )
-                                  : keyboard
-                                  ? top(idleChrome: false)
-                                  : AuthEntryBodyFrame(
-                                      elementId: 'auth.entry.body',
-                                      child: top(idleChrome: true),
-                                    ),
-                            ),
+                            ],
                           ),
-                        ],
+                        ),
                       ),
                     ),
                   ),

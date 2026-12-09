@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../shared/widgets/account_avatar.dart';
-import 'account_instance_identity.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
 
 enum AccountMenuAvatarUsage {
   identityCard,

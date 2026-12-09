@@ -1,4 +1,5 @@
-import 'widgets/countdown.dart';
+import 'package:mygame_p2e/shared/widgets/countdown.dart';
+
 import 'widgets/quest_visibility.dart';
 
 import 'package:flutter/material.dart';
@@ -16,6 +17,9 @@ import 'package:p2e_design_system/design_system.dart';
 import '../domain/models.dart';
 import 'providers.dart';
 import 'widgets/quest_card.dart';
+
+import 'package:mygame_p2e/shared/widgets/quest_progress.dart'
+    show QuestStepReward;
 
 /// Home Mission and Quest section `18457:13153`: a paged shelf of quest cards
 /// with a live countdown. View All Missions opens the Mission tab.
@@ -148,10 +152,7 @@ class QuestBoardEntry extends ConsumerWidget {
           : quest.started
           ? strings.homeQuestContinue
           : strings.homeQuestStart,
-      caption: switch (quest.game.access) {
-        QuestGameAccess.freeToPlay => strings.homeFreeToPlay,
-        QuestGameAccess.inAppPurchases => strings.homeInAppPurchases,
-      },
+      // D-454: Master shows no access note under the quest action.
       onAction: () => context.push(AppLocations.quest(quest.id)),
       rewards: [
         for (final step in quest.steps)
@@ -176,6 +177,7 @@ class QuestBoardEntry extends ConsumerWidget {
       countdownChild: archived
           ? const SizedBox.shrink()
           : _LiveQuestCountdown(
+              elementId: '$elementId.countdown',
               deadline: quest.deadline,
               strings: strings,
               language: language,
@@ -235,10 +237,12 @@ Widget _tourSlot(int index, Widget card) =>
 
 class _LiveQuestCountdown extends ConsumerWidget {
   const _LiveQuestCountdown({
+    required this.elementId,
     required this.deadline,
     required this.strings,
     required this.language,
   });
+  final String elementId;
   final DateTime deadline;
   final AppLocalizations strings;
   final String language;
@@ -256,6 +260,7 @@ class _LiveQuestCountdown extends ConsumerWidget {
         seconds = left.inSeconds % 60;
     String two(int n) => formatTwoDigits(n, languageCode: language);
     return Countdown(
+      elementId: elementId,
       units: [
         CountdownUnit(digits: two(days), label: strings.homeCountdownDay),
         CountdownUnit(digits: two(hours), label: strings.homeCountdownHour),

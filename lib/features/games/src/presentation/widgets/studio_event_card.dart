@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../details/widgets/game_surface.dart';
@@ -46,10 +48,11 @@ class StudioEventCard extends StatelessWidget {
     final meta = GamesComponentText.eventMeta.copyWith(
       color: GameDetailsRoles.variant.resolve(context),
     );
-    final reward = RewardBadge(
+    final reward = PriceTag(
       elementId: '$elementId.reward',
       runtimeLocator: locator?.slot('reward'),
-      appearance: RewardBadgeAppearance.pill,
+      size: PriceTagSize.small,
+      style: PriceTagStyle.overlay,
       amount: rewardAmount,
       unit: rewardUnit,
     );

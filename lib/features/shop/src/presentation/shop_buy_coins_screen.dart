@@ -17,10 +17,14 @@ import 'widgets/shop_bill_verification.dart';
 import 'widgets/shop_discount_field.dart';
 import 'widgets/shop_identity.dart';
 import 'widgets/shop_marks.dart';
-import 'widgets/shop_money_icon.dart';
+
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
+
 import 'widgets/shop_payment_method_row.dart';
 import 'widgets/shop_receipt.dart';
 import 'widgets/shop_receipt_machine.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Buy Coins. The four frames are the same page with a different method
 /// selected: points `106:27642`, wallet `106:27833`, bank `106:28024`,
@@ -151,7 +155,7 @@ class _ShopBuyCoinsScreenState extends ConsumerState<ShopBuyCoinsScreen> {
                 label: strings.shopLeaderboardTokens,
                 value: strings.shopTokenCount(count(pack.token)),
                 emphasis: '+${count(pack.token)}',
-                icon: const ShopMoneyIcon(ShopCurrency.token),
+                icon: const PriceTagIcon(PriceTagIconType.token),
                 reward: true,
               ),
             ],
@@ -258,6 +262,7 @@ class _ShopBuyCoinsScreenState extends ConsumerState<ShopBuyCoinsScreen> {
                   count(ShopPaymentSample.billTotal),
                   strings.shopCashUnit,
                 ),
+                limitEmphasis: count(ShopPaymentSample.billSpent),
                 limitValue: ShopPaymentSample.billLimit,
                 selected: _method == ShopPaymentMethodKind.mobileBill,
                 onSelected: () =>
@@ -288,8 +293,7 @@ class _ShopBuyCoinsScreenState extends ConsumerState<ShopBuyCoinsScreen> {
                   elementId: 'shop.buy.cancel',
                   family: AppButtonFamily.hug,
                   size: AppButtonSize.medium,
-                  backgroundColor: ShopRoles.surfaceHigh.resolve(context),
-                  foregroundColor: ShopRoles.emphasis.resolve(context),
+                  tone: AppButtonTone.quiet,
                   label: strings.shopCancel,
                   onPressed: () => GoRouter.maybeOf(context)?.pop(),
                 ),

@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_motion.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'mission_receipt.dart';
 import 'mission_quest_steps.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// One server-formatted detail line.
 class MissionSheetLine {

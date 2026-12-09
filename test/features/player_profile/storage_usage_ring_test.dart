@@ -5,6 +5,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+
 StorageRingValues values(List<double> shares) => StorageRingValues({
   for (final (index, slice) in StorageRingSlice.values.indexed)
     slice: shares[index],

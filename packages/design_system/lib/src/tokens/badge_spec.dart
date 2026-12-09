@@ -15,6 +15,37 @@ enum BadgeAppearance { filled, tonal, outlined, text, disabled }
 
 enum BadgeIconMode { none, fill, outline }
 
+/// Master colours a Tonal badge by instance override (Mission Card "Ready"
+/// `20119:741`: Container/Emerald on On Container/Emerald). [source] keeps the
+/// Badge System paint. Other tones are valid only with Tonal (D-398).
+/// The status tones follow Master Inventory Item `20366:802` (D-421): On the
+/// way = primary, Active/Activated = success, Expiring = warning, Expired =
+/// error, Used = neutral.
+enum BadgeTone {
+  source,
+  emerald,
+  cyan,
+  pink,
+  primary,
+  success,
+  warning,
+  error,
+  neutral;
+
+  /// Raw skin roles (container, on-container); null for [source].
+  (String, String)? get roles => switch (this) {
+    BadgeTone.source => null,
+    BadgeTone.emerald => ('Countainer/Emerald', 'On Container/Emerald'),
+    BadgeTone.cyan => ('Container/Cyan', 'On Container/Cyan'),
+    BadgeTone.pink => ('Countainer/Pink', 'On Container/Pink'),
+    BadgeTone.primary => ('Palette/Primary Container', 'Palette/Primary'),
+    BadgeTone.success => ('Status/Success Container', 'Status/Success'),
+    BadgeTone.warning => ('Status/Warning Container', 'Status/Warning'),
+    BadgeTone.error => ('Status/Error Container', 'Status/Error'),
+    BadgeTone.neutral => ('Surface Container/High', 'On Surface/Variant'),
+  };
+}
+
 /// Typed immutable source registry; appearance is independent of icon style.
 class BadgeSpec {
   const BadgeSpec(this.data, {this.skin});
@@ -61,8 +92,15 @@ class BadgeSpec {
   double get gap => metric(body, 'itemSpacing');
   double get opacity => metric(body, 'opacity');
   double get radius => metric(body, 'cornerRadius');
-  double get iconWidth => metric(slot, 'width');
-  double get iconHeight => metric(slot, 'height');
+
+  /// Master (7P9rK…) Badge icon slots: Small 10, Medium 12, Large 14 (P4/FAM-03).
+  /// The legacy 7PGTHT5 snapshot drew every size at 10.
+  double get iconWidth => switch (size) {
+    BadgeSize.small => 10,
+    BadgeSize.medium => 12,
+    BadgeSize.large => 14,
+  };
+  double get iconHeight => iconWidth;
   double metric(Map node, String key) => (node[key] as num).toDouble();
   EdgeInsetsDirectional get padding => EdgeInsetsDirectional.fromSTEB(
     metric(body, 'paddingLeft'),
@@ -123,10 +161,12 @@ class BadgeSpec {
       fontSize: font,
       fontWeight:
           FontWeight.values[(metric(text, 'fontWeight').toInt() ~/ 100) - 1],
-      height: (line['value'] as num).toDouble() / font,
-      letterSpacing:
-          (spacing['value'] as num).toDouble() *
-          (spacing['unit'] == 'PERCENT' ? font / 100 : 1),
+      // Master Persian/Baseline/Status-*: line height +2px, no tracking.
+      height: ((line['value'] as num).toDouble() + (persian ? 2 : 0)) / font,
+      letterSpacing: persian
+          ? 0
+          : (spacing['value'] as num).toDouble() *
+                (spacing['unit'] == 'PERCENT' ? font / 100 : 1),
       color: paint(text, 'fills'),
     );
   }

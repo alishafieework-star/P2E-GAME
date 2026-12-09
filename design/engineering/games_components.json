@@ -67,6 +67,9 @@
       "value": 28
     },
     "chartRowGap": {"node": "19295:23479", "value": 12},
+    "studioRowActionHeight": {"node": "20229:132403", "value": 30},
+    "metaStarMedium": {"node": "20249:195242", "value": 14},
+    "metaStarSmall": {"node": "20249:194291", "value": 12},
     "chartRowInset": {"node": "19295:23479", "value": 10},
     "chartListInset": {"node": "19346:23803", "value": 12},
     "chartListVertical": {"node": "19346:23803", "value": 4},
@@ -592,6 +595,7 @@
     }
   },
   "text": {
+    "studioRowCaption": {"node": "20229:132405", "size": 10, "lineHeight": 12, "weight": 400, "tracking": -0.4},
     "tourTitle": {"node": "23115:80788", "size": 18, "lineHeight": 24, "weight": 600, "tracking": -0.72},
     "tourBody": {"node": "23115:80790", "size": 14, "lineHeight": 18, "weight": 500, "tracking": -0.56},
     "recentChipLabel": {"node": "23115:70291", "size": 14, "lineHeight": 18, "weight": 500, "tracking": -0.56},

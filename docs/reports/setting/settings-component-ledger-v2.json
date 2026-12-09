@@ -1,6 +1,40 @@
 {
   "schemaVersion": "1.0",
   "date": "2026-12-05",
+  "kycFocusInterruptionPhase08": {
+    "decision": "D-376",
+    "severity": "medium",
+    "layer": "Existing Layer3 identity flow and document/Face capture controllers; shared native camera port",
+    "sourceNodes": ["23168:227129", "23168:227131", "23168:227179", "23168:227240"],
+    "status": "ACTUAL_ROUTER_AND_ANDROID_NOTIFICATION_SHADE_INTERRUPTION_VERIFIED",
+    "evidence": ["evidence/phase-08/d376-focus-final.log", "evidence/phase-08/d376-routes-controllers.log", "evidence/phase-08/d376-native-verdict.json", "evidence/phase-08/d376-root.log", "evidence/phase-08/d376-ordinary-apk.json"],
+    "remaining": "Physical liveness/direction, production identity, iOS and final source visual acceptance remain open",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "durableObservedPlayHistoryPhase09And10": {
+    "decision": "D-375",
+    "layer": "App platform durable store and account lifecycle; existing shared GamePlayHistory port",
+    "status": "FULL_ROOT_AND_ANDROID_NATIVE_HTML5_DURABILITY_VERIFIED",
+    "evidence": ["evidence/phase-09/d375-history-session-tests.log", "evidence/phase-09/d375-root.log", "evidence/phase-09/d375-native-verdict.json", "evidence/phase-09/d375-analysis.log"],
+    "remaining": "External-game tracking, production contracts, iOS and full per-frame acceptance remain open",
+    "newPublicDsWidgets": 0,
+    "newArtwork": 0,
+    "phasePassClaimed": false
+  },
+  "ownerRuntimeRepairs20261206": {
+    "decisions": ["D-364", "D-365", "D-366", "D-367", "D-368", "D-369", "D-371", "D-372", "D-373", "D-374"],
+    "report": "settings-user-reported-repairs-2026-12-06.md",
+    "layers": {
+      "designSystem": ["PageBodyMotion lifecycle repair; existing tokens and visual frames"],
+      "shared": ["AccountAvatar", "PageEntranceAware", "SettingsRequestFeedback", "SettingsTextTone"],
+      "feature": ["scoped page-data retention", "queued Responsible writes", "selected Storage composition", "Plus selection", "KYC error/retry", "location-first address forms"]
+    },
+    "evidence": ["evidence/main-android/shared-motion-lifetime-verified.log", "evidence/main-android/kyc-address-tone-routes-final.log", "evidence/main-android/kyc-front-retry-route.log", "evidence/main-android/kyc-front-camera-native.log", "evidence/main-android/location-first-backend-verified.log"],
+    "remaining": "Ordinary Android receipt settings-repairs-final-apk.json verifies the front-lens route and delivered APK; production map/identity, iOS and full per-frame acceptance remain open",
+    "phaseGate": "IN_PROGRESS"
+  },
   "accountProfileAvatarCachePhase09": {
     "decision": "D-344",
     "sourceNodes": ["23168:224761", "23168:228178"],
@@ -838,8 +872,8 @@
       "family": "player.avatar",
       "level": 2,
       "owner": "shared",
-      "action": "reuse public PlayerAvatar; source-size/style compatibility and remote cached media remain to verify",
-      "status": "existing multiple-consumer widget unchanged; source48/22 dimensions match medium but line/tracking differ; source40/18 switch avatar has no exact size; reuse not yet accepted"
+      "action": "D-365 centralizes account initial/image rendering in shared AccountAvatar; PlayerAvatar delegates its initial branch; source identity wrappers retain their typed original usages",
+      "status": "Source48/22 and40/18 usages preserved; uppercase centering and shared header projection tested; final source/native gate remains recorded separately"
     },
     {
       "family": "account.read-content",

@@ -1,0 +1,73 @@
+{
+  "source": {
+    "fileKey": "7P9rKyX2Qketzjwwah4peT",
+    "node": "19893:54289",
+    "tool": "get_variable_defs (read-only)",
+    "date": "2026-12-07",
+    "mode": "Dark (Theme); Container roles are applied to both modes like the legacy Countainer/* supporting roles, Light twin pending"
+  },
+  "collections": [
+    {
+      "id": "master-container",
+      "name": "Master Container roles"
+    }
+  ],
+  "variables": [
+    {
+      "name": "Container/Cyan",
+      "collectionId": "master-container",
+      "resolvedType": "COLOR",
+      "hex": "#c0f0ff",
+      "valuesByMode": {
+        "m": {
+          "r": 0.7529411764705882,
+          "g": 0.9411764705882353,
+          "b": 1,
+          "a": 1
+        }
+      }
+    },
+    {
+      "name": "On Container/Cyan",
+      "collectionId": "master-container",
+      "resolvedType": "COLOR",
+      "hex": "#004a74",
+      "valuesByMode": {
+        "m": {
+          "r": 0,
+          "g": 0.2901960784313726,
+          "b": 0.4549019607843137,
+          "a": 1
+        }
+      }
+    },
+    {
+      "name": "On Container/Emerald",
+      "collectionId": "master-container",
+      "resolvedType": "COLOR",
+      "hex": "#005143",
+      "valuesByMode": {
+        "m": {
+          "r": 0,
+          "g": 0.3176470588235294,
+          "b": 0.2627450980392157,
+          "a": 1
+        }
+      }
+    },
+    {
+      "name": "On Container/Pink",
+      "collectionId": "master-container",
+      "resolvedType": "COLOR",
+      "hex": "#83244d",
+      "valuesByMode": {
+        "m": {
+          "r": 0.5137254901960784,
+          "g": 0.1411764705882353,
+          "b": 0.30196078431372547,
+          "a": 1
+        }
+      }
+    }
+  ]
+}

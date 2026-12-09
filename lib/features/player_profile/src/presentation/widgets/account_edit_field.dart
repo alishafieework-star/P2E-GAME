@@ -7,6 +7,8 @@ import '../../../../../shared/widgets/reveal_focused_field.dart';
 import '../account_reference_pages.dart';
 import 'account_chrome.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+
 typedef _T = AccountMenuTokens;
 
 /// The profile prototype has external labels and a multiline Bio surface.

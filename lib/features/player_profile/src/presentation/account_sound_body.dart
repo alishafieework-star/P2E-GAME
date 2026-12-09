@@ -12,10 +12,15 @@ import 'account_game_audio.dart';
 import '../../../../shared/platform/game_audio_policy.dart';
 import '../../../../shared/preferences/device_haptic_preferences.dart';
 import '../../../../shared/platform/app_haptics.dart';
-import 'widgets/account_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'widgets/settings_group.dart';
 import 'widgets/settings_volume_row.dart';
 import 'widgets/haptic_strength_choices.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
 
 class AccountSoundBody extends ConsumerStatefulWidget {
   const AccountSoundBody({super.key});

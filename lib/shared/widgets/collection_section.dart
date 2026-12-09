@@ -28,7 +28,7 @@ class CollectionSection extends StatelessWidget {
     runtimeLocator: UiIdentityScope.resolve(context, override: runtimeLocator),
     componentId: 'collection.section',
     structureRef: 'collection.section',
-    fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+    fileKey: DesignSource.legacyDevelopmentFileKey,
     variantId: '18533:4266',
     componentSetId: null,
     rawSetName: 'Section',

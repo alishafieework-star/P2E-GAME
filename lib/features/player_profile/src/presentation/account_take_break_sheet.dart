@@ -9,8 +9,13 @@ import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../../../../shared/platform/responsible_break.dart';
 import '../../../../shared/session/session.dart';
-import 'widgets/account_instance_identity.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+
 import 'widgets/settings_group.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 typedef _T = SettingsProfileInstanceText;
@@ -221,6 +226,7 @@ class _AccountTakeBreakSheetState extends ConsumerState<AccountTakeBreakSheet> {
                             color: roles.color('Outline/Variant'),
                           ),
                         _BreakChoice(
+                          elementId: 'account.break.choice.h$hours',
                           label: option(hours),
                           selected: hours == chosen,
                           onSelect: _pending == null
@@ -275,12 +281,13 @@ class _AccountTakeBreakSheetState extends ConsumerState<AccountTakeBreakSheet> {
 
 class _BreakChoice extends StatelessWidget {
   const _BreakChoice({
+    required this.elementId,
     required this.label,
     required this.selected,
     this.onSelect,
   });
 
-  final String label;
+  final String elementId, label;
   final bool selected;
   final VoidCallback? onSelect;
 
@@ -317,7 +324,10 @@ class _BreakChoice extends StatelessWidget {
                           .copyWith(color: roles.onSurfaceBase),
                     ),
                   ),
-                  SettingsChoiceMark(selected: selected),
+                  AppRadioMark(
+                    elementId: '$elementId.mark',
+                    selected: selected,
+                  ),
                 ],
               ),
             ),

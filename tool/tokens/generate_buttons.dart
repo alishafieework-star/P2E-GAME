@@ -76,6 +76,38 @@ String letterSpacing(Map<String, dynamic> metric, dynamic fontSize) =>
       _ => throw StateError('Unsupported letter-spacing unit: $metric'),
     };
 
+/// R-ID-01 (W4, D-443): Figma file keys live only in DesignSource. A quoted
+/// key becomes a DesignSource reference and [importUri] is imported.
+const designSourceKeys = <String, String>{
+  '7P9rKyX2Qketzjwwah4peT': 'masterFileKey',
+  '7PGTHT5CQzbTsWZQnPIQce': 'legacyDevelopmentFileKey',
+  'fIJ70UuEUkL93YMFsNeket': 'legacyGamesFileKey',
+  '6j6P4U7CuCpb2veyJfXKoW': 'legacyMissionFileKey',
+  '7BurKbCwclcabEGJ7cLcKz': 'legacyLibraryFileKey',
+  'zfeAauxjuQsZW3ymibOIFi': 'legacyIconsFileKey',
+};
+
+String designSourceRefs(String code, String importUri) {
+  var count = 0;
+  final pattern = RegExp('(["\'])(${designSourceKeys.keys.join('|')})\\1');
+  final out = code.replaceAllMapped(pattern, (m) {
+    count++;
+    return 'DesignSource.${designSourceKeys[m[2]]}';
+  });
+  if (count == 0) return out;
+  final lines = out.split('\n');
+  var at = 0;
+  for (var i = 0; i < lines.length; i++) {
+    if (lines[i].startsWith('import ')) {
+      at = i + 1;
+    } else if (lines[i].startsWith('//') && at == i) {
+      at = i + 1;
+    }
+  }
+  lines.insert(at, "import '$importUri';");
+  return lines.join('\n');
+}
+
 Future<String> format(String source) async {
   final process = await Process.start(Platform.resolvedExecutable, [
     '--suppress-analytics',
@@ -112,6 +144,8 @@ Future<void> main(List<String> args) async {
   final code = StringBuffer('''// $generated
 // Source: $source (DEVELOPMENT; version lock unverified).
 // Reproduce: dart run tool/tokens/generate_buttons.dart
+// Snapshot: 2026-10-19_development-buttons
+// Layer: foundation (L1 core)
 import 'package:flutter/painting.dart';
 import '../button_token_types.dart';
 
@@ -386,7 +420,8 @@ Outfit and Vazirmatn are bundled in packages/design_system/assets with licenses.
   for (final entry in outputs.entries) {
     final file = File(entry.key);
     if (check) {
-      if (!file.existsSync() || file.readAsStringSync() != entry.value) {
+      if (!file.existsSync() ||
+          file.readAsStringSync().replaceAll('\r\n', '\n') != entry.value) {
         throw StateError('Generated output is stale: ${entry.key}');
       }
     } else {

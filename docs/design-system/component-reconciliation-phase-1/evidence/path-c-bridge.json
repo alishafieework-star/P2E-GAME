@@ -1,0 +1,702 @@
+{
+ "source": "repo snapshots of historical Figma files (read-only); live copy file not accessible",
+ "generatedFrom": 53,
+ "results": [
+  {
+   "nodeId": "18422:11645",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-20_development-app-bars/app_bars.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-20_development-app-bars/evidence/backgrounds.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-20_development-app-bars/evidence/consumers.json",
+     "fileKey": null,
+     "names": [
+      "Footer",
+      "App Bar Container",
+      "Home Page - Light",
+      "Header"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18457:13272",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-24_home/evidence/details.json",
+     "fileKey": null,
+     "names": [
+      "Hokm",
+      "Backgammon",
+      "Poker",
+      "Clash Royal"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-24_home/evidence/quest_card.json",
+     "fileKey": null,
+     "names": []
+    }
+   ]
+  },
+  {
+   "nodeId": "18526:12060",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "18533:4252",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-24_home/frames.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Multiplayer Games",
+      "Competition Games",
+      "Mission and Quest",
+      "Hero Section Banner"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18613:11489",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-23_auth-conformance/figma-rect-evidence.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-23_auth-conformance/figma-text-evidence.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-23_auth-conformance/frames.json",
+     "fileKey": null,
+     "names": [
+      "Title",
+      "Play. Earn. Win.",
+      "Subtitle"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18613:11491",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-23_auth-conformance/figma-rect-evidence.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-23_auth-conformance/figma-text-evidence.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-23_auth-conformance/frames.json",
+     "fileKey": null,
+     "names": [
+      "Subtitle",
+      "Enter your email or phone number and let the games begin.",
+      "Welcome Bonus"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "19218:25168",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23115:58752",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23115:70291",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23115:71541",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23115:71639",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23115:71640",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:176380",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:218173",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:218196",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:218206",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:218207",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:224760",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:224890",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "design/figma/2026-12-01_settings-profile-instances/appearance.json",
+     "fileKey": "fIJ70UuEUkL93YMFsNeket",
+     "names": []
+    }
+   ]
+  },
+  {
+   "nodeId": "23168:224892",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:224962",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:226189",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:227061",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:227250",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:227267",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:227323",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "design/figma/2026-12-02_settings-address-instances/artwork.json",
+     "fileKey": "fIJ70UuEUkL93YMFsNeket",
+     "names": []
+    }
+   ]
+  },
+  {
+   "nodeId": "23168:227744",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:228016",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:228265",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:228393",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:229199",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:229231",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "design/figma/2026-12-04_settings-deletion-instances/facts.json",
+     "fileKey": "fIJ70UuEUkL93YMFsNeket",
+     "names": [
+      "Body",
+      "Header",
+      "Groups"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "23168:229252",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "design/figma/2026-12-04_settings-deletion-instances/facts.json",
+     "fileKey": "fIJ70UuEUkL93YMFsNeket",
+     "names": [
+      "Body",
+      "Header",
+      "Form"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "23168:229430",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:229458",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:229690",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:229716",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "23168:229742",
+   "resolved": false,
+   "hits": []
+  },
+  {
+   "nodeId": "18436:1642",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/calls.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/components/small_fill_button_light_mode.json",
+     "fileKey": null,
+     "names": [
+      "Small Fill Button - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/lint.json",
+     "fileKey": null,
+     "names": []
+    }
+   ]
+  },
+  {
+   "nodeId": "18422:11443",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-21_development-navigation/evidence/inventory.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "- Navigator Bar",
+      "Vertical Navigation Item - Light"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-21_development-navigation/evidence/node-18422-11477.json",
+     "fileKey": null,
+     "names": [
+      "State=Active",
+      "Vertical Navigation Item - Light",
+      "Active Indicator"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-21_development-navigation/evidence/node-18422-11478.json",
+     "fileKey": null,
+     "names": [
+      "State=Default",
+      "Vertical Navigation Item - Light",
+      "Active Indicator"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18436:1704",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/calls.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/components/small_button_light_mode.json",
+     "fileKey": null,
+     "names": [
+      "Small Button - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/lint.json",
+     "fileKey": null,
+     "names": []
+    }
+   ]
+  },
+  {
+   "nodeId": "18436:1756",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/calls.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/components/small_icon_button_light_mode.json",
+     "fileKey": null,
+     "names": [
+      "Small Icon Button - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/manifest.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Small Icon Button - Dark Mode",
+      "Small Icon Button - Light Mode",
+      "Medium Fill Button - Dark Mode",
+      "Medium Fill Button - Light Mode"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18437:1840",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/calls.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/components/medium_fill_button_light_mode.json",
+     "fileKey": null,
+     "names": [
+      "Medium Fill Button - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/manifest.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Medium Fill Button - Dark Mode",
+      "Medium Fill Button - Light Mode",
+      "Medium Button - Dark Mode",
+      "Medium Button - Light Mode"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18437:1902",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/calls.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/components/medium_button_light_mode.json",
+     "fileKey": null,
+     "names": [
+      "Medium Button - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/manifest.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Medium Button - Dark Mode",
+      "Medium Button - Light Mode",
+      "Medium Icon Button - Dark Mode",
+      "Medium Icon Button - Light Mode"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18437:1954",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/calls.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/components/medium_icon_button_light_mode.json",
+     "fileKey": null,
+     "names": [
+      "Medium Icon Button - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/manifest.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Medium Icon Button - Dark Mode",
+      "Medium Icon Button - Light Mode",
+      "Large Fill Button - Dark Mode",
+      "Large Fill Button - Light Mode"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18437:2036",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/calls.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/components/large_fill_button_light_mode.json",
+     "fileKey": null,
+     "names": [
+      "Large Fill Button - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/manifest.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Large Fill Button - Dark Mode",
+      "Large Fill Button - Light Mode",
+      "Large Button - Dark Mode",
+      "Large Button - Light Mode"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18437:2098",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/calls.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/components/large_button_light_mode.json",
+     "fileKey": null,
+     "names": [
+      "Large Button - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/manifest.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Large Button - Dark Mode",
+      "Large Button - Light Mode",
+      "Large Icon Button - Dark Mode",
+      "Large Icon Button - Light Mode"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18437:2150",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/calls.json",
+     "fileKey": null,
+     "names": []
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/components/large_icon_button_light_mode.json",
+     "fileKey": null,
+     "names": [
+      "Large Icon Button - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-19_development-buttons/manifest.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Large Icon Button - Dark Mode",
+      "Large Icon Button - Light Mode"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "16448:1712",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-20_development-badges/badges.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Small Badge Base - Light Mode",
+      "Button=Filled"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-20_development-badges/evidence/inventory.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Button=Text",
+      "Button=Disable",
+      "Small Badge Base - Light Mode"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18437:2232",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-20_development-badges/badges.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Medium Badge Base - Light Mode",
+      "Button=Filled"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-20_development-badges/evidence/inventory.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Button=Text",
+      "Button=Disable",
+      "Medium Badge Base - Light Mode"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18437:2306",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-20_development-badges/badges.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Large Badge Base - Light Mode",
+      "Button=Filled"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-20_development-badges/evidence/inventory.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Button=Text",
+      "Button=Disable",
+      "Large Badge Base - Light Mode"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "18563:6565",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-20_development-text-fields/evidence/page-inventory.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "State=Success",
+      "State=Error",
+      "Base Text Field - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-20_development-text-fields/fields.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Base Text Field - Light Mode",
+      "Text Field Container"
+     ]
+    }
+   ]
+  },
+  {
+   "nodeId": "16481:5017",
+   "resolved": true,
+   "hits": [
+    {
+     "file": "docs/snapshots/2026-10-20_development-text-fields/evidence/page-inventory.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "State=Selected Hover",
+      "Radio Button - Light Mode"
+     ]
+    },
+    {
+     "file": "docs/snapshots/2026-10-20_development-text-fields/fields.json",
+     "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+     "names": [
+      "Radio Button - Light Mode",
+      "Radio Icon"
+     ]
+    }
+   ]
+  }
+ ]
+}

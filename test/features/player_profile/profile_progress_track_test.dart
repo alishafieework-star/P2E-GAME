@@ -35,7 +35,6 @@ Future<void> _show(
                   width: width,
                   child: ProfileProgressTrack(
                     elementId: 'progress.fixture',
-                    kind: ProfileProgressKind.aggregate,
                     value: value,
                     label: 'Progress',
                     valueLabel: '$value',
@@ -51,11 +50,8 @@ Future<void> _show(
   await tester.pump();
 }
 
-double _value(WidgetTester tester) => tester
-    .widget<FractionallySizedBox>(
-      find.byKey(const ValueKey('progress.fixture.fill')),
-    )
-    .widthFactor!;
+double _value(WidgetTester tester) =>
+    tester.widget<AppProgressBar>(find.byType(AppProgressBar)).value!;
 
 void main() {
   testWidgets(
@@ -106,7 +102,7 @@ void main() {
       await _show(tester, .25, reduced: true, rtl: true);
       final track = tester.getRect(find.byType(ProfileProgressTrack));
       final fill = tester.getRect(
-        find.byKey(const ValueKey('progress.fixture.fill')),
+        find.byKey(const ValueKey('progress-brand-fill')),
       );
       expect(fill.width, 50);
       expect(fill.right, track.right);

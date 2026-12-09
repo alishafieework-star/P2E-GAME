@@ -3,6 +3,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 /// The compact Plus plan. Same Figma name as the hero, different layout.
 class ShopPlusPlan extends StatelessWidget {
   const ShopPlusPlan({

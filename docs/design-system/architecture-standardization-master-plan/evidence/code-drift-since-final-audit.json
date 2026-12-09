@@ -1,0 +1,42 @@
+{
+ "auditScan": "2026-12-06T15:14:28.127511",
+ "planScan": "2026-12-06T17:29:52.380380",
+ "files": [
+  1178,
+  1178
+ ],
+ "classes": [
+  2429,
+  2429
+ ],
+ "added": [],
+ "removed": [],
+ "sizeChanged": [
+  {
+   "class": "_IdentityVerificationFlowState@lib/features/player_profile/src/presentation/identity_verification_flow.dart",
+   "before": 479,
+   "after": 500
+  },
+  {
+   "class": "AppLocalizations@lib/l10n/generated/app_localizations.dart",
+   "before": 10456,
+   "after": 10462
+  },
+  {
+   "class": "AppLocalizationsEn@lib/l10n/generated/app_localizations_en.dart",
+   "before": 5846,
+   "after": 5850
+  },
+  {
+   "class": "AppLocalizationsFa@lib/l10n/generated/app_localizations_fa.dart",
+   "before": 5784,
+   "after": 5788
+  },
+  {
+   "class": "_IdentityRouteCamera@test/app/router/settings_phase03_routes_test.dart",
+   "before": 39,
+   "after": 41
+  }
+ ],
+ "impact": "No mapped implementation (IMP-001..253) changed. Only _IdentityVerificationFlowState (FAM-30 consumer, not an IMP) and generated l10n."
+}

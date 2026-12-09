@@ -1,5 +1,7 @@
 // GENERATED – do not edit
 // Source: docs/design-system/contracts/app_button.spec.json; source text only.
+import 'package:p2e_design_system/design_system.dart';
+
 const buttonReferenceLabels = <String, String>{
   "18436:1612": "Text Label",
   "18436:1618": "Text Label",
@@ -62,4 +64,4 @@ const buttonReferenceLabels = <String, String>{
   "18437:2117": "Text Label",
   "18437:2123": "Text Label",
 };
-const buttonCatalogFileKey = "7PGTHT5CQzbTsWZQnPIQce";
+const buttonCatalogFileKey = DesignSource.legacyDevelopmentFileKey;

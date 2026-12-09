@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/shop/shop.dart';
-import 'package:mygame_p2e/features/shop/src/presentation/widgets/shop_money_icon.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
 import 'package:mygame_p2e/features/shop/src/presentation/widgets/shop_source_artwork.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -16,7 +16,7 @@ void main() {
     tester,
   ) async {
     tester.view.devicePixelRatio = 1;
-    tester.view.physicalSize = const Size(826, 316);
+    tester.view.physicalSize = const Size(826, 320);
     addTearDown(tester.view.reset);
     final capture = GlobalKey();
     await tester.pumpWidget(
@@ -59,8 +59,8 @@ void main() {
                       cashUnit: 'IRR',
                       valueCaption: 'Pack Value',
                       priceCaption: 'Pack Price',
-                      pointsIcon: ShopMoneyIcon(ShopCurrency.points),
-                      cashIcon: ShopMoneyIcon(ShopCurrency.cash),
+                      pointsIcon: PriceTagIcon(PriceTagIconType.points),
+                      cashIcon: PriceTagIcon(PriceTagIconType.rial),
                     ),
                   ),
                   const PositionedDirectional(
@@ -77,7 +77,7 @@ void main() {
                         durationUnit: 'days duration',
                       ),
                       icon: SourceShopIcon(ShopSourceArtwork.dataWifi),
-                      pointsIcon: ShopMoneyIcon(ShopCurrency.points),
+                      pointsIcon: PriceTagIcon(PriceTagIconType.points),
                       previousPoints: '100',
                       pointsAmount: '100',
                       pointsUnit: 'pts',
@@ -103,8 +103,10 @@ void main() {
                         subtitle: '28 Sep 18:26',
                         amount: coin ? '250,000' : '2,000',
                         amountUnit: coin ? 'IRR' : 'pts',
-                        amountIcon: ShopMoneyIcon(
-                          coin ? ShopCurrency.cash : ShopCurrency.points,
+                        amountIcon: PriceTagIcon(
+                          coin
+                              ? PriceTagIconType.rial
+                              : PriceTagIconType.points,
                         ),
                         status: ShopTransactionStatus.success,
                         statusLabel: 'Success',
@@ -130,7 +132,7 @@ void main() {
     );
     expect(
       tester.getSize(find.byType(ShopPackCard).last),
-      const Size(180, 232),
+      const Size(180, 254),
     );
     for (final element in find.byType(ShopTransactionCard).evaluate()) {
       expect(

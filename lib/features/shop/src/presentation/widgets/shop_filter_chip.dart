@@ -3,6 +3,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 /// History check and filter tab. Geometry follows its source variant (D-164).
 enum ShopFilterChipPresentation { history, inventory }
 

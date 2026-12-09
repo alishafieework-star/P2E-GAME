@@ -9,6 +9,8 @@ import 'package:mygame_p2e/features/onboarding/src/presentation/onboarding_scree
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/preferences/device_preferences.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
 
 Future<void> _pump(
   WidgetTester tester,

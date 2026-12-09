@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../theme/bundled_typography.dart';
 import '../../theme/themed_role.dart';
 
@@ -197,7 +198,7 @@ class AppStickyActionBar extends StatelessWidget {
       ),
       componentId: 'navigation.sticky-action-bar',
       structureRef: 'navigation.sticky-action-bar',
-      fileKey: '7BurKbCwclcabEGJ7cLcKz',
+      fileKey: DesignSource.legacyLibraryFileKey,
       variantId: '1:3740',
       componentSetId: null,
       rawSetName: 'Sticky Action Bar',

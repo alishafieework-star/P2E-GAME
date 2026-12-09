@@ -1,27 +1,21 @@
-import 'package:flutter/material.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:flutter/widgets.dart';
+import 'package:mygame_p2e/shared/widgets/step_wizard.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
-import 'account_source_artwork.dart';
-import 'account_instance_identity.dart';
-
+/// Address flow Master Step Wizard, Steps=2, Current=2 (D-438). [details] is
+/// the second source frame; both show the same position.
 class AddressSteps extends StatelessWidget {
   const AddressSteps({super.key, this.details = false});
   final bool details;
   @override
-  Widget build(BuildContext context) => accountInstanceIdentity(
-    context,
-    elementId: 'account.address.steps',
-    componentId: 'account.address-steps',
-    sourceNode: details ? '23168:227361' : '23168:227393',
-    rawName: 'Step Wizard',
-    child: const SizedBox(
-      height: SettingsProfileInstanceMetrics.sectionPadding,
-      // The complete original export preserves round caps. Its17px SVG bounds
-      // include a transparent tail; the source layout is16.01px high.
-      child: FittedBox(
-        alignment: AlignmentDirectional.topCenter,
-        fit: BoxFit.fitWidth,
-        child: AccountSourceArtwork(SettingsAccountArtwork.addressSteps),
+  Widget build(BuildContext context) => const SizedBox(
+    height: SettingsProfileInstanceMetrics.sectionPadding,
+    child: Align(
+      alignment: AlignmentDirectional.topCenter,
+      child: StepWizard(
+        elementId: 'account.address.steps',
+        steps: 2,
+        current: 2,
       ),
     ),
   );

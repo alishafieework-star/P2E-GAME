@@ -1,14 +1,14 @@
 ---
 trigger: glob
-description: "Rules for design tokens, theme factory, Figma snapshots and token generators. Apply when editing lib/ui/tokens, lib/ui/theme, design/ or tool/tokens."
-globs: "lib/ui/tokens/**, lib/ui/theme/**, design/**, tool/tokens/**, packages/design_system/lib/src/tokens/**, packages/design_system/lib/src/theme/**"
+description: "Rules for design tokens, theme factory, Figma snapshots and token generators. Apply when editing packages/design_system/lib/src/tokens, packages/design_system/lib/src/theme, design/ or tool/tokens."
+globs: "design/**, tool/tokens/**, packages/design_system/lib/src/tokens/**, packages/design_system/lib/src/theme/**"
 ---
 <!-- GENERATED from docs/agents/rules/tokens-theme.md by tool/agents/sync_agent_files.dart. Do not edit; edit the source. -->
 
 # Tokens and theme
 
 - Tokens are generated, never typed by hand. Pipeline: Figma → `design/figma/<snapshot>/` (skill `p2e-figma-snapshot`)
-  → `tool/tokens/` generator → `lib/ui/tokens/generated/`. Fix the source or the generator, then regenerate.
+  → `tool/tokens/` generator → `packages/design_system/lib/src/tokens/generated/`. Fix the source or the generator, then regenerate.
 - Figma facts the generator relies on (check `docs/agents/figma-map.md` for current values):
   - Color variables have a single mode. Light and Dark are two parallel collections ("☀︎ - Light Mode", "⏾ - Dark Mode")
     with matching variable names. Generate `ColorTokens.light` and `ColorTokens.dark` from them; a name present in only one

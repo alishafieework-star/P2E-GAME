@@ -1,11 +1,12 @@
 import 'package:flutter/widgets.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'shop_filter_chip.dart';
 import 'shop_identity.dart';
-import 'shop_physical_content.dart';
 
-/// Display-only inventory navigation, with source tab geometry and press motion.
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
+/// Display-only inventory navigation: Master Tabs `19875:200` through
+/// [AppSegmentedTabs] (D-405).
 class ShopInventoryTabs extends StatelessWidget {
   const ShopInventoryTabs({
     super.key,
@@ -22,31 +23,15 @@ class ShopInventoryTabs extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Padding(
     padding: EdgeInsetsDirectional.symmetric(vertical: ShopMetrics.padSm),
-    child: Wrap(
-      spacing: ShopMetrics.gapSm,
-      runSpacing: ShopMetrics.gapMd,
-      children: [
-        ShopFilterChip(
-          elementId: 'shop.physical.active',
-          label: activeLabel,
-          presentation: ShopFilterChipPresentation.inventory,
-          selected: !used,
-          icon: !used
-              ? const ShopPhysicalIcon(ShopPhysicalArtwork.selected)
-              : null,
-          onPressed: onActive,
-        ),
-        ShopFilterChip(
-          elementId: 'shop.physical.used',
-          label: usedLabel,
-          presentation: ShopFilterChipPresentation.inventory,
-          selected: used,
-          icon: used
-              ? const ShopPhysicalIcon(ShopPhysicalArtwork.selected)
-              : null,
-          onPressed: onUsed,
-        ),
+    child: AppSegmentedTabs(
+      elementId: 'shop.physical.tabs',
+      style: AppSegmentedTabsStyle.master,
+      tabs: [
+        AppSegmentedTabItem(label: activeLabel),
+        AppSegmentedTabItem(label: usedLabel),
       ],
+      selectedIndex: used ? 1 : 0,
+      onChanged: (index) => index == 0 ? onActive() : onUsed(),
     ),
   );
 }

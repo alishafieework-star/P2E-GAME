@@ -4,7 +4,8 @@ import 'package:p2e_design_system/design_system.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../domain/identity_verification.dart';
 import 'widgets/identity_entry_surfaces.dart';
-import 'widgets/profile_page_heading.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
 
 IdentityDocumentVisual _visual(IdentityDocumentKind kind) => switch (kind) {
   IdentityDocumentKind.nationalCard => IdentityDocumentVisual.nationalCard,
@@ -109,9 +110,8 @@ class IdentityDocumentScreen extends StatelessWidget {
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          ProfilePageHeading(
+          AppPageHeader(
             elementId: 'account.identity.document.heading',
-            kind: ProfilePageHeadingKind.identityDocument,
             title: s.accountIdentityDocumentTitle,
             subtitle: s.accountIdentityDocumentNote,
           ),

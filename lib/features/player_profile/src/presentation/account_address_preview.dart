@@ -1,6 +1,5 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/session/session.dart';
@@ -8,6 +7,8 @@ import '../domain/account_address_data.dart';
 import 'address_map_ports.dart';
 import 'account_map_rendering_providers.dart';
 import 'widgets/address_map_preview.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 /// Layer3 manages a dedicated noninteractive renderer, never source map pixels.
 class AccountAddressPreview extends ConsumerWidget {

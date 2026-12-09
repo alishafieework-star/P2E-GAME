@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:p2e_design_system/src/tokens/generated/components/dialog_tokens.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
@@ -50,8 +51,8 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Couldn’t claim reward'), findsOneWidget);
     final route = ModalRoute.of(tester.element(find.text('Close')));
-    expect(route?.transitionDuration, MissionMotion.dialogEnter);
-    expect(route?.reverseTransitionDuration, MissionMotion.dialogExit);
+    expect(route?.transitionDuration, DialogTokens.enter);
+    expect(route?.reverseTransitionDuration, DialogTokens.exit);
     await tester.tap(find.text('Close'));
     await tester.pumpAndSettle();
     expect(closed, 1);

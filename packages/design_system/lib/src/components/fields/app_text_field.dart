@@ -9,15 +9,38 @@ import 'package:flutter/services.dart';
 import '../../icons/app_icon.dart';
 import '../../identity/element_identity.dart';
 import '../../tokens/button_motion.dart';
+import '../../theme/bundled_typography.dart';
 import '../../tokens/field_spec.dart';
-import '../../tokens/generated/auth_entry_tokens.g.dart';
-import '../../tokens/generated/shop_components_tokens.g.dart';
+import '../../tokens/label_field_tokens.dart';
+import '../../tokens/generated/components/phone_field_tokens.g.dart';
+import '../../tokens/generated/components/modal_field_tokens.g.dart';
 import 'field_identity.dart';
 import 'field_surface.dart';
 import 'input_lease.dart';
 
 /// Shared native editing configuration; no source-style/size/color overrides.
-enum FieldInputPresentation { source, phoneNumber, detached }
+enum FieldInputPresentation {
+  source,
+  phoneNumber,
+  detached,
+
+  /// Master Base Label Text Field `18994:23694` (D-417): label row above a
+  /// boxed input with an optional leading icon and Validation Indicator.
+  labeled,
+}
+
+/// Master Base Label Text Field Validation Indicator tone (State axis
+/// Success / Warning / Error).
+enum FieldIndicatorTone { success, warning, error }
+
+/// Display-ready Validation Indicator beside a [FieldInputPresentation.labeled]
+/// input, for example "Available" or "Pending".
+@immutable
+class FieldValidationIndicator {
+  const FieldValidationIndicator({required this.label, required this.tone});
+  final String label;
+  final FieldIndicatorTone tone;
+}
 
 class FieldInputOptions {
   const FieldInputOptions({
@@ -49,6 +72,11 @@ class FieldInputOptions {
     this.presentation = FieldInputPresentation.source,
     this.trailing,
     this.leading,
+    this.multiline = false,
+    this.validationIndicator,
+    this.textCapitalization = TextCapitalization.none,
+    this.onTap,
+    this.onEditingComplete,
   });
   final TextEditingController? controller;
   final FocusNode? focusNode;
@@ -79,6 +107,13 @@ class FieldInputOptions {
   /// Optional status widget at the field end (for example an availability badge).
   final Widget? trailing;
   final AppIcon? leading;
+
+  /// Master "Multiline" boolean (labeled presentation): a 104 input that
+  /// grows with its text.
+  final bool multiline;
+  final FieldValidationIndicator? validationIndicator;
+  final TextCapitalization textCapitalization;
+  final VoidCallback? onTap, onEditingComplete;
 }
 
 class AppTextField extends StatelessWidget {
@@ -229,25 +264,31 @@ class _EditableFieldState extends State<_EditableField> {
       o.supportingText,
       show: o.showSupporting,
     );
-    final inputStyle = o.presentation == FieldInputPresentation.phoneNumber
+    final inputStyle = o.presentation == FieldInputPresentation.labeled
+        ? _labeledText(
+            context,
+            persian: persian,
+            body: true,
+            weight: FontWeight.w600,
+            role: LabelFieldTokens.emphasisRole,
+          )
+        : o.presentation == FieldInputPresentation.phoneNumber
         ? textSpec
               .textStyle('input', persian: persian)
               .copyWith(
-                fontSize: PhoneInputTypographyTokens.size,
-                height:
-                    PhoneInputTypographyTokens.line /
-                    PhoneInputTypographyTokens.size,
-                letterSpacing: PhoneInputTypographyTokens.spacing,
+                fontSize: PhoneFieldTokens.size,
+                height: PhoneFieldTokens.line / PhoneFieldTokens.size,
+                letterSpacing: PhoneFieldTokens.spacing,
               )
         : o.presentation == FieldInputPresentation.detached
         ? textSpec
               .textStyle('input', persian: persian)
               .copyWith(
-                fontSize: ShopText.discountInput.fontSize,
-                height: ShopText.discountInput.height,
-                fontWeight: ShopText.discountInput.fontWeight,
-                letterSpacing: ShopText.discountInput.letterSpacing,
-                color: ShopRoles.emphasis.resolve(context),
+                fontSize: BoxedFieldTokens.input.fontSize,
+                height: BoxedFieldTokens.input.height,
+                fontWeight: BoxedFieldTokens.input.fontWeight,
+                letterSpacing: BoxedFieldTokens.input.letterSpacing,
+                color: ControlRoles.emphasis.resolve(context),
               )
         : textSpec.textStyle('input', persian: persian);
     final snapshot = FieldRuntimeSnapshot(
@@ -281,6 +322,21 @@ class _EditableFieldState extends State<_EditableField> {
           .fontFamily,
       textScale: MediaQuery.textScalerOf(context).scale(1),
       motionReduced: MediaQuery.disableAnimationsOf(context),
+      masterSource: o.presentation == FieldInputPresentation.labeled
+          ? FieldMasterSource.baseLabel(
+              state: switch (o.validationIndicator?.tone) {
+                FieldIndicatorTone.success => FieldBaseLabelState.success,
+                FieldIndicatorTone.warning => FieldBaseLabelState.warning,
+                FieldIndicatorTone.error => FieldBaseLabelState.error,
+                null when o.feedback.validation == FieldValidation.error =>
+                  FieldBaseLabelState.error,
+                null when focused => FieldBaseLabelState.focused,
+                null when hasContent => FieldBaseLabelState.written,
+                null => FieldBaseLabelState.defaultState,
+              },
+              persian: persian,
+            )
+          : null,
       resolvedTypography: {
         if (o.presentation != FieldInputPresentation.detached) ...{
           'label': spec.typographyMetadata('label', persian: persian),
@@ -302,7 +358,7 @@ class _EditableFieldState extends State<_EditableField> {
             'fontWeight': inputStyle.fontWeight?.value,
             'lineHeight': inputStyle.fontSize! * inputStyle.height!,
             'letterSpacing': inputStyle.letterSpacing,
-            'color': ShopRoles.onSurfaceMuted.resolve(context).toARGB32(),
+            'color': ControlRoles.onSurfaceMuted.resolve(context).toARGB32(),
           },
         if (o.presentation != FieldInputPresentation.detached &&
             (message?.trim().isNotEmpty ?? false))
@@ -314,20 +370,22 @@ class _EditableFieldState extends State<_EditableField> {
       resolvedPresentation: o.presentation == FieldInputPresentation.detached
           ? {
               'kind': o.presentation.name,
-              'minimumHeight': ShopMetrics.inputHeight,
-              'radius': ShopMetrics.discountRadius,
-              'horizontalInset': ShopMetrics.discountInset,
-              'borderWidth': ShopMetrics.discountStroke,
-              'leadingSize': o.leading == null ? null : ShopMetrics.mark,
-              'leadingGap': o.leading == null ? null : ShopMetrics.gapXl,
+              'minimumHeight': BoxedFieldTokens.height,
+              'radius': BoxedFieldTokens.radius,
+              'horizontalInset': BoxedFieldTokens.inset,
+              'borderWidth': BoxedFieldTokens.stroke,
+              'leadingSize': o.leading == null ? null : BoxedFieldTokens.mark,
+              'leadingGap': o.leading == null ? null : BoxedFieldTokens.gap,
               'leadingArtworkId': o.leading?.iconId,
-              'background': ShopRoles.surface.resolve(context).toARGB32(),
+              'background': ControlRoles.surface.resolve(context).toARGB32(),
               'borderColor':
                   (focused
-                          ? ShopPaints.plusHeroStart.resolve(context)
-                          : ShopRoles.outlineVariant.resolve(context))
+                          ? BoxedFieldTokens.focusAccent.resolve(context)
+                          : ControlRoles.outlineVariant.resolve(context))
                       .toARGB32(),
-              'hintColor': ShopRoles.onSurfaceMuted.resolve(context).toARGB32(),
+              'hintColor': ControlRoles.onSurfaceMuted
+                  .resolve(context)
+                  .toARGB32(),
             }
           : const {},
     );
@@ -339,8 +397,18 @@ class _EditableFieldState extends State<_EditableField> {
       });
     }
     // One focused-state lookup serves the inline and the collapsed hint.
-    final hintStyle = o.presentation == FieldInputPresentation.detached
-        ? inputStyle.copyWith(color: ShopRoles.onSurfaceMuted.resolve(context))
+    final hintStyle = o.presentation == FieldInputPresentation.labeled
+        ? _labeledText(
+            context,
+            persian: persian,
+            body: true,
+            weight: FontWeight.w400,
+            role: LabelFieldTokens.mutedRole,
+          )
+        : o.presentation == FieldInputPresentation.detached
+        ? inputStyle.copyWith(
+            color: ControlRoles.onSurfaceMuted.resolve(context),
+          )
         : FieldSpec.lookup(
                 family,
                 FieldVisualState.focused,
@@ -362,10 +430,16 @@ class _EditableFieldState extends State<_EditableField> {
         autocorrect: o.autocorrect ?? !widget.password,
         textDirection: o.textDirection,
         textAlign: o.textAlign,
+        textCapitalization: o.textCapitalization,
+        maxLines: o.multiline ? null : 1,
+        onTap: o.onTap,
+        onEditingComplete: o.onEditingComplete,
         keyboardType:
             o.keyboardType ??
             (widget.password
                 ? TextInputType.visiblePassword
+                : o.multiline
+                ? TextInputType.multiline
                 : TextInputType.text),
         inputFormatters: o.inputFormatters,
         autofillHints: o.autofillHints,
@@ -453,36 +527,52 @@ class _EditableFieldState extends State<_EditableField> {
     if (action != null) {
       action = snapshot.wrap(action, slotPath: 'visibilityAction');
     }
+    if (o.presentation == FieldInputPresentation.labeled) {
+      return snapshot.wrap(
+        _LabeledField(
+          elementId: widget.elementId,
+          label: widget.label,
+          options: o,
+          editor: editor,
+          focused: focused,
+          hasContent: hasContent,
+          message: message,
+          onTap: o.enabled && !o.readOnly
+              ? (o.onTap ?? lease.focus.requestFocus)
+              : null,
+        ),
+      );
+    }
     if (o.presentation == FieldInputPresentation.detached) {
       return snapshot.wrap(
         Semantics(
           label: widget.label,
           child: AnimatedContainer(
             duration: FieldMotion.effective(context, FieldMotion.color),
-            constraints: BoxConstraints(minHeight: ShopMetrics.inputHeight),
+            constraints: BoxConstraints(minHeight: BoxedFieldTokens.height),
             padding: EdgeInsetsDirectional.symmetric(
-              horizontal: ShopMetrics.discountInset,
+              horizontal: BoxedFieldTokens.inset,
             ),
             decoration: BoxDecoration(
-              color: ShopRoles.surface.resolve(context),
+              color: ControlRoles.surface.resolve(context),
               borderRadius: BorderRadiusDirectional.all(
-                Radius.circular(ShopMetrics.discountRadius),
+                Radius.circular(BoxedFieldTokens.radius),
               ),
               border: Border.all(
-                width: ShopMetrics.discountStroke,
+                width: BoxedFieldTokens.stroke,
                 color: focused
-                    ? ShopPaints.plusHeroStart.resolve(context)
-                    : ShopRoles.outlineVariant.resolve(context),
+                    ? BoxedFieldTokens.focusAccent.resolve(context)
+                    : ControlRoles.outlineVariant.resolve(context),
               ),
             ),
             child: Row(
               children: [
                 if (o.leading != null) ...[
                   SizedBox.square(
-                    dimension: ShopMetrics.mark,
+                    dimension: BoxedFieldTokens.mark,
                     child: o.leading,
                   ),
-                  SizedBox(width: ShopMetrics.gapXl),
+                  SizedBox(width: BoxedFieldTokens.gap),
                 ],
                 Expanded(child: editor),
                 ?o.trailing,
@@ -512,8 +602,315 @@ class _EditableFieldState extends State<_EditableField> {
           showSupporting: o.showSupporting,
           showSupportingIcon: o.showSupportingIcon,
           trailing: action ?? o.trailing,
+          trailingSlot: action == null ? null : spec.number('action', 'width'),
           visualKey: ValueKey('${widget.elementId}.visual'),
           onTap: o.enabled ? lease.focus.requestFocus : null,
+        ),
+      ),
+    );
+  }
+}
+
+/// Single-line Input Container: 14 padding around the 24 leading slot.
+const _labeledSingleLineHeight =
+    LabelFieldTokens.leadingSize + 2 * LabelFieldTokens.padding;
+
+/// Master Base Label Text Field type: Label-Small (14/18) or Body-Large
+/// (16/20); English tracking −4%, Persian 0.
+TextStyle _labeledText(
+  BuildContext context, {
+  required bool persian,
+  required FontWeight weight,
+  required String role,
+  bool body = false,
+}) {
+  final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
+  final size = body ? LabelFieldTokens.bodySize : LabelFieldTokens.smallSize;
+  final line = body ? LabelFieldTokens.bodyLine : LabelFieldTokens.smallLine;
+  return BundledTypography.resolve(
+    TextStyle(
+      fontFamily: BundledTypography.family(persian: persian),
+      fontSize: size,
+      fontWeight: weight,
+      height: line / size,
+      letterSpacing: persian
+          ? 0
+          : body
+          ? LabelFieldTokens.bodyTrackingEn
+          : LabelFieldTokens.smallTrackingEn,
+      color: roles.color(role),
+    ),
+  );
+}
+
+/// Master Base Label Text Field `18994:23694` composition (D-417).
+class _LabeledField extends StatelessWidget {
+  const _LabeledField({
+    required this.elementId,
+    required this.label,
+    required this.options,
+    required this.editor,
+    required this.focused,
+    required this.hasContent,
+    required this.message,
+    required this.onTap,
+  });
+  final String elementId, label;
+  final FieldInputOptions options;
+  final Widget editor;
+  final bool focused, hasContent;
+  final String? message;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final o = options;
+    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
+    final persian = Directionality.of(context) == TextDirection.rtl;
+    final error = o.feedback.validation == FieldValidation.error;
+    if (o.showRequirement && o.requirementLabels == null) {
+      throw ArgumentError('Visible requirement needs localized labels');
+    }
+    // Focused 2 Outline/Base, Written 1.5 Outline/Base, Default and the
+    // validation states 1.5 Outline/Variant.
+    final validated = o.validationIndicator != null;
+    final strokeRole = focused || (hasContent && !validated && !error)
+        ? LabelFieldTokens.activeStrokeRole
+        : LabelFieldTokens.strokeRole;
+    final box = BoxDecoration(
+      color: roles.color(LabelFieldTokens.surfaceRole),
+      borderRadius: const BorderRadiusDirectional.all(
+        Radius.circular(LabelFieldTokens.radius),
+      ),
+      border: Border.all(
+        color: roles.color(strokeRole),
+        width: focused
+            ? LabelFieldTokens.focusedStroke
+            : LabelFieldTokens.stroke,
+        strokeAlign: BorderSide.strokeAlignCenter,
+      ),
+    );
+    final idle = BoxDecoration(
+      color: roles.color(LabelFieldTokens.surfaceRole),
+      borderRadius: const BorderRadiusDirectional.all(
+        Radius.circular(LabelFieldTokens.radius),
+      ),
+      border: Border.all(
+        color: roles.color(LabelFieldTokens.strokeRole),
+        width: LabelFieldTokens.stroke,
+        strokeAlign: BorderSide.strokeAlignCenter,
+      ),
+    );
+    final leading = o.leading;
+    final input = GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: onTap,
+      // The border never adds to the 14 padding, so the box is 52 high (104
+      // multiline) in every state. D-447: Master 18994:23705 draws the stroke
+      // CENTER on the frame edge (its render bleeds half the width outside).
+      child: TweenAnimationBuilder<Decoration?>(
+        duration: FieldMotion.effective(context, FieldMotion.color),
+        curve: FieldMotion.curve,
+        tween: DecorationTween(end: box),
+        builder: (context, value, child) =>
+            DecoratedBox(decoration: value!, child: child),
+        child: ConstrainedBox(
+          key: ValueKey('$elementId.visual'),
+          constraints: BoxConstraints(
+            minHeight: o.multiline
+                ? LabelFieldTokens.multilineHeight
+                : _labeledSingleLineHeight,
+          ),
+          child: Padding(
+            padding: const EdgeInsetsDirectional.all(LabelFieldTokens.padding),
+            child: Row(
+              // Master 18994:23767: the Text Field starts at the leading
+              // icon's top (y 14), single line or multiline.
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (leading != null) ...[
+                  IconTheme.merge(
+                    data: IconThemeData(
+                      size: LabelFieldTokens.leadingSize,
+                      color: roles.color(
+                        hasContent
+                            ? LabelFieldTokens.emphasisRole
+                            : LabelFieldTokens.variantRole,
+                      ),
+                    ),
+                    child: SizedBox.square(
+                      dimension: LabelFieldTokens.leadingSize,
+                      child: leading.forControl(AppIconStyle.outline),
+                    ),
+                  ),
+                  const SizedBox(width: LabelFieldTokens.contentGap),
+                ],
+                Expanded(child: editor),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+    final indicator = o.validationIndicator;
+    final Widget inputRow = indicator == null
+        ? input
+        : Row(
+            children: [
+              Expanded(child: input),
+              const SizedBox(width: LabelFieldTokens.indicatorGap),
+              _LabeledIndicator(indicator: indicator, decoration: idle),
+            ],
+          );
+    final supportSpec = FieldSpec.lookup(
+      FieldFamily.textField,
+      error ? FieldVisualState.error : FieldVisualState.defaultState,
+      Theme.of(context).brightness,
+    ).withSkin(SkinTheme.of(context));
+    final supportStyle = _labeledText(
+      context,
+      persian: persian,
+      weight: FontWeight.w500,
+      role: error ? LabelFieldTokens.errorRole : LabelFieldTokens.variantRole,
+    );
+    final text = message;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        ExcludeSemantics(
+          child: Padding(
+            padding: const EdgeInsetsDirectional.symmetric(
+              horizontal: LabelFieldTokens.labelInset,
+            ),
+            child: Wrap(
+              spacing: LabelFieldTokens.labelGap,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                Text(
+                  label,
+                  style: _labeledText(
+                    context,
+                    persian: persian,
+                    weight: FontWeight.w600,
+                    role: LabelFieldTokens.emphasisRole,
+                  ),
+                ),
+                if (o.showRequirement)
+                  Text(
+                    o.requirementLabels!.forRequirement(o.requirement),
+                    style: _labeledText(
+                      context,
+                      persian: persian,
+                      weight: FontWeight.w400,
+                      role: LabelFieldTokens.mutedRole,
+                    ),
+                  ),
+              ],
+            ),
+          ),
+        ),
+        const SizedBox(height: LabelFieldTokens.sectionGap),
+        inputRow,
+        if (text != null && text.trim().isNotEmpty) ...[
+          const SizedBox(height: LabelFieldTokens.sectionGap),
+          Padding(
+            key: const ValueKey('field-supporting'),
+            padding: const EdgeInsetsDirectional.symmetric(
+              horizontal: LabelFieldTokens.labelInset,
+            ),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (o.showSupportingIcon && supportSpec.icons.isNotEmpty) ...[
+                  Padding(
+                    padding: const EdgeInsetsDirectional.only(
+                      top:
+                          (LabelFieldTokens.smallLine -
+                              LabelFieldTokens.supportIcon) /
+                          2,
+                    ),
+                    child: AssetAppIcon(
+                      supportSpec.icon(supportSpec.icons.last).id,
+                      style: AppIconStyle.fill,
+                      size: LabelFieldTokens.supportIcon,
+                      color: supportStyle.color,
+                    ),
+                  ),
+                  const SizedBox(width: LabelFieldTokens.supportGap),
+                ],
+                Expanded(
+                  child: Semantics(
+                    liveRegion: error,
+                    child: Text(text, style: supportStyle),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+class _LabeledIndicator extends StatelessWidget {
+  const _LabeledIndicator({required this.indicator, required this.decoration});
+  final FieldValidationIndicator indicator;
+  final Decoration decoration;
+
+  @override
+  Widget build(BuildContext context) {
+    final persian = Directionality.of(context) == TextDirection.rtl;
+    final style = _labeledText(
+      context,
+      persian: persian,
+      weight: FontWeight.w500,
+      role: switch (indicator.tone) {
+        FieldIndicatorTone.success => LabelFieldTokens.emphasisRole,
+        FieldIndicatorTone.warning => LabelFieldTokens.variantRole,
+        FieldIndicatorTone.error => LabelFieldTokens.errorRole,
+      },
+    );
+    final icon = switch (indicator.tone) {
+      FieldIndicatorTone.success => AppIconId.verified,
+      FieldIndicatorTone.warning => null,
+      FieldIndicatorTone.error => AppIconId.releaseAlert,
+    };
+    return Semantics(
+      container: true,
+      label: indicator.label,
+      excludeSemantics: true,
+      // Same height as the single-line Input Container beside it; the stroke
+      // sits inside the frame, as there.
+      child: DecoratedBox(
+        decoration: decoration,
+        child: ConstrainedBox(
+          key: const ValueKey('field-validation-indicator'),
+          constraints: const BoxConstraints(
+            minWidth: LabelFieldTokens.indicatorMinWidth,
+            minHeight: _labeledSingleLineHeight,
+          ),
+          child: Padding(
+            padding: const EdgeInsetsDirectional.symmetric(
+              horizontal: LabelFieldTokens.padding,
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                if (icon != null) ...[
+                  AssetAppIcon(
+                    icon,
+                    size: LabelFieldTokens.indicatorIcon,
+                    color: style.color,
+                  ),
+                  const SizedBox(width: LabelFieldTokens.indicatorContentGap),
+                ],
+                Text(indicator.label, maxLines: 1, style: style),
+              ],
+            ),
+          ),
         ),
       ),
     );

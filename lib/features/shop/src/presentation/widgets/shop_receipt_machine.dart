@@ -20,6 +20,8 @@ import 'receipt_spinner.dart';
 import 'receipt_status_swap.dart';
 import 'shop_source_artwork.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 enum _Phase { processing, printing, done }
 
 /// Receipt printer from `docs/Sample/Payment Machine.html`.
@@ -726,8 +728,7 @@ class _ShopReceiptMachineState extends State<ShopReceiptMachine>
           family: AppButtonFamily.fill,
           icon: const AssetAppIcon(AppIconId.download, decorative: true),
           iconMode: ButtonIconMode.fill,
-          backgroundColor: ShopRoles.surfaceHigh.resolve(context),
-          foregroundColor: ShopRoles.emphasis.resolve(context),
+          tone: AppButtonTone.quiet,
         ),
       ),
     );

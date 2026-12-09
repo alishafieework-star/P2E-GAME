@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:flutter/material.dart';
 
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../tokens/navigation_spec.dart';
 import '../../tokens/generated/readiness_tokens.g.dart';
 import 'navigation_destination.dart';
@@ -87,6 +88,17 @@ class _AppNavigationBarState extends State<AppNavigationBar> {
             scaler: scaler,
             persian: persian,
           );
+          // Master Navigator Bar Container 18422:11475 (Dark): the selected
+          // destination's position picks the Theme (P4/FAM-15).
+          final selectedIndex = destinations.indexWhere(
+            (d) => d.id == selectedDestinationId,
+          );
+          final master =
+              s.brightness == Brightness.dark &&
+                  destinations.length == _masterBars.length &&
+                  selectedIndex >= 0
+              ? _masterBars[selectedIndex]
+              : null;
           return ElementIdentity(
             elementId: elementId,
             runtimeLocator: UiIdentityScope.resolve(
@@ -95,11 +107,15 @@ class _AppNavigationBarState extends State<AppNavigationBar> {
             ),
             componentId: 'navigation.bar',
             structureRef: 'navigation.bar',
-            fileKey: s.fileKey,
-            variantId: s.id,
+            fileKey: master == null ? s.fileKey : DesignSource.masterFileKey,
+            variantId: master == null
+                ? s.id
+                : (persian ? master.faId : master.enId),
             componentSetId: s.setId,
             rawSetName: s.setName,
-            rawVariantName: s.rawName,
+            rawVariantName: master == null
+                ? s.rawName
+                : 'Theme=${master.theme}, Language=${persian ? 'FA' : 'EN'}',
             variants: {
               'theme': s.brightness.name,
               'enabled': (onDestinationSelected != null).toString(),
@@ -196,3 +212,11 @@ class AppNavigationBarHost extends StatelessWidget {
     child: SafeArea(top: false, maintainBottomViewPadding: true, child: bar),
   );
 }
+
+const _masterBars = <({String theme, String enId, String faId})>[
+  (theme: 'Home', enId: '18422:11474', faId: '21033:127242'),
+  (theme: 'Mission', enId: '18882:16798', faId: '21033:127248'),
+  (theme: 'Games', enId: '18882:16840', faId: '21033:127254'),
+  (theme: 'Social', enId: '18882:16882', faId: '21033:127260'),
+  (theme: 'Store', enId: '18882:16924', faId: '21033:127266'),
+];

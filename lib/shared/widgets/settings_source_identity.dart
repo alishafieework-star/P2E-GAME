@@ -21,7 +21,7 @@ Widget accountInstanceIdentity(
     runtimeLocator: UiIdentityScope.resolve(context),
     componentId: componentId,
     structureRef: componentId,
-    fileKey: 'fIJ70UuEUkL93YMFsNeket',
+    fileKey: DesignSource.legacyGamesFileKey,
     variantId: sourceNode,
     componentSetId: null,
     rawSetName: rawName,

@@ -3,9 +3,10 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mygame_p2e/features/missions/src/presentation/widgets/quest_progress.dart';
+import 'package:mygame_p2e/shared/widgets/quest_progress.dart';
 import 'package:mygame_p2e/features/missions/src/presentation/widgets/mission_reward_button.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 void main() {
   testWidgets('gift source slot keeps the complete CTA surface width', (

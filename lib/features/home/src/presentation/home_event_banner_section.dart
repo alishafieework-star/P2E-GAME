@@ -49,6 +49,7 @@ class HomeEventBannerSection extends ConsumerWidget {
             HomeEventSlideView(
               id: slide.id,
               label: slide.id,
+              displayFor: slide.displayFor,
               image: NetworkImage(slide.image.toString()),
               // A destination key is not a route. Unmapped keys stay closed.
               onOpen: slide.destination == null ? null : () {},

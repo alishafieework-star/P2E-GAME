@@ -12,6 +12,8 @@ import 'package:mygame_p2e/app/platform/confirmed_logout_store.dart';
 import 'package:mygame_p2e/app/platform/account_profile_media_cache.dart';
 import 'package:mygame_p2e/app/platform/account_download_cache.dart';
 import 'package:mygame_p2e/app/platform/game_details_store.dart';
+import 'package:mygame_p2e/app/platform/game_play_history_store.dart';
+import 'package:mygame_p2e/app/platform/account_game_play_history.dart';
 import 'package:mygame_p2e/app/platform/json_http_transport.dart';
 import 'package:mygame_p2e/app/platform/session_cookie_store.dart';
 import 'package:mygame_p2e/app/platform/session_recovery_store.dart';
@@ -102,6 +104,7 @@ class _Host {
     this.backend, {
     IdentityCameraPort? camera,
     Future<Directory> Function(String)? downloadDirectory,
+    JsonStore? playHistory,
   }) {
     active = IoJsonTransport(
       cookies: cookies,
@@ -118,6 +121,8 @@ class _Host {
       jsonHttpTransportProvider.overrideWithValue(active),
       sessionRecoveryStoreProvider.overrideWithValue(recovery),
       gameDetailsCacheStoreProvider.overrideWithValue(cache),
+      if (playHistory != null)
+        gamePlayHistoryStoreProvider.overrideWithValue(playHistory),
       webViewDataCleanupProvider.overrideWithValue(web),
       if (downloadDirectory != null)
         accountDownloadDirectoryProvider.overrideWithValue(downloadDirectory),
@@ -188,6 +193,103 @@ Future<Directory> _ownedDirectory() async {
 
 void main() {
   setUp(DevOtpApi.debugReset);
+  for (final deleted in [false, true]) {
+    test(
+      'cold confirmed exit preserves observations unless account deleted=$deleted',
+      () async {
+        final cookies = MemorySessionCookieStore();
+        await cookies.writeAll({
+          _base.host: {'AuthToken': _login(_first)},
+        });
+        final recovery = MemoryJsonStore(),
+            cache = MemoryJsonStore(),
+            durable = MemoryJsonStore();
+        final backend = DevSessionHttpBackend();
+        final old = _Host(
+          cookies,
+          recovery,
+          cache,
+          backend,
+          playHistory: durable,
+        );
+        final identity = await old.activate();
+        final now = DateTime.now();
+        final day = DateTime.utc(
+          now.year,
+          now.month,
+          now.day,
+        ).toIso8601String().split('T').first;
+        final observation = jsonEncode({
+          day: {'runner': const Duration(minutes: 3).inMicroseconds},
+        });
+        await AccountJsonStore(
+          cache,
+          identity.id,
+        ).write(AccountGamePlayHistory.storageKey, observation);
+        await AccountJsonStore(
+          durable,
+          'other',
+        ).write(AccountGamePlayHistory.storageKey, observation);
+        old.web.fail = true;
+        if (deleted) {
+          final gateway = old.container.read(accountDeletionGatewayProvider)!;
+          final challenge = await gateway.requestCode(
+            AccountDeletionReason.privacy,
+            AccountDeletionChannel.phone,
+            'request_history_delete_0123456789',
+            AccountDeletionRequest(),
+          );
+          await expectLater(
+            gateway.confirm(
+              challenge.id,
+              DevAccountDeletionApi.code,
+              'operation_history_delete_0123456789',
+              AccountDeletionRequest(),
+            ),
+            throwsStateError,
+          );
+        } else {
+          await expectLater(old.lifecycle.logout(), throwsStateError);
+        }
+        final record = (await old.receipts.load(_base))!;
+        expect(record.accountDeleted, deleted);
+        final requests = backend.requests;
+        old.close();
+        final fresh = _Host(
+          cookies,
+          recovery,
+          cache,
+          backend,
+          playHistory: durable,
+        );
+        addTearDown(fresh.close);
+        await fresh.container.read(startupSessionRecoveryProvider.future);
+        expect(backend.requests, requests);
+        expect(await fresh.receipts.load(_base), isNull);
+        expect(
+          await AccountJsonStore(
+            cache,
+            identity.id,
+          ).read(AccountGamePlayHistory.storageKey),
+          isNull,
+        );
+        expect(
+          await AccountJsonStore(
+            durable,
+            identity.id,
+          ).read(AccountGamePlayHistory.storageKey),
+          deleted ? isNull : observation,
+        );
+        expect(
+          await AccountJsonStore(
+            durable,
+            'other',
+          ).read(AccountGamePlayHistory.storageKey),
+          observation,
+        );
+      },
+    );
+  }
   test('camera cleanup is awaited before WebView/credential teardown and retried after an ACK', () async {
     final cookies = MemorySessionCookieStore();
     final token = _login(_first);
@@ -318,15 +420,25 @@ void main() {
       if (uri.path.endsWith('/delete/confirm')) deleteRequests++;
       if (uri.path.endsWith('/auth/logout')) logoutRequests++;
     };
+    final durable = MemoryJsonStore();
     final host = _Host(
       cookies,
       MemoryJsonStore(),
       MemoryJsonStore(),
       backend,
       downloadDirectory: (id) => _downloadDirectory(root, id),
+      playHistory: durable,
     );
     addTearDown(host.close);
     final user = await host.activate();
+    await AccountJsonStore(
+      durable,
+      user.id,
+    ).write(AccountGamePlayHistory.storageKey, '{}');
+    await AccountJsonStore(
+      durable,
+      'other',
+    ).write(AccountGamePlayHistory.storageKey, '{}');
     final archive = await _orphan(root, user.id);
     final gateway = host.container.read(accountDeletionGatewayProvider)!;
     final challenge = await gateway.requestCode(
@@ -354,9 +466,30 @@ void main() {
     expect(host.container.read(sessionScopeProvider).userId, user.id);
     expect(deleteRequests, 1);
     expect(await archive.exists(), isTrue);
+    expect(
+      await AccountJsonStore(
+        durable,
+        user.id,
+      ).read(AccountGamePlayHistory.storageKey),
+      '{}',
+    );
     host.web.fail = false;
     await host.container.read(accountDeletionCleanupRetryProvider)!();
     expect(await archive.exists(), isFalse);
+    expect(
+      await AccountJsonStore(
+        durable,
+        user.id,
+      ).read(AccountGamePlayHistory.storageKey),
+      isNull,
+    );
+    expect(
+      await AccountJsonStore(
+        durable,
+        'other',
+      ).read(AccountGamePlayHistory.storageKey),
+      '{}',
+    );
     expect(deleteRequests, 1);
     expect(logoutRequests, 0);
     expect(

@@ -2,12 +2,26 @@
 
 Read-only reference for agents. Verified read-only on the date below; re-verify with `tool/figma/` scripts before relying on counts.
 
-- **File key:** `7PGTHT5CQzbTsWZQnPIQce` — "P2E Platform - Design System (Copy)".
-  ⚠️ This is a copy. Replace the key with the designer's master file when access is granted (designer request R-005).
+- **Source file (ADR-DS-01, owner-approved OD-01):** Master `7P9rKyX2Qketzjwwah4peT` — "🚀 HUB - P2E Platform". Read-only. It is the only source of appearance values.
+  Historical copy `7PGTHT5CQzbTsWZQnPIQce` ("P2E Platform - Design System (Copy)") and the older `fIJ70…`, `6j6P4…`, `7BurK…`, `zfeAaux…`: used only to recover old node ids; never a value source.
+  ⚠️ Every node id, count and set table below was taken from the historical copy. Master node ids differ. P1 produces `design/registry/node-map.json` and the Master snapshot; until then re-verify an id against Master before relying on it.
 - **Last verified:** 2026-10-19 (Figma MCP, read-only).
 - Designs are iPhone-framed, 402 dp wide. No tablet frames, no Persian typography and no Persian screens yet.
 
-## Pages
+## Master pages (system component pages, 2026-12-06)
+
+Master `7P9rKyX2Qketzjwwah4peT`, node ids given by the owner for P0. Names and roles are unverified until the P1 snapshot.
+| Node id | Known from |
+|---|---|
+| `16433:9027` | Button System page |
+| `16433:9139` | Badge System page |
+| `18563:6534` | Text Field System page |
+| `18422:12211` | App Bar page |
+| `18422:11091` | Navigator Bar page |
+| `18448:10024` | Games page |
+| `16432:8907`, `19844:2`, `19852:2`–`19852:8`, `18914:11991`, `20125:146496`–`20125:146501`, `20229:2`, `20229:3`, `20489:2` | Owner-provided Master nodes; role not yet verified. P1 classifies them. |
+
+## Pages (historical copy, 2026-10-19)
 | Page | Id |
 |---|---|
 | -> Icons | `14466:873` |

@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
 
 import '../../../../core/errors/app_failure.dart';
 import '../../../../l10n/generated/app_localizations.dart';
@@ -23,12 +24,17 @@ import 'account_menu_providers.dart';
 import 'widgets/address_input_field.dart';
 import 'widgets/address_kind_choices.dart';
 import 'widgets/address_page_layout.dart';
-import 'widgets/address_saved_card.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_address_card.dart';
+
 import 'widgets/address_steps.dart';
-import 'widgets/profile_back_bar.dart';
-import 'widgets/profile_page_heading.dart';
 import 'widgets/settings_group.dart';
-import 'widgets/account_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 
@@ -72,9 +78,6 @@ class _AccountAddressesScreenState
     final signedIn =
         ref.watch(sessionControllerProvider) == SessionStatus.signedIn;
     final canSave = ref.watch(accountAddressActionsProvider) != null;
-    final mapAvailable =
-        ref.watch(addressMapRendererProvider) != null &&
-        ref.watch(addressMapGatewayProvider) != null;
     final state = ref.watch(accountMenuDataProvider);
     final route = GoRouter.maybeOf(context) == null
         ? null
@@ -150,11 +153,8 @@ class _AccountAddressesScreenState
         hasUnread: hasUnread,
       );
     }
-    final heading = ProfilePageHeading(
+    final heading = AppPageHeader(
       elementId: 'account.addresses.heading',
-      kind: details
-          ? ProfilePageHeadingKind.addressDetails
-          : ProfilePageHeadingKind.addresses,
       title: details ? s.accountAddressDetails : s.accountAddressTitle,
       subtitle: details
           ? s.accountAddressDetailsNote
@@ -250,19 +250,17 @@ class _AccountAddressesScreenState
           );
     return AddressPageLayout(
       elementId: 'account.addresses.page',
-      appBar: ProfileBackBar(
+      appBar: PageBackAppBar.notifications(
         elementId: details
             ? 'account.address-details.app-bar'
             : 'account.addresses.app-bar',
-        sourceNode: details ? '23168:227360' : '23168:227318',
         backLabel: s.shellBack,
         notificationsLabel: s.accountDetailNotifications,
         onBack: () => _back(context),
-        onNotifications: null,
         hasUnread: hasUnread,
       ),
       body: body,
-      // A working address book remains usable when the map provider is absent.
+      // D-373: choose the point before completing a new address.
       footer: AppButton(
         elementId: 'account.addresses.add',
         label: s.accountAddressAdd,
@@ -273,9 +271,7 @@ class _AccountAddressesScreenState
             signedIn && addresses != null && !manual && !details && canSave
             ? () => pushOnce<AccountAddress>(
                 context,
-                mapAvailable
-                    ? '/account/address-map'
-                    : '/account/address-manual',
+                '/account/address-map',
                 origin: RouteOrigin.account,
               )
             : null,
@@ -346,15 +342,15 @@ class _ManualAddressFormState extends ConsumerState<_ManualAddressForm> {
   }
 
   Future<void> _editMap() async {
-    final selection = _selection;
-    if (_busy || _editingMap || !_current || selection == null) return;
+    final selectionId = _selection?.id ?? widget.initial?.selectionId;
+    if (_busy || _editingMap || !_current) return;
     FocusScope.of(context).unfocus();
     setState(() => _editingMap = true);
     try {
       final result = await context.push<AddressMapEditResult>(
         Uri(
           path: '/account/address-map',
-          queryParameters: {'editSelection': selection.id},
+          queryParameters: {'pickOnly': 'true', 'editSelection': ?selectionId},
         ).toString(),
       );
       if (!mounted || !_current) return;
@@ -410,10 +406,7 @@ class _ManualAddressFormState extends ConsumerState<_ManualAddressForm> {
       setState(() => _invalid = true);
       return;
     }
-    final coordinate =
-        _address.text.trim() == (_selection?.address ?? widget.initial?.address)
-        ? _selection?.coordinate ?? widget.initial?.coordinate
-        : null;
+    final coordinate = _selection?.coordinate ?? widget.initial?.coordinate;
     final payload = <String, Object?>{
       if (widget.initial != null) 'id': widget.initial!.id,
       'kind': _kind.name,
@@ -503,32 +496,25 @@ class _ManualAddressFormState extends ConsumerState<_ManualAddressForm> {
         elementId: widget.selection == null
             ? 'account.address-manual.page'
             : 'account.address-details.page',
-        appBar: ProfileBackBar(
+        appBar: PageBackAppBar.notifications(
           elementId: widget.selection == null
               ? 'account.address-manual.app-bar'
               : 'account.address-details.app-bar',
-          sourceNode: widget.selection == null
-              ? '23168:227391'
-              : '23168:227360',
           backLabel: s.shellBack,
           notificationsLabel: s.accountDetailNotifications,
           onBack: _busy
               ? null
               : () => _back(context, fallback: '/account/addresses'),
-          onNotifications: null,
           hasUnread: widget.hasUnread,
         ),
         steps: AddressSteps(details: widget.selection != null),
         body: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            ProfilePageHeading(
+            AppPageHeader(
               elementId: widget.selection == null
                   ? 'account.address-manual.heading'
                   : 'account.address-details.heading',
-              kind: widget.selection == null
-                  ? ProfilePageHeadingKind.addressManual
-                  : ProfilePageHeadingKind.addressDetails,
               title: widget.selection == null
                   ? s.accountAddressNew
                   : s.accountAddressDetails,
@@ -547,22 +533,26 @@ class _ManualAddressFormState extends ConsumerState<_ManualAddressForm> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 spacing: _M.sectionPadding,
                 children: [
-                  if (widget.selection != null && !detailsKeyboard)
-                    ValueListenableBuilder<TextEditingValue>(
-                      valueListenable: _address,
-                      builder: (context, value, _) => AccountAddressPreview(
-                        key: _previewKey,
-                        scope: widget.scope,
-                        coordinate: value.text.trim() == _selection?.address
-                            ? _selection?.coordinate
-                            : null,
-                        onEdit:
-                            _busy ||
-                                _editingMap ||
-                                ref.watch(addressMapGatewayProvider) == null
-                            ? null
-                            : _editMap,
-                      ),
+                  if (!detailsKeyboard)
+                    AccountAddressPreview(
+                      key: _previewKey,
+                      scope: widget.scope,
+                      coordinate:
+                          _selection?.coordinate ?? widget.initial?.coordinate,
+                      onEdit:
+                          _busy ||
+                              _editingMap ||
+                              ref.watch(addressMapGatewayProvider) == null
+                          ? null
+                          : _editMap,
+                    ),
+                  if (!detailsKeyboard &&
+                      _selection == null &&
+                      widget.initial?.coordinate == null)
+                    AppButton(
+                      elementId: 'account.address.choose-location',
+                      label: s.accountAddressConfirmLocation,
+                      onPressed: _busy || _editingMap ? null : _editMap,
                     ),
                   if (!detailsKeyboard)
                     AddressKindChoices<AddressKind>(

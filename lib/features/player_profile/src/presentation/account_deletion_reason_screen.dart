@@ -1,12 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
 import '../domain/account_deletion.dart';
-import 'widgets/account_instance_identity.dart';
-import 'widgets/profile_back_bar.dart';
-import 'widgets/profile_page_heading.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+
 import 'widgets/settings_group.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 typedef _T = SettingsProfileInstanceText;
@@ -60,14 +64,12 @@ class _AccountDeletionReasonScreenState
     return PageScaffold(
       elementId: 'account.deletion.reason.page',
       layout: PageScaffoldLayout.viewport,
-      appBar: ProfileBackBar(
+      appBar: PageBackAppBar.notifications(
         elementId: widget.barElementId,
-        sourceNode: '23168:229197',
         backLabel: s.shellBack,
         notificationsLabel: s.accountDetailNotifications,
-        hasUnread: widget.hasUnread,
         onBack: widget.onBack,
-        onNotifications: null,
+        hasUnread: widget.hasUnread,
       ),
       child: SafeArea(
         top: false,
@@ -85,9 +87,8 @@ class _AccountDeletionReasonScreenState
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        ProfilePageHeading(
+                        AppPageHeader(
                           elementId: 'account.deletion.reason.heading',
-                          kind: ProfilePageHeadingKind.deleteReason,
                           title: s.accountDeletionReasonTitle,
                           subtitle: s.accountDeletionReasonNote,
                         ),
@@ -209,7 +210,11 @@ class _ReasonRow extends StatelessWidget {
                             .copyWith(color: roles.onSurfaceBase),
                       ),
                     ),
-                    SettingsChoiceMark(selected: selected),
+                    AppRadioMark(
+                      elementId:
+                          'account.deletion.reason.${reason.name.replaceAllMapped(RegExp('[A-Z]'), (match) => '-${match[0]!.toLowerCase()}')}.mark',
+                      selected: selected,
+                    ),
                   ],
                 ),
               ),

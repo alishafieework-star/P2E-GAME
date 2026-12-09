@@ -1,5 +1,5 @@
 import 'package:flutter/painting.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 
 /// Outfit text for the legal reader. Sizes come from the HTML tokens; family
 /// and weights come from the Figma named styles (Auth set).

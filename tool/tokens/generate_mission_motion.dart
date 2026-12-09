@@ -21,6 +21,8 @@ void main() {
       '''
 // GENERATED – do not edit
 // Source: $source. Origin: HTML prototype, NOT Figma (${data['decisionId']}).
+// Snapshot: engineering file (D-198)
+// Layer: L2 (lib/shared)
 import 'package:flutter/animation.dart';
 
 abstract final class MissionMotion {
@@ -86,8 +88,34 @@ abstract final class MissionMotion {
   ];
 }
 ''';
-  File('packages/design_system/lib/src/tokens/generated/mission_motion.g.dart')
+  File('lib/shared/tokens/generated/mission_motion.g.dart')
       .writeAsStringSync(text);
+  final dialog =
+      '''
+// GENERATED – do not edit
+// Source: $source. Origin: HTML prototype, NOT Figma (${data['decisionId']}).
+// Snapshot: engineering file; values identical to MissionMotion dialog values (ADR-DS-03).
+// Layer: component (L1)
+import 'package:flutter/animation.dart';
+
+abstract final class DialogTokens {
+  static const enter = Duration(milliseconds: ${data['dialogEnterMilliseconds']});
+  static const exit = Duration(milliseconds: ${data['dialogExitMilliseconds']});
+  static const scaleFrom = ${data['dialogScaleFrom']};
+  static const rise = ${data['dialogRisePixels']}.0;
+  static const curve = Cubic(${curve.join(', ')});
+  static const maxWidth = ${data['dialogMaxWidth']}.0;
+  static const radius = ${data['dialogRadius']}.0;
+  static const paddingTop = ${data['dialogPaddingTop']}.0;
+  static const paddingHorizontal = ${data['dialogPaddingHorizontal']}.0;
+  static const paddingBottom = ${data['dialogPaddingBottom']}.0;
+  static const gap = ${data['dialogGap']}.0;
+}
+''';
+  final dir = Directory(
+    'packages/design_system/lib/src/tokens/generated/components',
+  )..createSync(recursive: true);
+  File('${dir.path}/dialog_tokens.g.dart').writeAsStringSync(dialog);
 }
 
 String _color(String hex) {

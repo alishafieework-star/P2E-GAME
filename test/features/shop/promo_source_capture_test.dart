@@ -7,71 +7,74 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/shop/src/presentation/widgets/shop_promo_banner.dart';
 import 'package:mygame_p2e/features/shop/src/presentation/widgets/shop_physical_prize_card.dart';
 import 'package:mygame_p2e/features/shop/src/presentation/widgets/shop_pack_card.dart';
-import 'package:mygame_p2e/features/shop/src/presentation/widgets/shop_money_icon.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
 import 'package:mygame_p2e/features/shop/src/presentation/widgets/shop_source_artwork.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
   const output = 'build/shop-source-capture';
   setUpAll(() => Directory(output).create(recursive: true));
-  testWidgets('data pack uses the 180 by 232 source anatomy', (tester) async {
-    tester.view.devicePixelRatio = 1;
-    tester.view.physicalSize = const Size(180, 232);
-    addTearDown(tester.view.reset);
-    final key = GlobalKey();
-    await tester.pumpWidget(
-      MaterialApp(
-        debugShowCheckedModeBanner: false,
-        theme: AppThemeFactory.build(
-          brightness: Brightness.dark,
-          skin: productSkin,
-        ),
-        home: UiIdentityScope(
-          routeName: 'shop.data.source',
-          child: Material(
-            child: RepaintBoundary(
-              key: key,
-              child: const ShopPackCard.data(
-                elementId: 'data.source',
-                icon: SourceShopIcon(ShopSourceArtwork.dataWifi),
-                pointsIcon: ShopMoneyIcon(ShopCurrency.points),
-                valueLabel: '1 GB Internet',
-                detailLabel: '30 days duration',
-                dataText: ShopDataCardText(
-                  amount: '1 GB',
-                  unit: 'Internet',
-                  days: '30',
-                  durationUnit: 'days duration',
+  testWidgets(
+    'data pack uses the 180 by 254 anatomy (D-419) (Master Small button 36)',
+    (tester) async {
+      tester.view.devicePixelRatio = 1;
+      tester.view.physicalSize = const Size(180, 254);
+      addTearDown(tester.view.reset);
+      final key = GlobalKey();
+      await tester.pumpWidget(
+        MaterialApp(
+          debugShowCheckedModeBanner: false,
+          theme: AppThemeFactory.build(
+            brightness: Brightness.dark,
+            skin: productSkin,
+          ),
+          home: UiIdentityScope(
+            routeName: 'shop.data.source',
+            child: Material(
+              child: RepaintBoundary(
+                key: key,
+                child: const ShopPackCard.data(
+                  elementId: 'data.source',
+                  icon: SourceShopIcon(ShopSourceArtwork.dataWifi),
+                  pointsIcon: PriceTagIcon(PriceTagIconType.points),
+                  valueLabel: '1 GB Internet',
+                  detailLabel: '30 days duration',
+                  dataText: ShopDataCardText(
+                    amount: '1 GB',
+                    unit: 'Internet',
+                    days: '30',
+                    durationUnit: 'days duration',
+                  ),
+                  previousPoints: '6,500',
+                  pointsAmount: '2,000',
+                  pointsUnit: 'pts',
+                  priceCaption: 'Pack Price',
+                  showCta: true,
+                  ctaLabel: 'Buy Pack',
                 ),
-                previousPoints: '6,500',
-                pointsAmount: '2,000',
-                pointsUnit: 'pts',
-                priceCaption: 'Pack Price',
-                showCta: true,
-                ctaLabel: 'Buy Pack',
               ),
             ),
           ),
         ),
-      ),
-    );
-    await tester.pumpAndSettle();
-    expect(tester.takeException(), isNull);
-    expect(tester.getSize(find.byType(ShopPackCard)), const Size(180, 232));
-    await tester.runAsync(() async {
-      final picture =
-          await (key.currentContext!.findRenderObject()!
-                  as RenderRepaintBoundary)
-              .toImage();
-      final bytes = await picture.toByteData(format: ui.ImageByteFormat.png);
-      File('$output/data-pack-current.png')
-          .writeAsBytesSync(bytes!.buffer.asUint8List());
-      picture.dispose();
-    });
-  });
+      );
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(tester.getSize(find.byType(ShopPackCard)), const Size(180, 254));
+      await tester.runAsync(() async {
+        final picture =
+            await (key.currentContext!.findRenderObject()!
+                    as RenderRepaintBoundary)
+                .toImage();
+        final bytes = await picture.toByteData(format: ui.ImageByteFormat.png);
+        File('$output/data-pack-current.png')
+            .writeAsBytesSync(bytes!.buffer.asUint8List());
+        picture.dispose();
+      });
+    },
+  );
   testWidgets('physical prize source geometry and capture', (tester) async {
     tester.view.devicePixelRatio = 1;
-    tester.view.physicalSize = const Size(180, 290);
+    tester.view.physicalSize = const Size(180, 292);
     addTearDown(tester.view.reset);
     final key = GlobalKey();
     await tester.pumpWidget(
@@ -96,7 +99,7 @@ void main() {
                 pointsUnit: 'pts',
                 cashAmount: '230,000,000',
                 cashUnit: 'IRR',
-                alternativeLabel: 'or',
+                kindLabel: 'Prize',
                 priceCaption: 'Pack Price',
                 ctaLabel: 'View Pack',
               ),
@@ -111,7 +114,7 @@ void main() {
     expect(tester.takeException(), isNull);
     expect(
       tester.getSize(find.byType(ShopPhysicalPrizeCard)),
-      const Size(180, 290),
+      const Size(180, 292),
     );
     await tester.runAsync(() async {
       final picture =

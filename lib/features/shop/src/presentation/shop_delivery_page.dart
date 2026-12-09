@@ -1,15 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
+import 'package:mygame_p2e/shared/widgets/step_wizard.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/formatting/address.dart';
 import '../../../../shared/widgets/settings_address_card.dart';
-import '../../../../shared/widgets/settings_back_bar.dart';
-import '../../../../shared/widgets/settings_page_heading.dart';
 import '../../../../shared/widgets/settings_source_artwork.dart';
 import '../domain/shop_physical.dart';
 import 'widgets/shop_delivery_recipient.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 class ShopDeliveryPage extends StatelessWidget {
   const ShopDeliveryPage({
@@ -45,9 +49,8 @@ class ShopDeliveryPage extends StatelessWidget {
     return PageScaffold(
       elementId: 'shop.delivery.page',
       layout: PageScaffoldLayout.viewport,
-      appBar: ProfileBackBar(
+      appBar: PageBackAppBar.notifications(
         elementId: 'shop.delivery.app-bar',
-        sourceNode: '23168:218192',
         backLabel: s.shellBack,
         notificationsLabel: s.accountDetailNotifications,
         onBack: busy
@@ -59,7 +62,6 @@ class ShopDeliveryPage extends StatelessWidget {
                   context.go('/shop');
                 }
               },
-        onNotifications: null,
         hasUnread: book?.hasUnread ?? false,
       ),
       child: SafeArea(
@@ -76,19 +78,12 @@ class ShopDeliveryPage extends StatelessWidget {
               children: [
                 const SizedBox(
                   height: SettingsProfileInstanceMetrics.sectionPadding,
-                  child: OverflowBox(
-                    minHeight: 0,
-                    maxHeight: double.infinity,
+                  child: Align(
                     alignment: AlignmentDirectional.topCenter,
-                    child: SizedBox(
-                      width: double.infinity,
-                      child: FittedBox(
-                        fit: BoxFit.fitWidth,
-                        alignment: AlignmentDirectional.topCenter,
-                        child: AccountSourceArtwork(
-                          SettingsAccountArtwork.deliverySteps,
-                        ),
-                      ),
+                    child: StepWizard(
+                      elementId: 'shop.delivery.steps',
+                      steps: 2,
+                      current: 1,
                     ),
                   ),
                 ),
@@ -97,9 +92,8 @@ class ShopDeliveryPage extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        ProfilePageHeading(
+                        AppPageHeader(
                           elementId: 'shop.delivery.heading',
-                          kind: ProfilePageHeadingKind.delivery,
                           title: s.shopDeliveryTitle,
                           subtitle: s.shopDeliverySubtitle,
                         ),

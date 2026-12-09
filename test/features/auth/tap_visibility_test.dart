@@ -103,14 +103,16 @@ void main() {
     'fully visible reference and fully offscreen target do not pull page',
     (tester) async {
       addTearDown(tester.view.reset);
-      for (final height in [874.0, 480.0]) {
+      // D-441: Master spacing (row 35) leaves the CTA partly visible at 480;
+      // 400 keeps a fully offscreen target, as this case requires.
+      for (final height in [874.0, 400.0]) {
         await tester.pumpWidget(const SizedBox());
         await tester.pumpAndSettle();
         await pumpAuth(tester, height: height);
         final state = tester.state<ScrollableState>(
           find.byType(Scrollable).first,
         );
-        expect(state.position.pixels, 0);
+        expect(state.position.pixels, 0, reason: 'height $height');
         expect(tester.takeException(), isNull);
       }
     },

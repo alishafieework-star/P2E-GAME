@@ -1,0 +1,912 @@
+{
+ "18436:1611": {
+  "name": "Small Fill Button",
+  "code": [],
+  "contracts": [
+   "app_button.spec.json"
+  ]
+ },
+ "18437:1809": {
+  "name": "Medium Fill Button",
+  "code": [],
+  "contracts": [
+   "app_button.spec.json"
+  ]
+ },
+ "18437:2005": {
+  "name": "Large Fill Button",
+  "code": [],
+  "contracts": [
+   "app_button.spec.json"
+  ]
+ },
+ "18436:1673": {
+  "name": "Small Button",
+  "code": [],
+  "contracts": [
+   "app_button.spec.json"
+  ]
+ },
+ "18437:1871": {
+  "name": "Medium Button",
+  "code": [],
+  "contracts": [
+   "app_button.spec.json"
+  ]
+ },
+ "18437:2067": {
+  "name": "Large Button",
+  "code": [],
+  "contracts": [
+   "app_button.spec.json"
+  ]
+ },
+ "18436:1735": {
+  "name": "Small Icon Button",
+  "code": [],
+  "contracts": [
+   "app_button.spec.json"
+  ]
+ },
+ "18437:1933": {
+  "name": "Medium Icon Button",
+  "code": [],
+  "contracts": [
+   "app_button.spec.json"
+  ]
+ },
+ "18437:2129": {
+  "name": "Large Icon Button",
+  "code": [],
+  "contracts": [
+   "app_button.spec.json"
+  ]
+ },
+ "16448:1663": {
+  "name": "Small Badge Base",
+  "code": [],
+  "contracts": []
+ },
+ "18437:2201": {
+  "name": "Medium Badge Base",
+  "code": [],
+  "contracts": []
+ },
+ "18437:2275": {
+  "name": "Large Badge Base",
+  "code": [],
+  "contracts": []
+ },
+ "18562:5887": {
+  "name": "Base Text Field",
+  "code": [],
+  "contracts": []
+ },
+ "18994:23694": {
+  "name": "Base Label Text Field",
+  "code": [],
+  "contracts": []
+ },
+ "18675:14621": {
+  "name": "Base Password Field",
+  "code": [],
+  "contracts": []
+ },
+ "18832:8031": {
+  "name": "OTP Field",
+  "code": [],
+  "contracts": []
+ },
+ "16481:4815": {
+  "name": "Radio Button",
+  "code": [],
+  "contracts": []
+ },
+ "21059:4014": {
+  "name": "Chat Composer",
+  "code": [],
+  "contracts": []
+ },
+ "16432:9017": {
+  "name": "Media Thumbnail",
+  "code": [],
+  "contracts": []
+ },
+ "19845:288": {
+  "name": "Toast",
+  "code": [
+   "lib/features/auth/src/presentation/auth_create_password_screen.dart:267",
+   "lib/features/auth/src/presentation/auth_otp_controller.dart:441",
+   "lib/features/auth/src/presentation/auth_password_controller.dart:287"
+  ],
+  "contracts": [
+   "auth_entry_primitives.md",
+   "settings_linked_instances.md",
+   "settings_shared_account_patterns.md"
+  ]
+ },
+ "19845:289": {
+  "name": "Notification",
+  "code": [],
+  "contracts": [
+   "app_bar.md",
+   "settings_back_bar_instance.md"
+  ]
+ },
+ "19875:200": {
+  "name": "Tabs",
+  "code": [
+   "lib/app/platform/linked_account_browser.dart:10"
+  ],
+  "contracts": [
+   "app_segmented_tabs.md",
+   "settings_legal_instances.md"
+  ]
+ },
+ "19875:44": {
+  "name": "Tab Item",
+  "code": [],
+  "contracts": []
+ },
+ "19866:51343": {
+  "name": "Segmented Control",
+  "code": [],
+  "contracts": []
+ },
+ "19862:42707": {
+  "name": "Chip",
+  "code": [],
+  "contracts": [
+   "app_filter_chip.md",
+   "app_filter_sheet.md",
+   "app_key_value_row.md",
+   "app_status_chip.md",
+   "settings_linked_instances.md"
+  ]
+ },
+ "19875:20": {
+  "name": "Radio",
+  "code": [
+   "lib/features/player_profile/src/presentation/widgets/settings_linked_card.dart:219",
+   "packages/design_system/lib/src/components/fields/app_checkbox.dart:13"
+  ],
+  "contracts": [
+   "auth_entry_primitives.md",
+   "settings_device_inactivity.md",
+   "settings_linked_instances.md",
+   "skins.md",
+   "text_field_system.md"
+  ]
+ },
+ "19875:27": {
+  "name": "Switch",
+  "code": [
+   "packages/design_system/lib/src/components/badges/app_status_chip.dart:246"
+  ],
+  "contracts": [
+   "app_switch.md",
+   "settings_account_instances.md",
+   "settings_address_instances.md",
+   "settings_edit_selection_instances.md",
+   "settings_identity_verification_flow.md",
+   "settings_privacy_instances.md"
+  ]
+ },
+ "20303:76": {
+  "name": "Radio Box",
+  "code": [],
+  "contracts": []
+ },
+ "20078:366": {
+  "name": "Price Tag / Points",
+  "code": [],
+  "contracts": []
+ },
+ "20078:314": {
+  "name": "Price Tag / Icon",
+  "code": [],
+  "contracts": []
+ },
+ "19882:62": {
+  "name": "Progress Bar",
+  "code": [],
+  "contracts": []
+ },
+ "19914:240": {
+  "name": "Icon Button",
+  "code": [],
+  "contracts": [
+   "app_button.spec.json"
+  ]
+ },
+ "20047:302": {
+  "name": "Tour Focus Ring",
+  "code": [],
+  "contracts": []
+ },
+ "20027:285": {
+  "name": "Tour Step Dot",
+  "code": [],
+  "contracts": []
+ },
+ "18422:12447": {
+  "name": "App Bar Container",
+  "code": [],
+  "contracts": [
+   "app_bar.md"
+  ]
+ },
+ "18422:11475": {
+  "name": "Navigator Bar Container",
+  "code": [],
+  "contracts": [
+   "navigation_bar.md"
+  ]
+ },
+ "18422:11155": {
+  "name": "Vertical Navigation Item",
+  "code": [],
+  "contracts": [
+   "navigation_bar.md"
+  ]
+ },
+ "21056:26": {
+  "name": "Page Header",
+  "code": [],
+  "contracts": [
+   "settings_identity_verification_flow.md"
+  ]
+ },
+ "21031:373": {
+  "name": "Section Header",
+  "code": [],
+  "contracts": []
+ },
+ "20632:203392": {
+  "name": "Step Wizard",
+  "code": [],
+  "contracts": [
+   "settings_address_instances.md",
+   "settings_delivery_instances.md"
+  ]
+ },
+ "21056:55": {
+  "name": "List Item",
+  "code": [],
+  "contracts": []
+ },
+ "19866:26": {
+  "name": "List Item / Toggle",
+  "code": [],
+  "contracts": []
+ },
+ "19875:449": {
+  "name": "List Item / Radio",
+  "code": [],
+  "contracts": []
+ },
+ "20246:140050": {
+  "name": "Divider",
+  "code": [
+   "lib/features/shop/src/presentation/widgets/shop_pack_card.dart:642",
+   "lib/features/shop/src/presentation/widgets/shop_pack_card.dart:643",
+   "lib/features/shop/src/presentation/widgets/shop_pack_divider.dart:20",
+   "lib/features/shop/src/presentation/widgets/shop_pack_divider.dart:21",
+   "lib/features/shop/src/presentation/widgets/shop_transaction_card.dart:225"
+  ],
+  "contracts": [
+   "app_key_value_row.md",
+   "auth_entry_primitives.md"
+  ]
+ },
+ "20686:198749": {
+  "name": "Settings Row",
+  "code": [],
+  "contracts": [
+   "settings_my_games_instances.md"
+  ]
+ },
+ "20207:2683": {
+  "name": "Details Card",
+  "code": [],
+  "contracts": []
+ },
+ "21056:320": {
+  "name": "Bottom CTA",
+  "code": [],
+  "contracts": []
+ },
+ "19875:292": {
+  "name": "Theme Option",
+  "code": [],
+  "contracts": []
+ },
+ "19875:431": {
+  "name": "Theme Picker",
+  "code": [],
+  "contracts": []
+ },
+ "20606:271": {
+  "name": "Map",
+  "code": [
+   "lib/app/router/shop_address_bridge.dart:8",
+   "lib/features/player_profile/src/presentation/widgets/identity_face_guide.dart:40"
+  ],
+  "contracts": [
+   "app_button.md",
+   "app_progress_bar.md",
+   "settings_address_backend_raster.md",
+   "settings_address_instances.md",
+   "settings_address_map_instances.md",
+   "settings_address_map_projection.md",
+   "settings_address_preview_instances.md",
+   "settings_address_raster_renderer.md",
+   "settings_delivery_instances.md",
+   "settings_identity_verification_flow.md"
+  ]
+ },
+ "20607:279": {
+  "name": "Map Marker",
+  "code": [],
+  "contracts": []
+ },
+ "20607:296": {
+  "name": "Map Control",
+  "code": [],
+  "contracts": []
+ },
+ "21056:621": {
+  "name": "Map Callout",
+  "code": [],
+  "contracts": []
+ },
+ "20247:142744": {
+  "name": "Story",
+  "code": [
+   "lib/features/home/src/presentation/widgets/home_viewer_chrome.dart:8",
+   "lib/shared/widgets/player_header_artwork.dart:16"
+  ],
+  "contracts": []
+ },
+ "21032:122459": {
+  "name": "Reel Card",
+  "code": [],
+  "contracts": []
+ },
+ "21035:21184": {
+  "name": "Event Card",
+  "code": [],
+  "contracts": []
+ },
+ "21035:21310": {
+  "name": "Daily Streak",
+  "code": [],
+  "contracts": []
+ },
+ "19882:108": {
+  "name": "Quest Node",
+  "code": [],
+  "contracts": []
+ },
+ "19882:118": {
+  "name": "Quest Segment",
+  "code": [],
+  "contracts": []
+ },
+ "19893:55162": {
+  "name": "Mission Card",
+  "code": [
+   "lib/shared/widgets/game_info_row.dart:142"
+  ],
+  "contracts": []
+ },
+ "19882:242": {
+  "name": "Mission Item",
+  "code": [],
+  "contracts": []
+ },
+ "20119:661": {
+  "name": "Thumbnail",
+  "code": [],
+  "contracts": []
+ },
+ "21032:113452": {
+  "name": "Timer",
+  "code": [],
+  "contracts": []
+ },
+ "20208:297": {
+  "name": "Requirements Card",
+  "code": [],
+  "contracts": []
+ },
+ "20208:190": {
+  "name": "Requirement Row",
+  "code": [],
+  "contracts": []
+ },
+ "21058:1757": {
+  "name": "Report Row",
+  "code": [],
+  "contracts": []
+ },
+ "20247:140425": {
+  "name": "Mission History Row",
+  "code": [],
+  "contracts": []
+ },
+ "18457:14096": {
+  "name": "Game Compact Card",
+  "code": [
+   "lib/features/games/src/presentation/widgets/game_compact_card.dart:8",
+   "lib/features/onboarding/src/presentation/onboarding_wall.dart:417",
+   "lib/shared/widgets/rating_badge.dart:4"
+  ],
+  "contracts": [
+   "game_compact_card.md",
+   "rating_badge.md"
+  ]
+ },
+ "18457:14486": {
+  "name": "Games Expand Card",
+  "code": [
+   "lib/features/games/src/presentation/widgets/game_expand_card.dart:8",
+   "lib/shared/widgets/game_info_row.dart:140"
+  ],
+  "contracts": [
+   "game_expand_card.md"
+  ]
+ },
+ "21058:44519": {
+  "name": "Game Studio Block",
+  "code": [],
+  "contracts": []
+ },
+ "21058:44609": {
+  "name": "Live Event Card",
+  "code": [],
+  "contracts": []
+ },
+ "21058:44708": {
+  "name": "Coming Soon Card",
+  "code": [],
+  "contracts": []
+ },
+ "21058:44622": {
+  "name": "Perk Card",
+  "code": [],
+  "contracts": []
+ },
+ "21059:333": {
+  "name": "Game Hero Card",
+  "code": [],
+  "contracts": []
+ },
+ "21058:44563": {
+  "name": "Game Level Card",
+  "code": [],
+  "contracts": []
+ },
+ "20231:133188": {
+  "name": "Studio Card",
+  "code": [],
+  "contracts": []
+ },
+ "21058:43878": {
+  "name": "Game Row",
+  "code": [],
+  "contracts": []
+ },
+ "19914:397": {
+  "name": "Game List Row",
+  "code": [],
+  "contracts": []
+ },
+ "21058:44664": {
+  "name": "Studio News Row",
+  "code": [],
+  "contracts": []
+ },
+ "21058:44653": {
+  "name": "Studio Game Row",
+  "code": [],
+  "contracts": []
+ },
+ "21058:43911": {
+  "name": "Top Chart Row",
+  "code": [],
+  "contracts": []
+ },
+ "21058:44080": {
+  "name": "Bookmark Row",
+  "code": [],
+  "contracts": []
+ },
+ "18526:11914": {
+  "name": "Comment",
+  "code": [],
+  "contracts": []
+ },
+ "21058:44134": {
+  "name": "Rating Summary",
+  "code": [],
+  "contracts": []
+ },
+ "21058:44159": {
+  "name": "AI Review Summary",
+  "code": [],
+  "contracts": []
+ },
+ "21058:44190": {
+  "name": "Rate This Game",
+  "code": [],
+  "contracts": []
+ },
+ "21033:135736": {
+  "name": "Ad Section Header",
+  "code": [],
+  "contracts": []
+ },
+ "21033:135766": {
+  "name": "Sponsored Game Card",
+  "code": [],
+  "contracts": []
+ },
+ "21058:1280": {
+  "name": "Sponsored Studio Card",
+  "code": [],
+  "contracts": []
+ },
+ "21058:1216": {
+  "name": "Sponsored Quest",
+  "code": [],
+  "contracts": []
+ },
+ "21058:288": {
+  "name": "Mission Campaign Card",
+  "code": [],
+  "contracts": []
+ },
+ "21058:414": {
+  "name": "Campaign List Card",
+  "code": [],
+  "contracts": []
+ },
+ "18526:11872": {
+  "name": "Event and Offer Card",
+  "code": [
+   "lib/shared/widgets/event_offer_card.dart:6"
+  ],
+  "contracts": []
+ },
+ "21058:265": {
+  "name": "Clan Chat Message",
+  "code": [],
+  "contracts": []
+ },
+ "21058:171": {
+  "name": "Post Card",
+  "code": [],
+  "contracts": []
+ },
+ "21058:134": {
+  "name": "Channel Row",
+  "code": [],
+  "contracts": []
+ },
+ "20247:141851": {
+  "name": "Server Item",
+  "code": [],
+  "contracts": []
+ },
+ "21058:274": {
+  "name": "Friend Avatar",
+  "code": [],
+  "contracts": []
+ },
+ "21058:236": {
+  "name": "Clan Card",
+  "code": [],
+  "contracts": []
+ },
+ "21058:251": {
+  "name": "Member Row",
+  "code": [],
+  "contracts": []
+ },
+ "20247:143755": {
+  "name": "Leaderboard Row",
+  "code": [],
+  "contracts": []
+ },
+ "20122:322": {
+  "name": "Shop Card",
+  "code": [],
+  "contracts": []
+ },
+ "20366:802": {
+  "name": "Inventory Item",
+  "code": [],
+  "contracts": []
+ },
+ "19862:43237": {
+  "name": "Payment Method",
+  "code": [],
+  "contracts": []
+ },
+ "18994:23130": {
+  "name": "Transaction Card",
+  "code": [],
+  "contracts": []
+ },
+ "20278:86": {
+  "name": "Receipt Card",
+  "code": [],
+  "contracts": []
+ },
+ "20444:31": {
+  "name": "Help Tab",
+  "code": [],
+  "contracts": []
+ },
+ "20444:138": {
+  "name": "Help Island",
+  "code": [],
+  "contracts": []
+ },
+ "21058:39353": {
+  "name": "Help Search Bar",
+  "code": [],
+  "contracts": []
+ },
+ "20444:215": {
+  "name": "Help Quick Card",
+  "code": [],
+  "contracts": []
+ },
+ "20446:208": {
+  "name": "Help Message Row",
+  "code": [],
+  "contracts": []
+ },
+ "20446:270": {
+  "name": "Help Step",
+  "code": [],
+  "contracts": []
+ },
+ "21058:39709": {
+  "name": "Help Contact Row",
+  "code": [],
+  "contracts": []
+ },
+ "21058:39590": {
+  "name": "FAQ Row",
+  "code": [],
+  "contracts": []
+ },
+ "21058:39600": {
+  "name": "Answer Step",
+  "code": [],
+  "contracts": []
+ },
+ "20446:339": {
+  "name": "Helpful Prompt",
+  "code": [],
+  "contracts": []
+ },
+ "20446:388": {
+  "name": "Ticket Row",
+  "code": [],
+  "contracts": []
+ },
+ "20125:146373": {
+  "name": "Department Card",
+  "code": [],
+  "contracts": []
+ },
+ "21058:40135": {
+  "name": "Topic Row",
+  "code": [],
+  "contracts": []
+ },
+ "21058:39267": {
+  "name": "Chat Message / Short",
+  "code": [],
+  "contracts": []
+ },
+ "21058:39257": {
+  "name": "Chat Message / Long",
+  "code": [],
+  "contracts": []
+ },
+ "21058:74580": {
+  "name": "Menu Item",
+  "code": [],
+  "contracts": [
+   "settings_menu_item_instance.md"
+  ]
+ },
+ "21058:74563": {
+  "name": "Stat Tile",
+  "code": [],
+  "contracts": [
+   "settings_account_instances.md"
+  ]
+ },
+ "20213:90": {
+  "name": "Achievement Row",
+  "code": [],
+  "contracts": []
+ },
+ "20213:180": {
+  "name": "My Game Row",
+  "code": [],
+  "contracts": []
+ },
+ "19864:50301": {
+  "name": "Device Row",
+  "code": [],
+  "contracts": []
+ },
+ "20213:135": {
+  "name": "Linked Account Row",
+  "code": [],
+  "contracts": []
+ },
+ "19866:54178": {
+  "name": "Wallet Card (Legacy)",
+  "code": [],
+  "contracts": []
+ },
+ "20133:210": {
+  "name": "Wallet Row (Legacy)",
+  "code": [],
+  "contracts": []
+ },
+ "20604:175": {
+  "name": "Choice Row",
+  "code": [
+   "lib/features/shop/src/presentation/widgets/shop_delivery_recipient.dart:8"
+  ],
+  "contracts": [
+   "settings_delivery_instances.md"
+  ]
+ },
+ "20604:196": {
+  "name": "Verify Status",
+  "code": [],
+  "contracts": []
+ },
+ "20604:268": {
+  "name": "Address Card",
+  "code": [],
+  "contracts": []
+ },
+ "20605:273": {
+  "name": "Camera View",
+  "code": [
+   "lib/features/player_profile/src/presentation/widgets/identity_face_guide.dart:60"
+  ],
+  "contracts": []
+ },
+ "20756:203189": {
+  "name": "ID Card",
+  "code": [],
+  "contracts": []
+ },
+ "20502:113": {
+  "name": "Wallet Card",
+  "code": [],
+  "contracts": []
+ },
+ "20502:335": {
+  "name": "Bill Card",
+  "code": [],
+  "contracts": []
+ },
+ "20506:778": {
+  "name": "Card Option",
+  "code": [],
+  "contracts": []
+ },
+ "20506:779": {
+  "name": "Design Tile",
+  "code": [],
+  "contracts": []
+ },
+ "20506:780": {
+  "name": "Card Editor",
+  "code": [],
+  "contracts": []
+ },
+ "20520:1135": {
+  "name": "Method Option",
+  "code": [],
+  "contracts": []
+ },
+ "20573:197734": {
+  "name": "Chip Swatch",
+  "code": [],
+  "contracts": []
+ },
+ "20507:849": {
+  "name": "Wallet Action",
+  "code": [],
+  "contracts": []
+ },
+ "20552:900": {
+  "name": "Wallet Transaction",
+  "code": [],
+  "contracts": []
+ },
+ "20507:851": {
+  "name": "Feature Row",
+  "code": [],
+  "contracts": []
+ },
+ "20507:855": {
+  "name": "Detail Row",
+  "code": [],
+  "contracts": []
+ },
+ "21058:76300": {
+  "name": "Balance Split",
+  "code": [],
+  "contracts": []
+ },
+ "20558:1013": {
+  "name": "Wallet Insight",
+  "code": [],
+  "contracts": []
+ },
+ "21058:75900": {
+  "name": "Wallet Promo",
+  "code": [],
+  "contracts": []
+ },
+ "20495:275": {
+  "name": "Card Wordmark",
+  "code": [],
+  "contracts": []
+ },
+ "20502:459": {
+  "name": "Logo Tile",
+  "code": [],
+  "contracts": []
+ },
+ "20509:715": {
+  "name": "Platform Mark",
+  "code": [],
+  "contracts": []
+ },
+ "20490:43": {
+  "name": "Pager Dots",
+  "code": [],
+  "contracts": []
+ },
+ "20520:1025": {
+  "name": "Shetab Tile",
+  "code": [],
+  "contracts": []
+ },
+ "20603:1063": {
+  "name": "Tier Badge",
+  "code": [],
+  "contracts": []
+ },
+ "21059:1766": {
+  "name": "Catalog Header",
+  "code": [],
+  "contracts": []
+ },
+ "20603:1082": {
+  "name": "Colour Swatch",
+  "code": [],
+  "contracts": []
+ },
+ "21056:1607": {
+  "name": "Signed-in Account",
+  "code": [],
+  "contracts": []
+ }
+}

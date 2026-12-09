@@ -12,6 +12,9 @@ import 'onboarding_quests.dart';
 import 'onboarding_timing.dart';
 import 'onboarding_wall.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 /// Three HTML slides, played 1.45 times slower, then a route soft handoff (D-138).
 class OnboardingScreen extends ConsumerStatefulWidget {
   const OnboardingScreen({super.key});
@@ -329,7 +332,8 @@ class _RiseState extends State<_Rise> with SingleTickerProviderStateMixin {
   }
 }
 
-/// `.ob-dots`: the active dot stretches into a pill.
+/// `.ob-dots` as Master Pager Dots `20490:43` (D-439): Master colours and
+/// geometry from L1; the HTML stretch keeps its onboarding timing (D-138).
 class _Dots extends StatelessWidget {
   const _Dots({required this.count, required this.index});
 
@@ -337,35 +341,19 @@ class _Dots extends StatelessWidget {
   final int index;
 
   @override
-  Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    return ExcludeSemantics(
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          for (var i = 0; i < count; i++) ...[
-            if (i > 0) const SizedBox(width: HtmlJourneyTokens.obDotsGap),
-            AnimatedContainer(
-              duration: slowed(HtmlJourneyTokens.obDotMs),
-              curve: HtmlJourneyTokens.ease,
-              width: i == index
-                  ? HtmlJourneyTokens.obDotActive
-                  : HtmlJourneyTokens.obDotSize,
-              height: HtmlJourneyTokens.obDotSize,
-              decoration: BoxDecoration(
-                color: i == index
-                    ? HtmlJourneyTokens.splashGradientMid
-                    : roles.surfaceContainerHighest,
-                borderRadius: BorderRadius.circular(
-                  HtmlJourneyTokens.obDotSize / 2,
-                ),
-              ),
-            ),
-          ],
-        ],
+  Widget build(BuildContext context) => ExcludeSemantics(
+    child: AppPageIndicator(
+      elementId: 'onboarding.dots',
+      count: count,
+      index: index,
+      style: AppPageIndicatorStyle.pager,
+      animate: true,
+      animationStyle: AnimationStyle(
+        duration: slowed(HtmlJourneyTokens.obDotMs),
+        curve: HtmlJourneyTokens.ease,
       ),
-    );
-  }
+    ),
+  );
 }
 
 class _SwipePhysics extends PageScrollPhysics {

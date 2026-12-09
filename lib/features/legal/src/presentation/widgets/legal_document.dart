@@ -6,6 +6,8 @@ import 'package:p2e_design_system/design_system.dart';
 import 'legal_type.dart';
 import '../legal_document_copy.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 /// One document body: meta line, TL;DR card, contents, sections and the end
 /// note (HTML `.lg-doc`). [slide] is -1 or 1 when it arrives from a swipe or
 /// tab change; 0 plays the first-open rise of the first five blocks.

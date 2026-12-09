@@ -24,6 +24,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../test/support/raster_map_fixture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
+
 class _Ready extends StartupController {
   @override
   StartupState build() => StartupState.ready;

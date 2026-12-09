@@ -226,7 +226,10 @@ void main() {
         ('unit', '3'),
         ('postal-code', '12345-67890'),
       ]) {
-        final field = find.byKey(ValueKey('account.address.$id.editable'));
+        final field = find.descendant(
+          of: find.byKey(ValueKey('account.address.$id.editor')),
+          matching: find.byType(EditableText),
+        );
         await tester.ensureVisible(field);
         await tester.enterText(field, value);
         await tester.pumpAndSettle();

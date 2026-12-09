@@ -2,9 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
-import 'widgets/account_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'widgets/settings_group.dart';
 import 'widgets/settings_theme_picker.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
 
 class AccountAppearanceBody extends StatelessWidget {
   const AccountAppearanceBody({

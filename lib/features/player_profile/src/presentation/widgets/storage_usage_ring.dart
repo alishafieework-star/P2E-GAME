@@ -3,10 +3,13 @@ import 'dart:ui' show lerpDouble;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:p2e_design_system/design_system.dart';
 
-import 'account_instance_identity.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+
 import '../../../../../shared/widgets/page_entrance_aware.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 enum StorageRingSlice {
   gamesData(SettingsProfileInstanceColors.storageGames),

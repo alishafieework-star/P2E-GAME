@@ -2,7 +2,7 @@ import 'widgets/mission_tap_surface.dart';
 import '../../../../shared/navigation/push_once.dart';
 
 import 'package:flutter/material.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../shared/navigation/app_locations.dart';
@@ -15,6 +15,9 @@ import 'widgets/mission_campaign_banner.dart';
 import 'widgets/mission_story_card.dart';
 import 'widgets/mission_survey_instructions.dart';
 import 'widgets/mission_receipt.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 Widget? missionArtwork(Uri? uri) {
   if (uri == null) return null;

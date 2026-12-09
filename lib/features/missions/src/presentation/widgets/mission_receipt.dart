@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:mygame_p2e/shared/widgets/cash_currency_glyph.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'mission_header_artwork.dart';
 import 'mission_panel.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Shared source receipt for task sheets and survey outcomes.
 enum MissionReceiptSurface { base, high }
@@ -159,7 +162,7 @@ class _CampaignReward extends StatelessWidget {
       spacing: MissionMetrics.innerGap,
       runSpacing: MissionMetrics.rewardPadding,
       children: [
-        MissionRewardRow(points: points, campaign: true),
+        MissionRewardRow(points: points),
         Row(
           mainAxisSize: MainAxisSize.min,
           children: [

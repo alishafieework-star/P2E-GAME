@@ -21,6 +21,8 @@ import 'entry/widgets/auth_entry_widgets.dart';
 import 'password/password_rules.dart';
 import 'password/widgets/password_strength.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+
 part 'auth_create_password_screen.g.dart';
 
 const _absent = Object();
@@ -326,7 +328,6 @@ class _AuthCreatePasswordScreenState
         context.go(authStepPath(step));
       }
     });
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final level = switch (PasswordRules.level(state.password)) {
       1 => strings.authPasswordWeak,
       2 => strings.authPasswordFair,
@@ -361,29 +362,11 @@ class _AuthCreatePasswordScreenState
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Padding(
-              padding: const EdgeInsetsDirectional.symmetric(
-                horizontal: AuthEntryTokens.pageInset,
-                vertical: AuthEntryTokens.headingGap,
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    strings.authCreateTitle,
-                    style: AuthTextTokens
-                        .byName['English/Baseline/Headline-Small']!
-                        .copyWith(color: roles.color('On Surface/Emphasis')),
-                  ),
-                  SizedBox(height: AuthEntryTokens.headingGap),
-                  Text(
-                    strings.authCreateSubtitle,
-                    style: AuthTextTokens
-                        .byName['English/Variant/Button-Medium']!
-                        .copyWith(color: roles.color('On Surface/Base')),
-                  ),
-                ],
-              ),
+            // D-406: Master Page Header (FIG-038).
+            AppPageHeader(
+              elementId: 'auth.create.header',
+              title: strings.authCreateTitle,
+              subtitle: strings.authCreateSubtitle,
             ),
             Expanded(
               child: SingleChildScrollView(

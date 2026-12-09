@@ -165,7 +165,13 @@ void main() {
               AccountDestination.addressDetails => '23168:227360',
               _ => null,
             };
-            expect(bar.variantId, sourceBar ?? '18618:13169');
+            // Master Back App Bar: EN 18618:13169, FA twin 21035:142.
+            // D-409: every account bar is the Master instance; sourceBar
+            // only marks pages that carry the Notifications trailing.
+            expect(
+              bar.variantId,
+              locale.languageCode == 'fa' ? '21035:142' : '18618:13169',
+            );
             if (sourceBar != null &&
                 destination != AccountDestination.deleteCode) {
               final bell = identities.firstWhere(
@@ -182,9 +188,14 @@ void main() {
                 (item) => item.elementId == 'account.edit.username',
               );
               if (brightness == Brightness.dark) {
-                expect(username.variantId, '23168:224779');
-                expect(username.variants['readOnly'], 'true');
-                expect(username.variants['verified'], 'true');
+                // D-417: Master Base Label Text Field, State=Success.
+                expect(
+                  username.variantId,
+                  locale.languageCode == 'fa' ? '21056:1467' : '18994:23782',
+                );
+                final field =
+                    (username.resolved['field'] as Map)['value'] as Map;
+                expect(field['readOnly'], isTrue);
               } else {
                 expect(username.variants['state'], 'success');
                 final field =

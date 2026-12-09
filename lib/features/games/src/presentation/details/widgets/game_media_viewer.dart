@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 /// Full-screen look at the media shelf pictures (D-126).

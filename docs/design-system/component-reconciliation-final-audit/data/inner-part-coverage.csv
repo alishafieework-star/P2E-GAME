@@ -1,0 +1,257 @@
+parentFig,parent,child,childFig,parentImpl,parentClass,role,status,via,canonicalChild
+FIG-017,Radio Button,Radio,FIG-026,IMP-021,AppRadio,primary,USES_CANONICAL_CHILD,IMP-023:AppRadioPresentation,IMP-023:AppRadioPresentation
+FIG-017,Radio Button,Radio,FIG-026,IMP-022,AppRadioGroup,part,REBUILT_AS_OTHER_CLASS,_RadioPolicy@packages/design_system/lib/src/components/fields/app_radio.dart,IMP-023:AppRadioPresentation
+FIG-017,Radio Button,Radio,FIG-026,IMP-023,AppRadioPresentation,part,USES_CANONICAL_CHILD,,IMP-023:AppRadioPresentation
+FIG-018,Chat Composer,Base Label Text Field,FIG-014,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-021,Notification,Small Button,FIG-004,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-022,Tabs,Tab Item,FIG-023,IMP-033,AppSegmentedTabs,primary,USES_CANONICAL_CHILD,,IMP-033:AppSegmentedTabs
+FIG-022,Tabs,Tab Item,FIG-023,IMP-034,MissionGamesTabs,parallel,USES_NON_CANONICAL_CHILD,,IMP-033:AppSegmentedTabs
+FIG-022,Tabs,Tab Item,FIG-023,IMP-035,ShopInventoryTabs,parallel,REBUILT_INLINE,src:ShopInventoryTabs:Tabs,IMP-033:AppSegmentedTabs
+FIG-022,Tabs,Tab Item,FIG-023,IMP-036,SourceLegalTabs,parallel,REBUILT_INLINE,src:SourceLegalTabs:Tabs,IMP-033:AppSegmentedTabs
+FIG-022,Tabs,Tab Item,FIG-023,IMP-037,_Tabs,parallel,USES_NON_CANONICAL_CHILD,IMP-038:_Tab,IMP-033:AppSegmentedTabs
+FIG-028,Radio Box,Radio,FIG-026,IMP-047,SettingsRecoveryOption,primary,USES_NON_CANONICAL_CHILD,IMP-044:SettingsChoiceMark,IMP-023:AppRadioPresentation
+FIG-028,Radio Box,Radio,FIG-026,IMP-048,AccountLimitOption,parallel,NOT_FOUND_IN_SUBTREE,,IMP-023:AppRadioPresentation
+FIG-028,Radio Box,Radio,FIG-026,IMP-049,LinkedServiceChoice,parallel,USES_NON_CANONICAL_CHILD,IMP-044:SettingsChoiceMark,IMP-023:AppRadioPresentation
+FIG-029,Price Tag / Points,Price Tag / Icon,FIG-030,IMP-050,RewardPill,primary,REBUILT_INLINE,src:RewardPill:AppIconId.crown,IMP-058:HtmlCoinMark
+FIG-029,Price Tag / Points,Price Tag / Icon,FIG-030,IMP-051,RewardBadge,parallel,REBUILT_INLINE,src:_Crown:AppIconId.crown,IMP-058:HtmlCoinMark
+FIG-029,Price Tag / Points,Price Tag / Icon,FIG-030,IMP-052,LeaderboardPointsTag,parallel,REBUILT_INLINE,src:LeaderboardPointsTag:AppIconId.crown,IMP-058:HtmlCoinMark
+FIG-029,Price Tag / Points,Price Tag / Icon,FIG-030,IMP-053,MissionRewardRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-058:HtmlCoinMark
+FIG-029,Price Tag / Points,Price Tag / Icon,FIG-030,IMP-054,_RewardPill,parallel,NOT_FOUND_IN_SUBTREE,,IMP-058:HtmlCoinMark
+FIG-029,Price Tag / Points,Price Tag / Icon,FIG-030,IMP-055,ShopPriceLine,parallel,NOT_FOUND_IN_SUBTREE,,IMP-058:HtmlCoinMark
+FIG-029,Price Tag / Points,Price Tag / Icon,FIG-030,IMP-056,_CoinTag,parallel,USES_CANONICAL_CHILD,IMP-058:HtmlCoinMark,IMP-058:HtmlCoinMark
+FIG-029,Price Tag / Points,Price Tag / Icon,FIG-030,IMP-057,_PointsPill,parallel,REBUILT_INLINE,src:_PointsPill:AppIconId.crown,IMP-058:HtmlCoinMark
+FIG-035,App Bar Container,Price Tag / Icon,FIG-030,IMP-079,AppBarContent,primary,REBUILT_INLINE,src:_AppBarPresentation:Coins,IMP-058:HtmlCoinMark
+FIG-035,App Bar Container,Price Tag / Icon,FIG-030,IMP-080,HomeAppBarContent,parallel,REBUILT_INLINE,src:HomeAppBarContent:coins,IMP-058:HtmlCoinMark
+FIG-035,App Bar Container,Price Tag / Icon,FIG-030,IMP-081,_ShopAppBar,parallel,REBUILT_INLINE,src:_ShopAppBar:coins,IMP-058:HtmlCoinMark
+FIG-035,App Bar Container,Price Tag / Icon,FIG-030,IMP-082,ProfileBackBar,parallel,NOT_FOUND_IN_SUBTREE,,IMP-058:HtmlCoinMark
+FIG-035,App Bar Container,Price Tag / Icon,FIG-030,IMP-083,GamesBackBar,parallel,REBUILT_INLINE,src:_AppBarPresentation:Coins,IMP-058:HtmlCoinMark
+FIG-035,App Bar Container,Price Tag / Icon,FIG-030,IMP-084,AccountSubpageBar,parallel,NOT_FOUND_IN_SUBTREE,,IMP-058:HtmlCoinMark
+FIG-035,App Bar Container,Price Tag / Icon,FIG-030,IMP-085,_GameDetailsBar,parallel,REBUILT_INLINE,src:_AppBarPresentation:Coins,IMP-058:HtmlCoinMark
+FIG-035,App Bar Container,Price Tag / Icon,FIG-030,IMP-086,_GamesBar,parallel,REBUILT_INLINE,src:_GamesBar:Coins,IMP-058:HtmlCoinMark
+FIG-035,App Bar Container,Price Tag / Icon,FIG-030,IMP-087,_Bar,parallel,NOT_FOUND_IN_SUBTREE,,IMP-058:HtmlCoinMark
+FIG-036,Navigator Bar Container,Vertical Navigation Item,FIG-037,IMP-088,AppNavigationBar,primary,USES_NON_CANONICAL_CHILD,IMP-091:NavigationItemPresentation,IMP-090:AppNavigationItem
+FIG-036,Navigator Bar Container,Vertical Navigation Item,FIG-037,IMP-089,AppNavigationBarHost,part,NOT_FOUND_IN_SUBTREE,,IMP-090:AppNavigationItem
+FIG-040,Step Wizard,Tour Step Dot,FIG-033,IMP-100,AddressSteps,primary,NOT_FOUND_IN_SUBTREE,,IMP-077:_Progress
+FIG-042,List Item / Toggle,Switch,FIG-027,IMP-102,SettingsRow,parallel,USES_CANONICAL_CHILD,IMP-046:AppSwitch,IMP-046:AppSwitch
+FIG-042,List Item / Toggle,Switch,FIG-027,IMP-105,AccountToggleRow,primary,NOT_FOUND_IN_SUBTREE,,IMP-046:AppSwitch
+FIG-042,List Item / Toggle,Switch,FIG-027,IMP-106,ProfilePreferenceRow,parallel,USES_CANONICAL_CHILD,IMP-046:AppSwitch,IMP-046:AppSwitch
+FIG-043,List Item / Radio,Radio,FIG-026,IMP-021,AppRadio,part,USES_CANONICAL_CHILD,IMP-023:AppRadioPresentation,IMP-023:AppRadioPresentation
+FIG-044,Settings Row,Switch,FIG-027,IMP-102,SettingsRow,primary,USES_CANONICAL_CHILD,IMP-046:AppSwitch,IMP-046:AppSwitch
+FIG-044,Settings Row,Switch,FIG-027,IMP-117,_DestinationState._settingsRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-046:AppSwitch
+FIG-044,Settings Row,Switch,FIG-027,IMP-118,SettingsVolumeRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-046:AppSwitch
+FIG-044,Settings Row,Switch,FIG-027,IMP-119,_MenuRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-046:AppSwitch
+FIG-044,Settings Row,Radio,FIG-026,IMP-102,SettingsRow,primary,USES_NON_CANONICAL_CHILD,IMP-044:SettingsChoiceMark,IMP-023:AppRadioPresentation
+FIG-044,Settings Row,Radio,FIG-026,IMP-117,_DestinationState._settingsRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-023:AppRadioPresentation
+FIG-044,Settings Row,Radio,FIG-026,IMP-118,SettingsVolumeRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-023:AppRadioPresentation
+FIG-044,Settings Row,Radio,FIG-026,IMP-119,_MenuRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-023:AppRadioPresentation
+FIG-044,Settings Row,Price Tag / Points,FIG-029,IMP-102,SettingsRow,primary,NOT_FOUND_IN_SUBTREE,,IMP-050:RewardPill
+FIG-044,Settings Row,Price Tag / Points,FIG-029,IMP-117,_DestinationState._settingsRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-050:RewardPill
+FIG-044,Settings Row,Price Tag / Points,FIG-029,IMP-118,SettingsVolumeRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-050:RewardPill
+FIG-044,Settings Row,Price Tag / Points,FIG-029,IMP-119,_MenuRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-050:RewardPill
+FIG-045,Details Card,Price Tag / Points,FIG-029,IMP-121,_SummaryValue,parallel,REBUILT_INLINE,src:_SummaryValue:reward,IMP-050:RewardPill
+FIG-045,Details Card,Price Tag / Points,FIG-029,IMP-122,_ReceiptValue,parallel,NOT_FOUND_IN_SUBTREE,,IMP-050:RewardPill
+FIG-045,Details Card,Price Tag / Points,FIG-029,IMP-123,_AboutFact,parallel,NOT_FOUND_IN_SUBTREE,,IMP-050:RewardPill
+FIG-046,Bottom CTA,Medium Fill Button,FIG-002,IMP-125,IdentityActionFooter,parallel,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-046,Bottom CTA,Medium Fill Button,FIG-002,IMP-126,SettingsActions,parallel,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-046,Bottom CTA,Medium Fill Button,FIG-002,IMP-127,_DestinationState._sheetActions,parallel,REBUILT_INLINE,src:_DestinationState:PressAction,IMP-001:AppButton
+FIG-047,Theme Option,Radio,FIG-026,IMP-128,SettingsThemePicker,primary,USES_NON_CANONICAL_CHILD,IMP-044:SettingsChoiceMark,IMP-023:AppRadioPresentation
+FIG-047,Theme Option,Radio,FIG-026,IMP-129,_ThemePreview,part,NOT_FOUND_IN_SUBTREE,,IMP-023:AppRadioPresentation
+FIG-048,Theme Picker,Theme Option,FIG-047,IMP-128,SettingsThemePicker,primary,USES_CANONICAL_CHILD,IMP-129:_ThemePreview,IMP-128:SettingsThemePicker
+FIG-049,Map Marker,Logo Tile,FIG-150,IMP-133,AddressMapPin,primary,NOT_FOUND_IN_SUBTREE,,
+FIG-056,Event Card,Large Badge Base,FIG-012,IMP-140,HomeEventBanner,primary,NOT_FOUND_IN_SUBTREE,,IMP-003:AppBadge
+FIG-056,Event Card,Small Button,FIG-004,IMP-140,HomeEventBanner,primary,REBUILT_AS_OTHER_CLASS,PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-057,Daily Streak,Price Tag / Points,FIG-029,IMP-142,HomeStreakCard,primary,USES_NON_CANONICAL_CHILD,IMP-056:_CoinTag,IMP-050:RewardPill
+FIG-057,Daily Streak,Price Tag / Points,FIG-029,IMP-143,_Week,part,REBUILT_INLINE,src:_Day:rewardTotal,IMP-050:RewardPill
+FIG-057,Daily Streak,Price Tag / Points,FIG-029,IMP-144,_Day,part,REBUILT_INLINE,src:_Day:rewardTotal,IMP-050:RewardPill
+FIG-057,Daily Streak,Price Tag / Points,FIG-029,IMP-145,_ClaimBar,part,NOT_FOUND_IN_SUBTREE,,IMP-050:RewardPill
+FIG-057,Daily Streak,Small Button,FIG-004,IMP-142,HomeStreakCard,primary,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-057,Daily Streak,Small Button,FIG-004,IMP-143,_Week,part,NOT_FOUND_IN_SUBTREE,,IMP-001:AppButton
+FIG-057,Daily Streak,Small Button,FIG-004,IMP-144,_Day,part,NOT_FOUND_IN_SUBTREE,,IMP-001:AppButton
+FIG-057,Daily Streak,Small Button,FIG-004,IMP-145,_ClaimBar,part,NOT_FOUND_IN_SUBTREE,,IMP-001:AppButton
+FIG-057,Daily Streak,Small Fill Button,FIG-001,IMP-142,HomeStreakCard,primary,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-057,Daily Streak,Small Fill Button,FIG-001,IMP-143,_Week,part,NOT_FOUND_IN_SUBTREE,,IMP-001:AppButton
+FIG-057,Daily Streak,Small Fill Button,FIG-001,IMP-144,_Day,part,NOT_FOUND_IN_SUBTREE,,IMP-001:AppButton
+FIG-057,Daily Streak,Small Fill Button,FIG-001,IMP-145,_ClaimBar,part,NOT_FOUND_IN_SUBTREE,,IMP-001:AppButton
+FIG-060,Mission Card,Thumbnail,FIG-062,IMP-152,QuestCard,primary,REBUILT_INLINE,Image ClipRRect,
+FIG-060,Mission Card,Thumbnail,FIG-062,IMP-153,MissionTaskCard,parallel,REBUILT_INLINE,Image ClipRRect,
+FIG-060,Mission Card,Thumbnail,FIG-062,IMP-154,MissionReadyQuestCard,parallel,REBUILT_INLINE,Image ClipRRect,
+FIG-060,Mission Card,Thumbnail,FIG-062,IMP-155,MissionPanel,parallel,REBUILT_INLINE,ClipRRect,
+FIG-060,Mission Card,Thumbnail,FIG-062,IMP-156,MissionStoryCard,parallel,REBUILT_INLINE,Image ClipRRect,
+FIG-060,Mission Card,Thumbnail,FIG-062,IMP-157,MissionSurfaceCard,part,REBUILT_INLINE,Image ClipRRect,
+FIG-060,Mission Card,Large Badge Base,FIG-012,IMP-152,QuestCard,primary,REBUILT_AS_OTHER_CLASS,RewardBadge@lib/shared/widgets/reward_badge.dart,IMP-003:AppBadge
+FIG-060,Mission Card,Large Badge Base,FIG-012,IMP-153,MissionTaskCard,parallel,REBUILT_AS_OTHER_CLASS,_RewardPill@lib/features/missions/src/presentation/widgets/mission_panel.dart,IMP-003:AppBadge
+FIG-060,Mission Card,Large Badge Base,FIG-012,IMP-154,MissionReadyQuestCard,parallel,REBUILT_AS_OTHER_CLASS,RewardBadge@lib/shared/widgets/reward_badge.dart,IMP-003:AppBadge
+FIG-060,Mission Card,Large Badge Base,FIG-012,IMP-155,MissionPanel,parallel,REBUILT_AS_OTHER_CLASS,_RewardPill@lib/features/missions/src/presentation/widgets/mission_panel.dart,IMP-003:AppBadge
+FIG-060,Mission Card,Large Badge Base,FIG-012,IMP-156,MissionStoryCard,parallel,NOT_FOUND_IN_SUBTREE,,IMP-003:AppBadge
+FIG-060,Mission Card,Large Badge Base,FIG-012,IMP-157,MissionSurfaceCard,part,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-003:AppBadge
+FIG-060,Mission Card,Small Button,FIG-004,IMP-152,QuestCard,primary,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-060,Mission Card,Small Button,FIG-004,IMP-153,MissionTaskCard,parallel,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-060,Mission Card,Small Button,FIG-004,IMP-154,MissionReadyQuestCard,parallel,REBUILT_AS_OTHER_CLASS,MissionRewardButton@lib/features/missions/src/presentation/widgets/mission_reward_button.dart PressAction@packages/design_system/lib/src/interaction/press_action.dart MissionInactiveAction@lib/features/missions/src/presentation/widgets/mission_reward_button.dart,IMP-001:AppButton
+FIG-060,Mission Card,Small Button,FIG-004,IMP-155,MissionPanel,parallel,NOT_FOUND_IN_SUBTREE,,IMP-001:AppButton
+FIG-060,Mission Card,Small Button,FIG-004,IMP-156,MissionStoryCard,parallel,NOT_FOUND_IN_SUBTREE,,IMP-001:AppButton
+FIG-060,Mission Card,Small Button,FIG-004,IMP-157,MissionSurfaceCard,part,REBUILT_AS_OTHER_CLASS,PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-060,Mission Card,Mission Item,FIG-061,IMP-152,QuestCard,primary,REBUILT_AS_OTHER_CLASS,QuestEntrance@lib/features/missions/src/presentation/widgets/quest_entrance.dart QuestPanel@lib/features/missions/src/presentation/widgets/quest_card.dart QuestProgress@lib/features/missions/src/presentation/widgets/quest_progress.dart,
+FIG-060,Mission Card,Mission Item,FIG-061,IMP-153,MissionTaskCard,parallel,USES_NON_CANONICAL_CHILD,IMP-157:MissionSurfaceCard,
+FIG-060,Mission Card,Mission Item,FIG-061,IMP-154,MissionReadyQuestCard,parallel,USES_NON_CANONICAL_CHILD,IMP-157:MissionSurfaceCard,
+FIG-060,Mission Card,Mission Item,FIG-061,IMP-155,MissionPanel,parallel,NOT_FOUND_IN_SUBTREE,,
+FIG-060,Mission Card,Mission Item,FIG-061,IMP-156,MissionStoryCard,parallel,NOT_FOUND_IN_SUBTREE,,
+FIG-060,Mission Card,Mission Item,FIG-061,IMP-157,MissionSurfaceCard,part,USES_NON_CANONICAL_CHILD,,
+FIG-060,Mission Card,Timer,FIG-063,IMP-152,QuestCard,primary,USES_CANONICAL_CHILD,IMP-160:Countdown IMP-161:_FlipDigit,IMP-160:Countdown
+FIG-060,Mission Card,Timer,FIG-063,IMP-153,MissionTaskCard,parallel,NOT_FOUND_IN_SUBTREE,,IMP-160:Countdown
+FIG-060,Mission Card,Timer,FIG-063,IMP-154,MissionReadyQuestCard,parallel,REBUILT_INLINE,src:MissionReadyQuestCard:countdown,IMP-160:Countdown
+FIG-060,Mission Card,Timer,FIG-063,IMP-155,MissionPanel,parallel,NOT_FOUND_IN_SUBTREE,,IMP-160:Countdown
+FIG-060,Mission Card,Timer,FIG-063,IMP-156,MissionStoryCard,parallel,NOT_FOUND_IN_SUBTREE,,IMP-160:Countdown
+FIG-060,Mission Card,Timer,FIG-063,IMP-157,MissionSurfaceCard,part,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-160:Countdown
+FIG-060,Mission Card,Small Fill Button,FIG-001,IMP-152,QuestCard,primary,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-060,Mission Card,Small Fill Button,FIG-001,IMP-153,MissionTaskCard,parallel,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-060,Mission Card,Small Fill Button,FIG-001,IMP-154,MissionReadyQuestCard,parallel,REBUILT_AS_OTHER_CLASS,MissionRewardButton@lib/features/missions/src/presentation/widgets/mission_reward_button.dart PressAction@packages/design_system/lib/src/interaction/press_action.dart MissionInactiveAction@lib/features/missions/src/presentation/widgets/mission_reward_button.dart,IMP-001:AppButton
+FIG-060,Mission Card,Small Fill Button,FIG-001,IMP-155,MissionPanel,parallel,NOT_FOUND_IN_SUBTREE,,IMP-001:AppButton
+FIG-060,Mission Card,Small Fill Button,FIG-001,IMP-156,MissionStoryCard,parallel,NOT_FOUND_IN_SUBTREE,,IMP-001:AppButton
+FIG-060,Mission Card,Small Fill Button,FIG-001,IMP-157,MissionSurfaceCard,part,REBUILT_AS_OTHER_CLASS,PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-061,Mission Item,Progress Bar,FIG-031,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-061,Mission Item,Price Tag / Points,FIG-029,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-061,Mission Item,Price Tag / Icon,FIG-030,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-061,Mission Item,Quest Node,FIG-058,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-061,Mission Item,Quest Segment,FIG-059,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-064,Requirements Card,Requirement Row,FIG-065,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-065,Requirement Row,Progress Bar,FIG-031,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-066,Report Row,Large Badge Base,FIG-012,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-067,Mission History Row,Large Badge Base,FIG-012,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-067,Mission History Row,Price Tag / Points,FIG-029,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-068,Game Compact Card,Price Tag / Points,FIG-029,IMP-164,GameCompactCard,primary,USES_NON_CANONICAL_CHILD,IMP-051:RewardBadge,IMP-050:RewardPill
+FIG-068,Game Compact Card,Price Tag / Points,FIG-029,IMP-165,_GameCard,parallel,REBUILT_INLINE,src:_GameCard:reward,IMP-050:RewardPill
+FIG-069,Games Expand Card,Price Tag / Points,FIG-029,IMP-166,GameExpandCard,primary,USES_NON_CANONICAL_CHILD,IMP-051:RewardBadge,IMP-050:RewardPill
+FIG-069,Games Expand Card,Small Button,FIG-004,IMP-166,GameExpandCard,primary,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-070,Game Studio Block,Game Compact Card,FIG-068,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-070,Game Studio Block,Medium Fill Button,FIG-002,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-071,Live Event Card,Price Tag / Points,FIG-029,IMP-169,StudioEventCard,primary,USES_NON_CANONICAL_CHILD,IMP-051:RewardBadge,IMP-050:RewardPill
+FIG-072,Coming Soon Card,Price Tag / Points,FIG-029,IMP-170,ComingSoonCard,primary,USES_NON_CANONICAL_CHILD,IMP-051:RewardBadge,IMP-050:RewardPill
+FIG-072,Coming Soon Card,Medium Fill Button,FIG-002,IMP-170,ComingSoonCard,primary,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-074,Game Hero Card,Game Row,FIG-077,IMP-173,HomeHeroBanner,primary,NOT_FOUND_IN_SUBTREE,,IMP-179:GameActionRow
+FIG-074,Game Hero Card,Game Row,FIG-077,IMP-174,FeaturedGameHero,parallel,USES_NON_CANONICAL_CHILD,IMP-180:GameInfoRow,IMP-179:GameActionRow
+FIG-075,Game Level Card,Price Tag / Icon,FIG-030,IMP-175,GamePlayProgressSection,primary,REBUILT_INLINE,src:GamePlayProgressSection:AppIconId.star,IMP-058:HtmlCoinMark
+FIG-075,Game Level Card,Price Tag / Icon,FIG-030,IMP-176,_ProgressCard,part,NOT_FOUND_IN_SUBTREE,,IMP-058:HtmlCoinMark
+FIG-075,Game Level Card,Price Tag / Icon,FIG-030,IMP-177,_ProgressRing,part,NOT_FOUND_IN_SUBTREE,,IMP-058:HtmlCoinMark
+FIG-076,Studio Card,Small Button,FIG-004,IMP-167,StudioCard,primary,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-076,Studio Card,Small Button,FIG-004,IMP-178,StudioListedGame,part,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-001:AppButton
+FIG-077,Game Row,Small Button,FIG-004,IMP-179,GameActionRow,primary,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-077,Game Row,Small Button,FIG-004,IMP-180,GameInfoRow,parallel,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-077,Game Row,Small Button,FIG-004,IMP-181,MissionGameRow,parallel,REBUILT_AS_OTHER_CLASS,PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-078,Game List Row,Progress Bar,FIG-031,IMP-182,DownloadGameRow,primary,USES_CANONICAL_CHILD,IMP-061:AppProgressBar,IMP-061:AppProgressBar
+FIG-078,Game List Row,Progress Bar,FIG-031,IMP-183,ProfileGameRow,parallel,NOT_FOUND_IN_SUBTREE,,IMP-061:AppProgressBar
+FIG-078,Game List Row,Progress Bar,FIG-031,IMP-184,PlayerHubInstalledGame,parallel,NOT_FOUND_IN_SUBTREE,,IMP-061:AppProgressBar
+FIG-078,Game List Row,Progress Bar,FIG-031,IMP-185,_AppRow,parallel,USES_CANONICAL_CHILD,IMP-061:AppProgressBar,IMP-061:AppProgressBar
+FIG-078,Game List Row,Icon Button,FIG-032,IMP-182,DownloadGameRow,primary,REBUILT_INLINE,src:AppButton:PressAction,IMP-067:AddressMapIconAction
+FIG-078,Game List Row,Icon Button,FIG-032,IMP-183,ProfileGameRow,parallel,REBUILT_INLINE,src:ProfileGameRow:PressAction,IMP-067:AddressMapIconAction
+FIG-078,Game List Row,Icon Button,FIG-032,IMP-184,PlayerHubInstalledGame,parallel,REBUILT_INLINE,src:PlayerHubPillAction:PressAction,IMP-067:AddressMapIconAction
+FIG-078,Game List Row,Icon Button,FIG-032,IMP-185,_AppRow,parallel,REBUILT_INLINE,src:MissionSurfaceCard:PressAction,IMP-067:AddressMapIconAction
+FIG-078,Game List Row,Large Badge Base,FIG-012,IMP-182,DownloadGameRow,primary,NOT_FOUND_IN_SUBTREE,,IMP-003:AppBadge
+FIG-078,Game List Row,Large Badge Base,FIG-012,IMP-183,ProfileGameRow,parallel,REBUILT_INLINE,src:ProfileGameRow:Badge,IMP-003:AppBadge
+FIG-078,Game List Row,Large Badge Base,FIG-012,IMP-184,PlayerHubInstalledGame,parallel,REBUILT_AS_OTHER_CLASS,PlayerHubPillAction@lib/features/player_profile/src/presentation/widgets/player_hub_installed_game.dart,IMP-003:AppBadge
+FIG-078,Game List Row,Large Badge Base,FIG-012,IMP-185,_AppRow,parallel,REBUILT_AS_OTHER_CLASS,MissionCardBadge@lib/features/missions/src/presentation/widgets/mission_card_badge.dart,IMP-003:AppBadge
+FIG-078,Game List Row,Small Button,FIG-004,IMP-182,DownloadGameRow,primary,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-078,Game List Row,Small Button,FIG-004,IMP-183,ProfileGameRow,parallel,REBUILT_AS_OTHER_CLASS,PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-078,Game List Row,Small Button,FIG-004,IMP-184,PlayerHubInstalledGame,parallel,REBUILT_AS_OTHER_CLASS,PlayerHubPillAction@lib/features/player_profile/src/presentation/widgets/player_hub_installed_game.dart PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-078,Game List Row,Small Button,FIG-004,IMP-185,_AppRow,parallel,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-086,Rate This Game,Small Button,FIG-004,IMP-193,GameReviewAction,primary,USES_CANONICAL_CHILD,IMP-001:AppButton,IMP-001:AppButton
+FIG-086,Rate This Game,Small Button,FIG-004,IMP-194,_ReviewStars,part,REBUILT_AS_OTHER_CLASS,GamesItemAction@lib/features/games/src/presentation/widgets/games_item_parts.dart PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-087,Ad Section Header,Small Badge Base,FIG-010,IMP-098,AppSectionHeader,part,REBUILT_INLINE,src:AppSectionHeader:badge,IMP-003:AppBadge
+FIG-087,Ad Section Header,Small Badge Base,FIG-010,IMP-195,HomeDiscoverSection,primary,USES_CANONICAL_CHILD,IMP-003:AppBadge,IMP-003:AppBadge
+FIG-088,Sponsored Game Card,Small Badge Base,FIG-010,IMP-196,SponsoredGameCard,primary,USES_CANONICAL_CHILD,IMP-003:AppBadge,IMP-003:AppBadge
+FIG-088,Sponsored Game Card,Small Badge Base,FIG-010,IMP-197,HomeSponsoredCard,parallel,USES_CANONICAL_CHILD,IMP-003:AppBadge,IMP-003:AppBadge
+FIG-089,Sponsored Studio Card,Small Badge Base,FIG-010,IMP-167,StudioCard,primary,USES_CANONICAL_CHILD,IMP-003:AppBadge,IMP-003:AppBadge
+FIG-090,Sponsored Quest,Ad Section Header,FIG-087,IMP-198,MissionSponsoredQuest,primary,USES_NON_CANONICAL_CHILD,IMP-098:AppSectionHeader,IMP-195:HomeDiscoverSection
+FIG-090,Sponsored Quest,Ad Section Header,FIG-087,IMP-199,SponsoredQuestReward,part,NOT_FOUND_IN_SUBTREE,,IMP-195:HomeDiscoverSection
+FIG-090,Sponsored Quest,Mission Card,FIG-060,IMP-198,MissionSponsoredQuest,primary,USES_NON_CANONICAL_CHILD,IMP-157:MissionSurfaceCard,IMP-152:QuestCard
+FIG-090,Sponsored Quest,Mission Card,FIG-060,IMP-199,SponsoredQuestReward,part,NOT_FOUND_IN_SUBTREE,,IMP-152:QuestCard
+FIG-092,Campaign List Card,Price Tag / Points,FIG-029,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-093,Event and Offer Card,Price Tag / Points,FIG-029,IMP-202,EventOfferCard,primary,USES_NON_CANONICAL_CHILD,IMP-051:RewardBadge,IMP-050:RewardPill
+FIG-097,Server Item,My Game Mark,,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-101,Leaderboard Row,Price Tag / Points,FIG-029,IMP-204,LeaderboardRankRow,primary,USES_NON_CANONICAL_CHILD,IMP-052:LeaderboardPointsTag,IMP-050:RewardPill
+FIG-101,Leaderboard Row,Price Tag / Points,FIG-029,IMP-205,_NameSkeleton,part,NOT_FOUND_IN_SUBTREE,,IMP-050:RewardPill
+FIG-101,Leaderboard Row,Price Tag / Points,FIG-029,IMP-206,_RankingRows,parallel,USES_NON_CANONICAL_CHILD,IMP-052:LeaderboardPointsTag,IMP-050:RewardPill
+FIG-101,Leaderboard Row,Price Tag / Points,FIG-029,IMP-207,_RaisedRank,parallel,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-050:RewardPill
+FIG-102,Shop Card,Teal Coin,,IMP-208,ShopPackCard,primary,LIBRARY_ASSET,,
+FIG-102,Shop Card,Teal Coin,,IMP-209,ShopPhysicalPrizeCard,parallel,LIBRARY_ASSET,,
+FIG-102,Shop Card,Price Tag / Icon,FIG-030,IMP-208,ShopPackCard,primary,REBUILT_AS_OTHER_CLASS,_CoinPackContents@lib/features/shop/src/presentation/widgets/shop_pack_card.dart _CoinArt@lib/features/shop/src/presentation/widgets/shop_pack_card.dart _InlineCoinValue@lib/features/shop/src/presentation/widgets/shop_pack_card.dart _CoinValue@lib/features/shop/src/presentation/widgets/shop_pack_card.dart,IMP-058:HtmlCoinMark
+FIG-102,Shop Card,Price Tag / Icon,FIG-030,IMP-209,ShopPhysicalPrizeCard,parallel,REBUILT_INLINE,src:ShopGradientButton:coinCompactCtaHeight,IMP-058:HtmlCoinMark
+FIG-102,Shop Card,Small Fill Button - Dark Mode,,IMP-208,ShopPackCard,primary,LIBRARY_ASSET,,
+FIG-102,Shop Card,Small Fill Button - Dark Mode,,IMP-209,ShopPhysicalPrizeCard,parallel,LIBRARY_ASSET,,
+FIG-102,Shop Card,Small Fill Button,FIG-001,IMP-208,ShopPackCard,primary,USES_NON_CANONICAL_CHILD,IMP-002:ShopGradientButton,IMP-001:AppButton
+FIG-102,Shop Card,Small Fill Button,FIG-001,IMP-209,ShopPhysicalPrizeCard,parallel,USES_NON_CANONICAL_CHILD,IMP-002:ShopGradientButton,IMP-001:AppButton
+FIG-103,Inventory Item,Large Badge Base,FIG-012,IMP-211,ShopOwnedItemCard,primary,REBUILT_INLINE,src:ShopOwnedItemCard:badge,IMP-003:AppBadge
+FIG-103,Inventory Item,Large Badge Base,FIG-012,IMP-212,ShopInventoryItems,part,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-003:AppBadge
+FIG-103,Inventory Item,Large Badge Base,FIG-012,IMP-213,ShopPointsInventory,parallel,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-003:AppBadge
+FIG-104,Payment Method,Large Badge Base,FIG-012,IMP-045,ShopSelectionMark,part,REBUILT_INLINE,src:ShopSelectionMark:chip,IMP-003:AppBadge
+FIG-104,Payment Method,Large Badge Base,FIG-012,IMP-214,ShopPaymentMethodRow,primary,REBUILT_AS_OTHER_CLASS,ShopMethodBadge@lib/features/shop/src/presentation/widgets/shop_marks.dart,IMP-003:AppBadge
+FIG-105,Transaction Card,Teal Coin,,IMP-215,ShopTransactionCard,primary,LIBRARY_ASSET,,
+FIG-105,Transaction Card,Teal Coin,,IMP-216,_TransactionStatus,part,LIBRARY_ASSET,,
+FIG-105,Transaction Card,Price Tag / Icon,FIG-030,IMP-215,ShopTransactionCard,primary,REBUILT_INLINE,src:ShopTransactionCard:coinArtwork,IMP-058:HtmlCoinMark
+FIG-105,Transaction Card,Price Tag / Icon,FIG-030,IMP-216,_TransactionStatus,part,NOT_FOUND_IN_SUBTREE,,IMP-058:HtmlCoinMark
+FIG-105,Transaction Card,Large Badge Base,FIG-012,IMP-215,ShopTransactionCard,primary,REBUILT_AS_OTHER_CLASS,_TransactionStatus@lib/features/shop/src/presentation/widgets/shop_transaction_card.dart,IMP-003:AppBadge
+FIG-105,Transaction Card,Large Badge Base,FIG-012,IMP-216,_TransactionStatus,part,NOT_FOUND_IN_SUBTREE,,IMP-003:AppBadge
+FIG-106,Receipt Card,Price Tag / Points,FIG-029,IMP-217,ShopReceipt,primary,REBUILT_INLINE,src:ShopReceipt:pointsAmount,IMP-050:RewardPill
+FIG-106,Receipt Card,Price Tag / Points,FIG-029,IMP-218,ShopReceiptPaper,parallel,NOT_FOUND_IN_SUBTREE,,IMP-050:RewardPill
+FIG-106,Receipt Card,Price Tag / Points,FIG-029,IMP-219,ShopPhysicalReceipt,parallel,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-050:RewardPill
+FIG-106,Receipt Card,Price Tag / Points,FIG-029,IMP-220,MissionReceipt,parallel,USES_NON_CANONICAL_CHILD,IMP-053:MissionRewardRow IMP-054:_RewardPill,IMP-050:RewardPill
+FIG-108,Help Island,Help Tab,FIG-107,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-112,Help Step,Small Button,FIG-004,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-116,Helpful Prompt,Small Button,FIG-004,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-122,Menu Item,Large Badge Base,FIG-012,IMP-119,_MenuRow,parallel,REBUILT_INLINE,src:_MenuRow:badge,IMP-003:AppBadge
+FIG-122,Menu Item,Large Badge Base,FIG-012,IMP-223,AccountMenuItem,primary,REBUILT_INLINE,src:AccountMenuItem:badge,IMP-003:AppBadge
+FIG-124,Achievement Row,Large Badge Base,FIG-012,IMP-230,ProfileAchievementRow,primary,REBUILT_INLINE,src:ProfileAchievementRow:Badge,IMP-003:AppBadge
+FIG-124,Achievement Row,Large Badge Base,FIG-012,IMP-231,PlayerHubAchievement,parallel,REBUILT_AS_OTHER_CLASS,_BadgeDecor@lib/features/player_profile/src/presentation/widgets/player_hub_achievement.dart,IMP-003:AppBadge
+FIG-124,Achievement Row,Price Tag / Points,FIG-029,IMP-230,ProfileAchievementRow,primary,REBUILT_AS_OTHER_CLASS,ProfileAchievementReward@lib/features/player_profile/src/presentation/widgets/profile_achievements_list.dart,IMP-050:RewardPill
+FIG-124,Achievement Row,Price Tag / Points,FIG-029,IMP-231,PlayerHubAchievement,parallel,NOT_FOUND_IN_SUBTREE,,IMP-050:RewardPill
+FIG-124,Achievement Row,Progress Bar,FIG-031,IMP-230,ProfileAchievementRow,primary,USES_NON_CANONICAL_CHILD,IMP-063:ProfileProgressTrack,IMP-061:AppProgressBar
+FIG-124,Achievement Row,Progress Bar,FIG-031,IMP-231,PlayerHubAchievement,parallel,NOT_FOUND_IN_SUBTREE,,IMP-061:AppProgressBar
+FIG-125,My Game Row,Large Badge Base,FIG-012,IMP-183,ProfileGameRow,primary,REBUILT_INLINE,src:ProfileGameRow:Badge,IMP-003:AppBadge
+FIG-125,My Game Row,Large Badge Base,FIG-012,IMP-184,PlayerHubInstalledGame,parallel,REBUILT_AS_OTHER_CLASS,PlayerHubPillAction@lib/features/player_profile/src/presentation/widgets/player_hub_installed_game.dart,IMP-003:AppBadge
+FIG-125,My Game Row,Small Button,FIG-004,IMP-183,ProfileGameRow,primary,REBUILT_AS_OTHER_CLASS,PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-125,My Game Row,Small Button,FIG-004,IMP-184,PlayerHubInstalledGame,parallel,REBUILT_AS_OTHER_CLASS,PlayerHubPillAction@lib/features/player_profile/src/presentation/widgets/player_hub_installed_game.dart PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-132,Device Row,Large Badge Base,FIG-012,IMP-232,SettingsDeviceCard,primary,NOT_FOUND_IN_SUBTREE,,IMP-003:AppBadge
+FIG-126,Linked Account Row,Large Badge Base,FIG-012,IMP-049,LinkedServiceChoice,parallel,NOT_FOUND_IN_SUBTREE,,IMP-003:AppBadge
+FIG-126,Linked Account Row,Large Badge Base,FIG-012,IMP-233,SettingsLinkedCard,primary,REBUILT_INLINE,src:SettingsLinkedCard:Badge,IMP-003:AppBadge
+FIG-126,Linked Account Row,Small Button,FIG-004,IMP-049,LinkedServiceChoice,parallel,REBUILT_AS_OTHER_CLASS,PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-126,Linked Account Row,Small Button,FIG-004,IMP-233,SettingsLinkedCard,primary,REBUILT_AS_OTHER_CLASS,PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton
+FIG-133,Wallet Card (Legacy),Price Tag / Icon,FIG-030,IMP-234,AccountWalletBody,primary,REBUILT_INLINE,src:AccountWalletBody:AppIconId.crown,IMP-058:HtmlCoinMark
+FIG-134,Wallet Row (Legacy),Price Tag / Points,FIG-029,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-127,Choice Row,Medium Badge Base,FIG-011,IMP-235,IdentityDocumentChoices,primary,USES_CANONICAL_CHILD,IMP-003:AppBadge,IMP-003:AppBadge
+FIG-127,Choice Row,Medium Badge Base,FIG-011,IMP-236,_IdentityChoice,part,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-003:AppBadge
+FIG-127,Choice Row,Medium Badge Base,FIG-011,IMP-237,ShopDeliveryRecipient,parallel,REBUILT_INLINE,src:ShopDeliveryRecipient:badge,IMP-003:AppBadge
+FIG-127,Choice Row,Radio,FIG-026,IMP-235,IdentityDocumentChoices,primary,USES_NON_CANONICAL_CHILD,IMP-044:SettingsChoiceMark,IMP-023:AppRadioPresentation
+FIG-127,Choice Row,Radio,FIG-026,IMP-236,_IdentityChoice,part,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-023:AppRadioPresentation
+FIG-127,Choice Row,Radio,FIG-026,IMP-237,ShopDeliveryRecipient,parallel,USES_NON_CANONICAL_CHILD,IMP-044:SettingsChoiceMark,IMP-023:AppRadioPresentation
+FIG-129,Address Card,Medium Badge Base,FIG-011,IMP-241,AddressSavedCard,primary,REBUILT_INLINE,src:AddressSavedCard:badge,IMP-003:AppBadge
+FIG-129,Address Card,Radio,FIG-026,IMP-241,AddressSavedCard,primary,USES_NON_CANONICAL_CHILD,IMP-044:SettingsChoiceMark,IMP-023:AppRadioPresentation
+FIG-130,Camera View,iPhone - Status Bar,,IMP-242,IdentityDocumentCameraSurface,primary,LIBRARY_ASSET,,
+FIG-130,Camera View,iPhone - Status Bar,,IMP-243,IdentityFaceCameraSurface,parallel,LIBRARY_ASSET,,
+FIG-130,Camera View,Step Wizard,FIG-040,IMP-242,IdentityDocumentCameraSurface,primary,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-100:AddressSteps
+FIG-130,Camera View,Step Wizard,FIG-040,IMP-243,IdentityFaceCameraSurface,parallel,NOT_IN_SUBTREE_SLOT_POSSIBLE,,IMP-100:AddressSteps
+FIG-130,Camera View,ID Card,FIG-131,IMP-242,IdentityDocumentCameraSurface,primary,USES_NON_CANONICAL_CHILD,IMP-244:_DocumentGuide,
+FIG-130,Camera View,ID Card,FIG-131,IMP-243,IdentityFaceCameraSurface,parallel,REBUILT_INLINE,src:IdentityFaceCameraSurface:Guide,
+FIG-135,Wallet Card,Card Finish,,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-135,Wallet Card,Card Wordmark,FIG-149,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-135,Wallet Card,Card Chip,,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-135,Wallet Card,Platform Icons,,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-136,Bill Card,Logo Tile,FIG-150,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-137,Card Option,Card Finish,,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-137,Card Option,Radio,FIG-026,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-138,Design Tile,Wallet Card,FIG-135,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-139,Card Editor,Wallet Card,FIG-135,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-140,Method Option,Logo Tile,FIG-150,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-140,Method Option,Radio,FIG-026,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-141,Chip Swatch,Card Chip,,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-143,Wallet Transaction,Teal Coin,,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-143,Wallet Transaction,Price Tag / Icon,FIG-030,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-143,Wallet Transaction,Logo Tile,FIG-150,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-144,Feature Row,Switch,FIG-027,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-148,Wallet Promo,Logo Tile,FIG-150,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-150,Logo Tile,Companies Logo,,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-155,Platform Mark,Platform Icons,,IMP-245,PlatformGlyph,primary,LIBRARY_ASSET,,
+FIG-156,Shetab Tile,Platform Icons,,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-152,Tier Badge,Large Badge Base,FIG-012,,,,PARENT_NOT_IMPLEMENTED,,
+FIG-153,Catalog Header,Tier Badge,FIG-152,,,,PARENT_HAS_NO_CLASS_IMPL,,
+FIG-157,Signed-in Account,Small Button,FIG-004,IMP-251,PasswordAccountCard,primary,REBUILT_INLINE,TextButton,IMP-001:AppButton
+FIG-157,Signed-in Account,Small Button,FIG-004,IMP-252,ContinueAsCard,parallel,REBUILT_INLINE,TextButton InkWell,IMP-001:AppButton
+FIG-157,Signed-in Account,Small Button,FIG-004,IMP-253,AccountSwitcherRow,parallel,REBUILT_AS_OTHER_CLASS,PressAction@packages/design_system/lib/src/interaction/press_action.dart,IMP-001:AppButton

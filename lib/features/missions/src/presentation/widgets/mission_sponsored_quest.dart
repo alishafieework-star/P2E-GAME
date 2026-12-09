@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'mission_header_artwork.dart';
 import 'mission_progress_panel.dart';
 import 'mission_source_tag.dart';
 import 'mission_surface_card.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 /// Display-ready reward. Ordering and currency belong to the caller's response.
 class SponsoredQuestReward {

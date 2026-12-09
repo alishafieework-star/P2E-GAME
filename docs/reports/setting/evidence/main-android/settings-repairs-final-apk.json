@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "entry": "lib/main.dart",
+  "environment": "dev",
+  "backend": "authenticated in-process mock",
+  "device": "Android API36 owned scratch emulator with front and rear virtual cameras",
+  "artifact": "build/mygame-settings-android-debug.apk",
+  "hostSha256": "78C2AE8B25079C9EE268EE2A6158C0C1F2A98B082E5D0C25DB62B54439149EC6",
+  "installedSha256": "78C2AE8B25079C9EE268EE2A6158C0C1F2A98B082E5D0C25DB62B54439149EC6",
+  "installedPackage": "ir.mci.mygame.p2e",
+  "phaseGate": "IN_PROGRESS",
+  "fullVisualAcceptance": false,
+  "physicalLivenessVerified": false,
+  "iOSVerified": false,
+  "rootSuite": "2124 passes and 10 existing skips in an uninterrupted clean full-root run; predates the separate D-375 history-persistence increment",
+  "rootEvidence": [
+    "settings-goal-root-clean-recheck.log"
+  ],
+  "designSystemPasses": 626,
+  "viewerPasses": 38,
+  "ordinaryFaceCamera": "front preview observed, server-driven feedback captured and normal route advanced to Name; no generic Account error",
+  "ordinaryFaceEvidence": [
+    "34-final-face-step-3.png",
+    "34-final-face-step-4.png",
+    "34-final-face-step-5.png",
+    "34-final-face-result-labels.txt"
+  ],
+  "settingsUniformGray": "35-final-settings-uniform-gray.png",
+  "nativeDataUsageSheet": "36-final-data-usage.png",
+  "mapCapability": "Unavailable in ordinary development backend; Add opens Map first, no form bypass, native Back returns to Addresses",
+  "mapEvidence": [
+    "37-final-address-location-first.png",
+    "37b-final-address-back.png"
+  ],
+  "rootAnalysis": "No errors or warnings; one pre-existing Mission key-constructor info"
+}

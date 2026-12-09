@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
-enum RewardBadgeAppearance { overlay, pill, step, total }
+/// Quest-progress rewards only. The former `pill`/`overlay` appearances moved
+/// to the Master Price Tag (`PriceTag`, D-396); Step and Total have no Master
+/// Price Tag twin (no icon / two amounts) and stay here.
+enum RewardBadgeAppearance { step, total }
 
 enum RewardBadgeEmphasis { active, upcoming }
 
@@ -36,8 +40,6 @@ class RewardBadge extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final body = switch (appearance) {
-      RewardBadgeAppearance.overlay => _overlay(context),
-      RewardBadgeAppearance.pill => _pill(context),
       RewardBadgeAppearance.step => _step(context),
       RewardBadgeAppearance.total => _total(context),
     };
@@ -49,10 +51,8 @@ class RewardBadge extends StatelessWidget {
       ),
       componentId: 'reward.badge',
       structureRef: 'reward.badge',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
-      variantId: appearance == RewardBadgeAppearance.overlay
-          ? '18451:10177'
-          : '18457:13272',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
+      variantId: '18457:13272',
       componentSetId: null,
       rawSetName: 'Reward',
       rawVariantName: appearance.name,
@@ -69,92 +69,6 @@ class RewardBadge extends StatelessWidget {
       ),
     );
   }
-
-  /// Solid small price tag. Compact cards use this; scrolling overlays stay
-  /// on the E-120 scrim.
-  Widget _pill(BuildContext context) {
-    final surface = SkinTheme.of(context)
-        .valuesFor(Theme.of(context).brightness)
-        .color('Surface Container/Highest');
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: surface,
-        borderRadius: const BorderRadius.all(
-          Radius.circular(HomeTokens.rewardPillRadius),
-        ),
-      ),
-      child: Padding(
-        padding: const EdgeInsetsDirectional.fromSTEB(
-          HomeTokens.rewardOverlayPadStart,
-          HomeTokens.rewardOverlayPadTop,
-          HomeTokens.rewardOverlayPadEnd,
-          HomeTokens.rewardOverlayPadBottom,
-        ),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            _Crown(
-              plate: HomeRoles.overlayPlate,
-              artwork: HomeRoles.overlayArtwork,
-            ),
-            const SizedBox(width: HomeTokens.rewardOverlayGap),
-            _number(
-              amount,
-              HomeText.rewardAmount,
-              HomeRoles.overlayAmount,
-              context,
-            ),
-            const SizedBox(width: HomeTokens.rewardAmountUnitGap),
-            Text(
-              unit,
-              style: HomeText.rewardUnit.copyWith(
-                color: HomeRoles.overlayUnit.resolve(context),
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  /// Scrim only. The source blur is not applied while the badge scrolls (E-120).
-  Widget _overlay(BuildContext context) => DecoratedBox(
-    decoration: BoxDecoration(
-      color: HomePaints.overlayScrim.resolve(context),
-      borderRadius: _radius,
-    ),
-    child: Padding(
-      padding: const EdgeInsetsDirectional.fromSTEB(
-        HomeTokens.rewardOverlayPadStart,
-        HomeTokens.rewardOverlayPadTop,
-        HomeTokens.rewardOverlayPadEnd,
-        HomeTokens.rewardOverlayPadBottom,
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          _Crown(
-            plate: HomeRoles.overlayPlate,
-            artwork: HomeRoles.overlayArtwork,
-          ),
-          const SizedBox(width: HomeTokens.rewardOverlayGap),
-          _number(
-            amount,
-            HomeText.rewardAmount,
-            HomeRoles.overlayAmount,
-            context,
-          ),
-          const SizedBox(width: HomeTokens.rewardAmountUnitGap),
-          Text(
-            unit,
-            style: HomeText.rewardUnit.copyWith(
-              color: HomeRoles.overlayUnit.resolve(context),
-            ),
-          ),
-        ],
-      ),
-    ),
-  );
 
   Widget _step(BuildContext context) => DecoratedBox(
     decoration: BoxDecoration(

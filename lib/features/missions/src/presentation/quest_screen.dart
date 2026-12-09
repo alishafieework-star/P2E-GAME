@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
@@ -19,6 +20,10 @@ import 'widgets/mission_ready_card.dart';
 import 'widgets/mission_quest_steps.dart';
 import 'providers.dart';
 import 'mission_page.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+import 'package:mygame_p2e/shared/widgets/quest_progress.dart'
+    show QuestStepReward;
 
 /// One quest. Finishing it does not claim the reward.
 class QuestScreen extends ConsumerStatefulWidget {

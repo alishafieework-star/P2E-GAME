@@ -1,9 +1,10 @@
 import 'package:flutter/widgets.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Wireframe file that owns the shop frames (D-163).
-const shopFileKey = 'zfeAauxjuQsZW3ymibOIFi';
-const shopRevisionFileKey = '6j6P4U7CuCpb2veyJfXKoW';
+const shopFileKey = DesignSource.legacyIconsFileKey;
+const shopRevisionFileKey = DesignSource.legacyMissionFileKey;
 
 /// Shared provisional identity for a shop frame that is not a component set.
 class ShopFrame extends StatelessWidget {
@@ -73,21 +74,6 @@ BoxDecoration shopSurface(
           )
         : null,
   );
-}
-
-class ShopHairline extends StatelessWidget {
-  const ShopHairline({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return ColoredBox(
-      color: ShopRoles.outlineVariant.resolve(context),
-      child: SizedBox(
-        height: ShopMetrics.strokeHairline,
-        width: double.infinity,
-      ),
-    );
-  }
 }
 
 TextStyle shopText(

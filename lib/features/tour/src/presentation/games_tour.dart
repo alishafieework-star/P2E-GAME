@@ -5,7 +5,7 @@ import 'guided_page_tour.dart';
 import 'page_tour_plan.dart';
 
 export 'guided_page_tour.dart' show gamesTourAccountProvider;
-export 'widgets/games_tour_spotlight.dart' show GamesTourSpotlight;
+export 'widgets/tour_spotlight.dart' show TourSpotlight;
 
 /// Existing Games API and persisted preference keys remain stable.
 class GamesTour extends StatelessWidget {

@@ -17,6 +17,9 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+
 class _SignedIn extends SessionController {
   @override
   SessionStatus build() => SessionStatus.signedIn;

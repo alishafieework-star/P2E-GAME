@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mygame_p2e/features/shop/src/presentation/widgets/shop_marks.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
@@ -25,10 +24,12 @@ void main() {
               body: Center(
                 child: SizedBox(
                   width: 116,
-                  child: ShopGradientButton(
+                  child: AppButton(
+                    elementId: 'audit.shop.press.button',
                     label: 'Buy Pack',
-                    gradient: ShopGradient.coin,
-                    size: ShopGradientButtonSize.compact,
+                    family: AppButtonFamily.fill,
+                    size: AppButtonSize.small,
+                    tone: AppButtonTone.gradient,
                     onPressed: () => calls++,
                   ),
                 ),

@@ -29,6 +29,8 @@ import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
+import 'package:mygame_p2e/shared/widgets/reel_card.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../tool/fake_backend/games_page.dart';
@@ -752,7 +754,7 @@ void main() {
     await tester.pumpAndSettle();
     final header = find.widgetWithText(AppSectionHeader, 'Game reels');
     expect(tester.widget<AppSectionHeader>(header).onAction, isNull);
-    await tester.tap(find.byType(ReelTile).hitTestable().first);
+    await tester.tap(find.byType(ReelCard).hitTestable().first);
     await tester.pumpAndSettle();
 
     expect(find.byType(GamesReelScreen), findsOneWidget);
@@ -798,7 +800,7 @@ void main() {
     expect(playback().initialData?.data, contains('sifu_combo.mp4'));
     container.read(appRouterProvider).pop();
     await tester.pumpAndSettle();
-    expect(find.byType(ReelTile), findsWidgets);
+    expect(find.byType(ReelCard), findsWidgets);
     expect(find.byType(InAppWebView), findsNothing);
 
     final alternate = find.byKey(const ValueKey('sifu_combo')).last;
@@ -861,6 +863,12 @@ void main() {
           .first,
     );
     await tester.ensureVisible(find.text('Continue'));
+    // ensureVisible can leave the button under the fixed Navigator; lift it.
+    await tester.drag(
+      find.byKey(const ValueKey('home.page')),
+      const Offset(0, -240),
+    );
+    await tester.pump(const Duration(milliseconds: 500));
     await tester.tap(find.text('Continue'));
     await tester.pumpAndSettle();
     expect(find.byType(QuestScreen), findsOneWidget);

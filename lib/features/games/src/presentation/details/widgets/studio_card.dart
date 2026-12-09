@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:mygame_p2e/shared/widgets/cover_image.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -102,7 +104,7 @@ class StudioCard extends StatelessWidget {
       ),
       componentId: 'game.studio-card',
       structureRef: 'game.studio-card',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: '18530:1911',
       componentSetId: null,
       rawSetName: 'Studio Card',

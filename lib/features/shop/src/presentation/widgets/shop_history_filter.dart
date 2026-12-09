@@ -3,8 +3,9 @@ import 'shop_sheet.dart';
 import 'package:flutter/widgets.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'shop_filter_chip.dart';
 import 'shop_identity.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// What the History filter can narrow. Applying this filters the sample rows
 /// (D-173).
@@ -320,39 +321,58 @@ class _ShopHistoryFilterSheetState extends State<ShopHistoryFilterSheet> {
     required String id,
     required String label,
     String? detail,
-    Widget? icon,
+    AppIcon? icon,
     required bool selected,
     required VoidCallback onPressed,
   }) {
-    return ShopFilterChip(
+    // Master Chip 19862:42707 (D-424): the check glyph marks the selected
+    // choice and a tender keeps its mark in the icon slot. The currency detail
+    // stays part of the label: Master's Count slot is a number (`· 12`).
+    return AppFilterChip(
       elementId: id,
-      label: label,
-      detail: detail,
-      icon: icon,
+      label: detail == null ? label : '$label $detail',
+      leadingIcon:
+          icon ??
+          (selected
+              ? const AssetAppIcon(AppIconId.check, decorative: true)
+              : null),
       selected: selected,
-      onPressed: onPressed,
+      presentation: AppFilterChipPresentation.master,
+      onSelected: (_) => onPressed(),
     );
   }
 }
 
-class _TenderMark extends StatelessWidget {
+/// Tender mark in the Master Chip icon slot (20px from the chip's IconTheme).
+class _TenderMark extends AppIcon {
   const _TenderMark({this.points = false});
 
   final bool points;
 
   @override
+  String get iconId => 'source.shop-tender-${points ? 'points' : 'coin'}';
+
+  @override
+  AppIcon withStyle(AppIconStyle style) => this;
+
+  @override
+  AppIcon forControl(AppIconStyle style) => this;
+
+  @override
   Widget build(BuildContext context) {
+    final extent = IconTheme.of(context).size ?? ShopMetrics.notch;
     final disc = points
         ? ShopRoles.accent.resolve(context)
         : ShopPaints.badgeMint.resolve(context);
     return DecoratedBox(
       decoration: BoxDecoration(color: disc, shape: BoxShape.circle),
       child: SizedBox.square(
-        dimension: ShopMetrics.notch,
-        child: Padding(
-          padding: EdgeInsets.all((ShopMetrics.notch - ShopMetrics.gapXl) / 2),
+        dimension: extent,
+        child: Center(
+          // The glyph keeps its 12-in-16 source proportion inside the slot.
           child: AssetAppIcon(
             points ? AppIconId.crown : AppIconId.pokerChip,
+            size: extent * ShopMetrics.gapXl / ShopMetrics.notch,
             color: ShopRoles.ink.resolve(context),
             decorative: true,
           ),

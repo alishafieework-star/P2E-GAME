@@ -20,11 +20,12 @@ import 'shop_providers.dart';
 import 'shop_delivery_page.dart';
 import 'shop_verify_first_page.dart';
 import 'widgets/shop_identity.dart';
-import 'widgets/shop_marks.dart';
 import 'widgets/shop_physical_content.dart';
 import 'widgets/shop_source_artwork.dart';
 import 'widgets/shop_owned_item_card.dart';
-import 'widgets/shop_money_icon.dart';
+
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
+
 import 'widgets/shop_sheet.dart';
 import 'widgets/shop_identity_attachment.dart';
 import 'widgets/shop_inventory_tabs.dart';
@@ -35,6 +36,8 @@ import '../domain/shop_catalog.dart' show ShopPrizeMediaKind;
 import 'package:mygame_p2e/shared/platform/image_selection.dart';
 
 import 'shop_prizes_screen.dart' show prizeArtwork;
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 String physicalLocation(ShopPhysicalSnapshot data) =>
     '/shop/physical/${data.step.name}?reference=${Uri.encodeComponent(data.reference)}';
@@ -496,10 +499,12 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
           variantId: '19177:23634',
           fileKey: shopRevisionFileKey,
           variants: const {},
-          child: ShopGradientButton(
+          child: AppButton(
+            elementId: 'shop.physical.confirm.button',
             label: label,
-            gradient: ShopGradient.physicalConfirm,
-            size: ShopGradientButtonSize.sourceSmall,
+            family: AppButtonFamily.fill,
+            size: AppButtonSize.small,
+            tone: AppButtonTone.gradient,
             onPressed: busy ? null : action,
           ),
         )
@@ -1048,10 +1053,10 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
               costUnit: d.value('tender') == 'cash'
                   ? s.shopCashUnit
                   : s.homePointsUnit,
-              icon: ShopMoneyIcon(
+              icon: PriceTagIcon(
                 d.value('tender') == 'cash'
-                    ? ShopCurrency.cash
-                    : ShopCurrency.points,
+                    ? PriceTagIconType.rial
+                    : PriceTagIconType.points,
               ),
             ),
           ],
@@ -1095,11 +1100,19 @@ class _ShopPhysicalScreenState extends ConsumerState<ShopPhysicalScreen>
                     status: localizedDigits(item.status, languageCode: lang),
                     tone: item.status.startsWith('Expired')
                         ? ShopOwnedItemTone.expired
+                        : item.used
+                        ? ShopOwnedItemTone.used
                         : item.kind == 'physical'
                         ? ShopOwnedItemTone.onway
-                        : item.kind == 'discount' && !item.used
+                        : item.kind == 'discount'
                         ? ShopOwnedItemTone.expiring
                         : ShopOwnedItemTone.active,
+                    kind: switch (item.kind) {
+                      'physical' => ShopOwnedItemKind.prize,
+                      'voucher' => ShopOwnedItemKind.voucher,
+                      'discount' => ShopOwnedItemKind.discount,
+                      _ => ShopOwnedItemKind.package,
+                    },
                     image: item.kind == 'physical'
                         ? prizeArtwork(item.imageUrl)
                         : null,

@@ -51,11 +51,11 @@ void main() {
             as BoxDecoration;
     expect(
       paint('home.streak.card').color,
-      roles.color('Surface Container/High'),
+      roles.color('Surface Container/Base'),
     );
     expect(
       paint('home.streak.days').color,
-      roles.color('Surface Container/Base'),
+      roles.color('Surface Container/High'),
     );
 
     await tester.tap(find.text('Claim Reward'));

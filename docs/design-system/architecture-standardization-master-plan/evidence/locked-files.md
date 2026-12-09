@@ -1,0 +1,345 @@
+# Locked files (P0, 2026-12-06)
+
+Another agent is working on Settings phase-08 (D-376). Files below were already modified or untracked before P0 started
+(snapshot: `git-status-before.txt`, HEAD `2c1040e3`). Standardization work must not edit them until that work is committed.
+Re-take this list with `git status --short` at the start of every phase.
+
+Always locked while D-376 is open:
+- `docs/agents/registers/decisions.md` (P0 decision rows are staged, not applied: see `p0-staged-decisions.md`)
+- `docs/agents/registers/platform-exceptions.md`
+- everything under `docs/reports/setting/`, `docs/design-system/contracts/settings_*`
+- `lib/features/player_profile/**`, `lib/features/missions/src/data/address_fixture_actions.dart`
+- `lib/shared/widgets/settings_back_bar.dart`, `lib/shared/widgets/settings_page_heading.dart`
+- `lib/app/{bootstrap.dart,lifecycle/**,platform/account_game_play_history.dart,platform/confirmed_logout_store.dart,router/auth_transition.dart}`
+- `packages/design_system/lib/src/adaptive/page_motion.dart`
+- `l10n/app_en.arb`, `lib/l10n/generated/**`
+- listed tests and integration tests below
+
+## Modified/untracked paths at P0 start
+```
+ M docs/agents/registers/decisions.md
+ M docs/agents/registers/platform-exceptions.md
+ M docs/design-system/contracts/settings_account_instances.md
+ M docs/design-system/contracts/settings_address_instances.md
+ M docs/design-system/contracts/settings_identity_verification_flow.md
+ M docs/design-system/contracts/settings_profile_activity_instances.md
+ M docs/design-system/contracts/settings_storage_screens.md
+ M docs/reports/setting/settings-component-ledger-v2.json
+ M docs/reports/setting/settings-flow-coverage-v2.csv
+ M docs/reports/setting/settings-frame-coverage-v2.csv
+ M docs/reports/setting/settings-implementation-prd-v2.md
+ M docs/reports/setting/settings-main-android-verification-2026-12-06.md
+ M docs/reports/setting/settings-phase-02-report.md
+ M docs/reports/setting/settings-phase-03-report.md
+ M docs/reports/setting/settings-phase-04-report.md
+ M docs/reports/setting/settings-phase-06-report.md
+ M docs/reports/setting/settings-phase-07-report.md
+ M docs/reports/setting/settings-phase-08-report.md
+ M docs/reports/setting/settings-phase-09-report.md
+ M docs/reports/setting/settings-phase-10-report.md
+ M integration_test/settings_phase08_routed_identity_test.dart
+ M integration_test/settings_phase09_game_play_test.dart
+ M l10n/app_en.arb
+ M lib/app/bootstrap.dart
+ M lib/app/lifecycle/dev_session_lifecycle.dart
+ M lib/app/platform/account_game_play_history.dart
+ M lib/app/platform/confirmed_logout_store.dart
+ M lib/app/router/auth_transition.dart
+ M lib/features/missions/src/data/address_fixture_actions.dart
+ M lib/features/player_profile/src/presentation/account_address_map_screen.dart
+ M lib/features/player_profile/src/presentation/account_addresses_screen.dart
+ M lib/features/player_profile/src/presentation/account_destinations.dart
+ M lib/features/player_profile/src/presentation/account_settings_v2_body.dart
+ M lib/features/player_profile/src/presentation/account_switcher_sheet.dart
+ M lib/features/player_profile/src/presentation/identity_verification_flow.dart
+ M lib/features/player_profile/src/presentation/widgets/account_menu_status_view.dart
+ M lib/features/player_profile/src/presentation/widgets/address_map_chrome.dart
+ M lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart
+ M lib/features/player_profile/src/presentation/widgets/settings_actions.dart
+ M lib/features/player_profile/src/presentation/widgets/settings_group.dart
+ M lib/l10n/generated/app_localizations.dart
+ M lib/l10n/generated/app_localizations_en.dart
+ M lib/l10n/generated/app_localizations_fa.dart
+ M lib/shared/widgets/settings_back_bar.dart
+ M lib/shared/widgets/settings_page_heading.dart
+ M packages/design_system/lib/src/adaptive/page_motion.dart
+ M test/app/dev_account_lifecycle_integration_test.dart
+ M test/app/lifecycle/confirmed_logout_recovery_test.dart
+ M test/app/platform/account_game_play_history_test.dart
+ M test/app/router/settings_address_backend_binding_test.dart
+ M test/app/router/settings_phase03_routes_test.dart
+ M test/features/player_profile/address_map_selection_test.dart
+ M test/features/player_profile/identity_entry_screens_test.dart
+ M test/features/player_profile/settings_chart_route_lifecycle_test.dart
+?? docs/design-system/component-fidelity-audit/00-audit-overview.md
+?? docs/design-system/component-fidelity-audit/01-design-system-architecture.md
+?? docs/design-system/component-fidelity-audit/02-figma-component-inventory.md
+?? docs/design-system/component-fidelity-audit/03-flutter-component-inventory.md
+?? docs/design-system/component-fidelity-audit/04-component-mapping-matrix.md
+?? docs/design-system/component-fidelity-audit/05-missing-components-and-variants.md
+?? docs/design-system/component-fidelity-audit/06-visual-fidelity-audit.md
+?? docs/design-system/component-fidelity-audit/07-design-token-audit.md
+?? docs/design-system/component-fidelity-audit/08-component-architecture-audit.md
+?? docs/design-system/component-fidelity-audit/09-component-reuse-and-duplication-audit.md
+?? docs/design-system/component-fidelity-audit/10-component-id-audit.md
+?? docs/design-system/component-fidelity-audit/11-component-usage-audit.md
+?? docs/design-system/component-fidelity-audit/12-figma-design-system-audit.md
+?? docs/design-system/component-fidelity-audit/13-remediation-backlog.md
+?? docs/design-system/component-fidelity-audit/14-verification-coverage.md
+?? docs/design-system/component-fidelity-audit/15-remediation-roadmap.md
+?? docs/design-system/component-fidelity-audit/data/component-mapping.csv
+?? docs/design-system/component-fidelity-audit/data/component-mapping.json
+?? docs/design-system/component-fidelity-audit/data/figma-component-inventory.csv
+?? docs/design-system/component-fidelity-audit/data/figma-component-inventory.json
+?? docs/design-system/component-fidelity-audit/data/findings-registry.csv
+?? docs/design-system/component-fidelity-audit/data/findings-registry.json
+?? docs/design-system/component-fidelity-audit/data/flutter-component-inventory.csv
+?? docs/design-system/component-fidelity-audit/data/flutter-component-inventory.json
+?? docs/design-system/component-fidelity-audit/data/statistics.json
+?? docs/design-system/component-fidelity-audit/evidence/figma-node-id-check.json
+?? docs/design-system/component-fidelity-audit/evidence/flutter-static-scan.json
+?? docs/design-system/component-fidelity-audit/evidence/scripts/build.js
+?? docs/design-system/component-fidelity-audit/evidence/scripts/calls.js
+?? docs/design-system/component-fidelity-audit/evidence/scripts/figma_sets.js
+?? docs/design-system/component-fidelity-audit/evidence/scripts/findings.js
+?? docs/design-system/component-fidelity-audit/evidence/scripts/mapping.js
+?? docs/design-system/component-fidelity-audit/evidence/scripts/reports.js
+?? docs/design-system/component-fidelity-audit/evidence/scripts/scan.dart
+?? docs/design-system/component-reconciliation-final-audit/00-final-audit-overview.md
+?? docs/design-system/component-reconciliation-final-audit/01-previous-audits-revalidation.md
+?? docs/design-system/component-reconciliation-final-audit/02-component-master-registry.md
+?? docs/design-system/component-reconciliation-final-audit/03-recursive-component-anatomy.md
+?? docs/design-system/component-reconciliation-final-audit/04-hidden-and-inline-patterns.md
+?? docs/design-system/component-reconciliation-final-audit/05-duplication-and-reuse-audit.md
+?? docs/design-system/component-reconciliation-final-audit/06-visual-and-variant-verification.md
+?? docs/design-system/component-reconciliation-final-audit/07-target-architecture-mapping.md
+?? docs/design-system/component-reconciliation-final-audit/08-token-and-identity-audit.md
+?? docs/design-system/component-reconciliation-final-audit/09-component-dependency-graph.md
+?? docs/design-system/component-reconciliation-final-audit/10-migration-target-map.md
+?? docs/design-system/component-reconciliation-final-audit/11-remediation-backlog.md
+?? docs/design-system/component-reconciliation-final-audit/12-standardization-roadmap.md
+?? docs/design-system/component-reconciliation-final-audit/13-unresolved-items.md
+?? docs/design-system/component-reconciliation-final-audit/14-coverage-and-self-audit.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-01.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-02.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-03.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-04.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-05.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-06.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-07.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-08.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-09.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-10.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-11.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-12.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-13.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-14.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-15.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-16.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-17.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-18.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-19.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-20.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-21.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-22.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-23.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-24.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-25.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-26.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-27.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-28.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-29.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-30.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-31.md
+?? docs/design-system/component-reconciliation-final-audit/components/FAM-32.md
+?? docs/design-system/component-reconciliation-final-audit/data/class-dependency-edges.csv
+?? docs/design-system/component-reconciliation-final-audit/data/component-master-registry.json
+?? docs/design-system/component-reconciliation-final-audit/data/duplicate-subtrees.csv
+?? docs/design-system/component-reconciliation-final-audit/data/families.csv
+?? docs/design-system/component-reconciliation-final-audit/data/hidden-pattern-summary.csv
+?? docs/design-system/component-reconciliation-final-audit/data/hidden-patterns.csv
+?? docs/design-system/component-reconciliation-final-audit/data/identity-filekeys.csv
+?? docs/design-system/component-reconciliation-final-audit/data/implementation-registry-final.csv
+?? docs/design-system/component-reconciliation-final-audit/data/inner-part-coverage.csv
+?? docs/design-system/component-reconciliation-final-audit/data/layer-violations.csv
+?? docs/design-system/component-reconciliation-final-audit/data/migration-targets.csv
+?? docs/design-system/component-reconciliation-final-audit/data/remediation-backlog.csv
+?? docs/design-system/component-reconciliation-final-audit/data/revalidation.csv
+?? docs/design-system/component-reconciliation-final-audit/data/target-levels.csv
+?? docs/design-system/component-reconciliation-final-audit/data/token-usage-by-implementation.csv
+?? docs/design-system/component-reconciliation-final-audit/data/unmapped-widget-classes.csv
+?? docs/design-system/component-reconciliation-final-audit/evidence/analysis.json
+?? docs/design-system/component-reconciliation-final-audit/evidence/build-final-stats.json
+?? docs/design-system/component-reconciliation-final-audit/evidence/ds-golden-run-isolated.txt
+?? docs/design-system/component-reconciliation-final-audit/evidence/figma-anatomy.json
+?? docs/design-system/component-reconciliation-final-audit/evidence/figma-large-badge-base-18437-2275.png
+?? docs/design-system/component-reconciliation-final-audit/evidence/figma-screens-en-v02.json
+?? docs/design-system/component-reconciliation-final-audit/evidence/figma-section-usage.json
+?? docs/design-system/component-reconciliation-final-audit/evidence/git-comparison.md
+?? docs/design-system/component-reconciliation-final-audit/evidence/git-status-after.txt
+?? docs/design-system/component-reconciliation-final-audit/evidence/git-status-before.txt
+?? docs/design-system/component-reconciliation-final-audit/evidence/scripts/analyze.js
+?? docs/design-system/component-reconciliation-final-audit/evidence/scripts/astscan2.dart
+?? docs/design-system/component-reconciliation-final-audit/evidence/scripts/build-final.js
+?? docs/design-system/component-reconciliation-final-audit/evidence/scripts/pubspec.yaml
+?? docs/design-system/component-reconciliation-final-audit/evidence/scripts/reports.js
+?? docs/design-system/component-reconciliation-phase-1/00-reconciliation-overview.md
+?? docs/design-system/component-reconciliation-phase-1/01-previous-audit-revalidation.md
+?? docs/design-system/component-reconciliation-phase-1/02-figma-component-registry.md
+?? docs/design-system/component-reconciliation-phase-1/03-existing-implementation-discovery.md
+?? docs/design-system/component-reconciliation-phase-1/04-component-reconciliation-matrix.md
+?? docs/design-system/component-reconciliation-phase-1/05-inline-and-embedded-components.md
+?? docs/design-system/component-reconciliation-phase-1/06-parallel-implementations.md
+?? docs/design-system/component-reconciliation-phase-1/07-component-usage-map.md
+?? docs/design-system/component-reconciliation-phase-1/08-variant-and-state-coverage.md
+?? docs/design-system/component-reconciliation-phase-1/09-visual-fidelity-differences.md
+?? docs/design-system/component-reconciliation-phase-1/10-component-level-and-location.md
+?? docs/design-system/component-reconciliation-phase-1/11-component-identity-mapping.md
+?? docs/design-system/component-reconciliation-phase-1/12-token-usage-audit.md
+?? docs/design-system/component-reconciliation-phase-1/13-component-dependency-map.md
+?? docs/design-system/component-reconciliation-phase-1/14-confirmed-missing-components.md
+?? docs/design-system/component-reconciliation-phase-1/15-standardization-candidates.md
+?? docs/design-system/component-reconciliation-phase-1/16-verification-coverage.md
+?? docs/design-system/component-reconciliation-phase-1/17-self-audit.md
+?? docs/design-system/component-reconciliation-phase-1/data/component-reconciliation.csv
+?? docs/design-system/component-reconciliation-phase-1/data/component-registry.json
+?? docs/design-system/component-reconciliation-phase-1/data/component-usage.csv
+?? docs/design-system/component-reconciliation-phase-1/data/finding-registry.json
+?? docs/design-system/component-reconciliation-phase-1/data/implementation-registry.csv
+?? docs/design-system/component-reconciliation-phase-1/data/variant-coverage.csv
+?? docs/design-system/component-reconciliation-phase-1/data/verification-coverage.json
+?? docs/design-system/component-reconciliation-phase-1/data/visual-differences.csv
+?? docs/design-system/component-reconciliation-phase-1/evidence/build-stats.json
+?? docs/design-system/component-reconciliation-phase-1/evidence/dependency-edges.json
+?? docs/design-system/component-reconciliation-phase-1/evidence/discovery-candidates.json
+?? docs/design-system/component-reconciliation-phase-1/evidence/doc-comment-and-contract-hits.json
+?? docs/design-system/component-reconciliation-phase-1/evidence/figma-detail.js
+?? docs/design-system/component-reconciliation-phase-1/evidence/git-status-after.txt
+?? docs/design-system/component-reconciliation-phase-1/evidence/git-status-before.txt
+?? docs/design-system/component-reconciliation-phase-1/evidence/path-c-bridge.json
+?? docs/design-system/component-reconciliation-phase-1/evidence/scripts/adjudication.js
+?? docs/design-system/component-reconciliation-phase-1/evidence/scripts/astscan.dart
+?? docs/design-system/component-reconciliation-phase-1/evidence/scripts/build.js
+?? docs/design-system/component-reconciliation-phase-1/evidence/scripts/discover.js
+?? docs/design-system/component-reconciliation-phase-1/evidence/scripts/doc-hits.js
+?? docs/design-system/component-reconciliation-phase-1/evidence/scripts/finalize.js
+?? docs/design-system/component-reconciliation-phase-1/evidence/scripts/path-c-bridge.js
+?? docs/design-system/component-reconciliation-phase-1/evidence/scripts/pubspec.yaml
+?? docs/design-system/contracts/page_body_motion.md
+?? docs/reports/setting/evidence/main-android/30-final-home-shared-avatar-labels.txt
+?? docs/reports/setting/evidence/main-android/30-final-home-shared-avatar.png
+?? docs/reports/setting/evidence/main-android/30b-final-account-avatar-labels.txt
+?? docs/reports/setting/evidence/main-android/30b-final-account-avatar.png
+?? docs/reports/setting/evidence/main-android/31-final-identity-intro-labels.txt
+?? docs/reports/setting/evidence/main-android/31-final-identity-intro.png
+?? docs/reports/setting/evidence/main-android/32-final-document-front-camera-labels.txt
+?? docs/reports/setting/evidence/main-android/32-final-document-front-camera.png
+?? docs/reports/setting/evidence/main-android/32b-final-document-back-camera-labels.txt
+?? docs/reports/setting/evidence/main-android/32b-final-document-back-camera.png
+?? docs/reports/setting/evidence/main-android/33-final-face-front-camera-labels.txt
+?? docs/reports/setting/evidence/main-android/33-final-face-front-camera.png
+?? docs/reports/setting/evidence/main-android/34-final-face-result-labels.txt
+?? docs/reports/setting/evidence/main-android/34-final-face-step-1.png
+?? docs/reports/setting/evidence/main-android/34-final-face-step-2.png
+?? docs/reports/setting/evidence/main-android/34-final-face-step-3.png
+?? docs/reports/setting/evidence/main-android/34-final-face-step-4.png
+?? docs/reports/setting/evidence/main-android/34-final-face-step-5.png
+?? docs/reports/setting/evidence/main-android/35-final-settings-uniform-gray-labels.txt
+?? docs/reports/setting/evidence/main-android/35-final-settings-uniform-gray.png
+?? docs/reports/setting/evidence/main-android/36-final-data-usage-labels.txt
+?? docs/reports/setting/evidence/main-android/36-final-data-usage.png
+?? docs/reports/setting/evidence/main-android/37-final-address-location-first-labels.txt
+?? docs/reports/setting/evidence/main-android/37-final-address-location-first.png
+?? docs/reports/setting/evidence/main-android/37b-final-address-back-labels.txt
+?? docs/reports/setting/evidence/main-android/37b-final-address-back.png
+?? docs/reports/setting/evidence/main-android/38-d375-ordinary-settings-labels.txt
+?? docs/reports/setting/evidence/main-android/38-d375-ordinary-settings.png
+?? docs/reports/setting/evidence/main-android/39-d375-ordinary-empty-responsible-labels.txt
+?? docs/reports/setting/evidence/main-android/39-d375-ordinary-empty-responsible.png
+?? docs/reports/setting/evidence/main-android/40-d376-preview-native-inactive-labels.txt
+?? docs/reports/setting/evidence/main-android/40-d376-preview-native-inactive.png
+?? docs/reports/setting/evidence/main-android/40-d376-review-native-inactive-labels.txt
+?? docs/reports/setting/evidence/main-android/40-d376-review-native-inactive.png
+?? docs/reports/setting/evidence/main-android/41-d376-ordinary-startup-labels.txt
+?? docs/reports/setting/evidence/main-android/41-d376-ordinary-startup.png
+?? docs/reports/setting/evidence/main-android/42-d376-ordinary-document-preview-labels.txt
+?? docs/reports/setting/evidence/main-android/42-d376-ordinary-document-preview.png
+?? docs/reports/setting/evidence/main-android/43-d376-ordinary-focus-return-labels.txt
+?? docs/reports/setting/evidence/main-android/43-d376-ordinary-focus-return.png
+?? docs/reports/setting/evidence/main-android/44-d376-final-camera-paused-labels.txt
+?? docs/reports/setting/evidence/main-android/44-d376-final-camera-paused.png
+?? docs/reports/setting/evidence/main-android/45-d376-final-front-review-labels.txt
+?? docs/reports/setting/evidence/main-android/45-d376-final-front-review.png
+?? docs/reports/setting/evidence/main-android/46-d376-final-review-after-focus-labels.txt
+?? docs/reports/setting/evidence/main-android/46-d376-final-review-after-focus.png
+?? docs/reports/setting/evidence/main-android/kyc-address-tone-initial.log
+?? docs/reports/setting/evidence/main-android/kyc-address-tone-routes-final.log
+?? docs/reports/setting/evidence/main-android/kyc-address-tone-routes.log
+?? docs/reports/setting/evidence/main-android/kyc-front-camera-native.log
+?? docs/reports/setting/evidence/main-android/kyc-front-retry-route.log
+?? docs/reports/setting/evidence/main-android/kyc-repair-focused.log
+?? docs/reports/setting/evidence/main-android/kyc-repair-l10n.log
+?? docs/reports/setting/evidence/main-android/location-first-backend-route.log
+?? docs/reports/setting/evidence/main-android/location-first-backend-verified.log
+?? docs/reports/setting/evidence/main-android/settings-goal-root-clean-recheck.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-agent-check.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-architecture.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-ds-analysis.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-final-agents.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-final-apk.json
+?? docs/reports/setting/evidence/main-android/settings-repairs-final-architecture.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-final-format.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-format.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-ordinary-build.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-ordinary-final-build.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-root-analysis-final.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-root-analysis.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-root-final.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-root-verified.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-scoped-analysis.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-viewer-analysis.log
+?? docs/reports/setting/evidence/main-android/shared-motion-ds-tests.log
+?? docs/reports/setting/evidence/main-android/shared-motion-lifetime-test.log
+?? docs/reports/setting/evidence/main-android/shared-motion-lifetime-verified.log
+?? docs/reports/setting/evidence/main-android/shared-motion-viewer-tests.log
+?? docs/reports/setting/evidence/main-android/shop-physical-carry-recheck.log
+?? docs/reports/setting/evidence/main-android/shop-physical-carry-verbose.log
+?? docs/reports/setting/evidence/phase-08/d376-agents.log
+?? docs/reports/setting/evidence/phase-08/d376-analysis-initial-crash.log
+?? docs/reports/setting/evidence/phase-08/d376-analysis.log
+?? docs/reports/setting/evidence/phase-08/d376-architecture.log
+?? docs/reports/setting/evidence/phase-08/d376-ds-analysis.log
+?? docs/reports/setting/evidence/phase-08/d376-ds-tests.log
+?? docs/reports/setting/evidence/phase-08/d376-focus-final.log
+?? docs/reports/setting/evidence/phase-08/d376-focus-review-before.log
+?? docs/reports/setting/evidence/phase-08/d376-format.log
+?? docs/reports/setting/evidence/phase-08/d376-inactive-after.log
+?? docs/reports/setting/evidence/phase-08/d376-inactive-before.log
+?? docs/reports/setting/evidence/phase-08/d376-l10n.log
+?? docs/reports/setting/evidence/phase-08/d376-native-driver.json
+?? docs/reports/setting/evidence/phase-08/d376-native-verdict.json
+?? docs/reports/setting/evidence/phase-08/d376-native.log
+?? docs/reports/setting/evidence/phase-08/d376-ordinary-apk.json
+?? docs/reports/setting/evidence/phase-08/d376-ordinary-build.log
+?? docs/reports/setting/evidence/phase-08/d376-root-analysis.log
+?? docs/reports/setting/evidence/phase-08/d376-root-before-copy.log
+?? docs/reports/setting/evidence/phase-08/d376-root.log
+?? docs/reports/setting/evidence/phase-08/d376-routes-controllers.log
+?? docs/reports/setting/evidence/phase-08/d376-viewer-analysis.log
+?? docs/reports/setting/evidence/phase-08/d376-viewer-tests.log
+?? docs/reports/setting/evidence/phase-09/d375-agents.log
+?? docs/reports/setting/evidence/phase-09/d375-analysis.log
+?? docs/reports/setting/evidence/phase-09/d375-architecture.log
+?? docs/reports/setting/evidence/phase-09/d375-format.log
+?? docs/reports/setting/evidence/phase-09/d375-history-session-tests.log
+?? docs/reports/setting/evidence/phase-09/d375-native-initial.log
+?? docs/reports/setting/evidence/phase-09/d375-native-running.png
+?? docs/reports/setting/evidence/phase-09/d375-native-verdict.json
+?? docs/reports/setting/evidence/phase-09/d375-native.log
+?? docs/reports/setting/evidence/phase-09/d375-ordinary-apk.json
+?? docs/reports/setting/evidence/phase-09/d375-ordinary-build.log
+?? docs/reports/setting/evidence/phase-09/d375-root.log
+?? docs/reports/setting/settings-user-reported-repairs-2026-12-06.md
+?? lib/app/platform/game_play_history_store.dart
+?? lib/shared/widgets/settings_text_tone.dart
+```

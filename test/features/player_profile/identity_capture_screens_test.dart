@@ -10,6 +10,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+
 Widget host(Widget child, {double scale = 1, bool rtl = false}) => MaterialApp(
   debugShowCheckedModeBanner: false,
   theme: AppThemeFactory.build(brightness: Brightness.dark, skin: productSkin),
@@ -205,7 +207,7 @@ void main() {
               );
             }
             await tester.tap(
-              find.byKey(ValueKey('account.identity.$kind.app-bar.back')),
+              find.byKey(ValueKey('account.identity.$kind.app-bar.back.hit')),
             );
             expect(back, 1);
             expect(tester.takeException(), isNull);
@@ -247,7 +249,7 @@ void main() {
       );
       await tester.tap(
         find.byKey(
-          const ValueKey('account.identity.front-review.app-bar.back'),
+          const ValueKey('account.identity.front-review.app-bar.back.hit'),
         ),
       );
       expect(actions, 0);

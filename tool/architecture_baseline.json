@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "description": "Ratchet baseline for tool/registry/check.dart (ADR-DS-11). Counts only go down.",
+  "rules": {
+    "R-DS-01": {
+      "mode": "error",
+      "count": 0,
+      "measured": true
+    },
+    "R-DS-02": {
+      "mode": "error",
+      "count": 0,
+      "measured": true
+    },
+    "R-DS-04": {
+      "mode": "error",
+      "count": 0,
+      "measured": true
+    },
+    "R-ID-01": {
+      "mode": "error",
+      "count": 0,
+      "measured": true
+    },
+    "R-REG-01": {
+      "mode": "error",
+      "count": 0,
+      "measured": true
+    },
+    "R-REG-02": {
+      "mode": "error",
+      "count": 0,
+      "measured": true
+    },
+    "R-TOK-01": {
+      "mode": "error",
+      "count": 0,
+      "measured": true
+    },
+    "R-DOC-01": {
+      "mode": "error",
+      "count": 0,
+      "measured": true
+    },
+    "R-CMP-01": {
+      "mode": "static",
+      "count": 75,
+      "measured": false,
+      "note": "Needs resolved AST (inner-part shape). Audit baseline 75 is recorded statically; measured when the AST scanner joins in P4."
+    }
+  }
+}

@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/auth/src/presentation/password/widgets/password_strength.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 /// The meter colors come from the HTML prototype (D-135): rose, amber,
 /// blue, green. Amber ships as OVERRIDE(O-001) until a token exists.
@@ -62,12 +64,12 @@ void main() {
 
     await tester.pumpWidget(_host('abcdefghijk1', 'Fair'));
     colors = _colors(tester);
-    expect(colors[0], const Color(0xFFFF9F0A)); // OVERRIDE(O-001)
-    expect(colors[1], const Color(0xFFFF9F0A));
+    expect(colors[0], const Color(0xFFFE9A00)); // OVERRIDE(O-001)
+    expect(colors[1], const Color(0xFFFE9A00));
     expect(colors[2], colors[3]);
     expect(
       tester.widget<Text>(find.text('Fair')).style?.color,
-      const Color(0xFFFF9F0A),
+      const Color(0xFFFE9A00),
     );
 
     await tester.pumpWidget(_host('Abcdefghijk1', 'Good'));

@@ -1,0 +1,600 @@
+{
+  "schema": 1,
+  "fileKey": "7P9rKyX2Qketzjwwah4peT",
+  "capturedAt": "2026-12-07",
+  "readOnly": true,
+  "method": "Figma MCP get_metadata on each Component Set (read-only). Names are the raw Figma names.",
+  "sets": [
+    {
+      "figId": "FIG-001",
+      "setId": "18436:1611",
+      "name": "Small Fill Button",
+      "width": 370,
+      "height": 692,
+      "variants": [
+        {
+          "id": "18436:1612",
+          "name": "Button=Filled, Language=EN",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "18436:1618",
+          "name": "Button=Tonal, Language=EN",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "18436:1624",
+          "name": "Button=Outlined, Language=EN",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "18436:1630",
+          "name": "Button=Text, Language=EN",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "18436:1636",
+          "name": "Button=Disable, Language=EN",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "19889:53881",
+          "name": "Button=Gradient, Language=EN",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "21032:103962",
+          "name": "Button=Filled, Language=FA",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "21032:103968",
+          "name": "Button=Tonal, Language=FA",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "21032:103974",
+          "name": "Button=Outlined, Language=FA",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "21032:103980",
+          "name": "Button=Text, Language=FA",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "21032:103986",
+          "name": "Button=Disable, Language=FA",
+          "width": 330,
+          "height": 36
+        },
+        {
+          "id": "21032:103992",
+          "name": "Button=Gradient, Language=FA",
+          "width": 330,
+          "height": 36
+        }
+      ]
+    },
+    {
+      "figId": "FIG-002",
+      "setId": "18437:1809",
+      "name": "Medium Fill Button",
+      "width": 370,
+      "height": 812,
+      "variants": [
+        {
+          "id": "18437:1810",
+          "name": "Button=Filled, Language=EN",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "18437:1816",
+          "name": "Button=Tonal, Language=EN",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "18437:1822",
+          "name": "Button=Outlined, Language=EN",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "18437:1828",
+          "name": "Button=Text, Language=EN",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "18437:1834",
+          "name": "Button=Disable, Language=EN",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "19889:53888",
+          "name": "Button=Gradient, Language=EN",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "21032:104010",
+          "name": "Button=Filled, Language=FA",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "21032:104016",
+          "name": "Button=Tonal, Language=FA",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "21032:104022",
+          "name": "Button=Outlined, Language=FA",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "21032:104028",
+          "name": "Button=Text, Language=FA",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "21032:104034",
+          "name": "Button=Disable, Language=FA",
+          "width": 330,
+          "height": 46
+        },
+        {
+          "id": "21032:104040",
+          "name": "Button=Gradient, Language=FA",
+          "width": 330,
+          "height": 46
+        }
+      ]
+    },
+    {
+      "figId": "FIG-003",
+      "setId": "18437:2005",
+      "name": "Large Fill Button",
+      "width": 370,
+      "height": 400,
+      "variants": [
+        {
+          "id": "18437:2006",
+          "name": "Button=Filled",
+          "width": 330,
+          "height": 56
+        },
+        {
+          "id": "18437:2012",
+          "name": "Button=Tonal",
+          "width": 330,
+          "height": 56
+        },
+        {
+          "id": "18437:2018",
+          "name": "Button=Outlined",
+          "width": 330,
+          "height": 56
+        },
+        {
+          "id": "18437:2024",
+          "name": "Button=Text",
+          "width": 330,
+          "height": 56
+        },
+        {
+          "id": "18437:2030",
+          "name": "Button=Disable",
+          "width": 330,
+          "height": 56
+        }
+      ]
+    },
+    {
+      "figId": "FIG-004",
+      "setId": "18436:1673",
+      "name": "Small Button",
+      "width": 160,
+      "height": 692,
+      "variants": [
+        {
+          "id": "18436:1674",
+          "name": "Button=Filled, Language=EN",
+          "width": 112,
+          "height": 36
+        },
+        {
+          "id": "18436:1680",
+          "name": "Button=Tonal, Language=EN",
+          "width": 112,
+          "height": 36
+        },
+        {
+          "id": "18436:1686",
+          "name": "Button=Outlined, Language=EN",
+          "width": 112,
+          "height": 36
+        },
+        {
+          "id": "18436:1692",
+          "name": "Button=Text, Language=EN",
+          "width": 112,
+          "height": 36
+        },
+        {
+          "id": "18436:1698",
+          "name": "Button=Disable, Language=EN",
+          "width": 112,
+          "height": 36
+        },
+        {
+          "id": "19889:53874",
+          "name": "Button=Gradient, Language=EN",
+          "width": 112,
+          "height": 36
+        },
+        {
+          "id": "21030:102",
+          "name": "Button=Filled, Language=FA",
+          "width": 120,
+          "height": 36
+        },
+        {
+          "id": "21030:108",
+          "name": "Button=Tonal, Language=FA",
+          "width": 120,
+          "height": 36
+        },
+        {
+          "id": "21030:114",
+          "name": "Button=Outlined, Language=FA",
+          "width": 120,
+          "height": 36
+        },
+        {
+          "id": "21030:120",
+          "name": "Button=Text, Language=FA",
+          "width": 120,
+          "height": 36
+        },
+        {
+          "id": "21030:126",
+          "name": "Button=Disable, Language=FA",
+          "width": 120,
+          "height": 36
+        },
+        {
+          "id": "21030:132",
+          "name": "Button=Gradient, Language=FA",
+          "width": 120,
+          "height": 36
+        }
+      ]
+    },
+    {
+      "figId": "FIG-005",
+      "setId": "18437:1871",
+      "name": "Medium Button",
+      "width": 178,
+      "height": 812,
+      "variants": [
+        {
+          "id": "18437:1872",
+          "name": "Button=Filled, Language=EN",
+          "width": 129,
+          "height": 46
+        },
+        {
+          "id": "18437:1878",
+          "name": "Button=Tonal, Language=EN",
+          "width": 129,
+          "height": 46
+        },
+        {
+          "id": "18437:1884",
+          "name": "Button=Outlined, Language=EN",
+          "width": 129,
+          "height": 46
+        },
+        {
+          "id": "18437:1890",
+          "name": "Button=Text, Language=EN",
+          "width": 129,
+          "height": 46
+        },
+        {
+          "id": "18437:1896",
+          "name": "Button=Disable, Language=EN",
+          "width": 129,
+          "height": 46
+        },
+        {
+          "id": "19889:53895",
+          "name": "Button=Gradient, Language=EN",
+          "width": 129,
+          "height": 46
+        },
+        {
+          "id": "21058:1343",
+          "name": "Button=Filled, Language=FA",
+          "width": 138,
+          "height": 46
+        },
+        {
+          "id": "21058:1349",
+          "name": "Button=Tonal, Language=FA",
+          "width": 138,
+          "height": 46
+        },
+        {
+          "id": "21058:1355",
+          "name": "Button=Outlined, Language=FA",
+          "width": 138,
+          "height": 46
+        },
+        {
+          "id": "21058:1361",
+          "name": "Button=Text, Language=FA",
+          "width": 138,
+          "height": 46
+        },
+        {
+          "id": "21058:1367",
+          "name": "Button=Disable, Language=FA",
+          "width": 138,
+          "height": 46
+        },
+        {
+          "id": "21058:1373",
+          "name": "Button=Gradient, Language=FA",
+          "width": 126,
+          "height": 46
+        }
+      ]
+    },
+    {
+      "figId": "FIG-006",
+      "setId": "18437:2067",
+      "name": "Large Button",
+      "width": 190,
+      "height": 400,
+      "variants": [
+        {
+          "id": "18437:2068",
+          "name": "Button=Filled",
+          "width": 150,
+          "height": 56
+        },
+        {
+          "id": "18437:2074",
+          "name": "Button=Tonal",
+          "width": 150,
+          "height": 56
+        },
+        {
+          "id": "18437:2080",
+          "name": "Button=Outlined",
+          "width": 150,
+          "height": 56
+        },
+        {
+          "id": "18437:2086",
+          "name": "Button=Text",
+          "width": 150,
+          "height": 56
+        },
+        {
+          "id": "18437:2092",
+          "name": "Button=Disable",
+          "width": 150,
+          "height": 56
+        }
+      ]
+    },
+    {
+      "figId": "FIG-007",
+      "setId": "18436:1735",
+      "name": "Small Icon Button",
+      "width": 300,
+      "height": 76,
+      "variants": [
+        {
+          "id": "18436:1736",
+          "name": "Button=Filled",
+          "width": 36,
+          "height": 36
+        },
+        {
+          "id": "18436:1740",
+          "name": "Button=Tonal",
+          "width": 36,
+          "height": 36
+        },
+        {
+          "id": "18436:1744",
+          "name": "Button=Outlined",
+          "width": 36,
+          "height": 36
+        },
+        {
+          "id": "18436:1748",
+          "name": "Button=Text",
+          "width": 36,
+          "height": 36
+        },
+        {
+          "id": "18436:1752",
+          "name": "Button=Disable",
+          "width": 36,
+          "height": 36
+        }
+      ]
+    },
+    {
+      "figId": "FIG-008",
+      "setId": "18437:1933",
+      "name": "Medium Icon Button",
+      "width": 812,
+      "height": 86,
+      "variants": [
+        {
+          "id": "18437:1934",
+          "name": "Button=Filled, Language=EN",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "18437:1938",
+          "name": "Button=Tonal, Language=EN",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "18437:1942",
+          "name": "Button=Outlined, Language=EN",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "18437:1946",
+          "name": "Button=Text, Language=EN",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "18437:1950",
+          "name": "Button=Disable, Language=EN",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "19889:53902",
+          "name": "Button=Gradient, Language=EN",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "21058:1403",
+          "name": "Button=Filled, Language=FA",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "21058:1407",
+          "name": "Button=Tonal, Language=FA",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "21058:1411",
+          "name": "Button=Outlined, Language=FA",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "21058:1415",
+          "name": "Button=Text, Language=FA",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "21058:1419",
+          "name": "Button=Disable, Language=FA",
+          "width": 46,
+          "height": 46
+        },
+        {
+          "id": "21058:1423",
+          "name": "Button=Gradient, Language=FA",
+          "width": 46,
+          "height": 46
+        }
+      ]
+    },
+    {
+      "figId": "FIG-009",
+      "setId": "18437:2129",
+      "name": "Large Icon Button",
+      "width": 780,
+      "height": 96,
+      "variants": [
+        {
+          "id": "18437:2130",
+          "name": "Button=Filled, Language=EN",
+          "width": 56,
+          "height": 56
+        },
+        {
+          "id": "18437:2134",
+          "name": "Button=Tonal, Language=EN",
+          "width": 56,
+          "height": 56
+        },
+        {
+          "id": "18437:2138",
+          "name": "Button=Outlined, Language=EN",
+          "width": 56,
+          "height": 56
+        },
+        {
+          "id": "18437:2142",
+          "name": "Button=Text, Language=EN",
+          "width": 56,
+          "height": 56
+        },
+        {
+          "id": "18437:2146",
+          "name": "Button=Disable, Language=EN",
+          "width": 56,
+          "height": 56
+        },
+        {
+          "id": "21058:1451",
+          "name": "Button=Filled, Language=FA",
+          "width": 56,
+          "height": 56
+        },
+        {
+          "id": "21058:1455",
+          "name": "Button=Tonal, Language=FA",
+          "width": 56,
+          "height": 56
+        },
+        {
+          "id": "21058:1459",
+          "name": "Button=Outlined, Language=FA",
+          "width": 56,
+          "height": 56
+        },
+        {
+          "id": "21058:1463",
+          "name": "Button=Text, Language=FA",
+          "width": 56,
+          "height": 56
+        },
+        {
+          "id": "21058:1467",
+          "name": "Button=Disable, Language=FA",
+          "width": 56,
+          "height": 56
+        }
+      ]
+    }
+  ]
+}

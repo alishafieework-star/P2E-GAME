@@ -5,6 +5,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:mygame_p2e/shared/widgets/section_error.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -14,6 +16,8 @@ import '../games_navigation.dart';
 import '../widgets/games_component_identity.dart';
 import '../widgets/games_item_parts.dart';
 import 'widgets/game_surface.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/player_profile.g.dart';
 
 class GamePlayProgressSection extends ConsumerWidget {
   const GamePlayProgressSection({
@@ -183,7 +187,13 @@ class _ProgressCard extends StatelessWidget {
               ),
             ),
             const SizedBox(height: GamesComponentMetrics.eventContentGap),
-            _ProgressTrack(fraction: fraction),
+            AppProgressBar(
+              elementId: '$elementId.progress',
+              value: fraction.clamp(0, 1).toDouble(),
+              height: AppProgressHeight.sm,
+              tone: AppProgressTone.brand,
+              animated: false,
+            ),
             const SizedBox(height: GamesComponentMetrics.eventContentGap),
             Text(
               detail,
@@ -583,41 +593,4 @@ class _ProgressRingPainter extends CustomPainter {
       oldDelegate.track != track ||
       oldDelegate.stroke != stroke ||
       oldDelegate.colors != colors;
-}
-
-class _ProgressTrack extends StatelessWidget {
-  const _ProgressTrack({required this.fraction});
-
-  final double fraction;
-
-  @override
-  Widget build(BuildContext context) {
-    final colors = [
-      GamesComponentPaints.progressStart.resolve(context),
-      GamesComponentPaints.progressMid.resolve(context),
-      GamesComponentPaints.progressEnd.resolve(context),
-    ];
-    return ClipRRect(
-      borderRadius: BorderRadius.circular(GamesComponentMetrics.progressTrack),
-      child: SizedBox(
-        height: GamesComponentMetrics.progressTrack,
-        width: double.infinity,
-        child: ColoredBox(
-          color: GameDetailsRoles.histogramFill.resolve(context),
-          child: Align(
-            alignment: AlignmentDirectional.centerStart,
-            child: FractionallySizedBox(
-              widthFactor: fraction.clamp(0, 1).toDouble(),
-              child: DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(colors: colors),
-                ),
-                child: const SizedBox.expand(),
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
 }

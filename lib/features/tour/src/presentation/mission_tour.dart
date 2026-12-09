@@ -2,10 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/tour/tour_replay.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import 'guided_page_tour.dart';
 import 'page_tour_plan.dart';
+
+import 'package:mygame_p2e/features/tour/src/presentation/tokens/generated/mission_tours.g.dart';
 
 /// D-225 first-visit behavior. Only the six-step Hub packet is implemented here.
 class MissionHubTour extends StatelessWidget {

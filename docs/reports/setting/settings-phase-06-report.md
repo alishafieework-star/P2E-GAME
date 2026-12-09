@@ -1,5 +1,10 @@
 # Settings v2 — Phase06 implementation report
 
+## Linked waiting, Back and failure feedback — D-369 — 2026-12-06
+
+See [the current owner-reported repair checkpoint](settings-user-reported-repairs-2026-12-06.md) for implementation, terminal tests and native evidence. It takes precedence over older descriptions of the repaired behavior. Full phase acceptance remains separate; no phase PASS is inferred.
+
+
 Started: 2026-12-02
 Overall: IN_PROGRESS, highest priority alongside Phase07 under the owner's D-268 scheduling decision. Phase04/05 reports, the [PRD](settings-implementation-prd-v2.md) and [navigation audit](settings-wireframe-navigation-audit-v2.md) were read before kickoff. Earlier phases are not retroactively PASS.
 

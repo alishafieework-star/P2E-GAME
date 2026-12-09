@@ -15,6 +15,8 @@ import 'account_destinations.dart';
 import 'account_menu_providers.dart';
 import 'account_menu_v2_screen.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+
 typedef _Tokens = AccountMenuTokens;
 
 class AccountMenuScreen extends StatelessWidget {

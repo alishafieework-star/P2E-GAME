@@ -2,11 +2,17 @@ import 'package:flutter/material.dart';
 
 import '../../icons/app_icon.dart';
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../interaction/press_action.dart';
 import '../../tokens/button_motion.dart';
+import '../../theme/bundled_typography.dart';
+import '../../theme/skin_theme.dart';
 import '../../tokens/generated/collection_tokens.g.dart';
 
-enum AppSectionHeaderPresentation { standard, shop }
+/// [master] follows Master Section Header `21031:373` (title note, context and
+/// a 14px accent text action, no chevron); opt-in until call sites migrate in
+/// separate Before/After PRs (P4/FAM-16).
+enum AppSectionHeaderPresentation { standard, shop, master }
 
 /// Provisional section title with an optional trailing text action.
 /// Source: detached frame 18533:4266, and the two-tone Game Details headers
@@ -25,7 +31,14 @@ class AppSectionHeader extends StatelessWidget {
     this.onAction,
     this.actionChevron = true,
     this.runtimeLocator,
+    this.titleNote,
+    this.context,
   }) : assert(
+         (titleNote == null && context == null) ||
+             presentation == AppSectionHeaderPresentation.master,
+         'Title note and context belong to the master presentation.',
+       ),
+       assert(
          presentation != AppSectionHeaderPresentation.shop ||
              (subject == null &&
                  !showMark &&
@@ -65,10 +78,108 @@ class AppSectionHeader extends StatelessWidget {
   final bool actionChevron;
   final UiRuntimeLocator? runtimeLocator;
 
+  /// Master title note, shown after the title behind a "·" divider.
+  final String? titleNote;
+
+  /// Master context (for example a game name) shown after the title.
+  final String? context;
+
   static const _mark = '®';
+
+  Widget _buildMaster(BuildContext context) {
+    final colors = SkinTheme.of(context)
+        .valuesFor(Theme.of(context).brightness);
+    final persian = Directionality.of(context) == TextDirection.rtl;
+    final family = BundledTypography.family(persian: persian);
+    final titleStyle = TextStyle(
+      fontFamily: family,
+      fontSize: 18,
+      fontWeight: FontWeight.w600,
+      height: 24 / 18,
+      letterSpacing: persian ? 0 : -0.72,
+      color: colors.color('On Surface/Emphasis'),
+    );
+    final actionColor = colors.color('Action/Accent');
+    final actionStyle = TextStyle(
+      fontFamily: family,
+      fontSize: 14,
+      fontWeight: FontWeight.w600,
+      height: 18 / 14,
+      letterSpacing: persian ? 0 : -0.56,
+      color: onAction == null
+          ? actionColor.withValues(alpha: 0.38)
+          : actionColor,
+    );
+    return ElementIdentity(
+      elementId: elementId,
+      runtimeLocator: UiIdentityScope.resolve(
+        context,
+        override: runtimeLocator,
+      ),
+      componentId: 'collection.section-header',
+      structureRef: 'collection.section-header',
+      fileKey: DesignSource.masterFileKey,
+      variantId: persian ? '21031:358' : '19854:34985',
+      componentSetId: '21031:373',
+      rawSetName: 'Section Header',
+      rawVariantName: 'Language=${persian ? 'FA' : 'EN'}',
+      variants: {
+        'presentation': presentation.name,
+        'action': actionLabel == null ? 'hidden' : 'visible',
+      },
+      resolved: const {'status': 'final'},
+      declared: const {},
+      status: 'final',
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 34),
+        child: Row(
+          children: [
+            Expanded(
+              child: Padding(
+                padding: const EdgeInsetsDirectional.symmetric(horizontal: 12),
+                child: Text.rich(
+                  TextSpan(
+                    children: [
+                      TextSpan(text: title),
+                      if (titleNote != null && titleNote!.isNotEmpty)
+                        TextSpan(text: ' · $titleNote'),
+                      if (this.context != null && this.context!.isNotEmpty)
+                        TextSpan(text: '  ${this.context}'),
+                    ],
+                  ),
+                  style: titleStyle,
+                ),
+              ),
+            ),
+            if (actionLabel != null)
+              PressAction(
+                onPressed: onAction,
+                pressedScale: ButtonMotion.viewMorePressedScale,
+                style: TextButton.styleFrom(
+                  foregroundColor: actionColor,
+                  padding: const EdgeInsetsDirectional.all(8),
+                  minimumSize: const Size(0, 34),
+                  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                  shape: const RoundedRectangleBorder(
+                    borderRadius: BorderRadiusDirectional.all(
+                      Radius.circular(10),
+                    ),
+                  ),
+                  splashFactory: NoSplash.splashFactory,
+                ),
+                child: Text(actionLabel!, style: actionStyle),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
+    if (presentation == AppSectionHeaderPresentation.master) {
+      return _buildMaster(context);
+    }
     final split = subject != null;
     final shop = presentation == AppSectionHeaderPresentation.shop;
     final hasBadge = badge != null;
@@ -88,10 +199,10 @@ class AppSectionHeader extends StatelessWidget {
       componentId: 'collection.section-header',
       structureRef: 'collection.section-header',
       fileKey: hasBadge
-          ? 'fIJ70UuEUkL93YMFsNeket'
+          ? DesignSource.legacyGamesFileKey
           : shop
-          ? 'zfeAauxjuQsZW3ymibOIFi'
-          : '7PGTHT5CQzbTsWZQnPIQce',
+          ? DesignSource.legacyIconsFileKey
+          : DesignSource.legacyDevelopmentFileKey,
       variantId: source,
       componentSetId: null,
       rawSetName: 'Section Header',

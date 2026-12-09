@@ -8,6 +8,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+
 List<ResponsibleUsageDay> _week({int today = 102, bool missing = false}) => [
   for (final (index, minutes) in [95, 140, 80, 120, 60, 150, today].indexed)
     (

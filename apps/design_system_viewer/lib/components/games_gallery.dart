@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:mygame_p2e/features/games/games_widgets.dart';
+import 'package:mygame_p2e/shared/widgets/reel_card.dart';
+import 'package:mygame_p2e/shared/widgets/sponsored_game_card.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 ImageProvider _homeAsset(String file) => AssetImage(
@@ -88,19 +90,19 @@ class GamesGallery extends StatelessWidget {
               elementId: 'gallery.games.sponsored',
               image: _chess,
               title: 'Chess',
-              detail: 'Chess.com · 4.9',
+              publisher: 'Chess.com',
+              rating: '4.9',
               adLabel: 'AD',
               onPressed: () {},
             ),
           ),
-          heading(text('Reel tile', 'تایل Reels')),
-          ReelTile(
+          heading(text('Reel card', 'کارت Reels')),
+          ReelCard(
             elementId: 'gallery.games.reel',
             poster: _poster,
             gameIcon: _icon,
             gameName: 'Sifu',
             caption: 'Sifu: 12-hit combo without a scratch',
-            title: 'SIFU',
             viewCount: '31.2K',
             onPressed: () {},
           ),
@@ -273,26 +275,6 @@ class GamesGallery extends StatelessWidget {
               name: 'Supercell',
               summary: text('5 games', '۵ بازی'),
               onPressed: () {},
-            ),
-          ),
-          heading(text('Page intros', 'عنوان صفحه‌ها')),
-          frame(
-            GamesPageIntro(
-              elementId: 'gallery.games.intro.bookmarks',
-              presentation: GamesPageIntroPresentation.bookmarks,
-              title: text('Bookmarks', 'نشان‌شده‌ها'),
-              description: text(
-                'Games you saved for later',
-                'بازی‌هایی که برای بعد نگه داشتی',
-              ),
-            ),
-          ),
-          frame(
-            GamesPageIntro(
-              elementId: 'gallery.games.intro.charts',
-              presentation: GamesPageIntroPresentation.topCharts,
-              title: text('Top charts', 'جدول‌ها'),
-              description: text('Updated every day', 'هر روز به‌روز می‌شود'),
             ),
           ),
           heading(text('Studio cards', 'کارت‌های استودیو')),

@@ -85,7 +85,7 @@ void main() {
                   .first;
               await tester.scrollUntilVisible(
                 find.text('Instagram'),
-                300,
+                200,
                 scrollable: vertical,
               );
               await tester.pump();

@@ -12,6 +12,8 @@ import 'home_extras_providers.dart';
 import 'widgets/home_streak_card.dart';
 import 'widgets/home_streak_sheet.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+
 class HomeStreakSection extends ConsumerStatefulWidget {
   const HomeStreakSection({super.key});
 

@@ -88,8 +88,20 @@ void main() {
           brightness: s.brightness,
         );
         final actual = tester.getSize(find.byType(AppBadge));
-        expect(actual.height, closeTo(s.sourceSize.height, 0.1), reason: s.id);
-        expect(actual.width, closeTo(s.sourceSize.width, 1), reason: s.id);
+        // Master (7P9rK…) Badge EN geometry with icon: 65x18, 75x20, 86x22
+        // (P4/FAM-03). The legacy nested label stroke still adds its inset.
+        final master = switch (s.size) {
+          BadgeSize.small => const Size(65, 18),
+          BadgeSize.medium => const Size(75, 20),
+          BadgeSize.large => const Size(86, 22),
+        };
+        final nested = s.border(s.labelFrame).width * 2;
+        expect(
+          actual.height,
+          closeTo(master.height + nested, 0.1),
+          reason: s.id,
+        );
+        expect(actual.width, closeTo(master.width + nested, 1), reason: s.id);
         final identity = tester.widget<ElementIdentity>(
           find.byType(ElementIdentity),
         );
@@ -191,4 +203,46 @@ void main() {
       handle.dispose();
     },
   );
+
+  // P4/FAM-03: Master Persian Badge frames are 2px taller (line height +2,
+  // no tracking) and EN/FA icon slots are 10/12/14.
+  for (final entry in {
+    BadgeSize.small: (18.0, 20.0, 10.0),
+    BadgeSize.medium: (20.0, 22.0, 12.0),
+    BadgeSize.large: (22.0, 24.0, 14.0),
+  }.entries) {
+    testWidgets(
+      'matches Master EN/FA heights and icon slot (${entry.key.name})',
+      (tester) async {
+        final (enHeight, faHeight, icon) = entry.value;
+        Future<Size> measure(TextDirection d) async {
+          await mount(
+            tester,
+            AppBadge(
+              elementId: 'test.badge',
+              runtimeLocator: locator,
+              label: 'Text Label',
+              size: entry.key,
+              iconMode: BadgeIconMode.fill,
+            ),
+            direction: d,
+          );
+          return tester.getSize(find.byType(AppBadge));
+        }
+
+        expect(
+          (await measure(TextDirection.ltr)).height,
+          closeTo(enHeight, 0.1),
+        );
+        expect(
+          (await measure(TextDirection.rtl)).height,
+          closeTo(faHeight, 0.1),
+        );
+        final slot = tester.getSize(
+          find.byKey(const ValueKey('badge-icon-slot')),
+        );
+        expect(slot, Size(icon, icon));
+      },
+    );
+  }
 }

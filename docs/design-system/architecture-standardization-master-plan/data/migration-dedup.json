@@ -1,0 +1,4093 @@
+{
+ "source": "component-reconciliation-final-audit/data/migration-targets.csv",
+ "rows": 438,
+ "callSiteRows": 346,
+ "uniqueCallSites": 307,
+ "distinctParallelImpls": 109,
+ "innerRows": 92,
+ "innerParentImpls": 69,
+ "callSitesByFeature": {
+  "shop": 54,
+  "player_profile": 117,
+  "missions": 50,
+  "auth": 17,
+  "legal": 6,
+  "games": 48,
+  "shared/widgets": 4,
+  "onboarding": 6,
+  "home": 3,
+  "tour": 2
+ },
+ "sites": [
+  {
+   "site": "lib/features/shop/src/presentation/shop_physical_screen.dart:499",
+   "feature": "shop",
+   "from": [
+    "IMP-002 ShopGradientButton"
+   ],
+   "figIds": [
+    "FIG-001",
+    "FIG-002",
+    "FIG-004",
+    "FIG-005"
+   ],
+   "migIds": [
+    "MIG-001",
+    "MIG-006",
+    "MIG-011",
+    "MIG-016"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_pack_card.dart:286",
+   "feature": "shop",
+   "from": [
+    "IMP-002 ShopGradientButton"
+   ],
+   "figIds": [
+    "FIG-001",
+    "FIG-002",
+    "FIG-004",
+    "FIG-005"
+   ],
+   "migIds": [
+    "MIG-002",
+    "MIG-007",
+    "MIG-012",
+    "MIG-017"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_pack_card.dart:876",
+   "feature": "shop",
+   "from": [
+    "IMP-002 ShopGradientButton"
+   ],
+   "figIds": [
+    "FIG-001",
+    "FIG-002",
+    "FIG-004",
+    "FIG-005"
+   ],
+   "migIds": [
+    "MIG-003",
+    "MIG-008",
+    "MIG-013",
+    "MIG-018"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_physical_prize_card.dart:234",
+   "feature": "shop",
+   "from": [
+    "IMP-002 ShopGradientButton"
+   ],
+   "figIds": [
+    "FIG-001",
+    "FIG-002",
+    "FIG-004",
+    "FIG-005"
+   ],
+   "migIds": [
+    "MIG-004",
+    "MIG-009",
+    "MIG-014",
+    "MIG-019"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_rewards_pass_card.dart:207",
+   "feature": "shop",
+   "from": [
+    "IMP-002 ShopGradientButton"
+   ],
+   "figIds": [
+    "FIG-001",
+    "FIG-002",
+    "FIG-004",
+    "FIG-005"
+   ],
+   "migIds": [
+    "MIG-005",
+    "MIG-010",
+    "MIG-015",
+    "MIG-020"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/account_status_parts.dart:39",
+   "feature": "player_profile",
+   "from": [
+    "IMP-004 AppStatusChip"
+   ],
+   "figIds": [
+    "FIG-010",
+    "FIG-011"
+   ],
+   "migIds": [
+    "MIG-021",
+    "MIG-029"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/apps_screen.dart:336",
+   "feature": "missions",
+   "from": [
+    "IMP-005 MissionCardBadge"
+   ],
+   "figIds": [
+    "FIG-010"
+   ],
+   "migIds": [
+    "MIG-022"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/qa_screen.dart:99",
+   "feature": "missions",
+   "from": [
+    "IMP-005 MissionCardBadge"
+   ],
+   "figIds": [
+    "FIG-010"
+   ],
+   "migIds": [
+    "MIG-023"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/survey_screen.dart:96",
+   "feature": "missions",
+   "from": [
+    "IMP-005 MissionCardBadge"
+   ],
+   "figIds": [
+    "FIG-010"
+   ],
+   "migIds": [
+    "MIG-024"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_payment_method_row.dart:91",
+   "feature": "shop",
+   "from": [
+    "IMP-006 ShopMethodBadge"
+   ],
+   "figIds": [
+    "FIG-010"
+   ],
+   "migIds": [
+    "MIG-025"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_v2_screen.dart:171",
+   "feature": "player_profile",
+   "from": [
+    "IMP-007 AccountMenuBadge"
+   ],
+   "figIds": [
+    "FIG-010"
+   ],
+   "migIds": [
+    "MIG-026"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/mission_screen.dart:321",
+   "feature": "missions",
+   "from": [
+    "IMP-008 MissionSourceTag"
+   ],
+   "figIds": [
+    "FIG-010"
+   ],
+   "migIds": [
+    "MIG-027"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_sponsored_quest.dart:89",
+   "feature": "missions",
+   "from": [
+    "IMP-008 MissionSourceTag"
+   ],
+   "figIds": [
+    "FIG-010"
+   ],
+   "migIds": [
+    "MIG-028"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/username_screen.dart:129",
+   "feature": "auth",
+   "from": [
+    "IMP-009 UsernameStatusBadge"
+   ],
+   "figIds": [
+    "FIG-012"
+   ],
+   "migIds": [
+    "MIG-030"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/username_screen.dart:133",
+   "feature": "auth",
+   "from": [
+    "IMP-009 UsernameStatusBadge"
+   ],
+   "figIds": [
+    "FIG-012"
+   ],
+   "migIds": [
+    "MIG-031"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/username_screen.dart:137",
+   "feature": "auth",
+   "from": [
+    "IMP-009 UsernameStatusBadge"
+   ],
+   "figIds": [
+    "FIG-012"
+   ],
+   "migIds": [
+    "MIG-032"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_form_screens.dart:56",
+   "feature": "player_profile",
+   "from": [
+    "IMP-012 IdentityFormField"
+   ],
+   "figIds": [
+    "FIG-014"
+   ],
+   "migIds": [
+    "MIG-033"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_form_screens.dart:74",
+   "feature": "player_profile",
+   "from": [
+    "IMP-012 IdentityFormField"
+   ],
+   "figIds": [
+    "FIG-014"
+   ],
+   "migIds": [
+    "MIG-034"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_form_screens.dart:145",
+   "feature": "player_profile",
+   "from": [
+    "IMP-012 IdentityFormField"
+   ],
+   "figIds": [
+    "FIG-014"
+   ],
+   "migIds": [
+    "MIG-035"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_form_screens.dart:158",
+   "feature": "player_profile",
+   "from": [
+    "IMP-012 IdentityFormField"
+   ],
+   "figIds": [
+    "FIG-014"
+   ],
+   "migIds": [
+    "MIG-036"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_addresses_screen.dart:472",
+   "feature": "player_profile",
+   "from": [
+    "IMP-013 AddressInputField"
+   ],
+   "figIds": [
+    "FIG-014"
+   ],
+   "migIds": [
+    "MIG-037"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_destinations.dart:2375",
+   "feature": "player_profile",
+   "from": [
+    "IMP-014 ProfileDisplayNameField"
+   ],
+   "figIds": [
+    "FIG-014"
+   ],
+   "migIds": [
+    "MIG-038"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_buy_coins_screen.dart:170",
+   "feature": "shop",
+   "from": [
+    "IMP-015 ShopDiscountField"
+   ],
+   "figIds": [
+    "FIG-014"
+   ],
+   "migIds": [
+    "MIG-039"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_password_flow.dart:263",
+   "feature": "player_profile",
+   "from": [
+    "IMP-017 SettingsPasswordField"
+   ],
+   "figIds": [
+    "FIG-015"
+   ],
+   "migIds": [
+    "MIG-040"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_password_page.dart:285",
+   "feature": "player_profile",
+   "from": [
+    "IMP-017 SettingsPasswordField"
+   ],
+   "figIds": [
+    "FIG-015"
+   ],
+   "migIds": [
+    "MIG-041"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_password_page.dart:297",
+   "feature": "player_profile",
+   "from": [
+    "IMP-017 SettingsPasswordField"
+   ],
+   "figIds": [
+    "FIG-015"
+   ],
+   "migIds": [
+    "MIG-042"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/settings_two_step_password_surface.dart:81",
+   "feature": "player_profile",
+   "from": [
+    "IMP-017 SettingsPasswordField"
+   ],
+   "figIds": [
+    "FIG-015"
+   ],
+   "migIds": [
+    "MIG-043"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_deletion_flow.dart:406",
+   "feature": "player_profile",
+   "from": [
+    "IMP-020 SettingsPasswordOtp"
+   ],
+   "figIds": [
+    "FIG-016"
+   ],
+   "migIds": [
+    "MIG-044"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_password_page.dart:334",
+   "feature": "player_profile",
+   "from": [
+    "IMP-020 SettingsPasswordOtp"
+   ],
+   "figIds": [
+    "FIG-016"
+   ],
+   "migIds": [
+    "MIG-045"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_physical_screen.dart:700",
+   "feature": "shop",
+   "from": [
+    "IMP-027 ShopPhysicalMedia"
+   ],
+   "figIds": [
+    "FIG-019"
+   ],
+   "migIds": [
+    "MIG-046"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_physical_screen.dart:701",
+   "feature": "shop",
+   "from": [
+    "IMP-028 ShopPrizeMediaSlider"
+   ],
+   "figIds": [
+    "FIG-019"
+   ],
+   "migIds": [
+    "MIG-047"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_prize_detail_content.dart:284",
+   "feature": "shop",
+   "from": [
+    "IMP-028 ShopPrizeMediaSlider"
+   ],
+   "figIds": [
+    "FIG-019"
+   ],
+   "migIds": [
+    "MIG-048"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/auth_create_password_screen.dart:481",
+   "feature": "auth",
+   "from": [
+    "IMP-030 AppToast"
+   ],
+   "figIds": [
+    "FIG-020"
+   ],
+   "migIds": [
+    "MIG-049"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/auth_entry_screen.dart:519",
+   "feature": "auth",
+   "from": [
+    "IMP-030 AppToast"
+   ],
+   "figIds": [
+    "FIG-020"
+   ],
+   "migIds": [
+    "MIG-050"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/auth_otp_screen.dart:381",
+   "feature": "auth",
+   "from": [
+    "IMP-030 AppToast"
+   ],
+   "figIds": [
+    "FIG-020"
+   ],
+   "migIds": [
+    "MIG-051"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/auth_password_screen.dart:208",
+   "feature": "auth",
+   "from": [
+    "IMP-030 AppToast"
+   ],
+   "figIds": [
+    "FIG-020"
+   ],
+   "migIds": [
+    "MIG-052"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_destinations.dart:1065",
+   "feature": "player_profile",
+   "from": [
+    "IMP-031 SettingsPasswordToast"
+   ],
+   "figIds": [
+    "FIG-020"
+   ],
+   "migIds": [
+    "MIG-053"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_linked_screen.dart:256",
+   "feature": "player_profile",
+   "from": [
+    "IMP-031 SettingsPasswordToast"
+   ],
+   "figIds": [
+    "FIG-020"
+   ],
+   "migIds": [
+    "MIG-054"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/games_screen.dart:175",
+   "feature": "missions",
+   "from": [
+    "IMP-034 MissionGamesTabs"
+   ],
+   "figIds": [
+    "FIG-022"
+   ],
+   "migIds": [
+    "MIG-055"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_physical_screen.dart:1078",
+   "feature": "shop",
+   "from": [
+    "IMP-035 ShopInventoryTabs"
+   ],
+   "figIds": [
+    "FIG-022"
+   ],
+   "migIds": [
+    "MIG-056"
+   ]
+  },
+  {
+   "site": "lib/features/legal/src/presentation/source_legal_reader.dart:91",
+   "feature": "legal",
+   "from": [
+    "IMP-036 SourceLegalTabs"
+   ],
+   "figIds": [
+    "FIG-022"
+   ],
+   "migIds": [
+    "MIG-057"
+   ]
+  },
+  {
+   "site": "lib/features/legal/src/presentation/legal_reader_screen.dart:133",
+   "feature": "legal",
+   "from": [
+    "IMP-037 _Tabs"
+   ],
+   "figIds": [
+    "FIG-022"
+   ],
+   "migIds": [
+    "MIG-058"
+   ]
+  },
+  {
+   "site": "lib/features/legal/src/presentation/legal_reader_screen.dart:332",
+   "feature": "legal",
+   "from": [
+    "IMP-038 _Tab"
+   ],
+   "figIds": [
+    "FIG-023"
+   ],
+   "migIds": [
+    "MIG-059"
+   ]
+  },
+  {
+   "site": "lib/features/legal/src/presentation/legal_reader_screen.dart:341",
+   "feature": "legal",
+   "from": [
+    "IMP-038 _Tab"
+   ],
+   "figIds": [
+    "FIG-023"
+   ],
+   "migIds": [
+    "MIG-060"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_history_filter.dart:327",
+   "feature": "shop",
+   "from": [
+    "IMP-041 ShopFilterChip"
+   ],
+   "figIds": [
+    "FIG-025"
+   ],
+   "migIds": [
+    "MIG-061"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_history_filters.dart:75",
+   "feature": "shop",
+   "from": [
+    "IMP-041 ShopFilterChip"
+   ],
+   "figIds": [
+    "FIG-025"
+   ],
+   "migIds": [
+    "MIG-062"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_history_filters.dart:83",
+   "feature": "shop",
+   "from": [
+    "IMP-041 ShopFilterChip"
+   ],
+   "figIds": [
+    "FIG-025"
+   ],
+   "migIds": [
+    "MIG-063"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_inventory_tabs.dart:29",
+   "feature": "shop",
+   "from": [
+    "IMP-041 ShopFilterChip"
+   ],
+   "figIds": [
+    "FIG-025"
+   ],
+   "migIds": [
+    "MIG-064"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_inventory_tabs.dart:39",
+   "feature": "shop",
+   "from": [
+    "IMP-041 ShopFilterChip"
+   ],
+   "figIds": [
+    "FIG-025"
+   ],
+   "migIds": [
+    "MIG-065"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/games_filter_options.dart:22",
+   "feature": "games",
+   "from": [
+    "IMP-042 _ChartChipSlot"
+   ],
+   "figIds": [
+    "FIG-025"
+   ],
+   "migIds": [
+    "MIG-066"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/username_screen.dart:249",
+   "feature": "auth",
+   "from": [
+    "IMP-043 _IdeaPill"
+   ],
+   "figIds": [
+    "FIG-025"
+   ],
+   "migIds": [
+    "MIG-067"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_deletion_reason_screen.dart:212",
+   "feature": "player_profile",
+   "from": [
+    "IMP-044 SettingsChoiceMark"
+   ],
+   "figIds": [
+    "FIG-026"
+   ],
+   "migIds": [
+    "MIG-068"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_take_break_sheet.dart:320",
+   "feature": "player_profile",
+   "from": [
+    "IMP-044 SettingsChoiceMark"
+   ],
+   "figIds": [
+    "FIG-026"
+   ],
+   "migIds": [
+    "MIG-069"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:741",
+   "feature": "player_profile",
+   "from": [
+    "IMP-044 SettingsChoiceMark"
+   ],
+   "figIds": [
+    "FIG-026"
+   ],
+   "migIds": [
+    "MIG-070"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/settings_group.dart:284",
+   "feature": "player_profile",
+   "from": [
+    "IMP-044 SettingsChoiceMark"
+   ],
+   "figIds": [
+    "FIG-026"
+   ],
+   "migIds": [
+    "MIG-071"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/settings_linked_card.dart:220",
+   "feature": "player_profile",
+   "from": [
+    "IMP-044 SettingsChoiceMark"
+   ],
+   "figIds": [
+    "FIG-026"
+   ],
+   "migIds": [
+    "MIG-072"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/settings_password_surfaces.dart:287",
+   "feature": "player_profile",
+   "from": [
+    "IMP-044 SettingsChoiceMark"
+   ],
+   "figIds": [
+    "FIG-026"
+   ],
+   "migIds": [
+    "MIG-073"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/settings_theme_picker.dart:122",
+   "feature": "player_profile",
+   "from": [
+    "IMP-044 SettingsChoiceMark"
+   ],
+   "figIds": [
+    "FIG-026"
+   ],
+   "migIds": [
+    "MIG-074"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_delivery_recipient.dart:143",
+   "feature": "shop",
+   "from": [
+    "IMP-044 SettingsChoiceMark"
+   ],
+   "figIds": [
+    "FIG-026"
+   ],
+   "migIds": [
+    "MIG-075"
+   ]
+  },
+  {
+   "site": "lib/shared/widgets/settings_address_card.dart:144",
+   "feature": "shared/widgets",
+   "from": [
+    "IMP-044 SettingsChoiceMark"
+   ],
+   "figIds": [
+    "FIG-026"
+   ],
+   "migIds": [
+    "MIG-076"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_payment_method_row.dart:109",
+   "feature": "shop",
+   "from": [
+    "IMP-045 ShopSelectionMark"
+   ],
+   "figIds": [
+    "FIG-026"
+   ],
+   "migIds": [
+    "MIG-077"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_followups.dart:96",
+   "feature": "player_profile",
+   "from": [
+    "IMP-048 AccountLimitOption"
+   ],
+   "figIds": [
+    "FIG-028"
+   ],
+   "migIds": [
+    "MIG-078"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_followups.dart:787",
+   "feature": "player_profile",
+   "from": [
+    "IMP-048 AccountLimitOption"
+   ],
+   "figIds": [
+    "FIG-028"
+   ],
+   "migIds": [
+    "MIG-079"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_linked_screen.dart:429",
+   "feature": "player_profile",
+   "from": [
+    "IMP-049 LinkedServiceChoice"
+   ],
+   "figIds": [
+    "FIG-028",
+    "FIG-126"
+   ],
+   "migIds": [
+    "MIG-080",
+    "MIG-338"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/coming_soon_card.dart:44",
+   "feature": "games",
+   "from": [
+    "IMP-051 RewardBadge"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-081"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/game_compact_card.dart:99",
+   "feature": "games",
+   "from": [
+    "IMP-051 RewardBadge"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-082"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/game_expand_card.dart:108",
+   "feature": "games",
+   "from": [
+    "IMP-051 RewardBadge"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-083"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/studio_event_card.dart:49",
+   "feature": "games",
+   "from": [
+    "IMP-051 RewardBadge"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-084"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/quest_card.dart:263",
+   "feature": "missions",
+   "from": [
+    "IMP-051 RewardBadge"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-085"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/quest_card.dart:292",
+   "feature": "missions",
+   "from": [
+    "IMP-051 RewardBadge"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-086"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/quest_progress.dart:195",
+   "feature": "missions",
+   "from": [
+    "IMP-051 RewardBadge"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-087"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/quest_progress.dart:235",
+   "feature": "missions",
+   "from": [
+    "IMP-051 RewardBadge"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-088"
+   ]
+  },
+  {
+   "site": "lib/features/onboarding/src/presentation/onboarding_quests.dart:245",
+   "feature": "onboarding",
+   "from": [
+    "IMP-051 RewardBadge"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-089"
+   ]
+  },
+  {
+   "site": "lib/shared/widgets/event_offer_card.dart:91",
+   "feature": "shared/widgets",
+   "from": [
+    "IMP-051 RewardBadge"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-090"
+   ]
+  },
+  {
+   "site": "lib/shared/widgets/leaderboard_board.dart:374",
+   "feature": "shared/widgets",
+   "from": [
+    "IMP-052 LeaderboardPointsTag"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-091"
+   ]
+  },
+  {
+   "site": "lib/shared/widgets/leaderboard_board.dart:476",
+   "feature": "shared/widgets",
+   "from": [
+    "IMP-052 LeaderboardPointsTag"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-092"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/mission_screen.dart:331",
+   "feature": "missions",
+   "from": [
+    "IMP-053 MissionRewardRow"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-093"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_category_tile.dart:79",
+   "feature": "missions",
+   "from": [
+    "IMP-053 MissionRewardRow"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-094"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_panel.dart:223",
+   "feature": "missions",
+   "from": [
+    "IMP-053 MissionRewardRow"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-095"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_receipt.dart:162",
+   "feature": "missions",
+   "from": [
+    "IMP-053 MissionRewardRow"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-096"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_panel.dart:23",
+   "feature": "missions",
+   "from": [
+    "IMP-054 _RewardPill"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-097"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_panel.dart:24",
+   "feature": "missions",
+   "from": [
+    "IMP-054 _RewardPill"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-098"
+   ]
+  },
+  {
+   "site": "lib/features/home/src/presentation/widgets/home_streak_card.dart:97",
+   "feature": "home",
+   "from": [
+    "IMP-056 _CoinTag"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-099"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/account_journey_screens.dart:327",
+   "feature": "auth",
+   "from": [
+    "IMP-057 _PointsPill"
+   ],
+   "figIds": [
+    "FIG-029"
+   ],
+   "migIds": [
+    "MIG-100"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_buy_coins_screen.dart:154",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-101"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_coin_packs_screen.dart:75",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-102"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_coin_packs_screen.dart:76",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-103"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_history_screen.dart:253",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-104"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_internet_packages_screen.dart:110",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-105"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_mci_packages_screen.dart:227",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-106"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_physical_screen.dart:1051",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-107"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_prizes_screen.dart:225",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-108"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_screen.dart:208",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-109"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_screen.dart:209",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-110"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_screen.dart:435",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-111"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_screen.dart:436",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-112"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_pack_card.dart:588",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-113"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_physical_prize_card.dart:274",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-114"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_prize_detail_content.dart:371",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-115"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_receipt.dart:41",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-116"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_receipt.dart:42",
+   "feature": "shop",
+   "from": [
+    "IMP-059 ShopMoneyIcon"
+   ],
+   "figIds": [
+    "FIG-030"
+   ],
+   "migIds": [
+    "MIG-117"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_category_tile.dart:155",
+   "feature": "missions",
+   "from": [
+    "IMP-062 MissionProgressLine"
+   ],
+   "figIds": [
+    "FIG-031"
+   ],
+   "migIds": [
+    "MIG-118"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_panel.dart:203",
+   "feature": "missions",
+   "from": [
+    "IMP-062 MissionProgressLine"
+   ],
+   "figIds": [
+    "FIG-031"
+   ],
+   "migIds": [
+    "MIG-119"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_progress_panel.dart:60",
+   "feature": "missions",
+   "from": [
+    "IMP-062 MissionProgressLine"
+   ],
+   "figIds": [
+    "FIG-031"
+   ],
+   "migIds": [
+    "MIG-120"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/profile_achievements_list.dart:193",
+   "feature": "player_profile",
+   "from": [
+    "IMP-063 ProfileProgressTrack"
+   ],
+   "figIds": [
+    "FIG-031"
+   ],
+   "migIds": [
+    "MIG-121"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/profile_achievements_list.dart:427",
+   "feature": "player_profile",
+   "from": [
+    "IMP-063 ProfileProgressTrack"
+   ],
+   "figIds": [
+    "FIG-031"
+   ],
+   "migIds": [
+    "MIG-122"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart:516",
+   "feature": "player_profile",
+   "from": [
+    "IMP-064 PlayerHubProgress"
+   ],
+   "figIds": [
+    "FIG-031"
+   ],
+   "migIds": [
+    "MIG-123"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/player_hub_widgets.dart:610",
+   "feature": "player_profile",
+   "from": [
+    "IMP-064 PlayerHubProgress"
+   ],
+   "figIds": [
+    "FIG-031"
+   ],
+   "migIds": [
+    "MIG-124"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/game_play_progress_section.dart:186",
+   "feature": "games",
+   "from": [
+    "IMP-065 _ProgressTrack"
+   ],
+   "figIds": [
+    "FIG-031"
+   ],
+   "migIds": [
+    "MIG-125"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_pack_card.dart:872",
+   "feature": "shop",
+   "from": [
+    "IMP-066 _DataProgress"
+   ],
+   "figIds": [
+    "FIG-031"
+   ],
+   "migIds": [
+    "MIG-126"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_v2_screen.dart:61",
+   "feature": "player_profile",
+   "from": [
+    "IMP-068 AccountMenuClose"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-127"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_verification_flow.dart:277",
+   "feature": "player_profile",
+   "from": [
+    "IMP-068 AccountMenuClose"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-128"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/widgets/game_ratings.dart:277",
+   "feature": "games",
+   "from": [
+    "IMP-069 _QuietIcon"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-129"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/widgets/game_ratings.dart:279",
+   "feature": "games",
+   "from": [
+    "IMP-069 _QuietIcon"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-130"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/widgets/game_ratings.dart:281",
+   "feature": "games",
+   "from": [
+    "IMP-069 _QuietIcon"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-131"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/widgets/game_ratings.dart:379",
+   "feature": "games",
+   "from": [
+    "IMP-069 _QuietIcon"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-132"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/stage/stage_hud.dart:46",
+   "feature": "games",
+   "from": [
+    "IMP-070 _CircleIconButton"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-133"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/stage/stage_hud.dart:56",
+   "feature": "games",
+   "from": [
+    "IMP-070 _CircleIconButton"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-134"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/stage/stage_hud.dart:110",
+   "feature": "games",
+   "from": [
+    "IMP-070 _CircleIconButton"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-135"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_catalog_screen.dart:350",
+   "feature": "games",
+   "from": [
+    "IMP-071 GamesSearchIcon"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-136"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_destinations.dart:925",
+   "feature": "games",
+   "from": [
+    "IMP-071 GamesSearchIcon"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-137"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/game_leaderboard_screen.dart:380",
+   "feature": "games",
+   "from": [
+    "IMP-071 GamesSearchIcon"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-138"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/game_play_progress_section.dart:160",
+   "feature": "games",
+   "from": [
+    "IMP-072 GamesItemAction"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-139"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/game_review_composer.dart:262",
+   "feature": "games",
+   "from": [
+    "IMP-072 GamesItemAction"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-140"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/widgets/studio_card.dart:60",
+   "feature": "games",
+   "from": [
+    "IMP-072 GamesItemAction"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-141"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/game_action_row.dart:267",
+   "feature": "games",
+   "from": [
+    "IMP-072 GamesItemAction"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-142"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/reel_tile.dart:89",
+   "feature": "games",
+   "from": [
+    "IMP-072 GamesItemAction"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-143"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/search_category_tile.dart:47",
+   "feature": "games",
+   "from": [
+    "IMP-072 GamesItemAction"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-144"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/search_suggestion_row.dart:36",
+   "feature": "games",
+   "from": [
+    "IMP-072 GamesItemAction"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-145"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/sponsored_game_card.dart:40",
+   "feature": "games",
+   "from": [
+    "IMP-072 GamesItemAction"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-146"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/studio_news_row.dart:54",
+   "feature": "games",
+   "from": [
+    "IMP-072 GamesItemAction"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-147"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/widgets/studio_search_result_row.dart:36",
+   "feature": "games",
+   "from": [
+    "IMP-072 GamesItemAction"
+   ],
+   "figIds": [
+    "FIG-032"
+   ],
+   "migIds": [
+    "MIG-148"
+   ]
+  },
+  {
+   "site": "lib/features/tour/src/presentation/guided_page_tour.dart:590",
+   "feature": "tour",
+   "from": [
+    "IMP-074 GamesTourSpotlight"
+   ],
+   "figIds": [
+    "FIG-034"
+   ],
+   "migIds": [
+    "MIG-149"
+   ]
+  },
+  {
+   "site": "lib/features/tour/src/presentation/guided_page_tour.dart:549",
+   "feature": "tour",
+   "from": [
+    "IMP-078 GamesTourMessage"
+   ],
+   "figIds": [
+    "FIG-033"
+   ],
+   "migIds": [
+    "MIG-150"
+   ]
+  },
+  {
+   "site": "lib/features/home/src/presentation/home_screen.dart:44",
+   "feature": "home",
+   "from": [
+    "IMP-080 HomeAppBarContent"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-151"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_screen.dart:53",
+   "feature": "shop",
+   "from": [
+    "IMP-081 _ShopAppBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-152"
+   ]
+  },
+  {
+   "site": "lib/features/legal/src/presentation/source_legal_reader.dart:57",
+   "feature": "legal",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-153"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_addresses_screen.dart:250",
+   "feature": "player_profile",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-154"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_addresses_screen.dart:498",
+   "feature": "player_profile",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-155"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_deletion_reason_screen.dart:63",
+   "feature": "player_profile",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-156"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_destinations.dart:955",
+   "feature": "player_profile",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-157"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_linked_screen.dart:125",
+   "feature": "player_profile",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-158"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_password_page.dart:212",
+   "feature": "player_profile",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-159"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_storage_screen.dart:78",
+   "feature": "player_profile",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-160"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/deletion_page_layout.dart:29",
+   "feature": "player_profile",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-161"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:132",
+   "feature": "player_profile",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-162"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_delivery_page.dart:48",
+   "feature": "shop",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-163"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_verify_first_page.dart:40",
+   "feature": "shop",
+   "from": [
+    "IMP-082 ProfileBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-164"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/game_details_screen.dart:568",
+   "feature": "games",
+   "from": [
+    "IMP-083 GamesBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-165"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_destinations.dart:50",
+   "feature": "games",
+   "from": [
+    "IMP-083 GamesBackBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-166"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_destinations.dart:1014",
+   "feature": "player_profile",
+   "from": [
+    "IMP-084 AccountSubpageBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-167"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/player_hub_screen.dart:188",
+   "feature": "player_profile",
+   "from": [
+    "IMP-084 AccountSubpageBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-168"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/game_details_screen.dart:171",
+   "feature": "games",
+   "from": [
+    "IMP-085 _GameDetailsBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-169"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_catalog_screen.dart:51",
+   "feature": "games",
+   "from": [
+    "IMP-086 _GamesBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-170"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_catalog_screen.dart:116",
+   "feature": "games",
+   "from": [
+    "IMP-086 _GamesBar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-171"
+   ]
+  },
+  {
+   "site": "lib/features/legal/src/presentation/legal_reader_screen.dart:127",
+   "feature": "legal",
+   "from": [
+    "IMP-087 _Bar"
+   ],
+   "figIds": [
+    "FIG-035"
+   ],
+   "migIds": [
+    "MIG-172"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_destinations.dart:104",
+   "feature": "games",
+   "from": [
+    "IMP-093 GamesPageIntro"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-173"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_destinations.dart:426",
+   "feature": "games",
+   "from": [
+    "IMP-093 GamesPageIntro"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-174"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_destinations.dart:769",
+   "feature": "games",
+   "from": [
+    "IMP-093 GamesPageIntro"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-175"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/apps_screen.dart:118",
+   "feature": "missions",
+   "from": [
+    "IMP-094 MissionHeading"
+   ],
+   "figIds": [
+    "FIG-038",
+    "FIG-039"
+   ],
+   "migIds": [
+    "MIG-176",
+    "MIG-194"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/apps_screen.dart:283",
+   "feature": "missions",
+   "from": [
+    "IMP-094 MissionHeading"
+   ],
+   "figIds": [
+    "FIG-038",
+    "FIG-039"
+   ],
+   "migIds": [
+    "MIG-177",
+    "MIG-195"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/games_screen.dart:159",
+   "feature": "missions",
+   "from": [
+    "IMP-094 MissionHeading"
+   ],
+   "figIds": [
+    "FIG-038",
+    "FIG-039"
+   ],
+   "migIds": [
+    "MIG-178",
+    "MIG-196"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/platform_screen.dart:152",
+   "feature": "missions",
+   "from": [
+    "IMP-094 MissionHeading"
+   ],
+   "figIds": [
+    "FIG-038",
+    "FIG-039"
+   ],
+   "migIds": [
+    "MIG-179",
+    "MIG-197"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/qa_screen.dart:62",
+   "feature": "missions",
+   "from": [
+    "IMP-094 MissionHeading"
+   ],
+   "figIds": [
+    "FIG-038",
+    "FIG-039"
+   ],
+   "migIds": [
+    "MIG-180",
+    "MIG-198"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/qa_screen.dart:211",
+   "feature": "missions",
+   "from": [
+    "IMP-094 MissionHeading"
+   ],
+   "figIds": [
+    "FIG-038",
+    "FIG-039"
+   ],
+   "migIds": [
+    "MIG-181",
+    "MIG-199"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/quest_screen.dart:186",
+   "feature": "missions",
+   "from": [
+    "IMP-094 MissionHeading"
+   ],
+   "figIds": [
+    "FIG-038",
+    "FIG-039"
+   ],
+   "migIds": [
+    "MIG-182",
+    "MIG-200"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/survey_screen.dart:67",
+   "feature": "missions",
+   "from": [
+    "IMP-094 MissionHeading"
+   ],
+   "figIds": [
+    "FIG-038",
+    "FIG-039"
+   ],
+   "migIds": [
+    "MIG-183",
+    "MIG-201"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/survey_screen.dart:248",
+   "feature": "missions",
+   "from": [
+    "IMP-094 MissionHeading"
+   ],
+   "figIds": [
+    "FIG-038",
+    "FIG-039"
+   ],
+   "migIds": [
+    "MIG-184",
+    "MIG-202"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/survey_screen.dart:497",
+   "feature": "missions",
+   "from": [
+    "IMP-094 MissionHeading"
+   ],
+   "figIds": [
+    "FIG-038",
+    "FIG-039"
+   ],
+   "migIds": [
+    "MIG-185",
+    "MIG-203"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/account_journey_screens.dart:96",
+   "feature": "auth",
+   "from": [
+    "IMP-095 JourneyHeader"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-186"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/account_journey_screens.dart:170",
+   "feature": "auth",
+   "from": [
+    "IMP-095 JourneyHeader"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-187"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/account_journey_screens.dart:302",
+   "feature": "auth",
+   "from": [
+    "IMP-095 JourneyHeader"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-188"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/otp/sms_access_sheet.dart:25",
+   "feature": "auth",
+   "from": [
+    "IMP-095 JourneyHeader"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-189"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/auth_entry_screen.dart:265",
+   "feature": "auth",
+   "from": [
+    "IMP-096 AuthIntro"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-190"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_capture_screens.dart:46",
+   "feature": "player_profile",
+   "from": [
+    "IMP-097 IdentityIntroTitle"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-191"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_capture_screens.dart:111",
+   "feature": "player_profile",
+   "from": [
+    "IMP-097 IdentityIntroTitle"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-192"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_entry_screens.dart:50",
+   "feature": "player_profile",
+   "from": [
+    "IMP-097 IdentityIntroTitle"
+   ],
+   "figIds": [
+    "FIG-038"
+   ],
+   "migIds": [
+    "MIG-193"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_addresses_screen.dart:599",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-204"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_address_map_screen.dart:726",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-205"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_appearance_body.dart:43",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-206"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_appearance_body.dart:52",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-207"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_appearance_body.dart:70",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-208"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_cache_retention_sheet.dart:160",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-209"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_cache_size_sheet.dart:90",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-210"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_daily_limit_sheet.dart:191",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-211"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_daily_limit_sheet.dart:205",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-212"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_deletion_flow.dart:225",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-213"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_devices_body.dart:58",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-214"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_devices_body.dart:68",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-215"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_devices_body.dart:91",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-216"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_devices_body.dart:110",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-217"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_followups.dart:468",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-218"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_followups.dart:488",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-219"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_followups.dart:586",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-220"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_followups.dart:614",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-221"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_followups.dart:674",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-222"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_followups.dart:685",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-223"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_followups.dart:703",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-224"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_game_audio.dart:123",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-225"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_language_body.dart:56",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-226"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_privacy_body.dart:54",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-227"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_privacy_body.dart:71",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-228"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_privacy_sheet.dart:107",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-229"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_responsible_usage.dart:394",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-230"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_settings_v2_body.dart:252",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-231"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_sound_body.dart:176",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-232"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_storage_screen.dart:301",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-233"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_storage_screen.dart:360",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-234"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_storage_screen.dart:429",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-235"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_storage_screen.dart:439",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-236"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_take_break_sheet.dart:43",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-237"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_two_step_body.dart:43",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-238"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_two_step_body.dart:52",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-239"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_two_step_body.dart:62",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-240"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_two_step_body.dart:77",
+   "feature": "player_profile",
+   "from": [
+    "IMP-102 SettingsRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-241"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_destinations.dart:2558",
+   "feature": "player_profile",
+   "from": [
+    "IMP-106 ProfilePreferenceRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-242"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_destinations.dart:2582",
+   "feature": "player_profile",
+   "from": [
+    "IMP-106 ProfilePreferenceRow"
+   ],
+   "figIds": [
+    "FIG-042"
+   ],
+   "migIds": [
+    "MIG-243"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_redeem_sheet.dart:144",
+   "feature": "shop",
+   "from": [
+    "IMP-108 ShopHairline"
+   ],
+   "figIds": [
+    "FIG-052"
+   ],
+   "migIds": [
+    "MIG-244"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_pack_card.dart:777",
+   "feature": "shop",
+   "from": [
+    "IMP-109 ShopPackDivider"
+   ],
+   "figIds": [
+    "FIG-052"
+   ],
+   "migIds": [
+    "MIG-245"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_physical_prize_card.dart:173",
+   "feature": "shop",
+   "from": [
+    "IMP-109 ShopPackDivider"
+   ],
+   "figIds": [
+    "FIG-052"
+   ],
+   "migIds": [
+    "MIG-246"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_prize_detail_content.dart:188",
+   "feature": "shop",
+   "from": [
+    "IMP-109 ShopPackDivider"
+   ],
+   "figIds": [
+    "FIG-052"
+   ],
+   "migIds": [
+    "MIG-247"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_pack_card.dart:251",
+   "feature": "shop",
+   "from": [
+    "IMP-111 _CoinDivider"
+   ],
+   "figIds": [
+    "FIG-052"
+   ],
+   "migIds": [
+    "MIG-248"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_receipt.dart:174",
+   "feature": "shop",
+   "from": [
+    "IMP-112 _SummaryDivider"
+   ],
+   "figIds": [
+    "FIG-052"
+   ],
+   "migIds": [
+    "MIG-249"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/widgets/game_primary_data.dart:306",
+   "feature": "games",
+   "from": [
+    "IMP-114 _Divider"
+   ],
+   "figIds": [
+    "FIG-052"
+   ],
+   "migIds": [
+    "MIG-250"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/widgets/game_primary_data.dart:335",
+   "feature": "games",
+   "from": [
+    "IMP-114 _Divider"
+   ],
+   "figIds": [
+    "FIG-052"
+   ],
+   "migIds": [
+    "MIG-251"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart:66",
+   "feature": "auth",
+   "from": [
+    "IMP-115 _DividerStroke"
+   ],
+   "figIds": [
+    "FIG-052"
+   ],
+   "migIds": [
+    "MIG-252"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart:90",
+   "feature": "auth",
+   "from": [
+    "IMP-115 _DividerStroke"
+   ],
+   "figIds": [
+    "FIG-052"
+   ],
+   "migIds": [
+    "MIG-253"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_game_audio.dart:146",
+   "feature": "player_profile",
+   "from": [
+    "IMP-118 SettingsVolumeRow"
+   ],
+   "figIds": [
+    "FIG-044"
+   ],
+   "migIds": [
+    "MIG-254"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_sound_body.dart:203",
+   "feature": "player_profile",
+   "from": [
+    "IMP-118 SettingsVolumeRow"
+   ],
+   "figIds": [
+    "FIG-044"
+   ],
+   "migIds": [
+    "MIG-255"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:191",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-256",
+    "MIG-318"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:208",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-257",
+    "MIG-319"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:227",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-258",
+    "MIG-320"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:233",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-259",
+    "MIG-321"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:250",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-260",
+    "MIG-322"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:258",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-261",
+    "MIG-323"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:269",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-262",
+    "MIG-324"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:286",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-263",
+    "MIG-325"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:298",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-264",
+    "MIG-326"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:309",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-265",
+    "MIG-327"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:319",
+   "feature": "player_profile",
+   "from": [
+    "IMP-119 _MenuRow"
+   ],
+   "figIds": [
+    "FIG-044",
+    "FIG-122"
+   ],
+   "migIds": [
+    "MIG-266",
+    "MIG-328"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_receipt.dart:63",
+   "feature": "missions",
+   "from": [
+    "IMP-122 _ReceiptValue"
+   ],
+   "figIds": [
+    "FIG-045"
+   ],
+   "migIds": [
+    "MIG-267"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_receipt.dart:133",
+   "feature": "missions",
+   "from": [
+    "IMP-122 _ReceiptValue"
+   ],
+   "figIds": [
+    "FIG-045"
+   ],
+   "migIds": [
+    "MIG-268"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_receipt.dart:184",
+   "feature": "missions",
+   "from": [
+    "IMP-122 _ReceiptValue"
+   ],
+   "figIds": [
+    "FIG-045"
+   ],
+   "migIds": [
+    "MIG-269"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/game_about_section.dart:64",
+   "feature": "games",
+   "from": [
+    "IMP-123 _AboutFact"
+   ],
+   "figIds": [
+    "FIG-045"
+   ],
+   "migIds": [
+    "MIG-270"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/game_about_section.dart:76",
+   "feature": "games",
+   "from": [
+    "IMP-123 _AboutFact"
+   ],
+   "figIds": [
+    "FIG-045"
+   ],
+   "migIds": [
+    "MIG-271"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/game_about_section.dart:78",
+   "feature": "games",
+   "from": [
+    "IMP-123 _AboutFact"
+   ],
+   "figIds": [
+    "FIG-045"
+   ],
+   "migIds": [
+    "MIG-272"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/game_about_section.dart:83",
+   "feature": "games",
+   "from": [
+    "IMP-123 _AboutFact"
+   ],
+   "figIds": [
+    "FIG-045"
+   ],
+   "migIds": [
+    "MIG-273"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/details/game_about_section.dart:93",
+   "feature": "games",
+   "from": [
+    "IMP-123 _AboutFact"
+   ],
+   "figIds": [
+    "FIG-045"
+   ],
+   "migIds": [
+    "MIG-274"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_capture_screens.dart:69",
+   "feature": "player_profile",
+   "from": [
+    "IMP-125 IdentityActionFooter"
+   ],
+   "figIds": [
+    "FIG-046"
+   ],
+   "migIds": [
+    "MIG-275"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_capture_screens.dart:124",
+   "feature": "player_profile",
+   "from": [
+    "IMP-125 IdentityActionFooter"
+   ],
+   "figIds": [
+    "FIG-046"
+   ],
+   "migIds": [
+    "MIG-276"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_form_screens.dart:90",
+   "feature": "player_profile",
+   "from": [
+    "IMP-125 IdentityActionFooter"
+   ],
+   "figIds": [
+    "FIG-046"
+   ],
+   "migIds": [
+    "MIG-277"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_form_screens.dart:171",
+   "feature": "player_profile",
+   "from": [
+    "IMP-125 IdentityActionFooter"
+   ],
+   "figIds": [
+    "FIG-046"
+   ],
+   "migIds": [
+    "MIG-278"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_result_screen.dart:105",
+   "feature": "player_profile",
+   "from": [
+    "IMP-125 IdentityActionFooter"
+   ],
+   "figIds": [
+    "FIG-046"
+   ],
+   "migIds": [
+    "MIG-279"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_address_preview.dart:110",
+   "feature": "player_profile",
+   "from": [
+    "IMP-132 AddressMapPreview"
+   ],
+   "figIds": [
+    "FIG-053"
+   ],
+   "migIds": [
+    "MIG-280"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_catalog_screen.dart:555",
+   "feature": "games",
+   "from": [
+    "IMP-139 ReelTile"
+   ],
+   "figIds": [
+    "FIG-055"
+   ],
+   "migIds": [
+    "MIG-281"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/quest_screen.dart:239",
+   "feature": "missions",
+   "from": [
+    "IMP-148 MissionQuestSteps"
+   ],
+   "figIds": [
+    "FIG-058"
+   ],
+   "migIds": [
+    "MIG-282"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_task_sheet.dart:58",
+   "feature": "missions",
+   "from": [
+    "IMP-148 MissionQuestSteps"
+   ],
+   "figIds": [
+    "FIG-058"
+   ],
+   "migIds": [
+    "MIG-283"
+   ]
+  },
+  {
+   "site": "lib/features/onboarding/src/presentation/onboarding_steps.dart:140",
+   "feature": "onboarding",
+   "from": [
+    "IMP-149 _Node"
+   ],
+   "figIds": [
+    "FIG-058"
+   ],
+   "migIds": [
+    "MIG-284"
+   ]
+  },
+  {
+   "site": "lib/features/onboarding/src/presentation/onboarding_steps.dart:113",
+   "feature": "onboarding",
+   "from": [
+    "IMP-151 _Segment"
+   ],
+   "figIds": [
+    "FIG-059"
+   ],
+   "migIds": [
+    "MIG-285"
+   ]
+  },
+  {
+   "site": "lib/features/onboarding/src/presentation/onboarding_steps.dart:124",
+   "feature": "onboarding",
+   "from": [
+    "IMP-151 _Segment"
+   ],
+   "figIds": [
+    "FIG-059"
+   ],
+   "migIds": [
+    "MIG-286"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/games_screen.dart:375",
+   "feature": "missions",
+   "from": [
+    "IMP-153 MissionTaskCard"
+   ],
+   "figIds": [
+    "FIG-060"
+   ],
+   "migIds": [
+    "MIG-287"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/mission_screen.dart:308",
+   "feature": "missions",
+   "from": [
+    "IMP-153 MissionTaskCard"
+   ],
+   "figIds": [
+    "FIG-060"
+   ],
+   "migIds": [
+    "MIG-288"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/mission_screen.dart:253",
+   "feature": "missions",
+   "from": [
+    "IMP-154 MissionReadyQuestCard"
+   ],
+   "figIds": [
+    "FIG-060"
+   ],
+   "migIds": [
+    "MIG-289"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/platform_screen.dart:236",
+   "feature": "missions",
+   "from": [
+    "IMP-154 MissionReadyQuestCard"
+   ],
+   "figIds": [
+    "FIG-060"
+   ],
+   "migIds": [
+    "MIG-290"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/quest_screen.dart:192",
+   "feature": "missions",
+   "from": [
+    "IMP-154 MissionReadyQuestCard"
+   ],
+   "figIds": [
+    "FIG-060"
+   ],
+   "migIds": [
+    "MIG-291"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/mission_content.dart:94",
+   "feature": "missions",
+   "from": [
+    "IMP-155 MissionPanel"
+   ],
+   "figIds": [
+    "FIG-060"
+   ],
+   "migIds": [
+    "MIG-292"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_task_card.dart:64",
+   "feature": "missions",
+   "from": [
+    "IMP-155 MissionPanel"
+   ],
+   "figIds": [
+    "FIG-060"
+   ],
+   "migIds": [
+    "MIG-293"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/quest_home_section.dart:178",
+   "feature": "missions",
+   "from": [
+    "IMP-162 _LiveQuestCountdown"
+   ],
+   "figIds": [
+    "FIG-063"
+   ],
+   "migIds": [
+    "MIG-294"
+   ]
+  },
+  {
+   "site": "lib/features/onboarding/src/presentation/onboarding_wall.dart:406",
+   "feature": "onboarding",
+   "from": [
+    "IMP-165 _GameCard"
+   ],
+   "figIds": [
+    "FIG-068"
+   ],
+   "migIds": [
+    "MIG-295"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/games_screen.dart:354",
+   "feature": "missions",
+   "from": [
+    "IMP-181 MissionGameRow"
+   ],
+   "figIds": [
+    "FIG-077"
+   ],
+   "migIds": [
+    "MIG-296"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/profile_games_list.dart:136",
+   "feature": "player_profile",
+   "from": [
+    "IMP-183 ProfileGameRow"
+   ],
+   "figIds": [
+    "FIG-078"
+   ],
+   "migIds": [
+    "MIG-297"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/player_hub_screen.dart:556",
+   "feature": "player_profile",
+   "from": [
+    "IMP-184 PlayerHubInstalledGame"
+   ],
+   "figIds": [
+    "FIG-078",
+    "FIG-125"
+   ],
+   "migIds": [
+    "MIG-298",
+    "MIG-337"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/apps_screen.dart:145",
+   "feature": "missions",
+   "from": [
+    "IMP-185 _AppRow"
+   ],
+   "figIds": [
+    "FIG-078"
+   ],
+   "migIds": [
+    "MIG-299"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/apps_screen.dart:287",
+   "feature": "missions",
+   "from": [
+    "IMP-185 _AppRow"
+   ],
+   "figIds": [
+    "FIG-078"
+   ],
+   "migIds": [
+    "MIG-300"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_catalog_screen.dart:930",
+   "feature": "games",
+   "from": [
+    "IMP-179 GameActionRow"
+   ],
+   "figIds": [
+    "FIG-080"
+   ],
+   "migIds": [
+    "MIG-301"
+   ]
+  },
+  {
+   "site": "lib/features/home/src/presentation/home_discover_section.dart:57",
+   "feature": "home",
+   "from": [
+    "IMP-197 HomeSponsoredCard"
+   ],
+   "figIds": [
+    "FIG-088"
+   ],
+   "migIds": [
+    "MIG-302"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/game_leaderboard_screen.dart:92",
+   "feature": "games",
+   "from": [
+    "IMP-206 _RankingRows"
+   ],
+   "figIds": [
+    "FIG-101"
+   ],
+   "migIds": [
+    "MIG-303"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/game_leaderboard_screen.dart:197",
+   "feature": "games",
+   "from": [
+    "IMP-206 _RankingRows"
+   ],
+   "figIds": [
+    "FIG-101"
+   ],
+   "migIds": [
+    "MIG-304"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/game_leaderboard_screen.dart:395",
+   "feature": "games",
+   "from": [
+    "IMP-206 _RankingRows"
+   ],
+   "figIds": [
+    "FIG-101"
+   ],
+   "migIds": [
+    "MIG-305"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/game_leaderboard_screen.dart:433",
+   "feature": "games",
+   "from": [
+    "IMP-207 _RaisedRank"
+   ],
+   "figIds": [
+    "FIG-101"
+   ],
+   "migIds": [
+    "MIG-306"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_prizes_screen.dart:66",
+   "feature": "shop",
+   "from": [
+    "IMP-209 ShopPhysicalPrizeCard"
+   ],
+   "figIds": [
+    "FIG-102"
+   ],
+   "migIds": [
+    "MIG-307"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_screen.dart:301",
+   "feature": "shop",
+   "from": [
+    "IMP-209 ShopPhysicalPrizeCard"
+   ],
+   "figIds": [
+    "FIG-102"
+   ],
+   "migIds": [
+    "MIG-308"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_screen.dart:351",
+   "feature": "shop",
+   "from": [
+    "IMP-209 ShopPhysicalPrizeCard"
+   ],
+   "figIds": [
+    "FIG-102"
+   ],
+   "migIds": [
+    "MIG-309"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_mci_packages_screen.dart:75",
+   "feature": "shop",
+   "from": [
+    "IMP-213 ShopPointsInventory"
+   ],
+   "figIds": [
+    "FIG-103"
+   ],
+   "migIds": [
+    "MIG-310"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/widgets/shop_receipt_machine.dart:703",
+   "feature": "shop",
+   "from": [
+    "IMP-218 ShopReceiptPaper"
+   ],
+   "figIds": [
+    "FIG-106"
+   ],
+   "migIds": [
+    "MIG-311"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_physical_screen.dart:1037",
+   "feature": "shop",
+   "from": [
+    "IMP-219 ShopPhysicalReceipt"
+   ],
+   "figIds": [
+    "FIG-106"
+   ],
+   "migIds": [
+    "MIG-312"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_prizes_screen.dart:215",
+   "feature": "shop",
+   "from": [
+    "IMP-219 ShopPhysicalReceipt"
+   ],
+   "figIds": [
+    "FIG-106"
+   ],
+   "migIds": [
+    "MIG-313"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/mission_content.dart:144",
+   "feature": "missions",
+   "from": [
+    "IMP-220 MissionReceipt"
+   ],
+   "figIds": [
+    "FIG-106"
+   ],
+   "migIds": [
+    "MIG-314"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/survey_screen.dart:254",
+   "feature": "missions",
+   "from": [
+    "IMP-220 MissionReceipt"
+   ],
+   "figIds": [
+    "FIG-106"
+   ],
+   "migIds": [
+    "MIG-315"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_survey_result.dart:67",
+   "feature": "missions",
+   "from": [
+    "IMP-220 MissionReceipt"
+   ],
+   "figIds": [
+    "FIG-106"
+   ],
+   "migIds": [
+    "MIG-316"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/mission_task_sheet.dart:60",
+   "feature": "missions",
+   "from": [
+    "IMP-220 MissionReceipt"
+   ],
+   "figIds": [
+    "FIG-106"
+   ],
+   "migIds": [
+    "MIG-317"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:153",
+   "feature": "player_profile",
+   "from": [
+    "IMP-225 _Stat"
+   ],
+   "figIds": [
+    "FIG-123"
+   ],
+   "migIds": [
+    "MIG-329"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:163",
+   "feature": "player_profile",
+   "from": [
+    "IMP-225 _Stat"
+   ],
+   "figIds": [
+    "FIG-123"
+   ],
+   "migIds": [
+    "MIG-330"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_menu_screen.dart:173",
+   "feature": "player_profile",
+   "from": [
+    "IMP-225 _Stat"
+   ],
+   "figIds": [
+    "FIG-123"
+   ],
+   "migIds": [
+    "MIG-331"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/player_hub_installed_game.dart:111",
+   "feature": "player_profile",
+   "from": [
+    "IMP-226 _Stat"
+   ],
+   "figIds": [
+    "FIG-123"
+   ],
+   "migIds": [
+    "MIG-332"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/widgets/player_hub_installed_game.dart:113",
+   "feature": "player_profile",
+   "from": [
+    "IMP-226 _Stat"
+   ],
+   "figIds": [
+    "FIG-123"
+   ],
+   "migIds": [
+    "MIG-333"
+   ]
+  },
+  {
+   "site": "lib/features/games/src/presentation/games_destinations.dart:1377",
+   "feature": "games",
+   "from": [
+    "IMP-227 StudioStat"
+   ],
+   "figIds": [
+    "FIG-123"
+   ],
+   "migIds": [
+    "MIG-334"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_invite_v2_body.dart:212",
+   "feature": "player_profile",
+   "from": [
+    "IMP-228 ProfileInviteStats"
+   ],
+   "figIds": [
+    "FIG-123"
+   ],
+   "migIds": [
+    "MIG-335"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/player_hub_screen.dart:412",
+   "feature": "player_profile",
+   "from": [
+    "IMP-231 PlayerHubAchievement"
+   ],
+   "figIds": [
+    "FIG-124"
+   ],
+   "migIds": [
+    "MIG-336"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_delivery_page.dart:120",
+   "feature": "shop",
+   "from": [
+    "IMP-237 ShopDeliveryRecipient"
+   ],
+   "figIds": [
+    "FIG-127"
+   ],
+   "migIds": [
+    "MIG-339"
+   ]
+  },
+  {
+   "site": "lib/features/shop/src/presentation/shop_delivery_page.dart:127",
+   "feature": "shop",
+   "from": [
+    "IMP-237 ShopDeliveryRecipient"
+   ],
+   "figIds": [
+    "FIG-127"
+   ],
+   "migIds": [
+    "MIG-340"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/identity_face_camera_screen.dart:56",
+   "feature": "player_profile",
+   "from": [
+    "IMP-243 IdentityFaceCameraSurface"
+   ],
+   "figIds": [
+    "FIG-130"
+   ],
+   "migIds": [
+    "MIG-341"
+   ]
+  },
+  {
+   "site": "lib/features/missions/src/presentation/widgets/countdown.dart:113",
+   "feature": "missions",
+   "from": [
+    "IMP-247 _Dots"
+   ],
+   "figIds": [
+    "FIG-151"
+   ],
+   "migIds": [
+    "MIG-342"
+   ]
+  },
+  {
+   "site": "lib/features/onboarding/src/presentation/onboarding_screen.dart:144",
+   "feature": "onboarding",
+   "from": [
+    "IMP-248 _Dots"
+   ],
+   "figIds": [
+    "FIG-151"
+   ],
+   "migIds": [
+    "MIG-343"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_reference_pages.dart:469",
+   "feature": "player_profile",
+   "from": [
+    "IMP-249 _WalletDots"
+   ],
+   "figIds": [
+    "FIG-151"
+   ],
+   "migIds": [
+    "MIG-344"
+   ]
+  },
+  {
+   "site": "lib/features/auth/src/presentation/auth_entry_screen.dart:291",
+   "feature": "auth",
+   "from": [
+    "IMP-252 ContinueAsCard"
+   ],
+   "figIds": [
+    "FIG-157"
+   ],
+   "migIds": [
+    "MIG-345"
+   ]
+  },
+  {
+   "site": "lib/features/player_profile/src/presentation/account_switcher_sheet.dart:73",
+   "feature": "player_profile",
+   "from": [
+    "IMP-253 AccountSwitcherRow"
+   ],
+   "figIds": [
+    "FIG-157"
+   ],
+   "migIds": [
+    "MIG-346"
+   ]
+  }
+ ],
+ "note": "Counts are from the final-audit snapshot; Phase 1 re-scans call sites before each family cycle."
+}

@@ -7,9 +7,16 @@ import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../domain/account_menu_data.dart';
 import '../domain/account_settings_sections.dart';
-import 'widgets/account_source_artwork.dart';
-import 'widgets/settings_actions.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
+import '../../../../shared/widgets/bottom_cta.dart';
 import 'widgets/settings_group.dart';
+import '../../../../shared/widgets/settings_text_tone.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _Metrics = SettingsProfileInstanceMetrics;
 typedef _Row = AccountSettingsRow;
@@ -50,9 +57,13 @@ class AccountSettingsV2Body extends StatelessWidget {
     final s = AppLocalizations.of(context);
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final languageCode = Localizations.localeOf(context).languageCode;
-    final noteStyle = SettingsProfileInstanceText.inviteNote(
-      persian: languageCode == 'fa',
-    ).copyWith(color: roles.color('On Surface/Muted'));
+    final noteStyle =
+        SettingsProfileInstanceText.inviteNote(persian: languageCode == 'fa')
+            .copyWith(
+              color: security
+                  ? roles.color('On Surface/Muted')
+                  : HtmlJourneyTokens.obGray,
+            );
     final version = data['settingsVersion'];
     final page = security ? 'security' : 'settings';
     return Column(
@@ -77,6 +88,9 @@ class AccountSettingsV2Body extends StatelessWidget {
                   sourceNode: '23168:${_section(module.section, s).node}',
                   title: _section(module.section, s).label,
                   emphasizeText: !security,
+                  tone: security
+                      ? SettingsTextTone.source
+                      : SettingsTextTone.uniformGray,
                   rows: [
                     for (final row in module.rows)
                       _row(row, s, languageCode, page),
@@ -103,11 +117,26 @@ class AccountSettingsV2Body extends StatelessWidget {
           ),
         ),
         if (!security) ...[
-          SettingsActions(
-            deleteLabel: s.accountSettingsDeleteV2,
-            logoutLabel: s.accountSettingsLogoutV2,
-            onDelete: onDelete,
-            onLogOut: onLogOut,
+          // D-411: Master Bottom CTA instance `20688:197688` (Rose/500).
+          ButtonHitRegion(
+            child: BottomCta(
+              elementId: 'account.settings.actions',
+              secondary: AppButton(
+                elementId: 'account.settings.delete',
+                label: s.accountSettingsDeleteV2,
+                type: AppButtonType.text,
+                foregroundColor: roles.rose500,
+                onPressed: onDelete,
+              ),
+              primary: AppButton(
+                elementId: 'account.settings.signout',
+                label: s.accountSettingsLogoutV2,
+                family: AppButtonFamily.fill,
+                backgroundColor: roles.rose500,
+                foregroundColor: roles.color('Alpha/White'),
+                onPressed: onLogOut,
+              ),
+            ),
           ),
           Padding(
             padding: const EdgeInsetsDirectional.symmetric(
@@ -305,8 +334,7 @@ class AccountSettingsV2Body extends StatelessWidget {
         ),
         _ => null,
       },
-      emphasizeIcon: row == _Row.notifications,
-      emphasizeText: !security,
+      tone: security ? SettingsTextTone.source : SettingsTextTone.uniformGray,
       detail: detail,
       value: value,
       onPressed: actions[row],

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../identity/element_identity.dart';
 import '../../theme/skin_theme.dart';
-import '../../tokens/generated/mission_motion.g.dart';
+import '../../tokens/generated/components/dialog_tokens.g.dart';
 
 /// Provisional dialog container (D-195, E-135, R-114).
 ///
@@ -47,10 +47,8 @@ class AppDialog extends StatelessWidget {
         barrierColor: scrim,
         barrierLabel: MaterialLocalizations.of(context)
             .modalBarrierDismissLabel,
-        transitionDuration: reduced ? Duration.zero : MissionMotion.dialogEnter,
-        reverseTransitionDuration: reduced
-            ? Duration.zero
-            : MissionMotion.dialogExit,
+        transitionDuration: reduced ? Duration.zero : DialogTokens.enter,
+        reverseTransitionDuration: reduced ? Duration.zero : DialogTokens.exit,
         pageBuilder: (_, _, _) => UiIdentityScope(
           routeName: elementId,
           child: AppDialog(
@@ -65,7 +63,7 @@ class AppDialog extends StatelessWidget {
           if (MediaQuery.disableAnimationsOf(context)) return child;
           final curved = CurvedAnimation(
             parent: animation,
-            curve: MissionMotion.dialogCurve,
+            curve: DialogTokens.curve,
             reverseCurve: Curves.easeIn,
           );
           return FadeTransition(
@@ -76,11 +74,11 @@ class AppDialog extends StatelessWidget {
                 final t = curved.value;
                 return Transform.translate(
                   // PHYSICAL: the HTML dialog rises on the vertical axis.
-                  offset: Offset(0, MissionMotion.dialogRise * (1 - t)),
+                  offset: Offset(0, DialogTokens.rise * (1 - t)),
                   child: Transform.scale(
                     scale:
-                        MissionMotion.dialogScaleFrom +
-                        (1 - MissionMotion.dialogScaleFrom) * t,
+                        DialogTokens.scaleFrom +
+                        (1 - DialogTokens.scaleFrom) * t,
                     child: child,
                   ),
                 );
@@ -117,30 +115,28 @@ class AppDialog extends StatelessWidget {
         label: title,
         child: Center(
           child: ConstrainedBox(
-            constraints: const BoxConstraints(
-              maxWidth: MissionMotion.dialogMaxWidth,
-            ),
+            constraints: const BoxConstraints(maxWidth: DialogTokens.maxWidth),
             child: Listener(
               key: cardKey,
               behavior: HitTestBehavior.opaque,
               child: Material(
                 color: roles.surfaceContainerBase,
-                borderRadius: BorderRadius.circular(MissionMotion.dialogRadius),
+                borderRadius: BorderRadius.circular(DialogTokens.radius),
                 child: Padding(
                   padding: const EdgeInsetsDirectional.fromSTEB(
-                    MissionMotion.dialogPaddingHorizontal,
-                    MissionMotion.dialogPaddingTop,
-                    MissionMotion.dialogPaddingHorizontal,
-                    MissionMotion.dialogPaddingBottom,
+                    DialogTokens.paddingHorizontal,
+                    DialogTokens.paddingTop,
+                    DialogTokens.paddingHorizontal,
+                    DialogTokens.paddingBottom,
                   ),
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
                       Text(title, textAlign: TextAlign.center),
-                      SizedBox(height: MissionMotion.dialogGap),
+                      SizedBox(height: DialogTokens.gap),
                       Text(body, textAlign: TextAlign.center),
-                      SizedBox(height: MissionMotion.dialogGap),
+                      SizedBox(height: DialogTokens.gap),
                       ...actions,
                     ],
                   ),

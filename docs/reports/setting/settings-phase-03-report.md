@@ -1,5 +1,10 @@
 # Settings v2 — Phase03 implementation report
 
+## Profile chart lifetime and shared avatar — D-365/D-366/D-371 — 2026-12-06
+
+See [the current owner-reported repair checkpoint](settings-user-reported-repairs-2026-12-06.md) for implementation, terminal tests and native evidence. It takes precedence over older descriptions of the repaired behavior. Full phase acceptance remains separate; no phase PASS is inferred.
+
+
 D-355 repairs an ordinary Android hit-area regression in Edit profile. The top text line previously opened the keyboard while the lower part of the Bio plate did not react. The existing editable area now requests its keyboard from the full plate. The focused regression uses a coordinate outside the bare editor and checks that the complete plate remains above two keyboard heights. [APK verification](settings-main-android-verification-2026-12-06.md) · [Focused checks](evidence/main-android/bio-plate-focused.log).
 
 D-345 extends the confirmed media cache to the Invite link, optional code and original QR PNG. On transient connection failures the authenticated Dark route offers the stored card and QR sheet with an offline notice and Retry. The [Phase09 cache report](settings-phase-09-report.md#confirmed-invite-cache--d-345) records scope, selective cleanup and remaining verification. D-344 also retains the [confirmed avatar](settings-phase-09-report.md#account-profile-photo-cache--d-344-2026-12-05), with the existing private draft and authenticated Save flow.

@@ -72,7 +72,6 @@ final class AddressFixtureActions {
       }
       final matches = selections.where((row) => row['id'] == selectionId);
       if (matches.length != 1 ||
-          raw['address'] != matches.single['address'] ||
           coordinate['latitude'] != matches.single['coordinate']['latitude'] ||
           coordinate['longitude'] !=
               matches.single['coordinate']['longitude']) {

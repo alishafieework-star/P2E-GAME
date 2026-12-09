@@ -63,13 +63,13 @@ void main() {
       await tester.pumpAndSettle();
       final progress = find.byType(MissionProgressLine);
       expect(tester.getSize(progress).width, 155);
-      final stack = find.descendant(of: progress, matching: find.byType(Stack));
-      expect(tester.getSize(stack).width, 155);
-      final fill = find.descendant(
-        of: stack,
-        matching: find.byType(FractionallySizedBox),
+      // D-395: the rail is the Master AppProgressBar (Small, Brand).
+      final bar = find.descendant(
+        of: progress,
+        matching: find.byType(AppProgressBar),
       );
-      expect(tester.widget<FractionallySizedBox>(fill).widthFactor, value);
+      expect(tester.getSize(bar).width, 155);
+      expect(tester.widget<AppProgressBar>(bar).value, value);
       expect(tester.takeException(), isNull);
     });
   }

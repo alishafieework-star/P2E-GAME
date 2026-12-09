@@ -1,0 +1,13 @@
+Analyzing identity_verification_flow.dart, settings_phase03_routes_test.dart, settings_phase08_routed_identity_test.dart...
+
+===== CRASH =====
+ExceptionCode=-1073741819, ExceptionFlags=0, ExceptionAddress=00007FF69FE192CC
+version=3.13.5 (stable) (Tue Sep 29 01:00:52 2026 -0700) on "windows_x64"
+pid=27244, thread=22920, isolate_group=main(000000E395445CF0), isolate=(nil)(0000000000000000)
+os=windows, arch=x64, comp=no, sim=no
+isolate_instructions=26bf5190000, vm_instructions=0
+fp=230, sp=e395f2f610, pc=7ff69fe192cc
+Stack dump aborted because GetAndValidateCurrentThreadStackBounds failed.
+  pc 0x00007ff69fe192cc fp 0x0000000000000230 Dart_IsolateRunnableLatencyMetric+0x7c3ec
+Unhandled exception:
+Bad state: The analysis server crashed unexpectedly

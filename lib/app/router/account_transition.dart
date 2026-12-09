@@ -3,6 +3,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'auth_transition.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+
 /// D-205/D-212: Account uses the HTML choreography with its own push/pop pace.
 class AccountContentPage extends AuthTransitionPage {
   const AccountContentPage({required super.child, super.key});

@@ -11,8 +11,11 @@ import 'account_journey_screens.dart';
 import 'auth_flow.dart';
 import 'auth_password_controller.dart';
 import 'entry/widgets/auth_entry_widgets.dart';
-import 'password/widgets/password_account_card.dart';
+import '../../../../shared/widgets/signed_in_account_card.dart';
+import 'email_display.dart';
 import 'password/widgets/password_action_row.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 
 class AuthPasswordScreen extends ConsumerStatefulWidget {
   const AuthPasswordScreen({super.key});
@@ -64,7 +67,6 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
         context.go(authStepPath(AuthStep.createPassword));
       }
     });
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final bar =
         AppBarSpec.lookup(AppBarCategory.back, Theme.of(context).brightness) ==
             null
@@ -95,29 +97,11 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Padding(
-              padding: const EdgeInsetsDirectional.symmetric(
-                horizontal: AuthEntryTokens.pageInset,
-                vertical: AuthEntryTokens.headingGap,
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    strings.authPasswordTitle,
-                    style: AuthTextTokens
-                        .byName['English/Baseline/Headline-Small']!
-                        .copyWith(color: roles.color('On Surface/Emphasis')),
-                  ),
-                  SizedBox(height: AuthEntryTokens.headingGap),
-                  Text(
-                    strings.authPasswordSubtitle,
-                    style: AuthTextTokens
-                        .byName['English/Variant/Button-Medium']!
-                        .copyWith(color: roles.color('On Surface/Base')),
-                  ),
-                ],
-              ),
+            // D-406: Master Page Header (FIG-038).
+            AppPageHeader(
+              elementId: 'auth.password.header',
+              title: strings.authPasswordTitle,
+              subtitle: strings.authPasswordSubtitle,
             ),
             Expanded(
               child: Padding(
@@ -128,9 +112,11 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      PasswordAccountCard(
-                        email: email,
-                        loggingInLabel: strings.authPasswordLoggingIn,
+                      SignedInAccountCard(
+                        elementId: 'auth.password.account',
+                        initial: emailInitial(email),
+                        label: strings.authPasswordLoggingIn,
+                        identifier: compactEmail(email),
                         changeLabel: strings.authPasswordChange,
                         onChange: state.busy ? null : leave,
                       ),

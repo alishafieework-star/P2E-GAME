@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:p2e_design_system/design_system.dart';
 import 'package:intl/intl.dart' show NumberFormat;
 
 import '../../../../l10n/generated/app_localizations.dart';
@@ -6,7 +7,6 @@ import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../domain/account_achievements_data.dart';
 import 'widgets/profile_achievements_list.dart';
-import 'widgets/profile_page_heading.dart';
 
 /// Level3 orchestration: domain records become locale-ready source slots.
 class AccountAchievementsBody extends StatelessWidget {
@@ -36,9 +36,8 @@ class AccountAchievementsBody extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ProfilePageHeading(
+        AppPageHeader(
           elementId: 'account.achievements.heading',
-          kind: ProfilePageHeadingKind.achievements,
           title: s.accountFlowAchievements,
           subtitle: subtitle.isEmpty ? null : subtitle.join(' · '),
         ),

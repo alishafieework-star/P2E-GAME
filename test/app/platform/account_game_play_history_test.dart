@@ -48,6 +48,65 @@ class _FailWrite implements JsonStore {
 
 void main() {
   test(
+    'migrates once to durable storage and survives disposable-cache eviction',
+    () async {
+      final root = await Directory.systemTemp.createTemp('p2e-game-play-');
+      addTearDown(() => root.delete(recursive: true));
+      final cacheRoot = Directory('${root.path}/cache');
+      final supportRoot = Directory('${root.path}/support');
+      final time = _Time();
+      final legacy = AccountJsonStore(
+        FileJsonStore(Future.value(cacheRoot)),
+        'a',
+      );
+      final old = time.history(legacy);
+      final game = old.begin('runner')!;
+      time.advance(const Duration(seconds: 9));
+      await game.finish();
+      final durable = AccountJsonStore(
+        FileJsonStore(Future.value(supportRoot)),
+        'a',
+      );
+      final migrated = AccountGamePlayHistory(
+        durable,
+        legacy: legacy,
+        clock: time,
+        elapsed: () => time.monotonic,
+        current: () => true,
+      );
+      await migrated.flushForSessionEnd();
+      expect(await legacy.read(AccountGamePlayHistory.storageKey), isNull);
+      // A stale legacy copy must never replace a newer durable record.
+      await legacy.write(AccountGamePlayHistory.storageKey, '{}');
+      expect((await migrated.readRecent()).last.games, {
+        'runner': const Duration(seconds: 9),
+      });
+      await cacheRoot.delete(recursive: true);
+      final reopened = time.history(
+        AccountJsonStore(FileJsonStore(Future.value(supportRoot)), 'a'),
+      );
+      expect((await reopened.readRecent()).last.games, {
+        'runner': const Duration(seconds: 9),
+      });
+      expect(
+        (await time
+                .history(
+                  AccountJsonStore(
+                    FileJsonStore(Future.value(supportRoot)),
+                    'b',
+                  ),
+                )
+                .readRecent())
+            .last
+            .games,
+        isEmpty,
+      );
+      await migrated.clear();
+      expect((await reopened.readRecent()).last.games, isEmpty);
+    },
+  );
+
+  test(
     'persists two game durations across midnight in the verified namespace',
     () async {
       final root = await Directory.systemTemp.createTemp('p2e-game-play-');

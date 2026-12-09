@@ -9,6 +9,10 @@ import '../platform/daily_play_limit.dart';
 import '../platform/game_play_history.dart';
 import '../session/session.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
+
 /// D-337. Read the active restriction from the authenticated server at the
 /// launch boundary. Native apps already opened outside MyGame are OS-owned.
 Future<bool> allowResponsibleGameLaunch(BuildContext context) async {

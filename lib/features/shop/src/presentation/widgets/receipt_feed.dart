@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/rendering.dart';
 import 'package:flutter/animation.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// HTML WAAPI keyframes: hold 65% of each cycle, feed over the remaining 35%.
 /// Geometry is based on the measured, laid-out paper, including its cut edge.

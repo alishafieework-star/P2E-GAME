@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 enum GamesTourProgressSize { compact, regular, mission }
@@ -44,7 +45,7 @@ class GamesTourMessage extends StatelessWidget {
       runtimeLocator: UiIdentityScope.resolve(context),
       componentId: 'tour.message',
       structureRef: 'tour.message',
-      fileKey: 'fIJ70UuEUkL93YMFsNeket',
+      fileKey: DesignSource.legacyGamesFileKey,
       variantId: sourceNodeId ?? (compactDots ? '23115:80785' : '23115:85077'),
       componentSetId: null,
       rawSetName: 'Tour-Tip',
@@ -95,34 +96,15 @@ class GamesTourMessage extends StatelessWidget {
                           child: FittedBox(
                             fit: BoxFit.scaleDown,
                             alignment: AlignmentDirectional.centerStart,
-                            child: Row(
+                            // Master Tour Step Dot (FIG-033), D-403.
+                            child: AppPageIndicator(
                               key: ValueKey('$elementPrefix.progress'),
-                              mainAxisSize: MainAxisSize.min,
-                              spacing: GamesComponentMetrics.tourDotGap,
-                              children: [
-                                for (var index = 0; index < count; index++)
-                                  SizedBox(
-                                    width: index == step
-                                        ? GamesComponentMetrics.tourDotActive
-                                        : compactDots
-                                        ? GamesComponentMetrics.tourDotCompact
-                                        : GamesComponentMetrics.tourDotRegular,
-                                    height: GamesComponentMetrics.tourDotHeight,
-                                    child: CustomPaint(
-                                      painter: _ProgressPaint(
-                                        color: index <= step
-                                            ? roles.actionAccent
-                                            : roles.surfaceContainerHigh,
-                                        outset:
-                                            progressSize ==
-                                                GamesTourProgressSize.mission
-                                            ? MissionTourSources.dotPaintOutset
-                                            : 0,
-                                      ),
-                                      child: const SizedBox.expand(),
-                                    ),
-                                  ),
-                              ],
+                              elementId: '$elementPrefix.progress',
+                              count: count,
+                              index: step,
+                              style: compactDots
+                                  ? AppPageIndicatorStyle.tourStepCompact
+                                  : AppPageIndicatorStyle.tourStep,
                             ),
                           ),
                         ),
@@ -173,27 +155,4 @@ class GamesTourMessage extends StatelessWidget {
       ),
     );
   }
-}
-
-class _ProgressPaint extends CustomPainter {
-  const _ProgressPaint({required this.color, required this.outset});
-  final Color color;
-  final double outset;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    // Source strokes extend horizontally beyond their auto-layout slots.
-    final bounds = Rect.fromLTRB(-outset, 0, size.width + outset, size.height);
-    canvas.drawRRect(
-      RRect.fromRectAndRadius(
-        bounds,
-        Radius.circular(GamesComponentMetrics.tourDotHeight / 2),
-      ),
-      Paint()..color = color,
-    );
-  }
-
-  @override
-  bool shouldRepaint(_ProgressPaint oldDelegate) =>
-      oldDelegate.color != color || oldDelegate.outset != outset;
 }

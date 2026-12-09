@@ -1,7 +1,8 @@
 import 'dart:math' as math;
 
 import 'package:flutter/widgets.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/features/tour/src/presentation/tokens/generated/mission_tours.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 /// Adapts source-relative placement to a measured target and actual text size.
 class SourceTourPlacement extends SingleChildLayoutDelegate {

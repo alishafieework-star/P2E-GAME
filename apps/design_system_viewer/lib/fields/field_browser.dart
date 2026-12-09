@@ -320,6 +320,8 @@ class _FieldBrowserState extends State<FieldBrowser> {
             : FieldInputPresentation.source,
         leading: isDetached
             ? const AssetAppIcon(AppIconId.crown, decorative: true)
+            : presentation == 'labeled'
+            ? const AssetAppIcon(AppIconId.person, decorative: true)
             : null,
         hint: l.fieldHint,
         supportingText: longCopy ? l.fieldLongHelper : l.fieldHelper,
@@ -427,6 +429,27 @@ class _FieldBrowserState extends State<FieldBrowser> {
                   ),
                 ),
               ),
+            if (isRadio)
+              for (final selected in [true, false])
+                probe(
+                  'live.radio.mark:${selected ? 'on' : 'off'}',
+                  AppRadioMark(
+                    elementId: 'live.radio.mark:${selected ? 'on' : 'off'}',
+                    selected: selected,
+                  ),
+                ),
+            if (isText && !isPassword)
+              for (final tone in AppFieldStatusTone.values)
+                probe(
+                  'live.field.status:${tone.name}',
+                  AppFieldStatus(
+                    elementId: 'live.field.status:${tone.name}',
+                    label: tone == AppFieldStatusTone.success
+                        ? l.fieldSuccess
+                        : l.fieldError,
+                    tone: tone,
+                  ),
+                ),
           ],
         ),
       ),
@@ -649,6 +672,7 @@ class _FieldBrowserState extends State<FieldBrowser> {
                         {
                           'source': l.fieldSource,
                           'detached': l.fieldPresentationDetached,
+                          'labeled': l.fieldPresentationLabeled,
                         },
                         (v) => change(() => presentation = v),
                       ),

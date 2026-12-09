@@ -8,6 +8,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
 
 void main() {
   for (final density in [1.0, 3.0]) {

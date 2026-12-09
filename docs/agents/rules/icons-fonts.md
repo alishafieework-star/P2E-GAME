@@ -1,10 +1,9 @@
 ---
 id: p2e-icons-fonts
-description: Rules for icon SVG assets, the AppIcon registry and bundled fonts. Apply when editing assets/icons, assets/fonts or lib/ui/icons.
+description: Rules for icon SVG assets, the AppIcon registry and bundled fonts. Apply when editing assets/icons, assets/fonts or packages/design_system/lib/src/icons.
 globs:
   - "assets/icons/**"
   - "assets/fonts/**"
-  - "lib/ui/icons/**"
   - "packages/design_system/assets/**"
   - "packages/design_system/lib/src/icons/**"
 ---

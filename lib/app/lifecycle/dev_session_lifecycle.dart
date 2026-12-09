@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/errors/app_failure.dart';
+import '../../core/time/clock.dart';
 import '../../core/storage/account_json_store.dart';
 import '../../features/auth/auth_session_data.dart';
 import '../../features/games/games.dart';
@@ -20,6 +21,7 @@ import '../platform/isolated_session_transport.dart';
 import '../platform/confirmed_logout_store.dart';
 import '../platform/game_details_store.dart';
 import '../platform/account_game_play_history.dart';
+import '../platform/game_play_history_store.dart';
 import '../platform/account_profile_media_cache.dart';
 import '../platform/account_download_cache.dart';
 import '../platform/account_reel_cache.dart';
@@ -73,7 +75,11 @@ final class DevSessionLifecycle {
         if (_logoutReceipt == null || bookmarks is! ServerGameBookmarkStore) {
           await ref.read(gameBookmarksProvider.notifier).clear();
         }
-        await history?.clear();
+        if (_deletionReceipt != null) {
+          await history?.clear();
+        } else {
+          await history?.flushForSessionEnd();
+        }
         await media?.clear();
         if (scope.userId case final accountId?) {
           bool current() =>
@@ -408,6 +414,7 @@ final class DevSessionLifecycle {
         pushUnbound: receipt.pushUnbound,
         pending: receipt.pending,
         resolved: receipt.resolved,
+        accountDeleted: true,
       );
       completion.confirmed(receipt);
       ref.read(accountLogoutCleanupProvider.notifier).update(true);
@@ -549,9 +556,28 @@ final class DevSessionLifecycle {
           ref.read(gameDetailsCacheStoreProvider),
           record.userId,
         );
+        // D-375: legacy history must migrate before disposable-cache cleanup.
+        // The receipt distinguishes a normal exit from confirmed deletion.
+        final durable = ref.read(gamePlayHistoryStoreProvider);
+        final history = AccountGamePlayHistory(
+          durable == null ? cache : AccountJsonStore(durable, record.userId),
+          legacy: durable == null ? null : cache,
+          clock: ref.read(clockProvider),
+          elapsed: () => Duration.zero,
+          current: guestUnchanged,
+        );
+        if (record.accountDeleted) {
+          await history.clear();
+        } else {
+          await history.flushForSessionEnd();
+        }
         for (final key in await cache.keys()) {
           if (await retireIfSuperseded()) return;
           if (sameUserAlreadyActive()) break;
+          if (!record.accountDeleted &&
+              key == AccountGamePlayHistory.storageKey) {
+            continue;
+          }
           await cache.delete(key);
         }
         if (await retireIfSuperseded()) return;

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
 
 import '../../../../core/errors/app_failure.dart';
 import '../../../../l10n/generated/app_localizations.dart';
@@ -13,12 +14,16 @@ import 'account_linked_actions.dart';
 import 'account_menu_providers.dart';
 import 'widgets/account_sheet_host.dart';
 import 'widgets/account_sheet_surface.dart';
-import 'widgets/account_source_artwork.dart';
-import 'widgets/profile_back_bar.dart';
-import 'widgets/profile_page_heading.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'widgets/settings_group.dart';
 import 'widgets/settings_linked_card.dart';
 import 'widgets/settings_password_toast.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 final accountLinkAuthorizationProvider = Provider<AccountLinkAuthorization?>(
   (_) => null,
@@ -107,9 +112,8 @@ class _AccountLinkedScreenState extends ConsumerState<AccountLinkedScreen> {
         failure = error;
       }
     }
-    final heading = ProfilePageHeading(
+    final heading = AppPageHeader(
       elementId: 'account.linked.heading',
-      kind: ProfilePageHeadingKind.linked,
       title: strings.accountLinkedTitle,
       subtitle: strings.accountLinkedSubtitle,
     );
@@ -122,15 +126,13 @@ class _AccountLinkedScreenState extends ConsumerState<AccountLinkedScreen> {
       child: PageScaffold(
         elementId: 'account.linked.page',
         layout: PageScaffoldLayout.viewport,
-        appBar: ProfileBackBar(
+        appBar: PageBackAppBar.notifications(
           elementId: 'account.linked-accounts.app-bar',
-          sourceNode: '23168:226218',
           backLabel: strings.shellBack,
           notificationsLabel: strings.accountDetailNotifications,
           onBack: (GoRouter.maybeOf(context)?.canPop() ?? false)
               ? () => context.pop()
               : null,
-          onNotifications: null,
           hasUnread:
               signedIn &&
               !data.isLoading &&

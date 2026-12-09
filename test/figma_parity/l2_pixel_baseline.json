@@ -1,0 +1,164 @@
+{
+  "19856:37751": {
+    "name": "FIG-046 BottomCta cancel + primary [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "402.0x78.0",
+    "mismatchPct": 9.46,
+    "worstDeltaE": 96.63,
+    "interiorMismatchPct": 9.51
+  },
+  "19859:43453": {
+    "name": "FIG-122 ListRow.badge menu item [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "374.0x56.0",
+    "mismatchPct": 2.64,
+    "worstDeltaE": 11.93,
+    "interiorMismatchPct": 2.64
+  },
+  "19864:42716": {
+    "name": "FIG-101 LeaderboardRow default [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "302.0x64.0",
+    "mismatchPct": 4.6,
+    "worstDeltaE": 14.4,
+    "interiorMismatchPct": 2.86
+  },
+  "19866:52143": {
+    "name": "FIG-157 SignedInAccountCard default [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "362.0x68.0",
+    "mismatchPct": 0.58,
+    "worstDeltaE": 18.76,
+    "interiorMismatchPct": 0.0
+  },
+  "19866:53972": {
+    "name": "FIG-123 StatTile pink [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "118.0x90.0",
+    "mismatchPct": 0.57,
+    "worstDeltaE": 17.63,
+    "interiorMismatchPct": 0.0
+  },
+  "19914:351": {
+    "name": "FIG-078 GameListRow installed [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x78.0",
+    "mismatchPct": 7.68,
+    "worstDeltaE": 58.5,
+    "interiorMismatchPct": 7.11
+  },
+  "20078:345": {
+    "name": "FIG-029 PriceTag points small pill [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "86.30001831054688x24.0",
+    "mismatchPct": 6.7,
+    "worstDeltaE": 20.1,
+    "interiorMismatchPct": 1.75
+  },
+  "20119:704": {
+    "name": "FIG-063 Countdown default [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "338.0x48.0",
+    "mismatchPct": 0.24,
+    "worstDeltaE": 15.21,
+    "interiorMismatchPct": 0.0
+  },
+  "20207:2600": {
+    "name": "FIG-045 DetailsCard base [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x256.0",
+    "mismatchPct": 0.9,
+    "worstDeltaE": 72.91,
+    "interiorMismatchPct": 0.47
+  },
+  "20278:87": {
+    "name": "FIG-106 ReceiptCard base [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x278.0",
+    "mismatchPct": 9.02,
+    "worstDeltaE": 92.26,
+    "interiorMismatchPct": 5.92
+  },
+  "20288:91913": {
+    "name": "FIG-029 PriceTag coins medium pill [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "113.82402038574219x28.0",
+    "mismatchPct": 5.69,
+    "worstDeltaE": 22.75,
+    "interiorMismatchPct": 2.07
+  },
+  "20604:135": {
+    "name": "FIG-127 ChoiceRow default [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x72.0",
+    "mismatchPct": 0.54,
+    "worstDeltaE": 26.71,
+    "interiorMismatchPct": 0.48
+  },
+  "20604:156": {
+    "name": "FIG-127 ChoiceRow selected [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x75.0",
+    "mismatchPct": 1.48,
+    "worstDeltaE": 14.1,
+    "interiorMismatchPct": 0.65
+  },
+  "20604:181": {
+    "name": "FIG-128 VerifyStatus inReview [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "78.25602340698242x22.0",
+    "mismatchPct": 3.89,
+    "worstDeltaE": 8.67,
+    "interiorMismatchPct": 3.9
+  },
+  "20604:186": {
+    "name": "FIG-128 VerifyStatus verified [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "73.37202453613281x22.0",
+    "mismatchPct": 4.33,
+    "worstDeltaE": 10.83,
+    "interiorMismatchPct": 3.77
+  },
+  "20604:222": {
+    "name": "FIG-129 AddressSavedCard default (unselected) [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x128.0",
+    "mismatchPct": 0.39,
+    "worstDeltaE": 61.13,
+    "interiorMismatchPct": 0.36
+  },
+  "20686:198681": {
+    "name": "FIG-044 ListRow chevron + value [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "374.0x69.0",
+    "mismatchPct": 0.0,
+    "worstDeltaE": 0.0,
+    "interiorMismatchPct": 0.0
+  },
+  "20686:198705": {
+    "name": "FIG-044 ListRow toggle on [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "374.0x69.0",
+    "mismatchPct": 0.92,
+    "worstDeltaE": 13.52,
+    "interiorMismatchPct": 0.07
+  }
+}

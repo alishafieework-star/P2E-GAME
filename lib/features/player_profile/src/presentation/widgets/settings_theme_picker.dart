@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'account_instance_identity.dart';
-import 'settings_group.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 typedef _PreviewPaint = ({Color surface, Color title, Color tile});
@@ -65,10 +67,10 @@ class SettingsThemePicker extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             spacing: _M.inviteStatsGap,
             children: [
-              for (final (label, selected, first, second) in [
-                (system, false, darkPreview, lightPreview),
-                (dark, true, darkPreview, null),
-                (light, false, lightPreview, null),
+              for (final (id, label, selected, first, second) in [
+                ('system', system, false, darkPreview, lightPreview),
+                ('dark', dark, true, darkPreview, null),
+                ('light', light, false, lightPreview, null),
               ])
                 Expanded(
                   child: Semantics(
@@ -119,7 +121,11 @@ class SettingsThemePicker extends StatelessWidget {
                                 spacing: _M.inviteStatsGap,
                                 crossAxisAlignment: WrapCrossAlignment.center,
                                 children: [
-                                  SettingsChoiceMark(selected: selected),
+                                  AppRadioMark(
+                                    elementId:
+                                        'account.appearance.theme.$id.mark',
+                                    selected: selected,
+                                  ),
                                   Text(
                                     label,
                                     style: labelStyle.copyWith(

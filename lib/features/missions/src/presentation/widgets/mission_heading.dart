@@ -3,6 +3,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 enum MissionHeadingSpacing { content, tabs }
 
+/// Mission page heading on the Master Page Header (D-392). The optional action
+/// sits after the header block; `spacing` only keeps the existing gap below.
 class MissionHeading extends StatelessWidget {
   const MissionHeading({
     super.key,
@@ -16,43 +18,29 @@ class MissionHeading extends StatelessWidget {
   final MissionHeadingSpacing spacing;
   @override
   Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    return Padding(
-      padding: EdgeInsetsDirectional.fromSTEB(
-        MissionMetrics.headingPadding - MissionMetrics.pageInset,
-        MissionMetrics.ticketNotch,
-        0,
-        MissionMetrics.ticketNotch +
-            (spacing == MissionHeadingSpacing.content
-                ? MissionMetrics.pageInset
-                : 0),
-      ),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.center,
-        children: [
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(title, style: ShopText.page),
-                if (subtitle.isNotEmpty) ...[
-                  const SizedBox(height: HomeTokens.rewardAmountUnitGap),
-                  Text(
-                    subtitle,
-                    style: MissionText.subtitle.copyWith(
-                      color: roles.color('On Surface/Base'),
-                    ),
-                  ),
-                ],
-              ],
-            ),
-          ),
-          if (action != null) ...[
-            const SizedBox(width: MissionMetrics.gap),
-            action!,
-          ],
-        ],
-      ),
+    if (title.isEmpty) {
+      return action == null
+          ? const SizedBox.shrink()
+          : Padding(
+              padding: const EdgeInsetsDirectional.symmetric(horizontal: 24),
+              child: action,
+            );
+    }
+    final header = AppPageHeader(
+      elementId: 'mission.heading',
+      title: title,
+      subtitle: subtitle.isEmpty ? null : subtitle,
+    );
+    if (action == null) return header;
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.center,
+      children: [
+        Expanded(child: header),
+        Padding(
+          padding: const EdgeInsetsDirectional.only(end: 24),
+          child: action!,
+        ),
+      ],
     );
   }
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_motion.g.dart';
 import 'package:mygame_p2e/shared/widgets/confirmation_toast.dart';
 import 'package:p2e_design_system/design_system.dart';
 

@@ -111,19 +111,24 @@ class PageBodyMotion extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scope = PageMotionScope.maybeOf(context);
-    if (scope == null || MediaQuery.disableAnimationsOf(context)) return child;
+    final reduced = MediaQuery.disableAnimationsOf(context);
     final direction = Directionality.of(context);
     return AnimatedBuilder(
-      animation: Listenable.merge([
-        scope.animation!,
-        scope.secondaryAnimation!,
-      ]),
+      animation: scope == null || reduced
+          ? kAlwaysCompleteAnimation
+          : Listenable.merge([scope.animation!, scope.secondaryAnimation!]),
       child: child,
       builder: (context, child) {
-        final frame = _PageMotionFrame.of(scope);
-        if (frame.opacity >= 1 && frame.shift == 0 && frame.scale == 1) {
-          return child!;
-        }
+        // D-371: keep the same ancestry at rest and during motion. Returning
+        // child directly here remounted editors, camera owners and charts.
+        final frame = scope == null || reduced
+            ? const _PageMotionFrame(
+                opacity: 1,
+                shift: 0,
+                scale: 1,
+                barVisible: true,
+              )
+            : _PageMotionFrame.of(scope);
         return IgnorePointer(
           ignoring: frame.opacity < 1,
           child: Opacity(

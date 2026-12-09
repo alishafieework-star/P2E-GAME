@@ -36,7 +36,13 @@ void main() {
             .map((s) => s.spacing),
         containsAll(AppShelfSpacing.values),
       );
-      expect(find.byType(AppPageIndicator), findsOneWidget);
+      // Pager dots plus the Master Step Wizard style (D-438).
+      expect(
+        tester
+            .widgetList<AppPageIndicator>(find.byType(AppPageIndicator))
+            .map((i) => i.style),
+        [AppPageIndicatorStyle.legacy, AppPageIndicatorStyle.stepWizard],
+      );
       expect(tester.takeException(), isNull);
     });
   }

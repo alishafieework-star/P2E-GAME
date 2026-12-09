@@ -4,8 +4,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../tokens/field_spec.dart';
 import 'field_identity.dart';
+
+/// Radio mark presentation. [legacy] keeps the field-spec (7PGTHT5) look;
+/// [master] follows Master Radio Button 16481:4815 (24px mark, 2px ring,
+/// 5px inset) and is opt-in until OD-03 call-site migration (P4/FAM-05).
+enum AppRadioStyle { legacy, master }
 
 class AppRadioPresentation extends StatelessWidget {
   const AppRadioPresentation({
@@ -178,7 +184,9 @@ class AppRadio<T> extends StatefulWidget {
     this.requirementLabels,
     this.showRequirement = false,
     this.onSnapshot,
+    this.style = AppRadioStyle.legacy,
   });
+  final AppRadioStyle style;
   final String elementId, label;
   final UiRuntimeLocator? runtimeLocator;
   final T value;
@@ -252,6 +260,45 @@ class _AppRadioState<T> extends State<AppRadio<T>> with RadioClient<T> {
     }
   }
 
+  Widget _masterIdentity(BuildContext context, Widget child) {
+    final fa = Directionality.of(context) == TextDirection.rtl;
+    final hv = hover || focused;
+    const en = {
+      (false, false): '16481:4816',
+      (false, true): '16481:4984',
+      (true, false): '16481:4995',
+      (true, true): '16481:5006',
+    };
+    const faIds = {
+      (false, false): '21056:1149',
+      (false, true): '21056:1160',
+      (true, false): '21056:1171',
+      (true, true): '21056:1182',
+    };
+    final name =
+        '${selected ? 'Selected' : 'Not Selected'}'
+        '${hv ? ' Hover' : ''}';
+    return ElementIdentity(
+      elementId: widget.elementId,
+      runtimeLocator: UiIdentityScope.resolve(
+        context,
+        override: widget.runtimeLocator,
+      ),
+      componentId: 'control.radio',
+      structureRef: 'radio.base',
+      fileKey: DesignSource.masterFileKey,
+      variantId: (fa ? faIds : en)[(selected, hv)],
+      componentSetId: '16481:4815',
+      rawSetName: 'Radio Button',
+      rawVariantName: 'State=$name, Language=${fa ? 'FA' : 'EN'}',
+      variants: {'state': name, 'type': enabled ? 'enabled' : 'disabled'},
+      status: 'final',
+      resolved: const {'status': 'final'},
+      declared: {'enabled': enabled, 'selected': selected},
+      child: child,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final state = selected
@@ -308,49 +355,238 @@ class _AppRadioState<T> extends State<AppRadio<T>> with RadioClient<T> {
         if (mounted) widget.onSnapshot?.call(snapshot);
       });
     }
-    return snapshot.wrap(
-      Semantics(
-        checked: selected,
-        inMutuallyExclusiveGroup: true,
+    final semantics = Semantics(
+      checked: selected,
+      inMutuallyExclusiveGroup: true,
+      enabled: enabled,
+      label: widget.label,
+      onTap: enabled ? selectOption : null,
+      child: FocusableActionDetector(
+        focusNode: node,
         enabled: enabled,
-        label: widget.label,
-        onTap: enabled ? selectOption : null,
-        child: FocusableActionDetector(
-          focusNode: node,
-          enabled: enabled,
-          onFocusChange: (v) => setState(() => focused = v),
-          onShowHoverHighlight: (v) => setState(() {
-            hover = v;
-            duration = FieldMotion.hover;
-          }),
-          shortcuts: const {
-            SingleActivator(LogicalKeyboardKey.space): ActivateIntent(),
-            SingleActivator(LogicalKeyboardKey.enter): ActivateIntent(),
-          },
-          actions: {
-            ActivateIntent: CallbackAction<ActivateIntent>(
-              onInvoke: (_) {
-                selectOption();
-                return null;
-              },
+        onFocusChange: (v) => setState(() => focused = v),
+        onShowHoverHighlight: (v) => setState(() {
+          hover = v;
+          duration = FieldMotion.hover;
+        }),
+        shortcuts: const {
+          SingleActivator(LogicalKeyboardKey.space): ActivateIntent(),
+          SingleActivator(LogicalKeyboardKey.enter): ActivateIntent(),
+        },
+        actions: {
+          ActivateIntent: CallbackAction<ActivateIntent>(
+            onInvoke: (_) {
+              selectOption();
+              return null;
+            },
+          ),
+        },
+        child: GestureDetector(
+          excludeFromSemantics: true,
+          behavior: HitTestBehavior.opaque,
+          onTap: enabled ? selectOption : null,
+          child: ConstrainedBox(
+            constraints: BoxConstraints(minHeight: FieldMotion.tapExtent),
+            child: ExcludeSemantics(
+              child: widget.style == AppRadioStyle.master
+                  ? Center(
+                      child: _MasterRadioRow(
+                        label: widget.label,
+                        selected: selected,
+                        hover: hover || focused,
+                        enabled: enabled,
+                        requirement: widget.requirement,
+                        requirementLabels: widget.requirementLabels,
+                        showRequirement: widget.showRequirement,
+                        visualKey: ValueKey('${widget.elementId}.visual'),
+                        textSpec: spec,
+                      ),
+                    )
+                  : AppRadioPresentation(
+                      spec: spec,
+                      label: widget.label,
+                      requirement: widget.requirement,
+                      requirementLabels: widget.requirementLabels,
+                      showRequirement: widget.showRequirement,
+                      duration: duration,
+                      visualKey: ValueKey('${widget.elementId}.visual'),
+                    ),
             ),
-          },
-          child: GestureDetector(
-            excludeFromSemantics: true,
-            behavior: HitTestBehavior.opaque,
-            onTap: enabled ? selectOption : null,
-            child: ConstrainedBox(
-              constraints: BoxConstraints(minHeight: FieldMotion.tapExtent),
-              child: ExcludeSemantics(
-                child: AppRadioPresentation(
-                  spec: spec,
-                  label: widget.label,
-                  requirement: widget.requirement,
-                  requirementLabels: widget.requirementLabels,
-                  showRequirement: widget.showRequirement,
-                  duration: duration,
-                  visualKey: ValueKey('${widget.elementId}.visual'),
+          ),
+        ),
+      ),
+    );
+    if (widget.style == AppRadioStyle.master) {
+      return _masterIdentity(context, semantics);
+    }
+    return snapshot.wrap(semantics);
+  }
+}
+
+/// Master Radio Button row: 40px row = 8px padding + 24px mark; label Outfit
+/// Regular 16 On Surface/Base; hover fill Surface Container/Base (radius 40).
+class _MasterRadioRow extends StatelessWidget {
+  const _MasterRadioRow({
+    required this.label,
+    required this.selected,
+    required this.hover,
+    required this.enabled,
+    required this.requirement,
+    required this.requirementLabels,
+    required this.showRequirement,
+    required this.visualKey,
+    required this.textSpec,
+  });
+  final String label;
+  final bool selected, hover, enabled, showRequirement;
+  final FieldRequirement requirement;
+  final FieldRequirementLabels? requirementLabels;
+  final Key visualKey;
+  final FieldSpec textSpec;
+  @override
+  Widget build(BuildContext context) {
+    final colors = SkinTheme.of(context)
+        .valuesFor(Theme.of(context).brightness);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final mark = _MasterMarkBox(
+      selected: selected,
+      enabled: enabled,
+      duration: Duration.zero,
+    );
+    return Container(
+      key: visualKey,
+      decoration: BoxDecoration(
+        color: hover ? colors.color('Surface Container/Base') : null,
+        borderRadius: BorderRadiusDirectional.circular(40),
+      ),
+      child: Row(
+        children: [
+          Padding(padding: const EdgeInsetsDirectional.all(8), child: mark),
+          Expanded(
+            child: Wrap(
+              spacing: 4,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                Text(
+                  label,
+                  style: textSpec
+                      .textStyle('label', persian: rtl)
+                      .copyWith(color: colors.color('On Surface/Base')),
                 ),
+                if (showRequirement)
+                  Text(
+                    requirementLabels!.forRequirement(requirement),
+                    style: textSpec
+                        .textStyle('indicator', persian: rtl)
+                        .copyWith(color: colors.color('On Surface/Muted')),
+                  ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Master Radio Button mark (`16481:4815`) on its own, for a row that owns
+/// selection and semantics itself (Payment Method FIG-104, D-405): 24px mark,
+/// 2px Outline/Base ring with radius 10, and a 5px inset On Surface/Emphasis
+/// square when selected. Presentational: no gesture, focus or semantics.
+/// [duration] fades the inner square (caller-owned engineering motion; zero
+/// jumps). Disabled renders at 40%, as on Master.
+class AppRadioMark extends StatelessWidget {
+  const AppRadioMark({
+    super.key,
+    required this.elementId,
+    required this.selected,
+    this.enabled = true,
+    this.duration = Duration.zero,
+    this.runtimeLocator,
+  });
+
+  final String elementId;
+  final bool selected, enabled;
+  final Duration duration;
+  final UiRuntimeLocator? runtimeLocator;
+
+  @override
+  Widget build(BuildContext context) {
+    final fa = Directionality.of(context) == TextDirection.rtl;
+    final name = selected ? 'Selected' : 'Not Selected';
+    return ElementIdentity(
+      elementId: elementId,
+      runtimeLocator: UiIdentityScope.resolve(
+        context,
+        override: runtimeLocator,
+      ),
+      componentId: 'control.radio-mark',
+      structureRef: 'radio.mark',
+      fileKey: DesignSource.masterFileKey,
+      variantId: fa
+          ? (selected ? '21056:1171' : '21056:1149')
+          : (selected ? '16481:4995' : '16481:4816'),
+      componentSetId: '16481:4815',
+      rawSetName: 'Radio Button',
+      rawVariantName: 'State=$name, Language=${fa ? 'FA' : 'EN'}',
+      variants: {'state': name, 'type': enabled ? 'enabled' : 'disabled'},
+      status: 'final',
+      resolved: const {'status': 'final'},
+      declared: {'enabled': enabled, 'selected': selected},
+      child: _MasterMarkBox(
+        selected: selected,
+        enabled: enabled,
+        duration: duration,
+      ),
+    );
+  }
+}
+
+class _MasterMarkBox extends StatelessWidget {
+  const _MasterMarkBox({
+    required this.selected,
+    required this.enabled,
+    required this.duration,
+  });
+  final bool selected, enabled;
+  final Duration duration;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = SkinTheme.of(context)
+        .valuesFor(Theme.of(context).brightness);
+    return Opacity(
+      opacity: enabled ? 1 : 0.4,
+      child: Container(
+        key: const ValueKey('radio-master-mark'),
+        width: 24,
+        height: 24,
+        decoration: BoxDecoration(
+          borderRadius: BorderRadiusDirectional.circular(10),
+          border: Border.all(color: colors.color('Outline/Base'), width: 2),
+        ),
+        // Master Radio `19875:20` Selected: the 5px Surface Container/High
+        // inset shadow starts at the outer edge, under the 2px ring, so 3px of
+        // it show inside the ring around a 14×14 On Surface/Emphasis square
+        // (inset 5; radius 10 − 5 = 5), as the Master render draws it (D-445;
+        // D-408 measured the shadow from inside the ring).
+        child: AnimatedOpacity(
+          opacity: selected ? 1 : 0,
+          duration: duration,
+          curve: FieldMotion.curve,
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              color: colors.color('Surface Container/High'),
+              borderRadius: BorderRadiusDirectional.circular(8),
+            ),
+            child: Padding(
+              padding: const EdgeInsetsDirectional.all(3),
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: colors.color('On Surface/Emphasis'),
+                  borderRadius: BorderRadiusDirectional.circular(5),
+                ),
+                child: const SizedBox.expand(),
               ),
             ),
           ),

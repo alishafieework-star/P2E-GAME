@@ -2,8 +2,9 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:mygame_p2e/shared/widgets/cover_image.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
-import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 /// Presentational Games Expand Card `18457:14486`. It fills the width it is
 /// given (one paged shelf page). The source rating row is hidden.
@@ -49,7 +50,7 @@ class GameExpandCard extends StatelessWidget {
       ),
       componentId: 'game.expand-card',
       structureRef: 'game.expand-card',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: dark ? '18457:12229' : '18457:14487',
       componentSetId: '18457:14486',
       rawSetName: 'Games Expand Card',
@@ -105,9 +106,10 @@ class GameExpandCard extends StatelessWidget {
                           PositionedDirectional(
                             top: HomeTokens.rewardOverlayInsetTop,
                             end: HomeTokens.rewardOverlayInsetEnd,
-                            child: RewardBadge(
+                            child: PriceTag(
                               elementId: '$elementId.reward',
-                              appearance: RewardBadgeAppearance.overlay,
+                              size: PriceTagSize.small,
+                              style: PriceTagStyle.glass,
                               amount: rewardAmount,
                               unit: rewardUnit,
                             ),

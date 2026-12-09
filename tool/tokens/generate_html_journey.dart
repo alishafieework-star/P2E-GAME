@@ -40,6 +40,8 @@ Future<void> main(List<String> args) async {
   final text = await helpers.format('''
 // GENERATED – do not edit
 // Source: $source. Origin: HTML prototype, NOT Figma (D-135).
+// Snapshot: 2026-10-26_html-prototype
+// Layer: product tokens (lib/shared, D-442)
 import 'package:flutter/animation.dart';
 
 final class JourneyAvatarTheme {
@@ -193,16 +195,119 @@ abstract final class HtmlJourneyTokens {
 $onboardingLines
 }
 ''');
-  const out =
-      'packages/design_system/lib/src/tokens/generated/html_journey_tokens.g.dart';
+  final ob = helpers.object(data['onboarding']);
+  final obColors = helpers.object(data['onboardingColors']);
+  String ms(String k) => 'Duration(milliseconds: ${ob[k]})';
+  final componentText = await helpers.format('''
+// GENERATED – do not edit
+// Source: $source (HTML prototype, NOT Figma, D-135).
+// Snapshot: 2026-10-26_html-prototype; values identical to HtmlJourneyTokens (ADR-DS-03).
+// Layer: component (L1)
+import 'package:flutter/animation.dart';
+
+abstract final class ControlCurves {
+  static const ease = Cubic(${ease.join(', ')});
+  static const spring = Cubic(${spring.join(', ')});
+  static const easeIn = Cubic(${easeIn.join(', ')});
+}
+
+abstract final class ButtonStateTokens {
+  static const hoverInverse = ${_color(colors['playNowHover'] as String)};
+  static const pressPrimary = ${_color(colors['primaryPress'] as String)};
+}
+
+abstract final class CheckboxTokens {
+  static const box = ${ob['cbBox']};
+  static const radius = ${ob['cbRadius']};
+  static const border = ${ob['cbBorder']};
+  static const pad = ${ob['cbPad']};
+  static const tickW = ${ob['cbTickW']};
+  static const tickH = ${ob['cbTickH']};
+  static const tickStroke = ${ob['cbTickStroke']};
+  static const tickNudge = ${ob['cbTickNudge']};
+  static const labelPad = ${ob['cbLabelPad']};
+  static const labelSize = ${ob['cbLabelSize']};
+  static const labelLine = ${ob['cbLabelLine']};
+  static const focusRing = ${ob['cbFocusRing']};
+  static const focusGap = ${ob['cbFocusGap']};
+  static const change = ${ms('cbMs')};
+  static const pop = ${ms('cbPopMs')};
+  static const press = ${ms('cbPressMs')};
+  static const tick = ${_color(obColors['obWhite'] as String)};
+}
+
+abstract final class SheetTokens {
+  static const grabW = ${ob['shGrabW']};
+  static const grabH = ${ob['shGrabH']};
+  static const padTop = ${ob['shPadTop']};
+  static const padH = ${ob['shPadH']};
+  static const padBottom = ${ob['shPadBottom']};
+  static const gap = ${ob['shGap']};
+  static const maxFraction = ${ob['shMaxFraction']};
+  static const topRadius = 28.0;
+  static const enter = Duration(milliseconds: ${motion['sheetEnterMilliseconds']});
+  static const exit = Duration(milliseconds: ${motion['sheetExitMilliseconds']});
+  static const scrim = ${_color(colors['launchBackground'] as String)};
+}
+''');
+  const componentOut =
+      'packages/design_system/lib/src/tokens/generated/components/interaction_tokens.g.dart';
+  final componentFile = File(componentOut);
+  const out = 'lib/shared/tokens/generated/html_journey_tokens.g.dart';
   final file = File(out);
+  // D-442: the Design System keeps only the members its page motion reads,
+  // under the same name, in an unexported file (page_motion.dart is locked).
+  const pageMotionMembers = [
+    'ease',
+    'easeIn',
+    'pgInShift',
+    'pgOutShift',
+    'pgOutScale',
+    'pgInMs',
+    'pgInDelayMs',
+    'pgOutMs',
+  ];
+  final memberLines = [
+    for (final name in pageMotionMembers)
+      RegExp(
+            '^  static const $name = .*\$',
+            multiLine: true,
+          ).firstMatch(text)?.group(0) ??
+          (throw StateError('Missing page motion member $name')),
+  ];
+  final pageMotionText = await helpers.format('''
+// GENERATED – do not edit
+// Source: $source. Origin: HTML prototype, NOT Figma (D-135).
+// Snapshot: 2026-10-26_html-prototype; page-motion subset of lib/shared/tokens/generated/html_journey_tokens.g.dart.
+// Layer: Design System internal (page motion only, not exported, D-442)
+import 'package:flutter/animation.dart';
+
+abstract final class HtmlJourneyTokens {
+${memberLines.join('\n')}
+}
+''');
+  final pageMotionFile = File(
+    'packages/design_system/lib/src/tokens/generated/html_journey_tokens.g.dart',
+  );
   if (args.contains('--check')) {
     if (!file.existsSync() || file.readAsStringSync() != text) {
       throw StateError('Stale HTML journey tokens');
     }
+    if (!pageMotionFile.existsSync() ||
+        pageMotionFile.readAsStringSync() != pageMotionText) {
+      throw StateError('Stale Design System page motion tokens');
+    }
+    if (!componentFile.existsSync() ||
+        componentFile.readAsStringSync().replaceAll('\r\n', '\n') !=
+            componentText) {
+      throw StateError('Stale component interaction tokens');
+    }
     return;
   }
   file.writeAsStringSync(text);
+  pageMotionFile.writeAsStringSync(pageMotionText);
+  componentFile.parent.createSync(recursive: true);
+  componentFile.writeAsStringSync(componentText);
 }
 
 String _color(String hex) {

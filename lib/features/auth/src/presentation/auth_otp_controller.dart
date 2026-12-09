@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:mygame_p2e/core/diagnostics/agent_debug_log.dart';
 import 'package:mygame_p2e/core/diagnostics/app_logger.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
-import 'package:p2e_design_system/design_system.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../domain/identifier.dart';
@@ -15,6 +14,8 @@ import 'auth_flow.dart';
 import 'auth_messages.dart';
 import 'dependencies.dart';
 import 'otp_code_listener.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 
 part 'auth_otp_controller.g.dart';
 

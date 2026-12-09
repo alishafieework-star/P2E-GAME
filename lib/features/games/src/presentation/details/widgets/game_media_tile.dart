@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
 import 'package:mygame_p2e/shared/widgets/cover_image.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -34,7 +35,7 @@ class GameMediaTile extends StatelessWidget {
       ),
       componentId: 'game.media-tile',
       structureRef: 'game.media-tile',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: video ? '18526:12049' : '18526:12053',
       componentSetId: null,
       rawSetName: 'Media',

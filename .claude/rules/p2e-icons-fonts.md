@@ -2,7 +2,6 @@
 paths:
   - "assets/icons/**"
   - "assets/fonts/**"
-  - "lib/ui/icons/**"
   - "packages/design_system/assets/**"
   - "packages/design_system/lib/src/icons/**"
 ---

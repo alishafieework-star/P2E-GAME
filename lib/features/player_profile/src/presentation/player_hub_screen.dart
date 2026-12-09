@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
 
 import '../../../../core/errors/app_failure.dart';
 import '../../../../l10n/generated/app_localizations.dart';
@@ -19,7 +20,9 @@ import '../domain/player_hub_model.dart';
 import 'providers.dart';
 import 'widgets/player_hub_widgets.dart';
 import 'widgets/player_hub_achievement.dart';
-import 'widgets/account_chrome.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/player_profile.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Effective HTML `screens.profile` (You). Data and order belong to the API.
 class PlayerHubScreen extends ConsumerStatefulWidget {
@@ -180,27 +183,31 @@ class _PlayerHubScreenState extends ConsumerState<PlayerHubScreen> {
           ),
           child: Column(
             children: [
-              Padding(
-                padding: const EdgeInsetsDirectional.symmetric(
-                  horizontal: PlayerProfileMetrics.inset,
-                ),
-                child: PageBarMotion(
-                  child: AccountSubpageBar(
-                    backLabel: strings.shellBack,
-                    helpLabel: strings.accountMenuHelp,
-                    onBack: () {
-                      if (router?.canPop() ?? false) {
-                        router!.pop();
-                      } else {
-                        router?.go(AppLocations.missions);
-                      }
-                    },
-                    onHelp: router == null
-                        ? null
-                        : () => pushOnce<void>(
-                            context,
-                            AppLocations.accountDestination('help'),
-                          ),
+              // Master App Bar Page=Back 18618:13169 (D-409); its own 16px
+              // inline padding replaces the former page inset.
+              PageBarMotion(
+                child: PageBackAppBar(
+                  elementId: 'profile.app-bar',
+                  configuration: BackAppBar(
+                    back: AppBarAction(
+                      label: strings.shellBack,
+                      onPressed: () {
+                        if (router?.canPop() ?? false) {
+                          router!.pop();
+                        } else {
+                          router?.go(AppLocations.missions);
+                        }
+                      },
+                    ),
+                    help: AppBarAction(
+                      label: strings.accountMenuHelp,
+                      onPressed: router == null
+                          ? null
+                          : () => pushOnce<void>(
+                              context,
+                              AppLocations.accountDestination('help'),
+                            ),
+                    ),
                   ),
                 ),
               ),

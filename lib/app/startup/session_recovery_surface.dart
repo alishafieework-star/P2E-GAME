@@ -4,6 +4,8 @@ import 'package:p2e_design_system/design_system.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../../shared/widgets/section_error.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+
 /// D-311/R-128: a provisional application-owned startup state composed only
 /// from existing DS/shared pieces. It is not a new Figma screen or DS family.
 class StartupSessionRecoverySurface extends StatelessWidget {

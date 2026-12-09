@@ -117,8 +117,12 @@ class P2EApp extends ConsumerWidget {
             ),
             child: SplashOverlay(
               // D-145: pages move over a solid surface, not a bare window.
+              // D-441: the backdrop is the skin's Surface/Base, not the
+              // Material default scaffold colour of the product theme.
               child: ColoredBox(
-                color: Theme.of(context).scaffoldBackgroundColor,
+                color: SkinTheme.of(context)
+                    .valuesFor(Theme.of(context).brightness)
+                    .color('Surface/Base'),
                 child: recoveryFailed || recoveryPending
                     ? StartupSessionRecoverySurface(
                         failed: recoveryFailed,

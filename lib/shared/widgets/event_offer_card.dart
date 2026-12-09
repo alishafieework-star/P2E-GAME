@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
 import 'package:mygame_p2e/shared/widgets/cover_image.dart';
-import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 /// Event and Offer Card set `18526:11872`. Reward text is display-ready (E-115).
 class EventOfferCard extends StatelessWidget {
@@ -43,7 +45,7 @@ class EventOfferCard extends StatelessWidget {
       ),
       componentId: 'game.event-offer-card',
       structureRef: 'game.event-offer-card',
-      fileKey: '7PGTHT5CQzbTsWZQnPIQce',
+      fileKey: DesignSource.legacyDevelopmentFileKey,
       variantId: '18526:11871',
       componentSetId: '18526:11872',
       rawSetName: 'Event and Offer Card',
@@ -88,9 +90,10 @@ class EventOfferCard extends StatelessWidget {
                         PositionedDirectional(
                           top: HomeTokens.rewardOverlayInsetTop,
                           end: HomeTokens.rewardOverlayInsetEnd,
-                          child: RewardBadge(
+                          child: PriceTag(
                             elementId: '$elementId.reward',
-                            appearance: RewardBadgeAppearance.overlay,
+                            style: PriceTagStyle.glass,
+                            size: PriceTagSize.small,
                             amount: rewardAmount,
                             unit: rewardUnit,
                           ),

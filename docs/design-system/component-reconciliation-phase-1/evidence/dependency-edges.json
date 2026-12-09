@@ -1,0 +1,2358 @@
+[
+ {
+  "from": "FIG-017",
+  "fromName": "Radio Button",
+  "to": "Radio",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-018",
+  "fromName": "Chat Composer",
+  "to": "Base Label Text Field",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-022",
+  "fromName": "Tabs",
+  "to": "Tab Item",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-028",
+  "fromName": "Radio Box",
+  "to": "Radio",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-029",
+  "fromName": "Price Tag / Points",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-035",
+  "fromName": "App Bar Container",
+  "to": "Price Tag / Icon",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-036",
+  "fromName": "Navigator Bar Container",
+  "to": "Vertical Navigation Item",
+  "count": 5,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-040",
+  "fromName": "Step Wizard",
+  "to": "Tour Step Dot",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-042",
+  "fromName": "List Item / Toggle",
+  "to": "Switch",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-043",
+  "fromName": "List Item / Radio",
+  "to": "Radio",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-045",
+  "fromName": "Details Card",
+  "to": "Price Tag / Points",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-045",
+  "fromName": "Details Card",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-046",
+  "fromName": "Bottom CTA",
+  "to": "Medium Fill Button",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-047",
+  "fromName": "Theme Option",
+  "to": "Radio",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-048",
+  "fromName": "Theme Picker",
+  "to": "Theme Option",
+  "count": 3,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-048",
+  "fromName": "Theme Picker",
+  "to": "Radio",
+  "count": 3,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-056",
+  "fromName": "Event Card",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-056",
+  "fromName": "Event Card",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-057",
+  "fromName": "Daily Streak",
+  "to": "Price Tag / Points",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-057",
+  "fromName": "Daily Streak",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-057",
+  "fromName": "Daily Streak",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-057",
+  "fromName": "Daily Streak",
+  "to": "Small Fill Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-060",
+  "fromName": "Mission Card",
+  "to": "Thumbnail",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-060",
+  "fromName": "Mission Card",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-060",
+  "fromName": "Mission Card",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-060",
+  "fromName": "Mission Card",
+  "to": "Mission Item",
+  "count": 4,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-060",
+  "fromName": "Mission Card",
+  "to": "Progress Bar",
+  "count": 4,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-060",
+  "fromName": "Mission Card",
+  "to": "Price Tag / Points",
+  "count": 8,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-060",
+  "fromName": "Mission Card",
+  "to": "Price Tag / Icon",
+  "count": 8,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-060",
+  "fromName": "Mission Card",
+  "to": "Timer",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-060",
+  "fromName": "Mission Card",
+  "to": "Small Fill Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-061",
+  "fromName": "Mission Item",
+  "to": "Progress Bar",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-061",
+  "fromName": "Mission Item",
+  "to": "Price Tag / Points",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-061",
+  "fromName": "Mission Item",
+  "to": "Price Tag / Icon",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-064",
+  "fromName": "Requirements Card",
+  "to": "Requirement Row",
+  "count": 4,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-064",
+  "fromName": "Requirements Card",
+  "to": "Progress Bar",
+  "count": 4,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-065",
+  "fromName": "Requirement Row",
+  "to": "Progress Bar",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-066",
+  "fromName": "Report Row",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-067",
+  "fromName": "Mission History Row",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-067",
+  "fromName": "Mission History Row",
+  "to": "Price Tag / Points",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-067",
+  "fromName": "Mission History Row",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-068",
+  "fromName": "Game Compact Card",
+  "to": "Price Tag / Points",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-068",
+  "fromName": "Game Compact Card",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-069",
+  "fromName": "Games Expand Card",
+  "to": "Price Tag / Points",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-069",
+  "fromName": "Games Expand Card",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-069",
+  "fromName": "Games Expand Card",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-070",
+  "fromName": "Game Studio Block",
+  "to": "Game Compact Card",
+  "count": 4,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-070",
+  "fromName": "Game Studio Block",
+  "to": "Price Tag / Points",
+  "count": 4,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-070",
+  "fromName": "Game Studio Block",
+  "to": "Price Tag / Icon",
+  "count": 4,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-070",
+  "fromName": "Game Studio Block",
+  "to": "Medium Fill Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-071",
+  "fromName": "Live Event Card",
+  "to": "Price Tag / Points",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-071",
+  "fromName": "Live Event Card",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-072",
+  "fromName": "Coming Soon Card",
+  "to": "Price Tag / Points",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-072",
+  "fromName": "Coming Soon Card",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-072",
+  "fromName": "Coming Soon Card",
+  "to": "Medium Fill Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-074",
+  "fromName": "Game Hero Card",
+  "to": "Game Row",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-074",
+  "fromName": "Game Hero Card",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-075",
+  "fromName": "Game Level Card",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-076",
+  "fromName": "Studio Card",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-077",
+  "fromName": "Game Row",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-078",
+  "fromName": "Game List Row",
+  "to": "Progress Bar",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-078",
+  "fromName": "Game List Row",
+  "to": "Icon Button",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-086",
+  "fromName": "Rate This Game",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-087",
+  "fromName": "Ad Section Header",
+  "to": "Small Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-088",
+  "fromName": "Sponsored Game Card",
+  "to": "Small Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-089",
+  "fromName": "Sponsored Studio Card",
+  "to": "Small Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-090",
+  "fromName": "Sponsored Quest",
+  "to": "Ad Section Header",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-090",
+  "fromName": "Sponsored Quest",
+  "to": "Small Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-090",
+  "fromName": "Sponsored Quest",
+  "to": "Mission Card",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-090",
+  "fromName": "Sponsored Quest",
+  "to": "Thumbnail",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-090",
+  "fromName": "Sponsored Quest",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-090",
+  "fromName": "Sponsored Quest",
+  "to": "Mission Item",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-090",
+  "fromName": "Sponsored Quest",
+  "to": "Progress Bar",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-090",
+  "fromName": "Sponsored Quest",
+  "to": "Price Tag / Points",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-090",
+  "fromName": "Sponsored Quest",
+  "to": "Price Tag / Icon",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-090",
+  "fromName": "Sponsored Quest",
+  "to": "Small Fill Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-092",
+  "fromName": "Campaign List Card",
+  "to": "Price Tag / Points",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-092",
+  "fromName": "Campaign List Card",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-093",
+  "fromName": "Event and Offer Card",
+  "to": "Price Tag / Points",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-093",
+  "fromName": "Event and Offer Card",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-097",
+  "fromName": "Server Item",
+  "to": "My Game Mark",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-101",
+  "fromName": "Leaderboard Row",
+  "to": "Price Tag / Points",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-101",
+  "fromName": "Leaderboard Row",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-102",
+  "fromName": "Shop Card",
+  "to": "Teal Coin",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-102",
+  "fromName": "Shop Card",
+  "to": "Price Tag / Icon",
+  "count": 3,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-102",
+  "fromName": "Shop Card",
+  "to": "Small Fill Button - Dark Mode",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-103",
+  "fromName": "Inventory Item",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-104",
+  "fromName": "Payment Method",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-105",
+  "fromName": "Transaction Card",
+  "to": "Teal Coin",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-105",
+  "fromName": "Transaction Card",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-105",
+  "fromName": "Transaction Card",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-106",
+  "fromName": "Receipt Card",
+  "to": "Price Tag / Points",
+  "count": 3,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-106",
+  "fromName": "Receipt Card",
+  "to": "Price Tag / Icon",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-108",
+  "fromName": "Help Island",
+  "to": "Help Tab",
+  "count": 3,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-112",
+  "fromName": "Help Step",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-116",
+  "fromName": "Helpful Prompt",
+  "to": "Small Button",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-122",
+  "fromName": "Menu Item",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-124",
+  "fromName": "Achievement Row",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-124",
+  "fromName": "Achievement Row",
+  "to": "Price Tag / Points",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-124",
+  "fromName": "Achievement Row",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-125",
+  "fromName": "My Game Row",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-125",
+  "fromName": "My Game Row",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-132",
+  "fromName": "Device Row",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-126",
+  "fromName": "Linked Account Row",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-126",
+  "fromName": "Linked Account Row",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-133",
+  "fromName": "Wallet Card (Legacy)",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-134",
+  "fromName": "Wallet Row (Legacy)",
+  "to": "Price Tag / Points",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-134",
+  "fromName": "Wallet Row (Legacy)",
+  "to": "Price Tag / Icon",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-127",
+  "fromName": "Choice Row",
+  "to": "Medium Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-127",
+  "fromName": "Choice Row",
+  "to": "Radio",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-129",
+  "fromName": "Address Card",
+  "to": "Medium Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-130",
+  "fromName": "Camera View",
+  "to": "iPhone - Status Bar",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-130",
+  "fromName": "Camera View",
+  "to": "Step Wizard",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-130",
+  "fromName": "Camera View",
+  "to": "Tour Step Dot",
+  "count": 5,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-130",
+  "fromName": "Camera View",
+  "to": "ID Card",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-135",
+  "fromName": "Wallet Card",
+  "to": "Card Finish",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-135",
+  "fromName": "Wallet Card",
+  "to": "Card Wordmark",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-135",
+  "fromName": "Wallet Card",
+  "to": "Card Chip",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-135",
+  "fromName": "Wallet Card",
+  "to": "Platform Icons",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-136",
+  "fromName": "Bill Card",
+  "to": "Logo Tile",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-136",
+  "fromName": "Bill Card",
+  "to": "Companies Logo",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-137",
+  "fromName": "Card Option",
+  "to": "Card Finish",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-137",
+  "fromName": "Card Option",
+  "to": "Radio",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-138",
+  "fromName": "Design Tile",
+  "to": "Wallet Card",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-138",
+  "fromName": "Design Tile",
+  "to": "Card Finish",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-138",
+  "fromName": "Design Tile",
+  "to": "Card Wordmark",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-138",
+  "fromName": "Design Tile",
+  "to": "Card Chip",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-138",
+  "fromName": "Design Tile",
+  "to": "Platform Icons",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-139",
+  "fromName": "Card Editor",
+  "to": "Wallet Card",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-139",
+  "fromName": "Card Editor",
+  "to": "Card Finish",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-139",
+  "fromName": "Card Editor",
+  "to": "Card Wordmark",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-139",
+  "fromName": "Card Editor",
+  "to": "Card Chip",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-139",
+  "fromName": "Card Editor",
+  "to": "Platform Icons",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-140",
+  "fromName": "Method Option",
+  "to": "Logo Tile",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-140",
+  "fromName": "Method Option",
+  "to": "Companies Logo",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-140",
+  "fromName": "Method Option",
+  "to": "Radio",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-141",
+  "fromName": "Chip Swatch",
+  "to": "Card Chip",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-143",
+  "fromName": "Wallet Transaction",
+  "to": "Teal Coin",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-143",
+  "fromName": "Wallet Transaction",
+  "to": "Price Tag / Icon",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-148",
+  "fromName": "Wallet Promo",
+  "to": "Logo Tile",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-148",
+  "fromName": "Wallet Promo",
+  "to": "Companies Logo",
+  "count": 2,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-150",
+  "fromName": "Logo Tile",
+  "to": "Companies Logo",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-155",
+  "fromName": "Platform Mark",
+  "to": "Platform Icons",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-156",
+  "fromName": "Shetab Tile",
+  "to": "Platform Icons",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-152",
+  "fromName": "Tier Badge",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-153",
+  "fromName": "Catalog Header",
+  "to": "Tier Badge",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-153",
+  "fromName": "Catalog Header",
+  "to": "Large Badge Base",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "FIG-157",
+  "fromName": "Signed-in Account",
+  "to": "Small Button",
+  "count": 1,
+  "source": "figma-nested"
+ },
+ {
+  "from": "GameReviewAction",
+  "fromName": "GameReviewAction",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/game_review_composer.dart:57"
+ },
+ {
+  "from": "StudioCard",
+  "fromName": "StudioCard",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/studio_card.dart:243"
+ },
+ {
+  "from": "StudioCard",
+  "fromName": "StudioCard",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/studio_card.dart:408"
+ },
+ {
+  "from": "ComingSoonCard",
+  "fromName": "ComingSoonCard",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/coming_soon_card.dart:51"
+ },
+ {
+  "from": "DownloadGameRow",
+  "fromName": "DownloadGameRow",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/download_game_row.dart:88"
+ },
+ {
+  "from": "DownloadGameRow",
+  "fromName": "DownloadGameRow",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/download_game_row.dart:96"
+ },
+ {
+  "from": "DownloadGameRow",
+  "fromName": "DownloadGameRow",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/download_game_row.dart:108"
+ },
+ {
+  "from": "FollowerPerk",
+  "fromName": "FollowerPerk",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/follower_perk.dart:112"
+ },
+ {
+  "from": "GameActionRow",
+  "fromName": "GameActionRow",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/game_action_row.dart:172"
+ },
+ {
+  "from": "GameActionRow",
+  "fromName": "GameActionRow",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/game_action_row.dart:194"
+ },
+ {
+  "from": "GameActionRow",
+  "fromName": "GameActionRow",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/game_action_row.dart:241"
+ },
+ {
+  "from": "StudioEventCard",
+  "fromName": "StudioEventCard",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/studio_event_card.dart:56"
+ },
+ {
+  "from": "HomeStreakCard",
+  "fromName": "HomeStreakCard",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/widgets/home_streak_card.dart:127"
+ },
+ {
+  "from": "HomeStreakCard",
+  "fromName": "HomeStreakCard",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/widgets/home_streak_card.dart:139"
+ },
+ {
+  "from": "_Bar",
+  "fromName": "_Bar",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/legal/src/presentation/legal_reader_screen.dart:240"
+ },
+ {
+  "from": "_AppRow",
+  "fromName": "_AppRow",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/apps_screen.dart:356"
+ },
+ {
+  "from": "_AppRow",
+  "fromName": "_AppRow",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/apps_screen.dart:378"
+ },
+ {
+  "from": "MissionSponsoredQuest",
+  "fromName": "MissionSponsoredQuest",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_sponsored_quest.dart:105"
+ },
+ {
+  "from": "MissionTaskCard",
+  "fromName": "MissionTaskCard",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_task_card.dart:82"
+ },
+ {
+  "from": "AccountWalletBody",
+  "fromName": "AccountWalletBody",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/account_reference_pages.dart:577"
+ },
+ {
+  "from": "AccountWalletBody",
+  "fromName": "AccountWalletBody",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/account_reference_pages.dart:585"
+ },
+ {
+  "from": "AccountMenuStatusView",
+  "fromName": "AccountMenuStatusView",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/account_menu_status_view.dart:71"
+ },
+ {
+  "from": "AddressMapFooter",
+  "fromName": "AddressMapFooter",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/address_map_chrome.dart:418"
+ },
+ {
+  "from": "AddressMapFooter",
+  "fromName": "AddressMapFooter",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/address_map_chrome.dart:426"
+ },
+ {
+  "from": "AddressMapPreview",
+  "fromName": "AddressMapPreview",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/address_map_preview.dart:78"
+ },
+ {
+  "from": "IdentityActionFooter",
+  "fromName": "IdentityActionFooter",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/identity_capture_surfaces.dart:161"
+ },
+ {
+  "from": "IdentityActionFooter",
+  "fromName": "IdentityActionFooter",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/identity_capture_surfaces.dart:176"
+ },
+ {
+  "from": "SettingsActions",
+  "fromName": "SettingsActions",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/settings_actions.dart:22"
+ },
+ {
+  "from": "SettingsActions",
+  "fromName": "SettingsActions",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/settings_actions.dart:46"
+ },
+ {
+  "from": "SettingsDeviceCard",
+  "fromName": "SettingsDeviceCard",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/settings_device_card.dart:69"
+ },
+ {
+  "from": "GamesTourMessage",
+  "fromName": "GamesTourMessage",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/tour/src/presentation/widgets/games_tour_message.dart:146"
+ },
+ {
+  "from": "GamesTourMessage",
+  "fromName": "GamesTourMessage",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/tour/src/presentation/widgets/games_tour_message.dart:156"
+ },
+ {
+  "from": "GameInfoRow",
+  "fromName": "GameInfoRow",
+  "to": "AppButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/shared/widgets/game_info_row.dart:132"
+ },
+ {
+  "from": "ShopPhysicalPrizeCard",
+  "fromName": "ShopPhysicalPrizeCard",
+  "to": "ShopGradientButton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_physical_prize_card.dart:234"
+ },
+ {
+  "from": "StudioCard",
+  "fromName": "StudioCard",
+  "to": "AppBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/studio_card.dart:329"
+ },
+ {
+  "from": "GameActionRow",
+  "fromName": "GameActionRow",
+  "to": "AppBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/game_action_row.dart:159"
+ },
+ {
+  "from": "SponsoredGameCard",
+  "fromName": "SponsoredGameCard",
+  "to": "AppBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/sponsored_game_card.dart:64"
+ },
+ {
+  "from": "HomeDiscoverSection",
+  "fromName": "HomeDiscoverSection",
+  "to": "AppBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/home_discover_section.dart:24"
+ },
+ {
+  "from": "HomeSponsoredCard",
+  "fromName": "HomeSponsoredCard",
+  "to": "AppBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/widgets/home_sponsored_card.dart:66"
+ },
+ {
+  "from": "MissionSponsoredQuest",
+  "fromName": "MissionSponsoredQuest",
+  "to": "AppBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_sponsored_quest.dart:69"
+ },
+ {
+  "from": "IdentityDocumentChoices",
+  "fromName": "IdentityDocumentChoices",
+  "to": "AppBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:723"
+ },
+ {
+  "from": "AccountStatus",
+  "fromName": "AccountStatus",
+  "to": "AppStatusChip",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/account_status_parts.dart:39"
+ },
+ {
+  "from": "_AppRow",
+  "fromName": "_AppRow",
+  "to": "MissionCardBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/apps_screen.dart:336"
+ },
+ {
+  "from": "ShopPaymentMethodRow",
+  "fromName": "ShopPaymentMethodRow",
+  "to": "ShopMethodBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_payment_method_row.dart:91"
+ },
+ {
+  "from": "MissionSponsoredQuest",
+  "fromName": "MissionSponsoredQuest",
+  "to": "MissionSourceTag",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_sponsored_quest.dart:89"
+ },
+ {
+  "from": "ShopDiscountField",
+  "fromName": "ShopDiscountField",
+  "to": "AppTextField",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_discount_field.dart:58"
+ },
+ {
+  "from": "_Tabs",
+  "fromName": "_Tabs",
+  "to": "_Tab",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/legal/src/presentation/legal_reader_screen.dart:332"
+ },
+ {
+  "from": "_Tabs",
+  "fromName": "_Tabs",
+  "to": "_Tab",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/legal/src/presentation/legal_reader_screen.dart:341"
+ },
+ {
+  "from": "AccountLimitOption",
+  "fromName": "AccountLimitOption",
+  "to": "AppFilterChip",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/account_status_parts.dart:18"
+ },
+ {
+  "from": "ShopInventoryTabs",
+  "fromName": "ShopInventoryTabs",
+  "to": "ShopFilterChip",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_inventory_tabs.dart:29"
+ },
+ {
+  "from": "ShopInventoryTabs",
+  "fromName": "ShopInventoryTabs",
+  "to": "ShopFilterChip",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_inventory_tabs.dart:39"
+ },
+ {
+  "from": "IdentityDocumentChoices",
+  "fromName": "IdentityDocumentChoices",
+  "to": "SettingsChoiceMark",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:741"
+ },
+ {
+  "from": "SettingsRow",
+  "fromName": "SettingsRow",
+  "to": "SettingsChoiceMark",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/settings_group.dart:284"
+ },
+ {
+  "from": "LinkedServiceChoice",
+  "fromName": "LinkedServiceChoice",
+  "to": "SettingsChoiceMark",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/settings_linked_card.dart:220"
+ },
+ {
+  "from": "SettingsRecoveryOption",
+  "fromName": "SettingsRecoveryOption",
+  "to": "SettingsChoiceMark",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/settings_password_surfaces.dart:287"
+ },
+ {
+  "from": "SettingsThemePicker",
+  "fromName": "SettingsThemePicker",
+  "to": "SettingsChoiceMark",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/settings_theme_picker.dart:122"
+ },
+ {
+  "from": "ShopDeliveryRecipient",
+  "fromName": "ShopDeliveryRecipient",
+  "to": "SettingsChoiceMark",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_delivery_recipient.dart:143"
+ },
+ {
+  "from": "AddressSavedCard",
+  "fromName": "AddressSavedCard",
+  "to": "SettingsChoiceMark",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/shared/widgets/settings_address_card.dart:144"
+ },
+ {
+  "from": "ShopPaymentMethodRow",
+  "fromName": "ShopPaymentMethodRow",
+  "to": "ShopSelectionMark",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_payment_method_row.dart:109"
+ },
+ {
+  "from": "ProfilePreferenceRow",
+  "fromName": "ProfilePreferenceRow",
+  "to": "AppSwitch",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/profile_preference_row.dart:114"
+ },
+ {
+  "from": "SettingsRow",
+  "fromName": "SettingsRow",
+  "to": "AppSwitch",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/settings_group.dart:332"
+ },
+ {
+  "from": "ComingSoonCard",
+  "fromName": "ComingSoonCard",
+  "to": "RewardBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/coming_soon_card.dart:44"
+ },
+ {
+  "from": "GameCompactCard",
+  "fromName": "GameCompactCard",
+  "to": "RewardBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/game_compact_card.dart:99"
+ },
+ {
+  "from": "GameExpandCard",
+  "fromName": "GameExpandCard",
+  "to": "RewardBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/game_expand_card.dart:108"
+ },
+ {
+  "from": "StudioEventCard",
+  "fromName": "StudioEventCard",
+  "to": "RewardBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/studio_event_card.dart:49"
+ },
+ {
+  "from": "EventOfferCard",
+  "fromName": "EventOfferCard",
+  "to": "RewardBadge",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/shared/widgets/event_offer_card.dart:91"
+ },
+ {
+  "from": "LeaderboardRankRow",
+  "fromName": "LeaderboardRankRow",
+  "to": "LeaderboardPointsTag",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/shared/widgets/leaderboard_board.dart:476"
+ },
+ {
+  "from": "MissionPanel",
+  "fromName": "MissionPanel",
+  "to": "MissionRewardRow",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_panel.dart:223"
+ },
+ {
+  "from": "MissionRewardRow",
+  "fromName": "MissionRewardRow",
+  "to": "_RewardPill",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_panel.dart:23"
+ },
+ {
+  "from": "MissionRewardRow",
+  "fromName": "MissionRewardRow",
+  "to": "_RewardPill",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_panel.dart:24"
+ },
+ {
+  "from": "HomeStreakCard",
+  "fromName": "HomeStreakCard",
+  "to": "_CoinTag",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/widgets/home_streak_card.dart:97"
+ },
+ {
+  "from": "_CoinTag",
+  "fromName": "_CoinTag",
+  "to": "HtmlCoinMark",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/widgets/home_streak_card.dart:188"
+ },
+ {
+  "from": "ShopPhysicalPrizeCard",
+  "fromName": "ShopPhysicalPrizeCard",
+  "to": "ShopMoneyIcon",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_physical_prize_card.dart:274"
+ },
+ {
+  "from": "ShopReceipt",
+  "fromName": "ShopReceipt",
+  "to": "ShopMoneyIcon",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_receipt.dart:41"
+ },
+ {
+  "from": "ShopReceipt",
+  "fromName": "ShopReceipt",
+  "to": "ShopMoneyIcon",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_receipt.dart:42"
+ },
+ {
+  "from": "DownloadGameRow",
+  "fromName": "DownloadGameRow",
+  "to": "AppProgressBar",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/download_game_row.dart:77"
+ },
+ {
+  "from": "_AppRow",
+  "fromName": "_AppRow",
+  "to": "AppProgressBar",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/apps_screen.dart:351"
+ },
+ {
+  "from": "ShopPhysicalPrizeCard",
+  "fromName": "ShopPhysicalPrizeCard",
+  "to": "AppProgressBar",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_physical_prize_card.dart:246"
+ },
+ {
+  "from": "MissionPanel",
+  "fromName": "MissionPanel",
+  "to": "MissionProgressLine",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_panel.dart:203"
+ },
+ {
+  "from": "ProfileAchievementRow",
+  "fromName": "ProfileAchievementRow",
+  "to": "ProfileProgressTrack",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/profile_achievements_list.dart:427"
+ },
+ {
+  "from": "_ProgressCard",
+  "fromName": "_ProgressCard",
+  "to": "_ProgressTrack",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/game_play_progress_section.dart:186"
+ },
+ {
+  "from": "AddressMapControls",
+  "fromName": "AddressMapControls",
+  "to": "AddressMapIconAction",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/address_map_chrome.dart:205"
+ },
+ {
+  "from": "AddressMapControls",
+  "fromName": "AddressMapControls",
+  "to": "AddressMapIconAction",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/address_map_chrome.dart:216"
+ },
+ {
+  "from": "AddressMapControls",
+  "fromName": "AddressMapControls",
+  "to": "AddressMapIconAction",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/address_map_chrome.dart:226"
+ },
+ {
+  "from": "AiSummaryCard",
+  "fromName": "AiSummaryCard",
+  "to": "_QuietIcon",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/game_ratings.dart:277"
+ },
+ {
+  "from": "AiSummaryCard",
+  "fromName": "AiSummaryCard",
+  "to": "_QuietIcon",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/game_ratings.dart:279"
+ },
+ {
+  "from": "AiSummaryCard",
+  "fromName": "AiSummaryCard",
+  "to": "_QuietIcon",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/game_ratings.dart:281"
+ },
+ {
+  "from": "ReviewTile",
+  "fromName": "ReviewTile",
+  "to": "_QuietIcon",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/game_ratings.dart:379"
+ },
+ {
+  "from": "_GamesBar",
+  "fromName": "_GamesBar",
+  "to": "GamesSearchIcon",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/games_catalog_screen.dart:350"
+ },
+ {
+  "from": "_ProgressCard",
+  "fromName": "_ProgressCard",
+  "to": "GamesItemAction",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/game_play_progress_section.dart:160"
+ },
+ {
+  "from": "_ReviewStars",
+  "fromName": "_ReviewStars",
+  "to": "GamesItemAction",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/game_review_composer.dart:262"
+ },
+ {
+  "from": "StudioCard",
+  "fromName": "StudioCard",
+  "to": "GamesItemAction",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/studio_card.dart:60"
+ },
+ {
+  "from": "GameActionRow",
+  "fromName": "GameActionRow",
+  "to": "GamesItemAction",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/game_action_row.dart:267"
+ },
+ {
+  "from": "ReelTile",
+  "fromName": "ReelTile",
+  "to": "GamesItemAction",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/reel_tile.dart:89"
+ },
+ {
+  "from": "SponsoredGameCard",
+  "fromName": "SponsoredGameCard",
+  "to": "GamesItemAction",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/sponsored_game_card.dart:40"
+ },
+ {
+  "from": "StudioNewsRow",
+  "fromName": "StudioNewsRow",
+  "to": "GamesItemAction",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/studio_news_row.dart:54"
+ },
+ {
+  "from": "GamesTourSpotlight",
+  "fromName": "GamesTourSpotlight",
+  "to": "_FocusPainter",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/tour/src/presentation/widgets/games_tour_spotlight.dart:63"
+ },
+ {
+  "from": "TourSpotlight",
+  "fromName": "TourSpotlight",
+  "to": "_HolePainter",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/tour/src/presentation/home_tour.dart:807"
+ },
+ {
+  "from": "_GameDetailsBar",
+  "fromName": "_GameDetailsBar",
+  "to": "AppBarContent",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/game_details_screen.dart:246"
+ },
+ {
+  "from": "_GamesBar",
+  "fromName": "_GamesBar",
+  "to": "AppBarContent",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/games_catalog_screen.dart:323"
+ },
+ {
+  "from": "GamesBackBar",
+  "fromName": "GamesBackBar",
+  "to": "AppBarContent",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/games_back_bar.dart:27"
+ },
+ {
+  "from": "HomeAppBarContent",
+  "fromName": "HomeAppBarContent",
+  "to": "AppBarContent",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/home_app_bar.dart:44"
+ },
+ {
+  "from": "_ShopAppBar",
+  "fromName": "_ShopAppBar",
+  "to": "AppBarContent",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/shop_screen.dart:89"
+ },
+ {
+  "from": "AppNavigationItem",
+  "fromName": "AppNavigationItem",
+  "to": "NavigationItemPresentation",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "packages/design_system/lib/src/components/navigation/navigation_item.dart:52"
+ },
+ {
+  "from": "GamePlayProgressSection",
+  "fromName": "GamePlayProgressSection",
+  "to": "AppSectionHeader",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/game_play_progress_section.dart:45"
+ },
+ {
+  "from": "HomeDiscoverSection",
+  "fromName": "HomeDiscoverSection",
+  "to": "AppSectionHeader",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/home_discover_section.dart:21"
+ },
+ {
+  "from": "MissionSponsoredQuest",
+  "fromName": "MissionSponsoredQuest",
+  "to": "AppSectionHeader",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_sponsored_quest.dart:66"
+ },
+ {
+  "from": "HomeDiscoverSection",
+  "fromName": "HomeDiscoverSection",
+  "to": "CollectionSection",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/home_discover_section.dart:35"
+ },
+ {
+  "from": "HomeDiscoverSection",
+  "fromName": "HomeDiscoverSection",
+  "to": "CollectionSection",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/home_discover_section.dart:49"
+ },
+ {
+  "from": "AccountLanguageBody",
+  "fromName": "AccountLanguageBody",
+  "to": "SettingsRow",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/account_language_body.dart:56"
+ },
+ {
+  "from": "ShopPhysicalPrizeCard",
+  "fromName": "ShopPhysicalPrizeCard",
+  "to": "ShopPackDivider",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_physical_prize_card.dart:173"
+ },
+ {
+  "from": "ShopReceipt",
+  "fromName": "ShopReceipt",
+  "to": "_SummaryDivider",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_receipt.dart:174"
+ },
+ {
+  "from": "LabeledDivider",
+  "fromName": "LabeledDivider",
+  "to": "_DividerStroke",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart:66"
+ },
+ {
+  "from": "LabeledDivider",
+  "fromName": "LabeledDivider",
+  "to": "_DividerStroke",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart:90"
+ },
+ {
+  "from": "ShopReceipt",
+  "fromName": "ShopReceipt",
+  "to": "_SummaryValue",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_receipt.dart:148"
+ },
+ {
+  "from": "MissionReceipt",
+  "fromName": "MissionReceipt",
+  "to": "_ReceiptValue",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_receipt.dart:63"
+ },
+ {
+  "from": "MissionReceipt",
+  "fromName": "MissionReceipt",
+  "to": "_ReceiptValue",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_receipt.dart:133"
+ },
+ {
+  "from": "SettingsThemePicker",
+  "fromName": "SettingsThemePicker",
+  "to": "_ThemePreview",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/settings_theme_picker.dart:108"
+ },
+ {
+  "from": "AccountAddressMapScreen",
+  "fromName": "AccountAddressMapScreen",
+  "to": "_MapPage",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/account_address_map_screen.dart:40"
+ },
+ {
+  "from": "HomeStoryTile",
+  "fromName": "HomeStoryTile",
+  "to": "_StoryRingPainter",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/widgets/home_story_tile.dart:55"
+ },
+ {
+  "from": "HomeStreakCard",
+  "fromName": "HomeStreakCard",
+  "to": "_Week",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/widgets/home_streak_card.dart:116"
+ },
+ {
+  "from": "MissionTaskCard",
+  "fromName": "MissionTaskCard",
+  "to": "MissionPanel",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_task_card.dart:64"
+ },
+ {
+  "from": "_AppRow",
+  "fromName": "_AppRow",
+  "to": "MissionSurfaceCard",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/apps_screen.dart:330"
+ },
+ {
+  "from": "MissionReadyQuestCard",
+  "fromName": "MissionReadyQuestCard",
+  "to": "MissionSurfaceCard",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_ready_card.dart:51"
+ },
+ {
+  "from": "MissionSponsoredQuest",
+  "fromName": "MissionSponsoredQuest",
+  "to": "MissionSurfaceCard",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_sponsored_quest.dart:80"
+ },
+ {
+  "from": "MissionTaskCard",
+  "fromName": "MissionTaskCard",
+  "to": "MissionSurfaceCard",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/mission_task_card.dart:50"
+ },
+ {
+  "from": "StudioCard",
+  "fromName": "StudioCard",
+  "to": "GamesItemImage",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/studio_card.dart:73"
+ },
+ {
+  "from": "StudioCard",
+  "fromName": "StudioCard",
+  "to": "GamesItemImage",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/studio_card.dart:370"
+ },
+ {
+  "from": "StudioListedGame",
+  "fromName": "StudioListedGame",
+  "to": "GamesItemImage",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/studio_card.dart:464"
+ },
+ {
+  "from": "DownloadGameRow",
+  "fromName": "DownloadGameRow",
+  "to": "GamesItemImage",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/download_game_row.dart:57"
+ },
+ {
+  "from": "GameActionRow",
+  "fromName": "GameActionRow",
+  "to": "GamesItemImage",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/game_action_row.dart:132"
+ },
+ {
+  "from": "ReelTile",
+  "fromName": "ReelTile",
+  "to": "GamesItemImage",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/reel_tile.dart:173"
+ },
+ {
+  "from": "SponsoredGameCard",
+  "fromName": "SponsoredGameCard",
+  "to": "GamesItemImage",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/sponsored_game_card.dart:53"
+ },
+ {
+  "from": "StudioEventCard",
+  "fromName": "StudioEventCard",
+  "to": "GamesItemImage",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/studio_event_card.dart:113"
+ },
+ {
+  "from": "StudioNewsRow",
+  "fromName": "StudioNewsRow",
+  "to": "GamesItemImage",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/studio_news_row.dart:62"
+ },
+ {
+  "from": "_LiveQuestCountdown",
+  "fromName": "_LiveQuestCountdown",
+  "to": "Countdown",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/quest_home_section.dart:258"
+ },
+ {
+  "from": "QuestCard",
+  "fromName": "QuestCard",
+  "to": "Countdown",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/quest_card.dart:146"
+ },
+ {
+  "from": "Countdown",
+  "fromName": "Countdown",
+  "to": "_FlipDigit",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/countdown.dart:64"
+ },
+ {
+  "from": "FeaturedGameHero",
+  "fromName": "FeaturedGameHero",
+  "to": "HomeHeroBanner",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/featured_game_hero.dart:61"
+ },
+ {
+  "from": "GamePlayProgressSection",
+  "fromName": "GamePlayProgressSection",
+  "to": "_ProgressCard",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/game_play_progress_section.dart:72"
+ },
+ {
+  "from": "GamePlayProgressSection",
+  "fromName": "GamePlayProgressSection",
+  "to": "_ProgressCard",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/game_play_progress_section.dart:104"
+ },
+ {
+  "from": "_ProgressCard",
+  "fromName": "_ProgressCard",
+  "to": "_ProgressRing",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/game_play_progress_section.dart:170"
+ },
+ {
+  "from": "FeaturedGameHero",
+  "fromName": "FeaturedGameHero",
+  "to": "GameInfoRow",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/featured_game_hero.dart:88"
+ },
+ {
+  "from": "GameExpandCard",
+  "fromName": "GameExpandCard",
+  "to": "GameInfoRow",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/game_expand_card.dart:120"
+ },
+ {
+  "from": "QuestCard",
+  "fromName": "QuestCard",
+  "to": "GameInfoRow",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/quest_card.dart:115"
+ },
+ {
+  "from": "GameActionRow",
+  "fromName": "GameActionRow",
+  "to": "ChartRankMark",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/widgets/game_action_row.dart:114"
+ },
+ {
+  "from": "RatingSummary",
+  "fromName": "RatingSummary",
+  "to": "_HistogramRow",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/widgets/game_ratings.dart:149"
+ },
+ {
+  "from": "GameReviewAction",
+  "fromName": "GameReviewAction",
+  "to": "_ReviewStars",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/details/game_review_composer.dart:47"
+ },
+ {
+  "from": "HomeDiscoverSection",
+  "fromName": "HomeDiscoverSection",
+  "to": "HomeSponsoredCard",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/home_discover_section.dart:57"
+ },
+ {
+  "from": "ContinueAsCard",
+  "fromName": "ContinueAsCard",
+  "to": "PlayerAvatar",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/auth/src/presentation/entry/widgets/continue_as_card.dart:58"
+ },
+ {
+  "from": "_GamesBar",
+  "fromName": "_GamesBar",
+  "to": "PlayerAvatar",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/games_catalog_screen.dart:329"
+ },
+ {
+  "from": "HomeAppBarContent",
+  "fromName": "HomeAppBarContent",
+  "to": "PlayerAvatar",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/home/src/presentation/home_app_bar.dart:56"
+ },
+ {
+  "from": "_ShopAppBar",
+  "fromName": "_ShopAppBar",
+  "to": "PlayerAvatar",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/shop_screen.dart:96"
+ },
+ {
+  "from": "LeaderboardRankRow",
+  "fromName": "LeaderboardRankRow",
+  "to": "PlayerAvatar",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/shared/widgets/leaderboard_board.dart:445"
+ },
+ {
+  "from": "_RankingRows",
+  "fromName": "_RankingRows",
+  "to": "LeaderboardRankRow",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/game_leaderboard_screen.dart:435"
+ },
+ {
+  "from": "LeaderboardRankRow",
+  "fromName": "LeaderboardRankRow",
+  "to": "_NameSkeleton",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/shared/widgets/leaderboard_board.dart:458"
+ },
+ {
+  "from": "_RankingRows",
+  "fromName": "_RankingRows",
+  "to": "_RaisedRank",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/games/src/presentation/game_leaderboard_screen.dart:433"
+ },
+ {
+  "from": "ShopTransactionCard",
+  "fromName": "ShopTransactionCard",
+  "to": "_TransactionStatus",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/shop/src/presentation/widgets/shop_transaction_card.dart:204"
+ },
+ {
+  "from": "PlayerHubInstalledGame",
+  "fromName": "PlayerHubInstalledGame",
+  "to": "_Stat",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/player_hub_installed_game.dart:111"
+ },
+ {
+  "from": "PlayerHubInstalledGame",
+  "fromName": "PlayerHubInstalledGame",
+  "to": "_Stat",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/player_hub_installed_game.dart:113"
+ },
+ {
+  "from": "IdentityDocumentChoices",
+  "fromName": "IdentityDocumentChoices",
+  "to": "_IdentityChoice",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:607"
+ },
+ {
+  "from": "IdentityDocumentChoices",
+  "fromName": "IdentityDocumentChoices",
+  "to": "_IdentityChoice",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart:660"
+ },
+ {
+  "from": "IdentityDocumentCameraSurface",
+  "fromName": "IdentityDocumentCameraSurface",
+  "to": "_DocumentGuide",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/widgets/identity_document_camera_surface.dart:220"
+ },
+ {
+  "from": "Countdown",
+  "fromName": "Countdown",
+  "to": "_Dots",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/missions/src/presentation/widgets/countdown.dart:113"
+ },
+ {
+  "from": "AccountWalletBody",
+  "fromName": "AccountWalletBody",
+  "to": "_WalletDots",
+  "count": 1,
+  "source": "flutter-callsite",
+  "file": "lib/features/player_profile/src/presentation/account_reference_pages.dart:469"
+ }
+]

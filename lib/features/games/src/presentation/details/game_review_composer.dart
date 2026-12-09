@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../game_details_providers.dart';
@@ -10,6 +12,9 @@ import '../games_catalog_providers.dart';
 import '../widgets/games_component_identity.dart';
 import '../widgets/games_item_parts.dart';
 import 'widgets/game_surface.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 class GameReviewAction extends ConsumerWidget {
   const GameReviewAction({super.key, required this.gameId, required this.name});

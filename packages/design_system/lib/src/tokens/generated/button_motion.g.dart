@@ -1,5 +1,7 @@
 // GENERATED – do not edit
 // Source: design/engineering/button_motion.json. D-136; HTML prototype, NOT Figma-extracted.
+// Snapshot: engineering file (D-136)
+// Layer: foundation (L1 core)
 import 'package:flutter/animation.dart';
 
 abstract final class ButtonMotion {

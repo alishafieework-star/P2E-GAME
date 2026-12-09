@@ -19,7 +19,7 @@ import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/src/data/account_menu_content_codec.dart';
 import 'package:mygame_p2e/features/player_profile/src/domain/account_invite_data.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_source_artwork.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_invite_card.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_invite_groups.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
@@ -31,6 +31,8 @@ import 'package:qr/qr.dart';
 
 import '../../support/product_capture.dart';
 import '../../../tool/settings/qr_decode_verifier.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
 
 Future<AccountMenuData> _data(String key, {bool alternate = false}) async {
   final result = await DevMissionsApi.handle(

@@ -1,164 +1,53 @@
 import 'package:flutter/material.dart';
 
-import 'mission_header_artwork.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
-/// Display-ready rewards from a Mission response. Original artwork is shared
-/// with the wallet exports; it is not substituted with a Material glyph.
+/// Display-ready rewards from a Mission response, on the Master Price Tag
+/// (Small Pill, D-392/D-395). Each value arrives as `amount unit`.
 class MissionRewardRow extends StatelessWidget {
-  const MissionRewardRow({
-    super.key,
-    this.points = '',
-    this.tokens = '',
-    this.campaign = false,
-  });
+  const MissionRewardRow({super.key, this.points = '', this.tokens = ''});
   final String points, tokens;
-  final bool campaign;
   @override
   Widget build(BuildContext context) => Wrap(
     spacing: MissionMetrics.innerGap,
     crossAxisAlignment: WrapCrossAlignment.center,
     children: [
-      if (tokens.isNotEmpty) _RewardPill(tokens, 'token', campaign: campaign),
-      if (points.isNotEmpty) _RewardPill(points, 'points', campaign: campaign),
+      if (tokens.isNotEmpty)
+        _tag('mission.reward.token', tokens, PriceTagType.token),
+      if (points.isNotEmpty)
+        _tag('mission.reward.points', points, PriceTagType.points),
     ],
   );
-}
 
-class _RewardPill extends StatelessWidget {
-  const _RewardPill(this.text, this.artwork, {required this.campaign});
-  final String text, artwork;
-  final bool campaign;
-  @override
-  Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
+  static Widget _tag(String id, String text, PriceTagType type) {
     final split = text.lastIndexOf(' ');
-    final amount = split < 0 ? text : text.substring(0, split);
-    final unit = split < 0 ? '' : text.substring(split + 1);
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: roles.color('Surface Container/Highest'),
-        borderRadius: BorderRadiusDirectional.circular(
-          MissionMetrics.sponsoredRewardRadius,
-        ),
-      ),
-      child: Padding(
-        padding: EdgeInsetsDirectional.fromSTEB(
-          campaign ? MissionMetrics.innerGap : MissionMetrics.rewardPadding,
-          MissionMetrics.rewardPadding,
-          campaign
-              ? MissionMetrics.innerGap
-              : MissionMetrics.sponsoredRewardEndInset,
-          MissionMetrics.rewardPadding,
-        ),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            SizedBox.square(
-              dimension: MissionMetrics.rewardIcon,
-              child: MissionRewardArtwork(token: artwork == 'token'),
-            ),
-            const SizedBox(width: MissionMetrics.rewardPadding),
-            Flexible(
-              child: Text(
-                amount,
-                textDirection: TextDirection.ltr,
-                style: HomeText.rewardAmount.copyWith(
-                  color: roles.color('On Surface/Emphasis'),
-                ),
-              ),
-            ),
-            if (unit.isNotEmpty) ...[
-              const SizedBox(width: MissionMetrics.sponsoredRewardUnitGap),
-              Text(
-                unit,
-                style: MissionText.rewardUnit.copyWith(
-                  color: roles.color('On Surface/Base'),
-                ),
-              ),
-            ],
-          ],
-        ),
-      ),
+    assert(split > 0, 'Mission reward text carries "<amount> <unit>".');
+    return PriceTag(
+      elementId: id,
+      amount: text.substring(0, split),
+      unit: text.substring(split + 1),
+      type: type,
+      size: PriceTagSize.small,
     );
   }
 }
 
-/// Six-pixel gradient source track, with the shared progress settle motion.
+/// Mission progress on the Master Progress Bar (Small, Brand, D-395).
 class MissionProgressLine extends StatelessWidget {
-  const MissionProgressLine({
-    super.key,
-    required this.value,
-    this.platform = false,
-  });
+  const MissionProgressLine({super.key, required this.value});
   final double value;
-  final bool platform;
   @override
-  Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    return TweenAnimationBuilder<double>(
-      tween: Tween(begin: 0, end: value.clamp(0, 1)),
-      duration: MediaQuery.disableAnimationsOf(context)
-          ? Duration.zero
-          : MissionMotion.gamesTabCrossfade,
-      curve: Curves.easeOutCubic,
-      builder: (_, fraction, _) => ClipRRect(
-        borderRadius: BorderRadiusDirectional.circular(
-          MissionMetrics.trackHeight,
-        ),
-        child: SizedBox(
-          width: double.infinity,
-          height: MissionMetrics.trackHeight,
-          child: Stack(
-            children: [
-              Positioned.fill(
-                child: ColoredBox(
-                  color: roles.color('Surface Container/Highest'),
-                ),
-              ),
-              FractionallySizedBox(
-                widthFactor: fraction,
-                heightFactor: 1,
-                alignment: AlignmentDirectional.centerStart,
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadiusDirectional.circular(
-                      MissionMetrics.trackHeight,
-                    ),
-                    gradient: LinearGradient(
-                      begin: AlignmentDirectional.centerStart,
-                      end: AlignmentDirectional.centerEnd,
-                      stops: platform
-                          ? [0, MissionMetrics.platformProgressMiddleStop, 1]
-                          : null,
-                      colors: platform
-                          ? [
-                              MissionPaints.platformProgressStart.resolve(
-                                context,
-                              ),
-                              MissionPaints.platformProgressMiddle.resolve(
-                                context,
-                              ),
-                              MissionPaints.platformProgressEnd.resolve(
-                                context,
-                              ),
-                            ]
-                          : [
-                              ShopPaints.plusHeroStart.resolve(context),
-                              ShopPaints.plusHeroMiddle.resolve(context),
-                              ShopPaints.plusHeroEnd.resolve(context),
-                            ],
-                    ),
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => AppProgressBar(
+    elementId: 'mission.progress',
+    value: value.clamp(0, 1).toDouble(),
+    height: AppProgressHeight.sm,
+    tone: AppProgressTone.brand,
+  );
 }
 
 class MissionPanel extends StatelessWidget {
@@ -220,11 +109,7 @@ class MissionPanel extends StatelessWidget {
                   color: roles.color('On Surface/Variant'),
                 ),
               ),
-            MissionRewardRow(
-              points: points,
-              tokens: tokens,
-              campaign: campaignStep,
-            ),
+            MissionRewardRow(points: points, tokens: tokens),
           ],
         ),
       ],

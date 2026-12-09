@@ -4,6 +4,9 @@ const root = path.resolve(__dirname, '../..');
 const values = JSON.parse(fs.readFileSync(path.join(root, 'design/engineering/adaptive.json'), 'utf8'));
 const target = path.join(root, 'packages/design_system/lib/src/tokens/generated/adaptive_tokens.g.dart');
 const output = '// GENERATED from design/engineering/adaptive.json. Do not edit.\n' +
+  '// Source: design/engineering/adaptive.json\n' +
+  '// Snapshot: engineering file (no Figma snapshot)\n' +
+  '// Layer: component (L1)\n' +
   '// Architecture section 16; provisional Entry content cap (D-039).\n' +
   'abstract final class AdaptiveTokens {\n' +
   Object.entries(values).map(([key, value]) => `  static const double ${key} = ${value};\n`).join('') + '}\n';

@@ -1,0 +1,3 @@
+dart run tool/check_architecture.dart @ 2c1040e3 + working tree (2026-12-06)
+Architecture checks passed: product, Design System and viewer runtime trees.
+exit 0

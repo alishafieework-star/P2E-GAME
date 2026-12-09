@@ -1,0 +1,272 @@
+{
+  "18451:10177": {
+    "name": "FIG-068 GameCompactCard detailed [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "120.0x204.0",
+    "mismatchPct": 0.39,
+    "worstDeltaE": 4.4,
+    "interiorMismatchPct": 0.36
+  },
+  "18526:11871": {
+    "name": "FIG-093 EventOfferCard default [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x270.0",
+    "mismatchPct": 0.95,
+    "worstDeltaE": 5.39,
+    "interiorMismatchPct": 0.95
+  },
+  "18530:2907": {
+    "name": "FIG-068 GameCompactCard default [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "120.0x178.0",
+    "mismatchPct": 0.65,
+    "worstDeltaE": 10.82,
+    "interiorMismatchPct": 0.33
+  },
+  "19864:45888": {
+    "name": "FIG-055 ReelCard default [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "140.0x248.0",
+    "mismatchPct": 0.0,
+    "worstDeltaE": 0.0,
+    "interiorMismatchPct": 0.0
+  },
+  "19864:50100": {
+    "name": "FIG-077 GameInfoRow featured [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x78.0",
+    "mismatchPct": 0.28,
+    "worstDeltaE": 5.0,
+    "interiorMismatchPct": 0.27
+  },
+  "20229:129995": {
+    "name": "FIG-088 SponsoredGameCard default [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "276.0x104.0",
+    "mismatchPct": 0.62,
+    "worstDeltaE": 45.06,
+    "interiorMismatchPct": 0.43
+  },
+  "20632:203232": {
+    "name": "FIG-040 StepWizard steps 4 current 2 [en]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "354.0x4.0",
+    "mismatchPct": 1.13,
+    "worstDeltaE": 6.52,
+    "interiorMismatchPct": 0.0
+  },
+  "21032:113410": {
+    "name": "FIG-063 Countdown default [fa]",
+    "dw": 0,
+    "dh": -2,
+    "codeSize": "338.0x48.0",
+    "mismatchPct": 0.72,
+    "worstDeltaE": 92.26,
+    "interiorMismatchPct": 0.01
+  },
+  "21032:122445": {
+    "name": "FIG-055 ReelCard default [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "140.0x248.0",
+    "mismatchPct": 0.0,
+    "worstDeltaE": 0.0,
+    "interiorMismatchPct": 0.0
+  },
+  "21033:135737": {
+    "name": "FIG-088 SponsoredGameCard default [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "276.0x104.0",
+    "mismatchPct": 2.96,
+    "worstDeltaE": 116.24,
+    "interiorMismatchPct": 2.07
+  },
+  "21035:28257": {
+    "name": "FIG-068 GameCompactCard detailed [fa]",
+    "dw": 0,
+    "dh": -6,
+    "codeSize": "120.0x206.0",
+    "mismatchPct": 9.53,
+    "worstDeltaE": 112.86,
+    "interiorMismatchPct": 7.92
+  },
+  "21035:28273": {
+    "name": "FIG-068 GameCompactCard default [fa]",
+    "dw": 0,
+    "dh": 2,
+    "codeSize": "120.0x180.0",
+    "mismatchPct": 2.28,
+    "worstDeltaE": 97.26,
+    "interiorMismatchPct": 1.5
+  },
+  "21056:1577": {
+    "name": "FIG-157 SignedInAccountCard default [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "362.0x68.0",
+    "mismatchPct": 1.59,
+    "worstDeltaE": 75.48,
+    "interiorMismatchPct": 0.79
+  },
+  "21056:291": {
+    "name": "FIG-046 BottomCta cancel + primary [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "402.0x78.0",
+    "mismatchPct": 9.45,
+    "worstDeltaE": 96.63,
+    "interiorMismatchPct": 9.49
+  },
+  "21056:344": {
+    "name": "FIG-040 StepWizard steps 4 current 2 [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "354.0x4.0",
+    "mismatchPct": 1.2,
+    "worstDeltaE": 6.52,
+    "interiorMismatchPct": 0.0
+  },
+  "21056:56": {
+    "name": "FIG-045 DetailsCard base [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x256.0",
+    "mismatchPct": 1.73,
+    "worstDeltaE": 92.26,
+    "interiorMismatchPct": 0.54
+  },
+  "21058:2": {
+    "name": "FIG-101 LeaderboardRow default [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "302.0x64.0",
+    "mismatchPct": 6.23,
+    "worstDeltaE": 57.18,
+    "interiorMismatchPct": 4.12
+  },
+  "21058:289": {
+    "name": "FIG-093 EventOfferCard default [fa]",
+    "dw": 0,
+    "dh": -12,
+    "codeSize": "370.0x270.0",
+    "mismatchPct": 9.97,
+    "worstDeltaE": 92.26,
+    "interiorMismatchPct": 1.11
+  },
+  "21058:43856": {
+    "name": "FIG-077 GameInfoRow featured [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x78.0",
+    "mismatchPct": 1.23,
+    "worstDeltaE": 97.26,
+    "interiorMismatchPct": 0.98
+  },
+  "21058:72962": {
+    "name": "FIG-106 ReceiptCard base [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x280.0",
+    "mismatchPct": 10.45,
+    "worstDeltaE": 92.26,
+    "interiorMismatchPct": 6.78
+  },
+  "21058:74534": {
+    "name": "FIG-128 VerifyStatus inReview [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "98.623046875x24.0",
+    "mismatchPct": 1.85,
+    "worstDeltaE": 9.85,
+    "interiorMismatchPct": 1.85
+  },
+  "21058:74538": {
+    "name": "FIG-128 VerifyStatus verified [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "81.279296875x24.0",
+    "mismatchPct": 0.99,
+    "worstDeltaE": 3.57,
+    "interiorMismatchPct": 0.64
+  },
+  "21058:74554": {
+    "name": "FIG-123 StatTile pink [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "118.0x98.0",
+    "mismatchPct": 0.54,
+    "worstDeltaE": 17.63,
+    "interiorMismatchPct": 0.0
+  },
+  "21058:74564": {
+    "name": "FIG-122 ListRow.badge menu item [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "374.0x56.0",
+    "mismatchPct": 3.05,
+    "worstDeltaE": 75.69,
+    "interiorMismatchPct": 3.04
+  },
+  "21059:107": {
+    "name": "FIG-078 GameListRow installed [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x78.0",
+    "mismatchPct": 10.83,
+    "worstDeltaE": 92.26,
+    "interiorMismatchPct": 10.47
+  },
+  "21059:334": {
+    "name": "FIG-044 ListRow chevron + value [fa]",
+    "dw": 0,
+    "dh": -12,
+    "codeSize": "374.0x71.0",
+    "mismatchPct": 2.2,
+    "worstDeltaE": 79.32,
+    "interiorMismatchPct": 0.04
+  },
+  "21059:355": {
+    "name": "FIG-044 ListRow toggle on [fa]",
+    "dw": 0,
+    "dh": -12,
+    "codeSize": "374.0x71.0",
+    "mismatchPct": 6.06,
+    "worstDeltaE": 97.26,
+    "interiorMismatchPct": 2.51
+  },
+  "21059:885": {
+    "name": "FIG-127 ChoiceRow default [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x76.0",
+    "mismatchPct": 2.83,
+    "worstDeltaE": 92.26,
+    "interiorMismatchPct": 1.9
+  },
+  "21059:896": {
+    "name": "FIG-127 ChoiceRow selected [fa]",
+    "dw": 0,
+    "dh": 0,
+    "codeSize": "370.0x79.0",
+    "mismatchPct": 3.79,
+    "worstDeltaE": 92.26,
+    "interiorMismatchPct": 2.35
+  },
+  "21059:949": {
+    "name": "FIG-129 AddressSavedCard default (unselected) [fa]",
+    "dw": 0,
+    "dh": -18,
+    "codeSize": "370.0x128.0",
+    "mismatchPct": 5.84,
+    "worstDeltaE": 92.26,
+    "interiorMismatchPct": 1.56
+  }
+}

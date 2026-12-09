@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 /// Magnifier supplied for the games search boxes. Not the image-search glyph.
@@ -25,13 +26,17 @@ class GamesSearchIcon extends AppIcon {
           dark: 'Alpha/White',
           light: 'On Surface/Emphasis',
         ).resolve(context);
-    return SvgPicture.asset(
-      'assets/images/games/search.svg',
-      width: GamesComponentMetrics.searchGlyph,
-      height: GamesComponentMetrics.searchGlyph,
-      fit: BoxFit.contain,
-      colorFilter: ColorFilter.mode(tint, BlendMode.srcIn),
-      excludeFromSemantics: true,
+    // The slot is the 24 Master icon box; Material's glyph is 18 inside it, so
+    // Center loosens the slot's tight constraints (D-452).
+    return Center(
+      child: SvgPicture.asset(
+        'assets/images/games/search.svg',
+        width: GamesComponentMetrics.searchGlyph,
+        height: GamesComponentMetrics.searchGlyph,
+        fit: BoxFit.contain,
+        colorFilter: ColorFilter.mode(tint, BlendMode.srcIn),
+        excludeFromSemantics: true,
+      ),
     );
   }
 }

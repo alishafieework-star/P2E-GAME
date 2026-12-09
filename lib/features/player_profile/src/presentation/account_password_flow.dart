@@ -5,6 +5,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
 
 import '../../../../core/time/clock.dart';
 import '../../../../l10n/generated/app_localizations.dart';
@@ -12,16 +14,16 @@ import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/platform/one_time_code.dart';
 import '../../../../shared/preferences/device_preferences.dart';
 import '../../../../shared/session/session.dart';
+import '../../../../shared/widgets/reveal_focused_field.dart';
 import '../domain/account_password.dart';
 import 'account_menu_providers.dart';
 import 'account_password_controller.dart';
 import 'widgets/account_sheet_host.dart';
-import 'widgets/profile_back_bar.dart';
-import 'widgets/profile_page_heading.dart';
-import 'widgets/settings_password_field.dart';
 import 'widgets/settings_password_surfaces.dart';
+import 'widgets/prefixed_code_controller.dart';
 import 'widgets/settings_password_text_link.dart';
-import 'widgets/settings_password_otp.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 part 'account_password_page.dart';
 
@@ -260,23 +262,33 @@ class _AccountPasswordSheetState extends ConsumerState<AccountPasswordSheet> {
                         : () => setState(() => _channel = contact.channel),
                   ),
               ] else
-                SettingsPasswordField(
+                AppPasswordField(
                   elementId: 'account.password.current',
-                  kind: SettingsPasswordKind.current,
-                  controller: _current,
-                  limit: options?.maxLength,
                   label: s.accountFlowCurrentPassword,
-                  hint: s.accountPasswordCurrentHint,
-                  showLabel: s.accountFlowShowPassword,
-                  hideLabel: s.accountFlowHidePassword,
-                  enabled: !busy,
-                  onChanged: (_) => setState(() {}),
-                  onSubmitted: (_) {
-                    if (!busy && options != null && _current.text.isNotEmpty) {
-                      unawaited(_continue());
-                    }
-                  },
-                ),
+                  showPasswordLabel: s.accountFlowShowPassword,
+                  hidePasswordLabel: s.accountFlowHidePassword,
+                  options: FieldInputOptions(
+                    controller: _current,
+                    hint: s.accountPasswordCurrentHint,
+                    enabled: !busy,
+                    inputFormatters: [
+                      if (options?.maxLength != null)
+                        LengthLimitingTextInputFormatter(options?.maxLength),
+                    ],
+                    keyboardType: TextInputType.visiblePassword,
+                    textInputAction: TextInputAction.done,
+                    // PHYSICAL: passwords retain LTR editing regardless of UI locale.
+                    textDirection: TextDirection.ltr,
+                    onChanged: (_) => setState(() {}),
+                    onSubmitted: (_) {
+                      if (!busy &&
+                          options != null &&
+                          _current.text.isNotEmpty) {
+                        unawaited(_continue());
+                      }
+                    },
+                  ),
+                ).keepVisibleAboveKeyboard(),
               if (state.error != null)
                 Semantics(
                   liveRegion: true,

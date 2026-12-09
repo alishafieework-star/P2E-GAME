@@ -7,6 +7,7 @@ import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:mygame_p2e/shared/tour/tour_layout_scope.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 Finder get _next => find.byWidgetPredicate(
   (widget) => widget is AppButton && widget.elementId == 'tour.games.next',
@@ -15,7 +16,7 @@ Finder get _skip => find.byWidgetPredicate(
   (widget) => widget is AppButton && widget.elementId == 'tour.games.skip',
 );
 Rect getHole(WidgetTester tester) =>
-    tester.widget<GamesTourSpotlight>(find.byType(GamesTourSpotlight)).hole!;
+    tester.widget<TourSpotlight>(find.byType(TourSpotlight)).hole!;
 double getOpacity(WidgetTester tester) => tester
     .widget<FadeTransition>(
       find.byKey(const ValueKey('tour.games.message-fade')),
@@ -242,7 +243,7 @@ void main() {
       skip();
       final stopped = vertical.offset;
       await tester.pumpAndSettle();
-      expect(find.byType(GamesTourSpotlight), findsNothing);
+      expect(find.byType(TourSpotlight), findsNothing);
       expect(vertical.offset, stopped);
       expect(tester.takeException(), isNull);
     },
@@ -261,7 +262,7 @@ void main() {
       final stopped = vertical.offset;
       await tester.pump(const Duration(seconds: 1));
       expect(vertical.offset, stopped);
-      expect(find.byType(GamesTourSpotlight), findsNothing);
+      expect(find.byType(TourSpotlight), findsNothing);
       expect((await SharedPreferences.getInstance()).getKeys(), isEmpty);
       expect(tester.takeException(), isNull);
     },

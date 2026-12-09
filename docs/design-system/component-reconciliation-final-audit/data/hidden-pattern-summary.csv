@@ -1,0 +1,17 @@
+patternId,pattern,figmaStatus,classes,layers,callSites
+HP-01,Tour-Tip / Tour On / Navigator Buttons,"Figma frame (260 screens), not a component",13,app feature:player_profile feature:tour shared/other,22
+HP-02,Modal Frame / Sheet,"Figma frame (55 + Sheet), not a component",35,feature:games feature:home feature:missions feature:player_profile feature:shop DS,88
+HP-03,Check Box / Filter Check Boxes,"Figma frame (46), not a component",4,feature:legal feature:player_profile DS,8
+HP-04,Search Box,"Figma frame (26), not a component",6,feature:games feature:player_profile,11
+HP-05,Category Card,"Figma frame (74), not a component",6,feature:games feature:missions feature:player_profile feature:shop,7
+HP-06,Pagination / Indicator,Figma frame (151); Pager Dots FIG-151 exists,3,feature:games feature:home,3
+HP-07,Campaign Banner,"Figma frame (47), not a component",4,feature:auth feature:home feature:shop,6
+HP-08,Avatar,"Figma frame (78), not a component",6,feature:auth feature:home feature:player_profile shared/widgets,16
+HP-09,Laurel / Rate (rating),"Figma frames, not components",7,app feature:games feature:player_profile shared/widgets,9
+HP-10,Reward pill (48×22 r12) / coin value,Figma frame; Price Tag FIG-029/030 overlaps,19,feature:auth feature:missions feature:player_profile feature:shop shared/widgets,28
+HP-11,Receipt Machine,"Figma frame, not a component",5,feature:missions feature:shop,6
+HP-12,Status timeline / status chip,"Figma frame, not a component",4,feature:home feature:player_profile feature:shop,5
+HP-13,Filter Tabs (Chips),Figma frame of 6 Chip instances,7,feature:missions feature:player_profile feature:shop DS,14
+HP-14,Games Slider / Reel pager,"Figma frame, not a component",13,feature:games feature:home feature:missions,16
+HP-15,Section error / empty / load failure,No Figma design (behaviour gap),3,feature:missions feature:shop shared/widgets,36
+HP-16,Sheet host / surface,Overlaps HP-02,5,feature:player_profile,21

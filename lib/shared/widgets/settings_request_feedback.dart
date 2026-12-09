@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import 'confirmation_toast.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 enum SettingsRequestLayout { body, page }
 

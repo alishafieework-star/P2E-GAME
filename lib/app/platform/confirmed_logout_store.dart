@@ -20,12 +20,14 @@ final class ConfirmedLogoutRecord {
     required this.pushUnbound,
     required Iterable<String> pending,
     required Iterable<String> resolved,
+    this.accountDeleted = false,
   }) : pending = List.unmodifiable(pending),
        resolved = List.unmodifiable(resolved);
 
   final Uri server;
   final String userId, credentialFingerprint;
   final bool pushUnbound;
+  final bool accountDeleted;
   final List<String> pending, resolved;
 
   String encode() => jsonEncode({
@@ -36,6 +38,7 @@ final class ConfirmedLogoutRecord {
     'pushUnbound': pushUnbound,
     'pending': pending,
     'resolved': resolved,
+    if (accountDeleted) 'accountDeleted': true,
   });
 
   static ConfirmedLogoutRecord decode(String raw, Uri server) {
@@ -51,6 +54,8 @@ final class ConfirmedLogoutRecord {
         !RegExp(r'^[a-f0-9]{64}$')
             .hasMatch(value['credentialFingerprint'] as String) ||
         value['pushUnbound'] is! bool ||
+        (value.containsKey('accountDeleted') &&
+            value['accountDeleted'] is! bool) ||
         !ids(value['pending']) ||
         !ids(value['resolved'])) {
       throw const FormatException('Invalid confirmed logout record');
@@ -67,6 +72,7 @@ final class ConfirmedLogoutRecord {
       pushUnbound: value['pushUnbound'] as bool,
       pending: pending,
       resolved: resolved,
+      accountDeleted: value['accountDeleted'] == true,
     );
   }
 }

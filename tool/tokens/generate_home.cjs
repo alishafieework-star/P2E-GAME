@@ -285,6 +285,9 @@ function engineeringNumber(name) {
 
 const collectionOutput = `// GENERATED from docs/snapshots/2026-10-24_home/evidence and
 // design/engineering/home.json by tool/tokens/generate_home.cjs. Do not edit.
+// Source: docs/snapshots/2026-10-24_home/evidence and design/engineering/home.json
+// Snapshot: 2026-10-24_home
+// Layer: component (L1)
 // Provisional collection primitives (D-101, D-102, R-100, R-101).
 import 'package:flutter/animation.dart';
 import 'package:flutter/painting.dart';
@@ -335,6 +338,10 @@ abstract final class CollectionMotion {
   static const double heroParallaxBackground = ${parallaxBackground};
   static const double heroParallaxForeground = ${parallaxForeground};
   static const double heroParallaxMax = ${parallaxMax};
+
+  /// D-403: Tour Step Dot width/colour ease (HTML tour-n, D-135).
+  static const tourStepDuration = Duration(milliseconds: ${engineering.tourStepDotMs});
+  static const tourStepCurve = Cubic(${engineering.tourStepDotCurve.map((v) => v.toFixed(2)).join(', ')});
 }
 `;
 
@@ -621,11 +628,13 @@ if (positions.heroBanner.y + positions.heroBanner.h !== positions.heroRow.y) {
 
 const homeOutput = `// GENERATED from docs/snapshots/2026-10-24_home/evidence and
 // design/engineering/home.json by tool/tokens/generate_home.cjs. Do not edit.
+// Source: docs/snapshots/2026-10-24_home/evidence and design/engineering/home.json
+// Snapshot: 2026-10-24_home
+// Layer: L2 (lib/shared)
 // Product Home measurements, roles and text styles (D-101, D-102).
 import 'package:flutter/painting.dart';
 
-import '../../theme/bundled_typography.dart';
-import '../../theme/themed_role.dart';
+import 'package:p2e_design_system/design_system.dart';
 
 abstract final class HomeTokens {
 ${numbers([
@@ -942,13 +951,15 @@ abstract final class HomeText {
 }
 `;
 
+const sharedDir = path.join(root, 'lib/shared/tokens/generated');
+const outputDirs = { 'home_tokens.g.dart': sharedDir };
 const outputs = {
   'collection_tokens.g.dart': collectionOutput,
   'home_tokens.g.dart': homeOutput,
 };
 // Keep generated output canonical rather than fixing formatting by hand.
 // Same pinned Dart formatter path used by the scoped Settings generators.
-const dart = process.env.DART || 'dart';
+const dart = require('./lib/emit.cjs').dartExe();
 for (const name of Object.keys(outputs)) {
   outputs[name] = execFileSync(dart, ['format', '--output=show', '--summary=none'], {
     input: outputs[name], encoding: 'utf8', cwd: root,
@@ -956,7 +967,7 @@ for (const name of Object.keys(outputs)) {
 }
 if (process.argv.includes('--check')) {
   for (const [file, content] of Object.entries(outputs)) {
-    const target = path.join(generatedDir, file);
+    const target = path.join(outputDirs[file] || generatedDir, file);
     if (
       !fs.existsSync(target) ||
       fs.readFileSync(target, 'utf8').replace(/\r\n/g, '\n') !== content
@@ -967,6 +978,7 @@ if (process.argv.includes('--check')) {
   }
 } else {
   for (const [file, content] of Object.entries(outputs)) {
-    fs.writeFileSync(path.join(generatedDir, file), content);
+    fs.mkdirSync(outputDirs[file] || generatedDir, { recursive: true });
+    fs.writeFileSync(path.join(outputDirs[file] || generatedDir, file), content);
   }
 }

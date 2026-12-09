@@ -17,7 +17,9 @@ import 'widgets/shop_physical_prize_card.dart';
 import 'widgets/shop_prize_detail_content.dart';
 import 'widgets/shop_sheet.dart';
 import 'widgets/shop_physical_content.dart';
-import 'widgets/shop_money_icon.dart';
+
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 ImageProvider? prizeArtwork(String? url) => url == null || url.isEmpty
     ? null
@@ -85,7 +87,7 @@ class ShopPrizesScreen extends ConsumerWidget {
                       pointsUnit: s.homePointsUnit,
                       cashAmount: count(p.cash),
                       cashUnit: s.shopCashUnit,
-                      alternativeLabel: s.shopOr,
+                      kindLabel: s.shopPhysicalPrize,
                       priceCaption: s.shopPackPrice,
                       ctaLabel: s.shopViewPack,
                       onCta: () =>
@@ -222,7 +224,7 @@ class ShopPrizeDetailsScreen extends ConsumerWidget {
                                 0: s.homePointsUnit,
                                 1: s.homePointsUnit,
                               },
-                              icon: const ShopMoneyIcon(ShopCurrency.points),
+                              icon: const PriceTagIcon(PriceTagIconType.points),
                               rows: [
                                 (
                                   s.shopPhysicalYourBalance,
@@ -242,11 +244,7 @@ class ShopPrizeDetailsScreen extends ConsumerWidget {
                                   elementId: 'shop.prize.earn',
                                   label: s.shopPhysicalEarnPoints,
                                   family: AppButtonFamily.hug,
-                                  backgroundColor: ShopRoles.surfaceHigh
-                                      .resolve(context),
-                                  foregroundColor: ShopRoles.emphasis.resolve(
-                                    context,
-                                  ),
+                                  tone: AppButtonTone.quiet,
                                   onPressed: () {
                                     Navigator.of(
                                       context,

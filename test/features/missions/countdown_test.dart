@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mygame_p2e/features/missions/src/presentation/widgets/countdown.dart';
+import 'package:mygame_p2e/shared/widgets/countdown.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 const _locator = UiRuntimeLocator(
   routeName: 'test-countdown',
@@ -21,7 +22,11 @@ Widget _host(
       child: Scaffold(
         body: SizedBox(
           width: 370,
-          child: Countdown(units: units, semanticLabel: 'Time left: test'),
+          child: Countdown(
+            elementId: 'test.countdown',
+            units: units,
+            semanticLabel: 'Time left: test',
+          ),
         ),
       ),
     ),
@@ -72,9 +77,28 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('units keep Day to Second left to right in RTL (Master FA)', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      _host(const [
+        CountdownUnit(digits: '01', label: 'روز'),
+        CountdownUnit(digits: '23', label: 'ساعت'),
+      ], direction: TextDirection.rtl),
+    );
+    final day = tester.getRect(find.text('روز'));
+    final hour = tester.getRect(find.text('ساعت'));
+    expect(day.left, lessThan(hour.left));
+    expect(tester.takeException(), isNull);
+  });
+
   test('empty units are rejected', () {
     expect(
-      () => Countdown(units: const [], semanticLabel: 'Time left'),
+      () => Countdown(
+        elementId: 'test.countdown',
+        units: const [],
+        semanticLabel: 'Time left',
+      ),
       throwsA(isA<Error>()),
     );
   });

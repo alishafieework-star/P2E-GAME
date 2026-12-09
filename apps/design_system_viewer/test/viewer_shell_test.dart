@@ -288,7 +288,8 @@ void main() {
           expect(find.text(en.notAddedYet), findsNothing);
         } else if (i == 1) {
           expect(find.byType(BadgeBrowser), findsOneWidget);
-          expect(find.byType(AppBadge), findsNWidgets(30));
+          // 30 source variants + 3 sizes x 8 Master tones (D-398, D-421).
+          expect(find.byType(AppBadge), findsNWidgets(30 + 24));
           expect(find.text(en.notAddedYet), findsNothing);
         } else if (i == 6) {
           expect(find.byType(IconBrowser), findsOneWidget);

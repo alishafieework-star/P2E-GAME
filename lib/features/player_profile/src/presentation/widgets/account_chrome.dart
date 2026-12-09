@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
 
 typedef _T = AccountMenuTokens;
 
@@ -28,69 +29,6 @@ class AccountGlyph extends StatelessWidget {
       BlendMode.srcIn,
     ),
   );
-}
-
-class AccountSubpageBar extends StatelessWidget {
-  const AccountSubpageBar({
-    super.key,
-    required this.backLabel,
-    required this.helpLabel,
-    required this.onBack,
-    required this.onHelp,
-  });
-
-  final VoidCallback onBack;
-  final VoidCallback? onHelp;
-  final String backLabel, helpLabel;
-
-  @override
-  Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    const style = ButtonStyle(
-      minimumSize: WidgetStatePropertyAll(Size.square(_T.closeTarget)),
-      padding: WidgetStatePropertyAll(EdgeInsets.zero),
-    );
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-      children: [
-        Tooltip(
-          message: backLabel,
-          child: PressAction(
-            style: style,
-            onPressed: onBack,
-            child: Container(
-              width: _T.switchPlate,
-              height: _T.switchPlate,
-              alignment: Alignment.center,
-              decoration: BoxDecoration(
-                color: roles.surfaceContainerBase,
-                borderRadius: BorderRadiusDirectional.circular(_T.badgeRadius),
-              ),
-              child: const AssetAppIcon(
-                AppIconId.arrowLeft,
-                style: AppIconStyle.outline,
-                size: _T.rowIcon,
-                decorative: true,
-              ),
-            ),
-          ),
-        ),
-        Tooltip(
-          message: helpLabel,
-          child: PressAction(
-            style: style,
-            onPressed: onHelp,
-            child: const AssetAppIcon(
-              AppIconId.help,
-              style: AppIconStyle.outline,
-              size: _T.detailGlyph,
-              decorative: true,
-            ),
-          ),
-        ),
-      ],
-    );
-  }
 }
 
 /// Inspect a source-specific control without assigning it a Figma component.

@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../../identity/element_identity.dart';
 import '../../theme/skin_theme.dart';
-import '../../tokens/generated/html_journey_tokens.g.dart';
-import '../../tokens/generated/shop_components_tokens.g.dart';
+import '../../tokens/generated/components/interaction_tokens.g.dart';
+import '../../tokens/generated/components/modal_field_tokens.g.dart';
 
 enum AppSheetLayout { standard, edgeToEdge }
 
@@ -52,8 +52,8 @@ class AppSheet extends StatelessWidget {
         ? SkinTheme.of(context)
               .valuesFor(Theme.of(context).brightness)
               .color('Alpha/Black')
-              .withValues(alpha: ShopMetrics.modalScrimAlpha)
-        : HtmlJourneyTokens.launchBackground.withValues(alpha: 0.55);
+              .withValues(alpha: ModalSheetTokens.scrimAlpha)
+        : SheetTokens.scrim.withValues(alpha: 0.55);
     return Navigator.of(context).push<T>(
       PageRouteBuilder<T>(
         opaque: false,
@@ -61,8 +61,8 @@ class AppSheet extends StatelessWidget {
         barrierColor: barrier,
         barrierLabel: MaterialLocalizations.of(context)
             .modalBarrierDismissLabel,
-        transitionDuration: HtmlJourneyTokens.sheetEnter,
-        reverseTransitionDuration: HtmlJourneyTokens.sheetExit,
+        transitionDuration: SheetTokens.enter,
+        reverseTransitionDuration: SheetTokens.exit,
         // The sheet is its own route, so its content needs its own scope.
         pageBuilder: (context, _, _) => UiIdentityScope(
           routeName: elementId,
@@ -77,8 +77,8 @@ class AppSheet extends StatelessWidget {
           if (MediaQuery.disableAnimationsOf(context)) return sheet;
           final curved = CurvedAnimation(
             parent: animation,
-            curve: HtmlJourneyTokens.ease,
-            reverseCurve: HtmlJourneyTokens.easeIn,
+            curve: ControlCurves.ease,
+            reverseCurve: ControlCurves.easeIn,
           );
           return _SheetMotion(animation: curved, child: sheet);
         },
@@ -107,7 +107,7 @@ class AppSheet extends StatelessWidget {
       child: AnimatedPadding(
         duration: MediaQuery.disableAnimationsOf(context)
             ? Duration.zero
-            : ShopMotion.duration(ShopMetrics.transitionMs),
+            : ModalSheetTokens.transition(),
         padding: EdgeInsetsDirectional.only(
           bottom: MediaQuery.viewInsetsOf(context).bottom,
         ),
@@ -117,7 +117,7 @@ class AppSheet extends StatelessWidget {
             child: Material(
               color: roles.surfaceContainerBase,
               borderRadius: const BorderRadiusDirectional.vertical(
-                top: Radius.circular(HtmlJourneyTokens.sheetTopRadius),
+                top: Radius.circular(SheetTokens.topRadius),
               ),
               child: ConstrainedBox(
                 constraints: BoxConstraints(
@@ -127,7 +127,7 @@ class AppSheet extends StatelessWidget {
                             MediaQuery.paddingOf(context).top
                       : (MediaQuery.sizeOf(context).height -
                                 MediaQuery.viewInsetsOf(context).bottom) *
-                            HtmlJourneyTokens.shMaxFraction,
+                            SheetTokens.maxFraction,
                 ),
                 child: SafeArea(
                   top: false,
@@ -136,7 +136,7 @@ class AppSheet extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
                       if (!edgeToEdge) ...[
-                        const SizedBox(height: HtmlJourneyTokens.shPadTop),
+                        const SizedBox(height: SheetTokens.padTop),
                         Center(
                           child: DecoratedBox(
                             decoration: BoxDecoration(
@@ -144,21 +144,21 @@ class AppSheet extends StatelessWidget {
                               borderRadius: BorderRadius.circular(3),
                             ),
                             child: const SizedBox(
-                              width: HtmlJourneyTokens.shGrabW,
-                              height: HtmlJourneyTokens.shGrabH,
+                              width: SheetTokens.grabW,
+                              height: SheetTokens.grabH,
                             ),
                           ),
                         ),
-                        const SizedBox(height: HtmlJourneyTokens.shGap),
+                        const SizedBox(height: SheetTokens.gap),
                       ],
                       Flexible(
                         child: SingleChildScrollView(
                           padding: edgeToEdge
                               ? EdgeInsets.zero
                               : const EdgeInsetsDirectional.only(
-                                  start: HtmlJourneyTokens.shPadH,
-                                  end: HtmlJourneyTokens.shPadH,
-                                  bottom: HtmlJourneyTokens.shPadBottom,
+                                  start: SheetTokens.padH,
+                                  end: SheetTokens.padH,
+                                  bottom: SheetTokens.padBottom,
                                 ),
                           child: child,
                         ),
@@ -201,10 +201,10 @@ class _SheetSlide extends StatelessWidget {
         animation: motion.animation,
         child: child,
         builder: (context, child) {
-          const exit = FlippedCurve(HtmlJourneyTokens.easeIn);
+          const exit = FlippedCurve(ControlCurves.easeIn);
           final curve = motion.animation.status == AnimationStatus.reverse
               ? exit
-              : HtmlJourneyTokens.ease;
+              : ControlCurves.ease;
           return FractionalTranslation(
             translation: Offset(0, 1 - curve.transform(motion.animation.value)),
             child: child,

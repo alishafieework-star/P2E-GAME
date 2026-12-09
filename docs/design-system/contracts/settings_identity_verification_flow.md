@@ -1,5 +1,11 @@
 # Settings identity verification — D-320 implementation contract
 
+## Focus interruption — D-376
+
+Inactive focus loss retires document/Face capture through the existing capture controllers; it does not wait for hidden/paused. Only the flow's own pending native permission/chooser owns the inactive exception. Initial visibility follows the actual lifecycle state. Return retains a local front photo and its explicit Yes/Retake review, or requires explicit Retry before reopening a retired camera. Retry refreshes authoritative state; returning itself cannot start recording or accept a photo. Appearance and source motion remain unchanged. Actual route regressions cover preview, review, Face and the owned permission boundary; native evidence is tracked in the Phase08 report.
+
+The shared vertical status host receives localized camera-specific paused/access/failure text for document and Face interruptions. A camera interruption must not use Account information unavailable. The final ordinary APK verifies the paused copy above Retry and unchanged local photo review after native notification-shade return. Physical liveness, production identity, iOS and final source acceptance are separate gates.
+
 Authority: PRD Phase08, immutable audit6.5/P-01, D-314/D-315 and the owner-delegated decisions in D-255. EN/Dark source is read-only; Light waits for its source. Seventeen representations remain required; no protocol-only increment constitutes a completed camera flow.
 
 The backend owns supported countries/documents, draft identity/revision, accepted captures, requested pose, quality/fill, recording completion and final Verified/In review/Rejected. Source document kinds are nationalCard, birthCertificate and drivingLicence. Labels/descriptions/country names are server content; fixed instructions go through ARB. Start, document selection, front tips/camera/review/retake, back camera, selfie tips/face capture, name/details/birth date, checking and alternative results form one explicit server step machine. A client cannot jump directly to a result or use animation elapsed time as verification. Both Account and Shop use the same flow and return to their actual caller; a Shop continuation still rechecks eligibility with its backend.
@@ -81,3 +87,7 @@ The native session publishes preview retirement before stopping or disposing the
 The read-only Figma hero227006 has no exportable animation. The mounted Intro illustration runs one Account560ms timeline with engineering intervals. The source card rises 10 logical pixels while fading in from the start. The Face Badge and its decorative Check Badge enter together from 6 logical pixels below, beginning at 22% of the timeline. Both use the shared Account entrance curve. The original image exports, layout, and settled positions are retained. Reduced Motion and accessible navigation go directly to the settled artwork. The illustration never participates in server state, progress or CTA eligibility.
 
 The focused Name glyph uses the unmodified 24×24 export from `I23168:227286;18994:23903`. Its original gray paint is bound to the currently focused First or Last name editor. When focus moves, the outgoing editor goes back to its original written-state artwork. National ID and birth-date artwork are selected independently by their existing field types.
+
+## Owner runtime repair — 2026-12-06
+
+D-371 removes transition-driven remounts and gates the Intro hero after actual route entry. D-372 keeps Face check front-facing only, labels camera failures accurately and places Retry below the message. Native API36 verifies two virtual lenses, live front JPEG samples and silent MP4; physical liveness and production identity processing remain unverified.

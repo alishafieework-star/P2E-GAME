@@ -1,0 +1,57 @@
+ M docs/agents/registers/decisions.md
+ M docs/reports/setting/settings-implementation-prd-v2.md
+ M docs/reports/setting/settings-phase-02-report.md
+ M docs/reports/setting/settings-phase-03-report.md
+ M docs/reports/setting/settings-phase-04-report.md
+ M docs/reports/setting/settings-phase-06-report.md
+ M docs/reports/setting/settings-phase-07-report.md
+ M docs/reports/setting/settings-phase-08-report.md
+ M docs/reports/setting/settings-phase-09-report.md
+ M l10n/app_en.arb
+ M lib/app/router/auth_transition.dart
+ M lib/features/missions/src/data/address_fixture_actions.dart
+ M lib/features/player_profile/src/presentation/account_address_map_screen.dart
+ M lib/features/player_profile/src/presentation/account_addresses_screen.dart
+ M lib/features/player_profile/src/presentation/account_destinations.dart
+ M lib/features/player_profile/src/presentation/account_settings_v2_body.dart
+ M lib/features/player_profile/src/presentation/account_switcher_sheet.dart
+ M lib/features/player_profile/src/presentation/identity_verification_flow.dart
+ M lib/features/player_profile/src/presentation/widgets/account_menu_status_view.dart
+ M lib/features/player_profile/src/presentation/widgets/address_map_chrome.dart
+ M lib/features/player_profile/src/presentation/widgets/identity_entry_surfaces.dart
+ M lib/features/player_profile/src/presentation/widgets/settings_actions.dart
+ M lib/features/player_profile/src/presentation/widgets/settings_group.dart
+ M lib/l10n/generated/app_localizations.dart
+ M lib/l10n/generated/app_localizations_en.dart
+ M lib/l10n/generated/app_localizations_fa.dart
+ M lib/shared/widgets/settings_back_bar.dart
+ M lib/shared/widgets/settings_page_heading.dart
+ M packages/design_system/lib/src/adaptive/page_motion.dart
+ M test/app/router/settings_address_backend_binding_test.dart
+ M test/app/router/settings_phase03_routes_test.dart
+ M test/features/player_profile/address_map_selection_test.dart
+ M test/features/player_profile/identity_entry_screens_test.dart
+ M test/features/player_profile/settings_chart_route_lifecycle_test.dart
+?? docs/design-system/component-fidelity-audit/
+?? docs/design-system/contracts/page_body_motion.md
+?? docs/reports/setting/evidence/main-android/kyc-address-tone-initial.log
+?? docs/reports/setting/evidence/main-android/kyc-address-tone-routes-final.log
+?? docs/reports/setting/evidence/main-android/kyc-address-tone-routes.log
+?? docs/reports/setting/evidence/main-android/kyc-front-camera-native.log
+?? docs/reports/setting/evidence/main-android/kyc-front-retry-route.log
+?? docs/reports/setting/evidence/main-android/kyc-repair-focused.log
+?? docs/reports/setting/evidence/main-android/kyc-repair-l10n.log
+?? docs/reports/setting/evidence/main-android/location-first-backend-route.log
+?? docs/reports/setting/evidence/main-android/location-first-backend-verified.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-agent-check.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-architecture.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-format.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-ordinary-build.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-root-final.log
+?? docs/reports/setting/evidence/main-android/settings-repairs-root-verified.log
+?? docs/reports/setting/evidence/main-android/shared-motion-ds-tests.log
+?? docs/reports/setting/evidence/main-android/shared-motion-lifetime-test.log
+?? docs/reports/setting/evidence/main-android/shared-motion-lifetime-verified.log
+?? docs/reports/setting/evidence/main-android/shared-motion-viewer-tests.log
+?? docs/reports/setting/settings-user-reported-repairs-2026-12-06.md
+?? lib/shared/widgets/settings_text_tone.dart

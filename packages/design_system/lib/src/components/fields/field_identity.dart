@@ -1,7 +1,67 @@
 import 'package:flutter/widgets.dart';
 
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../tokens/field_spec.dart';
+
+/// D-417: a Figma Master source that replaces the generated field spec's
+/// historical source for one presentation.
+class FieldMasterSource {
+  const FieldMasterSource._(this.variantId, this.rawVariantName);
+
+  static const fileKey = DesignSource.masterFileKey;
+  static const setId = '18994:23694';
+  static const rawSetName = 'Base Label Text Field';
+
+  /// Master Base Label Text Field: State × Language.
+  factory FieldMasterSource.baseLabel({
+    required FieldBaseLabelState state,
+    required bool persian,
+  }) {
+    final ids = persian ? _fa : _en;
+    final name = switch (state) {
+      FieldBaseLabelState.defaultState => 'Default',
+      FieldBaseLabelState.focused => 'Focused',
+      FieldBaseLabelState.written => 'Written',
+      FieldBaseLabelState.success => 'Success',
+      FieldBaseLabelState.warning => 'Warning',
+      FieldBaseLabelState.error => 'Error',
+    };
+    return FieldMasterSource._(
+      ids[state.index],
+      'State=$name, Language=${persian ? 'FA' : 'EN'}',
+    );
+  }
+
+  static const _en = [
+    '18994:23695',
+    '18994:23724',
+    '18994:23753',
+    '18994:23782',
+    '18994:23811',
+    '18994:23838',
+  ];
+  static const _fa = [
+    '21056:1383',
+    '21056:1411',
+    '21056:1439',
+    '21056:1467',
+    '21056:1495',
+    '21056:1521',
+  ];
+
+  final String variantId, rawVariantName;
+}
+
+/// Master Base Label Text Field `State` axis.
+enum FieldBaseLabelState {
+  defaultState,
+  focused,
+  written,
+  success,
+  warning,
+  error,
+}
 
 /// Safe metadata: never includes entered text, passwords, OTP codes or messages.
 class FieldRuntimeSnapshot {
@@ -31,6 +91,7 @@ class FieldRuntimeSnapshot {
     this.resolvedPresentation = const {},
     this.identifierPrivacy = false,
     this.feedbackTone,
+    this.masterSource,
   });
   final FieldSpec spec;
   final FieldVisualState state;
@@ -51,6 +112,10 @@ class FieldRuntimeSnapshot {
 
   /// D-069: omitted for the source tone so existing snapshots stay stable.
   final AppOtpFeedbackTone? feedbackTone;
+
+  /// D-417: when set, identity points at this Master node. Base Label has no
+  /// read-only state, so read-only stays covered by the matching visual state.
+  final FieldMasterSource? masterSource;
   String get componentId => switch (spec.family) {
     FieldFamily.textField => 'text-field.general',
     FieldFamily.password => 'text-field.password',
@@ -60,17 +125,33 @@ class FieldRuntimeSnapshot {
           : 'text-field.otp',
     FieldFamily.radio => 'radio.base',
   };
-  bool get sourceCovered =>
-      !spec.derived && enabled && !readOnly && runtimeExtension == null;
+  bool get sourceCovered => masterSource != null
+      ? enabled
+      : !spec.derived && enabled && !readOnly && runtimeExtension == null;
+  String get _fileKey => masterSource != null
+      ? FieldMasterSource.fileKey
+      : spec.data['fileKey'] as String;
+  String? get _variantId =>
+      !sourceCovered ? null : masterSource?.variantId ?? spec.sourceId;
+  String? get _setId => !sourceCovered
+      ? null
+      : (masterSource != null ? FieldMasterSource.setId : spec.setId);
+  String? get _rawSetName => !sourceCovered
+      ? null
+      : masterSource != null
+      ? FieldMasterSource.rawSetName
+      : spec.data['setName'] as String;
+  String? get _rawVariantName =>
+      !sourceCovered ? null : masterSource?.rawVariantName ?? spec.rawName;
   Map<String, Object?> toJson() => {
     'component': componentId,
     'elementId': elementId,
     'runtimeLocator': locator?.toJson(),
-    'fileKey': spec.data['fileKey'],
-    'variantId': sourceCovered ? spec.sourceId : null,
-    'setId': sourceCovered ? spec.setId : null,
-    'rawSetName': sourceCovered ? spec.data['setName'] : null,
-    'rawVariantName': sourceCovered ? spec.rawName : null,
+    'fileKey': _fileKey,
+    'variantId': _variantId,
+    'setId': _setId,
+    'rawSetName': _rawSetName,
+    'rawVariantName': _rawVariantName,
     'basisVariantId': spec.basisId,
     'sourceCovered': sourceCovered,
     'runtimeExtension': runtimeExtension,
@@ -104,13 +185,11 @@ class FieldRuntimeSnapshot {
     structureRef: spec.family == FieldFamily.radio
         ? 'radio.base'
         : '$componentId.base',
-    fileKey: spec.data['fileKey'] as String,
-    variantId: sourceCovered ? spec.sourceId : null,
-    componentSetId: sourceCovered ? spec.setId : null,
-    rawSetName: sourceCovered
-        ? spec.data['setName'] as String
-        : 'engineering-derived',
-    rawVariantName: sourceCovered ? spec.rawName : 'engineering-derived',
+    fileKey: _fileKey,
+    variantId: _variantId,
+    componentSetId: _setId,
+    rawSetName: _rawSetName ?? 'engineering-derived',
+    rawVariantName: _rawVariantName ?? 'engineering-derived',
     variants: {
       'state': state.name,
       'validation': validation.name,

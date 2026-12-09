@@ -1,0 +1,36 @@
+00:00 +0: loading D:/projects/My-Game/test/app/platform/account_game_play_history_test.dart
+00:00 +0: D:/projects/My-Game/test/app/platform/account_game_play_history_test.dart: migrates once to durable storage and survives disposable-cache eviction
+00:00 +1: D:/projects/My-Game/test/app/platform/account_game_play_history_test.dart: persists two game durations across midnight in the verified namespace
+00:00 +2: D:/projects/My-Game/test/app/platform/account_game_play_history_test.dart: manual wall-clock adjustment cannot increase elapsed play
+00:00 +3: D:/projects/My-Game/test/app/platform/account_game_play_history_test.dart: write failure retains the exact delta and retry does not double-count it
+00:00 +4: D:/projects/My-Game/test/app/platform/account_game_play_history_test.dart: checkpoint persists completed minutes and retirement stops the timer
+00:00 +5: D:/projects/My-Game/test/app/platform/account_game_play_history_test.dart: a replaced account can neither record nor read from the retired scope
+00:00 +6: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: the actual sign-in gate publishes the verified scope once before Home
+00:00 +7: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: sign-in discards verification when the credential changes mid-request
+00:00 +8: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual composition switches both ways, purges only old cache and restores only owning pending references
+00:00 +9: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: push failure is durable and retried using that account credentials on activation
+00:00 +10: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: logout preserves pending journal; next verified sign-in removes only server-confirmed resolved references
+00:00 +11: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: failed server logout retains verified identity, scope and pending visibility until Retry
+00:00 +12: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: confirmed logout retries only local cleanup and does not resend revoked-session logout
+00:00 +13: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: confirmed logout never initializes a server bookmark read
+00:00 +14: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: cleanup Retry cannot erase credentials installed by an independent newer session
+00:00 +15: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:00 +16: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:00 +17: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:00 +18: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:00 +19: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +20: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +21: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +22: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +23: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +24: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +25: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +26: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +27: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +28: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +29: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +30: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +31: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +32: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +33: D:/projects/My-Game/test/app/dev_account_lifecycle_integration_test.dart: actual destination reaches Home after its own verified account-switch commit
+00:01 +34: All tests passed!

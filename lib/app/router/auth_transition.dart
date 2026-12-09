@@ -102,14 +102,14 @@ class AuthTransitionRoute extends PageRoute<void> {
     Animation<double> secondaryAnimation,
     Widget child,
   ) {
-    if (MediaQuery.disableAnimationsOf(context)) return child;
+    final reduced = MediaQuery.disableAnimationsOf(context);
     // The onboarding hand-off keeps its own soft-in below (D-138).
     final under = _underOnboarding
         ? kAlwaysDismissedAnimation
         : secondaryAnimation;
     return PageMotionScope(
-      animation: animation,
-      secondaryAnimation: under,
+      animation: reduced ? kAlwaysCompleteAnimation : animation,
+      secondaryAnimation: reduced ? kAlwaysDismissedAnimation : under,
       child: page.wholePage
           ? PageBodyMotion(child: PageMotionScope.none(child: child))
           : child,

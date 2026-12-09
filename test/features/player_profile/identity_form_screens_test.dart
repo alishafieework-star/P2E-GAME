@@ -43,8 +43,11 @@ Widget host(
 );
 Finder button(String id) =>
     find.byWidgetPredicate((w) => w is AppButton && w.elementId == id);
-Finder plate(String id) => find.byKey(ValueKey('account.identity.$id.plate'));
-Finder editor(String id) => find.byKey(ValueKey('account.identity.$id.editor'));
+Finder plate(String id) => find.byKey(ValueKey('account.identity.$id.visual'));
+Finder editor(String id) => find.descendant(
+  of: find.byKey(ValueKey('account.identity.$id.editor')),
+  matching: find.byType(EditableText),
+);
 
 void main() {
   for (final scale in [1.0, 2.0]) {
@@ -108,21 +111,25 @@ void main() {
           }
           await tester.ensureVisible(editor('first-name'));
           await tester.showKeyboard(editor('first-name'));
-          await tester.pump();
-          final focusedGlyph = find.byWidgetPredicate(
-            (widget) =>
-                widget is AccountSourceArtwork &&
-                widget.artwork == SettingsAccountArtwork.kycNameFieldFocused,
+          await tester.pumpAndSettle();
+          // D-417: Master Base Label keeps the leading glyph; focus is the
+          // Outline/Base 2 stroke on the Input Container only.
+          BoxBorder? stroke(String id) {
+            final box = tester.widget<DecoratedBox>(
+              find
+                  .ancestor(of: plate(id), matching: find.byType(DecoratedBox))
+                  .first,
+            );
+            return (box.decoration as BoxDecoration).border;
+          }
+
+          expect((stroke('first-name')! as Border).top.width, 2);
+          expect((stroke('last-name')! as Border).top.width, 1.5);
+          final glyph = find.descendant(
+            of: plate('first-name'),
+            matching: find.byType(AccountSourceArtwork),
           );
-          expect(
-            find.descendant(of: plate('first-name'), matching: focusedGlyph),
-            findsOneWidget,
-          );
-          expect(
-            find.descendant(of: plate('last-name'), matching: focusedGlyph),
-            findsNothing,
-          );
-          expect(tester.getSize(focusedGlyph), const Size(24, 24));
+          expect(tester.getSize(glyph), const Size(24, 24));
           if (scale == 1 && !rtl) {
             await tester.pumpWidget(name(keyboard: 331));
             await tester.pumpAndSettle();
@@ -132,7 +139,7 @@ void main() {
               'phase08-identity-name-focused-d333',
               configuration: {
                 'source': '23168:227276',
-                'scope': 'exact focused source glyph with simulated IME inset; native IME evidence is D-332',
+                'scope': 'D-417 focused Base Label with simulated IME inset; native IME evidence is D-332',
               },
             );
           }
@@ -143,14 +150,8 @@ void main() {
             tester.widget<EditableText>(editor('last-name')).focusNode.hasFocus,
             isTrue,
           );
-          expect(
-            find.descendant(of: plate('first-name'), matching: focusedGlyph),
-            findsNothing,
-          );
-          expect(
-            find.descendant(of: plate('last-name'), matching: focusedGlyph),
-            findsOneWidget,
-          );
+          expect((stroke('first-name')! as Border).top.width, 1.5);
+          expect((stroke('last-name')! as Border).top.width, 2);
           await tester.pumpWidget(name(keyboard: 280));
           await tester.pumpAndSettle();
           await tester.ensureVisible(button('account.identity.name.primary'));

@@ -89,12 +89,30 @@ void main() {
           }
           final input = tester.widget<EditableText>(find.byType(EditableText));
           expect(input.style.fontSize, 16);
-          expect(input.style.fontWeight, FontWeight.w400);
+          // D-417: Master input text is SemiBold; the empty placeholder is
+          // Regular.
+          expect(input.style.fontWeight, FontWeight.w600);
+          final hint = tester.widget<Text>(
+            find.text(
+              persian
+                  ? 'چند کلمه دربارهٔ سبک بازی‌ات…'
+                  : 'A few words about how you play…',
+            ),
+          );
+          expect(hint.style!.fontWeight, FontWeight.w400);
           expect(input.maxLines, isNull);
           final identity = tester.widget<ElementIdentity>(
-            find.byType(ElementIdentity),
+            find
+                .byWidgetPredicate(
+                  (w) =>
+                      w is ElementIdentity &&
+                      w.elementId == 'account.edit.bio' &&
+                      w.runtimeLocator?.slotPath == null,
+                )
+                .first,
           );
-          expect(identity.variantId, '23168:224780');
+          // D-417: Master Base Label Text Field, State=Default.
+          expect(identity.variantId, persian ? '21056:1383' : '18994:23695');
           await captureProductEvidence(
             tester,
             find.byKey(const ValueKey('bio.capture')),
@@ -102,7 +120,7 @@ void main() {
             configuration: {
               'locale': persian ? 'fa' : 'en',
               'textScale': scale,
-              'sourceNode': '23168:224780',
+              'sourceNode': persian ? '21056:1383' : '18994:23695',
               'scope': 'isolated Bio, not complete Edit appearance acceptance',
             },
           );
@@ -127,10 +145,11 @@ void main() {
     final field = tester.widget<EditableText>(find.byType(EditableText));
     expect(field.focusNode.hasFocus, isTrue);
     expect(tester.takeException(), isNull);
-    final identity = tester.widget<ElementIdentity>(
+    for (final identity in tester.widgetList<ElementIdentity>(
       find.byType(ElementIdentity),
-    );
-    expect(identity.resolved.toString(), isNot(contains('First line')));
+    )) {
+      expect(identity.resolved.toString(), isNot(contains('First line')));
+    }
   });
 
   testWidgets('pending Save leaves the Bio control read-only', (tester) async {

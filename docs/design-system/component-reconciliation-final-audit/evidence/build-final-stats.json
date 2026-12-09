@@ -1,0 +1,126 @@
+{
+ "counts": {
+  "components": 157,
+  "variants": 1023,
+  "families": 32,
+  "buckets": {
+   "EXISTS": 104,
+   "PARTIAL": 5,
+   "NF": 23,
+   "NONSTANDARD": 4,
+   "OOS": 1,
+   "NIY": 20
+  },
+  "phase1Buckets": {
+   "EXISTS": 100,
+   "PARTIAL": 2,
+   "CAND": 14,
+   "NIY": 21,
+   "NF": 20
+  },
+  "implementations": 253,
+  "implsStillPresent": 253,
+  "independentImplementations": 197,
+  "parallelImplementations": 121,
+  "productUses": 888,
+  "uses": 1004,
+  "identity": {
+   "STANDARD_DYNAMIC_FILEKEY": 6,
+   "NONE": 129,
+   "STANDARD_LEGACY_FILEKEY": 24,
+   "PARTIAL_ELEMENTID_ONLY": 94
+  },
+  "innerRows": 256,
+  "inner": {
+   "USES_CANONICAL_CHILD": 33,
+   "REBUILT_AS_OTHER_CLASS": 28,
+   "PARENT_HAS_NO_CLASS_IMPL": 16,
+   "USES_NON_CANONICAL_CHILD": 29,
+   "REBUILT_INLINE": 47,
+   "NOT_FOUND_IN_SUBTREE": 58,
+   "NOT_IN_SUBTREE_SLOT_POSSIBLE": 11,
+   "PARENT_NOT_IMPLEMENTED": 25,
+   "LIBRARY_ASSET": 9
+  },
+  "duplicateSubtreeGroups": 41,
+  "duplicateCrossFeature": 17,
+  "innerRebuiltDuplicates": 75,
+  "dsTokenCoupling": 18,
+  "dsFeatureTokenExports": 17,
+  "layerViolations": {
+   "Local->other feature": 6,
+   "L1 component depends on a feature-named generated token file (F-003)": 18
+  },
+  "hiddenPatternClasses": 140,
+  "unmappedWidgetClasses": 455,
+  "unmappedReused2": 161,
+  "migrationTargets": 438,
+  "codeIdentityFileKeys": [
+   {
+    "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+    "isMaster": false,
+    "occurrences": 416,
+    "files": 24,
+    "sampleFiles": "lib/features/auth/src/presentation/auth_entry_screen.dart lib/features/games/src/presentation/details/widgets/game_about_card.dart lib/features/games/src/presentation/details/widgets/game_media_tile.dart lib/features/games/src/presentation/details/widgets/game_primary_data.dart lib/features/games/src/presentation/details/widgets/game_ratings.dart"
+   },
+   {
+    "fileKey": "fIJ70UuEUkL93YMFsNeket",
+    "isMaster": false,
+    "occurrences": 13,
+    "files": 12,
+    "sampleFiles": "lib/features/games/src/presentation/widgets/games_component_identity.dart lib/features/player_profile/src/presentation/widgets/account_choice_sheet_surface.dart lib/features/player_profile/src/presentation/widgets/account_menu_item.dart lib/features/player_profile/src/presentation/widgets/address_map_attribution.dart lib/features/tour/src/presentation/widgets/games_tour_message.dart"
+   },
+   {
+    "fileKey": "6j6P4U7CuCpb2veyJfXKoW",
+    "isMaster": false,
+    "occurrences": 1,
+    "files": 1,
+    "sampleFiles": "lib/features/missions/src/presentation/widgets/mission_reward_button.dart"
+   },
+   {
+    "fileKey": "7BurKbCwclcabEGJ7cLcKz",
+    "isMaster": false,
+    "occurrences": 5,
+    "files": 5,
+    "sampleFiles": "packages/design_system/lib/src/components/badges/app_status_chip.dart packages/design_system/lib/src/components/chips/app_filter_chip.dart packages/design_system/lib/src/components/collections/app_key_value_row.dart packages/design_system/lib/src/components/navigation/app_sticky_action_bar.dart packages/design_system/lib/src/components/tabs/app_segmented_tabs.dart"
+   },
+   {
+    "fileKey": "zfeAauxjuQsZW3ymibOIFi",
+    "isMaster": false,
+    "occurrences": 2,
+    "files": 1,
+    "sampleFiles": "packages/design_system/lib/src/icons/generated/icon_registry.g.dart"
+   }
+  ],
+  "ast": {
+   "files": 1178,
+   "productFiles": 827,
+   "testFiles": 263,
+   "classes": 2027,
+   "widgetClasses": 850,
+   "stateClasses": 209,
+   "productWidgetClasses": 811,
+   "calls": 28589,
+   "shapes": 4288,
+   "edges": 1838,
+   "phase1Impls": 253,
+   "phase1ImplsStillPresent": 253
+  }
+ },
+ "written": {
+  "families": 32,
+  "reval": 157,
+  "impl": 253,
+  "inner": 256,
+  "dup": 41,
+  "hidden": 140,
+  "hiddenSum": 16,
+  "viol": 24,
+  "idkeys": 5,
+  "tokens": 253,
+  "edges": 1838,
+  "mig": 438,
+  "levels": 157,
+  "unmapped": 455
+ }
+}

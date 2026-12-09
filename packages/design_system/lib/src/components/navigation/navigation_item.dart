@@ -7,6 +7,7 @@ import 'package:flutter/semantics.dart' show OrdinalSortKey;
 
 import '../../icons/app_icon.dart';
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../interaction/press_action.dart';
 import '../../tokens/button_motion.dart';
 import '../../tokens/navigation_spec.dart';
@@ -240,6 +241,12 @@ class _NavigationItemPresentationState
         ],
       ),
     );
+    // Master Vertical Navigation Item 18422:11155 (Dark), Default/Active.
+    final masterIds = s.brightness == Brightness.dark
+        ? (s.state == AppNavigationItemState.active
+              ? (state: 'Active', en: '18422:11154', fa: '21032:114328')
+              : (state: 'Default', en: '18422:11156', fa: '21032:114310'))
+        : null;
     return ElementIdentity(
       elementId: id,
       runtimeLocator: UiIdentityScope.resolve(
@@ -248,11 +255,15 @@ class _NavigationItemPresentationState
       ),
       componentId: 'navigation.item',
       structureRef: 'navigation.item',
-      fileKey: s.fileKey,
-      variantId: s.id,
+      fileKey: masterIds == null ? s.fileKey : DesignSource.masterFileKey,
+      variantId: masterIds == null
+          ? s.id
+          : (w.persian ? masterIds.fa : masterIds.en),
       componentSetId: s.setId,
       rawSetName: s.setName,
-      rawVariantName: s.rawName,
+      rawVariantName: masterIds == null
+          ? s.rawName
+          : 'State=${masterIds.state}, Language=${w.persian ? 'FA' : 'EN'}',
       variants: {
         'state': s.state.name,
         'theme': s.brightness.name,

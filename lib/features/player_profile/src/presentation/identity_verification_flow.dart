@@ -26,6 +26,8 @@ import 'widgets/account_menu_status_view.dart';
 import 'widgets/identity_document_camera_surface.dart';
 import 'widgets/identity_entry_surfaces.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+
 /// Owns view state and actions for one authenticated verification route.
 /// Capture and outcome authority stay with the capture ports and server.
 class IdentityVerificationFlow extends ConsumerStatefulWidget {
@@ -78,6 +80,8 @@ class _IdentityVerificationFlowState
     _scope = ref.read(sessionScopeProvider);
     _routeCommands = _commands..bindRoute(_routeOwner);
     _routeCamera = _camera;
+    final lifecycle = WidgetsBinding.instance.lifecycleState;
+    _visible = lifecycle == null || lifecycle == AppLifecycleState.resumed;
     WidgetsBinding.instance.addObserver(this);
   }
 
@@ -95,7 +99,9 @@ class _IdentityVerificationFlowState
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (!_current || state == AppLifecycleState.inactive) return;
+    // D-376: loss of focus can last without hidden/paused (notification shade,
+    // interrupted calls). Only our own permission/chooser owns that exception.
+    if (!_current || (state == AppLifecycleState.inactive && _external)) return;
     _visible = state == AppLifecycleState.resumed;
     if (!_visible && !_external && _backgroundCleanup == null) {
       final step = _protocol.snapshot?.step;
@@ -267,7 +273,23 @@ class _IdentityVerificationFlowState
     if (selected != null && _current) setState(() => _country = selected);
   }
 
-  Widget _status({required bool busy, Future<void> Function()? retry}) {
+  String _cameraMessage(
+    AppLocalizations s,
+    String? error, {
+    bool face = false,
+  }) => switch (error) {
+    'capture_paused' => s.accountIdentityCameraPaused,
+    'camera_permission_denied' ||
+    'permission_required' => s.accountIdentityCameraAccessDenied,
+    'camera_unavailable' when face => s.accountIdentityFrontCameraUnavailable,
+    _ => s.accountIdentityCameraFailed,
+  };
+
+  Widget _status({
+    required bool busy,
+    Future<void> Function()? retry,
+    String? message,
+  }) {
     final s = AppLocalizations.of(context);
     return AccountMenuStatusView(
       close: AccountMenuClose(
@@ -280,7 +302,7 @@ class _IdentityVerificationFlowState
           ? s.accountIdentityPreparing
           : _denied
           ? s.accountIdentityCameraAccessDenied
-          : s.accountDetailError,
+          : message ?? s.accountDetailError,
       retryLabel: s.accountDetailRetry,
       onRetry: retry == null ? null : () => unawaited(_run(retry)),
     );
@@ -336,6 +358,7 @@ class _IdentityVerificationFlowState
     IdentityFaceCaptureState face,
     bool reviewing,
   ) {
+    final s = AppLocalizations.of(context);
     final snapshot = protocol.snapshot;
     final options = protocol.options;
     final busy =
@@ -367,8 +390,16 @@ class _IdentityVerificationFlowState
       );
     }
     if (reviewing) {
-      if ((_denied || documents.error != null || _documentSuspended) && !busy) {
-        return _status(busy: false, retry: _continueFront);
+      // D-376: an interruption preserves the local photo and its explicit
+      // Yes/Retake review. A generic Retry must not stand in for approval.
+      final failed =
+          documents.error != null && documents.error != 'capture_paused';
+      if ((_denied || failed) && !busy) {
+        return _status(
+          busy: false,
+          retry: _continueFront,
+          message: _cameraMessage(s, documents.error),
+        );
       }
       return IdentityFrontReviewScreen(
         jpeg: documents.photograph!,
@@ -438,6 +469,7 @@ class _IdentityVerificationFlowState
             _documentSuspended) {
           return _status(
             busy: busy,
+            message: _cameraMessage(s, documents.error),
             retry: documents.photograph == null
                 ? _openDocument
                 : () async {
@@ -466,7 +498,11 @@ class _IdentityVerificationFlowState
       case IdentityVerificationStep.faceCamera:
         final camera = face.camera;
         if (camera == null || face.error != null || !_visible) {
-          return _status(busy: busy, retry: _openFace);
+          return _status(
+            busy: busy,
+            retry: _openFace,
+            message: _cameraMessage(s, face.error, face: true),
+          );
         }
         return IdentityFaceCameraScreen(
           preview: camera.buildPreview(),

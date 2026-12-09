@@ -1,4 +1,4 @@
-import 'widgets/shop_money_icon.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -18,6 +18,8 @@ import 'widgets/shop_identity.dart';
 import 'widgets/shop_receipt_machine.dart';
 import 'widgets/shop_transaction_card.dart';
 import 'widgets/shop_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Shop history. Frame `106:25342` is the phone page. Filter opens
 /// `106:25402`. A row opens one receipt machine (D-168). Filter applies to
@@ -250,7 +252,12 @@ class _ShopHistoryScreenState extends ConsumerState<ShopHistoryScreen> {
       amount: count(entry.price),
       titleEmphasis: count(entry.amount),
       amountUnit: cash ? strings.shopCashUnit : strings.homePointsUnit,
-      amountIcon: ShopMoneyIcon(cash ? ShopCurrency.cash : ShopCurrency.points),
+      amountIcon: cash
+          ? null
+          : const PriceTagIcon(
+              PriceTagIconType.points,
+              size: PriceTagIconSize.medium,
+            ),
       status: entry.succeeded
           ? ShopTransactionStatus.success
           : ShopTransactionStatus.failed,

@@ -152,6 +152,103 @@ void main() {
     expect(identity.variants['hasHeader'], 'true');
     expect(identity.declared['value'], 0.6);
   });
+
+  // P4/FAM-04: Master Progress Bar 19882:62 (6px, Gradient/Brand, 5% steps).
+  for (final fa in [false, true]) {
+    for (final percent in [0, 5, 50, 100]) {
+      testWidgets(
+        'brand tone matches Master Value=$percent ${fa ? "FA" : "EN"}',
+        (tester) async {
+          await tester.pumpWidget(
+            MaterialApp(
+              locale: Locale(fa ? 'fa' : 'en'),
+              theme: AppThemeFactory.build(
+                brightness: Brightness.dark,
+                skin: productSkin,
+              ),
+              home: UiIdentityScope(
+                routeName: 'test.progress-bars',
+                child: Directionality(
+                  textDirection: fa ? TextDirection.rtl : TextDirection.ltr,
+                  child: Scaffold(
+                    body: Align(
+                      alignment: AlignmentDirectional.topStart,
+                      child: SizedBox(
+                        width: 306,
+                        child: Localizations(
+                          locale: Locale(fa ? 'fa' : 'en'),
+                          delegates: const [
+                            DefaultWidgetsLocalizations.delegate,
+                          ],
+                          child: Directionality(
+                            textDirection: fa
+                                ? TextDirection.rtl
+                                : TextDirection.ltr,
+                            child: AppProgressBar(
+                              elementId: 'progress.test-brand',
+                              value: percent / 100,
+                              tone: AppProgressTone.brand,
+                              animated: false,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          );
+          await tester.pump();
+          expect(tester.getSize(find.byType(AppProgressBar)).height, 6);
+          final track = tester.getRect(find.byType(ClipRRect));
+          expect(track.width, 306);
+          if (percent > 0) {
+            final fill = tester.getRect(
+              find.byKey(const ValueKey('progress-brand-fill')),
+            );
+            expect(fill.width, closeTo(306 * percent / 100, 0.01));
+            expect(fill.height, 6);
+            // The fill starts at the directional start (right edge in FA).
+            if (fa) {
+              expect(fill.right, closeTo(track.right, 0.01));
+            } else {
+              expect(fill.left, closeTo(track.left, 0.01));
+            }
+            final deco =
+                tester
+                        .widget<Container>(
+                          find.byKey(const ValueKey('progress-brand-fill')),
+                        )
+                        .decoration!
+                    as BoxDecoration;
+            final gradient = deco.gradient! as LinearGradient;
+            expect(gradient.colors, const [
+              Color(0xFF00A6F4),
+              Color(0xFF8A38F5),
+              Color(0xFFFF2056),
+            ]);
+            expect(gradient.stops, const [0, 0.5, 1]);
+            expect(gradient.begin, Alignment.centerLeft);
+          }
+          final identity = tester.widget<ElementIdentity>(
+            find.byType(ElementIdentity),
+          );
+          expect(identity.fileKey, DesignSource.masterFileKey);
+          expect(identity.componentSetId, '19882:62');
+          final k = percent ~/ 5;
+          expect(
+            identity.variantId,
+            fa ? '21032:${113453 + 2 * k}' : '19882:${20 + 2 * k}',
+          );
+          expect(
+            identity.rawVariantName,
+            'Value=$percent, Language=${fa ? 'FA' : 'EN'}',
+          );
+        },
+      );
+    }
+  }
 }
 
 Widget _host(Brightness brightness, Widget child) => MaterialApp(

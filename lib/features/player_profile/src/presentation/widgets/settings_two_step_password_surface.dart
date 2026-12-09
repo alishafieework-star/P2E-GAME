@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'settings_password_field.dart';
+import '../../../../../shared/widgets/reveal_focused_field.dart';
+
 import 'settings_password_surfaces.dart';
 import 'settings_password_text_link.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 /// Independent Two-step continuation under D-254, sharing source anatomy only.
 class SettingsTwoStepPasswordSurface extends StatefulWidget {
@@ -78,15 +81,21 @@ class _SettingsTwoStepPasswordSurfaceState
           // D-254: independent recovery continuation remains deferred.
         ),
       ),
-      child: SettingsPasswordField(
+      child: AppPasswordField(
         elementId: 'account.two-step.password.current',
-        kind: SettingsPasswordKind.twoStepCurrent,
-        controller: _controller,
         label: widget.fieldLabel,
-        hint: widget.fieldHint,
-        showLabel: widget.showPassword,
-        hideLabel: widget.hidePassword,
-      ),
+        showPasswordLabel: widget.showPassword,
+        hidePasswordLabel: widget.hidePassword,
+        options: FieldInputOptions(
+          controller: _controller,
+          hint: widget.fieldHint,
+
+          keyboardType: TextInputType.visiblePassword,
+          textInputAction: TextInputAction.done,
+          // PHYSICAL: passwords retain LTR editing regardless of UI locale.
+          textDirection: TextDirection.ltr,
+        ),
+      ).keepVisibleAboveKeyboard(),
     );
   }
 }

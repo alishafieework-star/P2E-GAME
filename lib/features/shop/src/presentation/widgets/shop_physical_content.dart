@@ -5,6 +5,8 @@ import 'package:p2e_design_system/design_system.dart';
 import 'shop_identity.dart';
 import 'shop_source_artwork.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 /// Source media placeholder. Playback remains deferred under D-187. It is
 /// decorative and does not expose a fake interactive play control.
 class ShopPhysicalMedia extends StatelessWidget {

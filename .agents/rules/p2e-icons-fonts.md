@@ -1,7 +1,7 @@
 ---
 trigger: glob
-description: "Rules for icon SVG assets, the AppIcon registry and bundled fonts. Apply when editing assets/icons, assets/fonts or lib/ui/icons."
-globs: "assets/icons/**, assets/fonts/**, lib/ui/icons/**, packages/design_system/assets/**, packages/design_system/lib/src/icons/**"
+description: "Rules for icon SVG assets, the AppIcon registry and bundled fonts. Apply when editing assets/icons, assets/fonts or packages/design_system/lib/src/icons."
+globs: "assets/icons/**, assets/fonts/**, packages/design_system/assets/**, packages/design_system/lib/src/icons/**"
 ---
 <!-- GENERATED from docs/agents/rules/icons-fonts.md by tool/agents/sync_agent_files.dart. Do not edit; edit the source. -->
 

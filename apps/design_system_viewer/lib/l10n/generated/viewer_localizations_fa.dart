@@ -990,6 +990,9 @@ class ViewerLocalizationsFa extends ViewerLocalizations {
   String get fieldPresentationDetached => 'فیلد مستقل فروشگاه';
 
   @override
+  String get fieldPresentationLabeled => 'فیلد متنی با برچسب پایه';
+
+  @override
   String get fieldDetachedNotice =>
       'پیش‌نمایش چیدمان مهندسی با آیکون نمونه از رجیستری. عنوان، بازخورد، دکمه اعمال و تصویر محصول در اختیار بخش مصرف‌کننده است؛ تعداد نمونه‌های منبع تغییر نمی‌کند.';
 

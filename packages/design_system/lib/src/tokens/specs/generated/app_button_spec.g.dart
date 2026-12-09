@@ -1,10 +1,14 @@
 // GENERATED – do not edit
 // Source: docs/snapshots/2026-10-19_development-buttons. Component geometry, not new design tokens.
+// Snapshot: 2026-10-19_development-buttons
+// Layer: spec (Inspector data)
 // dart run tool/tokens/generate_button_spec.dart
+import '../../../identity/generated/design_source.g.dart';
+
 const Map<String, dynamic> appButtonSpecData = {
   "schemaVersion": "1.0.0",
   "source": "docs/snapshots/2026-10-19_development-buttons",
-  "fileKey": "7PGTHT5CQzbTsWZQnPIQce",
+  "fileKey": DesignSource.legacyDevelopmentFileKey,
   "status": "DEVELOPMENT",
   "variants": [
     {

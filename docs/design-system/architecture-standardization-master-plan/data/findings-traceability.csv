@@ -1,0 +1,173 @@
+source,id,title,rootCause,adrOrRule,phase,familyOrArea,planAction
+F,F-001,منبع Figma در کد و مستندات به فایل ممیزی‌شده وصل نیست,RC-1,ADR-DS-01,"P0, P1",all,Master به‌عنوان منبع؛ Snapshot مرجع
+F,F-002,مدل Theme در Figma عوض شده اما Pipeline و قوانین Token هنوز مدل قدیم را فرض می‌کنند,RC-2,ADR-DS-03,P2,Theme,Semantic از Theme collection با modes
+F,F-003,Pipeline توکن چندمنبعی است و توکن‌های اختصاصی Feature داخل پکیج Design System تولید می‌شوند,RC-2,"ADR-DS-03, R-DS-01/02",P2,Token,سه سطح Token؛ ۱۷ export → 0
+F,F-004,Contractهای v2 (Home، Mission، Settings، Shop) به Nodeهای فایل‌های دیگر وصل‌اند؛ تطابق با صفحات Components فایل فعلی تأیید نمی‌شود,RC-1,"ADR-DS-01, ADR-DS-04","P1, P4-P6",Contracts v2,node-map و بازبینی Contract در چرخه
+F,F-005,Node مرجع OTP Field در کد قدیمی است,RC-3,ADR-DS-04,"P3, P4",FAM-04,OTP Identity از رجیستری
+F,F-006,تعریف سه سطح (Global L1 / Global L2 / Local) در مستندات متناقض است و تصمیم ثبت‌شده ندارد,RC-6,ADR-DS-02,P0,all,ثبت سطوح
+F,F-007,tool/check_architecture.dart چند قانون مهم را پوشش نمی‌دهد,RC-5,"ADR-DS-11, 04 §5",P1,Checker,قوانین جدید Checker
+F,F-008,Variant «Gradient» دکمه در AppButton وجود ندارد,RC-7,ADR-DS-06,P4,FAM-01,Gradient → Variant یا extension (OD-03)
+F,F-009,محور Language=EN|FA در تقریباً همه Setهای جدید Figma؛ معادل یا تصمیم در Flutter ندارد,RC-7,ADR-DS-06,"P0, P4",all,Language با Directionality
+F,F-010,AppButton پارامترهای Color (backgroundColor/foregroundColor/borderColor) دارد,RC-7,ADR-DS-06,P4,FAM-01,حذف پارامتر Color
+F,F-011,Set «Base Label Text Field» (Warning، Leading Icon، Multiline) پیاده نشده است,RC-7,ADR-DS-06,P4,FAM-04,EXTEND Label Text Field
+F,F-012,خانواده‌های Figma بدون پیاده‌سازی Flutter,—,ADR-DS-12,OUT,FAM-26/29/31,DEFER (OD-04)
+F,F-013,Toast سه پیاده‌سازی مستقل دارد و هیچ‌کدام با Toast System فعلی منطبق نیست,RC-5,ADR-DS-08,P4,FAM-09,CR-04 AppToast
+F,F-014,AppSegmentedTabs با Tabs System فعلی Figma تطابق ندارد,RC-4,ADR-DS-06,P4,FAM-10,Parity Tabs و Segmented
+F,F-015,پیاده‌سازی‌های موازی برای یک الگوی Figma,RC-5,ADR-DS-08,P4-P6,all,طبقه‌بندی چهارحالته
+F,F-016,کامپوننت‌های عمومی بلااستفاده و بازپیاده‌سازی همان نقش,RC-5,ADR-DS-08,P7,all,حذف Legacy بعد از صفر مصرف
+F,F-017,کامپوننت‌های DS به توکن‌ها و Presentationهای با نام Feature وابسته‌اند,RC-2,ADR-DS-03,P2,Token,همان F-003
+F,F-018,AppProgressBar با Progress Bar System تفاوت هندسی و رنگی دارد,RC-4,ADR-DS-10,P4,FAM-12,Parity Progress
+F,F-019,Price Tag System (72 Variant) معادل واحد ندارد,RC-5,ADR-DS-07,P5,FAM-11,خانواده PriceTag
+F,F-020,Binding رنگ Tonal بین اندازه‌های دکمه در Figma ناهمسان است,RC-1,ADR-DS-01 (erratum),P4,FAM-01,ثبت Erratum؛ طبق Master
+F,F-021,محورهای App Bar و Navigator با Figma فعلی هم‌خوان نیستند,RC-7,ADR-DS-06,P4,FAM-14/15,محورها مطابق Master
+F,F-022,SettingsRow در Feature است ولی در Figma کامپوننت Common (سراسری) است,RC-6,ADR-DS-02,P5,FAM-17,ListRow در L2
+F,F-024,ویجت‌های عمومی پرمصرف بدون ElementIdentity در فایل,RC-3,"ADR-DS-04, R-REG-01",P3-P6,all,Identity اجباری L1/L2
+F,F-025,actionOnAccent در Light با Palette/On Primary فرق دارد,RC-2,ADR-DS-03,P2,Theme,از Theme collection
+F,F-026,نام‌های Supporting Colors در Figma تغییر کرده و کد هنوز با نام قدیم (String) resolve می‌کند,RC-2,ADR-DS-03,P2,Theme,Resolve با Variable ID، نه نام
+F,F-027,Collection «Base Color» از 2 به 27 متغیر رسیده؛ کد بخشی را دارد و نقش‌های بدون معادل Figma هم دارد,RC-2,ADR-DS-03,P2,Token,Base Color کامل
+F,F-028,Typography: Token مرکزی وجود ندارد؛ Persian در Figma Kalameh است و در کد Vazirmatn,RC-2,ADR-DS-03,P2,Typography,OD-06 Persian
+F,F-029,Effect، Spacing و Radius در Figma متغیر/Style ندارند,RC-2,ADR-DS-03,P2,Token,figma-measured
+F,F-030,۳۰٪ فراخوانی‌های AppButton رنگ را Override می‌کنند,RC-7,ADR-DS-06,P4,FAM-01,Enum tone و codemod
+F,F-031,Durationهای خام در Featureها,RC-5,R-RAW-01,"P1, P6",features,Ratchet → 0
+F,F-032,TextField خام در ویجت‌های Feature,RC-5,R-RAW-02,"P1, P4, P6",FAM-04,Canonical TextField
+F,F-033,سطح لمسی با TextButton.styleFrom در حدود 40 جای Feature بازسازی شده,RC-5,"R-RAW-02, ADR-DS-07","P1, P4, P6",FAM-01/02,AppButton یا AppIconButton
+F,F-034,جهت گرادیان فیزیکی بدون برچسب PHYSICAL,RC-5,R-RAW-03,"P1, P6",features,PHYSICAL یا Directional
+F,F-035,elementId تکراری در Literalها,RC-3,ADR-DS-04,P3,Identity,elementId از رجیستری
+F,F-036,designRef/componentId به فایل کپی اشاره دارد و رجیستری componentId↔Figma Set وجود ندارد,RC-3,ADR-DS-04,"P1, P3",Identity,رجیستری componentId↔Set
+F,F-038,ویجت‌های lib/shared/widgets با فقط یک مصرف‌کننده Feature,RC-6,ADR-DS-02,P5,shared/widgets,بازگشت تک‌مالک‌ها به فیچر
+F,F-039,مستندات و قوانین Agent با وضعیت فعلی همگام نیستند,RC-6,"ADR-DS-11, R-DOC-01",P0,docs,به‌روزرسانی Ruleها
+F,F-040,ماتریس مرجع لایه‌ها کامپوننت‌هایی را «تصویب‌شده» می‌داند که وجود ندارند,RC-5,ADR-DS-05,"P0, P1",docs,رجیستری تولیدی جای ماتریس دستی
+F,F-041,محورهای Button System ناقص و ناهمسان‌اند,RC-1,ADR-DS-06 + R-### طراح,P4,FAM-01,محورها از Master؛ ناهمسانی → Erratum
+F,F-042,Badge: نام محور «Button» و Stroke ناهمسان,RC-1,ADR-DS-06 + Erratum,P4,FAM-03,نام خام در Contract
+F,F-043,باقی‌مانده محور Theme در کامپوننت‌ها با وجود Variable Mode,RC-7,ADR-DS-06,"P2, P4",all,محور Theme با Brightness
+F,F-044,خانواده‌های تکراری Wallet/Transaction در Figma,RC-1,R-### طراح (OD-08),OUT,FAM-31,درخواست طراح
+F,F-045,چند خانواده مستقل برای نشانگر صفحه/گام,RC-5,"ADR-DS-07, CR-05",P4,FAM-13,AppPageIndicator واحد
+F,F-046,استفاده مستقیم از Primitive palette در کامپوننت‌های Figma,RC-1,R-### طراح + ADR-DS-03,P2,Token,نقش Semantic در کد؛ درخواست طراح
+F,F-047,نام‌گذاری ناهمسان در Figma,RC-1,Erratum,P0,docs,نام خام در Contract
+F,F-048,هیچ اعتبارسنجی رندر خودکار در برابر Figma فعلی وجود ندارد,RC-4,ADR-DS-10,P3,all,Parity harness
+F,F-049,برابری Light/Dark برای ویجت‌های Settings شکسته است,RC-2,"ADR-DS-03, ADR-DS-10","P2, P5",FAM-17,Parity Light/Dark
+F,F-050,Override O-001 را می‌توان با Status/Warning جایگزین کرد,RC-2,ADR-DS-03,P4,FAM-03,حذف O-001 با نقش Status
+F,F-051,رنگ خام در لوگوی Startup,RC-2,Override register,P6,onboarding,O-### یا Token
+RF,RF-001,فایل Figma Copy (7PGTHT5CQzbTsWZQnPIQce) از طریق Figma MCP قابل خواندن نبود؛ مسیر C از Snapshotها و Contractهای مخزن انجام شد,RC-1,ADR-DS-01,P1,Snapshot,Master خواندنی؛ کپی فقط Snapshot
+RF,RF-002,رقم «۵۲ کامپوننت مفقود» در ممیزی قبلی بیش‌برآورد بود,—,—,done,—,اصلاح‌شده در ممیزی نهایی
+RF,RF-003,Base Label Text Field مفقود نیست؛ AppTextField بخشی از آن را دارد (State Warning و trailing Verified ندارد) و چهار Field محلی موازی وجود دارد,RC-7,ADR-DS-06,P4,FAM-04,EXTEND
+RF,RF-004,Radio Box به‌صورت SettingsRecoveryOption (و دو موازی) پیاده شده است,RC-6,ADR-DS-02,P5,FAM-05,L2 ChoiceOption
+RF,RF-005,Icon Button در DS نیست ولی شش پیاده‌سازی محلی ۳۲px وجود دارد,RC-5,"ADR-DS-07, CR-01",P4,FAM-02,AppIconButton
+RF,RF-006,Step Wizard همان AddressSteps است,RC-6,ADR-DS-02,P4/P5,FAM-13,StepWizard L2
+RF,RF-007,Sponsored Studio Card یک Variant از StudioCard است (sponsored),RC-7,ADR-DS-06,P5,FAM-22,Variant sponsored
+RF,RF-008,Chat Message (Short/Long) نامزد ShopPhysicalMessageBubble است,—,ADR-DS-12,OUT,FAM-29,Local در Shop
+RF,RF-009,AppRadio دیگر بلااستفاده نیست؛ در account_followups مصرف می‌شود,—,—,done,FAM-05,اصلاح‌شده
+RF,RF-010,یافته MISSING_STATE برای Leaderboard Row رد شد؛ حالت Skeleton با _NameSkeleton وجود دارد,—,—,done,FAM-27,رد شد
+RF,RF-011,Variant Gradient دکمه فقط در ShopGradientButton (Shop) وجود دارد؛ Gradient Icon Button هیچ پیاده‌سازی ندارد,RC-7,ADR-DS-06 (OD-03),P4,FAM-01,Gradient
+RF,RF-012,صفحات App Bar «Store» و «Store Sub Page» فقط در _ShopAppBar پیاده شده‌اند,RC-7,ADR-DS-06,P4,FAM-14,Store AppBar Variant
+RF,RF-013,آیتم Navigator حالت Hover ندارد و برچسب Social در کد Leaderboard است,RC-7,ADR-DS-06,P4,FAM-15,Hover state؛ برچسب Social (OD-04)
+RF,RF-014,DownloadGameRow حالت Waiting ندارد,RC-7,ADR-DS-06,P5,FAM-23,EXTEND Waiting
+RF,RF-015,Inventory Item وضعیت Used و Activated ندارد,RC-7,ADR-DS-06,P6,FAM-28,EXTEND Used/Activated
+RF,RF-016,Shop Card نوع Voucher ندارد,RC-7,ADR-DS-06,P6,FAM-28,EXTEND Voucher (در صورت نیاز محصول)
+RF,RF-017,Map Marker فقط Pin را پوشش می‌دهد و یک Marker رستری (D-283) دارد,RC-1,D-283,P6,FAM-19,استثنای مصوب
+RF,RF-018,Price Tag محورهای نوع‌دار Type×Size×Style ندارد و هشت پیاده‌سازی موازی دارد,RC-5,ADR-DS-06/07,P5,FAM-11,محورهای Type×Size×Style
+RF,RF-019,ویجت‌های عمومی بدون هیچ مصرف کشف‌شده: ShopPriceLine، ShopTicketDivider، MissionStoryCard، FeaturedGameHero,RC-5,ADR-DS-08,P7,all,حذف بعد از تأیید صفر مصرف
+RF,RF-020,کامپوننت‌های DS که فقط در Viewer مصرف می‌شوند: AppNavigationItem (1)، AppKeyValueRow (9)، AppStickyActionBar (3). AppStatusChip نیز ۱۶ از ۱۷ مصرفش در Viewer است,RC-5,ADR-DS-08,P4/P5,FAM-15/18,AppKeyValueRow پایه DetailsCard
+RF,RF-021,مقادیر بصری خام داخل کامپوننت‌های DS بدون برچسب OVERRIDE: AppSegmentedTabs=12، AppKeyValueRow=7، AppStatusChip=4، AppStickyActionBar=4، AppProgressBar=3,RC-2,"ADR-DS-03, R-TOK",P4,FAM-10/18,Token یا OVERRIDE
+RF,RF-022,75 کلاس عمومی نگاشت‌شده هیچ سازوکار شناسه‌ای در خود کلاس ندارند (نه ElementIdentity، نه پارامتر/آرگومان elementId),RC-3,ADR-DS-04,P3-P6,all,Identity
+RF,RF-023,۱۷ کامپوننت از ۲۲ کامپوننت Wallet پس از جست‌وجوی عمیق پیدا نشدند و هیچ تصمیم دامنه‌ای برای Wallet ثبت نشده است,—,ADR-DS-12 (OD-04),OUT,FAM-31,تصمیم محدوده
+RF,RF-024,کامپوننت‌های Support به‌دلیل D-232/D-235 (Help Center غیرفعال) هنوز پیاده نشده‌اند,—,ADR-DS-12,OUT,FAM-29,D-232/D-235
+RF,RF-025,کامپوننت‌های Social پیاده نشده‌اند؛ تب Social در Shell یک TabPlaceholder است,—,ADR-DS-12,OUT,FAM-26,TabPlaceholder
+RF,RF-026,60 کامپوننت Figma بیش از یک پیاده‌سازی مستقل در Flutter دارند,RC-5,ADR-DS-08,P4-P6,all,۱۰۹ موازی
+RF,RF-027,از 468 Variant با Language=FA، 352 مورد فقط از طریق Directionality پوشش دارند (بقیه به کامپوننت‌های NF/NIY تعلق دارند) و رندر FA/RTL انجام نشده است,RC-7,ADR-DS-06,P4,all,Language با Directionality؛ ۱۱۶ مورد باقی در چرخه
+RF,RF-028,تعریف سه سطح L1/L2/Local هنوز تصمیم ثبت‌شده ندارد؛ سطح پیشنهادی در گزارش ۱۰ فقط پیشنهاد است,RC-6,ADR-DS-02,P0,all,ثبت سطوح
+RF,RF-029,هیچ رندر Flutter یا مقایسه Golden انجام نشد؛ وضعیت بصری ۱۳۵ کامپوننت UNVERIFIED و ۲۲ کامپوننت PARTIALLY_VERIFIED است,RC-4,ADR-DS-10,P3,all,Parity
+RF,RF-030,در فایل اصلی Light twinها حذف و با Variable Mode ادغام شده‌اند؛ Node IDهای Light قدیمی در کد فقط از طریق Snapshot قابل ردیابی‌اند,RC-3,ADR-DS-04,P1,Identity,node-map (Light twin → mode)
+RF,RF-031,مصرف AppIcon در AST صفر دیده می‌شود چون از طریق Subclassها (AssetAppIcon و …) ساخته می‌شود؛ این یک false positive روش‌شناختی است,—,R-REG-01 (subclass),P1,Icons,اسکنر subclass را دنبال کند
+FA,FA-01,هیچ Identity در کد به Master اشاره نمی‌کند (۴۳۷ Literal قدیمی),RC-3,"ADR-DS-04, R-ID-01","P1, P3-P6",,
+FA,FA-02,۱۲۹ پیاده‌سازی بدون Identity و ۹۴ فقط elementId,RC-3,"ADR-DS-04, R-REG-01",P3-P6,,
+FA,FA-03,۱۸ کامپوننت L1 به Token فیچری وابسته‌اند,RC-2,"ADR-DS-03, R-DS-01",P2,,
+FA,FA-04,فقط ۱۵٪ اجزای درونی Composite از Canonical استفاده می‌کنند,RC-5,"ADR-DS-07, R-CMP-01",P5,,
+FA,FA-05,۴۱ گروه زیردرخت تکراری (۱۷ بین‌فیچری),RC-5,ADR-DS-07/08,P4-P6,,
+FA,FA-06,۱۴۰ کلاس الگوی پنهان و ۴۵۵ کلاس unmapped,RC-5,"ADR-DS-05, 07 §۲","P1, P4-P6",,
+FA,FA-07,۷۰/۷۰ Golden پاس ولی اثبات Figma نیستند,RC-4,ADR-DS-10,"P3, P7",,
+FA,FA-08,۶ وابستگی Local→فیچر دیگر (اصلاح: با featureEdges مصوب‌اند),RC-6,ADR-DS-02,P5,,
+FA,FA-09,۴۳۸ ردیف مهاجرت (اصلاح: ۳۰۷ یکتا از ۱۰۹ موازی),—,07 §۲,done,,
+FA,FA-10,۹ Canonical ناسازگار با سطح یا خصوصی,RC-6,05 §۳ CR-01..09,"P4, P5",,
+FA,FA-11,۵۸ Inner part NOT_FOUND و ۱۱ SLOT_POSSIBLE تأییدنشده,RC-4,07 §۲,P4-P6,,
+FA,FA-12,محدوده Wallet/Support/Social,—,ADR-DS-12,OUT,,
+FA,FA-13,fileKeyهای ناشناخته 7BurK… و zfeAaux…,RC-1,ADR-DS-04 (OD-09),P3,,
+BL,BL-001,تصمیم مالک: fileKey مرجع برای Identity و Spec ها (7P9rK…) و نگاشت nodeIdهای قدیمی,,ADR-DS-01/04,"P1, P3",Identity,
+BL,BL-002,ثبت قانون سطوح L1/L2/Local در decisions.md (با اجازه مالک),,ADR-DS-02,P0,Architecture,
+BL,BL-003,جدا کردن Token فیچری از L1 (F-003),,ADR-DS-03,P2,Token,
+BL,BL-004,پیاده‌سازی Theme collection با Mode (F-002),,ADR-DS-03,P2,Theme,
+BL,BL-005,Harness ایزوله Render↔Figma برای L1 و تأیید Baselineهای D-047,,ADR-DS-10,P3,Visual,
+BL,BL-006,یکسان‌سازی Small Fill Button روی IMP-001 AppButton,,ADR-DS-08 / FAM-01,P4,Buttons,
+BL,BL-007,یکسان‌سازی Medium Fill Button روی IMP-001 AppButton,,ADR-DS-08 / FAM-01,P4,Buttons,
+BL,BL-008,یکسان‌سازی Small Button روی IMP-001 AppButton,,ADR-DS-08 / FAM-01,P4,Buttons,
+BL,BL-009,یکسان‌سازی Medium Button روی IMP-001 AppButton,,ADR-DS-08 / FAM-01,P4,Buttons,
+BL,BL-010,یکسان‌سازی Small Badge Base روی IMP-003 AppBadge,,ADR-DS-08 / FAM-03,P4,Badges,
+BL,BL-011,یکسان‌سازی Medium Badge Base روی IMP-003 AppBadge,,ADR-DS-08 / FAM-03,P4,Badges,
+BL,BL-012,یکسان‌سازی Large Badge Base روی IMP-003 AppBadge,,ADR-DS-08 / FAM-03,P4,Badges,
+BL,BL-013,یکسان‌سازی Base Label Text Field روی IMP-010 AppTextField,,ADR-DS-08 / FAM-04,P4,Text Fields,
+BL,BL-014,یکسان‌سازی Base Password Field روی IMP-016 AppPasswordField,,ADR-DS-08 / FAM-04,P4,Text Fields,
+BL,BL-015,یکسان‌سازی OTP Field روی IMP-018 AppOtpField,,ADR-DS-08 / FAM-04,P4,Text Fields,
+BL,BL-016,یکسان‌سازی Media Thumbnail روی IMP-025 GameMediaTile,,ADR-DS-08 / FAM-08 + CR-03,P4,Media Thumbnail,Canonical اصلاح شد
+BL,BL-017,یکسان‌سازی Toast روی IMP-029 ConfirmationToast,,ADR-DS-08 / FAM-09 + CR-04,P4,Toast and Notification,Canonical اصلاح شد
+BL,BL-018,یکسان‌سازی Tabs روی IMP-033 AppSegmentedTabs,,ADR-DS-08 / FAM-10,P4,Tabs and Segmented Control,
+BL,BL-019,یکسان‌سازی Tab Item روی IMP-033 AppSegmentedTabs,,ADR-DS-08 / FAM-10,P4,Tabs and Segmented Control,
+BL,BL-020,یکسان‌سازی Chip روی IMP-040 AppFilterChip,,ADR-DS-08 / FAM-07,P4,Chips,
+BL,BL-021,یکسان‌سازی Radio روی IMP-023 AppRadioPresentation,,ADR-DS-08 / FAM-05,P4,"Radio, Choice and Theme selection",
+BL,BL-022,یکسان‌سازی Progress Bar روی IMP-061 AppProgressBar,,ADR-DS-08 / FAM-12,P4,Progress Bar,
+BL,BL-023,یکسان‌سازی Icon Button روی IMP-067 AddressMapIconAction,,ADR-DS-08 / FAM-02 + CR-01,P4,Icon Buttons,Canonical اصلاح شد
+BL,BL-024,یکسان‌سازی Tour Focus Ring روی IMP-073 TourSpotlight,,ADR-DS-08 / FAM-13 + CR-06,P4,"Steps, Tour and Pager",Canonical اصلاح شد
+BL,BL-025,یکسان‌سازی Tour Step Dot روی IMP-077 _Progress,,ADR-DS-08 / FAM-13 + CR-05,P4,"Steps, Tour and Pager",Canonical اصلاح شد
+BL,BL-026,یکسان‌سازی App Bar Container روی IMP-079 AppBarContent,,ADR-DS-08 / FAM-14,P4,App Bar,
+BL,BL-027,یکسان‌سازی Page Header روی IMP-092 ProfilePageHeading,,ADR-DS-08 / FAM-16 + CR-07,P4,Page and Section Headers,Canonical اصلاح شد
+BL,BL-028,یکسان‌سازی Section Header روی IMP-098 AppSectionHeader,,ADR-DS-08 / FAM-16,P4,Page and Section Headers,
+BL,BL-029,یکسان‌سازی Divider روی IMP-113 LabeledDivider,,ADR-DS-07 / FAM-17 Divider sub-family + CR-02,P4,"List, Settings and Menu rows",Canonical اصلاح شد
+BL,BL-030,یکسان‌سازی Pager Dots روی IMP-246 AppPageIndicator,,ADR-DS-08 / FAM-13,P4,"Steps, Tour and Pager",
+BL,BL-031,ارتقا/ساخت Media Thumbnail در L1 از IMP-025 GameMediaTile,,ADR-DS-08 / FAM-08 + CR-03,P4,Media Thumbnail,Canonical اصلاح شد
+BL,BL-032,ارتقا/ساخت Icon Button در L1 از IMP-067 AddressMapIconAction,,ADR-DS-08 / FAM-02 + CR-01,P4,Icon Buttons,Canonical اصلاح شد
+BL,BL-033,ارتقا/ساخت Tour Focus Ring در L1 از IMP-073 TourSpotlight,,ADR-DS-08 / FAM-13 + CR-06,P4,"Steps, Tour and Pager",Canonical اصلاح شد
+BL,BL-034,ارتقا/ساخت Tour Step Dot در L1 از IMP-077 _Progress,,ADR-DS-08 / FAM-13 + CR-05,P4,"Steps, Tour and Pager",Canonical اصلاح شد
+BL,BL-035,ارتقا/ساخت Divider در L1 از IMP-113 LabeledDivider,,ADR-DS-07 / FAM-17 Divider sub-family + CR-02,P4,"List, Settings and Menu rows",Canonical اصلاح شد
+BL,BL-036,انتقال به L2 و یکسان‌سازی Radio Box,,ADR-DS-02 / بخش L2 در همان چرخه خانواده L1,P4,"Radio, Choice and Theme selection",
+BL,BL-037,یکسان‌سازی Price Tag / Points,,ADR-DS-08 / FAM-11,P5,Price Tag (Points / Icon),
+BL,BL-038,یکسان‌سازی Price Tag / Icon,,ADR-DS-08 / FAM-11,P5,Price Tag (Points / Icon),
+BL,BL-039,انتقال به L2 و یکسان‌سازی Step Wizard,,ADR-DS-02 / بخش L2 در همان چرخه خانواده L1,P4,"Steps, Tour and Pager",
+BL,BL-040,انتقال به L2 و یکسان‌سازی Settings Row,,ADR-DS-08 / FAM-17,P5,"List, Settings and Menu rows",
+BL,BL-041,انتقال به L2 و یکسان‌سازی Details Card,,ADR-DS-08 / FAM-18 + CR-08,P5,"Details, Receipt and Bottom CTA",Canonical اصلاح شد
+BL,BL-042,انتقال به L2 و یکسان‌سازی Bottom CTA,,ADR-DS-08 / FAM-18 + CR-09,P5,"Details, Receipt and Bottom CTA",Canonical اصلاح شد
+BL,BL-043,انتقال به L2 و یکسان‌سازی Reel Card,,ADR-DS-08 / FAM-20,P6,Home modules,
+BL,BL-044,انتقال به L2 و یکسان‌سازی Quest Node,,ADR-DS-08 / FAM-21,P5,Mission Card and Quest,
+BL,BL-045,انتقال به L2 و یکسان‌سازی Quest Segment,,ADR-DS-08 / FAM-21,P5,Mission Card and Quest,
+BL,BL-046,انتقال به L2 و یکسان‌سازی Mission Card,,ADR-DS-08 / FAM-21,P5,Mission Card and Quest,
+BL,BL-047,انتقال به L2 و یکسان‌سازی Timer,,ADR-DS-08 / FAM-21,P5,Mission Card and Quest,
+BL,BL-048,انتقال به L2 و یکسان‌سازی Game Compact Card,,ADR-DS-08 / FAM-22,P5,Game cards,
+BL,BL-049,انتقال به L2 و یکسان‌سازی Games Expand Card,,ADR-DS-08 / FAM-22,P5,Game cards,
+BL,BL-050,یکسان‌سازی Game Row,,ADR-DS-08 / FAM-23,P5,Game rows,
+BL,BL-051,انتقال به L2 و یکسان‌سازی Game List Row,,ADR-DS-08 / FAM-23,P5,Game rows,
+BL,BL-052,انتقال به L2 و یکسان‌سازی Sponsored Game Card,,ADR-DS-08 / FAM-22,P5,Game cards,
+BL,BL-053,یکسان‌سازی Leaderboard Row,,ADR-DS-08 / FAM-27,P5,Leaderboard,
+BL,BL-054,انتقال به L2 و یکسان‌سازی Receipt Card,,ADR-DS-08 / FAM-18,P5,"Details, Receipt and Bottom CTA",
+BL,BL-055,انتقال به L2 و یکسان‌سازی Chat Message / Long,,ADR-DS-08 / FAM-29,OUT,Support and Chat,
+BL,BL-056,انتقال به L2 و یکسان‌سازی Menu Item,,ADR-DS-08 / FAM-17,P5,"List, Settings and Menu rows",
+BL,BL-057,انتقال به L2 و یکسان‌سازی Stat Tile,,ADR-DS-08 / FAM-30,P5,"Profile, Stats and Identity verification",
+BL,BL-058,انتقال به L2 و یکسان‌سازی Choice Row,,ADR-DS-02 / بخش L2 در همان چرخه خانواده L1,P4,"Radio, Choice and Theme selection",
+BL,BL-059,انتقال به L2 و یکسان‌سازی Signed-in Account,,ADR-DS-08 / FAM-32,P5,Signed-in Account,
+BL,BL-060,استفاده از Price Tag / Points استاندارد در Composite ها,,ADR-DS-07,P5,Inner parts,
+BL,BL-061,استفاده از Large Badge Base استاندارد در Composite ها,,ADR-DS-07,P5,Inner parts,
+BL,BL-062,استفاده از Small Button استاندارد در Composite ها,,ADR-DS-07,P5,Inner parts,
+BL,BL-063,استفاده از Radio استاندارد در Composite ها,,ADR-DS-07,P5,Inner parts,
+BL,BL-064,استفاده از Price Tag / Icon استاندارد در Composite ها,,ADR-DS-07,P5,Inner parts,
+BL,BL-065,استفاده از Small Fill Button استاندارد در Composite ها,,ADR-DS-07,P5,Inner parts,
+BL,BL-066,Canonical برای Sheet، Avatar، Reward/Coin,,ADR-DS-07,"P1 (طبقه‌بندی), P4 (AppSheet), P5 (PlayerAvatar, PriceTag)",Hidden,
+BL,BL-067,ادغام List Item / Toggle,,ADR-DS-08 / FAM-06,P4,Switch and Toggle rows,
+BL,BL-068,ادغام Map,,ADR-DS-08 / FAM-19,P6,Map and Address,
+BL,BL-069,ادغام Game Hero Card,,ADR-DS-08 / FAM-22,P5,Game cards,
+BL,BL-070,ادغام Studio Game Row,,ADR-DS-08 / FAM-23,P5,Game rows,
+BL,BL-071,ادغام Shop Card,,ADR-DS-08 / FAM-28,P6,Shop cards and transactions,
+BL,BL-072,ادغام Inventory Item,,ADR-DS-08 / FAM-28,P6,Shop cards and transactions,
+BL,BL-073,ادغام Achievement Row,,ADR-DS-08 / FAM-30,P5,"Profile, Stats and Identity verification",
+BL,BL-074,ادغام My Game Row,,ADR-DS-08 / FAM-23,P5,Game rows,
+BL,BL-075,ادغام Linked Account Row,,ADR-DS-08 / FAM-17,P5,"List, Settings and Menu rows",
+BL,BL-076,ادغام Camera View,,ADR-DS-08 / FAM-30,P5,"Profile, Stats and Identity verification",
+BL,BL-077,حذف import بین فیچری (home→games/missions، games→missions),,ADR-DS-02 (اصلاح: edgeها مصوب‌اند؛ کارت‌های Presentational به L2 و Edge پس از صفر مصرف حذف),P5,Architecture,
+BL,BL-078,تصمیم محدوده Wallet (۱۷ کامپوننت NF),,ADR-DS-12 (OD-04),OUT,Wallet,
+BL,BL-079,تصمیم برای NF واقعی: Chat Composer، Map Callout، Requirements Card/Row، Report Row، Campaign List Card,,ADR-DS-12 (OD-04),OUT,NF,

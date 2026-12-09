@@ -2,8 +2,15 @@ import 'package:flutter/material.dart';
 
 import '../../icons/app_icon.dart';
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../theme/bundled_typography.dart';
+import '../../theme/skin_theme.dart';
 import '../../theme/themed_role.dart';
+
+/// Look of [AppSegmentedTabs]. [legacy] is the provisional wireframe pill;
+/// [master] follows Master Tabs `19875:200` (P4/FAM-10) and is opt-in until
+/// call sites migrate in separate Before/After PRs (OD-03).
+enum AppSegmentedTabsStyle { legacy, master }
 
 /// Item definition for an [AppSegmentedTabs] tab.
 class AppSegmentedTabItem {
@@ -87,10 +94,15 @@ class AppSegmentedTabs extends StatelessWidget {
     this.onChanged,
     this.height = 44.0,
     this.padding = const EdgeInsetsDirectional.all(4.0),
+    this.style = AppSegmentedTabsStyle.legacy,
   }) : assert(
-         tabs.length >= 2 && tabs.length <= 4,
-         'AppSegmentedTabs requires between 2 and 4 tab items.',
+         tabs.length >= 2 &&
+             tabs.length <= (style == AppSegmentedTabsStyle.master ? 5 : 4),
+         'AppSegmentedTabs requires 2-4 tab items (2-5 for the master style).',
        );
+
+  /// Visual style; defaults to the legacy pill.
+  final AppSegmentedTabsStyle style;
 
   /// Identity contract v1.1 identifier.
   final String elementId;
@@ -113,8 +125,106 @@ class AppSegmentedTabs extends StatelessWidget {
   /// Internal padding around the tabs.
   final EdgeInsetsDirectional padding;
 
+  Widget _buildMaster(BuildContext context) {
+    final colors = SkinTheme.of(context)
+        .valuesFor(Theme.of(context).brightness);
+    final persian = Directionality.of(context) == TextDirection.rtl;
+    final family = BundledTypography.family(persian: persian);
+    TextStyle label(bool selected) => TextStyle(
+      fontFamily: family,
+      fontSize: 12,
+      fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
+      // Master Body-Small: line 14 (EN, -4% tracking) / 18 (FA, no tracking).
+      height: (persian ? 18 : 14) / 12,
+      letterSpacing: persian ? 0 : -0.48,
+      color: colors.color(
+        selected ? 'On Surface/Emphasis' : 'On Surface/Variant',
+      ),
+    );
+    final items = <Widget>[
+      for (var i = 0; i < tabs.length; i++)
+        Expanded(
+          child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: onChanged != null ? () => onChanged!(i) : null,
+            child: Container(
+              key: ValueKey('tabs-master-item-$i'),
+              height: 36,
+              alignment: Alignment.center,
+              padding: const EdgeInsetsDirectional.symmetric(horizontal: 4),
+              decoration: BoxDecoration(
+                color: i == selectedIndex
+                    ? colors.color('Surface Container/Highest')
+                    : null,
+                borderRadius: BorderRadiusDirectional.circular(10),
+              ),
+              child: Text(
+                tabs[i].label,
+                style: label(i == selectedIndex),
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
+          ),
+        ),
+    ];
+    final spaced = <Widget>[
+      for (var i = 0; i < items.length; i++) ...[
+        if (i > 0) const SizedBox(width: 2),
+        items[i],
+      ],
+    ];
+    final n = tabs.length;
+    final enIds = {
+      2: '19875:104',
+      3: '19875:119',
+      4: '19875:140',
+      5: '19875:167',
+    };
+    final faIds = {
+      2: '21059:3375',
+      3: '21059:3379',
+      4: '21059:3384',
+      5: '21059:3390',
+    };
+    return ElementIdentity(
+      elementId: elementId,
+      runtimeLocator: UiIdentityScope.resolve(
+        context,
+        override: runtimeLocator,
+      ),
+      componentId: 'tabs.segmented',
+      structureRef: 'tabs.segmented',
+      fileKey: DesignSource.masterFileKey,
+      variantId: (persian ? faIds : enIds)[n],
+      componentSetId: '19875:200',
+      rawSetName: 'Tabs',
+      rawVariantName: 'Items=$n, Language=${persian ? 'FA' : 'EN'}',
+      variants: {
+        'selectedIndex': selectedIndex.toString(),
+        'tabCount': n.toString(),
+      },
+      declared: {
+        'selectedIndex': selectedIndex,
+        'tabLabels': tabs.map((t) => t.label).toList(),
+      },
+      resolved: const {'status': 'final'},
+      status: 'final',
+      child: Container(
+        key: const ValueKey('tabs-master-row'),
+        padding: const EdgeInsetsDirectional.all(4),
+        decoration: BoxDecoration(
+          color: colors.color('Surface Container/Base'),
+          borderRadius: BorderRadiusDirectional.circular(14),
+        ),
+        child: Row(children: spaced),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
+    if (style == AppSegmentedTabsStyle.master) return _buildMaster(context);
     final containerColor = _SegmentedTabsRoles.container.resolve(context);
     final borderColor = _SegmentedTabsRoles.containerBorder
         .resolve(context)
@@ -238,7 +348,7 @@ class AppSegmentedTabs extends StatelessWidget {
       ),
       componentId: 'tabs.segmented',
       structureRef: 'tabs.segmented',
-      fileKey: '7BurKbCwclcabEGJ7cLcKz',
+      fileKey: DesignSource.legacyLibraryFileKey,
       variantId: '1:1644',
       componentSetId: null,
       rawSetName: 'Segmented Tabs',

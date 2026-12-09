@@ -50,12 +50,26 @@ class AppBarSpec {
   double get actionExtent => metric('spacer', 'height');
   double get horizontalPadding => metric('body', 'paddingLeft');
   Size get sourceSize => Size(metric('body', 'width'), contentHeight);
-  EdgeInsetsDirectional padding(String role) => EdgeInsetsDirectional.fromSTEB(
-    metric(role, 'paddingLeft'),
-    metric(role, 'paddingTop'),
-    metric(role, 'paddingRight'),
-    metric(role, 'paddingBottom'),
-  );
+
+  /// Master Page=Back 18618:13169 and Page=Game 18517:6274 (Dark) draw the
+  /// back glyph at 16 inside the 32 surface, inset 8. The extracted
+  /// development source had 24 inset 4 (D-409).
+  bool get _masterBackGlyph =>
+      brightness == Brightness.dark &&
+      (category == AppBarCategory.back ||
+          category == AppBarCategory.downloadableGame);
+  static const double _masterBackGlyphExtent = 16;
+  EdgeInsetsDirectional padding(String role) =>
+      role == 'backSurface' && _masterBackGlyph
+      ? EdgeInsetsDirectional.all(
+          (metric(role, 'width') - _masterBackGlyphExtent) / 2,
+        )
+      : EdgeInsetsDirectional.fromSTEB(
+          metric(role, 'paddingLeft'),
+          metric(role, 'paddingTop'),
+          metric(role, 'paddingRight'),
+          metric(role, 'paddingBottom'),
+        );
   Color? paint(Map node) {
     final paints = (node['fills'] as List? ?? []).where(
       (p) => p['visible'] != false,
@@ -100,11 +114,20 @@ class AppBarSpec {
   AppIconStyle iconStyle(String role) =>
       AppIconStyle.values.byName(artwork(role)['style']);
   Color? iconColor(String role) => paint(artwork(role)['paintNode']);
-  double iconExtent(String role) =>
-      (artwork(role)['geometry']['width'] as num).toDouble();
+  double iconExtent(String role) => role == 'back' && _masterBackGlyph
+      ? _masterBackGlyphExtent
+      : (artwork(role)['geometry']['width'] as num).toDouble();
   TextStyle textStyle(String role, {bool persian = false}) {
-    final n = part(role), font = metric(role, 'fontSize');
+    final n = part(role);
+    // Master Persian styles (P4/FAM-14): Number-Large 18 for wallet amounts,
+    // Body-Large line 24 for the avatar initial, no tracking.
+    final font = persian && (role == 'pointsValue' || role == 'coinsValue')
+        ? 18.0
+        : metric(role, 'fontSize');
     final spacing = n['letterSpacing'] as Map, line = n['lineHeight'] as Map;
+    final lineHeight = persian && role == 'avatarText'
+        ? 24.0
+        : (line['value'] as num).toDouble();
     return TextStyle(
       inherit: false,
       decoration: TextDecoration.none,
@@ -112,10 +135,11 @@ class AppBarSpec {
       fontSize: font,
       fontWeight:
           FontWeight.values[(n['fontWeight'] as num).toInt() ~/ 100 - 1],
-      height: (line['value'] as num).toDouble() / font,
-      letterSpacing:
-          (spacing['value'] as num).toDouble() *
-          (spacing['unit'] == 'PERCENT' ? font / 100 : 1),
+      height: lineHeight / font,
+      letterSpacing: persian
+          ? 0
+          : (spacing['value'] as num).toDouble() *
+                (spacing['unit'] == 'PERCENT' ? font / 100 : 1),
       color: color(role),
     );
   }

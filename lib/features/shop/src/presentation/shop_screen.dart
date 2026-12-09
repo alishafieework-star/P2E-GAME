@@ -18,10 +18,14 @@ import 'shop_pack_checkout.dart';
 import 'shop_providers.dart';
 import 'widgets/shop_identity.dart';
 import 'widgets/shop_pack_card.dart';
-import 'widgets/shop_money_icon.dart';
+
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
+
 import 'widgets/shop_physical_prize_card.dart';
 import 'widgets/shop_promo_banner.dart';
 import 'widgets/shop_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 ImageProvider _catalogArtwork(String url) => Uri.parse(url).hasScheme
     ? NetworkImage(url)
@@ -205,8 +209,8 @@ class _Ready extends ConsumerWidget {
                           : AssetImage(
                               'assets/images/shop/figma/coin_${catalog.coins[i].coins}.png',
                             ),
-                      pointsIcon: const ShopMoneyIcon(ShopCurrency.points),
-                      cashIcon: const ShopMoneyIcon(ShopCurrency.cash),
+                      pointsIcon: const PriceTagIcon(PriceTagIconType.points),
+                      cashIcon: const PriceTagIcon(PriceTagIconType.rial),
                       coinText: ShopCoinCardText(
                         amount: count(catalog.coins[i].coins),
                         unit: strings.shopCoinCount('').trim(),
@@ -323,7 +327,7 @@ class _Ready extends ConsumerWidget {
                       pointsUnit: strings.homePointsUnit,
                       cashAmount: count(catalog.prizes[i].cash),
                       cashUnit: strings.shopCashUnit,
-                      alternativeLabel: strings.shopOr,
+                      kindLabel: strings.shopPhysicalPrize,
                       ctaLabel: strings.shopViewPack,
                       onCta: () => GoRouter.of(context)
                           .push(AppLocations.shopPrize(catalog.prizes[i].key)),
@@ -369,7 +373,6 @@ class _Ready extends ConsumerWidget {
                       pointsUnit: strings.homePointsUnit,
                       cashAmount: count(p.cash),
                       cashUnit: strings.shopCashUnit,
-                      alternativeLabel: strings.shopOr,
                       priceCaption: strings.shopPackPrice,
                       ctaLabel: strings.shopViewPack,
                     ),
@@ -432,8 +435,8 @@ class _Ready extends ConsumerWidget {
     return ShopPackCard.data(
       cashAmount: pack.cash == null ? null : count(pack.cash!),
       cashUnit: pack.cash == null ? null : strings.shopCashUnit,
-      cashIcon: const ShopMoneyIcon(ShopCurrency.cash),
-      pointsIcon: const ShopMoneyIcon(ShopCurrency.points),
+      cashIcon: const PriceTagIcon(PriceTagIconType.rial),
+      pointsIcon: const PriceTagIcon(PriceTagIconType.points),
       elementId: 'shop.data.pack-$index',
       priceCaption: strings.shopPackPrice,
       dataText: ShopDataCardText(

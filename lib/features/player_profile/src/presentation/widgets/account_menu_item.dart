@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import 'package:mygame_p2e/shared/widgets/list_row.dart';
+
 /// Supported source usages, not inferred master variant axes.
 enum AccountMenuItemKind {
   profile('23168:224146', 'Item · Your profile'),
@@ -18,11 +20,9 @@ enum AccountMenuItemKind {
   final String sourceNode, rawName;
 }
 
-/// The standard v2 Account row; see settings_menu_item_instance.md.
-///
-/// This single-owner composition is intentionally kept in the feature. The
-/// caller supplies prepared content/actions and remains responsible for the
-/// trailing component's own contract and the exact original icon artwork.
+/// The v2 Account menu row. Re-based on the L2 [ListRow] Trailing=badge,
+/// Master Menu Item `21058:74580` (D-430): the optional [badge] is the Large
+/// primary `AppBadge`; Sign out uses the destructive tone.
 class AccountMenuItem extends StatelessWidget {
   const AccountMenuItem({
     super.key,
@@ -30,7 +30,7 @@ class AccountMenuItem extends StatelessWidget {
     required this.label,
     required this.leadingIcon,
     required this.onPressed,
-    this.trailing,
+    this.badge,
     this.kind = AccountMenuItemKind.profile,
   });
 
@@ -38,18 +38,19 @@ class AccountMenuItem extends StatelessWidget {
   final String label;
   final AppIcon leadingIcon;
   final VoidCallback? onPressed;
-  final Widget? trailing;
+
+  /// Prepared badge text (count, balance, call to action).
+  final String? badge;
   final AccountMenuItemKind kind;
 
   @override
   Widget build(BuildContext context) {
-    final brightness = Theme.of(context).brightness;
     assert(
-      brightness == Brightness.dark,
+      Theme.of(context).brightness == Brightness.dark,
       'New Settings Light awaits its source design (D-231).',
     );
     assert(
-      trailing == null ||
+      badge == null ||
           const {
             AccountMenuItemKind.verification,
             AccountMenuItemKind.addresses,
@@ -58,80 +59,16 @@ class AccountMenuItem extends StatelessWidget {
           }.contains(kind),
       'The selected source Menu Item has no trailing badge.',
     );
-    final signOut = kind == AccountMenuItemKind.signOut;
-    final roles = SkinTheme.of(context).valuesFor(brightness);
-    final ink = signOut ? roles.rose500 : roles.onSurfaceEmphasis;
-    final persian = Directionality.of(context) == TextDirection.rtl;
-
-    return ElementIdentity(
+    return ListRow(
       elementId: elementId,
-      runtimeLocator: UiIdentityScope.resolve(context),
-      componentId: 'account.menu-item',
-      structureRef: 'account.menu-item',
-      fileKey: 'fIJ70UuEUkL93YMFsNeket',
-      variantId: kind.sourceNode,
-      componentSetId: null,
-      rawSetName: 'Menu Item',
-      rawVariantName: kind.rawName,
-      variants: {
-        'kind': kind.name,
-        'hasTrailing': (trailing != null).toString(),
-        'enabled': (onPressed != null).toString(),
-      },
-      declared: const {},
-      resolved: {
-        'sourceScope': signOut
-            ? 'Dark Sign out instance; master axes unverified'
-            : 'standard Dark instance; master axes unverified',
-      },
-      child: PressAction(
-        onPressed: onPressed,
-        pressedScale: ButtonMotion.rowPressedScale,
-        style: ButtonStyle(
-          padding: const WidgetStatePropertyAll(EdgeInsets.zero),
-          minimumSize: const WidgetStatePropertyAll(Size.zero),
-          foregroundColor: WidgetStatePropertyAll(ink),
-          alignment: AlignmentDirectional.centerStart,
-          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-        ),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(
-            minHeight: SettingsMenuItemMetrics.minimumHeight,
-          ),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: SettingsMenuItemMetrics.paddingInline,
-              vertical: SettingsMenuItemMetrics.paddingBlock,
-            ),
-            child: Row(
-              spacing: SettingsMenuItemMetrics.gap,
-              children: [
-                ExcludeSemantics(
-                  child: SizedBox.square(
-                    dimension: SettingsMenuItemMetrics.iconExtent,
-                    child: IconTheme.merge(
-                      data: IconThemeData(
-                        size: SettingsMenuItemMetrics.iconExtent,
-                        color: ink,
-                      ),
-                      child: leadingIcon.forControl(AppIconStyle.outline),
-                    ),
-                  ),
-                ),
-                Expanded(
-                  child: Text(
-                    label,
-                    textAlign: TextAlign.start,
-                    style: SettingsMenuItemText.label(persian: persian)
-                        .copyWith(color: ink),
-                  ),
-                ),
-                ?trailing,
-              ],
-            ),
-          ),
-        ),
-      ),
+      label: label,
+      artwork: leadingIcon,
+      trailing: ListRowTrailing.badge,
+      value: badge,
+      tone: kind == AccountMenuItemKind.signOut
+          ? ListRowTone.destructive
+          : ListRowTone.standard,
+      onPressed: onPressed,
     );
   }
 }

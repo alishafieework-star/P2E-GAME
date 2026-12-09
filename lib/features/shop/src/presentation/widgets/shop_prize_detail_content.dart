@@ -3,9 +3,13 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_artwork_image.dart';
 import 'shop_identity.dart';
-import 'shop_money_icon.dart';
+
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
+
 import 'shop_pack_divider.dart';
 import 'shop_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 class ShopPrizeMediaView {
   const ShopPrizeMediaView({this.image, this.video = false});
@@ -297,8 +301,7 @@ class ShopPrizeDetailContent extends StatelessWidget {
               label: cashActionLabel,
               onPressed: onCash,
               family: AppButtonFamily.hug,
-              backgroundColor: ShopRoles.surfaceHigh.resolve(context),
-              foregroundColor: ShopRoles.emphasis.resolve(context),
+              tone: AppButtonTone.quiet,
             ),
             SizedBox(width: ShopMetrics.gapXl),
             Expanded(
@@ -328,14 +331,14 @@ class ShopPrizeDetailContent extends StatelessWidget {
       alignment: WrapAlignment.end,
       crossAxisAlignment: WrapCrossAlignment.center,
       children: [
-        _price(context, ShopCurrency.points, points, pointsUnit),
+        _price(context, PriceTagIconType.points, points, pointsUnit),
         Text(
           orLabel,
           style: ShopText.bodyRegular.copyWith(
             color: ShopRoles.onSurfaceMuted.resolve(context),
           ),
         ),
-        _price(context, ShopCurrency.cash, cash, cashUnit),
+        _price(context, PriceTagIconType.rial, cash, cashUnit),
       ],
     );
     if (MediaQuery.textScalerOf(context).scale(ShopText.body.fontSize!) >
@@ -360,7 +363,7 @@ class ShopPrizeDetailContent extends StatelessWidget {
 
   Widget _price(
     BuildContext context,
-    ShopCurrency currency,
+    PriceTagIconType currency,
     String amount,
     String unit,
   ) => Row(
@@ -368,7 +371,7 @@ class ShopPrizeDetailContent extends StatelessWidget {
     children: [
       SizedBox.square(
         dimension: ShopMetrics.prizePriceIcon,
-        child: ShopMoneyIcon(currency),
+        child: PriceTagIcon(currency),
       ),
       SizedBox(width: ShopMetrics.gapXs),
       Text.rich(

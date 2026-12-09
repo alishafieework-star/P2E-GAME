@@ -2,8 +2,6 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-export '../../../../../shared/widgets/player_header_artwork.dart';
-
 enum MissionCategoryGlyph { games, apps, platform, qa, surveys }
 
 class MissionRewardArtwork extends AppIcon {

@@ -16,7 +16,7 @@ Widget gamesComponentIdentity(
   runtimeLocator: UiIdentityScope.resolve(context, override: locator),
   componentId: componentId,
   structureRef: componentId,
-  fileKey: 'fIJ70UuEUkL93YMFsNeket',
+  fileKey: DesignSource.legacyGamesFileKey,
   variantId: sourceNode,
   componentSetId: null,
   rawSetName: sourceName,

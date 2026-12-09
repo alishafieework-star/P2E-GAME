@@ -6,6 +6,6 @@ for(const [locale,index]of[['en',0],['fa',1]]){
 const file=`apps/design_system_viewer/l10n/viewer/viewer_${locale}.arb`,arb=JSON.parse(fs.readFileSync(file));
 for(const [key,values]of Object.entries(strings)){arb[key]=values[index];arb['@'+key]={description:'Text Field Viewer: '+key};if(key==='fieldCoverage'||key==='fieldVisibleCount')arb['@'+key].placeholders={count:{type:'int'}};}
 arb.fieldLabel=mergeSelect(arb.fieldLabel,Object.fromEntries(Object.entries(fields).map(([k,v])=>[k,v[index]])),locale==='fa'?'ناموجود':'Unavailable');
-const data=JSON.stringify(arb,null,2)+'\n';if(process.argv.includes('--check')){if(fs.readFileSync(file,'utf8')!==data)throw Error('Stale fields l10n '+locale);}else fs.writeFileSync(file,data);
+const data=JSON.stringify(arb,null,2)+'\n';if(process.argv.includes('--check')){if(fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n')!==data)throw Error('Stale fields l10n '+locale);}else fs.writeFileSync(file,data);
 }
 

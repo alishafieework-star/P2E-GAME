@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import 'account_avatar.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/player_profile.g.dart';
 
 /// Shared player picture. Sizes follow the HTML avatar scale (D-140).
 enum PlayerAvatarSize {

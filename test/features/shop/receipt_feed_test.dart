@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/shop/src/presentation/widgets/receipt_feed.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 void main() {
   test('retains HTML hold fraction and perspective precision', () {

@@ -1,0 +1,13 @@
+{
+  "schema": "p2e.master-button-paints/1",
+  "fileKey": "7P9rKyX2Qketzjwwah4peT",
+  "capturedAt": "2026-12-07",
+  "readOnly": true,
+  "method": "Figma MCP get_variable_defs on Small Fill Button Button=Filled (18436:1612); pixel sample of the Filled renders (design/figma/2026-12-07_button-renders) agrees.",
+  "decision": "OD-03 (Filled): Master wins, owner approved 2026-12-07.",
+  "filled": {
+    "nodeId": "18436:1612",
+    "fill": {"variable": "Palette/Primary", "hex": "#00a6f4"},
+    "label": {"variable": "Palette/On Primary", "hex": "#ffffff"}
+  }
+}

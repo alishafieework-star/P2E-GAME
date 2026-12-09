@@ -27,8 +27,8 @@ function generate(check=false) {
     `const iconRegistryData = <String,Map<String,dynamic>>${dartValue(records)};\n`+
     `const buttonIconSourceKeys = <String,Map<String,String>>${dartValue(buttonIcons)};\n`;
   const temp=path.join(root,'build/icon-generation');fs.mkdirSync(temp,{recursive:true});
-  const file=path.join(temp,'icon_registry.g.dart');fs.writeFileSync(file,code);
-  execFileSync(process.env.DART||'D:/Tools/flutter/bin/cache/dart-sdk/bin/dart.exe',['format',file]);code=fs.readFileSync(file,'utf8');
+  const file=path.join(temp,'icon_registry.g.dart');fs.writeFileSync(file,require('./lib/emit.cjs').designSourceRefs(code,'../../identity/generated/design_source.g.dart'));
+  execFileSync(require('./lib/emit.cjs').dartExe(),['format',file]);code=fs.readFileSync(file,'utf8');
   output('packages/design_system/lib/src/icons/generated/icon_registry.g.dart',code,check);
   const obsolete=path.join(root,'packages/design_system/lib/src/icons/generated/button_icons.g.dart');
   if(check) { if(fs.existsSync(obsolete))throw Error('Obsolete partial icon registry remains'); }

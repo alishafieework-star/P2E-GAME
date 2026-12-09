@@ -9,6 +9,7 @@ import 'package:mygame_p2e/app/platform/account_game_play_history.dart';
 import 'package:mygame_p2e/app/platform/dev_fake_stack.dart';
 import 'package:mygame_p2e/app/platform/game_audio_support.dart';
 import 'package:mygame_p2e/app/platform/game_details_store.dart';
+import 'package:mygame_p2e/app/platform/game_play_history_store.dart';
 import 'package:mygame_p2e/app/platform/http_responsible_break_gateway.dart';
 import 'package:mygame_p2e/app/platform/json_http_transport.dart';
 import 'package:mygame_p2e/app/platform/session_cookie_store.dart';
@@ -30,6 +31,8 @@ import 'package:mygame_p2e/shared/backend/json_transport.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 class _ObservedHistory implements GamePlayHistory {
   _ObservedHistory(this.history);
@@ -93,6 +96,8 @@ void main() {
     final breaks = HttpResponsibleBreakGateway(transport, apiBase);
     final root = await Directory.systemTemp.createTemp('p2e-game-play-probe-');
     addTearDown(() => root.delete(recursive: true));
+    final disposable = Directory('${root.path}/cache');
+    final durable = Directory('${root.path}/support');
     server.listen((request) async {
       request.response.headers.contentType = ContentType.html;
       request.response.write('''
@@ -117,7 +122,10 @@ void main() {
       overrides: [
         clockProvider.overrideWithValue(clock),
         gameDetailsCacheStoreProvider.overrideWithValue(
-          FileJsonStore(Future.value(root)),
+          FileJsonStore(Future.value(disposable)),
+        ),
+        gamePlayHistoryStoreProvider.overrideWithValue(
+          FileJsonStore(Future.value(durable)),
         ),
         gamePlayHistoryProvider.overrideWith(
           (ref) => _ObservedHistory(ref.watch(accountGamePlayHistoryProvider)!),
@@ -220,7 +228,7 @@ void main() {
     expect(thirdSegment, lessThan(const Duration(seconds: 2)));
     final monotonic = Stopwatch()..start();
     final reopened = AccountGamePlayHistory(
-      AccountJsonStore(FileJsonStore(Future.value(root)), actor.id),
+      AccountJsonStore(FileJsonStore(Future.value(durable)), actor.id),
       clock: const SystemClock(),
       elapsed: () => monotonic.elapsed,
       current: () => true,
@@ -398,6 +406,29 @@ void main() {
     await tester.pumpAndSettle();
     await blocked;
     expect(tester.takeException(), isNull);
+    final beforeRetirement = await observed(history);
+    await container.read(accountGamePlayHistoryProvider)!.flushForSessionEnd();
+    container
+        .read(sessionControllerProvider.notifier)
+        .update(SessionStatus.signedOut);
+    container.read(sessionScopeProvider.notifier).advance(null);
+    await tester.pump();
+    await expectLater(history.readRecent(), throwsStateError);
+    if (await disposable.exists()) await disposable.delete(recursive: true);
+    container
+        .read(sessionControllerProvider.notifier)
+        .update(SessionStatus.signedIn);
+    container.read(sessionScopeProvider.notifier).advance('another-account');
+    final otherHistory = container.read(gamePlayHistoryProvider)!;
+    expect(
+      (await otherHistory.readRecent()).every((day) => day.games.isEmpty),
+      isTrue,
+    );
+    container.read(sessionScopeProvider.notifier).advance(actor.id);
+    expect(
+      await observed(container.read(gamePlayHistoryProvider)!),
+      beforeRetirement,
+    );
     final evidence = {
       'firstMilliseconds': first.inMilliseconds,
       'resumedMilliseconds': secondSegment.inMilliseconds,
@@ -414,6 +445,8 @@ void main() {
       'intervalReminderExcludesPause': true,
       'lateNightReminderIsNonmodal': true,
       'longSessionAndUnusualWarningsAreNonmodal': true,
+      'durableHistorySurvivesCacheEvictionAndScopeReentry': true,
+      'retiredHistoryRejectedAndOtherAccountIsEmpty': true,
     };
     binding.reportData = evidence;
     debugPrint('GAME_PLAY_PROBE_FINISHED ${jsonEncode(evidence)}');

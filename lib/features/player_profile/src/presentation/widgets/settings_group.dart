@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/widgets/list_row.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'account_instance_identity.dart';
-import '../../../../../shared/widgets/settings_choice_mark.dart';
-export '../../../../../shared/widgets/settings_choice_mark.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+
+import '../../../../../shared/widgets/settings_text_tone.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _Metrics = SettingsProfileInstanceMetrics;
 typedef _Text = SettingsProfileInstanceText;
@@ -56,6 +61,7 @@ class SettingsGroup extends StatelessWidget {
     required this.sourceNode,
     this.title,
     this.emphasizeText = false,
+    this.tone = SettingsTextTone.source,
     required this.rows,
   });
 
@@ -63,6 +69,7 @@ class SettingsGroup extends StatelessWidget {
   final String? title;
   final List<Widget> rows;
   final bool emphasizeText;
+  final SettingsTextTone tone;
 
   @override
   Widget build(BuildContext context) {
@@ -88,7 +95,9 @@ class SettingsGroup extends StatelessWidget {
                 child: Text(
                   heading,
                   style: _Text.inviteSection(persian: persian).copyWith(
-                    color: emphasizeText
+                    color: tone == SettingsTextTone.uniformGray
+                        ? HtmlJourneyTokens.obGray
+                        : emphasizeText
                         ? roles.onSurfaceEmphasis
                         : roles.onSurfaceVariant,
                   ),
@@ -123,6 +132,9 @@ class SettingsGroup extends StatelessWidget {
 
 enum SettingsValueLayout { flexible, sourceIntrinsic }
 
+/// Settings source row, rendered by the L2 Master [ListRow] (D-429). The
+/// parameters keep the Settings call sites unchanged; the appearance and the
+/// Master identity come from [ListRow].
 class SettingsRow extends StatelessWidget {
   const SettingsRow({
     super.key,
@@ -130,8 +142,7 @@ class SettingsRow extends StatelessWidget {
     required this.sourceNode,
     required this.label,
     this.icon,
-    this.emphasizeIcon = false,
-    this.emphasizeText = false,
+    this.tone = SettingsTextTone.source,
     this.destructive = false,
     this.showChevron = true,
     this.selected,
@@ -146,11 +157,12 @@ class SettingsRow extends StatelessWidget {
     this.onChanged,
   });
 
+  /// [sourceNode] names the Settings v2 source instance; the rendered identity
+  /// is Master Settings Row (D-429).
   final String elementId, sourceNode, label;
   final AppIcon? icon;
-  final bool emphasizeIcon,
-      emphasizeText,
-      hasSwitch,
+  final SettingsTextTone tone;
+  final bool hasSwitch,
       destructive,
       showChevron,
       labelUsesPersian,
@@ -164,178 +176,39 @@ class SettingsRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    final persian = Directionality.of(context) == TextDirection.rtl;
-    final labelPaint = destructive ? roles.rose500 : roles.onSurfaceBase;
-    final chevron = AssetAppIcon(
-      AppIconId.chevronRight,
-      style: AppIconStyle.outline,
-      size: _Metrics.summaryChevron,
-      color: roles.color('On Surface/Variant'),
-      decorative: true,
-    );
-    Widget trailingValue(String text) => Row(
-      mainAxisSize: valueLayout == SettingsValueLayout.sourceIntrinsic
-          ? MainAxisSize.min
-          : MainAxisSize.max,
-      mainAxisAlignment: MainAxisAlignment.end,
-      spacing: _Metrics.settingsRowValueGap,
-      children: [
-        Flexible(
-          child: Text(
-            text,
-            textAlign: TextAlign.end,
-            style: _Text.settingsRowValue(persian: persian)
-                .copyWith(color: SettingsAccountInstanceColors.primary),
-          ),
-        ),
-        if (showChevron) chevron,
-      ],
-    );
-    final row = ConstrainedBox(
-      constraints: const BoxConstraints(
-        minHeight: _Metrics.summaryMinimumHeight,
-      ),
-      child: Padding(
-        padding: const EdgeInsetsDirectional.symmetric(
-          horizontal: _Metrics.preferencePaddingInline,
-          vertical: _Metrics.preferencePaddingBlock,
-        ),
-        child: LayoutBuilder(
-          builder: (context, constraints) => Row(
-            spacing: _Metrics.preferenceGap,
-            children: [
-              SizedBox.square(
-                dimension: _Metrics.preferenceIcon,
-                // The source artwork slot remains reserved when its SVG is pending.
-                child: icon == null
-                    ? null
-                    : IconTheme.merge(
-                        data: IconThemeData(
-                          size: _Metrics.preferenceIcon,
-                          color: emphasizeIcon
-                              ? roles.onSurfaceEmphasis
-                              : labelPaint,
-                        ),
-                        child: icon!.forControl(AppIconStyle.outline),
-                      ),
-              ),
-              Expanded(
-                flex: 2,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  spacing: _Metrics.statGap,
-                  children: [
-                    Text(
-                      label,
-                      style:
-                          _Text.summaryLabel(
-                            persian: persian || labelUsesPersian,
-                          ).copyWith(
-                            color: emphasizeText && !destructive
-                                ? roles.onSurfaceEmphasis
-                                : labelPaint,
-                          ),
-                    ),
-                    if (detail case final detail?)
-                      Text(
-                        detail,
-                        style: _Text.settingsRowDetail(persian: persian)
-                            .copyWith(
-                              color: emphasizeText
-                                  ? roles.onSurfaceBase
-                                  : roles.onSurfaceMuted,
-                            ),
-                      ),
-                  ],
-                ),
-              ),
-              if (hasSwitch)
-                const SizedBox(
-                  width: _Metrics.preferenceSwitchWidth,
-                  height: _Metrics.preferenceSwitchHeight,
-                )
-              else if (selected case final selected?)
-                SettingsChoiceMark(selected: selected)
-              else if (value case final value?)
-                if (valueLayout == SettingsValueLayout.sourceIntrinsic)
-                  ConstrainedBox(
-                    constraints: BoxConstraints(
-                      maxWidth: constraints.maxWidth / 2,
-                    ),
-                    child: IntrinsicWidth(child: trailingValue(value)),
-                  )
-                else
-                  Flexible(
-                    flex: extendedValue ? 2 : 1,
-                    child: trailingValue(value),
-                  )
-              else if (showChevron)
-                chevron,
-            ],
-          ),
-        ),
-      ),
-    );
-    return accountInstanceIdentity(
-      context,
+    final trailing = hasSwitch
+        ? ListRowTrailing.toggle
+        : selected != null
+        ? ListRowTrailing.radio
+        : showChevron
+        ? ListRowTrailing.chevron
+        : ListRowTrailing.value;
+    return ListRow(
       elementId: elementId,
-      componentId: 'account.settings-row',
-      sourceNode: sourceNode,
-      rawName: 'Settings Row',
-      variants: {
-        'control': selected != null
-            ? 'choice'
-            : hasSwitch
-            ? 'switch'
-            : showChevron
-            ? 'chevron'
-            : 'none',
-        'hasOriginalArtwork': (icon != null).toString(),
-        'enabled': (onPressed != null || onChanged != null).toString(),
-      },
-      child: hasSwitch
-          ? Stack(
-              children: [
-                row,
-                if (switchState case final state?)
-                  PositionedDirectional(
-                    top: 0,
-                    bottom: 0,
-                    end: _Metrics.preferencePaddingInline,
-                    child: Center(
-                      child: AppSwitch(
-                        elementId: '$elementId.switch',
-                        label: label,
-                        state: state,
-                        onChanged: onChanged,
-                      ),
-                    ),
-                  ),
-              ],
-            )
-          : Semantics(
-              button: selected == null && (showChevron || onPressed != null),
-              checked: selected,
-              inMutuallyExclusiveGroup: selected == null ? null : true,
-              enabled: selected != null || showChevron || onPressed != null
-                  ? onPressed != null
-                  : null,
-              label: [label, detail, value].whereType<String>().join(', '),
-              onTap: onPressed,
-              child: ExcludeSemantics(
-                child: PressAction(
-                  onPressed: onPressed,
-                  pressedScale: ButtonMotion.rowPressedScale,
-                  style: const ButtonStyle(
-                    padding: WidgetStatePropertyAll(EdgeInsets.zero),
-                    minimumSize: WidgetStatePropertyAll(Size.zero),
-                    tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                  ),
-                  child: row,
-                ),
-              ),
-            ),
+      label: label,
+      detail: detail,
+      artwork: icon,
+      reserveIcon: true,
+      trailing: trailing,
+      tone: tone == SettingsTextTone.uniformGray
+          ? ListRowTone.muted
+          : destructive
+          ? ListRowTone.destructive
+          : ListRowTone.standard,
+      valueLayout: valueLayout == SettingsValueLayout.sourceIntrinsic
+          ? ListRowValueLayout.intrinsic
+          : extendedValue
+          ? ListRowValueLayout.extended
+          : ListRowValueLayout.flexible,
+      value: hasSwitch || selected != null ? null : value,
+      toggled: switchState == AppSwitchState.on,
+      togglePending: hasSwitch && switchState == null,
+      selected: selected ?? false,
+      labelPersian: labelUsesPersian,
+      onPressed: hasSwitch ? null : onPressed,
+      onToggle: onChanged == null
+          ? null
+          : (on) => onChanged!(on ? AppSwitchState.on : AppSwitchState.off),
     );
   }
 }

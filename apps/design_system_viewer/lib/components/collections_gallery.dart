@@ -198,6 +198,14 @@ class _CollectionsGalleryState extends State<CollectionsGallery> {
                   semanticLabel: strings.collectionsPageLabel(page + 1, 3),
                 ),
               ),
+              const SizedBox(height: 12),
+              // Master Step Wizard 20632:203392 (D-438): stretched bars.
+              AppPageIndicator(
+                elementId: 'gallery.collections.step-wizard',
+                count: 3,
+                index: page,
+                style: AppPageIndicatorStyle.stepWizard,
+              ),
             ],
           ),
         ),

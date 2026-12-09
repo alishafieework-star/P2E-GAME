@@ -3,6 +3,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'home_streak_card.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+
 class HomeStreakSheet extends StatelessWidget {
   const HomeStreakSheet({
     super.key,

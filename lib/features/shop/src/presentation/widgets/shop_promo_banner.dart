@@ -4,6 +4,8 @@ import 'package:p2e_design_system/design_system.dart';
 import 'shop_identity.dart';
 import 'shop_artwork_image.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 enum ShopPromoPresentation { discount, prizes }
 
 /// Original background artwork plus live, accessible source text and action.

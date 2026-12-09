@@ -1,5 +1,10 @@
 # Settings v2 — Phase04 implementation report
 
+## Settings color revision and Plus motion — D-368/D-374 — 2026-12-06
+
+See [the current owner-reported repair checkpoint](settings-user-reported-repairs-2026-12-06.md) for implementation, terminal tests and native evidence. It takes precedence over older descriptions of the repaired behavior. Full phase acceptance remains separate; no phase PASS is inferred.
+
+
 Date: 2026-12-01
 Last updated: 2026-12-02
 

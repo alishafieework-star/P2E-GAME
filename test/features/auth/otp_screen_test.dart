@@ -14,6 +14,8 @@ import 'package:p2e_design_system/design_system.dart';
 import '../../support/auth_harness.dart';
 import '../../support/persian_auth_home_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 void main() {
   testWidgets('Persian OTP accepts mixed-script paste and localizes the form', (
     tester,

@@ -1,7 +1,8 @@
 import 'dart:async';
 import 'dart:math' as math;
 
-import '../../tokens/generated/html_journey_tokens.g.dart';
+import '../../tokens/generated/components/interaction_tokens.g.dart';
+import '../../tokens/generated/components/modal_field_tokens.g.dart';
 
 import '../../theme/skin_theme.dart';
 
@@ -180,7 +181,7 @@ class _AppOtpCellState extends State<AppOtpCell>
         return ScaleTransition(
           scale: CurvedAnimation(
             parent: animation,
-            curve: HtmlJourneyTokens.spring,
+            curve: ControlCurves.spring,
           ),
           child: FadeTransition(opacity: animation, child: child),
         );
@@ -191,7 +192,13 @@ class _AppOtpCellState extends State<AppOtpCell>
     final boxDecoration = BoxDecoration(
       color: effectiveSpec.color('body'),
       border: Border.all(
-        color: accent ?? effectiveSpec.color('body', stroke: true)!,
+        // D-447: Master OTP Error (18832:8109) binds Outline/Variant; the
+        // legacy 2026-10-20 snapshot row still binds Outline/Base.
+        color:
+            accent ??
+            (state == 'Error'
+                ? ControlRoles.outlineVariant.resolve(context)
+                : effectiveSpec.color('body', stroke: true)!),
         width: effectiveSpec.number('body', 'strokeWeight'),
       ),
       borderRadius: BorderRadiusDirectional.all(
@@ -226,11 +233,11 @@ class _AppOtpCellState extends State<AppOtpCell>
         if (_wave.isAnimating || t > 0) {
           if (t <= _otpWavePeakTime) {
             final seg = (t / _otpWavePeakTime).clamp(0.0, 1.0);
-            progress = HtmlJourneyTokens.spring.transform(seg);
+            progress = ControlCurves.spring.transform(seg);
           } else {
             final seg = ((t - _otpWavePeakTime) / (1.0 - _otpWavePeakTime))
                 .clamp(0.0, 1.0);
-            progress = 1.0 - HtmlJourneyTokens.spring.transform(seg);
+            progress = 1.0 - ControlCurves.spring.transform(seg);
           }
         }
         final dy = _otpWaveLift * progress;
@@ -378,7 +385,6 @@ class _AppOtpFieldState extends State<AppOtpField>
           brightness,
         ).withSkin(SkinTheme.of(context)),
         composition = FieldMotion.otpComposition;
-    final pad = (composition['padding'] as List).cast<num>();
     final message = widget.feedback.supporting(widget.supportingText);
     final snapshot = FieldRuntimeSnapshot(
       spec: spec,
@@ -431,36 +437,30 @@ class _AppOtpFieldState extends State<AppOtpField>
         if (mounted) widget.onSnapshot?.call(snapshot);
       });
     }
-    final cellWidth = spec.number('body', 'width').toDouble();
-    final gap = (composition['gap'] as num).toDouble();
-    // PHYSICAL: the composition has a fixed Figma width; narrow screens scale
-    // the whole group uniformly instead of clipping the last cell.
-    final groupWidth =
-        pad[0] +
-        pad[2] +
-        widget.length * cellWidth +
-        (widget.sourceDivider
-            ? ((composition['divider'] as Map)['width'] as num).toDouble()
-            : 0.0) +
-        (widget.length + (widget.sourceDivider ? 1 : 0) - 1) * gap;
+    const gap = OtpMasterGeometry.gap;
+    final dividerSpan = widget.sourceDivider
+        ? OtpMasterGeometry.dividerWidth + gap
+        : 0.0;
     final children = <Widget>[];
     for (var i = 0; i < widget.length; i++) {
-      if (i > 0) {
-        children.add(SizedBox(width: (composition['gap'] as num).toDouble()));
-      }
-      if (widget.sourceDivider && i == composition['dividerAfter']) {
-        final line = composition['dividerLine'] as Map<String, dynamic>,
-            divider = composition['divider'] as Map;
+      if (i > 0) children.add(const SizedBox(width: gap));
+      if (widget.sourceDivider && i == OtpMasterGeometry.dividerAfter) {
+        final line = composition['dividerLine'] as Map<String, dynamic>;
         children.add(
-          ColoredBox(
-            color: spec.paint(line, 'strokes')!,
-            child: SizedBox(
-              width: (divider['width'] as num).toDouble(),
-              height: (line['strokeWeight'] as num).toDouble(),
+          DecoratedBox(
+            decoration: BoxDecoration(
+              color: spec.paint(line, 'strokes'),
+              borderRadius: const BorderRadiusDirectional.all(
+                Radius.circular(OtpMasterGeometry.dividerStroke / 2),
+              ),
+            ),
+            child: const SizedBox(
+              width: OtpMasterGeometry.dividerWidth,
+              height: OtpMasterGeometry.dividerStroke,
             ),
           ),
         );
-        children.add(SizedBox(width: (composition['gap'] as num).toDouble()));
+        children.add(const SizedBox(width: gap));
       }
       final cellState = FieldStateMapper.otp(
         active: active == i,
@@ -473,39 +473,37 @@ class _AppOtpFieldState extends State<AppOtpField>
         brightness,
       ).withSkin(SkinTheme.of(context));
       children.add(
-        FieldRuntimeSnapshot(
-          spec: cellSpec,
-          state: cellState,
-          elementId: widget.elementId,
-          locator: snapshot.locator,
-          validation: widget.feedback.validation,
-          enabled: widget.enabled,
-          readOnly: widget.readOnly,
-          focused: active == i,
-          hasContent: i < chars.length,
-          feedbackTone: widget.feedbackTone,
-        ).wrap(
-          AppOtpCell(
-            spec: cellSpec,
-            value: i < chars.length ? chars[i] : '',
-            visualKey: ValueKey('${widget.elementId}.cell.$i'),
-            feedbackTone: widget.feedbackTone,
-          ),
-          slotPath: 'cells.cell${i + 1}',
+        Expanded(
+          child:
+              FieldRuntimeSnapshot(
+                spec: cellSpec,
+                state: cellState,
+                elementId: widget.elementId,
+                locator: snapshot.locator,
+                validation: widget.feedback.validation,
+                enabled: widget.enabled,
+                readOnly: widget.readOnly,
+                focused: active == i,
+                hasContent: i < chars.length,
+                feedbackTone: widget.feedbackTone,
+              ).wrap(
+                AppOtpCell(
+                  spec: cellSpec,
+                  value: i < chars.length ? chars[i] : '',
+                  visualKey: ValueKey('${widget.elementId}.cell.$i'),
+                  feedbackTone: widget.feedbackTone,
+                ),
+                slotPath: 'cells.cell${i + 1}',
+              ),
         ),
       );
     }
     // PHYSICAL: logical code order is LTR regardless of the surrounding UI.
     final cells = Directionality(
       textDirection: TextDirection.ltr,
-      child: Padding(
-        padding: EdgeInsetsDirectional.fromSTEB(
-          pad[0].toDouble(),
-          pad[1].toDouble(),
-          pad[2].toDouble(),
-          pad[3].toDouble(),
-        ),
-        child: Row(mainAxisSize: MainAxisSize.min, children: children),
+      child: SizedBox(
+        height: OtpMasterGeometry.height,
+        child: Row(children: children),
       ),
     );
     final editor = TextField(
@@ -544,15 +542,19 @@ class _AppOtpFieldState extends State<AppOtpField>
             label: widget.label,
             child: LayoutBuilder(
               builder: (context, constraints) {
-                final available = constraints.maxWidth;
+                // Master cells share the available width; an unbounded
+                // parent gets the Master frame width.
+                final width = constraints.hasBoundedWidth
+                    ? constraints.maxWidth
+                    : OtpMasterGeometry.width;
+                final cellWidth =
+                    (width - (widget.length - 1) * gap - dividerSpan) /
+                    widget.length;
                 final group = Listener(
                   onPointerDown: (event) {
                     final pitch = cellWidth + gap;
-                    var x = event.localPosition.dx - pad[0];
-                    if (widget.sourceDivider && x > pitch) {
-                      x -= (composition['divider'] as Map)['width'] as num;
-                      x -= gap;
-                    }
+                    var x = event.localPosition.dx;
+                    if (widget.sourceDivider && x > pitch) x -= dividerSpan;
                     tapped = (x / pitch).floor().clamp(0, widget.length);
                   },
                   child: AnimatedBuilder(
@@ -593,49 +595,83 @@ class _AppOtpFieldState extends State<AppOtpField>
                     ),
                   ),
                 );
-                if (!available.isFinite ||
-                    available <= 0 ||
-                    available >= groupWidth) {
-                  return group;
-                }
-                return SizedBox(
-                  width: available,
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    alignment: AlignmentDirectional.centerStart,
-                    child: group,
-                  ),
-                );
+                return SizedBox(width: width, child: group);
               },
             ),
           ),
           if (message != null && message.trim().isNotEmpty)
             Padding(
-              padding: EdgeInsetsDirectional.only(
-                top: (composition['gap'] as num).toDouble(),
+              padding: const EdgeInsetsDirectional.only(
+                top: OtpMasterGeometry.gap,
               ),
-              child: Semantics(
-                liveRegion: widget.feedback.validation == FieldValidation.error,
-                child: Text(
-                  message,
-                  style:
-                      FieldSpec.lookup(
-                            FieldFamily.textField,
-                            widget.feedback.validation == FieldValidation.error
-                                ? FieldVisualState.error
-                                : FieldVisualState.defaultState,
-                            brightness,
-                          )
-                          .withSkin(SkinTheme.of(context))
-                          .textStyle(
-                            'supportText',
-                            persian:
-                                Directionality.of(context) == TextDirection.rtl,
-                          ),
-                ),
+              child: _OtpSupport(
+                message: message,
+                validation: widget.feedback.validation,
+                // Master OTP Field "Supporting Text Container" (18832:8122)
+                // is the Text Field support box; the status tone keeps its
+                // plain message (Auth, Shop).
+                boxed: widget.feedbackTone == AppOtpFeedbackTone.source,
               ),
             ),
         ],
+      ),
+    );
+  }
+}
+
+class _OtpSupport extends StatelessWidget {
+  const _OtpSupport({
+    required this.message,
+    required this.validation,
+    required this.boxed,
+  });
+  final String message;
+  final FieldValidation validation;
+  final bool boxed;
+
+  @override
+  Widget build(BuildContext context) {
+    final persian = Directionality.of(context) == TextDirection.rtl;
+    final spec = FieldSpec.lookup(
+      FieldFamily.textField,
+      validation == FieldValidation.error
+          ? FieldVisualState.error
+          : FieldVisualState.defaultState,
+      Theme.of(context).brightness,
+    ).withSkin(SkinTheme.of(context));
+    final style = spec.textStyle('supportText', persian: persian);
+    final text = Semantics(
+      liveRegion: validation == FieldValidation.error,
+      child: Text(message, style: style),
+    );
+    if (!boxed) return text;
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: spec.color('support'),
+        borderRadius: BorderRadiusDirectional.all(
+          Radius.circular(spec.number('support', 'cornerRadius')),
+        ),
+      ),
+      child: Padding(
+        key: const ValueKey('otp-supporting'),
+        padding: spec.padding('support'),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            if (spec.icons.isNotEmpty) ...[
+              AssetAppIcon(
+                spec.icon(spec.icons.last).id,
+                style: AppIconStyle.values.byName(
+                  spec.icons.last['style'] as String,
+                ),
+                size: (spec.icons.last['width'] as num).toDouble(),
+                color: style.color,
+              ),
+              SizedBox(width: spec.number('support', 'itemSpacing')),
+            ],
+            Expanded(child: text),
+          ],
+        ),
       ),
     );
   }

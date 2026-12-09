@@ -359,7 +359,7 @@ Widget _gallery() {
         pointsUnit: 'pts',
         cashAmount: '800,000',
         cashUnit: 'IRR',
-        alternativeLabel: 'or',
+        kindLabel: 'Prize',
         ctaLabel: 'Redeem',
       ),
       const ShopPaymentNote(
@@ -517,7 +517,7 @@ Widget _rtlGallery() {
         pointsUnit: 'امتیاز',
         cashAmount: '۸۰۰٬۰۰۰',
         cashUnit: 'ریال',
-        alternativeLabel: 'یا',
+        kindLabel: 'جایزه',
       ),
       const ShopPaymentNote(
         elementId: 'shop.payment-note.rtl',

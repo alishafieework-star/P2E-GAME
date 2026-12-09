@@ -230,6 +230,27 @@ class _BadgeBrowserState extends State<BadgeBrowser> {
                   ),
               ],
             ),
+          const SizedBox(height: 16),
+          // D-398: Master instance tones on Tonal badges.
+          Wrap(
+            key: const ValueKey('badge-tones'),
+            textDirection: TextDirection.ltr,
+            spacing: 12,
+            runSpacing: 12,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              for (final tone in BadgeTone.values.skip(1))
+                for (final size in BadgeSize.values)
+                  AppBadge(
+                    key: ValueKey('badge-tone-${tone.name}-${size.name}'),
+                    elementId: 'viewer.badge.tone.${tone.name}.${size.name}',
+                    label: tone.name,
+                    size: size,
+                    appearance: BadgeAppearance.tonal,
+                    tone: tone,
+                  ),
+            ],
+          ),
         ],
       ),
     );

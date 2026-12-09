@@ -1,0 +1,765 @@
+{
+ "generated": "2026-12-06",
+ "note": "Phase-1 findings describe the current state only. Proposals live in report 15 and are marked as proposals.",
+ "count": 31,
+ "findings": [
+  {
+   "id": "RF-001",
+   "severity": "HIGH",
+   "category": "LIMITATION",
+   "title": "فایل Figma Copy (7PGTHT5CQzbTsWZQnPIQce) از طریق Figma MCP قابل خواندن نبود؛ مسیر C از Snapshotها و Contractهای مخزن انجام شد",
+   "figIds": [],
+   "implIds": [],
+   "priorFindings": [
+    "F-001",
+    "F-036"
+   ],
+   "evidence": "use_figma و get_metadata هر دو «no edit access» برگرداندند. 24 از 53 Node ID غایب در فایل اصلی از طریق Snapshot حل شد.",
+   "verification": "VERIFIED_TOOL_RESPONSE",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-002",
+   "severity": "HIGH",
+   "category": "REVALIDATION",
+   "title": "رقم «۵۲ کامپوننت مفقود» در ممیزی قبلی بیش‌برآورد بود",
+   "figIds": [
+    "FIG-014",
+    "FIG-018",
+    "FIG-021",
+    "FIG-028",
+    "FIG-032",
+    "FIG-040",
+    "FIG-041",
+    "FIG-051",
+    "FIG-089",
+    "FIG-120",
+    "FIG-121",
+    "FIG-143",
+    "FIG-146",
+    "FIG-153"
+   ],
+   "implIds": [],
+   "priorFindings": [
+    "F-012"
+   ],
+   "evidence": "پس از جست‌وجوی عمیق 41 کامپوننت واقعاً بدون پیاده‌سازی ماند (20 NF + 21 NIY)؛ بقیه به شکل Local، Private، Embedded، Inline، Composition یا Candidate پیدا شدند.",
+   "verification": "CODE_READ",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-003",
+   "severity": "MEDIUM",
+   "category": "REVALIDATION",
+   "title": "Base Label Text Field مفقود نیست؛ AppTextField بخشی از آن را دارد (State Warning و trailing Verified ندارد) و چهار Field محلی موازی وجود دارد",
+   "figIds": [
+    "FIG-014"
+   ],
+   "implIds": [
+    "IMP-010",
+    "IMP-012",
+    "IMP-013",
+    "IMP-014",
+    "IMP-015"
+   ],
+   "priorFindings": [
+    "F-011"
+   ],
+   "evidence": "خواندن کد و Enumهای State.",
+   "verification": "STATIC_MISMATCH_VERIFIED",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-004",
+   "severity": "MEDIUM",
+   "category": "REVALIDATION",
+   "title": "Radio Box به‌صورت SettingsRecoveryOption (و دو موازی) پیاده شده است",
+   "figIds": [
+    "FIG-028"
+   ],
+   "implIds": [
+    "IMP-047",
+    "IMP-048",
+    "IMP-049"
+   ],
+   "priorFindings": [
+    "F-012"
+   ],
+   "evidence": "خواندن کد.",
+   "verification": "CODE_READ",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-005",
+   "severity": "MEDIUM",
+   "category": "PARALLEL",
+   "title": "Icon Button در DS نیست ولی شش پیاده‌سازی محلی ۳۲px وجود دارد",
+   "figIds": [
+    "FIG-032"
+   ],
+   "implIds": [
+    "IMP-067",
+    "IMP-068",
+    "IMP-069",
+    "IMP-070",
+    "IMP-071",
+    "IMP-072"
+   ],
+   "priorFindings": [
+    "F-012",
+    "F-015"
+   ],
+   "evidence": "AST + خواندن کد.",
+   "verification": "CODE_READ",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-006",
+   "severity": "LOW",
+   "category": "REVALIDATION",
+   "title": "Step Wizard همان AddressSteps است",
+   "figIds": [
+    "FIG-040"
+   ],
+   "implIds": [
+    "IMP-100"
+   ],
+   "priorFindings": [
+    "F-012"
+   ],
+   "evidence": "خواندن کد.",
+   "verification": "CODE_READ",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-007",
+   "severity": "LOW",
+   "category": "REVALIDATION",
+   "title": "Sponsored Studio Card یک Variant از StudioCard است (sponsored)",
+   "figIds": [
+    "FIG-089"
+   ],
+   "implIds": [
+    "IMP-167"
+   ],
+   "priorFindings": [
+    "F-012"
+   ],
+   "evidence": "Enum CatalogStudioVariant.",
+   "verification": "CODE_READ",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-008",
+   "severity": "LOW",
+   "category": "REVALIDATION",
+   "title": "Chat Message (Short/Long) نامزد ShopPhysicalMessageBubble است",
+   "figIds": [
+    "FIG-094",
+    "FIG-120",
+    "FIG-121"
+   ],
+   "implIds": [
+    "IMP-222"
+   ],
+   "priorFindings": [
+    "F-012"
+   ],
+   "evidence": "متن نمونه و آناتومی (author, initials, time, text).",
+   "verification": "CODE_READ",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-009",
+   "severity": "MEDIUM",
+   "category": "REVALIDATION",
+   "title": "AppRadio دیگر بلااستفاده نیست؛ در account_followups مصرف می‌شود",
+   "figIds": [
+    "FIG-017"
+   ],
+   "implIds": [
+    "IMP-021"
+   ],
+   "priorFindings": [
+    "F-016"
+   ],
+   "evidence": "Call site در component-usage.csv.",
+   "verification": "CODE_READ",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-010",
+   "severity": "LOW",
+   "category": "REVALIDATION",
+   "title": "یافته MISSING_STATE برای Leaderboard Row رد شد؛ حالت Skeleton با _NameSkeleton وجود دارد",
+   "figIds": [
+    "FIG-101"
+   ],
+   "implIds": [
+    "IMP-204",
+    "IMP-205"
+   ],
+   "priorFindings": [],
+   "evidence": "خواندن کد.",
+   "verification": "CODE_READ",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-011",
+   "severity": "MEDIUM",
+   "category": "VARIANT_GAP",
+   "title": "Variant Gradient دکمه فقط در ShopGradientButton (Shop) وجود دارد؛ Gradient Icon Button هیچ پیاده‌سازی ندارد",
+   "figIds": [
+    "FIG-001",
+    "FIG-002",
+    "FIG-004",
+    "FIG-005",
+    "FIG-008"
+   ],
+   "implIds": [
+    "IMP-001",
+    "IMP-002"
+   ],
+   "priorFindings": [
+    "F-008"
+   ],
+   "evidence": "Enum AppButton + کد Shop.",
+   "verification": "STATIC_MISMATCH_VERIFIED",
+   "decisionNeeded": true,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-012",
+   "severity": "MEDIUM",
+   "category": "VARIANT_GAP",
+   "title": "صفحات App Bar «Store» و «Store Sub Page» فقط در _ShopAppBar پیاده شده‌اند",
+   "figIds": [
+    "FIG-035"
+   ],
+   "implIds": [
+    "IMP-079",
+    "IMP-081"
+   ],
+   "priorFindings": [
+    "F-021"
+   ],
+   "evidence": "Enum AppBarContent + کد Shop.",
+   "verification": "STATIC_MISMATCH_VERIFIED",
+   "decisionNeeded": true,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-013",
+   "severity": "MEDIUM",
+   "category": "VARIANT_GAP",
+   "title": "آیتم Navigator حالت Hover ندارد و برچسب Social در کد Leaderboard است",
+   "figIds": [
+    "FIG-036",
+    "FIG-037"
+   ],
+   "implIds": [
+    "IMP-088",
+    "IMP-090"
+   ],
+   "priorFindings": [
+    "F-021"
+   ],
+   "evidence": "Enum و ARB.",
+   "verification": "STATIC_MISMATCH_VERIFIED",
+   "decisionNeeded": true,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-014",
+   "severity": "LOW",
+   "category": "VARIANT_GAP",
+   "title": "DownloadGameRow حالت Waiting ندارد",
+   "figIds": [
+    "FIG-078"
+   ],
+   "implIds": [
+    "IMP-182"
+   ],
+   "priorFindings": [],
+   "evidence": "Enum وضعیت دانلود.",
+   "verification": "STATIC_MISMATCH_VERIFIED",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-015",
+   "severity": "LOW",
+   "category": "VARIANT_GAP",
+   "title": "Inventory Item وضعیت Used و Activated ندارد",
+   "figIds": [
+    "FIG-103"
+   ],
+   "implIds": [
+    "IMP-211"
+   ],
+   "priorFindings": [],
+   "evidence": "مدل داده و ویجت.",
+   "verification": "STATIC_MISMATCH_VERIFIED",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-016",
+   "severity": "LOW",
+   "category": "VARIANT_GAP",
+   "title": "Shop Card نوع Voucher ندارد",
+   "figIds": [
+    "FIG-102"
+   ],
+   "implIds": [
+    "IMP-208",
+    "IMP-209"
+   ],
+   "priorFindings": [],
+   "evidence": "Enum نوع کارت.",
+   "verification": "STATIC_MISMATCH_VERIFIED",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-017",
+   "severity": "LOW",
+   "category": "VARIANT_GAP",
+   "title": "Map Marker فقط Pin را پوشش می‌دهد و یک Marker رستری (D-283) دارد",
+   "figIds": [
+    "FIG-049"
+   ],
+   "implIds": [
+    "IMP-133"
+   ],
+   "priorFindings": [],
+   "evidence": "کد و D-283.",
+   "verification": "STATIC_MISMATCH_VERIFIED",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-018",
+   "severity": "MEDIUM",
+   "category": "VARIANT_GAP",
+   "title": "Price Tag محورهای نوع‌دار Type×Size×Style ندارد و هشت پیاده‌سازی موازی دارد",
+   "figIds": [
+    "FIG-029",
+    "FIG-030"
+   ],
+   "implIds": [
+    "IMP-050",
+    "IMP-051",
+    "IMP-052",
+    "IMP-053",
+    "IMP-055",
+    "IMP-058",
+    "IMP-059"
+   ],
+   "priorFindings": [
+    "F-019"
+   ],
+   "evidence": "AST + خواندن کد.",
+   "verification": "STATIC_MISMATCH_VERIFIED",
+   "decisionNeeded": true,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-019",
+   "severity": "LOW",
+   "category": "USAGE",
+   "title": "ویجت‌های عمومی بدون هیچ مصرف کشف‌شده: ShopPriceLine، ShopTicketDivider، MissionStoryCard، FeaturedGameHero",
+   "figIds": [],
+   "implIds": [
+    "IMP-055",
+    "IMP-110",
+    "IMP-156",
+    "IMP-174"
+   ],
+   "priorFindings": [
+    "F-016"
+   ],
+   "evidence": "AST call sites (constructor و tear-off). AppIcon صفر نشان می‌دهد ولی مصرف آن از طریق Subclassها است (false positive).",
+   "verification": "AST",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-020",
+   "severity": "MEDIUM",
+   "category": "USAGE",
+   "title": "کامپوننت‌های DS که فقط در Viewer مصرف می‌شوند: AppNavigationItem (1)، AppKeyValueRow (9)، AppStickyActionBar (3). AppStatusChip نیز ۱۶ از ۱۷ مصرفش در Viewer است",
+   "figIds": [],
+   "implIds": [
+    "IMP-120",
+    "IMP-124",
+    "IMP-090",
+    "IMP-004"
+   ],
+   "priorFindings": [
+    "F-016"
+   ],
+   "evidence": "productUses/viewerUses در implementation-registry.csv.",
+   "verification": "AST",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-021",
+   "severity": "MEDIUM",
+   "category": "TOKEN",
+   "title": "مقادیر بصری خام داخل کامپوننت‌های DS بدون برچسب OVERRIDE: AppSegmentedTabs=12، AppKeyValueRow=7، AppStatusChip=4، AppStickyActionBar=4، AppProgressBar=3",
+   "figIds": [],
+   "implIds": [
+    "IMP-033",
+    "IMP-120",
+    "IMP-004",
+    "IMP-124",
+    "IMP-061"
+   ],
+   "priorFindings": [
+    "F-017",
+    "F-018"
+   ],
+   "evidence": "شمارش regex در بازه کلاس؛ OVERRIDE در بازه پیاده‌سازی‌ها صفر است.",
+   "verification": "STATIC",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-022",
+   "severity": "MEDIUM",
+   "category": "IDENTITY",
+   "title": "75 کلاس عمومی نگاشت‌شده هیچ سازوکار شناسه‌ای در خود کلاس ندارند (نه ElementIdentity، نه پارامتر/آرگومان elementId)",
+   "figIds": [],
+   "implIds": [
+    "IMP-002",
+    "IMP-005",
+    "IMP-006",
+    "IMP-008",
+    "IMP-009",
+    "IMP-011",
+    "IMP-012",
+    "IMP-013",
+    "IMP-019",
+    "IMP-022",
+    "IMP-023",
+    "IMP-026",
+    "IMP-027",
+    "IMP-028",
+    "IMP-029",
+    "IMP-031",
+    "IMP-032",
+    "IMP-034",
+    "IMP-044",
+    "IMP-045",
+    "IMP-049",
+    "IMP-052",
+    "IMP-053",
+    "IMP-055",
+    "IMP-058",
+    "IMP-059",
+    "IMP-060",
+    "IMP-062",
+    "IMP-064",
+    "IMP-071",
+    "IMP-072",
+    "IMP-073",
+    "IMP-084",
+    "IMP-089",
+    "IMP-094",
+    "IMP-095",
+    "IMP-101",
+    "IMP-105",
+    "IMP-108",
+    "IMP-109",
+    "IMP-110",
+    "IMP-130",
+    "IMP-133",
+    "IMP-134",
+    "IMP-138",
+    "IMP-141",
+    "IMP-148",
+    "IMP-155",
+    "IMP-156",
+    "IMP-157",
+    "IMP-158",
+    "IMP-159",
+    "IMP-160",
+    "IMP-172",
+    "IMP-178",
+    "IMP-181",
+    "IMP-184",
+    "IMP-187",
+    "IMP-188",
+    "IMP-199",
+    "IMP-201",
+    "IMP-203",
+    "IMP-204",
+    "IMP-211",
+    "IMP-212",
+    "IMP-218",
+    "IMP-219",
+    "IMP-220",
+    "IMP-222",
+    "IMP-227",
+    "IMP-229",
+    "IMP-231",
+    "IMP-245",
+    "IMP-251",
+    "IMP-252"
+   ],
+   "priorFindings": [
+    "F-024"
+   ],
+   "evidence": "identityMechanism در implementation-registry.csv.",
+   "verification": "STATIC",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-023",
+   "severity": "HIGH",
+   "category": "SCOPE",
+   "title": "۱۷ کامپوننت از ۲۲ کامپوننت Wallet پس از جست‌وجوی عمیق پیدا نشدند و هیچ تصمیم دامنه‌ای برای Wallet ثبت نشده است",
+   "figIds": [
+    "FIG-135",
+    "FIG-136",
+    "FIG-137",
+    "FIG-138",
+    "FIG-139",
+    "FIG-140",
+    "FIG-141",
+    "FIG-142",
+    "FIG-144",
+    "FIG-145",
+    "FIG-147",
+    "FIG-148",
+    "FIG-149",
+    "FIG-150",
+    "FIG-156",
+    "FIG-152",
+    "FIG-154"
+   ],
+   "implIds": [],
+   "priorFindings": [],
+   "evidence": "جست‌وجوی ۱۶ مرحله‌ای و decisions.md.",
+   "verification": "SEARCH_COMPLETE",
+   "decisionNeeded": true,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-024",
+   "severity": "INFO",
+   "category": "SCOPE",
+   "title": "کامپوننت‌های Support به‌دلیل D-232/D-235 (Help Center غیرفعال) هنوز پیاده نشده‌اند",
+   "figIds": [
+    "FIG-107",
+    "FIG-108",
+    "FIG-109",
+    "FIG-110",
+    "FIG-111",
+    "FIG-112",
+    "FIG-113",
+    "FIG-114",
+    "FIG-115",
+    "FIG-116",
+    "FIG-117",
+    "FIG-118",
+    "FIG-119"
+   ],
+   "implIds": [],
+   "priorFindings": [],
+   "evidence": "decisions.md.",
+   "verification": "DECISION_REFERENCED",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-025",
+   "severity": "INFO",
+   "category": "SCOPE",
+   "title": "کامپوننت‌های Social پیاده نشده‌اند؛ تب Social در Shell یک TabPlaceholder است",
+   "figIds": [
+    "FIG-094",
+    "FIG-095",
+    "FIG-096",
+    "FIG-097",
+    "FIG-098",
+    "FIG-099",
+    "FIG-100",
+    "FIG-024"
+   ],
+   "implIds": [],
+   "priorFindings": [],
+   "evidence": "app_router.dart (TabPlaceholder).",
+   "verification": "CODE_READ",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-026",
+   "severity": "HIGH",
+   "category": "PARALLEL",
+   "title": "60 کامپوننت Figma بیش از یک پیاده‌سازی مستقل در Flutter دارند",
+   "figIds": [
+    "FIG-001",
+    "FIG-002",
+    "FIG-004",
+    "FIG-005",
+    "FIG-010",
+    "FIG-011",
+    "FIG-012",
+    "FIG-014",
+    "FIG-015",
+    "FIG-016",
+    "FIG-019",
+    "FIG-020",
+    "FIG-022",
+    "FIG-023",
+    "FIG-025",
+    "FIG-026",
+    "FIG-028",
+    "FIG-029",
+    "FIG-030",
+    "FIG-031",
+    "FIG-032",
+    "FIG-034",
+    "FIG-033",
+    "FIG-035",
+    "FIG-038",
+    "FIG-039",
+    "FIG-040",
+    "FIG-041",
+    "FIG-042",
+    "FIG-052",
+    "FIG-044",
+    "FIG-045",
+    "FIG-046",
+    "FIG-053",
+    "FIG-055",
+    "FIG-058",
+    "FIG-059",
+    "FIG-060",
+    "FIG-061",
+    "FIG-063",
+    "FIG-068",
+    "FIG-074",
+    "FIG-077",
+    "FIG-078",
+    "FIG-080",
+    "FIG-088",
+    "FIG-101",
+    "FIG-102",
+    "FIG-103",
+    "FIG-106",
+    "FIG-122",
+    "FIG-123",
+    "FIG-124",
+    "FIG-125",
+    "FIG-126",
+    "FIG-127",
+    "FIG-128",
+    "FIG-130",
+    "FIG-151",
+    "FIG-157"
+   ],
+   "implIds": [],
+   "priorFindings": [
+    "F-015"
+   ],
+   "evidence": "گزارش ۰۶.",
+   "verification": "CODE_READ",
+   "decisionNeeded": true,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-027",
+   "severity": "MEDIUM",
+   "category": "LOCALIZATION",
+   "title": "از 468 Variant با Language=FA، 352 مورد فقط از طریق Directionality پوشش دارند (بقیه به کامپوننت‌های NF/NIY تعلق دارند) و رندر FA/RTL انجام نشده است",
+   "figIds": [],
+   "implIds": [],
+   "priorFindings": [
+    "F-009"
+   ],
+   "evidence": "variant-coverage.csv.",
+   "verification": "UNVERIFIED",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-028",
+   "severity": "HIGH",
+   "category": "ARCHITECTURE",
+   "title": "تعریف سه سطح L1/L2/Local هنوز تصمیم ثبت‌شده ندارد؛ سطح پیشنهادی در گزارش ۱۰ فقط پیشنهاد است",
+   "figIds": [],
+   "implIds": [],
+   "priorFindings": [
+    "F-006"
+   ],
+   "evidence": "گزارش ۱۰.",
+   "verification": "DOC_READ",
+   "decisionNeeded": true,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-029",
+   "severity": "HIGH",
+   "category": "LIMITATION",
+   "title": "هیچ رندر Flutter یا مقایسه Golden انجام نشد؛ وضعیت بصری ۱۳۵ کامپوننت UNVERIFIED و ۲۲ کامپوننت PARTIALLY_VERIFIED است",
+   "figIds": [],
+   "implIds": [],
+   "priorFindings": [
+    "F-048"
+   ],
+   "evidence": "verification-coverage.json.",
+   "verification": "SELF_REPORTED",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-030",
+   "severity": "INFO",
+   "category": "FIGMA",
+   "title": "در فایل اصلی Light twinها حذف و با Variable Mode ادغام شده‌اند؛ Node IDهای Light قدیمی در کد فقط از طریق Snapshot قابل ردیابی‌اند",
+   "figIds": [],
+   "implIds": [],
+   "priorFindings": [
+    "F-002",
+    "F-043"
+   ],
+   "evidence": "path-c-bridge.json.",
+   "verification": "SNAPSHOT",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  },
+  {
+   "id": "RF-031",
+   "severity": "LOW",
+   "category": "METHOD",
+   "title": "مصرف AppIcon در AST صفر دیده می‌شود چون از طریق Subclassها (AssetAppIcon و …) ساخته می‌شود؛ این یک false positive روش‌شناختی است",
+   "figIds": [
+    "FIG-030"
+   ],
+   "implIds": [
+    "IMP-060"
+   ],
+   "priorFindings": [],
+   "evidence": "AST.",
+   "verification": "AST",
+   "decisionNeeded": false,
+   "type": "CURRENT_STATE"
+  }
+ ]
+}

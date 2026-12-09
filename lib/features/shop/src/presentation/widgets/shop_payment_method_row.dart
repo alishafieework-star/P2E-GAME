@@ -4,7 +4,10 @@ import 'package:p2e_design_system/design_system.dart';
 import 'shop_identity.dart';
 import 'shop_marks.dart';
 
-/// The four payment rows. The mark is the wireframe 24px icon (D-164).
+import 'package:mygame_p2e/shared/tokens/shop_card_tokens.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
+/// The four payment rows: Master Payment Method `19862:43237` (D-422).
 enum ShopPaymentMethodKind { points, wallet, bankCard, mobileBill }
 
 class ShopPaymentMethodRow extends StatelessWidget {
@@ -24,6 +27,7 @@ class ShopPaymentMethodRow extends StatelessWidget {
     this.limitLabel,
     this.limitValue,
     this.limitAmount,
+    this.limitEmphasis,
   }) : assert(badgeLabel == null || badgeTone != null),
        assert(kind != ShopPaymentMethodKind.mobileBill || limitValue != null);
 
@@ -41,6 +45,9 @@ class ShopPaymentMethodRow extends StatelessWidget {
   final String? limitLabel;
   final double? limitValue;
   final String? limitAmount;
+
+  /// The spent part of [limitAmount], drawn as the Master emphasis number.
+  final String? limitEmphasis;
 
   @override
   Widget build(BuildContext context) {
@@ -74,29 +81,32 @@ class ShopPaymentMethodRow extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisSize: MainAxisSize.min,
               children: [
-                ConstrainedBox(
-                  constraints: BoxConstraints(
-                    minHeight: ShopMetrics.methodTitleHeight,
-                  ),
-                  child: Row(
-                    children: [
-                      Flexible(
-                        child: Text(
-                          title,
-                          style: shopText(context, ShopText.title),
-                        ),
+                // Master Method Title is content-sized (20, or 22 with the
+                // badge); D-422.
+                Row(
+                  children: [
+                    Flexible(
+                      child: Text(
+                        title,
+                        style: shopText(context, ShopText.title),
                       ),
-                      if (badgeLabel != null) ...[
-                        SizedBox(width: ShopMetrics.gapSm),
-                        ShopMethodBadge(label: badgeLabel!, tone: badgeTone!),
-                      ],
+                    ),
+                    if (badgeLabel != null) ...[
+                      SizedBox(width: ShopMetrics.gapSm),
+                      AppBadge(
+                        elementId: '$elementId.badge',
+                        label: badgeLabel!,
+                        size: BadgeSize.large,
+                        appearance: BadgeAppearance.tonal,
+                        tone: badgeTone!.badgeTone,
+                      ),
                     ],
-                  ),
+                  ],
                 ),
                 if (subtitle != null)
                   ConstrainedBox(
                     constraints: BoxConstraints(
-                      minHeight: ShopMetrics.methodSubtitleHeight,
+                      minHeight: ShopPaymentMethodTokens.infoRow,
                     ),
                     child: Align(
                       alignment: AlignmentDirectional.centerStart,
@@ -106,7 +116,18 @@ class ShopPaymentMethodRow extends StatelessWidget {
               ],
             ),
           ),
-          ShopSelectionMark(selected: selected),
+          SizedBox.square(
+            dimension: ShopMetrics.iconSlot,
+            child: Center(
+              child: AppRadioMark(
+                elementId: '$elementId.mark',
+                selected: selected,
+                duration: MediaQuery.disableAnimationsOf(context)
+                    ? Duration.zero
+                    : ShopMotion.duration(ShopMetrics.transitionMs),
+              ),
+            ),
+          ),
         ],
       ),
     );
@@ -160,11 +181,7 @@ class ShopPaymentMethodRow extends StatelessWidget {
                                   ),
                                 ),
                               ),
-                            if (limitAmount != null)
-                              Text(
-                                limitAmount!,
-                                style: shopText(context, ShopText.body),
-                              ),
+                            if (limitAmount != null) _limitAmount(context),
                           ],
                         ),
                       ),
@@ -179,7 +196,8 @@ class ShopPaymentMethodRow extends StatelessWidget {
                       height: ShopMetrics.track,
                       width: double.infinity,
                       child: ColoredBox(
-                        color: ShopRoles.surfaceHigh.resolve(context),
+                        // Master track: Surface Container/Highest (D-422).
+                        color: ShopRoles.surfaceHighest.resolve(context),
                         child: Align(
                           alignment: AlignmentDirectional.centerStart,
                           child: FractionallySizedBox(
@@ -246,6 +264,27 @@ class ShopPaymentMethodRow extends StatelessWidget {
             ),
           ),
         ),
+      ),
+    );
+  }
+
+  Widget _limitAmount(BuildContext context) {
+    final text = limitAmount!;
+    final emphasis = limitEmphasis;
+    final index = emphasis == null ? -1 : text.indexOf(emphasis);
+    final rest = shopText(context, ShopText.bodyRegular, muted: true);
+    if (index < 0) return Text(text, style: rest);
+    return Text.rich(
+      TextSpan(
+        style: rest,
+        children: [
+          TextSpan(text: text.substring(0, index)),
+          TextSpan(
+            text: emphasis,
+            style: shopText(context, ShopText.numberMedium),
+          ),
+          TextSpan(text: text.substring(index + emphasis!.length)),
+        ],
       ),
     );
   }

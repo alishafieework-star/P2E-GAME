@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:p2e_design_system/src/tokens/generated/components/button_master_tokens.g.dart';
 
 const locator = UiRuntimeLocator(
   routeName: 'test',
@@ -144,18 +145,10 @@ void main() {
           final icon = tester.widget<AssetAppIcon>(find.byType(AssetAppIcon));
           expect(icon.style.name, mode.name);
           expect(icon.sourceNodeId, isNotEmpty);
-          final spec = ButtonSpec.lookup(
-            family: AppButtonFamily.hug,
-            size: AppButtonSize.medium,
-            type: AppButtonType.filled,
-            brightness: brightness,
-          );
-          final paint = spec
-              .resolve(theme.extension<ButtonThemeTokens>()!, iconMode: mode)
-              .iconColor;
+          // OD-03: Filled paints the Master Palette/On Primary icon colour.
           expect(
             IconTheme.of(tester.element(find.byType(AssetAppIcon))).color,
-            paint,
+            ButtonMasterTokens.filledLabel,
           );
         }
       },

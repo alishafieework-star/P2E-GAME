@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/platform/managed_cache.dart';
@@ -16,13 +17,17 @@ import 'account_cache_retention_sheet.dart';
 import 'account_cache_size_sheet.dart';
 import 'account_data_usage.dart';
 import 'storage_ring_motion.dart';
-import 'widgets/account_source_artwork.dart';
-import 'widgets/profile_back_bar.dart';
-import 'widgets/profile_page_heading.dart';
+
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'widgets/settings_group.dart';
 import 'widgets/storage_category_row.dart';
 import 'widgets/storage_summary.dart';
 import 'widgets/storage_usage_ring.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 
@@ -75,17 +80,12 @@ class AccountStorageScreen extends ConsumerWidget {
             ? 'account.data-storage.page'
             : 'account.storage.page',
         layout: PageScaffoldLayout.viewport,
-        appBar: ProfileBackBar(
+        appBar: PageBackAppBar.notifications(
           elementId: overview
               ? 'account.data-storage.app-bar'
               : 'account.storage-usage.app-bar',
-          sourceNode: overview ? '23168:228014' : '23168:228102',
           backLabel: s.shellBack,
           notificationsLabel: s.accountDetailNotifications,
-          hasUnread:
-              !account.isLoading &&
-              !account.hasError &&
-              account.value?['hasUnreadNotifications'] == true,
           onBack: () {
             if (GoRouter.of(context).canPop()) {
               context.pop();
@@ -93,7 +93,10 @@ class AccountStorageScreen extends ConsumerWidget {
               context.go(AppLocations.accountDestination('settings'));
             }
           },
-          onNotifications: null,
+          hasUnread:
+              !account.isLoading &&
+              !account.hasError &&
+              account.value?['hasUnreadNotifications'] == true,
         ),
         child: SafeArea(
           top: false,
@@ -371,9 +374,8 @@ class _Overview extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ProfilePageHeading(
+        AppPageHeader(
           elementId: 'account.data-storage.heading',
-          kind: ProfilePageHeadingKind.dataStorage,
           title: s.accountDataStorageTitle,
           subtitle: s.accountDataStorageNote,
         ),

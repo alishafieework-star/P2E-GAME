@@ -2,9 +2,10 @@ import 'dart:math' as math;
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_receipt_models.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Standalone paper, reused for the printer and full-size PNG export.
 /// The cut is outside the body; transparent teeth cannot become white-on-white.

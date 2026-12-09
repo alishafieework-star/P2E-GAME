@@ -30,7 +30,7 @@ New-Item -ItemType Directory -Path $settingsRunDirectory -Force | Out-Null
 $settingsRecords = [System.Collections.Generic.List[object]]::new()
 $settingsCodePaths = @(
   'lib/features/player_profile/src/presentation/widgets/account_menu_item.dart',
-  'packages/design_system/lib/src/tokens/generated/settings_menu_item.g.dart',
+  'lib/shared/tokens/generated/settings_menu_item.g.dart',
   'packages/design_system/lib/src/tokens/generated/product_skin.g.dart',
   'packages/design_system/lib/src/interaction/press_action.dart',
   'packages/design_system/lib/src/tokens/generated/button_motion.g.dart',

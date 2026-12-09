@@ -10,6 +10,8 @@ import 'legal_copy.dart';
 import 'source_legal_reader.dart';
 import 'widgets/legal_type.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 /// In-app Terms and Privacy reader (D-141, rebuilt after the HTML `openLegal`).
 class LegalReaderScreen extends StatefulWidget {
   const LegalReaderScreen({

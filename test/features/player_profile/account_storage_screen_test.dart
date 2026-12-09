@@ -811,11 +811,11 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byType(StorageUsageRing), findsOneWidget);
       await tester.tap(
-        find.byKey(const ValueKey('account.storage-usage.app-bar.back')),
+        find.byKey(const ValueKey('account.storage-usage.app-bar.back.hit')),
       );
       await tester.pumpAndSettle();
       await tester.tap(
-        find.byKey(const ValueKey('account.data-storage.app-bar.back')),
+        find.byKey(const ValueKey('account.data-storage.app-bar.back.hit')),
       );
       await tester.pumpAndSettle();
       expect(
@@ -1059,7 +1059,7 @@ void main() {
       );
       expect(router.canPop(), isTrue);
       await tester.tap(
-        find.byKey(const ValueKey('account.storage-usage.app-bar.back')),
+        find.byKey(const ValueKey('account.storage-usage.app-bar.back.hit')),
       );
       await tester.pumpAndSettle();
       expect(

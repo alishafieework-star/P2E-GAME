@@ -7,6 +7,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'onboarding_timing.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 /// `.qs-ring`: ticks, track, gradient arc with its tip, and the odometer clock.
 class QuestRing extends StatelessWidget {
   const QuestRing({

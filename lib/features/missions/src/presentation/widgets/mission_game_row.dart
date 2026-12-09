@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Compact All Games row19167:21846, independent of the mission card layout.
 class MissionGameRow extends StatelessWidget {

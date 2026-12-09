@@ -7,13 +7,14 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/features/tour/tour.dart';
 import 'package:mygame_p2e/features/tour/src/presentation/widgets/games_tour_message.dart';
-import 'package:mygame_p2e/features/tour/src/presentation/widgets/games_tour_spotlight.dart';
 import 'package:mygame_p2e/features/tour/src/presentation/widgets/source_tour_placement.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:mygame_p2e/shared/tour/tour_replay.dart';
+import 'package:mygame_p2e/features/tour/src/presentation/tokens/generated/mission_tours.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 
 Finder action(String name) => find.byWidgetPredicate(
   (widget) => widget is AppButton && widget.elementId == 'tour.missions.$name',
@@ -187,14 +188,16 @@ void main() {
     final stops = missionHubTourStops(strings);
     for (var index = 0; index < stops.length; index++) {
       expect(find.text(stops[index].$2), findsOneWidget);
-      final spotlight = tester.widget<GamesTourSpotlight>(
-        find.byType(GamesTourSpotlight),
+      final spotlight = tester.widget<TourSpotlight>(
+        find.byType(TourSpotlight),
       );
+      // Control and section grey radii of the shared Master ring (D-403).
       expect(
-        spotlight.shape,
-        index == 0 ? GamesTourFocusShape.control : GamesTourFocusShape.section,
+        spotlight.radius,
+        index == 0
+            ? MissionTourSources.historyFocusGreyRadius
+            : GamesComponentMetrics.tourFocusGreyRadius,
       );
-      expect(spotlight.sourceNodeId, MissionTourSources.hub[index].focusNodeId);
       if (index == 0) {
         final identity = tester.widget<ElementIdentity>(
           find.byWidgetPredicate(
@@ -203,14 +206,14 @@ void main() {
                 widget.elementId == 'tour.missions.focus',
           ),
         );
-        expect(identity.resolved['outerRadius'], 20.5);
-        expect(identity.resolved['greyRadius'], 17.5);
+        expect(identity.resolved['radius'], 17.5);
+        expect(identity.variantId, '20047:302');
       }
       expect(tester.binding.transientCallbackCount, 0);
       await tester.tap(action('next'));
       await tester.pumpAndSettle();
     }
-    expect(find.byType(GamesTourSpotlight), findsNothing);
+    expect(find.byType(TourSpotlight), findsNothing);
     final store = await SharedPreferences.getInstance();
     expect(store.getBool(preference('mission-tour-a')), isTrue);
     expect(store.getKeys(), {preference('mission-tour-a')});
@@ -257,7 +260,7 @@ void main() {
       await tester.pumpAndSettle();
       router.go('/missions');
       await tester.pumpAndSettle();
-      expect(find.byType(GamesTourSpotlight), findsNothing);
+      expect(find.byType(TourSpotlight), findsNothing);
     },
   );
 
@@ -280,7 +283,7 @@ void main() {
     final stopped = scroll.offset;
     await tester.pump(const Duration(seconds: 1));
     expect(scroll.offset, stopped);
-    expect(find.byType(GamesTourSpotlight), findsNothing);
+    expect(find.byType(TourSpotlight), findsNothing);
   });
 
   testWidgets('leaving Mission cancels transition without consuming the tour', (
@@ -293,7 +296,7 @@ void main() {
     await tester.pump(const Duration(milliseconds: 50));
     router.go('/games');
     await tester.pumpAndSettle();
-    expect(find.byType(GamesTourSpotlight), findsNothing);
+    expect(find.byType(TourSpotlight), findsNothing);
     expect((await SharedPreferences.getInstance()).getKeys(), isEmpty);
     expect(tester.takeException(), isNull);
   });
@@ -304,7 +307,7 @@ void main() {
     ) async {
       SharedPreferences.setMockInitialValues({});
       await host(tester, ready: scenario.$1, targets: scenario.$2);
-      expect(find.byType(GamesTourSpotlight), findsNothing);
+      expect(find.byType(TourSpotlight), findsNothing);
       expect((await SharedPreferences.getInstance()).getKeys(), isEmpty);
       expect(tester.binding.transientCallbackCount, 0);
     });

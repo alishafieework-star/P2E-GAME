@@ -2,6 +2,11 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+
+import 'widgets/tour_spotlight.dart';
+
+export 'widgets/tour_spotlight.dart' show TourSpotlight;
+
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
@@ -11,6 +16,8 @@ import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:mygame_p2e/shared/tour/tour_replay.dart';
 import 'package:mygame_p2e/shared/tour/tour_target.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 /// One tour stop (HTML `HM_TOUR`). Stops point at layout slots, never at
 /// content, so a different game or quest in a slot does not move the frame.
@@ -467,6 +474,7 @@ class _HomeTourState extends ConsumerState<_HomeTourCycle>
                         onTap: () {},
                         onVerticalDragUpdate: (_) {},
                         child: TourSpotlight(
+                          elementId: 'tour.home.focus',
                           hole: hole,
                           pulse: moving || stop.full ? 0 : pulse.value,
                           flat: stop.full,
@@ -668,45 +676,27 @@ class _Tip extends StatelessWidget {
   }
 }
 
-/// HTML `.tour-n`: finished stops are dark cyan, the current one is wide.
+/// Tour progress: Master Tour Step Dot, Done and Active accent (D-403).
 class _Progress extends StatelessWidget {
   const _Progress({required this.step, required this.count});
   final int step, count;
 
   @override
   Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final strings = AppLocalizations.of(context);
     final progress = strings.tourProgress(
       formatCount(step + 1, languageCode: strings.localeName),
       formatCount(count, languageCode: strings.localeName),
     );
-    return Semantics(
-      label: progress,
-      excludeSemantics: true,
-      child: Wrap(
-        spacing: HtmlJourneyTokens.trPillGap,
-        runSpacing: HtmlJourneyTokens.trPillGap,
-        children: [
-          for (var i = 0; i < count; i++)
-            AnimatedContainer(
-              duration: HtmlJourneyTokens.legalIndicator,
-              curve: HtmlJourneyTokens.ease,
-              width: i == step
-                  ? HtmlJourneyTokens.trPillOnW
-                  : HtmlJourneyTokens.trPillW,
-              height: HtmlJourneyTokens.trPillH,
-              decoration: BoxDecoration(
-                color: i == step
-                    ? HtmlJourneyTokens.splashGradientMid
-                    : i < step
-                    ? HtmlJourneyTokens.jlCyanDone
-                    : roles.surfaceContainerHigh,
-                borderRadius: BorderRadius.circular(2),
-              ),
-            ),
-        ],
-      ),
+    // Master Tour Step Dot Compact (FIG-033): 13 stops fit the tip at 320.
+    // The HTML width ease stays (D-135), now inside AppPageIndicator, D-403.
+    return AppPageIndicator(
+      elementId: 'tour.progress',
+      count: count,
+      index: step,
+      style: AppPageIndicatorStyle.tourStepCompact,
+      semanticLabel: progress,
+      animate: true,
     );
   }
 }
@@ -784,121 +774,4 @@ class _TourButtonState extends State<_TourButton> {
       ),
     );
   }
-}
-
-/// The moving spotlight. Tests read [hole] while it lerps.
-class TourSpotlight extends StatelessWidget {
-  const TourSpotlight({
-    super.key,
-    required this.hole,
-    required this.pulse,
-    required this.flat,
-    required this.radius,
-  });
-
-  final Rect? hole;
-  final double pulse;
-  final bool flat;
-  final double radius;
-
-  @override
-  Widget build(BuildContext context) {
-    return CustomPaint(
-      painter: _HolePainter(
-        hole: hole,
-        pulse: pulse,
-        flat: flat,
-        radius: radius,
-      ),
-      child: const SizedBox.expand(),
-    );
-  }
-}
-
-class _HolePainter extends CustomPainter {
-  const _HolePainter({
-    required this.hole,
-    required this.pulse,
-    required this.flat,
-    required this.radius,
-  });
-
-  final Rect? hole;
-  final double pulse;
-  final bool flat;
-  final double radius;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final overlay = Path()..addRect(Offset.zero & size);
-    final cut = hole == null
-        ? overlay
-        : Path.combine(
-            PathOperation.difference,
-            overlay,
-            Path()..addRRect(
-              RRect.fromRectAndRadius(hole!, Radius.circular(radius)),
-            ),
-          );
-    canvas.drawPath(
-      cut,
-      Paint()
-        ..color = HtmlJourneyTokens.playNowHover.withValues(
-          alpha: HtmlJourneyTokens.overlayAlpha,
-        ),
-    );
-    if (hole == null) return;
-    final border = HtmlJourneyTokens.obWhite.withValues(
-      alpha: HtmlJourneyTokens.tourHoleBorderAlpha,
-    );
-    if (flat) {
-      canvas.drawLine(
-        hole!.topLeft,
-        hole!.topRight,
-        Paint()
-          ..color = border
-          ..strokeWidth = HtmlJourneyTokens.cbBorder,
-      );
-      return;
-    }
-    canvas.drawRRect(
-      RRect.fromRectAndRadius(
-        hole!,
-        Radius.circular(radius),
-      ).inflate(HtmlJourneyTokens.cbBorder / 2),
-      Paint()
-        ..color = border
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = HtmlJourneyTokens.cbBorder,
-    );
-    if (pulse == 0 || hole!.width == 0 || hole!.height == 0) return;
-    final peak = HtmlJourneyTokens.edgeFadeStop;
-    final opacity = pulse < peak ? pulse / peak : (1 - pulse) / (1 - peak);
-    final grow = HtmlJourneyTokens.tourPulsePad * 2;
-    final sx = 1 + grow / hole!.width;
-    final sy = 1 + grow / hole!.height;
-    final scale = 1 + (sx - 1) * pulse;
-    final scaleY = 1 + (sy - 1) * pulse;
-    canvas.save();
-    canvas.translate(hole!.center.dx, hole!.center.dy);
-    canvas.scale(scale, scaleY);
-    canvas.translate(-hole!.center.dx, -hole!.center.dy);
-    canvas.drawRRect(
-      RRect.fromRectAndRadius(hole!, Radius.circular(radius)),
-      Paint()
-        ..color = HtmlJourneyTokens.splashGradientMid.withValues(
-          alpha: HtmlJourneyTokens.tourPulseAlpha * opacity.clamp(0.0, 1.0),
-        )
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = HtmlJourneyTokens.cbBorder,
-    );
-    canvas.restore();
-  }
-
-  @override
-  bool shouldRepaint(_HolePainter old) =>
-      old.hole != hole ||
-      old.pulse != pulse ||
-      old.flat != flat ||
-      old.radius != radius;
 }

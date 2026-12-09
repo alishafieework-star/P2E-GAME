@@ -3,6 +3,9 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'player_hub_widgets.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/player_profile.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 /// Effective HTML .achc / .ach-b / .rar, with API-selected supported artwork.
 class PlayerHubAchievement extends StatelessWidget {
   const PlayerHubAchievement({super.key, required this.item});

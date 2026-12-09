@@ -14,7 +14,7 @@ Future<void> main(List<String> args) async {
     '''const fs=require('node:fs'),c=require('node:crypto'),p=process.argv[1]+'/';
 for(const index of ['artifacts.sha256.json','raw-inputs.sha256.json'])
  for(const x of JSON.parse(fs.readFileSync(p+index)).files)
-  if(c.createHash('sha256').update(fs.readFileSync(p+x.file)).digest('hex')!==x.sha256)throw Error('Source hash mismatch: '+x.file);''',
+  if(c.createHash('sha256').update((b=>b.includes(0)?b:Buffer.from(b.toString('utf8').split('\\r\\n').join('\\n')))(fs.readFileSync(p+x.file))).digest('hex')!==x.sha256)throw Error('Source hash mismatch: '+x.file);''',
     source,
   ]);
   if (integrity.exitCode != 0) throw StateError('${integrity.stderr}');
@@ -222,24 +222,29 @@ flutter run -d windows --debug -t lib/main.dart
     'apps/design_system_viewer/lib/specs/generated/app_button.spec.json':
         pretty,
     'packages/design_system/lib/src/tokens/specs/generated/app_button_spec.g.dart':
-        await helpers.format('''
+        await helpers.format(
+          helpers.designSourceRefs('''
 // $marker
 // Source: $source. Component geometry, not new design tokens.
+// Snapshot: 2026-10-19_development-buttons
+// Layer: spec (Inspector data)
 // dart run tool/tokens/generate_button_spec.dart
 const Map<String, dynamic> appButtonSpecData = ${helpers.literal({
-          for (final key in ['schemaVersion', 'source', 'fileKey', 'status']) key: data[key],
-          'variants': [
-            for (final row in entries) {
-                for (final key in ['componentSetId', 'componentSetName', 'variantId', 'rawName', 'rawAxes', 'family', 'size', 'mode', 'type', 'logicalKey', 'geometry', 'runtimeGeometry', 'opacity', 'fills', 'strokes', 'text', 'icon', 'iconPaints', 'outlineIconPaints', 'heightPaddingConflict']) key: row[key],
-              },
-          ],
-        })};
-'''),
+            for (final key in ['schemaVersion', 'source', 'fileKey', 'status']) key: data[key],
+            'variants': [
+              for (final row in entries) {
+                  for (final key in ['componentSetId', 'componentSetName', 'variantId', 'rawName', 'rawAxes', 'family', 'size', 'mode', 'type', 'logicalKey', 'geometry', 'runtimeGeometry', 'opacity', 'fills', 'strokes', 'text', 'icon', 'iconPaints', 'outlineIconPaints', 'heightPaddingConflict']) key: row[key],
+                },
+            ],
+          })};
+''', '../../../identity/generated/design_source.g.dart'),
+        ),
   };
   for (final entry in outputs.entries) {
     final file = File(entry.key);
     if (check) {
-      if (!file.existsSync() || file.readAsStringSync() != entry.value) {
+      if (!file.existsSync() ||
+          file.readAsStringSync().replaceAll('\r\n', '\n') != entry.value) {
         throw StateError('Stale generated file: ${entry.key}');
       }
     } else {

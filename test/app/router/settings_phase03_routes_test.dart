@@ -37,15 +37,12 @@ import 'package:mygame_p2e/features/player_profile/src/presentation/account_lang
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_inactivity_sheet.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_reference_pages.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_sheet_host.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_back_bar.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_play_rings.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_progress_track.dart';
 import 'package:mygame_p2e/shared/widgets/settings_request_feedback.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_edit_identity_fields.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_invite_card.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/profile_page_heading.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_group.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_password_field.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_password_text_link.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
@@ -74,7 +71,13 @@ import '../../features/player_profile/identity_verification_contract_test.dart'
 import '../../support/auth_harness.dart' show ImmediateRepositories;
 
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/address_map_preview.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_source_artwork.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 class _ReadyStartup extends StartupController {
   @override
@@ -604,7 +607,7 @@ Finder _button(String id) => find.byWidgetPredicate(
 );
 
 Finder _back(AccountDestination kind) =>
-    find.byKey(ValueKey('account.${kind.slug}.app-bar.back'));
+    find.byKey(ValueKey('account.${kind.slug}.app-bar.back.hit'));
 
 ScrollPosition _scroll(WidgetTester tester, Finder page) => tester
     .state<ScrollableState>(
@@ -657,6 +660,8 @@ class _IdentityRouteCamera implements IdentityCameraPort {
   var permission = IdentityCameraAccess.denied;
   var permissionRequests = 0;
   var allow = false;
+  bool frontAvailable = true;
+  Future<void> Function()? requesting;
 
   @override
   Future<IdentityCameraAccess> access() async => permission;
@@ -664,6 +669,7 @@ class _IdentityRouteCamera implements IdentityCameraPort {
   @override
   Future<IdentityCameraAccess> requestAccess() async {
     permissionRequests++;
+    await requesting?.call();
     return permission = allow
         ? IdentityCameraAccess.granted
         : IdentityCameraAccess.denied;
@@ -676,6 +682,9 @@ class _IdentityRouteCamera implements IdentityCameraPort {
   Future<IdentityCameraSession> open(
     IdentityCameraConfiguration configuration,
   ) async {
+    if (configuration.facing == IdentityCameraFacing.front && !frontAvailable) {
+      throw const IdentityCameraFailure('camera_unavailable');
+    }
     final session = _IdentityRouteCameraSession(configuration.facing);
     sessions.add(session);
     return session;
@@ -797,7 +806,7 @@ void main() {
       await tester.pump();
       expect(find.byType(CircularProgressIndicator), findsWidgets);
       await tester.tap(
-        find.byKey(const ValueKey('account.linked-accounts.app-bar.back')),
+        find.byKey(const ValueKey('account.linked-accounts.app-bar.back.hit')),
       );
       await tester.pump();
       expect(find.byType(AccountLinkedScreen), findsNothing);
@@ -882,7 +891,7 @@ void main() {
       expect(router.state.uri.path, AppLocations.identityVerification);
       expect(router.state.extra, RouteOrigin.shop);
       await tap(
-        find.byKey(const ValueKey('account.identity.intro.app-bar.back')),
+        find.byKey(const ValueKey('account.identity.intro.app-bar.back.hit')),
       );
       expect(router.state.uri.toString(), prizeLocation);
       expect(find.text('Verify first'), findsOneWidget);
@@ -1027,7 +1036,7 @@ void main() {
     backend.delayNextShopRead = response;
     await _tap(
       tester,
-      find.byKey(const ValueKey('account.identity.intro.app-bar.back')),
+      find.byKey(const ValueKey('account.identity.intro.app-bar.back.hit')),
     );
     for (var index = 0; index < 10 && backend.shopActions.length < 2; index++) {
       await tester.pump(const Duration(milliseconds: 100));
@@ -1094,6 +1103,161 @@ void main() {
       expect(find.text('Verify now'), findsOneWidget);
     },
   );
+  for (final capture in [
+    'document preview',
+    'front review',
+    'face recording',
+  ]) {
+    testWidgets(
+      'KYC inactive focus loss retires $capture until explicit confirmation',
+      (tester) async {
+        final face = capture == 'face recording';
+        final reviewing = capture == 'front review';
+        DevOtpApi.debugReset();
+        addTearDown(DevOtpApi.debugReset);
+        tester.binding.handleAppLifecycleStateChanged(
+          AppLifecycleState.resumed,
+        );
+        addTearDown(
+          () => tester.binding.handleAppLifecycleStateChanged(
+            AppLifecycleState.resumed,
+          ),
+        );
+        final token = identity_fixture.login();
+        final server = await identity_fixture.host(token);
+        final camera = _IdentityRouteCamera()
+          ..permission = IdentityCameraAccess.granted;
+        final account = DevOtpApi.identityForSession(token)!['id']!;
+        await _openMenu(
+          tester,
+          account,
+          reduced: true,
+          identityGateway: server.gateway,
+          identityCamera: camera,
+        );
+        Future<void> press(Finder finder) async {
+          await _tap(tester, finder);
+          await tester.pumpAndSettle();
+        }
+
+        Future<void> label(String copy) => press(find.text(copy));
+        await label('Identity verification');
+        await label('Start verification');
+        await press(_button('account.identity.document.continue'));
+        await label('Take photo');
+        if (face || reviewing) {
+          await press(
+            find.byKey(const ValueKey('account.identity.front-camera.capture')),
+          );
+        }
+        if (face) {
+          await label('Yes, continue');
+          await press(
+            find.byKey(const ValueKey('account.identity.back-camera.capture')),
+          );
+          await label('Start selfie');
+        }
+        final original = camera.sessions.last;
+        final count = camera.sessions.length;
+        if (face) expect(original.recording, isTrue);
+        tester.binding.handleAppLifecycleStateChanged(
+          AppLifecycleState.inactive,
+        );
+        await tester.pumpAndSettle();
+        expect(
+          original.frames.isClosed,
+          isTrue,
+          reason: 'Focus loss must retire the camera without waiting for hidden/paused',
+        );
+        expect(original.recording, isFalse);
+        expect(
+          find.byKey(ValueKey('identity-route-${face ? 'front' : 'rear'}')),
+          findsNothing,
+        );
+        tester.binding.handleAppLifecycleStateChanged(
+          AppLifecycleState.resumed,
+        );
+        await tester.pumpAndSettle();
+        expect(
+          camera.sessions,
+          hasLength(count),
+          reason: 'Resuming must not silently restart capture',
+        );
+        if (reviewing) {
+          expect(find.text('Yes, continue'), findsOneWidget);
+          await label('Yes, continue');
+          expect(find.text('Back of national card'), findsOneWidget);
+          expect(camera.sessions, hasLength(count + 1));
+          return;
+        }
+        final paused = find.text(
+          'Camera paused. Try again when you are ready.',
+        );
+        expect(paused, findsOneWidget);
+        expect(
+          tester.getRect(_button('account.menu.status.retry')).top,
+          greaterThan(tester.getRect(paused).bottom),
+        );
+        await label('Try again');
+        expect(camera.sessions, hasLength(count + 1));
+        expect(
+          find.byKey(ValueKey('identity-route-${face ? 'front' : 'rear'}')),
+          findsOneWidget,
+        );
+        expect(camera.permissionRequests, 0);
+        expect(tester.takeException(), isNull);
+      },
+    );
+  }
+
+  testWidgets(
+    'KYC owns the native permission dialog without cancelling its pending request',
+    (tester) async {
+      DevOtpApi.debugReset();
+      addTearDown(DevOtpApi.debugReset);
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      addTearDown(
+        () => tester.binding.handleAppLifecycleStateChanged(
+          AppLifecycleState.resumed,
+        ),
+      );
+      final token = identity_fixture.login();
+      final server = await identity_fixture.host(token);
+      final answer = Completer<void>();
+      final camera = _IdentityRouteCamera()
+        ..allow = true
+        ..requesting = () => answer.future;
+      final account = DevOtpApi.identityForSession(token)!['id']!;
+      await _openMenu(
+        tester,
+        account,
+        reduced: true,
+        identityGateway: server.gateway,
+        identityCamera: camera,
+      );
+      Future<void> press(Finder finder) async {
+        await _tap(tester, finder);
+        await tester.pumpAndSettle();
+      }
+
+      await press(find.text('Identity verification'));
+      await press(find.text('Start verification'));
+      await press(_button('account.identity.document.continue'));
+      await press(find.text('Take photo'));
+      await press(find.text('Allow'));
+      expect(camera.permissionRequests, 1);
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+      await tester.pumpAndSettle();
+      expect(camera.sessions, isEmpty);
+      answer.complete();
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      await tester.pumpAndSettle();
+      expect(camera.sessions, hasLength(1));
+      expect(find.text('Front of national card'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
+
   testWidgets(
     'Account identity route denies early, then completes the server flow and refreshes its caller',
     (tester) async {
@@ -1148,7 +1312,23 @@ void main() {
       await press(
         find.byKey(const ValueKey('account.identity.back-camera.capture')),
       );
+      camera.frontAvailable = false;
       await label('Start selfie');
+      final failure = find.text(
+        'The front camera is unavailable. Check your camera connection and try again.',
+      );
+      expect(failure, findsOneWidget);
+      expect(
+        tester.getRect(_button('account.menu.status.retry')).top,
+        greaterThan(tester.getRect(failure).bottom),
+      );
+      expect(find.byKey(const ValueKey('identity-route-front')), findsNothing);
+      camera.frontAvailable = true;
+      await label('Try again');
+      expect(
+        find.byKey(const ValueKey('identity-route-front')),
+        findsOneWidget,
+      );
       final face = camera.sessions.last;
       expect(camera.sessions.map((session) => session.facing), [
         IdentityCameraFacing.rear,
@@ -1194,7 +1374,7 @@ void main() {
       expect(find.text("What's your name?"), findsOneWidget);
       await label('Continue');
       final date = find.byKey(
-        const ValueKey('account.identity.birth-date.plate'),
+        const ValueKey('account.identity.birth-date.visual'),
       );
       await press(date);
       expect(find.text('Date of birth'), findsWidgets);
@@ -2023,7 +2203,7 @@ void main() {
       expect(router.state.uri.path, '/shop/physical/start');
       await _tap(
         tester,
-        find.byKey(const ValueKey('shop.delivery.app-bar.back')),
+        find.byKey(const ValueKey('shop.delivery.app-bar.back.hit')),
       );
       await tester.pumpAndSettle();
       expect(find.byType(AccountMenuScreen), findsOneWidget);
@@ -2113,33 +2293,36 @@ void main() {
       }
     }
   }
-  testWidgets(
-    'Map Manual action cancels a location request before opening its form',
-    (tester) async {
-      final renderer = _MapTestRenderer(), location = _PendingMapLocation();
-      final (router: router, backend: _) = await _openMenu(
-        tester,
-        'p07-map-location-manual-cancel',
-        reduced: true,
-        mapRenderer: _rendererFactory(renderer),
-        mapLocation: location,
-      );
-      router.push<void>('/account/address-map');
-      await tester.pumpAndSettle();
-      await tester.tap(
-        find.byWidgetPredicate(
-          (widget) => widget is AddressMapIconAction && widget.id == 'location',
-        ),
-      );
-      await tester.pump();
-      await _tap(tester, _button('account.address-map.manual'));
-      await tester.pumpAndSettle();
-      expect(location.calls, 1);
-      expect(location.cancels, 1);
-      expect(find.text('New address'), findsOneWidget);
-      expect(tester.takeException(), isNull);
-    },
-  );
+  testWidgets('Map cannot bypass a pending location request through Manual', (
+    tester,
+  ) async {
+    final renderer = _MapTestRenderer(), location = _PendingMapLocation();
+    final (router: router, backend: _) = await _openMenu(
+      tester,
+      'p07-map-location-manual-cancel',
+      reduced: true,
+      mapRenderer: _rendererFactory(renderer),
+      mapLocation: location,
+    );
+    router.push<void>('/account/address-map');
+    await tester.pumpAndSettle();
+    await tester.tap(
+      find.byWidgetPredicate(
+        (widget) => widget is AddressMapIconAction && widget.id == 'location',
+      ),
+    );
+    await tester.pump();
+    expect(
+      tester.widget<AppButton>(_button('account.address-map.manual')).onPressed,
+      isNull,
+    );
+    expect(location.calls, 1);
+    expect(location.cancels, 0);
+    router.pop();
+    await tester.pumpAndSettle();
+    expect(location.cancels, 1);
+    expect(tester.takeException(), isNull);
+  });
   testWidgets(
     'Map Back cancels a pending native-location port without accepting a point',
     (tester) async {
@@ -2174,6 +2357,7 @@ void main() {
         tester,
         'p07-map-manual-return',
         reduced: true,
+        mapRenderer: () => _MapTestRenderer(),
       );
       final result = router.push<AccountAddress>('/account/address-map');
       await tester.pumpAndSettle();
@@ -2185,7 +2369,10 @@ void main() {
         ('unit', '3'),
         ('postal-code', '12345-67890'),
       ]) {
-        final editable = find.byKey(ValueKey('account.address.$id.editable'));
+        final editable = find.descendant(
+          of: find.byKey(ValueKey('account.address.$id.editor')),
+          matching: find.byType(EditableText),
+        );
         await tester.ensureVisible(editable);
         await tester.pumpAndSettle();
         await tester.enterText(editable, value);
@@ -2199,15 +2386,15 @@ void main() {
       expect(saved?.id, isNotEmpty);
       expect(saved?.address, 'Manual test avenue');
       expect(saved?.postalCode, '1234567890');
-      expect(saved?.coordinate, isNull);
-      expect(saved?.selectionId, isNull);
+      expect(saved?.coordinate, isNotNull);
+      expect(saved?.selectionId, isNotNull);
       expect(backend.actions, hasLength(1));
       expect(find.byType(AccountMenuScreen), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
   );
   testWidgets(
-    'Map unavailable remains truthful and Manual Back restores the map caller',
+    'Map unavailable preserves Back and cannot bypass choosing a location',
     (tester) async {
       final (router: router, backend: _) = await _openMenu(
         tester,
@@ -2235,12 +2422,15 @@ void main() {
           'theme': 'Dark',
         },
       );
-      await _tap(tester, _button('account.address-map.manual'));
-      await tester.pumpAndSettle();
-      expect(find.text('New address'), findsOneWidget);
+      expect(
+        tester
+            .widget<AppButton>(_button('account.address-map.manual'))
+            .onPressed,
+        isNull,
+      );
       router.pop();
       await tester.pumpAndSettle();
-      expect(find.byType(AddressMapFooter), findsOneWidget);
+      expect(find.byType(AccountMenuScreen), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
   );
@@ -2420,7 +2610,7 @@ void main() {
         tester
             .widget<AppButton>(_button('account.address-map.manual'))
             .onPressed,
-        isNotNull,
+        isNull,
       );
       expect(tester.takeException(), isNull);
     },
@@ -2525,24 +2715,29 @@ void main() {
     },
   );
   for (final rtl in [false, true]) {
-    testWidgets('Map unavailable at320 2x rtl=$rtl keeps Manual accessible', (
-      tester,
-    ) async {
-      final (router: router, backend: _) = await _openMenu(
-        tester,
-        'p07-map-scaled-ui-$rtl',
-        reduced: true,
-        size: const Size(320, 640),
-        textScale: 2,
-        locale: Locale(rtl ? 'fa' : 'en'),
-      );
-      router.push<void>('/account/address-map');
-      await tester.pumpAndSettle();
-      await _tap(tester, _button('account.address-map.manual'));
-      await tester.pumpAndSettle();
-      expect(find.byType(AddressMapFooter), findsNothing);
-      expect(tester.takeException(), isNull);
-    });
+    testWidgets(
+      'Map unavailable at320 2x rtl=$rtl keeps Manual inactive until location is available',
+      (tester) async {
+        final (router: router, backend: _) = await _openMenu(
+          tester,
+          'p07-map-scaled-ui-$rtl',
+          reduced: true,
+          size: const Size(320, 640),
+          textScale: 2,
+          locale: Locale(rtl ? 'fa' : 'en'),
+        );
+        router.push<void>('/account/address-map');
+        await tester.pumpAndSettle();
+        expect(
+          tester
+              .widget<AppButton>(_button('account.address-map.manual'))
+              .onPressed,
+          isNull,
+        );
+        expect(find.byType(AddressMapFooter), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      },
+    );
   }
   testWidgets(
     'Details preview readiness, Retry, disposal and text correction',
@@ -2618,19 +2813,20 @@ void main() {
           'theme': 'Dark',
         },
       );
-      final input = find.byKey(
-        const ValueKey('account.address.address.editable'),
+      final input = find.descendant(
+        of: find.byKey(const ValueKey('account.address.address.editor')),
+        matching: find.byType(EditableText),
       );
       await tester.enterText(
         input,
         'Corrected address with no known coordinate',
       );
       await tester.pumpAndSettle();
-      expect(edit, findsNothing);
-      expect(renderers.last.disposed, isTrue);
+      expect(edit, findsOneWidget);
+      expect(renderers.last.disposed, isFalse);
       renderers.last.makeReady!();
       await tester.pumpAndSettle();
-      expect(edit, findsNothing);
+      expect(edit, findsOneWidget);
       expect(tester.takeException(), isNull);
     },
   );
@@ -2658,8 +2854,9 @@ void main() {
         '/account/address-details?selection=${row['id']}',
       );
       await tester.pumpAndSettle();
-      final plaque = find.byKey(
-        const ValueKey('account.address.plaque.editable'),
+      final plaque = find.descendant(
+        of: find.byKey(const ValueKey('account.address.plaque.editor')),
+        matching: find.byType(EditableText),
       );
       await tester.enterText(plaque, '42');
       await _tap(
@@ -2737,8 +2934,9 @@ void main() {
         'unit': '3',
         'postal-code': '1234567890',
       }.entries) {
-        final input = find.byKey(
-          ValueKey('account.address.${entry.key}.editable'),
+        final input = find.descendant(
+          of: find.byKey(ValueKey('account.address.${entry.key}.editor')),
+          matching: find.byType(EditableText),
         );
         await tester.ensureVisible(input);
         await tester.enterText(input, entry.value);
@@ -2747,7 +2945,7 @@ void main() {
       await tester.pumpAndSettle();
       final saved = await result;
       expect(saved?.address, 'Explicit manual delivery address');
-      expect(saved?.coordinate, isNull);
+      expect(saved?.coordinate, isNotNull);
       expect(backend.actions.length, 1);
       expect(find.byType(AccountMenuScreen), findsOneWidget);
       expect(tester.takeException(), isNull);
@@ -2775,8 +2973,9 @@ void main() {
       final row = (data!['addressSelections'] as List).single as Map;
       router.push<void>('/account/address-details?selection=${row['id']}');
       await tester.pumpAndSettle();
-      final plaque = find.byKey(
-        const ValueKey('account.address.plaque.editable'),
+      final plaque = find.descendant(
+        of: find.byKey(const ValueKey('account.address.plaque.editor')),
+        matching: find.byType(EditableText),
       );
       await tester.enterText(plaque, '42');
       container.invalidate(accountMenuDataProvider);
@@ -2847,7 +3046,12 @@ void main() {
       expect(
         tester
             .widget<EditableText>(
-              find.byKey(const ValueKey('account.address.address.editable')),
+              find.descendant(
+                of: find.byKey(
+                  const ValueKey('account.address.address.editor'),
+                ),
+                matching: find.byType(EditableText),
+              ),
             )
             .controller
             .text,
@@ -2857,7 +3061,10 @@ void main() {
         expect(
           tester
               .widget<EditableText>(
-                find.byKey(ValueKey('account.address.$field.editable')),
+                find.descendant(
+                  of: find.byKey(ValueKey('account.address.$field.editor')),
+                  matching: find.byType(EditableText),
+                ),
               )
               .controller
               .text,
@@ -2924,7 +3131,10 @@ void main() {
       router.pop();
       await tester.pumpAndSettle();
       expect(
-        find.byKey(const ValueKey('account.address.address.editable')),
+        find.descendant(
+          of: find.byKey(const ValueKey('account.address.address.editor')),
+          matching: find.byType(EditableText),
+        ),
         findsNothing,
       );
       expect(tester.takeException(), isNull);
@@ -3040,8 +3250,9 @@ void main() {
       final id = ((data!['addressSelections'] as List).single as Map)['id'];
       router.push<void>('/account/address-details?selection=$id');
       await tester.pumpAndSettle();
-      final input = find.byKey(
-        const ValueKey('account.address.address.editable'),
+      final input = find.descendant(
+        of: find.byKey(const ValueKey('account.address.address.editor')),
+        matching: find.byType(EditableText),
       );
       await tester.ensureVisible(input);
       await tester.enterText(input, 'Manually corrected backend address');
@@ -3050,8 +3261,8 @@ void main() {
       await tester.pumpAndSettle();
       final payload =
           (backend.actions.single['values'] as Map)['address'] as Map;
-      expect(payload['coordinate'], isNull);
-      expect(payload['selectionId'], isNull);
+      expect(payload['coordinate'], isNotNull);
+      expect(payload['selectionId'], id);
       backend.accountKey = 'p07-map-foreign';
       container.read(sessionScopeProvider.notifier).advance(backend.accountKey);
       router.push<void>('/account/address-details?selection=$id');
@@ -3059,7 +3270,10 @@ void main() {
       expect(find.text('Map preview is unavailable right now.'), findsNothing);
       expect(_button('account.addresses.retry'), findsOneWidget);
       expect(
-        find.byKey(const ValueKey('account.address.address.editable')),
+        find.descendant(
+          of: find.byKey(const ValueKey('account.address.address.editor')),
+          matching: find.byType(EditableText),
+        ),
         findsNothing,
       );
       expect(tester.takeException(), isNull);
@@ -3086,8 +3300,9 @@ void main() {
         final id = ((data!['addressSelections'] as List).single as Map)['id'];
         router.push<void>('/account/address-details?selection=$id');
         await tester.pumpAndSettle();
-        final address = find.byKey(
-          const ValueKey('account.address.address.editable'),
+        final address = find.descendant(
+          of: find.byKey(const ValueKey('account.address.address.editor')),
+          matching: find.byType(EditableText),
         );
         final originalState = tester.state<EditableTextState>(address);
         await tester.enterText(address, 'Keyboard draft must survive');
@@ -3102,7 +3317,12 @@ void main() {
           'Keyboard draft must survive',
         );
         await tester.ensureVisible(
-          find.byKey(const ValueKey('account.address.postal-code.editable')),
+          find.descendant(
+            of: find.byKey(
+              const ValueKey('account.address.postal-code.editor'),
+            ),
+            matching: find.byType(EditableText),
+          ),
         );
         await tester.pumpAndSettle();
         expect(
@@ -3405,7 +3625,7 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('legal.terms')));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('legal.toc.terms.8')), findsOneWidget);
-    await tester.tap(find.byKey(const ValueKey('legal.back-bar.back')));
+    await tester.tap(find.byKey(const ValueKey('legal.back-bar.back.hit')));
     await tester.pumpAndSettle();
     expect(router.state.uri.path, '/entry');
     expect(container.read(sessionControllerProvider), SessionStatus.signedOut);
@@ -3438,7 +3658,7 @@ void main() {
       await tester.tap(find.byKey(const ValueKey('legal.privacy')));
       await tester.pumpAndSettle();
       expect(find.byKey(const ValueKey('legal.toc.privacy.7')), findsOneWidget);
-      await tester.tap(find.byKey(const ValueKey('legal.back-bar.back')));
+      await tester.tap(find.byKey(const ValueKey('legal.back-bar.back.hit')));
       await tester.pumpAndSettle();
       expect(page, findsOneWidget);
       expect(_scroll(tester, page).pixels, saved);
@@ -3636,15 +3856,22 @@ void main() {
       await _tap(tester, settingsEntry);
       await tester.pumpAndSettle();
       expect(router.state.uri.path, '/account/settings');
-      final heading = find.byType(ProfilePageHeading);
-      final backBar = find.byType(ProfileBackBar);
+      final heading = find.byType(AppPageHeader);
+      final backBar = find.byType(PageBackAppBar);
       expect(
-        tester.widget<ProfilePageHeading>(heading).kind,
-        ProfilePageHeadingKind.settings,
+        tester.widget<AppPageHeader>(heading).elementId,
+        'account.settings.heading',
       );
       expect(tester.getRect(heading), const Rect.fromLTWH(0, 118, 402, 62));
-      expect(tester.widget<ProfileBackBar>(backBar).sourceNode, '23168:227742');
-      expect(tester.widget<ProfileBackBar>(backBar).onNotifications, isNull);
+      // D-409: Master Page=Back with the disabled Notifications trailing.
+      expect(
+        tester
+            .widget<PageBackAppBar>(backBar)
+            .configuration
+            .actions['notifications']!
+            .onPressed,
+        isNull,
+      );
       expect(
         tester
             .widgetList<SettingsGroup>(find.byType(SettingsGroup))
@@ -3662,6 +3889,16 @@ void main() {
         s.accountDetailAppearance,
       );
       expect(tester.widget<SettingsRow>(appearance).onPressed, isNotNull);
+      for (final row in tester.widgetList<SettingsRow>(
+        find.byType(SettingsRow),
+      )) {
+        final content = find.byWidgetPredicate((w) => identical(w, row));
+        for (final text in tester.widgetList<Text>(
+          find.descendant(of: content, matching: find.byType(Text)),
+        )) {
+          expect(text.style?.color, HtmlJourneyTokens.obGray);
+        }
+      }
       expect(
         tester
             .widget<Text>(
@@ -3672,7 +3909,7 @@ void main() {
             )
             .style
             ?.color,
-        productSkin.dark.onSurfaceEmphasis,
+        HtmlJourneyTokens.obGray,
       );
       final securityRow = find.widgetWithText(
         SettingsRow,
@@ -3710,12 +3947,18 @@ void main() {
       await tester.pumpAndSettle();
       expect(router.state.uri.path, '/account/security');
       expect(
-        tester.widget<ProfilePageHeading>(heading).kind,
-        ProfilePageHeadingKind.security,
+        tester.widget<AppPageHeader>(heading).elementId,
+        'account.security.heading',
       );
       expect(tester.getRect(heading), const Rect.fromLTWH(0, 118, 402, 82));
-      expect(tester.widget<ProfileBackBar>(backBar).sourceNode, '23168:226187');
-      expect(tester.widget<ProfileBackBar>(backBar).onNotifications, isNull);
+      expect(
+        tester
+            .widget<PageBackAppBar>(backBar)
+            .configuration
+            .actions['notifications']!
+            .onPressed,
+        isNull,
+      );
       expect(find.text(s.accountSecuritySubtitleV2), findsOneWidget);
       expect(
         tester
@@ -3843,9 +4086,8 @@ void main() {
                   body: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      ProfilePageHeading(
+                      AppPageHeader(
                         elementId: 'account.language.preview.heading',
-                        kind: ProfilePageHeadingKind.language,
                         title: s.accountMenuLanguage,
                         subtitle: s.accountSettingsLanguageSubtitle,
                       ),
@@ -4071,8 +4313,8 @@ void main() {
     );
     router.go('/account/sound');
     await tester.pumpAndSettle();
-    expect(tester.getTopLeft(find.byType(ProfilePageHeading)).dy, 118);
-    expect(find.byType(ProfileBackBar), findsOneWidget);
+    expect(tester.getTopLeft(find.byType(AppPageHeader)).dy, 118);
+    expect(find.byType(PageBackAppBar), findsOneWidget);
     final slider = find.byKey(
       const ValueKey('account.sound.volume.master.slider'),
     );
@@ -4464,6 +4706,7 @@ void main() {
         tester,
         'phase07-manual-route',
         reduced: true,
+        mapRenderer: () => _MapTestRenderer(),
       );
       router.go('/account/addresses');
       await tester.pumpAndSettle();
@@ -4483,7 +4726,7 @@ void main() {
         configuration: {
           'source': '23168:227315',
           'mapEntry':
-              'Add opens the existing manual form without map capability',
+              'Add opens location selection before the editable Details form',
         },
       );
       expect(
@@ -4492,19 +4735,38 @@ void main() {
       );
       await _tap(tester, _button('account.addresses.add'));
       await tester.pumpAndSettle();
-      expect(router.state.uri.path, '/account/address-manual');
+      expect(router.state.uri.path, '/account/address-map');
+      expect(
+        find.descendant(
+          of: find.byKey(const ValueKey('account.address.address.editor')),
+          matching: find.byType(EditableText),
+        ),
+        findsNothing,
+      );
+      await _tap(tester, _button('account.address-map.confirm'));
+      await tester.pumpAndSettle();
+      expect(find.byType(AddressMapPreview), findsOneWidget);
       await captureProductEvidence(
         tester,
         capture,
         'phase07-address-manual',
         configuration: {'source': '23168:227388'},
       );
+      final initialAddress = find.descendant(
+        of: find.byKey(const ValueKey('account.address.address.editor')),
+        matching: find.byType(EditableText),
+      );
+      await tester.ensureVisible(initialAddress);
+      await tester.enterText(initialAddress, '');
       await _tap(tester, _button('account.address.save'));
       await tester.pumpAndSettle();
       expect(find.text(s.accountAddressInvalid), findsOneWidget);
       expect(backend.actions, isEmpty);
       Future<void> enter(String id, String value) async {
-        final editable = find.byKey(ValueKey('account.address.$id.editable'));
+        final editable = find.descendant(
+          of: find.byKey(ValueKey('account.address.$id.editor')),
+          matching: find.byType(EditableText),
+        );
         await tester.ensureVisible(editable);
         await tester.pumpAndSettle();
         await tester.enterText(editable, value);
@@ -4520,7 +4782,7 @@ void main() {
       backend.loseNextActionResponse = true;
       await _tap(tester, _button('account.address.save'));
       await tester.pumpAndSettle();
-      expect(router.state.uri.path, '/account/address-manual');
+      expect(router.state.uri.path, '/account/address-details');
       expect(find.text(s.accountDetailError), findsOneWidget);
       final first = backend.actions.single;
       await _tap(tester, _button('account.address.save'));
@@ -4555,7 +4817,7 @@ void main() {
       expect(router.state.uri.queryParameters['id'], isNotEmpty);
       await enter('address', 'Unsubmitted draft');
       await tester.tap(
-        find.byKey(const ValueKey('account.address-manual.app-bar.back')),
+        find.byKey(const ValueKey('account.address-manual.app-bar.back.hit')),
       );
       await tester.pumpAndSettle();
       expect(router.state.uri.path, '/account/addresses');
@@ -4615,8 +4877,9 @@ void main() {
         expect(tester.takeException(), isNull);
         router.go('/account/address-manual');
         await tester.pumpAndSettle();
-        final editable = find.byKey(
-          const ValueKey('account.address.address.editable'),
+        final editable = find.descendant(
+          of: find.byKey(const ValueKey('account.address.address.editor')),
+          matching: find.byType(EditableText),
         );
         await tester.ensureVisible(editable);
         await tester.pumpAndSettle();
@@ -4624,8 +4887,9 @@ void main() {
         tester.view.viewInsets = const FakeViewPadding(bottom: 260);
         await tester.pumpAndSettle();
         expect(_button('account.address.save').hitTestable(), findsOneWidget);
-        final postal = find.byKey(
-          const ValueKey('account.address.postal-code.editable'),
+        final postal = find.descendant(
+          of: find.byKey(const ValueKey('account.address.postal-code.editor')),
+          matching: find.byType(EditableText),
         );
         await tester.ensureVisible(postal);
         await tester.pumpAndSettle();
@@ -4652,8 +4916,9 @@ void main() {
         'unit': '2',
         'postal-code': '1234567890',
       }.entries) {
-        final field = find.byKey(
-          ValueKey('account.address.${entry.key}.editable'),
+        final field = find.descendant(
+          of: find.byKey(ValueKey('account.address.${entry.key}.editor')),
+          matching: find.byType(EditableText),
         );
         await tester.ensureVisible(field);
         await tester.pumpAndSettle();
@@ -4671,8 +4936,9 @@ void main() {
       backend.accountKey = 'phase07-new';
       container.read(sessionScopeProvider.notifier).advance('phase07-new');
       await tester.pumpAndSettle();
-      final field = find.byKey(
-        const ValueKey('account.address.address.editable'),
+      final field = find.descendant(
+        of: find.byKey(const ValueKey('account.address.address.editor')),
+        matching: find.byType(EditableText),
       );
       expect(tester.widget<EditableText>(field).controller.text, isEmpty);
       gate.complete();
@@ -4892,7 +5158,7 @@ void main() {
         'phase05-two-step-password',
         configuration: {'source': '23168:228464'},
       );
-      final password = find.byType(SettingsPasswordField);
+      final password = find.byType(AppPasswordField);
       final editor = find.byKey(
         const ValueKey('account.two-step.password.current.editor'),
       );
@@ -5071,7 +5337,7 @@ void main() {
           find.widgetWithText(SettingsRow, s.accountFlowChangePassword),
         );
         await tester.pumpAndSettle();
-        final field = find.byType(SettingsPasswordField);
+        final field = find.byType(AppPasswordField);
         await _tap(tester, field);
         tester.view.viewInsets = const FakeViewPadding(bottom: 260);
         await tester.pumpAndSettle();

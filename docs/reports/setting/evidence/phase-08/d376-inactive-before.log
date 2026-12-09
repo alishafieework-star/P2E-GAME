@@ -1,0 +1,58 @@
+00:00 +0: loading D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart
+00:00 +0: KYC inactive focus loss retires document preview until explicit Retry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+Focus loss must retire the camera without waiting for hidden/paused
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:1154:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart line 1154
+The test description was:
+  KYC inactive focus loss retires document preview until explicit Retry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: KYC inactive focus loss retires document preview until explicit Retry [E]
+  Test failed. See exception logs above.
+  The test description was: KYC inactive focus loss retires document preview until explicit Retry
+  
+00:01 +0 -1: KYC inactive focus loss retires face recording until explicit Retry
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+Focus loss must retire the camera without waiting for hidden/paused
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart:1154:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart line 1154
+The test description was:
+  KYC inactive focus loss retires face recording until explicit Retry
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -2: KYC inactive focus loss retires face recording until explicit Retry [E]
+  Test failed. See exception logs above.
+  The test description was: KYC inactive focus loss retires face recording until explicit Retry
+  
+00:01 +0 -2: Some tests failed.
+
+Failing tests:
+  D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: KYC inactive focus loss retires document preview until explicit Retry
+  D:/projects/My-Game/test/app/router/settings_phase03_routes_test.dart: KYC inactive focus loss retires face recording until explicit Retry

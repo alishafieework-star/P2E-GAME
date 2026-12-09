@@ -11,6 +11,8 @@ import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/formatting/quantities.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/navigation/responsible_game_launch.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/player_header_artwork.dart';
 import 'package:mygame_p2e/shared/widgets/section_error.dart';
@@ -33,7 +35,6 @@ import 'widgets/game_action_row.dart';
 import 'widgets/games_back_bar.dart';
 import 'widgets/games_component_identity.dart';
 import 'widgets/games_filter_options.dart';
-import 'widgets/games_page_intro.dart';
 import 'widgets/games_search_icon.dart';
 import 'widgets/search_category_tile.dart';
 import 'widgets/search_suggestion_row.dart';
@@ -101,11 +102,10 @@ class _GamesBookmarksScreenState extends ConsumerState<GamesBookmarksScreen> {
         ? 'games.bookmarks'
         : 'games.bookmarks-sheet';
     List<Widget> sections(BuildContext context, GamesCatalog catalog) => [
-      GamesPageIntro(
+      AppPageHeader(
         elementId: '$scope.intro',
-        presentation: GamesPageIntroPresentation.bookmarks,
         title: strings.accountDetailSaved,
-        description: strings.gamesBookmarksDescription,
+        subtitle: strings.gamesBookmarksDescription,
       ),
       if (sheetCatalog == null)
         gamesFilterOptions(
@@ -423,11 +423,10 @@ class _GamesDownloadsScreenState extends ConsumerState<GamesDownloadsScreen>
         }
 
         return [
-          GamesPageIntro(
+          AppPageHeader(
             elementId: 'games.downloads.intro',
-            presentation: GamesPageIntroPresentation.downloads,
             title: strings.gameDownloads,
-            description: ready
+            subtitle: ready
                 ? strings.gamesDownloadCounts(
                     count(active.length),
                     count(updates.length),
@@ -766,16 +765,15 @@ class _GamesChartsScreenState extends State<GamesChartsScreen> {
           .map((id) => catalog.games[id])
           .nonNulls;
       return [
-        GamesPageIntro(
+        AppPageHeader(
           elementId: 'games.charts.intro',
-          presentation: GamesPageIntroPresentation.topCharts,
           title:
               catalog.modules
                   .where((item) => item.kind.name == 'charts')
                   .firstOrNull
                   ?.title ??
               catalog.charts[selected].title,
-          description: catalog.chartsDescription,
+          subtitle: catalog.chartsDescription,
         ),
         gamesFilterOptions(
           id: 'games.charts',

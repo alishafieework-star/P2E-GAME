@@ -2,6 +2,9 @@ import 'dart:convert';
 
 import 'package:flutter/widgets.dart';
 
+import 'generated/component_source.g.dart';
+import 'generated/design_source.g.dart';
+
 abstract final class UiIdentitySyntax {
   /// Patterns recur across every identified widget build; compile once.
   static final _patterns = <String, RegExp>{};
@@ -201,6 +204,66 @@ class ElementIdentity extends InheritedWidget {
       UiIdentitySyntax.check('nodeId', variantId!, r'^\d+:\d+$', 128);
     }
   }
+
+  /// ADR-DS-04: the design reference comes from the generated [ComponentSource],
+  /// not from literals at the call site. When the Master file has the variant the
+  /// identity points at it; otherwise it keeps the legacy reference the component
+  /// spec recorded, and the descriptor says so (`figmaLegacyVariantId`).
+  factory ElementIdentity.resolved({
+    Key? key,
+    required String elementId,
+    required UiRuntimeLocator? runtimeLocator,
+    required String componentId,
+    required String structureRef,
+    required String legacyFileKey,
+    required String legacyVariantId,
+    required String legacySetId,
+    required String legacySetName,
+    required String legacyVariantName,
+    required Map<String, String> variants,
+    required Map<String, Object?> resolved,
+    required Map<String, Object?> declared,
+    String status = 'provisional',
+    bool persian = false,
+    required Widget child,
+  }) {
+    // Master variants have a Language axis; legacy specs are English only. A
+    // Persian UI points at the FA twin when Master has one, else at the EN node.
+    final fa = persian
+        ? ComponentSource.resolveLegacyFa(legacyVariantId)
+        : null;
+    final master = fa ?? ComponentSource.resolveLegacy(legacyVariantId);
+    return ElementIdentity(
+      key: key,
+      elementId: elementId,
+      runtimeLocator: runtimeLocator,
+      componentId: componentId,
+      structureRef: structureRef,
+      fileKey: master == null ? legacyFileKey : DesignSource.masterFileKey,
+      variantId: master?.nodeId ?? legacyVariantId,
+      componentSetId: master?.setId ?? legacySetId,
+      rawSetName: master?.setName ?? legacySetName,
+      rawVariantName: master?.variantName ?? legacyVariantName,
+      variants: variants,
+      resolved: {
+        ...resolved,
+        if (master != null)
+          'figmaLegacyVariantId': {
+            'value': legacyVariantId,
+            'origin': 'figma-reference',
+          },
+        if (persian && master != null)
+          'figmaLanguage': {
+            'value': fa != null ? 'FA' : 'EN (no FA twin in Master)',
+            'origin': 'figma-reference',
+          },
+      },
+      declared: declared,
+      status: status,
+      child: child,
+    );
+  }
+
   final String elementId,
       componentId,
       structureRef,

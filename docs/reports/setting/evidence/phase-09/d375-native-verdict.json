@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "decision": "D-375",
+  "status": "ANDROID_NATIVE_PASS",
+  "device": "Owned Android API36 emulator-5560",
+  "test": "integration_test/settings_phase09_game_play_test.dart",
+  "observed": {
+    "firstMilliseconds": 1044,
+    "resumedMilliseconds": 1052,
+    "afterCoverMilliseconds": 1385,
+    "persistedMilliseconds": 3483,
+    "weeklyHeightFromRecordedPlay": 0.5805,
+    "todayWidthFromRecordedPlay": 1.4683885714285716,
+    "pauseAndCoverExcluded": true,
+    "authenticatedBreakRetiredNativeStage": true,
+    "activeBreakBlockedReentry": true,
+    "dailyReminderAndGrace": true,
+    "originalReminderCupVisible": true,
+    "dailyLockRetiredStageAndBlockedReentry": true,
+    "intervalReminderExcludesPause": true,
+    "lateNightReminderIsNonmodal": true,
+    "longSessionAndUnusualWarningsAreNonmodal": true,
+    "durableHistorySurvivesCacheEvictionAndScopeReentry": true,
+    "retiredHistoryRejectedAndOtherAccountIsEmpty": true
+  },
+  "limits": "Diagnostic native host with real WebView and authenticated local mock, not ordinary APK or production/iOS acceptance",
+  "initialAttempt": "d375-native-initial.log retained: corrected an empty-account test expectation from a recorded zero to absence of observations; product code unchanged",
+  "evidence": "d375-native.log"
+}

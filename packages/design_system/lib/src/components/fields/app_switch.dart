@@ -2,9 +2,10 @@ import 'package:flutter/material.dart';
 
 import '../../icons/app_icon.dart';
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../interaction/press_action.dart';
 import '../../theme/skin_theme.dart';
-import '../../tokens/generated/games_components.g.dart';
+import '../../tokens/generated/components/control_tokens.g.dart';
 
 enum AppSwitchState { off, on }
 
@@ -32,6 +33,7 @@ class AppSwitch extends StatelessWidget {
     final enabled = onChanged != null;
     final colors = SkinTheme.of(context)
         .valuesFor(Theme.of(context).brightness);
+    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
     void toggle() =>
         onChanged?.call(on ? AppSwitchState.off : AppSwitchState.on);
     return ElementIdentity(
@@ -42,14 +44,16 @@ class AppSwitch extends StatelessWidget {
       ),
       componentId: 'control.switch',
       structureRef: 'control.switch',
-      fileKey: 'fIJ70UuEUkL93YMFsNeket',
-      variantId: '23115:71541',
-      componentSetId: null,
+      fileKey: DesignSource.masterFileKey,
+      variantId: _masterVariantId(on: on, enabled: enabled, persian: persian),
+      componentSetId: '19875:27',
       rawSetName: 'Switch',
       rawVariantName:
-          'State=${on ? 'On' : 'Off'}, Disabled=${enabled ? 'No' : 'Yes'}',
+          'State=${on ? 'On' : 'Off'}, Disabled=${enabled ? 'No' : 'Yes'}, '
+          'Language=${persian ? 'FA' : 'EN'}',
       variants: {'state': state.name, 'disabled': '${!enabled}'},
-      resolved: const {'status': 'provisional'},
+      status: 'final',
+      resolved: const {'status': 'final'},
       declared: {'enabled': enabled, 'toggled': on},
       child: Semantics(
         label: label,
@@ -63,34 +67,44 @@ class AppSwitch extends StatelessWidget {
             style: const ButtonStyle(
               padding: WidgetStatePropertyAll(EdgeInsetsDirectional.zero),
               minimumSize: WidgetStatePropertyAll(
-                Size.square(GamesComponentMetrics.switchTarget),
+                Size.square(SwitchTokens.target),
               ),
             ),
             child: Opacity(
-              opacity: enabled
-                  ? 1
-                  : GamesComponentMetrics.switchDisabledOpacity,
+              opacity: enabled ? 1 : SwitchTokens.disabledOpacity,
               child: TweenAnimationBuilder<double>(
                 tween: Tween(end: on ? 1 : 0),
                 duration: MediaQuery.disableAnimationsOf(context)
                     ? Duration.zero
-                    : GamesComponentMotion.switchChange,
+                    : SwitchTokens.change,
                 curve: Curves.easeInOutCubic,
                 builder: (context, fraction, check) => Container(
                   key: ValueKey('$elementId.track'),
-                  width: GamesComponentMetrics.switchWidth,
-                  height: GamesComponentMetrics.switchHeight,
-                  padding: const EdgeInsetsDirectional.all(
-                    GamesComponentMetrics.switchInset,
-                  ),
+                  width: SwitchTokens.width,
+                  height: SwitchTokens.height,
+                  padding: const EdgeInsetsDirectional.all(SwitchTokens.inset),
+                  // Master Off frame: 1px Outline/Base ring drawn inside the
+                  // 48x28 box without moving the knob (stroke not in layout).
+                  foregroundDecoration: fraction < 1
+                      ? BoxDecoration(
+                          borderRadius: BorderRadiusDirectional.circular(
+                            SwitchTokens.radius,
+                          ),
+                          border: Border.all(
+                            color: colors
+                                .color('Outline/Base')
+                                .withValues(alpha: 1 - fraction),
+                          ),
+                        )
+                      : null,
                   decoration: BoxDecoration(
                     color: Color.lerp(
                       colors.surfaceContainerHighest,
-                      GamesComponentPaints.switchOn.resolve(context),
+                      SwitchTokens.on.resolve(context),
                       fraction,
                     ),
                     borderRadius: BorderRadiusDirectional.circular(
-                      GamesComponentMetrics.switchRadius,
+                      SwitchTokens.radius,
                     ),
                   ),
                   child: Align(
@@ -101,26 +115,20 @@ class AppSwitch extends StatelessWidget {
                     )!,
                     child: Container(
                       key: ValueKey('$elementId.knob'),
-                      width: GamesComponentMetrics.switchKnob,
-                      height: GamesComponentMetrics.switchKnob,
+                      width: SwitchTokens.knob,
+                      height: SwitchTokens.knob,
                       decoration: BoxDecoration(
                         color: colors.color('Alpha/White'),
                         borderRadius: BorderRadiusDirectional.circular(
-                          GamesComponentMetrics.switchKnobRadius,
+                          SwitchTokens.knobRadius,
                         ),
                         boxShadow: [
                           BoxShadow(
                             color: colors
                                 .color('Alpha/Black')
-                                .withValues(
-                                  alpha:
-                                      GamesComponentMetrics.switchShadowOpacity,
-                                ),
-                            offset: const Offset(
-                              0,
-                              GamesComponentMetrics.switchShadowY,
-                            ),
-                            blurRadius: GamesComponentMetrics.switchShadowBlur,
+                                .withValues(alpha: SwitchTokens.shadowOpacity),
+                            offset: const Offset(0, SwitchTokens.shadowY),
+                            blurRadius: SwitchTokens.shadowBlur,
                           ),
                         ],
                       ),
@@ -133,8 +141,8 @@ class AppSwitch extends StatelessWidget {
                 child: Center(
                   child: AssetAppIcon(
                     AppIconId.check,
-                    size: GamesComponentMetrics.switchCheck,
-                    color: GamesComponentPaints.switchOn.resolve(context),
+                    size: SwitchTokens.check,
+                    color: SwitchTokens.on.resolve(context),
                     decorative: true,
                   ),
                 ),
@@ -145,4 +153,24 @@ class AppSwitch extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Master Switch set 19875:27 node ids (State x Disabled x Language).
+String _masterVariantId({
+  required bool on,
+  required bool enabled,
+  required bool persian,
+}) {
+  const ids = {
+    // (on, enabled, persian)
+    (true, true, false): '19875:23',
+    (false, true, false): '19875:26',
+    (true, false, false): '19907:58376',
+    (false, false, false): '19907:58379',
+    (true, true, true): '21056:1636',
+    (false, true, true): '21056:1639',
+    (true, false, true): '21056:1641',
+    (false, false, true): '21056:1644',
+  };
+  return ids[(on, enabled, persian)]!;
 }

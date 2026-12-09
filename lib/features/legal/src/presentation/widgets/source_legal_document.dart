@@ -6,6 +6,11 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../legal_document_copy.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
+
 typedef _M = SettingsProfileInstanceMetrics;
 
 /// Layer2 document composition. Inputs are localized, no routing/auth effects.

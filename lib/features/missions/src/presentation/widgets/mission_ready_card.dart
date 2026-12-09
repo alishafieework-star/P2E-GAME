@@ -3,9 +3,11 @@ import 'package:flutter/material.dart';
 import 'quest_card.dart' show QuestPanel, QuestTotal;
 import 'mission_surface_card.dart';
 import 'mission_reward_button.dart';
-import 'quest_progress.dart';
+
+import 'package:mygame_p2e/shared/widgets/quest_progress.dart';
+
 import 'quest_visibility.dart';
-export 'quest_progress.dart' show QuestStepReward;
+
 import '../mission_progress_copy.dart';
 
 /// Ready/claimed Mission presentation. Home keeps its existing countdown card.

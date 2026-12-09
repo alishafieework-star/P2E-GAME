@@ -17,8 +17,6 @@ import 'package:mygame_p2e/features/auth/auth_data.dart';
 import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile_data.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_password_field.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_password_otp.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_password_text_link.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
@@ -57,7 +55,7 @@ Future<void> _tap(WidgetTester tester, String id) async {
 
 Future<void> _edit(WidgetTester tester, String id, String value) async {
   final field = find.byWidgetPredicate(
-    (w) => w is SettingsPasswordField && w.elementId == id,
+    (w) => w is AppPasswordField && w.elementId == id,
   );
   await tester.ensureVisible(field);
   await tester.tap(field);
@@ -171,8 +169,8 @@ void main() {
         await tester.pump(const Duration(milliseconds: 100));
       }
       final code = tester
-          .widget<SettingsPasswordOtp>(find.byType(SettingsPasswordOtp))
-          .controller;
+          .widget<AppOtpField>(find.byType(AppOtpField))
+          .controller!;
       if (const bool.fromEnvironment('NATIVE_SMS_REQUIRED')) {
         expect(
           sms.messages,

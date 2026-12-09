@@ -7,11 +7,12 @@ import 'package:mygame_p2e/features/home/src/domain/why_ad_cache.dart';
 import 'package:mygame_p2e/features/home/src/presentation/home_discover_section.dart';
 import 'package:mygame_p2e/features/home/src/presentation/home_reels_section.dart';
 import 'package:mygame_p2e/features/home/src/presentation/widgets/home_event_banner.dart';
-import 'package:mygame_p2e/features/home/src/presentation/widgets/home_reel_tile.dart';
-import 'package:mygame_p2e/features/home/src/presentation/widgets/home_sponsored_card.dart';
 import 'package:mygame_p2e/features/home/src/presentation/widgets/home_story_tile.dart';
 import 'package:mygame_p2e/features/home/src/presentation/widgets/home_streak_card.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+import 'package:mygame_p2e/shared/widgets/reel_card.dart';
+import 'package:mygame_p2e/shared/widgets/sponsored_game_card.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 String _unusedPage(int index, int count) => '$index/$count';
@@ -30,6 +31,52 @@ void main() {
     cache.drop('account-a');
     expect(cache.read('account-a'), isNull);
     expect(cache.read('account-b')?.paragraphs, ['two']);
+  });
+
+  testWidgets('the slider advances on the backend timer (D-453)', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: AppThemeFactory.build(
+          brightness: Brightness.dark,
+          skin: productSkin,
+        ),
+        home: UiIdentityScope(
+          routeName: 'home.events',
+          child: Scaffold(
+            body: HomeEventBanner(
+              elementId: 'home.events',
+              pageLabel: _unusedPage,
+              slides: const [
+                HomeEventSlideView(
+                  id: 'a',
+                  label: 'A',
+                  image: NetworkImage('http://media.test/a.jpg'),
+                  displayFor: Duration(seconds: 2),
+                ),
+                HomeEventSlideView(
+                  id: 'b',
+                  label: 'B',
+                  image: NetworkImage('http://media.test/b.jpg'),
+                  displayFor: Duration(seconds: 2),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+    AppPageIndicator pager() =>
+        tester.widget<AppPageIndicator>(find.byType(AppPageIndicator));
+    expect(pager().index, 0);
+    await tester.pump(const Duration(seconds: 1));
+    expect(pager().progress, closeTo(0.5, 0.05));
+    await tester.pump(const Duration(seconds: 1));
+    await tester.pump(const Duration(milliseconds: 100));
+    await tester.pump(const Duration(milliseconds: 600));
+    expect(pager().index, 1);
+    expect(find.byType(AppButton), findsNothing);
   });
 
   testWidgets('a banner drag does not open the slide', (tester) async {
@@ -65,7 +112,10 @@ void main() {
       ),
     );
     await tester.fling(find.byType(PageView), const Offset(-240, 0), 800);
-    await tester.pumpAndSettle();
+    // The slider autoplays, so it never settles; let the fling finish instead.
+    await tester.pump(const Duration(seconds: 1));
+    await tester.pump(const Duration(milliseconds: 100));
+    await tester.pump(const Duration(seconds: 1));
     expect(opened, 0);
     expect(
       tester.widget<AppPageIndicator>(find.byType(AppPageIndicator)).index,
@@ -200,13 +250,13 @@ void main() {
   testWidgets('a sponsored card keeps the meta on one line', (tester) async {
     await tester.pumpWidget(
       _dark(
-        const HomeSponsoredCard(
+        const SponsoredGameCard(
           elementId: 'home.discover.chess',
           title: 'Chess',
           publisher: 'Chess.com',
-          ratingLabel: '4.9',
-          sponsoredLabel: 'Sponsored',
-          artwork: AssetImage('assets/images/home/streak_arrow.svg'),
+          rating: '4.9',
+          adLabel: 'Sponsored',
+          image: AssetImage('assets/images/home/streak_arrow.svg'),
         ),
       ),
     );
@@ -216,7 +266,7 @@ void main() {
     final rating = tester.getTopLeft(find.text('4.9'));
     expect(publisher.dy, rating.dy);
     expect(
-      tester.getSize(find.byType(HomeSponsoredCard)).width,
+      tester.getSize(find.byType(SponsoredGameCard)).width,
       HomeTokens.v2SponsoredWidth,
     );
   });
@@ -226,12 +276,13 @@ void main() {
   ) async {
     await tester.pumpWidget(
       _dark(
-        HomeReelTile(
+        ReelCard(
+          elementId: 'home.reels.test',
           caption: 'Royale Cup finals',
-          viewLabel: '24.1K',
+          viewCount: '24.1K',
           gameName: 'Clash Royale',
           poster: const AssetImage('assets/images/home/streak_arrow.svg'),
-          gameArtwork: const AssetImage('assets/images/home/streak_arrow.svg'),
+          gameIcon: const AssetImage('assets/images/home/streak_arrow.svg'),
           onPressed: () {},
         ),
       ),
@@ -245,7 +296,7 @@ void main() {
       ),
       findsOneWidget,
     );
-    expect(tester.getSize(find.byType(HomeReelTile)).width, 140);
+    expect(tester.getSize(find.byType(ReelCard)).width, 140);
   });
 
   test('fixture artwork is distinct for stories, reels and pool', () async {

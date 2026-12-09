@@ -2,9 +2,10 @@ import 'package:flutter/material.dart';
 
 import '../../icons/app_icon.dart';
 import '../../identity/element_identity.dart';
+import '../../identity/generated/design_source.g.dart';
 import '../../interaction/press_action.dart';
-import '../../tokens/generated/game_details_tokens.g.dart';
-import '../../tokens/generated/games_components.g.dart';
+import '../../tokens/generated/components/search_results_tokens.g.dart';
+import '../../tokens/generated/components/control_tokens.g.dart';
 
 /// A controlled query input. The caller owns the controller and any focus node.
 class AppSearchField extends StatefulWidget {
@@ -60,11 +61,11 @@ class _AppSearchFieldState extends State<AppSearchField> {
     final locator = UiIdentityScope.resolve(context, override: runtimeLocator);
     final border = OutlineInputBorder(
       borderRadius: const BorderRadiusDirectional.all(
-        Radius.circular(GameDetailsTokens.cardRadius),
+        Radius.circular(SearchResultsTokens.cardRadius),
       ).resolve(Directionality.of(context)),
       borderSide: BorderSide(
-        color: GameDetailsRoles.reviewDivider.resolve(context),
-        width: GamesComponentMetrics.searchBorder,
+        color: SearchResultsTokens.divider.resolve(context),
+        width: SearchFieldTokens.border,
       ),
     );
     return ValueListenableBuilder<TextEditingValue>(
@@ -76,7 +77,7 @@ class _AppSearchFieldState extends State<AppSearchField> {
           runtimeLocator: locator,
           componentId: 'field.search',
           structureRef: 'field.search',
-          fileKey: 'fIJ70UuEUkL93YMFsNeket',
+          fileKey: DesignSource.legacyGamesFileKey,
           variantId: filled ? '19265:24551' : '19265:24546',
           componentSetId: null,
           rawSetName: 'Search Box',
@@ -96,47 +97,47 @@ class _AppSearchFieldState extends State<AppSearchField> {
               textInputAction: TextInputAction.search,
               onChanged: onChanged,
               onSubmitted: onSubmitted,
-              style: GamesComponentText.searchQuery.copyWith(
-                color: GameDetailsRoles.emphasis.resolve(context),
+              style: SearchFieldTokens.query.copyWith(
+                color: SearchResultsTokens.emphasis.resolve(context),
               ),
               decoration: InputDecoration(
                 hintText: hint,
-                hintStyle: GamesComponentText.searchQuery.copyWith(
-                  color: GameDetailsRoles.variant.resolve(context),
+                hintStyle: SearchFieldTokens.query.copyWith(
+                  color: SearchResultsTokens.variant.resolve(context),
                 ),
                 filled: true,
-                fillColor: GameDetailsRoles.card.resolve(context),
+                fillColor: SearchResultsTokens.card.resolve(context),
                 border: border,
                 enabledBorder: border,
                 focusedBorder: border.copyWith(
                   borderSide: BorderSide(
                     color: Theme.of(context).colorScheme.primary,
-                    width: GamesComponentMetrics.searchBorder,
+                    width: SearchFieldTokens.border,
                   ),
                 ),
                 constraints: const BoxConstraints(
-                  minHeight: GamesComponentMetrics.searchHeight,
+                  minHeight: SearchFieldTokens.height,
                 ),
                 contentPadding: EdgeInsetsDirectional.fromSTEB(
-                  GamesComponentMetrics.searchInset,
-                  GameDetailsTokens.mediaPadVertical,
+                  SearchFieldTokens.inset,
+                  SearchResultsTokens.mediaPadVertical,
                   filled
-                      ? GamesComponentMetrics.searchClearInset
-                      : GamesComponentMetrics.searchInset,
-                  GameDetailsTokens.mediaPadVertical,
+                      ? SearchFieldTokens.clearInset
+                      : SearchFieldTokens.inset,
+                  SearchResultsTokens.mediaPadVertical,
                 ),
                 prefixIcon: leadingIcon == null
                     ? null
                     : Padding(
                         padding: const EdgeInsetsDirectional.only(
-                          start: GamesComponentMetrics.searchInset,
-                          end: GamesComponentMetrics.searchGap,
+                          start: SearchFieldTokens.inset,
+                          end: SearchFieldTokens.gap,
                         ),
                         child: Center(
                           widthFactor: 1,
                           child: ExcludeSemantics(
                             child: SizedBox.square(
-                              dimension: GamesComponentMetrics.searchIcon,
+                              dimension: SearchFieldTokens.icon,
                               child: leadingIcon,
                             ),
                           ),
@@ -149,7 +150,7 @@ class _AppSearchFieldState extends State<AppSearchField> {
                           runtimeLocator: locator?.slot('clear'),
                           componentId: 'field.search',
                           structureRef: 'field.search',
-                          fileKey: 'fIJ70UuEUkL93YMFsNeket',
+                          fileKey: DesignSource.legacyGamesFileKey,
                           variantId: '19265:24556',
                           componentSetId: null,
                           rawSetName: 'Search Box',
@@ -176,17 +177,17 @@ class _AppSearchFieldState extends State<AppSearchField> {
                               label: clearLabel,
                               child: SizedBox.square(
                                 key: ValueKey('$elementId.clear.visual'),
-                                dimension: GamesComponentMetrics.searchClear,
+                                dimension: SearchFieldTokens.clear,
                                 child: Center(
                                   child: AssetAppIcon(
                                     AppIconId.close,
                                     style: AppIconStyle.fill,
-                                    size: GamesComponentMetrics.searchIcon,
+                                    size: SearchFieldTokens.icon,
                                     color: enabled
-                                        ? GameDetailsRoles.emphasis.resolve(
+                                        ? SearchResultsTokens.emphasis.resolve(
                                             context,
                                           )
-                                        : GameDetailsRoles.variant.resolve(
+                                        : SearchResultsTokens.variant.resolve(
                                             context,
                                           ),
                                     decorative: true,

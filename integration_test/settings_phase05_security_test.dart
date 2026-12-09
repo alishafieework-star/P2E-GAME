@@ -14,7 +14,6 @@ import 'package:mygame_p2e/features/missions/missions_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile_data.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_group.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_password_field.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
@@ -112,7 +111,7 @@ void main() {
       await tester.pumpAndSettle();
       await _tap(tester, _row(s.accountFlowTwoStep));
       await _tap(tester, _row(s.accountFlowChangePassword));
-      final field = find.byType(SettingsPasswordField);
+      final field = find.byType(AppPasswordField);
       await _tap(tester, field);
       for (var i = 0; i < 30; i++) {
         await tester.pump(const Duration(milliseconds: 100));

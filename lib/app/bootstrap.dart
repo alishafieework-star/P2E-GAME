@@ -33,6 +33,7 @@ import 'startup/remote_session_probe.dart';
 import 'platform/android_game_installer.dart';
 import 'platform/account_download_cache.dart';
 import 'platform/cache_policy_store.dart';
+import 'platform/game_play_history_store.dart';
 import 'platform/dev_fake_stack.dart';
 import 'platform/notification_permission_adapter.dart';
 import 'platform/invite_media_adapter.dart';
@@ -149,6 +150,9 @@ void bootstrap({
           systemAccountDownloadDirectory,
         ),
         cachePolicyStoreProvider.overrideWithValue(openCachePolicyStore()),
+        gamePlayHistoryStoreProvider.overrideWithValue(
+          openGamePlayHistoryStore(),
+        ),
         androidGameInstallerProvider.overrideWith(
           (ref) => PlatformAndroidGameInstaller(
             downloadCache: ref.watch(accountDownloadCacheProvider),

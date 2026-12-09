@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-06",
+  "decision": "D-376",
+  "severity": "medium",
+  "status": "ANDROID_NATIVE_PASS",
+  "nativeCases": 1,
+  "actualFocusScenarios": 2,
+  "device": "Owned Android API36 emulator-5560",
+  "route": {
+    "origin": "account",
+    "freshServerVerified": true,
+    "lens": "Android Emulator system camera",
+    "poses": [
+      "centre",
+      "left",
+      "right"
+    ],
+    "actorUnchanged": true,
+    "keyboard": {
+      "first-name": {
+        "source": "23168:227276",
+        "inset": 336.3809523809524,
+        "keyboardTop": 577.9047619047619,
+        "plateTop": 268.7719049907866,
+        "plateBottom": 320.7719049907866
+      },
+      "document-number": {
+        "source": "23168:227295",
+        "inset": 292.1904761904762,
+        "keyboardTop": 622.0952380952381,
+        "plateTop": 248.7719049907866,
+        "plateBottom": 300.7719049907866
+      }
+    },
+    "nativeFocusLossPreviewAndReview": true
+  },
+  "driverEvidence": "d376-native-driver.json",
+  "nativeEvidence": "d376-native.log",
+  "physicalLivenessVerified": false,
+  "iOSVerified": false,
+  "productionKycVerified": false,
+  "sourceVisualAcceptance": false
+}

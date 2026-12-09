@@ -7,7 +7,9 @@ import 'package:mygame_p2e/shared/widgets/section_error.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'home_extras_providers.dart';
-import 'widgets/home_sponsored_card.dart';
+
+import 'package:mygame_p2e/shared/widgets/sponsored_game_card.dart';
+
 import 'widgets/home_why_ad_sheet.dart';
 
 class HomeDiscoverSection extends ConsumerWidget {
@@ -54,13 +56,13 @@ class HomeDiscoverSection extends ConsumerWidget {
           layout: AppShelfLayout.scroll,
           children: [
             for (final game in games)
-              HomeSponsoredCard(
+              SponsoredGameCard(
                 elementId: 'home.discover.${game.id}',
                 title: game.title,
                 publisher: game.publisher,
-                ratingLabel: game.ratingLabel,
-                sponsoredLabel: strings.homeSponsoredBadge,
-                artwork: NetworkImage(game.artwork.toString()),
+                rating: game.ratingLabel,
+                adLabel: strings.homeSponsoredBadge,
+                image: NetworkImage(game.artwork.toString()),
               ),
           ],
         ),

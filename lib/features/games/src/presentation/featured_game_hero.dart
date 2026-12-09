@@ -6,11 +6,12 @@ import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/tour/tour_target.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
 import 'package:mygame_p2e/shared/widgets/section_error.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import 'game_labels.dart';
 import 'providers.dart';
 import 'widgets/home_hero_banner.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 /// Home hero: promotional banner behind the chrome ([overlap]) and the
 /// featured game row below it (Hero Section Card `18457:13089`).

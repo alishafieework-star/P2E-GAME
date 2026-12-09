@@ -2,16 +2,22 @@ import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
-import 'shop_marks.dart';
-import 'shop_money_icon.dart';
+
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
 
 import 'shop_pack_divider.dart';
 
+import 'shop_card_progress.dart';
+
 import 'shop_artwork_image.dart';
+
+import 'package:mygame_p2e/shared/tokens/shop_card_tokens.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 enum ShopPrizeImageFormat { square, portrait }
 
-/// Physical prize frame. It is not an instance of Pack Card (D-163).
+/// Physical prize card: Master Shop Card Type=Physical Prize `20122:87`
+/// (D-420). The optional [kindLabel] is the Master "Prize" header label.
 class ShopPhysicalPrizeCard extends StatelessWidget {
   const ShopPhysicalPrizeCard({
     super.key,
@@ -27,7 +33,7 @@ class ShopPhysicalPrizeCard extends StatelessWidget {
     required this.pointsUnit,
     required this.cashAmount,
     required this.cashUnit,
-    required this.alternativeLabel,
+    this.kindLabel,
     this.priceCaption,
     this.ctaLabel,
     this.onCta,
@@ -53,7 +59,7 @@ class ShopPhysicalPrizeCard extends StatelessWidget {
   final String pointsUnit;
   final String cashAmount;
   final String cashUnit;
-  final String alternativeLabel;
+  final String? kindLabel;
   final String? priceCaption;
   final String? ctaLabel;
   final VoidCallback? onCta, onPressed;
@@ -149,10 +155,22 @@ class ShopPhysicalPrizeCard extends StatelessWidget {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
+                            if (kindLabel != null) ...[
+                              Text(
+                                kindLabel!,
+                                style: ShopText.packCaption.copyWith(
+                                  color: ShopRoles.onSurfaceMuted.resolve(
+                                    context,
+                                  ),
+                                ),
+                              ),
+                              SizedBox(height: ShopCardTokens.headerGap),
+                            ],
                             Text(
                               title,
                               style: shopText(context, ShopText.bodyStrong),
                             ),
+                            SizedBox(height: ShopCardTokens.headerGap),
                             ConstrainedBox(
                               constraints: BoxConstraints(
                                 minHeight: ShopMetrics.prizeDetailHeight,
@@ -195,30 +213,13 @@ class ShopPhysicalPrizeCard extends StatelessWidget {
                               ),
                             _price(
                               context,
-                              ShopCurrency.points,
+                              PriceTagIconType.points,
                               pointsAmount,
                               pointsUnit,
                               balance: balanceAmount,
                             ),
                             if (!pointsOnly)
-                              ConstrainedBox(
-                                constraints: BoxConstraints(
-                                  minHeight: ShopMetrics.prizeOrRow,
-                                ),
-                                child: Text(
-                                  alternativeLabel,
-                                  style: ShopText.bodyRegular.copyWith(
-                                    color: ShopRoles.variant.resolve(context),
-                                  ),
-                                ),
-                              ),
-                            if (!pointsOnly)
-                              _price(
-                                context,
-                                ShopCurrency.cash,
-                                cashAmount,
-                                cashUnit,
-                              ),
+                              _price(context, null, cashAmount, cashUnit),
                           ],
                         ),
                       ),
@@ -231,11 +232,13 @@ class ShopPhysicalPrizeCard extends StatelessWidget {
                     padding: EdgeInsetsDirectional.all(
                       ShopMetrics.prizeImageInset,
                     ),
-                    child: ShopGradientButton(
+                    child: AppButton(
+                      elementId: 'shop.prize.cta',
                       label: ctaLabel!,
+                      family: AppButtonFamily.fill,
+                      size: AppButtonSize.small,
+                      tone: AppButtonTone.gradient,
                       onPressed: onCta,
-                      gradient: ShopGradient.prize,
-                      size: ShopGradientButtonSize.compact,
                     ),
                   ),
                 if (showProgress)
@@ -243,12 +246,9 @@ class ShopPhysicalPrizeCard extends StatelessWidget {
                     padding: EdgeInsetsDirectional.all(
                       ShopMetrics.prizeImageInset,
                     ),
-                    child: AppProgressBar(
-                      elementId: '$elementId.progress',
-                      runtimeLocator: runtimeLocator,
-                      value: progress,
+                    child: ShopCardProgress(
+                      value: progress!,
                       label: progressLabel,
-                      height: AppProgressHeight.sm,
                     ),
                   ),
               ],
@@ -261,7 +261,7 @@ class ShopPhysicalPrizeCard extends StatelessWidget {
 
   Widget _price(
     BuildContext context,
-    ShopCurrency currency,
+    PriceTagIconType? currency,
     String amount,
     String unit, {
     String? balance,
@@ -269,11 +269,14 @@ class ShopPhysicalPrizeCard extends StatelessWidget {
     constraints: BoxConstraints(minHeight: ShopMetrics.prizePriceRow),
     child: Row(
       children: [
-        SizedBox.square(
-          dimension: ShopMetrics.prizePriceIcon,
-          child: ShopMoneyIcon(currency),
-        ),
-        SizedBox(width: ShopMetrics.gapXs),
+        // Master: the cash row has no icon (D-420).
+        if (currency != null) ...[
+          SizedBox.square(
+            dimension: ShopMetrics.prizePriceIcon,
+            child: PriceTagIcon(currency),
+          ),
+          SizedBox(width: ShopMetrics.gapXs),
+        ],
         Flexible(
           child: Text.rich(
             TextSpan(

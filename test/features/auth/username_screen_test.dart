@@ -9,6 +9,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/auth_harness.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 void main() {
   testWidgets(
     'Persian username explains the Latin rule and shows suggestions at 2x',

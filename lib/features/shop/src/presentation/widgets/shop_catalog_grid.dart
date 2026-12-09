@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Two columns on compact phones; wider layouts retain the source card width.
 class ShopCatalogGrid extends StatelessWidget {

@@ -177,7 +177,7 @@ void main() {
       findsOneWidget,
     );
     await capture('privacy-end', '23168:226869');
-    await tap(find.byKey(const ValueKey('legal.back-bar.back')));
+    await tap(find.byKey(const ValueKey('legal.back-bar.back.hit')));
     expect(router.state.uri.path, '/account/settings');
     expect(position(settings).pixels, settingsOffset);
     router.pop();
@@ -200,7 +200,7 @@ void main() {
     expect(find.byKey(const ValueKey('legal.toc.privacy.7')), findsOneWidget);
     await tap(find.byKey(const ValueKey('legal.terms')));
     expect(find.byKey(const ValueKey('legal.toc.terms.8')), findsOneWidget);
-    await tap(find.byKey(const ValueKey('legal.back-bar.back')));
+    await tap(find.byKey(const ValueKey('legal.back-bar.back.hit')));
     expect(router.state.uri.path, '/account');
     expect(position(menu).pixels, menuOffset);
     expect(container.read(sessionScopeProvider), scope);

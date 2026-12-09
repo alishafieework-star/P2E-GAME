@@ -1,4 +1,7 @@
 // GENERATED from design/engineering/adaptive.json. Do not edit.
+// Source: design/engineering/adaptive.json
+// Snapshot: engineering file (no Figma snapshot)
+// Layer: component (L1)
 // Architecture section 16; provisional Entry content cap (D-039).
 abstract final class AdaptiveTokens {
   static const double mediumWidth = 600;

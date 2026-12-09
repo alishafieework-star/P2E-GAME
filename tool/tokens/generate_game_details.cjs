@@ -15,7 +15,7 @@ const engineering = JSON.parse(
 );
 const target = path.join(
   root,
-  'packages/design_system/lib/src/tokens/generated/game_details_tokens.g.dart',
+  'lib/shared/tokens/generated/game_details_tokens.g.dart',
 );
 
 function required(value, where) {
@@ -102,13 +102,15 @@ const text = Object.entries(evidence.text)
   })
   .join('\n');
 
-const output = `// GENERATED from docs/snapshots/2026-10-25_game-details/evidence/tokens.json
+const rawOutput = `// GENERATED from docs/snapshots/2026-10-25_game-details/evidence/tokens.json
 // and design/engineering/game_details.json by tool/tokens/generate_game_details.cjs.
 // Do not edit. Game Details measurements, roles and text styles (D-121).
+// Source: docs/snapshots/2026-10-25_game-details/evidence/tokens.json and design/engineering/game_details.json
+// Snapshot: 2026-10-25_game-details
+// Layer: L2 (lib/shared)
 import 'package:flutter/painting.dart';
 
-import '../../theme/bundled_typography.dart';
-import '../../theme/themed_role.dart';
+import 'package:p2e_design_system/design_system.dart';
 
 abstract final class GameDetailsTokens {
 ${metrics}
@@ -139,14 +141,53 @@ abstract final class GameDetailsEngineering {
 }
 `;
 
+const output = require('node:child_process')
+  .execFileSync(require('./lib/emit.cjs').dartExe(), ['format', '--output=show', '--summary=none'], { input: rawOutput, encoding: 'utf8' })
+  .replace(/\r\n/g, '\n');
+
+// L1 component tokens (ADR-DS-03): domain-free names for the values the Design System search
+// field consumes. Values come from the same evidence as GameDetails*; no Game name in L1.
+const l1Role = (member, source) => {
+  const pair = role(evidence.roles[source], source);
+  return `  static const ${member} = ThemedRole(dark: '${pair.dark}', light: '${pair.light}');`;
+};
+const l1Raw = `// GENERATED from docs/snapshots/2026-10-25_game-details/evidence/tokens.json
+// by tool/tokens/generate_game_details.cjs. Do not edit.
+// Source: docs/snapshots/2026-10-25_game-details/evidence/tokens.json
+// Snapshot: 2026-10-25_game-details; values identical to GameDetails* (ADR-DS-03).
+// Layer: component (L1)
+import '../../../theme/themed_role.dart';
+
+abstract final class SearchResultsTokens {
+  static const double cardRadius = ${number(evidence.metrics.cardRadius, 'cardRadius')};
+  static const double mediaPadVertical = ${number(evidence.metrics.mediaPadVertical, 'mediaPadVertical')};
+${l1Role('card', 'card')}
+${l1Role('emphasis', 'emphasis')}
+${l1Role('variant', 'variant')}
+${l1Role('divider', 'reviewDivider')}
+}
+`;
+const l1Target = path.join(
+  root,
+  'packages/design_system/lib/src/tokens/generated/components/search_results_tokens.g.dart',
+);
+const l1Output = require('node:child_process')
+  .execFileSync(require('./lib/emit.cjs').dartExe(), ['format', '--output=show', '--summary=none'], { input: l1Raw, encoding: 'utf8' })
+  .replace(/\r\n/g, '\n');
+
 if (process.argv.includes('--check')) {
   const current = fs.existsSync(target)
     ? fs.readFileSync(target, 'utf8').replace(/\r\n/g, '\n')
     : '';
-  if (current !== output) {
+  const l1Current = fs.existsSync(l1Target)
+    ? fs.readFileSync(l1Target, 'utf8').replace(/\r\n/g, '\n')
+    : '';
+  if (current !== output || l1Current !== l1Output) {
     console.error('Game Details tokens are stale.');
     process.exit(1);
   }
 } else {
   fs.writeFileSync(target, output);
+  fs.mkdirSync(path.dirname(l1Target), { recursive: true });
+  fs.writeFileSync(l1Target, l1Output);
 }

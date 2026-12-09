@@ -11,6 +11,8 @@ import 'package:p2e_design_system/design_system.dart';
 import 'onboarding_board.dart';
 import 'onboarding_timing.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 /// Three-player podium, the You row's climb, and the flight to first
 /// (HTML `lbRun`, D-138).
 class OnboardingClimb extends StatefulWidget {

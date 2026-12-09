@@ -12,6 +12,8 @@ import '../../../../shared/session/session.dart';
 import 'widgets/responsible_usage_charts.dart';
 import 'widgets/settings_group.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
+
 final accountResponsibleUsagePortProvider = Provider<ResponsibleUsagePort?>(
   (_) => null,
 );

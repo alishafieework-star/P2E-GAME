@@ -33,7 +33,7 @@ class AccountPasswordPage extends ConsumerStatefulWidget {
 }
 
 class _AccountPasswordPageState extends ConsumerState<AccountPasswordPage> {
-  final _code = TextEditingController(),
+  final _code = PrefixedCodeController(),
       _password = TextEditingController(),
       _confirm = TextEditingController();
   final _codeFocus = FocusNode();
@@ -209,12 +209,11 @@ class _AccountPasswordPageState extends ConsumerState<AccountPasswordPage> {
             ? 'account.password.new.page'
             : 'account.password.verify.page',
         layout: PageScaffoldLayout.viewport,
-        appBar: ProfileBackBar(
+        appBar: PageBackAppBar.notifications(
           elementId: 'account.password.app-bar',
           backLabel: s.shellBack,
           notificationsLabel: s.accountDetailNotifications,
           onBack: _leave,
-          onNotifications: null,
           hasUnread:
               ref
                   .watch(accountMenuDataProvider)
@@ -224,13 +223,8 @@ class _AccountPasswordPageState extends ConsumerState<AccountPasswordPage> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            ProfilePageHeading(
+            AppPageHeader(
               elementId: 'account.password.heading',
-              kind: widget.newPassword
-                  ? ProfilePageHeadingKind.passwordNew
-                  : phone
-                  ? ProfilePageHeadingKind.passwordPhone
-                  : ProfilePageHeadingKind.passwordEmail,
               title: widget.newPassword
                   ? s.authCreateTitle
                   : phone
@@ -282,33 +276,59 @@ class _AccountPasswordPageState extends ConsumerState<AccountPasswordPage> {
                                   spacing: SettingsProfileInstanceMetrics
                                       .passwordRulesGap,
                                   children: [
-                                    SettingsPasswordField(
+                                    AppPasswordField(
                                       elementId: 'account.password.new',
-                                      kind: SettingsPasswordKind.newPassword,
-                                      controller: _password,
-                                      limit: options?.maxLength,
                                       label: s.authCreatePasswordLabel,
-                                      hint: s.authCreatePasswordHint,
-                                      showLabel: s.accountFlowShowPassword,
-                                      hideLabel: s.accountFlowHidePassword,
-                                      enabled: !busy,
-                                      onChanged: (_) => setState(() {}),
-                                    ),
-                                    SettingsPasswordField(
+                                      showPasswordLabel:
+                                          s.accountFlowShowPassword,
+                                      hidePasswordLabel:
+                                          s.accountFlowHidePassword,
+                                      options: FieldInputOptions(
+                                        controller: _password,
+                                        hint: s.authCreatePasswordHint,
+                                        enabled: !busy,
+                                        inputFormatters: [
+                                          if (options?.maxLength != null)
+                                            LengthLimitingTextInputFormatter(
+                                              options?.maxLength,
+                                            ),
+                                        ],
+                                        keyboardType:
+                                            TextInputType.visiblePassword,
+                                        textInputAction: TextInputAction.next,
+                                        // PHYSICAL: passwords retain LTR editing regardless of UI locale.
+                                        textDirection: TextDirection.ltr,
+                                        onChanged: (_) => setState(() {}),
+                                      ),
+                                    ).keepVisibleAboveKeyboard(),
+                                    AppPasswordField(
                                       elementId: 'account.password.confirm',
-                                      kind: SettingsPasswordKind.confirmation,
-                                      controller: _confirm,
-                                      limit: options?.maxLength,
                                       label: s.authCreateConfirmLabel,
-                                      hint: s.authCreateConfirmHint,
-                                      showLabel: s.accountFlowShowPassword,
-                                      hideLabel: s.accountFlowHidePassword,
-                                      enabled: !busy,
-                                      onChanged: (_) => setState(() {}),
-                                      onSubmitted: (_) {
-                                        if (canSubmit) unawaited(_submit());
-                                      },
-                                    ),
+                                      showPasswordLabel:
+                                          s.accountFlowShowPassword,
+                                      hidePasswordLabel:
+                                          s.accountFlowHidePassword,
+                                      options: FieldInputOptions(
+                                        controller: _confirm,
+                                        hint: s.authCreateConfirmHint,
+                                        enabled: !busy,
+                                        inputFormatters: [
+                                          if (options?.maxLength != null)
+                                            LengthLimitingTextInputFormatter(
+                                              options?.maxLength,
+                                            ),
+                                        ],
+                                        keyboardType:
+                                            TextInputType.visiblePassword,
+                                        textInputAction: TextInputAction.done,
+                                        // PHYSICAL: passwords retain LTR editing regardless of UI locale.
+                                        textDirection: TextDirection.ltr,
+                                        onChanged: (_) => setState(() {}),
+                                        onSubmitted: (_) {
+                                          if (canSubmit) unawaited(_submit());
+                                        },
+                                      ),
+                                    ).keepVisibleAboveKeyboard(),
                                   ],
                                 ),
                                 SettingsPasswordStrength(
@@ -331,16 +351,24 @@ class _AccountPasswordPageState extends ConsumerState<AccountPasswordPage> {
                                   },
                                 ),
                               ] else ...[
-                                SettingsPasswordOtp(
+                                AppOtpField(
                                   elementId: 'account.password.code',
                                   label: s.authOtpLabel,
                                   controller: _code,
                                   focusNode: _codeFocus,
-                                  phone: phone,
                                   enabled: !busy,
-                                  formatter: _CodeFormatter(challenge!.prefix),
-                                  onChanged: (_) => setState(() {}),
-                                ),
+                                  sourceDivider: true,
+                                  inputFormatters: [
+                                    _CodeFormatter(challenge!.prefix),
+                                  ],
+                                  onChanged: (_) {
+                                    ControlFeedback.emit(
+                                      context,
+                                      ControlFeedbackEvent.textEdit,
+                                    );
+                                    setState(() {});
+                                  },
+                                ).keepVisibleAboveKeyboard(),
                                 Row(
                                   mainAxisAlignment: MainAxisAlignment.center,
                                   children: [

@@ -1,3 +1,4 @@
+import '../../identity/generated/design_source.g.dart';
 import '../../theme/skin_theme.dart';
 import '../../theme/themed_role.dart';
 
@@ -8,7 +9,8 @@ import '../../identity/element_identity.dart';
 import '../../interaction/press_action.dart';
 import '../../tokens/app_bar_spec.dart';
 import '../../tokens/button_motion.dart';
-import '../../tokens/generated/games_components.g.dart';
+import '../../tokens/generated/components/control_tokens.g.dart';
+
 import '../../tokens/generated/readiness_tokens.g.dart';
 import 'app_bar_configuration.dart';
 import 'app_bar_layout.dart';
@@ -75,6 +77,11 @@ class AppBarContent extends StatelessWidget {
             ),
             persian: persian,
           );
+          // Master App Bar Container 18422:12447 (Dark): EN ids equal the
+          // legacy ids; FA variants have their own ids (P4/FAM-14).
+          final master = spec.brightness == Brightness.dark
+              ? _masterPages[spec.id]
+              : null;
           final content = SizedBox(
             key: ValueKey('$elementId.content'),
             height: spec.contentHeight,
@@ -91,11 +98,17 @@ class AppBarContent extends StatelessWidget {
             componentId: 'app-bar.container',
             structureRef:
                 'app-bar.${configuration.category.name == 'downloadableGame' ? 'downloadable-game' : configuration.category.name}',
-            fileKey: games || mission ? 'fIJ70UuEUkL93YMFsNeket' : spec.fileKey,
+            fileKey: games || mission
+                ? DesignSource.legacyGamesFileKey
+                : master != null
+                ? DesignSource.masterFileKey
+                : spec.fileKey,
             variantId: mission
                 ? '23115:58752'
                 : games
                 ? '19191:20303'
+                : master != null
+                ? (persian ? master.faId : spec.id)
                 : spec.id,
             componentSetId: games || mission ? null : spec.setId,
             rawSetName: spec.setName,
@@ -103,6 +116,8 @@ class AppBarContent extends StatelessWidget {
                 ? 'Page=Store'
                 : games
                 ? 'Games'
+                : master != null
+                ? 'Page=${master.page}, Language=${persian ? 'FA' : 'EN'}'
                 : spec.rawName,
             variants: {
               'category': configuration.category.name,
@@ -136,6 +151,17 @@ class AppBarContent extends StatelessWidget {
     );
   }
 }
+
+/// Master pages keyed by the EN variant id (identical to the legacy id).
+const _masterPages = <String, ({String page, String faId})>{
+  '18422:12446': (page: 'Home', faId: '21035:44'),
+  '19007:32776': (page: 'Mission', faId: '21035:64'),
+  '18517:6274': (page: 'Game', faId: '21035:86'),
+  '19004:19011': (page: 'Store', faId: '21035:100'),
+  '18983:16526': (page: 'Store Sub Page', faId: '21035:121'),
+  '18618:13169': (page: 'Back', faId: '21035:142'),
+  '19393:88': (page: 'Games', faId: '21035:150'),
+};
 
 class _OverflowCanvas extends StatefulWidget {
   const _OverflowCanvas({required this.width, required this.child});
@@ -228,8 +254,10 @@ class _AppBarPresentation extends StatelessWidget {
     Widget Function(bool pressed, bool hovered) artwork, {
     String? label,
     String? envelopeRole,
+    String? sourceRole,
   }) {
-    final tokenRole = envelopeRole ?? role;
+    // sourceRole reuses a source part's tokens without the legacy envelope.
+    final tokenRole = envelopeRole ?? sourceRole ?? role;
     final nodeRole = role == 'profile'
         ? 'avatarAction'
         : role == 'addCoins'
@@ -279,7 +307,9 @@ class _AppBarPresentation extends StatelessWidget {
           : runtimeLocator?.slot(role),
       componentId: 'app-bar.action',
       structureRef: 'app-bar.action.${role == 'addCoins' ? 'add-coins' : role}',
-      fileKey: envelopeRole == null ? spec.fileKey : 'fIJ70UuEUkL93YMFsNeket',
+      fileKey: envelopeRole == null
+          ? spec.fileKey
+          : DesignSource.legacyGamesFileKey,
       variantId: envelopeRole == null ? spec.part(nodeRole)['id'] : null,
       componentSetId: envelopeRole == null ? spec.setId : null,
       rawSetName: spec.setName,
@@ -308,11 +338,11 @@ class _AppBarPresentation extends StatelessWidget {
             child: PressAction(
               onPressed: data.onPressed,
               style: style,
-              pressedScale: role == 'help' || role == 'profile'
+              pressedScale: tokenRole == 'help' || role == 'profile'
                   ? ButtonMotion.quietPressedScale
                   : ButtonMotion.iconPressedScale,
               childBuilder: (_, pressed, hovered) => Opacity(
-                opacity: (role == 'help' || role == 'profile') && pressed
+                opacity: (tokenRole == 'help' || role == 'profile') && pressed
                     ? ButtonMotion.quietPressedOpacity
                     : 1,
                 child: IgnorePointer(
@@ -616,30 +646,25 @@ class _AppBarPresentation extends StatelessWidget {
                   AssetAppIcon(
                     AppIconId.bookmark,
                     style: AppIconStyle.outline,
-                    size: GamesComponentMetrics.searchIcon,
+                    size: SearchFieldTokens.icon,
                     color: spec.iconColor('help'),
                   ),
                   if (games.bookmarkCount case final String count)
                     PositionedDirectional(
-                      start: GamesComponentMetrics.bookmarkBadgeStart,
-                      top: GamesComponentMetrics.bookmarkBadgeTop,
+                      start: BookmarkBadgeTokens.start,
+                      top: BookmarkBadgeTokens.top,
                       end: 0,
                       child: Align(
                         alignment: AlignmentDirectional.centerStart,
                         child: Container(
                           constraints: const BoxConstraints(
-                            minWidth: GamesComponentMetrics.bookmarkBadgeWidth,
-                            minHeight:
-                                GamesComponentMetrics.bookmarkBadgeHeight,
+                            minWidth: BookmarkBadgeTokens.width,
+                            minHeight: BookmarkBadgeTokens.height,
                           ),
                           decoration: BoxDecoration(
-                            color: GamesComponentPaints.bookmarkBadge.resolve(
-                              context,
-                            ),
+                            color: BookmarkBadgeTokens.fill.resolve(context),
                             borderRadius: const BorderRadiusDirectional.all(
-                              Radius.circular(
-                                GamesComponentMetrics.bookmarkBadgeRadius,
-                              ),
+                              Radius.circular(BookmarkBadgeTokens.radius),
                             ),
                           ),
                           child: Text(
@@ -647,7 +672,7 @@ class _AppBarPresentation extends StatelessWidget {
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             textAlign: TextAlign.center,
-                            style: GamesComponentText.bookmarkCount.copyWith(
+                            style: BookmarkBadgeTokens.count.copyWith(
                               color: const ThemedRole(
                                 dark: 'Alpha/White',
                                 light: 'Alpha/White',
@@ -717,16 +742,40 @@ class _AppBarPresentation extends StatelessWidget {
             (_, hovered) => backArtwork(context, hovered),
           ),
           const Spacer(),
-          action(
-            'help',
-            bar.help,
-            (_, _) => bar.trailingArtwork == null
-                ? icon('help')
-                : SizedBox.square(
-                    dimension: spec.iconExtent('help'),
-                    child: bar.trailingArtwork,
+          if (bar.help case final AppBarAction trailing)
+            if (bar.trailing == BackAppBarTrailing.notifications)
+              // Master "Trailing Icon · Notifications" 18618:13178 (D-409).
+              action(
+                'notifications',
+                trailing,
+                (_, _) => SizedBox.square(
+                  key: ValueKey('$elementId.notifications.artwork'),
+                  dimension: spec.actionExtent,
+                  child: IconTheme.merge(
+                    data: IconThemeData(
+                      size: spec.iconExtent('help'),
+                      color: spec.iconColor('help'),
+                    ),
+                    child: Center(
+                      child: bar.trailingArtwork!.forControl(
+                        AppIconStyle.outline,
+                      ),
+                    ),
                   ),
-          ),
+                ),
+                sourceRole: 'help',
+              )
+            else
+              action(
+                'help',
+                trailing,
+                (_, _) => bar.trailingArtwork == null
+                    ? icon('help')
+                    : SizedBox.square(
+                        dimension: spec.iconExtent('help'),
+                        child: bar.trailingArtwork,
+                      ),
+              ),
         ],
       },
     ),

@@ -1,13 +1,12 @@
 ---
 id: p2e-ui-components
-description: Rules for Design System widgets in lib/ui (components, overlays, patterns, adaptive). Apply when creating or editing any file under lib/ui.
+description: Rules for Design System (L1) widgets in packages/design_system/lib/src (components, adaptive, interaction, identity). Apply when creating or editing any file there.
 globs:
-  - "lib/ui/**"
   - "packages/design_system/lib/src/**"
 ---
-# Design System widgets (`lib/ui`)
+# Design System widgets (`packages/design_system/lib/src`)
 
-- `lib/ui` is plain Flutter. It must not import Riverpod, `lib/shared`, `lib/features`, `lib/app` or `lib/dev`.
+- The Design System (L1) is plain Flutter. It must not import Riverpod, `lib/shared`, `lib/features`, `lib/app` or `lib/dev`.
 - Start from the component contract in `docs/design-system/contracts/<component>.md`. No contract → run the
   `p2e-component-contract` skill first. Never read values from a screenshot by eye when the contract or snapshot has them.
 - Public API = semantic parameters only:

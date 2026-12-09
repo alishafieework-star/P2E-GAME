@@ -15,7 +15,8 @@ import 'providers.dart';
 
 import 'package:mygame_p2e/shared/widgets/scroll_debug_log.dart';
 
-import 'widgets/game_compact_card.dart';
+import 'package:mygame_p2e/shared/widgets/game_compact_card.dart';
+
 import 'widgets/game_expand_card.dart';
 
 /// A Home game section. Multiplayer is a paged shelf of expand cards; the

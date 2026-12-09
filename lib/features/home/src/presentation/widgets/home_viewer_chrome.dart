@@ -5,6 +5,8 @@ import 'package:mygame_p2e/shared/widgets/cover_image.dart';
 
 import 'home_story_tile.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+
 /// Vertical shade measured from the Story and Reel frames.
 class HomeViewerShade extends StatelessWidget {
   const HomeViewerShade.top({

@@ -1,5 +1,8 @@
 // GENERATED from docs/snapshots/2026-10-24_home/evidence and
 // design/engineering/home.json by tool/tokens/generate_home.cjs. Do not edit.
+// Source: docs/snapshots/2026-10-24_home/evidence and design/engineering/home.json
+// Snapshot: 2026-10-24_home
+// Layer: component (L1)
 // Provisional collection primitives (D-101, D-102, R-100, R-101).
 import 'package:flutter/animation.dart';
 import 'package:flutter/painting.dart';
@@ -84,4 +87,8 @@ abstract final class CollectionMotion {
   static const double heroParallaxBackground = 0.25;
   static const double heroParallaxForeground = 0.55;
   static const double heroParallaxMax = 48;
+
+  /// D-403: Tour Step Dot width/colour ease (HTML tour-n, D-135).
+  static const tourStepDuration = Duration(milliseconds: 450);
+  static const tourStepCurve = Cubic(0.22, 1.00, 0.36, 1.00);
 }

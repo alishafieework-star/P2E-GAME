@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'package:mygame_p2e/shared/widgets/cover_image.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
 /// Cancels the TextButton padding so the token box is the hit target.
 const homeTightPress = ButtonStyle(

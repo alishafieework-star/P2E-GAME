@@ -4,7 +4,9 @@ import 'package:flutter/widgets.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
-import 'shop_money_icon.dart';
+
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// One labeled line inside a receipt. Display-ready on both sides.
 class ShopReceiptLine {
@@ -38,8 +40,8 @@ class ShopReceipt extends StatelessWidget {
     required this.cashAmount,
     required this.cashUnit,
     required this.alternativeLabel,
-    this.pointsIcon = const ShopMoneyIcon(ShopCurrency.points),
-    this.cashIcon = const ShopMoneyIcon(ShopCurrency.cash),
+    this.pointsIcon = const PriceTagIcon(PriceTagIconType.points),
+    this.cashIcon = const PriceTagIcon(PriceTagIconType.rial),
   });
 
   final String elementId;

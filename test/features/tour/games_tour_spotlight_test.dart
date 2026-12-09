@@ -26,8 +26,10 @@ void main() {
               child: Scaffold(
                 body: RepaintBoundary(
                   key: boundaryKey,
-                  child: const GamesTourSpotlight(
-                    hole: Rect.fromLTRB(6, 6, 396, 294),
+                  // Grey frame; the Master blue line is 4 outside it (D-403).
+                  child: const TourSpotlight(
+                    hole: Rect.fromLTRB(10, 10, 392, 290),
+                    radius: 25.5,
                   ),
                 ),
               ),
@@ -61,8 +63,8 @@ void main() {
         // Raster evidence is8-bit; compare exact ARGB bytes, not source floats.
         expect(sample(6, 150).toARGB32(), roles.actionAccent.toARGB32());
         expect(sample(395, 150).toARGB32(), roles.actionAccent.toARGB32());
-        expect(sample(9, 150).toARGB32(), roles.outlineBase.toARGB32());
-        expect(sample(392, 150).toARGB32(), roles.outlineBase.toARGB32());
+        expect(sample(10, 150).toARGB32(), roles.outlineBase.toARGB32());
+        expect(sample(391, 150).toARGB32(), roles.outlineBase.toARGB32());
         expect(tester.takeException(), isNull);
       },
     );

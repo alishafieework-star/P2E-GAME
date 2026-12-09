@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'mission_header_artwork.dart';
 import 'mission_panel.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 export 'mission_header_artwork.dart' show MissionCategoryGlyph;
 
 /// Source category 19007:32820. All content is caller-prepared.
@@ -152,7 +156,7 @@ class MissionCategoryTile extends StatelessWidget {
                     summary,
                   ],
                   const SizedBox(height: MissionMetrics.gap),
-                  MissionProgressLine(value: progress, platform: wide),
+                  MissionProgressLine(value: progress),
                   if (!wide) ...[
                     const SizedBox(height: MissionMetrics.gap),
                     reward,

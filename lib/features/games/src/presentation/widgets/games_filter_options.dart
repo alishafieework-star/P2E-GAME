@@ -1,4 +1,5 @@
 import 'package:flutter/widgets.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../games_navigation.dart';

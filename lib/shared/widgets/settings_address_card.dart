@@ -2,8 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'settings_source_identity.dart';
-import 'settings_choice_mark.dart';
 import 'settings_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 typedef _T = SettingsProfileInstanceText;
@@ -141,7 +144,8 @@ class AddressSavedCard extends StatelessWidget {
                 ),
               ),
               if (usage != AddressCardUsage.saved)
-                SettingsChoiceMark(
+                AppRadioMark(
+                  elementId: '$elementId.mark',
                   selected: usage == AddressCardUsage.selected,
                 ),
               if (usage == AddressCardUsage.saved)

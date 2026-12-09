@@ -1,11 +1,16 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/widgets/step_wizard.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'account_instance_identity.dart';
-import 'account_source_artwork.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
+
 import 'identity_camera_source_action.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
 typedef _T = SettingsProfileInstanceText;
@@ -138,11 +143,11 @@ class IdentityDocumentCameraSurface extends StatelessWidget {
                     color: _C.kycCameraScrim,
                     child: SizedBox(
                       height: _M.kycCameraWizardHeight,
-                      child: const FittedBox(
-                        fit: BoxFit.fitWidth,
-                        alignment: AlignmentDirectional.topCenter,
-                        child: AccountSourceArtwork(
-                          SettingsAccountArtwork.kycCameraWizard,
+                      child: Center(
+                        child: StepWizard(
+                          elementId: 'account.identity.$_id.steps',
+                          steps: 5,
+                          current: 2,
                         ),
                       ),
                     ),

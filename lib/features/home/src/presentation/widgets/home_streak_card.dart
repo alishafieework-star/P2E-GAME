@@ -1,10 +1,13 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:mygame_p2e/shared/widgets/html_coin_mark.dart';
 import 'package:mygame_p2e/shared/widgets/html_down_arrow.dart';
+import 'package:mygame_p2e/shared/widgets/price_tag.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 enum HomeStreakDayKind { missed, done, today, upcoming }
 
@@ -61,7 +64,9 @@ class HomeStreakCard extends StatelessWidget {
       child: DecoratedBox(
         key: const ValueKey('home.streak.card'),
         decoration: BoxDecoration(
-          color: roles.color('Surface Container/High'),
+          // D-452: Master Daily Streak Card `19866:53138` is Container/Base with
+          // the days body on Container/High (the pair was reversed).
+          color: roles.color('Surface Container/Base'),
           borderRadius: const BorderRadiusDirectional.all(
             Radius.circular(HomeTokens.v2StreakRadius),
           ),
@@ -94,14 +99,20 @@ class HomeStreakCard extends StatelessWidget {
                       ),
                     ),
                   ),
-                  _CoinTag(amount: rewardLabel, unit: rewardUnit, roles: roles),
+                  // Master Price Tag (FIG-029, Coins / Medium), D-402.
+                  PriceTag(
+                    elementId: 'home.streak.reward',
+                    amount: rewardLabel,
+                    unit: rewardUnit,
+                    type: PriceTagType.coins,
+                  ),
                 ],
               ),
               const SizedBox(height: HomeTokens.v2StreakGap),
               DecoratedBox(
                 key: const ValueKey('home.streak.days'),
                 decoration: BoxDecoration(
-                  color: roles.color('Surface Container/Base'),
+                  color: roles.color('Surface Container/High'),
                   borderRadius: const BorderRadiusDirectional.all(
                     Radius.circular(HomeTokens.v2StreakBodyRadius),
                   ),
@@ -130,7 +141,7 @@ class HomeStreakCard extends StatelessWidget {
                     family: AppButtonFamily.hug,
                     size: AppButtonSize.small,
                     type: AppButtonType.tonal,
-                    backgroundColor: roles.color('Surface Container/Base'),
+                    backgroundColor: roles.color('Surface Container/High'),
                     foregroundColor: support,
                     onPressed: onDetails,
                   ),
@@ -150,57 +161,6 @@ class HomeStreakCard extends StatelessWidget {
               ),
             ],
           ),
-        ),
-      ),
-    );
-  }
-}
-
-class _CoinTag extends StatelessWidget {
-  const _CoinTag({
-    required this.amount,
-    required this.unit,
-    required this.roles,
-  });
-
-  final String amount, unit;
-  final SkinRoleValues roles;
-
-  @override
-  Widget build(BuildContext context) {
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: roles.color('Surface Container/Base'),
-        borderRadius: const BorderRadiusDirectional.all(
-          Radius.circular(HomeTokens.v2StreakPillRadius),
-        ),
-      ),
-      child: Padding(
-        padding: const EdgeInsetsDirectional.fromSTEB(
-          HomeTokens.rewardOverlayPadStart,
-          HomeTokens.rewardOverlayPadTop,
-          HomeTokens.rewardOverlayPadEnd,
-          HomeTokens.rewardOverlayPadBottom,
-        ),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            const HtmlCoinMark(),
-            const SizedBox(width: HomeTokens.rewardOverlayGap),
-            Text(
-              amount,
-              style: HomeText.rewardTotal.copyWith(
-                color: roles.color('On Surface/Emphasis'),
-              ),
-            ),
-            const SizedBox(width: HomeTokens.rewardAmountUnitGap),
-            Text(
-              unit,
-              style: HomeText.creator.copyWith(
-                color: roles.color('On Surface/Variant'),
-              ),
-            ),
-          ],
         ),
       ),
     );
@@ -317,14 +277,9 @@ class _WeekState extends State<_Week> with SingleTickerProviderStateMixin {
     HomeStreakDayKind right,
   ) {
     if (left == HomeStreakDayKind.missed) return roles.color('Rose/500');
-    final intoToday =
-        left == HomeStreakDayKind.done && right == HomeStreakDayKind.today;
-    if (left == HomeStreakDayKind.done && right == HomeStreakDayKind.done) {
-      return roles.color('Action/Accent');
-    }
-    if (intoToday && (widget.claiming || widget.claimed)) {
-      return roles.color('Action/Accent');
-    }
+    // D-452: Master keeps the line unbroken into Today (the Bar before Today
+    // is Primary), so a done day always connects in the accent.
+    if (left == HomeStreakDayKind.done) return roles.color('Action/Accent');
     return roles
         .color('Surface Container/Highest')
         .withValues(alpha: HomeTokens.streakBarIdle);
@@ -386,54 +341,65 @@ class _Day extends StatelessWidget {
       opacity: fade,
       child: Transform.scale(
         scale: HomeTokens.streakPopFrom + (1 - HomeTokens.streakPopFrom) * pop,
-        child: Column(
-          children: [
-            SizedBox(
-              height: HomeTokens.v2SponsoredImageRadius,
-              child: day.kind == HomeStreakDayKind.today
-                  ? const HtmlDownArrow()
-                  : null,
-            ),
-            Text(
-              day.label,
-              style:
-                  (day.kind == HomeStreakDayKind.today
-                          ? HomeText.rewardTotal
-                          : HomeText.rewardUnit)
-                      .copyWith(color: ink),
-            ),
-            Text.rich(
-              TextSpan(
-                text: day.dateNumber,
-                style: HomeText.rewardAmount.copyWith(color: date),
-                children: [
-                  TextSpan(
-                    text: day.dateSuffix,
-                    style: HomeText.rewardAmount.copyWith(color: suffix),
-                  ),
-                ],
+        child: _IconWidth(
+          width: HomeTokens.v2StreakIcon,
+          // At large text the labels would collide, so the column keeps its
+          // natural width there.
+          enabled: MediaQuery.textScalerOf(context).scale(14) / 14 <= 1.3,
+          child: Column(
+            children: [
+              SizedBox(
+                height: HomeTokens.v2SponsoredImageRadius,
+                child: day.kind == HomeStreakDayKind.today
+                    // The slot is 12 tall; the triangle itself is 8x6 (Master
+                    // `19866:53192`), so it must not stretch to the slot (D-452).
+                    ? const Align(
+                        alignment: AlignmentDirectional.topCenter,
+                        child: HtmlDownArrow(),
+                      )
+                    : null,
               ),
-            ),
-            const SizedBox(height: HomeTokens.v2StreakCtaGap),
-            if (day.kind == HomeStreakDayKind.today && claiming)
-              _TodayClaim(roles: roles)
-            else
-              DecoratedBox(
-                decoration: BoxDecoration(
-                  color: roles.color('Surface Container/Highest'),
-                  borderRadius: const BorderRadiusDirectional.all(
-                    Radius.circular(HomeTokens.v2StreakIconRadius),
-                  ),
-                ),
-                child: SizedBox.square(
-                  key: day.kind == HomeStreakDayKind.today && claimed
-                      ? const ValueKey('home.streak.today.claimed')
-                      : null,
-                  dimension: HomeTokens.v2StreakIcon,
-                  child: Center(child: _mark()),
+              Text(
+                day.label,
+                style:
+                    (day.kind == HomeStreakDayKind.today
+                            ? HomeText.rewardTotal
+                            : HomeText.rewardUnit)
+                        .copyWith(color: ink),
+              ),
+              Text.rich(
+                TextSpan(
+                  text: day.dateNumber,
+                  style: HomeText.rewardAmount.copyWith(color: date),
+                  children: [
+                    TextSpan(
+                      text: day.dateSuffix,
+                      style: HomeText.rewardAmount.copyWith(color: suffix),
+                    ),
+                  ],
                 ),
               ),
-          ],
+              const SizedBox(height: HomeTokens.v2StreakCtaGap),
+              if (day.kind == HomeStreakDayKind.today && claiming)
+                _TodayClaim(roles: roles)
+              else
+                DecoratedBox(
+                  decoration: BoxDecoration(
+                    color: roles.color('Surface Container/Highest'),
+                    borderRadius: const BorderRadiusDirectional.all(
+                      Radius.circular(HomeTokens.v2StreakIconRadius),
+                    ),
+                  ),
+                  child: SizedBox.square(
+                    key: day.kind == HomeStreakDayKind.today && claimed
+                        ? const ValueKey('home.streak.today.claimed')
+                        : null,
+                    dimension: HomeTokens.v2StreakIcon,
+                    child: Center(child: _mark()),
+                  ),
+                ),
+            ],
+          ),
         ),
       ),
     );
@@ -686,4 +652,71 @@ class _DashState extends State<_Dash> with SingleTickerProviderStateMixin {
       ),
     );
   }
+}
+
+/// Lays its child out at its natural width but reports [width], centering the
+/// child. Day labels are wider than the 28 icon, so without this the bars
+/// between icons stop at the label edge and the line looks cut (D-454).
+class _IconWidth extends SingleChildRenderObjectWidget {
+  const _IconWidth({
+    required this.width,
+    required this.enabled,
+    required super.child,
+  });
+
+  final double width;
+  final bool enabled;
+
+  @override
+  RenderObject createRenderObject(BuildContext context) =>
+      _RenderIconWidth(width, enabled);
+
+  @override
+  void updateRenderObject(BuildContext context, _RenderIconWidth renderObject) {
+    renderObject
+      ..width = width
+      ..enabled = enabled;
+  }
+}
+
+class _RenderIconWidth extends RenderShiftedBox {
+  _RenderIconWidth(this._width, this._enabled) : super(null);
+
+  double _width;
+  bool _enabled;
+
+  set width(double value) {
+    if (value == _width) return;
+    _width = value;
+    markNeedsLayout();
+  }
+
+  set enabled(bool value) {
+    if (value == _enabled) return;
+    _enabled = value;
+    markNeedsLayout();
+  }
+
+  @override
+  void performLayout() {
+    final child = this.child!;
+    child.layout(
+      BoxConstraints(maxHeight: constraints.maxHeight),
+      parentUsesSize: true,
+    );
+    final reported = _enabled ? _width : child.size.width;
+    size = constraints.constrain(Size(reported, child.size.height));
+    (child.parentData! as BoxParentData).offset = Offset(
+      (size.width - child.size.width) / 2,
+      0,
+    );
+  }
+
+  @override
+  double computeMinIntrinsicWidth(double height) =>
+      _enabled ? _width : super.computeMinIntrinsicWidth(height);
+
+  @override
+  double computeMaxIntrinsicWidth(double height) =>
+      _enabled ? _width : super.computeMaxIntrinsicWidth(height);
 }

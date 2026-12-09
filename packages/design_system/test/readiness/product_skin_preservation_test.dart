@@ -19,9 +19,17 @@ void main() {
         extensions: [ButtonThemeTokens.forBrightness(brightness)],
       );
       final current = AppThemeFactory.build(brightness: brightness);
-      expect(current.colorScheme, old.colorScheme);
+      // D-452: the page is Surface/Base, not the Material default; every other
+      // role is unchanged.
+      final page = productSkin.valuesFor(brightness).color('Surface/Base');
+      expect(current.colorScheme.surface, page);
+      expect(
+        current.colorScheme.copyWith(surface: old.colorScheme.surface),
+        old.colorScheme,
+      );
       expect(current.textTheme, old.textTheme);
-      expect(current.scaffoldBackgroundColor, old.scaffoldBackgroundColor);
+      expect(current.scaffoldBackgroundColor, page);
+      expect(current.canvasColor, page);
       expect(
         current.extension<ButtonThemeTokens>()!.colors,
         old.extension<ButtonThemeTokens>()!.colors,
@@ -30,7 +38,15 @@ void main() {
         current.extension<ButtonThemeTokens>()!.textStyles,
         old.extension<ButtonThemeTokens>()!.textStyles,
       );
-      expect(current.copyWith(extensions: old.extensions.values), old);
+      expect(
+        current.copyWith(
+          extensions: old.extensions.values,
+          colorScheme: old.colorScheme,
+          scaffoldBackgroundColor: old.scaffoldBackgroundColor,
+          canvasColor: old.canvasColor,
+        ),
+        old,
+      );
       for (final family in families) {
         if (!record && !const bool.fromEnvironment('RUN_PIXEL_GUARD')) continue;
         await pumpSheet(

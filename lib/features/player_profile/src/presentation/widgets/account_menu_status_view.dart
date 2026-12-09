@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
-
-import '../../../../../shared/widgets/section_error.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 /// Existing provisional loading/error pattern (R-009), outside final source
 /// success appearance. The screen supplies localized copy and retry behavior.
@@ -45,11 +45,40 @@ class AccountMenuStatusView extends StatelessWidget {
                       liveRegion: true,
                       child: const CircularProgressIndicator(),
                     )
-                  : SectionError(
-                      elementId: 'account.menu.status',
-                      message: message,
-                      retryLabel: retryLabel,
-                      onRetry: onRetry,
+                  : SingleChildScrollView(
+                      padding: const EdgeInsetsDirectional.all(
+                        SettingsProfileInstanceMetrics.sectionPadding,
+                      ),
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        spacing: SettingsProfileInstanceMetrics.sectionPadding,
+                        children: [
+                          Semantics(
+                            liveRegion: true,
+                            child: Text(
+                              message,
+                              textAlign: TextAlign.center,
+                              style:
+                                  SettingsProfileInstanceText.inviteNote(
+                                    persian:
+                                        Directionality.of(context) ==
+                                        TextDirection.rtl,
+                                  ).copyWith(
+                                    color: SkinTheme.of(context)
+                                        .valuesFor(Theme.of(context).brightness)
+                                        .onSurfaceBase,
+                                  ),
+                            ),
+                          ),
+                          AppButton(
+                            elementId: 'account.menu.status.retry',
+                            label: retryLabel,
+                            onPressed: onRetry,
+                            family: AppButtonFamily.hug,
+                            type: AppButtonType.tonal,
+                          ),
+                        ],
+                      ),
                     ),
             ),
           ),

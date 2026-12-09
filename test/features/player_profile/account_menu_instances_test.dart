@@ -4,8 +4,9 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_avatar.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_badge.dart';
-import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_stat.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_menu_item.dart';
+import 'package:mygame_p2e/shared/tokens/stat_verify_tokens.dart';
+import 'package:mygame_p2e/shared/widgets/stat_tile.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
@@ -69,16 +70,15 @@ void main() {
       tester,
       const SizedBox(
         width: 118,
-        child: AccountMenuStat(
+        child: StatTile(
           elementId: 'account.stat.points',
-          statistic: AccountMenuStatistic.points,
+          tone: StatTileTone.pink,
           value: '12,450',
           label: 'Points',
-          icon: AssetAppIcon(AppIconId.crown),
         ),
       ),
     );
-    expect(tester.getSize(find.byType(AccountMenuStat)), const Size(118, 90));
+    expect(tester.getSize(find.byType(StatTile)), const Size(118, 90));
     expect(tester.getSize(find.byType(AssetAppIcon)), const Size.square(14));
     expect(
       tester.widget<Text>(find.text('12,450')).style!.fontWeight,
@@ -96,70 +96,46 @@ void main() {
       tester,
       const SizedBox(
         width: 118,
-        child: AccountMenuStat(
+        child: StatTile(
           elementId: 'account.stat.points',
-          statistic: AccountMenuStatistic.points,
+          tone: StatTileTone.pink,
           value: '۱۲۳٬۴۵۶٬۷۸۹',
           label: 'امتیازهای شما',
-          icon: AssetAppIcon(AppIconId.crown),
         ),
       ),
       direction: TextDirection.rtl,
       scale: 2,
     );
-    expect(
-      tester.getSize(find.byType(AccountMenuStat)).height,
-      greaterThan(90),
-    );
+    expect(tester.getSize(find.byType(StatTile)).height, greaterThan(90));
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets(
-    'badge uses its source palette, typography and minimum geometry',
-    (tester) async {
-      await _mount(
-        tester,
-        const AccountMenuBadge(
-          elementId: 'account.badge.verify',
-          label: 'Verify now',
+  // D-430: the Menu Item badge is the L1 Large primary AppBadge.
+  testWidgets('menu item badge is the Master Large primary badge', (
+    tester,
+  ) async {
+    await _mount(
+      tester,
+      const SizedBox(
+        width: 374,
+        child: AccountMenuItem(
+          elementId: 'account.menu.verification',
+          kind: AccountMenuItemKind.verification,
+          label: 'Identity verification',
+          leadingIcon: AssetAppIcon(AppIconId.person),
+          onPressed: null,
+          badge: 'Verify now',
         ),
-      );
-      expect(tester.getSize(find.byType(AccountMenuBadge)).height, 22);
-      final text = tester.widget<Text>(find.text('Verify now'));
-      expect(text.style!.fontSize, 12);
-      expect(text.style!.fontWeight, FontWeight.w600);
-      expect(text.style!.height, 14 / 12);
-      expect(text.style!.letterSpacing, -.48);
-      expect(text.style!.color, const Color(0xff00a6f4));
-      final paint =
-          tester
-                  .widget<DecoratedBox>(
-                    find.descendant(
-                      of: find.byType(AccountMenuBadge),
-                      matching: find.byType(DecoratedBox),
-                    ),
-                  )
-                  .decoration
-              as BoxDecoration;
-      expect(paint.color!.a, closeTo(.1, .000001));
-      expect(
-        paint.borderRadius,
-        const BorderRadiusDirectional.all(Radius.circular(6)),
-      );
-      await captureProductEvidence(
-        tester,
-        find.byKey(const ValueKey('instances.capture')),
-        'settings-v2-badge-en-1x',
-        configuration: {
-          'sourceNode': 'I23168:224148;20246:140052',
-          'theme': 'dark',
-          'locale': 'en',
-          'scale': 1,
-        },
-      );
-      expect(tester.takeException(), isNull);
-    },
-  );
+      ),
+    );
+    expect(tester.getSize(find.byType(AppBadge)).height, 22);
+    final text = tester.widget<Text>(find.text('Verify now'));
+    expect(text.style!.fontSize, 12);
+    expect(text.style!.fontWeight, FontWeight.w600);
+    expect(text.style!.color, productSkin.dark.color('Palette/Primary'));
+    expect(tester.getSize(find.byType(AccountMenuItem)).height, 56);
+    expect(tester.takeException(), isNull);
+  });
 
   testWidgets('bounded Persian badge wraps at2x without clipping', (
     tester,
@@ -167,19 +143,20 @@ void main() {
     await _mount(
       tester,
       const SizedBox(
-        width: 120,
-        child: AccountMenuBadge(
-          elementId: 'account.badge.saved',
-          label: '۱۲۳ مورد ذخیره‌شده',
+        width: 240,
+        child: AccountMenuItem(
+          elementId: 'account.menu.addresses',
+          kind: AccountMenuItemKind.addresses,
+          label: 'نشانی‌ها',
+          leadingIcon: AssetAppIcon(AppIconId.person),
+          onPressed: null,
+          badge: '۱۲۳ مورد ذخیره‌شده',
         ),
       ),
       direction: TextDirection.rtl,
       scale: 2,
     );
-    expect(
-      tester.getSize(find.byType(AccountMenuBadge)).height,
-      greaterThan(22),
-    );
+    expect(tester.getSize(find.byType(AppBadge)).height, greaterThan(22));
     expect(tester.takeException(), isNull);
   });
 

@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_browse_page.dart';
 import 'shop_catalog.dart';
@@ -10,9 +9,13 @@ import 'shop_pack_checkout.dart';
 import 'shop_providers.dart';
 import 'widgets/shop_catalog_content.dart';
 import 'widgets/shop_pack_card.dart';
-import 'widgets/shop_money_icon.dart';
+
+import 'package:mygame_p2e/shared/widgets/price_tag_icon.dart';
+
 import 'widgets/shop_source_artwork.dart';
 import 'widgets/shop_internet_header.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Internet Packages. `106:29922` is the only category frame supplied.
 class ShopInternetPackagesScreen extends ConsumerWidget {
@@ -107,7 +110,7 @@ class ShopInternetPackagesScreen extends ConsumerWidget {
     }
 
     return ShopPackCard.data(
-      pointsIcon: const ShopMoneyIcon(ShopCurrency.points),
+      pointsIcon: const PriceTagIcon(PriceTagIconType.points),
       elementId: 'shop.internet.pack-$index',
       dataText: ShopDataCardText(
         amount: amount,

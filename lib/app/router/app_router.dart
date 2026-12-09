@@ -31,6 +31,10 @@ import 'game_missions_destination.dart';
 import 'games_tour_destination.dart';
 import 'mission_tour_destination.dart';
 import 'shop_transition.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 part 'app_router.g.dart';
 
 Page<void> _accountOriginPage(GoRouterState state, Widget child) =>

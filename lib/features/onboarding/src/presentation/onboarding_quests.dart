@@ -5,11 +5,13 @@ import 'package:flutter/material.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import 'onboarding_ring.dart';
 import 'onboarding_steps.dart';
 import 'onboarding_timing.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 /// Quest ring, rolling digits, step chain and the points that fly to the
 /// total (HTML `qsRun`, D-138).

@@ -1,5 +1,5 @@
 import 'package:mygame_p2e/shared/widgets/leaderboard_board.dart';
-import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 /// One leaderboard person from the HTML climb (`LB_P`).
 class LbPerson {

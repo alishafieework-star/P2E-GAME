@@ -9,10 +9,14 @@ import 'package:mygame_p2e/shared/formatting/quantities.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:mygame_p2e/shared/tour/tour_layout_scope.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
 import 'package:mygame_p2e/shared/widgets/player_avatar.dart';
+import 'package:mygame_p2e/shared/widgets/reel_card.dart';
+import 'package:mygame_p2e/shared/widgets/sponsored_game_card.dart';
 import 'package:mygame_p2e/shared/widgets/section_error.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -24,16 +28,18 @@ import 'game_labels.dart';
 import 'games_catalog_providers.dart';
 import 'games_destinations.dart' show GamesBookmarksScreen;
 import 'games_navigation.dart';
-import 'widgets/ad_explanation_content.dart';
+
+import 'package:mygame_p2e/shared/widgets/ad_explanation_content.dart';
+
 import 'widgets/game_action_row.dart';
 import 'widgets/games_item_parts.dart';
 import 'widgets/games_search_icon.dart';
-import 'widgets/game_compact_card.dart';
+
+import 'package:mygame_p2e/shared/widgets/game_compact_card.dart';
+
 import 'widgets/game_expand_card.dart';
 import 'widgets/games_filter_options.dart';
 import 'widgets/home_hero_banner.dart';
-import 'widgets/reel_tile.dart';
-import 'widgets/sponsored_game_card.dart';
 
 class GamesTabScreen extends ConsumerWidget {
   const GamesTabScreen({super.key});
@@ -552,13 +558,12 @@ class _GamesSectionState extends State<_GamesSection> {
       GamesModuleKind.reels => [
         for (final reel in module.items.map((id) => catalog.reels[id]).nonNulls)
           if (catalog.games[reel.gameId] case final game?)
-            ReelTile(
+            ReelCard(
               key: ValueKey(reel.id),
               elementId: gamesElement(id, 'reel-${reel.id}'),
               poster: artwork(reel.poster),
               gameIcon: artwork(game.game.icon ?? game.game.cover),
               gameName: game.game.name,
-              title: reel.title ?? game.game.name,
               caption: reel.caption,
               viewCount: formatCompactCount(reel.views, languageCode: language),
               onPressed: gamesAction(
@@ -811,14 +816,11 @@ List<Widget> catalogSponsoredCards(
       elementId: gamesSlot(scope, 'ad', ad.id),
       image: artwork(ad.image),
       title: ad.title,
-      detail: ad.detail,
-      detailContent: switch (catalog.games[ad.gameId]) {
-        final item? => GamesRatingMetadata(
-          category: ad.detail,
-          rating: formatRating(
-            item.game.rating,
-            languageCode: Localizations.localeOf(context).languageCode,
-          ),
+      publisher: ad.detail,
+      rating: switch (catalog.games[ad.gameId]) {
+        final item? => formatRating(
+          item.game.rating,
+          languageCode: Localizations.localeOf(context).languageCode,
         ),
         null => null,
       },
@@ -946,6 +948,9 @@ Widget catalogGameRow(
                 : item.instant
                 ? strings.gamesFilterInstant
                 : sizeLabel,
+            size: presentation == GameActionRowPresentation.studioCatalog
+                ? GamesRatingMetadataSize.small
+                : GamesRatingMetadataSize.medium,
           )
         : null,
     rank: rank == null ? null : formatCount(rank, languageCode: language),

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 
 /// Single-owner OTP prompt. The countdown is text; the action is a link.
 class OtpPromptRow extends StatelessWidget {

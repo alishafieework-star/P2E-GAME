@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 
 /// Remember-me control and the forgot-password link. Figma 18618:12990.
 class PasswordActionRow extends StatelessWidget {

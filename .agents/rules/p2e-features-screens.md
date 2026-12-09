@@ -67,9 +67,9 @@ globs: "lib/features/**, lib/shared/widgets/**"
   may use `TextButton` for a single-owner control. `tool/check_architecture.dart` enforces both.
 - Screens use `PageScaffold` / `SafeArea` and respect system insets (Android edge-to-edge).
 - Each screen implements loading, empty, error, offline and success states, even when Figma shows only success.
-  Missing designs for those states → provisional pattern from `lib/ui/patterns` plus a designer request.
+  Missing designs for those states → provisional pattern from the Design System (`packages/design_system/lib/src`) plus a designer request.
 - Product widgets used by several features (`CurrencyChip`, `RewardPill`, …) live in `lib/shared/widgets`; the game card stays in
-  the `games` feature public API. The Design System stays product-agnostic. Auth Entry controls listed in D-067 stay in
+  the `games` feature public API until its family cycle moves it to L2 (ADR-DS-02, partially supersedes D-017/D-101). The Design System stays product-agnostic. Auth Entry controls listed in D-067 stay in
   `lib/features/auth/src/presentation/entry/widgets/`, including their hero image and brand SVGs.
 - D-162: `LeaderboardPodiumPlayer`, `LeaderboardRankRow` and `LeaderboardPointsTag` live in
   `lib/shared/widgets/leaderboard_board.dart`. The onboarding climb keeps its animation and sample cast. Callers pass

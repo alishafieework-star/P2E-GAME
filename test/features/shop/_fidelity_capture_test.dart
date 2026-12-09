@@ -18,6 +18,10 @@ import 'package:mygame_p2e/shared/balance/fake_balance.dart';
 import 'package:mygame_p2e/shared/profile/fake_profile.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+import 'package:mygame_p2e/shared/widgets/quest_progress.dart'
+    show QuestStepReward;
+import 'package:mygame_p2e/shared/widgets/countdown.dart' show CountdownUnit;
 
 const output = 'build/shop-fidelity-capture';
 void main() {
@@ -435,7 +439,7 @@ void main() {
         .widgetList<ShopPackCard>(find.byType(ShopPackCard))
         .firstWhere((card) => card.kind == ShopPackKind.coin);
     await tester.pumpWidget(const SizedBox.shrink());
-    tester.view.physicalSize = const Size(180, 278);
+    tester.view.physicalSize = const Size(180, 274);
     await tester.pumpWidget(
       RepaintBoundary(
         key: captureKey,
@@ -459,10 +463,10 @@ void main() {
     );
     await advance(300);
     await capture('coin-card');
-    // Revised source 19200:25547 is 180x278 including its CTA.
-    expect(tester.getSize(find.byType(ShopPackCard)), const Size(180, 278));
-    expect(tester.getRect(find.text('Pack Value')).top, 111);
-    expect(tester.getRect(find.text('Pack Price')).top, 169);
+    // Master Shop Card 20122:322 (D-419) is 180x274 including its CTA.
+    expect(tester.getSize(find.byType(ShopPackCard)), const Size(180, 274));
+    expect(tester.getRect(find.text('Pack Value')).top, 101);
+    expect(tester.getRect(find.text('Pack Price')).top, 157);
     await tester.pumpWidget(const SizedBox.shrink());
     await advance(100);
   });

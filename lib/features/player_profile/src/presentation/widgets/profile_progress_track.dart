@@ -1,23 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
-import 'account_instance_identity.dart';
 import '../../../../../shared/widgets/page_entrance_aware.dart';
 
-enum ProfileProgressKind { aggregate, achievement }
+import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
 
 /// D-244: source linear progress; this is not the deferred Profile ring motion.
 class ProfileProgressTrack extends StatefulWidget {
   const ProfileProgressTrack({
     super.key,
     required this.elementId,
-    required this.kind,
     required this.value,
     required this.label,
     required this.valueLabel,
   }) : assert(value >= 0 && value <= 1);
   final String elementId, label, valueLabel;
-  final ProfileProgressKind kind;
   final double value;
 
   @override
@@ -96,58 +93,22 @@ class _ProfileProgressTrackState extends State<ProfileProgressTrack>
   }
 
   @override
-  Widget build(BuildContext context) {
-    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
-    return accountInstanceIdentity(
-      context,
-      elementId: widget.elementId,
-      componentId: 'account.profile-progress',
-      sourceNode: widget.kind == ProfileProgressKind.aggregate
-          ? '23168:224915'
-          : '23168:224947',
-      rawName: 'Line Progress',
-      variants: {'kind': widget.kind.name},
-      child: Semantics(
-        label: widget.label,
-        value: widget.valueLabel,
-        child: ExcludeSemantics(
-          child: ClipRRect(
-            borderRadius: BorderRadiusDirectional.circular(
-              SettingsProfileInstanceMetrics.achievementProgressRadius,
-            ),
-            child: SizedBox(
-              height: SettingsProfileInstanceMetrics.achievementProgressHeight,
-              width: double.infinity,
-              child: ColoredBox(
-                color: roles.surfaceContainerHighest,
-                child: AnimatedBuilder(
-                  animation: _controller,
-                  builder: (context, _) => Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: FractionallySizedBox(
-                      key: ValueKey('${widget.elementId}.fill'),
-                      widthFactor: _tween.transform(_curve.value),
-                      heightFactor: 1,
-                      child: DecoratedBox(
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadiusDirectional.circular(
-                            SettingsProfileInstanceMetrics
-                                .achievementProgressRadius,
-                          ),
-                          gradient: widget.kind == ProfileProgressKind.aggregate
-                              ? SettingsProfileInstanceGradients
-                                    .achievementAggregate
-                              : SettingsProfileInstanceGradients.achievementRow,
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
+  Widget build(BuildContext context) => Semantics(
+    label: widget.label,
+    value: widget.valueLabel,
+    child: ExcludeSemantics(
+      // D-413: Master Line Progress `20433:223383` is the Progress Bar
+      // `19882:62` Brand track. The D-244 entrance motion stays here;
+      // AppProgressBar only paints the current value.
+      child: AnimatedBuilder(
+        animation: _controller,
+        builder: (context, _) => AppProgressBar(
+          elementId: widget.elementId,
+          value: _tween.transform(_curve.value),
+          tone: AppProgressTone.brand,
+          animated: false,
         ),
       ),
-    );
-  }
+    ),
+  );
 }

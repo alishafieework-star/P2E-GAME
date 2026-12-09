@@ -1,13 +1,23 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart' show OverflowBoxFit;
 import 'package:p2e_design_system/design_system.dart';
+
+import 'package:mygame_p2e/shared/tokens/shop_card_tokens.dart';
 
 import 'shop_artwork_image.dart';
 import 'shop_identity.dart';
 import 'shop_physical_content.dart';
 
-enum ShopOwnedItemTone { onway, active, expiring, expired }
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
+/// Master Inventory Item Status axis (`20366:802`, D-421).
+enum ShopOwnedItemTone { onway, active, expiring, used, expired, activated }
+
+/// Master Inventory Item Item axis: it sets the Tile colour.
+enum ShopOwnedItemKind { prize, voucher, discount, package }
+
+/// Owned inventory row: Master Inventory Item `20366:802` (D-421). Tile,
+/// title, server meta line, status badge with an optional note, and a chevron
+/// when the row opens a detail. Used and Expired dim the title.
 class ShopOwnedItemCard extends StatelessWidget {
   const ShopOwnedItemCard({
     super.key,
@@ -16,181 +26,172 @@ class ShopOwnedItemCard extends StatelessWidget {
     required this.status,
     required this.tone,
     required this.icon,
+    this.kind = ShopOwnedItemKind.prize,
+    this.note,
     this.image,
     this.onPressed,
   });
+
+  /// [subtitle] is the Master Meta line ("Type · Detail"), display-ready.
   final String title, subtitle, status;
+  final String? note;
   final ShopOwnedItemTone tone;
+  final ShopOwnedItemKind kind;
   final AppIcon icon;
   final ImageProvider? image;
   final VoidCallback? onPressed;
 
-  @override
-  Widget build(BuildContext context) => LayoutBuilder(
-    builder: (context, constraints) => _build(context, constraints.maxWidth),
-  );
+  BadgeTone get _badgeTone => switch (tone) {
+    ShopOwnedItemTone.onway => BadgeTone.primary,
+    ShopOwnedItemTone.active ||
+    ShopOwnedItemTone.activated => BadgeTone.success,
+    ShopOwnedItemTone.expiring => BadgeTone.warning,
+    ShopOwnedItemTone.expired => BadgeTone.error,
+    ShopOwnedItemTone.used => BadgeTone.neutral,
+  };
 
-  Widget _build(BuildContext context, double cardWidth) {
-    final ink = switch (tone) {
-      ShopOwnedItemTone.onway => ShopPaints.plusHeroStart.resolve(context),
-      ShopOwnedItemTone.active => ShopPaints.statusSuccess.resolve(context),
-      ShopOwnedItemTone.expiring => ShopPaints.physicalExpiring.resolve(
-        context,
-      ),
-      ShopOwnedItemTone.expired => ShopPaints.plusHeroEnd.resolve(context),
+  /// The supplied physical-flow status artwork (D-188). Master's Used glyph
+  /// has no source export here, so Used shows the label only (D-421).
+  ShopPhysicalArtwork? get _statusArtwork => switch (tone) {
+    ShopOwnedItemTone.onway => ShopPhysicalArtwork.onway,
+    ShopOwnedItemTone.active ||
+    ShopOwnedItemTone.activated => ShopPhysicalArtwork.active,
+    ShopOwnedItemTone.expiring => ShopPhysicalArtwork.expiring,
+    ShopOwnedItemTone.expired => ShopPhysicalArtwork.rejected,
+    ShopOwnedItemTone.used => null,
+  };
+
+  @override
+  Widget build(BuildContext context) {
+    final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
+    final tileFill = switch (kind) {
+      ShopOwnedItemKind.prize => ShopRoles.surfaceHigh.resolve(context),
+      ShopOwnedItemKind.voucher => roles.color('Container/Cyan'),
+      ShopOwnedItemKind.discount => roles.color('Countainer/Pink'),
+      ShopOwnedItemKind.package => roles.color('Countainer/Emerald'),
     };
-    final badge = Container(
-      constraints: BoxConstraints(
-        minHeight: ShopMetrics.transactionStatusHeight,
-      ),
-      decoration: BoxDecoration(
-        color: ShopRoles.canvas.resolve(context),
+    // Master tints the monochrome tile glyph with the kind's On Container role
+    // (D-023: only monochrome artwork may be tinted).
+    final tileInk = switch (kind) {
+      ShopOwnedItemKind.prize => null,
+      ShopOwnedItemKind.voucher => roles.color('On Container/Cyan'),
+      ShopOwnedItemKind.discount => roles.color('On Container/Pink'),
+      ShopOwnedItemKind.package => roles.color('On Container/Emerald'),
+    };
+    final dim =
+        tone == ShopOwnedItemTone.used || tone == ShopOwnedItemTone.expired;
+    final variant = ShopRoles.variant.resolve(context);
+    final artwork = _statusArtwork;
+    final tile = SizedBox.square(
+      dimension: ShopInventoryItemTokens.tile,
+      child: ClipRRect(
         borderRadius: BorderRadiusDirectional.all(
-          Radius.circular(ShopMetrics.gapSm),
+          Radius.circular(ShopInventoryItemTokens.tileRadius),
+        ),
+        child: ColoredBox(
+          color: tileFill,
+          child: image != null
+              ? ShopArtworkImage(
+                  image: ResizeImage.resizeIfNeeded(
+                    (ShopInventoryItemTokens.tile *
+                            MediaQuery.devicePixelRatioOf(context))
+                        .ceil(),
+                    null,
+                    image!,
+                  ),
+                  fit: BoxFit.cover,
+                )
+              : Center(
+                  child: SizedBox.square(
+                    dimension: ShopInventoryItemTokens.tileIcon,
+                    child: tileInk == null
+                        ? icon
+                        : ColorFiltered(
+                            colorFilter: ColorFilter.mode(
+                              tileInk,
+                              BlendMode.srcIn,
+                            ),
+                            child: icon,
+                          ),
+                  ),
+                ),
         ),
       ),
+    );
+    final body = DecoratedBox(
+      decoration: shopSurface(context, radius: ShopInventoryItemTokens.radius),
       child: Padding(
-        padding: EdgeInsetsDirectional.symmetric(horizontal: ShopMetrics.gapXs),
+        padding: EdgeInsetsDirectional.all(ShopInventoryItemTokens.padding),
         child: Row(
-          mainAxisSize: MainAxisSize.min,
           children: [
-            SizedBox.square(
-              dimension: ShopMetrics.transactionStatusIcon,
-              child: ShopPhysicalIcon(switch (tone) {
-                ShopOwnedItemTone.onway => ShopPhysicalArtwork.onway,
-                ShopOwnedItemTone.active => ShopPhysicalArtwork.active,
-                ShopOwnedItemTone.expiring => ShopPhysicalArtwork.expiring,
-                ShopOwnedItemTone.expired => ShopPhysicalArtwork.rejected,
-              }),
-            ),
-            SizedBox(width: ShopMetrics.transactionStatusGap),
-            Flexible(
-              child: Text(
-                status,
-                style: ShopText.summaryLabel.copyWith(color: ink),
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-    final thumb = Container(
-      width: ShopMetrics.transactionIcon,
-      height: ShopMetrics.transactionIcon,
-      decoration: shopSurface(
-        context,
-        radius: ShopMetrics.radiusSm,
-        high: true,
-      ),
-      child: image == null
-          ? Padding(
-              padding: EdgeInsetsDirectional.all(ShopMetrics.padSheet),
-              child: icon,
-            )
-          : ShopArtworkImage(
-              image: ResizeImage.resizeIfNeeded(
-                (ShopMetrics.transactionIcon *
-                        MediaQuery.devicePixelRatioOf(context))
-                    .ceil(),
-                (ShopMetrics.transactionIcon *
-                        MediaQuery.devicePixelRatioOf(context))
-                    .ceil(),
-                image!,
-              ),
-            ),
-    );
-    final expandedText = MediaQuery.textScalerOf(context).scale(1) > 1;
-    final body = ClipRRect(
-      borderRadius: BorderRadiusDirectional.all(
-        Radius.circular(ShopMetrics.txRadius),
-      ),
-      child: CustomPaint(
-        foregroundPainter: _OwnedItemCut(
-          ShopRoles.canvas.resolve(context),
-          ShopRoles.outline.resolve(context),
-          Directionality.of(context),
-          expandedText,
-        ),
-        child: Container(
-          decoration: shopSurface(context, radius: ShopMetrics.txRadius),
-          padding: EdgeInsetsDirectional.all(ShopMetrics.padMd),
-          constraints: BoxConstraints(
-            minHeight: ShopMetrics.transactionMinHeight,
-          ),
-          child: expandedText
-              ? Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    Row(
-                      children: [
-                        thumb,
-                        SizedBox(width: ShopMetrics.gapXl),
+            tile,
+            SizedBox(width: ShopInventoryItemTokens.gap),
+            Expanded(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    title,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: ShopText.title.copyWith(
+                      color: (dim ? ShopRoles.onSurface : ShopRoles.emphasis)
+                          .resolve(context),
+                    ),
+                  ),
+                  SizedBox(height: ShopInventoryItemTokens.contentGap),
+                  Text(
+                    subtitle,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: ShopText.bodyRegular.copyWith(color: variant),
+                  ),
+                  SizedBox(height: ShopInventoryItemTokens.contentGap),
+                  Row(
+                    children: [
+                      Flexible(
+                        child: AppBadge(
+                          elementId: 'shop.inventory.status',
+                          label: status,
+                          size: BadgeSize.large,
+                          appearance: BadgeAppearance.tonal,
+                          tone: _badgeTone,
+                          iconMode: artwork == null
+                              ? BadgeIconMode.none
+                              : BadgeIconMode.fill,
+                          icon: artwork == null
+                              ? null
+                              : ShopPhysicalIcon(artwork),
+                        ),
+                      ),
+                      if (note != null) ...[
+                        SizedBox(width: ShopInventoryItemTokens.statusGap),
                         Expanded(
                           child: Text(
-                            title,
-                            style: shopText(context, ShopText.title),
+                            note!,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: ShopText.physicalInventoryNote.copyWith(
+                              color: variant,
+                            ),
                           ),
                         ),
                       ],
-                    ),
-                    Text(
-                      subtitle,
-                      style: shopText(context, ShopText.body, muted: true),
-                    ),
-                    Align(
-                      alignment: AlignmentDirectional.centerEnd,
-                      child: badge,
-                    ),
-                  ],
-                )
-              : Row(
-                  children: [
-                    thumb,
-                    SizedBox(width: ShopMetrics.transactionGap),
-                    Expanded(
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          SizedBox(
-                            height: ShopMetrics.transactionTitleRow,
-                            child: Align(
-                              alignment: AlignmentDirectional.centerStart,
-                              child: Text(
-                                title,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: shopText(context, ShopText.title),
-                              ),
-                            ),
-                          ),
-                          SizedBox(
-                            height: ShopMetrics.transactionDescriptionRow,
-                            child: OverflowBox(
-                              minWidth: 0,
-                              maxWidth: cardWidth - 2 * ShopMetrics.padMd,
-                              fit: OverflowBoxFit.deferToChild,
-                              child: Text(
-                                subtitle,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: ShopText.physicalInventoryDescription
-                                    .copyWith(
-                                      color: ShopRoles.variant.resolve(context),
-                                    ),
-                              ),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                    SizedBox(width: ShopMetrics.transactionGap),
-                    SizedBox(
-                      width: ShopMetrics.transactionStatusWidth,
-                      child: Center(child: badge),
-                    ),
-                  ],
-                ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+            if (onPressed != null) ...[
+              SizedBox(width: ShopInventoryItemTokens.gap),
+              AssetAppIcon(
+                AppIconId.chevronRight,
+                size: ShopInventoryItemTokens.chevron,
+                color: variant,
+              ),
+            ],
+          ],
         ),
       ),
     );
@@ -201,56 +202,13 @@ class ShopOwnedItemCard extends StatelessWidget {
         padding: EdgeInsets.zero,
         minimumSize: Size.zero,
         tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadiusDirectional.all(
+            Radius.circular(ShopInventoryItemTokens.radius),
+          ),
+        ),
       ),
       child: body,
     );
   }
-}
-
-class _OwnedItemCut extends CustomPainter {
-  const _OwnedItemCut(this.hole, this.line, this.direction, this.expandedText);
-  final Color hole, line;
-  final TextDirection direction;
-  final bool expandedText;
-  @override
-  void paint(Canvas canvas, Size size) {
-    if (expandedText) return;
-    final offset =
-        ShopMetrics.padMd +
-        ShopMetrics.transactionStatusWidth +
-        ShopMetrics.transactionGap;
-    // PHYSICAL: map the logical trailing status column to canvas coordinates.
-    final x = direction == TextDirection.rtl ? offset : size.width - offset;
-    final stroke = Paint()
-      ..color = line
-      ..strokeWidth = ShopMetrics.transactionDividerStroke;
-    for (
-      double y = ShopMetrics.padMd;
-      y < size.height;
-      y += ShopMetrics.gapXl
-    ) {
-      canvas.drawLine(
-        Offset(x, y),
-        Offset(x, (y + ShopMetrics.gapSm).clamp(0, size.height)),
-        stroke,
-      );
-    }
-    canvas.drawCircle(
-      Offset(x, 0),
-      ShopMetrics.transactionCut / 2,
-      Paint()..color = hole,
-    );
-    canvas.drawCircle(
-      Offset(x, size.height),
-      ShopMetrics.transactionCut / 2,
-      Paint()..color = hole,
-    );
-  }
-
-  @override
-  bool shouldRepaint(_OwnedItemCut old) =>
-      old.hole != hole ||
-      old.line != line ||
-      old.direction != direction ||
-      old.expandedText != expandedText;
 }

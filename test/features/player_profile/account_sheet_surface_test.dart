@@ -5,6 +5,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_instances.g.dart';
+
 Future<void> _mount(
   WidgetTester tester,
   AccountSheetSurface surface, {

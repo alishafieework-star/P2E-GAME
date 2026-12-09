@@ -1,8 +1,9 @@
 import 'package:flutter/widgets.dart';
-import 'package:p2e_design_system/design_system.dart';
 
 import 'shop_identity.dart';
 import 'shop_source_artwork.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Section title from the Internet page, source node 106:29929.
 class ShopInternetHeader extends StatelessWidget {

@@ -2,7 +2,7 @@
 
 - **Status:** contract, not built. Source-backed set; brightness is not a parameter (E-100).
 - **Figma set:** `18457:14096`: Detailed Dark `18451:10177`, Detailed Light `18457:14097` (120×204); Dark `18530:2907`, Light `18530:2929` (120×178). Evidence `evidence/game_cards.json`.
-- **Dart:** `lib/features/games/src/presentation/widgets/game_compact_card.dart`, games public API (A6, D-017, D-101). Presentational.
+- **Dart:** `lib/shared/widgets/game_compact_card.dart` (L2, ADR-DS-02, D-404); the games public API re-exports it. Presentational.
 
 ## API
 | Parameter | Type | Values / default | Figma source |

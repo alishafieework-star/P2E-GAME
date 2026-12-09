@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
 import 'widgets/identity_entry_surfaces.dart';
 import 'widgets/identity_capture_surfaces.dart';
 import 'widgets/identity_form_field.dart';
-import 'widgets/profile_page_heading.dart';
 
 class IdentityNameScreen extends StatelessWidget {
   const IdentityNameScreen({
@@ -43,9 +43,8 @@ class IdentityNameScreen extends StatelessWidget {
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          ProfilePageHeading(
+          AppPageHeader(
             elementId: 'account.identity.name.heading',
-            kind: ProfilePageHeadingKind.identityName,
             title: s.accountIdentityNameTitle,
             subtitle: fromScan
                 ? s.accountIdentityNameNote
@@ -134,9 +133,8 @@ class IdentityDetailsScreen extends StatelessWidget {
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          ProfilePageHeading(
+          AppPageHeader(
             elementId: 'account.identity.details.heading',
-            kind: ProfilePageHeadingKind.identityDetails,
             title: s.accountIdentityDetailsTitle,
             subtitle: s.accountIdentityDetailsNote,
           ),

@@ -77,7 +77,11 @@ final class FakeHomeExtrasRepository implements HomeExtrasRepository {
   );
 
   List<HomeEventSlide> get _events => [
-    HomeEventSlide(id: 'royale-cup', image: _art('hero_background.jpg')),
+    HomeEventSlide(
+      id: 'royale-cup',
+      image: _art('hero_background.jpg'),
+      displayFor: const Duration(seconds: 6),
+    ),
     HomeEventSlide(id: 'sifu', image: _art('sifu.jpg')),
     HomeEventSlide(id: 'monopoly', image: _art('monopoly_banner.jpg')),
   ];

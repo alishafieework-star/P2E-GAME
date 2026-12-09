@@ -6,6 +6,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 Future<void> _pump(
   WidgetTester tester, {
   String doc = 'terms',
@@ -65,7 +67,7 @@ void main() {
         expect(find.text('Legal'), findsOneWidget);
         expect(find.text('The short version'), findsOneWidget);
         expect(find.text('CONTENTS'), findsOneWidget);
-        final bar = find.byKey(const ValueKey('legal.back-bar.back'));
+        final bar = find.byKey(const ValueKey('legal.back-bar.back.hit'));
         expect(tester.getRect(bar).top, 62);
         final tab = tester.getRect(find.byKey(const ValueKey('legal.terms')));
         expect(tab.height, 36);
@@ -186,7 +188,7 @@ void main() {
   ) async {
     await _pump(tester, brightness: Brightness.light);
     expect(find.text('TL;DR'), findsOneWidget);
-    expect(find.byKey(const ValueKey('legal.back-bar.back')), findsNothing);
+    expect(find.byKey(const ValueKey('legal.back-bar.back.hit')), findsNothing);
     expect(tester.takeException(), isNull);
   });
 }

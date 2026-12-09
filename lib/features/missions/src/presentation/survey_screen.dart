@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_components.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/mission_motion.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
@@ -23,6 +25,8 @@ import 'widgets/mission_survey_result.dart';
 import 'widgets/mission_receipt.dart';
 import 'widgets/mission_card_badge.dart';
 import 'widgets/mission_reward_button.dart';
+
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
 
 /// Survey groups in the server's order. Full entries do not open.
 class SurveysScreen extends ConsumerStatefulWidget {

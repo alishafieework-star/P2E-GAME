@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/games_components.g.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 /// An explanation supplied by the caller, with a decorative icon.
@@ -37,7 +39,7 @@ class AdExplanationContent extends StatelessWidget {
       runtimeLocator: locator,
       componentId: 'games.ad-explanation-content',
       structureRef: 'games.ad-explanation-content',
-      fileKey: 'fIJ70UuEUkL93YMFsNeket',
+      fileKey: DesignSource.legacyGamesFileKey,
       variantId: '19474:27530',
       componentSetId: null,
       rawSetName: 'Modal',

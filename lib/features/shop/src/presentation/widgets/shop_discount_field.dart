@@ -4,6 +4,8 @@ import 'package:p2e_design_system/design_system.dart';
 import 'shop_identity.dart';
 import 'shop_source_artwork.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/shop_components_tokens.g.dart';
+
 /// Detached discount field: 52px input and a separate Apply capsule (D-164).
 class ShopDiscountField extends StatelessWidget {
   const ShopDiscountField({

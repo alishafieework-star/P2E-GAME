@@ -166,7 +166,7 @@ host(
 
 void main() {
   testWidgets(
-    'The address book opens manual entry without tiles and uses Map after a supported capability arrives',
+    'The address book requires Map first and enables point confirmation after a supported capability arrives',
     (tester) async {
       final app = await host(tester, ready: false);
       expect(tester.widget<AccountMenuItem>(addresses()).onPressed, isNotNull);
@@ -184,12 +184,31 @@ void main() {
       await tester.tap(button('account.addresses.add'));
       await until(
         tester,
-        () => app.router.state.uri.path == '/account/address-manual',
+        () => app.router.state.uri.path == '/account/address-map',
       );
       expect(find.byType(FlutterMap), findsNothing);
       await until(
         tester,
-        () => button('account.address.save').evaluate().isNotEmpty,
+        () => button('account.address-map.confirm').evaluate().isNotEmpty,
+      );
+      expect(
+        tester
+            .widget<AppButton>(button('account.address-map.confirm'))
+            .onPressed,
+        isNull,
+      );
+      expect(
+        tester
+            .widget<AppButton>(button('account.address-map.manual'))
+            .onPressed,
+        isNull,
+      );
+      expect(
+        find.descendant(
+          of: find.byKey(const ValueKey('account.address.address.editor')),
+          matching: find.byType(EditableText),
+        ),
+        findsNothing,
       );
       await tester.binding.handlePopRoute();
       await until(
@@ -277,8 +296,9 @@ void main() {
             find.byType(AddressMapAttribution).evaluate().isNotEmpty,
       );
       expect(app.container.read(addressMapRendererProvider), same(factory));
-      final plaque = find.byKey(
-        const ValueKey('account.address.plaque.editable'),
+      final plaque = find.descendant(
+        of: find.byKey(const ValueKey('account.address.plaque.editor')),
+        matching: find.byType(EditableText),
       );
       await tester.ensureVisible(plaque);
       await tester.enterText(plaque, '99');

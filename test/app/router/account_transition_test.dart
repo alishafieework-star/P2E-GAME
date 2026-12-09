@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/app/router/account_transition.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/account_sheet_host.dart';
 import 'package:p2e_design_system/design_system.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 void main() {
   const body = ValueKey('body');

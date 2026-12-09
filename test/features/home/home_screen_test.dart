@@ -22,6 +22,8 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/persian_auth_home_capture.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
+
 final _now = DateTime.utc(2026, 10, 24, 12);
 final _media = Uri.parse('http://media.test/');
 

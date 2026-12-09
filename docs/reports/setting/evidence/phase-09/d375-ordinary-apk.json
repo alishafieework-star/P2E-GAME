@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "decision": "D-375",
+  "entry": "lib/main.dart",
+  "environment": "dev",
+  "backend": "authenticated in-process mock",
+  "artifact": "build/mygame-settings-android-debug.apk",
+  "hostSha256": "B9170F9B6BD5DB258C6F4DEF04F5A75DDC91E1C3A89E105D2B2EA8B136C9B4AF",
+  "installedSha256": "B9170F9B6BD5DB258C6F4DEF04F5A75DDC91E1C3A89E105D2B2EA8B136C9B4AF",
+  "installedPackage": "ir.mci.mygame.p2e",
+  "device": "Android API36 owned scratch emulator with front and rear virtual cameras",
+  "integrationHostReplaced": true,
+  "rootPasses": 2127,
+  "existingRootSkips": 10,
+  "rootEvidence": "d375-root.log",
+  "nativeDiagnostic": "d375-native-verdict.json",
+  "phaseGate": "IN_PROGRESS",
+  "iOSVerified": false,
+  "fullVisualAcceptance": false,
+  "ordinaryJourney": "Onboarding, interactive email sign-in, Home avatar, Account, Settings and fresh Responsible play",
+  "ordinaryScreenshots": [
+    "../main-android/38-d375-ordinary-settings.png",
+    "../main-android/39-d375-ordinary-empty-responsible.png"
+  ],
+  "durableHistoryDirectory": "Private files/responsible-play exists; fresh account has no observations"
+}

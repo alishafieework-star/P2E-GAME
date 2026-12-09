@@ -8,6 +8,9 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'auth_flow.dart';
 
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+
 void journeyGo(
   BuildContext context,
   AuthStep step, {
@@ -150,32 +153,25 @@ class JourneyStep extends StatelessWidget {
           children: [
             Expanded(
               child: SingleChildScrollView(
-                padding: const EdgeInsetsDirectional.symmetric(
-                  horizontal: AuthEntryTokens.pageInset,
-                  vertical: AuthEntryTokens.headingGap,
-                ),
                 child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Text(
-                      title,
-                      style: AuthTextTokens
-                          .byName['English/Baseline/Headline-Small']!
-                          .copyWith(color: roles.color('On Surface/Emphasis')),
+                    // D-406: Master Page Header (FIG-038).
+                    AppPageHeader(
+                      elementId: '$elementId.header',
+                      title: title,
+                      subtitle: body,
                     ),
-                    SizedBox(height: AuthEntryTokens.headingGap),
-                    Text(
-                      body,
-                      style: AuthTextTokens
-                          .byName['English/Variant/Button-Medium']!
-                          .copyWith(color: roles.color('On Surface/Base')),
-                    ),
-                    SizedBox(height: AuthEntryTokens.formGap),
-                    DefaultTextStyle.merge(
-                      style: AuthTextTokens
-                          .byName['English/Baseline/Label-Medium']!
-                          .copyWith(color: roles.color('On Surface/Base')),
-                      child: child,
+                    Padding(
+                      padding: const EdgeInsetsDirectional.symmetric(
+                        horizontal: AuthEntryTokens.pageInset,
+                      ),
+                      child: DefaultTextStyle.merge(
+                        style: AuthTextTokens
+                            .byName['English/Baseline/Label-Medium']!
+                            .copyWith(color: roles.color('On Surface/Base')),
+                        child: child,
+                      ),
                     ),
                   ],
                 ),

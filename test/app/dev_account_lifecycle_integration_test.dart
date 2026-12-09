@@ -10,6 +10,8 @@ import 'package:mygame_p2e/app/auth_bindings.dart';
 import 'package:mygame_p2e/app/home_bindings.dart';
 import 'package:mygame_p2e/app/config/app_config.dart';
 import 'package:mygame_p2e/app/platform/game_details_store.dart';
+import 'package:mygame_p2e/app/platform/game_play_history_store.dart';
+import 'package:mygame_p2e/app/platform/account_game_play_history.dart';
 import 'package:mygame_p2e/app/platform/isolated_session_transport.dart';
 import 'package:mygame_p2e/app/platform/json_http_transport.dart';
 import 'package:mygame_p2e/app/platform/session_cookie_store.dart';
@@ -59,6 +61,7 @@ final class _Host {
   final backend = DevSessionHttpBackend();
   final cookies = MemorySessionCookieStore();
   final cache = MemoryJsonStore(), recovery = MemoryJsonStore();
+  final playHistory = MemoryJsonStore();
   final events = <String>[];
   final clients = <DevSessionHttpClient>[];
   late final webCleanup = _WebCleanup(events);
@@ -93,6 +96,7 @@ final class _Host {
       sessionCookieStoreProvider.overrideWithValue(cookies),
       isolatedSessionTransportProvider.overrideWithValue(transport),
       gameDetailsCacheStoreProvider.overrideWithValue(cache),
+      gamePlayHistoryStoreProvider.overrideWithValue(playHistory),
       sessionRecoveryStoreProvider.overrideWithValue(recovery),
       if (!useServerBookmarks)
         gameBookmarkStoreProvider.overrideWithValue(
@@ -224,11 +228,31 @@ void main() {
     await h.load();
     final oldCache = AccountJsonStore(h.cache, h.first.id);
     await oldCache.write('game/en/private', 'old-user-data');
+    final now = DateTime.now();
+    final day = DateTime.utc(
+      now.year,
+      now.month,
+      now.day,
+    ).toIso8601String().split('T').first;
+    await oldCache.write(
+      AccountGamePlayHistory.storageKey,
+      jsonEncode({
+        day: {'runner': const Duration(seconds: 90).inMicroseconds},
+      }),
+    );
+    final retiredHistory = h.container.read(accountGamePlayHistoryProvider)!;
     await h.addSecond();
     final roster = await h.load();
     final secondId = roster.activeId;
     expect(secondId, isNot(h.first.id));
     expect(roster.accounts.length, 2);
+    await expectLater(retiredHistory.readRecent(), throwsStateError);
+    expect(
+      (await h.container.read(accountGamePlayHistoryProvider)!.readRecent())
+          .last
+          .games,
+      isEmpty,
+    );
     expect(await oldCache.read('game/en/private'), isNull);
     final journal = h.container.read(pendingOperationJournalProvider);
     expect(await journal.references(h.first.id), ['payment-one']);
@@ -244,6 +268,12 @@ void main() {
       AccountSelectionResult.switched,
     );
     expect(h.container.read(sessionScopeProvider).userId, h.first.id);
+    expect(
+      (await h.container.read(accountGamePlayHistoryProvider)!.readRecent())
+          .last
+          .games,
+      {'runner': const Duration(seconds: 90)},
+    );
     expect(await journal.visible(h.first.id), ['payment-one']);
     expect(await journal.visible(secondId), isEmpty);
     expect(await journal.references(secondId), ['payment-two']);
@@ -269,6 +299,18 @@ void main() {
     DevOtpApi.debugPendingReferences[_first] = {'payment-one': true};
     final h = await host();
     await h.load();
+    final now = DateTime.now();
+    final day = DateTime.utc(
+      now.year,
+      now.month,
+      now.day,
+    ).toIso8601String().split('T').first;
+    await AccountJsonStore(h.playHistory, h.first.id).write(
+      AccountGamePlayHistory.storageKey,
+      jsonEncode({
+        day: {'runner': const Duration(minutes: 2).inMicroseconds},
+      }),
+    );
     await h.container.read(accountMenuLogoutProvider)!();
     final journal = h.container.read(pendingOperationJournalProvider);
     expect(await journal.references(h.first.id), ['payment-one']);
@@ -289,6 +331,12 @@ void main() {
         .update(SessionStatus.signedIn);
     await h.load();
     expect(await journal.references(h.first.id), isEmpty);
+    expect(
+      (await h.container.read(accountGamePlayHistoryProvider)!.readRecent())
+          .last
+          .games,
+      {'runner': const Duration(minutes: 2)},
+    );
   });
 
   test('failed server logout retains verified identity, scope and pending visibility until Retry', () async {

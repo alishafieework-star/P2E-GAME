@@ -4,12 +4,11 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:p2e_design_system/design_system.dart';
-
-export 'continue_as_card.dart';
+import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 
 // D-067: single-owner Auth Entry widgets. Generated tokens stay in the Design System.
 
-const _file = '7PGTHT5CQzbTsWZQnPIQce';
+const _file = DesignSource.legacyDevelopmentFileKey;
 
 ElementIdentity _identity(
   BuildContext context,
@@ -56,7 +55,8 @@ class LabeledDivider extends StatelessWidget {
       'divider.labeled',
       Padding(
         padding: const EdgeInsetsDirectional.symmetric(
-          horizontal: AuthEntryTokens.dividerInset,
+          horizontal: AuthEntryMasterTokens.dividerInset,
+          vertical: AuthEntryMasterTokens.dividerVertical,
         ),
         child: LayoutBuilder(
           builder: (context, constraints) => Row(
@@ -123,9 +123,8 @@ class LinkTextSegment {
   final VoidCallback? onTap;
 }
 
-/// The idle source Body keeps its 1px inside stroke as layout inset only
-/// (D-059). The stroke is not painted: an opaque edge cuts the hero fade
-/// in both brightnesses.
+/// Identity of the idle Body. D-441: Master Body (20433:179908) has no stroke,
+/// so the old 1px layout inset (D-059) is gone.
 class AuthEntryBodyFrame extends StatelessWidget {
   const AuthEntryBodyFrame({
     super.key,
@@ -135,16 +134,8 @@ class AuthEntryBodyFrame extends StatelessWidget {
   final String elementId;
   final Widget child;
   @override
-  Widget build(BuildContext context) => _identity(
-    context,
-    elementId,
-    'auth.body',
-    Padding(
-      padding: const EdgeInsetsDirectional.all(AuthEntryTokens.bodyStroke),
-      child: child,
-    ),
-    node: '18608:11454',
-  );
+  Widget build(BuildContext context) =>
+      _identity(context, elementId, 'auth.body', child, node: '18608:11454');
 }
 
 class LinkText extends StatelessWidget {
