@@ -72,10 +72,17 @@ abstract final class PlayerSmsCode {
   }
 
   /// Digits for the data layer, which adds [OtpChallenge.codePrefix] itself.
-  /// A non-segmented challenge returns [value] when its length matches.
+  /// Only ASCII digits of the exact length are returned (Persian and
+  /// Arabic-Indic digits are normalized). A malformed code burns a server
+  /// attempt, so anything else is null and is never sent (D-461).
   static String? wireDigits(String value, OtpChallenge challenge) {
     if (!isSegmented(challenge)) {
-      return value.length == challenge.codeLength ? value : null;
+      final text = _normalize(value).trim();
+      if (text.length != challenge.codeLength) return null;
+      // The real contract is `codePrefix` plus digits. A challenge without a
+      // prefix exists only in the development fake, whose code is alphanumeric.
+      if (challenge.codePrefix.isEmpty) return text;
+      return RegExp(r'^[0-9]+$').hasMatch(text) ? text : null;
     }
     if (letterMismatch(value, challenge)) return null;
     final digits = _normalize(value).replaceAll(RegExp('[^0-9]'), '');

@@ -21,7 +21,13 @@ part 'auth_otp_controller.g.dart';
 
 const _absent = Object();
 
-enum AuthOtpAdvance { none, createPassword, username, welcomeBack }
+enum AuthOtpAdvance {
+  none,
+  createPassword,
+  username,
+  notifications,
+  welcomeBack,
+}
 
 final class AuthOtpState {
   const AuthOtpState({
@@ -108,6 +114,7 @@ class AuthOtpController extends _$AuthOtpController {
       PhoneResetFlowResult(:final challenge) => challenge,
       EmailVerifyFlowResult(:final challenge) => challenge,
       EmailResetFlowResult(:final challenge) => challenge,
+      EmailCodeFlowResult(:final challenge) => challenge,
       AccountJourney(:final challenge) => challenge,
       _ => null,
     };
@@ -116,7 +123,9 @@ class AuthOtpController extends _$AuthOtpController {
       PhoneResetFlowResult(:final displayDestination) => displayDestination,
       EmailVerifyFlowResult(:final email) => email.normalized,
       EmailResetFlowResult(:final email) => email.normalized,
-      AccountJourney(:final phoneRaw) => phoneRaw,
+      EmailCodeFlowResult(:final email) => email.normalized,
+      AccountJourney(:final email, :final phoneRaw) =>
+        email?.normalized ?? phoneRaw,
       _ => '',
     };
     final remaining = challenge?.resendAfter.inSeconds ?? 0;
@@ -316,6 +325,61 @@ class AuthOtpController extends _$AuthOtpController {
             state = state.copyWith(advance: AuthOtpAdvance.username);
             return;
           }
+          // Email registration, Figma order (D-463): the code is verified last,
+          // so the account now exists and the held password signed in. The
+          // journey goes on to Notifications.
+          if (current is AccountJourney &&
+              current.step == AuthStep.verify &&
+              current.email != null) {
+            final finished = await ref
+                .read(accountSetupRepositoryProvider)
+                .finishEmailRegistration(
+                  username: current.username,
+                  email: current.email!.normalized,
+                  remember: current.rememberDevice,
+                  avatarCharacter: current.avatarCharacter,
+                  avatarTheme: current.avatarTheme,
+                );
+            if (!ref.mounted || revision != _revision || !state.verified) {
+              return;
+            }
+            if (finished is Failure<void>) {
+              state = state.copyWith(verified: false);
+              _fail(finished.error);
+              return;
+            }
+            ref
+                .read(authFlowProvider.notifier)
+                .accept(
+                  AccountJourney(
+                    AuthStep.notifications,
+                    email: current.email,
+                    username: current.username,
+                    avatarCharacter: current.avatarCharacter,
+                    avatarTheme: current.avatarTheme,
+                    avatarReady: current.avatarReady,
+                    rememberDevice: current.rememberDevice,
+                  ),
+                );
+            state = state.copyWith(advance: AuthOtpAdvance.notifications);
+            return;
+          }
+          // A registration resumed after a restart opens on this screen as an
+          // AccountJourney at `verify`: the code proves the mobile, and the
+          // next step is the username, not Welcome Back (D-AUTH-04).
+          if (current is AccountJourney && current.step == AuthStep.verify) {
+            ref
+                .read(authFlowProvider.notifier)
+                .accept(
+                  AccountJourney(
+                    AuthStep.username,
+                    phoneRaw: current.phoneRaw,
+                    rememberDevice: current.rememberDevice,
+                  ),
+                );
+            state = state.copyWith(advance: AuthOtpAdvance.username);
+            return;
+          }
           final handle = await welcomeHandle(ref);
           if (!ref.mounted || revision != _revision || !state.verified) {
             return;
@@ -385,6 +449,26 @@ class AuthOtpController extends _$AuthOtpController {
             cancellation: token,
           );
     }
+    if (flow is EmailCodeFlowResult) {
+      return ref
+          .read(emailSignInRepositoryProvider)
+          .requestLoginCode(
+            flow.email,
+            rememberDevice: flow.rememberDevice,
+            cancellation: token,
+          );
+    }
+    if (flow is AccountJourney && flow.email != null) {
+      // A new code for a new email is a new server attempt: the data layer
+      // saves the username and password again for it (D-463).
+      return ref
+          .read(emailSignInRepositoryProvider)
+          .resendRegistration(
+            flow.email!,
+            rememberDevice: flow.rememberDevice,
+            cancellation: token,
+          );
+    }
     return Future.value(const Failure(UnknownFailure()));
   }
 
@@ -408,6 +492,16 @@ class AuthOtpController extends _$AuthOtpController {
       return ref
           .read(phoneSignInRepositoryProvider)
           .verifyPhoneReset(challenge, code, cancellation: token);
+    }
+    if (flow is EmailCodeFlowResult) {
+      return ref
+          .read(emailSignInRepositoryProvider)
+          .verifyLoginCode(challenge, code, cancellation: token);
+    }
+    if (flow is AccountJourney && flow.email != null) {
+      return ref
+          .read(emailSignInRepositoryProvider)
+          .verifyRegistration(challenge, code, cancellation: token);
     }
     if (flow is AccountJourney) {
       return ref

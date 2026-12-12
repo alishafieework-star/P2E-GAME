@@ -14,6 +14,8 @@ import '../../features/games/games.dart';
 import '../../features/tour/tour.dart';
 import '../../features/home/home.dart';
 import '../../features/missions/missions.dart';
+import '../../features/help_center/help_center.dart';
+import '../../features/notifications/notifications.dart';
 import '../../features/player_profile/player_profile.dart';
 import '../../features/shop/shop.dart';
 import '../../shared/navigation/app_locations.dart';
@@ -632,6 +634,84 @@ GoRouter appRouter(Ref ref) {
           child: const UiIdentityScope(
             routeName: 'account.menu',
             child: AccountMenuScreen(),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppLocations.notifications,
+        pageBuilder: (_, state) => AccountContentPage(
+          key: state.pageKey,
+          child: const UiIdentityScope(
+            routeName: 'notifications.inbox',
+            child: NotificationInboxScreen(),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppLocations.help,
+        pageBuilder: (_, state) => AccountContentPage(
+          key: state.pageKey,
+          child: UiIdentityScope(
+            routeName: 'help.center',
+            child: HelpCenterScreen(
+              tourBuilder: (tab, ready, page) => HelpTour(
+                page: HelpTourPage.values[tab],
+                contentReady: ready,
+                child: page,
+              ),
+            ),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppLocations.helpSearch,
+        pageBuilder: (_, state) => AccountContentPage(
+          key: state.pageKey,
+          child: UiIdentityScope(
+            routeName: 'help.search',
+            child: HelpSearchScreen(
+              query: state.uri.queryParameters['q'] ?? '',
+            ),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppLocations.helpNewTicket,
+        pageBuilder: (_, state) => AccountContentPage(
+          key: state.pageKey,
+          child: const UiIdentityScope(
+            routeName: 'help.new-ticket',
+            child: HelpNewTicketScreen(),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: '${AppLocations.help}/tickets/:id',
+        pageBuilder: (_, state) => AccountContentPage(
+          key: state.pageKey,
+          child: UiIdentityScope(
+            routeName: 'help.chat',
+            child: HelpChatScreen(ticketId: state.pathParameters['id']!),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: '${AppLocations.help}/answers/:id',
+        pageBuilder: (_, state) => AccountContentPage(
+          key: state.pageKey,
+          child: UiIdentityScope(
+            routeName: 'help.answer',
+            child: HelpAnswerScreen(articleId: state.pathParameters['id']!),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppLocations.notificationSettings,
+        pageBuilder: (_, state) => AccountContentPage(
+          key: state.pageKey,
+          child: const UiIdentityScope(
+            routeName: 'notifications.settings',
+            child: NotificationSettingsScreen(),
           ),
         ),
       ),

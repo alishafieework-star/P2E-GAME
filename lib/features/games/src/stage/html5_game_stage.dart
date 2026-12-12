@@ -13,6 +13,7 @@ import '../../../../shared/preferences/device_audio_preferences.dart';
 import '../../../../shared/preferences/device_audio_processing.dart';
 import '../../../../shared/preferences/device_audio_playback.dart';
 import '../../../../shared/preferences/device_game_audio.dart';
+import '../../../../shared/platform/app_activity.dart';
 import '../../../../shared/platform/game_audio_policy.dart';
 import '../../../../shared/platform/game_play_history.dart';
 import '../../../../shared/platform/daily_play_limit.dart';
@@ -138,6 +139,7 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
   final _continuousPlay = Stopwatch();
   bool _longWarningShown = false;
   Timer? _warningTimer;
+  late final GamePlaying _playingSignal;
   int _warningGeneration = 0;
 
   @override
@@ -146,6 +148,7 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
     _policyId = 'stage-${++_nextPolicy}';
     _policyPort = ref.read(gameAudioPolicyPortProvider);
     _playHistory = ref.read(gamePlayHistoryProvider);
+    _playingSignal = ref.read(gamePlayingProvider.notifier);
     _stageScope = ref.read(sessionScopeProvider);
     _lifecycle =
         WidgetsBinding.instance.lifecycleState ?? AppLifecycleState.resumed;
@@ -195,7 +198,10 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
         !state.loadFailed) {
       if (_playing == null) {
         _playing = _playHistory.begin(widget.gameId);
-        if (_playing != null) _continuousPlay.start();
+        if (_playing != null) {
+          _continuousPlay.start();
+          _publishPlaying(true);
+        }
         _scheduleLimit();
         _scheduleReminders();
         _scheduleWarnings();
@@ -203,6 +209,19 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
       return;
     }
     unawaited(_finishPlay());
+  }
+
+  /// Tells notifications a game is running so banners can wait (D-459). The
+  /// write is deferred: it can start from build or dispose.
+  void _publishPlaying(bool playing) {
+    final signal = _playingSignal;
+    scheduleMicrotask(() {
+      try {
+        signal.set(playing);
+      } on Object {
+        // The provider scope is already gone.
+      }
+    });
   }
 
   Future<void> _finishPlay() {
@@ -219,6 +238,7 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
     _longWarningShown = false;
     final play = _playing;
     _playing = null;
+    _publishPlaying(false);
     if (play != null) {
       _playWrites = play.finish().catchError((Object _) {});
     }

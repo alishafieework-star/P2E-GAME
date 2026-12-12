@@ -179,7 +179,24 @@ void main() {
                     item.elementId ==
                     'account.${destination.slug}.app-bar.notifications',
               );
-              expect(bell.variants['enabled'], 'false');
+              // D-457: the Settings bell opens the inbox on pages that pass it.
+              // D-457: bars built by the generic host open the inbox; pages with
+              // their own bars are wired in N5.
+              expect(
+                bell.variants['enabled'],
+                const {
+                      'address-details',
+                      'address-manual',
+                      'addresses',
+                      'data-storage',
+                      'delete-confirm',
+                      'delete-reason',
+                      'linked-accounts',
+                      'storage-usage',
+                    }.contains(destination.slug)
+                    ? 'false'
+                    : 'true',
+              );
             }
           }
           switch (destination) {

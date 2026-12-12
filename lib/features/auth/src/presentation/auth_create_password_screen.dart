@@ -146,7 +146,7 @@ class AuthCreatePasswordController extends _$AuthCreatePasswordController {
         _fail(result.error);
         return;
       }
-    } else if (email != null) {
+    } else if (email != null && !registration) {
       final result = await ref
           .read(emailSignInRepositoryProvider)
           .createPassword(email, secret, cancellation: token);
@@ -164,17 +164,28 @@ class AuthCreatePasswordController extends _$AuthCreatePasswordController {
     if (account && journey.username.isNotEmpty) {
       Result<void>? completed;
       try {
-        completed = await ref
-            .read(accountSetupRepositoryProvider)
-            .complete(
-              username: journey.username,
-              password: secret,
-              email: state.email?.normalized,
-              phone: state.phone?.e164,
-              remember: journey.rememberDevice,
-              avatarCharacter: journey.avatarCharacter,
-              avatarTheme: journey.avatarTheme,
-            );
+        // Email: only the server draft is saved now (SaveUserName and
+        // SavePassword); the account is created when the code is verified and
+        // the held password then signs in (D-463). Phone: Complete, then sign in.
+        completed = state.email != null
+            ? await ref
+                  .read(accountSetupRepositoryProvider)
+                  .saveEmailDraft(
+                    username: journey.username,
+                    password: secret,
+                    cancellation: token,
+                  )
+            : await ref
+                  .read(accountSetupRepositoryProvider)
+                  .complete(
+                    username: journey.username,
+                    password: secret,
+                    email: state.email?.normalized,
+                    phone: state.phone?.e164,
+                    remember: journey.rememberDevice,
+                    avatarCharacter: journey.avatarCharacter,
+                    avatarTheme: journey.avatarTheme,
+                  );
       } on StateError {
         // The screen still advances when setup is not composed.
       }
@@ -197,6 +208,7 @@ class AuthCreatePasswordController extends _$AuthCreatePasswordController {
             AccountJourney(
               AuthStep.avatar,
               email: state.email,
+              challenge: journey.challenge,
               username: journey.username,
               phoneRaw: journey.phoneRaw,
               rememberDevice: journey.rememberDevice,

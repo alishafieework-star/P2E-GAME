@@ -10,7 +10,10 @@ import 'package:mygame_p2e/shared/platform/one_time_code.dart';
 import 'package:mygame_p2e/shared/preferences/device_preferences.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import 'auth_defaults.dart';
+
 class ImmediateRepositories
+    with EmailRegistrationDefaults
     implements
         WelcomeOfferRepository,
         PhoneSignInRepository,

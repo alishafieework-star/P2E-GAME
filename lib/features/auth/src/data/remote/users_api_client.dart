@@ -5,8 +5,10 @@ import 'package:mygame_p2e/core/diagnostics/agent_debug_log.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/shared/backend/json_transport.dart';
 
+import '../../domain/identifier.dart';
 import '../../domain/models.dart';
 import '../sources.dart';
+import 'users_time.dart';
 
 /// Cold-start registration still on the server (D-154). Not a signed-in session.
 final class RegistrationResume {
@@ -17,7 +19,8 @@ final class RegistrationResume {
     this.challenge,
   });
 
-  /// `PlayerRegistrationStep`: 1 mobile, 2 otp, 3 username, 4 password.
+  /// `PlayerRegistrationStep` the player last COMPLETED: 1 code sent, 2 code
+  /// verified, 3 username saved, 4 account created (D-461).
   final int step;
   final String maskedMobile;
   final String userName;
@@ -36,7 +39,10 @@ final class UsersApiClient {
     this.origin = '',
     this.clearSession = _noop,
     this.nextRequestId,
-  });
+    DateTime Function()? clock,
+  }) : _clock = clock ?? DateTime.now;
+
+  final DateTime Function() _clock;
 
   /// OTP and login calls. Other reads keep the transport default (D-154).
   static const authTimeout = Duration(seconds: 45);
@@ -62,6 +68,10 @@ final class UsersApiClient {
   bool remember = false;
   final _prefixes = <String, String>{};
   final _purposes = <String, String>{};
+
+  /// When each challenge's code stops being valid. A code is not sent after
+  /// that moment: the server would only refuse it (D-461).
+  final _expiries = <String, DateTime>{};
   final _requestIds = <String, String>{};
 
   static const _playerAuth = '1';
@@ -120,7 +130,10 @@ final class UsersApiClient {
       cancellation,
     );
     final status = _rememberIdentifier(email, data);
-    return EmailStatusDto(status != PhoneAccountStatus.notRegistered);
+    return EmailStatusDto(
+      status != PhoneAccountStatus.notRegistered,
+      canUseCode: status == PhoneAccountStatus.registeredWithPasswordAndCode,
+    );
   }
 
   Future<OtpChallengeDto> sendPhoneCode(
@@ -206,16 +219,127 @@ final class UsersApiClient {
     _afterLogin(data);
   }
 
+  /// `VerifyCode`. For an email registration it creates the account, which
+  /// opens no session, so the held password then signs in (D-463). The
+  /// password is held only in memory and is dropped once that sign-in worked.
   Future<void> verifyRegistration(
     String challengeId,
     String code,
     AuthCancellation? cancellation,
   ) async {
-    await _data(JsonMethod.post, 'general/player-registration/VerifyCode', {
-      'challengeId': challengeId,
-      'code': _fullCode(challengeId, code),
-    }, cancellation);
+    final email = _registrationEmail;
+    if (email != null && _draftPassword == null) {
+      // Nothing to sign in with (the app restarted, or the draft was never
+      // saved): the account cannot be completed, so nothing is sent.
+      throw const AuthDataException(AuthDataFault.flowExpired);
+    }
+    // The server consumes an email attempt when it creates the account, so a
+    // code check cannot be repeated after that: a retry after a failed
+    // sign-in goes straight to the sign-in.
+    if (email == null || _verifiedEmailChallenge != challengeId) {
+      await _data(JsonMethod.post, 'general/player-registration/VerifyCode', {
+        'challengeId': challengeId,
+        'code': _fullCode(challengeId, code),
+      }, cancellation);
+    }
     registrationChallengeId = challengeId;
+    if (email == null) return;
+    _verifiedEmailChallenge = challengeId;
+    try {
+      await signIn(email, _draftPassword!, remember, cancellation);
+    } on AuthDataException {
+      // The account may exist now: the held password stays for a retry.
+      throw const AuthDataException(AuthDataFault.loginAfterRegister);
+    }
+    _discardDraft();
+  }
+
+  // ---- email registration (D-463) ------------------------------------------
+
+  String? _registrationEmail;
+  String? _draftUsername;
+
+  /// The email challenge whose code was accepted (the account now exists).
+  String? _verifiedEmailChallenge;
+
+  /// The RAM holder: the registration password between Create Password and
+  /// the sign-in after the email code. Never persisted, logged or exposed.
+  String? _draftPassword;
+
+  void _discardDraft() {
+    _draftPassword = null;
+    _draftUsername = null;
+    _registrationEmail = null;
+    _verifiedEmailChallenge = null;
+  }
+
+  /// `SendCode` for a new email. It starts a new registration: any earlier
+  /// held draft is dropped.
+  Future<OtpChallengeDto> sendEmailRegistrationCode(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) async {
+    remember = rememberDevice;
+    if (_registrationEmail != email) _discardDraft();
+    const path = 'general/player-registration/SendCode';
+    final data = await _data(JsonMethod.post, path, {
+      'identifier': email,
+      'requestId': _stableRequestId(path),
+    }, cancellation);
+    _requestIds.remove(path);
+    _registrationEmail = email;
+    wireIdentifier = email;
+    return _code(data, 'registration');
+  }
+
+  /// A new code for the same email is a new server attempt that has no draft,
+  /// so the username and password are saved again for it from the held values.
+  Future<OtpChallengeDto> resendEmailRegistrationCode(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) async {
+    final challenge = await sendEmailRegistrationCode(
+      email,
+      rememberDevice,
+      cancellation,
+    );
+    final name = _draftUsername;
+    final password = _draftPassword;
+    if (name != null && password != null) {
+      await _saveDraftFor(challenge.id, name, password, cancellation);
+    }
+    return challenge;
+  }
+
+  /// `SaveUserName` then `SavePassword` (the first of the two password sends;
+  /// the second is the sign-in after the code). The avatar is not sent (Q-25).
+  Future<void> saveEmailDraft(
+    String username,
+    String password,
+    AuthCancellation? cancellation,
+  ) async {
+    final id = await _registrationId(cancellation);
+    await _saveDraftFor(id, username.toLowerCase(), password, cancellation);
+  }
+
+  Future<void> _saveDraftFor(
+    String challengeId,
+    String username,
+    String password,
+    AuthCancellation? cancellation,
+  ) async {
+    await _data(JsonMethod.post, 'general/player-registration/SaveUserName', {
+      'challengeId': challengeId,
+      'userName': username,
+    }, cancellation);
+    await _data(JsonMethod.post, 'general/player-registration/SavePassword', {
+      'challengeId': challengeId,
+      'password': password,
+    }, cancellation);
+    _draftUsername = username;
+    _draftPassword = password;
   }
 
   Future<UsernameCheckDto> checkUsername(
@@ -283,31 +407,134 @@ final class UsersApiClient {
     final known = wireIdentifier;
     if (known != null && known.isNotEmpty) return known;
     final phone = body['phone'];
-    if (phone is String && phone.isNotEmpty) return wirePhone(phone);
+    if (phone is String && phone.isNotEmpty) {
+      // A masked mobile (`***4567`) from a resumed registration is not a
+      // sign-in identifier.
+      final wire = wirePhone(phone);
+      if (RegExp(r'^9[0-9]{9}$').hasMatch(wire)) return wire;
+    }
     final email = body['email'];
-    if (email is String && email.isNotEmpty) return email;
+    if (email is String && email.isNotEmpty && !email.contains('*')) {
+      return email;
+    }
+    // After a cold-start resume only a masked mobile is known, so the new
+    // account signs in by the username it just registered (`PlayerLogin`
+    // accepts an identifier of kind username).
+    final username = body['username'];
+    if (username is String) return UsernameSignIn.normalize(username);
     return null;
   }
 
-  /// Registration stores the password on Complete. A forced change uses the
-  /// ticket from PlayerLogin. Reset has no endpoint and stays not configured.
+  /// Sets the new password with whichever ticket is in force, and the server
+  /// opens the session in the same call, so the password is sent once:
+  /// a reset ticket (`ResetPlayerPassword`), else the change ticket of a
+  /// forced change (`ChangeInitialPassword`). A registration password is sent
+  /// by `Complete`, not here. The ticket check comes first, so an earlier
+  /// registration in this process can never skip a forced change (D-461).
   Future<void> createPassword(
     String password,
     AuthCancellation? cancellation,
   ) async {
-    if (registrationChallengeId != null) return;
+    final reset = _resetTicket;
+    if (reset != null && reset.isNotEmpty) {
+      final data = await _data(
+        JsonMethod.post,
+        'general/auth/ResetPlayerPassword',
+        {'ticket': reset, 'newPassword': password, 'remember': remember},
+        cancellation,
+      );
+      _resetTicket = null;
+      _resetIdentifier = null;
+      _afterLogin(data, allowLoginRequired: true);
+      return;
+    }
     final ticket = changeTicket;
-    if (ticket == null || ticket.isEmpty) {
-      throw const AuthDataException(AuthDataFault.notConfigured);
+    if (ticket != null && ticket.isNotEmpty) {
+      final data = await _data(
+        JsonMethod.post,
+        'general/auth/ChangeInitialPassword',
+        {'changeTicket': ticket, 'newPassword': password, 'remember': remember},
+        cancellation,
+      );
+      changeTicket = null;
+      _afterLogin(data, allowLoginRequired: true);
+      return;
+    }
+    if (registrationChallengeId != null) return;
+    throw const AuthDataException(AuthDataFault.notConfigured);
+  }
+
+  /// Seconds a client waits before asking for another reset code. The server
+  /// answers a reset send with the masked destination only (no challenge, no
+  /// cooldown, always 200), so the app runs this countdown itself (audit 07).
+  static const resetResendSeconds = 60;
+  static const _resetLifetime = Duration(minutes: 5);
+  static const _fallbackPrefix = 'P-';
+  static const _fallbackDigits = 5;
+
+  /// Last code format the server gave this client; the reset send gives none.
+  String _knownPrefix = _fallbackPrefix;
+  int _knownDigits = _fallbackDigits;
+  String? _resetIdentifier;
+  String? _resetTicket;
+
+  /// `SendPlayerPasswordResetCode`. A new request id for every deliberate
+  /// send, the same one for a retry after a failure. Because the answer
+  /// carries no challenge, the format is the last one seen (backend default
+  /// `P-` and 5 digits) and the countdown is local.
+  Future<OtpChallengeDto> sendResetCode(
+    String identifier,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) async {
+    remember = rememberDevice;
+    const path = 'general/auth/SendPlayerPasswordResetCode';
+    final data = await _data(JsonMethod.post, path, {
+      'identifier': identifier,
+      'requestId': _stableRequestId(path),
+    }, cancellation);
+    _requestIds.remove(path);
+    final masked = data?['maskedDestination'];
+    _resetIdentifier = identifier;
+    _resetTicket = null;
+    final id = 'reset:$identifier';
+    _prefixes[id] = _knownPrefix;
+    _purposes[id] = 'reset';
+    final expires = _clock().toUtc().add(_resetLifetime);
+    _expiries[id] = expires;
+    return OtpChallengeDto(
+      id: id,
+      prefix: _knownPrefix,
+      length: _knownDigits,
+      resendSeconds: resetResendSeconds,
+      expires: expires,
+      destination: masked is String && masked.isNotEmpty ? masked : identifier,
+    );
+  }
+
+  /// `VerifyPlayerPasswordResetCode`: the code goes with the identifier that
+  /// asked for it. The answer is a one-time ticket kept here for
+  /// [createPassword]; nothing else sees it.
+  Future<void> verifyResetCode(
+    String challengeId,
+    String code,
+    AuthCancellation? cancellation,
+  ) async {
+    final identifier = _resetIdentifier;
+    if (identifier == null || challengeId != 'reset:$identifier') {
+      throw const AuthDataException(AuthDataFault.flowExpired);
     }
     final data = await _data(
       JsonMethod.post,
-      'general/auth/ChangeInitialPassword',
-      {'changeTicket': ticket, 'newPassword': password, 'remember': remember},
+      'general/auth/VerifyPlayerPasswordResetCode',
+      {'identifier': identifier, 'code': _fullCode(challengeId, code)},
       cancellation,
     );
-    changeTicket = null;
-    _afterLogin(data, allowLoginRequired: true);
+    final ticket = data?['ticket'];
+    if (ticket is! String || ticket.isEmpty) {
+      throw const AuthDataException(AuthDataFault.server);
+    }
+    _resetTicket = ticket;
   }
 
   /// Signed-in player's public handle (D-158). `GET Me` does not carry it.
@@ -356,6 +583,9 @@ final class UsersApiClient {
     // Authoritative HTTP401 handling remains in the shared transport.
     await _data(JsonMethod.post, 'general/auth/Logout', null, null);
     registrationChallengeId = null;
+    _discardDraft();
+    _resetTicket = null;
+    _resetIdentifier = null;
     changeTicket = null;
     identifierExists = null;
     canUseOtp = null;
@@ -379,7 +609,11 @@ final class UsersApiClient {
     final masked = data?['otpDestination'];
     maskedDestination = masked is String && masked.isNotEmpty ? masked : wire;
     if (!exists) return PhoneAccountStatus.notRegistered;
-    return PhoneAccountStatus.registeredWithPassword;
+    // D-464: an account that can receive a sign-in code (`canUseOtp`) also
+    // offers it on the Password screen. Every existing account has a password.
+    return canUseOtp == true
+        ? PhoneAccountStatus.registeredWithPasswordAndCode
+        : PhoneAccountStatus.registeredWithPassword;
   }
 
   Future<OtpChallengeDto> _registrationCode(
@@ -426,12 +660,16 @@ final class UsersApiClient {
     }
     final DateTime expiresAt;
     try {
-      expiresAt = DateTime.parse(expires);
+      expiresAt = parseUsersTime(expires);
     } on FormatException {
       throw const AuthDataException(AuthDataFault.server);
     }
     _prefixes[id] = prefix;
     _purposes[id] = purpose;
+    _expiries[id] = expiresAt.toUtc();
+    // The reset send returns no format, so it reuses the last one seen.
+    if (prefix.isNotEmpty) _knownPrefix = prefix;
+    if (digits > 0) _knownDigits = digits;
     if (purpose == 'registration') registrationChallengeId = id;
     // #region agent log
     agentDebugLog(
@@ -458,8 +696,22 @@ final class UsersApiClient {
     );
   }
 
-  String _fullCode(String challengeId, String digits) =>
-      '${_prefixes[challengeId] ?? ''}$digits';
+  /// The code the server checks: `codePrefix` plus digits. A code without a
+  /// known prefix, or with anything but ASCII digits, is never sent: the
+  /// server counts a malformed code as a failed attempt (D-461).
+  String _fullCode(String challengeId, String digits) {
+    final expires = _expiries[challengeId];
+    if (expires != null && !expires.isAfter(_clock().toUtc())) {
+      throw const AuthDataException(AuthDataFault.codeExpired);
+    }
+    final prefix = _prefixes[challengeId];
+    if (prefix == null ||
+        prefix.isEmpty ||
+        !RegExp(r'^[0-9]+$').hasMatch(digits)) {
+      throw const AuthDataException(AuthDataFault.invalidCode);
+    }
+    return '$prefix$digits';
+  }
 
   void _afterLogin(
     Map<String, Object?>? data, {
@@ -509,6 +761,10 @@ final class UsersApiClient {
         null,
       );
       if (data?['found'] != true || data?['expired'] == true) return null;
+      // An email registration cannot resume: its password is gone with the
+      // process, so the player starts again from Entry.
+      final emailMasked = data?['emailMasked'];
+      if (emailMasked is String && emailMasked.isNotEmpty) return null;
       final step = _whole(data?['step']);
       if (step == null || step < 1 || step > 4) return null;
       final id = data?['challengeId'];
@@ -524,7 +780,8 @@ final class UsersApiClient {
         DateTime? expiresAt;
         if (expires is String) {
           try {
-            expiresAt = DateTime.parse(expires);
+            expiresAt = parseUsersTime(expires);
+            _expiries[id] = expiresAt;
           } on FormatException {
             expiresAt = null;
           }
@@ -721,6 +978,13 @@ Duration? _retryAfter(String? header) {
 /// absent. The fault itself carries no delay; the screens already show the
 /// rate-limited message.
 AuthDataFault faultFor(String? code, int httpStatus, String? retryAfter) {
+  // A dependency that is down is a server fault even though it carries a
+  // Retry-After (AUTH_UNAVAILABLE answers 503 + Retry-After 5).
+  if (httpStatus == 503 &&
+      code != 'PLAYER_BUSY' &&
+      code != 'PLAYER_RATE_LIMIT') {
+    return AuthDataFault.server;
+  }
   if (code == 'PLAYER_RATE_LIMIT' || httpStatus == 429 || retryAfter != null) {
     return AuthDataFault.rateLimited;
   }
@@ -729,18 +993,26 @@ AuthDataFault faultFor(String? code, int httpStatus, String? retryAfter) {
     'INVALID_CREDENTIALS' ||
     'PASSWORD_LENGTH_11_TO_128' ||
     'COMMON_PASSWORD' ||
-    'INVALID_PASSWORD_UNICODE' ||
-    'CREDENTIALS_CHANGED' => AuthDataFault.invalidPassword,
-    'INVALID_OR_EXPIRED_CODE' => AuthDataFault.invalidCode,
+    'INVALID_PASSWORD_UNICODE' => AuthDataFault.invalidPassword,
+    'PASSWORD_RULE' || 'PASSWORD_UNCHANGED' => AuthDataFault.passwordRule,
+    'CREDENTIALS_CHANGED' => AuthDataFault.credentialsChanged,
+    'INVALID_OR_EXPIRED_CODE' ||
+    'RESET_CODE_INVALID' => AuthDataFault.invalidCode,
+    'RESET_TICKET_INVALID' ||
+    'INVALID_PASSWORD_GRANT' ||
+    'INVALID_REGISTRATION_REQUEST' => AuthDataFault.flowExpired,
     'PLAYER_MOBILE_REGISTERED' ||
     'PLAYER_CONTACT_REGISTERED' ||
-    'PLAYER_EMAIL_REGISTERED' ||
-    'PLAYER_IDENTITY_TAKEN_OR_PROOF_USED' ||
-    'PLAYER_IDENTIFIER_AMBIGUOUS' ||
+    'PLAYER_EMAIL_REGISTERED' => AuthDataFault.contactRegistered,
+    'PLAYER_IDENTITY_TAKEN_OR_PROOF_USED' => AuthDataFault.usernameTaken,
+    'PLAYER_IDENTIFIER_AMBIGUOUS' => AuthDataFault.ambiguousIdentifier,
+    'ON_BREAK' => AuthDataFault.onBreak,
     'PLAYER_OTP_UNAVAILABLE' ||
     'ORIGIN_OR_CSRF_REJECTED' ||
-    'INVALID_REGISTRATION_REQUEST' ||
+    'ORIGIN_MISMATCH' ||
     'REGISTRATION_CONTACT_REQUIRED' ||
+    'RESET_CONTACT_REQUIRED' ||
+    'PLAYER_REQUIRED' ||
     'PLAYER_REQUEST_TOO_LARGE' ||
     'PLAYER_REQUEST_CONFLICT' => AuthDataFault.blocked,
     _ =>

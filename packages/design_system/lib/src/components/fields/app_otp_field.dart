@@ -514,6 +514,10 @@ class _AppOtpFieldState extends State<AppOtpField>
       readOnly: widget.readOnly,
       keyboardType: widget.keyboardType,
       autofillHints: widget.autofillHints,
+      // P9: a one-time code is never learned, suggested or auto-corrected.
+      autocorrect: false,
+      enableSuggestions: false,
+      enableIMEPersonalizedLearning: false,
       textDirection: TextDirection.ltr,
       inputFormatters: [
         ...widget.inputFormatters,

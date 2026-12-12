@@ -5,6 +5,9 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+
+import '../../support/auth_defaults.dart';
+
 import 'package:mygame_p2e/app/router/app_router.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
@@ -138,7 +141,9 @@ Future<void> _capture(WidgetTester tester, String scene, String locale) async {
   });
 }
 
-final class _TakenSetup implements AccountSetupRepository {
+final class _TakenSetup
+    with AccountSetupDefaults
+    implements AccountSetupRepository {
   @override
   Future<Result<UsernameCheck>> checkUsername(
     String username, {

@@ -111,6 +111,8 @@ class _Request implements HttpClientRequest {
   final headers = _Headers();
   @override
   final cookies = <Cookie>[];
+  @override
+  bool followRedirects = true;
   final _body = StringBuffer();
   bool _aborted = false;
   @override

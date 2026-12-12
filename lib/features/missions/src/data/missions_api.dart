@@ -543,10 +543,12 @@ String? _header(MissionsApiRequest request, String name) {
 }
 
 String _accountId(String token) {
-  var hash = 0xcbf29ce484222325;
+  // BigInt keeps the 64-bit hash exact on the web, where int is a double.
+  final mask = (BigInt.one << 64) - BigInt.one;
+  final prime = BigInt.parse('100000001b3', radix: 16);
+  var hash = BigInt.parse('cbf29ce484222325', radix: 16);
   for (final unit in token.codeUnits) {
-    hash ^= unit;
-    hash = (hash * 0x100000001b3) & 0xFFFFFFFFFFFFFFFF;
+    hash = ((hash ^ BigInt.from(unit)) * prime) & mask;
   }
   return 'acc-${hash.toRadixString(16).padLeft(16, '0')}';
 }

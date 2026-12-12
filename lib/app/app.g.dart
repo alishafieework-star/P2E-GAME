@@ -144,7 +144,7 @@ final class AppLightThemeProvider
   }
 }
 
-String _$appLightThemeHash() => r'6f553a802ba96f61e7b7ad78b27019554aba7310';
+String _$appLightThemeHash() => r'c22a42d4400a75ceef2a16705f8fe45c42ec71c4';
 
 @ProviderFor(appDarkTheme)
 final appDarkThemeProvider = AppDarkThemeProvider._();
@@ -185,4 +185,4 @@ final class AppDarkThemeProvider
   }
 }
 
-String _$appDarkThemeHash() => r'431ed3d1d42d5d8ec2f8a92535ac063586e7e0ca';
+String _$appDarkThemeHash() => r'9ef5928fa9db43fe6d1d6584519b3b8640e99a7a';

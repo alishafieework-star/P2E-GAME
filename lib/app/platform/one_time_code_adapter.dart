@@ -1,5 +1,7 @@
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show kIsWeb;
+
 import 'package:flutter/services.dart';
 import 'package:mygame_p2e/shared/platform/one_time_code.dart';
 
@@ -22,7 +24,7 @@ final class PlatformOneTimeCode implements OneTimeCodePort {
   @override
   Stream<OneTimeCodeEvent> listen({String? sender}) {
     // PLATFORM(PE-005): iOS keeps the oneTimeCode keyboard suggestion.
-    if (!Platform.isAndroid) return const Stream.empty();
+    if (kIsWeb || !Platform.isAndroid) return const Stream.empty();
     return channel.receiveBroadcastStream(sender).map(mapOtpSmsEvent);
   }
 }

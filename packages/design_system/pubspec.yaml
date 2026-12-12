@@ -20,6 +20,8 @@ flutter:
     - assets/icons/system/fill/
     - assets/icons/system/outline/
     - assets/icons/system/settings/
+    - assets/icons/system/notifications/
+    - assets/icons/system/help/
   fonts:
     - family: Outfit
       fonts:

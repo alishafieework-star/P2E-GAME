@@ -5,7 +5,7 @@ enum LogLevel { debug, info, warning, error }
 
 abstract final class PiiRedactor {
   static final _sensitiveKey = RegExp(
-    r'phone|mobile|email|identifier|otp|token|authorization|password|secret|رمز|تلفن',
+    r'phone|mobile|email|identifier|otp|code|token|ticket|challenge|cookie|session|username|authorization|password|current|secret|رمز|تلفن',
     caseSensitive: false,
   );
   // Compiled once; every log line would otherwise rebuild all five.
@@ -19,7 +19,7 @@ abstract final class PiiRedactor {
     caseSensitive: false,
   );
   static final _jsonSecret = RegExp(
-    r'"(?:password|newPassword|token|authorization|cookie|authToken)"\s*:\s*"(?:\\.|[^"\\])*"',
+    r'"(?:password|newPassword|currentPassword|current|token|changeTicket|ticket|challengeId|code|userName|authorization|cookie|authToken)"\s*:\s*"(?:\\.|[^"\\])*"',
     caseSensitive: false,
   );
   static final _phone = RegExp(r'\+?[0-9۰-۹٠-٩][0-9۰-۹٠-٩ ()-]{2,}[0-9۰-۹٠-٩]');

@@ -27,6 +27,7 @@ final class AuthEntryState {
     this.toast,
     this.toastSerial = 0,
     this.destination,
+    this.lockSeconds = 0,
   });
   final String raw;
   final SignInIdentifier identifier;
@@ -36,8 +37,12 @@ final class AuthEntryState {
   final AuthMessage? fieldError, toast;
   final int toastSerial;
   final AuthStep? destination;
+
+  /// Seconds left of a server rate limit (`Retry-After`); Continue waits.
+  final int lockSeconds;
   bool get busy => submission == AuthSubmission.loading;
-  bool get canSubmit => !busy && (identifier is Phone || identifier is Email);
+  bool get canSubmit =>
+      !busy && lockSeconds <= 0 && (identifier is Phone || identifier is Email);
   AuthEntryState copyWith({
     String? raw,
     SignInIdentifier? identifier,
@@ -48,6 +53,7 @@ final class AuthEntryState {
     Object? toast = _absent,
     int? toastSerial,
     Object? destination = _absent,
+    int? lockSeconds,
   }) => AuthEntryState(
     raw: raw ?? this.raw,
     identifier: identifier ?? this.identifier,
@@ -64,6 +70,7 @@ final class AuthEntryState {
     destination: identical(destination, _absent)
         ? this.destination
         : destination as AuthStep?,
+    lockSeconds: lockSeconds ?? this.lockSeconds,
   );
 }
 
@@ -71,6 +78,7 @@ final class AuthEntryState {
 @riverpod
 class AuthEntryController extends _$AuthEntryController {
   AuthCancellation? _request, _welcome;
+  Timer? _lock;
   int _revision = 0, _welcomeRevision = 0;
   @override
   AuthEntryState build() {
@@ -87,6 +95,7 @@ class AuthEntryController extends _$AuthEntryController {
     ref.onDispose(() {
       _request?.cancel();
       _welcome?.cancel();
+      _lock?.cancel();
     });
     scheduleMicrotask(() {
       if (ref.mounted) unawaited(retryWelcomeOffer());
@@ -194,14 +203,23 @@ class AuthEntryController extends _$AuthEntryController {
         hypothesisId: 'H3',
         data: {
           'account': account.toString(),
-          'otpPath': account != PhoneAccountStatus.registeredWithPassword,
+          'otpPath': !_hasPassword(account),
         },
       );
       // #endregion
-      if (account == PhoneAccountStatus.registeredWithPassword) {
+      if (_hasPassword(account)) {
         ref
             .read(authFlowProvider.notifier)
-            .accept(PhonePasswordFlowResult(identifier, raw, remember));
+            .accept(
+              PhonePasswordFlowResult(
+                identifier,
+                raw,
+                remember,
+                // D-464: the account also takes a sign-in code.
+                codeSignIn:
+                    account == PhoneAccountStatus.registeredWithPasswordAndCode,
+              ),
+            );
         state = state.copyWith(
           submission: AuthSubmission.idle,
           destination: AuthStep.password,
@@ -238,8 +256,15 @@ class AuthEntryController extends _$AuthEntryController {
               rememberDevice: remember,
               cancellation: token,
             )).map(
-              (challenge) =>
-                  EmailVerifyFlowResult(identifier, challenge, remember),
+              // Figma email registration: Username, Password, Avatar, then
+              // Verify Email (D-463). The code is already sent; the challenge
+              // travels with the journey to the Verify screen.
+              (challenge) => AccountJourney(
+                AuthStep.username,
+                email: identifier,
+                challenge: challenge,
+                rememberDevice: remember,
+              ),
             );
       } else {
         result = Success(EmailFlowResult(identifier, account, remember));
@@ -282,14 +307,38 @@ class AuthEntryController extends _$AuthEntryController {
     }
   }
 
+  static bool _hasPassword(PhoneAccountStatus account) =>
+      account == PhoneAccountStatus.registeredWithPassword ||
+      account == PhoneAccountStatus.registeredWithPasswordAndCode;
+
   void _fail(AppFailure failure) {
     ref.read(otpCodeListenerProvider.notifier).invalidate();
     final mapped = AuthFailureMapper.map(failure);
+    // A 429 locks Continue for the server's Retry-After (D-AUTH-18).
+    final retry = failure is ValidationFailure
+        ? int.tryParse(failure.fields['retry_after'] ?? '')
+        : null;
     state = state.copyWith(
       submission: AuthSubmission.failure,
       fieldError: mapped.field,
       toast: mapped.toast,
       toastSerial: state.toastSerial + 1,
+      lockSeconds: retry != null && retry > 0 ? retry : 0,
     );
+    _lock?.cancel();
+    if (retry == null || retry <= 0) return;
+    _lock = Timer.periodic(const Duration(seconds: 1), (timer) {
+      if (!ref.mounted) {
+        timer.cancel();
+        return;
+      }
+      final next = state.lockSeconds - 1;
+      if (next <= 0) {
+        timer.cancel();
+        state = state.copyWith(lockSeconds: 0);
+      } else {
+        state = state.copyWith(lockSeconds: next);
+      }
+    });
   }
 }

@@ -9,7 +9,10 @@ import '../formatting/numbers.dart';
 import '../navigation/app_locations.dart';
 import '../navigation/push_once.dart';
 import '../profile/profile.dart';
+import '../tokens/generated/settings_account_artwork.g.dart';
+import '../notifications/notification_bell_scope.dart';
 import '../widgets/player_avatar.dart';
+import '../widgets/settings_source_artwork.dart';
 import '../widgets/account_avatar.dart';
 import '../profile/avatar_image.dart';
 import '../widgets/player_page_frame.dart';
@@ -135,10 +138,16 @@ class AuthenticatedPlayerPage extends ConsumerWidget {
                     history: history,
                     notifications: notifications!,
                     historyArtwork: const PlayerHistoryArtwork(),
-                    notificationArtwork: const AssetAppIcon(
-                      AppIconId.notifications,
-                      style: AppIconStyle.outline,
-                    ),
+                    notificationArtwork:
+                        (NotificationBellScope.maybeOf(context)?.hasUnread ??
+                            false)
+                        ? const AccountSourceArtwork(
+                            SettingsAccountArtwork.profileUnread,
+                          )
+                        : const AssetAppIcon(
+                            AppIconId.notifications,
+                            style: AppIconStyle.outline,
+                          ),
                   )
                 : HomeAppBar(
                     avatar: avatar,

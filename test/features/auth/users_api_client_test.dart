@@ -18,10 +18,11 @@ void main() {
       }),
       throwsFormatException,
     );
+    // The gateway accepts an Origin only when it equals the called origin.
     expect(
       AppConfig.fromValues({
         'APP_ENV': 'stage',
-        'REMOTE_API_BASE': 'http://127.0.0.1:4029/api/users',
+        'REMOTE_API_BASE': 'https://player.dev.p2e.example.com/api/persons',
         'REMOTE_API_ORIGIN': 'https://player.dev.p2e.example.com',
       }).remoteApiOrigin,
       'https://player.dev.p2e.example.com',
@@ -39,6 +40,7 @@ void main() {
     () async {
       final transport = _Script();
       final client = UsersApiClient(
+        clock: _testClock,
         base: Uri.parse('http://127.0.0.1:4029/api/users'),
         origin: 'https://player.dev.p2e.example.com',
         transport: transport,
@@ -134,6 +136,7 @@ void main() {
   test('failed PlayerLogin after Complete does not authenticate', () async {
     final transport = _Script();
     final client = UsersApiClient(
+      clock: _testClock,
       base: Uri.parse('https://player.example/api/users'),
       transport: transport,
     );
@@ -166,6 +169,7 @@ void main() {
   test('password login and OTP login stay on PlayerLogin', () async {
     final transport = _Script();
     final client = UsersApiClient(
+      clock: _testClock,
       base: Uri.parse('https://player.example/api/users'),
       transport: transport,
     );
@@ -202,6 +206,7 @@ void main() {
   test('player SMS verify sends prefix plus five digits once', () async {
     final transport = _Script();
     final client = UsersApiClient(
+      clock: _testClock,
       base: Uri.parse('https://player.example/api/users'),
       transport: transport,
     )..identifierExists = false;
@@ -252,30 +257,15 @@ void main() {
   });
 
   test(
-    'reset stays not configured and forced password change does not sign in',
+    'a forced password change does not sign in until the new password is set',
     () async {
-      final source = RemotePhoneSignInSource.connected(
-        UsersApiClient(
-          base: Uri.parse('https://player.example/api/users'),
-          transport: _Script(),
-        ),
-      );
-      await expectLater(
-        source.requestReset('+989121234567', false, null),
-        throwsA(
-          isA<AuthDataException>().having(
-            (error) => error.fault,
-            'fault',
-            AuthDataFault.notConfigured,
-          ),
-        ),
-      );
       final transport = _Script()
         ..enqueue(
           200,
           _ok({'mustChangePassword': true, 'changeTicket': 'ticket-1'}),
         );
       final client = UsersApiClient(
+        clock: _testClock,
         base: Uri.parse('https://player.example/api/users'),
         transport: transport,
       );
@@ -305,6 +295,7 @@ void main() {
   test('Me restores only userType 4 and maps panel errors', () async {
     final transport = _Script();
     final client = UsersApiClient(
+      clock: _testClock,
       base: Uri.parse('https://player.example/api/users'),
       transport: transport,
     );
@@ -354,6 +345,7 @@ void main() {
     var cleared = 0;
     final transport = _Script()..enqueue(200, _ok(null));
     final client = UsersApiClient(
+      clock: _testClock,
       base: Uri.parse('https://player.example/api/users'),
       transport: transport,
       clearSession: () async {
@@ -370,6 +362,7 @@ void main() {
     () async {
       final transport = _Script();
       final client = UsersApiClient(
+        clock: _testClock,
         base: Uri.parse('https://player.example/api/users'),
         transport: transport,
       );
@@ -402,6 +395,7 @@ void main() {
       var issued = 0;
       final transport = _Script();
       final client = UsersApiClient(
+        clock: _testClock,
         base: Uri.parse('https://player.example/api/users'),
         transport: transport,
         nextRequestId: () => 'id-${issued++}',
@@ -446,6 +440,7 @@ void main() {
         _ok({'exists': true, 'identifierKind': 1, 'canUseOtp': false}),
       );
     final client = UsersApiClient(
+      clock: _testClock,
       base: Uri.parse('https://player.example/api/users'),
       transport: transport,
     );
@@ -467,6 +462,7 @@ void main() {
   test('Complete without loginRequired is a failure', () async {
     final transport = _Script();
     final client = UsersApiClient(
+      clock: _testClock,
       base: Uri.parse('https://player.example/api/users'),
       transport: transport,
     );
@@ -492,7 +488,7 @@ void main() {
     expect(faultFor('PLAYER_BUSY', 503, null), AuthDataFault.rateLimited);
     expect(
       faultFor('INVALID_REGISTRATION_REQUEST', 400, null),
-      AuthDataFault.blocked,
+      AuthDataFault.flowExpired,
     );
     expect(
       faultFor('REGISTRATION_CONTACT_REQUIRED', 400, null),
@@ -515,6 +511,7 @@ void main() {
   test('Mine returns the player userName and rejects a missing one', () async {
     final transport = _Script();
     final client = UsersApiClient(
+      clock: _testClock,
       base: Uri.parse('https://player.example/api/users'),
       transport: transport,
     );
@@ -543,6 +540,7 @@ void main() {
     final transport = _Script()
       ..enqueue(200, _ok({'mustChangePassword': false}));
     final client = UsersApiClient(
+      clock: _testClock,
       base: Uri.parse('https://player.example/api/users'),
       transport: transport,
     );
@@ -595,3 +593,6 @@ final class _Script implements JsonHttpTransport {
     return _responses.removeAt(0);
   }
 }
+
+/// Scripted responses carry fixed expiry dates; the client clock is pinned.
+DateTime _testClock() => DateTime.utc(2026, 1, 1);

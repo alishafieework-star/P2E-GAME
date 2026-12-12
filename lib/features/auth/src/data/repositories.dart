@@ -24,6 +24,37 @@ Future<Result<T>> _map<T, D>(
         if (e.retryAfter != null && e.retryAfter!.inSeconds > 0)
           'retry_after': '${e.retryAfter!.inSeconds}',
       }),
+      // D-461: the finer answers present like the family they came from, and
+      // carry a `reason` that later screens read for their own message.
+      AuthDataFault.codeExpired => ValidationFailure({'otp': 'expired'}),
+      AuthDataFault.contactRegistered => ValidationFailure({
+        'identifier': 'blocked',
+        'reason': 'contact_registered',
+      }),
+      AuthDataFault.ambiguousIdentifier => ValidationFailure({
+        'identifier': 'blocked',
+        'reason': 'ambiguous_identifier',
+      }),
+      AuthDataFault.usernameTaken => ValidationFailure({
+        'identifier': 'blocked',
+        'reason': 'username_taken',
+      }),
+      AuthDataFault.flowExpired => ValidationFailure({
+        'identifier': 'blocked',
+        'reason': 'flow_expired',
+      }),
+      AuthDataFault.onBreak => ValidationFailure({
+        'identifier': 'blocked',
+        'reason': 'on_break',
+      }),
+      AuthDataFault.credentialsChanged => ValidationFailure({
+        'password': 'invalid',
+        'reason': 'credentials_changed',
+      }),
+      AuthDataFault.passwordRule => ValidationFailure({
+        'password': 'invalid',
+        'reason': 'password_rule',
+      }),
       AuthDataFault.mustChangePassword => const BusinessFailure(
         'must_change_password',
       ),
@@ -217,6 +248,38 @@ final class EmailSignInRepositoryImpl implements EmailSignInRepository {
     () => source.verifyRegistration(challenge.challengeId, code, cancellation),
     (_) {},
   );
+  @override
+  Future<Result<OtpChallenge>> resendRegistration(
+    Email email, {
+    required bool rememberDevice,
+    AuthCancellation? cancellation,
+  }) => _map(
+    () => source.resendRegistration(
+      email.normalized,
+      rememberDevice,
+      cancellation,
+    ),
+    (dto) => dto.toDomain(),
+  );
+  @override
+  Future<Result<OtpChallenge>> requestLoginCode(
+    Email email, {
+    required bool rememberDevice,
+    AuthCancellation? cancellation,
+  }) => _map(
+    () =>
+        source.requestLoginCode(email.normalized, rememberDevice, cancellation),
+    (dto) => dto.toDomain(),
+  );
+  @override
+  Future<Result<void>> verifyLoginCode(
+    OtpChallenge challenge,
+    String code, {
+    AuthCancellation? cancellation,
+  }) => _map<void, void>(
+    () => source.verifyLoginCode(challenge.challengeId, code, cancellation),
+    (_) {},
+  );
 }
 
 final class AccountSetupRepositoryImpl implements AccountSetupRepository {
@@ -235,6 +298,33 @@ final class AccountSetupRepositoryImpl implements AccountSetupRepository {
     String base, {
     AuthCancellation? cancellation,
   }) => _map(() => source.usernameIdeas(base, cancellation), (names) => names);
+  @override
+  Future<Result<void>> saveEmailDraft({
+    required String username,
+    required String password,
+    AuthCancellation? cancellation,
+  }) => _map<void, void>(
+    () => source.saveEmailDraft(username, password, cancellation),
+    (_) {},
+  );
+  @override
+  Future<Result<void>> finishEmailRegistration({
+    required String username,
+    required String email,
+    bool remember = false,
+    int avatarCharacter = 0,
+    int avatarTheme = 0,
+    AuthCancellation? cancellation,
+  }) => _map<void, void>(
+    () => source.finishEmailRegistration({
+      'username': username,
+      'email': email,
+      'remember': remember,
+      'avatarCharacter': avatarCharacter,
+      'avatarTheme': avatarTheme,
+    }, cancellation),
+    (_) {},
+  );
   @override
   Future<Result<void>> complete({
     required String username,

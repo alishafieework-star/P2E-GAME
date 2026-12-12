@@ -594,6 +594,28 @@ void main() {
       focus.dispose();
     },
   );
+  testWidgets('the OTP input is never auto-corrected, suggested or learned', (
+    tester,
+  ) async {
+    final c = TextEditingController(), focus = FocusNode();
+    await mount(
+      tester,
+      AppOtpField(
+        elementId: 'test.otp.privacy',
+        runtimeLocator: locator,
+        label: 'Code',
+        controller: c,
+        focusNode: focus,
+      ),
+    );
+    final input = tester.widget<TextField>(find.byType(TextField));
+    expect(input.autocorrect, isFalse);
+    expect(input.enableSuggestions, isFalse);
+    expect(input.enableIMEPersonalizedLearning, isFalse);
+    await tester.pumpWidget(const SizedBox());
+    c.dispose();
+    focus.dispose();
+  });
   testWidgets(
     'single native OTP input supports paste, replacement, character policy, completion and stable RTL order',
     (tester) async {

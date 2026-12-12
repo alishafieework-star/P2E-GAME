@@ -14,6 +14,7 @@ class MainActivity : FlutterActivity() {
     private var profilePhoto: ProfilePhotoHandler? = null
     private var menuFeedback: MenuFeedbackHandler? = null
     private var gameAudioPolicy: GameAudioPolicyHandler? = null
+    private var notificationDelivery: NotificationDeliveryHandler? = null
     private var addressLocation: AddressLocationHandler? = null
     private var responsibleUsage: MethodChannel? = null
     private var deviceStorage: MethodChannel? = null
@@ -54,6 +55,10 @@ class MainActivity : FlutterActivity() {
         menuFeedback = feedback
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/menu_feedback")
             .setMethodCallHandler(feedback)
+        val delivery = NotificationDeliveryHandler(this)
+        notificationDelivery = delivery
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/notification_delivery")
+            .setMethodCallHandler(delivery)
         val gallery = InviteGalleryHandler(this)
         inviteGallery = gallery
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "ir.mci.mygame.p2e/invite_gallery")
@@ -86,6 +91,16 @@ class MainActivity : FlutterActivity() {
                 result.notImplemented()
             }
         }
+    }
+
+    override fun onCreate(savedInstanceState: android.os.Bundle?) {
+        super.onCreate(savedInstanceState)
+        notificationDelivery?.capture(intent)
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        notificationDelivery?.capture(intent)
     }
 
     override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
@@ -140,6 +155,8 @@ class MainActivity : FlutterActivity() {
         gameAudioPolicy = null
         menuFeedback?.dispose()
         menuFeedback = null
+        notificationDelivery?.dispose()
+        notificationDelivery = null
         profilePhoto?.dispose()
         profilePhoto = null
         inviteGallery?.dispose()

@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
@@ -19,8 +20,8 @@ import 'package:p2e_design_system/design_system.dart';
 import '../domain/identifier.dart';
 import '../domain/models.dart';
 import 'account_setup.dart';
-import 'auth_entry_controller.dart';
 import 'auth_flow.dart';
+import 'dependencies.dart';
 import 'journey_support.dart';
 import 'widgets/journey_layout.dart';
 
@@ -160,6 +161,7 @@ class AllSetScreen extends ConsumerWidget {
         ? journey!.username
         : 'player';
     final alertsOn = journey?.notificationsOn == true;
+    final offer = ref.watch(_allSetOfferProvider).value;
     return JourneyPage(
       elementId: 'auth.all-set.page',
       overlay: const Positioned.fill(
@@ -196,10 +198,14 @@ class AllSetScreen extends ConsumerWidget {
       ),
       items: JourneyItems(
         children: [
-          _Reward(
-            label: strings.authAllSetBonus,
-            points: strings.authAllSetPts,
-          ),
+          // D-184: the bonus is the server's welcome offer. With no offer the
+          // row is absent; the app never shows a made-up amount.
+          if (offer != null)
+            _Reward(
+              label: strings.authAllSetBonus,
+              points: strings.authAllSetPts,
+              offerPoints: offer.points,
+            ),
           JourneyItem(
             icon: AssetAppIcon(
               AppIconId.check,
@@ -464,11 +470,15 @@ class _PopState extends State<_Pop> with SingleTickerProviderStateMixin {
 class _CountUp extends StatefulWidget {
   const _CountUp({
     required this.fromOffer,
+    this.offerPoints = 0,
     required this.style,
     required this.delay,
     this.builder,
   });
   final bool fromOffer;
+
+  /// The server offer when [fromOffer]; there is no fallback amount.
+  final int offerPoints;
   final TextStyle style;
   final Duration delay;
 
@@ -515,11 +525,8 @@ class _CountUpState extends State<_CountUp>
   @override
   Widget build(BuildContext context) {
     final container = ProviderScope.containerOf(context);
-    final offer = container.read(authEntryControllerProvider).welcomeOffer;
     final balance = container.read(balanceProvider).value;
-    final target = widget.fromOffer
-        ? offer?.points ?? 3500
-        : balance?.points ?? 0;
+    final target = widget.fromOffer ? widget.offerPoints : balance?.points ?? 0;
     final language = Localizations.localeOf(context).languageCode;
     return AnimatedBuilder(
       animation: clock,
@@ -544,8 +551,13 @@ class _CountUpState extends State<_CountUp>
 
 /// HTML `.reward`: pink crown tile, animated "+3,500 pts" and a caption.
 class _Reward extends StatelessWidget {
-  const _Reward({required this.label, required this.points});
+  const _Reward({
+    required this.label,
+    required this.points,
+    required this.offerPoints,
+  });
   final String label, points;
+  final int offerPoints;
 
   @override
   Widget build(BuildContext context) {
@@ -617,6 +629,7 @@ class _Reward extends StatelessWidget {
                       children: [
                         _CountUp(
                           fromOffer: true,
+                          offerPoints: offerPoints,
                           style: amount,
                           delay: HtmlJourneyTokens.countUpDelay,
                         ),
@@ -801,3 +814,12 @@ class _PulseRing extends StatelessWidget {
     ),
   );
 }
+
+/// The server's welcome offer for All Set. Null (no offer, or no endpoint in
+/// this build) hides the bonus row; nothing is invented (D-184, D-AUTH-08).
+final _allSetOfferProvider = FutureProvider.autoDispose<WelcomeOffer?>((
+  ref,
+) async {
+  final result = await ref.watch(welcomeOfferRepositoryProvider).load();
+  return result is Success<WelcomeOffer> ? result.value : null;
+});

@@ -163,6 +163,7 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
             AuthStep.createPassword,
           ),
           AuthOtpAdvance.username => authStepPath(AuthStep.username),
+          AuthOtpAdvance.notifications => authStepPath(AuthStep.notifications),
           AuthOtpAdvance.welcomeBack => authStepPath(AuthStep.welcomeBack),
           AuthOtpAdvance.none => '/entry',
         });

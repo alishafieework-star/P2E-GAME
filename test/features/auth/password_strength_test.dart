@@ -14,7 +14,7 @@ Widget _host(String password, String level) => MaterialApp(
       password: password,
       strengthLabel: 'Password strength',
       level: level,
-      longLabel: '11–128 characters',
+      longLabel: '8–128 characters',
       numberLabel: 'At least a number',
       caseLabel: 'Upper & lowercase',
       symbolLabel: 'A symbol (#, !, @, ...)',

@@ -16,6 +16,7 @@ import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/backend/profile_avatar_media.dart';
 import '../../../../shared/navigation/app_locations.dart';
 import '../../../../shared/navigation/push_once.dart';
+import '../../../../shared/notifications/notification_status.dart';
 import '../../../../shared/balance/balance.dart';
 import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/formatting/initials.dart';
@@ -965,6 +966,11 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
                 notificationsLabel: s.accountDetailNotifications,
                 onBack: _back,
                 hasUnread: values?['hasUnreadNotifications'] == true,
+                onNotifications: () => pushOnce<void>(
+                  context,
+                  AppLocations.notifications,
+                  origin: RouteOrigin.account,
+                ),
               )
             : PageBackAppBar(
                 elementId: 'account.${destination.slug}.app-bar',
@@ -1047,9 +1053,14 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
         ],
       );
     }
+    final notificationsEnabled = ref.watch(notificationsEnabledProvider);
     return AccountSettingsV2Body(
       modules: sections,
-      data: data,
+      data: {
+        ...data,
+        // The notifications feature owns this value (D-455).
+        'notificationsEnabled': ?notificationsEnabled,
+      },
       security: security,
       actions: security
           ? {
@@ -1069,6 +1080,11 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
                   _open(AccountDestination.language),
               AccountSettingsRow.appearance: () =>
                   _open(AccountDestination.appearance),
+              AccountSettingsRow.notifications: () => pushOnce<void>(
+                context,
+                AppLocations.notificationSettings,
+                origin: RouteOrigin.account,
+              ),
               AccountSettingsRow.sound: () => _open(AccountDestination.sound),
               AccountSettingsRow.storage: () =>
                   _open(AccountDestination.dataStorage),
@@ -1080,6 +1096,11 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
                   _open(AccountDestination.privacy),
               AccountSettingsRow.linkedAccounts: () =>
                   _open(AccountDestination.linked),
+              AccountSettingsRow.support: () => pushOnce<void>(
+                context,
+                AppLocations.help,
+                origin: RouteOrigin.account,
+              ),
               AccountSettingsRow.legal: () => pushOnce<void>(
                 context,
                 '/legal/terms',

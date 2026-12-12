@@ -3863,14 +3863,14 @@ void main() {
         'account.settings.heading',
       );
       expect(tester.getRect(heading), const Rect.fromLTWH(0, 118, 402, 62));
-      // D-409: Master Page=Back with the disabled Notifications trailing.
+      // D-409/D-457: Master Page=Back with the Notifications trailing open.
       expect(
         tester
             .widget<PageBackAppBar>(backBar)
             .configuration
             .actions['notifications']!
             .onPressed,
-        isNull,
+        isNotNull,
       );
       expect(
         tester
@@ -3957,7 +3957,7 @@ void main() {
             .configuration
             .actions['notifications']!
             .onPressed,
-        isNull,
+        isNotNull,
       );
       expect(find.text(s.accountSecuritySubtitleV2), findsOneWidget);
       expect(

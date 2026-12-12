@@ -16,6 +16,20 @@ enum AuthDataFault {
 
   /// `Complete` created the account, then `PlayerLogin` did not (D-155).
   loginAfterRegister,
+
+  /// D-461: finer backend answers. Until a screen gives each its own message
+  /// they present like [blocked] or [invalidPassword] (see `_map`), but the
+  /// reason is kept for the phase that needs it.
+  contactRegistered,
+  ambiguousIdentifier,
+  usernameTaken,
+  credentialsChanged,
+  flowExpired,
+  passwordRule,
+  onBreak,
+
+  /// The code's own expiry passed; nothing was sent (D-461).
+  codeExpired,
 }
 
 final class AuthDataException implements Exception {
@@ -55,11 +69,16 @@ final class OtpChallengeDto {
 }
 
 final class EmailStatusDto {
-  const EmailStatusDto(this.registered);
+  const EmailStatusDto(this.registered, {this.canUseCode = false});
   final bool registered;
-  EmailAccountStatus toDomain() => registered
-      ? EmailAccountStatus.registered
-      : EmailAccountStatus.notRegistered;
+
+  /// D-464: `canUseOtp` from the resolve.
+  final bool canUseCode;
+  EmailAccountStatus toDomain() => !registered
+      ? EmailAccountStatus.notRegistered
+      : canUseCode
+      ? EmailAccountStatus.registeredWithCode
+      : EmailAccountStatus.registered;
 }
 
 final class PhoneStatusDto {
@@ -176,6 +195,21 @@ abstract interface class EmailSignInSource {
     String code,
     AuthCancellation? cancellation,
   );
+  Future<OtpChallengeDto> resendRegistration(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  );
+  Future<OtpChallengeDto> requestLoginCode(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  );
+  Future<void> verifyLoginCode(
+    String challengeId,
+    String code,
+    AuthCancellation? cancellation,
+  );
 }
 
 abstract interface class AccountSetupSource {
@@ -185,6 +219,15 @@ abstract interface class AccountSetupSource {
   );
   Future<List<String>> usernameIdeas(
     String base,
+    AuthCancellation? cancellation,
+  );
+  Future<void> saveEmailDraft(
+    String username,
+    String password,
+    AuthCancellation? cancellation,
+  );
+  Future<void> finishEmailRegistration(
+    Map<String, Object?> body,
     AuthCancellation? cancellation,
   );
   Future<void> complete(

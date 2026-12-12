@@ -21,6 +21,9 @@ import '../shared/preferences/device_audio_processing.dart';
 import '../shared/preferences/device_haptic_preferences.dart';
 import '../shared/platform/app_haptics.dart';
 import '../shared/platform/menu_feedback.dart';
+import '../shared/platform/notification_delivery.dart';
+import '../shared/preferences/device_notification_preferences.dart';
+import 'platform/notification_delivery_adapter.dart';
 import '../shared/preferences/device_boolean_preference.dart';
 import '../shared/preferences/home_balance_visibility.dart';
 import '../shared/tour/tour_replay.dart';
@@ -48,19 +51,10 @@ import '../shared/preferences/device_game_audio.dart';
 
 /// Compile-time dead branch in remote builds: the in-app fake stack is
 /// removed (D-150).
-const _useFake =
-    String.fromEnvironment(
-      'BACKEND_MODE',
-      defaultValue:
-          String.fromEnvironment('APP_ENV', defaultValue: 'dev') == 'dev'
-          ? 'fake'
-          : 'remote',
-    ) ==
-    'fake';
+const _useFake = kUseFakeBackend;
 
 /// D-159: dev builds serve the temporary Home catalog from the in-app loopback.
-const _devCatalog =
-    String.fromEnvironment('APP_ENV', defaultValue: 'dev') == 'dev';
+const _devCatalog = kDevEnvironment;
 
 /// Neutral composition seams. Production main uses neither hook.
 /// [key] lets a host replace the scope when its override set changes shape.
@@ -131,6 +125,15 @@ void bootstrap({
         ),
         appHapticPortProvider.overrideWithValue(const SystemAppHapticPort()),
         menuFeedbackPortProvider.overrideWithValue(SystemMenuFeedbackPort()),
+        notificationDeliveryPortProvider.overrideWithValue(
+          const SystemNotificationDeliveryPort(),
+        ),
+        notificationTapPortProvider.overrideWithValue(
+          const SystemNotificationDeliveryPort(),
+        ),
+        deviceNotificationStoreProvider.overrideWithValue(
+          const SharedPrefsDeviceNotificationStore(),
+        ),
         gameAudioDocumentStartProvider.overrideWith(
           (_) => supportsGameAudioDocumentStart(),
         ),

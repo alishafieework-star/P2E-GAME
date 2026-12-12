@@ -1,8 +1,19 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
 }
+
+// P9: release signing comes from a gitignored android/key.properties
+// (storeFile, storePassword, keyAlias, keyPassword). Without it a release build
+// fails, unless -PallowDebugSigning=true is passed for a local demo (D-150).
+val keyProps = Properties().apply {
+    val file = rootProject.file("key.properties")
+    if (file.exists()) file.inputStream().use { load(it) }
+}
+val hasReleaseKey = keyProps.getProperty("storeFile") != null
 
 android {
     namespace = "ir.mci.mygame.p2e"
@@ -29,14 +40,34 @@ android {
         versionName = flutter.versionName
     }
 
-    buildTypes {
-        // D-150: standalone demo installs use the debug key until the
-        // publisher keystore exists (D-042).
-        release {
-            signingConfig = signingConfigs.getByName("debug")
+    signingConfigs {
+        if (hasReleaseKey) {
+            create("release") {
+                storeFile = rootProject.file(keyProps.getProperty("storeFile"))
+                storePassword = keyProps.getProperty("storePassword")
+                keyAlias = keyProps.getProperty("keyAlias")
+                keyPassword = keyProps.getProperty("keyPassword")
+            }
         }
     }
 
+    buildTypes {
+        release {
+            signingConfig = if (hasReleaseKey) {
+                signingConfigs.getByName("release")
+            } else if (project.hasProperty("allowDebugSigning") ||
+                gradle.startParameter.taskNames.none { it.contains("release", ignoreCase = true) }
+            ) {
+                // A debug or profile build, or an explicit local demo build.
+                signingConfigs.getByName("debug")
+            } else {
+                throw GradleException(
+                    "No android/key.properties: a release build needs the publisher keystore. " +
+                        "Pass -PallowDebugSigning=true only for a local demo build."
+                )
+            }
+        }
+    }
 }
 
 kotlin {

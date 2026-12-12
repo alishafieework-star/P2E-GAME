@@ -59,10 +59,14 @@ final class PhonePasswordFlowResult extends AuthFlowResult {
   const PhonePasswordFlowResult(
     this.phone,
     this.displayDestination,
-    super.rememberDevice,
-  );
+    super.rememberDevice, {
+    this.codeSignIn = false,
+  });
   final Phone phone;
   final String displayDestination;
+
+  /// D-464: the account also accepts a sign-in code (`canUseOtp`).
+  final bool codeSignIn;
   @override
   AuthStep get step => AuthStep.password;
 }
@@ -95,9 +99,22 @@ final class EmailFlowResult extends AuthFlowResult {
   final Email email;
   final EmailAccountStatus accountStatus;
   @override
-  AuthStep get step => accountStatus == EmailAccountStatus.registered
-      ? AuthStep.password
-      : AuthStep.verify;
+  AuthStep get step => accountStatus == EmailAccountStatus.notRegistered
+      ? AuthStep.verify
+      : AuthStep.password;
+
+  /// D-464: the account also accepts a sign-in code (`canUseOtp`).
+  bool get codeSignIn => accountStatus == EmailAccountStatus.registeredWithCode;
+}
+
+/// D-464: a sign-in code for an existing email account. The OTP screen
+/// finishes with `PlayerLogin` method 2.
+final class EmailCodeFlowResult extends AuthFlowResult {
+  const EmailCodeFlowResult(this.email, this.challenge, super.rememberDevice);
+  final Email email;
+  final OtpChallenge challenge;
+  @override
+  AuthStep get step => AuthStep.otp;
 }
 
 /// Verification code for a new email address (D-139).

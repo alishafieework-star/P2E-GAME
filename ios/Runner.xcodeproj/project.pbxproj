@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		D27800000000000000000001 /* AddressLocationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D27800000000000000000002 /* AddressLocationController.swift */; };
+		D34700000000000000000001 /* NotificationDeliveryController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34700000000000000000002 /* NotificationDeliveryController.swift */; };
 		D34600000000000000000001 /* DeviceStorageController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34600000000000000000002 /* DeviceStorageController.swift */; };
 		D34600000000000000000003 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D34600000000000000000004 /* PrivacyInfo.xcprivacy */; };
 		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
@@ -38,6 +39,7 @@
 
 /* Begin PBXFileReference section */
 		D27800000000000000000002 /* AddressLocationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddressLocationController.swift; sourceTree = "<group>"; };
+		D34700000000000000000002 /* NotificationDeliveryController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationDeliveryController.swift; sourceTree = "<group>"; };
 		D34600000000000000000002 /* DeviceStorageController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceStorageController.swift; sourceTree = "<group>"; };
 		D34600000000000000000004 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
@@ -110,6 +112,7 @@
 				74858FAE1ED2DC5600515810 /* AppDelegate.swift */,
 				D27800000000000000000002 /* AddressLocationController.swift */,
 				D34600000000000000000002 /* DeviceStorageController.swift */,
+				D34700000000000000000002 /* NotificationDeliveryController.swift */,
 				D34600000000000000000004 /* PrivacyInfo.xcprivacy */,
 				7884E8672EC3CC0400C636F2 /* SceneDelegate.swift */,
 				74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */,
@@ -238,6 +241,7 @@
 				74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */,
 				D27800000000000000000001 /* AddressLocationController.swift in Sources */,
 				D34600000000000000000001 /* DeviceStorageController.swift in Sources */,
+				D34700000000000000000001 /* NotificationDeliveryController.swift in Sources */,
 				1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */,
 				7884E8682EC3CC0700C636F2 /* SceneDelegate.swift in Sources */,
 			);

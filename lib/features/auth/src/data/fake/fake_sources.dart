@@ -369,10 +369,66 @@ final class FakeEmailSignInSource implements EmailSignInSource {
       ),
     );
   }
+
+  @override
+  Future<OtpChallengeDto> resendRegistration(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) => requestVerification(email, rememberDevice, cancellation);
+
+  /// The development accounts sign in with a password only.
+  @override
+  Future<OtpChallengeDto> requestLoginCode(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) async => throw const AuthDataException(AuthDataFault.notConfigured);
+
+  @override
+  Future<void> verifyLoginCode(
+    String challengeId,
+    String code,
+    AuthCancellation? cancellation,
+  ) async => throw const AuthDataException(AuthDataFault.notConfigured);
 }
 
 final class LocalAccountSetupSource implements AccountSetupSource {
   const LocalAccountSetupSource();
+
+  /// Development only: the email draft stays in memory until the code is
+  /// verified, then the local account is made (the remote path signs in).
+  static String? _draftUsername;
+  static String? _draftPassword;
+
+  @override
+  Future<void> saveEmailDraft(
+    String username,
+    String password,
+    AuthCancellation? cancellation,
+  ) async {
+    _draftUsername = username;
+    _draftPassword = password;
+  }
+
+  @override
+  Future<void> finishEmailRegistration(
+    Map<String, Object?> body,
+    AuthCancellation? cancellation,
+  ) async {
+    final password = _draftPassword;
+    final username = _draftUsername ?? body['username'];
+    _draftUsername = null;
+    _draftPassword = null;
+    if (password == null || username is! String) {
+      throw const AuthDataException(AuthDataFault.flowExpired);
+    }
+    await complete({
+      ...body,
+      'username': username,
+      'password': password,
+    }, cancellation);
+  }
 
   @override
   Future<UsernameCheckDto> checkUsername(

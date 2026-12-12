@@ -4,6 +4,7 @@ import 'dart:io';
 
 import '../../features/auth/auth_data.dart';
 import '../../features/missions/missions_data.dart';
+import '../../features/notifications/notifications_data.dart';
 
 /// D-068: loopback development server. Logs the path and status only.
 Future<HttpServer> bindDevOtpServer({int port = DevOtpApi.port}) async {
@@ -23,6 +24,7 @@ Future<HttpServer> bindDevOtpServer({int port = DevOtpApi.port}) async {
     );
     if (response.deletedAccountId case final deleted?) {
       DevMissionsApi.eraseDeletedAccount(deleted);
+      DevNotificationsApi.eraseAccount(deleted);
     }
     stdout.writeln(
       'dev-otp ${request.method} ${request.uri.path} ${response.status}',

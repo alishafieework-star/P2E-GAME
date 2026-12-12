@@ -132,7 +132,7 @@ class AccountMenuV2Screen extends ConsumerWidget {
         verificationAvailable && data.verificationNeeded == true
             ? verifyIdentity
             : null,
-      AccountMenuItemKind.help => null,
+      AccountMenuItemKind.help => () => open(AppLocations.help),
     };
     final labels = <AccountMenuItemKind, String>{
       AccountMenuItemKind.profile: s.accountMenuProfile,

@@ -8,10 +8,10 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/balance/balance.dart';
+import '../../../../shared/notifications/notification_bell_scope.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/navigation/app_locations.dart';
-import '../../../../shared/platform/notification_permission.dart';
 import '../../../../shared/tour/tour_layout_scope.dart';
 import '../../../../shared/widgets/mission_reward_feedback.dart';
 import '../../../../shared/widgets/ad_explanation_content.dart';
@@ -52,18 +52,6 @@ class MissionScreen extends ConsumerStatefulWidget {
 
 class _MissionScreenState extends ConsumerState<MissionScreen> {
   var _opening = false;
-  var _requestingNotifications = false;
-
-  Future<void> _requestNotifications() async {
-    if (_requestingNotifications) return;
-    setState(() => _requestingNotifications = true);
-    try {
-      await ref.read(notificationPermissionPortProvider).request();
-    } finally {
-      if (mounted) setState(() => _requestingNotifications = false);
-    }
-  }
-
   void _celebrate(int points) {
     final strings = AppLocalizations.of(context);
     final amount = formatGain(
@@ -157,15 +145,17 @@ class _MissionScreenState extends ConsumerState<MissionScreen> {
     final strings = AppLocalizations.of(context);
     final page = ref.watch(missionPageProvider(widget.placement));
     final root = widget.placement == 'mission';
+    final bell = NotificationBellScope.maybeOf(context);
     return MissionPageFrame(
       elementId: 'missions.page',
       root: root,
+      // D-457 supersedes D-224: the bell opens the inbox.
       notifications: root
           ? AppBarAction(
-              label: strings.authNotifyAllow,
-              onPressed: _requestingNotifications
+              label: strings.accountDetailNotifications,
+              onPressed: bell?.onOpen == null
                   ? null
-                  : _requestNotifications,
+                  : () => bell!.onOpen!(context),
             )
           : null,
       child: Column(

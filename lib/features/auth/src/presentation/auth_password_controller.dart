@@ -12,6 +12,7 @@ import 'auth_entry_controller.dart';
 import 'auth_flow.dart';
 import 'auth_messages.dart';
 import 'dependencies.dart';
+import 'otp_code_listener.dart';
 
 part 'auth_password_controller.g.dart';
 
@@ -32,6 +33,8 @@ final class AuthPasswordState {
     this.welcomeSerial = 0,
     this.changeSerial = 0,
     this.lockSeconds = 0,
+    this.canUseCode = false,
+    this.codeSerial = 0,
   });
   final Email? email;
   final Phone? phone;
@@ -41,6 +44,10 @@ final class AuthPasswordState {
   final AuthSubmission submission;
   final AuthMessage? fieldError, toast;
   final int toastSerial, resetSerial, welcomeSerial, changeSerial, lockSeconds;
+
+  /// D-464: the account also takes a sign-in code (`canUseOtp`).
+  final bool canUseCode;
+  final int codeSerial;
   bool get busy => submission == AuthSubmission.loading;
   bool get canSubmit =>
       (email != null || phone != null) &&
@@ -62,6 +69,7 @@ final class AuthPasswordState {
     int? welcomeSerial,
     int? changeSerial,
     int? lockSeconds,
+    int? codeSerial,
   }) => AuthPasswordState(
     email: email ?? this.email,
     phone: phone ?? this.phone,
@@ -78,6 +86,8 @@ final class AuthPasswordState {
     welcomeSerial: welcomeSerial ?? this.welcomeSerial,
     changeSerial: changeSerial ?? this.changeSerial,
     lockSeconds: lockSeconds ?? this.lockSeconds,
+    canUseCode: canUseCode,
+    codeSerial: codeSerial ?? this.codeSerial,
   );
 }
 
@@ -103,6 +113,7 @@ class AuthPasswordController extends _$AuthPasswordController {
       phone: phone?.phone,
       label: email?.email.normalized ?? phone?.displayDestination ?? '',
       remember: email?.rememberDevice ?? phone?.rememberDevice ?? false,
+      canUseCode: phone?.codeSignIn ?? email?.codeSignIn ?? false,
     );
   }
 
@@ -199,6 +210,65 @@ class AuthPasswordController extends _$AuthPasswordController {
             );
         }
       case Failure<void>(:final error):
+        _fail(error);
+    }
+  }
+
+  /// D-464: "Sign in with a code instead". Sends the login code for this
+  /// account (`SendPlayerLoginCode`), then the OTP screen finishes the
+  /// sign-in with `PlayerLogin` method 2. No password is involved.
+  Future<void> signInWithCode() async {
+    final phone = state.phone;
+    final email = state.email;
+    if ((phone == null && email == null) || !state.canUseCode || state.busy) {
+      return;
+    }
+    final token = AuthCancellation();
+    _request?.cancel();
+    _request = token;
+    final revision = ++_revision;
+    state = state.copyWith(
+      submission: AuthSubmission.loading,
+      fieldError: null,
+      toast: null,
+    );
+    if (phone != null) ref.read(otpCodeListenerProvider.notifier).arm();
+    final result = phone != null
+        ? await ref
+              .read(phoneSignInRepositoryProvider)
+              .requestOtp(
+                phone,
+                rememberDevice: state.remember,
+                cancellation: token,
+              )
+        : await ref
+              .read(emailSignInRepositoryProvider)
+              .requestLoginCode(
+                email!,
+                rememberDevice: state.remember,
+                cancellation: token,
+              );
+    if (!ref.mounted || token.isCancelled || revision != _revision) return;
+    switch (result) {
+      case Success<OtpChallenge>(:final value):
+        ref
+            .read(authFlowProvider.notifier)
+            .accept(
+              phone != null
+                  ? PhoneFlowResult(
+                      value,
+                      state.label,
+                      state.remember,
+                      registration: false,
+                    )
+                  : EmailCodeFlowResult(email!, value, state.remember),
+            );
+        state = state.copyWith(
+          submission: AuthSubmission.idle,
+          codeSerial: state.codeSerial + 1,
+        );
+      case Failure<OtpChallenge>(:final error):
+        ref.read(otpCodeListenerProvider.notifier).invalidate();
         _fail(error);
     }
   }

@@ -25,19 +25,36 @@ final class OtpChallenge {
   final DateTime expiresAt;
 }
 
-enum EmailAccountStatus { registered, notRegistered }
+enum EmailAccountStatus {
+  registered,
+
+  /// D-464: the account also accepts a sign-in code (`canUseOtp`).
+  registeredWithCode,
+  notRegistered,
+}
 
 /// HTML account split for a phone number (D-139).
-enum PhoneAccountStatus { registeredWithPassword, registered, notRegistered }
+enum PhoneAccountStatus {
+  registeredWithPassword,
+
+  /// D-464: the account also accepts a sign-in code (`canUseOtp`). The
+  /// Password screen offers "Sign in with a code instead".
+  registeredWithPasswordAndCode,
+  registered,
+  notRegistered,
+}
 
 /// Users `CheckUserName` / `SaveUserName` shape (D-161).
 ///
-/// Server trims and lower-cases, then applies `\A[a-z][a-z0-9]{4,19}\z`.
+/// Server trims and lower-cases, then applies `\A[a-z][a-z0-9]{2,15}\z`
+/// (3 to 16 characters, starting with a letter; D-461, backend
+/// `PlayerLoginService.RegistrationUserName`). A username created before that
+/// rule may be longer; it still signs in but is not a registration name.
 abstract final class UsernamePolicy {
-  static const minLength = 5;
-  static const maxLength = 20;
-  static final shape = RegExp(r'^[A-Za-z][A-Za-z0-9]{4,19}$');
-  static final wire = RegExp(r'^[a-z][a-z0-9]{4,19}$');
+  static const minLength = 3;
+  static const maxLength = 16;
+  static final shape = RegExp(r'^[A-Za-z][A-Za-z0-9]{2,15}$');
+  static final wire = RegExp(r'^[a-z][a-z0-9]{2,15}$');
 
   static String normalize(String value) => value.trim().toLowerCase();
 

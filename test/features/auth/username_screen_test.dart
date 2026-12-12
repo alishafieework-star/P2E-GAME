@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+
+import '../../support/auth_defaults.dart';
+
 import 'package:mygame_p2e/app/router/app_router.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
@@ -130,7 +133,7 @@ void main() {
     await _showUsername(tester, setup: setup);
     await _typeUsername(tester, 'ab');
     await tester.pump();
-    expect(find.text('Too short. Use 5–20 characters.'), findsOneWidget);
+    expect(find.text('Too short. Use 3–16 characters.'), findsOneWidget);
     expect(_continue(tester).onPressed, isNull);
 
     await _typeUsername(tester, 'nova_1');
@@ -145,7 +148,7 @@ void main() {
     expect(_continue(tester).onPressed, isNull);
   });
 
-  testWidgets('field accepts 20 characters and editing invalidates Continue', (
+  testWidgets('field accepts 16 characters and editing invalidates Continue', (
     tester,
   ) async {
     addTearDown(tester.view.reset);
@@ -153,15 +156,15 @@ void main() {
       (_) => const Success(UsernameCheck(available: true)),
     );
     await _showUsername(tester, setup: setup);
-    await _typeUsername(tester, 'abcdefghijklmnopqrst');
-    expect(_fieldText(tester).length, 20);
-    await _typeUsername(tester, 'abcdefghijklmnopqrstu');
-    expect(_fieldText(tester), 'abcdefghijklmnopqrst');
+    await _typeUsername(tester, 'abcdefghijklmnop');
+    expect(_fieldText(tester).length, 16);
+    await _typeUsername(tester, 'abcdefghijklmnopq');
+    expect(_fieldText(tester), 'abcdefghijklmnop');
     await tester.pump(HtmlJourneyTokens.unCheckMs);
     await tester.pump();
     expect(_continue(tester).onPressed, isNotNull);
 
-    await _typeUsername(tester, 'abcdefghijklmnopqrs');
+    await _typeUsername(tester, 'abcdefghijklmno');
     await tester.pump();
     expect(_continue(tester).onPressed, isNull);
   });
@@ -226,7 +229,9 @@ Future<void> _showUsername(
   );
 }
 
-final class _ScriptedSetup implements AccountSetupRepository {
+final class _ScriptedSetup
+    with AccountSetupDefaults
+    implements AccountSetupRepository {
   _ScriptedSetup(this._check);
   final Result<UsernameCheck> Function(String username) _check;
   final calls = <String>[];

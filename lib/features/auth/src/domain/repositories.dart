@@ -96,6 +96,26 @@ abstract interface class EmailSignInRepository {
     String code, {
     AuthCancellation? cancellation,
   });
+
+  /// A new code for the same new email (a new server attempt). The data layer
+  /// saves the username and password again for it (D-463).
+  Future<Result<OtpChallenge>> resendRegistration(
+    Email email, {
+    required bool rememberDevice,
+    AuthCancellation? cancellation,
+  });
+
+  /// D-464: sign in with a code (`SendPlayerLoginCode`, `PlayerLogin` method 2).
+  Future<Result<OtpChallenge>> requestLoginCode(
+    Email email, {
+    required bool rememberDevice,
+    AuthCancellation? cancellation,
+  });
+  Future<Result<void>> verifyLoginCode(
+    OtpChallenge challenge,
+    String code, {
+    AuthCancellation? cancellation,
+  });
 }
 
 /// New-account username check and completion (D-139). Remote stays not_configured.
@@ -108,6 +128,27 @@ abstract interface class AccountSetupRepository {
     String base, {
     AuthCancellation? cancellation,
   });
+
+  /// Email registration (D-463): saves the username and the password as the
+  /// server draft. The password stays only in memory, in the data layer, until
+  /// the code is verified and the player signs in; it is never kept by a screen.
+  Future<Result<void>> saveEmailDraft({
+    required String username,
+    required String password,
+    AuthCancellation? cancellation,
+  });
+
+  /// Email registration, after the code is verified: the account exists and
+  /// the player is signed in (remote), or the local account is made (fake).
+  Future<Result<void>> finishEmailRegistration({
+    required String username,
+    required String email,
+    bool remember = false,
+    int avatarCharacter,
+    int avatarTheme,
+    AuthCancellation? cancellation,
+  });
+
   Future<Result<void>> complete({
     required String username,
     required String password,

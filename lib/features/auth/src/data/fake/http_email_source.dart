@@ -117,6 +117,28 @@ final class HttpEmailAuthSource implements EmailSignInSource {
       }, cancellation),
     );
   }
+
+  @override
+  Future<OtpChallengeDto> resendRegistration(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) => requestVerification(email, rememberDevice, cancellation);
+
+  /// The development accounts sign in with a password only.
+  @override
+  Future<OtpChallengeDto> requestLoginCode(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) async => throw const AuthDataException(AuthDataFault.notConfigured);
+
+  @override
+  Future<void> verifyLoginCode(
+    String challengeId,
+    String code,
+    AuthCancellation? cancellation,
+  ) async => throw const AuthDataException(AuthDataFault.notConfigured);
 }
 
 /// Registered-email lookup stays in-process. Password and reset use HTTP.
@@ -180,4 +202,25 @@ final class DevEmailSignInSource implements EmailSignInSource {
     String code,
     AuthCancellation? cancellation,
   ) => remote.verifyRegistration(challengeId, code, cancellation);
+
+  @override
+  Future<OtpChallengeDto> resendRegistration(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) => remote.resendRegistration(email, rememberDevice, cancellation);
+
+  @override
+  Future<OtpChallengeDto> requestLoginCode(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) => remote.requestLoginCode(email, rememberDevice, cancellation);
+
+  @override
+  Future<void> verifyLoginCode(
+    String challengeId,
+    String code,
+    AuthCancellation? cancellation,
+  ) => remote.verifyLoginCode(challengeId, code, cancellation);
 }

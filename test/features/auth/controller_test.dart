@@ -6,7 +6,10 @@ import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
 import 'package:mygame_p2e/features/auth/src/presentation/auth_password_controller.dart';
 
+import '../../support/auth_defaults.dart';
+
 class Repositories
+    with EmailRegistrationDefaults
     implements
         WelcomeOfferRepository,
         PhoneSignInRepository,
@@ -231,15 +234,24 @@ void main() {
       controller().identifierChanged('new@EXAMPLE.COM');
       controller().rememberToggled();
       await controller().submit();
-      final flow = container.read(authFlowProvider) as EmailFlowResult;
-      expect(flow.email.normalized, 'new@example.com');
-      expect(flow.rememberDevice, true);
-      expect(
-        state().destination,
-        status == EmailAccountStatus.registered
-            ? AuthStep.password
-            : AuthStep.verify,
-      );
+      if (status == EmailAccountStatus.notRegistered) {
+        // Figma email registration (D-463): Username first; the code is
+        // already sent and its challenge travels with the journey.
+        final journey = container.read(authFlowProvider) as AccountJourney;
+        expect(journey.email!.normalized, 'new@example.com');
+        expect(journey.rememberDevice, true);
+        expect(journey.challenge!.challengeId, 'verify-challenge');
+        expect(state().destination, AuthStep.username);
+      } else {
+        final flow = container.read(authFlowProvider) as EmailFlowResult;
+        expect(flow.email.normalized, 'new@example.com');
+        expect(flow.rememberDevice, true);
+        expect(
+          flow.codeSignIn,
+          status == EmailAccountStatus.registeredWithCode,
+        );
+        expect(state().destination, AuthStep.password);
+      }
       expect(state().raw, 'new@EXAMPLE.COM');
     });
   }
@@ -259,11 +271,17 @@ void main() {
       controller().identifierChanged('09123456789');
       controller().rememberToggled();
       await controller().submit();
-      if (status == PhoneAccountStatus.registeredWithPassword) {
+      if (status == PhoneAccountStatus.registeredWithPassword ||
+          status == PhoneAccountStatus.registeredWithPasswordAndCode) {
         final flow =
             container.read(authFlowProvider) as PhonePasswordFlowResult;
         expect(flow.phone.e164, '+989123456789');
         expect(flow.rememberDevice, true);
+        // D-464: only an account that also takes a code offers it.
+        expect(
+          flow.codeSignIn,
+          status == PhoneAccountStatus.registeredWithPasswordAndCode,
+        );
         expect(state().destination, AuthStep.password);
         expect(repos.calls, 0);
       } else {
@@ -281,6 +299,32 @@ void main() {
       expect(state().raw, '09123456789');
     });
   }
+  test(
+    'a 429 locks Continue for Retry-After, then unlocks (D-AUTH-18)',
+    () async {
+      repos.phone = Failure(
+        ValidationFailure({'identifier': 'rate_limited', 'retry_after': '1'}),
+      );
+      controller().identifierChanged('09123456789');
+      await controller().submit();
+      expect(state().fieldError, AuthMessage.rateLimited);
+      expect(state().lockSeconds, 1);
+      expect(state().canSubmit, isFalse);
+      // Editing the number does not lift a server rate limit.
+      controller().identifierChanged('09123456780');
+      expect(state().canSubmit, isFalse);
+      await Future<void>.delayed(const Duration(milliseconds: 1300));
+      expect(state().lockSeconds, 0);
+      expect(state().canSubmit, isTrue);
+    },
+  );
+  test('a failure without Retry-After never locks', () async {
+    repos.phone = Failure(ValidationFailure({'identifier': 'blocked'}));
+    controller().identifierChanged('09123456789');
+    await controller().submit();
+    expect(state().lockSeconds, 0);
+    expect(state().canSubmit, isTrue);
+  });
   test('welcome offer initially absent, loaded asynchronously', () async {
     expect(state().welcomeOffer, isNull);
     await Future<void>.delayed(Duration.zero);

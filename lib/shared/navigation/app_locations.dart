@@ -9,6 +9,25 @@ abstract final class AppLocations {
   static const identityVerification = '$accountMenu/identity-verification';
   static String accountDestination(String destination) =>
       '$accountMenu/$destination';
+  static const notifications = '/notifications';
+
+  /// Roots of the shell's tabs. They are switched with `go`: pushing one
+  /// over a pushed page duplicates the shell's page keys and breaks the
+  /// Navigator.
+  static const tabRoots = {home, missions, games, leaderboard, shop};
+
+  /// Opens an in-app [path] from a notification: a tab root switches tabs,
+  /// anything else is pushed. Anything that is not an in-app path is ignored.
+  static bool isInApp(String path) =>
+      path.startsWith('/') && !path.startsWith('//');
+  static const notificationSettings = '$notifications/settings';
+  static const help = '/help';
+  static const helpSearch = '$help/search';
+  static const helpNewTicket = '$help/tickets/new';
+  static String helpChat(String ticketId) =>
+      '$help/tickets/${Uri.encodeComponent(ticketId)}';
+  static String helpAnswer(String id) =>
+      '$help/answers/${Uri.encodeComponent(id)}';
   static const missionReady = '/missions/ready';
   static const missionWaiting = '/missions/waiting';
   static const missionGames = '/missions/games';

@@ -137,7 +137,11 @@ class _AvatarScreenState extends State<AvatarScreen> {
       enabled: true,
       onNext: () => journeyGo(
         context,
-        AuthStep.notifications,
+        // Figma email registration verifies the address after the avatar
+        // (D-463); a phone is already verified, so it goes on.
+        currentJourney(context)?.email != null
+            ? AuthStep.verify
+            : AuthStep.notifications,
         avatarCharacter: character ?? 0,
         avatarTheme: theme,
         avatarReady: character != null,

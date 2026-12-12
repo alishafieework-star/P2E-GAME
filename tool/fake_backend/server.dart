@@ -4,6 +4,7 @@ import 'dart:io';
 
 import 'package:mygame_p2e/features/auth/auth_data.dart';
 import 'package:mygame_p2e/features/missions/missions_data.dart';
+import 'package:mygame_p2e/features/notifications/notifications_data.dart';
 import 'package:mygame_p2e/features/shop/shop_data.dart';
 import 'package:mygame_p2e/app/platform/dev_games_server.dart'
     show isDevGamesPageRequest;
@@ -82,6 +83,31 @@ Future<void> main() async {
       continue;
     }
     final body = await utf8.decoder.bind(request).join();
+    if (request.uri.path.startsWith('/v1/notifications')) {
+      final session = request.cookies
+          .where(
+            (cookie) =>
+                cookie.name == 'AuthToken' &&
+                DevOtpApi.isValidSessionToken(cookie.value),
+          )
+          .firstOrNull
+          ?.value;
+      final identity = session == null
+          ? null
+          : DevOtpApi.identityForSession(session);
+      final response = await DevNotificationsApi.handle(
+        method: request.method,
+        path: request.uri.path,
+        query: request.uri.queryParameters,
+        body: body,
+        accountKey: identity?['id'],
+      );
+      request.response.statusCode = response.status;
+      request.response.headers.contentType = ContentType.json;
+      request.response.write(response.body);
+      await request.response.close();
+      continue;
+    }
     if (request.uri.path.startsWith('/v1/missions')) {
       final account = request.cookies
           .where(
@@ -193,6 +219,7 @@ Future<void> main() async {
     );
     if (response.deletedAccountId case final deleted?) {
       DevMissionsApi.eraseDeletedAccount(deleted);
+      DevNotificationsApi.eraseAccount(deleted);
     }
     stdout.writeln(
       'dev-otp ${request.method} ${request.uri.path} ${response.status}',

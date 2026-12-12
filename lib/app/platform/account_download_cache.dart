@@ -2,6 +2,8 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show kIsWeb;
+
 import 'package:crypto/crypto.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter/services.dart';
@@ -27,7 +29,7 @@ Future<Directory> systemAccountDownloadDirectory(String accountId) async {
 
 Future<void> retireLegacyDownloadArchives() async {
   // PLATFORM(PE-006): only Android could leave an APK installer archive.
-  if (!Platform.isAndroid) return;
+  if (kIsWeb || !Platform.isAndroid) return;
   try {
     await AccountDownloadCache.removeLegacyArchives(
       await getTemporaryDirectory(),

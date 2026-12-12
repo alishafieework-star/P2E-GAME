@@ -27,6 +27,7 @@ void journeyGo(
         AccountJourney(
           step,
           email: previous?.email,
+          challenge: previous?.challenge,
           username: previous?.username ?? '',
           phoneRaw: previous?.phoneRaw ?? '',
           avatarCharacter: avatarCharacter ?? previous?.avatarCharacter ?? 0,

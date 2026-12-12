@@ -17,6 +17,9 @@ enum ReplayTourPage {
   studio,
   campaign,
   gameMissions,
+  helpHome,
+  helpFaq,
+  helpTickets,
 }
 
 final class TourReplayCycle {

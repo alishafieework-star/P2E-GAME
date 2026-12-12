@@ -5,6 +5,7 @@ import 'dart:typed_data';
 
 import '../../features/auth/auth_data.dart';
 import '../../features/missions/missions_data.dart';
+import '../../features/notifications/notifications_data.dart';
 import '../../features/shop/shop_data.dart';
 import 'dev_games_server.dart';
 import 'dev_game_reviews.dart';
@@ -61,6 +62,24 @@ Future<HttpServer> bindDevApiServer({
       return;
     }
     final body = await utf8.decoder.bind(request).join();
+    if (request.uri.path.startsWith('/v1/notifications')) {
+      final session = _sessionToken(request);
+      final identity = session == null
+          ? null
+          : DevOtpApi.identityForSession(session);
+      final response = await DevNotificationsApi.handle(
+        method: request.method,
+        path: request.uri.path,
+        query: request.uri.queryParameters,
+        body: body,
+        accountKey: identity?['id'],
+      );
+      request.response.statusCode = response.status;
+      request.response.headers.contentType = ContentType.json;
+      request.response.write(response.body);
+      await request.response.close();
+      return;
+    }
     if (request.uri.path.startsWith('/v1/missions')) {
       final account = _sessionToken(request);
       final identity = account == null
@@ -138,6 +157,7 @@ Future<HttpServer> bindDevApiServer({
     );
     if (response.deletedAccountId case final deleted?) {
       DevMissionsApi.eraseDeletedAccount(deleted);
+      DevNotificationsApi.eraseAccount(deleted);
     }
     request.response.statusCode = response.status;
     response.headers.forEach(request.response.headers.set);
@@ -293,11 +313,12 @@ String? _sessionToken(HttpRequest request) => request.cookies
     .firstOrNull
     ?.value;
 
-int _fnv1a64(List<int> bytes) {
-  var hash = 0xcbf29ce484222325;
+BigInt _fnv1a64(List<int> bytes) {
+  final mask = (BigInt.one << 64) - BigInt.one;
+  final prime = BigInt.parse('100000001b3', radix: 16);
+  var hash = BigInt.parse('cbf29ce484222325', radix: 16);
   for (final byte in bytes) {
-    hash ^= byte;
-    hash = (hash * 0x100000001b3) & 0xFFFFFFFFFFFFFFFF;
+    hash = ((hash ^ BigInt.from(byte)) * prime) & mask;
   }
   return hash;
 }

@@ -5,6 +5,7 @@ import Photos
 import PhotosUI
 import UIKit
 import UniformTypeIdentifiers
+import UserNotifications
 
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
@@ -13,11 +14,24 @@ import UniformTypeIdentifiers
   private let gameAudioPolicy = GameAudioPolicyController()
   private let addressLocation = AddressLocationController()
   private let deviceStorage = DeviceStorageController()
+  private let notificationDelivery = NotificationDeliveryController()
   override func application(
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
   ) -> Bool {
     return super.application(application, didFinishLaunchingWithOptions: launchOptions)
+  }
+
+  // PLATFORM(PE-021): remember which notification opened the app.
+  override func userNotificationCenter(
+    _ center: UNUserNotificationCenter,
+    didReceive response: UNNotificationResponse,
+    withCompletionHandler completionHandler: @escaping () -> Void
+  ) {
+    if let payload = response.notification.request.content.userInfo["payload"] as? String {
+      notificationDelivery.launchPayload = payload
+    }
+    super.userNotificationCenter(center, didReceive: response, withCompletionHandler: completionHandler)
   }
 
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
@@ -32,6 +46,11 @@ import UniformTypeIdentifiers
       binaryMessenger: engineBridge.applicationRegistrar.messenger()
     )
     storage.setMethodCallHandler(deviceStorage.handle)
+    let delivery = FlutterMethodChannel(
+      name: "ir.mci.mygame.p2e/notification_delivery",
+      binaryMessenger: engineBridge.applicationRegistrar.messenger()
+    )
+    delivery.setMethodCallHandler(notificationDelivery.handle)
     let gamePolicy = FlutterMethodChannel(
       name: "ir.mci.mygame.p2e/game_audio_policy",
       binaryMessenger: engineBridge.applicationRegistrar.messenger()

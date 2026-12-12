@@ -9,6 +9,8 @@
          network security config keeps cleartext limited to loopback origins. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <!-- PLATFORM(PE-021): notification vibration patterns. -->
+    <uses-permission android:name="android.permission.VIBRATE"/>
     <!-- PLATFORM(PE-016): foreground location only, requested on explicit action. -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>

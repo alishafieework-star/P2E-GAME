@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:sensors_plus/sensors_plus.dart';
@@ -70,7 +71,9 @@ class DeviceTiltService with WidgetsBindingObserver {
         } on MissingPluginException {
           // Ignored on headless test environments.
         } catch (e) {
-          debugPrint('DeviceTiltService: Accelerometer unavailable: $e');
+          if (kDebugMode) {
+            debugPrint('DeviceTiltService: Accelerometer unavailable: $e');
+          }
         }
       },
       (error, stack) {

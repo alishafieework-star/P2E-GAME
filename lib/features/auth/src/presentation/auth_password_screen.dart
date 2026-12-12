@@ -13,6 +13,7 @@ import 'auth_password_controller.dart';
 import 'entry/widgets/auth_entry_widgets.dart';
 import '../../../../shared/widgets/signed_in_account_card.dart';
 import 'email_display.dart';
+import 'password/widgets/code_sign_in_action.dart';
 import 'password/widgets/password_action_row.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
@@ -58,6 +59,9 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
     ref.listen(authPasswordControllerProvider, (previous, next) {
       if (previous != null && next.resetSerial != previous.resetSerial) {
         context.push('/entry/forgot-password');
+      }
+      if (previous != null && next.codeSerial != previous.codeSerial) {
+        context.push(authStepPath(AuthStep.otp));
       }
       if (previous != null && next.welcomeSerial != previous.welcomeSerial) {
         context.go(authStepPath(AuthStep.welcomeBack));
@@ -159,6 +163,15 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
                         onRemember: controller.remember,
                         onForgot: () => unawaited(controller.forgot()),
                       ),
+                      if (state.canUseCode) ...[
+                        SizedBox(height: AuthEntryTokens.fieldGap),
+                        CodeSignInAction(
+                          label: strings.authPasswordUseCode,
+                          enabled: !state.busy,
+                          onPressed: () =>
+                              unawaited(controller.signInWithCode()),
+                        ),
+                      ],
                     ],
                   ),
                 ),

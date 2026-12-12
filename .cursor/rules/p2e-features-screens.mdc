@@ -14,8 +14,7 @@ alwaysApply: false
   Account content/outcomes stay server-owned; development examples come from the mock server. Read the previous
   phase report, retain visual/functional evidence and pass the phase gate before advancing.
 
-- D-232/D-235: Settings v2 Help & FAQ's eventual destination is Help Center directly; keep the link disabled for now
-  by owner direction because that destination is not implemented. Do not add a Help Center dependency to Phase02.
+- D-232/D-235: Settings v2 Help & FAQ's eventual destination is Help Center directly. D-476 enables the link (`/help`).
   Its separate Help & Support modal trigger remains deliberately open under D-233.
   Add another account preserves the current account until new authentication succeeds. Account/Settings logout share
   confirmation content on their respective hosts, then SessionTeardown and main Authentication.

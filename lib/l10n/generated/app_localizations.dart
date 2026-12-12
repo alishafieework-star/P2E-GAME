@@ -1383,6 +1383,54 @@ abstract class AppLocalizations {
   /// **'Forgot password?'**
   String get authPasswordForgot;
 
+  /// No description provided for @authPasswordUseCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in with a code instead'**
+  String get authPasswordUseCode;
+
+  /// No description provided for @authCredentialsChanged.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account details changed. Please start again.'**
+  String get authCredentialsChanged;
+
+  /// No description provided for @authOnBreak.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account is on a break right now. Please try again later.'**
+  String get authOnBreak;
+
+  /// No description provided for @authCodeExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'This code has expired. Get a new one.'**
+  String get authCodeExpired;
+
+  /// No description provided for @authContactRegistered.
+  ///
+  /// In en, this message translates to:
+  /// **'This number or email is already registered. Sign in instead.'**
+  String get authContactRegistered;
+
+  /// No description provided for @authIdentifierAmbiguous.
+  ///
+  /// In en, this message translates to:
+  /// **'More than one account uses this email. Sign in with your phone number instead.'**
+  String get authIdentifierAmbiguous;
+
+  /// No description provided for @authUsernameTaken.
+  ///
+  /// In en, this message translates to:
+  /// **'Not Available'**
+  String get authUsernameTaken;
+
+  /// No description provided for @authPasswordRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'This password was not accepted. Choose a stronger one.'**
+  String get authPasswordRejected;
+
   /// No description provided for @authPasswordLogin.
   ///
   /// In en, this message translates to:
@@ -1488,7 +1536,7 @@ abstract class AppLocalizations {
   /// No description provided for @authPasswordRuleLength.
   ///
   /// In en, this message translates to:
-  /// **'11–128 characters'**
+  /// **'8–128 characters'**
   String get authPasswordRuleLength;
 
   /// No description provided for @authPasswordRuleNumber.
@@ -3652,7 +3700,7 @@ abstract class AppLocalizations {
   /// No description provided for @authUsernameRule.
   ///
   /// In en, this message translates to:
-  /// **'5–20 letters or numbers · You can change it later'**
+  /// **'3–16 letters or numbers · You can change it later'**
   String get authUsernameRule;
 
   /// No description provided for @authUsernameInvalid.
@@ -3664,7 +3712,7 @@ abstract class AppLocalizations {
   /// No description provided for @authUsernameShort.
   ///
   /// In en, this message translates to:
-  /// **'Too short. Use 5–20 characters.'**
+  /// **'Too short. Use 3–16 characters.'**
   String get authUsernameShort;
 
   /// No description provided for @authUsernameIdeas.
@@ -3684,12 +3732,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Available'**
   String get authUsernameAvailable;
-
-  /// No description provided for @authUsernameTaken.
-  ///
-  /// In en, this message translates to:
-  /// **'Not Available'**
-  String get authUsernameTaken;
 
   /// No description provided for @authAvatarTitle.
   ///
@@ -10473,6 +10515,1302 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{hours}h {minutes}m'**
   String accountResponsibleHoursMinutes(String hours, String minutes);
+
+  /// Notification settings page title
+  ///
+  /// In en, this message translates to:
+  /// **'Notification settings'**
+  String get notifSettingsTitle;
+
+  /// Notification settings page subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'Choose what reaches you and how it sounds.'**
+  String get notifSettingsSubtitle;
+
+  /// Master switch title when on
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are on'**
+  String get notifSummaryOn;
+
+  /// Master switch title when off
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are off'**
+  String get notifSummaryOff;
+
+  /// Master switch detail when the phone allows notifications and none is muted
+  ///
+  /// In en, this message translates to:
+  /// **'Allowed in phone settings'**
+  String get notifSummaryAllowed;
+
+  /// Master switch detail with the number of muted types
+  ///
+  /// In en, this message translates to:
+  /// **'Allowed in phone settings · {count, plural, =1{1 type muted} other{{count} types muted}}'**
+  String notifSummaryAllowedMuted(int count);
+
+  /// Master switch detail when the phone blocks notifications
+  ///
+  /// In en, this message translates to:
+  /// **'Blocked in phone settings. Tap to open them.'**
+  String get notifSummaryBlocked;
+
+  /// Master switch detail while all notifications are paused
+  ///
+  /// In en, this message translates to:
+  /// **'Paused until {time}'**
+  String notifSummaryPaused(String time);
+
+  /// Group title: notification types
+  ///
+  /// In en, this message translates to:
+  /// **'Notify me about'**
+  String get notifGroupTypes;
+
+  /// Group title: sound and vibration
+  ///
+  /// In en, this message translates to:
+  /// **'Sound & vibration'**
+  String get notifGroupSound;
+
+  /// Group title: quiet hours
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet hours'**
+  String get notifGroupQuiet;
+
+  /// Group title: delivery channels
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery'**
+  String get notifGroupDelivery;
+
+  /// Notification type
+  ///
+  /// In en, this message translates to:
+  /// **'Missions & quests'**
+  String get notifTypeMissions;
+
+  /// Notification type
+  ///
+  /// In en, this message translates to:
+  /// **'Rewards & claims'**
+  String get notifTypeRewards;
+
+  /// Notification type
+  ///
+  /// In en, this message translates to:
+  /// **'Friends & messages'**
+  String get notifTypeFriends;
+
+  /// Notification type
+  ///
+  /// In en, this message translates to:
+  /// **'Clan'**
+  String get notifTypeClan;
+
+  /// Notification type
+  ///
+  /// In en, this message translates to:
+  /// **'Tournaments & events'**
+  String get notifTypeEvents;
+
+  /// Notification type
+  ///
+  /// In en, this message translates to:
+  /// **'Game updates'**
+  String get notifTypeUpdates;
+
+  /// Notification type
+  ///
+  /// In en, this message translates to:
+  /// **'Shop offers'**
+  String get notifTypeShop;
+
+  /// Notification type that cannot be turned off
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet & security'**
+  String get notifTypeWallet;
+
+  /// Value shown for the wallet and security type
+  ///
+  /// In en, this message translates to:
+  /// **'Always on'**
+  String get notifAlwaysOn;
+
+  /// Note under the notification types
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet and security alerts can\'t be turned off. They protect your money and your account.'**
+  String get notifWalletNote;
+
+  /// Row label
+  ///
+  /// In en, this message translates to:
+  /// **'Notification sound'**
+  String get notifSound;
+
+  /// Row label
+  ///
+  /// In en, this message translates to:
+  /// **'Vibration'**
+  String get notifVibration;
+
+  /// Row label
+  ///
+  /// In en, this message translates to:
+  /// **'Banners while playing'**
+  String get notifBanners;
+
+  /// Row detail
+  ///
+  /// In en, this message translates to:
+  /// **'A small banner on top, your game keeps running'**
+  String get notifBannersHint;
+
+  /// Row label
+  ///
+  /// In en, this message translates to:
+  /// **'Badge on app icon'**
+  String get notifBadge;
+
+  /// Sound name
+  ///
+  /// In en, this message translates to:
+  /// **'Chime'**
+  String get notifSoundChime;
+
+  /// Sound name
+  ///
+  /// In en, this message translates to:
+  /// **'Coin drop'**
+  String get notifSoundCoinDrop;
+
+  /// Sound name
+  ///
+  /// In en, this message translates to:
+  /// **'Level up'**
+  String get notifSoundLevelUp;
+
+  /// Sound name
+  ///
+  /// In en, this message translates to:
+  /// **'Soft pop'**
+  String get notifSoundSoftPop;
+
+  /// Sound name: silent
+  ///
+  /// In en, this message translates to:
+  /// **'None'**
+  String get notifSoundNone;
+
+  /// Vibration pattern name
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get notifVibrationOff;
+
+  /// Vibration pattern name
+  ///
+  /// In en, this message translates to:
+  /// **'Short'**
+  String get notifVibrationShort;
+
+  /// Vibration pattern name
+  ///
+  /// In en, this message translates to:
+  /// **'Long'**
+  String get notifVibrationLong;
+
+  /// Vibration pattern name
+  ///
+  /// In en, this message translates to:
+  /// **'Heartbeat'**
+  String get notifVibrationHeartbeat;
+
+  /// Caption under the default option
+  ///
+  /// In en, this message translates to:
+  /// **'Default'**
+  String get notifDefault;
+
+  /// Row label
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet hours'**
+  String get notifQuiet;
+
+  /// Row detail
+  ///
+  /// In en, this message translates to:
+  /// **'No sound or banners. Alerts wait in your inbox'**
+  String get notifQuietHint;
+
+  /// Value of quiet hours or pause when off
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get notifQuietOff;
+
+  /// Quiet hours value, e.g. 23:00 – 08:00
+  ///
+  /// In en, this message translates to:
+  /// **'{from} – {to}'**
+  String notifQuietRange(String from, String to);
+
+  /// Row label
+  ///
+  /// In en, this message translates to:
+  /// **'Pause all notifications'**
+  String get notifPause;
+
+  /// Pause sheet title
+  ///
+  /// In en, this message translates to:
+  /// **'Pause notifications'**
+  String get notifPauseTitle;
+
+  /// Pause option
+  ///
+  /// In en, this message translates to:
+  /// **'For 1 hour'**
+  String get notifPauseOneHour;
+
+  /// Pause option
+  ///
+  /// In en, this message translates to:
+  /// **'For 8 hours'**
+  String get notifPauseEightHours;
+
+  /// Pause option
+  ///
+  /// In en, this message translates to:
+  /// **'For 24 hours'**
+  String get notifPauseOneDay;
+
+  /// Pause value while active
+  ///
+  /// In en, this message translates to:
+  /// **'Until {time}'**
+  String notifPauseUntil(String time);
+
+  /// Row label
+  ///
+  /// In en, this message translates to:
+  /// **'Push notifications'**
+  String get notifDeliveryPush;
+
+  /// Row label
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get notifDeliveryEmail;
+
+  /// Row detail
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly summary only'**
+  String get notifDeliveryEmailHint;
+
+  /// Row label
+  ///
+  /// In en, this message translates to:
+  /// **'SMS'**
+  String get notifDeliverySms;
+
+  /// Row detail
+  ///
+  /// In en, this message translates to:
+  /// **'Payments and security only'**
+  String get notifDeliverySmsHint;
+
+  /// Sheet primary action
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get notifSave;
+
+  /// Sheet secondary action
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get notifCancel;
+
+  /// Quiet hours sheet description
+  ///
+  /// In en, this message translates to:
+  /// **'Alerts that arrive in this window wait silently in your inbox.'**
+  String get notifQuietSheetHint;
+
+  /// Quiet hours start
+  ///
+  /// In en, this message translates to:
+  /// **'From'**
+  String get notifFrom;
+
+  /// Quiet hours end
+  ///
+  /// In en, this message translates to:
+  /// **'To'**
+  String get notifTo;
+
+  /// Quiet hours toggle
+  ///
+  /// In en, this message translates to:
+  /// **'Let urgent alerts through'**
+  String get notifUrgent;
+
+  /// Quiet hours toggle detail
+  ///
+  /// In en, this message translates to:
+  /// **'Security alerts and calls from friends'**
+  String get notifUrgentHint;
+
+  /// Sunday initial
+  ///
+  /// In en, this message translates to:
+  /// **'S'**
+  String get notifDay0;
+
+  /// Monday initial
+  ///
+  /// In en, this message translates to:
+  /// **'M'**
+  String get notifDay1;
+
+  /// Tuesday initial
+  ///
+  /// In en, this message translates to:
+  /// **'T'**
+  String get notifDay2;
+
+  /// Wednesday initial
+  ///
+  /// In en, this message translates to:
+  /// **'W'**
+  String get notifDay3;
+
+  /// Thursday initial
+  ///
+  /// In en, this message translates to:
+  /// **'T'**
+  String get notifDay4;
+
+  /// Friday initial
+  ///
+  /// In en, this message translates to:
+  /// **'F'**
+  String get notifDay5;
+
+  /// Saturday initial
+  ///
+  /// In en, this message translates to:
+  /// **'S'**
+  String get notifDay6;
+
+  /// Inline error after a failed save
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t save your change. Try again.'**
+  String get notifSaveFailed;
+
+  /// Error state of the settings page
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t load notification settings.'**
+  String get notifLoadFailed;
+
+  /// Retry button
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get notifRetry;
+
+  /// Button shown when the phone blocks notifications
+  ///
+  /// In en, this message translates to:
+  /// **'Open phone settings'**
+  String get notifOpenPhoneSettings;
+
+  /// Time wheel hour column label
+  ///
+  /// In en, this message translates to:
+  /// **'Hour'**
+  String get notifHour;
+
+  /// Time wheel minute column label
+  ///
+  /// In en, this message translates to:
+  /// **'Minute'**
+  String get notifMinute;
+
+  /// Inbox page title
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get notifInboxTitle;
+
+  /// Marks every notification as read
+  ///
+  /// In en, this message translates to:
+  /// **'Mark all read'**
+  String get notifMarkAllRead;
+
+  /// Inbox tab: everything
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get notifTabAll;
+
+  /// Inbox tab
+  ///
+  /// In en, this message translates to:
+  /// **'Rewards'**
+  String get notifTabRewards;
+
+  /// Inbox tab
+  ///
+  /// In en, this message translates to:
+  /// **'Social'**
+  String get notifTabSocial;
+
+  /// Inbox tab
+  ///
+  /// In en, this message translates to:
+  /// **'Games'**
+  String get notifTabGames;
+
+  /// Inbox tab
+  ///
+  /// In en, this message translates to:
+  /// **'Account'**
+  String get notifTabAccount;
+
+  /// Inbox group title
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get notifDayToday;
+
+  /// Inbox group title
+  ///
+  /// In en, this message translates to:
+  /// **'Earlier'**
+  String get notifDayEarlier;
+
+  /// Inbox action button
+  ///
+  /// In en, this message translates to:
+  /// **'Claim'**
+  String get notifActionClaim;
+
+  /// Inbox action button
+  ///
+  /// In en, this message translates to:
+  /// **'Accept'**
+  String get notifActionAccept;
+
+  /// Inbox action button
+  ///
+  /// In en, this message translates to:
+  /// **'Decline'**
+  String get notifActionDecline;
+
+  /// Toast after removing an item
+  ///
+  /// In en, this message translates to:
+  /// **'Notification removed'**
+  String get notifRemoved;
+
+  /// Toast action that restores the removed item
+  ///
+  /// In en, this message translates to:
+  /// **'Undo'**
+  String get notifUndo;
+
+  /// Spoken name of the toast close button
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get notifDismissToast;
+
+  /// Footer card that opens the settings page
+  ///
+  /// In en, this message translates to:
+  /// **'Notification settings'**
+  String get notifSettingsLink;
+
+  /// Empty inbox title
+  ///
+  /// In en, this message translates to:
+  /// **'You are all caught up'**
+  String get notifInboxEmptyTitle;
+
+  /// Empty inbox detail
+  ///
+  /// In en, this message translates to:
+  /// **'New alerts will show up here.'**
+  String get notifInboxEmptyDetail;
+
+  /// Empty tab detail
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing in this tab yet.'**
+  String get notifInboxEmptyTabDetail;
+
+  /// Inbox error and offline state
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t load your notifications. Check your connection and try again.'**
+  String get notifInboxFailed;
+
+  /// Note above the inbox when the latest refresh failed and the previous list is shown
+  ///
+  /// In en, this message translates to:
+  /// **'You\'re offline. Showing your last saved list.'**
+  String get notifInboxStale;
+
+  /// Inline note after a failed Claim, Accept, Decline or remove
+  ///
+  /// In en, this message translates to:
+  /// **'That didn\'t work. Please try again.'**
+  String get notifActionFailed;
+
+  /// Spoken name of the unread dot
+  ///
+  /// In en, this message translates to:
+  /// **'Unread'**
+  String get notifUnread;
+
+  /// Relative time under a minute
+  ///
+  /// In en, this message translates to:
+  /// **'now'**
+  String get notifTimeNow;
+
+  /// Relative time in minutes
+  ///
+  /// In en, this message translates to:
+  /// **'{count}m'**
+  String notifTimeMinutes(int count);
+
+  /// Relative time in hours
+  ///
+  /// In en, this message translates to:
+  /// **'{count}h'**
+  String notifTimeHours(int count);
+
+  /// Relative time for yesterday
+  ///
+  /// In en, this message translates to:
+  /// **'Yesterday'**
+  String get notifTimeYesterday;
+
+  /// Help Center page title
+  ///
+  /// In en, this message translates to:
+  /// **'Help Center'**
+  String get helpTitle;
+
+  /// Help Home greeting title
+  ///
+  /// In en, this message translates to:
+  /// **'How can we help?'**
+  String get helpGreeting;
+
+  /// Support status when agents are online
+  ///
+  /// In en, this message translates to:
+  /// **'Support online'**
+  String get helpSupportOnline;
+
+  /// Support status when agents are offline
+  ///
+  /// In en, this message translates to:
+  /// **'Support offline'**
+  String get helpSupportOffline;
+
+  /// Typical support reply time
+  ///
+  /// In en, this message translates to:
+  /// **'Replies in about {count} min'**
+  String helpReplyMinutes(int count);
+
+  /// Help search field hint
+  ///
+  /// In en, this message translates to:
+  /// **'Search answers'**
+  String get helpSearchHint;
+
+  /// Submit button label of the Help search field
+  ///
+  /// In en, this message translates to:
+  /// **'Search'**
+  String get helpSearchAction;
+
+  /// Clear button label of the Help search field
+  ///
+  /// In en, this message translates to:
+  /// **'Clear search'**
+  String get helpSearchClear;
+
+  /// Quick card to the FAQ
+  ///
+  /// In en, this message translates to:
+  /// **'Answers'**
+  String get helpQuickAnswers;
+
+  /// Quick card FAQ meta
+  ///
+  /// In en, this message translates to:
+  /// **'{count} answers'**
+  String helpQuickAnswersMeta(int count);
+
+  /// Quick card to the tickets
+  ///
+  /// In en, this message translates to:
+  /// **'My tickets'**
+  String get helpQuickTickets;
+
+  /// Quick card tickets meta
+  ///
+  /// In en, this message translates to:
+  /// **'{count} new replies'**
+  String helpQuickTicketsMeta(int count);
+
+  /// Help Home trending section title
+  ///
+  /// In en, this message translates to:
+  /// **'Trending questions'**
+  String get helpTrending;
+
+  /// Help island tab
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get helpTabHome;
+
+  /// Help island tab
+  ///
+  /// In en, this message translates to:
+  /// **'FAQ'**
+  String get helpTabFaq;
+
+  /// Help island tab
+  ///
+  /// In en, this message translates to:
+  /// **'Tickets'**
+  String get helpTabTickets;
+
+  /// Placeholder of the Tickets tab until it ships
+  ///
+  /// In en, this message translates to:
+  /// **'Your tickets will appear here.'**
+  String get helpTicketsSoon;
+
+  /// FAQ page header title
+  ///
+  /// In en, this message translates to:
+  /// **'Answers'**
+  String get helpAnswersTitle;
+
+  /// FAQ page header subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'{count} answers across {topics} topics'**
+  String helpAnswersSubtitle(int count, int topics);
+
+  /// FAQ category chip
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get helpCategoryAll;
+
+  /// Department
+  ///
+  /// In en, this message translates to:
+  /// **'Store'**
+  String get helpDeptStore;
+
+  /// Department
+  ///
+  /// In en, this message translates to:
+  /// **'Payments'**
+  String get helpDeptPayments;
+
+  /// Department
+  ///
+  /// In en, this message translates to:
+  /// **'Missions'**
+  String get helpDeptMissions;
+
+  /// Department
+  ///
+  /// In en, this message translates to:
+  /// **'Games'**
+  String get helpDeptGames;
+
+  /// Department
+  ///
+  /// In en, this message translates to:
+  /// **'Account'**
+  String get helpDeptAccount;
+
+  /// Department
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get helpDeptOther;
+
+  /// FAQ most asked section
+  ///
+  /// In en, this message translates to:
+  /// **'Most asked'**
+  String get helpMostAsked;
+
+  /// FAQ section action
+  ///
+  /// In en, this message translates to:
+  /// **'See all {count}'**
+  String helpSeeAll(int count);
+
+  /// Search results header
+  ///
+  /// In en, this message translates to:
+  /// **'{count} answers for “{query}”'**
+  String helpResultsTitle(int count, String query);
+
+  /// Search results empty state
+  ///
+  /// In en, this message translates to:
+  /// **'No answers found. Send us a ticket and we will help.'**
+  String get helpNoResults;
+
+  /// Help loading failure
+  ///
+  /// In en, this message translates to:
+  /// **'Help is not available right now.'**
+  String get helpFailed;
+
+  /// Retry button
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get helpRetry;
+
+  /// Article meta
+  ///
+  /// In en, this message translates to:
+  /// **'Updated {date}'**
+  String helpUpdated(String date);
+
+  /// Article meta
+  ///
+  /// In en, this message translates to:
+  /// **'{count} min read'**
+  String helpMinutesRead(int count);
+
+  /// Article meta
+  ///
+  /// In en, this message translates to:
+  /// **'{count} found this helpful'**
+  String helpHelpfulCount(int count);
+
+  /// Helpful prompt title
+  ///
+  /// In en, this message translates to:
+  /// **'Was this answer helpful?'**
+  String get helpHelpfulPrompt;
+
+  /// Helpful prompt positive
+  ///
+  /// In en, this message translates to:
+  /// **'Yes, thanks'**
+  String get helpYes;
+
+  /// Helpful prompt negative
+  ///
+  /// In en, this message translates to:
+  /// **'Not really'**
+  String get helpNo;
+
+  /// Helpful prompt after yes
+  ///
+  /// In en, this message translates to:
+  /// **'Glad it is sorted'**
+  String get helpGlad;
+
+  /// Helpful prompt after no
+  ///
+  /// In en, this message translates to:
+  /// **'Sorry it did not help'**
+  String get helpSorry;
+
+  /// Opens a new ticket
+  ///
+  /// In en, this message translates to:
+  /// **'Send a ticket'**
+  String get helpSendTicket;
+
+  /// Opens the call sheet
+  ///
+  /// In en, this message translates to:
+  /// **'Call support'**
+  String get helpCallSupport;
+
+  /// Article related section
+  ///
+  /// In en, this message translates to:
+  /// **'Related answers'**
+  String get helpRelated;
+
+  /// Shown when a ticket action is pressed before tickets ship
+  ///
+  /// In en, this message translates to:
+  /// **'Tickets are coming soon.'**
+  String get helpTicketsFlowSoon;
+
+  /// Tickets tab header title
+  ///
+  /// In en, this message translates to:
+  /// **'Tickets'**
+  String get helpTicketsTitle;
+
+  /// Tickets tab subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'{count} tickets'**
+  String helpTicketsSubtitle(int count);
+
+  /// Opens the new ticket flow
+  ///
+  /// In en, this message translates to:
+  /// **'New ticket'**
+  String get helpNewTicket;
+
+  /// Tickets empty state
+  ///
+  /// In en, this message translates to:
+  /// **'No tickets yet. Start one when you need a hand.'**
+  String get helpTicketsEmpty;
+
+  /// Ticket status
+  ///
+  /// In en, this message translates to:
+  /// **'New reply'**
+  String get helpStatusNew;
+
+  /// Ticket status
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for support'**
+  String get helpStatusWaiting;
+
+  /// Ticket status
+  ///
+  /// In en, this message translates to:
+  /// **'Solved'**
+  String get helpStatusSolved;
+
+  /// Unread dot label
+  ///
+  /// In en, this message translates to:
+  /// **'Unread'**
+  String get helpUnread;
+
+  /// New ticket progress
+  ///
+  /// In en, this message translates to:
+  /// **'Step {step} of {total}'**
+  String helpNewTicketStep(int step, int total);
+
+  /// New ticket step 1 title
+  ///
+  /// In en, this message translates to:
+  /// **'What is it about?'**
+  String get helpNewTicketDepartment;
+
+  /// New ticket step 2 title
+  ///
+  /// In en, this message translates to:
+  /// **'Pick a topic'**
+  String get helpNewTicketTopic;
+
+  /// New ticket suggested answers title
+  ///
+  /// In en, this message translates to:
+  /// **'These may already help'**
+  String get helpNewTicketSuggested;
+
+  /// Continue to the message step
+  ///
+  /// In en, this message translates to:
+  /// **'Still need help'**
+  String get helpNewTicketStillNeed;
+
+  /// New ticket message step title
+  ///
+  /// In en, this message translates to:
+  /// **'Tell us what happened'**
+  String get helpNewTicketMessage;
+
+  /// Message field label
+  ///
+  /// In en, this message translates to:
+  /// **'Your message'**
+  String get helpNewTicketMessageLabel;
+
+  /// Order choice title
+  ///
+  /// In en, this message translates to:
+  /// **'Related order (optional)'**
+  String get helpNewTicketOrder;
+
+  /// Sends the new ticket
+  ///
+  /// In en, this message translates to:
+  /// **'Send ticket'**
+  String get helpNewTicketSend;
+
+  /// Toast after sending
+  ///
+  /// In en, this message translates to:
+  /// **'Ticket {code} sent'**
+  String helpNewTicketSent(String code);
+
+  /// Toast when sending fails
+  ///
+  /// In en, this message translates to:
+  /// **'Could not send the ticket. Try again.'**
+  String get helpNewTicketFailed;
+
+  /// Call sheet title
+  ///
+  /// In en, this message translates to:
+  /// **'Call support'**
+  String get helpCallTitle;
+
+  /// Call sheet hours
+  ///
+  /// In en, this message translates to:
+  /// **'Open {hours}'**
+  String helpCallHours(String hours);
+
+  /// Call sheet tag
+  ///
+  /// In en, this message translates to:
+  /// **'Open now'**
+  String get helpCallOpenNow;
+
+  /// Call sheet tag
+  ///
+  /// In en, this message translates to:
+  /// **'Closed now'**
+  String get helpCallClosed;
+
+  /// Copies the support number
+  ///
+  /// In en, this message translates to:
+  /// **'Copy {phone}'**
+  String helpCallCopy(String phone);
+
+  /// Toast after copying
+  ///
+  /// In en, this message translates to:
+  /// **'Number copied'**
+  String get helpCallCopied;
+
+  /// Message state
+  ///
+  /// In en, this message translates to:
+  /// **'Sending…'**
+  String get helpChatSending;
+
+  /// Message state
+  ///
+  /// In en, this message translates to:
+  /// **'Sent'**
+  String get helpChatSent;
+
+  /// Message state
+  ///
+  /// In en, this message translates to:
+  /// **'Delivered'**
+  String get helpChatDelivered;
+
+  /// Message state
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get helpChatRead;
+
+  /// Message state
+  ///
+  /// In en, this message translates to:
+  /// **'Not sent'**
+  String get helpChatFailed;
+
+  /// Retries a failed message
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get helpChatRetry;
+
+  /// Deletes a failed message
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get helpChatDelete;
+
+  /// Chat composer label
+  ///
+  /// In en, this message translates to:
+  /// **'Message'**
+  String get helpChatInput;
+
+  /// Chat send button
+  ///
+  /// In en, this message translates to:
+  /// **'Send'**
+  String get helpChatSend;
+
+  /// Chat empty state
+  ///
+  /// In en, this message translates to:
+  /// **'No messages yet. Say hello.'**
+  String get helpChatEmpty;
+
+  /// Chat stale note
+  ///
+  /// In en, this message translates to:
+  /// **'You are offline. Showing saved messages.'**
+  String get helpChatStale;
+
+  /// Loads older messages
+  ///
+  /// In en, this message translates to:
+  /// **'Earlier messages'**
+  String get helpChatEarlier;
+
+  /// Waiting note under the last user message
+  ///
+  /// In en, this message translates to:
+  /// **'Support usually replies in about {count} min.'**
+  String helpChatWaiting(int count);
+
+  /// Opens the add department sheet
+  ///
+  /// In en, this message translates to:
+  /// **'Add department'**
+  String get helpAddDepartment;
+
+  /// Add department sheet title
+  ///
+  /// In en, this message translates to:
+  /// **'Add a department to this chat'**
+  String get helpAddDepartmentTitle;
+
+  /// Toast after adding
+  ///
+  /// In en, this message translates to:
+  /// **'Added {department}'**
+  String helpAddDepartmentDone(String department);
+
+  /// Tickets filter
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get helpTicketsFilterAll;
+
+  /// Tickets filter
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get helpTicketsFilterOpen;
+
+  /// Tickets filter
+  ///
+  /// In en, this message translates to:
+  /// **'Solved'**
+  String get helpTicketsFilterSolved;
+
+  /// Help Home tour step 1 title
+  ///
+  /// In en, this message translates to:
+  /// **'Search first'**
+  String get helpTour1Step1Title;
+
+  /// Help Home tour step 1 body
+  ///
+  /// In en, this message translates to:
+  /// **'Type your problem in a few words. Most answers fix it in under a minute.'**
+  String get helpTour1Step1Body;
+
+  /// Help Home tour step 2 title
+  ///
+  /// In en, this message translates to:
+  /// **'Answers and tickets'**
+  String get helpTour1Step2Title;
+
+  /// Help Home tour step 2 body
+  ///
+  /// In en, this message translates to:
+  /// **'Browse answers by topic, or check the replies on tickets you\'ve sent.'**
+  String get helpTour1Step2Body;
+
+  /// Help Home tour step 3 title
+  ///
+  /// In en, this message translates to:
+  /// **'Trending questions'**
+  String get helpTour1Step3Title;
+
+  /// Help Home tour step 3 body
+  ///
+  /// In en, this message translates to:
+  /// **'What people ask most this week. Tap one to open its answer.'**
+  String get helpTour1Step3Body;
+
+  /// Help Home tour step 4 title
+  ///
+  /// In en, this message translates to:
+  /// **'Move around Help'**
+  String get helpTour1Step4Title;
+
+  /// Help Home tour step 4 body
+  ///
+  /// In en, this message translates to:
+  /// **'Switch between Home, Answers and Tickets. Search is always one tap away.'**
+  String get helpTour1Step4Body;
+
+  /// Help FAQ tour step 1 title
+  ///
+  /// In en, this message translates to:
+  /// **'Search all answers'**
+  String get helpTour2Step1Title;
+
+  /// Help FAQ tour step 1 body
+  ///
+  /// In en, this message translates to:
+  /// **'Answers cover coins, packages, prizes, payments and your account.'**
+  String get helpTour2Step1Body;
+
+  /// Help FAQ tour step 2 title
+  ///
+  /// In en, this message translates to:
+  /// **'Filter by topic'**
+  String get helpTour2Step2Title;
+
+  /// Help FAQ tour step 2 body
+  ///
+  /// In en, this message translates to:
+  /// **'Pick a topic to see only its answers. Coming from the Store opens Store answers.'**
+  String get helpTour2Step2Body;
+
+  /// Help FAQ tour step 3 title
+  ///
+  /// In en, this message translates to:
+  /// **'Open an answer'**
+  String get helpTour2Step3Title;
+
+  /// Help FAQ tour step 3 body
+  ///
+  /// In en, this message translates to:
+  /// **'At the end of each answer, tell us if it helped. Tap No and our team takes it from there.'**
+  String get helpTour2Step3Body;
+
+  /// Help Tickets tour step 1 title
+  ///
+  /// In en, this message translates to:
+  /// **'New request'**
+  String get helpTour3Step1Title;
+
+  /// Help Tickets tour step 1 body
+  ///
+  /// In en, this message translates to:
+  /// **'We show answers that match your problem first. If none of them help, you can send it.'**
+  String get helpTour3Step1Body;
+
+  /// Help Tickets tour step 2 title
+  ///
+  /// In en, this message translates to:
+  /// **'Open and solved'**
+  String get helpTour3Step2Title;
+
+  /// Help Tickets tour step 2 body
+  ///
+  /// In en, this message translates to:
+  /// **'Filter your tickets. Open ones are still with our team or waiting for you.'**
+  String get helpTour3Step2Body;
+
+  /// Help Tickets tour step 3 title
+  ///
+  /// In en, this message translates to:
+  /// **'Ticket status'**
+  String get helpTour3Step3Title;
+
+  /// Help Tickets tour step 3 body
+  ///
+  /// In en, this message translates to:
+  /// **'New reply means support answered you. Waiting means our team is on it.'**
+  String get helpTour3Step3Body;
+
+  /// Attachments section label
+  ///
+  /// In en, this message translates to:
+  /// **'Attachments'**
+  String get helpAttachments;
+
+  /// Add picture tile
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get helpAttachAdd;
+
+  /// Attachment limits (images only)
+  ///
+  /// In en, this message translates to:
+  /// **'PNG or JPG · up to 3 pictures, 5 MB each'**
+  String get helpAttachMeta;
+
+  /// Picture chooser type label
+  ///
+  /// In en, this message translates to:
+  /// **'PNG or JPG'**
+  String get helpAttachTypes;
+
+  /// Remove a picked picture
+  ///
+  /// In en, this message translates to:
+  /// **'Remove picture'**
+  String get helpAttachRemove;
+
+  /// Toast when 3 are picked
+  ///
+  /// In en, this message translates to:
+  /// **'You can add up to 3 pictures.'**
+  String get helpAttachFull;
+
+  /// Toast when the chooser fails or the file is too big
+  ///
+  /// In en, this message translates to:
+  /// **'We couldn\'t add that picture. Try another one.'**
+  String get helpAttachFailed;
+
+  /// Chat composer button label
+  ///
+  /// In en, this message translates to:
+  /// **'Add picture'**
+  String get helpChatAddPhoto;
+
+  /// Fallback name for a picture without a name
+  ///
+  /// In en, this message translates to:
+  /// **'Picture'**
+  String get helpChatPicture;
 }
 
 class _AppLocalizationsDelegate

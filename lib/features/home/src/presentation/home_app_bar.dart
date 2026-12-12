@@ -9,7 +9,10 @@ import 'package:mygame_p2e/shared/navigation/push_once.dart';
 import 'package:mygame_p2e/shared/profile/profile.dart';
 import 'package:mygame_p2e/shared/profile/avatar_image.dart';
 import 'package:mygame_p2e/shared/preferences/home_balance_visibility.dart';
+import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
+import 'package:mygame_p2e/shared/notifications/notification_bell_scope.dart';
 import 'package:mygame_p2e/shared/widgets/player_avatar.dart';
+import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
 import 'package:mygame_p2e/shared/widgets/account_avatar.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -21,6 +24,7 @@ class HomeAppBarContent extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final strings = AppLocalizations.of(context);
     final language = Localizations.localeOf(context).languageCode;
+    final bell = NotificationBellScope.maybeOf(context);
     final balance = ref.watch(balanceProvider).value;
     final showBalance = ref.watch(homeBalanceVisibleProvider).value == true;
     final profile = ref.watch(profileProvider).value;
@@ -78,17 +82,20 @@ class HomeAppBarContent extends ConsumerWidget {
               : strings.homeBalanceHidden,
         ),
         coinArtwork: const _HeaderCoinArtwork(),
-        trailingArtwork: const AssetAppIcon(
-          AppIconId.notifications,
-          style: AppIconStyle.outline,
-        ),
+        trailingArtwork: (bell?.hasUnread ?? false)
+            ? const AccountSourceArtwork(SettingsAccountArtwork.profileUnread)
+            : const AssetAppIcon(
+                AppIconId.notifications,
+                style: AppIconStyle.outline,
+              ),
         profile: AppBarAction(
           label: strings.homeProfile,
           onPressed: () => pushOnce<void>(context, AppLocations.accountMenu),
         ),
         help: AppBarAction(
           label: strings.accountDetailNotifications,
-          onPressed: _pressWithoutRoute,
+          // D-457 supersedes D-240: the bell opens the inbox.
+          onPressed: bell?.onOpen == null ? null : () => bell!.onOpen!(context),
         ),
         addCoins: AppBarAction(
           label: strings.homeAddCoins,

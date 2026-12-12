@@ -42,7 +42,7 @@ final class AuthEntryControllerProvider
 }
 
 String _$authEntryControllerHash() =>
-    r'59640e5e5e947912851bcc8d05123c16f46d6d44';
+    r'afba23ee19b7e8ded750dbd71e00c0f2671c0e7e';
 
 abstract class _$AuthEntryController extends $Notifier<AuthEntryState> {
   AuthEntryState build();

@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 part 'app_config.g.dart';
@@ -5,6 +6,27 @@ part 'app_config.g.dart';
 enum AppEnvironment { dev, stage, prod }
 
 enum BackendMode { fake, remote }
+
+/// Compile-time `APP_ENV` (D-461). A release build (`dart.vm.product`) with no
+/// `--dart-define=APP_ENV=...` is `prod`, never `dev`: a plain
+/// `flutter build apk --release` must not ship the in-app fake stack.
+const String kAppEnvironmentName = String.fromEnvironment(
+  'APP_ENV',
+  defaultValue: bool.fromEnvironment('dart.vm.product') ? 'prod' : 'dev',
+);
+
+/// Compile-time `BACKEND_MODE`; `fake` only follows a `dev` environment.
+const String kBackendModeName = String.fromEnvironment(
+  'BACKEND_MODE',
+  defaultValue: kAppEnvironmentName == 'dev' ? 'fake' : 'remote',
+);
+
+/// True in the `dev` environment: the temporary Home catalog and loopback
+/// servers run (D-159).
+const bool kDevEnvironment = kAppEnvironmentName == 'dev';
+
+/// Compile-time dead branch in remote builds: fake factories are removed.
+const bool kUseFakeBackend = kBackendModeName == 'fake';
 
 /// Compile-time environment selection; never contains secrets.
 final class AppConfig {
@@ -39,7 +61,13 @@ final class AppConfig {
   /// D-153: `Origin` header the Users policy allow-lists. No path.
   final String remoteApiOrigin;
 
-  factory AppConfig.fromValues(Map<String, String> values) {
+  /// [release] is true for a release build (`dart.vm.product`). A release
+  /// build never runs `dev` or the fake backend, and its remote URLs are
+  /// https only. `prod` is https only in every build.
+  factory AppConfig.fromValues(
+    Map<String, String> values, {
+    bool release = false,
+  }) {
     final environment = AppEnvironment.values.firstWhere(
       (e) => e.name == (values['APP_ENV'] ?? 'dev'),
       orElse: () => throw const FormatException('Invalid APP_ENV'),
@@ -54,6 +82,17 @@ final class AppConfig {
     if (environment == AppEnvironment.prod && mode == BackendMode.fake) {
       throw const FormatException('Production cannot use fake backend');
     }
+    if (release && environment == AppEnvironment.dev) {
+      throw const FormatException(
+        'A release build cannot use APP_ENV=dev; pass --dart-define=APP_ENV=stage or prod',
+      );
+    }
+    if (release && mode == BackendMode.fake) {
+      throw const FormatException(
+        'A release build cannot use the fake backend',
+      );
+    }
+    final strictTls = release || environment == AppEnvironment.prod;
     final fakeApiBase = values['FAKE_API_BASE'] ?? 'http://127.0.0.1:8787';
     final fakeMediaBase = values['FAKE_MEDIA_BASE'] ?? 'http://127.0.0.1:8788';
     final remoteApiBase = values['REMOTE_API_BASE'] ?? '';
@@ -66,6 +105,9 @@ final class AppConfig {
           (remoteUri.scheme != 'http' && remoteUri.scheme != 'https') ||
           remoteUri.host.isEmpty) {
         throw const FormatException('Invalid REMOTE_API_BASE');
+      }
+      if (strictTls && remoteUri.scheme != 'https') {
+        throw const FormatException('REMOTE_API_BASE must use https');
       }
     }
     final remoteApiOrigin = values['REMOTE_API_ORIGIN'] ?? '';
@@ -82,6 +124,18 @@ final class AppConfig {
           originUri.hasFragment) {
         throw const FormatException('Invalid REMOTE_API_ORIGIN');
       }
+      if (strictTls && originUri.scheme != 'https') {
+        throw const FormatException('REMOTE_API_ORIGIN must use https');
+      }
+    }
+    // The gateway accepts an Origin only when it equals the origin that was
+    // called, so a different value is a misconfiguration (audit 02 §1).
+    if (remoteApiBase.isNotEmpty &&
+        remoteApiOrigin.isNotEmpty &&
+        Uri.parse(remoteApiBase).origin != Uri.parse(remoteApiOrigin).origin) {
+      throw const FormatException(
+        'REMOTE_API_ORIGIN must equal the origin of REMOTE_API_BASE',
+      );
     }
     for (final (key, value) in [
       ('FAKE_API_BASE', fakeApiBase),
@@ -115,15 +169,15 @@ final class AppConfig {
     );
   }
   factory AppConfig.fromEnvironment() {
+    // P8 / D-470: the PWA is served from the player host with `/api` proxied
+    // to the gateway, so its API is same-origin and nothing is baked in.
+    final webOrigin = kIsWeb ? Uri.base.origin : '';
+    const definedBase = String.fromEnvironment('REMOTE_API_BASE');
+    const definedOrigin = String.fromEnvironment('REMOTE_API_ORIGIN');
+    final sameOrigin = webOrigin.isNotEmpty && definedBase.isEmpty;
     final config = AppConfig.fromValues({
-      'APP_ENV': const String.fromEnvironment('APP_ENV', defaultValue: 'dev'),
-      'BACKEND_MODE': const String.fromEnvironment(
-        'BACKEND_MODE',
-        defaultValue:
-            String.fromEnvironment('APP_ENV', defaultValue: 'dev') == 'dev'
-            ? 'fake'
-            : 'remote',
-      ),
+      'APP_ENV': kAppEnvironmentName,
+      'BACKEND_MODE': kBackendModeName,
       'TERMS_URL': const String.fromEnvironment('TERMS_URL'),
       'PRIVACY_URL': const String.fromEnvironment('PRIVACY_URL'),
       'FAKE_API_BASE': const String.fromEnvironment(
@@ -134,9 +188,9 @@ final class AppConfig {
         'FAKE_MEDIA_BASE',
         defaultValue: 'http://127.0.0.1:8788',
       ),
-      'REMOTE_API_BASE': const String.fromEnvironment('REMOTE_API_BASE'),
-      'REMOTE_API_ORIGIN': const String.fromEnvironment('REMOTE_API_ORIGIN'),
-    });
+      'REMOTE_API_BASE': sameOrigin ? '$webOrigin/api/persons' : definedBase,
+      'REMOTE_API_ORIGIN': sameOrigin ? webOrigin : definedOrigin,
+    }, release: const bool.fromEnvironment('dart.vm.product'));
     if (config.backendMode == BackendMode.remote &&
         config.remoteApiBase.isEmpty) {
       throw const FormatException(

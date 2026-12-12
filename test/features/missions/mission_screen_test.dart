@@ -1,5 +1,3 @@
-import 'dart:async';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -8,39 +6,59 @@ import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
 import 'package:mygame_p2e/features/missions/src/presentation/widgets/mission_ready_card.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
-import 'package:mygame_p2e/shared/platform/notification_permission.dart';
+import 'package:mygame_p2e/shared/notifications/notification_bell_scope.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 void main() {
-  testWidgets(
-    'Bell only requests system permission and coalesces pending taps',
-    (tester) async {
-      final permission = _PendingNotificationPermission();
-      final repository = _ScriptedMissions(
-        const Success(
-          MissionPage(
-            accountId: 'acc',
-            placement: 'mission',
-            wallet: MissionWallet(points: 1, coins: 2),
-            modules: [],
+  testWidgets('Bell opens the inbox through the app scope', (tester) async {
+    final repository = _ScriptedMissions(
+      const Success(
+        MissionPage(
+          accountId: 'acc',
+          placement: 'mission',
+          wallet: MissionWallet(points: 1, coins: 2),
+          modules: [],
+        ),
+      ),
+    );
+    var opened = 0;
+    await tester.pumpWidget(
+      _host(
+        repository,
+        nestedNavigator: true,
+        bell: (hasUnread: true, onOpen: (_) => opened++),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Notifications'));
+    await tester.pump();
+    expect(opened, 1);
+    expect(repository.claims, 0);
+    expect(tester.takeException(), isNull);
+  });
+  testWidgets('Bell stays disabled without an inbox destination', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      _host(
+        _ScriptedMissions(
+          const Success(
+            MissionPage(
+              accountId: 'acc',
+              placement: 'mission',
+              wallet: MissionWallet(points: 1, coins: 2),
+              modules: [],
+            ),
           ),
         ),
-      );
-      await tester.pumpWidget(
-        _host(repository, notifications: permission, nestedNavigator: true),
-      );
-      await tester.pumpAndSettle();
-      await tester.tap(find.byTooltip('Allow Notifications'));
-      await tester.pump();
-      await tester.tap(find.byTooltip('Allow Notifications'));
-      expect(permission.calls, 1);
-      permission.result.complete(NotificationPermissionStatus.denied);
-      await tester.pumpAndSettle();
-      expect(find.byType(MissionScreen), findsOneWidget);
-      expect(repository.claims, 0);
-      expect(tester.takeException(), isNull);
-    },
-  );
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Notifications'));
+    await tester.pump();
+    expect(find.byType(MissionScreen), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
   testWidgets(
     'Sponsored quest launches its server game and explains its placement',
     (tester) async {
@@ -457,15 +475,13 @@ Widget _host(
   Locale locale = const Locale('en'),
   MissionLaunchPort? launch,
   bool nestedNavigator = false,
-  NotificationPermissionPort? notifications,
+  ({bool hasUnread, void Function(BuildContext) onOpen})? bell,
 }) {
   // This helper owns a root container, not a nested product ProviderScope.
   final container = ProviderContainer(
     overrides: [
       missionsRepositoryProvider.overrideWithValue(repository),
       if (launch != null) missionLaunchPortProvider.overrideWithValue(launch),
-      if (notifications != null)
-        notificationPermissionPortProvider.overrideWithValue(notifications),
     ],
   );
   addTearDown(container.dispose);
@@ -479,6 +495,13 @@ Widget _host(
       locale: locale,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
+      builder: (context, child) => bell == null
+          ? child!
+          : NotificationBellScope(
+              hasUnread: bell.hasUnread,
+              onOpen: bell.onOpen,
+              child: child!,
+            ),
       home: nestedNavigator
           ? Navigator(
               onGenerateRoute: (_) => MaterialPageRoute<void>(
@@ -499,18 +522,6 @@ final class _SponsoredLaunch implements MissionLaunchPort {
   @override
   Future<void> launch({required String targetId, required String kind}) async {
     targets.add(targetId);
-  }
-}
-
-final class _PendingNotificationPermission
-    implements NotificationPermissionPort {
-  final result = Completer<NotificationPermissionStatus>();
-  var calls = 0;
-
-  @override
-  Future<NotificationPermissionStatus> request() {
-    calls++;
-    return result.future;
   }
 }
 

@@ -611,4 +611,11 @@ String message(AppLocalizations strings, AuthMessage value) => switch (value) {
   AuthMessage.unknown => strings.authUnknown,
   AuthMessage.urlMissing => strings.authUrlMissing,
   AuthMessage.urlFailed => strings.authUrlFailed,
+  AuthMessage.credentialsChanged => strings.authCredentialsChanged,
+  AuthMessage.onBreak => strings.authOnBreak,
+  AuthMessage.codeExpired => strings.authCodeExpired,
+  AuthMessage.contactRegistered => strings.authContactRegistered,
+  AuthMessage.ambiguousIdentifier => strings.authIdentifierAmbiguous,
+  AuthMessage.usernameTaken => strings.authUsernameTaken,
+  AuthMessage.passwordRejected => strings.authPasswordRejected,
 };

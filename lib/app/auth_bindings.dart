@@ -18,17 +18,11 @@ import 'platform/one_time_code_adapter.dart';
 import 'platform/transports.dart';
 import 'platform/session_cookie_store.dart';
 import 'platform/users_api_provider.dart';
+import 'startup/remote_session_probe.dart';
+import 'startup/session_recovery.dart';
 
 /// Compile-time dead branch in remote builds: fake factories/marker are removed.
-const _useFake =
-    String.fromEnvironment(
-      'BACKEND_MODE',
-      defaultValue:
-          String.fromEnvironment('APP_ENV', defaultValue: 'dev') == 'dev'
-          ? 'fake'
-          : 'remote',
-    ) ==
-    'fake';
+const _useFake = kUseFakeBackend;
 
 List<Override> authBindings(AppConfig config) => [
   tourReplaySessionIdentityProvider.overrideWith((ref) async {
@@ -95,6 +89,11 @@ List<Override> authBindings(AppConfig config) => [
           .update(SessionStatus.signedOut);
     };
   }),
+  // P7: the startup gate waits for the cold-start `Me` probe.
+  if (_remote(config))
+    startupSessionRecoveryProvider.overrideWith((ref) async {
+      await ref.watch(remoteSessionProbeProvider(_bind(config)).future);
+    }),
   if (_useFake && config.backendMode == BackendMode.fake)
     sessionCookieStoreProvider.overrideWith((_) => MemorySessionCookieStore()),
   externalLinkPortProvider.overrideWithValue(SystemExternalLinks(config)),

@@ -196,7 +196,8 @@ void main() {
   for (final scenario in {
     '09123456789': 'Check Your Inbox',
     'user@example.com': 'Enter Your Password',
-    'new.person@example.com': 'Check Your Inbox',
+    // Figma email registration: Username comes first, the code after the avatar.
+    'new.person@example.com': 'Choose a Username',
   }.entries) {
     testWidgets(
       'keyboard go routes ${scenario.key.contains('@') ? 'email' : 'phone'} through flow',

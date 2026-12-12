@@ -262,7 +262,7 @@ void main() {
     final header = tester.widget<PageBackAppBar>(
       find.byType(PageBackAppBar).last,
     );
-    expect(header.configuration.actions['notifications']!.onPressed, isNull);
+    expect(header.configuration.actions['notifications']!.onPressed, isNotNull);
     await tester.tap(
       find.byKey(const ValueKey('account.achievements.app-bar.back.hit')),
     );

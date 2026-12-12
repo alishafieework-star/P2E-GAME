@@ -731,6 +731,35 @@ class AppLocalizationsEn extends AppLocalizations {
   String get authPasswordForgot => 'Forgot password?';
 
   @override
+  String get authPasswordUseCode => 'Sign in with a code instead';
+
+  @override
+  String get authCredentialsChanged =>
+      'Your account details changed. Please start again.';
+
+  @override
+  String get authOnBreak =>
+      'Your account is on a break right now. Please try again later.';
+
+  @override
+  String get authCodeExpired => 'This code has expired. Get a new one.';
+
+  @override
+  String get authContactRegistered =>
+      'This number or email is already registered. Sign in instead.';
+
+  @override
+  String get authIdentifierAmbiguous =>
+      'More than one account uses this email. Sign in with your phone number instead.';
+
+  @override
+  String get authUsernameTaken => 'Not Available';
+
+  @override
+  String get authPasswordRejected =>
+      'This password was not accepted. Choose a stronger one.';
+
+  @override
   String get authPasswordLogin => 'Login';
 
   @override
@@ -784,7 +813,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get authPasswordStrong => 'Strong';
 
   @override
-  String get authPasswordRuleLength => '11–128 characters';
+  String get authPasswordRuleLength => '8–128 characters';
 
   @override
   String get authPasswordRuleNumber => 'At least a number';
@@ -2005,14 +2034,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get authUsernameRule =>
-      '5–20 letters or numbers · You can change it later';
+      '3–16 letters or numbers · You can change it later';
 
   @override
   String get authUsernameInvalid =>
       'Start with a letter. Use only letters and numbers (no spaces).';
 
   @override
-  String get authUsernameShort => 'Too short. Use 5–20 characters.';
+  String get authUsernameShort => 'Too short. Use 3–16 characters.';
 
   @override
   String get authUsernameIdeas => 'Need ideas?';
@@ -2022,9 +2051,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get authUsernameAvailable => 'Available';
-
-  @override
-  String get authUsernameTaken => 'Not Available';
 
   @override
   String get authAvatarTitle => 'Pick Your Avatar';
@@ -5857,4 +5883,722 @@ class AppLocalizationsEn extends AppLocalizations {
   String accountResponsibleHoursMinutes(String hours, String minutes) {
     return '${hours}h ${minutes}m';
   }
+
+  @override
+  String get notifSettingsTitle => 'Notification settings';
+
+  @override
+  String get notifSettingsSubtitle =>
+      'Choose what reaches you and how it sounds.';
+
+  @override
+  String get notifSummaryOn => 'Notifications are on';
+
+  @override
+  String get notifSummaryOff => 'Notifications are off';
+
+  @override
+  String get notifSummaryAllowed => 'Allowed in phone settings';
+
+  @override
+  String notifSummaryAllowedMuted(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count types muted',
+      one: '1 type muted',
+    );
+    return 'Allowed in phone settings · $_temp0';
+  }
+
+  @override
+  String get notifSummaryBlocked =>
+      'Blocked in phone settings. Tap to open them.';
+
+  @override
+  String notifSummaryPaused(String time) {
+    return 'Paused until $time';
+  }
+
+  @override
+  String get notifGroupTypes => 'Notify me about';
+
+  @override
+  String get notifGroupSound => 'Sound & vibration';
+
+  @override
+  String get notifGroupQuiet => 'Quiet hours';
+
+  @override
+  String get notifGroupDelivery => 'Delivery';
+
+  @override
+  String get notifTypeMissions => 'Missions & quests';
+
+  @override
+  String get notifTypeRewards => 'Rewards & claims';
+
+  @override
+  String get notifTypeFriends => 'Friends & messages';
+
+  @override
+  String get notifTypeClan => 'Clan';
+
+  @override
+  String get notifTypeEvents => 'Tournaments & events';
+
+  @override
+  String get notifTypeUpdates => 'Game updates';
+
+  @override
+  String get notifTypeShop => 'Shop offers';
+
+  @override
+  String get notifTypeWallet => 'Wallet & security';
+
+  @override
+  String get notifAlwaysOn => 'Always on';
+
+  @override
+  String get notifWalletNote =>
+      'Wallet and security alerts can\'t be turned off. They protect your money and your account.';
+
+  @override
+  String get notifSound => 'Notification sound';
+
+  @override
+  String get notifVibration => 'Vibration';
+
+  @override
+  String get notifBanners => 'Banners while playing';
+
+  @override
+  String get notifBannersHint =>
+      'A small banner on top, your game keeps running';
+
+  @override
+  String get notifBadge => 'Badge on app icon';
+
+  @override
+  String get notifSoundChime => 'Chime';
+
+  @override
+  String get notifSoundCoinDrop => 'Coin drop';
+
+  @override
+  String get notifSoundLevelUp => 'Level up';
+
+  @override
+  String get notifSoundSoftPop => 'Soft pop';
+
+  @override
+  String get notifSoundNone => 'None';
+
+  @override
+  String get notifVibrationOff => 'Off';
+
+  @override
+  String get notifVibrationShort => 'Short';
+
+  @override
+  String get notifVibrationLong => 'Long';
+
+  @override
+  String get notifVibrationHeartbeat => 'Heartbeat';
+
+  @override
+  String get notifDefault => 'Default';
+
+  @override
+  String get notifQuiet => 'Quiet hours';
+
+  @override
+  String get notifQuietHint => 'No sound or banners. Alerts wait in your inbox';
+
+  @override
+  String get notifQuietOff => 'Off';
+
+  @override
+  String notifQuietRange(String from, String to) {
+    return '$from – $to';
+  }
+
+  @override
+  String get notifPause => 'Pause all notifications';
+
+  @override
+  String get notifPauseTitle => 'Pause notifications';
+
+  @override
+  String get notifPauseOneHour => 'For 1 hour';
+
+  @override
+  String get notifPauseEightHours => 'For 8 hours';
+
+  @override
+  String get notifPauseOneDay => 'For 24 hours';
+
+  @override
+  String notifPauseUntil(String time) {
+    return 'Until $time';
+  }
+
+  @override
+  String get notifDeliveryPush => 'Push notifications';
+
+  @override
+  String get notifDeliveryEmail => 'Email';
+
+  @override
+  String get notifDeliveryEmailHint => 'Weekly summary only';
+
+  @override
+  String get notifDeliverySms => 'SMS';
+
+  @override
+  String get notifDeliverySmsHint => 'Payments and security only';
+
+  @override
+  String get notifSave => 'Save';
+
+  @override
+  String get notifCancel => 'Cancel';
+
+  @override
+  String get notifQuietSheetHint =>
+      'Alerts that arrive in this window wait silently in your inbox.';
+
+  @override
+  String get notifFrom => 'From';
+
+  @override
+  String get notifTo => 'To';
+
+  @override
+  String get notifUrgent => 'Let urgent alerts through';
+
+  @override
+  String get notifUrgentHint => 'Security alerts and calls from friends';
+
+  @override
+  String get notifDay0 => 'S';
+
+  @override
+  String get notifDay1 => 'M';
+
+  @override
+  String get notifDay2 => 'T';
+
+  @override
+  String get notifDay3 => 'W';
+
+  @override
+  String get notifDay4 => 'T';
+
+  @override
+  String get notifDay5 => 'F';
+
+  @override
+  String get notifDay6 => 'S';
+
+  @override
+  String get notifSaveFailed => 'Couldn\'t save your change. Try again.';
+
+  @override
+  String get notifLoadFailed => 'Couldn\'t load notification settings.';
+
+  @override
+  String get notifRetry => 'Try again';
+
+  @override
+  String get notifOpenPhoneSettings => 'Open phone settings';
+
+  @override
+  String get notifHour => 'Hour';
+
+  @override
+  String get notifMinute => 'Minute';
+
+  @override
+  String get notifInboxTitle => 'Notifications';
+
+  @override
+  String get notifMarkAllRead => 'Mark all read';
+
+  @override
+  String get notifTabAll => 'All';
+
+  @override
+  String get notifTabRewards => 'Rewards';
+
+  @override
+  String get notifTabSocial => 'Social';
+
+  @override
+  String get notifTabGames => 'Games';
+
+  @override
+  String get notifTabAccount => 'Account';
+
+  @override
+  String get notifDayToday => 'Today';
+
+  @override
+  String get notifDayEarlier => 'Earlier';
+
+  @override
+  String get notifActionClaim => 'Claim';
+
+  @override
+  String get notifActionAccept => 'Accept';
+
+  @override
+  String get notifActionDecline => 'Decline';
+
+  @override
+  String get notifRemoved => 'Notification removed';
+
+  @override
+  String get notifUndo => 'Undo';
+
+  @override
+  String get notifDismissToast => 'Close';
+
+  @override
+  String get notifSettingsLink => 'Notification settings';
+
+  @override
+  String get notifInboxEmptyTitle => 'You are all caught up';
+
+  @override
+  String get notifInboxEmptyDetail => 'New alerts will show up here.';
+
+  @override
+  String get notifInboxEmptyTabDetail => 'Nothing in this tab yet.';
+
+  @override
+  String get notifInboxFailed =>
+      'Couldn\'t load your notifications. Check your connection and try again.';
+
+  @override
+  String get notifInboxStale =>
+      'You\'re offline. Showing your last saved list.';
+
+  @override
+  String get notifActionFailed => 'That didn\'t work. Please try again.';
+
+  @override
+  String get notifUnread => 'Unread';
+
+  @override
+  String get notifTimeNow => 'now';
+
+  @override
+  String notifTimeMinutes(int count) {
+    return '${count}m';
+  }
+
+  @override
+  String notifTimeHours(int count) {
+    return '${count}h';
+  }
+
+  @override
+  String get notifTimeYesterday => 'Yesterday';
+
+  @override
+  String get helpTitle => 'Help Center';
+
+  @override
+  String get helpGreeting => 'How can we help?';
+
+  @override
+  String get helpSupportOnline => 'Support online';
+
+  @override
+  String get helpSupportOffline => 'Support offline';
+
+  @override
+  String helpReplyMinutes(int count) {
+    return 'Replies in about $count min';
+  }
+
+  @override
+  String get helpSearchHint => 'Search answers';
+
+  @override
+  String get helpSearchAction => 'Search';
+
+  @override
+  String get helpSearchClear => 'Clear search';
+
+  @override
+  String get helpQuickAnswers => 'Answers';
+
+  @override
+  String helpQuickAnswersMeta(int count) {
+    return '$count answers';
+  }
+
+  @override
+  String get helpQuickTickets => 'My tickets';
+
+  @override
+  String helpQuickTicketsMeta(int count) {
+    return '$count new replies';
+  }
+
+  @override
+  String get helpTrending => 'Trending questions';
+
+  @override
+  String get helpTabHome => 'Home';
+
+  @override
+  String get helpTabFaq => 'FAQ';
+
+  @override
+  String get helpTabTickets => 'Tickets';
+
+  @override
+  String get helpTicketsSoon => 'Your tickets will appear here.';
+
+  @override
+  String get helpAnswersTitle => 'Answers';
+
+  @override
+  String helpAnswersSubtitle(int count, int topics) {
+    return '$count answers across $topics topics';
+  }
+
+  @override
+  String get helpCategoryAll => 'All';
+
+  @override
+  String get helpDeptStore => 'Store';
+
+  @override
+  String get helpDeptPayments => 'Payments';
+
+  @override
+  String get helpDeptMissions => 'Missions';
+
+  @override
+  String get helpDeptGames => 'Games';
+
+  @override
+  String get helpDeptAccount => 'Account';
+
+  @override
+  String get helpDeptOther => 'Other';
+
+  @override
+  String get helpMostAsked => 'Most asked';
+
+  @override
+  String helpSeeAll(int count) {
+    return 'See all $count';
+  }
+
+  @override
+  String helpResultsTitle(int count, String query) {
+    return '$count answers for “$query”';
+  }
+
+  @override
+  String get helpNoResults =>
+      'No answers found. Send us a ticket and we will help.';
+
+  @override
+  String get helpFailed => 'Help is not available right now.';
+
+  @override
+  String get helpRetry => 'Try again';
+
+  @override
+  String helpUpdated(String date) {
+    return 'Updated $date';
+  }
+
+  @override
+  String helpMinutesRead(int count) {
+    return '$count min read';
+  }
+
+  @override
+  String helpHelpfulCount(int count) {
+    return '$count found this helpful';
+  }
+
+  @override
+  String get helpHelpfulPrompt => 'Was this answer helpful?';
+
+  @override
+  String get helpYes => 'Yes, thanks';
+
+  @override
+  String get helpNo => 'Not really';
+
+  @override
+  String get helpGlad => 'Glad it is sorted';
+
+  @override
+  String get helpSorry => 'Sorry it did not help';
+
+  @override
+  String get helpSendTicket => 'Send a ticket';
+
+  @override
+  String get helpCallSupport => 'Call support';
+
+  @override
+  String get helpRelated => 'Related answers';
+
+  @override
+  String get helpTicketsFlowSoon => 'Tickets are coming soon.';
+
+  @override
+  String get helpTicketsTitle => 'Tickets';
+
+  @override
+  String helpTicketsSubtitle(int count) {
+    return '$count tickets';
+  }
+
+  @override
+  String get helpNewTicket => 'New ticket';
+
+  @override
+  String get helpTicketsEmpty =>
+      'No tickets yet. Start one when you need a hand.';
+
+  @override
+  String get helpStatusNew => 'New reply';
+
+  @override
+  String get helpStatusWaiting => 'Waiting for support';
+
+  @override
+  String get helpStatusSolved => 'Solved';
+
+  @override
+  String get helpUnread => 'Unread';
+
+  @override
+  String helpNewTicketStep(int step, int total) {
+    return 'Step $step of $total';
+  }
+
+  @override
+  String get helpNewTicketDepartment => 'What is it about?';
+
+  @override
+  String get helpNewTicketTopic => 'Pick a topic';
+
+  @override
+  String get helpNewTicketSuggested => 'These may already help';
+
+  @override
+  String get helpNewTicketStillNeed => 'Still need help';
+
+  @override
+  String get helpNewTicketMessage => 'Tell us what happened';
+
+  @override
+  String get helpNewTicketMessageLabel => 'Your message';
+
+  @override
+  String get helpNewTicketOrder => 'Related order (optional)';
+
+  @override
+  String get helpNewTicketSend => 'Send ticket';
+
+  @override
+  String helpNewTicketSent(String code) {
+    return 'Ticket $code sent';
+  }
+
+  @override
+  String get helpNewTicketFailed => 'Could not send the ticket. Try again.';
+
+  @override
+  String get helpCallTitle => 'Call support';
+
+  @override
+  String helpCallHours(String hours) {
+    return 'Open $hours';
+  }
+
+  @override
+  String get helpCallOpenNow => 'Open now';
+
+  @override
+  String get helpCallClosed => 'Closed now';
+
+  @override
+  String helpCallCopy(String phone) {
+    return 'Copy $phone';
+  }
+
+  @override
+  String get helpCallCopied => 'Number copied';
+
+  @override
+  String get helpChatSending => 'Sending…';
+
+  @override
+  String get helpChatSent => 'Sent';
+
+  @override
+  String get helpChatDelivered => 'Delivered';
+
+  @override
+  String get helpChatRead => 'Read';
+
+  @override
+  String get helpChatFailed => 'Not sent';
+
+  @override
+  String get helpChatRetry => 'Retry';
+
+  @override
+  String get helpChatDelete => 'Delete';
+
+  @override
+  String get helpChatInput => 'Message';
+
+  @override
+  String get helpChatSend => 'Send';
+
+  @override
+  String get helpChatEmpty => 'No messages yet. Say hello.';
+
+  @override
+  String get helpChatStale => 'You are offline. Showing saved messages.';
+
+  @override
+  String get helpChatEarlier => 'Earlier messages';
+
+  @override
+  String helpChatWaiting(int count) {
+    return 'Support usually replies in about $count min.';
+  }
+
+  @override
+  String get helpAddDepartment => 'Add department';
+
+  @override
+  String get helpAddDepartmentTitle => 'Add a department to this chat';
+
+  @override
+  String helpAddDepartmentDone(String department) {
+    return 'Added $department';
+  }
+
+  @override
+  String get helpTicketsFilterAll => 'All';
+
+  @override
+  String get helpTicketsFilterOpen => 'Open';
+
+  @override
+  String get helpTicketsFilterSolved => 'Solved';
+
+  @override
+  String get helpTour1Step1Title => 'Search first';
+
+  @override
+  String get helpTour1Step1Body =>
+      'Type your problem in a few words. Most answers fix it in under a minute.';
+
+  @override
+  String get helpTour1Step2Title => 'Answers and tickets';
+
+  @override
+  String get helpTour1Step2Body =>
+      'Browse answers by topic, or check the replies on tickets you\'ve sent.';
+
+  @override
+  String get helpTour1Step3Title => 'Trending questions';
+
+  @override
+  String get helpTour1Step3Body =>
+      'What people ask most this week. Tap one to open its answer.';
+
+  @override
+  String get helpTour1Step4Title => 'Move around Help';
+
+  @override
+  String get helpTour1Step4Body =>
+      'Switch between Home, Answers and Tickets. Search is always one tap away.';
+
+  @override
+  String get helpTour2Step1Title => 'Search all answers';
+
+  @override
+  String get helpTour2Step1Body =>
+      'Answers cover coins, packages, prizes, payments and your account.';
+
+  @override
+  String get helpTour2Step2Title => 'Filter by topic';
+
+  @override
+  String get helpTour2Step2Body =>
+      'Pick a topic to see only its answers. Coming from the Store opens Store answers.';
+
+  @override
+  String get helpTour2Step3Title => 'Open an answer';
+
+  @override
+  String get helpTour2Step3Body =>
+      'At the end of each answer, tell us if it helped. Tap No and our team takes it from there.';
+
+  @override
+  String get helpTour3Step1Title => 'New request';
+
+  @override
+  String get helpTour3Step1Body =>
+      'We show answers that match your problem first. If none of them help, you can send it.';
+
+  @override
+  String get helpTour3Step2Title => 'Open and solved';
+
+  @override
+  String get helpTour3Step2Body =>
+      'Filter your tickets. Open ones are still with our team or waiting for you.';
+
+  @override
+  String get helpTour3Step3Title => 'Ticket status';
+
+  @override
+  String get helpTour3Step3Body =>
+      'New reply means support answered you. Waiting means our team is on it.';
+
+  @override
+  String get helpAttachments => 'Attachments';
+
+  @override
+  String get helpAttachAdd => 'Add';
+
+  @override
+  String get helpAttachMeta => 'PNG or JPG · up to 3 pictures, 5 MB each';
+
+  @override
+  String get helpAttachTypes => 'PNG or JPG';
+
+  @override
+  String get helpAttachRemove => 'Remove picture';
+
+  @override
+  String get helpAttachFull => 'You can add up to 3 pictures.';
+
+  @override
+  String get helpAttachFailed =>
+      'We couldn\'t add that picture. Try another one.';
+
+  @override
+  String get helpChatAddPhoto => 'Add picture';
+
+  @override
+  String get helpChatPicture => 'Picture';
 }

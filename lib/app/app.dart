@@ -8,12 +8,18 @@ import 'package:p2e_design_system/design_system.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../features/games/games.dart';
+import '../shared/navigation/app_locations.dart';
+import '../shared/navigation/push_once.dart';
+import '../shared/notifications/notification_status.dart';
+import '../shared/session/session.dart';
+import '../shared/notifications/notification_bell_scope.dart';
 import '../l10n/generated/app_localizations.dart';
 import '../core/platform/device_inputs.dart';
 import '../shared/preferences/device_motion_preference.dart';
 import '../shared/preferences/device_haptic_preferences.dart';
 import '../shared/platform/app_haptics.dart';
 import '../shared/platform/menu_feedback.dart';
+import 'notification_delivery_host.dart';
 import 'router/app_router.dart';
 import 'router/auth_transition.dart';
 import 'platform/system_chrome.dart';
@@ -94,6 +100,9 @@ class P2EApp extends ConsumerWidget {
     final recoveryPending =
         startup == StartupState.sessionCheck &&
         ref.read(startupSessionRecoveryProvider).isLoading;
+    final signedIn =
+        ref.watch(sessionControllerProvider) == SessionStatus.signedIn;
+    final unreadNotifications = ref.watch(unreadNotificationCountProvider);
     return MaterialApp.router(
       debugShowCheckedModeBanner: false,
       onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
@@ -129,7 +138,17 @@ class P2EApp extends ConsumerWidget {
                         onRetry: () =>
                             ref.invalidate(startupSessionRecoveryProvider),
                       )
-                    : child!,
+                    : NotificationBellScope(
+                        hasUnread: unreadNotifications > 0,
+                        onOpen: signedIn
+                            ? (target) => pushOnce<void>(
+                                target,
+                                AppLocations.notifications,
+                                origin: RouteOrigin.account,
+                              )
+                            : null,
+                        child: NotificationDeliveryHost(child: child!),
+                      ),
               ),
             ),
           ),

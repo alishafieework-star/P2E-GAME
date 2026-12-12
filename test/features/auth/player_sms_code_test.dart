@@ -45,8 +45,31 @@ void main() {
 
   test('a prefix whose digit count is not five stays unsegmented', () {
     expect(PlayerSmsCode.isSegmented(challenge(digits: 4)), isFalse);
-    final email = challenge(prefix: 'GAME-', digits: 13);
+    final email = challenge(prefix: 'GAME-', digits: 8);
     expect(PlayerSmsCode.isSegmented(email), isFalse);
-    expect(PlayerSmsCode.wireDigits('GAME-12345678', email), 'GAME-12345678');
+    expect(PlayerSmsCode.wireDigits('12345678', email), '12345678');
+  });
+
+  test('an unsegmented real code sends only exact ASCII digits (D-461)', () {
+    final other = challenge(prefix: 'GAME-', digits: 8);
+    // Persian and Arabic-Indic digits are normalized; outer spaces trimmed.
+    expect(PlayerSmsCode.wireDigits(' ۱۲۳۴۵۶۷۸ ', other), '12345678');
+    expect(PlayerSmsCode.wireDigits('٠١٢٣٤٥٦٧', other), '01234567');
+    // Anything else would burn a server attempt, so it is never produced.
+    expect(PlayerSmsCode.wireDigits('GAME-12345678', other), isNull);
+    expect(PlayerSmsCode.wireDigits('1234567a', other), isNull);
+    expect(PlayerSmsCode.wireDigits('1234567', other), isNull);
+    expect(PlayerSmsCode.wireDigits('123456789', other), isNull);
+    expect(PlayerSmsCode.wireDigits('1234 5678', other), isNull);
+    // A challenge without a prefix is the development fake: alphanumeric.
+    final fake = challenge(prefix: '', digits: 6);
+    expect(PlayerSmsCode.wireDigits('A1B2C3', fake), 'A1B2C3');
+  });
+
+  test('the segmented shape still needs the exact digit count', () {
+    final active = challenge();
+    expect(PlayerSmsCode.wireDigits('P50069', active), '50069');
+    expect(PlayerSmsCode.wireDigits('P5006', active), isNull);
+    expect(PlayerSmsCode.wireDigits('Q50069', active), isNull);
   });
 }

@@ -9,6 +9,23 @@ import '../platform/transports.dart';
 import '../platform/users_api_provider.dart';
 import 'registration_resume.dart';
 
+/// One cold-start `Me` probe per app run (P7). The startup gate waits for it,
+/// so a restored session never flashes the Entry screen, and
+/// [RemoteSessionRestore] reuses the same answer. A failure is signed out.
+final remoteSessionProbeProvider = FutureProvider.family<bool, UsersApiBind>((
+  ref,
+  bind,
+) async {
+  await ref.read(jsonHttpTransportProvider).ready;
+  final signedIn = await ref.read(usersApiClientProvider(bind)).restorePlayer();
+  if (signedIn &&
+      ref.mounted &&
+      ref.read(sessionControllerProvider) == SessionStatus.signedOut) {
+    ref.read(sessionControllerProvider.notifier).update(SessionStatus.signedIn);
+  }
+  return signedIn;
+});
+
 /// D-152: cold start asks `GET general/auth/Me`. A player (`userType` 4)
 /// restores `signedIn`. Network failures stay signed out. A journey that
 /// already signed in is left alone (D-139).
@@ -43,15 +60,10 @@ class _RemoteSessionRestoreState extends ConsumerState<RemoteSessionRestore> {
       return;
     }
     if (ref.read(sessionControllerProvider) != SessionStatus.signedOut) return;
-    await ref.read(jsonHttpTransportProvider).ready;
-    if (!mounted) return;
-    if (ref.read(sessionControllerProvider) != SessionStatus.signedOut) return;
-    final client = ref.read(
-      usersApiClientProvider(
-        UsersApiBind(config.remoteApiBase, config.remoteApiOrigin),
-      ),
-    );
-    final signedIn = await client.restorePlayer();
+    final bind = UsersApiBind(config.remoteApiBase, config.remoteApiOrigin);
+    final client = ref.read(usersApiClientProvider(bind));
+    final signedIn = await ref.read(remoteSessionProbeProvider(bind).future);
+
     if (!mounted) return;
     if (ref.read(sessionControllerProvider) != SessionStatus.signedOut) return;
     if (signedIn) {
@@ -63,7 +75,7 @@ class _RemoteSessionRestoreState extends ConsumerState<RemoteSessionRestore> {
     final resume = await client.resumeRegistration();
     if (!mounted) return;
     if (ref.read(sessionControllerProvider) != SessionStatus.signedOut) return;
-    final flow = resume == null ? null : _resumeFlow(resume);
+    final flow = resume == null ? null : resumeFlowFor(resume);
     if (flow == null) return;
     ref.read(authFlowProvider.notifier).accept(flow);
     ref.read(registrationResumeLockProvider.notifier).engage();
@@ -76,27 +88,32 @@ class _RemoteSessionRestoreState extends ConsumerState<RemoteSessionRestore> {
   }
 }
 
-AuthFlowResult? _resumeFlow(RegistrationResume resume) {
-  if (resume.step <= 2) {
-    final challenge = resume.challenge?.toDomain();
-    if (challenge == null) return null;
-    return AccountJourney(
-      AuthStep.verify,
-      phoneRaw: resume.maskedMobile,
-      challenge: challenge,
-    );
+/// The server's `step` is the last step the player COMPLETED: 1 code sent,
+/// 2 code verified, 3 username saved, 4 account created (D-461, backend
+/// `PlayerRegistrationStep`). The screen to open is the next one.
+@visibleForTesting
+AuthFlowResult? resumeFlowFor(RegistrationResume resume) {
+  switch (resume.step) {
+    case 1:
+      final challenge = resume.challenge?.toDomain();
+      if (challenge == null) return null;
+      return AccountJourney(
+        AuthStep.verify,
+        phoneRaw: resume.maskedMobile,
+        challenge: challenge,
+      );
+    case 2:
+      return AccountJourney(AuthStep.username, phoneRaw: resume.maskedMobile);
+    case 3:
+      if (resume.userName.isEmpty) return null;
+      return AccountJourney(
+        AuthStep.createPassword,
+        phoneRaw: resume.maskedMobile,
+        username: resume.userName,
+      );
+    default:
+      // The account exists but no session was opened: the player signs in
+      // with the password from Entry. There is nothing to resume.
+      return null;
   }
-  if (resume.step == 3) {
-    return AccountJourney(
-      AuthStep.username,
-      phoneRaw: resume.maskedMobile,
-      username: resume.userName,
-    );
-  }
-  if (resume.userName.isEmpty) return null;
-  return AccountJourney(
-    AuthStep.createPassword,
-    phoneRaw: resume.maskedMobile,
-    username: resume.userName,
-  );
 }

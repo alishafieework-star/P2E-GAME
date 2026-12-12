@@ -730,6 +730,14 @@
   "authPasswordHide": "Hide password",
   "authPasswordRemember": "Remember me",
   "authPasswordForgot": "Forgot password?",
+  "authPasswordUseCode": "Sign in with a code instead",
+  "authCredentialsChanged": "Your account details changed. Please start again.",
+  "authOnBreak": "Your account is on a break right now. Please try again later.",
+  "authCodeExpired": "This code has expired. Get a new one.",
+  "authContactRegistered": "This number or email is already registered. Sign in instead.",
+  "authIdentifierAmbiguous": "More than one account uses this email. Sign in with your phone number instead.",
+  "authUsernameTaken": "That username was just taken. Pick another one.",
+  "authPasswordRejected": "This password was not accepted. Choose a stronger one.",
   "authPasswordLogin": "Login",
   "authPasswordInvalid": "That password is not correct. Please try again.",
   "authResetWrongEmail": "Wrong Email?",
@@ -747,7 +755,7 @@
   "authPasswordFair": "Fair",
   "authPasswordGood": "Good",
   "authPasswordStrong": "Strong",
-  "authPasswordRuleLength": "11–128 characters",
+  "authPasswordRuleLength": "8–128 characters",
   "authPasswordRuleNumber": "At least a number",
   "authPasswordRuleCase": "Upper & lowercase",
   "authPasswordRuleSymbol": "A symbol (#, !, @, ...)",
@@ -2462,9 +2470,9 @@
   "authUsernameBody": "Pick a name others will see.",
   "authUsernameLabel": "Nickname",
   "authUsernameHint": "Enter your nickname here",
-  "authUsernameRule": "5–20 letters or numbers · You can change it later",
+  "authUsernameRule": "3–16 letters or numbers · You can change it later",
   "authUsernameInvalid": "Start with a letter. Use only letters and numbers (no spaces).",
-  "authUsernameShort": "Too short. Use 5–20 characters.",
+  "authUsernameShort": "Too short. Use 3–16 characters.",
   "authUsernameIdeas": "Need ideas?",
   "authUsernameChecking": "Checking",
   "authUsernameAvailable": "Available",
@@ -6384,5 +6392,600 @@
   "accountResponsibleHours": "{count}h",
   "@accountResponsibleHours": {"placeholders": {"count": {"type": "String"}}},
   "accountResponsibleHoursMinutes": "{hours}h {minutes}m",
-  "@accountResponsibleHoursMinutes": {"placeholders": {"hours": {"type": "String"}, "minutes": {"type": "String"}}}
+  "@accountResponsibleHoursMinutes": {"placeholders": {"hours": {"type": "String"}, "minutes": {"type": "String"}}},
+  "notifSettingsTitle": "Notification settings",
+  "@notifSettingsTitle": {
+    "description": "Notification settings page title"
+  },
+  "notifSettingsSubtitle": "Choose what reaches you and how it sounds.",
+  "@notifSettingsSubtitle": {
+    "description": "Notification settings page subtitle"
+  },
+  "notifSummaryOn": "Notifications are on",
+  "@notifSummaryOn": {
+    "description": "Master switch title when on"
+  },
+  "notifSummaryOff": "Notifications are off",
+  "@notifSummaryOff": {
+    "description": "Master switch title when off"
+  },
+  "notifSummaryAllowed": "Allowed in phone settings",
+  "@notifSummaryAllowed": {
+    "description": "Master switch detail when the phone allows notifications and none is muted"
+  },
+  "notifSummaryAllowedMuted": "Allowed in phone settings · {count, plural, =1{1 type muted} other{{count} types muted}}",
+  "@notifSummaryAllowedMuted": {
+    "description": "Master switch detail with the number of muted types",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifSummaryBlocked": "Blocked in phone settings. Tap to open them.",
+  "@notifSummaryBlocked": {
+    "description": "Master switch detail when the phone blocks notifications"
+  },
+  "notifSummaryPaused": "Paused until {time}",
+  "@notifSummaryPaused": {
+    "description": "Master switch detail while all notifications are paused",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notifGroupTypes": "Notify me about",
+  "@notifGroupTypes": {
+    "description": "Group title: notification types"
+  },
+  "notifGroupSound": "Sound & vibration",
+  "@notifGroupSound": {
+    "description": "Group title: sound and vibration"
+  },
+  "notifGroupQuiet": "Quiet hours",
+  "@notifGroupQuiet": {
+    "description": "Group title: quiet hours"
+  },
+  "notifGroupDelivery": "Delivery",
+  "@notifGroupDelivery": {
+    "description": "Group title: delivery channels"
+  },
+  "notifTypeMissions": "Missions & quests",
+  "@notifTypeMissions": {
+    "description": "Notification type"
+  },
+  "notifTypeRewards": "Rewards & claims",
+  "@notifTypeRewards": {
+    "description": "Notification type"
+  },
+  "notifTypeFriends": "Friends & messages",
+  "@notifTypeFriends": {
+    "description": "Notification type"
+  },
+  "notifTypeClan": "Clan",
+  "@notifTypeClan": {
+    "description": "Notification type"
+  },
+  "notifTypeEvents": "Tournaments & events",
+  "@notifTypeEvents": {
+    "description": "Notification type"
+  },
+  "notifTypeUpdates": "Game updates",
+  "@notifTypeUpdates": {
+    "description": "Notification type"
+  },
+  "notifTypeShop": "Shop offers",
+  "@notifTypeShop": {
+    "description": "Notification type"
+  },
+  "notifTypeWallet": "Wallet & security",
+  "@notifTypeWallet": {
+    "description": "Notification type that cannot be turned off"
+  },
+  "notifAlwaysOn": "Always on",
+  "@notifAlwaysOn": {
+    "description": "Value shown for the wallet and security type"
+  },
+  "notifWalletNote": "Wallet and security alerts can't be turned off. They protect your money and your account.",
+  "@notifWalletNote": {
+    "description": "Note under the notification types"
+  },
+  "notifSound": "Notification sound",
+  "@notifSound": {
+    "description": "Row label"
+  },
+  "notifVibration": "Vibration",
+  "@notifVibration": {
+    "description": "Row label"
+  },
+  "notifBanners": "Banners while playing",
+  "@notifBanners": {
+    "description": "Row label"
+  },
+  "notifBannersHint": "A small banner on top, your game keeps running",
+  "@notifBannersHint": {
+    "description": "Row detail"
+  },
+  "notifBadge": "Badge on app icon",
+  "@notifBadge": {
+    "description": "Row label"
+  },
+  "notifSoundChime": "Chime",
+  "@notifSoundChime": {
+    "description": "Sound name"
+  },
+  "notifSoundCoinDrop": "Coin drop",
+  "@notifSoundCoinDrop": {
+    "description": "Sound name"
+  },
+  "notifSoundLevelUp": "Level up",
+  "@notifSoundLevelUp": {
+    "description": "Sound name"
+  },
+  "notifSoundSoftPop": "Soft pop",
+  "@notifSoundSoftPop": {
+    "description": "Sound name"
+  },
+  "notifSoundNone": "None",
+  "@notifSoundNone": {
+    "description": "Sound name: silent"
+  },
+  "notifVibrationOff": "Off",
+  "@notifVibrationOff": {
+    "description": "Vibration pattern name"
+  },
+  "notifVibrationShort": "Short",
+  "@notifVibrationShort": {
+    "description": "Vibration pattern name"
+  },
+  "notifVibrationLong": "Long",
+  "@notifVibrationLong": {
+    "description": "Vibration pattern name"
+  },
+  "notifVibrationHeartbeat": "Heartbeat",
+  "@notifVibrationHeartbeat": {
+    "description": "Vibration pattern name"
+  },
+  "notifDefault": "Default",
+  "@notifDefault": {
+    "description": "Caption under the default option"
+  },
+  "notifQuiet": "Quiet hours",
+  "@notifQuiet": {
+    "description": "Row label"
+  },
+  "notifQuietHint": "No sound or banners. Alerts wait in your inbox",
+  "@notifQuietHint": {
+    "description": "Row detail"
+  },
+  "notifQuietOff": "Off",
+  "@notifQuietOff": {
+    "description": "Value of quiet hours or pause when off"
+  },
+  "notifQuietRange": "{from} – {to}",
+  "@notifQuietRange": {
+    "description": "Quiet hours value, e.g. 23:00 – 08:00",
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "notifPause": "Pause all notifications",
+  "@notifPause": {
+    "description": "Row label"
+  },
+  "notifPauseTitle": "Pause notifications",
+  "@notifPauseTitle": {
+    "description": "Pause sheet title"
+  },
+  "notifPauseOneHour": "For 1 hour",
+  "@notifPauseOneHour": {
+    "description": "Pause option"
+  },
+  "notifPauseEightHours": "For 8 hours",
+  "@notifPauseEightHours": {
+    "description": "Pause option"
+  },
+  "notifPauseOneDay": "For 24 hours",
+  "@notifPauseOneDay": {
+    "description": "Pause option"
+  },
+  "notifPauseUntil": "Until {time}",
+  "@notifPauseUntil": {
+    "description": "Pause value while active",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notifDeliveryPush": "Push notifications",
+  "@notifDeliveryPush": {
+    "description": "Row label"
+  },
+  "notifDeliveryEmail": "Email",
+  "@notifDeliveryEmail": {
+    "description": "Row label"
+  },
+  "notifDeliveryEmailHint": "Weekly summary only",
+  "@notifDeliveryEmailHint": {
+    "description": "Row detail"
+  },
+  "notifDeliverySms": "SMS",
+  "@notifDeliverySms": {
+    "description": "Row label"
+  },
+  "notifDeliverySmsHint": "Payments and security only",
+  "@notifDeliverySmsHint": {
+    "description": "Row detail"
+  },
+  "notifSave": "Save",
+  "@notifSave": {
+    "description": "Sheet primary action"
+  },
+  "notifCancel": "Cancel",
+  "@notifCancel": {
+    "description": "Sheet secondary action"
+  },
+  "notifQuietSheetHint": "Alerts that arrive in this window wait silently in your inbox.",
+  "@notifQuietSheetHint": {
+    "description": "Quiet hours sheet description"
+  },
+  "notifFrom": "From",
+  "@notifFrom": {
+    "description": "Quiet hours start"
+  },
+  "notifTo": "To",
+  "@notifTo": {
+    "description": "Quiet hours end"
+  },
+  "notifUrgent": "Let urgent alerts through",
+  "@notifUrgent": {
+    "description": "Quiet hours toggle"
+  },
+  "notifUrgentHint": "Security alerts and calls from friends",
+  "@notifUrgentHint": {
+    "description": "Quiet hours toggle detail"
+  },
+  "notifDay0": "S",
+  "@notifDay0": {
+    "description": "Sunday initial"
+  },
+  "notifDay1": "M",
+  "@notifDay1": {
+    "description": "Monday initial"
+  },
+  "notifDay2": "T",
+  "@notifDay2": {
+    "description": "Tuesday initial"
+  },
+  "notifDay3": "W",
+  "@notifDay3": {
+    "description": "Wednesday initial"
+  },
+  "notifDay4": "T",
+  "@notifDay4": {
+    "description": "Thursday initial"
+  },
+  "notifDay5": "F",
+  "@notifDay5": {
+    "description": "Friday initial"
+  },
+  "notifDay6": "S",
+  "@notifDay6": {
+    "description": "Saturday initial"
+  },
+  "notifSaveFailed": "Couldn't save your change. Try again.",
+  "@notifSaveFailed": {
+    "description": "Inline error after a failed save"
+  },
+  "notifLoadFailed": "Couldn't load notification settings.",
+  "@notifLoadFailed": {
+    "description": "Error state of the settings page"
+  },
+  "notifRetry": "Try again",
+  "@notifRetry": {
+    "description": "Retry button"
+  },
+  "notifOpenPhoneSettings": "Open phone settings",
+  "@notifOpenPhoneSettings": {
+    "description": "Button shown when the phone blocks notifications"
+  },
+  "notifHour": "Hour",
+  "@notifHour": {"description": "Time wheel hour column label"},
+  "notifMinute": "Minute",
+  "@notifMinute": {"description": "Time wheel minute column label"},
+  "notifInboxTitle": "Notifications",
+  "@notifInboxTitle": {"description": "Inbox page title"},
+  "notifMarkAllRead": "Mark all read",
+  "@notifMarkAllRead": {"description": "Marks every notification as read"},
+  "notifTabAll": "All",
+  "@notifTabAll": {"description": "Inbox tab: everything"},
+  "notifTabRewards": "Rewards",
+  "@notifTabRewards": {"description": "Inbox tab"},
+  "notifTabSocial": "Social",
+  "@notifTabSocial": {"description": "Inbox tab"},
+  "notifTabGames": "Games",
+  "@notifTabGames": {"description": "Inbox tab"},
+  "notifTabAccount": "Account",
+  "@notifTabAccount": {"description": "Inbox tab"},
+  "notifDayToday": "Today",
+  "@notifDayToday": {"description": "Inbox group title"},
+  "notifDayEarlier": "Earlier",
+  "@notifDayEarlier": {"description": "Inbox group title"},
+  "notifActionClaim": "Claim",
+  "@notifActionClaim": {"description": "Inbox action button"},
+  "notifActionAccept": "Accept",
+  "@notifActionAccept": {"description": "Inbox action button"},
+  "notifActionDecline": "Decline",
+  "@notifActionDecline": {"description": "Inbox action button"},
+  "notifRemoved": "Notification removed",
+  "@notifRemoved": {"description": "Toast after removing an item"},
+  "notifUndo": "Undo",
+  "@notifUndo": {"description": "Toast action that restores the removed item"},
+  "notifDismissToast": "Close",
+  "@notifDismissToast": {"description": "Spoken name of the toast close button"},
+  "notifSettingsLink": "Notification settings",
+  "@notifSettingsLink": {"description": "Footer card that opens the settings page"},
+  "notifInboxEmptyTitle": "You are all caught up",
+  "@notifInboxEmptyTitle": {"description": "Empty inbox title"},
+  "notifInboxEmptyDetail": "New alerts will show up here.",
+  "@notifInboxEmptyDetail": {"description": "Empty inbox detail"},
+  "notifInboxEmptyTabDetail": "Nothing in this tab yet.",
+  "@notifInboxEmptyTabDetail": {"description": "Empty tab detail"},
+  "notifInboxFailed": "Couldn't load your notifications. Check your connection and try again.",
+  "@notifInboxFailed": {"description": "Inbox error and offline state"},
+  "notifInboxStale": "You're offline. Showing your last saved list.",
+  "@notifInboxStale": {"description": "Note above the inbox when the latest refresh failed and the previous list is shown"},
+  "notifActionFailed": "That didn't work. Please try again.",
+  "@notifActionFailed": {"description": "Inline note after a failed Claim, Accept, Decline or remove"},
+  "notifUnread": "Unread",
+  "@notifUnread": {"description": "Spoken name of the unread dot"},
+  "notifTimeNow": "now",
+  "@notifTimeNow": {"description": "Relative time under a minute"},
+  "notifTimeMinutes": "{count}m",
+  "@notifTimeMinutes": {"description": "Relative time in minutes", "placeholders": {"count": {"type": "int"}}},
+  "notifTimeHours": "{count}h",
+  "@notifTimeHours": {"description": "Relative time in hours", "placeholders": {"count": {"type": "int"}}},
+  "notifTimeYesterday": "Yesterday",
+  "@notifTimeYesterday": {"description": "Relative time for yesterday"},
+  "helpTitle": "Help Center",
+  "@helpTitle": {"description": "Help Center page title"},
+  "helpGreeting": "How can we help?",
+  "@helpGreeting": {"description": "Help Home greeting title"},
+  "helpSupportOnline": "Support online",
+  "@helpSupportOnline": {"description": "Support status when agents are online"},
+  "helpSupportOffline": "Support offline",
+  "@helpSupportOffline": {"description": "Support status when agents are offline"},
+  "helpReplyMinutes": "Replies in about {count} min",
+  "@helpReplyMinutes": {"description": "Typical support reply time", "placeholders": {"count": {"type": "int"}}},
+  "helpSearchHint": "Search answers",
+  "@helpSearchHint": {"description": "Help search field hint"},
+  "helpSearchAction": "Search",
+  "@helpSearchAction": {"description": "Submit button label of the Help search field"},
+  "helpSearchClear": "Clear search",
+  "@helpSearchClear": {"description": "Clear button label of the Help search field"},
+  "helpQuickAnswers": "Answers",
+  "@helpQuickAnswers": {"description": "Quick card to the FAQ"},
+  "helpQuickAnswersMeta": "{count} answers",
+  "@helpQuickAnswersMeta": {"description": "Quick card FAQ meta", "placeholders": {"count": {"type": "int"}}},
+  "helpQuickTickets": "My tickets",
+  "@helpQuickTickets": {"description": "Quick card to the tickets"},
+  "helpQuickTicketsMeta": "{count} new replies",
+  "@helpQuickTicketsMeta": {"description": "Quick card tickets meta", "placeholders": {"count": {"type": "int"}}},
+  "helpTrending": "Trending questions",
+  "@helpTrending": {"description": "Help Home trending section title"},
+  "helpTabHome": "Home",
+  "@helpTabHome": {"description": "Help island tab"},
+  "helpTabFaq": "FAQ",
+  "@helpTabFaq": {"description": "Help island tab"},
+  "helpTabTickets": "Tickets",
+  "@helpTabTickets": {"description": "Help island tab"},
+  "helpTicketsSoon": "Your tickets will appear here.",
+  "@helpTicketsSoon": {"description": "Placeholder of the Tickets tab until it ships"},
+  "helpAnswersTitle": "Answers",
+  "@helpAnswersTitle": {"description": "FAQ page header title"},
+  "helpAnswersSubtitle": "{count} answers across {topics} topics",
+  "@helpAnswersSubtitle": {"description": "FAQ page header subtitle", "placeholders": {"count": {"type": "int"}, "topics": {"type": "int"}}},
+  "helpCategoryAll": "All",
+  "@helpCategoryAll": {"description": "FAQ category chip"},
+  "helpDeptStore": "Store",
+  "@helpDeptStore": {"description": "Department"},
+  "helpDeptPayments": "Payments",
+  "@helpDeptPayments": {"description": "Department"},
+  "helpDeptMissions": "Missions",
+  "@helpDeptMissions": {"description": "Department"},
+  "helpDeptGames": "Games",
+  "@helpDeptGames": {"description": "Department"},
+  "helpDeptAccount": "Account",
+  "@helpDeptAccount": {"description": "Department"},
+  "helpDeptOther": "Other",
+  "@helpDeptOther": {"description": "Department"},
+  "helpMostAsked": "Most asked",
+  "@helpMostAsked": {"description": "FAQ most asked section"},
+  "helpSeeAll": "See all {count}",
+  "@helpSeeAll": {"description": "FAQ section action", "placeholders": {"count": {"type": "int"}}},
+  "helpResultsTitle": "{count} answers for “{query}”",
+  "@helpResultsTitle": {"description": "Search results header", "placeholders": {"count": {"type": "int"}, "query": {"type": "String"}}},
+  "helpNoResults": "No answers found. Send us a ticket and we will help.",
+  "@helpNoResults": {"description": "Search results empty state"},
+  "helpFailed": "Help is not available right now.",
+  "@helpFailed": {"description": "Help loading failure"},
+  "helpRetry": "Try again",
+  "@helpRetry": {"description": "Retry button"},
+  "helpUpdated": "Updated {date}",
+  "@helpUpdated": {"description": "Article meta", "placeholders": {"date": {"type": "String"}}},
+  "helpMinutesRead": "{count} min read",
+  "@helpMinutesRead": {"description": "Article meta", "placeholders": {"count": {"type": "int"}}},
+  "helpHelpfulCount": "{count} found this helpful",
+  "@helpHelpfulCount": {"description": "Article meta", "placeholders": {"count": {"type": "int"}}},
+  "helpHelpfulPrompt": "Was this answer helpful?",
+  "@helpHelpfulPrompt": {"description": "Helpful prompt title"},
+  "helpYes": "Yes, thanks",
+  "@helpYes": {"description": "Helpful prompt positive"},
+  "helpNo": "Not really",
+  "@helpNo": {"description": "Helpful prompt negative"},
+  "helpGlad": "Glad it is sorted",
+  "@helpGlad": {"description": "Helpful prompt after yes"},
+  "helpSorry": "Sorry it did not help",
+  "@helpSorry": {"description": "Helpful prompt after no"},
+  "helpSendTicket": "Send a ticket",
+  "@helpSendTicket": {"description": "Opens a new ticket"},
+  "helpCallSupport": "Call support",
+  "@helpCallSupport": {"description": "Opens the call sheet"},
+  "helpRelated": "Related answers",
+  "@helpRelated": {"description": "Article related section"},
+  "helpTicketsFlowSoon": "Tickets are coming soon.",
+  "@helpTicketsFlowSoon": {"description": "Shown when a ticket action is pressed before tickets ship"},
+  "helpTicketsTitle": "Tickets",
+  "@helpTicketsTitle": {"description": "Tickets tab header title"},
+  "helpTicketsSubtitle": "{count} tickets",
+  "@helpTicketsSubtitle": {"description": "Tickets tab subtitle", "placeholders": {"count": {"type": "int"}}},
+  "helpNewTicket": "New ticket",
+  "@helpNewTicket": {"description": "Opens the new ticket flow"},
+  "helpTicketsEmpty": "No tickets yet. Start one when you need a hand.",
+  "@helpTicketsEmpty": {"description": "Tickets empty state"},
+  "helpStatusNew": "New reply",
+  "@helpStatusNew": {"description": "Ticket status"},
+  "helpStatusWaiting": "Waiting for support",
+  "@helpStatusWaiting": {"description": "Ticket status"},
+  "helpStatusSolved": "Solved",
+  "@helpStatusSolved": {"description": "Ticket status"},
+  "helpUnread": "Unread",
+  "@helpUnread": {"description": "Unread dot label"},
+  "helpNewTicketStep": "Step {step} of {total}",
+  "@helpNewTicketStep": {"description": "New ticket progress", "placeholders": {"step": {"type": "int"}, "total": {"type": "int"}}},
+  "helpNewTicketDepartment": "What is it about?",
+  "@helpNewTicketDepartment": {"description": "New ticket step 1 title"},
+  "helpNewTicketTopic": "Pick a topic",
+  "@helpNewTicketTopic": {"description": "New ticket step 2 title"},
+  "helpNewTicketSuggested": "These may already help",
+  "@helpNewTicketSuggested": {"description": "New ticket suggested answers title"},
+  "helpNewTicketStillNeed": "Still need help",
+  "@helpNewTicketStillNeed": {"description": "Continue to the message step"},
+  "helpNewTicketMessage": "Tell us what happened",
+  "@helpNewTicketMessage": {"description": "New ticket message step title"},
+  "helpNewTicketMessageLabel": "Your message",
+  "@helpNewTicketMessageLabel": {"description": "Message field label"},
+  "helpNewTicketOrder": "Related order (optional)",
+  "@helpNewTicketOrder": {"description": "Order choice title"},
+  "helpNewTicketSend": "Send ticket",
+  "@helpNewTicketSend": {"description": "Sends the new ticket"},
+  "helpNewTicketSent": "Ticket {code} sent",
+  "@helpNewTicketSent": {"description": "Toast after sending", "placeholders": {"code": {"type": "String"}}},
+  "helpNewTicketFailed": "Could not send the ticket. Try again.",
+  "@helpNewTicketFailed": {"description": "Toast when sending fails"},
+  "helpCallTitle": "Call support",
+  "@helpCallTitle": {"description": "Call sheet title"},
+  "helpCallHours": "Open {hours}",
+  "@helpCallHours": {"description": "Call sheet hours", "placeholders": {"hours": {"type": "String"}}},
+  "helpCallOpenNow": "Open now",
+  "@helpCallOpenNow": {"description": "Call sheet tag"},
+  "helpCallClosed": "Closed now",
+  "@helpCallClosed": {"description": "Call sheet tag"},
+  "helpCallCopy": "Copy {phone}",
+  "@helpCallCopy": {"description": "Copies the support number", "placeholders": {"phone": {"type": "String"}}},
+  "helpCallCopied": "Number copied",
+  "@helpCallCopied": {"description": "Toast after copying"},
+  "helpChatSending": "Sending…",
+  "@helpChatSending": {"description": "Message state"},
+  "helpChatSent": "Sent",
+  "@helpChatSent": {"description": "Message state"},
+  "helpChatDelivered": "Delivered",
+  "@helpChatDelivered": {"description": "Message state"},
+  "helpChatRead": "Read",
+  "@helpChatRead": {"description": "Message state"},
+  "helpChatFailed": "Not sent",
+  "@helpChatFailed": {"description": "Message state"},
+  "helpChatRetry": "Retry",
+  "@helpChatRetry": {"description": "Retries a failed message"},
+  "helpChatDelete": "Delete",
+  "@helpChatDelete": {"description": "Deletes a failed message"},
+  "helpChatInput": "Message",
+  "@helpChatInput": {"description": "Chat composer label"},
+  "helpChatSend": "Send",
+  "@helpChatSend": {"description": "Chat send button"},
+  "helpChatEmpty": "No messages yet. Say hello.",
+  "@helpChatEmpty": {"description": "Chat empty state"},
+  "helpChatStale": "You are offline. Showing saved messages.",
+  "@helpChatStale": {"description": "Chat stale note"},
+  "helpChatEarlier": "Earlier messages",
+  "@helpChatEarlier": {"description": "Loads older messages"},
+  "helpChatWaiting": "Support usually replies in about {count} min.",
+  "@helpChatWaiting": {"description": "Waiting note under the last user message", "placeholders": {"count": {"type": "int"}}},
+  "helpAddDepartment": "Add department",
+  "@helpAddDepartment": {"description": "Opens the add department sheet"},
+  "helpAddDepartmentTitle": "Add a department to this chat",
+  "@helpAddDepartmentTitle": {"description": "Add department sheet title"},
+  "helpAddDepartmentDone": "Added {department}",
+  "@helpAddDepartmentDone": {"description": "Toast after adding", "placeholders": {"department": {"type": "String"}}},
+  "helpTicketsFilterAll": "All",
+  "@helpTicketsFilterAll": {"description": "Tickets filter"},
+  "helpTicketsFilterOpen": "Open",
+  "@helpTicketsFilterOpen": {"description": "Tickets filter"},
+  "helpTicketsFilterSolved": "Solved",
+  "@helpTicketsFilterSolved": {"description": "Tickets filter"},
+  "helpTour1Step1Title": "Search first",
+  "@helpTour1Step1Title": {"description": "Help Home tour step 1 title"},
+  "helpTour1Step1Body": "Type your problem in a few words. Most answers fix it in under a minute.",
+  "@helpTour1Step1Body": {"description": "Help Home tour step 1 body"},
+  "helpTour1Step2Title": "Answers and tickets",
+  "@helpTour1Step2Title": {"description": "Help Home tour step 2 title"},
+  "helpTour1Step2Body": "Browse answers by topic, or check the replies on tickets you've sent.",
+  "@helpTour1Step2Body": {"description": "Help Home tour step 2 body"},
+  "helpTour1Step3Title": "Trending questions",
+  "@helpTour1Step3Title": {"description": "Help Home tour step 3 title"},
+  "helpTour1Step3Body": "What people ask most this week. Tap one to open its answer.",
+  "@helpTour1Step3Body": {"description": "Help Home tour step 3 body"},
+  "helpTour1Step4Title": "Move around Help",
+  "@helpTour1Step4Title": {"description": "Help Home tour step 4 title"},
+  "helpTour1Step4Body": "Switch between Home, Answers and Tickets. Search is always one tap away.",
+  "@helpTour1Step4Body": {"description": "Help Home tour step 4 body"},
+  "helpTour2Step1Title": "Search all answers",
+  "@helpTour2Step1Title": {"description": "Help FAQ tour step 1 title"},
+  "helpTour2Step1Body": "Answers cover coins, packages, prizes, payments and your account.",
+  "@helpTour2Step1Body": {"description": "Help FAQ tour step 1 body"},
+  "helpTour2Step2Title": "Filter by topic",
+  "@helpTour2Step2Title": {"description": "Help FAQ tour step 2 title"},
+  "helpTour2Step2Body": "Pick a topic to see only its answers. Coming from the Store opens Store answers.",
+  "@helpTour2Step2Body": {"description": "Help FAQ tour step 2 body"},
+  "helpTour2Step3Title": "Open an answer",
+  "@helpTour2Step3Title": {"description": "Help FAQ tour step 3 title"},
+  "helpTour2Step3Body": "At the end of each answer, tell us if it helped. Tap No and our team takes it from there.",
+  "@helpTour2Step3Body": {"description": "Help FAQ tour step 3 body"},
+  "helpTour3Step1Title": "New request",
+  "@helpTour3Step1Title": {"description": "Help Tickets tour step 1 title"},
+  "helpTour3Step1Body": "We show answers that match your problem first. If none of them help, you can send it.",
+  "@helpTour3Step1Body": {"description": "Help Tickets tour step 1 body"},
+  "helpTour3Step2Title": "Open and solved",
+  "@helpTour3Step2Title": {"description": "Help Tickets tour step 2 title"},
+  "helpTour3Step2Body": "Filter your tickets. Open ones are still with our team or waiting for you.",
+  "@helpTour3Step2Body": {"description": "Help Tickets tour step 2 body"},
+  "helpTour3Step3Title": "Ticket status",
+  "@helpTour3Step3Title": {"description": "Help Tickets tour step 3 title"},
+  "helpTour3Step3Body": "New reply means support answered you. Waiting means our team is on it.",
+  "@helpTour3Step3Body": {"description": "Help Tickets tour step 3 body"},
+  "helpAttachments": "Attachments",
+  "@helpAttachments": {"description": "Attachments section label"},
+  "helpAttachAdd": "Add",
+  "@helpAttachAdd": {"description": "Add picture tile"},
+  "helpAttachMeta": "PNG or JPG · up to 3 pictures, 5 MB each",
+  "@helpAttachMeta": {"description": "Attachment limits (images only)"},
+  "helpAttachTypes": "PNG or JPG",
+  "@helpAttachTypes": {"description": "Picture chooser type label"},
+  "helpAttachRemove": "Remove picture",
+  "@helpAttachRemove": {"description": "Remove a picked picture"},
+  "helpAttachFull": "You can add up to 3 pictures.",
+  "@helpAttachFull": {"description": "Toast when 3 are picked"},
+  "helpAttachFailed": "We couldn't add that picture. Try another one.",
+  "@helpAttachFailed": {"description": "Toast when the chooser fails or the file is too big"},
+  "helpChatAddPhoto": "Add picture",
+  "@helpChatAddPhoto": {"description": "Chat composer button label"},
+  "helpChatPicture": "Picture",
+  "@helpChatPicture": {"description": "Fallback name for a picture without a name"}
 }

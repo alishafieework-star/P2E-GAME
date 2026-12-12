@@ -139,10 +139,13 @@ void main() {
       );
       await tester.scrollUntilVisible(addressBook, 100);
       expect(tester.widget<AccountMenuItem>(addressBook).onPressed, isNotNull);
-      for (final kind in [
-        AccountMenuItemKind.help,
-        AccountMenuItemKind.verification,
-      ]) {
+      // D-476: Help & FAQ opens the Help Center.
+      final help = find.byWidgetPredicate(
+        (w) => w is AccountMenuItem && w.kind == AccountMenuItemKind.help,
+      );
+      await tester.scrollUntilVisible(help, 100);
+      expect(tester.widget<AccountMenuItem>(help).onPressed, isNotNull);
+      for (final kind in [AccountMenuItemKind.verification]) {
         final finder = find.byWidgetPredicate(
           (w) => w is AccountMenuItem && w.kind == kind,
         );

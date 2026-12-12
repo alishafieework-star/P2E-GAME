@@ -15,6 +15,10 @@ import '../features/missions/missions.dart';
 import '../features/player_profile/player_profile.dart';
 import '../features/player_profile/player_profile_data.dart';
 import '../features/missions/missions_data.dart';
+import '../features/help_center/help_center.dart';
+import '../features/help_center/help_center_data.dart';
+import '../features/notifications/notifications.dart';
+import '../features/notifications/notifications_data.dart';
 import '../features/shop/shop.dart';
 import '../features/shop/shop_data.dart';
 import '../features/tour/tour.dart';
@@ -25,6 +29,7 @@ import '../shared/profile/fake_profile.dart';
 import '../shared/profile/profile.dart';
 import '../shared/profile/avatar_image.dart';
 import '../shared/formatting/initials.dart';
+import '../shared/notifications/notification_status.dart';
 import '../shared/session/session.dart';
 import '../shared/platform/identity_camera.dart';
 import '../shared/platform/game_play_history.dart';
@@ -62,19 +67,10 @@ import 'router/shop_address_bridge.dart';
 import 'startup/session_recovery.dart';
 
 /// Compile-time dead branch in remote builds: fake factories are removed.
-const _useFake =
-    String.fromEnvironment(
-      'BACKEND_MODE',
-      defaultValue:
-          String.fromEnvironment('APP_ENV', defaultValue: 'dev') == 'dev'
-          ? 'fake'
-          : 'remote',
-    ) ==
-    'fake';
+const _useFake = kUseFakeBackend;
 
 /// D-159: a dev build keeps the temporary Home catalog next to remote auth.
-const _devCatalog =
-    String.fromEnvironment('APP_ENV', defaultValue: 'dev') == 'dev';
+const _devCatalog = kDevEnvironment;
 
 // Fake credentials have a process-local lifetime. This roster has the same
 // lifetime; it is not production storage or a cached authorization decision.
@@ -409,6 +405,49 @@ List<Override> _missions(AppConfig config, {required bool http}) {
         ref.onDispose(adapter.dispose);
         return adapter;
       }),
+    notificationsEnabledProvider.overrideWith(
+      (ref) => ref.watch(accountNotificationPreferencesProvider).value?.enabled,
+    ),
+    unreadNotificationCountProvider.overrideWith((ref) {
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return 0;
+      }
+      return ref.watch(notificationInboxProvider).value?.unreadCount ?? 0;
+    }),
+    notificationInboxCacheProvider.overrideWith((ref) {
+      final accountId = ref.watch(sessionScopeProvider).userId;
+      if (accountId == null ||
+          ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return null;
+      }
+      return JsonNotificationInboxCache(
+        AccountJsonStore(ref.watch(gameDetailsCacheStoreProvider), accountId),
+      );
+    }),
+    helpCacheProvider.overrideWith((ref) {
+      final accountId = ref.watch(sessionScopeProvider).userId;
+      if (accountId == null ||
+          ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return null;
+      }
+      return JsonHelpCache(
+        AccountJsonStore(ref.watch(gameDetailsCacheStoreProvider), accountId),
+      );
+    }),
+    // Development stand-in until the Help Center backend exists (D-184 keeps
+    // content server-side in production).
+    if (_useFake && config.backendMode == BackendMode.fake)
+      helpRepositoryProvider.overrideWith((ref) {
+        ref.watch(sessionScopeProvider);
+        return InMemoryHelpRepository();
+      }),
+    if (_useFake && config.backendMode == BackendMode.fake)
+      notificationRepositoryProvider.overrideWith(
+        (ref) => HttpNotificationRepository(
+          ref.watch(jsonHttpTransportProvider),
+          Uri.parse(config.fakeApiBase),
+        ),
+      ),
     accountMenuGatewayProvider.overrideWith(
       (ref) => HttpAccountMenuGateway(
         ref.watch(jsonHttpTransportProvider),
@@ -563,7 +602,7 @@ List<Override> _missions(AppConfig config, {required bool http}) {
         final remembered = ref.watch(_devRememberedAccountSessionsProvider);
         final sessions = DevAccountSessions(
           base: base,
-          active: ref.watch(jsonHttpTransportProvider),
+          active: ref.watch(devIoTransportProvider),
           activeCookies: ref.watch(sessionCookieStoreProvider),
           candidateTransport: ref.watch(isolatedSessionTransportProvider),
           remembered: remembered,
@@ -633,7 +672,7 @@ List<Override> _missions(AppConfig config, {required bool http}) {
         final remembered = ref.watch(_devRememberedAccountSessionsProvider);
         final session = DevAddAccount(
           Uri.parse(config.fakeApiBase),
-          ref.watch(jsonHttpTransportProvider),
+          ref.watch(devIoTransportProvider),
           lifecycle.commit,
           beforeSwitch: (next) =>
               lifecycle.prepare(next: next, remembered: remembered),

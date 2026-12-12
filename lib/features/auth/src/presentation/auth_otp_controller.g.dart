@@ -41,7 +41,7 @@ final class AuthOtpControllerProvider
   }
 }
 
-String _$authOtpControllerHash() => r'e9e09dbd7951c688d3daeccb1a73bac52776d8fd';
+String _$authOtpControllerHash() => r'66fa1e37f4a0731eb8096e1fa456c24bf0bd799b';
 
 abstract class _$AuthOtpController extends $Notifier<AuthOtpState> {
   AuthOtpState build();

@@ -69,21 +69,31 @@ final class RemotePhoneSignInSource implements PhoneSignInSource {
     String e164,
     bool rememberDevice,
     AuthCancellation? cancellation,
-  ) async => _unconfigured();
+  ) => _client.sendResetCode(
+    UsersApiClient.wirePhone(e164),
+    rememberDevice,
+    cancellation,
+  );
 
+  /// A resend is a new send with a new request id; the screen runs the
+  /// cooldown because the server reveals none (audit 07).
   @override
   Future<OtpChallengeDto> resendReset(
     String e164,
     bool rememberDevice,
     AuthCancellation? cancellation,
-  ) async => _unconfigured();
+  ) => _client.sendResetCode(
+    UsersApiClient.wirePhone(e164),
+    rememberDevice,
+    cancellation,
+  );
 
   @override
   Future<void> verifyReset(
     String challengeId,
     String code,
     AuthCancellation? cancellation,
-  ) async => _unconfigured();
+  ) => _client.verifyResetCode(challengeId, code, cancellation);
 
   @override
   Future<void> createPassword(
@@ -119,21 +129,21 @@ final class RemoteEmailSignInSource implements EmailSignInSource {
     String email,
     bool rememberDevice,
     AuthCancellation? cancellation,
-  ) async => _unconfigured();
+  ) => _client.sendResetCode(email, rememberDevice, cancellation);
 
   @override
   Future<OtpChallengeDto> resendReset(
     String email,
     bool rememberDevice,
     AuthCancellation? cancellation,
-  ) async => _unconfigured();
+  ) => _client.sendResetCode(email, rememberDevice, cancellation);
 
   @override
   Future<void> verifyReset(
     String challengeId,
     String code,
     AuthCancellation? cancellation,
-  ) async => _unconfigured();
+  ) => _client.verifyResetCode(challengeId, code, cancellation);
 
   @override
   Future<void> createPassword(
@@ -142,13 +152,34 @@ final class RemoteEmailSignInSource implements EmailSignInSource {
     AuthCancellation? cancellation,
   ) => _client.createPassword(password, cancellation);
 
-  /// Registration SendCode takes a mobile number. Email has no matching call.
+  /// `SendCode` with the email as the identifier (D-463).
   @override
   Future<OtpChallengeDto> requestVerification(
     String email,
     bool rememberDevice,
     AuthCancellation? cancellation,
-  ) async => _unconfigured();
+  ) => _client.sendEmailRegistrationCode(email, rememberDevice, cancellation);
+
+  @override
+  Future<OtpChallengeDto> resendRegistration(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) => _client.resendEmailRegistrationCode(email, rememberDevice, cancellation);
+
+  @override
+  Future<OtpChallengeDto> requestLoginCode(
+    String email,
+    bool rememberDevice,
+    AuthCancellation? cancellation,
+  ) => _client.sendLoginCode(email, rememberDevice, cancellation);
+
+  @override
+  Future<void> verifyLoginCode(
+    String challengeId,
+    String code,
+    AuthCancellation? cancellation,
+  ) => _client.verifyLoginCode(challengeId, code, cancellation);
 
   @override
   Future<void> verifyRegistration(
@@ -176,6 +207,20 @@ final class RemoteAccountSetupSource implements AccountSetupSource {
     String base,
     AuthCancellation? cancellation,
   ) => _client.usernameIdeas(base, cancellation);
+
+  @override
+  Future<void> saveEmailDraft(
+    String username,
+    String password,
+    AuthCancellation? cancellation,
+  ) => _client.saveEmailDraft(username, password, cancellation);
+
+  /// `VerifyCode` already created the account and signed the player in.
+  @override
+  Future<void> finishEmailRegistration(
+    Map<String, Object?> body,
+    AuthCancellation? cancellation,
+  ) async {}
 
   @override
   Future<void> complete(

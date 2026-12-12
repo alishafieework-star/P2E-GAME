@@ -717,9 +717,21 @@ class _AppBarPresentation extends StatelessWidget {
               home.help,
               (_, _) => home.trailingArtwork == null
                   ? icon('help')
+                  // Same slot as the Master notifications trailing icon: a full
+                  // action box, so a 48px unread glyph is not squeezed to 24.
                   : SizedBox.square(
-                      dimension: spec.iconExtent('help'),
-                      child: home.trailingArtwork,
+                      dimension: spec.actionExtent,
+                      child: IconTheme.merge(
+                        data: IconThemeData(
+                          size: spec.iconExtent('help'),
+                          color: spec.iconColor('help'),
+                        ),
+                        child: Center(
+                          child: home.trailingArtwork!.forControl(
+                            AppIconStyle.outline,
+                          ),
+                        ),
+                      ),
                     ),
             ),
           ),

@@ -14,8 +14,12 @@ final jsonHttpTransportProvider = JsonHttpTransportProvider._();
 
 final class JsonHttpTransportProvider
     extends
-        $FunctionalProvider<IoJsonTransport, IoJsonTransport, IoJsonTransport>
-    with $Provider<IoJsonTransport> {
+        $FunctionalProvider<
+          SessionTransport,
+          SessionTransport,
+          SessionTransport
+        >
+    with $Provider<SessionTransport> {
   JsonHttpTransportProvider._()
     : super(
         from: null,
@@ -32,24 +36,24 @@ final class JsonHttpTransportProvider
 
   @$internal
   @override
-  $ProviderElement<IoJsonTransport> $createElement($ProviderPointer pointer) =>
+  $ProviderElement<SessionTransport> $createElement($ProviderPointer pointer) =>
       $ProviderElement(pointer);
 
   @override
-  IoJsonTransport create(Ref ref) {
+  SessionTransport create(Ref ref) {
     return jsonHttpTransport(ref);
   }
 
   /// {@macro riverpod.override_with_value}
-  Override overrideWithValue(IoJsonTransport value) {
+  Override overrideWithValue(SessionTransport value) {
     return $ProviderOverride(
       origin: this,
-      providerOverride: $SyncValueProvider<IoJsonTransport>(value),
+      providerOverride: $SyncValueProvider<SessionTransport>(value),
     );
   }
 }
 
-String _$jsonHttpTransportHash() => r'9259db525e0d1b9889185a55c6ca600c402ea11f';
+String _$jsonHttpTransportHash() => r'33319ca01e189c358f01eaea1d23c078f24d0482';
 
 @ProviderFor(devOtpTransport)
 final devOtpTransportProvider = DevOtpTransportProvider._();

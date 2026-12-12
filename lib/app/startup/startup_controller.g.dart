@@ -44,7 +44,7 @@ final class StartupControllerProvider
   }
 }
 
-String _$startupControllerHash() => r'7fe0faa461e8dfa7ca6781793103af92d6a1286d';
+String _$startupControllerHash() => r'09457bc71c5a07f465a095d6561939995ad0fb4e';
 
 /// Architecture §11.3: gates derive only from shared read models.
 

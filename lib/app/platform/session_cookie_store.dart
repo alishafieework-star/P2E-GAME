@@ -1,6 +1,11 @@
 /// Cookies this app persists. Anything else stays out of the store (D-154).
 const sessionCookieNames = ['AuthToken', 'AuthRemember', 'PlayerPreAuth'];
 
+/// Reserved entry of a host's jar in a store: JSON `{cookieName: epochSeconds}`
+/// for persisted cookies that carry `Max-Age` or `Expires`. A cookie without
+/// an entry is a session cookie (D-461, S-TOK-08).
+const sessionCookieExpiryKey = '_expires';
+
 /// Host-keyed session cookies. Values stay in this object and are never logged.
 ///
 /// D-154: the domain and presentation layers do not see cookie values.

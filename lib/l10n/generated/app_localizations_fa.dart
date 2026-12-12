@@ -713,6 +713,34 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authPasswordForgot => 'رمز عبورت یادت رفته؟';
 
   @override
+  String get authPasswordUseCode => 'به‌جای رمز، با کد وارد شو';
+
+  @override
+  String get authCredentialsChanged => 'اطلاعات حسابت عوض شده. دوباره شروع کن.';
+
+  @override
+  String get authOnBreak =>
+      'حسابت الان در وضعیت استراحت است. بعداً دوباره امتحان کن.';
+
+  @override
+  String get authCodeExpired => 'این کد منقضی شده. یک کد تازه بگیر.';
+
+  @override
+  String get authContactRegistered =>
+      'این شماره یا ایمیل قبلاً ثبت شده. وارد شو.';
+
+  @override
+  String get authIdentifierAmbiguous =>
+      'چند حساب از این ایمیل استفاده می‌کنن. با شماره موبایلت وارد شو.';
+
+  @override
+  String get authUsernameTaken => 'آزاد نیست';
+
+  @override
+  String get authPasswordRejected =>
+      'این رمز پذیرفته نشد. یه رمز قوی‌تر انتخاب کن.';
+
+  @override
   String get authPasswordLogin => 'ورود';
 
   @override
@@ -765,7 +793,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authPasswordStrong => 'قوی';
 
   @override
-  String get authPasswordRuleLength => '۱۱ تا ۱۲۸ نویسه';
+  String get authPasswordRuleLength => '۸ تا ۱۲۸ نویسه';
 
   @override
   String get authPasswordRuleNumber => 'حداقل یک عدد';
@@ -1961,14 +1989,14 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get authUsernameRule =>
-      '۵ تا ۲۰ حرف یا رقم لاتین، با شروع از یک حرف لاتین';
+      '۳ تا ۱۶ حرف یا رقم لاتین، با شروع از یک حرف لاتین';
 
   @override
   String get authUsernameInvalid =>
       'با یه حرف لاتین شروع کن و فقط از حروف و رقم‌های لاتین استفاده کن.';
 
   @override
-  String get authUsernameShort => 'کوتاهه. ۵ تا ۲۰ حرف یا رقم لاتین بنویس.';
+  String get authUsernameShort => 'کوتاهه. ۳ تا ۱۶ حرف یا رقم لاتین بنویس.';
 
   @override
   String get authUsernameIdeas => 'ایده می‌خواهی؟';
@@ -1978,9 +2006,6 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get authUsernameAvailable => 'آزاد است';
-
-  @override
-  String get authUsernameTaken => 'آزاد نیست';
 
   @override
   String get authAvatarTitle => 'آواتار خود را انتخاب کن';
@@ -5795,4 +5820,723 @@ class AppLocalizationsFa extends AppLocalizations {
   String accountResponsibleHoursMinutes(String hours, String minutes) {
     return '${hours}h ${minutes}m';
   }
+
+  @override
+  String get notifSettingsTitle => 'تنظیمات اعلان‌ها';
+
+  @override
+  String get notifSettingsSubtitle =>
+      'انتخاب کنید چه چیزی به شما برسد و چطور صدا بدهد.';
+
+  @override
+  String get notifSummaryOn => 'اعلان‌ها روشن است';
+
+  @override
+  String get notifSummaryOff => 'اعلان‌ها خاموش است';
+
+  @override
+  String get notifSummaryAllowed => 'در تنظیمات گوشی مجاز است';
+
+  @override
+  String notifSummaryAllowedMuted(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count نوع بی‌صدا',
+      one: '۱ نوع بی‌صدا',
+    );
+    return 'در تنظیمات گوشی مجاز است · $_temp0';
+  }
+
+  @override
+  String get notifSummaryBlocked =>
+      'در تنظیمات گوشی مسدود است. برای باز کردن لمس کنید.';
+
+  @override
+  String notifSummaryPaused(String time) {
+    return 'تا $time متوقف است';
+  }
+
+  @override
+  String get notifGroupTypes => 'درباره این‌ها خبرم کن';
+
+  @override
+  String get notifGroupSound => 'صدا و لرزش';
+
+  @override
+  String get notifGroupQuiet => 'ساعت‌های سکوت';
+
+  @override
+  String get notifGroupDelivery => 'روش دریافت';
+
+  @override
+  String get notifTypeMissions => 'ماموریت‌ها و کوئست‌ها';
+
+  @override
+  String get notifTypeRewards => 'جایزه‌ها و دریافت‌ها';
+
+  @override
+  String get notifTypeFriends => 'دوستان و پیام‌ها';
+
+  @override
+  String get notifTypeClan => 'کلن';
+
+  @override
+  String get notifTypeEvents => 'تورنمنت‌ها و رویدادها';
+
+  @override
+  String get notifTypeUpdates => 'به‌روزرسانی بازی‌ها';
+
+  @override
+  String get notifTypeShop => 'پیشنهادهای فروشگاه';
+
+  @override
+  String get notifTypeWallet => 'کیف پول و امنیت';
+
+  @override
+  String get notifAlwaysOn => 'همیشه روشن';
+
+  @override
+  String get notifWalletNote =>
+      'اعلان‌های کیف پول و امنیت خاموش نمی‌شوند. آن‌ها از پول و حساب شما محافظت می‌کنند.';
+
+  @override
+  String get notifSound => 'صدای اعلان';
+
+  @override
+  String get notifVibration => 'لرزش';
+
+  @override
+  String get notifBanners => 'بنر در حین بازی';
+
+  @override
+  String get notifBannersHint =>
+      'یک بنر کوچک بالای صفحه، بازی شما ادامه می‌دهد';
+
+  @override
+  String get notifBadge => 'نشان روی آیکن برنامه';
+
+  @override
+  String get notifSoundChime => 'زنگوله';
+
+  @override
+  String get notifSoundCoinDrop => 'افتادن سکه';
+
+  @override
+  String get notifSoundLevelUp => 'ارتقای سطح';
+
+  @override
+  String get notifSoundSoftPop => 'ترکیدن نرم';
+
+  @override
+  String get notifSoundNone => 'بدون صدا';
+
+  @override
+  String get notifVibrationOff => 'خاموش';
+
+  @override
+  String get notifVibrationShort => 'کوتاه';
+
+  @override
+  String get notifVibrationLong => 'بلند';
+
+  @override
+  String get notifVibrationHeartbeat => 'ضربان قلب';
+
+  @override
+  String get notifDefault => 'پیش‌فرض';
+
+  @override
+  String get notifQuiet => 'ساعت‌های سکوت';
+
+  @override
+  String get notifQuietHint =>
+      'بدون صدا و بنر. اعلان‌ها در صندوق شما منتظر می‌مانند';
+
+  @override
+  String get notifQuietOff => 'خاموش';
+
+  @override
+  String notifQuietRange(String from, String to) {
+    return '$from – $to';
+  }
+
+  @override
+  String get notifPause => 'توقف همه اعلان‌ها';
+
+  @override
+  String get notifPauseTitle => 'توقف اعلان‌ها';
+
+  @override
+  String get notifPauseOneHour => 'یک ساعت';
+
+  @override
+  String get notifPauseEightHours => 'هشت ساعت';
+
+  @override
+  String get notifPauseOneDay => '۲۴ ساعت';
+
+  @override
+  String notifPauseUntil(String time) {
+    return 'تا $time';
+  }
+
+  @override
+  String get notifDeliveryPush => 'اعلان فوری';
+
+  @override
+  String get notifDeliveryEmail => 'ایمیل';
+
+  @override
+  String get notifDeliveryEmailHint => 'فقط خلاصه هفتگی';
+
+  @override
+  String get notifDeliverySms => 'پیامک';
+
+  @override
+  String get notifDeliverySmsHint => 'فقط پرداخت و امنیت';
+
+  @override
+  String get notifSave => 'ذخیره';
+
+  @override
+  String get notifCancel => 'انصراف';
+
+  @override
+  String get notifQuietSheetHint =>
+      'اعلان‌هایی که در این بازه می‌رسند بی‌صدا در صندوق شما می‌مانند.';
+
+  @override
+  String get notifFrom => 'از';
+
+  @override
+  String get notifTo => 'تا';
+
+  @override
+  String get notifUrgent => 'اعلان‌های فوری عبور کنند';
+
+  @override
+  String get notifUrgentHint => 'هشدارهای امنیتی و تماس دوستان';
+
+  @override
+  String get notifDay0 => 'ی';
+
+  @override
+  String get notifDay1 => 'د';
+
+  @override
+  String get notifDay2 => 'س';
+
+  @override
+  String get notifDay3 => 'چ';
+
+  @override
+  String get notifDay4 => 'پ';
+
+  @override
+  String get notifDay5 => 'ج';
+
+  @override
+  String get notifDay6 => 'ش';
+
+  @override
+  String get notifSaveFailed => 'تغییر ذخیره نشد. دوباره تلاش کنید.';
+
+  @override
+  String get notifLoadFailed => 'تنظیمات اعلان‌ها بارگذاری نشد.';
+
+  @override
+  String get notifRetry => 'تلاش دوباره';
+
+  @override
+  String get notifOpenPhoneSettings => 'باز کردن تنظیمات گوشی';
+
+  @override
+  String get notifHour => 'ساعت';
+
+  @override
+  String get notifMinute => 'دقیقه';
+
+  @override
+  String get notifInboxTitle => 'اعلان‌ها';
+
+  @override
+  String get notifMarkAllRead => 'خواندن همه';
+
+  @override
+  String get notifTabAll => 'همه';
+
+  @override
+  String get notifTabRewards => 'جایزه‌ها';
+
+  @override
+  String get notifTabSocial => 'اجتماعی';
+
+  @override
+  String get notifTabGames => 'بازی‌ها';
+
+  @override
+  String get notifTabAccount => 'حساب';
+
+  @override
+  String get notifDayToday => 'امروز';
+
+  @override
+  String get notifDayEarlier => 'قبل‌تر';
+
+  @override
+  String get notifActionClaim => 'دریافت';
+
+  @override
+  String get notifActionAccept => 'قبول';
+
+  @override
+  String get notifActionDecline => 'رد';
+
+  @override
+  String get notifRemoved => 'اعلان حذف شد';
+
+  @override
+  String get notifUndo => 'بازگردانی';
+
+  @override
+  String get notifDismissToast => 'بستن';
+
+  @override
+  String get notifSettingsLink => 'تنظیمات اعلان‌ها';
+
+  @override
+  String get notifInboxEmptyTitle => 'همه‌چیز را دیده‌ای';
+
+  @override
+  String get notifInboxEmptyDetail =>
+      'اعلان‌های تازه اینجا نمایش داده می‌شوند.';
+
+  @override
+  String get notifInboxEmptyTabDetail => 'هنوز چیزی در این برگه نیست.';
+
+  @override
+  String get notifInboxFailed =>
+      'اعلان‌ها بارگذاری نشد. اینترنت را بررسی کن و دوباره تلاش کن.';
+
+  @override
+  String get notifInboxStale =>
+      'اتصال برقرار نیست. آخرین فهرست ذخیره‌شده نمایش داده می‌شود.';
+
+  @override
+  String get notifActionFailed => 'انجام نشد. دوباره تلاش کن.';
+
+  @override
+  String get notifUnread => 'خوانده‌نشده';
+
+  @override
+  String get notifTimeNow => 'الان';
+
+  @override
+  String notifTimeMinutes(int count) {
+    return '$count دقیقه';
+  }
+
+  @override
+  String notifTimeHours(int count) {
+    return '$count ساعت';
+  }
+
+  @override
+  String get notifTimeYesterday => 'دیروز';
+
+  @override
+  String get helpTitle => 'مرکز راهنما';
+
+  @override
+  String get helpGreeting => 'چطور می‌تونیم کمکت کنیم؟';
+
+  @override
+  String get helpSupportOnline => 'پشتیبانی آنلاین';
+
+  @override
+  String get helpSupportOffline => 'پشتیبانی آفلاین';
+
+  @override
+  String helpReplyMinutes(int count) {
+    return 'پاسخ در حدود $count دقیقه';
+  }
+
+  @override
+  String get helpSearchHint => 'جستجوی پاسخ‌ها';
+
+  @override
+  String get helpSearchAction => 'جستجو';
+
+  @override
+  String get helpSearchClear => 'پاک کردن جستجو';
+
+  @override
+  String get helpQuickAnswers => 'پاسخ‌ها';
+
+  @override
+  String helpQuickAnswersMeta(int count) {
+    return '$count پاسخ';
+  }
+
+  @override
+  String get helpQuickTickets => 'تیکت‌های من';
+
+  @override
+  String helpQuickTicketsMeta(int count) {
+    return '$count پاسخ جدید';
+  }
+
+  @override
+  String get helpTrending => 'سؤال‌های پرتکرار';
+
+  @override
+  String get helpTabHome => 'خانه';
+
+  @override
+  String get helpTabFaq => 'پرسش‌ها';
+
+  @override
+  String get helpTabTickets => 'تیکت‌ها';
+
+  @override
+  String get helpTicketsSoon => 'تیکت‌های تو اینجا نمایش داده می‌شن.';
+
+  @override
+  String get helpAnswersTitle => 'پاسخ‌ها';
+
+  @override
+  String helpAnswersSubtitle(int count, int topics) {
+    return '$count پاسخ در $topics موضوع';
+  }
+
+  @override
+  String get helpCategoryAll => 'همه';
+
+  @override
+  String get helpDeptStore => 'فروشگاه';
+
+  @override
+  String get helpDeptPayments => 'پرداخت‌ها';
+
+  @override
+  String get helpDeptMissions => 'مأموریت‌ها';
+
+  @override
+  String get helpDeptGames => 'بازی‌ها';
+
+  @override
+  String get helpDeptAccount => 'حساب';
+
+  @override
+  String get helpDeptOther => 'سایر';
+
+  @override
+  String get helpMostAsked => 'پرتکرارترین‌ها';
+
+  @override
+  String helpSeeAll(int count) {
+    return 'دیدن همه $count';
+  }
+
+  @override
+  String helpResultsTitle(int count, String query) {
+    return '$count پاسخ برای «$query»';
+  }
+
+  @override
+  String get helpNoResults => 'پاسخی پیدا نشد. یه تیکت بفرست تا کمکت کنیم.';
+
+  @override
+  String get helpFailed => 'الان راهنما در دسترس نیست.';
+
+  @override
+  String get helpRetry => 'تلاش دوباره';
+
+  @override
+  String helpUpdated(String date) {
+    return 'به‌روزرسانی $date';
+  }
+
+  @override
+  String helpMinutesRead(int count) {
+    return '$count دقیقه مطالعه';
+  }
+
+  @override
+  String helpHelpfulCount(int count) {
+    return '$count نفر مفید دونستن';
+  }
+
+  @override
+  String get helpHelpfulPrompt => 'این پاسخ کمکت کرد؟';
+
+  @override
+  String get helpYes => 'آره، ممنون';
+
+  @override
+  String get helpNo => 'نه واقعاً';
+
+  @override
+  String get helpGlad => 'خوشحالیم که حل شد';
+
+  @override
+  String get helpSorry => 'ببخشید که کمکت نکرد';
+
+  @override
+  String get helpSendTicket => 'ارسال تیکت';
+
+  @override
+  String get helpCallSupport => 'تماس با پشتیبانی';
+
+  @override
+  String get helpRelated => 'پاسخ‌های مرتبط';
+
+  @override
+  String get helpTicketsFlowSoon => 'تیکت‌ها به‌زودی میان.';
+
+  @override
+  String get helpTicketsTitle => 'تیکت‌ها';
+
+  @override
+  String helpTicketsSubtitle(int count) {
+    return '$count تیکت';
+  }
+
+  @override
+  String get helpNewTicket => 'تیکت جدید';
+
+  @override
+  String get helpTicketsEmpty =>
+      'هنوز تیکتی نداری. هر وقت کمک خواستی یکی بساز.';
+
+  @override
+  String get helpStatusNew => 'پاسخ جدید';
+
+  @override
+  String get helpStatusWaiting => 'در انتظار پشتیبانی';
+
+  @override
+  String get helpStatusSolved => 'حل‌شده';
+
+  @override
+  String get helpUnread => 'خوانده‌نشده';
+
+  @override
+  String helpNewTicketStep(int step, int total) {
+    return 'مرحله $step از $total';
+  }
+
+  @override
+  String get helpNewTicketDepartment => 'درباره‌ی چیه؟';
+
+  @override
+  String get helpNewTicketTopic => 'یه موضوع انتخاب کن';
+
+  @override
+  String get helpNewTicketSuggested => 'شاید این‌ها کمکت کنن';
+
+  @override
+  String get helpNewTicketStillNeed => 'هنوز کمک می‌خوام';
+
+  @override
+  String get helpNewTicketMessage => 'بگو چی شده';
+
+  @override
+  String get helpNewTicketMessageLabel => 'پیامت';
+
+  @override
+  String get helpNewTicketOrder => 'سفارش مرتبط (اختیاری)';
+
+  @override
+  String get helpNewTicketSend => 'ارسال تیکت';
+
+  @override
+  String helpNewTicketSent(String code) {
+    return 'تیکت $code ارسال شد';
+  }
+
+  @override
+  String get helpNewTicketFailed => 'تیکت ارسال نشد. دوباره امتحان کن.';
+
+  @override
+  String get helpCallTitle => 'تماس با پشتیبانی';
+
+  @override
+  String helpCallHours(String hours) {
+    return 'ساعت کاری $hours';
+  }
+
+  @override
+  String get helpCallOpenNow => 'الان باز است';
+
+  @override
+  String get helpCallClosed => 'الان بسته است';
+
+  @override
+  String helpCallCopy(String phone) {
+    return 'کپی $phone';
+  }
+
+  @override
+  String get helpCallCopied => 'شماره کپی شد';
+
+  @override
+  String get helpChatSending => 'در حال ارسال…';
+
+  @override
+  String get helpChatSent => 'ارسال شد';
+
+  @override
+  String get helpChatDelivered => 'تحویل داده شد';
+
+  @override
+  String get helpChatRead => 'خوانده شد';
+
+  @override
+  String get helpChatFailed => 'ارسال نشد';
+
+  @override
+  String get helpChatRetry => 'تلاش دوباره';
+
+  @override
+  String get helpChatDelete => 'حذف';
+
+  @override
+  String get helpChatInput => 'پیام';
+
+  @override
+  String get helpChatSend => 'ارسال';
+
+  @override
+  String get helpChatEmpty => 'هنوز پیامی نیست. سلام کن.';
+
+  @override
+  String get helpChatStale => 'آفلاینی. پیام‌های ذخیره‌شده نمایش داده می‌شن.';
+
+  @override
+  String get helpChatEarlier => 'پیام‌های قبلی';
+
+  @override
+  String helpChatWaiting(int count) {
+    return 'پشتیبانی معمولاً در حدود $count دقیقه پاسخ می‌ده.';
+  }
+
+  @override
+  String get helpAddDepartment => 'افزودن دپارتمان';
+
+  @override
+  String get helpAddDepartmentTitle => 'یه دپارتمان به این گفتگو اضافه کن';
+
+  @override
+  String helpAddDepartmentDone(String department) {
+    return '$department اضافه شد';
+  }
+
+  @override
+  String get helpTicketsFilterAll => 'همه';
+
+  @override
+  String get helpTicketsFilterOpen => 'باز';
+
+  @override
+  String get helpTicketsFilterSolved => 'حل‌شده';
+
+  @override
+  String get helpTour1Step1Title => 'اول جستجو کن';
+
+  @override
+  String get helpTour1Step1Body =>
+      'مشکلت رو در چند کلمه بنویس. بیشتر پاسخ‌ها کمتر از یک دقیقه کارت رو راه می‌اندازن.';
+
+  @override
+  String get helpTour1Step2Title => 'پاسخ‌ها و تیکت‌ها';
+
+  @override
+  String get helpTour1Step2Body =>
+      'پاسخ‌ها رو بر اساس موضوع ببین، یا جواب تیکت‌هایی که فرستادی رو چک کن.';
+
+  @override
+  String get helpTour1Step3Title => 'سؤال‌های پرتکرار';
+
+  @override
+  String get helpTour1Step3Body =>
+      'چیزهایی که این هفته بیشتر پرسیده شده. یکی رو بزن تا پاسخش باز بشه.';
+
+  @override
+  String get helpTour1Step4Title => 'توی راهنما بگرد';
+
+  @override
+  String get helpTour1Step4Body =>
+      'بین خانه، پاسخ‌ها و تیکت‌ها جابه‌جا شو. جستجو همیشه یک ضربه فاصله داره.';
+
+  @override
+  String get helpTour2Step1Title => 'جستجو در همه‌ی پاسخ‌ها';
+
+  @override
+  String get helpTour2Step1Body =>
+      'پاسخ‌ها سکه، بسته‌ها، جایزه‌ها، پرداخت‌ها و حساب تو رو پوشش می‌دن.';
+
+  @override
+  String get helpTour2Step2Title => 'فیلتر بر اساس موضوع';
+
+  @override
+  String get helpTour2Step2Body =>
+      'یه موضوع انتخاب کن تا فقط پاسخ‌های همون رو ببینی. اگه از فروشگاه اومده باشی، پاسخ‌های فروشگاه باز می‌شه.';
+
+  @override
+  String get helpTour2Step3Title => 'یک پاسخ رو باز کن';
+
+  @override
+  String get helpTour2Step3Body =>
+      'آخر هر پاسخ بگو کمکت کرد یا نه. اگه «نه» رو بزنی، تیم ما ادامه‌ی کار رو انجام می‌ده.';
+
+  @override
+  String get helpTour3Step1Title => 'درخواست جدید';
+
+  @override
+  String get helpTour3Step1Body =>
+      'اول پاسخ‌هایی که به مشکلت می‌خوره رو نشون می‌دیم. اگه هیچ‌کدوم کمک نکرد، می‌تونی درخواستت رو بفرستی.';
+
+  @override
+  String get helpTour3Step2Title => 'باز و حل‌شده';
+
+  @override
+  String get helpTour3Step2Body =>
+      'تیکت‌هات رو فیلتر کن. تیکت‌های باز هنوز پیش تیم ماست یا منتظر توئه.';
+
+  @override
+  String get helpTour3Step3Title => 'وضعیت تیکت';
+
+  @override
+  String get helpTour3Step3Body =>
+      '«پاسخ جدید» یعنی پشتیبانی جواب داده. «در انتظار» یعنی تیم ما روش کار می‌کنه.';
+
+  @override
+  String get helpAttachments => 'پیوست‌ها';
+
+  @override
+  String get helpAttachAdd => 'افزودن';
+
+  @override
+  String get helpAttachMeta => 'PNG یا JPG · حداکثر ۳ تصویر، هر کدام ۵ مگابایت';
+
+  @override
+  String get helpAttachTypes => 'PNG یا JPG';
+
+  @override
+  String get helpAttachRemove => 'حذف تصویر';
+
+  @override
+  String get helpAttachFull => 'حداکثر ۳ تصویر می‌تونی اضافه کنی.';
+
+  @override
+  String get helpAttachFailed =>
+      'نتونستیم این تصویر رو اضافه کنیم. یکی دیگه رو امتحان کن.';
+
+  @override
+  String get helpChatAddPhoto => 'افزودن تصویر';
+
+  @override
+  String get helpChatPicture => 'تصویر';
 }

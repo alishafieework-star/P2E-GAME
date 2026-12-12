@@ -158,6 +158,7 @@ class _UsernameScreenState extends ConsumerState<UsernameScreen> {
               AccountJourney(
                 AuthStep.createPassword,
                 email: journey?.email,
+                challenge: journey?.challenge,
                 username: name.text.trim(),
                 phoneRaw: journey?.phoneRaw ?? '',
                 rememberDevice:

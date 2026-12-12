@@ -33,7 +33,7 @@ void main() {
     '+9719123456789',
     '091234567890',
     '912345678x',
-    '98 9123456789',
+    '98912345678', // 98 is a prefix only when the value is 12 characters
   ]) {
     test('invalid phone: $raw', () {
       expect(IdentifierClassifier.classify(raw), isA<Invalid>());
@@ -68,4 +68,39 @@ void main() {
       expect(IdentifierClassifier.classify(raw), isA<Invalid>());
     });
   }
+
+  // Backend `MobileNumber.Normalize` (D-461): separators and parentheses are
+  // removed first, then +98, 0098, 98 (12 characters only) or a leading 0.
+  for (final raw in [
+    '989123456789',
+    '98 912 345 6789',
+    '(0912) 345-6789',
+    '+98 (912) 345 6789',
+    '۹۸۹۱۲۳۴۵۶۷۸۹',
+  ]) {
+    test('valid phone through the backend rules: $raw', () {
+      final value = IdentifierClassifier.classify(raw);
+      expect(value, isA<Phone>(), reason: raw);
+      expect((value as Phone).e164, '+989123456789');
+    });
+  }
+
+  group('username sign-in is prepared and disabled (D-465)', () {
+    test('it is not enabled', () {
+      expect(UsernameSignIn.enabled, isFalse);
+    });
+
+    test('the wire shape follows the backend', () {
+      expect(UsernameSignIn.normalize(' Ali_Rez.a '), 'ali_rez.a');
+      expect(UsernameSignIn.normalize('ab'), isNull);
+      expect(UsernameSignIn.normalize('a' * 100), 'a' * 100);
+      expect(UsernameSignIn.normalize('a' * 101), isNull);
+      expect(UsernameSignIn.normalize('ali rez'), isNull);
+      expect(UsernameSignIn.normalize('ali@x'), isNull);
+    });
+
+    test('the Entry classifier still rejects a username', () {
+      expect(IdentifierClassifier.classify('alireza'), isA<Invalid>());
+    });
+  });
 }

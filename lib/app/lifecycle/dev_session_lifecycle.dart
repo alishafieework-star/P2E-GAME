@@ -6,6 +6,8 @@ import '../../core/storage/account_json_store.dart';
 import '../../features/auth/auth_session_data.dart';
 import '../../features/games/games.dart';
 import '../../features/missions/missions.dart';
+import '../../features/help_center/help_center_data.dart';
+import '../../features/notifications/notifications_data.dart';
 import '../../features/player_profile/player_profile.dart';
 import '../../features/shop/shop.dart';
 import '../../shared/profile/profile.dart';
@@ -88,6 +90,20 @@ final class DevSessionLifecycle {
               transport.sessionRevision == _credentialRevision;
           await reels?.retire(canRemove: current);
           await _retireDownloadCache(accountId, current, () async => current());
+          // The saved inbox belongs to the account being left (D-184).
+          await JsonNotificationInboxCache(
+            AccountJsonStore(
+              ref.read(gameDetailsCacheStoreProvider),
+              accountId,
+            ),
+          ).clear();
+          // So does the saved Help Center copy, drafts and unsent messages.
+          await JsonHelpCache(
+            AccountJsonStore(
+              ref.read(gameDetailsCacheStoreProvider),
+              accountId,
+            ),
+          ).clear();
         }
       },
       suspendPendingOperations: (scope) =>
@@ -121,7 +137,7 @@ final class DevSessionLifecycle {
         transport.sessionRevision == attempt.revision;
   }
 
-  IoJsonTransport get transport => ref.read(jsonHttpTransportProvider);
+  IoJsonTransport get transport => ref.read(devIoTransportProvider);
   HttpDevSessionClient get client => HttpDevSessionClient(transport, base);
   bool get current =>
       ref.mounted &&
