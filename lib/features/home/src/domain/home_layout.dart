@@ -212,7 +212,10 @@ final class HomeReelEntry {
   });
 
   final int id;
-  final String caption, gameName, studio, button;
+  final String caption, gameName, studio;
+
+  /// D-498 kind B: the server's CTA label, or null for the ARB default.
+  final String? button;
   final Uri poster;
   final int views, likes, shares;
   final bool liked, saved;
@@ -266,7 +269,10 @@ final class HomeStreakData extends HomeSectionData {
   final DateTime today;
   final int dayNumber, todayCoins, secondsToNextDay;
   final List<HomeStreakEntry> days;
-  final String title, line;
+
+  /// D-498 kind B: the server's title, or null for the ARB default.
+  final String? title;
+  final String line;
   final String? restartedText;
 
   /// A claim can be sent: the card is on and today is not yet paid.

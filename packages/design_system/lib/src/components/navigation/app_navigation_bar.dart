@@ -1,3 +1,4 @@
+import '../../theme/app_locale_profile.dart';
 import '../../theme/skin_theme.dart';
 
 import 'dart:ui' show SemanticsRole;
@@ -70,7 +71,7 @@ class _AppNavigationBarState extends State<AppNavigationBar> {
         onDestinationSelected = widget.onDestinationSelected;
     final s = NavigationBarSpec.lookup(Theme.of(context).brightness)
             .withSkin(SkinTheme.of(context)),
-        persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+        persian = AppLocaleProfile.of(context).usesArabicScript;
     final scaler = MediaQuery.textScalerOf(context)
         .clamp(maxScaleFactor: chromeTextScaleCap);
     return MediaQuery.withClampedTextScaling(

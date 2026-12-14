@@ -27,6 +27,7 @@ final class IoJsonTransport implements SessionTransport {
     AppLogger? logger,
     this.persistSessionCookies = true,
     DateTime Function()? clock,
+    this.acceptLanguage,
   }) : _clientFactory = clientFactory ?? HttpClient.new,
        _client = client ?? (clientFactory ?? HttpClient.new)(),
        _logger = logger ?? AppLogger(),
@@ -38,6 +39,9 @@ final class IoJsonTransport implements SessionTransport {
   final HttpClient Function() _clientFactory;
   final SessionCookieStore? _cookies;
   final void Function()? onUnauthorized;
+
+  /// R14: the app language, sent once here for every request.
+  final String? Function()? acceptLanguage;
   final AppLogger _logger;
   final DateTime Function() _clock;
 
@@ -366,6 +370,10 @@ final class IoJsonTransport implements SessionTransport {
       // Cookies never follow a redirect to another host (S-NET-04).
       request.followRedirects = false;
       headers.forEach(request.headers.set);
+      final language = acceptLanguage?.call();
+      if (language != null && !hasAcceptLanguage(headers)) {
+        request.headers.set('accept-language', language);
+      }
       _attachCookies(request, uri.host);
       if (body != null && method == JsonMethod.post) {
         request.headers.contentType = ContentType.json;

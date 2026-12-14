@@ -41,6 +41,7 @@ class AppPageHeader extends StatelessWidget {
     final family = BundledTypography.family(persian: persian);
     final titleStyle = TextStyle(
       fontFamily: family,
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: 24,
       fontWeight: FontWeight.w600,
       height: 30 / 24,
@@ -49,6 +50,7 @@ class AppPageHeader extends StatelessWidget {
     );
     final subtitleStyle = TextStyle(
       fontFamily: family,
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: 16,
       fontWeight: FontWeight.w500,
       height: (persian ? 24 : 20) / 16,

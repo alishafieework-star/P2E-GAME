@@ -221,7 +221,8 @@ void main() {
             AppBadge(
               elementId: 'test.badge',
               runtimeLocator: locator,
-              label: 'Text Label',
+              // Master FA frames carry Persian copy (Kalameh, D-497).
+              label: d == TextDirection.rtl ? 'متن برچسب' : 'Text Label',
               size: entry.key,
               iconMode: BadgeIconMode.fill,
             ),

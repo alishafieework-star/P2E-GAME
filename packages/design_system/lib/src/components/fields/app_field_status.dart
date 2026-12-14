@@ -95,6 +95,9 @@ class AppFieldStatus extends StatelessWidget {
                   maxLines: 1,
                   style: TextStyle(
                     fontFamily: BundledTypography.family(persian: persian),
+                    fontFamilyFallback: BundledTypography.fallbackFor(
+                      persian: persian,
+                    ),
                     fontSize: FieldStatusTokens.labelSize,
                     fontWeight: FontWeight.w500,
                     height:

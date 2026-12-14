@@ -34,7 +34,7 @@ class PriceTag extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persian = AppLocaleProfile.of(context).usesArabicScript;
     final theme = Theme.of(context);
     final roles = SkinTheme.of(context).valuesFor(theme.brightness);
     final font = PriceTagTokens.fontSize(size, persian: persian);
@@ -42,6 +42,7 @@ class PriceTag extends StatelessWidget {
     TextStyle text(FontWeight weight, Color color) => BundledTypography.resolve(
       TextStyle(
         fontFamily: family,
+        fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
         fontSize: font,
         height: PriceTagTokens.lineHeight(size) / font,
         fontWeight: weight,

@@ -1,5 +1,7 @@
 import 'package:intl/intl.dart' show NumberFormat;
 
+import 'package:p2e_design_system/design_system.dart' show AppLocaleProfile;
+
 import 'digits.dart';
 
 /// Grouping in English digits; reused, because per-call intl allocation is
@@ -11,14 +13,14 @@ final NumberFormat _compact = NumberFormat.compact(locale: 'en')
 /// Display-only grouped integer in the locale's digits and separator.
 String formatCount(int value, {required String languageCode}) =>
     localizedDigits(
-      _grouped.format(value).replaceAll(',', languageCode == 'fa' ? '٬' : ','),
+      _group(_grouped.format(value), languageCode),
       languageCode: languageCode,
     );
 
 /// Compact display count for dense badges, with the caller's digits.
 String formatCompactCount(int value, {required String languageCode}) =>
     localizedDigits(
-      _compact.format(value).replaceAll('.', languageCode == 'fa' ? '٫' : '.'),
+      _compact.format(value).replaceAll('.', _decimal(languageCode)),
       languageCode: languageCode,
     );
 
@@ -29,9 +31,7 @@ String formatGain(int value, {required String languageCode}) =>
 /// One decimal place, with the locale's decimal separator.
 String formatRating(double value, {required String languageCode}) =>
     localizedDigits(
-      value
-          .toStringAsFixed(1)
-          .replaceAll('.', languageCode == 'fa' ? '٫' : '.'),
+      value.toStringAsFixed(1).replaceAll('.', _decimal(languageCode)),
       languageCode: languageCode,
     );
 
@@ -41,3 +41,17 @@ String formatTwoDigits(int value, {required String languageCode}) =>
       value.toString().padLeft(2, '0'),
       languageCode: languageCode,
     );
+
+/// Thousands separator of the locale profile (`٬` in Persian).
+String _group(String ascii, String languageCode) => ascii.replaceAll(
+  ',',
+  AppLocaleProfile.forLanguage(languageCode).groupSeparator,
+);
+
+/// Decimal mark of the locale profile; `.` in every language today (D-497).
+String _decimal(String languageCode) =>
+    AppLocaleProfile.forLanguage(languageCode).decimalSeparator;
+
+/// Public grouping for other formatters in this folder.
+String groupThousands(int value, {required String languageCode}) =>
+    _group(_grouped.format(value), languageCode);

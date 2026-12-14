@@ -29,12 +29,13 @@ import 'startup/session_recovery.dart';
 import 'startup/session_recovery_surface.dart';
 part 'app.g.dart';
 
-// D-065: English until Persian product copy is ready.
+// D-497: Persian is the product default; `en` stays supported. Language
+// switching comes later from Settings.
 @Riverpod(keepAlive: true)
 Locale appLocale(Ref ref) {
-  // D-052: observe OS changes. D-065 does not follow them.
+  // D-052: observe OS changes. D-497 does not follow them yet.
   ref.watch(deviceLocalesProvider);
-  return const Locale('en');
+  return const Locale('fa');
 }
 
 // D-046: neutral hosts may override this; product has no skin picker.

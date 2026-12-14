@@ -7,6 +7,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:mygame_p2e/app/app.dart' show appLocaleProvider;
 import 'package:mygame_p2e/app/bootstrap.dart';
 import 'package:mygame_p2e/app/config/app_config.dart';
 import 'package:mygame_p2e/app/router/app_router.dart';
@@ -49,6 +50,8 @@ void main() {
         providerOverrides: [
           sessionRecoveryStoreProvider.overrideWithValue(MemoryJsonStore()),
           shopCatalogProvider.overrideWithValue(ShopCatalog.sample),
+          // D-497 made fa the default; this English geometry check pins en.
+          appLocaleProvider.overrideWithValue(const Locale('en')),
         ],
       ),
     );

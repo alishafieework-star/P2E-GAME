@@ -631,6 +631,7 @@ TextStyle _labeledText(
   return BundledTypography.resolve(
     TextStyle(
       fontFamily: BundledTypography.family(persian: persian),
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: size,
       fontWeight: weight,
       height: line / size,

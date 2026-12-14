@@ -1,3 +1,5 @@
+import '../../theme/app_locale_profile.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/foundation.dart'
@@ -323,7 +325,7 @@ class AppButton extends StatefulWidget {
         legacySetId: spec.setId,
         legacySetName: spec.setName,
         legacyVariantName: spec.rawName,
-        persian: Localizations.maybeLocaleOf(context)?.languageCode == 'fa',
+        persian: AppLocaleProfile.of(context).usesArabicScript,
         variants: {
           'family': family.name,
           'size': size.name,

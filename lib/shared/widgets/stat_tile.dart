@@ -31,7 +31,7 @@ class StatTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persian = AppLocaleProfile.of(context).usesArabicScript;
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final family = BundledTypography.family(persian: persian);
     TextStyle text(
@@ -43,6 +43,7 @@ class StatTile extends StatelessWidget {
     ) => BundledTypography.resolve(
       TextStyle(
         fontFamily: family,
+        fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
         fontSize: size,
         fontWeight: weight,
         height: line / size,

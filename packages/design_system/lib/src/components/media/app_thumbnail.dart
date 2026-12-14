@@ -1,3 +1,5 @@
+import '../../theme/app_locale_profile.dart';
+
 import 'package:flutter/widgets.dart';
 
 import '../../icons/app_icon.dart';
@@ -65,7 +67,7 @@ class AppThumbnail extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persian = AppLocaleProfile.of(context).usesArabicScript;
     final isImage = type == AppThumbnailType.image;
     final lang = persian ? 'FA' : 'EN';
     final borderRadius = BorderRadiusDirectional.circular(radius);

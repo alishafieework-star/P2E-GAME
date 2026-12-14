@@ -34,3 +34,7 @@ abstract interface class JsonHttpTransport {
     void Function(void Function() abort)? attachAbort,
   });
 }
+
+/// Whether a caller already chose the request language (rule R14).
+bool hasAcceptLanguage(Map<String, String> headers) =>
+    headers.keys.any((name) => name.toLowerCase() == 'accept-language');

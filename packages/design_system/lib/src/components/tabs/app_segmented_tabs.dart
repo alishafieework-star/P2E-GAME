@@ -132,6 +132,7 @@ class AppSegmentedTabs extends StatelessWidget {
     final family = BundledTypography.family(persian: persian);
     TextStyle label(bool selected) => TextStyle(
       fontFamily: family,
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: 12,
       fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
       // Master Body-Small: line 14 (EN, -4% tracking) / 18 (FA, no tracking).

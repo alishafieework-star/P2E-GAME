@@ -12,9 +12,13 @@ import 'home_codec.dart';
 /// `apps/player/home-layout/Get` and each section's own request (D-495).
 /// The last good answers are kept per account in [store].
 final class ApiHomeRepository implements HomeFeedRepository {
-  ApiHomeRepository(this.client, this.store, {DateTime Function()? now})
-    : _codec = HomeCodec(client),
-      _now = now ?? DateTime.now;
+  ApiHomeRepository(
+    this.client,
+    this.store, {
+    DateTime Function()? now,
+    this._language,
+  }) : _codec = HomeCodec(client),
+       _now = now ?? DateTime.now;
 
   static const layoutPath = '/api/apps/player/home-layout/Get';
   static const claimPath = '/api/campaigns/player/streak/Claim';
@@ -27,6 +31,15 @@ final class ApiHomeRepository implements HomeFeedRepository {
   final JsonStore store;
   final HomeCodec _codec;
   final DateTime Function() _now;
+
+  /// R15: server text is in the request language, so each language keeps its
+  /// own copy (and its own ETag). Absent in tests that need one language.
+  final String Function()? _language;
+
+  String _scoped(String key) {
+    final language = _language?.call();
+    return language == null || language.isEmpty ? key : '$key-$language';
+  }
 
   Future<Json?> _saved(String key) async {
     try {
@@ -47,12 +60,12 @@ final class ApiHomeRepository implements HomeFeedRepository {
 
   @override
   Future<HomeLayout?> cachedLayout() async =>
-      _codec.layout((await _saved(_layoutKey))?['data']);
+      _codec.layout((await _saved(_scoped(_layoutKey)))?['data']);
 
   @override
   Future<Result<HomeLayout>> layout() async {
     try {
-      final saved = await _saved(_layoutKey);
+      final saved = await _saved(_scoped(_layoutKey));
       final etag = jsonText(saved?['etag']);
       var response = await client.get(
         layoutPath,
@@ -69,7 +82,10 @@ final class ApiHomeRepository implements HomeFeedRepository {
       }
       final parsed = _codec.layout(response.data);
       if (parsed == null) return const Failure(ServerFailure());
-      await _save(_layoutKey, {'etag': response.etag, 'data': response.data});
+      await _save(_scoped(_layoutKey), {
+        'etag': response.etag,
+        'data': response.data,
+      });
       return Success(parsed);
     } on AppFailure catch (failure) {
       return Failure(failure);
@@ -87,7 +103,7 @@ final class ApiHomeRepository implements HomeFeedRepository {
   Future<HomeSectionData?> cachedSection(HomeSection section) async {
     // A countdown from an old answer would be wrong: quests are not restored.
     if (section.source == HomeSource.missionQuest) return null;
-    final saved = await _saved(_key(section));
+    final saved = await _saved(_scoped(_key(section)));
     if (saved == null) return null;
     final data = _codec.section(section.source, saved['data'], _now());
     // A claim or popup answered yesterday must not be replayed.
@@ -101,7 +117,7 @@ final class ApiHomeRepository implements HomeFeedRepository {
       final response = await client.get(section.request);
       final parsed = _codec.section(section.source, response.data, _now());
       if (parsed == null) return const Failure(ServerFailure());
-      await _save(_key(section), {'data': response.data});
+      await _save(_scoped(_key(section)), {'data': response.data});
       return Success(parsed);
     } on AppFailure catch (failure) {
       return Failure(failure);

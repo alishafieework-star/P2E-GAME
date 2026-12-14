@@ -101,7 +101,7 @@ class Countdown extends StatelessWidget {
       );
     }
     labelPainter.dispose();
-    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persian = AppLocaleProfile.of(context).usesArabicScript;
     return ElementIdentity(
       elementId: elementId,
       runtimeLocator: UiIdentityScope.resolve(

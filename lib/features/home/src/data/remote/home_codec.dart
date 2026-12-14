@@ -232,7 +232,7 @@ final class HomeCodec {
       shares: jsonInt(json['shares']) ?? 0,
       liked: jsonBool(json['isLiked']),
       saved: jsonBool(json['isSaved']),
-      button: jsonText(json['button']) ?? '',
+      button: _label(json['button']),
       link: jsonText(json['link']),
     );
   }
@@ -249,7 +249,7 @@ final class HomeCodec {
       claimPending: jsonBool(map['claimPending']),
       todayCoins: jsonInt(map['todayPoints']) ?? 0,
       showPopup: jsonBool(map['showPopup']),
-      title: jsonText(map['title']) ?? '',
+      title: _label(map['title']),
       line: jsonText(map['line']) ?? '',
       restartedText: jsonText(map['restartedText']),
       secondsToNextDay: jsonInt(map['secondsToNextDay']) ?? 0,
@@ -345,4 +345,11 @@ final class HomeCodec {
       hasInAppPurchases: jsonBool(json['hasInAppPurchases']),
     );
   }
+}
+
+/// D-498 kind B: an omitted or blank label stays absent, so the presentation
+/// can show its ARB default in the user's language.
+String? _label(Object? value) {
+  final text = jsonText(value)?.trim();
+  return text == null || text.isEmpty ? null : text;
 }

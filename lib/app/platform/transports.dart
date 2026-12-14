@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import '../../shared/session/session.dart';
+import '../app.dart' show appLocaleProvider;
 import 'dev_otp_transport.dart';
 import 'first_run_cookie_store.dart';
 import 'json_http_transport.dart';
@@ -35,6 +36,8 @@ SessionTransport jsonHttpTransport(Ref ref) {
           .read(sessionControllerProvider.notifier)
           .update(SessionStatus.expired);
     },
+    // R14: every request carries the current app language.
+    acceptLanguage: () => ref.read(appLocaleProvider).toLanguageTag(),
   );
   ref.onDispose(transport.close);
   return transport;

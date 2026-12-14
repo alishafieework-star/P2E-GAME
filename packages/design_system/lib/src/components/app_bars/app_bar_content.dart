@@ -1,3 +1,4 @@
+import '../../theme/app_locale_profile.dart';
 import '../../identity/generated/design_source.g.dart';
 import '../../theme/skin_theme.dart';
 import '../../theme/themed_role.dart';
@@ -51,7 +52,7 @@ class AppBarContent extends StatelessWidget {
     }
     final scaler = MediaQuery.textScalerOf(context)
         .clamp(maxScaleFactor: chromeTextScaleCap);
-    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persian = AppLocaleProfile.of(context).usesArabicScript;
     return MediaQuery.withClampedTextScaling(
       maxScaleFactor: chromeTextScaleCap,
       child: LayoutBuilder(

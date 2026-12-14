@@ -48,7 +48,7 @@ class VerifyStatus extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persian = AppLocaleProfile.of(context).usesArabicScript;
     final ink = VerifyStatusTokens.ink(status);
     final (enId, faId) = _ids[status]!;
     return ElementIdentity(
@@ -98,6 +98,9 @@ class VerifyStatus extends StatelessWidget {
                   style: BundledTypography.resolve(
                     TextStyle(
                       fontFamily: BundledTypography.family(persian: persian),
+                      fontFamilyFallback: BundledTypography.fallbackFor(
+                        persian: persian,
+                      ),
                       fontSize: VerifyStatusTokens.fontSize,
                       fontWeight: FontWeight.w600,
                       height:

@@ -1,3 +1,5 @@
+import '../../theme/app_locale_profile.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../identity/element_identity.dart';
@@ -160,8 +162,7 @@ class AppProgressBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final reel = presentation == AppProgressPresentation.reel;
     final brand = !reel && tone == AppProgressTone.brand;
-    final persianLanguage =
-        Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persianLanguage = AppLocaleProfile.of(context).usesArabicScript;
     final trackHeight = reel
         ? ProgressBarTokens.reelHeight
         : brand

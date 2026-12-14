@@ -102,6 +102,6 @@ A monthly View-seat quota cannot cover this; waiting for its reset alone is not 
 (a) a Full or Dev seat on HUB Product Workspace, or (b) the file in a team where this account already has a Full seat
 (the account has one on its own team), checked first for identical node ids.
 
-**Code check done without Figma.** The Home tour in code has 12 stops (`lib/features/tour/src/presentation/home_tour.dart`:
+**Code check done without Figma.** (Corrected later: the code has 13 stops; the 13th, `navigator`, was missed by this count.) The Home tour in code has 12 stops (`lib/features/tour/src/presentation/home_tour.dart`:
 account, wallet, help, stories, events, sponsored, score, reels, featured, competition, streak, quests); Figma FA has 13 tour
 frames (`21061:5124`…`21061:6372`). Which stop is new is read in the Figma check before Home starts.

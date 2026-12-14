@@ -6,6 +6,7 @@ import 'package:share_plus/share_plus.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart' show Override;
 
 import '../core/storage/account_json_store.dart';
+import 'app.dart' show appLocaleProvider;
 import '../core/storage/memory_json_store.dart';
 import '../core/time/clock.dart';
 import '../features/games/games.dart';
@@ -850,12 +851,15 @@ List<Override> _realHome({required bool inboxBound}) => [
     final api = ref.watch(apiClientProvider);
     if (api == null) return null;
     final account = ref.watch(sessionScopeProvider).userId;
+    // R15: a language switch rebuilds Home on that language's cache.
+    final language = ref.watch(appLocaleProvider).languageCode;
     return ApiHomeRepository(
       api,
       account == null
           ? MemoryJsonStore()
           : AccountJsonStore(ref.watch(gameDetailsCacheStoreProvider), account),
       now: ref.watch(clockProvider).now,
+      language: () => language,
     );
   }),
   balanceRepositoryProvider.overrideWith((ref) {

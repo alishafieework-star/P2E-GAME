@@ -175,6 +175,7 @@ class FieldSpec {
         spacing = node['letterSpacing'] as Map;
     return TextStyle(
       fontFamily: BundledTypography.family(persian: persian),
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: size,
       fontWeight:
           FontWeight.values[((node['fontWeight'] as num).toInt() ~/ 100) - 1],

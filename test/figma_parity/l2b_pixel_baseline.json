@@ -67,7 +67,7 @@
     "dw": 0,
     "dh": -2,
     "codeSize": "338.0x48.0",
-    "mismatchPct": 0.72,
+    "mismatchPct": 0.7,
     "worstDeltaE": 92.26,
     "interiorMismatchPct": 0.01
   },
@@ -85,9 +85,9 @@
     "dw": 0,
     "dh": 0,
     "codeSize": "276.0x104.0",
-    "mismatchPct": 2.96,
+    "mismatchPct": 2.91,
     "worstDeltaE": 116.24,
-    "interiorMismatchPct": 2.07
+    "interiorMismatchPct": 2.02
   },
   "21035:28257": {
     "name": "FIG-068 GameCompactCard detailed [fa]",
@@ -103,7 +103,7 @@
     "dw": 0,
     "dh": 2,
     "codeSize": "120.0x180.0",
-    "mismatchPct": 2.28,
+    "mismatchPct": 2.26,
     "worstDeltaE": 97.26,
     "interiorMismatchPct": 1.5
   },
@@ -112,7 +112,7 @@
     "dw": 0,
     "dh": 0,
     "codeSize": "362.0x68.0",
-    "mismatchPct": 1.59,
+    "mismatchPct": 1.71,
     "worstDeltaE": 75.48,
     "interiorMismatchPct": 0.79
   },
@@ -139,18 +139,18 @@
     "dw": 0,
     "dh": 0,
     "codeSize": "370.0x256.0",
-    "mismatchPct": 1.73,
+    "mismatchPct": 1.64,
     "worstDeltaE": 92.26,
-    "interiorMismatchPct": 0.54
+    "interiorMismatchPct": 0.4
   },
   "21058:2": {
     "name": "FIG-101 LeaderboardRow default [fa]",
     "dw": 0,
     "dh": 0,
     "codeSize": "302.0x64.0",
-    "mismatchPct": 6.23,
-    "worstDeltaE": 57.18,
-    "interiorMismatchPct": 4.12
+    "mismatchPct": 6.02,
+    "worstDeltaE": 51.08,
+    "interiorMismatchPct": 3.99
   },
   "21058:289": {
     "name": "FIG-093 EventOfferCard default [fa]",
@@ -166,7 +166,7 @@
     "dw": 0,
     "dh": 0,
     "codeSize": "370.0x78.0",
-    "mismatchPct": 1.23,
+    "mismatchPct": 1.25,
     "worstDeltaE": 97.26,
     "interiorMismatchPct": 0.98
   },
@@ -175,27 +175,27 @@
     "dw": 0,
     "dh": 0,
     "codeSize": "370.0x280.0",
-    "mismatchPct": 10.45,
+    "mismatchPct": 10.53,
     "worstDeltaE": 92.26,
-    "interiorMismatchPct": 6.78
+    "interiorMismatchPct": 6.77
   },
   "21058:74534": {
     "name": "FIG-128 VerifyStatus inReview [fa]",
     "dw": 0,
     "dh": 0,
-    "codeSize": "98.623046875x24.0",
-    "mismatchPct": 1.85,
-    "worstDeltaE": 9.85,
-    "interiorMismatchPct": 1.85
+    "codeSize": "96.02799987792969x24.0",
+    "mismatchPct": 3.91,
+    "worstDeltaE": 9.87,
+    "interiorMismatchPct": 3.93
   },
   "21058:74538": {
     "name": "FIG-128 VerifyStatus verified [fa]",
     "dw": 0,
     "dh": 0,
-    "codeSize": "81.279296875x24.0",
-    "mismatchPct": 0.99,
-    "worstDeltaE": 3.57,
-    "interiorMismatchPct": 0.64
+    "codeSize": "80.67999267578125x24.0",
+    "mismatchPct": 3.72,
+    "worstDeltaE": 7.43,
+    "interiorMismatchPct": 3.3
   },
   "21058:74554": {
     "name": "FIG-123 StatTile pink [fa]",
@@ -211,25 +211,25 @@
     "dw": 0,
     "dh": 0,
     "codeSize": "374.0x56.0",
-    "mismatchPct": 3.05,
-    "worstDeltaE": 75.69,
-    "interiorMismatchPct": 3.04
+    "mismatchPct": 3.16,
+    "worstDeltaE": 97.26,
+    "interiorMismatchPct": 3.1
   },
   "21059:107": {
     "name": "FIG-078 GameListRow installed [fa]",
     "dw": 0,
     "dh": 0,
     "codeSize": "370.0x78.0",
-    "mismatchPct": 10.83,
+    "mismatchPct": 10.89,
     "worstDeltaE": 92.26,
-    "interiorMismatchPct": 10.47
+    "interiorMismatchPct": 10.45
   },
   "21059:334": {
     "name": "FIG-044 ListRow chevron + value [fa]",
     "dw": 0,
     "dh": -12,
     "codeSize": "374.0x71.0",
-    "mismatchPct": 2.2,
+    "mismatchPct": 2.23,
     "worstDeltaE": 79.32,
     "interiorMismatchPct": 0.04
   },
@@ -238,27 +238,27 @@
     "dw": 0,
     "dh": -12,
     "codeSize": "374.0x71.0",
-    "mismatchPct": 6.06,
+    "mismatchPct": 6.07,
     "worstDeltaE": 97.26,
-    "interiorMismatchPct": 2.51
+    "interiorMismatchPct": 2.5
   },
   "21059:885": {
     "name": "FIG-127 ChoiceRow default [fa]",
     "dw": 0,
     "dh": 0,
     "codeSize": "370.0x76.0",
-    "mismatchPct": 2.83,
+    "mismatchPct": 3.03,
     "worstDeltaE": 92.26,
-    "interiorMismatchPct": 1.9
+    "interiorMismatchPct": 1.97
   },
   "21059:896": {
     "name": "FIG-127 ChoiceRow selected [fa]",
     "dw": 0,
     "dh": 0,
     "codeSize": "370.0x79.0",
-    "mismatchPct": 3.79,
+    "mismatchPct": 3.93,
     "worstDeltaE": 92.26,
-    "interiorMismatchPct": 2.35
+    "interiorMismatchPct": 2.29
   },
   "21059:949": {
     "name": "FIG-129 AddressSavedCard default (unselected) [fa]",

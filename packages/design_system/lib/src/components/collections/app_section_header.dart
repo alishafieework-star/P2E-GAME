@@ -93,6 +93,7 @@ class AppSectionHeader extends StatelessWidget {
     final family = BundledTypography.family(persian: persian);
     final titleStyle = TextStyle(
       fontFamily: family,
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: 18,
       fontWeight: FontWeight.w600,
       height: 24 / 18,
@@ -102,6 +103,7 @@ class AppSectionHeader extends StatelessWidget {
     final actionColor = colors.color('Action/Accent');
     final actionStyle = TextStyle(
       fontFamily: family,
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: 14,
       fontWeight: FontWeight.w600,
       height: 18 / 14,

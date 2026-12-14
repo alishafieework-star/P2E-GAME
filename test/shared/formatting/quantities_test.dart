@@ -21,7 +21,7 @@ void main() {
     );
     expect(
       formatMediumDate(DateTime.utc(2026, 11, 14), languageCode: 'fa'),
-      contains('۲۰۲۶'),
+      '۲۳ آبان ۱۴۰۵',
     );
     expect(profileInitial('Alex'), 'A');
     expect(profileInitial('  '), '');

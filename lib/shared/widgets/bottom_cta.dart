@@ -25,7 +25,7 @@ class BottomCta extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persian = AppLocaleProfile.of(context).usesArabicScript;
     final enlarged = MediaQuery.textScalerOf(context).scale(1) > 1;
     return ElementIdentity(
       elementId: elementId,

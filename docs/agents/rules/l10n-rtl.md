@@ -20,6 +20,8 @@ Rule ids R1–R19 below match the rulebook.
   (direction, script, digits, decimal and grouping marks, calendar, week start, font set). A new language is a new profile and
   a new ARB file, with no screen changes.
 - The theme chooses the font by script: Latin = Outfit; Persian = Kalameh (D-207, D-497). Components do not pick a family.
+  Latin inside Persian text falls back to Vazirmatn (same line height); Latin that Figma sets in Outfit (usernames with
+  digits, codes) uses an explicit Outfit style.
 
 ## Direction (R4–R7)
 - Directional APIs only (`EdgeInsetsDirectional`, `AlignmentDirectional`, `BorderRadiusDirectional`, `PositionedDirectional`,
@@ -44,8 +46,8 @@ Rule ids R1–R19 below match the rulebook.
 ## Numbers, dates, mixed text (R9–R12)
 - Every user-visible number goes through `lib/shared/formatting`: Persian digits in `fa` (D-049), grouping `٬`, decimal `.`
   for ratings and stats (D-497). Wire values are ASCII.
-- All numeric and code inputs accept Persian, Arabic-Indic and ASCII digits and normalize with the one shared
-  `normalizeDigits` before validation and sending.
+- All numeric and code inputs accept Persian, Arabic-Indic and ASCII digits and normalize with the shared
+  `normalizeDigits` before validation and sending. Pure domain code keeps its own copy (D-055 allows no other core import).
 - OTP (D-498): Persian digits in the cells in `fa`, Latin letter prefix, LTR cell order, ASCII value sent.
 - Plus sign is written before the number; in RTL it renders on the right. Never force a plain number into LTR.
 - Latin-digit exceptions (ASCII, Outfit, LTR unit): discount code, order number, IBAN, usernames with digits, device model,

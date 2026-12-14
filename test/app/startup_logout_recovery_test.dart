@@ -40,7 +40,7 @@ void main() {
         const config = AppConfig(environment: AppEnvironment.dev);
         final overrides = [
           ...authBindings(config),
-          if (rtl) appLocaleProvider.overrideWithValue(const Locale('fa')),
+          appLocaleProvider.overrideWithValue(Locale(rtl ? 'fa' : 'en')),
           welcomeOfferRepositoryProvider.overrideWithValue(
             ImmediateRepositories(),
           ),

@@ -47,6 +47,7 @@ class ReelCard extends StatelessWidget {
         BundledTypography.resolve(
           TextStyle(
             fontFamily: family,
+            fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
             fontSize: size,
             fontWeight: weight,
             height: line / size,

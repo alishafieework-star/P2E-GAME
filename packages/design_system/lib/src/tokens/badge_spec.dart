@@ -158,6 +158,7 @@ class BadgeSpec {
         spacing = text['letterSpacing'] as Map;
     return TextStyle(
       fontFamily: BundledTypography.family(persian: persian),
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: font,
       fontWeight:
           FontWeight.values[(metric(text, 'fontWeight').toInt() ~/ 100) - 1],

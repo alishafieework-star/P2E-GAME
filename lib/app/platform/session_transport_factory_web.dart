@@ -8,7 +8,9 @@ import 'session_transport.dart';
 SessionTransport createSessionTransport({
   required SessionCookieStore Function() cookies,
   void Function()? onUnauthorized,
+  String? Function()? acceptLanguage,
 }) => BrowserJsonTransport(
   client: BrowserClient()..withCredentials = true,
   onUnauthorized: onUnauthorized,
+  acceptLanguage: acceptLanguage,
 );

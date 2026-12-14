@@ -30,7 +30,7 @@ class ChoiceRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persian = AppLocaleProfile.of(context).usesArabicScript;
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     TextStyle text(
       double size,
@@ -41,6 +41,7 @@ class ChoiceRow extends StatelessWidget {
     ) => BundledTypography.resolve(
       TextStyle(
         fontFamily: BundledTypography.family(persian: persian),
+        fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
         fontSize: size,
         height: line / size,
         fontWeight: weight,

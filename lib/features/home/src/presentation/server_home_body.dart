@@ -821,8 +821,8 @@ class _StreakModuleState extends ConsumerState<_StreakModule> {
       child: HomeStreakCard(
         // With a header above, the header carries the admin's title.
         title: widget.header == null
-            ? widget.section.title ?? data.title
-            : data.title,
+            ? widget.section.title ?? data.title ?? strings.homeStreakTitle
+            : data.title ?? strings.homeStreakTitle,
         description: note,
         rewardLabel: formatGain(data.todayCoins, languageCode: language),
         rewardUnit: strings.homeStreakCoinUnit,
@@ -862,7 +862,7 @@ class _StreakModuleState extends ConsumerState<_StreakModule> {
     context: context,
     elementId: 'home.streak.sheet',
     child: HomeStreakSheet(
-      title: widget.data.title,
+      title: widget.data.title ?? strings.homeStreakTitle,
       explanation: widget.data.line,
       days: days,
       confirmLabel: strings.tourGotIt,
@@ -885,7 +885,7 @@ class _StreakModuleState extends ConsumerState<_StreakModule> {
         context: context,
         elementId: 'home.streak.popup',
         child: HomeStreakPopupContent(
-          title: data.title,
+          title: data.title ?? strings.homeStreakTitle,
           message: data.line,
           claimLabel: strings.homeClaimReward,
           laterLabel: strings.homeStreakLater,

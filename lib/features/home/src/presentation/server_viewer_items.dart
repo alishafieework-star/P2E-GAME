@@ -5,7 +5,11 @@ import '../domain/home_extras.dart';
 import '../domain/home_layout.dart';
 
 /// Server reels and stories in the shape the Home viewers draw.
-HomeReelItem viewerReel(HomeReelEntry reel, String language) => HomeReelItem(
+HomeReelItem viewerReel(
+  HomeReelEntry reel,
+  AppLocalizations strings,
+  String language,
+) => HomeReelItem(
   id: '${reel.id}',
   caption: reel.caption,
   gameName: reel.gameName,
@@ -16,7 +20,7 @@ HomeReelItem viewerReel(HomeReelEntry reel, String language) => HomeReelItem(
   // The backend has no comments (D-490 keeps the control without a number).
   commentLabel: '',
   played: 0,
-  ctaLabel: reel.button,
+  ctaLabel: reel.button ?? strings.homePlayNow,
 );
 
 List<HomeStory> viewerStories(

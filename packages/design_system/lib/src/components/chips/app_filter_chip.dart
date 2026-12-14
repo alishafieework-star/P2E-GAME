@@ -1,3 +1,5 @@
+import '../../theme/app_locale_profile.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../icons/app_icon.dart';
@@ -185,7 +187,7 @@ class AppFilterChip extends StatelessWidget {
     final chart = presentation == AppFilterChipPresentation.gamesChart;
     final recent = presentation == AppFilterChipPresentation.gamesRecent;
     final master = presentation == AppFilterChipPresentation.master;
-    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persian = AppLocaleProfile.of(context).usesArabicScript;
     final sourcePill = chart || recent;
     final inlineDismiss =
         onDismiss != null &&
@@ -266,6 +268,7 @@ class AppFilterChip extends StatelessWidget {
     if (master) {
       textStyle = _FilterChipText.mediumUnselected.copyWith(
         fontFamily: BundledTypography.family(persian: persian),
+        fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
         letterSpacing: persian ? 0 : -0.56,
         color: foregroundColor,
       );

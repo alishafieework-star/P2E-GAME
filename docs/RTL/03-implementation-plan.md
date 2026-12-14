@@ -113,7 +113,7 @@ Each phase is one PR, merged before the next starts. Phases P0–P2 change no sc
 - Daily streak: Saturday on the right, Persian weekday letters (ش ی د س چ پ ج).
 - Mission card countdown `۰۰:۰۶:۴۷:۴۹` keeps LTR order.
 - Navigator bar: Home on the right.
-- Home tour: add step 13 "بقیهٔ بخش‌ها اینجاست" on the Navigator Bar (G19); the code has 12 stops.
+- Home tour: all 13 stops exist in code (EN and FA Figma also have 13). Align the Persian tour copy with Figma, for example step 13 `بقیهٔ بخش‌ها اینجاست` (G19).
 - Tour 1–13, Story, Event Reel, Why This Ad and Streak Details sheets in Persian and mirrored; story/viewer gradients
   checked (G12). Home missing keys `homeBalanceMasked`, `homeBalanceHidden` added.
 - Text ownership (R8, D-498): A fields rendered as received; B fields use the server value or the ARB default in the

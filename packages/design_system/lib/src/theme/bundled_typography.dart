@@ -1,13 +1,27 @@
 import 'package:flutter/painting.dart';
 
 /// D-048: resolve bundled family names once, without changing source metrics.
-/// Outfit remains the Latin primary; existing Persian-aware resolvers keep
-/// Vazirmatn primary. All other Persian runs/digits use the bundled fallback.
+/// Outfit remains the Latin primary. Persian uses Kalameh (D-207, D-497):
+/// Persian-aware resolvers select it as primary, and every other style falls
+/// back to it for Persian runs and digits. Kalameh "Non English" has no Latin
+/// glyphs; see [fallback] for Latin inside Persian text.
 abstract final class BundledTypography {
   static const packagePrefix = 'packages/p2e_design_system/';
   static const outfitFamily = '${packagePrefix}Outfit';
-  static const persianFamily = '${packagePrefix}Vazirmatn';
-  static const persianFallback = [persianFamily];
+  static const persianFamily = '${packagePrefix}Kalameh';
+  static const vazirmatnFamily = '${packagePrefix}Vazirmatn';
+  static const persianFallback = [persianFamily, vazirmatnFamily];
+
+  /// For Persian styles built with [family]: Kalameh draws Persian; Latin runs
+  /// fall to Vazirmatn, whose vertical metrics keep mixed lines at the token
+  /// line height (Outfit adds about 2px there). Latin that Figma sets in Outfit
+  /// (usernames with digits, codes, R9) uses an explicit Outfit style.
+  static const fallback = [persianFamily, vazirmatnFamily, outfitFamily];
+
+  /// [fallback] for a Persian style; Latin styles keep their previous
+  /// resolution so English pixels do not change (D-048).
+  static List<String>? fallbackFor({bool persian = false}) =>
+      persian ? fallback : null;
 
   static String family({bool persian = false}) =>
       persian ? persianFamily : outfitFamily;
@@ -29,6 +43,7 @@ abstract final class BundledTypography {
     fontFamilyFallback: {
       ...?style.fontFamilyFallback?.map(_canonical),
       persianFamily,
+      vazirmatnFamily,
     }.toList(growable: false),
     fontSize: style.fontSize,
     fontWeight: style.fontWeight,

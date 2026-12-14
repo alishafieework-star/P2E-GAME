@@ -263,6 +263,7 @@ class ProfileAchievementRow extends StatelessWidget {
           );
     TextStyle rewardText(FontWeight weight) => TextStyle(
       fontFamily: BundledTypography.family(persian: persian),
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: PriceTagTokens.fontSize(PriceTagSize.small, persian: persian),
       fontWeight: weight,
     );

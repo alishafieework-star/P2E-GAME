@@ -1,5 +1,7 @@
 import 'dart:io';
 
+import 'check_localization.dart';
+
 /// Checks all three runtime trees and package dependency directions.
 /// Parsing remains lexical; native runners, tools and tests are not runtime code.
 List<String> checkArchitecture(Directory root) {
@@ -385,6 +387,7 @@ List<String> checkArchitecture(Directory root) {
   }
 
   visit('lib/main.dart');
+  violations.addAll(checkLocalization(root));
   return violations;
 }
 

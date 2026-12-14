@@ -11,7 +11,7 @@ void main() {
       expect(SizeClass.fromWidth(600), SizeClass.medium);
       final manifest =
           jsonDecode(await rootBundle.loadString('FontManifest.json')) as List;
-      for (final family in ['Outfit', 'Vazirmatn']) {
+      for (final family in ['Outfit', 'Kalameh', 'Vazirmatn']) {
         final record = manifest.singleWhere(
           (r) => r['family'] == 'packages/p2e_design_system/$family',
         );

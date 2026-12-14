@@ -1,3 +1,5 @@
+import '../../theme/app_locale_profile.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../icons/app_icon.dart';
@@ -33,7 +35,7 @@ class AppSwitch extends StatelessWidget {
     final enabled = onChanged != null;
     final colors = SkinTheme.of(context)
         .valuesFor(Theme.of(context).brightness);
-    final persian = Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+    final persian = AppLocaleProfile.of(context).usesArabicScript;
     void toggle() =>
         onChanged?.call(on ? AppSwitchState.off : AppSwitchState.on);
     return ElementIdentity(

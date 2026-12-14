@@ -45,7 +45,7 @@ most fixed interface copy already has a Persian key. The real differences:
 
 | # | Finding | Where | Kind (D-498) |
 |---|---|---|---|
-| G19 | Home tour has 12 stops in code; Figma has 13. Missing: step 13 "بقیهٔ بخش‌ها اینجاست" on the Navigator Bar. | `lib/features/tour/src/presentation/home_tour.dart` | C |
+| G19 | Correction (2026-12-14): the code already has all 13 stops (`home_tour.dart`, the 13th is `navigator`); an earlier count stopped at 12. Only the Persian wording differs: code `بقیه چیزها اینجاست` vs Figma `بقیهٔ بخش‌ها اینجاست`, and the body text. The EN Figma tour (`20433:180123`) also has 13 steps, matching the code. | `tourNavTitle`, `tourNavBody` | C |
 | G20 | Social labels stay English (`Google`, `Xbox`, `Playstation`); Figma: گوگل، ایکس‌باکس، پلی‌استیشن. (Was G9.) | `authGoogle`, `authXbox`, `authPlayStation` | C |
 | G21 | Wording differs from Figma: sponsored badge `حمایت‌شده` vs Figma `اسپانسر`; tour step 6 `بازی‌های اسپانسر` vs `بازی‌های اسپانسری`. Each fixed string is compared one by one in its phase. | `homeSponsoredBadge`, `homeTourSponsoredTitle` | C |
 | G22 | Onboarding art shows Persian game and studio names (سیفو، پوکر، شطرنج، پلی‌دیجیوس…) and "شما" on the podium; the code's local art data uses Latin names. | `onboardingGame*` keys and onboarding art data | C (local art, not server) |
@@ -65,5 +65,5 @@ most fixed interface copy already has a Persian key. The real differences:
 
 ## 5. Result for the plan
 
-No new phase is needed. P3–P6 take their copy from these inventories, P6 adds tour step 13 (G19), and P4/P5 fix the
+No new phase is needed. P3–P6 take their copy from these inventories, P6 aligns the Persian tour copy (G19), and P4/P5 fix the
 social labels (G20). Errata 1–2 go to `errata.md` in P0.

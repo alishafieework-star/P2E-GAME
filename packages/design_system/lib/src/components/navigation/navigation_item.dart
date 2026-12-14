@@ -1,3 +1,4 @@
+import '../../theme/app_locale_profile.dart';
 import '../../theme/skin_theme.dart';
 
 import 'dart:ui' show SemanticsRole;
@@ -37,8 +38,7 @@ class AppNavigationItem extends StatelessWidget {
         Theme.of(context).brightness,
         state,
       ).withSkin(SkinTheme.of(context));
-      final persian =
-          Localizations.maybeLocaleOf(context)?.languageCode == 'fa';
+      final persian = AppLocaleProfile.of(context).usesArabicScript;
       final scaler = MediaQuery.textScalerOf(context)
           .clamp(maxScaleFactor: chromeTextScaleCap);
       final layout = NavigationLayout.forItems(

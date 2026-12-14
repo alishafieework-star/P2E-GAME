@@ -16,11 +16,17 @@ import 'session_transport.dart';
 ///
 /// The [client] must send credentials (`BrowserClient()..withCredentials`).
 final class BrowserJsonTransport implements SessionTransport {
-  BrowserJsonTransport({required http.Client client, this.onUnauthorized})
-    : _client = client;
+  BrowserJsonTransport({
+    required http.Client client,
+    this.onUnauthorized,
+    this.acceptLanguage,
+  }) : _client = client;
 
   final http.Client _client;
   final void Function()? onUnauthorized;
+
+  /// R14: the app language, sent once here for every request.
+  final String? Function()? acceptLanguage;
   int _revision = 0;
   bool _closed = false;
 
@@ -67,6 +73,10 @@ final class BrowserJsonTransport implements SessionTransport {
         request.headers[name] = value;
       }
     });
+    final language = acceptLanguage?.call();
+    if (language != null && !hasAcceptLanguage(headers)) {
+      request.headers['accept-language'] = language;
+    }
     if (body != null && method == JsonMethod.post) {
       request.headers['content-type'] = 'application/json; charset=utf-8';
       request.body = body is String ? body : jsonEncode(body);

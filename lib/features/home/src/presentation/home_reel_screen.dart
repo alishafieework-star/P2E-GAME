@@ -27,7 +27,7 @@ class HomeReelScreen extends ConsumerWidget {
         ? ref.watch(homeExtrasProvider).value?.reels ?? const <HomeReelItem>[]
         : [
             for (final reel in ref.watch(serverReelsProvider))
-              viewerReel(reel, language),
+              viewerReel(reel, AppLocalizations.of(context), language),
           ];
     final initial = reels.indexWhere((reel) => reel.id == id);
     if (reels.isEmpty || initial < 0) {

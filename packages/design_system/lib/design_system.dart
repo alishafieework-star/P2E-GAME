@@ -61,6 +61,7 @@ export 'src/icons/app_icon.dart';
 export 'src/identity/element_identity.dart';
 export 'src/identity/generated/component_source.g.dart';
 export 'src/identity/generated/design_source.g.dart';
+export 'src/theme/app_locale_profile.dart';
 export 'src/theme/app_theme_factory.dart';
 export 'src/theme/button_theme_tokens.dart';
 export 'src/tokens/button_token_types.dart';

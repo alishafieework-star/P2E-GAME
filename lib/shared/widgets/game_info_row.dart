@@ -262,6 +262,7 @@ TextStyle _masterCaption(BuildContext context, Color color) {
   return BundledTypography.resolve(
     TextStyle(
       fontFamily: BundledTypography.family(persian: persian),
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: GameRowTokens.captionSize,
       fontWeight: FontWeight.w600,
       height:

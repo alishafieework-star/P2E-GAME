@@ -15,7 +15,8 @@ void main() {
     for (final brightness in Brightness.values) {
       final old = ThemeData(
         brightness: brightness,
-        fontFamilyFallback: const ['packages/p2e_design_system/Vazirmatn'],
+        // D-497: Persian falls back to Kalameh, then Vazirmatn.
+        fontFamilyFallback: BundledTypography.persianFallback,
         extensions: [ButtonThemeTokens.forBrightness(brightness)],
       );
       final current = AppThemeFactory.build(brightness: brightness);

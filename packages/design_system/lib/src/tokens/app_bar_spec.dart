@@ -132,6 +132,7 @@ class AppBarSpec {
       inherit: false,
       decoration: TextDecoration.none,
       fontFamily: BundledTypography.family(persian: persian),
+      fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
       fontSize: font,
       fontWeight:
           FontWeight.values[(n['fontWeight'] as num).toInt() ~/ 100 - 1],

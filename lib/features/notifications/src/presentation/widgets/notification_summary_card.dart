@@ -33,6 +33,7 @@ class NotificationSummaryCard extends StatelessWidget {
         BundledTypography.resolve(
           TextStyle(
             fontFamily: BundledTypography.family(persian: persian),
+            fontFamilyFallback: BundledTypography.fallbackFor(persian: persian),
             fontSize: size,
             height: line / size,
             fontWeight: weight,

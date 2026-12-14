@@ -445,6 +445,8 @@ void main() {
           clockProvider.overrideWithValue(_FixedClock(_now)),
           secondTickerProvider.overrideWith((_) => Stream.value(_now)),
           deviceMouseDragProvider.overrideWithValue(true),
+          // D-497 made fa the default; this English geometry check pins en.
+          appLocaleProvider.overrideWithValue(const Locale('en')),
           questsRepositoryProvider.overrideWith(
             (_) => FakeQuestsRepository(
               Uri.parse('http://127.0.0.1:8788'),

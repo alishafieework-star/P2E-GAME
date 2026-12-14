@@ -6,9 +6,11 @@ import 'session_transport.dart';
 SessionTransport createSessionTransport({
   required SessionCookieStore Function() cookies,
   void Function()? onUnauthorized,
+  String? Function()? acceptLanguage,
 }) => IoJsonTransport(
   cookies: cookies(),
   // A session cookie (remember off) never reaches the store (S-TOK-08).
   persistSessionCookies: false,
   onUnauthorized: onUnauthorized,
+  acceptLanguage: acceptLanguage,
 );
