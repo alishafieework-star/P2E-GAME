@@ -1,6 +1,6 @@
 ---
 name: p2e-build-screen
-description: Build or update a P2E app screen in lib/features from a Figma frame on the EN page, using only Design System components, shared widgets and tokens, with Light/Dark, RTL, size-class and loading/empty/error/offline states handled. Use when implementing any screen, page or flow (authentication, login, OTP, home, game detail, wallet, missions) or when asked to make a screen match Figma.
+description: Build or update a P2E app screen in lib/features from a Figma frame (the FA frame together with its EN twin, D-497), using only Design System components, shared widgets and tokens, with Light/Dark, RTL, size-class and loading/empty/error/offline states handled. Use when implementing any screen, page or flow (authentication, login, OTP, home, game detail, wallet, missions) or when asked to make a screen match Figma.
 ---
 
 # Build a screen from Figma

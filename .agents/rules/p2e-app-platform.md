@@ -19,7 +19,7 @@ globs: "lib/app/**"
   once in `MaterialApp`. Per-platform behavior built into Flutter widgets (text selection handles, context menu, keyboard)
   is accepted; if one changes look or motion in a way the owner would notice, propose a PE entry instead of patching it.
 - `MaterialApp.router` sets `theme`, `darkTheme`, `themeMode` (provisional Dark, D-065),
-  locale (provisional `en` until Persian is ready, D-065; `fa` stays supported) and a text
+  locale (`fa` default, D-497; `en` stays supported) and a text
   scaler clamped to 2.0× using TextScaler.clamp (D-044).
 - Orientation: phones portrait-only; tablets (Medium/Expanded) portrait and landscape.
 - `lib/main.dart` is the release entrypoint and never imports `lib/dev`. `lib/main_dev.dart` wraps the same app with the Inspector.
@@ -30,7 +30,7 @@ The root product has no dev entrypoint after D-019. The Windows Debug runner is 
 
 ## D-037–D-042 Entry foundation
 
-D-065 supersedes D-041's fa default: product locale is en and themeMode is Dark until Persian is ready and the owner restores System. `fa` stays supported. No picker/preferences screen yet. D-044 supports product text through 2.0; App Bar text and Navigator labels alone use chromeTextScaleCap=1.3. PageScaffold inherits scale. Bootstrap exposes neutral wrapper/provider-override hooks, unused by production main. Optional host tools are isolated under removable dev_tools/; no app, package, pubspec, workspace or CI reference is allowed. D-019 retains the independent Viewer. No product main_dev or Inspector is authorized.
+D-497 makes fa the product default (superseding D-065's en). themeMode stays Dark until the owner restores System. `en` stays supported. No picker/preferences screen yet. D-044 supports product text through 2.0; App Bar text and Navigator labels alone use chromeTextScaleCap=1.3. PageScaffold inherits scale. Bootstrap exposes neutral wrapper/provider-override hooks, unused by production main. Optional host tools are isolated under removable dev_tools/; no app, package, pubspec, workspace or CI reference is allowed. D-019 retains the independent Viewer. No product main_dev or Inspector is authorized.
 
 D-043 uses Riverpod runtime 3.x with generator ^4.0.9, annotation ^4.0.7 and lint ^3.1.9. Enable `riverpod_lint` in the top-level `plugins` section of analysis_options.yaml for packages defining providers; run `dart analyze`. The legacy custom_lint runner/configuration is removed.
 

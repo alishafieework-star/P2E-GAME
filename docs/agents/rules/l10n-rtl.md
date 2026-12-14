@@ -10,22 +10,63 @@ globs:
 ---
 # Localization and RTL
 
-- English ships first, Persian later. Code must already be correct in RTL: directional APIs only
-  (`EdgeInsetsDirectional`, `AlignmentDirectional`, `BorderRadiusDirectional`, `PositionedDirectional`, `TextAlign.start/end`).
-- Physical left/right only with `// PHYSICAL: reason` (charts, media controls, sliders with a fixed physical meaning).
-- Directional icons (arrows, chevrons, back/forward) mirror in RTL. The mirroring flag lives in the icon registry, not at call sites.
-- No hard-coded user-visible strings. Fixed interface copy uses ARB keys with descriptions. Dynamic product content
-  (titles, descriptions, slider copy, etc.) comes from the backend under its language contract, not duplicated ARB keys
-  (D-184). Client-owned number/date formatting and bidi safety still apply.
-- Persian interface copy uses clear, respectful written colloquial Persian (D-209).
-  Keep short controls concise and use standard Persian spelling, punctuation and half-spaces.
-  Preserve the approved meaning of legal copy.
-- OTP uses the same Latin code and LTR cell order in both languages (D-209).
-  Normalize Persian and Arabic-Indic input digits to ASCII before validation.
-- Locale: provisional product default is `en` (D-065) until Persian is ready. `fa` stays supported. No picker yet.
-- Dates, numbers and money go through `lib/shared/formatting` and `lib/shared/money` (Jalali and Persian digits for `fa`).
-- Fonts: Outfit for Latin; Vazirmatn is bundled now as the provisional Persian fallback so Persian user text renders the same
-  on iOS and Android.
+Persian (`fa`, RTL) is the product default; `en` stays supported (D-497). The full rulebook with examples is
+`docs/RTL/01-rulebook.md`; the Figma source is the Master page "RTL Rules · فارسی" `21039:158683`.
+Rule ids R1–R19 below match the rulebook.
+
+## One implementation (R1–R3)
+- One widget tree for every language. No per-language screen, file or layout branch.
+- Never compare `languageCode == '<xx>'` in widgets or shared widgets. Read the resolved locale profile
+  (direction, script, digits, decimal and grouping marks, calendar, week start, font set). A new language is a new profile and
+  a new ARB file, with no screen changes.
+- The theme chooses the font by script: Latin = Outfit; Persian = Kalameh (D-207, D-497). Components do not pick a family.
+
+## Direction (R4–R7)
+- Directional APIs only (`EdgeInsetsDirectional`, `AlignmentDirectional`, `BorderRadiusDirectional`, `PositionedDirectional`,
+  `TextAlign.start/end`). A physical left/right needs `// PHYSICAL: reason` and must be a "never mirrors" item.
+- Mirrors: row order and start/end padding, text alignment, sliders and carousels (first item on the right, pagination and
+  progress fill from the right), directional icons (back, chevron, arrow, send), badge position on icons, shadows, horizontal
+  gradients, Navigator order (Home on the right), banner art with text on it.
+- Never mirrors: numbers and digit order, clocks and timers, non-directional icons, play and media controls, photos, game art,
+  logos, the status bar, `®` after a studio name, KYC face-camera ticks (D-437), Price Tag position on game art.
+- Icon mirroring lives only in the registry flag `mirrorInRtl`; call sites never flip icons.
+- Inputs: label, hint, helper and error follow the locale. Only the typed value of a Latin-only field (email, password,
+  username, OTP, codes, IBAN) is LTR; an empty field shows its hint at the start.
+
+## Text ownership (R8, D-498)
+- A. Server-authored text: shown exactly as received; never translated, transliterated, re-digited or replaced.
+- B. Optional server label with a component default: server value when present and non-empty, otherwise the ARB default in the
+  user's language. Codecs keep an omitted label as `null`, never `''`.
+- C. Fixed interface copy: ARB only, every key in every ARB file with a `@description` in the template. A missing `fa` key is
+  a defect. Vocabulary follows Figma (امتیاز, سکه, ریال, تبلیغ, توکن, گیگ; پلی‌استیشن, ایکس‌باکس, گوگل).
+- Persian copy is clear, respectful written colloquial Persian with standard spelling and ZWNJ (D-209).
+
+## Numbers, dates, mixed text (R9–R12)
+- Every user-visible number goes through `lib/shared/formatting`: Persian digits in `fa` (D-049), grouping `٬`, decimal `.`
+  for ratings and stats (D-497). Wire values are ASCII.
+- All numeric and code inputs accept Persian, Arabic-Indic and ASCII digits and normalize with the one shared
+  `normalizeDigits` before validation and sending.
+- OTP (D-498): Persian digits in the cells in `fa`, Latin letter prefix, LTR cell order, ASCII value sent.
+- Plus sign is written before the number; in RTL it renders on the right. Never force a plain number into LTR.
+- Latin-digit exceptions (ASCII, Outfit, LTR unit): discount code, order number, IBAN, usernames with digits, device model,
+  `@username`. Masked phone numbers start with LRM (U+200E).
+- Dates: Jalali with Persian month names in `fa`, Gregorian in `en`, day-month-year in both; week starts Saturday in `fa`.
+  Timers keep LTR digit order. Raw server timestamps are never changed.
+- Text of unknown direction uses its first strong character (`contentTextDirection`); interpolated Latin values in ARB
+  sentences are isolated with FSI/PDI.
+- Persian typography: no negative letter spacing, multi-line line height about 1.5, no clipping of descenders.
+
+## Backend and components (R13–R15, R18–R19)
+- A screen is localized and mirrored in the same change that connects it to the backend.
+- The transport sends `Accept-Language` from the app locale on every request; locale-dependent cache keys include the locale.
+- Master components have `Language=EN|FA` variants. FA values come from the Master snapshot and are selected from the locale
+  inside the component; `Language` is never a widget parameter.
+- Localization never changes navigation; Figma/code flow differences go to the owner.
+
+## Tests (R16–R17)
+- Screen tests run in `fa` (RTL) and `en` (LTR), at 402 and at 320 with 2× text, Dark.
+- `tool/check_architecture.dart` rejects new physical APIs without `// PHYSICAL:` and new `languageCode ==` comparisons;
+  ARB files keep identical key sets and placeholders.
 
 ## D-019 / D-020 migration
 
@@ -33,4 +74,4 @@ Apply to both new package/app Dart trees. Viewer ARBs live in apps/design_system
 
 ## D-037–D-042 Entry foundation
 
-D-065 supersedes D-041's fa default: product locale is en and themeMode is Dark until Persian is ready and the owner restores System. `fa` stays supported. No picker/preferences screen yet. D-044 supports product text through 2.0; App Bar text and Navigator labels alone use chromeTextScaleCap=1.3. PageScaffold inherits scale. Bootstrap exposes neutral wrapper/provider-override hooks, unused by production main. Optional host tools are isolated under removable dev_tools/; no app, package, pubspec, workspace or CI reference is allowed. D-019 retains the independent Viewer. No product main_dev or Inspector is authorized.
+D-497 makes fa the product default (superseding D-065's en). themeMode stays Dark until the owner restores System. Language switching comes later from Settings. D-044 supports product text through 2.0; App Bar text and Navigator labels alone use chromeTextScaleCap=1.3. PageScaffold inherits scale. Bootstrap exposes neutral wrapper/provider-override hooks, unused by production main. Optional host tools are isolated under removable dev_tools/; no app, package, pubspec, workspace or CI reference is allowed. D-019 retains the independent Viewer. No product main_dev or Inspector is authorized.

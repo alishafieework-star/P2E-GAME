@@ -99,7 +99,7 @@ D-044: every product screen must be tested at compact width, scales1.0 and2.0, b
 
 D-049: in fa locale every user-visible digit is Persian (۰–۹), including values, counts, badges and validation copy. Stored/transmitted values remain ASCII under the existing normalization policy. Product callers perform display conversion through shared/formatting; DS widgets do not transform supplied text. Test display values separately from storage/wire values.
 
-D-068: the phone OTP screen lives in `lib/features/auth`. Its single-owner rows stay in `presentation/otp/widgets`. Dev request, resend and verify call the local HTTP fake; production still has no fake backend. Product locale and theme stay D-065.
+D-068: the phone OTP screen lives in `lib/features/auth`. Its single-owner rows stay in `presentation/otp/widgets`. Dev request, resend and verify call the local HTTP fake; production still has no fake backend. Product locale is fa (D-497); theme stays Dark (D-065).
 
 D-070: a verified OTP holds on the screen for the generated success duration. A server-rejected code shakes; offline and server failures do not. The rejected code stays. The session does not become signed in here (D-139).
 
@@ -109,7 +109,7 @@ D-074: one development SMS code fills the OTP field and submits it. A player SMS
 
 D-157: the player SMS letter cell starts empty. The keyboard is the full text keyboard until a letter is typed.
 
-D-072: a registered account with a password opens Enter Password. The development password is P12345. Forgot password reuses the OTP screen with reset copy. Product locale and theme stay D-065. Where the player goes next is D-139.
+D-072: a registered account with a password opens Enter Password. The development password is P12345. Forgot password reuses the OTP screen with reset copy. Product locale is fa (D-497); theme stays Dark (D-065). Where the player goes next is D-139.
 
 D-073: Back and the auth primary buttons move with the shared horizontal page slide. Destinations follow D-139.
 
