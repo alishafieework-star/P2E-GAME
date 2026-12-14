@@ -351,8 +351,15 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
                           ? FieldInputPresentation.phoneNumber
                           : FieldInputPresentation.source,
                       textDirection: TextDirection.ltr,
-                      // PHYSICAL: identifiers retain typed LTR editing in every locale.
-                      textAlign: TextAlign.left,
+                      // PHYSICAL: identifiers retain typed LTR editing in every
+                      // locale; the empty hint sits at the reading start (R7,
+                      // Figma FA 21061:2445).
+                      textAlign:
+                          state.raw.isEmpty &&
+                              Directionality.of(context) == TextDirection.rtl
+                          // PHYSICAL: LTR field, hint on the RTL start side.
+                          ? TextAlign.right
+                          : TextAlign.left,
                       autocorrect: false,
                       enableSuggestions: false,
                       keyboardType: TextInputType.emailAddress,

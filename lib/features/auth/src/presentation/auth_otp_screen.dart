@@ -238,6 +238,12 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
     }
     final flow = ref.watch(authFlowProvider);
     final reset = flow is EmailResetFlowResult;
+    // Figma FA separates the SMS and email copy (21061:3676, 21061:4297).
+    final email =
+        flow is EmailFlowResult ||
+        flow is EmailCodeFlowResult ||
+        flow is EmailResetFlowResult;
+    final phoneReset = flow is PhoneResetFlowResult;
     final shownDestination = reset
         ? compactEmail(state.destination)
         : state.destination;
@@ -272,7 +278,7 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
             // D-406: Master Page Header (FIG-038).
             AppPageHeader(
               elementId: 'auth.otp.header',
-              title: strings.authOtpTitle,
+              title: email ? strings.authOtpTitleEmail : strings.authOtpTitle,
               subtitle:
                   '${strings.authOtpSubtitleLead}\u2066$shownDestination\u2069${strings.authOtpSubtitleEnd}',
             ),
@@ -376,11 +382,13 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
                     key: const ValueKey('auth.otp.verify'),
                     family: AppButtonFamily.fill,
                     tone: AppButtonTone.accent,
-                    label: reset
+                    label: reset || phoneReset
                         ? strings.authResetAction
+                        : email
+                        ? strings.authOtpVerifyEmail
                         : strings.authOtpVerify,
                     loading: state.busy,
-                    loadingSemanticsLabel: reset
+                    loadingSemanticsLabel: reset || phoneReset
                         ? strings.authResetLoading
                         : strings.authOtpLoading,
                     onPressed: state.canVerify
@@ -390,7 +398,7 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
                   SizedBox(height: AuthEntryTokens.dividerGap),
                   OtpPromptRow(
                     elementId: 'auth.otp.change',
-                    prompt: reset
+                    prompt: email
                         ? strings.authResetWrongEmail
                         : strings.authOtpWrongPhone,
                     promptStyleName: 'English/Baseline/Label-Small',

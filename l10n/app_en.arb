@@ -708,6 +708,10 @@
   "authForgotPlaceholder": "Forgot password — screen coming next",
   "authBack": "Back",
   "authOtpTitle": "Check Your Inbox",
+  "authOtpTitleEmail": "Check Your Inbox",
+  "@authOtpTitleEmail": {
+    "description": "OTP page title when the code went to an email address (Figma FA 21061:4297)."
+  },
   "authOtpSubtitleLead": "Enter the code we sent to ",
   "authOtpSubtitleEnd": ".",
   "authOtpLabel": "One-time code",
@@ -716,6 +720,10 @@
   "authOtpWrongPhone": "Wrong Phone?",
   "authOtpChange": "Change it",
   "authOtpVerify": "Verify Phone Number",
+  "authOtpVerifyEmail": "Verify Email Address",
+  "@authOtpVerifyEmail": {
+    "description": "OTP button when a new email address is verified (Figma FA 21061:4659)."
+  },
   "authOtpInvalid": "That code is not correct. Please try again.",
   "authOtpPrefix": "That letter does not match this code.",
   "authOtpHelp": "Help",
@@ -2511,6 +2519,10 @@
   "authStartPlaying": "Start Playing",
   "authWelcomeTitle": "Welcome Back!",
   "authWelcomeBody": "Good to see you,",
+  "authWelcomeNameEnd": ". ",
+  "@authWelcomeNameEnd": {
+    "description": "Punctuation between the username and the Welcome Back tail (Persian uses \"؛ \")."
+  },
   "authWelcomeBodyTail": "Your daily missions are waiting.",
   "authLetsPlay": "Lets Play",
   "authHelpTitle": "Need help?",

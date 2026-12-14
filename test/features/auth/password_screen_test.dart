@@ -136,7 +136,8 @@ void main() {
         await tester.tap(find.text(strings.authPasswordForgot));
         await tester.pump();
         await tester.pump(const Duration(milliseconds: 50));
-        expect(find.text(strings.authOtpTitle), findsOneWidget);
+        // The email reset code went to an inbox (Figma FA 21061:4297).
+        expect(find.text(strings.authOtpTitleEmail), findsOneWidget);
         expect(find.text(strings.authResetWrongEmail), findsOneWidget);
         expect(find.text(locale == 'fa' ? '۰۱:۳۴' : '01:34'), findsOneWidget);
         expect(
@@ -154,7 +155,7 @@ void main() {
         await tester.pump();
         expect(find.text(strings.authPasswordTitle), findsNothing);
         await tester.pump(const Duration(milliseconds: 899));
-        expect(find.text(strings.authOtpTitle), findsOneWidget);
+        expect(find.text(strings.authOtpTitleEmail), findsOneWidget);
         await tester.pump(const Duration(milliseconds: 1));
         for (var i = 0; i < 8; i++) {
           await tester.pump(const Duration(milliseconds: 50));

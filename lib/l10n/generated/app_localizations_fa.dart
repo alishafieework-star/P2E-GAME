@@ -531,23 +531,23 @@ class AppLocalizationsFa extends AppLocalizations {
       'جای‌نگهدار موقت آماده — صفحه‌های محصول هنوز ساخته نشده‌اند.';
 
   @override
-  String get authTitle => 'بازی کن. امتیاز بگیر. برنده شو.';
+  String get authTitle => 'بازی کن. امتیاز بگیر. ببر.';
 
   @override
   String get authSubtitle =>
-      'ایمیل یا شمارهٔ موبایلت رو وارد کن و بازی رو شروع کن.';
+      'ایمیل یا شماره موبایلت را وارد کن تا بازی شروع شود.';
 
   @override
   String get authPoints => 'امتیاز';
 
   @override
-  String get authWelcome => 'هدیه خوش‌آمدگویی';
+  String get authWelcome => 'هدیهٔ خوش‌آمد';
 
   @override
   String get authIdentifier => 'ایمیل یا شماره موبایل';
 
   @override
-  String get authHint => 'ایمیل یا شمارهٔ موبایلت رو وارد کن';
+  String get authHint => 'ایمیل یا موبایل را وارد کن';
 
   @override
   String get authContinue => 'ادامه';
@@ -559,29 +559,29 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authContinueEmail => 'ادامه با ایمیل';
 
   @override
-  String get authPhoneHelper => 'یه کد یک‌بارمصرف برات پیامک می‌کنیم.';
+  String get authPhoneHelper => 'یک کد یک‌بارمصرف برایت پیامک می‌کنیم';
 
   @override
   String get authEmailHelper =>
-      'اگه قبلاً ثبت‌نام کردی، مرحلهٔ بعد رمز عبورت رو وارد کن.';
+      'اگر قبلاً ثبت‌نام کرده باشی، در قدم بعد رمز عبورت را وارد می‌کنی.';
 
   @override
   String get authDivider => 'یا ادامه با';
 
   @override
-  String get authPlayStation => 'Playstation';
+  String get authPlayStation => 'پلی‌استیشن';
 
   @override
-  String get authXbox => 'Xbox';
+  String get authXbox => 'ایکس‌باکس';
 
   @override
-  String get authGoogle => 'Google';
+  String get authGoogle => 'گوگل';
 
   @override
-  String get authLegalStart => 'با ادامه، ';
+  String get authLegalStart => 'با ادامه دادن، ';
 
   @override
-  String get authTerms => 'شرایط و قوانین';
+  String get authTerms => 'شرایط استفاده';
 
   @override
   String get authLegalAnd => ' و ';
@@ -590,7 +590,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authPrivacy => 'سیاست حریم خصوصی';
 
   @override
-  String get authLegalEnd => ' را می‌پذیرید.';
+  String get authLegalEnd => ' را می‌پذیری.';
 
   @override
   String get authLoading => 'در حال ورود';
@@ -645,34 +645,40 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authBack => 'بازگشت';
 
   @override
-  String get authOtpTitle => 'پیام‌هات رو بررسی کن';
+  String get authOtpTitle => 'پیامک‌هایت را ببین';
 
   @override
-  String get authOtpSubtitleLead => 'کد ارسال‌شده به ';
+  String get authOtpTitleEmail => 'ایمیلت را ببین';
 
   @override
-  String get authOtpSubtitleEnd => ' رو وارد کن.';
+  String get authOtpSubtitleLead => 'کدی را که به ';
+
+  @override
+  String get authOtpSubtitleEnd => ' فرستادیم وارد کن.';
 
   @override
   String get authOtpLabel => 'کد یک‌بارمصرف';
 
   @override
-  String get authOtpResendPrompt => 'کد رو نگرفتی؟';
+  String get authOtpResendPrompt => 'کد نرسید؟';
 
   @override
-  String get authOtpResend => 'ارسال دوباره';
+  String get authOtpResend => 'ارسال دوبارهٔ کد';
 
   @override
   String get authOtpWrongPhone => 'شماره اشتباه است؟';
 
   @override
-  String get authOtpChange => 'تغییر شماره';
+  String get authOtpChange => 'تغییرش بده';
 
   @override
   String get authOtpVerify => 'تأیید شماره موبایل';
 
   @override
-  String get authOtpInvalid => 'کد درست نیست. دوباره امتحان کن.';
+  String get authOtpVerifyEmail => 'تأیید ایمیل';
+
+  @override
+  String get authOtpInvalid => 'کد درست نیست.';
 
   @override
   String get authOtpPrefix => 'این حرف با این کد یکی نیست.';
@@ -684,14 +690,14 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authOtpLoading => 'در حال بررسی';
 
   @override
-  String get authPasswordTitle => 'رمز عبورت رو وارد کن';
+  String get authPasswordTitle => 'رمز عبورت را وارد کن';
 
   @override
   String get authPasswordSubtitle =>
-      'برای برگشتن به بازی، رمز عبورت رو وارد کن.';
+      'برای برگشتن به بازی رمز عبورت را وارد کن.';
 
   @override
-  String get authPasswordLoggingIn => 'ورود به‌عنوان';
+  String get authPasswordLoggingIn => 'ورود با حساب';
 
   @override
   String get authPasswordChange => 'تغییر';
@@ -700,7 +706,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authPasswordLabel => 'رمز عبور';
 
   @override
-  String get authPasswordHint => 'رمز عبورت رو وارد کن';
+  String get authPasswordHint => 'رمز عبور را وارد کن';
 
   @override
   String get authPasswordShow => 'نمایش رمز عبور';
@@ -709,7 +715,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authPasswordHide => 'پنهان کردن رمز عبور';
 
   @override
-  String get authPasswordForgot => 'رمز عبورت یادت رفته؟';
+  String get authPasswordForgot => 'رمز را فراموش کردی؟';
 
   @override
   String get authPasswordUseCode => 'به‌جای رمز، با کد وارد شو';
@@ -733,7 +739,7 @@ class AppLocalizationsFa extends AppLocalizations {
       'چند حساب از این ایمیل استفاده می‌کنن. با شماره موبایلت وارد شو.';
 
   @override
-  String get authUsernameTaken => 'آزاد نیست';
+  String get authUsernameTaken => 'در دسترس نیست';
 
   @override
   String get authPasswordRejected =>
@@ -743,41 +749,41 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authPasswordLogin => 'ورود';
 
   @override
-  String get authPasswordInvalid => 'رمز عبور درست نیست. دوباره امتحان کن.';
+  String get authPasswordInvalid => 'رمز عبور درست نیست.';
 
   @override
   String get authResetWrongEmail => 'ایمیل اشتباه است؟';
 
   @override
-  String get authResetAction => 'بازنشانی رمز عبور';
+  String get authResetAction => 'بازیابی رمز عبور';
 
   @override
   String get authResetLoading => 'در حال بازنشانی';
 
   @override
-  String get authCreateTitle => 'یه رمز جدید بساز';
+  String get authCreateTitle => 'رمز عبور جدید بساز';
 
   @override
   String get authCreateSubtitle =>
-      'رمزی انتخاب کن که قبلاً اینجا استفاده نکردی.';
+      'رمزی انتخاب کن که قبلاً اینجا استفاده نکرده‌ای.';
 
   @override
-  String get authCreatePasswordLabel => 'رمز تازه';
+  String get authCreatePasswordLabel => 'رمز عبور جدید';
 
   @override
-  String get authCreatePasswordHint => 'رمز جدیدت رو وارد کن';
+  String get authCreatePasswordHint => 'رمز جدید را وارد کن';
 
   @override
-  String get authCreateConfirmLabel => 'تکرار رمز';
+  String get authCreateConfirmLabel => 'تکرار رمز عبور';
 
   @override
   String get authCreateConfirmHint => 'رمزت رو دوباره وارد کن';
 
   @override
-  String get authCreateSubmit => 'ساخت رمز';
+  String get authCreateSubmit => 'ساخت رمز عبور';
 
   @override
-  String get authPasswordStrength => 'قدرت رمز';
+  String get authPasswordStrength => 'قدرت رمز عبور';
 
   @override
   String get authPasswordWeak => 'ضعیف';
@@ -795,13 +801,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authPasswordRuleLength => '۸ تا ۱۲۸ نویسه';
 
   @override
-  String get authPasswordRuleNumber => 'حداقل یک عدد';
+  String get authPasswordRuleNumber => 'دست‌کم یک عدد';
 
   @override
-  String get authPasswordRuleCase => 'حرف بزرگ و کوچک';
+  String get authPasswordRuleCase => 'حروف بزرگ و کوچک';
 
   @override
-  String get authPasswordRuleSymbol => 'یک نماد (#, !, @, ...)';
+  String get authPasswordRuleSymbol => 'یک نماد (# ، ! ، @…)';
 
   @override
   String get authHomePlaceholder => 'خانه — صفحه در مرحله بعد';
@@ -1861,61 +1867,61 @@ class AppLocalizationsFa extends AppLocalizations {
   String get gameLoading => 'در حال بارگذاری بازی';
 
   @override
-  String get onboardingSkip => 'رد کردن';
+  String get onboardingSkip => 'رد شدن';
 
   @override
   String get onboardingNext => 'بعدی';
 
   @override
-  String get onboardingStart => 'شروع';
+  String get onboardingStart => 'شروع کن';
 
   @override
   String get onboardingPlayTitle => 'بازی‌هایی که دوست داری';
 
   @override
   String get onboardingPlayBody =>
-      'بیش از ۲۰ بازی فوری، بدون دانلود. در چند ثانیه شروع کن.';
+      'بیش از ۲۰ بازی فوری، بدون دانلود. وارد شو و در چند ثانیه بازی را شروع کن.';
 
   @override
-  String get onboardingQuestTitle => 'مأموریت‌های روزانه';
+  String get onboardingQuestTitle => 'چالش‌های روزانه را کامل کن';
 
   @override
   String get onboardingQuestBody =>
-      'هر گام را پیش از پایان زمان انجام بده تا امتیاز جمع شود.';
+      'هر مرحلهٔ چالش را قبل از تمام شدن زمان کامل کن تا امتیازهایت روی هم جمع شوند.';
 
   @override
   String get onboardingClimbTitle => 'بالا برو و جایزه بگیر';
 
   @override
   String get onboardingClimbBody =>
-      'در جدول رتبه بگیر و امتیازها را به جایزه تبدیل کن.';
+      'در جدول رتبه‌بندی بالا برو و امتیازهایت را به جایزهٔ واقعی تبدیل کن.';
 
   @override
   String get onboardingRegisteredMark => '®';
 
   @override
-  String get onboardingGameSifu => 'Sifu';
+  String get onboardingGameSifu => 'سیفو';
 
   @override
-  String get onboardingGameKings => '9 Kings';
+  String get onboardingGameKings => '۹ پادشاه';
 
   @override
-  String get onboardingGameDome => 'Dome Keeper';
+  String get onboardingGameDome => 'دوم کیپر';
 
   @override
-  String get onboardingGameSnack => 'Oh, Snack!';
+  String get onboardingGameSnack => 'اوه، اسنک!';
 
   @override
-  String get onboardingGameChess => 'Chess';
+  String get onboardingGameChess => 'شطرنج';
 
   @override
   String get onboardingGameHokm => 'حکم';
 
   @override
-  String get onboardingGameBackgammon => 'تخته نرد';
+  String get onboardingGameBackgammon => 'تخته‌نرد';
 
   @override
-  String get onboardingGamePoker => 'Poker';
+  String get onboardingGamePoker => 'پوکر';
 
   @override
   String get onboardingGameRailway => 'Railway Canyon';
@@ -1927,28 +1933,28 @@ class AppLocalizationsFa extends AppLocalizations {
   String get onboardingGameGrabby => 'Grabby Crab';
 
   @override
-  String get onboardingStudioKepler => 'Kepler Interactive';
+  String get onboardingStudioKepler => 'کپلر اینتراکتیو';
 
   @override
-  String get onboardingStudioPlaydigious => 'Playdigious';
+  String get onboardingStudioPlaydigious => 'پلی‌دیجیوس';
 
   @override
-  String get onboardingStudioRawFury => 'Raw Fury';
+  String get onboardingStudioRawFury => 'راو فیوری';
 
   @override
-  String get onboardingStudioTepes => 'Tepes Ovidiu';
+  String get onboardingStudioTepes => 'تپس اویدیو';
 
   @override
-  String get onboardingStudioChess => 'Chess.com';
+  String get onboardingStudioChess => 'چس‌دات‌کام';
 
   @override
-  String get onboardingStudioToofun => 'Toofun Games';
+  String get onboardingStudioToofun => 'توفان گیمز';
 
   @override
-  String get onboardingStudioEasybrain => 'Easybrain';
+  String get onboardingStudioEasybrain => 'ایزی‌برین';
 
   @override
-  String get onboardingStudioZynga => 'Zynga';
+  String get onboardingStudioZynga => 'زینگا';
 
   @override
   String get onboardingStudioDarkmater => 'Darkmater';
@@ -1969,22 +1975,22 @@ class AppLocalizationsFa extends AppLocalizations {
   String get onboardingQuestStepScore => 'در یک دور ۱٬۰۰۰ امتیاز بگیر';
 
   @override
-  String get onboardingQuestStepWin => 'بدون اشتباه ببر';
+  String get onboardingQuestStepWin => 'بدون خطا ببر';
 
   @override
-  String get onboardingYou => 'تو';
+  String get onboardingYou => 'شما';
 
   @override
   String get authUsernameTitle => 'یک نام کاربری انتخاب کن';
 
   @override
-  String get authUsernameBody => 'نامی که بقیه می‌بینن.';
+  String get authUsernameBody => 'نامی انتخاب کن که دیگران می‌بینند.';
 
   @override
   String get authUsernameLabel => 'نام کاربری';
 
   @override
-  String get authUsernameHint => 'نام کاربری‌ات رو بنویس';
+  String get authUsernameHint => 'نام کاربری‌ات را اینجا بنویس';
 
   @override
   String get authUsernameRule =>
@@ -1995,7 +2001,8 @@ class AppLocalizationsFa extends AppLocalizations {
       'با یه حرف لاتین شروع کن و فقط از حروف و رقم‌های لاتین استفاده کن.';
 
   @override
-  String get authUsernameShort => 'کوتاهه. ۳ تا ۱۶ حرف یا رقم لاتین بنویس.';
+  String get authUsernameShort =>
+      'خیلی کوتاه است. از ۳ تا ۱۶ کاراکتر استفاده کن.';
 
   @override
   String get authUsernameIdeas => 'ایده می‌خواهی؟';
@@ -2007,10 +2014,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authUsernameAvailable => 'آزاد است';
 
   @override
-  String get authAvatarTitle => 'آواتار خود را انتخاب کن';
+  String get authAvatarTitle => 'آواتارت را انتخاب کن';
 
   @override
-  String get authAvatarBody => 'یکی رو که بهت میاد انتخاب کن.';
+  String get authAvatarBody => 'یکی را انتخاب کن که شبیه خودت باشد.';
 
   @override
   String get authSmsTitle => 'کد به‌صورت خودکار وارد شود؟';
@@ -2038,10 +2045,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authAvatarAll => 'همه آواتارها';
 
   @override
-  String get authAvatarChoose => 'یک آواتار انتخاب کن';
+  String get authAvatarChoose => 'انتخاب آواتار';
 
   @override
-  String get authAvatarTheme => 'تغییر تم';
+  String get authAvatarTheme => 'تغییر پوسته';
 
   @override
   String get authAvatarSheetBody =>
@@ -2057,35 +2064,35 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authAvatarInitial => 'حرف اول';
 
   @override
-  String get authNotifyTitle => 'هشدار مأموریت و جایزه می‌خواهی؟';
+  String get authNotifyTitle => 'اعلان ماموریت و جایزه را می‌خواهی؟';
 
   @override
   String get authNotifyBody =>
-      'وقتی مأموریتی تموم بشه، مأموریت روزانهٔ تازه‌ای بیاد یا پرداختت تأیید بشه، بهت خبر می‌دیم.';
+      'وقتی ماموریتی تمام شود، ماموریت روزانهٔ جدید برسد یا پرداختی تأیید شود، خبرت می‌کنیم.';
 
   @override
-  String get authNotifyAllow => 'اجازه اعلان';
+  String get authNotifyAllow => 'اجازهٔ اعلان';
 
   @override
-  String get authNotifyLater => 'الان نه';
+  String get authNotifyLater => 'فعلاً نه';
 
   @override
-  String get authNotifyMission => 'مأموریت تمام شد · امتیازت را بردار';
+  String get authNotifyMission => 'ماموریت کامل شد · امتیازت را بگیر';
 
   @override
-  String get authNotifyDaily => 'مأموریت‌های روزانه جدید آماده‌اند';
+  String get authNotifyDaily => 'ماموریت‌های روزانهٔ جدید آماده‌اند';
 
   @override
   String get authNotifyPayment => 'پرداخت تأیید شد و سکه اضافه شد';
 
   @override
-  String get authAllSetTitle => 'همه چیز آماده است!';
+  String get authAllSetTitle => 'همه‌چیز آماده است!';
 
   @override
   String get authAllSetBody => 'به بازی خوش آمدی،';
 
   @override
-  String get authAllSetBonus => 'جایزه خوش‌آمد به موجودی اضافه شد';
+  String get authAllSetBonus => 'هدیهٔ خوش‌آمد به موجودی‌ات اضافه شد';
 
   @override
   String get authAllSetPts => 'امتیاز';
@@ -2094,14 +2101,14 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authAllSetEmail => 'ایمیل تأیید شد';
 
   @override
-  String get authAllSetPhone => 'شماره تلفن تأیید شد';
+  String get authAllSetPhone => 'شماره موبایل تأیید شد';
 
   @override
   String get authAllSetAlertsOn => 'هشدار مأموریت روشن است';
 
   @override
   String get authAllSetAlertsOff =>
-      'هشدار مأموریت خاموش است · در تنظیمات روشن کن';
+      'اعلان ماموریت خاموش است · از تنظیمات روشنش کن';
 
   @override
   String get authStartPlaying => 'شروع بازی';
@@ -2110,10 +2117,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authWelcomeTitle => 'خوش برگشتی!';
 
   @override
-  String get authWelcomeBody => 'خوشحالیم که برگشتی،';
+  String get authWelcomeBody => 'خوشحالیم که برگشتی';
 
   @override
-  String get authWelcomeBodyTail => 'مأموریت‌های امروز منتظرند.';
+  String get authWelcomeNameEnd => '؛ ';
+
+  @override
+  String get authWelcomeBodyTail => 'ماموریت‌های روزانه‌ات منتظرند.';
 
   @override
   String get authLetsPlay => 'بزن بریم';
@@ -2123,13 +2133,13 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get authHelpBody =>
-      'کد را نگرفتی یا قفل شدی؟ پشتیبانی هر روز از ۹ تا ۲۱ در گفتگوی داخل برنامه جواب می‌دهد.';
+      'کد نمی‌رسد یا وارد حسابت نمی‌شوی؟ تیم پشتیبانی هر روز از ۹ تا ۲۱ در چت برنامه پاسخ می‌دهد.';
 
   @override
   String get authHelpClose => 'بستن';
 
   @override
-  String get authContinueAs => 'ادامه به عنوان';
+  String get authContinueAs => 'ادامه به‌عنوان';
 
   @override
   String get authNotYou => 'تو نیستی؟';

@@ -329,7 +329,10 @@ class WelcomeBackScreen extends ConsumerWidget {
                   color: roles.onSurfaceEmphasis,
                 ),
               ),
-              TextSpan(text: '. ${strings.authWelcomeBodyTail}'),
+              TextSpan(
+                text:
+                    '${strings.authWelcomeNameEnd}${strings.authWelcomeBodyTail}',
+              ),
             ],
           ],
         ),

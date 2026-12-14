@@ -666,6 +666,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get authOtpTitle => 'Check Your Inbox';
 
   @override
+  String get authOtpTitleEmail => 'Check Your Inbox';
+
+  @override
   String get authOtpSubtitleLead => 'Enter the code we sent to ';
 
   @override
@@ -688,6 +691,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get authOtpVerify => 'Verify Phone Number';
+
+  @override
+  String get authOtpVerifyEmail => 'Verify Email Address';
 
   @override
   String get authOtpInvalid => 'That code is not correct. Please try again.';
@@ -2155,6 +2161,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get authWelcomeBody => 'Good to see you,';
+
+  @override
+  String get authWelcomeNameEnd => '. ';
 
   @override
   String get authWelcomeBodyTail => 'Your daily missions are waiting.';

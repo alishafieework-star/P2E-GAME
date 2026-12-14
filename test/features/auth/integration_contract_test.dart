@@ -128,7 +128,7 @@ void main() {
           ),
         find.widgetWithText(
           TextButton,
-          locale == 'fa' ? 'شرایط و قوانین' : 'Terms & Conditions',
+          locale == 'fa' ? 'شرایط استفاده' : 'Terms & Conditions',
         ),
         find.widgetWithText(
           TextButton,

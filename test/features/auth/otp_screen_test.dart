@@ -29,7 +29,7 @@ void main() {
       prefix: 'P-',
       codeLength: 5,
     );
-    expect(find.text('پیام‌هات رو بررسی کن'), findsOneWidget);
+    expect(find.text('پیامک‌هایت را ببین'), findsOneWidget);
     expect(find.text('۰۱:۳۴'), findsOneWidget);
     final editor = find.byKey(const ValueKey('auth.otp.code.editor'));
     await tester.enterText(editor, 'p-۵00۶۹');

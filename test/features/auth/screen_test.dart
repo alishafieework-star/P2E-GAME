@@ -121,7 +121,14 @@ void main() {
                     find.byType(AppTextField),
                   );
                   expect(field.options.textDirection, TextDirection.ltr);
-                  expect(field.options.textAlign, TextAlign.left);
+                  // R7: typed identifiers are LTR; the empty Persian hint
+                  // sits at the reading start (right).
+                  expect(
+                    field.options.textAlign,
+                    locale == 'fa' && field.options.controller!.text.isEmpty
+                        ? TextAlign.right
+                        : TextAlign.left,
+                  );
                   expect(field.options.autocorrect, false);
                   expect(field.options.enableSuggestions, false);
                   expect(field.options.identifierPrivacy, true);
