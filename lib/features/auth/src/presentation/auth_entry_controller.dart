@@ -20,7 +20,7 @@ final class AuthEntryState {
   const AuthEntryState({
     this.raw = '',
     this.identifier = const Empty(),
-    this.rememberDevice = false,
+    this.rememberDevice = true,
     this.welcomeOffer,
     this.submission = AuthSubmission.idle,
     this.fieldError,
@@ -134,12 +134,6 @@ class AuthEntryController extends _$AuthEntryController {
         },
       );
       // #endregion
-    }
-  }
-
-  void rememberToggled() {
-    if (!state.busy) {
-      state = state.copyWith(rememberDevice: !state.rememberDevice);
     }
   }
 
@@ -335,7 +329,8 @@ class AuthEntryController extends _$AuthEntryController {
       final next = state.lockSeconds - 1;
       if (next <= 0) {
         timer.cancel();
-        state = state.copyWith(lockSeconds: 0);
+        // The limit is over, so its message goes with it.
+        state = state.copyWith(lockSeconds: 0, fieldError: null, toast: null);
       } else {
         state = state.copyWith(lockSeconds: next);
       }

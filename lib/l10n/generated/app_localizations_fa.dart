@@ -550,9 +550,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authHint => 'ایمیل یا شمارهٔ موبایلت رو وارد کن';
 
   @override
-  String get authRemember => 'من رو برای دفعهٔ بعد به خاطر بسپار';
-
-  @override
   String get authContinue => 'ادامه';
 
   @override
@@ -616,6 +613,11 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get authRateLimited =>
       'تعداد تلاش‌ها از حد مجاز گذشته. بعداً دوباره امتحان کن.';
+
+  @override
+  String authRateLimitedCountdown(String time) {
+    return 'تعداد تلاش‌ها از حد مجاز گذشته. $time دیگه دوباره امتحان کن.';
+  }
 
   @override
   String get authUnknown => 'خطایی پیش اومد. دوباره امتحان کن.';
@@ -705,9 +707,6 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get authPasswordHide => 'پنهان کردن رمز عبور';
-
-  @override
-  String get authPasswordRemember => 'من رو به خاطر بسپار';
 
   @override
   String get authPasswordForgot => 'رمز عبورت یادت رفته؟';
@@ -945,7 +944,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeFreeToPlay => 'رایگان';
 
   @override
-  String get homeInAppPurchases => 'خرید درون‌برنامه‌ای';
+  String get homeInAppPurchases => 'پرداخت درون‌برنامه‌ای';
 
   @override
   String get homePointsUnit => 'امتیاز';
@@ -6328,10 +6327,10 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
-  String get helpNewTicketDepartment => 'درباره‌ی چیه؟';
+  String get helpNewTicketDepartment => 'مشکل مربوط به کدام بخش اپ است؟';
 
   @override
-  String get helpNewTicketTopic => 'یه موضوع انتخاب کن';
+  String get helpNewTicketTopic => 'مشکل چیست؟';
 
   @override
   String get helpNewTicketSuggested => 'شاید این‌ها کمکت کنن';
@@ -6539,4 +6538,194 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get helpChatPicture => 'تصویر';
+
+  @override
+  String get helpMessages => 'پیام‌ها';
+
+  @override
+  String get helpViewAll => 'دیدن همه';
+
+  @override
+  String get helpAllAnswers => 'همه پاسخ‌ها';
+
+  @override
+  String get helpLadderTitle => 'هنوز کمک می‌خواهید؟';
+
+  @override
+  String get helpLadderIntro =>
+      'بیشتر پاسخ‌ها را در یک دقیقه پیدا می‌کنید. اگر پاسخ مشکل را حل نکرد، نوبت تیم ما و بعد تماس است.';
+
+  @override
+  String get helpLadderSearch => 'جستجو در پاسخ‌ها';
+
+  @override
+  String get helpLadderSearchMeta => 'فوری و در هر ساعت از شبانه‌روز';
+
+  @override
+  String get helpLadderTicket => 'ارسال تیکت';
+
+  @override
+  String helpLadderTicketMeta(String eta) {
+    return 'اگر پاسخ کمک نکرد · $eta';
+  }
+
+  @override
+  String helpLadderCall(String phone) {
+    return 'تماس با پشتیبانی · $phone';
+  }
+
+  @override
+  String helpLadderCallMeta(String hours) {
+    return 'هر روز $hours · مشکلات فوری پرداخت';
+  }
+
+  @override
+  String get helpLadderCallAction => 'تماس';
+
+  @override
+  String helpReplyEtaMinutes(int count) {
+    return 'پاسخ تقریباً ظرف $count دقیقه';
+  }
+
+  @override
+  String helpReplyEtaHours(int count) {
+    return 'پاسخ تقریباً ظرف $count ساعت';
+  }
+
+  @override
+  String get helpAnswersIntro => 'بیشتر مشکلات همین‌جا در یک دقیقه حل می‌شوند.';
+
+  @override
+  String helpSearchHintCount(int count) {
+    return 'جستجو در $count پاسخ';
+  }
+
+  @override
+  String get helpFaqHint =>
+      'پیدا نکردید؟ نزدیک‌ترین پاسخ را باز کنید و در پایانش «نه» را بزنید؛ تیم ما از همان‌جا ادامه می‌دهد.';
+
+  @override
+  String get helpTicketsSearchHint => 'جستجو در تیکت‌های شما';
+
+  @override
+  String get helpNewTicketRow => 'درخواست جدید';
+
+  @override
+  String get helpNewTicketRowMeta => 'اول پاسخ‌های مرتبط را نشان می‌دهیم';
+
+  @override
+  String get helpNewTicketTitle => 'تیکت جدید';
+
+  @override
+  String get helpNewTicketStepDepartment => 'بخش';
+
+  @override
+  String get helpNewTicketStepTopic => 'موضوع';
+
+  @override
+  String get helpNewTicketStepTry => 'اول اینها را امتحان کنید';
+
+  @override
+  String get helpNewTicketStepMessage => 'پیام';
+
+  @override
+  String get helpNewTicketRouteHint =>
+      'مطمئن نیستید؟ نزدیک‌ترین را انتخاب کنید؛ ما به تیم درست می‌رسانیم.';
+
+  @override
+  String get helpNewTicketChange => 'تغییر';
+
+  @override
+  String helpNewTicketSuggestedFor(String topic) {
+    return 'این پاسخ‌ها بیشتر موارد «$topic» را حل می‌کنند';
+  }
+
+  @override
+  String get helpNewTicketStuckTitle => 'هیچ‌کدام مشکل را حل نکرد؟';
+
+  @override
+  String get helpNewTicketStuckBody =>
+      'ادامه دهید و بنویسید چه شد. پاسخ‌هایی که باز کردید همراه تیکت می‌رود.';
+
+  @override
+  String get helpNewTicketContinue => 'ادامه';
+
+  @override
+  String get helpNewTicketOrderNone => 'انتخاب نشده';
+
+  @override
+  String helpNewTicketSmsNote(String phone) {
+    return 'پاسخ را همین‌جا و با پیامک به $phone می‌دهیم';
+  }
+
+  @override
+  String get helpCallSubtitle =>
+      'برای مشکلات فوری پرداخت. شماره‌ی رسید را آماده داشته باشید؛ کارشناس آن را می‌پرسد.';
+
+  @override
+  String get helpCallReceipt => 'شماره‌ی رسید';
+
+  @override
+  String helpCallRowTitle(String phone) {
+    return 'تماس با $phone';
+  }
+
+  @override
+  String helpCallRowMeta(String hours, int minutes) {
+    return 'هر روز $hours · انتظار حدود $minutes دقیقه';
+  }
+
+  @override
+  String get helpCallTicketTitle => 'به‌جای آن تیکت بفرستید';
+
+  @override
+  String helpCallTicketMeta(String eta) {
+    return '$eta · این پاسخ همراهش می‌رود';
+  }
+
+  @override
+  String get helpCallTicketMetaPlain => 'این پاسخ همراهش می‌رود';
+
+  @override
+  String get homeAgeNow => 'همین حالا';
+
+  @override
+  String homeAgeMinutes(String count) {
+    return '$count دقیقه پیش';
+  }
+
+  @override
+  String homeAgeHours(String count) {
+    return '$count ساعت پیش';
+  }
+
+  @override
+  String homeAgeDays(String count) {
+    return '$count روز پیش';
+  }
+
+  @override
+  String get homeOfflineBanner =>
+      'آفلاین هستید. آخرین اطلاعات ذخیره‌شده را می‌بینید.';
+
+  @override
+  String get homeEmptyTitle => 'هنوز چیزی برای نمایش نیست';
+
+  @override
+  String get homeEmptyBody => 'برای بررسی دوباره صفحه را پایین بکشید.';
+
+  @override
+  String get homeLoadFailed => 'صفحهٔ خانه بارگذاری نشد';
+
+  @override
+  String get homeStreakLater => 'بعداً';
+
+  @override
+  String get homeClaimFailed => 'پاداش دریافت نشد. دوباره تلاش کنید.';
+
+  @override
+  String get homeStreakToday => 'امروز';
+
+  @override
+  String get homeStreakClaimed => 'دریافت شد';
 }

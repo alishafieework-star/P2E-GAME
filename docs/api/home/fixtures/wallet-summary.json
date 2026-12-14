@@ -1,0 +1,43 @@
+{
+  "request": "/api/wallet/player/wallet/My/Summary",
+  "status": 200,
+  "body": {
+    "status": 200,
+    "data": {
+      "ownerType": 3,
+      "ownerId": 1,
+      "isLocked": false,
+      "balances": [
+        {
+          "currency": 1,
+          "available": 0,
+          "held": 0,
+          "withdrawable": 0
+        },
+        {
+          "currency": 2,
+          "available": 0,
+          "held": 0,
+          "withdrawable": 0
+        },
+        {
+          "currency": 3,
+          "available": 0,
+          "held": 0,
+          "withdrawable": 0
+        },
+        {
+          "currency": 4,
+          "available": 0,
+          "held": 0,
+          "withdrawable": 0
+        }
+      ],
+      "allowedActions": [],
+      "displayUnit": "Toman"
+    },
+    "redirectURL": null,
+    "message": null,
+    "errorCode": null
+  }
+}

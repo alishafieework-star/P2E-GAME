@@ -46,7 +46,7 @@ void _recoverToPassword(BuildContext context, WidgetRef ref) {
           EmailFlowResult(
             email,
             EmailAccountStatus.registered,
-            journey?.rememberDevice ?? false,
+            journey?.rememberDevice ?? true,
           ),
         );
     context.go(authStepPath(AuthStep.password));
@@ -469,6 +469,8 @@ class _PopState extends State<_Pop> with SingleTickerProviderStateMixin {
 /// Counts up from zero to the welcome offer or the current balance.
 class _CountUp extends StatefulWidget {
   const _CountUp({
+    super.key,
+    this.target,
     required this.fromOffer,
     this.offerPoints = 0,
     required this.style,
@@ -476,6 +478,9 @@ class _CountUp extends StatefulWidget {
     this.builder,
   });
   final bool fromOffer;
+
+  /// The counted value when not [fromOffer]; null reads the current balance.
+  final int? target;
 
   /// The server offer when [fromOffer]; there is no fallback amount.
   final int offerPoints;
@@ -524,9 +529,14 @@ class _CountUpState extends State<_CountUp>
 
   @override
   Widget build(BuildContext context) {
-    final container = ProviderScope.containerOf(context);
-    final balance = container.read(balanceProvider).value;
-    final target = widget.fromOffer ? widget.offerPoints : balance?.points ?? 0;
+    final target = widget.fromOffer
+        ? widget.offerPoints
+        : widget.target ??
+              ProviderScope.containerOf(context)
+                  .read(balanceProvider)
+                  .value
+                  ?.points ??
+              0;
     final language = Localizations.localeOf(context).languageCode;
     return AnimatedBuilder(
       animation: clock,
@@ -652,13 +662,18 @@ class _Reward extends StatelessWidget {
 
 /// Welcome Back balance: Master Price Tag (Points, Small, Pill) inside the
 /// "Wallet" frame `20433:178667` (D-406). The HTML count-up still drives it.
-class _PointsPill extends StatelessWidget {
+class _PointsPill extends ConsumerWidget {
   const _PointsPill();
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final strings = AppLocalizations.of(context);
+    // No balance, no pill: a made-up zero is never shown (audit 2, W6).
+    final points = ref.watch(balanceProvider).value?.points;
+    if (points == null) return const SizedBox.shrink();
     return _CountUp(
+      key: ValueKey(points),
+      target: points,
       fromOffer: false,
       style: const TextStyle(),
       delay: HtmlJourneyTokens.softInDelay * 2,

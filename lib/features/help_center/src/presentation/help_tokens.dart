@@ -36,6 +36,31 @@ abstract final class HelpTokens {
   static const double rowGap = 12;
   static const double listRadius = 16;
 
+  // Still need help ladder `20448:178735`.
+  static const double ladderRadius = 20;
+  static const double ladderPadding = 16;
+  static const double ladderGap = 14;
+  static const double stepTile = 28;
+  static const double stepRadius = 8;
+  static const double stepGap = 12;
+
+  // New request row `20461:180447`.
+  static const double requestIcon = 42;
+  static const double requestIconRadius = 12;
+  static const double requestPaddingV = 14;
+  static const double requestIconGlyph = 24;
+  static const double requestChevron = 20;
+
+  // New Ticket `20739:205669`.
+  static const double progressHeight = 4;
+  static const double progressRadius = 2;
+  static const double progressGap = 6;
+  static const double pillRadius = 8;
+  static const double pillPadH = 10;
+  static const double pillPadV = 6;
+  static const double orderRadius = 14;
+  static const double orderPad = 12;
+
   // Help Island `20448:179349`.
   static const double islandPadding = 6;
   static const double islandRadius = 24;

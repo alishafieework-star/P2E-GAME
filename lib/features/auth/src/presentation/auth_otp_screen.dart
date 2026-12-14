@@ -40,6 +40,7 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
   @override
   void initState() {
     super.initState();
+    code.addListener(syncKeyboard);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       applySms(ref.read(otpCodeListenerProvider));
@@ -66,6 +67,35 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
     }
   }
 
+  /// D-482: Android does not change the keyboard of an open input connection,
+  /// so a new keyboard type needs the field to reconnect.
+  bool _numberKeyboard = false;
+
+  void syncKeyboard() {
+    final challenge = ref.read(authOtpControllerProvider).challenge;
+    final number =
+        challenge != null &&
+        PlayerSmsCode.isSegmented(challenge) &&
+        PlayerSmsCode.wantsNumberKeyboard(
+          code.text,
+          code.selection.start,
+          code.selection.end,
+        );
+    if (number == _numberKeyboard) return;
+    _numberKeyboard = number;
+    // After the frame that hands the field its new keyboard type. A tap moves
+    // the cursor before focus is applied, so focus is checked only then.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || !focus.hasFocus) return;
+      focus.unfocus();
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) focus.requestFocus();
+      });
+      WidgetsBinding.instance.scheduleFrame();
+    });
+    WidgetsBinding.instance.scheduleFrame();
+  }
+
   @override
   void dispose() {
     code.dispose();
@@ -83,7 +113,12 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
     }
     if (PlayerSmsCode.isSegmented(challenge)) {
       final field = PlayerSmsCode.fieldFor(next, challenge);
-      if (field == null || field == code.text) return;
+      if (field == null) {
+        // Another letter: not this code. Keep listening for it.
+        ref.read(otpCodeListenerProvider.notifier).listenAgain();
+        return;
+      }
+      if (field == code.text) return;
       code.value = TextEditingValue(
         text: field,
         selection: TextSelection.collapsed(offset: field.length),
@@ -172,8 +207,16 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
     ref.listen(otpCodeListenerProvider, (previous, next) => applySms(next));
     final segmented =
         state.challenge != null && PlayerSmsCode.isSegmented(state.challenge!);
-    final hasLetter = RegExp(r'^[A-Za-z]').hasMatch(code.text);
-    final keyboardName = segmented && hasLetter ? 'number' : 'text';
+    String keyboardFor(TextEditingValue value) =>
+        segmented &&
+            PlayerSmsCode.wantsNumberKeyboard(
+              value.text,
+              value.selection.start,
+              value.selection.end,
+            )
+        ? 'number'
+        : 'text';
+    final keyboardName = keyboardFor(code.value);
     final keyboardLogKey =
         '$segmented|${code.text.length}|$keyboardName|${state.challenge?.codePrefix.length ?? -1}';
     if (_keyboardLogKey != keyboardLogKey) {
@@ -257,41 +300,46 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
                                 ),
                           ),
                         ),
-                      AppOtpField(
-                        elementId: 'auth.otp.code',
-                        label: strings.authOtpLabel,
-                        length: segmented
-                            ? 1 + state.challenge!.codeLength
-                            : state.challenge?.codeLength ?? 6,
-                        controller: code,
-                        focusNode: focus,
-                        enabled: !state.busy && !state.verified,
-                        readOnly: state.verified,
-                        feedbackTone: AppOtpFeedbackTone.status,
-                        sourceDivider: true,
-                        keyboardType: keyboardName == 'number'
-                            ? TextInputType.number
-                            : TextInputType.text,
-                        inputFormatters: segmented
-                            ? [
-                                PlayerOtpInputFormatter(
-                                  PlayerSmsCode.letterOf(state.challenge!),
+                      // The cursor moves without a provider change, so the
+                      // keyboard type follows the controller.
+                      ValueListenableBuilder<TextEditingValue>(
+                        valueListenable: code,
+                        builder: (context, value, _) => AppOtpField(
+                          elementId: 'auth.otp.code',
+                          label: strings.authOtpLabel,
+                          length: segmented
+                              ? 1 + state.challenge!.codeLength
+                              : state.challenge?.codeLength ?? 6,
+                          controller: code,
+                          focusNode: focus,
+                          enabled: !state.busy && !state.verified,
+                          readOnly: state.verified,
+                          feedbackTone: AppOtpFeedbackTone.status,
+                          sourceDivider: true,
+                          keyboardType: keyboardFor(value) == 'number'
+                              ? TextInputType.number
+                              : TextInputType.text,
+                          inputFormatters: segmented
+                              ? [
+                                  PlayerOtpInputFormatter(
+                                    PlayerSmsCode.letterOf(state.challenge!),
+                                  ),
+                                ]
+                              : [
+                                  const UppercaseOtpInputFormatter(),
+                                  FilteringTextInputFormatter.allow(
+                                    RegExp('[A-Za-z0-9]'),
+                                  ),
+                                ],
+                          feedback: state.verified
+                              ? const FieldFeedback.success()
+                              : state.fieldError == null
+                              ? const FieldFeedback.neutral()
+                              : FieldFeedback.error(
+                                  message(strings, state.fieldError!),
                                 ),
-                              ]
-                            : [
-                                const UppercaseOtpInputFormatter(),
-                                FilteringTextInputFormatter.allow(
-                                  RegExp('[A-Za-z0-9]'),
-                                ),
-                              ],
-                        feedback: state.verified
-                            ? const FieldFeedback.success()
-                            : state.fieldError == null
-                            ? const FieldFeedback.neutral()
-                            : FieldFeedback.error(
-                                message(strings, state.fieldError!),
-                              ),
-                        onChanged: controller.codeChanged,
+                          onChanged: controller.codeChanged,
+                        ),
                       ),
                       SizedBox(height: AuthEntryTokens.dividerGap),
                       OtpPromptRow(

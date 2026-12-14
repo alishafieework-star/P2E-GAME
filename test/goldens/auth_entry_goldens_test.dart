@@ -51,10 +51,7 @@ void main() {
         find.byType(HeroBanner),
         state == 'idle' ? findsOneWidget : findsNothing,
       );
-      expect(
-        find.byType(AppCheckbox),
-        state == 'idle' ? findsOneWidget : findsNothing,
-      );
+      expect(find.byType(AppCheckbox), findsNothing);
       final button = tester.getRect(
         find.byKey(const ValueKey('auth.continue')),
       );

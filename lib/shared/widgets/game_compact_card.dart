@@ -21,8 +21,8 @@ class GameCompactCard extends StatelessWidget {
     required this.name,
     required this.rating,
     required this.ratingLabel,
-    required this.rewardAmount,
-    required this.rewardUnit,
+    this.rewardAmount,
+    this.rewardUnit,
     this.creator,
     this.showMark = true,
     this.rewardOverlay,
@@ -35,7 +35,10 @@ class GameCompactCard extends StatelessWidget {
          'Only the Detailed appearance shows a creator.',
        );
 
-  final String elementId, name, rating, ratingLabel, rewardAmount, rewardUnit;
+  final String elementId, name, rating, ratingLabel;
+
+  /// Null when the server sends no reward; the tag is then not drawn.
+  final String? rewardAmount, rewardUnit;
   final GameCompactCardAppearance appearance;
   final ImageProvider image;
   final String? creator;
@@ -94,18 +97,23 @@ class GameCompactCard extends StatelessWidget {
                     errorBuilder: (_, _, _) => const SizedBox.shrink(),
                   ),
                 ),
-                rewardOverlay ??
-                    PositionedDirectional(
-                      top: HomeTokens.rewardOverlayInsetTop,
-                      end: HomeTokens.rewardOverlayInsetEnd,
-                      child: PriceTag(
-                        elementId: '$elementId.reward',
-                        size: PriceTagSize.small,
-                        style: PriceTagStyle.overlay,
-                        amount: rewardAmount,
-                        unit: rewardUnit,
-                      ),
+                if (rewardOverlay != null)
+                  rewardOverlay!
+                else if ((rewardAmount, rewardUnit) case (
+                  final amount?,
+                  final unit?,
+                ))
+                  PositionedDirectional(
+                    top: HomeTokens.rewardOverlayInsetTop,
+                    end: HomeTokens.rewardOverlayInsetEnd,
+                    child: PriceTag(
+                      elementId: '$elementId.reward',
+                      size: PriceTagSize.small,
+                      style: PriceTagStyle.overlay,
+                      amount: amount,
+                      unit: unit,
                     ),
+                  ),
               ],
             ),
           ),

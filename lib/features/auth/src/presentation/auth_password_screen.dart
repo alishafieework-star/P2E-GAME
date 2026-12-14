@@ -143,7 +143,14 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
                           autocorrect: false,
                           enableSuggestions: false,
                           identifierPrivacy: true,
-                          feedback: state.fieldError == null
+                          feedback: state.lockSeconds > 0
+                              ? FieldFeedback.error(
+                                  rateLimitCountdown(
+                                    context,
+                                    state.lockSeconds,
+                                  ),
+                                )
+                              : state.fieldError == null
                               ? const FieldFeedback.neutral()
                               : FieldFeedback.error(
                                   message(strings, state.fieldError!),
@@ -156,11 +163,8 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
                       ),
                       SizedBox(height: AuthEntryTokens.fieldGap),
                       PasswordActionRow(
-                        rememberLabel: strings.authPasswordRemember,
                         forgotLabel: strings.authPasswordForgot,
-                        remember: state.remember,
                         enabled: !state.busy,
-                        onRemember: controller.remember,
                         onForgot: () => unawaited(controller.forgot()),
                       ),
                       if (state.canUseCode) ...[
@@ -199,7 +203,7 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
                         ? () => unawaited(_submit(controller))
                         : null,
                   ),
-                  if (state.toast != null)
+                  if (state.toast != null && state.lockSeconds <= 0)
                     Align(
                       alignment: Alignment.bottomCenter,
                       child: FractionalTranslation(

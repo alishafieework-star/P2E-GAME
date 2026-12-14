@@ -57,7 +57,10 @@ class HomeReelsSection extends ConsumerWidget {
                 viewCount: reel.viewLabel,
                 gameName: reel.gameName,
                 poster: NetworkImage(reel.poster.toString()),
-                gameIcon: NetworkImage(reel.gameArtwork.toString()),
+                gameIcon: switch (reel.gameArtwork) {
+                  final icon? => NetworkImage(icon.toString()),
+                  null => null,
+                },
                 onPressed: () =>
                     pushOnce<void>(context, AppLocations.homeReel(reel.id)),
               ),

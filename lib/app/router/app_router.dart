@@ -18,6 +18,7 @@ import '../../features/help_center/help_center.dart';
 import '../../features/notifications/notifications.dart';
 import '../../features/player_profile/player_profile.dart';
 import '../../features/shop/shop.dart';
+import '../../shared/platform/secure_screen.dart';
 import '../../shared/navigation/app_locations.dart';
 import '../../shared/navigation/push_once.dart';
 import '../platform/app_navigator.dart';
@@ -174,7 +175,7 @@ GoRouter appRouter(Ref ref) {
               key: state.pageKey,
               child: const UiIdentityScope(
                 routeName: 'auth.verify',
-                child: AuthOtpScreen(),
+                child: SecureScreen(child: AuthOtpScreen()),
               ),
             ),
           ),
@@ -241,9 +242,15 @@ GoRouter appRouter(Ref ref) {
                 child: UiIdentityScope(
                   routeName: 'auth.${step.replaceAll('-', '.')}',
                   child: switch (step) {
-                    'otp' || 'forgot-password' => const AuthOtpScreen(),
-                    'password' => const AuthPasswordScreen(),
-                    'create-password' => const AuthCreatePasswordScreen(),
+                    'otp' || 'forgot-password' => const SecureScreen(
+                      child: AuthOtpScreen(),
+                    ),
+                    'password' => const SecureScreen(
+                      child: AuthPasswordScreen(),
+                    ),
+                    'create-password' => const SecureScreen(
+                      child: AuthCreatePasswordScreen(),
+                    ),
                     _ => _AuthPlaceholder(step: step),
                   },
                 ),
@@ -654,6 +661,10 @@ GoRouter appRouter(Ref ref) {
           child: UiIdentityScope(
             routeName: 'help.center',
             child: HelpCenterScreen(
+              initialTab:
+                  (int.tryParse(state.uri.queryParameters['tab'] ?? '') ?? 0)
+                      .clamp(0, 2),
+              initialDepartment: state.uri.queryParameters['department'],
               tourBuilder: (tab, ready, page) => HelpTour(
                 page: HelpTourPage.values[tab],
                 contentReady: ready,
@@ -679,9 +690,14 @@ GoRouter appRouter(Ref ref) {
         path: AppLocations.helpNewTicket,
         pageBuilder: (_, state) => AccountContentPage(
           key: state.pageKey,
-          child: const UiIdentityScope(
+          child: UiIdentityScope(
             routeName: 'help.new-ticket',
-            child: HelpNewTicketScreen(),
+            child: HelpNewTicketScreen(
+              department: state.uri.queryParameters['department'],
+              topicId: state.uri.queryParameters['topic'],
+              orderId: state.uri.queryParameters['order'],
+              answerId: state.uri.queryParameters['answer'],
+            ),
           ),
         ),
       ),
@@ -772,7 +788,7 @@ GoRouter appRouter(Ref ref) {
           key: state.pageKey,
           child: const UiIdentityScope(
             routeName: 'account.password.verify',
-            child: AccountPasswordPage(newPassword: false),
+            child: SecureScreen(child: AccountPasswordPage(newPassword: false)),
           ),
         ),
       ),
@@ -782,7 +798,7 @@ GoRouter appRouter(Ref ref) {
           key: state.pageKey,
           child: const UiIdentityScope(
             routeName: 'account.password.new',
-            child: AccountPasswordPage(newPassword: true),
+            child: SecureScreen(child: AccountPasswordPage(newPassword: true)),
           ),
         ),
       ),

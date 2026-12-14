@@ -1,0 +1,14 @@
+{
+  "request": "/api/apps/player/discover/Reels?kind=2&page=1&pageSize=10",
+  "status": 200,
+  "body": {
+    "status": 200,
+    "data": {
+      "items": [],
+      "totalCount": 0
+    },
+    "redirectURL": null,
+    "message": null,
+    "errorCode": null
+  }
+}

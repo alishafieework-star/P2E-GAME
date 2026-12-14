@@ -1068,12 +1068,6 @@ abstract class AppLocalizations {
   /// Auth Entry copy; provisional errors/legal copy pending owner review.
   ///
   /// In en, this message translates to:
-  /// **'Remember me for next time.'**
-  String get authRemember;
-
-  /// Auth Entry copy; provisional errors/legal copy pending owner review.
-  ///
-  /// In en, this message translates to:
   /// **'Continue'**
   String get authContinue;
 
@@ -1196,6 +1190,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Too many attempts. Please try again later.'**
   String get authRateLimited;
+
+  /// Shown under the field while a rate limit locks sign-in (D-485). time is mm:ss.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many attempts. Try again in {time}.'**
+  String authRateLimitedCountdown(String time);
 
   /// Auth Entry copy; provisional errors/legal copy pending owner review.
   ///
@@ -1370,12 +1370,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Hide password'**
   String get authPasswordHide;
-
-  /// No description provided for @authPasswordRemember.
-  ///
-  /// In en, this message translates to:
-  /// **'Remember me'**
-  String get authPasswordRemember;
 
   /// No description provided for @authPasswordForgot.
   ///
@@ -1821,10 +1815,10 @@ abstract class AppLocalizations {
   /// **'Free to Play'**
   String get homeFreeToPlay;
 
-  /// Price caption under a game action.
+  /// Game card note for a game with purchases
   ///
   /// In en, this message translates to:
-  /// **'In-app Purchases'**
+  /// **'In-app purchases'**
   String get homeInAppPurchases;
 
   /// Short points unit after an amount.
@@ -11179,7 +11173,7 @@ abstract class AppLocalizations {
   /// Quick card tickets meta
   ///
   /// In en, this message translates to:
-  /// **'{count} new replies'**
+  /// **'{count, plural, =1{1 new reply} other{{count} new replies}}'**
   String helpQuickTicketsMeta(int count);
 
   /// Help Home trending section title
@@ -11431,13 +11425,13 @@ abstract class AppLocalizations {
   /// New ticket step 1 title
   ///
   /// In en, this message translates to:
-  /// **'What is it about?'**
+  /// **'Which part of the app is this about?'**
   String get helpNewTicketDepartment;
 
   /// New ticket step 2 title
   ///
   /// In en, this message translates to:
-  /// **'Pick a topic'**
+  /// **'What is the problem?'**
   String get helpNewTicketTopic;
 
   /// New ticket suggested answers title
@@ -11811,6 +11805,318 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Picture'**
   String get helpChatPicture;
+
+  /// Home section title for recent tickets
+  ///
+  /// In en, this message translates to:
+  /// **'Messages'**
+  String get helpMessages;
+
+  /// Opens the Tickets tab
+  ///
+  /// In en, this message translates to:
+  /// **'View all'**
+  String get helpViewAll;
+
+  /// Opens the Answers tab
+  ///
+  /// In en, this message translates to:
+  /// **'All answers'**
+  String get helpAllAnswers;
+
+  /// Home ladder title
+  ///
+  /// In en, this message translates to:
+  /// **'Still need help?'**
+  String get helpLadderTitle;
+
+  /// Home ladder description
+  ///
+  /// In en, this message translates to:
+  /// **'Most answers take a minute to find. If an answer doesn\'t solve it, our team is next, then a call.'**
+  String get helpLadderIntro;
+
+  /// Ladder step 1 title
+  ///
+  /// In en, this message translates to:
+  /// **'Search the answers'**
+  String get helpLadderSearch;
+
+  /// Ladder step 1 hint
+  ///
+  /// In en, this message translates to:
+  /// **'Instant, any time of day'**
+  String get helpLadderSearchMeta;
+
+  /// Ladder step 2 title
+  ///
+  /// In en, this message translates to:
+  /// **'Send a ticket'**
+  String get helpLadderTicket;
+
+  /// Ladder step 2 hint
+  ///
+  /// In en, this message translates to:
+  /// **'After an answer didn\'t help · {eta}'**
+  String helpLadderTicketMeta(String eta);
+
+  /// Ladder step 3 title
+  ///
+  /// In en, this message translates to:
+  /// **'Call support · {phone}'**
+  String helpLadderCall(String phone);
+
+  /// Ladder step 3 hint
+  ///
+  /// In en, this message translates to:
+  /// **'Daily {hours} · urgent payment problems'**
+  String helpLadderCallMeta(String hours);
+
+  /// Opens the call sheet
+  ///
+  /// In en, this message translates to:
+  /// **'Call'**
+  String get helpLadderCallAction;
+
+  /// Support reply time in minutes, lower case
+  ///
+  /// In en, this message translates to:
+  /// **'replies in about {count} min'**
+  String helpReplyEtaMinutes(int count);
+
+  /// Support reply time in whole hours, lower case
+  ///
+  /// In en, this message translates to:
+  /// **'replies in about {count} h'**
+  String helpReplyEtaHours(int count);
+
+  /// Answers page subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'Most problems are solved here in a minute.'**
+  String get helpAnswersIntro;
+
+  /// Answers search field hint
+  ///
+  /// In en, this message translates to:
+  /// **'Search {count} answers'**
+  String helpSearchHintCount(int count);
+
+  /// Hint at the end of the Answers page
+  ///
+  /// In en, this message translates to:
+  /// **'Can\'t find it? Open the closest answer and tap No at the end — our team picks it up from there.'**
+  String get helpFaqHint;
+
+  /// Tickets search field hint
+  ///
+  /// In en, this message translates to:
+  /// **'Search your tickets'**
+  String get helpTicketsSearchHint;
+
+  /// Row at the top of Tickets
+  ///
+  /// In en, this message translates to:
+  /// **'New request'**
+  String get helpNewTicketRow;
+
+  /// Hint under New request
+  ///
+  /// In en, this message translates to:
+  /// **'We\'ll show answers that match it first'**
+  String get helpNewTicketRowMeta;
+
+  /// New Ticket page title
+  ///
+  /// In en, this message translates to:
+  /// **'New ticket'**
+  String get helpNewTicketTitle;
+
+  /// Step 1 name
+  ///
+  /// In en, this message translates to:
+  /// **'Department'**
+  String get helpNewTicketStepDepartment;
+
+  /// Step 2 name
+  ///
+  /// In en, this message translates to:
+  /// **'Topic'**
+  String get helpNewTicketStepTopic;
+
+  /// Step 2 name while suggested answers show
+  ///
+  /// In en, this message translates to:
+  /// **'Try these first'**
+  String get helpNewTicketStepTry;
+
+  /// Step 3 name
+  ///
+  /// In en, this message translates to:
+  /// **'Message'**
+  String get helpNewTicketStepMessage;
+
+  /// Hint under the departments
+  ///
+  /// In en, this message translates to:
+  /// **'Not sure? Pick the closest one — we route it to the right team.'**
+  String get helpNewTicketRouteHint;
+
+  /// Changes the chosen department
+  ///
+  /// In en, this message translates to:
+  /// **'Change'**
+  String get helpNewTicketChange;
+
+  /// Suggested answers heading
+  ///
+  /// In en, this message translates to:
+  /// **'These answers fix most “{topic}” cases'**
+  String helpNewTicketSuggestedFor(String topic);
+
+  /// Still-stuck card title
+  ///
+  /// In en, this message translates to:
+  /// **'None of these fixed it?'**
+  String get helpNewTicketStuckTitle;
+
+  /// Still-stuck card text
+  ///
+  /// In en, this message translates to:
+  /// **'Continue and describe what happened. The answers you opened go with the ticket.'**
+  String get helpNewTicketStuckBody;
+
+  /// Goes to the message step
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get helpNewTicketContinue;
+
+  /// Related order value when none is picked
+  ///
+  /// In en, this message translates to:
+  /// **'None selected'**
+  String get helpNewTicketOrderNone;
+
+  /// Note above Send ticket
+  ///
+  /// In en, this message translates to:
+  /// **'We reply here and by SMS to {phone}'**
+  String helpNewTicketSmsNote(String phone);
+
+  /// Call sheet subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'For urgent payment problems. Keep this receipt reference ready — the agent will ask for it.'**
+  String get helpCallSubtitle;
+
+  /// Call sheet label
+  ///
+  /// In en, this message translates to:
+  /// **'Receipt reference'**
+  String get helpCallReceipt;
+
+  /// Call sheet row title
+  ///
+  /// In en, this message translates to:
+  /// **'Call {phone}'**
+  String helpCallRowTitle(String phone);
+
+  /// Call sheet row detail
+  ///
+  /// In en, this message translates to:
+  /// **'Daily {hours} · about {minutes} min wait'**
+  String helpCallRowMeta(String hours, int minutes);
+
+  /// Call sheet row title
+  ///
+  /// In en, this message translates to:
+  /// **'Send a ticket instead'**
+  String get helpCallTicketTitle;
+
+  /// Call sheet row detail; eta is lower case
+  ///
+  /// In en, this message translates to:
+  /// **'{eta} · this answer goes with it'**
+  String helpCallTicketMeta(String eta);
+
+  /// Call sheet row detail without a reply time
+  ///
+  /// In en, this message translates to:
+  /// **'This answer goes with it'**
+  String get helpCallTicketMetaPlain;
+
+  /// Story age under one minute
+  ///
+  /// In en, this message translates to:
+  /// **'Just now'**
+  String get homeAgeNow;
+
+  /// Story age in minutes
+  ///
+  /// In en, this message translates to:
+  /// **'{count} min ago'**
+  String homeAgeMinutes(String count);
+
+  /// Story age in hours
+  ///
+  /// In en, this message translates to:
+  /// **'{count} h ago'**
+  String homeAgeHours(String count);
+
+  /// Story age in days
+  ///
+  /// In en, this message translates to:
+  /// **'{count} d ago'**
+  String homeAgeDays(String count);
+
+  /// Banner above saved Home content when the server cannot be reached
+  ///
+  /// In en, this message translates to:
+  /// **'You are offline. Showing what we saved.'**
+  String get homeOfflineBanner;
+
+  /// Home with no modules from the server
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to show yet'**
+  String get homeEmptyTitle;
+
+  /// Empty Home explanation
+  ///
+  /// In en, this message translates to:
+  /// **'Pull down to check again.'**
+  String get homeEmptyBody;
+
+  /// Full page error when Home has nothing saved
+  ///
+  /// In en, this message translates to:
+  /// **'Home did not load'**
+  String get homeLoadFailed;
+
+  /// Closes the Daily Streak popup without claiming
+  ///
+  /// In en, this message translates to:
+  /// **'Later'**
+  String get homeStreakLater;
+
+  /// Daily Streak claim failed
+  ///
+  /// In en, this message translates to:
+  /// **'The reward could not be claimed. Try again.'**
+  String get homeClaimFailed;
+
+  /// Current day of the Daily Streak
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get homeStreakToday;
+
+  /// Daily Streak button after today was claimed
+  ///
+  /// In en, this message translates to:
+  /// **'Claimed'**
+  String get homeStreakClaimed;
 }
 
 class _AppLocalizationsDelegate

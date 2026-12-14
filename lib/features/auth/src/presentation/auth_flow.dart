@@ -162,7 +162,7 @@ final class AccountJourney extends AuthFlowResult {
     this.avatarReady = false,
     this.notificationsOn = false,
     this.challenge,
-    bool rememberDevice = false,
+    bool rememberDevice = true,
   }) : super(rememberDevice);
 
   final AuthStep journey;

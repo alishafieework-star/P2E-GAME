@@ -7,9 +7,6 @@ import 'models.dart';
 abstract final class PlayerSmsCode {
   static const digitCount = 5;
 
-  /// Android SMS User Consent sender until a challenge carries one (D-156).
-  static const androidSender = '+9810000001950';
-
   static final _prefix = RegExp(r'^[A-Za-z]-$');
 
   /// A complete code standing on its own. Letter, then five ASCII digits.
@@ -23,6 +20,16 @@ abstract final class PlayerSmsCode {
 
   static String letterOf(OtpChallenge challenge) =>
       challenge.codePrefix[0].toUpperCase();
+
+  /// D-157: digits come from the number keyboard, but only away from the letter
+  /// cell. On that cell (D-484: the letter selected, or the cursor just after
+  /// it with digits following), or with no letter yet, the player needs the
+  /// text keyboard to type it.
+  static bool wantsNumberKeyboard(String field, int start, int end) {
+    if (!RegExp(r'^[A-Za-z]').hasMatch(field)) return false;
+    if (start == 0) return false;
+    return !(start == end && start == 1 && field.length > 1);
+  }
 
   /// One `P50069` when the message has exactly one distinct code. Otherwise null.
   static String? singleCode(String message) {

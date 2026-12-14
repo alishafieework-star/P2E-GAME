@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
+import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
@@ -90,7 +91,12 @@ class _ShopBuyCoinsScreenState extends ConsumerState<ShopBuyCoinsScreen> {
                   label: strings.shellBack,
                   onPressed: () => GoRouter.maybeOf(context)?.pop(),
                 ),
-                help: AppBarAction(label: strings.homeHelp, onPressed: null),
+                help: AppBarAction(
+                  label: strings.homeHelp,
+                  onPressed: () =>
+                      GoRouter.maybeOf(context)
+                          ?.push(AppLocations.helpFor(department: 'payments')),
+                ),
               ),
             ),
           ),

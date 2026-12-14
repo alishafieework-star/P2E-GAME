@@ -266,8 +266,11 @@ class _HelpAnswerScreenState extends ConsumerState<HelpAnswerScreen> {
                               elementId: 'help.answer.send-ticket',
                               label: s.helpSendTicket,
                               size: AppButtonSize.small,
-                              onPressed: () =>
-                                  context.push(AppLocations.helpNewTicket),
+                              onPressed: () => context.push(
+                                AppLocations.helpNewTicketFor(
+                                  answerId: a.summary.id,
+                                ),
+                              ),
                             ),
                             AppButton(
                               elementId: 'help.answer.call',
@@ -279,7 +282,11 @@ class _HelpAnswerScreenState extends ConsumerState<HelpAnswerScreen> {
                                 AppIconId.phoneEnabled,
                                 decorative: true,
                               ),
-                              onPressed: () => showHelpCallSheet(context, ref),
+                              onPressed: () => showHelpCallSheet(
+                                context,
+                                ref,
+                                answerId: a.summary.id,
+                              ),
                             ),
                           ],
                         ),

@@ -228,7 +228,7 @@ class AuthCreatePasswordController extends _$AuthCreatePasswordController {
                 AccountJourney(
                   AuthStep.welcomeBack,
                   username: value ?? '',
-                  rememberDevice: journey?.rememberDevice ?? false,
+                  rememberDevice: journey?.rememberDevice ?? true,
                 ),
               );
       }

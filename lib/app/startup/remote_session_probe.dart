@@ -83,7 +83,16 @@ class _RemoteSessionRestoreState extends ConsumerState<RemoteSessionRestore> {
 
   @override
   Widget build(BuildContext context) {
-    ref.listen(authFlowProvider, (_, _) {});
+    ref.listen(authFlowProvider, (_, next) {
+      final config = widget.config;
+      if (next != null ||
+          config.backendMode != BackendMode.remote ||
+          config.remoteApiBase.isEmpty) {
+        return;
+      }
+      final bind = UsersApiBind(config.remoteApiBase, config.remoteApiOrigin);
+      ref.read(usersApiClientProvider(bind)).discardRegistrationDraft();
+    });
     return widget.child;
   }
 }

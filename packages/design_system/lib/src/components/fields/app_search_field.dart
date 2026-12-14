@@ -6,6 +6,9 @@ import '../../identity/generated/design_source.g.dart';
 import '../../interaction/press_action.dart';
 import '../../tokens/generated/components/search_results_tokens.g.dart';
 import '../../tokens/generated/components/control_tokens.g.dart';
+import '../../theme/skin_theme.dart';
+import '../../tokens/generated/components/button_master_tokens.g.dart';
+import '../../tokens/search_submit_tokens.dart';
 
 /// A controlled query input. The caller owns the controller and any focus node.
 class AppSearchField extends StatefulWidget {
@@ -19,6 +22,9 @@ class AppSearchField extends StatefulWidget {
     this.focusNode,
     this.onChanged,
     this.onSubmitted,
+    this.submitIcon,
+    this.submitLabel,
+    this.onSubmitPressed,
     this.enabled = true,
     this.runtimeLocator,
   });
@@ -30,6 +36,12 @@ class AppSearchField extends StatefulWidget {
   final ValueChanged<String>? onChanged, onSubmitted;
   final bool enabled;
   final UiRuntimeLocator? runtimeLocator;
+
+  /// Optional trailing submit button (Help Search Bar). It needs a label for
+  /// screen readers and a press callback; without an icon it is not drawn.
+  final AppIcon? submitIcon;
+  final String? submitLabel;
+  final VoidCallback? onSubmitPressed;
 
   @override
   State<AppSearchField> createState() => _AppSearchFieldState();
@@ -143,67 +155,118 @@ class _AppSearchFieldState extends State<AppSearchField> {
                           ),
                         ),
                       ),
-                suffixIcon: filled
-                    ? TextFieldTapRegion(
-                        child: ElementIdentity(
-                          elementId: '$elementId.clear',
-                          runtimeLocator: locator?.slot('clear'),
-                          componentId: 'field.search',
-                          structureRef: 'field.search',
-                          fileKey: DesignSource.legacyGamesFileKey,
-                          variantId: '19265:24556',
-                          componentSetId: null,
-                          rawSetName: 'Search Box',
-                          rawVariantName: 'Clear',
-                          variants: {'slot': 'clear', 'enabled': '$enabled'},
-                          declared: const {},
-                          resolved: const {},
-                          child: PressAction(
-                            key: ValueKey('$elementId.clear.hit'),
-                            style: TextButton.styleFrom(
-                              padding: EdgeInsetsDirectional.zero,
-                              minimumSize: const Size.square(
-                                kMinInteractiveDimension,
+                suffixIcon: _withSubmit(
+                  context,
+                  filled
+                      ? TextFieldTapRegion(
+                          child: ElementIdentity(
+                            elementId: '$elementId.clear',
+                            runtimeLocator: locator?.slot('clear'),
+                            componentId: 'field.search',
+                            structureRef: 'field.search',
+                            fileKey: DesignSource.legacyGamesFileKey,
+                            variantId: '19265:24556',
+                            componentSetId: null,
+                            rawSetName: 'Search Box',
+                            rawVariantName: 'Clear',
+                            variants: {'slot': 'clear', 'enabled': '$enabled'},
+                            declared: const {},
+                            resolved: const {},
+                            child: PressAction(
+                              key: ValueKey('$elementId.clear.hit'),
+                              style: TextButton.styleFrom(
+                                padding: EdgeInsetsDirectional.zero,
+                                minimumSize: const Size.square(
+                                  kMinInteractiveDimension,
+                                ),
                               ),
-                            ),
-                            onPressed: enabled
-                                ? () {
-                                    controller.clear();
-                                    onChanged?.call('');
-                                    if (mounted) _focus.requestFocus();
-                                  }
-                                : null,
-                            child: Semantics(
-                              label: clearLabel,
-                              child: SizedBox.square(
-                                key: ValueKey('$elementId.clear.visual'),
-                                dimension: SearchFieldTokens.clear,
-                                child: Center(
-                                  child: AssetAppIcon(
-                                    AppIconId.close,
-                                    style: AppIconStyle.fill,
-                                    size: SearchFieldTokens.icon,
-                                    color: enabled
-                                        ? SearchResultsTokens.emphasis.resolve(
-                                            context,
-                                          )
-                                        : SearchResultsTokens.variant.resolve(
-                                            context,
-                                          ),
-                                    decorative: true,
+                              onPressed: enabled
+                                  ? () {
+                                      controller.clear();
+                                      onChanged?.call('');
+                                      if (mounted) _focus.requestFocus();
+                                    }
+                                  : null,
+                              child: Semantics(
+                                label: clearLabel,
+                                child: SizedBox.square(
+                                  key: ValueKey('$elementId.clear.visual'),
+                                  dimension: SearchFieldTokens.clear,
+                                  child: Center(
+                                    child: AssetAppIcon(
+                                      AppIconId.close,
+                                      style: AppIconStyle.fill,
+                                      size: SearchFieldTokens.icon,
+                                      color: enabled
+                                          ? SearchResultsTokens.emphasis
+                                                .resolve(context)
+                                          : SearchResultsTokens.variant.resolve(
+                                              context,
+                                            ),
+                                      decorative: true,
+                                    ),
                                   ),
                                 ),
                               ),
                             ),
                           ),
-                        ),
-                      )
-                    : null,
+                        )
+                      : null,
+                ),
               ),
             ),
           ),
         );
       },
+    );
+  }
+
+  Widget? _withSubmit(BuildContext context, Widget? clear) {
+    final icon = widget.submitIcon;
+    if (icon == null) return clear;
+    final theme = Theme.of(context);
+    final fill = skinPaint(
+      SkinTheme.of(context),
+      theme.brightness,
+      ButtonMasterTokens.filledFill,
+      role: 'Action/Accent',
+    );
+    return TextFieldTapRegion(
+      child: Padding(
+        padding: const EdgeInsetsDirectional.only(
+          end: SearchSubmitTokens.inset,
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            ?clear,
+            Semantics(
+              button: true,
+              label: widget.submitLabel,
+              child: Material(
+                color: fill,
+                borderRadius: BorderRadiusDirectional.circular(
+                  SearchSubmitTokens.radius,
+                ),
+                clipBehavior: Clip.antiAlias,
+                child: InkWell(
+                  key: ValueKey('${widget.elementId}.submit'),
+                  onTap: widget.enabled ? widget.onSubmitPressed : null,
+                  child: SizedBox.square(
+                    dimension: SearchSubmitTokens.size,
+                    child: Center(
+                      child: SizedBox.square(
+                        dimension: SearchSubmitTokens.icon,
+                        child: icon,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }

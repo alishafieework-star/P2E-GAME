@@ -2,6 +2,19 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
 
 void main() {
+  test('the letter cell keeps the text keyboard for a correction', () {
+    bool number(String field, int start, [int? end]) =>
+        PlayerSmsCode.wantsNumberKeyboard(field, start, end ?? start);
+    expect(number('', 0), isFalse);
+    expect(number('P', 1), isTrue);
+    expect(number('P10034', 6), isTrue);
+    expect(number('P10034', 0), isFalse);
+    expect(number('P10034', 0, 1), isFalse); // the letter cell, tapped
+    expect(number('P10034', 1), isFalse); // cursor after the letter
+    expect(number('P10034', 1, 2), isTrue); // the first digit, tapped
+    expect(number('10034', 5), isFalse);
+  });
+
   const sample = 'سلام، کد شما P-50069 است. اعتبار ۱۰ دقیقه. لغو=11';
 
   OtpChallenge challenge({String prefix = 'P-', int digits = 5}) =>

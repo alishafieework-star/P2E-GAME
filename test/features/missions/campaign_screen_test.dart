@@ -38,7 +38,7 @@ void main() {
     );
     expect(join.width, greaterThan(300));
     final header = tester.widget<AppBarContent>(find.byType(AppBarContent));
-    expect((header.configuration as BackAppBar).help!.onPressed, isNull);
+    expect((header.configuration as BackAppBar).help!.onPressed, isNotNull);
     await tester.tap(find.text('Join Campaign'));
     await tester.pump();
     await tester.pump();

@@ -1,0 +1,14 @@
+{
+  "request": "/api/notification/player/inbox/Unread",
+  "status": 200,
+  "body": {
+    "status": 200,
+    "data": {
+      "count": 0,
+      "undoKey": null
+    },
+    "redirectURL": null,
+    "message": null,
+    "errorCode": null
+  }
+}

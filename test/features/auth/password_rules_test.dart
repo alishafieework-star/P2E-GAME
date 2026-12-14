@@ -10,11 +10,14 @@ void main() {
     expect(PasswordRules.level('abc'), 1);
   });
 
-  test('each met rule raises the level', () {
+  test('Good needs all four rules and Strong also needs length', () {
     expect(PasswordRules.level('abcdefgh'), 1);
-    expect(PasswordRules.level('abcdefg1'), 2);
-    expect(PasswordRules.level('Abcdefg1'), 3);
-    expect(PasswordRules.level('Abcdef1!'), 4);
+    expect(PasswordRules.level('abcdefg1'), 1);
+    expect(PasswordRules.level('Abcdefg1'), 2);
+    expect(PasswordRules.level('Pl@y123'), 2);
+    expect(PasswordRules.level('Abcdef1!'), 3);
+    expect(PasswordRules.level('Abcdefghi1!'), 3); // 11
+    expect(PasswordRules.level('Abcdefghij1!'), 4); // 12
   });
 
   test('score and acceptable stay strict', () {

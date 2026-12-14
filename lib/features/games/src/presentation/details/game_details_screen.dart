@@ -574,6 +574,8 @@ class GameFollowUpScreen extends ConsumerWidget {
             elementId: '$scope.header',
             backLabel: MaterialLocalizations.of(context).backButtonTooltip,
             helpLabel: strings.homeHelp,
+            onHelp: () =>
+                context.push(AppLocations.helpFor(department: 'games')),
             onBack: () {
               if (context.canPop()) {
                 context.pop();

@@ -8,6 +8,7 @@ class GamesBackBar extends StatelessWidget {
     required this.backLabel,
     required this.helpLabel,
     required this.onBack,
+    this.onHelp,
     this.trailingArtwork,
   });
 
@@ -15,6 +16,9 @@ class GamesBackBar extends StatelessWidget {
   final String backLabel;
   final String helpLabel;
   final VoidCallback onBack;
+
+  /// Opens the Help Center for this area; null keeps the control unavailable.
+  final VoidCallback? onHelp;
   final AppIcon? trailingArtwork;
 
   @override
@@ -28,7 +32,7 @@ class GamesBackBar extends StatelessWidget {
       elementId: elementId,
       configuration: BackAppBar(
         back: AppBarAction(label: backLabel, onPressed: onBack),
-        help: AppBarAction(label: helpLabel, onPressed: null),
+        help: AppBarAction(label: helpLabel, onPressed: onHelp),
         trailingArtwork: trailingArtwork,
       ),
     );

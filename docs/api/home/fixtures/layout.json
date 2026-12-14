@@ -1,0 +1,96 @@
+{
+  "request": "/api/apps/player/home-layout/Get",
+  "status": 200,
+  "etag": "\"hl-0.2\"",
+  "body": {
+    "status": 200,
+    "data": {
+      "version": 0,
+      "sections": [
+        {
+          "viewAll": null,
+          "key": "stories",
+          "source": "stories",
+          "title": null,
+          "layout": null,
+          "card": null,
+          "headerMode": null,
+          "headerSeconds": null,
+          "skeleton": {
+            "shape": "stories",
+            "card": null,
+            "count": 6
+          },
+          "request": "/api/apps/player/studio-story/Row"
+        },
+        {
+          "viewAll": null,
+          "key": "banners",
+          "source": "banners",
+          "title": null,
+          "layout": null,
+          "card": null,
+          "headerMode": null,
+          "headerSeconds": null,
+          "skeleton": {
+            "shape": "banner",
+            "card": null,
+            "count": 1
+          },
+          "request": "/api/apps/player/home-banner/List?placement=1"
+        },
+        {
+          "viewAll": null,
+          "key": "eventReels",
+          "source": "eventReels",
+          "title": null,
+          "layout": null,
+          "card": null,
+          "headerMode": null,
+          "headerSeconds": null,
+          "skeleton": {
+            "shape": "row",
+            "card": "reel",
+            "count": 4
+          },
+          "request": "/api/apps/player/discover/Reels?kind=2&page=1&pageSize=10"
+        },
+        {
+          "viewAll": null,
+          "key": "dailyStreak",
+          "source": "dailyStreak",
+          "title": null,
+          "layout": null,
+          "card": null,
+          "headerMode": null,
+          "headerSeconds": null,
+          "skeleton": {
+            "shape": "streak",
+            "card": null,
+            "count": 7
+          },
+          "request": "/api/campaigns/player/streak/State"
+        },
+        {
+          "viewAll": null,
+          "key": "missionQuest",
+          "source": "missionQuest",
+          "title": null,
+          "layout": null,
+          "card": null,
+          "headerMode": null,
+          "headerSeconds": null,
+          "skeleton": {
+            "shape": "quest",
+            "card": null,
+            "count": 1
+          },
+          "request": "/api/missions/player/mission/Quests?page=1&pageSize=1"
+        }
+      ]
+    },
+    "redirectURL": null,
+    "message": null,
+    "errorCode": null
+  }
+}

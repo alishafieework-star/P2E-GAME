@@ -31,6 +31,7 @@ import 'app.dart';
 import 'auth_bindings.dart';
 import 'config/app_config.dart';
 import 'home_bindings.dart';
+import 'lifecycle/remote_session_lifecycle.dart';
 import 'startup/remote_session_probe.dart';
 
 import 'platform/android_game_installer.dart';
@@ -75,7 +76,10 @@ ProviderScope composeApp({
   ],
   child: RemoteSessionRestore(
     config: config,
-    child: rootWrapper?.call(const P2EApp()) ?? const P2EApp(),
+    child: RemoteSessionLifecycle(
+      config: config,
+      child: rootWrapper?.call(const P2EApp()) ?? const P2EApp(),
+    ),
   ),
 );
 

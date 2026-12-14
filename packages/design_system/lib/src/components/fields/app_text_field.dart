@@ -428,6 +428,7 @@ class _EditableFieldState extends State<_EditableField> {
         obscureText: widget.password && !visible,
         enableSuggestions: o.enableSuggestions ?? !widget.password,
         autocorrect: o.autocorrect ?? !widget.password,
+        enableIMEPersonalizedLearning: !widget.password,
         textDirection: o.textDirection,
         textAlign: o.textAlign,
         textCapitalization: o.textCapitalization,

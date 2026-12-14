@@ -73,6 +73,10 @@ final notificationPollIntervalProvider = Provider<Duration?>(
   (_) => const Duration(seconds: 30),
 );
 
+/// Whether polling continues while the app is in the background. The real
+/// backend has no push, so it is polled in the foreground only (D-494).
+final notificationBackgroundPollProvider = Provider<bool>((_) => true);
+
 /// Turns new inbox items into what the phone should do (D-459): in-app
 /// banner, sound and vibration while the app is open, a system notification
 /// while it is not, and the app-icon badge. Every decision comes from the pure
@@ -121,7 +125,12 @@ class NotificationDeliveryCoordinator extends Notifier<void> {
       // Also runs while the app is in the background, as long as the OS keeps
       // the process alive; that is what lets an arrival become a system
       // notification before push exists.
-      final timer = Timer.periodic(every, (_) => unawaited(_refresh()));
+      final background = ref.watch(notificationBackgroundPollProvider);
+      final timer = Timer.periodic(every, (_) {
+        if (background || ref.read(appForegroundProvider)) {
+          unawaited(_refresh());
+        }
+      });
       ref.onDispose(timer.cancel);
     }
   }

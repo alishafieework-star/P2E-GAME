@@ -131,19 +131,12 @@ void main() {
           tester.getRect(find.byType(LinkText)),
           const Rect.fromLTWH(24, 822, 354, 36),
         );
-        // Master CTA is 12 under the field; the D-144 Remember me row
-        // (8 + 48 tap extent, no Master twin) sits between them.
-        expect(button.top, closeTo(field.bottom + 8 + 48, .5));
+        // Master CTA is 12 under the field (D-486: no Remember me row).
+        expect(button.top, closeTo(field.bottom + 12, .5));
         measure(
           'hero',
           tester.getRect(find.byType(HeroBanner)),
           source('Background'),
-        );
-        measure(
-          'rememberVisual',
-          tester.getRect(find.byType(AppCheckbox)),
-          source('Radio Button - Dark Mode'),
-          deviation: 'D-144 replaces the old radio remember control with the current checkbox; source slot retained, independent hit target is48.',
         );
         measure(
           'divider',

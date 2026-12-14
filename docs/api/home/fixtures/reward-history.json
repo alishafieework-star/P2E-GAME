@@ -1,0 +1,20 @@
+{
+  "request": "/api/missions/player/mission-reward/History?category=2",
+  "status": 200,
+  "body": {
+    "status": 200,
+    "data": {
+      "items": [],
+      "totalCount": 0,
+      "claimedPoints": 0,
+      "claimedTokens": 0,
+      "claimedCount": 0,
+      "expiredCount": 0,
+      "pendingCount": 0,
+      "readyCount": 0
+    },
+    "redirectURL": null,
+    "message": null,
+    "errorCode": null
+  }
+}

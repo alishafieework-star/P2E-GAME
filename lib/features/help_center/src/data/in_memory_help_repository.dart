@@ -48,6 +48,10 @@ final class InMemoryHelpRepository implements HelpRepository {
       phone: '9990',
       hours: '9:00–21:00',
       openNow: true,
+      waitMinutes: 3,
+      replyMinutes: 120,
+      receiptReference: 'MG-482130',
+      replyPhoneMask: '0912 ••• 4567',
     ),
   );
 
@@ -195,10 +199,15 @@ final class InMemoryHelpRepository implements HelpRepository {
   @override
   Future<List<HelpOrderRef>> orders() => _call(
     () => const [
-      HelpOrderRef(id: 'R-55120348', label: 'R-5512 0348 · 3 GB Internet'),
+      HelpOrderRef(
+        id: 'R-55120348',
+        code: 'R-5512 0348',
+        detail: '3 GB Internet',
+      ),
       HelpOrderRef(
         id: 'R-56010042',
-        label: 'R-5601 0042 · iPhone 18 Pro · 256 GB',
+        code: 'R-5601 0042',
+        detail: 'iPhone 18 Pro · 256 GB',
       ),
     ],
   );

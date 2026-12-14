@@ -1,0 +1,11 @@
+{
+  "request": "/api/apps/player/home-banner/List?placement=1",
+  "status": 200,
+  "body": {
+    "status": 200,
+    "data": [],
+    "redirectURL": null,
+    "message": null,
+    "errorCode": null
+  }
+}

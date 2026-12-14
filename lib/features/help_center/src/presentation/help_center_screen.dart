@@ -32,8 +32,16 @@ String helpDepartmentLabel(AppLocalizations s, HelpDepartment d) => switch (d) {
 /// Help Center shell: Home, FAQ and Tickets behind one floating island
 /// (Figma `20448:179061`, `20453:179106`). Tickets arrives in H3.
 class HelpCenterScreen extends ConsumerStatefulWidget {
-  const HelpCenterScreen({super.key, this.initialTab = 0, this.tourBuilder});
+  const HelpCenterScreen({
+    super.key,
+    this.initialTab = 0,
+    this.initialDepartment,
+    this.tourBuilder,
+  });
   final int initialTab;
+
+  /// FAQ filter to start on, as a [HelpDepartment] name; unknown values are ignored.
+  final String? initialDepartment;
 
   /// Wraps the page with the tour of the current tab. Supplied by `lib/app`,
   /// because features never import each other.
@@ -45,7 +53,9 @@ class HelpCenterScreen extends ConsumerStatefulWidget {
 
 class _HelpCenterScreenState extends ConsumerState<HelpCenterScreen> {
   late int _tab = widget.initialTab;
-  HelpDepartment? _department;
+  late HelpDepartment? _department = HelpDepartment.values
+      .where((d) => d.name == widget.initialDepartment && d.hasAnswers)
+      .firstOrNull;
 
   @override
   Widget build(BuildContext context) {
@@ -171,13 +181,17 @@ class _Failed extends StatelessWidget {
 AppSearchField _searchField(
   AppLocalizations s,
   TextEditingController controller,
-  void Function(String) onSubmitted,
-) => AppSearchField(
+  void Function(String) onSubmitted, {
+  String? hint,
+}) => AppSearchField(
   elementId: 'help.search',
   controller: controller,
-  hint: s.helpSearchHint,
+  hint: hint ?? s.helpSearchHint,
   clearLabel: s.helpSearchClear,
   leadingIcon: const HelpArtwork(HelpArtworkId.search),
+  submitIcon: const HelpArtwork(HelpArtworkId.search),
+  submitLabel: s.helpSearchAction,
+  onSubmitPressed: () => onSubmitted(controller.text),
   onSubmitted: onSubmitted,
 );
 
@@ -233,7 +247,7 @@ class _HelpHomeBodyState extends ConsumerState<_HelpHomeBody> {
             ),
             Text(
               '${data.supportOnline ? s.helpSupportOnline : s.helpSupportOffline}'
-              ' · ${s.helpReplyMinutes(data.replyMinutes)}',
+              ' · ${helpReplyEta(s, data.replyMinutes)}',
               style: _T
                   .inviteNote(persian: persian)
                   .copyWith(color: roles.onSurfaceVariant),
@@ -284,14 +298,16 @@ class _HelpHomeBodyState extends ConsumerState<_HelpHomeBody> {
               ),
             ),
             if (data.trending.isNotEmpty) ...[
-              Semantics(
-                header: true,
-                child: Text(
-                  s.helpTrending,
-                  style: _T
-                      .bioLabel(persian: persian)
-                      .copyWith(color: roles.onSurfaceEmphasis),
-                ),
+              HelpSectionHeader(
+                title: s.helpTrending,
+                titleStyle: _T
+                    .bioLabel(persian: persian)
+                    .copyWith(color: roles.onSurfaceEmphasis),
+                actionLabel: s.helpAllAnswers,
+                actionStyle: _T
+                    .inviteNote(persian: persian)
+                    .copyWith(color: roles.color('Palette/Primary')),
+                onAction: () => widget.onTab(1),
               ),
               TourTarget(
                 key: const ValueKey('help.home.trending'),
@@ -313,12 +329,97 @@ class _HelpHomeBodyState extends ConsumerState<_HelpHomeBody> {
                 ),
               ),
             ],
+            if (data.recentTickets.isNotEmpty) ...[
+              HelpSectionHeader(
+                title: s.helpMessages,
+                titleStyle: _T
+                    .bioLabel(persian: persian)
+                    .copyWith(color: roles.onSurfaceEmphasis),
+                actionLabel: s.helpViewAll,
+                actionStyle: _T
+                    .inviteNote(persian: persian)
+                    .copyWith(color: roles.color('Palette/Primary')),
+                onAction: () => widget.onTab(2),
+              ),
+              HelpTicketRows(tickets: data.recentTickets),
+            ],
+            _ladder(s, roles, persian, data),
           ],
         ),
       ),
     );
   }
+
+  Widget _ladder(
+    AppLocalizations s,
+    SkinRoleValues roles,
+    bool persian,
+    HelpHome data,
+  ) {
+    final contact = ref.watch(helpSupportContactProvider).asData?.value;
+    final title = _T
+        .bioLabel(persian: persian)
+        .copyWith(color: roles.onSurfaceEmphasis);
+    final meta = _T
+        .inviteNote(persian: persian)
+        .copyWith(color: roles.onSurfaceVariant);
+    final tile = roles.color('Surface Container/Highest');
+    Widget number(String n) => Text(n, style: title);
+    return HelpLadderCard(
+      color: roles.color('Surface Container/High'),
+      title: s.helpLadderTitle,
+      intro: s.helpLadderIntro,
+      titleStyle: title,
+      introStyle: meta,
+      steps: [
+        HelpLadderStep(
+          tile: const HelpArtwork(HelpArtworkId.search),
+          tileColor: tile,
+          title: s.helpLadderSearch,
+          meta: s.helpLadderSearchMeta,
+          titleStyle: title,
+          metaStyle: meta,
+          onPressed: () => widget.onTab(1),
+        ),
+        HelpLadderStep(
+          tile: number('2'),
+          tileColor: tile,
+          title: s.helpLadderTicket,
+          meta: s.helpLadderTicketMeta(helpReplyEta(s, data.replyMinutes)),
+          titleStyle: title,
+          metaStyle: meta,
+          trailing: AppButton(
+            elementId: 'help.home.ladder.ticket',
+            label: s.helpNewTicket,
+            size: AppButtonSize.small,
+            onPressed: () => context.push(AppLocations.helpNewTicket),
+          ),
+        ),
+        if (contact != null)
+          HelpLadderStep(
+            tile: number('3'),
+            tileColor: tile,
+            title: s.helpLadderCall(contact.phone),
+            meta: s.helpLadderCallMeta(contact.hours),
+            titleStyle: title,
+            metaStyle: meta,
+            trailing: AppButton(
+              elementId: 'help.home.ladder.call',
+              label: s.helpLadderCallAction,
+              size: AppButtonSize.small,
+              onPressed: () => showHelpCallSheet(context, ref),
+            ),
+          ),
+      ],
+    );
+  }
 }
+
+/// "about 2 h" when the reply time is a whole number of hours, else minutes.
+String helpReplyEta(AppLocalizations s, int minutes) =>
+    minutes >= 60 && minutes % 60 == 0
+    ? s.helpReplyEtaHours(minutes ~/ 60)
+    : s.helpReplyEtaMinutes(minutes);
 
 class _HelpFaqBody extends ConsumerStatefulWidget {
   const _HelpFaqBody({required this.department, required this.onDepartment});
@@ -409,10 +510,7 @@ class _HelpFaqBodyState extends ConsumerState<_HelpFaqBody> {
               ),
             ),
             Text(
-              s.helpAnswersSubtitle(
-                overview.totalAnswers,
-                overview.sections.length,
-              ),
+              s.helpAnswersIntro,
               style: _T
                   .inviteNote(persian: persian)
                   .copyWith(color: roles.onSurfaceVariant),
@@ -420,7 +518,12 @@ class _HelpFaqBodyState extends ConsumerState<_HelpFaqBody> {
             TourTarget(
               key: const ValueKey('help.faq.search'),
               id: 'help.faq.search',
-              child: _searchField(s, _search, _go),
+              child: _searchField(
+                s,
+                _search,
+                _go,
+                hint: s.helpSearchHintCount(overview.totalAnswers),
+              ),
             ),
             TourTarget(
               key: const ValueKey('help.faq.chips'),
@@ -464,23 +567,16 @@ class _HelpFaqBodyState extends ConsumerState<_HelpFaqBody> {
                 ),
               ],
               for (final section in overview.sections) ...[
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Text(
-                      helpDepartmentLabel(s, section.department),
-                      style: _T
-                          .bioLabel(persian: persian)
-                          .copyWith(color: roles.onSurfaceEmphasis),
-                    ),
-                    AppButton(
-                      elementId: 'help.faq.see-all.${section.department.name}',
-                      label: s.helpSeeAll(section.total),
-                      size: AppButtonSize.small,
-                      type: AppButtonType.text,
-                      onPressed: () => widget.onDepartment(section.department),
-                    ),
-                  ],
+                HelpSectionHeader(
+                  title: helpDepartmentLabel(s, section.department),
+                  titleStyle: _T
+                      .bioLabel(persian: persian)
+                      .copyWith(color: roles.onSurfaceEmphasis),
+                  actionLabel: s.helpSeeAll(section.total),
+                  actionStyle: _T
+                      .inviteNote(persian: persian)
+                      .copyWith(color: roles.color('Palette/Primary')),
+                  onAction: () => widget.onDepartment(section.department),
                 ),
                 _list(s, roles, persian, section.items),
               ],
@@ -496,6 +592,12 @@ class _HelpFaqBodyState extends ConsumerState<_HelpFaqBody> {
                     _Failed(onRetry: () => ref.invalidate(helpAnswersProvider)),
                 data: (page) => _list(s, roles, persian, page.items),
               ),
+            HelpHintRow(
+              text: s.helpFaqHint,
+              style: _T
+                  .inviteNote(persian: persian)
+                  .copyWith(color: roles.onSurfaceVariant),
+            ),
           ],
         ),
       ),

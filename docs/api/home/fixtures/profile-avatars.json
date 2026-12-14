@@ -1,0 +1,102 @@
+{
+  "request": "/api/persons/player/profile/Avatars",
+  "status": 200,
+  "body": {
+    "status": 200,
+    "data": [
+      {
+        "id": 1,
+        "name": "آواتار 1",
+        "guidFile": "00000000-0000-0000-0000-000000000000",
+        "plusOnly": false,
+        "isActive": true,
+        "sortOrder": 1,
+        "locked": false
+      },
+      {
+        "id": 2,
+        "name": "آواتار 2",
+        "guidFile": "00000000-0000-0000-0000-000000000000",
+        "plusOnly": false,
+        "isActive": true,
+        "sortOrder": 2,
+        "locked": false
+      },
+      {
+        "id": 3,
+        "name": "آواتار 3",
+        "guidFile": "00000000-0000-0000-0000-000000000000",
+        "plusOnly": false,
+        "isActive": true,
+        "sortOrder": 3,
+        "locked": false
+      },
+      {
+        "id": 4,
+        "name": "آواتار 4",
+        "guidFile": "00000000-0000-0000-0000-000000000000",
+        "plusOnly": false,
+        "isActive": true,
+        "sortOrder": 4,
+        "locked": false
+      },
+      {
+        "id": 5,
+        "name": "آواتار 5",
+        "guidFile": "00000000-0000-0000-0000-000000000000",
+        "plusOnly": false,
+        "isActive": true,
+        "sortOrder": 5,
+        "locked": false
+      },
+      {
+        "id": 6,
+        "name": "آواتار 6",
+        "guidFile": "00000000-0000-0000-0000-000000000000",
+        "plusOnly": false,
+        "isActive": true,
+        "sortOrder": 6,
+        "locked": false
+      },
+      {
+        "id": 7,
+        "name": "آواتار 7",
+        "guidFile": "00000000-0000-0000-0000-000000000000",
+        "plusOnly": false,
+        "isActive": true,
+        "sortOrder": 7,
+        "locked": false
+      },
+      {
+        "id": 8,
+        "name": "آواتار 8",
+        "guidFile": "00000000-0000-0000-0000-000000000000",
+        "plusOnly": false,
+        "isActive": true,
+        "sortOrder": 8,
+        "locked": false
+      },
+      {
+        "id": 9,
+        "name": "آواتار 9",
+        "guidFile": "00000000-0000-0000-0000-000000000000",
+        "plusOnly": false,
+        "isActive": true,
+        "sortOrder": 9,
+        "locked": false
+      },
+      {
+        "id": 10,
+        "name": "آواتار 10",
+        "guidFile": "00000000-0000-0000-0000-000000000000",
+        "plusOnly": false,
+        "isActive": true,
+        "sortOrder": 10,
+        "locked": false
+      }
+    ],
+    "redirectURL": null,
+    "message": null,
+    "errorCode": null
+  }
+}

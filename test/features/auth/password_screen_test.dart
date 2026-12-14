@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/app/router/app_router.dart';
+import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/features/auth/auth.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:p2e_design_system/design_system.dart';
@@ -56,6 +57,31 @@ void main() {
       await capturePersianAuthHome(tester, 'password-$locale-dark-402-1x');
     }, skip: !const bool.fromEnvironment('CAPTURE_PERSIAN_AUTH_HOME'));
   }
+
+  testWidgets('a rate limit says why and counts down', (tester) async {
+    addTearDown(tester.view.reset);
+    await _showPassword(tester, repositories: _RateLimited());
+    await _typePassword(tester, 'P12345');
+    await tester.tap(find.byKey(const ValueKey('auth.password.login')));
+    await tester.pump();
+    final strings = lookupAppLocalizations(const Locale('en'));
+    String message(String time) =>
+        strings.authRateLimitedCountdown('\u2066$time\u2069');
+    expect(find.text(message('01:05')), findsOneWidget);
+    expect(find.text(strings.authRateLimited), findsNothing);
+    // Typing again keeps the reason on screen and Login stays disabled.
+    await _typePassword(tester, 'P123456');
+    await tester.pump(const Duration(seconds: 6));
+    expect(find.text(message('00:59')), findsOneWidget);
+    expect(
+      tester
+          .widget<AppButton>(find.byKey(const ValueKey('auth.password.login')))
+          .onPressed,
+      isNull,
+    );
+    await tester.pump(const Duration(seconds: 59));
+    expect(find.textContaining('Too many attempts'), findsNothing);
+  });
 
   testWidgets('empty password keeps Login disabled', (tester) async {
     addTearDown(tester.view.reset);
@@ -177,10 +203,16 @@ Future<void> _showPassword(
   WidgetTester tester, {
   double scale = 1,
   String locale = 'en',
+  ImmediateRepositories? repositories,
 }) async {
   tester.view.devicePixelRatio = 1;
   tester.view.physicalSize = const Size(402, 874);
-  await pumpAuth(tester, scale: scale, locale: locale);
+  await pumpAuth(
+    tester,
+    scale: scale,
+    locale: locale,
+    repositories: repositories ?? ImmediateRepositories(),
+  );
   final container = ProviderScope.containerOf(
     tester.element(find.byType(AuthEntryScreen)),
   );
@@ -192,4 +224,16 @@ Future<void> _showPassword(
   container.read(appRouterProvider).go('/entry/password');
   await tester.pump();
   await tester.pump(const Duration(milliseconds: 50));
+}
+
+class _RateLimited extends ImmediateRepositories {
+  @override
+  Future<Result<void>> signIn(
+    Email email,
+    String password, {
+    required bool rememberDevice,
+    AuthCancellation? cancellation,
+  }) async => Failure(
+    ValidationFailure({'identifier': 'rate_limited', 'retry_after': '65'}),
+  );
 }

@@ -1,5 +1,7 @@
 # Notifications API contract (D-455, provisional)
 
+> The real backend does not use this contract: see D-495 and `docs/api/home/`. It remains the dev fake server contract.
+
 All requests carry the signed-in user's token (D-184). Responses are account-scoped; the client cache is too.
 Content, order and outcomes belong to the backend. Prefix `v1/notifications`.
 

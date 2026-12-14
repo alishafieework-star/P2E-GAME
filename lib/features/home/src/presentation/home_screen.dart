@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:mygame_p2e/shared/balance/balance.dart';
 import 'package:mygame_p2e/features/games/games.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import 'home_app_bar.dart';
+import 'server_home_body.dart';
+import 'server_home_providers.dart';
+import 'server_home_refresh.dart';
 import 'home_discover_section.dart';
 import 'home_event_banner_section.dart';
 import 'home_reels_section.dart';
@@ -12,14 +17,14 @@ import 'home_streak_section.dart';
 
 /// Home orders the v2 body (D-240). It owns no game or quest state.
 /// The App Bar is the first scrolling child. The shell Navigator stays fixed.
-class HomeScreen extends StatefulWidget {
+class HomeScreen extends ConsumerStatefulWidget {
   const HomeScreen({super.key});
 
   @override
-  State<HomeScreen> createState() => _HomeScreenState();
+  ConsumerState<HomeScreen> createState() => _HomeScreenState();
 }
 
-class _HomeScreenState extends State<HomeScreen> {
+class _HomeScreenState extends ConsumerState<HomeScreen> {
   final _scroll = ScrollController();
 
   @override
@@ -34,31 +39,56 @@ class _HomeScreenState extends State<HomeScreen> {
     final surface = SkinTheme.of(context)
         .valuesFor(Theme.of(context).brightness)
         .color('Surface/Base');
+    // D-495: with a real backend the server decides every module below the
+    // App Bar. The fake backend keeps the D-240 sample composition.
+    final server = ref.watch(homeFeedRepositoryProvider) != null;
+    Widget scroll = CustomScrollView(
+      key: const ValueKey('home.page'),
+      controller: _scroll,
+      physics: server ? const AlwaysScrollableScrollPhysics() : null,
+      slivers: [
+        SliverToBoxAdapter(child: SizedBox(height: top)),
+        const SliverToBoxAdapter(child: HomeAppBarContent()),
+        if (server)
+          ...serverHomeSlivers(context, ref)
+        else ...[
+          const SliverToBoxAdapter(child: HomeStoriesSection()),
+          const SliverToBoxAdapter(child: HomeEventBannerSection()),
+          const SliverToBoxAdapter(child: HomeDiscoverSection()),
+          const SliverToBoxAdapter(
+            child: GameShelfSection(kind: GameShelfKind.recommended),
+          ),
+          const SliverToBoxAdapter(child: HomeReelsSection()),
+          const SliverToBoxAdapter(
+            child: GameShelfSection(kind: GameShelfKind.multiplayer),
+          ),
+          const SliverToBoxAdapter(
+            child: GameShelfSection(kind: GameShelfKind.competition),
+          ),
+          const SliverToBoxAdapter(child: HomeStreakSection()),
+          SliverToBoxAdapter(child: QuestHomeSection()),
+        ],
+      ],
+    );
+    if (server) {
+      scroll = ServerHomeRefresh(
+        child: RefreshIndicator(
+          onRefresh: () async {
+            refreshHome(ref);
+            ref.invalidate(balanceProvider);
+            try {
+              await ref.read(homeLayoutProvider.future);
+            } catch (_) {
+              // The page shows its own offline state.
+            }
+          },
+          child: scroll,
+        ),
+      );
+    }
     final page = Stack(
       children: [
-        CustomScrollView(
-          key: const ValueKey('home.page'),
-          controller: _scroll,
-          slivers: [
-            SliverToBoxAdapter(child: SizedBox(height: top)),
-            const SliverToBoxAdapter(child: HomeAppBarContent()),
-            const SliverToBoxAdapter(child: HomeStoriesSection()),
-            const SliverToBoxAdapter(child: HomeEventBannerSection()),
-            const SliverToBoxAdapter(child: HomeDiscoverSection()),
-            const SliverToBoxAdapter(
-              child: GameShelfSection(kind: GameShelfKind.recommended),
-            ),
-            const SliverToBoxAdapter(child: HomeReelsSection()),
-            const SliverToBoxAdapter(
-              child: GameShelfSection(kind: GameShelfKind.multiplayer),
-            ),
-            const SliverToBoxAdapter(
-              child: GameShelfSection(kind: GameShelfKind.competition),
-            ),
-            const SliverToBoxAdapter(child: HomeStreakSection()),
-            SliverToBoxAdapter(child: QuestHomeSection()),
-          ],
-        ),
+        scroll,
         if (top > 0)
           PositionedDirectional(
             top: 0,

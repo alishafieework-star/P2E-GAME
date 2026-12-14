@@ -923,9 +923,14 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
                 }
               },
               onConsoleMessage: (controller, consoleMessage) {
-                debugPrint(
-                  'GameJS: [${consoleMessage.messageLevel}] ${consoleMessage.message}',
-                );
+                // Third-party game text: debug builds only (audit 3, F11).
+                assert(() {
+                  debugPrint(
+                    'GameJS: [${consoleMessage.messageLevel}] '
+                    '${consoleMessage.message}',
+                  );
+                  return true;
+                }());
               },
             ),
 

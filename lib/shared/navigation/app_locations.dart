@@ -24,6 +24,38 @@ abstract final class AppLocations {
   static const help = '/help';
   static const helpSearch = '$help/search';
   static const helpNewTicket = '$help/tickets/new';
+
+  /// Help Center opened from a page that knows its area: [tab] is 0 Home,
+  /// 1 FAQ, 2 Tickets; [department] is a FAQ filter id (for example "store").
+  static String helpFor({int tab = 0, String? department}) {
+    final query = <String, String>{
+      if (tab != 0) 'tab': '$tab',
+      'department': ?department,
+    };
+    return query.isEmpty
+        ? help
+        : Uri(path: help, queryParameters: query).toString();
+  }
+
+  /// New ticket opened from somewhere that already knows the problem: a
+  /// prize order (jumps to the message step), or an answer that did not help.
+  static String helpNewTicketFor({
+    String? department,
+    String? topicId,
+    String? orderId,
+    String? answerId,
+  }) {
+    final query = <String, String>{
+      'department': ?department,
+      'topic': ?topicId,
+      'order': ?orderId,
+      'answer': ?answerId,
+    };
+    return query.isEmpty
+        ? helpNewTicket
+        : Uri(path: helpNewTicket, queryParameters: query).toString();
+  }
+
   static String helpChat(String ticketId) =>
       '$help/tickets/${Uri.encodeComponent(ticketId)}';
   static String helpAnswer(String id) =>

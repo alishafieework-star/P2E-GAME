@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/app/router/app_router.dart';
@@ -236,6 +237,63 @@ void main() {
     expect(find.byKey(const ValueKey('home.page')), findsNothing);
   });
 
+  testWidgets('Backspace deletes the tapped cell', (tester) async {
+    addTearDown(tester.view.reset);
+    await _showOtp(
+      tester,
+      destination: '09123456789',
+      prefix: 'P-',
+      codeLength: 5,
+    );
+    final editor = find.byKey(const ValueKey('auth.otp.code.editor'));
+    await tester.enterText(editor, 'P6459');
+    await tester.pumpAndSettle();
+    final controller = tester.widget<TextField>(editor).controller!;
+    await tester.tapAt(
+      tester.getCenter(find.byKey(const ValueKey('auth.otp.code.cell.4'))),
+    );
+    await tester.pumpAndSettle();
+    expect(
+      controller.selection,
+      const TextSelection(baseOffset: 4, extentOffset: 5),
+    );
+    await tester.sendKeyEvent(LogicalKeyboardKey.backspace);
+    await tester.pumpAndSettle();
+    expect(controller.text, 'P645');
+  });
+
+  testWidgets('clearing a player code reopens the text keyboard', (
+    tester,
+  ) async {
+    addTearDown(tester.view.reset);
+    await _showOtp(
+      tester,
+      destination: '09123456789',
+      prefix: 'P-',
+      codeLength: 5,
+    );
+    final editor = find.byKey(const ValueKey('auth.otp.code.editor'));
+    // The keyboard type of the connection that is open now: Android reads it
+    // only when a client is set.
+    String opened() {
+      final call = tester.testTextInput.log.lastWhere(
+        (call) => call.method == 'TextInput.setClient',
+      );
+      final config = (call.arguments as List<Object?>)[1]! as Map;
+      return (config['inputType']! as Map)['name']! as String;
+    }
+
+    await tester.showKeyboard(editor);
+    await tester.pump();
+    expect(opened(), 'TextInputType.text');
+    await tester.enterText(editor, 'P95653');
+    await tester.pumpAndSettle();
+    expect(opened(), 'TextInputType.number');
+    await tester.enterText(editor, '');
+    await tester.pumpAndSettle();
+    expect(opened(), 'TextInputType.text');
+  });
+
   testWidgets('a player code uses one letter and five digits', (tester) async {
     addTearDown(tester.view.reset);
     await _showOtp(
@@ -292,6 +350,40 @@ void main() {
           .onPressed,
       isNull,
     );
+  });
+
+  testWidgets('another message or another letter is skipped, not the last', (
+    tester,
+  ) async {
+    addTearDown(tester.view.reset);
+    final sms = _ScriptedSms();
+    await _showOtp(
+      tester,
+      destination: '09123456789',
+      prefix: 'P-',
+      codeLength: 5,
+      sms: sms,
+      format: const PlayerSmsCodeFormat(),
+    );
+    ProviderScope.containerOf(tester.element(find.byType(AuthOtpScreen)))
+        .read(otpCodeListenerProvider.notifier)
+        .arm();
+    final editor = find.byKey(const ValueKey('auth.otp.code.editor'));
+    String field() => tester.widget<TextField>(editor).controller!.text;
+    // D-489: no sender filter.
+    expect(sms.sender, isNull);
+    for (final other in ['Bank one-time password 987654', 'code X-11111']) {
+      final started = sms.controllers.length;
+      sms.add(other);
+      await tester.pumpAndSettle();
+      expect(field(), isEmpty, reason: other);
+      expect(sms.controllers.length, started + 1, reason: other);
+    }
+    sms.add('کد تأیید شما P-54321 است');
+    await tester.pumpAndSettle();
+    expect(field(), 'P54321');
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump(const Duration(milliseconds: 1));
   });
 
   testWidgets('a player SMS fills the field and leaves Verify to the player', (
@@ -391,8 +483,11 @@ final class _ScriptedSms implements OneTimeCodePort {
 
   void add(String body) => controllers.last.add(OneTimeCodeMessage(body));
 
+  String? sender;
+
   @override
   Stream<OneTimeCodeEvent> listen({String? sender}) {
+    this.sender = sender;
     final next = StreamController<OneTimeCodeEvent>();
     controllers.add(next);
     return next.stream;

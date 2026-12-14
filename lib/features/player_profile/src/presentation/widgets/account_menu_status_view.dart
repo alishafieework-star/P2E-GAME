@@ -13,11 +13,17 @@ class AccountMenuStatusView extends StatelessWidget {
     required this.retryLabel,
     required this.onRetry,
     this.loading = false,
+    this.logoutLabel,
+    this.onLogout,
   });
   final Widget close;
   final String message, retryLabel;
   final VoidCallback? onRetry;
   final bool loading;
+
+  /// Sign out must stay reachable when the account data cannot be loaded.
+  final String? logoutLabel;
+  final VoidCallback? onLogout;
   @override
   Widget build(BuildContext context) => PageScaffold(
     elementId: 'account.menu.status',
@@ -49,35 +55,72 @@ class AccountMenuStatusView extends StatelessWidget {
                       padding: const EdgeInsetsDirectional.all(
                         SettingsProfileInstanceMetrics.sectionPadding,
                       ),
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        spacing: SettingsProfileInstanceMetrics.sectionPadding,
-                        children: [
-                          Semantics(
-                            liveRegion: true,
-                            child: Text(
-                              message,
-                              textAlign: TextAlign.center,
-                              style:
-                                  SettingsProfileInstanceText.inviteNote(
-                                    persian:
-                                        Directionality.of(context) ==
-                                        TextDirection.rtl,
-                                  ).copyWith(
-                                    color: SkinTheme.of(context)
-                                        .valuesFor(Theme.of(context).brightness)
-                                        .onSurfaceBase,
-                                  ),
+                      // D-488: message and actions sit in one card.
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          color: SkinTheme.of(context)
+                              .valuesFor(Theme.of(context).brightness)
+                              .surfaceContainerBase,
+                          borderRadius: const BorderRadius.all(
+                            Radius.circular(
+                              SettingsProfileInstanceMetrics.preferenceRadius,
                             ),
                           ),
-                          AppButton(
-                            elementId: 'account.menu.status.retry',
-                            label: retryLabel,
-                            onPressed: onRetry,
-                            family: AppButtonFamily.hug,
-                            type: AppButtonType.tonal,
+                        ),
+                        child: Padding(
+                          padding: const EdgeInsetsDirectional.all(
+                            SettingsProfileInstanceMetrics.sectionPadding,
                           ),
-                        ],
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            mainAxisSize: MainAxisSize.min,
+                            spacing:
+                                SettingsProfileInstanceMetrics.sectionPadding,
+                            children: [
+                              Semantics(
+                                liveRegion: true,
+                                child: Text(
+                                  message,
+                                  textAlign: TextAlign.center,
+                                  style:
+                                      SettingsProfileInstanceText.inviteNote(
+                                        persian:
+                                            Directionality.of(context) ==
+                                            TextDirection.rtl,
+                                      ).copyWith(
+                                        color: SkinTheme.of(context)
+                                            .valuesFor(
+                                              Theme.of(context).brightness,
+                                            )
+                                            .onSurfaceBase,
+                                      ),
+                                ),
+                              ),
+                              Center(
+                                child: AppButton(
+                                  elementId: 'account.menu.status.retry',
+                                  label: retryLabel,
+                                  onPressed: onRetry,
+                                  family: AppButtonFamily.hug,
+                                  type: AppButtonType.filled,
+                                  // The box is Surface Container/Base, so the
+                                  // button takes the next surface up.
+                                  tone: AppButtonTone.quiet,
+                                ),
+                              ),
+                              if (onLogout != null && logoutLabel != null)
+                                Center(
+                                  child: AppButton(
+                                    elementId: 'account.menu.status.logout',
+                                    label: logoutLabel!,
+                                    onPressed: onLogout,
+                                    family: AppButtonFamily.hug,
+                                    type: AppButtonType.text,
+                                  ),
+                                ),
+                            ],
+                          ),
+                        ),
                       ),
                     ),
             ),

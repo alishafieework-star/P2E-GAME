@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'dart:async';
 
-import 'dart:ui' show CheckedState, Tristate;
+import 'dart:ui' show Tristate;
 
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -58,10 +58,6 @@ void main() {
     expect(
       tester.widget<AppTextField>(find.byType(AppTextField)).options.enabled,
       false,
-    );
-    expect(
-      tester.widget<AppCheckbox>(find.byType(AppCheckbox)).onChanged,
-      isNull,
     );
     expect(tester.widget<LinkText>(find.byType(LinkText)).enabled, false);
     expect(
@@ -125,7 +121,6 @@ void main() {
       }
 
       for (final owner in [
-        find.byType(AppCheckbox),
         find.byKey(const ValueKey('auth.continue')),
         for (final brand in SocialAuthBrand.values)
           find.byWidgetPredicate(
@@ -232,17 +227,10 @@ void main() {
     expect(find.byType(AuthEntryScreen), findsOneWidget);
     expect(find.text('OTP — screen coming next'), findsNothing);
   });
-  testWidgets('checkbox/links/CTA semantics and real OS status style', (
-    tester,
-  ) async {
+  testWidgets('links/CTA semantics and real OS status style', (tester) async {
     final semantics = tester.ensureSemantics();
     addTearDown(tester.view.reset);
     await pumpAuth(tester);
-    final toggle = tester
-        .getSemantics(find.byType(AppCheckbox))
-        .getSemanticsData();
-    expect(toggle.flagsCollection.isChecked, isNot(CheckedState.none));
-    expect(toggle.flagsCollection.isInMutuallyExclusiveGroup, false);
     await tester.ensureVisible(find.byKey(const ValueKey('auth.continue')));
     await tester.pumpAndSettle();
     final button = tester

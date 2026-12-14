@@ -62,7 +62,7 @@ void main() {
       HtmlJourneyTokens.jlRose,
     );
 
-    await tester.pumpWidget(_host('abcdefghijk1', 'Fair'));
+    await tester.pumpWidget(_host('Abcdefg1', 'Fair'));
     colors = _colors(tester);
     expect(colors[0], const Color(0xFFFE9A00)); // OVERRIDE(O-001)
     expect(colors[1], const Color(0xFFFE9A00));
@@ -72,7 +72,7 @@ void main() {
       const Color(0xFFFE9A00),
     );
 
-    await tester.pumpWidget(_host('Abcdefghijk1', 'Good'));
+    await tester.pumpWidget(_host('Abcdef1!', 'Good'));
     colors = _colors(tester);
     expect(colors[2], HtmlJourneyTokens.splashGradientMid);
     expect(colors[3], isNot(HtmlJourneyTokens.splashGradientMid));

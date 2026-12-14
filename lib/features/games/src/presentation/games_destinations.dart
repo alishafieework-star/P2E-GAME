@@ -54,6 +54,7 @@ Widget gamesBackBar(
   helpLabel: trailingLabel ?? AppLocalizations.of(context).homeHelp,
   trailingArtwork: trailingArtwork,
   onBack: () => context.pop(),
+  onHelp: () => context.push(AppLocations.helpFor(department: 'games')),
 );
 
 class GamesBookmarksScreen extends ConsumerStatefulWidget {
@@ -724,13 +725,17 @@ class _GamesWalletHeader extends ConsumerWidget {
             child: Semantics(
               label: strings.homeHelp,
               button: true,
-              enabled: false,
-              child: Center(
-                child: AssetAppIcon(
-                  AppIconId.help,
-                  style: AppIconStyle.outline,
-                  size: spec.iconExtent('help'),
-                  decorative: true,
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: () =>
+                    context.push(AppLocations.helpFor(department: 'games')),
+                child: Center(
+                  child: AssetAppIcon(
+                    AppIconId.help,
+                    style: AppIconStyle.outline,
+                    size: spec.iconExtent('help'),
+                    decorative: true,
+                  ),
                 ),
               ),
             ),

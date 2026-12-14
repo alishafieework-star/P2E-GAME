@@ -209,9 +209,20 @@ final class HelpHome {
 
 /// An order the ticket can point at ("Related order (optional)").
 final class HelpOrderRef {
-  const HelpOrderRef({required this.id, required this.label});
+  const HelpOrderRef({
+    required this.id,
+    required this.code,
+    required this.detail,
+  });
   final String id;
-  final String label;
+
+  /// Human reference, "R-5512 0348".
+  final String code;
+
+  /// What was ordered, "3 GB Internet".
+  final String detail;
+
+  String get label => '$code · $detail';
 }
 
 enum HelpAttachmentKind { image, pdf }
@@ -338,6 +349,10 @@ final class HelpSupportContact {
     required this.phone,
     required this.hours,
     required this.openNow,
+    this.waitMinutes,
+    this.replyMinutes,
+    this.receiptReference,
+    this.replyPhoneMask,
   });
 
   /// Short dial code or number, shown exactly as the server sends it.
@@ -346,4 +361,17 @@ final class HelpSupportContact {
   /// Opening hours, "9:00–21:00".
   final String hours;
   final bool openNow;
+
+  /// Typical wait on the phone, in minutes, when the server knows it.
+  final int? waitMinutes;
+
+  /// Typical ticket reply time, in minutes.
+  final int? replyMinutes;
+
+  /// The agent asks for this reference (the player's latest receipt).
+  final String? receiptReference;
+
+  /// The account's phone number with the middle hidden, "0912 ••• 4567".
+  /// Replies to tickets also go there by SMS.
+  final String? replyPhoneMask;
 }

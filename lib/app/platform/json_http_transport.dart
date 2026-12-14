@@ -328,6 +328,7 @@ final class IoJsonTransport implements SessionTransport {
     Object? body,
     Duration? timeout,
     void Function(void Function() abort)? attachAbort,
+    bool retryStaleToken = true,
   }) async {
     final revision = _sessionRevision;
     final requestEpoch = _requestEpoch;
@@ -379,12 +380,26 @@ final class IoJsonTransport implements SessionTransport {
       await _absorb(uri.host, response, current);
       final text = await within(utf8.decoder.bind(response).join());
       if (!current()) throw const UnauthorizedFailure();
-      if (response.statusCode == 401 &&
-          hadSession &&
-          _endsSession(text) &&
-          _carriesCurrentToken(uri.host, sentToken)) {
-        await clearSession();
-        onUnauthorized?.call();
+      if (response.statusCode == 401 && hadSession && _endsSession(text)) {
+        // A second attempt never ends the session: a later request on the
+        // current token decides that.
+        if (retryStaleToken && _carriesCurrentToken(uri.host, sentToken)) {
+          await clearSession();
+          onUnauthorized?.call();
+        } else if (retryStaleToken) {
+          // Another response rotated the token while this request was on its
+          // way. The server refused it before acting, so sending it once more
+          // with the current token is safe (audit 3, S2).
+          return await send(
+            uri: uri,
+            method: method,
+            headers: headers,
+            body: body,
+            timeout: timeout,
+            attachAbort: attachAbort,
+            retryStaleToken: false,
+          );
+        }
       }
       return JsonHttpResponse(
         status: response.statusCode,

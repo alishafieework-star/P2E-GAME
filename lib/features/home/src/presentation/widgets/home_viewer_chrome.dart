@@ -72,11 +72,16 @@ class HomeViewerShade extends StatelessWidget {
 }
 
 class HomeViewerProgress extends StatelessWidget {
-  const HomeViewerProgress({super.key, required this.segments, this.played = 1})
-    : assert(segments >= 1);
+  const HomeViewerProgress({
+    super.key,
+    required this.segments,
+    this.played = 1,
+    this.current = 0,
+  }) : assert(segments >= 1);
 
-  /// Segment count. Only the first segment is filled.
+  /// Segment count. Segments up to [current] are filled.
   final int segments;
+  final int current;
 
   /// Fraction of a single track, used by the Reel bar.
   final double played;
@@ -99,7 +104,7 @@ class HomeViewerProgress extends StatelessWidget {
             child: _Track(
               filled: white,
               idle: idle,
-              played: index == 0 ? 1 : 0,
+              played: index <= current ? 1 : 0,
             ),
           ),
         ],
@@ -148,9 +153,13 @@ class _Track extends StatelessWidget {
 }
 
 class HomeStoryProgress extends StatelessWidget {
-  const HomeStoryProgress({super.key, required this.segments});
+  const HomeStoryProgress({
+    super.key,
+    required this.segments,
+    this.current = 0,
+  });
 
-  final int segments;
+  final int segments, current;
 
   @override
   Widget build(BuildContext context) {
@@ -161,6 +170,7 @@ class HomeStoryProgress extends StatelessWidget {
       child: HomeViewerProgress(
         key: const ValueKey('home.story.progress'),
         segments: segments,
+        current: current,
       ),
     );
   }

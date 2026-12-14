@@ -28,9 +28,14 @@ import '../shared/balance/fake_balance.dart';
 import '../shared/profile/fake_profile.dart';
 import '../shared/profile/profile.dart';
 import '../shared/profile/avatar_image.dart';
+import '../shared/profile/api_profile_repository.dart';
+import '../shared/profile/avatar_ids.dart';
+import '../shared/balance/api_balance_repository.dart';
+import 'platform/api_client_provider.dart';
 import '../shared/formatting/initials.dart';
 import '../shared/notifications/notification_status.dart';
 import '../shared/session/session.dart';
+import '../shared/navigation/app_locations.dart';
 import '../shared/platform/identity_camera.dart';
 import '../shared/platform/game_play_history.dart';
 import '../shared/platform/daily_play_limit.dart';
@@ -83,6 +88,11 @@ final _devRememberedAccountSessionsProvider =
 /// development media origin and is never bundled (D-102).
 List<Override> homeBindings(AppConfig config) {
   return [
+    if (_realBackend(config))
+      ..._realHome(
+        inboxBound:
+            _devCatalog || (_useFake && config.backendMode == BackendMode.fake),
+      ),
     if (_useFake && config.backendMode == BackendMode.fake)
       responsibleBreakGatewayProvider.overrideWith(
         (ref) => HttpResponsibleBreakGateway(
@@ -107,19 +117,25 @@ List<Override> homeBindings(AppConfig config) {
     profileMediaCacheProvider.overrideWith(
       (ref) => ref.watch(accountProfileMediaCacheProvider),
     ),
-    profileAvatarImageProvider.overrideWith(
-      (ref) => ref.watch(accountProfileAvatarImageProvider),
-    ),
-    profileAvatarInitialProvider.overrideWith((ref) {
-      final data = ref.watch(accountMenuDataProvider);
-      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn ||
-          data.isLoading ||
-          data.hasError) {
-        return '';
-      }
-      final name = data.value?['username'];
-      return name is String ? profileInitial(name) : '';
-    }),
+    // The account menu is the dev sample: with a real backend the App Bar draws
+    // the server profile only (D-495).
+    if (!_realBackend(config))
+      profileAvatarImageProvider.overrideWith(
+        (ref) => ref.watch(accountProfileAvatarImageProvider),
+      ),
+    if (!_realBackend(config))
+      profileAvatarInitialProvider.overrideWith((ref) {
+        final data = ref.watch(accountMenuDataProvider);
+        if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn ||
+            data.isLoading ||
+            data.hasError) {
+          return '';
+        }
+        final name = data.value?['username'];
+        // No account menu (the real backend): the App Bar uses the profile.
+        if (data.value == null) return null;
+        return name is String ? profileInitial(name) : '';
+      }),
     imageCacheRetentionPortProvider.overrideWith(
       (ref) => ref.watch(accountProfileMediaCacheProvider),
     ),
@@ -195,6 +211,9 @@ List<Override> homeBindings(AppConfig config) {
   ];
 }
 
+bool _realBackend(AppConfig config) =>
+    config.backendMode == BackendMode.remote && config.remoteApiBase.isNotEmpty;
+
 List<Override> _homeBindings(AppConfig config) {
   if (_devCatalog) return _sampleHome(config);
   final fake = _useFake && config.backendMode == BackendMode.fake;
@@ -218,15 +237,17 @@ List<Override> _homeBindings(AppConfig config) {
       questsRepositoryProvider.overrideWith(
         (_) => const RemoteQuestsRepository(),
       ),
-      balanceRepositoryProvider.overrideWith(
-        (_) => const RemoteBalanceRepository(),
-      ),
+      if (!_realBackend(config))
+        balanceRepositoryProvider.overrideWith(
+          (_) => const RemoteBalanceRepository(),
+        ),
     ],
-    profileRepositoryProvider.overrideWith(
-      (_) => fake
-          ? const FakeProfileRepository()
-          : const RemoteProfileRepository(),
-    ),
+    if (!_realBackend(config))
+      profileRepositoryProvider.overrideWith(
+        (_) => fake
+            ? const FakeProfileRepository()
+            : const RemoteProfileRepository(),
+      ),
     gameDetailsRepositoryProvider.overrideWith((ref) {
       // Storage usage must fence downloads from the same repository that
       // started them, even after the details route releases its listeners.
@@ -283,9 +304,10 @@ List<Override> _sampleHome(AppConfig config) {
       (_) => FakeHomeExtrasRepository(media),
     ),
     ..._missions(config, http: true),
-    profileRepositoryProvider.overrideWith(
-      (_) => const FakeProfileRepository(),
-    ),
+    if (!_realBackend(config))
+      profileRepositoryProvider.overrideWith(
+        (_) => const FakeProfileRepository(),
+      ),
     gamesTourAccountProvider.overrideWith((ref) async {
       if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
         return null;
@@ -448,12 +470,15 @@ List<Override> _missions(AppConfig config, {required bool http}) {
           Uri.parse(config.fakeApiBase),
         ),
       ),
-    accountMenuGatewayProvider.overrideWith(
-      (ref) => HttpAccountMenuGateway(
-        ref.watch(jsonHttpTransportProvider),
-        Uri.parse(config.fakeApiBase),
+    // Never outside the dev fake stack: a release build must not talk to the
+    // loopback fake server (audit 3, F10).
+    if (_devCatalog || (_useFake && config.backendMode == BackendMode.fake))
+      accountMenuGatewayProvider.overrideWith(
+        (ref) => HttpAccountMenuGateway(
+          ref.watch(jsonHttpTransportProvider),
+          Uri.parse(config.fakeApiBase),
+        ),
       ),
-    ),
     if (_useFake && config.backendMode == BackendMode.fake)
       accountPasswordGatewayProvider.overrideWith(
         (ref) => HttpAccountPasswordGateway(
@@ -755,9 +780,10 @@ List<Override> _missions(AppConfig config, {required bool http}) {
         FakeQuestsRepository(media, now: ref.read(clockProvider).now),
       ),
     ),
-    balanceRepositoryProvider.overrideWith(
-      (ref) => _MissionBalance(ref.watch(missionsRepositoryProvider)),
-    ),
+    if (!_realBackend(config))
+      balanceRepositoryProvider.overrideWith(
+        (ref) => _MissionBalance(ref.watch(missionsRepositoryProvider)),
+      ),
   ];
 }
 
@@ -788,3 +814,81 @@ final class _MissionQuests implements QuestsRepository {
     return Success(synced);
   }
 }
+
+/// Home, App Bar and Welcome reads against the real backend (D-495). The dev
+/// sample catalog keeps only the screens that are not connected yet.
+/// D-495. [inboxBound] is true when the sample composition already binds the
+/// unread count and the inbox cache.
+List<Override> _realHome({required bool inboxBound}) => [
+  notificationRepositoryProvider.overrideWith((ref) {
+    final api = ref.watch(apiClientProvider);
+    return api == null ? null : ApiNotificationRepository(api, _noticeRoute);
+  }),
+  notificationPollIntervalProvider.overrideWithValue(
+    const Duration(seconds: 45),
+  ),
+  notificationBackgroundPollProvider.overrideWithValue(false),
+  if (!inboxBound) ...[
+    unreadNotificationCountProvider.overrideWith((ref) {
+      if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return 0;
+      }
+      return ref.watch(notificationInboxProvider).value?.unreadCount ?? 0;
+    }),
+    notificationInboxCacheProvider.overrideWith((ref) {
+      final accountId = ref.watch(sessionScopeProvider).userId;
+      if (accountId == null ||
+          ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
+        return null;
+      }
+      return JsonNotificationInboxCache(
+        AccountJsonStore(ref.watch(gameDetailsCacheStoreProvider), accountId),
+      );
+    }),
+  ],
+  homeFeedRepositoryProvider.overrideWith((ref) {
+    final api = ref.watch(apiClientProvider);
+    if (api == null) return null;
+    final account = ref.watch(sessionScopeProvider).userId;
+    return ApiHomeRepository(
+      api,
+      account == null
+          ? MemoryJsonStore()
+          : AccountJsonStore(ref.watch(gameDetailsCacheStoreProvider), account),
+      now: ref.watch(clockProvider).now,
+    );
+  }),
+  balanceRepositoryProvider.overrideWith((ref) {
+    final api = ref.watch(apiClientProvider);
+    return api == null
+        ? const RemoteBalanceRepository()
+        : ApiBalanceRepository(api);
+  }),
+  profileRepositoryProvider.overrideWith((ref) {
+    final api = ref.watch(apiClientProvider);
+    if (api == null) return const RemoteProfileRepository();
+    final account = ref.watch(sessionScopeProvider).userId;
+    return ApiProfileRepository(
+      api,
+      saved: account == null
+          ? null
+          : SavedAvatar(
+              AccountJsonStore(
+                ref.watch(gameDetailsCacheStoreProvider),
+                account,
+              ),
+            ),
+    );
+  }),
+];
+
+/// The only screens a server notice can open, by `NoticeTargetKind`
+/// (audit 3, D2). Anything else stays in the inbox.
+String? _noticeRoute(int targetKind) => switch (targetKind) {
+  1 => AppLocations.help,
+  3 => AppLocations.missionSurveys,
+  4 => AppLocations.missionApps,
+  5 => AppLocations.missions,
+  7 => AppLocations.identityVerification,
+  _ => null,
+};

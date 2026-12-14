@@ -126,7 +126,9 @@ class AuthenticatedPlayerPage extends ConsumerWidget {
                     ),
                     help: AppBarAction(
                       label: strings.missionHelp,
-                      onPressed: null,
+                      onPressed: () => router?.push(
+                        AppLocations.helpFor(department: 'missions'),
+                      ),
                     ),
                   )
                 : root && notifications != null

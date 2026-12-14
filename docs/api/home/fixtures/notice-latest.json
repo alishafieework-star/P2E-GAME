@@ -1,0 +1,16 @@
+{
+  "request": "/api/notification/player/notice-prefs/Latest?afterId=0",
+  "status": 200,
+  "body": {
+    "status": 200,
+    "data": {
+      "items": [],
+      "quietNow": false,
+      "pausedNow": false,
+      "lastId": 0
+    },
+    "redirectURL": null,
+    "message": null,
+    "errorCode": null
+  }
+}

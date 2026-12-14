@@ -23,7 +23,7 @@ final class AuthPasswordState {
     this.email,
     this.phone,
     this.label = '',
-    this.remember = false,
+    this.remember = true,
     this.length = 0,
     this.submission = AuthSubmission.idle,
     this.fieldError,
@@ -112,7 +112,7 @@ class AuthPasswordController extends _$AuthPasswordController {
       email: email?.email,
       phone: phone?.phone,
       label: email?.email.normalized ?? phone?.displayDestination ?? '',
-      remember: email?.rememberDevice ?? phone?.rememberDevice ?? false,
+      remember: email?.rememberDevice ?? phone?.rememberDevice ?? true,
       canUseCode: phone?.codeSignIn ?? email?.codeSignIn ?? false,
     );
   }
@@ -120,8 +120,6 @@ class AuthPasswordController extends _$AuthPasswordController {
   void changed(String value) {
     state = state.copyWith(length: value.length, fieldError: null, toast: null);
   }
-
-  void remember(bool value) => state = state.copyWith(remember: value);
 
   Future<void> submit(String password) async {
     final email = state.email;
@@ -347,7 +345,8 @@ class AuthPasswordController extends _$AuthPasswordController {
       final next = state.lockSeconds - 1;
       if (next <= 0) {
         timer.cancel();
-        state = state.copyWith(lockSeconds: 0);
+        // The limit is over, so its message goes with it.
+        state = state.copyWith(lockSeconds: 0, fieldError: null, toast: null);
       } else {
         state = state.copyWith(lockSeconds: next);
       }

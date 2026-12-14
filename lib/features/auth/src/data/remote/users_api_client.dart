@@ -65,7 +65,8 @@ final class UsersApiClient {
   bool? canUseOtp;
   String? wireIdentifier;
   String? maskedDestination;
-  bool remember = false;
+  // D-486: every sign-in is remembered.
+  bool remember = true;
   final _prefixes = <String, String>{};
   final _purposes = <String, String>{};
 
@@ -265,6 +266,9 @@ final class UsersApiClient {
   /// The RAM holder: the registration password between Create Password and
   /// the sign-in after the email code. Never persisted, logged or exposed.
   String? _draftPassword;
+
+  /// D-487: the player left the registration, so the held password goes.
+  void discardRegistrationDraft() => _discardDraft();
 
   void _discardDraft() {
     _draftPassword = null;

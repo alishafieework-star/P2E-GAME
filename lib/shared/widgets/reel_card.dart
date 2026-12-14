@@ -16,16 +16,22 @@ class ReelCard extends StatelessWidget {
     super.key,
     required this.elementId,
     required this.poster,
-    required this.gameIcon,
+    this.gameIcon,
     required this.caption,
     required this.gameName,
-    required this.viewCount,
+    this.viewCount,
     this.onPressed,
     this.runtimeLocator,
   });
 
-  final String elementId, caption, gameName, viewCount;
-  final ImageProvider poster, gameIcon;
+  final String elementId, caption, gameName;
+
+  /// Null hides the view badge (a game card drawn as a reel).
+  final String? viewCount;
+  final ImageProvider poster;
+
+  /// Null hides the icon (the server sends none for reels).
+  final ImageProvider? gameIcon;
   final VoidCallback? onPressed;
   final UiRuntimeLocator? runtimeLocator;
 
@@ -79,53 +85,56 @@ class ReelCard extends StatelessWidget {
                 ),
               ),
             ),
-            Align(
-              alignment: AlignmentDirectional.topStart,
-              child: Padding(
-                padding: const EdgeInsetsDirectional.all(
-                  ReelCardTokens.viewsInset,
-                ),
-                child: DecoratedBox(
-                  key: const ValueKey('reel-card-views'),
-                  decoration: BoxDecoration(
-                    color: black.withValues(alpha: ReelCardTokens.viewsOpacity),
-                    borderRadius: const BorderRadiusDirectional.all(
-                      Radius.circular(ReelCardTokens.viewsRadius),
-                    ),
+            if (viewCount case final views?)
+              Align(
+                alignment: AlignmentDirectional.topStart,
+                child: Padding(
+                  padding: const EdgeInsetsDirectional.all(
+                    ReelCardTokens.viewsInset,
                   ),
-                  child: Padding(
-                    padding: const EdgeInsetsDirectional.fromSTEB(
-                      ReelCardTokens.viewsPadStart,
-                      ReelCardTokens.viewsPadVertical,
-                      ReelCardTokens.viewsPadEnd,
-                      ReelCardTokens.viewsPadVertical,
+                  child: DecoratedBox(
+                    key: const ValueKey('reel-card-views'),
+                    decoration: BoxDecoration(
+                      color: black.withValues(
+                        alpha: ReelCardTokens.viewsOpacity,
+                      ),
+                      borderRadius: const BorderRadiusDirectional.all(
+                        Radius.circular(ReelCardTokens.viewsRadius),
+                      ),
                     ),
-                    child: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      spacing: ReelCardTokens.viewsGap,
-                      children: [
-                        AssetAppIcon(
-                          AppIconId.playArrow,
-                          style: AppIconStyle.fill,
-                          size: ReelCardTokens.viewsIcon,
-                          color: ink,
-                          decorative: true,
-                        ),
-                        Text(
-                          viewCount,
-                          style: text(
-                            ReelCardTokens.viewsSize,
-                            FontWeight.w600,
-                            ReelCardTokens.viewsLine(persian: persian),
-                            ink,
+                    child: Padding(
+                      padding: const EdgeInsetsDirectional.fromSTEB(
+                        ReelCardTokens.viewsPadStart,
+                        ReelCardTokens.viewsPadVertical,
+                        ReelCardTokens.viewsPadEnd,
+                        ReelCardTokens.viewsPadVertical,
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        spacing: ReelCardTokens.viewsGap,
+                        children: [
+                          AssetAppIcon(
+                            AppIconId.playArrow,
+                            style: AppIconStyle.fill,
+                            size: ReelCardTokens.viewsIcon,
+                            color: ink,
+                            decorative: true,
                           ),
-                        ),
-                      ],
+                          Text(
+                            views,
+                            style: text(
+                              ReelCardTokens.viewsSize,
+                              FontWeight.w600,
+                              ReelCardTokens.viewsLine(persian: persian),
+                              ink,
+                            ),
+                          ),
+                        ],
+                      ),
                     ),
                   ),
                 ),
               ),
-            ),
             PositionedDirectional(
               start: 0,
               end: 0,
@@ -157,25 +166,26 @@ class ReelCard extends StatelessWidget {
                     Row(
                       spacing: ReelCardTokens.captionGap,
                       children: [
-                        ClipRRect(
-                          borderRadius: const BorderRadiusDirectional.all(
-                            Radius.circular(ReelCardTokens.gameRadius),
-                          ),
-                          child: Image(
-                            image: resizedCover(
-                              context,
-                              gameIcon,
-                              ReelCardTokens.gameIcon,
+                        if (gameIcon case final icon?)
+                          ClipRRect(
+                            borderRadius: const BorderRadiusDirectional.all(
+                              Radius.circular(ReelCardTokens.gameRadius),
                             ),
-                            width: ReelCardTokens.gameIcon,
-                            height: ReelCardTokens.gameIcon,
-                            fit: BoxFit.cover,
-                            excludeFromSemantics: true,
-                            errorBuilder: (_, _, _) => const SizedBox.square(
-                              dimension: ReelCardTokens.gameIcon,
+                            child: Image(
+                              image: resizedCover(
+                                context,
+                                icon,
+                                ReelCardTokens.gameIcon,
+                              ),
+                              width: ReelCardTokens.gameIcon,
+                              height: ReelCardTokens.gameIcon,
+                              fit: BoxFit.cover,
+                              excludeFromSemantics: true,
+                              errorBuilder: (_, _, _) => const SizedBox.square(
+                                dimension: ReelCardTokens.gameIcon,
+                              ),
                             ),
                           ),
-                        ),
                         Flexible(
                           child: Text(
                             gameName,

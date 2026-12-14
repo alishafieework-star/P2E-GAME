@@ -63,14 +63,14 @@ void main() {
     inset.value = 331;
     await tester.pump();
     expect(find.byType(HeroBanner), findsOneWidget);
-    expect(find.byType(AppCheckbox), findsOneWidget);
+    expect(find.byType(LabeledDivider), findsOneWidget);
     await tester.pump(const Duration(milliseconds: 120));
     expect(find.byType(HeroBanner), findsOneWidget);
     expect(tester.state<EditableTextState>(editor), same(original));
 
     await tester.pumpAndSettle();
     expect(find.byType(HeroBanner), findsNothing);
-    expect(find.byType(AppCheckbox), findsNothing);
+    expect(find.byType(LabeledDivider), findsNothing);
     expect(find.byType(AppButton), findsOneWidget);
     expect(tester.state<EditableTextState>(editor), same(original));
 
@@ -79,7 +79,7 @@ void main() {
     expect(find.byType(HeroBanner), findsOneWidget);
     await tester.pumpAndSettle();
     expect(find.byType(HeroBanner), findsOneWidget);
-    expect(find.byType(AppCheckbox), findsOneWidget);
+    expect(find.byType(LabeledDivider), findsOneWidget);
     expect(find.byType(AppButton), findsOneWidget);
     expect(tester.state<EditableTextState>(editor), same(original));
     expect(tester.takeException(), isNull);

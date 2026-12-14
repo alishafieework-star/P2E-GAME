@@ -7,6 +7,9 @@ import 'package:go_router/go_router.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
+
+import 'package:mygame_p2e/shared/formatting/digits.dart';
+
 import '../../../../shared/formatting/rewards.dart';
 import '../../../../shared/preferences/device_preferences.dart';
 import '../../../../shared/platform/external_links.dart';
@@ -120,7 +123,9 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
     final state = ref.watch(authEntryControllerProvider);
     final controller = ref.read(authEntryControllerProvider.notifier);
     ref.listen(authEntryControllerProvider, (previous, next) {
-      if (next.toast != null && previous?.toastSerial != next.toastSerial) {
+      if (next.toast != null &&
+          next.lockSeconds <= 0 &&
+          previous?.toastSerial != next.toastSerial) {
         showMessage(next.toast!);
       }
       if (next.destination != null &&
@@ -185,18 +190,8 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
     }
 
     List<Widget> idleFieldChrome({required bool semantics}) => [
-      const SizedBox(height: AuthEntryTokens.fieldGap),
-      AppCheckbox(
-        elementId: 'auth.entry.remember',
-        label: strings.authRemember,
-        value: state.rememberDevice,
-        onChanged: state.busy ? null : (_) => controller.rememberToggled(),
-      ),
-      SizedBox(
-        height:
-            AuthEntryMasterTokens.formGap -
-            (FieldMotion.tapExtent - AuthEntryTokens.radioVisualHeight),
-      ),
+      // D-486: no Remember me control. Master: the CTA is 12 under the field.
+      const SizedBox(height: AuthEntryMasterTokens.formGap),
       button(semantics: semantics),
     ];
     // D-441: Master Legal Section sits at the body bottom (the Social Auth
@@ -341,7 +336,11 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
                       hint: strings.authHint,
                       supportingText: helper,
                       enabled: !state.busy,
-                      feedback: state.fieldError == null
+                      feedback: state.lockSeconds > 0
+                          ? FieldFeedback.error(
+                              rateLimitCountdown(context, state.lockSeconds),
+                            )
+                          : state.fieldError == null
                           ? const FieldFeedback.neutral()
                           : FieldFeedback.error(
                               message(strings, state.fieldError!),
@@ -619,3 +618,14 @@ String message(AppLocalizations strings, AuthMessage value) => switch (value) {
   AuthMessage.usernameTaken => strings.authUsernameTaken,
   AuthMessage.passwordRejected => strings.authPasswordRejected,
 };
+
+/// D-485: why the button is locked, with the time left as mm:ss.
+String rateLimitCountdown(BuildContext context, int seconds) {
+  String two(int value) => value.toString().padLeft(2, '0');
+  final time = localizedDigits(
+    '${two(seconds ~/ 60)}:${two(seconds % 60)}',
+    languageCode: Localizations.localeOf(context).languageCode,
+  );
+  return AppLocalizations.of(context)
+      .authRateLimitedCountdown('\u2066$time\u2069');
+}

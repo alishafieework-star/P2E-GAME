@@ -1,0 +1,16 @@
+{
+  "request": "/api/apps/player/studio-story/Row",
+  "status": 200,
+  "body": {
+    "status": 200,
+    "data": {
+      "advertising": [],
+      "following": [],
+      "platformName": "My Game",
+      "platformLogoFileId": null
+    },
+    "redirectURL": null,
+    "message": null,
+    "errorCode": null
+  }
+}

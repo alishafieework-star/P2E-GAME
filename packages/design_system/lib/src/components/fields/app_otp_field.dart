@@ -361,17 +361,19 @@ class _AppOtpFieldState extends State<AppOtpField>
     if (widget.length <= 0) throw ArgumentError.value(widget.length, 'length');
     final brightness = Theme.of(context).brightness,
         chars = lease.controller.text.characters.toList();
+    // D-484: the highlighted cell is the one Backspace deletes. A selected
+    // character is its own cell; a cursor after a character belongs to that
+    // character; at the end of the text the next empty cell is highlighted.
+    final selection = lease.controller.selection;
+    int cellsBefore(int offset) => lease.controller.text
+        .substring(0, offset.clamp(0, lease.controller.text.length))
+        .characters
+        .length;
+    final cursor = cellsBefore(selection.start);
     final active = lease.focus.hasFocus
-        ? lease.controller.text
-              .substring(
-                0,
-                lease.controller.selection.extentOffset.clamp(
-                  0,
-                  lease.controller.text.length,
-                ),
-              )
-              .characters
-              .length
+        ? (!selection.isCollapsed || cursor == 0 || cursor >= chars.length
+                  ? cursor
+                  : cursor - 1)
               .clamp(0, widget.length - 1)
         : -1;
     final state = FieldStateMapper.otp(
@@ -526,8 +528,15 @@ class _AppOtpFieldState extends State<AppOtpField>
       onChanged: widget.onChanged,
       onTap: () {
         if (tapped != null) {
-          lease.controller.selection = TextSelection.collapsed(
-            offset: chars.take(tapped!.clamp(0, chars.length)).join().length,
+          // A filled cell is selected, so typing replaces it and Backspace
+          // deletes it. An empty cell continues at the end.
+          final index = tapped!.clamp(0, chars.length);
+          final start = chars.take(index).join().length;
+          lease.controller.selection = TextSelection(
+            baseOffset: start,
+            extentOffset: index < chars.length
+                ? start + chars[index].length
+                : start,
           );
         }
       },

@@ -17,8 +17,8 @@ class GameExpandCard extends StatelessWidget {
     required this.name,
     required this.creator,
     required this.actionLabel,
-    required this.rewardAmount,
-    required this.rewardUnit,
+    this.rewardAmount,
+    this.rewardUnit,
     required this.semanticLabel,
     this.caption,
     this.showMark = true,
@@ -27,7 +27,10 @@ class GameExpandCard extends StatelessWidget {
     this.runtimeLocator,
   }) : assert(semanticLabel != '');
 
-  final String elementId, name, creator, actionLabel, rewardAmount, rewardUnit;
+  final String elementId, name, creator, actionLabel;
+
+  /// Null when the server sends no reward; the tag is then not drawn.
+  final String? rewardAmount, rewardUnit;
   final String semanticLabel;
   final ImageProvider banner, icon;
   final String? caption;
@@ -103,17 +106,21 @@ class GameExpandCard extends StatelessWidget {
                                   const SizedBox.shrink(),
                             ),
                           ),
-                          PositionedDirectional(
-                            top: HomeTokens.rewardOverlayInsetTop,
-                            end: HomeTokens.rewardOverlayInsetEnd,
-                            child: PriceTag(
-                              elementId: '$elementId.reward',
-                              size: PriceTagSize.small,
-                              style: PriceTagStyle.glass,
-                              amount: rewardAmount,
-                              unit: rewardUnit,
+                          if ((rewardAmount, rewardUnit) case (
+                            final amount?,
+                            final unit?,
+                          ))
+                            PositionedDirectional(
+                              top: HomeTokens.rewardOverlayInsetTop,
+                              end: HomeTokens.rewardOverlayInsetEnd,
+                              child: PriceTag(
+                                elementId: '$elementId.reward',
+                                size: PriceTagSize.small,
+                                style: PriceTagStyle.glass,
+                                amount: amount,
+                                unit: unit,
+                              ),
                             ),
-                          ),
                         ],
                       ),
                     ),

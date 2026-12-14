@@ -36,6 +36,18 @@ import UserNotifications
 
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
+    let secureScreen = FlutterMethodChannel(
+      name: "ir.mci.mygame.p2e/secure_screen",
+      binaryMessenger: engineBridge.applicationRegistrar.messenger()
+    )
+    secureScreen.setMethodCallHandler { call, result in
+      if call.method == "set" {
+        SceneDelegate.secureScreen = (call.arguments as? Bool) ?? false
+        result(nil)
+      } else {
+        result(FlutterMethodNotImplemented)
+      }
+    }
     let location = FlutterMethodChannel(
       name: "ir.mci.mygame.p2e/address_location",
       binaryMessenger: engineBridge.applicationRegistrar.messenger()

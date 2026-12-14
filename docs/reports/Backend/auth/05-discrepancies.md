@@ -29,6 +29,7 @@ Certainty: **[C]** confirmed in code (re-read by the auditor), **[R]** reported 
 | D-AUTH-18 | Low | Entry step ignores 429 Retry-After (no lock). | FL `auth_entry_controller.dart:450-459` | R |
 | D-AUTH-19 | Low | No explicit readable `User-Agent`; BE stores the UA as the device name in the player's device list. | BE `SessionOpener.cs:26-48` | I |
 | D-AUTH-20 | Low | Temporary `// #region agent log` diagnostics remain in auth files (disabled in product builds). | FL `core/diagnostics/agent_debug_log.dart:10` | R |
+| D-AUTH-22 | Medium | Player two-step sign-in is not handled. Live `PlayerLogin` (2026-12-14) returns `data.twoStep` (`PlayerTwoStepPrompt`); when a player enables two-step, the first step answers with a prompt instead of a session, and the app has no second-step screen. Not in `docs/api/auth` contract. | BE `PlayerLoginService.cs:225`, `ClientAccount.cs:32`; FL `users_api_client.dart` `_afterLogin` | I |
 | D-AUTH-21 | Low | Fake backend diverges from BE (6-char code without prefix, 8+ password, no Retry-After, different paths) → dev tests do not exercise the real contract. | FL `lib/features/auth/src/data/fake/otp_api.dart` | R |
 
 ## B. Backend internal / deployment risks (affect the client, not ours to change)

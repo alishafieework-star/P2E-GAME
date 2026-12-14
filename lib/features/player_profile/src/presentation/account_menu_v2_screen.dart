@@ -81,6 +81,11 @@ class AccountMenuV2Screen extends ConsumerWidget {
             : s.accountDetailEmpty,
         retryLabel: s.accountDetailRetry,
         onRetry: () => ref.invalidate(accountMenuDataProvider),
+        logoutLabel: s.accountDetailLogout,
+        onLogout:
+            state.isLoading || ref.watch(accountMenuLogoutProvider) == null
+            ? null
+            : () => open(AppLocations.accountDestination('signout')),
       );
     }
     Future<void> verifyIdentity() async {

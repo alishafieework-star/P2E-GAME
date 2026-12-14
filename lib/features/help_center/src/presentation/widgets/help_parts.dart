@@ -663,3 +663,373 @@ class HelpBubbleImage extends StatelessWidget {
     ),
   );
 }
+
+/// Section title with a text action at the end (Figma Section Header).
+class HelpSectionHeader extends StatelessWidget {
+  const HelpSectionHeader({
+    super.key,
+    required this.title,
+    required this.titleStyle,
+    required this.actionLabel,
+    required this.actionStyle,
+    required this.onAction,
+  });
+  final String title, actionLabel;
+  final TextStyle titleStyle, actionStyle;
+  final VoidCallback onAction;
+
+  @override
+  Widget build(BuildContext context) => Row(
+    spacing: _K.rowGap,
+    children: [
+      Expanded(
+        child: Semantics(header: true, child: Text(title, style: titleStyle)),
+      ),
+      InkWell(
+        onTap: onAction,
+        child: Padding(
+          padding: const EdgeInsetsDirectional.symmetric(
+            horizontal: _K.rowGap,
+            vertical: 8,
+          ),
+          child: Text(actionLabel, style: actionStyle),
+        ),
+      ),
+    ],
+  );
+}
+
+/// One rung of "Still need help?": a number or icon tile, two lines of text
+/// and an optional action (Figma Help Step).
+class HelpLadderStep extends StatelessWidget {
+  const HelpLadderStep({
+    super.key,
+    required this.tile,
+    required this.title,
+    required this.meta,
+    required this.titleStyle,
+    required this.metaStyle,
+    required this.tileColor,
+    this.trailing,
+    this.onPressed,
+  });
+  final Widget tile;
+  final String title, meta;
+  final TextStyle titleStyle, metaStyle;
+  final Color tileColor;
+  final Widget? trailing;
+  final VoidCallback? onPressed;
+
+  @override
+  Widget build(BuildContext context) => InkWell(
+    onTap: onPressed,
+    child: Row(
+      spacing: _K.stepGap,
+      children: [
+        Container(
+          width: _K.stepTile,
+          height: _K.stepTile,
+          alignment: AlignmentDirectional.center,
+          decoration: BoxDecoration(
+            color: tileColor,
+            borderRadius: BorderRadiusDirectional.circular(_K.stepRadius),
+          ),
+          child: tile,
+        ),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            spacing: 2,
+            children: [
+              Text(title, style: titleStyle),
+              Text(meta, style: metaStyle),
+            ],
+          ),
+        ),
+        ?trailing,
+      ],
+    ),
+  );
+}
+
+/// The card that holds the "Still need help?" steps.
+class HelpLadderCard extends StatelessWidget {
+  const HelpLadderCard({
+    super.key,
+    required this.color,
+    required this.title,
+    required this.intro,
+    required this.titleStyle,
+    required this.introStyle,
+    required this.steps,
+  });
+  final Color color;
+  final String title, intro;
+  final TextStyle titleStyle, introStyle;
+  final List<Widget> steps;
+
+  @override
+  Widget build(BuildContext context) => Material(
+    color: color,
+    borderRadius: BorderRadiusDirectional.circular(_K.ladderRadius),
+    child: Padding(
+      padding: const EdgeInsetsDirectional.all(_K.ladderPadding),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        spacing: _K.ladderGap,
+        children: [
+          Semantics(header: true, child: Text(title, style: titleStyle)),
+          Text(intro, style: introStyle),
+          ...steps,
+        ],
+      ),
+    ),
+  );
+}
+
+/// "New request" row at the top of Tickets (Figma `20461:180447`): icon,
+/// title, one line of help and a chevron.
+class HelpNewRequestRow extends StatelessWidget {
+  const HelpNewRequestRow({
+    super.key,
+    required this.icon,
+    required this.chevron,
+    required this.title,
+    required this.meta,
+    required this.titleStyle,
+    required this.metaStyle,
+    required this.background,
+    required this.tileColor,
+    required this.onPressed,
+  });
+  final Widget icon, chevron;
+  final String title, meta;
+  final TextStyle titleStyle, metaStyle;
+  final Color background, tileColor;
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) => Material(
+    color: background,
+    borderRadius: BorderRadiusDirectional.circular(_K.listRadius),
+    clipBehavior: Clip.antiAlias,
+    child: InkWell(
+      onTap: onPressed,
+      child: Padding(
+        padding: const EdgeInsetsDirectional.symmetric(
+          horizontal: _K.rowPaddingH,
+          vertical: _K.requestPaddingV,
+        ),
+        child: Row(
+          spacing: _K.rowGap,
+          children: [
+            Container(
+              width: _K.requestIcon,
+              height: _K.requestIcon,
+              alignment: AlignmentDirectional.center,
+              decoration: BoxDecoration(
+                color: tileColor,
+                borderRadius: BorderRadiusDirectional.circular(
+                  _K.requestIconRadius,
+                ),
+              ),
+              child: icon,
+            ),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                spacing: 2,
+                children: [
+                  Text(title, style: titleStyle),
+                  Text(meta, style: metaStyle),
+                ],
+              ),
+            ),
+            chevron,
+          ],
+        ),
+      ),
+    ),
+  );
+}
+
+/// The one-line hint at the end of the Answers pages (Figma Hint).
+class HelpHintRow extends StatelessWidget {
+  const HelpHintRow({super.key, required this.text, required this.style});
+  final String text;
+  final TextStyle style;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
+    child: Text(text, style: style),
+  );
+}
+
+/// New Ticket header: title, "Step N of M · name" and the progress segments.
+class HelpStepHeader extends StatelessWidget {
+  const HelpStepHeader({
+    super.key,
+    required this.title,
+    required this.meta,
+    required this.step,
+    required this.steps,
+    required this.titleStyle,
+    required this.metaStyle,
+    required this.activeColor,
+    required this.idleColor,
+  });
+  final String title, meta;
+  final int step, steps;
+  final TextStyle titleStyle, metaStyle;
+  final Color activeColor, idleColor;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    spacing: _K.progressGap,
+    children: [
+      Semantics(header: true, child: Text(title, style: titleStyle)),
+      Text(meta, style: metaStyle),
+      Row(
+        spacing: _K.progressGap,
+        children: [
+          for (var i = 1; i <= steps; i++)
+            Expanded(
+              child: Container(
+                height: _K.progressHeight,
+                decoration: BoxDecoration(
+                  color: i <= step ? activeColor : idleColor,
+                  borderRadius: BorderRadiusDirectional.circular(
+                    _K.progressRadius,
+                  ),
+                ),
+              ),
+            ),
+        ],
+      ),
+    ],
+  );
+}
+
+/// A small read-only chip such as "Store" in the New Ticket summary.
+class HelpSummaryPill extends StatelessWidget {
+  const HelpSummaryPill({
+    super.key,
+    required this.label,
+    required this.background,
+    required this.style,
+  });
+  final String label;
+  final Color background;
+  final TextStyle style;
+
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: BoxDecoration(
+      color: background,
+      borderRadius: BorderRadiusDirectional.circular(_K.pillRadius),
+    ),
+    child: Padding(
+      padding: const EdgeInsetsDirectional.symmetric(
+        horizontal: _K.pillPadH,
+        vertical: _K.pillPadV,
+      ),
+      child: Text(label, style: style),
+    ),
+  );
+}
+
+/// "Related order (optional)" card: a small label over the value, a chevron.
+class HelpValueCard extends StatelessWidget {
+  const HelpValueCard({
+    super.key,
+    required this.label,
+    required this.value,
+    required this.background,
+    required this.labelStyle,
+    required this.valueStyle,
+    this.trailing,
+    this.onPressed,
+  });
+  final String label, value;
+  final Color background;
+  final TextStyle labelStyle, valueStyle;
+  final Widget? trailing;
+  final VoidCallback? onPressed;
+
+  @override
+  Widget build(BuildContext context) => Material(
+    color: background,
+    borderRadius: BorderRadiusDirectional.circular(_K.orderRadius),
+    clipBehavior: Clip.antiAlias,
+    child: InkWell(
+      onTap: onPressed,
+      child: Padding(
+        padding: const EdgeInsetsDirectional.all(_K.orderPad),
+        child: Row(
+          spacing: _K.rowGap,
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(label, style: labelStyle),
+                  Text(value, style: valueStyle),
+                ],
+              ),
+            ),
+            ?trailing,
+          ],
+        ),
+      ),
+    ),
+  );
+}
+
+/// One way to reach support in the Call sheet: a title, a line of detail and
+/// an optional status tag (Figma "Contact · Call" and "Contact · Ticket").
+class HelpContactRow extends StatelessWidget {
+  const HelpContactRow({
+    super.key,
+    required this.title,
+    required this.meta,
+    required this.titleStyle,
+    required this.metaStyle,
+    required this.onPressed,
+    this.tag,
+    this.tagStyle,
+  });
+  final String title, meta;
+  final String? tag;
+  final TextStyle titleStyle, metaStyle;
+  final TextStyle? tagStyle;
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) => InkWell(
+    onTap: onPressed,
+    child: Padding(
+      padding: const EdgeInsetsDirectional.symmetric(
+        horizontal: _K.rowPaddingH,
+        vertical: _K.rowPaddingV,
+      ),
+      child: Row(
+        spacing: _K.rowGap,
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              spacing: 2,
+              children: [
+                Text(title, style: titleStyle),
+                Text(meta, style: metaStyle),
+              ],
+            ),
+          ),
+          if (tag != null) Text(tag!, style: tagStyle ?? metaStyle),
+        ],
+      ),
+    ),
+  );
+}

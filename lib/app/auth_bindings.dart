@@ -1,4 +1,5 @@
-import 'package:riverpod_annotation/riverpod_annotation.dart' show Override;
+import 'package:riverpod_annotation/riverpod_annotation.dart'
+    show Override, Ref;
 
 import '../features/auth/auth.dart';
 import '../features/auth/auth_data.dart';
@@ -9,11 +10,15 @@ import '../shared/session/session.dart';
 import '../shared/tour/tour_replay.dart';
 import '../core/diagnostics/app_logger.dart';
 import '../core/errors/app_failure.dart';
+import '../shared/preferences/device_preferences.dart';
 import 'config/app_config.dart';
+import 'platform/api_client_provider.dart';
 import 'lifecycle/dev_session_lifecycle.dart';
 import '../shared/platform/external_links.dart';
 import '../shared/platform/one_time_code.dart';
+import '../shared/platform/secure_screen.dart';
 import 'platform/external_link_adapter.dart';
+import 'platform/secure_screen_adapter.dart';
 import 'platform/one_time_code_adapter.dart';
 import 'platform/transports.dart';
 import 'platform/session_cookie_store.dart';
@@ -24,7 +29,25 @@ import 'startup/session_recovery.dart';
 /// Compile-time dead branch in remote builds: fake factories/marker are removed.
 const _useFake = kUseFakeBackend;
 
+/// D-487: after a confirmed Logout, Auth Entry no longer offers "Continue as".
+Future<void> _forgetIdentifier(Ref ref) async {
+  try {
+    final current = await ref.read(devicePreferencesProvider.future);
+    await ref
+        .read(devicePreferencesProvider.notifier)
+        .save(current.copyWith(rememberedRaw: '', rememberedLabel: ''));
+  } on Object catch (error) {
+    // A preferences failure must never keep the player signed in.
+    AppLogger().log(
+      LogLevel.warning,
+      'remembered identifier not cleared',
+      fields: {'error': error.runtimeType.toString()},
+    );
+  }
+}
+
 List<Override> authBindings(AppConfig config) => [
+  apiClientProvider.overrideWith((ref) => apiClientFor(ref, config)),
   tourReplaySessionIdentityProvider.overrideWith((ref) async {
     if (ref.watch(sessionControllerProvider) != SessionStatus.signedIn) {
       return null;
@@ -59,6 +82,7 @@ List<Override> authBindings(AppConfig config) => [
         final coordinated = ref.read(devAccountLogoutProvider);
         if (coordinated != null) {
           await coordinated();
+          await _forgetIdentifier(ref);
           return;
         }
       }
@@ -80,6 +104,7 @@ List<Override> authBindings(AppConfig config) => [
         await transport.clearSession();
       }
       // D-237: do not clear account presentation or redirect on request failure.
+      await _forgetIdentifier(ref);
       ref.read(profileSelectionProvider.notifier).clear();
       ref.invalidate(profileProvider);
       ref.invalidate(balanceProvider);
@@ -97,6 +122,7 @@ List<Override> authBindings(AppConfig config) => [
   if (_useFake && config.backendMode == BackendMode.fake)
     sessionCookieStoreProvider.overrideWith((_) => MemorySessionCookieStore()),
   externalLinkPortProvider.overrideWithValue(SystemExternalLinks(config)),
+  secureScreenPortProvider.overrideWithValue(PlatformSecureScreen()),
   oneTimeCodePortProvider.overrideWithValue(const PlatformOneTimeCode()),
   oneTimeCodeAccessProvider.overrideWithValue(
     const PlatformOneTimeCodeAccess(),
@@ -108,9 +134,6 @@ List<Override> authBindings(AppConfig config) => [
   ),
   accountPasswordSmsParserProvider.overrideWith(
     (ref) => ref.watch(otpSmsFormatProvider)?.read,
-  ),
-  accountPasswordSmsSenderProvider.overrideWithValue(
-    PlayerSmsCode.androidSender,
   ),
   accountPasswordSmsExplanationProvider.overrideWithValue(showSmsAccessSheet),
   welcomeOfferRepositoryProvider.overrideWith((ref) {
@@ -124,6 +147,10 @@ List<Override> authBindings(AppConfig config) => [
         ),
       );
       return WelcomeOfferRepositoryImpl(FakeWelcomeOfferSource(env));
+    }
+    final api = ref.watch(apiClientProvider);
+    if (api != null) {
+      return WelcomeOfferRepositoryImpl(ApiWelcomeOfferSource(api));
     }
     return const WelcomeOfferRepositoryImpl(RemoteWelcomeOfferSource());
   }),

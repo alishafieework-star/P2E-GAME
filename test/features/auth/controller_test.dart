@@ -193,12 +193,10 @@ void main() {
     expect(state().fieldError, isNull);
     expect(state().canSubmit, false);
   });
-  test('loading prevents duplicate submit and remember mutation', () async {
+  test('loading prevents duplicate submit; sign-in is remembered', () async {
     controller().identifierChanged('09123456789');
-    controller().rememberToggled();
     final first = controller().submit();
     await controller().submit();
-    controller().rememberToggled();
     expect(state().busy, true);
     expect(state().rememberDevice, true);
     expect(repos.calls, 1);
@@ -232,7 +230,6 @@ void main() {
     test('email result retained in flow: $status', () async {
       repos.email = Success(status);
       controller().identifierChanged('new@EXAMPLE.COM');
-      controller().rememberToggled();
       await controller().submit();
       if (status == EmailAccountStatus.notRegistered) {
         // Figma email registration (D-463): Username first; the code is
@@ -269,7 +266,6 @@ void main() {
       );
       repos.calls = 0;
       controller().identifierChanged('09123456789');
-      controller().rememberToggled();
       await controller().submit();
       if (status == PhoneAccountStatus.registeredWithPassword ||
           status == PhoneAccountStatus.registeredWithPasswordAndCode) {

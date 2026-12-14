@@ -130,10 +130,6 @@ void main() {
                     keyboard ? findsNothing : findsOneWidget,
                   );
                   expect(
-                    find.byType(AppCheckbox),
-                    keyboard ? findsNothing : findsOneWidget,
-                  );
-                  expect(
                     find.byWidgetPredicate(
                       (w) =>
                           w is ElementIdentity &&
@@ -162,8 +158,8 @@ void main() {
     (tester) async {
       addTearDown(tester.view.reset);
       await pumpAuth(tester, raw: 'user@example.com', focused: true);
-      await tester.ensureVisible(find.byType(AppCheckbox));
-      await tester.tap(find.byType(AppCheckbox));
+      // D-486: there is no Remember me control; sign-in is always saved.
+      expect(find.byType(AppCheckbox), findsNothing);
       await tester.ensureVisible(find.byKey(const ValueKey('auth.continue')));
       await tester.tap(find.byKey(const ValueKey('auth.continue')));
       await tester.pumpAndSettle();
@@ -172,7 +168,6 @@ void main() {
         find.byKey(const ValueKey('auth.password.app-bar.back.hit')),
       );
       await tester.pumpAndSettle();
-      expect(tester.widget<AppCheckbox>(find.byType(AppCheckbox)).value, true);
       expect(
         tester
             .widget<AppTextField>(find.byType(AppTextField))

@@ -569,9 +569,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get authHint => 'Enter email or phone';
 
   @override
-  String get authRemember => 'Remember me for next time.';
-
-  @override
   String get authContinue => 'Continue';
 
   @override
@@ -634,6 +631,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get authRateLimited => 'Too many attempts. Please try again later.';
+
+  @override
+  String authRateLimitedCountdown(String time) {
+    return 'Too many attempts. Try again in $time.';
+  }
 
   @override
   String get authUnknown => 'Something went wrong. Please try again.';
@@ -723,9 +725,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get authPasswordHide => 'Hide password';
-
-  @override
-  String get authPasswordRemember => 'Remember me';
 
   @override
   String get authPasswordForgot => 'Forgot password?';
@@ -965,7 +964,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeFreeToPlay => 'Free to Play';
 
   @override
-  String get homeInAppPurchases => 'In-app Purchases';
+  String get homeInAppPurchases => 'In-app purchases';
 
   @override
   String get homePointsUnit => 'pts';
@@ -6245,7 +6244,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String helpQuickTicketsMeta(int count) {
-    return '$count new replies';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count new replies',
+      one: '1 new reply',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -6390,10 +6395,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get helpNewTicketDepartment => 'What is it about?';
+  String get helpNewTicketDepartment => 'Which part of the app is this about?';
 
   @override
-  String get helpNewTicketTopic => 'Pick a topic';
+  String get helpNewTicketTopic => 'What is the problem?';
 
   @override
   String get helpNewTicketSuggested => 'These may already help';
@@ -6601,4 +6606,193 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get helpChatPicture => 'Picture';
+
+  @override
+  String get helpMessages => 'Messages';
+
+  @override
+  String get helpViewAll => 'View all';
+
+  @override
+  String get helpAllAnswers => 'All answers';
+
+  @override
+  String get helpLadderTitle => 'Still need help?';
+
+  @override
+  String get helpLadderIntro =>
+      'Most answers take a minute to find. If an answer doesn\'t solve it, our team is next, then a call.';
+
+  @override
+  String get helpLadderSearch => 'Search the answers';
+
+  @override
+  String get helpLadderSearchMeta => 'Instant, any time of day';
+
+  @override
+  String get helpLadderTicket => 'Send a ticket';
+
+  @override
+  String helpLadderTicketMeta(String eta) {
+    return 'After an answer didn\'t help · $eta';
+  }
+
+  @override
+  String helpLadderCall(String phone) {
+    return 'Call support · $phone';
+  }
+
+  @override
+  String helpLadderCallMeta(String hours) {
+    return 'Daily $hours · urgent payment problems';
+  }
+
+  @override
+  String get helpLadderCallAction => 'Call';
+
+  @override
+  String helpReplyEtaMinutes(int count) {
+    return 'replies in about $count min';
+  }
+
+  @override
+  String helpReplyEtaHours(int count) {
+    return 'replies in about $count h';
+  }
+
+  @override
+  String get helpAnswersIntro => 'Most problems are solved here in a minute.';
+
+  @override
+  String helpSearchHintCount(int count) {
+    return 'Search $count answers';
+  }
+
+  @override
+  String get helpFaqHint =>
+      'Can\'t find it? Open the closest answer and tap No at the end — our team picks it up from there.';
+
+  @override
+  String get helpTicketsSearchHint => 'Search your tickets';
+
+  @override
+  String get helpNewTicketRow => 'New request';
+
+  @override
+  String get helpNewTicketRowMeta => 'We\'ll show answers that match it first';
+
+  @override
+  String get helpNewTicketTitle => 'New ticket';
+
+  @override
+  String get helpNewTicketStepDepartment => 'Department';
+
+  @override
+  String get helpNewTicketStepTopic => 'Topic';
+
+  @override
+  String get helpNewTicketStepTry => 'Try these first';
+
+  @override
+  String get helpNewTicketStepMessage => 'Message';
+
+  @override
+  String get helpNewTicketRouteHint =>
+      'Not sure? Pick the closest one — we route it to the right team.';
+
+  @override
+  String get helpNewTicketChange => 'Change';
+
+  @override
+  String helpNewTicketSuggestedFor(String topic) {
+    return 'These answers fix most “$topic” cases';
+  }
+
+  @override
+  String get helpNewTicketStuckTitle => 'None of these fixed it?';
+
+  @override
+  String get helpNewTicketStuckBody =>
+      'Continue and describe what happened. The answers you opened go with the ticket.';
+
+  @override
+  String get helpNewTicketContinue => 'Continue';
+
+  @override
+  String get helpNewTicketOrderNone => 'None selected';
+
+  @override
+  String helpNewTicketSmsNote(String phone) {
+    return 'We reply here and by SMS to $phone';
+  }
+
+  @override
+  String get helpCallSubtitle =>
+      'For urgent payment problems. Keep this receipt reference ready — the agent will ask for it.';
+
+  @override
+  String get helpCallReceipt => 'Receipt reference';
+
+  @override
+  String helpCallRowTitle(String phone) {
+    return 'Call $phone';
+  }
+
+  @override
+  String helpCallRowMeta(String hours, int minutes) {
+    return 'Daily $hours · about $minutes min wait';
+  }
+
+  @override
+  String get helpCallTicketTitle => 'Send a ticket instead';
+
+  @override
+  String helpCallTicketMeta(String eta) {
+    return '$eta · this answer goes with it';
+  }
+
+  @override
+  String get helpCallTicketMetaPlain => 'This answer goes with it';
+
+  @override
+  String get homeAgeNow => 'Just now';
+
+  @override
+  String homeAgeMinutes(String count) {
+    return '$count min ago';
+  }
+
+  @override
+  String homeAgeHours(String count) {
+    return '$count h ago';
+  }
+
+  @override
+  String homeAgeDays(String count) {
+    return '$count d ago';
+  }
+
+  @override
+  String get homeOfflineBanner => 'You are offline. Showing what we saved.';
+
+  @override
+  String get homeEmptyTitle => 'Nothing to show yet';
+
+  @override
+  String get homeEmptyBody => 'Pull down to check again.';
+
+  @override
+  String get homeLoadFailed => 'Home did not load';
+
+  @override
+  String get homeStreakLater => 'Later';
+
+  @override
+  String get homeClaimFailed => 'The reward could not be claimed. Try again.';
+
+  @override
+  String get homeStreakToday => 'Today';
+
+  @override
+  String get homeStreakClaimed => 'Claimed';
 }

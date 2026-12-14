@@ -1,5 +1,3 @@
-import 'dart:math' as math;
-
 /// Rules shown on Create / Set a New Password. Figma 18707:15598.
 ///
 /// D-461: the backend rule is the authority (`PlayerPasswordPolicy.Evaluate`):
@@ -42,10 +40,18 @@ abstract final class PasswordRules {
     hasSymbol(value),
   ].where((met) => met).length;
 
-  /// Meter level (HTML prototype): empty is 0, any non-empty password is at
-  /// least 1 (Weak).
-  static int level(String value) =>
-      value.isEmpty ? 0 : math.max(1, score(value));
+  /// From this length a password that meets all four rules reads Strong.
+  static const strongLength = 12;
+
+  /// Meter level (D-483): 0 empty, 1 Weak (up to two rules), 2 Fair (three),
+  /// 3 Good (all four, so it can be created), 4 Strong (all four and at least
+  /// [strongLength] characters).
+  static int level(String value) {
+    if (value.isEmpty) return 0;
+    final met = score(value);
+    if (met < 4) return met == 3 ? 2 : 1;
+    return value.runes.length >= strongLength ? 4 : 3;
+  }
 
   static bool acceptable(String value, String confirm) =>
       value.isNotEmpty && value == confirm && score(value) == 4;

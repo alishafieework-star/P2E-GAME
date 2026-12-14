@@ -1,10 +1,15 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../domain/home_extras.dart';
+import '../domain/home_layout.dart';
 import 'home_extras_providers.dart';
+import 'server_home_providers.dart';
+import 'server_viewer_items.dart';
 import 'widgets/home_viewer_chrome.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
@@ -17,17 +22,36 @@ class HomeReelScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final reels = ref.watch(homeExtrasProvider).value?.reels ?? const [];
+    final language = Localizations.localeOf(context).languageCode;
+    final reels = ref.watch(homeFeedRepositoryProvider) == null
+        ? ref.watch(homeExtrasProvider).value?.reels ?? const <HomeReelItem>[]
+        : [
+            for (final reel in ref.watch(serverReelsProvider))
+              viewerReel(reel, language),
+          ];
     final initial = reels.indexWhere((reel) => reel.id == id);
     if (reels.isEmpty || initial < 0) {
       return Center(child: Text(AppLocalizations.of(context).homeItemMissing));
     }
-    return _ReelPager(reels: reels, initial: initial);
+    // The layout section's `reelViewer.seconds` moves the viewer on (D-495).
+    Duration? dwell;
+    if (ref.watch(homeFeedRepositoryProvider) != null) {
+      for (final section
+          in ref.watch(homeLayoutProvider).value?.sections ?? const []) {
+        final viewAll = section.viewAll;
+        if (viewAll is HomeReelViewer) {
+          dwell = Duration(seconds: viewAll.seconds);
+        }
+      }
+    }
+    return _ReelPager(reels: reels, initial: initial, dwell: dwell);
   }
 }
 
 class _ReelPager extends StatefulWidget {
-  const _ReelPager({required this.reels, required this.initial});
+  const _ReelPager({required this.reels, required this.initial, this.dwell});
+
+  final Duration? dwell;
 
   final List<HomeReelItem> reels;
   final int initial;
@@ -40,9 +64,36 @@ class _ReelPagerState extends State<_ReelPager> {
   late final PageController _pages = PageController(
     initialPage: widget.initial,
   );
+  Timer? _advance;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _schedule(widget.initial);
+  }
+
+  void _schedule(int index) {
+    _advance?.cancel();
+    final dwell = widget.dwell;
+    if (dwell == null ||
+        MediaQuery.disableAnimationsOf(context) ||
+        index + 1 >= widget.reels.length) {
+      return;
+    }
+    _advance = Timer(dwell, () {
+      if (mounted && _pages.hasClients) {
+        _pages.animateToPage(
+          index + 1,
+          duration: CollectionMotion.pageDuration,
+          curve: CollectionMotion.pageCurve,
+        );
+      }
+    });
+  }
 
   @override
   void dispose() {
+    _advance?.cancel();
     _pages.dispose();
     super.dispose();
   }
@@ -61,6 +112,7 @@ class _ReelPagerState extends State<_ReelPager> {
         child: PageView.builder(
           scrollDirection: Axis.vertical,
           controller: _pages,
+          onPageChanged: _schedule,
           itemCount: widget.reels.length,
           itemBuilder: (context, index) {
             final reel = widget.reels[index];

@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:mygame_p2e/core/time/clock.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../domain/home_extras.dart';
 import 'home_extras_providers.dart';
+import 'server_home_providers.dart';
+import 'server_viewer_items.dart';
 import 'widgets/home_viewer_chrome.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
@@ -17,20 +20,44 @@ class HomeStoryScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final stories = ref.watch(homeExtrasProvider).value?.stories ?? const [];
+    final server = ref.watch(homeFeedRepositoryProvider) != null;
+    final stories = server
+        ? viewerStories(
+            ref.watch(serverStoryGroupsProvider),
+            AppLocalizations.of(context),
+            Localizations.localeOf(context).languageCode,
+            ref.watch(clockProvider).now(),
+          )
+        : ref.watch(homeExtrasProvider).value?.stories ?? const [];
     final initial = stories.indexWhere((story) => story.id == id);
     if (stories.isEmpty || initial < 0) {
       return _Missing(label: AppLocalizations.of(context).homeItemMissing);
     }
-    return _StoryPager(stories: stories, initial: initial);
+    return _StoryPager(
+      stories: stories,
+      initial: initial,
+      onShown: server
+          ? (story) {
+              final id = story.serverId;
+              if (id != null) {
+                ref.read(homeFeedRepositoryProvider)?.storyOpened(id);
+              }
+            }
+          : null,
+    );
   }
 }
 
 class _StoryPager extends StatefulWidget {
-  const _StoryPager({required this.stories, required this.initial});
+  const _StoryPager({
+    required this.stories,
+    required this.initial,
+    this.onShown,
+  });
 
   final List<HomeStory> stories;
   final int initial;
+  final ValueChanged<HomeStory>? onShown;
 
   @override
   State<_StoryPager> createState() => _StoryPagerState();
@@ -115,7 +142,10 @@ class _StoryPagerState extends State<_StoryPager> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      HomeStoryProgress(segments: story.ringSegments),
+                      HomeStoryProgress(
+                        segments: story.ringSegments,
+                        current: story.segment,
+                      ),
                       const SizedBox(height: HomeTokens.viewerStoryHeaderGap),
                       HomeStoryHeader(
                         name: story.title,

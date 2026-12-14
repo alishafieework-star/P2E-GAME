@@ -1,0 +1,83 @@
+{
+  "request": "/api/campaigns/player/streak/State",
+  "status": 200,
+  "body": {
+    "status": 200,
+    "data": {
+      "enabled": true,
+      "today": "2026-12-14T00:00:00",
+      "dayNumber": 1,
+      "claimedToday": false,
+      "claimPending": false,
+      "todayPoints": 10,
+      "todaySpins": 0,
+      "tomorrowDay": 2,
+      "tomorrowPoints": 10,
+      "streakLength": 0,
+      "bestStreak": 0,
+      "restarted": false,
+      "showPopup": true,
+      "days": [
+        {
+          "day": 1,
+          "points": 10,
+          "spins": 0,
+          "state": 2,
+          "line": "+10 سکه"
+        },
+        {
+          "day": 2,
+          "points": 10,
+          "spins": 0,
+          "state": 3,
+          "line": "+10 سکه"
+        },
+        {
+          "day": 3,
+          "points": 20,
+          "spins": 0,
+          "state": 3,
+          "line": "+20 سکه"
+        },
+        {
+          "day": 4,
+          "points": 20,
+          "spins": 0,
+          "state": 3,
+          "line": "+20 سکه"
+        },
+        {
+          "day": 5,
+          "points": 30,
+          "spins": 0,
+          "state": 3,
+          "line": "+30 سکه"
+        },
+        {
+          "day": 6,
+          "points": 30,
+          "spins": 0,
+          "state": 3,
+          "line": "+30 سکه"
+        },
+        {
+          "day": 7,
+          "points": 100,
+          "spins": 0,
+          "state": 3,
+          "line": "+100 سکه"
+        }
+      ],
+      "title": "حضور روزانه",
+      "line": "روز 1: +10 سکه آماده است.",
+      "restartedText": null,
+      "shieldComingSoon": false,
+      "shieldText": "",
+      "nextDayAt": "2026-12-15T00:00:00",
+      "secondsToNextDay": 30877
+    },
+    "redirectURL": null,
+    "message": null,
+    "errorCode": null
+  }
+}

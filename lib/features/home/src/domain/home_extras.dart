@@ -2,6 +2,8 @@
 final class HomeStory {
   const HomeStory({
     required this.id,
+    this.segment = 0,
+    this.serverId,
     required this.title,
     required this.artwork,
     required this.publisher,
@@ -15,6 +17,10 @@ final class HomeStory {
   }) : assert(ringSegments > 0);
 
   final String id, title, publisher, timeLabel, meta, description, ctaLabel;
+
+  /// Position inside its ring, and the server id to report as opened.
+  final int segment;
+  final int? serverId;
 
   /// Viewer title when it differs from the ring label. Null uses [title].
   final String? headline;
@@ -67,7 +73,7 @@ final class HomeReelItem {
     required this.commentLabel,
     required this.played,
     required this.ctaLabel,
-    required this.gameArtwork,
+    this.gameArtwork,
   }) : assert(played >= 0 && played <= 1);
 
   final String id, caption, gameName, studio, viewLabel, ctaLabel;
@@ -75,7 +81,10 @@ final class HomeReelItem {
 
   /// Read-only share of the progress track already played. There is no video.
   final double played;
-  final Uri poster, gameArtwork;
+  final Uri poster;
+
+  /// Null when the server sends no game icon.
+  final Uri? gameArtwork;
 }
 
 /// Server status of one day on the Home streak card.
