@@ -31,6 +31,23 @@ So 6 of the 69 frames were compared in this pass. The rest are still open.
    Any other RTL text that mixes several inline widgets has the same issue.
 3. **`@username` on Avatar** showed the `@` on the wrong side. It is one left-to-right unit (`@ardeshir_r`).
 
+## Fixed in the second pass (English differences, owner: "بله تفاوت‌های انگلیسی رو هم اصلاح کن")
+
+- Journey pages (Notifications, All Set, Welcome Back) start below the status bar, use a 16px CTA inset, 24/16 row padding,
+  outline row icons, emerald verified tiles, a 52px reward tile, a small blue Not Now, a white check on the verified badge and
+  no static pulse rings under Reduced Motion.
+- Avatar and Username forms start 16px below the header, 16px CTA inset, outline edit-square badge.
+- Create password: strength bar above its label, 8px between fields, 16px insets (also OTP and Password pages).
+- English SMS code page title is "Check Your Messages"; the email title stays "Check Your Inbox" (own key).
+- Remember me: the owner decided not to build it and to remove it from Figma.
+
+## Home (English)
+
+The Home frames were compared at the top: App Bar, stories, App Bar balances and Discover games match in structure. The event
+slider and its spacing differ from Figma by design (D-453: image-only slides, pagination directly under the slider). The
+sections below use fixture data that has no images in tests, so the card art cannot be compared there. Home layout was not
+changed.
+
 ## Differences still open
 
 Persian-specific:
@@ -39,13 +56,10 @@ Persian-specific:
 - The Back app bar has a Help `?` at the start in the app; the FA frames show only the back arrow (E-170).
 
 General (also in English, from the HTML journey, not caused by Persian):
-- Avatar: the content starts 15px higher; Figma shows letter avatars while the app uses character avatars (D-496).
-- Notifications: Figma centers the title and body and uses a smaller icon plate with different row icons; "Not now" is a
-  small blue link in Figma and a white bold button in the app.
-- All Set: Figma content starts about 54px lower; the second and third rows use green verified tiles; long text is cut with
-  an ellipsis in Figma and wraps in the app.
-- Password: Figma has a Remember me checkbox. The owner decided on 2026-12-15 not to build it; it is to be removed from Figma.
-- Page buttons are 362px wide with a 20px margin in the app and 370px with 16px in Figma on some pages.
+- Avatar: Figma shows letter avatars while the app uses character avatars (D-496).
+- Notifications: the third row icon (money stack) is not in the icon registry, so a poker chip stays; "Not Now" is a 36px
+  small button, Figma's text button is 18px high.
+- Welcome Back: the subtitle wraps at 354px, Figma wraps earlier.
 
 ## Next
 
