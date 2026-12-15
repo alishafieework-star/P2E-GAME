@@ -5589,6 +5589,11 @@ void main() {
       ('two-step', '/account/two-step'),
       ('privacy', '/account/privacy'),
       ('change-password', '/account/change-password'),
+      ('linked', '/account/linked-accounts'),
+      ('responsible', '/account/responsible-play'),
+      ('take-break', '/account/take-a-break'),
+      ('legal-terms', '/legal/terms'),
+      ('legal-privacy', '/legal/privacy'),
     ]) {
       testWidgets('fa capture $name', (tester) async {
         final (:router, backend: _) = await _openMenu(

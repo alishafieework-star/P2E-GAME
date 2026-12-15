@@ -175,20 +175,24 @@ class _AccountDailyLimitSheetState extends State<AccountDailyLimitSheet> {
                 ),
               ),
             ),
-            Wrap(
-              spacing: AccountMenuTokens.sectionGap,
-              runSpacing: AccountMenuTokens.sectionGap,
-              children: [
-                for (final pick in settings.quickMinutes)
-                  DailyLimitQuickPick(
-                    key: ValueKey(
-                      'account.responsible-play.daily-limit.option:$pick',
+            // Figma Quick picks: one clipped, horizontally scrolling row.
+            SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
+              clipBehavior: Clip.none,
+              child: Row(
+                spacing: AccountMenuTokens.sectionGap,
+                children: [
+                  for (final pick in settings.quickMinutes)
+                    DailyLimitQuickPick(
+                      key: ValueKey(
+                        'account.responsible-play.daily-limit.option:$pick',
+                      ),
+                      label: dailyLimitLabel(context, Duration(minutes: pick)),
+                      selected: minutes == pick,
+                      onSelect: _saving ? null : () => _setMinutes(pick),
                     ),
-                    label: dailyLimitLabel(context, Duration(minutes: pick)),
-                    selected: minutes == pick,
-                    onSelect: _saving ? null : () => _setMinutes(pick),
-                  ),
-              ],
+                ],
+              ),
             ),
             SettingsGroup(
               elementId: 'account.responsible-play.daily-limit.actions',

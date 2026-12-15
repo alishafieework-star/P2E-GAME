@@ -2160,13 +2160,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get legalReadPrivacy => '۵ دقیقه مطالعه';
 
   @override
-  String get legalSummary => 'نسخه کوتاه';
+  String get legalSummary => 'خلاصه';
 
   @override
   String get legalContents => 'فهرست';
 
   @override
-  String get legalContentsHeading => 'CONTENTS';
+  String get legalContentsHeading => 'فهرست';
 
   @override
   String legalDocumentFooter(String updated, String read) {
@@ -2175,45 +2175,45 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String accountLinkedSuccess(String service) {
-    return '$service linked. Progress and friends will sync.';
+    return '$service متصل شد. پیشرفت و دوستانت همگام می‌شوند.';
   }
 
   @override
-  String get accountLinkedTitle => 'Linked accounts';
+  String get accountLinkedTitle => 'حساب‌های متصل';
 
   @override
   String get accountLinkedSubtitle =>
-      'Link accounts to sync game progress and friends.';
+      'حساب‌ها را متصل کن تا پیشرفت بازی و دوستان همگام شوند.';
 
   @override
   String get accountLinkedUnavailable =>
-      'Account linking is unavailable right now. Please try again later.';
+      'اتصال حساب الان در دسترس نیست. کمی بعد دوباره امتحان کن.';
 
   @override
-  String get accountLinkedEmpty => 'No linked accounts.';
+  String get accountLinkedEmpty => 'حساب متصلی نداری.';
 
   @override
-  String get accountLinkedAdd => 'Link another account';
+  String get accountLinkedAdd => 'اتصال حساب دیگر';
 
   @override
-  String get accountLinkedChooseTitle => 'Link an account';
+  String get accountLinkedChooseTitle => 'اتصال حساب';
 
   @override
   String get accountLinkedChooseNote =>
-      'Pick a service. You’ll sign in on its page and come right back here.';
+      'یک سرویس انتخاب کن. در صفحهٔ خودش وارد می‌شوی و دوباره همین‌جا برمی‌گردی.';
 
   @override
   String accountLinkedDisconnectTitle(String service) {
-    return 'Disconnect $service?';
+    return 'اتصال $service قطع شود؟';
   }
 
   @override
   String accountLinkedDisconnectNote(String service) {
-    return 'MyGame will stop syncing progress and friends from $service. You can link it again anytime.';
+    return 'بازی‌من دیگر پیشرفت و دوستان را از $service همگام نمی‌کند. هر وقت خواستی دوباره متصلش کن.';
   }
 
   @override
-  String get legalTitle => 'حقوقی';
+  String get legalTitle => 'قوانین';
 
   @override
   String get legalTldr => 'خلاصه';
@@ -4106,7 +4106,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountFlowChangePassword => 'تغییر رمز';
 
   @override
-  String get accountFlowTakeBreak => 'وقفه در بازی';
+  String get accountFlowTakeBreak => 'استراحت کن';
 
   @override
   String get accountFlowSupportChat => 'گفت‌وگوی پشتیبانی';
@@ -5509,35 +5509,35 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountResponsibleSubtitle =>
-      'See how long you play and set limits that suit you.';
+      'ببین چقدر بازی می‌کنی و محدودیت مناسب خودت را بگذار.';
 
   @override
-  String get accountResponsibleAverage => 'Daily average';
+  String get accountResponsibleAverage => 'میانگین روزانه';
 
   @override
-  String get accountResponsibleAverageLine => 'Avg';
+  String get accountResponsibleAverageLine => 'میانگین';
 
   @override
-  String get accountResponsibleWeek => 'This week';
+  String get accountResponsibleWeek => 'این هفته';
 
   @override
-  String get accountResponsibleToday => 'Today';
+  String get accountResponsibleToday => 'امروز';
 
   @override
-  String get accountResponsibleLimit => 'Daily play limit';
+  String get accountResponsibleLimit => 'سقف بازی روزانه';
 
   @override
-  String get accountResponsibleLimitOff => 'Off';
+  String get accountResponsibleLimitOff => 'خاموش';
 
   @override
   String get accountResponsibleLimitExplanation =>
-      'We remind you when today’s play time reaches it.';
+      'وقتی زمان بازی امروز به آن برسد یادآوری می‌کنیم.';
 
   @override
-  String get accountResponsibleLimitDecrease => 'Decrease daily limit';
+  String get accountResponsibleLimitDecrease => 'کم کردن سقف روزانه';
 
   @override
-  String get accountResponsibleLimitIncrease => 'Increase daily limit';
+  String get accountResponsibleLimitIncrease => 'زیاد کردن سقف روزانه';
 
   @override
   String get accountResponsibleLimitMinus => '−';
@@ -5546,61 +5546,61 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountResponsibleLimitPlus => '+';
 
   @override
-  String get accountResponsibleLimitRemind => 'Remind me';
+  String get accountResponsibleLimitRemind => 'یادم بنداز';
 
   @override
-  String get accountResponsibleLimitRemindHint => 'Keep playing if you want';
+  String get accountResponsibleLimitRemindHint => 'اگر خواستی ادامه بده';
 
   @override
-  String get accountResponsibleLimitLock => 'Lock games until tomorrow';
+  String get accountResponsibleLimitLock => 'قفل بازی‌ها تا فردا';
 
   @override
-  String get accountResponsibleLimitLockHint => 'Wallet and shop stay open';
+  String get accountResponsibleLimitLockHint =>
+      'کیف پول و فروشگاه باز می‌مانند';
 
   @override
-  String get accountResponsibleWhenReached => 'When I reach it';
+  String get accountResponsibleWhenReached => 'وقتی به سقف رسیدم';
 
   @override
-  String get accountResponsibleLimitsGroup => 'Limits';
+  String get accountResponsibleLimitsGroup => 'محدودیت‌ها';
 
   @override
-  String get accountResponsibleBreakReminders => 'Break reminders';
+  String get accountResponsibleBreakReminders => 'یادآوری استراحت';
 
   @override
   String accountResponsibleReminderInterval(String minutes) {
-    return 'Every $minutes min';
+    return 'هر $minutes دقیقه';
   }
 
   @override
-  String get accountResponsibleNightReminder => 'Late-night reminder';
+  String get accountResponsibleNightReminder => 'یادآوری آخر شب';
 
   @override
   String get accountResponsibleNightReminderHint =>
-      'A nudge if you\'re still playing after 23:00';
+      'اگر بعد از ۲۳:۰۰ هنوز بازی می‌کنی، یادآوری می‌کنیم';
 
   @override
-  String get accountResponsibleBreakNudge => 'Time for a short break?';
+  String get accountResponsibleBreakNudge => 'وقت یک استراحت کوتاه نیست؟';
 
   @override
   String get accountResponsibleNightNudge =>
-      'It’s after 23:00. Consider taking a break for the night.';
+      'ساعت از ۲۳:۰۰ گذشته. برای امشب کمی استراحت کن.';
 
   @override
-  String get accountResponsibleReportsWarnings => 'Reports & warnings';
+  String get accountResponsibleReportsWarnings => 'گزارش‌ها و هشدارها';
 
   @override
-  String get accountResponsibleWeeklyReport => 'Weekly report';
+  String get accountResponsibleWeeklyReport => 'گزارش هفتگی';
 
   @override
-  String get accountResponsibleWeeklyReportHint =>
-      'Every Saturday in your notifications';
+  String get accountResponsibleWeeklyReportHint => 'هر شنبه در اعلان‌هایت';
 
   @override
-  String get accountResponsibleLongSession => 'Long session warning';
+  String get accountResponsibleLongSession => 'هشدار بازی طولانی';
 
   @override
   String accountResponsibleLongHint(String duration) {
-    return 'When you play $duration without a break';
+    return 'وقتی $duration بدون استراحت بازی کنی';
   }
 
   @override
@@ -5608,8 +5608,7 @@ class AppLocalizationsFa extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count hours',
-      one: '1 hour',
+      other: '$count ساعت',
     );
     return '$_temp0';
   }
@@ -5619,170 +5618,169 @@ class AppLocalizationsFa extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count minutes',
-      one: '1 minute',
+      other: '$count دقیقه',
     );
     return '$_temp0';
   }
 
   @override
-  String get accountResponsibleUnusualPlay => 'Unusual play alert';
+  String get accountResponsibleUnusualPlay => 'هشدار بازی غیرعادی';
 
   @override
   String accountResponsibleUnusualHint(String percent) {
-    return 'When you play $percent% more than your average';
+    return 'وقتی $percent٪ بیشتر از میانگینت بازی کنی';
   }
 
   @override
   String get accountResponsibleLongNudge =>
-      'You’ve been playing for a while without a break.';
+      'مدتی است بدون استراحت بازی می‌کنی.';
 
   @override
   String get accountResponsibleUnusualNudge =>
-      'You’ve played more than usual today.';
+      'امروز بیشتر از همیشه بازی کرده‌ای.';
 
   @override
-  String get accountResponsibleLimitReachedTitle => 'Time for a break?';
+  String get accountResponsibleLimitReachedTitle => 'وقت استراحت است؟';
 
   @override
   String accountResponsibleLimitReachedReminder(String minutes) {
-    return 'You’ve reached your daily limit of $minutes minutes.';
+    return 'به سقف روزانه‌ات یعنی $minutes دقیقه رسیدی.';
   }
 
   @override
   String accountResponsibleLimitReachedLocked(String minutes) {
-    return 'You’ve reached your daily limit of $minutes minutes. Games open again tomorrow.';
+    return 'به سقف روزانه‌ات یعنی $minutes دقیقه رسیدی. بازی‌ها فردا دوباره باز می‌شوند.';
   }
 
   @override
-  String get accountResponsibleLimitContinue => 'Play 15 more minutes';
+  String get accountResponsibleLimitContinue => '۱۵ دقیقهٔ دیگر بازی کن';
 
   @override
   String get accountResponsibleDailyLockTomorrow =>
-      'Games open again tomorrow.';
+      'بازی‌ها فردا دوباره باز می‌شوند.';
 
   @override
-  String get accountResponsibleSaveLimit => 'Save';
+  String get accountResponsibleSaveLimit => 'ذخیره';
 
   @override
   String accountResponsibleLimitGuide(String limit) {
-    return 'Limit $limit';
+    return 'سقف $limit';
   }
 
   @override
   String accountResponsibleTodayOf(String time, String limit) {
-    return '$time of $limit';
+    return '$time از $limit';
   }
 
   @override
-  String get accountResponsibleUsageAccess => 'Open usage settings';
+  String get accountResponsibleUsageAccess => 'باز کردن تنظیمات دسترسی به مصرف';
 
   @override
   String get accountResponsibleRequiresAccess =>
-      'Allow usage access in Android settings to see your MyGame activity.';
+      'برای دیدن فعالیتت در بازی‌من، در تنظیمات اندروید دسترسی به مصرف را اجازه بده.';
 
   @override
   String get accountResponsibleUsageUnavailable =>
-      'MyGame activity is unavailable right now.';
+      'فعالیت بازی‌من الان در دسترس نیست.';
 
   @override
   String get accountResponsibleUsageUnsupported =>
-      'MyGame activity history is unavailable on this device.';
+      'تاریخچهٔ فعالیت بازی‌من روی این دستگاه در دسترس نیست.';
 
   @override
   String get accountResponsibleUsageEmpty =>
-      'No completed MyGame activity is available yet.';
+      'هنوز فعالیت تمام‌شده‌ای از بازی‌من ثبت نشده است.';
 
   @override
   String get accountResponsibleMeasuredActivity =>
-      'Measured MyGame activity may be incomplete.';
+      'ممکن است فعالیت اندازه‌گیری‌شدهٔ بازی‌من کامل نباشد.';
 
   @override
   String get accountResponsibleMeasuredGameplay =>
-      'Recorded HTML5 play on this device.';
+      'بازی HTML5 ثبت‌شده روی این دستگاه.';
 
   @override
   String accountResponsibleTrendLess(String percent) {
-    return '$percent% less than last week';
+    return '$percent٪ کمتر از هفتهٔ قبل';
   }
 
   @override
   String accountResponsibleTrendMore(String percent) {
-    return '$percent% more than last week';
+    return '$percent٪ بیشتر از هفتهٔ قبل';
   }
 
   @override
-  String get accountResponsibleTrendSteady => 'About the same as last week';
+  String get accountResponsibleTrendSteady => 'تقریباً مثل هفتهٔ قبل';
 
   @override
-  String get accountResponsibleMostPlayed => 'Most played this week';
+  String get accountResponsibleMostPlayed => 'پربازی‌ترین‌های این هفته';
 
   @override
   String get accountResponsibleBreakUnavailable =>
-      'Break status is unavailable. Try again.';
+      'وضعیت استراحت در دسترس نیست. دوباره امتحان کن.';
 
   @override
   String get accountResponsibleBreakBody =>
-      'Pause every game for a while. Your wallet, support and messages still work.';
+      'همهٔ بازی‌ها را مدتی متوقف کن. کیف پول، پشتیبانی و پیام‌ها کار می‌کنند.';
 
   @override
   String get accountResponsibleBreakEntryHint =>
-      'Pause all games for 1 hour up to 7 days';
+      'توقف همهٔ بازی‌ها از ۱ ساعت تا ۷ روز';
 
   @override
   String get accountResponsibleBreakCannotCancel =>
-      'You can\'t cancel a break once it starts.';
+      'استراحت بعد از شروع قابل لغو نیست.';
 
   @override
-  String get accountResponsibleBreakCancel => 'Not now';
+  String get accountResponsibleBreakCancel => 'الان نه';
 
   @override
-  String get accountResponsibleBreakHour => '1 hour';
+  String get accountResponsibleBreakHour => '۱ ساعت';
 
   @override
-  String get accountResponsibleBreakDay => '1 day';
+  String get accountResponsibleBreakDay => '۱ روز';
 
   @override
   String accountResponsibleBreakHours(String count) {
-    return '$count hours';
+    return '$count ساعت';
   }
 
   @override
-  String get accountResponsibleBreakStartHour => 'Start a 1-hour break';
+  String get accountResponsibleBreakStartHour => 'شروع استراحت ۱ ساعته';
 
   @override
   String accountResponsibleBreakStartHours(String count) {
-    return 'Start a $count-hour break';
+    return 'شروع استراحت $count ساعته';
   }
 
   @override
   String accountResponsibleBreakStartDays(String count) {
-    return 'Start a $count-day break';
+    return 'شروع استراحت $count روزه';
   }
 
   @override
   String accountResponsibleBreakUntil(String date) {
-    return 'Games are paused until $date.';
+    return 'بازی‌ها تا $date متوقف هستند.';
   }
 
   @override
-  String get accountResponsibleBreakActive => 'Your break is active';
+  String get accountResponsibleBreakActive => 'استراحتت فعال است';
 
   @override
-  String get accountResponsibleNoGameplay => 'No game time recorded this week.';
+  String get accountResponsibleNoGameplay => 'این هفته زمان بازی ثبت نشده است.';
 
   @override
   String get accountResponsibleGameplayUnavailable =>
-      'Recorded game time is unavailable right now.';
+      'زمان ثبت‌شدهٔ بازی الان در دسترس نیست.';
 
   @override
   String accountResponsibleDeviceToday(String time) {
-    return 'MyGame foreground activity today · $time';
+    return 'فعالیت بازی‌من در پیش‌زمینه امروز · $time';
   }
 
   @override
   String accountResponsibleRemaining(String time) {
-    return 'Up to $time left before your daily limit';
+    return 'تا $time دیگر به سقف روزانه‌ات مانده';
   }
 
   @override
@@ -5798,27 +5796,27 @@ class AppLocalizationsFa extends AppLocalizations {
       'Camera paused. Try again when you are ready.';
 
   @override
-  String get accountResponsibleReached => 'Daily limit reached';
+  String get accountResponsibleReached => 'به سقف روزانه رسیدی';
 
   @override
-  String get accountResponsibleNoLimit => 'No daily limit set';
+  String get accountResponsibleNoLimit => 'سقف روزانه‌ای تعیین نشده';
 
   @override
   String accountResponsibleMinutes(String count) {
-    return '${count}m';
+    return '$count دقیقه';
   }
 
   @override
-  String get accountResponsibleUnderMinute => '<1m';
+  String get accountResponsibleUnderMinute => 'کمتر از ۱ دقیقه';
 
   @override
   String accountResponsibleHours(String count) {
-    return '${count}h';
+    return '$count ساعت';
   }
 
   @override
   String accountResponsibleHoursMinutes(String hours, String minutes) {
-    return '${hours}h ${minutes}m';
+    return '$hours ساعت و $minutes دقیقه';
   }
 
   @override

@@ -67,21 +67,21 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 
 | Done | FA node | Frame | Section | C | L | V | M | T | R |
 |---|---|---|---|---|---|---|---|---|---|
-|   | `21061:173453` | Profile - Linked Accounts | Settings › Linked Accounts | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:173480` | Profile - Linked Accounts · Link Account | Settings › Linked Accounts | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:173522` | Profile - Linked Accounts · Sign In | Settings › Linked Accounts | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:173574` | Profile - Linked Accounts · Linked | Settings › Linked Accounts | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:173603` | Profile - Linked Accounts · Disconnect | Settings › Linked Accounts | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:173643` | Profile - Linked Accounts · Sign In · Keyboard | Settings › Linked Accounts | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:173696` | Profile - Terms & Privacy | Settings › Terms & Privacy | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:173837` | Profile - Terms & Privacy (Expand) | Settings › Terms & Privacy | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:173978` | Profile - Terms & Privacy · Privacy Policy | Settings › Terms & Privacy | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174108` | Profile - Terms & Privacy · Privacy Policy (Expand) | Settings › Terms & Privacy | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175959` | Responsible play (Expand) | Settings › Responsible play | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176038` | Responsible play | Settings › Responsible play | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176117` | Responsible play · Daily limit | Settings › Responsible play | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176235` | Responsible play · Limit reached | Settings › Responsible play | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176329` | Responsible play · Take a break | Settings › Responsible play | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
+| x | `21061:173453` | Profile - Linked Accounts | Settings › Linked Accounts | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:173480` | Profile - Linked Accounts · Link Account | Settings › Linked Accounts | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:173522` | Profile - Linked Accounts · Sign In | Settings › Linked Accounts | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:173574` | Profile - Linked Accounts · Linked | Settings › Linked Accounts | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:173603` | Profile - Linked Accounts · Disconnect | Settings › Linked Accounts | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:173643` | Profile - Linked Accounts · Sign In · Keyboard | Settings › Linked Accounts | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:173696` | Profile - Terms & Privacy | Settings › Terms & Privacy | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:173837` | Profile - Terms & Privacy (Expand) | Settings › Terms & Privacy | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:173978` | Profile - Terms & Privacy · Privacy Policy | Settings › Terms & Privacy | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174108` | Profile - Terms & Privacy · Privacy Policy (Expand) | Settings › Terms & Privacy | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175959` | Responsible play (Expand) | Settings › Responsible play | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176038` | Responsible play | Settings › Responsible play | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176117` | Responsible play · Daily limit | Settings › Responsible play | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176235` | Responsible play · Limit reached | Settings › Responsible play | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176329` | Responsible play · Take a break | Settings › Responsible play | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 
 ## P5
 

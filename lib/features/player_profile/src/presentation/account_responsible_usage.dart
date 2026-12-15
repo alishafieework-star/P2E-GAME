@@ -6,6 +6,7 @@ import 'package:p2e_design_system/design_system.dart';
 import '../../../../core/time/clock.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/formatting/numbers.dart';
+import '../../../../shared/formatting/dates.dart';
 import '../../../../shared/platform/game_play_history.dart';
 import '../../../../shared/platform/responsible_usage.dart';
 import '../../../../shared/session/session.dart';
@@ -118,7 +119,6 @@ ResponsibleChartData responsibleChartData(
   final locale = Localizations.localeOf(context);
   String duration(Duration value) => _formatDuration(context, value);
 
-  final shortDay = DateFormat.E(locale.toString());
   final longDay = DateFormat.EEEE(locale.toString());
   final observed = days.map((day) => day.foreground).nonNulls.toList();
   final average = observed.isEmpty
@@ -152,9 +152,10 @@ ResponsibleChartData responsibleChartData(
         (
           date: day.date,
           foreground: day.foreground,
-          label: locale.languageCode == 'en'
-              ? shortDay.format(day.date).substring(0, 2)
-              : shortDay.format(day.date),
+          label: formatWeekdayLabel(
+            day.date,
+            languageCode: locale.languageCode,
+          ),
           spokenLabel: longDay.format(day.date),
           spokenValue: day.foreground == null
               ? s.homeValueUnknown

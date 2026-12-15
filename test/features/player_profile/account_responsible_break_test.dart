@@ -20,6 +20,7 @@ import 'package:mygame_p2e/shared/widgets/settings_source_artwork.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
+import '../../support/settings_capture.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/settings_account_artwork.g.dart';
 import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
@@ -489,4 +490,86 @@ void main() {
       expect(tester.takeException(), isNull);
     },
   );
+
+  if (const bool.fromEnvironment('CAPTURE_SETTINGS')) {
+    testWidgets('fa capture responsible play, daily limit and break sheet', (
+      tester,
+    ) async {
+      const evidence = ValueKey('break-evidence');
+      tester.view.physicalSize = const Size(402, 874);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      final adapter = _Transport('account-a');
+      final service = HttpResponsibleBreakGateway(adapter, base);
+      final router = GoRouter(
+        initialLocation: '/account/responsible-play',
+        routes: [
+          for (final destination in [
+            AccountDestination.responsible,
+            AccountDestination.takeBreak,
+          ])
+            GoRoute(
+              path: '/account/${destination.slug}',
+              pageBuilder: (_, state) => CustomTransitionPage<void>(
+                key: state.pageKey,
+                opaque: !destination.sheet,
+                barrierColor: destination.sheet
+                    ? SettingsProfileInstanceColors.inviteSheetScrim
+                    : null,
+                child: UiIdentityScope(
+                  routeName: 'account.${destination.slug}',
+                  child: AccountDestinationScreen(destination),
+                ),
+                transitionsBuilder: (context, animation, _, child) =>
+                    destination.sheet
+                    ? AppSheet.routeTransition(context, animation, child)
+                    : child,
+              ),
+            ),
+        ],
+      );
+      addTearDown(router.dispose);
+      final container = ProviderContainer(
+        overrides: [
+          accountMenuGatewayProvider.overrideWithValue(
+            HttpAccountMenuGateway(adapter, base),
+          ),
+          accountOperationsProvider.overrideWithValue(
+            HttpAccountMenuGateway(adapter, base),
+          ),
+          responsibleBreakGatewayProvider.overrideWithValue(service),
+        ],
+      );
+      addTearDown(container.dispose);
+      container.read(sessionScopeProvider.notifier).advance('account-a');
+      container
+          .read(sessionControllerProvider.notifier)
+          .update(SessionStatus.signedIn);
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: MaterialApp.router(
+            routerConfig: router,
+            locale: const Locale('fa'),
+            theme: AppThemeFactory.build(
+              brightness: Brightness.dark,
+              skin: productSkin,
+            ),
+            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            supportedLocales: AppLocalizations.supportedLocales,
+            builder: (context, child) =>
+                RepaintBoundary(key: evidence, child: child),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await captureSettings(tester, 'p4-responsible-data-fa');
+      await tester.tap(find.text('سقف بازی روزانه'));
+      await tester.pumpAndSettle();
+      await captureSettings(tester, 'p4-daily-limit-fa');
+      router.go('/account/take-a-break');
+      await tester.pumpAndSettle();
+      await captureSettings(tester, 'p4-take-break-data-fa');
+    });
+  }
 }
