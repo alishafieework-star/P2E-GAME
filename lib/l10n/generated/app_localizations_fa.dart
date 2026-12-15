@@ -798,7 +798,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authPasswordStrong => 'قوی';
 
   @override
-  String get authPasswordRuleLength => '۸ تا ۱۲۸ نویسه';
+  String get authPasswordRuleLength => 'دست‌کم ۸ کاراکتر';
 
   @override
   String get authPasswordRuleNumber => 'دست‌کم یک عدد';

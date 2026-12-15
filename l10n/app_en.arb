@@ -762,10 +762,10 @@
   "authPasswordFair": "Fair",
   "authPasswordGood": "Good",
   "authPasswordStrong": "Strong",
-  "authPasswordRuleLength": "8–128 characters",
+  "authPasswordRuleLength": "8+ characters",
   "authPasswordRuleNumber": "At least a number",
   "authPasswordRuleCase": "Upper & lowercase",
-  "authPasswordRuleSymbol": "A symbol (#, !, @, ...)",
+  "authPasswordRuleSymbol": "A symbol (#, !, @…)",
   "@authTitle": {
     "description": "Auth Entry copy; provisional errors/legal copy pending owner review."
   },

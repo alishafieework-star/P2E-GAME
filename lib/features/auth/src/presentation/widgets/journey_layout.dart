@@ -89,7 +89,7 @@ class JourneyHeader extends StatelessWidget {
             SizedBox(height: large ? 0 : HtmlJourneyTokens.jlTextGap),
             ConstrainedBox(
               constraints: const BoxConstraints(
-                maxWidth: HtmlJourneyTokens.jlBodyMax,
+                maxWidth: JourneyFigmaTokens.bodyMax,
               ),
               child: Text.rich(
                 body ?? TextSpan(text: bodyText),

@@ -6,6 +6,10 @@ abstract final class JourneyFigmaTokens {
   /// Call-to-action frame padding: the 370px button sits 16px from each edge.
   static const ctaInset = 16.0;
 
+  /// Width of the centered Text Label under a journey title (Figma 322px,
+  /// FA 21061:3655 and EN 20433:178591).
+  static const bodyMax = 322.0;
+
   /// Allow Notifications: the bell is a 48px icon inside the 96px circle.
   static const bellIcon = 48.0;
 

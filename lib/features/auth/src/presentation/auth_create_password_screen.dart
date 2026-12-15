@@ -1,3 +1,5 @@
+import 'latin_field_align.dart';
+
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -397,6 +399,7 @@ class _AuthCreatePasswordScreenState
                       options: FieldInputOptions(
                         // PHYSICAL: keep the password editor LTR in Persian.
                         textDirection: TextDirection.ltr,
+                        textAlign: latinFieldAlign(context),
                         controller: password,
                         focusNode: passwordFocus,
                         hint: strings.authCreatePasswordHint,
@@ -418,6 +421,7 @@ class _AuthCreatePasswordScreenState
                       options: FieldInputOptions(
                         // PHYSICAL: keep the confirmation editor LTR in Persian.
                         textDirection: TextDirection.ltr,
+                        textAlign: latinFieldAlign(context),
                         controller: confirm,
                         focusNode: confirmFocus,
                         hint: strings.authCreateConfirmHint,

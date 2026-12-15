@@ -1,3 +1,5 @@
+import 'latin_field_align.dart';
+
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -134,6 +136,7 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
                         options: FieldInputOptions(
                           // PHYSICAL: keep the password editor LTR in Persian.
                           textDirection: TextDirection.ltr,
+                          textAlign: latinFieldAlign(context),
                           controller: password,
                           focusNode: focus,
                           hint: strings.authPasswordHint,

@@ -40,8 +40,10 @@ class PasswordStrength extends StatelessWidget {
     final metColor = HtmlJourneyTokens.success;
     final rules = [
       (PasswordRules.longEnough(password), longLabel),
-      (PasswordRules.hasNumber(password), numberLabel),
+      // Figma order (EN 20433:178591, FA 21061:3950): length, case, number,
+      // symbol.
       (PasswordRules.hasMixedCase(password), caseLabel),
+      (PasswordRules.hasNumber(password), numberLabel),
       (PasswordRules.hasSymbol(password), symbolLabel),
     ];
     return Column(

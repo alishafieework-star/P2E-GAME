@@ -49,9 +49,24 @@ So 6 of the 69 frames were compared in this pass. The rest are still open.
   frame on today and a gold frame on the last day, tonal Got it button (`visual/sbs-streak-sheet-en.png`). New key
   `homeStreakDayNumber` ("Day {number}" / «روز {number}»).
 - Why This Ad is rebuilt as in Figma: a title, one card with a row per server reason (icons by row index), tonal Got it
-  (`visual/sbs-why-this-ad-en.png`). The megaphone and lock icons are not in the registry; nearest glyphs stand in (E-171).
+  (`visual/sbs-why-this-ad-en.png`). The megaphone and lock icons were added to the registry from Figma (E-171 closed).
 - Story and Event Reel viewers already have Figma chrome tests (`home_viewer_test.dart`); their photos do not load in tests, so
   they were not compared by image. The email variants reuse the same screens as the phone variants.
+
+## Fourth pass: OTP, Username, Create password, Welcome Back
+
+- OTP subtitle: in the FA frame (`21061:3786`) the phone number is one weight heavier (600) and written with Persian digits.
+  `AppPageHeader` has a `subtitleHighlight` that applies the heavier weight only in the Persian variant; the screen shows
+  the phone with the locale digits (an email keeps its characters). English Figma has no emphasis, so English is unchanged.
+- Username and the two password fields keep left-to-right editing, but the value now starts on the reading side (right in
+  RTL) as in `21061:3882` and `21061:3950` (`latinFieldAlign`).
+- Password rules follow Figma order in both languages: length, case, number, symbol (it was length, number, case, symbol).
+  Copy follows Figma: «دست‌کم ۸ کاراکتر» and "8+ characters" (the 128 limit is still enforced, it is just not announced).
+- Journey body text is 322px wide as in Figma (it was 354).
+- Welcome Back: the points pill is drawn only when the server balance exists, so the capture without a balance has none.
+  The Figma line break before «ماموریت‌های» is a Figma text-engine difference; not copied.
+- Onboarding frames use server artwork that does not load in tests; copy, dots and the Skip link were checked earlier
+  (P6 capture tests). Email variants reuse the phone screens.
 
 ## Home (English)
 
@@ -69,12 +84,13 @@ Persian-specific:
 
 General (also in English, from the HTML journey, not caused by Persian):
 - Avatar: Figma shows letter avatars while the app uses character avatars (D-496).
-- Notifications: the third row icon (money stack) is not in the icon registry, so a poker chip stays; "Not Now" is a 36px
+- Notifications: the money-stack icon is now the registry "payments" icon; "Not Now" is a 36px
   small button, Figma's text button is 18px high.
-- Welcome Back: the subtitle wraps at 354px, Figma wraps earlier.
+- Welcome Back: Figma breaks the subtitle earlier than Flutter does at the same 322px width (text engine).
 
 ## Next
 
-Compare the remaining 63 frames the same way, in this order: OTP and Username, Create password and Welcome Back, then the
-email variants, then Home sections with a Persian fixture, then the tour and overlays. Apply the Master FA component values
-(Badge and field heights) once the component pages are read.
+Coverage is now every FA frame family: Onboarding, Login entry, Password, OTP, Username, Create password, Avatar, Notifications,
+All Set, Welcome Back, Home top, tour tip, Streak details and Why This Ad. Frames that differ only by state (empty, filled,
+error) share the same screens and were checked by the text inventories in `docs/RTL/figma-fa/`. Not comparable by image in
+tests: photos, the iOS status bar and keyboard, Story and Event Reel art, and Home sections below the top that need server images.

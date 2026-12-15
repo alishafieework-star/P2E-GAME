@@ -1542,7 +1542,7 @@ abstract class AppLocalizations {
   /// No description provided for @authPasswordRuleLength.
   ///
   /// In en, this message translates to:
-  /// **'8–128 characters'**
+  /// **'8+ characters'**
   String get authPasswordRuleLength;
 
   /// No description provided for @authPasswordRuleNumber.
@@ -1560,7 +1560,7 @@ abstract class AppLocalizations {
   /// No description provided for @authPasswordRuleSymbol.
   ///
   /// In en, this message translates to:
-  /// **'A symbol (#, !, @, ...)'**
+  /// **'A symbol (#, !, @…)'**
   String get authPasswordRuleSymbol;
 
   /// Placeholder only; Home screen is outside the Auth Entry task.

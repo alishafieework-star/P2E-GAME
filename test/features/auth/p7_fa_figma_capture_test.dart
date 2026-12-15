@@ -19,6 +19,7 @@ void main() {
         AuthStep.allSet,
         AuthStep.welcomeBack,
         AuthStep.username,
+        AuthStep.createPassword,
       ])
         (locale, step),
   ]) {

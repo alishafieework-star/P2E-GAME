@@ -19,6 +19,7 @@ class AppPageHeader extends StatelessWidget {
     this.subtitle,
     this.subtitleNote,
     this.subtitleStatus,
+    this.subtitleHighlight,
     this.runtimeLocator,
   }) : assert(title != ''),
        assert(
@@ -29,9 +30,30 @@ class AppPageHeader extends StatelessWidget {
   final String elementId;
   final String title;
   final String? titleNote, subtitle, subtitleNote, subtitleStatus;
+
+  /// Part of [subtitle] set one weight heavier in the Persian (FA) variant
+  /// (Master FA Page Header `21061:3786`); ignored when it is not found.
+  final String? subtitleHighlight;
   final UiRuntimeLocator? runtimeLocator;
 
   static const _divider = '·';
+
+  List<InlineSpan> _subtitleSpans(bool persian) {
+    final text = subtitle!;
+    final mark = subtitleHighlight;
+    final at = persian && mark != null && mark.isNotEmpty
+        ? text.indexOf(mark)
+        : -1;
+    if (at < 0) return [TextSpan(text: text)];
+    return [
+      TextSpan(text: text.substring(0, at)),
+      TextSpan(
+        text: mark,
+        style: const TextStyle(fontWeight: FontWeight.w600),
+      ),
+      TextSpan(text: text.substring(at + mark!.length)),
+    ];
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -104,7 +126,7 @@ class AppPageHeader extends StatelessWidget {
               Text.rich(
                 TextSpan(
                   children: [
-                    TextSpan(text: subtitle),
+                    ..._subtitleSpans(persian),
                     if (subtitleNote != null && subtitleNote!.isNotEmpty)
                       TextSpan(text: ' $_divider $subtitleNote'),
                     if (subtitleStatus != null && subtitleStatus!.isNotEmpty)

@@ -1,3 +1,5 @@
+import 'latin_field_align.dart';
+
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -176,6 +178,7 @@ class _UsernameScreenState extends ConsumerState<UsernameScreen> {
             options: FieldInputOptions(
               // PHYSICAL: usernames use Latin letters and digits.
               textDirection: TextDirection.ltr,
+              textAlign: latinFieldAlign(context),
               controller: name,
               hint: strings.authUsernameHint,
               supportingText: strings.authUsernameRule,

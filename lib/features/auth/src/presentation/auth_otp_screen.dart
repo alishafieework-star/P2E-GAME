@@ -245,9 +245,16 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
         flow is EmailCodeFlowResult ||
         flow is EmailResetFlowResult;
     final phoneReset = flow is PhoneResetFlowResult;
+    // Figma FA OTP subtitle 21061:3786 shows the phone with Persian digits;
+    // an email keeps the characters it has.
     final shownDestination = reset
         ? compactEmail(state.destination)
-        : state.destination;
+        : email
+        ? state.destination
+        : localizedDigits(
+            state.destination,
+            languageCode: Localizations.localeOf(context).languageCode,
+          );
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final bar =
         AppBarSpec.lookup(AppBarCategory.back, Theme.of(context).brightness) ==
@@ -282,6 +289,7 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
               title: email ? strings.authOtpTitleEmail : strings.authOtpTitle,
               subtitle:
                   '${strings.authOtpSubtitleLead}\u2066$shownDestination\u2069${strings.authOtpSubtitleEnd}',
+              subtitleHighlight: shownDestination,
             ),
             Expanded(
               child: Padding(
