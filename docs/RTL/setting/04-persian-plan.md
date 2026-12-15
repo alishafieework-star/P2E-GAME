@@ -1,6 +1,6 @@
 # Settings Persian plan (phased)
 
-Status: **proposal for owner approval**, 2026-12-15. Nothing in this plan has started. Inputs: `01-frame-inventory.md`, `02-routes-and-flows.md`, `03-l10n-gap.md`, `05-frame-tracker.md`.
+Status: **approved by the owner 2026-12-15** (decisions 1-4 answered, D-505). P0 done the same day; P1 is next. Inputs: `01-frame-inventory.md`, `02-routes-and-flows.md`, `03-l10n-gap.md`, `05-frame-tracker.md`.
 
 Goal: the 89 Settings & Menu FA frames (`21061:171287`) are built in the **existing** components, in Persian (RTL) and English (LTR) from one implementation, matched visually to Figma, with correct motion. Frame by frame: Persian → compare with Figma → fix → tick → next.
 
@@ -54,7 +54,9 @@ Each phase is one PR-sized unit; the next starts after the previous passes its g
 - Read-only Master/FA check of the components Settings uses (rows, switch, sheet, segmented tabs, toast, storage ring, field states): record FA variant differences and any `errata.md` items.
 - Frame tracker (`05-frame-tracker.md`) and the side-by-side comparison harness: one capture test per phase that renders each route in `fa` at 402×874, Dark, next to the Figma screenshot (extends `p7_fa_figma_capture_test.dart`); fixtures only from fixtures, never fake product data in widgets.
 - Convert the 474 missing keys into per-screen lists with the FA copy read from Figma (`figma-fa/settings-*.md`), so ARB entries are not typed from memory.
-- Extend the architecture check so Settings files fail on new physical APIs without `// PHYSICAL:`.
+- The R17 guard (`tool/check_localization.dart`, run by `check_architecture`) already covers `lib/features`, so new physical APIs and `languageCode ==` in Settings fail the check. What is left is legacy: **8 language branches in 5 Account files** (`account_destinations.dart:892`, `account_menu_screen.dart:378`, `account_reference_pages.dart:26,33`, `account_responsible_usage.dart:155`, `account_settings_v2_body.dart:61,231,232`) that violate R1. Each is removed in the phase that owns the file (P1 menu and reference pages, P2 settings body, P4 responsible usage) and the legacy limit in the tool is lowered in the same commit.
+- Comparison method (no generic harness): the emulator with the live backend and `adb screencap` at 402x874 Dark next to the Figma `get_screenshot` of the FA frame, as in the Home pass. States the emulator cannot reach (sheets with errors, keyboard, camera, map) use a per-screen capture test that writes to `build/` (never a golden). Evidence images go to `docs/RTL/setting/visual/`.
+- Persian copy is extracted from Figma per phase, right before the phase (text nodes of that phase's FA frames, with node ids), into `docs/RTL/setting/figma-fa/<phase>.md`.
 - Owner decisions needed (section 5).
 
 ### P1. Menu shell and profile pages (16 frames) — mostly verification
