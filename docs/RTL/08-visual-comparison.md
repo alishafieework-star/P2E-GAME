@@ -48,7 +48,10 @@ So 6 of the 69 frames were compared in this pass. The rest are still open.
 - Daily Streak details sheet is rebuilt as in Figma: seven day tiles in rows of four and three, a check or a coin, a blue
   frame on today and a gold frame on the last day, tonal Got it button (`visual/sbs-streak-sheet-en.png`). New key
   `homeStreakDayNumber` ("Day {number}" / «روز {number}»).
-- Not compared yet: Why This Ad, Story, Event Reel and the email variants.
+- Why This Ad is rebuilt as in Figma: a title, one card with a row per server reason (icons by row index), tonal Got it
+  (`visual/sbs-why-this-ad-en.png`). The megaphone and lock icons are not in the registry; nearest glyphs stand in (E-171).
+- Story and Event Reel viewers already have Figma chrome tests (`home_viewer_test.dart`); their photos do not load in tests, so
+  they were not compared by image. The email variants reuse the same screens as the phone variants.
 
 ## Home (English)
 

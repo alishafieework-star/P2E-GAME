@@ -47,4 +47,11 @@ abstract final class JourneyFigmaTokens {
   static const streakBodyLine = 20.0;
   static const streakGlyph = 24.0;
   static const streakGlyphInner = 16.0;
+
+  /// Why This Ad sheet `20433:182095`: one card, a row per reason.
+  static const whyAdGap = 16.0;
+  static const whyAdHairline = 2.0;
+  static const whyAdPadH = 16.0;
+  static const whyAdPadV = 12.0;
+  static const whyAdIconGap = 12.0;
 }
