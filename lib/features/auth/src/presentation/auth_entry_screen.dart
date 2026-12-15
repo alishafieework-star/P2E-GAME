@@ -10,6 +10,7 @@ import '../../../../l10n/generated/app_localizations.dart';
 
 import 'package:mygame_p2e/shared/formatting/digits.dart';
 
+import '../../../../shared/formatting/phone_input.dart';
 import '../../../../shared/formatting/rewards.dart';
 import '../../../../shared/preferences/device_preferences.dart';
 import '../../../../shared/platform/external_links.dart';
@@ -299,7 +300,11 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
                             ? 'A'
                             : String.fromCharCode(rememberedLabel.runes.first),
                         label: strings.authContinueAs,
-                        identifier: rememberedLabel,
+                        identifier: formatPhoneInput(
+                          rememberedLabel,
+                          languageCode: Localizations.localeOf(context)
+                              .languageCode,
+                        ),
                         changeLabel: strings.authNotYou,
                         identifierKey: const ValueKey('auth.continue-as.label'),
                         changeKey: const ValueKey('auth.not-you'),
@@ -336,6 +341,12 @@ class _AuthEntryScreenState extends ConsumerState<AuthEntryScreen>
                       hint: strings.authHint,
                       supportingText: helper,
                       enabled: !state.busy,
+                      inputFormatters: [
+                        PhoneInputFormatter(
+                          languageCode: Localizations.localeOf(context)
+                              .languageCode,
+                        ),
+                      ],
                       feedback: state.lockSeconds > 0
                           ? FieldFeedback.error(
                               rateLimitCountdown(context, state.lockSeconds),

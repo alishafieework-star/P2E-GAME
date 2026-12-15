@@ -7,6 +7,8 @@ import 'package:mygame_p2e/features/auth/auth.dart';
 import 'package:mygame_p2e/features/auth/src/presentation/entry/widgets/auth_entry_widgets.dart';
 import 'package:p2e_design_system/design_system.dart';
 
+import 'package:mygame_p2e/shared/formatting/phone_input.dart';
+
 import '../../support/auth_harness.dart';
 
 void main() {
@@ -95,7 +97,20 @@ void main() {
                 expect(focus.hasPrimaryFocus, isTrue);
                 expect(tester.testTextInput.hasAnyClients, isTrue);
                 expect(tester.testTextInput.isVisible, isTrue);
-                expect(original.widget.controller.value, value);
+                // D-503: a phone is regrouped (and shown in the locale's
+                // digits) by the field's formatter.
+                final shown = formatPhoneInput(raw, languageCode: locale);
+                expect(
+                  original.widget.controller.value,
+                  shown == raw
+                      ? value
+                      : TextEditingValue(
+                          text: shown,
+                          selection: TextSelection.collapsed(
+                            offset: shown.length,
+                          ),
+                        ),
+                );
                 expect(
                   tester.testTextInput.log.map((call) => call.method),
                   isNot(contains('TextInput.hide')),

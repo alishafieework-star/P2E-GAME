@@ -209,13 +209,15 @@ void main() {
     );
   }
 
-  testWidgets('continue as shows the stored number unchanged', (tester) async {
+  testWidgets('continue as shows the stored number in the D-503 groups', (
+    tester,
+  ) async {
     addTearDown(tester.view.reset);
     await showRemembered(tester, brightness: Brightness.light);
     final number = tester.widget<Text>(
       find.byKey(const ValueKey('auth.continue-as.label')),
     );
-    expect(number.data, '\u2066$rememberedPhone\u2069');
+    expect(number.data, '\u20660912 12 34 567\u2069');
     expect(number.maxLines, 1);
     expect(number.style!.letterSpacing, 0);
     expect(find.text('Continue as'), findsOneWidget);
@@ -223,7 +225,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('continue as keeps the stored digits in Persian layout', (
+  testWidgets('continue as shows Persian digits in Persian layout', (
     tester,
   ) async {
     addTearDown(tester.view.reset);
@@ -231,8 +233,7 @@ void main() {
     final number = tester.widget<Text>(
       find.byKey(const ValueKey('auth.continue-as.label')),
     );
-    expect(number.data, contains(rememberedPhone));
-    expect(find.textContaining('۰۹۱۲'), findsNothing);
+    expect(number.data, contains('۰۹۱۲ ۱۲ ۳۴ ۵۶۷'));
     expect(tester.takeException(), isNull);
   });
 

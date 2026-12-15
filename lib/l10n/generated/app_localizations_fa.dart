@@ -559,7 +559,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authContinueEmail => 'ادامه با ایمیل';
 
   @override
-  String get authPhoneHelper => 'یک کد یک‌بارمصرف برایت پیامک می‌کنیم';
+  String get authPhoneHelper => 'ایمیل یا شماره موبایل را وارد کنید.';
 
   @override
   String get authEmailHelper =>
@@ -2142,7 +2142,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get authContinueAs => 'ادامه به‌عنوان';
 
   @override
-  String get authNotYou => 'تو نیستی؟';
+  String get authNotYou => 'تغییر';
 
   @override
   String get legalTerms => 'شرایط و قوانین';
