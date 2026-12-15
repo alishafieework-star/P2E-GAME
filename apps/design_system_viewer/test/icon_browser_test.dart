@@ -123,7 +123,7 @@ void main() {
         expect(find.text(l.emptyState), findsOneWidget);
         await tester.tap(find.byKey(const ValueKey('icons-reset')));
         await tester.pumpAndSettle();
-        expect(find.text(l.iconLibraryCounts(105, 210)), findsOneWidget);
+        expect(find.text(l.iconLibraryCounts(108, 216)), findsOneWidget);
         expect(tester.takeException(), isNull);
       },
     );
