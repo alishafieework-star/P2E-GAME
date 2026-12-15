@@ -6,7 +6,6 @@ import '../../../../core/errors/app_failure.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/balance/balance.dart';
 import '../../../../shared/formatting/digits.dart';
-import '../../../../shared/formatting/phone_input.dart';
 import '../../../../shared/formatting/initials.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../../../../shared/navigation/app_locations.dart';
@@ -15,6 +14,7 @@ import '../../../../shared/profile/profile.dart';
 import '../../../../shared/session/session.dart';
 import '../../../../shared/tokens/stat_verify_tokens.dart';
 import '../../../../shared/widgets/stat_tile.dart';
+import 'account_contact_text.dart';
 import 'account_destinations.dart';
 import 'account_menu_providers.dart';
 import 'identity_verification_controller.dart';
@@ -107,15 +107,6 @@ class AccountMenuV2Screen extends ConsumerWidget {
     String display(String? value) => value == null || value.trim().isEmpty
         ? unknown
         : localizedDigits(value, languageCode: language);
-    // D-503: a phone is grouped and shown in the locale numerals; any other
-    // contact (an email) is shown exactly as the server sent it.
-    String contactText(String? value) {
-      final text = value?.trim();
-      if (text == null || text.isEmpty) return unknown;
-      final grouped = formatPhoneInput(text, languageCode: language);
-      return grouped == text ? text : grouped;
-    }
-
     final name =
         data.username ??
         profile?.username ??
@@ -194,7 +185,11 @@ class AccountMenuV2Screen extends ConsumerWidget {
       identity: AccountMenuIdentityCard(
         elementId: 'account.menu.identity',
         name: display(name),
-        contact: contactText(data.contact),
+        contact: accountContactText(
+          data.contact,
+          languageCode: language,
+          unknown: unknown,
+        ),
         initial: profileInitial(name ?? ''),
         editLabel: s.accountDetailEdit,
         switchLabel: s.accountMenuSwitch,

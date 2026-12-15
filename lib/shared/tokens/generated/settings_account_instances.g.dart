@@ -90,7 +90,7 @@ abstract final class SettingsAccountInstanceText {
     TextStyle(
       fontFamily: BundledTypography.family(persian: persian),
       fontSize: 12,
-      height: 14 / 12,
+      height: persian ? 16 / 12 : 14 / 12,
       fontWeight: FontWeight.w600,
       letterSpacing: persian ? null : -0.48,
     ),
@@ -126,7 +126,7 @@ abstract final class SettingsAccountInstanceText {
         TextStyle(
           fontFamily: BundledTypography.family(persian: persian),
           fontSize: 16,
-          height: 20 / 16,
+          height: persian ? 24 / 16 : 20 / 16,
           fontWeight: FontWeight.w600,
           letterSpacing: persian ? null : -0.64,
         ),
@@ -138,7 +138,7 @@ abstract final class SettingsAccountInstanceText {
         TextStyle(
           fontFamily: BundledTypography.family(persian: persian),
           fontSize: 12,
-          height: 14 / 12,
+          height: persian ? 18 / 12 : 14 / 12,
           fontWeight: FontWeight.w400,
           letterSpacing: persian ? null : -0.48,
         ),
@@ -162,7 +162,7 @@ abstract final class SettingsAccountInstanceText {
         TextStyle(
           fontFamily: BundledTypography.family(persian: persian),
           fontSize: 14,
-          height: 18 / 14,
+          height: persian ? 22 / 14 : 18 / 14,
           fontWeight: FontWeight.w500,
           letterSpacing: persian ? null : -0.56,
         ),
@@ -186,7 +186,7 @@ abstract final class SettingsAccountInstanceText {
         TextStyle(
           fontFamily: BundledTypography.family(persian: persian),
           fontSize: 16,
-          height: 20 / 16,
+          height: persian ? 24 / 16 : 20 / 16,
           fontWeight: FontWeight.w500,
           letterSpacing: persian ? null : -0.64,
         ),
@@ -197,7 +197,7 @@ abstract final class SettingsAccountInstanceText {
     TextStyle(
       fontFamily: BundledTypography.family(persian: persian),
       fontSize: 14,
-      height: 18 / 14,
+      height: persian ? 22 / 14 : 18 / 14,
       fontWeight: FontWeight.w400,
       letterSpacing: persian ? null : -0.56,
     ),

@@ -28,6 +28,7 @@ import 'package:mygame_p2e/features/games/games_data.dart';
 import 'package:mygame_p2e/features/player_profile/player_profile.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_switcher_sheet.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
+import 'package:mygame_p2e/shared/formatting/phone_input.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -455,9 +456,12 @@ void main() {
       await h.load();
       await h.addSecond();
       final roster = await h.load();
-      final firstContact = roster.accounts
-          .firstWhere((account) => account.id == h.first.id)
-          .contact;
+      // The Switch Account rows show the grouped phone (D-503).
+      final firstContact = formatPhoneInput(
+        roster.accounts
+            .firstWhere((account) => account.id == h.first.id)
+            .contact,
+      );
       final router = GoRouter(
         initialLocation: '/account',
         routes: [

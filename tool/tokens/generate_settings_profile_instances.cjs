@@ -1,6 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {execFileSync} = require('node:child_process');
+const {heightExpression} = require('./lib/persian_line_height.cjs');
 const root = path.resolve(__dirname, '../..');
 const sourcePath = 'design/figma/2026-12-01_settings-profile-instances/appearance.json';
 const source = JSON.parse(fs.readFileSync(path.join(root, sourcePath), 'utf8'));
@@ -77,7 +78,7 @@ for (const [key, value] of Object.entries(source.text)) {
   lines.push('/// ' + value.sourceName,
     'static TextStyle ' + key + '({required bool persian}) => BundledTypography.resolve(TextStyle(',
     'fontFamily: BundledTypography.family(persian: persian),',
-    'fontSize: ' + value.size + ',height: ' + value.lineHeight + '/' + value.size + ',fontWeight: FontWeight.w' + value.weight + ',',
+    'fontSize: ' + value.size + ',height: ' + heightExpression(value.sourceName, value.size, value.lineHeight) + ',fontWeight: FontWeight.w' + value.weight + ',',
     'letterSpacing: persian ? null : ' + value.size * value.trackingPercent / 100 + ',',
     '));');
 }

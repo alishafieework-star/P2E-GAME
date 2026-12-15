@@ -19,7 +19,7 @@ abstract final class SettingsMenuItemText {
     TextStyle(
       fontFamily: BundledTypography.family(persian: persian),
       fontSize: 16,
-      height: 20 / 16,
+      height: persian ? 24 / 16 : 20 / 16,
       fontWeight: FontWeight.w500,
       letterSpacing: persian ? null : -0.64,
     ),

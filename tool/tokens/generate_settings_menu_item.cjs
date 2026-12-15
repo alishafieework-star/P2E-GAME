@@ -2,6 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 
+const {heightExpression} = require('./lib/persian_line_height.cjs');
 const root = path.resolve(__dirname, '../..');
 const sourcePath = 'design/figma/2026-11-29_settings-menu-item-instance/menu_item.json';
 const source = JSON.parse(fs.readFileSync(path.join(root, sourcePath), 'utf8'));
@@ -35,7 +36,7 @@ const raw = [
   '    TextStyle(',
   '      fontFamily: BundledTypography.family(persian: persian),',
   `      fontSize: ${label.size},`,
-  `      height: ${label.lineHeight} / ${label.size},`,
+  `      height: ${heightExpression(label.styleName, label.size, label.lineHeight)},`,
   `      fontWeight: FontWeight.w${label.weight},`,
   `      letterSpacing: persian ? null : ${label.size * label.letterSpacingPercent / 100},`,
   '    ),',

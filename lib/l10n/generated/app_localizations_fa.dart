@@ -3256,7 +3256,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountMenuSwitchBodyV2 =>
-      'حسابت را انتخاب کن یا حساب دیگری اضافه کن.';
+      'یک حساب را برای ادامه انتخاب کن یا حساب دیگری اضافه کن.';
 
   @override
   String get accountMenuTerms => 'شرایط استفاده';
@@ -3294,7 +3294,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountMenuExitBodyV2 =>
-      'دفعهٔ بعد با حساب کاربری و رمز عبور یا کد یک‌بارمصرف وارد می‌شی.';
+      'دفعهٔ بعد با حسابت و رمز عبور یا کد یک‌بارمصرف وارد می‌شوی.';
 
   @override
   String get accountDetailEdit => 'ویرایش پروفایل';
@@ -3946,11 +3946,11 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailDelete => 'حذف حساب';
 
   @override
-  String get accountDetailNeedHelp => 'کمک می‌خواهید؟';
+  String get accountDetailNeedHelp => 'کمک می‌خواهی؟';
 
   @override
   String get accountDetailHelpBody =>
-      'کد به دستت نمی‌رسد یا حسابت قفل شده؟ تیم پشتیبانی هر روز از ۹ تا ۲۱ در گفت‌وگوی درون برنامه پاسخ می‌دهد.';
+      'کد نمی‌رسد یا قفل شدی؟ تیم پشتیبانی هر روز ۹ تا ۲۱ در چت داخل اپ پاسخ می‌دهد.';
 
   @override
   String get accountDetailContact => 'تماس با پشتیبانی';
@@ -3959,7 +3959,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailAddAccount => 'افزودن حساب دیگر';
 
   @override
-  String get accountDetailExitTitle => 'از حساب خارج می‌شوید؟';
+  String get accountDetailExitTitle => 'خارج می‌شوی؟';
 
   @override
   String get accountDetailExitBody =>

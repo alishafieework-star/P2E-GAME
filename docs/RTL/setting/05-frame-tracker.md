@@ -10,11 +10,11 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 |---|---|---|---|---|---|---|---|---|---|
 | x | `21061:171289` | Account Menu | Main page | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 | x | `21061:171351` | Account Menu (Expand) | Main page | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
-|   | `21061:171414` | Account Menu - Switch Account | Switch Account | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
+| x | `21061:171414` | Account Menu - Switch Account | Switch Account | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 |   | `21061:171506` | Profile Page | Profile | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
 |   | `21061:171585` | Profile Page (Expand) | Profile | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:171719` | Account Menu - Help & Support | Help & Support | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:171794` | Account Menu - Sign Out | Sign Out | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
+| x | `21061:171719` | Account Menu - Help & Support | Help & Support | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:171794` | Account Menu - Sign Out | Sign Out | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 |   | `21061:171869` | Profile - Edit Profile | Profile › Edit Profile | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
 |   | `21061:171931` | Profile - Edit Profile · Keyboard | Profile › Edit Profile | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
 |   | `21061:171993` | Profile - Edit Profile (Expand) | Profile › Edit Profile | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |

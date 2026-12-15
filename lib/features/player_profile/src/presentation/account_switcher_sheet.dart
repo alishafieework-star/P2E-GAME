@@ -5,6 +5,7 @@ import '../../../../core/errors/app_failure.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/widgets/section_error.dart';
 import '../domain/account_sessions.dart';
+import 'account_contact_text.dart';
 import 'account_menu_providers.dart';
 import 'account_switcher_controller.dart';
 import 'widgets/account_sheet_host.dart';
@@ -73,7 +74,11 @@ class AccountSwitcherSheet extends ConsumerWidget {
                 AccountSwitcherRow(
                   elementId: 'account.switch.row:$i',
                   name: value.roster.accounts[i].username,
-                  contact: value.roster.accounts[i].contact,
+                  contact: accountContactText(
+                    value.roster.accounts[i].contact,
+                    languageCode: Localizations.localeOf(context).languageCode,
+                    unknown: s.homeValueUnknown,
+                  ),
                   initial:
                       value
                           .roster
