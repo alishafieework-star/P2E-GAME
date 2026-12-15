@@ -152,6 +152,23 @@ class LinkText extends StatelessWidget {
   Widget build(BuildContext context) {
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final style = AuthTextTokens.byName['English/Muted/Label-Small']!;
+    // R11: inline widgets are laid out left to right inside an RTL paragraph,
+    // together with the words between them, which reverses the links (Figma
+    // FA 21061:2445 reads terms first). In RTL the run from the first to the
+    // last link is reversed so it reads in logical order. Focus order keeps
+    // the logical index.
+    final ordered = [for (final (i, s) in segments.indexed) (i, s)];
+    if (Directionality.of(context) == TextDirection.rtl) {
+      final first = segments.indexWhere((s) => s.onTap != null);
+      final last = segments.lastIndexWhere((s) => s.onTap != null);
+      if (first >= 0 && last > first) {
+        ordered.setRange(
+          first,
+          last + 1,
+          ordered.sublist(first, last + 1).reversed.toList(),
+        );
+      }
+    }
     return _identity(
       context,
       elementId,
@@ -161,7 +178,7 @@ class LinkText extends StatelessWidget {
         child: Text.rich(
           TextSpan(
             children: [
-              for (final (index, segment) in segments.indexed)
+              for (final (index, segment) in ordered)
                 if (segment.onTap == null)
                   TextSpan(text: segment.text)
                 else

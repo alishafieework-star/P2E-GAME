@@ -72,7 +72,7 @@ class RewardPill extends StatelessWidget {
                   children: [
                     Text(
                       amount,
-                      textDirection: TextDirection.ltr,
+                      // R9: no forced LTR; the plus renders at the reading start.
                       style: AuthTextTokens
                           .byName['English/Baseline/Number-Large']!
                           .copyWith(color: roles.color('On Surface/Emphasis')),

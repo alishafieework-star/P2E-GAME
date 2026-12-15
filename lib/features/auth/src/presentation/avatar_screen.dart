@@ -169,6 +169,9 @@ class _AvatarScreenState extends State<AvatarScreen> {
             ),
             const SizedBox(height: HtmlJourneyTokens.avTopGap),
             Row(
+              // PHYSICAL: @username is one left-to-right unit in every language
+              // (R9, Figma FA 21061:4058).
+              textDirection: TextDirection.ltr,
               mainAxisSize: MainAxisSize.min,
               children: [
                 Text(

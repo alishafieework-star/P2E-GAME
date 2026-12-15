@@ -72,7 +72,8 @@ class PriceTag extends StatelessWidget {
           child: Text(
             amount,
             key: const ValueKey('price-tag-amount'),
-            textDirection: TextDirection.ltr,
+            // R9: the sign keeps its logical place; a forced LTR run would
+            // put the plus on the wrong side in RTL (Figma 21039:158683).
             style: amountStyle,
           ),
         ),
