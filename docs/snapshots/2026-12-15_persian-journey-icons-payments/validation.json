@@ -1,0 +1,16 @@
+{
+  "renderer": "flutter_svg / vector_graphics",
+  "scope": "Original Payments pair; decode, paint and shared renderer only; no golden or designer approval.",
+  "versions": {
+    "18835:17660": {
+      "sha256": "eeffebc2e664603d58ccb304559254ef4b58d3453460448bf3467c76b704a446",
+      "rendered": true,
+      "nonempty": true
+    },
+    "18835:17661": {
+      "sha256": "403160c37e1d337c9ee78b0e84e5e539766c6d5fc7b55c3ee3c55646ab30e9af",
+      "rendered": true,
+      "nonempty": true
+    }
+  }
+}

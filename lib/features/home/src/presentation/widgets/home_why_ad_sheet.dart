@@ -19,12 +19,10 @@ class HomeWhyAdSheet extends StatelessWidget {
   final List<String> paragraphs;
   final VoidCallback onConfirm;
 
-  /// Megaphone and lock are not in the icon registry yet (E-171); the nearest
-  /// registry glyphs stand in until the designer adds them.
   static const _icons = [
-    AppIconId.releaseAlert,
+    AppIconId.campaign,
     AppIconId.stadiaController,
-    AppIconId.visibilityOff,
+    AppIconId.lock,
     AppIconId.star,
   ];
 

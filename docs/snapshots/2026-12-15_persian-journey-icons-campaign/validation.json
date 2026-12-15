@@ -1,0 +1,16 @@
+{
+  "renderer": "flutter_svg / vector_graphics",
+  "scope": "Original Campaign pair; decode, paint and shared renderer only; no golden or designer approval.",
+  "versions": {
+    "19420:10": {
+      "sha256": "cb415e7f0227b47fa98d500d1805988e77515801bf33d0e7de6e9110cfb2bd7f",
+      "rendered": true,
+      "nonempty": true
+    },
+    "19420:31": {
+      "sha256": "16cf0e3faefa0fe80db63389d65d7f7786b530b9a96b07df2c86581be789d447",
+      "rendered": true,
+      "nonempty": true
+    }
+  }
+}

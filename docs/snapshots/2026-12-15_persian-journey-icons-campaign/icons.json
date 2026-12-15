@@ -1,0 +1,93 @@
+{
+  "concepts": [
+    {
+      "key": "icon.campaign",
+      "id": "campaign",
+      "dartId": "campaign",
+      "rawName": "Campaign",
+      "aliases": [
+        "campaign"
+      ],
+      "mirrorInRtl": false,
+      "styles": [
+        "fill",
+        "outline"
+      ],
+      "missingStyles": []
+    }
+  ],
+  "versions": [
+    {
+      "logicalKey": "icon.campaign",
+      "iconId": "campaign",
+      "dartId": "campaign",
+      "style": "outline",
+      "fileKey": "bhvCKliwxvkI59IYMt0MpU",
+      "nodeId": "19420:10",
+      "rawName": "Icon=Campaign",
+      "setId": "14466:880",
+      "setName": "Outline",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "variantProperties": {
+        "Icon": "Campaign"
+      },
+      "componentPropertyDefinitionsRef": "14466:880",
+      "description": "",
+      "documentationLinks": [],
+      "originalColors": [
+        "white"
+      ],
+      "features": [
+        "path",
+        "svg"
+      ],
+      "monochrome": true,
+      "file": "icons/outline/campaign.svg",
+      "assetPath": "assets/icons/system/outline/campaign.svg",
+      "sha256": "cb415e7f0227b47fa98d500d1805988e77515801bf33d0e7de6e9110cfb2bd7f",
+      "extractionStatus": "exported",
+      "renderStatus": "renderer-validated",
+      "issue": null,
+      "derived": false,
+      "sourceSnapshot": "docs/snapshots/2026-12-15_persian-journey-icons-campaign"
+    },
+    {
+      "logicalKey": "icon.campaign",
+      "iconId": "campaign",
+      "dartId": "campaign",
+      "style": "fill",
+      "fileKey": "bhvCKliwxvkI59IYMt0MpU",
+      "nodeId": "19420:31",
+      "rawName": "Icon=Campaign",
+      "setId": "14466:925",
+      "setName": "Fill",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "variantProperties": {
+        "Icon": "Campaign"
+      },
+      "componentPropertyDefinitionsRef": "14466:925",
+      "description": "",
+      "documentationLinks": [],
+      "originalColors": [
+        "white"
+      ],
+      "features": [
+        "path",
+        "svg"
+      ],
+      "monochrome": true,
+      "file": "icons/fill/campaign.svg",
+      "assetPath": "assets/icons/system/fill/campaign.svg",
+      "sha256": "16cf0e3faefa0fe80db63389d65d7f7786b530b9a96b07df2c86581be789d447",
+      "extractionStatus": "exported",
+      "renderStatus": "renderer-validated",
+      "issue": null,
+      "derived": false,
+      "sourceSnapshot": "docs/snapshots/2026-12-15_persian-journey-icons-campaign"
+    }
+  ]
+}

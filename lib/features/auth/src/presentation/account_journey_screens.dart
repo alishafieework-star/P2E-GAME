@@ -109,7 +109,7 @@ class NotificationsScreen extends ConsumerWidget {
           for (final row in [
             (AppIconId.targetCheck, strings.authNotifyMission),
             (AppIconId.calendar, strings.authNotifyDaily),
-            (AppIconId.pokerChip, strings.authNotifyPayment),
+            (AppIconId.payments, strings.authNotifyPayment),
           ])
             JourneyItem(
               // Figma 20433:179110: outline icons in On Surface/Base.

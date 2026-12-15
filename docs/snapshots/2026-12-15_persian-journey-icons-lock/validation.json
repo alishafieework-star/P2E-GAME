@@ -1,0 +1,16 @@
+{
+  "renderer": "flutter_svg / vector_graphics",
+  "scope": "Original Lock pair; decode, paint and shared renderer only; no golden or designer approval.",
+  "versions": {
+    "18913:9883": {
+      "sha256": "229cda07e914f7704997b844657c0131152fa33cd81ae71db29c46348738ea2a",
+      "rendered": true,
+      "nonempty": true
+    },
+    "18913:9889": {
+      "sha256": "5f54c4dde93d22994922a3456a6a8ac6487a3062ba38cf7f49a30e06ed0a73c8",
+      "rendered": true,
+      "nonempty": true
+    }
+  }
+}

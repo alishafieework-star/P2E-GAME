@@ -1,0 +1,93 @@
+{
+  "concepts": [
+    {
+      "key": "icon.lock",
+      "id": "lock",
+      "dartId": "lock",
+      "rawName": "Lock",
+      "aliases": [
+        "lock"
+      ],
+      "mirrorInRtl": false,
+      "styles": [
+        "fill",
+        "outline"
+      ],
+      "missingStyles": []
+    }
+  ],
+  "versions": [
+    {
+      "logicalKey": "icon.lock",
+      "iconId": "lock",
+      "dartId": "lock",
+      "style": "outline",
+      "fileKey": "bhvCKliwxvkI59IYMt0MpU",
+      "nodeId": "18913:9883",
+      "rawName": "Icon=Lock",
+      "setId": "14466:880",
+      "setName": "Outline",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "variantProperties": {
+        "Icon": "Lock"
+      },
+      "componentPropertyDefinitionsRef": "14466:880",
+      "description": "",
+      "documentationLinks": [],
+      "originalColors": [
+        "white"
+      ],
+      "features": [
+        "path",
+        "svg"
+      ],
+      "monochrome": true,
+      "file": "icons/outline/lock.svg",
+      "assetPath": "assets/icons/system/outline/lock.svg",
+      "sha256": "229cda07e914f7704997b844657c0131152fa33cd81ae71db29c46348738ea2a",
+      "extractionStatus": "exported",
+      "renderStatus": "renderer-validated",
+      "issue": null,
+      "derived": false,
+      "sourceSnapshot": "docs/snapshots/2026-12-15_persian-journey-icons-lock"
+    },
+    {
+      "logicalKey": "icon.lock",
+      "iconId": "lock",
+      "dartId": "lock",
+      "style": "fill",
+      "fileKey": "bhvCKliwxvkI59IYMt0MpU",
+      "nodeId": "18913:9889",
+      "rawName": "Icon=Lock",
+      "setId": "14466:925",
+      "setName": "Fill",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "variantProperties": {
+        "Icon": "Lock"
+      },
+      "componentPropertyDefinitionsRef": "14466:925",
+      "description": "",
+      "documentationLinks": [],
+      "originalColors": [
+        "white"
+      ],
+      "features": [
+        "path",
+        "svg"
+      ],
+      "monochrome": true,
+      "file": "icons/fill/lock.svg",
+      "assetPath": "assets/icons/system/fill/lock.svg",
+      "sha256": "5f54c4dde93d22994922a3456a6a8ac6487a3062ba38cf7f49a30e06ed0a73c8",
+      "extractionStatus": "exported",
+      "renderStatus": "renderer-validated",
+      "issue": null,
+      "derived": false,
+      "sourceSnapshot": "docs/snapshots/2026-12-15_persian-journey-icons-lock"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "concepts": [
+    {
+      "key": "icon.payments",
+      "id": "payments",
+      "dartId": "payments",
+      "rawName": "Payments",
+      "aliases": [
+        "payments"
+      ],
+      "mirrorInRtl": false,
+      "styles": [
+        "fill",
+        "outline"
+      ],
+      "missingStyles": []
+    }
+  ],
+  "versions": [
+    {
+      "logicalKey": "icon.payments",
+      "iconId": "payments",
+      "dartId": "payments",
+      "style": "outline",
+      "fileKey": "bhvCKliwxvkI59IYMt0MpU",
+      "nodeId": "18835:17660",
+      "rawName": "Icon=Payments",
+      "setId": "14466:880",
+      "setName": "Outline",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "variantProperties": {
+        "Icon": "Payments"
+      },
+      "componentPropertyDefinitionsRef": "14466:880",
+      "description": "",
+      "documentationLinks": [],
+      "originalColors": [
+        "white"
+      ],
+      "features": [
+        "path",
+        "svg"
+      ],
+      "monochrome": true,
+      "file": "icons/outline/payments.svg",
+      "assetPath": "assets/icons/system/outline/payments.svg",
+      "sha256": "eeffebc2e664603d58ccb304559254ef4b58d3453460448bf3467c76b704a446",
+      "extractionStatus": "exported",
+      "renderStatus": "renderer-validated",
+      "issue": null,
+      "derived": false,
+      "sourceSnapshot": "docs/snapshots/2026-12-15_persian-journey-icons-payments"
+    },
+    {
+      "logicalKey": "icon.payments",
+      "iconId": "payments",
+      "dartId": "payments",
+      "style": "fill",
+      "fileKey": "bhvCKliwxvkI59IYMt0MpU",
+      "nodeId": "18835:17661",
+      "rawName": "Icon=Payments",
+      "setId": "14466:925",
+      "setName": "Fill",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "variantProperties": {
+        "Icon": "Payments"
+      },
+      "componentPropertyDefinitionsRef": "14466:925",
+      "description": "",
+      "documentationLinks": [],
+      "originalColors": [
+        "white"
+      ],
+      "features": [
+        "path",
+        "svg"
+      ],
+      "monochrome": true,
+      "file": "icons/fill/payments.svg",
+      "assetPath": "assets/icons/system/fill/payments.svg",
+      "sha256": "403160c37e1d337c9ee78b0e84e5e539766c6d5fc7b55c3ee3c55646ab30e9af",
+      "extractionStatus": "exported",
+      "renderStatus": "renderer-validated",
+      "issue": null,
+      "derived": false,
+      "sourceSnapshot": "docs/snapshots/2026-12-15_persian-journey-icons-payments"
+    }
+  ]
+}
