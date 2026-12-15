@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:mygame_p2e/shared/tokens/generated/game_details_tokens.g.dart';
 import 'package:mygame_p2e/shared/widgets/cover_image.dart';
-import 'package:mygame_p2e/shared/widgets/price_tag.dart';
+import 'package:mygame_p2e/shared/widgets/game_reward_tag.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
@@ -90,10 +90,8 @@ class EventOfferCard extends StatelessWidget {
                         PositionedDirectional(
                           top: HomeTokens.rewardOverlayInsetTop,
                           end: HomeTokens.rewardOverlayInsetEnd,
-                          child: PriceTag(
+                          child: GameRewardTag(
                             elementId: '$elementId.reward',
-                            style: PriceTagStyle.glass,
-                            size: PriceTagSize.small,
                             amount: rewardAmount,
                             unit: rewardUnit,
                           ),

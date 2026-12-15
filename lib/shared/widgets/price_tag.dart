@@ -17,14 +17,17 @@ class PriceTag extends StatelessWidget {
     super.key,
     required this.elementId,
     required this.amount,
-    required this.unit,
+    this.unit,
     this.type = PriceTagType.points,
     this.size = PriceTagSize.medium,
     this.style = PriceTagStyle.pill,
     this.runtimeLocator,
   }) : assert(amount != '' && unit != '');
 
-  final String elementId, amount, unit;
+  final String elementId, amount;
+
+  /// Null omits the unit text (the amount carries the whole meaning).
+  final String? unit;
   final PriceTagType type;
   final PriceTagSize size;
   final PriceTagStyle style;
@@ -77,8 +80,10 @@ class PriceTag extends StatelessWidget {
             style: amountStyle,
           ),
         ),
-        const SizedBox(width: PriceTagTokens.amountUnitGap),
-        Text(unit, key: const ValueKey('price-tag-unit'), style: unitStyle),
+        if (unit case final unit?) ...[
+          const SizedBox(width: PriceTagTokens.amountUnitGap),
+          Text(unit, key: const ValueKey('price-tag-unit'), style: unitStyle),
+        ],
       ],
     );
     final pad = _hasIcon
@@ -100,15 +105,6 @@ class PriceTag extends StatelessWidget {
       PriceTagStyle.pill => DecoratedBox(
         decoration: BoxDecoration(
           color: roles.color('Surface Container/Highest'),
-          borderRadius: radius,
-        ),
-        child: Padding(padding: pad, child: content),
-      ),
-      PriceTagStyle.overlay => DecoratedBox(
-        decoration: BoxDecoration(
-          color: roles
-              .color('Surface Container/Highest')
-              .withValues(alpha: PriceTagTokens.overlayAlpha),
           borderRadius: radius,
         ),
         child: Padding(padding: pad, child: content),
@@ -136,6 +132,8 @@ class PriceTag extends StatelessWidget {
         ),
       ),
     };
+    // Bidi isolates shape the paint only; they are not part of the label.
+    final spoken = amount.replaceAll(RegExp('[\\u2066-\\u2069]'), '');
     final ids = _ids(persian);
     return ElementIdentity(
       elementId: elementId,
@@ -158,7 +156,7 @@ class PriceTag extends StatelessWidget {
       child: Semantics(
         container: true,
         excludeSemantics: true,
-        label: '$amount $unit',
+        label: unit == null ? spoken : '$spoken $unit',
         child: body,
       ),
     );
@@ -181,7 +179,6 @@ class PriceTag extends StatelessWidget {
 
   /// Master variant ids read so far (Medium); others stay null, never guessed.
   String? _ids(bool persian) {
-    if (style == PriceTagStyle.overlay) return null;
     if (type == PriceTagType.token && style == PriceTagStyle.pill) {
       return switch ((size, persian)) {
         (PriceTagSize.small, false) => '19859:37704',
@@ -218,6 +215,5 @@ class PriceTag extends StatelessWidget {
     PriceTagStyle.pill => 'Pill',
     PriceTagStyle.plain => 'Plain',
     PriceTagStyle.glass => 'Glass',
-    PriceTagStyle.overlay => 'Pill',
   };
 }

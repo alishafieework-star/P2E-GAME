@@ -2,7 +2,7 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:mygame_p2e/shared/widgets/cover_image.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
-import 'package:mygame_p2e/shared/widgets/price_tag.dart';
+import 'package:mygame_p2e/shared/widgets/game_reward_tag.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:mygame_p2e/shared/tokens/generated/home_tokens.g.dart';
 
@@ -115,10 +115,8 @@ class GameExpandCard extends StatelessWidget {
                             Positioned(
                               top: HomeTokens.rewardOverlayInsetTop,
                               right: HomeTokens.rewardOverlayInsetEnd,
-                              child: PriceTag(
+                              child: GameRewardTag(
                                 elementId: '$elementId.reward',
-                                size: PriceTagSize.small,
-                                style: PriceTagStyle.glass,
                                 amount: amount,
                                 unit: unit,
                               ),

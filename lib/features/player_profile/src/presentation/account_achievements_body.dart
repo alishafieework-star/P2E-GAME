@@ -4,6 +4,7 @@ import 'package:intl/intl.dart' show NumberFormat;
 
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/formatting/digits.dart';
+import '../../../../shared/formatting/text_direction.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../domain/account_achievements_data.dart';
 import 'widgets/profile_achievements_list.dart';
@@ -30,7 +31,7 @@ class AccountAchievementsBody extends StatelessWidget {
         ? s.accountFlowAchievementCount(count(earned), count(total))
         : null;
     final subtitle = [
-      data.game == null ? null : label(data.game!),
+      data.game == null ? null : isolatedServerText(data.game!),
       headerSummary,
     ].whereType<String>().toList();
     return Column(
@@ -72,12 +73,12 @@ class AccountAchievementsBody extends StatelessWidget {
                 progress: item.progress,
                 progressLabel: item.current != null && item.target != null
                     ? [
-                        s.accountAchievementFractionV2(
-                          count(item.current!),
-                          count(item.target!),
-                        ),
-                        item.progressUnit,
-                      ].whereType<String>().join(' ')
+                        // The fraction keeps current-then-target left to
+                        // right in every language (Figma FA 21061:172056).
+                        '\u2066${s.accountAchievementFractionV2(count(item.current!), count(item.target!))}\u2069',
+                        if (item.progressUnit case final unit?)
+                          isolatedServerText(unit),
+                      ].join(' ')
                     : item.progress == null
                     ? null
                     : label(

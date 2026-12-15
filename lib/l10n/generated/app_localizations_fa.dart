@@ -3315,24 +3315,24 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
-  String get accountAchievementUnlockedV2 => 'بازشده';
+  String get accountAchievementUnlockedV2 => 'باز شد';
 
   @override
   String get accountGamesSubtitleV2 => 'بازی‌های نصب‌شده و نشان‌شده';
 
   @override
   String get accountGamesBookmarkHintV2 =>
-      'برای نگه داشتن بازی در اینجا، در صفحهٔ بازی دکمهٔ نشان کردن را بزن.';
+      'با دکمهٔ نشانک در صفحهٔ هر بازی، آن را اینجا نگه دار.';
 
   @override
   String get accountEditDisplayHintV2 => 'نام نمایشی تو';
 
   @override
   String get accountEditDisplayNoteV2 =>
-      'در پروفایل و جدول‌های رتبه‌بندی نمایش داده می‌شود';
+      'در پروفایل و جدول امتیازات نشان داده می‌شود';
 
   @override
-  String get accountEditUsernameRulesV2 => '۳ تا ۲۰ نویسه: حروف، اعداد و _';
+  String get accountEditUsernameRulesV2 => '۳ تا ۲۰ نویسه: حروف، عدد و _';
 
   @override
   String get accountEditSaveV2 => 'ذخیرهٔ تغییرات';
@@ -3356,7 +3356,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailUsername => 'نام کاربری';
 
   @override
-  String get accountDetailBio => 'درباره من';
+  String get accountDetailBio => 'بیو';
 
   @override
   String get accountDetailBioHint => 'چند کلمه دربارهٔ سبک بازی‌ات…';
@@ -3452,10 +3452,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailSave => 'ذخیرهٔ تغییرات';
 
   @override
-  String get accountDetailFavorites => 'بازی‌های موردعلاقه';
+  String get accountDetailFavorites => 'بازی‌های محبوب';
 
   @override
-  String get accountDetailLeaderboard => 'نمایش من در رتبه‌بندی';
+  String get accountDetailLeaderboard => 'نمایش من در جدول امتیازات';
 
   @override
   String get accountDetailOnline => 'نمایش وضعیت آنلاین من به دوستان';
@@ -3482,7 +3482,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailInstalled => 'نصب‌شده';
 
   @override
-  String get accountDetailSaved => 'نشان‌شده';
+  String get accountDetailSaved => 'نشان‌شده‌ها';
 
   @override
   String get accountDetailInviteCode => 'کد دعوت';
@@ -3498,7 +3498,7 @@ class AppLocalizationsFa extends AppLocalizations {
       'وقتی دوستت اولین بازی‌اش را انجام دهد، هر دو ۵۰۰ سکه می‌گیرید.';
 
   @override
-  String get accountDetailJoined => 'عضو شدند';
+  String get accountDetailJoined => 'شرکت‌کرده';
 
   @override
   String get accountDetailPlayed => 'بازی کردند';
@@ -3540,7 +3540,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailOffers => 'پیشنهادهای ویژه';
 
   @override
-  String get accountDetailAccount => 'حساب کاربری';
+  String get accountDetailAccount => 'حساب';
 
   @override
   String get accountDetailSecurity => 'رمز عبور و امنیت';
@@ -4023,7 +4023,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailMilestones => 'پاداش‌های پله‌ای';
 
   @override
-  String get accountDetailInvites => 'دعوت‌شده‌ها';
+  String get accountDetailInvites => 'دعوت‌های تو';
 
   @override
   String get accountDetailAmbassador => 'برنامهٔ سفیران';
@@ -4032,7 +4032,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailAmbassadorBody => 'با ۱۰ دعوت موفق سفیر شو';
 
   @override
-  String get accountDetailHow => 'چطور کار می‌کند؟';
+  String get accountDetailHow => 'چطور کار می‌کند';
 
   @override
   String get accountDetailHowOne => 'کد یا لینک را برای دوستت بفرست';
@@ -4067,7 +4067,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountReferenceNoBookmarks =>
-      'با دکمهٔ نشان در صفحهٔ بازی، آن را اینجا نگه دارید.';
+      'با دکمهٔ نشانک در صفحهٔ هر بازی، آن را اینجا نگه دار.';
 
   @override
   String accountReferenceGameSize(String size) {
@@ -4120,8 +4120,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountFlowAddAccountTitle => 'افزودن حساب دیگر';
 
   @override
-  String get accountFlowDiscoverable =>
-      'دوستانم با نام کاربری بتوانند من را پیدا کنند';
+  String get accountFlowDiscoverable => 'دوستان با نام کاربری پیدایم کنند';
 
   @override
   String get accountFlowSelectionUnknown => 'ترجیحی ثبت نشده';
@@ -4138,21 +4137,21 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
-  String get accountFlowRecentlyPlayed => 'بازی‌های اخیر';
+  String get accountFlowRecentlyPlayed => 'اخیراً بازی‌شده';
 
   @override
   String get accountFlowAchievementProgress => 'پیشرفت دستاوردها';
 
   @override
   String accountFlowAchievementCount(String earned, String total) {
-    return '$earned از $total به‌دست آمده';
+    return '$earned از $total کسب‌شده';
   }
 
   @override
-  String get accountFlowEarned => 'به‌دست آمده';
+  String get accountFlowEarned => 'کسب‌شده';
 
   @override
-  String get accountFlowLocked => 'قفل‌شده';
+  String get accountFlowLocked => 'قفل';
 
   @override
   String get accountFlowAmount => 'مبلغ';
@@ -4381,11 +4380,11 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountProfilePrivacyDetailV2 =>
-      'چه کسانی امتیاز، عکس و رتبه‌ات را ببینند';
+      'چه کسی امتیاز، عکس و رتبه‌ات را می‌بیند';
 
   @override
   String accountProfileNextV2(String title) {
-    return 'دستاورد بعدی: $title';
+    return 'بعدی: $title';
   }
 
   @override
@@ -4395,20 +4394,20 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountInviteSubtitleV2 =>
-      'برای هر دوستی که بازی کند، امتیاز و سکه می‌گیری.';
+      'برای هر دوستی که بازی کند امتیاز و سکه بگیر.';
 
   @override
   String get accountInviteShowQrV2 => 'نمایش QR';
 
   @override
-  String get accountInviteQrTitleV2 => 'کد QR دعوتت';
+  String get accountInviteQrTitleV2 => 'کد QR دعوت تو';
 
   @override
   String get accountInviteQrDescriptionV2 =>
       'دوستانت با دوربین گوشی اسکنش می‌کنند تا به تو بپیوندند.';
 
   @override
-  String get accountInviteQrShareV2 => 'اشتراک‌گذاری';
+  String get accountInviteQrShareV2 => 'اشتراک';
 
   @override
   String get accountInviteQrSaveV2 => 'ذخیرهٔ تصویر';
@@ -4417,7 +4416,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountInviteCopyLinkV2 => 'کپی لینک دعوت';
 
   @override
-  String get accountInvitePointsEarnedV2 => 'امتیاز دریافتی';
+  String get accountInvitePointsEarnedV2 => 'امتیاز کسب‌شده';
 
   @override
   String get accountInviteRewardsV2 => 'پاداش‌ها';
@@ -4427,7 +4426,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String accountInviteSeeAllV2(String count) {
-    return 'مشاهدهٔ هر $count دعوت';
+    return 'دیدن هر $count دعوت';
   }
 
   @override
@@ -4446,13 +4445,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountProfilePlayActionV2 => 'اکشن';
 
   @override
-  String get accountProfilePlayPuzzleV2 => 'معمایی';
+  String get accountProfilePlayPuzzleV2 => 'پازلی';
 
   @override
   String get accountProfilePlaySportsV2 => 'ورزشی';
 
   @override
-  String get accountProfilePlayCasualV2 => 'تفننی';
+  String get accountProfilePlayCasualV2 => 'تفریحی';
 
   @override
   String get accountProfilePlayTotalV2 => 'مجموع';
@@ -4464,11 +4463,11 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountProfilePlayWinV2 => 'نرخ برد';
 
   @override
-  String get accountProfilePlayStreakV2 => 'بهترین تداوم';
+  String get accountProfilePlayStreakV2 => 'بهترین رکورد پیاپی';
 
   @override
   String accountProfilePlayTimeV2(String hours, String minutes) {
-    return '$hours س و $minutes د';
+    return '$hours:$minutes ساعت';
   }
 
   @override
@@ -4489,7 +4488,7 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
-  String get accountEditAvatarHintV2 => 'برای تغییر عکس پروفایل ضربه بزن';
+  String get accountEditAvatarHintV2 => 'برای تغییر آواتار بزن';
 
   @override
   String get accountPasswordEmailOption => 'Email';

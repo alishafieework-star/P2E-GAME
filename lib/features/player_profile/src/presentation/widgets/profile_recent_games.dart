@@ -3,9 +3,6 @@ import 'package:p2e_design_system/design_system.dart';
 
 import 'package:mygame_p2e/shared/widgets/settings_source_identity.dart';
 
-import 'profile_invite_groups.dart'
-    show ProfileInviteReward, ProfileInviteRewardKind;
-
 import 'package:mygame_p2e/shared/tokens/generated/settings_profile_instances.g.dart';
 
 typedef _M = SettingsProfileInstanceMetrics;
@@ -74,30 +71,4 @@ class ProfileRecentGames extends StatelessWidget {
       ),
     );
   }
-}
-
-/// This source Price Tag uses a16px plate. The default game-card reward stays
-/// on its existing variant for Home, Games and Light Profile.
-class ProfileRecentReward extends StatelessWidget {
-  const ProfileRecentReward({
-    super.key,
-    required this.amount,
-    required this.unit,
-  });
-  final String amount, unit;
-
-  @override
-  Widget build(BuildContext context) => PositionedDirectional(
-    top: _M.recentRewardTop,
-    start: _M.bioLabelPadding,
-    end: 0,
-    child: Align(
-      alignment: AlignmentDirectional.topEnd,
-      child: ProfileInviteReward(
-        kind: ProfileInviteRewardKind.points,
-        amount: amount,
-        unit: unit,
-      ),
-    ),
-  );
 }

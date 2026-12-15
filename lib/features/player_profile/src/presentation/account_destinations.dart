@@ -103,7 +103,6 @@ typedef RecentProfileGame = ({
   String ratingLabel,
   String reward,
   String rewardUnit,
-  Widget? rewardOverlay,
   ImageProvider image,
   VoidCallback open,
 });

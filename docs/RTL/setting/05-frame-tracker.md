@@ -11,16 +11,16 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 | x | `21061:171289` | Account Menu | Main page | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 | x | `21061:171351` | Account Menu (Expand) | Main page | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 | x | `21061:171414` | Account Menu - Switch Account | Switch Account | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
-|   | `21061:171506` | Profile Page | Profile | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:171585` | Profile Page (Expand) | Profile | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
+| x | `21061:171506` | Profile Page | Profile | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:171585` | Profile Page (Expand) | Profile | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 | x | `21061:171719` | Account Menu - Help & Support | Help & Support | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 | x | `21061:171794` | Account Menu - Sign Out | Sign Out | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
-|   | `21061:171869` | Profile - Edit Profile | Profile › Edit Profile | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:171931` | Profile - Edit Profile · Keyboard | Profile › Edit Profile | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:171993` | Profile - Edit Profile (Expand) | Profile › Edit Profile | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:172056` | Profile - Achievements | Profile › Achievements | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:172125` | Profile - Achievements (Expand) | Profile › Achievements | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:172195` | Profile - My Games | Profile › My Games | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
+| x | `21061:171869` | Profile - Edit Profile | Profile › Edit Profile | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:171931` | Profile - Edit Profile · Keyboard | Profile › Edit Profile | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:171993` | Profile - Edit Profile (Expand) | Profile › Edit Profile | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:172056` | Profile - Achievements | Profile › Achievements | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:172125` | Profile - Achievements (Expand) | Profile › Achievements | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:172195` | Profile - My Games | Profile › My Games | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 |   | `21061:172231` | Profile - Invite Friends (Expand) | Profile › Invite Friends | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
 |   | `21061:172545` | Profile - Invite Friends | Profile › Invite Friends | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
 |   | `21061:172859` | Profile - Invite Friends · QR | Profile › Invite Friends | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |

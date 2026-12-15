@@ -10,10 +10,7 @@ library;
 enum PriceTagSize { small, medium, large }
 
 /// Master style axis: Pill (chip), Plain (inline), Glass (on media).
-///
-/// [overlay] is not a Master style (D-452, owner direction): the Pill fill at
-/// [PriceTagTokens.overlayAlpha], for a reward that sits on artwork.
-enum PriceTagStyle { pill, plain, glass, overlay }
+enum PriceTagStyle { pill, plain, glass }
 
 /// Master type axis. The icon is [PriceTagIconTokens] (`Price Tag / Icon`);
 /// the Price Tag set has no Level type.
@@ -47,9 +44,6 @@ abstract final class PriceTagTokens {
   static const double iconGap = 4;
   static const double amountUnitGap = 2;
 
-  /// D-452: Pill fill alpha for [PriceTagStyle.overlay]. Provisional; Master
-  /// paints the on-artwork Pill opaque.
-  static const double overlayAlpha = 0.7;
   static const double glassBorder = 1;
   // Master Glass blur is 5; not painted on cards (D-129, E-120).
 

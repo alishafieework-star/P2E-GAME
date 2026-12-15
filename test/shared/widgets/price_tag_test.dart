@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mygame_p2e/shared/tokens/price_tag_tokens.dart';
 import 'package:mygame_p2e/shared/widgets/price_tag.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -61,7 +60,7 @@ void main() {
           ),
         );
         final expected = switch (style) {
-          PriceTagStyle.pill || PriceTagStyle.overlay => entry.value.$1,
+          PriceTagStyle.pill => entry.value.$1,
           PriceTagStyle.plain => entry.value.$2,
           PriceTagStyle.glass => entry.value.$3,
         };
@@ -69,26 +68,6 @@ void main() {
       }
     });
   }
-
-  testWidgets('overlay is the Pill fill at overlayAlpha (D-452)', (
-    tester,
-  ) async {
-    await _mount(
-      tester,
-      const PriceTag(
-        elementId: 'test.tag',
-        amount: '+1,000',
-        unit: 'pts',
-        style: PriceTagStyle.overlay,
-      ),
-    );
-    final box = tester
-        .widgetList<DecoratedBox>(find.byType(DecoratedBox))
-        .map((b) => b.decoration)
-        .whereType<BoxDecoration>()
-        .firstWhere((d) => d.color != null);
-    expect(box.color!.a, closeTo(PriceTagTokens.overlayAlpha, 0.01));
-  });
 
   testWidgets('medium pill EN width and identity', (tester) async {
     await _mount(

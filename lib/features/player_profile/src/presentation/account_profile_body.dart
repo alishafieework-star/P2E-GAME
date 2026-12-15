@@ -106,12 +106,6 @@ class AccountProfileBody extends StatelessWidget {
               ),
               reward: formatGain(reward, languageCode: language),
               rewardUnit: s.homePointsUnit,
-              rewardOverlay: sourceDark
-                  ? ProfileRecentReward(
-                      amount: formatGain(reward, languageCode: language),
-                      unit: s.homePointsUnit,
-                    )
-                  : null,
               open: () => onGame(id),
             )),
     ];

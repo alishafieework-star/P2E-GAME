@@ -5,7 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/shared/widgets/game_compact_card.dart';
 import 'package:mygame_p2e/shared/widgets/collection_section.dart';
 import 'package:mygame_p2e/shared/widgets/game_info_row.dart';
-import 'package:mygame_p2e/shared/tokens/price_tag_tokens.dart';
+import 'package:mygame_p2e/shared/widgets/game_reward_tag.dart';
 import 'package:mygame_p2e/shared/widgets/price_tag.dart';
 import 'package:mygame_p2e/shared/widgets/reward_badge.dart';
 import 'package:p2e_design_system/design_system.dart';
@@ -277,7 +277,7 @@ void main() {
     },
   );
 
-  testWidgets('compact card reward is a translucent highest pill (D-452)', (
+  testWidgets('compact card reward is the shared Glass game reward tag', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -295,25 +295,14 @@ void main() {
         ),
       ),
     );
+    expect(find.byType(GameRewardTag), findsOneWidget);
     final colors = tester
         .widgetList<DecoratedBox>(find.byType(DecoratedBox))
         .map((box) => box.decoration)
         .whereType<BoxDecoration>()
         .map((decoration) => decoration.color)
         .whereType<Color>();
-    expect(
-      colors,
-      contains(
-        role(
-          Brightness.dark,
-          'Surface Container/Highest',
-        ).withValues(alpha: PriceTagTokens.overlayAlpha),
-      ),
-    );
-    expect(
-      colors,
-      isNot(contains((HomePaints.overlayScrim.dark as RawPaint).color)),
-    );
+    expect(colors, contains((HomePaints.overlayScrim.dark as RawPaint).color));
   });
 }
 

@@ -55,7 +55,6 @@ Widget _buildProfileGame(RecentProfileGame game) => GameCompactCard(
   ratingLabel: game.ratingLabel,
   rewardAmount: game.reward,
   rewardUnit: game.rewardUnit,
-  rewardOverlay: game.rewardOverlay,
   onPressed: game.open,
 );
 
