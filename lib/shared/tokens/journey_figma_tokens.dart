@@ -17,6 +17,14 @@ abstract final class JourneyFigmaTokens {
   static const rewardTile = 52.0;
   static const rewardTileRadius = 10.0;
 
+  /// Tour tip `20433:181354`: 370px wide, 12px padding, 16px radius, 14px between
+  /// the text and the step row, 6px between the step dots and the buttons.
+  static const tipWidth = 370.0;
+  static const tipPad = 12.0;
+  static const tipRadius = 16.0;
+  static const tipFootGap = 14.0;
+  static const tipButtonGap = 6.0;
+
   /// Create password `20433:178897`: the strength block (bar then label).
   static const powerInsetH = 8.0;
   static const powerInsetV = 14.0;

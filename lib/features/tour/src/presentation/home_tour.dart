@@ -18,6 +18,7 @@ import 'package:mygame_p2e/shared/tour/tour_target.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/journey_figma_tokens.dart';
 
 /// One tour stop (HTML `HM_TOUR`). Stops point at layout slots, never at
 /// content, so a different game or quest in a slot does not move the frame.
@@ -536,7 +537,7 @@ class _Tip extends StatelessWidget {
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final margin = HtmlJourneyTokens.trMargin;
     final width = math.min(
-      HtmlJourneyTokens.tourTooltipWidth,
+      JourneyFigmaTokens.tipWidth,
       screen.width - margin * 2,
     );
     final gap = HtmlJourneyTokens.tourTooltipGap;
@@ -606,7 +607,7 @@ class _Tip extends StatelessWidget {
                   decoration: BoxDecoration(
                     color: roles.surfaceContainerBase,
                     borderRadius: BorderRadius.circular(
-                      HtmlJourneyTokens.trTipRadius,
+                      JourneyFigmaTokens.tipRadius,
                     ),
                     boxShadow: [
                       BoxShadow(
@@ -620,7 +621,7 @@ class _Tip extends StatelessWidget {
                   ),
                   child: Padding(
                     padding: const EdgeInsetsDirectional.all(
-                      HtmlJourneyTokens.trTipPad,
+                      JourneyFigmaTokens.tipPad,
                     ),
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
@@ -629,18 +630,18 @@ class _Tip extends StatelessWidget {
                         Text(title, style: titleStyle),
                         const SizedBox(height: HtmlJourneyTokens.trBodyGap),
                         Text(body, style: bodyStyle),
-                        const SizedBox(height: HtmlJourneyTokens.trFootGap),
+                        const SizedBox(height: JourneyFigmaTokens.tipFootGap),
                         OverflowBar(
                           alignment: MainAxisAlignment.spaceBetween,
-                          spacing: HtmlJourneyTokens.trBtnGap,
-                          overflowSpacing: HtmlJourneyTokens.trFootGap,
+                          spacing: JourneyFigmaTokens.tipButtonGap,
+                          overflowSpacing: JourneyFigmaTokens.tipFootGap,
                           overflowAlignment: OverflowBarAlignment.end,
                           children: [
                             _Progress(step: step, count: count),
                             Wrap(
                               alignment: WrapAlignment.end,
-                              spacing: HtmlJourneyTokens.trBtnGap,
-                              runSpacing: HtmlJourneyTokens.trBtnGap,
+                              spacing: JourneyFigmaTokens.tipButtonGap,
+                              runSpacing: JourneyFigmaTokens.tipButtonGap,
                               children: [
                                 _TourButton(
                                   elementId: 'tour.skip',
