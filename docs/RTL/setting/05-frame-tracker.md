@@ -8,8 +8,8 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 
 | Done | FA node | Frame | Section | C | L | V | M | T | R |
 |---|---|---|---|---|---|---|---|---|---|
-|   | `21061:171289` | Account Menu | Main page | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-|   | `21061:171351` | Account Menu (Expand) | Main page | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| x | `21061:171289` | Account Menu | Main page | ☑ | ☑ | ☑ | ☑ | ☑ | ☑ |
+| x | `21061:171351` | Account Menu (Expand) | Main page | ☑ | ☑ | ☑ | ☑ | ☑ | ☑ |
 |   | `21061:171414` | Account Menu - Switch Account | Switch Account | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 |   | `21061:171506` | Profile Page | Profile | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 |   | `21061:171585` | Profile Page (Expand) | Profile | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
@@ -123,3 +123,7 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 |   | `21061:174863` | Profile - Identity verification · Rejected | Profile › Identity verification › Result | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 |   | `21061:176716` | Profile - Identity verification · ID details · Date of birth · Sheet | Profile › Identity verification › Date of birth | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 
+
+## Notes per frame
+
+- `21061:171289` Account Menu and `21061:171351` Expand (2026-12-15): six labels now follow the FA frame («مدیریت حساب بازی‌من», «دریافت بازی‌من پلاس», «پروفایل تو», «همین حالا احراز کن», «صندوقچه», «خروج»); the contact line is a phone grouped by `formatPhoneInput` (D-503) with locale digits, any other contact (email) is shown as received. Compared on the emulator (fake stack) with `visual/menu-figma-fa.png` and `visual/menu-app-fa.png`: row heights, icon column, badge pills and the bottom group match. **Open, not a menu bug:** the wallet pill shows the server currency through intl (`$۱۲٫۰۰` with the fake USD data); Figma shows compact rials «۱.۲ میلیون ریال» — needs the IRR compact format when the real wallet value arrives. The Light theme still uses the legacy menu (D-231). The live Docker backend has no `account-menu` endpoint, so all Settings comparisons run on the in-app fake stack (`APP_ENV=dev`, default backend mode, OTP `P12345`).

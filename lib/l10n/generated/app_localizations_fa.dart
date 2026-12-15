@@ -3212,13 +3212,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountMenuLevel => 'سطح';
 
   @override
-  String get accountMenuManage => 'مدیریت حساب مای‌گیم';
+  String get accountMenuManage => 'مدیریت حساب بازی‌من';
 
   @override
-  String get accountMenuPlus => 'دریافت مای‌گیم پلاس';
+  String get accountMenuPlus => 'دریافت بازی‌من پلاس';
 
   @override
-  String get accountMenuProfile => 'پروفایل شما';
+  String get accountMenuProfile => 'پروفایل تو';
 
   @override
   String get accountMenuWallet => 'کیف پول';
@@ -3245,7 +3245,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountMenuHelp => 'راهنما و پشتیبانی';
 
   @override
-  String get accountMenuSignOut => 'خروج از حساب';
+  String get accountMenuSignOut => 'خروج';
 
   @override
   String get accountMenuSwitch => 'تعویض حساب';
@@ -3274,10 +3274,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountMenuAddresses => 'آدرس‌ها';
 
   @override
-  String get accountMenuInventory => 'دارایی‌ها';
+  String get accountMenuInventory => 'صندوقچه';
 
   @override
-  String get accountMenuVerifyNow => 'همین حالا تأیید کن';
+  String get accountMenuVerifyNow => 'همین حالا احراز کن';
 
   @override
   String accountMenuSavedCount(String count) {

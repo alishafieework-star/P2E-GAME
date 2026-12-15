@@ -6,6 +6,7 @@ import '../../../../core/errors/app_failure.dart';
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/balance/balance.dart';
 import '../../../../shared/formatting/digits.dart';
+import '../../../../shared/formatting/phone_input.dart';
 import '../../../../shared/formatting/initials.dart';
 import '../../../../shared/formatting/numbers.dart';
 import '../../../../shared/navigation/app_locations.dart';
@@ -106,6 +107,15 @@ class AccountMenuV2Screen extends ConsumerWidget {
     String display(String? value) => value == null || value.trim().isEmpty
         ? unknown
         : localizedDigits(value, languageCode: language);
+    // D-503: a phone is grouped and shown in the locale numerals; any other
+    // contact (an email) is shown exactly as the server sent it.
+    String contactText(String? value) {
+      final text = value?.trim();
+      if (text == null || text.isEmpty) return unknown;
+      final grouped = formatPhoneInput(text, languageCode: language);
+      return grouped == text ? text : grouped;
+    }
+
     final name =
         data.username ??
         profile?.username ??
@@ -184,7 +194,7 @@ class AccountMenuV2Screen extends ConsumerWidget {
       identity: AccountMenuIdentityCard(
         elementId: 'account.menu.identity',
         name: display(name),
-        contact: display(data.contact),
+        contact: contactText(data.contact),
         initial: profileInitial(name ?? ''),
         editLabel: s.accountDetailEdit,
         switchLabel: s.accountMenuSwitch,
