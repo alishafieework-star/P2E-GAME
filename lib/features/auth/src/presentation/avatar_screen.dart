@@ -539,7 +539,9 @@ class _EditBadgeState extends State<_EditBadge>
                   dimension: HtmlJourneyTokens.avEdit,
                   child: Center(
                     child: AssetAppIcon(
-                      AppIconId.edit,
+                      // Figma 20433:179071: the outline edit-square glyph.
+                      AppIconId.editSquare,
+                      style: AppIconStyle.outline,
                       size: HtmlJourneyTokens.cardRadius,
                       color: roles.onSurfaceEmphasis,
                     ),

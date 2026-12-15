@@ -16,4 +16,12 @@ abstract final class JourneyFigmaTokens {
   /// All Set reward row: 52px pink tile with a 10px radius inside 12px padding.
   static const rewardTile = 52.0;
   static const rewardTileRadius = 10.0;
+
+  /// Create password `20433:178897`: the strength block (bar then label).
+  static const powerInsetH = 8.0;
+  static const powerInsetV = 14.0;
+  static const powerGap = 6.0;
+
+  /// Gap between the two password fields and the form inset.
+  static const fieldsGap = 8.0;
 }

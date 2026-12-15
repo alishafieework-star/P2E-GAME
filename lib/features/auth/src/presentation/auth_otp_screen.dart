@@ -25,6 +25,7 @@ import 'otp/widgets/otp_prompt_row.dart';
 import 'otp/sms_access_sheet.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/journey_figma_tokens.dart';
 
 class AuthOtpScreen extends ConsumerStatefulWidget {
   const AuthOtpScreen({super.key});
@@ -285,7 +286,7 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
             Expanded(
               child: Padding(
                 padding: const EdgeInsetsDirectional.all(
-                  AuthEntryTokens.formInset,
+                  JourneyFigmaTokens.ctaInset,
                 ),
                 child: SingleChildScrollView(
                   child: Column(
@@ -375,10 +376,10 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
             ),
             Padding(
               padding: const EdgeInsetsDirectional.fromSTEB(
-                AuthEntryTokens.formInset,
+                JourneyFigmaTokens.ctaInset,
                 0,
-                AuthEntryTokens.formInset,
-                AuthEntryTokens.formInset,
+                JourneyFigmaTokens.ctaInset,
+                JourneyFigmaTokens.ctaInset,
               ),
               child: Column(
                 mainAxisSize: MainAxisSize.min,

@@ -9,6 +9,7 @@ import 'package:p2e_design_system/design_system.dart';
 import 'auth_flow.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/journey_figma_tokens.dart';
 import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 void journeyGo(
@@ -164,8 +165,11 @@ class JourneyStep extends StatelessWidget {
                       subtitle: body,
                     ),
                     Padding(
-                      padding: const EdgeInsetsDirectional.symmetric(
-                        horizontal: AuthEntryTokens.pageInset,
+                      // Figma Form frame: 24px sides, 16px below the header.
+                      padding: const EdgeInsetsDirectional.only(
+                        start: AuthEntryTokens.pageInset,
+                        end: AuthEntryTokens.pageInset,
+                        top: JourneyFigmaTokens.itemsInsetV,
                       ),
                       child: DefaultTextStyle.merge(
                         style: AuthTextTokens
@@ -180,7 +184,7 @@ class JourneyStep extends StatelessWidget {
             ),
             Padding(
               padding: const EdgeInsetsDirectional.all(
-                AuthEntryTokens.formInset,
+                JourneyFigmaTokens.ctaInset,
               ),
               child: Column(
                 mainAxisSize: MainAxisSize.min,

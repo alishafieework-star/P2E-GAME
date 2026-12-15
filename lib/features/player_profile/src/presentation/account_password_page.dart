@@ -229,7 +229,7 @@ class _AccountPasswordPageState extends ConsumerState<AccountPasswordPage> {
                   ? s.authCreateTitle
                   : phone
                   ? s.accountPasswordMessages
-                  : s.authOtpTitle,
+                  : s.authOtpTitleEmail,
               subtitle: widget.newPassword
                   ? s.accountPasswordNewNote
                   : challenge == null

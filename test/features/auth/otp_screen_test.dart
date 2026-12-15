@@ -162,7 +162,7 @@ void main() {
   ) async {
     addTearDown(tester.view.reset);
     await _showOtp(tester, destination: '09123456789');
-    expect(find.text('Check Your Inbox'), findsOneWidget);
+    expect(find.text('Check Your Messages'), findsOneWidget);
     expect(find.textContaining('09123456789'), findsOneWidget);
     expect(find.text('01:34'), findsOneWidget);
     expect(
@@ -204,11 +204,11 @@ void main() {
       await tester.pump();
       await tester.tap(find.byKey(const ValueKey('auth.otp.verify')));
       await tester.pump();
-      expect(find.text('Check Your Inbox'), findsOneWidget);
+      expect(find.text('Check Your Messages'), findsOneWidget);
       expect(find.byKey(const ValueKey('home.page')), findsNothing);
       expect(find.text('P'), findsNothing);
       await tester.pump(const Duration(milliseconds: 899));
-      expect(find.text('Check Your Inbox'), findsOneWidget);
+      expect(find.text('Check Your Messages'), findsOneWidget);
       await tester.pump(const Duration(milliseconds: 1));
       for (var i = 0; i < 8; i++) {
         await tester.pump(const Duration(milliseconds: 50));
@@ -411,7 +411,7 @@ void main() {
     container.read(otpCodeListenerProvider.notifier).arm();
     sms.add('کد شما\np-50069\nلغو ۱۱');
     await tester.pump();
-    expect(find.text('Check Your Inbox'), findsOneWidget);
+    expect(find.text('Check Your Messages'), findsOneWidget);
     expect(find.text('9'), findsOneWidget);
     expect(find.byKey(const ValueKey('home.page')), findsNothing);
     expect(

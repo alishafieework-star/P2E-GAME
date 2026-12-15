@@ -49,7 +49,7 @@ void main() {
     await tester.tap(find.text(strings.authPasswordUseCode));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 50));
-    expect(find.text(strings.authOtpTitle), findsOneWidget);
+    expect(find.text(strings.authOtpTitleEmail), findsOneWidget);
     final container = ProviderScope.containerOf(
       tester.element(find.byType(AuthOtpScreen)),
     );

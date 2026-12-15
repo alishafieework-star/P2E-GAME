@@ -250,7 +250,7 @@ void main() {
     await showRemembered(tester);
     await tester.tap(find.byKey(const ValueKey('auth.continue-as.label')));
     await tester.pumpAndSettle();
-    expect(find.text('Check Your Inbox'), findsOneWidget);
+    expect(find.text('Check Your Messages'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

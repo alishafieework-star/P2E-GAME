@@ -44,7 +44,7 @@ General (also in English, from the HTML journey, not caused by Persian):
   small blue link in Figma and a white bold button in the app.
 - All Set: Figma content starts about 54px lower; the second and third rows use green verified tiles; long text is cut with
   an ellipsis in Figma and wraps in the app.
-- Password: Figma has a Remember me checkbox, which does not exist in the app (no code behind it).
+- Password: Figma has a Remember me checkbox. The owner decided on 2026-12-15 not to build it; it is to be removed from Figma.
 - Page buttons are 362px wide with a 20px margin in the app and 370px with 16px in Figma on some pages.
 
 ## Next

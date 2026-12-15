@@ -17,6 +17,7 @@ import 'password/widgets/code_sign_in_action.dart';
 import 'password/widgets/password_action_row.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/journey_figma_tokens.dart';
 
 class AuthPasswordScreen extends ConsumerStatefulWidget {
   const AuthPasswordScreen({super.key});
@@ -110,7 +111,7 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
             Expanded(
               child: Padding(
                 padding: const EdgeInsetsDirectional.all(
-                  AuthEntryTokens.formInset,
+                  JourneyFigmaTokens.ctaInset,
                 ),
                 child: SingleChildScrollView(
                   child: Column(
@@ -183,10 +184,10 @@ class _AuthPasswordScreenState extends ConsumerState<AuthPasswordScreen> {
             ),
             Padding(
               padding: const EdgeInsetsDirectional.fromSTEB(
-                AuthEntryTokens.formInset,
+                JourneyFigmaTokens.ctaInset,
                 0,
-                AuthEntryTokens.formInset,
-                AuthEntryTokens.formInset,
+                JourneyFigmaTokens.ctaInset,
+                JourneyFigmaTokens.ctaInset,
               ),
               child: Stack(
                 clipBehavior: Clip.none,

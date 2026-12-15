@@ -189,7 +189,7 @@ void main() {
     );
   });
   for (final scenario in {
-    '09123456789': 'Check Your Inbox',
+    '09123456789': 'Check Your Messages',
     'user@example.com': 'Enter Your Password',
     // Figma email registration: Username comes first, the code after the avatar.
     'new.person@example.com': 'Choose a Username',

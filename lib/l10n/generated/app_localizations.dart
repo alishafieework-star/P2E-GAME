@@ -1248,7 +1248,7 @@ abstract class AppLocalizations {
   /// OTP screen title from the Dark phone OTP frame.
   ///
   /// In en, this message translates to:
-  /// **'Check Your Inbox'**
+  /// **'Check Your Messages'**
   String get authOtpTitle;
 
   /// OTP page title when the code went to an email address (Figma FA 21061:4297).

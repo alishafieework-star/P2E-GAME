@@ -22,6 +22,7 @@ import 'password/password_rules.dart';
 import 'password/widgets/password_strength.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/journey_figma_tokens.dart';
 
 part 'auth_create_password_screen.g.dart';
 
@@ -383,7 +384,7 @@ class _AuthCreatePasswordScreenState
             Expanded(
               child: SingleChildScrollView(
                 padding: const EdgeInsetsDirectional.all(
-                  AuthEntryTokens.formInset,
+                  JourneyFigmaTokens.ctaInset,
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -408,7 +409,7 @@ class _AuthCreatePasswordScreenState
                         onChanged: controller.passwordChanged,
                       ),
                     ),
-                    SizedBox(height: AuthEntryTokens.formGap),
+                    const SizedBox(height: JourneyFigmaTokens.fieldsGap),
                     AppPasswordField(
                       elementId: 'auth.create.confirm',
                       label: strings.authCreateConfirmLabel,
@@ -432,7 +433,7 @@ class _AuthCreatePasswordScreenState
                             : null,
                       ),
                     ),
-                    SizedBox(height: AuthEntryTokens.formGap),
+                    const SizedBox(height: JourneyFigmaTokens.fieldsGap),
                     PasswordStrength(
                       password: state.password,
                       strengthLabel: strings.authPasswordStrength,
@@ -448,10 +449,10 @@ class _AuthCreatePasswordScreenState
             ),
             Padding(
               padding: const EdgeInsetsDirectional.fromSTEB(
-                AuthEntryTokens.formInset,
+                JourneyFigmaTokens.ctaInset,
                 AuthEntryTokens.formGap,
-                AuthEntryTokens.formInset,
-                AuthEntryTokens.formInset,
+                JourneyFigmaTokens.ctaInset,
+                JourneyFigmaTokens.ctaInset,
               ),
               child: Stack(
                 clipBehavior: Clip.none,

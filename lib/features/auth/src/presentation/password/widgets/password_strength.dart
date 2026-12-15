@@ -4,6 +4,7 @@ import 'package:p2e_design_system/design_system.dart';
 import '../password_rules.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/journey_figma_tokens.dart';
 import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
 
 /// Strength meter and the four rules under Set a New Password.
@@ -46,42 +47,56 @@ class PasswordStrength extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Row(
-          children: [
-            Text(
-              strengthLabel,
-              style: AuthTextTokens.byName['English/Muted/Label-Small']!
-                  .copyWith(color: roles.color('On Surface/Variant')),
-            ),
-            const Spacer(),
-            if (display > 0)
-              Text(
-                level,
-                style: AuthTextTokens.byName['English/Baseline/Label-Small']!
-                    .copyWith(color: levelColor),
-              ),
-          ],
-        ),
-        SizedBox(height: AuthEntryTokens.fieldGap),
-        Row(
-          children: [
-            for (var index = 0; index < 4; index++) ...[
-              Expanded(
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    color: index < display ? levelColor : idle,
-                    borderRadius: BorderRadius.all(
-                      Radius.circular(AuthEntryTokens.amountUnitGap),
+        // Figma Password Power `20433:178907`: the four-level bar first, then
+        // the label row, 8px from the sides and 14px from the top and bottom.
+        Padding(
+          padding: const EdgeInsetsDirectional.symmetric(
+            horizontal: JourneyFigmaTokens.powerInsetH,
+            vertical: JourneyFigmaTokens.powerInsetV,
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Row(
+                children: [
+                  for (var index = 0; index < 4; index++) ...[
+                    Expanded(
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          color: index < display ? levelColor : idle,
+                          borderRadius: BorderRadius.all(
+                            Radius.circular(AuthEntryTokens.amountUnitGap),
+                          ),
+                        ),
+                        child: SizedBox(height: AuthEntryTokens.amountUnitGap),
+                      ),
                     ),
-                  ),
-                  child: SizedBox(height: AuthEntryTokens.amountUnitGap),
-                ),
+                    if (index < 3)
+                      SizedBox(width: AuthEntryTokens.amountUnitGap),
+                  ],
+                ],
               ),
-              if (index < 3) SizedBox(width: AuthEntryTokens.amountUnitGap),
+              const SizedBox(height: JourneyFigmaTokens.powerGap),
+              Row(
+                children: [
+                  Text(
+                    strengthLabel,
+                    style: AuthTextTokens.byName['English/Muted/Label-Small']!
+                        .copyWith(color: roles.color('On Surface/Variant')),
+                  ),
+                  const Spacer(),
+                  if (display > 0)
+                    Text(
+                      level,
+                      style: AuthTextTokens
+                          .byName['English/Baseline/Label-Small']!
+                          .copyWith(color: levelColor),
+                    ),
+                ],
+              ),
             ],
-          ],
+          ),
         ),
-        SizedBox(height: AuthEntryTokens.fieldGap),
         // Master Password Creation Checklist `20433:178923`: a Surface
         // Container/Base card (radius 16, 12x10) holding the four rules as a
         // 2x2 grid with 8px gaps (D-452).

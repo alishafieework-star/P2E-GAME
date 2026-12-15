@@ -663,7 +663,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get authBack => 'Back';
 
   @override
-  String get authOtpTitle => 'Check Your Inbox';
+  String get authOtpTitle => 'Check Your Messages';
 
   @override
   String get authOtpTitleEmail => 'Check Your Inbox';
