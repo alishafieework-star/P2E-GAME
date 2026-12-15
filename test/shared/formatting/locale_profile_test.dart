@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:mygame_p2e/shared/formatting/dates.dart';
 import 'package:mygame_p2e/shared/formatting/digits.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
@@ -38,4 +39,24 @@ void main() {
     expect(formatMediumDate(day, languageCode: 'en'), 'Dec 14, 2026');
     expect(formatReceiptDate(day, languageCode: 'fa'), '۲۳ آذر ۱۴۰۵ • ۰۹:۰۵');
   });
+
+  test(
+    'streak weekdays and day numbers follow the profile (Figma Home)',
+    () async {
+      await initializeDateFormatting('en');
+      // 2026-12-14 is a Monday; 23 Azar 1405 in Solar Hijri.
+      final monday = DateTime.utc(2026, 12, 14);
+      expect(formatWeekdayLabel(monday, languageCode: 'fa'), 'د');
+      expect(
+        [
+          for (var i = 5; i <= 11; i++)
+            formatWeekdayLabel(DateTime.utc(2026, 12, i), languageCode: 'fa'),
+        ],
+        ['ش', 'ی', 'د', 'س', 'چ', 'پ', 'ج'],
+      );
+      expect(formatWeekdayLabel(monday, languageCode: 'en'), 'Mo');
+      expect(formatDayOfMonth(monday, languageCode: 'fa'), '۲۳');
+      expect(formatDayOfMonth(monday, languageCode: 'en'), '14');
+    },
+  );
 }

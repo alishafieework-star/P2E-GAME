@@ -24,6 +24,7 @@ final class AppLocaleProfile {
     required this.decimalSeparator,
     required this.calendar,
     required this.firstDayOfWeek,
+    this.narrowWeekdays,
   });
 
   static const english = AppLocaleProfile._(
@@ -48,6 +49,8 @@ final class AppLocaleProfile {
     decimalSeparator: '.',
     calendar: AppCalendar.solarHijri,
     firstDayOfWeek: DateTime.saturday,
+    // Figma RTL rules `21039:158683`: ش ی د س چ پ ج.
+    narrowWeekdays: ['د', 'س', 'چ', 'پ', 'ج', 'ش', 'ی'],
   );
 
   static const _byLanguage = {'en': english, 'fa': persian};
@@ -69,6 +72,10 @@ final class AppLocaleProfile {
 
   /// [DateTime.monday] … [DateTime.sunday].
   final int firstDayOfWeek;
+
+  /// One-letter weekday labels in [DateTime.weekday] order (Monday first),
+  /// or null to use the platform's short names.
+  final List<String>? narrowWeekdays;
 
   bool get usesArabicScript => script == AppScript.arabic;
 

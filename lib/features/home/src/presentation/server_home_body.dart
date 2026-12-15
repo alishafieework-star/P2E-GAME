@@ -4,13 +4,13 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:intl/intl.dart';
 import 'package:mygame_p2e/core/errors/app_failure.dart';
 import 'package:mygame_p2e/core/time/clock.dart';
 import 'package:mygame_p2e/features/games/games.dart';
 import 'package:mygame_p2e/features/missions/missions.dart';
 import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/balance/balance.dart';
+import 'package:mygame_p2e/shared/formatting/dates.dart';
 import 'package:mygame_p2e/shared/formatting/numbers.dart';
 import 'package:mygame_p2e/shared/navigation/app_locations.dart';
 import 'package:mygame_p2e/shared/navigation/push_once.dart';
@@ -776,15 +776,14 @@ class _StreakModuleState extends ConsumerState<_StreakModule> {
     final isToday = day.day == data.dayNumber;
     // D-491: the server sends the day number; the date comes from its "today".
     final date = data.today.add(Duration(days: day.day - data.dayNumber));
-    final weekday = DateFormat.E(language).format(date);
+    final profile = AppLocaleProfile.of(context);
     return HomeStreakDayView(
       label: isToday
           ? strings.homeStreakToday
-          : language == 'en' && weekday.length > 2
-          ? weekday.substring(0, 2)
-          : weekday,
-      dateNumber: formatCount(date.day, languageCode: language),
-      dateSuffix: language == 'en' ? _ordinal(date.day) : '',
+          : formatWeekdayLabel(date, languageCode: language),
+      dateNumber: formatDayOfMonth(date, languageCode: language),
+      // English dates carry an ordinal suffix; Persian dates do not.
+      dateSuffix: profile.usesArabicScript ? '' : _ordinal(date.day),
       rewardLabel: formatGain(day.coins, languageCode: language),
       kind: isToday
           ? HomeStreakDayKind.today

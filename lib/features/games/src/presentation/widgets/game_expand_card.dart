@@ -110,9 +110,11 @@ class GameExpandCard extends StatelessWidget {
                             final amount?,
                             final unit?,
                           ))
-                            PositionedDirectional(
+                            // PHYSICAL: the reward tag stays top-right on game art in every
+                            // language; art is never mirrored (R5, Figma `21039:158683`).
+                            Positioned(
                               top: HomeTokens.rewardOverlayInsetTop,
-                              end: HomeTokens.rewardOverlayInsetEnd,
+                              right: HomeTokens.rewardOverlayInsetEnd,
                               child: PriceTag(
                                 elementId: '$elementId.reward',
                                 size: PriceTagSize.small,

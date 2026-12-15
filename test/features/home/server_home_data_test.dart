@@ -141,6 +141,29 @@ void main() {
     expect(streak.showPopup, isTrue);
   });
 
+  test(
+    'an omitted optional label stays null so the ARB default applies (D-498)',
+    () {
+      final raw = Map<String, Object?>.from(
+        (jsonDecode(fixtureReply('section-dailyStreak-dailyStreak').$2)
+                as Map)['data']
+            as Map,
+      );
+      for (final blank in [null, '', '   ']) {
+        final streak = codec.section(HomeSource.dailyStreak, {
+          ...raw,
+          'title': blank,
+        }, DateTime(2026)) as HomeStreakData;
+        expect(streak.title, isNull);
+      }
+      final named = codec.section(HomeSource.dailyStreak, {
+        ...raw,
+        'title': 'ورود روزانه',
+      }, DateTime(2026)) as HomeStreakData;
+      expect(named.title, 'ورود روزانه');
+    },
+  );
+
   test('the layout is revalidated with its ETag and 304 reuses it', () async {
     final store = MemoryJsonStore();
     final api = scriptedApi({

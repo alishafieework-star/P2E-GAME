@@ -96,7 +96,7 @@ const legacyLanguageBranches = {
 
 /// Keys missing from `app_fa.arb` when R17 started; the number may only go
 /// down (every new key needs a Persian value).
-const legacyMissingPersianKeys = 485;
+const legacyMissingPersianKeys = 483;
 
 List<String> _checkArb(Directory root) {
   final violations = <String>[];
