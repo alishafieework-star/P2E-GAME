@@ -36,6 +36,12 @@ void main() {
       findsOneWidget,
     );
     expect(find.text('Claim Reward'), findsOneWidget);
+    // Owner review: after the claim the button is inactive and gray.
+    final claim = tester
+        .widgetList<AppButton>(find.byType(AppButton))
+        .singleWhere((b) => b.elementId == 'home.streak.claim');
+    expect(claim.onPressed, isNull);
+    expect(claim.type, AppButtonType.disabled);
   });
 
   testWidgets('reduced motion claims Today without confetti', (tester) async {

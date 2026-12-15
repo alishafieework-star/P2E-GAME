@@ -160,9 +160,19 @@ class HomeStreakCard extends StatelessWidget {
                       label: claimLabel,
                       family: AppButtonFamily.fill,
                       size: AppButtonSize.small,
-                      backgroundColor: roles.color('Action/Accent'),
-                      foregroundColor: roles.color('Action/OnAccent'),
-                      onPressed: onClaim,
+                      // Owner review: once today's reward is claimed the
+                      // button is gray and inactive (the Master disabled
+                      // look); its label says it was received.
+                      type: claimed
+                          ? AppButtonType.disabled
+                          : AppButtonType.filled,
+                      backgroundColor: claimed
+                          ? null
+                          : roles.color('Action/Accent'),
+                      foregroundColor: claimed
+                          ? null
+                          : roles.color('Action/OnAccent'),
+                      onPressed: claimed ? null : onClaim,
                     ),
                   ),
                 ],
