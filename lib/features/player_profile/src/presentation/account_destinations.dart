@@ -77,6 +77,7 @@ import 'account_two_step_password_sheet.dart';
 import 'account_password_flow.dart';
 import 'widgets/settings_password_toast.dart';
 import '../../../../shared/preferences/device_motion_preference.dart';
+import '../../../../shared/preferences/device_locale_preference.dart';
 import '../../../../shared/preferences/home_balance_visibility.dart';
 import '../../../../shared/tour/tour_replay.dart';
 import 'account_devices_body.dart';
@@ -836,7 +837,12 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
       body = switch (sourceHeading) {
         ProfilePageHeadingKind.settings || ProfilePageHeadingKind.security =>
           _sourceSettingsBody(values ?? const {}),
-        ProfilePageHeadingKind.language => const AccountLanguageBody(),
+        ProfilePageHeadingKind.language => AccountLanguageBody(
+          onSelect: (code) => _run(
+            () =>
+                ref.read(deviceLocalePreferenceProvider.notifier).select(code),
+          ),
+        ),
         ProfilePageHeadingKind.appearance => _sourceAppearanceBody(),
         ProfilePageHeadingKind.sound => const AccountSoundBody(),
         ProfilePageHeadingKind.twoStep => _sourceTwoStepBody(

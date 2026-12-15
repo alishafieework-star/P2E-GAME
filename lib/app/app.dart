@@ -18,6 +18,7 @@ import '../core/platform/device_inputs.dart';
 import '../shared/preferences/device_motion_preference.dart';
 import '../shared/preferences/device_haptic_preferences.dart';
 import '../shared/platform/app_haptics.dart';
+import '../shared/preferences/device_locale_preference.dart';
 import '../shared/platform/menu_feedback.dart';
 import 'notification_delivery_host.dart';
 import 'router/app_router.dart';
@@ -35,7 +36,7 @@ part 'app.g.dart';
 Locale appLocale(Ref ref) {
   // D-052: observe OS changes. D-497 does not follow them yet.
   ref.watch(deviceLocalesProvider);
-  return const Locale('fa');
+  return Locale(ref.watch(deviceLocalePreferenceProvider));
 }
 
 // D-046: neutral hosts may override this; product has no skin picker.

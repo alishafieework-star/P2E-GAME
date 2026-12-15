@@ -107,7 +107,11 @@ class SettingsThemePicker extends StatelessWidget {
                                 _M.settingsChoiceRadius,
                               ),
                               child: CustomPaint(
-                                painter: _ThemePreview(first, second),
+                                painter: _ThemePreview(
+                                  first,
+                                  second,
+                                  mirrored: persian,
+                                ),
                                 child: const SizedBox(
                                   height: _M.themePreviewHeight,
                                 ),
@@ -151,14 +155,23 @@ class SettingsThemePicker extends StatelessWidget {
 
 /// The Figma preview is a drawing of simple shapes. Its split is physical.
 class _ThemePreview extends CustomPainter {
-  const _ThemePreview(this.first, this.second);
+  const _ThemePreview(this.first, this.second, {required this.mirrored});
 
   final _PreviewPaint first;
   final _PreviewPaint? second;
 
+  /// The FA frames mirror the whole miniature (title bar, tiles, accent and
+  /// the dark/light split) in RTL.
+  final bool mirrored;
+
   @override
   void paint(Canvas canvas, Size size) {
-    // PHYSICAL: Figma's miniature illustration has dark and light halves.
+    // PHYSICAL: the miniature is drawn in absolute coordinates; RTL mirrors
+    // the whole drawing explicitly below.
+    if (mirrored) {
+      canvas.translate(size.width, 0);
+      canvas.scale(-1, 1);
+    }
     canvas.scale(size.width / _M.themePreviewWidth, 1);
     final surface = Rect.fromLTWH(0, 0, _M.themePreviewWidth, size.height);
     final paint = Paint();
@@ -236,5 +249,7 @@ class _ThemePreview extends CustomPainter {
 
   @override
   bool shouldRepaint(_ThemePreview oldDelegate) =>
-      oldDelegate.first != first || oldDelegate.second != second;
+      oldDelegate.first != first ||
+      oldDelegate.second != second ||
+      oldDelegate.mirrored != mirrored;
 }

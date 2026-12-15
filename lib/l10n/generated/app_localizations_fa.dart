@@ -3380,7 +3380,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailLimitsNote => 'محدودیت زمان بازی و هزینه‌کرد';
 
   @override
-  String get accountDetailSupportHours => 'هر روز، ۹:۰۰ تا ۲۱:۰۰';
+  String get accountDetailSupportHours => 'هر روز، ۹ تا ۲۱';
 
   @override
   String get accountDetailTourNote => 'راهنمای کیف پول، بازی‌ها و مأموریت‌ها';
@@ -3510,7 +3510,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailAppearance => 'ظاهر';
 
   @override
-  String get accountDetailTheme => 'پوسته';
+  String get accountDetailTheme => 'تم';
 
   @override
   String get accountDetailSystem => 'سیستم';
@@ -3543,38 +3543,37 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailAccount => 'حساب';
 
   @override
-  String get accountDetailSecurity => 'رمز عبور و امنیت';
+  String get accountDetailSecurity => 'رمز و امنیت';
 
   @override
   String get accountSecuritySubtitleV2 => 'از حسابت محافظت کن.';
 
   @override
   String get accountAppearanceSubtitle =>
-      'Pick how My Game looks on this phone.';
+      'انتخاب کن بازی‌من روی این گوشی چه شکلی باشد.';
 
   @override
-  String get accountAppearanceDisplay => 'Display';
+  String get accountAppearanceDisplay => 'نمایش';
 
   @override
-  String get accountAppearanceTextSize => 'Text size';
+  String get accountAppearanceTextSize => 'اندازهٔ متن';
 
   @override
-  String get accountAppearanceReduceMotion => 'Reduce motion';
+  String get accountAppearanceReduceMotion => 'کاهش حرکت';
 
   @override
   String get accountAppearanceReduceMotionNote =>
-      'Fewer animations and no confetti';
+      'انیمیشن کمتر و بدون کاغذ رنگی';
 
   @override
-  String get accountAppearanceHomeBalance => 'Show balance on Home';
+  String get accountAppearanceHomeBalance => 'نمایش موجودی در خانه';
 
   @override
-  String get accountAppearanceHomeBalanceNote =>
-      'Hide it when you play in public';
+  String get accountAppearanceHomeBalanceNote => 'در جمع پنهانش کن';
 
   @override
   String get accountAppearanceSystemNote =>
-      'System follows your phone\'s light or dark setting.';
+      '«سیستم» از تنظیم روشن یا تیرهٔ گوشی پیروی می‌کند.';
 
   @override
   String get accountTwoStepSubtitle => 'An extra password for new devices.';
@@ -3630,17 +3629,17 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountSettingsLanguageSubtitle =>
-      'The app restarts in the language you pick.';
+      'اپ با زبانی که انتخاب کنی دوباره اجرا می‌شود.';
 
   @override
-  String get accountSettingsAppLanguage => 'App language';
+  String get accountSettingsAppLanguage => 'زبان اپ';
 
   @override
-  String get accountSettingsLanguageDefault => 'Default';
+  String get accountSettingsLanguageDefault => 'پیش‌فرض';
 
   @override
   String get accountSettingsLanguageNote =>
-      'Each game keeps its own language. You can change it inside the game.';
+      'هر بازی زبان خودش را دارد. می‌توانی داخل بازی عوضش کنی.';
 
   @override
   String get accountDevicesSubtitle =>
@@ -3729,7 +3728,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountSettingsPrivacySecurity => 'حریم خصوصی و امنیت';
 
   @override
-  String get accountSettingsData => 'داده‌ها';
+  String get accountSettingsData => 'داده';
 
   @override
   String get accountSettingsAbout => 'درباره';
@@ -3739,108 +3738,107 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountAudioSubtitle =>
-      'Works in My Game and every game that supports it.';
+      'در بازی‌من و هر بازی که پشتیبانی کند کار می‌کند.';
 
   @override
-  String get accountAudioVolume => 'Volume';
+  String get accountAudioVolume => 'میزان صدا';
 
   @override
-  String get accountAudioMaster => 'Master volume';
+  String get accountAudioMaster => 'صدای کلی';
 
   @override
-  String get accountAudioMusic => 'Music';
+  String get accountAudioMusic => 'موسیقی';
 
   @override
-  String get accountAudioEffects => 'Game effects';
+  String get accountAudioEffects => 'افکت‌های بازی';
 
   @override
-  String get accountAudioVoice => 'Voice chat';
+  String get accountAudioVoice => 'چت صوتی';
 
   @override
-  String get accountAudioMenu => 'Menu sounds';
+  String get accountAudioMenu => 'صدای منو';
 
   @override
-  String get accountAudioSound => 'Sound';
+  String get accountAudioSound => 'صدا';
 
   @override
-  String get accountAudioBackground => 'Play in background';
+  String get accountAudioBackground => 'پخش در پس‌زمینه';
 
   @override
   String get accountAudioBackgroundHint =>
-      'Keep game audio when you switch apps';
+      'صدای بازی با رفتن به اپ دیگر قطع نشود';
 
   @override
-  String get accountAudioSilent => 'Mute when phone is silent';
+  String get accountAudioSilent => 'بی‌صدا وقتی گوشی سایلنت است';
 
   @override
-  String get accountAudioSpatial => 'Spatial audio';
+  String get accountAudioSpatial => 'صدای فضایی';
 
   @override
-  String get accountAudioSpatialHint => '3D sound with headphones';
+  String get accountAudioSpatialHint => 'صدای سه‌بعدی با هدفون';
 
   @override
-  String get accountAudioMono => 'Mono audio';
+  String get accountAudioMono => 'صدای مونو';
 
   @override
-  String get accountAudioMonoHint => 'Same sound in both ears';
+  String get accountAudioMonoHint => 'صدای یکسان در هر دو گوش';
 
   @override
-  String get accountAudioOutput => 'Audio output';
+  String get accountAudioOutput => 'خروجی صدا';
 
   @override
-  String get accountAudioAutomatic => 'Automatic';
+  String get accountAudioAutomatic => 'خودکار';
 
   @override
-  String get accountAudioVoiceHint =>
-      'Talk with your clan and friends in games';
+  String get accountAudioVoiceHint => 'در بازی‌ها با قبیله و دوستانت صحبت کن';
 
   @override
-  String get accountAudioPushTalk => 'Push to talk';
+  String get accountAudioPushTalk => 'فشار برای صحبت';
 
   @override
-  String get accountAudioPushTalkHint => 'Hold the mic button to talk';
+  String get accountAudioPushTalkHint => 'برای صحبت دکمهٔ میکروفن را نگه دار';
 
   @override
-  String get accountAudioNoise => 'Noise suppression';
+  String get accountAudioNoise => 'حذف نویز';
 
   @override
-  String get accountAudioHaptics => 'Haptics';
+  String get accountAudioHaptics => 'لرزش';
 
   @override
-  String get accountAudioVibration => 'Vibration';
+  String get accountAudioVibration => 'لرزش';
 
   @override
-  String get accountAudioStrength => 'Vibration strength';
+  String get accountAudioStrength => 'شدت لرزش';
 
   @override
-  String get accountAudioMedium => 'Medium';
+  String get accountAudioMedium => 'متوسط';
 
   @override
-  String get accountAudioLow => 'Low';
+  String get accountAudioLow => 'کم';
 
   @override
-  String get accountAudioHigh => 'High';
+  String get accountAudioHigh => 'زیاد';
 
   @override
-  String get accountAudioGameHaptics => 'Game haptics';
+  String get accountAudioGameHaptics => 'لرزش بازی';
 
   @override
-  String get accountAudioGameHapticsHint => 'Hits, wins and rewards';
+  String get accountAudioGameHapticsHint => 'ضربه‌ها، بردها و جایزه‌ها';
 
   @override
-  String get accountAudioKeyboard => 'Keyboard haptics';
+  String get accountAudioKeyboard => 'لرزش صفحه‌کلید';
 
   @override
-  String get accountAudioPerGame => 'Per game';
+  String get accountAudioPerGame => 'برای هر بازی';
 
   @override
-  String get accountAudioOverrides => 'Game sound overrides';
+  String get accountAudioOverrides => 'صدای اختصاصی بازی‌ها';
 
   @override
-  String get accountAudioOverridesHint => 'Games with their own sound settings';
+  String get accountAudioOverridesHint => 'بازی‌هایی با تنظیمات صدای خودشان';
 
   @override
-  String get accountAudioReset => 'Reset to defaults';
+  String get accountAudioReset => 'بازگشت به پیش‌فرض';
 
   @override
   String get accountSettingsCustom => 'سفارشی';
@@ -3850,7 +3848,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountSettingsToursNote =>
-      'راهنمای هر صفحه یک بار نمایش داده می‌شود و بعد این گزینه خاموش می‌شود';
+      'هر صفحه یک بار راهنمایش را نشان می‌دهد و بعد این خودش خاموش می‌شود';
 
   @override
   String get accountSettingsStorage => 'داده و فضای ذخیره‌سازی';
@@ -3864,7 +3862,7 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
-  String get accountSettingsAboutMyGame => 'دربارهٔ مای گیم';
+  String get accountSettingsAboutMyGame => 'دربارهٔ بازی‌من';
 
   @override
   String get accountSettingsOn => 'روشن';
@@ -3917,7 +3915,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountSettingsDeleteV2 => 'حذف حساب';
 
   @override
-  String get accountSettingsLogoutV2 => 'خروج';
+  String get accountSettingsLogoutV2 => 'خروج از حساب';
 
   @override
   String accountSettingsVersion(String version) {
@@ -3925,7 +3923,7 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
-  String get accountSettingsPublisher => 'مای گیم، سرویسی از همراه اول';
+  String get accountSettingsPublisher => 'بازی‌من، سرویسی از همراه اول';
 
   @override
   String get accountDetailLinked => 'حساب‌های متصل';
@@ -3934,7 +3932,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailLimits => 'بازی مسئولانه';
 
   @override
-  String get accountDetailLegal => 'شرایط و حریم خصوصی';
+  String get accountDetailLegal => 'قوانین و حریم خصوصی';
 
   @override
   String get accountDetailSupport => 'پشتیبانی';
@@ -4045,13 +4043,13 @@ class AppLocalizationsFa extends AppLocalizations {
       'پس از اولین بازی، هر دو ۵۰۰ سکه می‌گیرید';
 
   @override
-  String get accountDetailEnglish => 'انگلیسی';
+  String get accountDetailEnglish => 'English';
 
   @override
   String get accountDetailPersian => 'فارسی';
 
   @override
-  String get accountDetailArabic => 'عربی';
+  String get accountDetailArabic => 'العربية';
 
   @override
   String get accountDetailBrand => 'بازی من · سرویسی از همراه اول';
@@ -4835,24 +4833,24 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountAudioGamesUnavailable =>
-      'Game sound settings are unavailable right now.';
+      'تنظیمات صدای بازی‌ها الان در دسترس نیست.';
 
   @override
   String get accountAudioGamesEmpty =>
-      'No supported HTML5 games are available.';
+      'هیچ بازی HTML5 پشتیبانی‌شده‌ای در دسترس نیست.';
 
   @override
-  String get accountAudioCustom => 'Custom';
+  String get accountAudioCustom => 'سفارشی';
 
   @override
-  String get accountAudioGlobal => 'Global';
+  String get accountAudioGlobal => 'سراسری';
 
   @override
-  String get accountAudioUseGlobal => 'Use global settings';
+  String get accountAudioUseGlobal => 'استفاده از تنظیم سراسری';
 
   @override
   String get accountAudioMultiplierNote =>
-      'Percentages apply to global levels. Global mute always takes priority. Music, effects and voice require game support.';
+      'درصدها روی سطح‌های سراسری اعمال می‌شوند. بی‌صدای سراسری همیشه اولویت دارد. موسیقی، افکت و چت صوتی به پشتیبانی بازی نیاز دارند.';
 
   @override
   String get sessionLogoutRecoveryError =>
@@ -5109,7 +5107,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String accountAudioGameCount(String count) {
-    return '$count games';
+    return '$count بازی';
   }
 
   @override

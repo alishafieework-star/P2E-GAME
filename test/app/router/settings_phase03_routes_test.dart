@@ -4055,7 +4055,8 @@ void main() {
             widget is SettingsRow && widget.elementId == 'account.language.fa',
       );
       expect(tester.widget<SettingsRow>(english).selected, isTrue);
-      expect(tester.widget<SettingsRow>(persian).onPressed, isNull);
+      // D-505: Persian is selectable; Arabic stays unavailable until it ships.
+      expect(tester.widget<SettingsRow>(persian).onPressed, isNotNull);
       await captureProductEvidence(
         tester,
         find.byKey(const ValueKey('phase03.route.capture')),
@@ -4113,7 +4114,11 @@ void main() {
       expect(
         tester
             .widget<SettingsRow>(
-              find.widgetWithText(SettingsRow, s.accountDetailArabicNative),
+              find.byWidgetPredicate(
+                (widget) =>
+                    widget is SettingsRow &&
+                    widget.elementId == 'account.language.ar',
+              ),
             )
             .onPressed,
         isNull,

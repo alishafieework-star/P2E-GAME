@@ -29,12 +29,12 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 
 | Done | FA node | Frame | Section | C | L | V | M | T | R |
 |---|---|---|---|---|---|---|---|---|---|
-|   | `21061:174913` | Settings (Expand) | Settings | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174977` | Settings | Settings | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175042` | Sound & haptics (Expand) | Settings › Sound & haptics | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175145` | Sound & haptics | Settings › Sound & haptics | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176663` | Settings · Appearance | Settings › Appearance | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176691` | Settings · Language | Settings › Language | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
+| x | `21061:174913` | Settings (Expand) | Settings | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174977` | Settings | Settings | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175042` | Sound & haptics (Expand) | Settings › Sound & haptics | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175145` | Sound & haptics | Settings › Sound & haptics | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176663` | Settings · Appearance | Settings › Appearance | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176691` | Settings · Language | Settings › Language | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 
 ## P3
 

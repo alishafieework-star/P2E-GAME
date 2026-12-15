@@ -53,7 +53,7 @@ final class AuthCreatePasswordControllerProvider
 }
 
 String _$authCreatePasswordControllerHash() =>
-    r'9464edbabe5fd69eedbb412205fdb1b7b43bb2e7';
+    r'cc1cc50df65dc70eb5afdee45c0ff2a63e60cee5';
 
 /// AutoDispose: leaving the screen drops the raw password/confirm strings
 /// instead of retaining plaintext secrets for the app lifetime.

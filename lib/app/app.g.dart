@@ -48,7 +48,7 @@ final class AppLocaleProvider
   }
 }
 
-String _$appLocaleHash() => r'3fee4ea04339bcd45df9ca5a4c23a458ced8026f';
+String _$appLocaleHash() => r'c9eaf52ce4cfc33cc9788a8f6634db56e87f7d1e';
 
 @ProviderFor(appSkin)
 final appSkinProvider = AppSkinProvider._();

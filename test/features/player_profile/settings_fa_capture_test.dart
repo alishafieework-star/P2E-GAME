@@ -2,6 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mygame_p2e/features/player_profile/src/domain/account_sessions.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/account_appearance_body.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/account_language_body.dart';
+import 'package:mygame_p2e/features/player_profile/src/presentation/account_sound_body.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_menu_providers.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_help_sheet.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_signout_sheet.dart';
@@ -100,5 +104,95 @@ void main() {
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
     await captureSettings(tester, '21061-171794-sign-out-fa');
+  });
+
+  Widget page(String title, String subtitle, Widget body) => Builder(
+    builder: (context) => Scaffold(
+      body: SafeArea(
+        child: SingleChildScrollView(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              AppPageHeader(
+                elementId: 'capture.heading',
+                title: title,
+                subtitle: subtitle,
+              ),
+              body,
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
+
+  testWidgets('21061:176663 Appearance', (tester) async {
+    frame(tester);
+    await tester.pumpWidget(
+      _app(
+        Builder(
+          builder: (context) {
+            final s = AppLocalizations.of(context);
+            return page(
+              s.accountDetailAppearance,
+              s.accountAppearanceSubtitle,
+              const AccountAppearanceBody(
+                reduced: false,
+                showHomeBalance: true,
+              ),
+            );
+          },
+        ),
+        locale: 'fa',
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    await captureSettings(tester, '21061-176663-appearance-fa');
+  });
+
+  testWidgets('21061:176691 Language', (tester) async {
+    frame(tester);
+    await tester.pumpWidget(
+      _app(
+        Builder(
+          builder: (context) {
+            final s = AppLocalizations.of(context);
+            return page(
+              s.accountMenuLanguage,
+              s.accountSettingsLanguageSubtitle,
+              AccountLanguageBody(onSelect: (_) {}),
+            );
+          },
+        ),
+        locale: 'fa',
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    await captureSettings(tester, '21061-176691-language-fa');
+  });
+
+  testWidgets('21061:175145 Sound and haptics', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    frame(tester);
+    await tester.pumpWidget(
+      _app(
+        Builder(
+          builder: (context) {
+            final s = AppLocalizations.of(context);
+            return page(
+              s.accountSettingsSound,
+              s.accountAudioSubtitle,
+              const AccountSoundBody(),
+            );
+          },
+        ),
+        locale: 'fa',
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    await captureSettings(tester, '21061-175145-sound-fa');
   });
 }

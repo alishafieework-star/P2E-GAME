@@ -53,7 +53,7 @@ final class JsonHttpTransportProvider
   }
 }
 
-String _$jsonHttpTransportHash() => r'33319ca01e189c358f01eaea1d23c078f24d0482';
+String _$jsonHttpTransportHash() => r'54ec6a9a94c8d664529b46edb7de68b221a63a85';
 
 @ProviderFor(devOtpTransport)
 final devOtpTransportProvider = DevOtpTransportProvider._();
