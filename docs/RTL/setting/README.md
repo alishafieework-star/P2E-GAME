@@ -8,6 +8,8 @@ Goal: make every Settings & Menu screen Persian (`fa`, RTL) with the same single
 | `02-routes-and-flows.md` | Flow-arrow findings, 78 flow edges by frame name, current router table |
 | `03-l10n-gap.md` | Missing `fa` ARB keys by area, taller Expand frames |
 | `data/frames.tsv` | Raw pairing (section, FA id, EN id, name, FA height, EN height) |
+| `04-persian-plan.md` | Phased plan, rules, component placement, motion, owner decisions |
+| `05-frame-tracker.md` | 89 frames with six gates each (tick when done) |
 | `data/missing_fa_keys.txt` | The 483 ARB keys missing in `app_fa.arb` |
 | `data/generate_reports.cjs` | Regenerates 01 and 02 from `data/frames.tsv` and the EN ledgers (run `node generate_reports.cjs` inside `data`; it rewrites 01 and 02) |
 
