@@ -21,9 +21,9 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 | x | `21061:172056` | Profile - Achievements | Profile › Achievements | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 | x | `21061:172125` | Profile - Achievements (Expand) | Profile › Achievements | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 | x | `21061:172195` | Profile - My Games | Profile › My Games | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
-|   | `21061:172231` | Profile - Invite Friends (Expand) | Profile › Invite Friends | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:172545` | Profile - Invite Friends | Profile › Invite Friends | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:172859` | Profile - Invite Friends · QR | Profile › Invite Friends | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
+| x | `21061:172231` | Profile - Invite Friends (Expand) | Profile › Invite Friends | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:172545` | Profile - Invite Friends | Profile › Invite Friends | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:172859` | Profile - Invite Friends · QR | Profile › Invite Friends | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 
 ## P2
 

@@ -4419,7 +4419,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountInvitePointsEarnedV2 => 'امتیاز کسب‌شده';
 
   @override
-  String get accountInviteRewardsV2 => 'پاداش‌ها';
+  String get accountInviteRewardsV2 => 'جایزه‌ها';
 
   @override
   String get accountInvitePendingV2 => 'در انتظار';
