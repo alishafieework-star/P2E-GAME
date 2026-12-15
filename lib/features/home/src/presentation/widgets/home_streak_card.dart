@@ -167,10 +167,10 @@ class HomeStreakCard extends StatelessWidget {
                           ? AppButtonType.disabled
                           : AppButtonType.filled,
                       backgroundColor: claimed
-                          ? null
+                          ? roles.color('Surface Container/High')
                           : roles.color('Action/Accent'),
                       foregroundColor: claimed
-                          ? null
+                          ? roles.color('On Surface/Disabled')
                           : roles.color('Action/OnAccent'),
                       onPressed: claimed ? null : onClaim,
                     ),
