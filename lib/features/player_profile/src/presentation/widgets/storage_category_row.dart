@@ -120,16 +120,16 @@ class StorageCategoryRow extends StatelessWidget {
                         ],
                       ),
                     ),
-                    Expanded(
-                      child: Text(
-                        sizeLabel,
-                        textAlign: TextAlign.end,
-                        style: _T
-                            .storageDetail(persian: persian)
-                            .copyWith(
-                              color: SettingsAccountInstanceColors.primary,
-                            ),
-                      ),
+                    // Hugs its text so the label keeps the remaining width (Persian
+                    // labels with a share would wrap in a 50/50 split).
+                    Text(
+                      sizeLabel,
+                      textAlign: TextAlign.end,
+                      style: _T
+                          .storageDetail(persian: persian)
+                          .copyWith(
+                            color: SettingsAccountInstanceColors.primary,
+                          ),
                     ),
                   ],
                 ),

@@ -3341,7 +3341,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountEditSavingPhoto => 'در حال ذخیرهٔ عکس پروفایل';
 
   @override
-  String get accountEditPhotoTitle => 'Profile photo';
+  String get accountEditPhotoTitle => 'عکس پروفایل';
 
   @override
   String get accountEditChoosePhoto => 'انتخاب عکس';
@@ -3546,7 +3546,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDetailSecurity => 'رمز و امنیت';
 
   @override
-  String get accountSecuritySubtitleV2 => 'از حسابت محافظت کن.';
+  String get accountSecuritySubtitleV2 => 'حسابت را امن نگه دار.';
 
   @override
   String get accountAppearanceSubtitle =>
@@ -3576,56 +3576,55 @@ class AppLocalizationsFa extends AppLocalizations {
       '«سیستم» از تنظیم روشن یا تیرهٔ گوشی پیروی می‌کند.';
 
   @override
-  String get accountTwoStepSubtitle => 'An extra password for new devices.';
+  String get accountTwoStepSubtitle => 'یک رمز اضافه برای دستگاه‌های جدید.';
 
   @override
-  String get accountTwoStepOnTitle => 'Two-step verification is on';
+  String get accountTwoStepOnTitle => 'تأیید دومرحله‌ای روشن است';
 
   @override
   String get accountTwoStepOnNote =>
-      'You enter this password when you sign in on a new device.';
+      'هنگام ورود در دستگاه جدید این رمز را وارد می‌کنی.';
 
   @override
-  String get accountTwoStepManage => 'Manage';
+  String get accountTwoStepManage => 'مدیریت';
 
   @override
-  String get accountTwoStepRecoveryEmail => 'Recovery email';
+  String get accountTwoStepRecoveryEmail => 'ایمیل بازیابی';
 
   @override
-  String get accountTwoStepHint => 'Password hint';
+  String get accountTwoStepHint => 'یادآور رمز';
 
   @override
-  String get accountTwoStepHintSet => 'Set';
+  String get accountTwoStepHintSet => 'تنظیم‌شده';
 
   @override
-  String get accountTwoStepTurnOff => 'Turn off two-step verification';
+  String get accountTwoStepTurnOff => 'خاموش کردن تأیید دومرحله‌ای';
 
   @override
   String get accountTwoStepRecoveryNote =>
-      'Forgot this password? We send a reset link to your recovery email.';
+      'این رمز را فراموش کردی؟ لینک بازنشانی به ایمیل بازیابی‌ات می‌فرستیم.';
 
   @override
-  String get accountTwoStepTurnOffTitle => 'Turn off two-step verification?';
+  String get accountTwoStepTurnOffTitle => 'تأیید دومرحله‌ای خاموش شود؟';
 
   @override
   String get accountTwoStepTurnOffNote =>
-      'Anyone with your SIM could sign in with just an SMS code. We recommend keeping it on.';
+      'هر کس سیم‌کارتت را داشته باشد فقط با یک کد پیامکی وارد می‌شود. پیشنهاد می‌کنیم روشن بماند.';
 
   @override
-  String get accountTwoStepDisable => 'Turn off';
+  String get accountTwoStepDisable => 'خاموش کردن';
 
   @override
-  String get accountTwoStepKeep => 'Keep it on';
+  String get accountTwoStepKeep => 'روشن بماند';
 
   @override
-  String get accountTwoStepPasswordNote =>
-      'Enter your current password to continue.';
+  String get accountTwoStepPasswordNote => 'برای ادامه رمز فعلی را وارد کن.';
 
   @override
-  String get accountTwoStepPasswordHint => 'Enter your current password';
+  String get accountTwoStepPasswordHint => 'رمز فعلی را وارد کن';
 
   @override
-  String get accountTwoStepForgot => 'Forgot your password?';
+  String get accountTwoStepForgot => 'رمزت را فراموش کردی؟';
 
   @override
   String get accountSettingsLanguageSubtitle =>
@@ -3643,80 +3642,79 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountDevicesSubtitle =>
-      'Phones and computers signed in to your account.';
+      'گوشی‌ها و کامپیوترهایی که با حسابت وارد شده‌اند.';
 
   @override
-  String get accountDevicesLinkTitle => 'Sign in on a computer';
+  String get accountDevicesLinkTitle => 'ورود در کامپیوتر';
 
   @override
   String get accountDevicesLinkDetail =>
-      'Open web.mygame.ir and scan its QR code with this phone.';
+      'در کامپیوتر web.mygame.ir را باز کن و QR آن را با این گوشی اسکن کن.';
 
   @override
-  String get accountDevicesScan => 'Scan QR code';
+  String get accountDevicesScan => 'اسکن کد QR';
 
   @override
-  String get accountDevicesCurrent => 'This device';
+  String get accountDevicesCurrent => 'این دستگاه';
 
   @override
-  String get accountDevicesOnline => 'Online';
+  String get accountDevicesOnline => 'آنلاین';
 
   @override
-  String get accountDevicesSignOutOthers => 'Sign out all other devices';
+  String get accountDevicesSignOutOthers => 'خروج از همهٔ دستگاه‌های دیگر';
 
   @override
   String get accountDevicesSignOutOthersNote =>
-      'Logs out everywhere except this phone';
+      'از همه‌جا جز این گوشی خارج می‌شود';
 
   @override
-  String get accountDevicesActive => 'Active sessions';
+  String get accountDevicesActive => 'نشست‌های فعال';
 
   @override
-  String get accountDevicesAutomatic => 'Sign out automatically';
+  String get accountDevicesAutomatic => 'خروج خودکار';
 
   @override
-  String get accountDevicesInactiveFor => 'If inactive for';
+  String get accountDevicesInactiveFor => 'اگر غیرفعال بود به مدت';
 
   @override
   String get accountDevicesInactiveNote =>
-      'Devices you don\'t use for this long are signed out on their own.';
+      'دستگاه‌هایی که این مدت استفاده نکنی خودکار خارج می‌شوند.';
 
   @override
   String accountDevicesMonths(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count months',
-      one: '1 month',
+      other: '$count ماه',
     );
     return '$_temp0';
   }
 
   @override
-  String get accountDevicesNoOtherSessions => 'No other active sessions.';
+  String get accountDevicesNoOtherSessions => 'نشست فعال دیگری نداری.';
 
   @override
   String accountDevicesSignOutTitle(String device) {
-    return 'Sign out $device?';
+    return 'از $device خارج شود؟';
   }
 
   @override
   String get accountDevicesSignOutNote =>
-      'It will need your password and SMS code to sign in again.';
+      'برای ورود دوباره رمز و کد پیامکی لازم است.';
 
   @override
-  String get accountDevicesPolicySave => 'Save';
+  String get accountDevicesPolicySave => 'ذخیره';
 
   @override
   String get accountDevicesInactivityChanged =>
-      'Available durations changed. Choose an option again.';
+      'مدت‌های قابل‌انتخاب تغییر کرده‌اند. دوباره یکی را انتخاب کن.';
 
   @override
   String get accountDevicesInactivityUnavailable =>
-      'This setting is currently unavailable.';
+      'این تنظیم الان در دسترس نیست.';
 
   @override
-  String get accountDevicesCancel => 'Cancel';
+  String get accountDevicesCancel => 'انصراف';
 
   @override
   String get accountSettingsPreferences => 'ترجیحات';
@@ -3889,17 +3887,16 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountSettingsPasswordNote =>
-      'رمزت را فراموش کردی؟ با کدی که به ایمیل یا شماره‌ات می‌فرستیم آن را بازیابی کن.';
+      'یادت رفته؟ با کدی که به ایمیل یا موبایلت می‌فرستیم بازنشانی‌اش کن.';
 
   @override
-  String get accountSettingsTwoStepNote => 'یک رمز اضافه در دستگاه‌های جدید';
+  String get accountSettingsTwoStepNote => 'یک رمز اضافه روی دستگاه‌های جدید';
 
   @override
-  String get accountSettingsSignInNote => 'وقتی کسی وارد شد به من خبر بده';
+  String get accountSettingsSignInNote => 'وقتی کسی وارد شد خبرم کن';
 
   @override
-  String get accountSettingsDevicesNote =>
-      'دستگاه‌های دیگر را ببین و از آن‌ها خارج شو';
+  String get accountSettingsDevicesNote => 'دیدن و خارج کردن دستگاه‌های دیگر';
 
   @override
   String accountSettingsPasswordChanged(String date) {
@@ -3908,7 +3905,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String accountSettingsPasswordLastChanged(String date) {
-    return 'آخرین تغییر در $date';
+    return 'آخرین تغییر $date';
   }
 
   @override
@@ -4106,7 +4103,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountFlowOtherDevices => 'خروج از سایر دستگاه‌ها';
 
   @override
-  String get accountFlowChangePassword => 'تغییر رمز عبور';
+  String get accountFlowChangePassword => 'تغییر رمز';
 
   @override
   String get accountFlowTakeBreak => 'وقفه در بازی';
@@ -4170,7 +4167,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountFlowThisDevice => 'این دستگاه';
 
   @override
-  String get accountFlowSignInAlerts => 'هشدارهای ورود';
+  String get accountFlowSignInAlerts => 'هشدار ورود';
 
   @override
   String get accountFlowTwoStep => 'تأیید دومرحله‌ای';
@@ -4489,188 +4486,183 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountEditAvatarHintV2 => 'برای تغییر آواتار بزن';
 
   @override
-  String get accountPasswordEmailOption => 'Email';
+  String get accountPasswordEmailOption => 'ایمیل';
 
   @override
-  String get accountPasswordCurrentNote =>
-      'Enter your current password to continue.';
+  String get accountPasswordCurrentNote => 'برای ادامه رمز فعلی را وارد کن.';
 
   @override
-  String get accountPasswordCurrentHint => 'Enter your current password';
+  String get accountPasswordCurrentHint => 'رمز فعلی را وارد کن';
 
   @override
-  String get accountPasswordResetTitle => 'Reset your password';
+  String get accountPasswordResetTitle => 'بازنشانی رمز';
 
   @override
-  String get accountPasswordResetNote => 'Where should we send the code?';
+  String get accountPasswordResetNote => 'کد را کجا بفرستیم؟';
 
   @override
-  String get accountPasswordPhoneOption => 'Phone (SMS)';
+  String get accountPasswordPhoneOption => 'موبایل (پیامک)';
 
   @override
-  String get accountPasswordSendCode => 'Send Code';
+  String get accountPasswordSendCode => 'ارسال کد';
 
   @override
-  String get accountPasswordMessages => 'Check Your Messages';
+  String get accountPasswordMessages => 'پیامک‌هایت را ببین';
 
   @override
-  String get accountPasswordNoEmail => 'No access to this email?';
+  String get accountPasswordNoEmail => 'به این ایمیل دسترسی نداری؟';
 
   @override
-  String get accountPasswordNoPhone => 'No access to this phone?';
+  String get accountPasswordNoPhone => 'به این موبایل دسترسی نداری؟';
 
   @override
-  String get accountPasswordUseEmail => 'Use email';
+  String get accountPasswordUseEmail => 'استفاده از ایمیل';
 
   @override
-  String get accountPasswordUsePhone => 'Use phone';
+  String get accountPasswordUsePhone => 'استفاده از موبایل';
 
   @override
-  String get accountPasswordSubmit => 'Change Password';
+  String get accountPasswordSubmit => 'تغییر رمز';
 
   @override
-  String get accountPasswordChanged => 'Password changed';
+  String get accountPasswordChanged => 'رمز تغییر کرد';
 
   @override
-  String get accountPasswordWrong => 'That password is not correct. Try again.';
+  String get accountPasswordWrong => 'این رمز درست نیست. دوباره تلاش کن.';
 
   @override
   String get accountPasswordExpired =>
-      'This verification has expired. Start again.';
+      'این تأیید منقضی شده است. دوباره شروع کن.';
 
   @override
   String get accountPasswordLocked =>
-      'Too many attempts. Wait a moment and try again.';
+      'تلاش‌های زیادی انجام شد. کمی صبر کن و دوباره تلاش کن.';
 
   @override
   String get accountPasswordReused =>
-      'Choose a password you have not used here before.';
+      'رمزی انتخاب کن که قبلاً اینجا استفاده نکرده‌ای.';
 
   @override
-  String get accountPasswordRestart => 'Start again';
+  String get accountPasswordRestart => 'شروع دوباره';
 
   @override
-  String get accountPasswordUnavailable =>
-      'Password changes are currently unavailable.';
+  String get accountPasswordUnavailable => 'تغییر رمز الان در دسترس نیست.';
 
   @override
-  String get accountPasswordInvalid =>
-      'Check the password requirements and confirmation.';
+  String get accountPasswordInvalid => 'شرط‌های رمز و تکرار آن را بررسی کن.';
 
   @override
   String accountPasswordCodeSent(String destination) {
-    return 'Enter the code we sent to $destination.';
+    return 'کدی را که به $destination فرستادیم وارد کن.';
   }
 
   @override
   String accountPasswordRuleLength(int count) {
-    return '$count+ characters';
+    return 'دست‌کم $count کاراکتر';
   }
 
   @override
   String get accountPasswordNewNote =>
-      'Use something you haven’t used here before.';
+      'رمزی انتخاب کن که قبلاً اینجا استفاده نکرده‌ای.';
 
   @override
-  String get accountPasswordRuleSymbol => 'A symbol (#, !, @…)';
+  String get accountPasswordRuleSymbol => 'یک نماد (# ، ! ، @…)';
 
   @override
-  String get accountPasswordChecking => 'Checking password';
+  String get accountPasswordChecking => 'در حال بررسی رمز';
 
   @override
-  String get accountPasswordSending => 'Sending code';
+  String get accountPasswordSending => 'در حال ارسال کد';
 
   @override
-  String get accountPasswordSaving => 'Changing password';
+  String get accountPasswordSaving => 'در حال تغییر رمز';
 
   @override
-  String get accountPasswordLoading => 'Loading password options';
+  String get accountPasswordLoading => 'در حال بارگذاری گزینه‌های رمز';
 
   @override
-  String get accountPrivacySubtitle => 'Choose what other players see.';
+  String get accountPrivacySubtitle => 'انتخاب کن بازیکنان دیگر چه ببینند.';
 
   @override
-  String get accountPrivacyWhoSees => 'Who can see';
+  String get accountPrivacyWhoSees => 'چه کسی ببیند';
 
   @override
-  String get accountPrivacyPhoto => 'Profile photo';
+  String get accountPrivacyPhoto => 'عکس پروفایل';
 
   @override
-  String get accountPrivacyPoints => 'Points & level';
+  String get accountPrivacyPoints => 'امتیاز و سطح';
 
   @override
-  String get accountPrivacyActivity => 'Game activity';
+  String get accountPrivacyActivity => 'فعالیت بازی';
 
   @override
-  String get accountPrivacyActivityHint =>
-      'What you play and your achievements';
+  String get accountPrivacyActivityHint => 'چه بازی می‌کنی و دستاوردهایت';
 
   @override
-  String get accountPrivacyOnline => 'Online status';
+  String get accountPrivacyOnline => 'وضعیت آنلاین';
 
   @override
-  String get accountPrivacyClan => 'Clan';
+  String get accountPrivacyClan => 'قبیله';
 
   @override
-  String get accountPrivacyLeaderboards => 'Leaderboards';
+  String get accountPrivacyLeaderboards => 'جدول امتیازات';
 
   @override
-  String get accountPrivacyPublicBoards => 'Show me on public leaderboards';
+  String get accountPrivacyPublicBoards => 'نمایش من در جدول امتیازات عمومی';
 
   @override
-  String get accountPrivacyRealName => 'Show my real name';
+  String get accountPrivacyRealName => 'نمایش نام واقعی';
 
   @override
-  String get accountPrivacyRealNameHint => 'Others see only your username';
+  String get accountPrivacyRealNameHint => 'بقیه فقط نام کاربری‌ات را می‌بینند';
 
   @override
-  String get accountPrivacyRealNameOnHint => 'Your real name is visible';
+  String get accountPrivacyRealNameOnHint => 'نام واقعی‌ات دیده می‌شود';
 
   @override
-  String get accountPrivacyClanRank => 'Show my rank in clan';
+  String get accountPrivacyClanRank => 'نمایش رتبه‌ام در قبیله';
 
   @override
-  String get accountPrivacyWhoCan => 'Who can';
+  String get accountPrivacyWhoCan => 'چه کسی بتواند';
 
   @override
-  String get accountPrivacyFriendRequests => 'Send me friend requests';
+  String get accountPrivacyFriendRequests => 'درخواست دوستی بفرستد';
 
   @override
-  String get accountPrivacyChallenges => 'Challenge me';
+  String get accountPrivacyChallenges => 'به مبارزه دعوتم کند';
 
   @override
-  String get accountPrivacyClanInvites => 'Invite me to clans';
+  String get accountPrivacyClanInvites => 'به قبیله دعوتم کند';
 
   @override
   String get accountPrivacyNote =>
-      'Your username and avatar frame always stay visible so friends can find you.';
+      'نام کاربری و قاب آواتارت همیشه پیداست تا دوستانت پیدایت کنند.';
 
   @override
-  String get accountPrivacyEverybody => 'Everybody';
+  String get accountPrivacyEverybody => 'همه';
 
   @override
-  String get accountPrivacyFriends => 'Friends';
+  String get accountPrivacyFriends => 'دوستان';
 
   @override
-  String get accountPrivacyFriendsOfFriends => 'Friends of friends';
+  String get accountPrivacyFriendsOfFriends => 'دوستانِ دوستان';
 
   @override
-  String get accountPrivacyNobody => 'Nobody';
+  String get accountPrivacyNobody => 'هیچ‌کس';
 
   @override
-  String get accountPrivacyPointsNote =>
-      'Who can see your points, coins and level?';
+  String get accountPrivacyPointsNote => 'چه کسی امتیاز، سکه و سطحت را ببیند؟';
 
   @override
   String get accountPrivacyAudienceNote =>
-      'Choose who can see this information.';
+      'انتخاب کن چه کسی این اطلاعات را ببیند.';
 
   @override
   String get accountPrivacyInteractionNote =>
-      'Choose who can interact with you.';
+      'انتخاب کن چه کسی بتواند با تو ارتباط بگیرد.';
 
   @override
-  String get accountPrivacySave => 'Save';
+  String get accountPrivacySave => 'ذخیره';
 
   @override
   String get accountAddressDetails => 'Address details';
@@ -4892,23 +4884,24 @@ class AppLocalizationsFa extends AppLocalizations {
       'You can still withdraw your Rial balance before you continue.';
 
   @override
-  String get accountDataStorageTitle => 'Data & storage';
+  String get accountDataStorageTitle => 'داده و فضای ذخیره‌سازی';
 
   @override
   String get accountDataStorageNote =>
-      'Control downloads, data use and space on your phone.';
+      'دانلودها، مصرف داده و فضای گوشی را کنترل کن.';
 
   @override
-  String get accountStorageTitle => 'Storage usage';
+  String get accountStorageTitle => 'فضای مصرف‌شده';
 
   @override
-  String get accountStorageUsageGroup => 'Usage';
+  String get accountStorageUsageGroup => 'مصرف';
 
   @override
-  String get accountStorageUsageNote => 'Games, media and cache on this phone';
+  String get accountStorageUsageNote =>
+      'بازی‌ها، رسانه و حافظهٔ موقت روی این گوشی';
 
   @override
-  String get accountStorageDataUsage => 'Data usage';
+  String get accountStorageDataUsage => 'مصرف داده';
 
   @override
   String get accountRequestFailedRetry =>
@@ -4916,194 +4909,195 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountStorageDataScope =>
-      'MyGame network traffic since this device last restarted, across all networks and accounts. This is separate from cached storage.';
+      'ترافیک شبکهٔ بازی‌من از آخرین راه‌اندازی دوبارهٔ این دستگاه، در همهٔ شبکه‌ها و حساب‌ها. این با فضای حافظهٔ موقت جداست.';
 
   @override
-  String get accountStorageDataReceived => 'Received';
+  String get accountStorageDataReceived => 'دریافت‌شده';
 
   @override
-  String get accountStorageDataSent => 'Sent';
+  String get accountStorageDataSent => 'ارسال‌شده';
 
   @override
-  String get accountStorageAutomatic => 'Automatic downloads';
+  String get accountStorageAutomatic => 'دانلود خودکار';
 
   @override
-  String get accountStorageGameWifi => 'Game updates on Wi-Fi';
+  String get accountStorageGameWifi => 'به‌روزرسانی بازی با وای‌فای';
 
   @override
-  String get accountStorageGameWifiNote => 'Updates download in the background';
+  String get accountStorageGameWifiNote =>
+      'به‌روزرسانی‌ها در پس‌زمینه دانلود می‌شوند';
 
   @override
-  String get accountStorageGameMobile => 'Game updates on mobile data';
+  String get accountStorageGameMobile => 'به‌روزرسانی بازی با اینترنت موبایل';
 
   @override
-  String get accountStorageMediaWifi => 'Media on Wi-Fi';
+  String get accountStorageMediaWifi => 'رسانه با وای‌فای';
 
   @override
-  String get accountStorageMediaWifiNote => 'Photos and videos up to 15 MB';
+  String get accountStorageMediaWifiNote => 'عکس و ویدیو تا ۱۵ مگابایت';
 
   @override
-  String get accountStorageMediaMobile => 'Media on mobile data';
+  String get accountStorageMediaMobile => 'رسانه با اینترنت موبایل';
 
   @override
-  String get accountStorageSaver => 'Data saver';
+  String get accountStorageSaver => 'صرفه‌جویی داده';
 
   @override
   String get accountStorageSaverNote =>
-      'Lower quality reels and streams on mobile data';
+      'کیفیت پایین‌تر کلیپ و پخش زنده با اینترنت موبایل';
 
   @override
-  String get accountStorageHd => 'Stream reels in HD';
+  String get accountStorageHd => 'پخش کلیپ با کیفیت HD';
 
   @override
-  String get accountStorageHdNote => 'Only on Wi-Fi';
+  String get accountStorageHdNote => 'فقط با وای‌فای';
 
   @override
-  String get accountStorageKeep => 'Keep media cache for';
+  String get accountStorageKeep => 'نگه‌داشتن حافظهٔ موقت رسانه تا';
 
   @override
   String get accountStorageMediaRetentionHint =>
-      'Apply the same retention to cached images and reels. Expired copies are removed from this device.';
+      'همین مدت برای تصاویر و کلیپ‌های ذخیره‌شده هم اعمال می‌شود. نسخه‌های منقضی‌شده از این دستگاه پاک می‌شوند.';
 
   @override
   String get accountStorageMediaRetentionError =>
-      'Could not apply retention to all media. Try again to finish updating images and reels.';
+      'مدت نگه‌داری برای همهٔ رسانه‌ها اعمال نشد. دوباره تلاش کن تا تصاویر و کلیپ‌ها هم به‌روز شوند.';
 
   @override
-  String get accountStorageSavingRetention => 'Saving cache retention';
+  String get accountStorageSavingRetention => 'در حال ذخیرهٔ مدت نگه‌داری';
 
   @override
-  String get accountStorageMaximum => 'Maximum cache size';
+  String get accountStorageMaximum => 'حداکثر حجم حافظهٔ موقت';
 
   @override
   String get accountStorageSafeNote =>
-      'Clearing cache never deletes your games, progress or wallet. Everything can be downloaded again.';
+      'پاک کردن حافظهٔ موقت هیچ‌وقت بازی‌ها، پیشرفت یا کیف پولت را پاک نمی‌کند. همه‌چیز دوباره قابل دانلود است.';
 
   @override
-  String get accountStorageGames => 'Games data';
+  String get accountStorageGames => 'دادهٔ بازی‌ها';
 
   @override
-  String get accountStorageReels => 'Reels & videos';
+  String get accountStorageReels => 'کلیپ‌ها و ویدیوها';
 
   @override
-  String get accountStorageImages => 'Images';
+  String get accountStorageImages => 'تصاویر';
 
   @override
-  String get accountStorageCache => 'Cache';
+  String get accountStorageCache => 'حافظهٔ موقت';
 
   @override
-  String get accountStorageOther => 'Other';
+  String get accountStorageOther => 'دیگر';
 
   @override
   String accountStorageClear(String size) {
-    return 'Clear cache · $size';
+    return 'پاک کردن حافظهٔ موقت · $size';
   }
 
   @override
   String get accountStorageClearNote =>
-      'Your games, progress and wallet stay in your account. Cleared media downloads again when you open it.';
+      'بازی‌ها، پیشرفت و کیف پولت در حسابت می‌مانند. رسانهٔ پاک‌شده با باز کردن دوباره دانلود می‌شود.';
 
   @override
-  String get accountStorageAutoRemove => 'Auto-remove cached media';
+  String get accountStorageAutoRemove => 'حذف خودکار رسانهٔ موقت';
 
   @override
-  String get accountStorageDownloads => 'Game downloads';
+  String get accountStorageDownloads => 'دانلود بازی';
 
   @override
   String get accountStorageCapacityUnknown =>
-      'Phone storage information is unavailable.';
+      'اطلاعات فضای گوشی در دسترس نیست.';
 
   @override
-  String get accountStorageKeepNever => 'Never';
+  String get accountStorageKeepNever => 'هرگز';
 
   @override
   String get accountStorageRetentionError =>
-      'Could not save image retention. Try again.';
+      'مدت نگه‌داری تصاویر ذخیره نشد. دوباره تلاش کن.';
 
   @override
-  String get accountStorageKeepWeek => '1 week';
+  String get accountStorageKeepWeek => '۱ هفته';
 
   @override
-  String get accountStorageKeepMonth => '1 month';
+  String get accountStorageKeepMonth => '۱ ماه';
 
   @override
   String get accountStorageImageRetentionHint =>
-      'Remove saved image cache after this time. Images download again when needed.';
+      'حافظهٔ موقت تصاویر بعد از این مدت پاک می‌شود. تصاویر در صورت نیاز دوباره دانلود می‌شوند.';
 
   @override
   String get accountStorageDownloadRetentionHint =>
-      'Remove leftover game download files after this time. Installed games and progress are kept.';
+      'فایل‌های باقی‌ماندهٔ دانلود بازی بعد از این مدت پاک می‌شوند. بازی‌های نصب‌شده و پیشرفتت می‌مانند.';
 
   @override
   String get accountStorageDownloadRetentionError =>
-      'Could not save game download retention. Try again.';
+      'مدت نگه‌داری دانلودهای بازی ذخیره نشد. دوباره تلاش کن.';
 
   @override
   String get accountStorageReelRetentionHint =>
-      'Remove cached reels and videos after this time. Saved reels stay in your account.';
+      'کلیپ‌ها و ویدیوهای ذخیره‌شده بعد از این مدت پاک می‌شوند. کلیپ‌های نشان‌شده در حسابت می‌مانند.';
 
   @override
   String get accountStorageReelRetentionError =>
-      'Could not save video retention. Try again.';
+      'مدت نگه‌داری ویدیوها ذخیره نشد. دوباره تلاش کن.';
 
   @override
   String get accountStorageCacheSizeHint =>
-      'Remove older cached images and game details to stay within this limit. Your games and progress are kept.';
+      'برای ماندن در این حد، تصاویر و جزئیات بازیِ قدیمی‌تر پاک می‌شوند. بازی‌ها و پیشرفتت می‌مانند.';
 
   @override
   String get accountStorageCacheSizeError =>
-      'Could not apply the cache limit. Try again.';
+      'سقف حافظهٔ موقت اعمال نشد. دوباره تلاش کن.';
 
   @override
   String accountStoragePhoneUsage(String percent) {
-    return 'My Game uses $percent of your phone storage.';
+    return 'بازی‌من $percent از فضای گوشی‌ات را گرفته است.';
   }
 
   @override
   String accountStoragePhoneBelow(String percent) {
-    return 'My Game uses less than $percent of your phone storage.';
+    return 'بازی‌من کمتر از $percent از فضای گوشی‌ات را گرفته است.';
   }
 
   @override
   String get accountStorageIncomplete =>
-      'Some storage categories are unavailable. Measured categories can still be cleared.';
+      'بعضی دسته‌های فضا در دسترس نیستند. دسته‌های اندازه‌گیری‌شده را هنوز می‌شود پاک کرد.';
 
   @override
   String get accountInviteSavedOffline =>
       'Showing your saved invitation. Reconnect to refresh it.';
 
   @override
-  String get accountStorageMeasuredSubtotal => 'Measured storage';
+  String get accountStorageMeasuredSubtotal => 'فضای اندازه‌گیری‌شده';
 
   @override
   String get accountStorageMeasureError =>
-      'Could not measure storage. Try again.';
+      'اندازه‌گیری فضا انجام نشد. دوباره تلاش کن.';
 
   @override
-  String get accountStorageLoading => 'Measuring storage…';
+  String get accountStorageLoading => 'در حال اندازه‌گیری فضا…';
 
   @override
   String get accountStoragePartialError =>
-      'Some selected cache could not be cleared. Review the remaining size and retry.';
+      'بخشی از حافظهٔ موقت انتخاب‌شده پاک نشد. اندازهٔ باقی‌مانده را ببین و دوباره تلاش کن.';
 
   @override
   String get accountStorageClearError =>
-      'Cache could not be fully cleared. Measure storage again before retrying.';
+      'حافظهٔ موقت کامل پاک نشد. قبل از تلاش دوباره، فضا را دوباره اندازه‌گیری کن.';
 
   @override
-  String get accountStorageUnitBytes => 'B';
+  String get accountStorageUnitBytes => 'بایت';
 
   @override
-  String get accountStorageUnitKb => 'KB';
+  String get accountStorageUnitKb => 'کیلوبایت';
 
   @override
-  String get accountStorageUnitMb => 'MB';
+  String get accountStorageUnitMb => 'مگابایت';
 
   @override
-  String get accountStorageUnitGb => 'GB';
+  String get accountStorageUnitGb => 'گیگابایت';
 
   @override
-  String get accountStorageUnitTb => 'TB';
+  String get accountStorageUnitTb => 'ترابایت';
 
   @override
   String accountAudioGameCount(String count) {

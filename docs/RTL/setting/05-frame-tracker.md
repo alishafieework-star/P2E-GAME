@@ -40,28 +40,28 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 
 | Done | FA node | Frame | Section | C | L | V | M | T | R |
 |---|---|---|---|---|---|---|---|---|---|
-|   | `21061:173422` | Password & security | Settings › Password & security | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175249` | Data & storage (Expand) | Settings › Data & storage | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175293` | Data & storage | Settings › Data & storage | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175337` | Storage usage (Expand) | Settings › Data & storage | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175417` | Storage usage | Settings › Data & storage | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175498` | Devices (Expand) | Settings › Devices | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175536` | Devices | Settings › Devices | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175574` | Devices · Sign out session | Settings › Devices | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175626` | Two-step verification | Settings › Two-step verification | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175658` | Two-step verification · Turn off | Settings › Two-step verification | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175703` | Two-step verification · Change password | Settings › Two-step verification | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175754` | Two-step verification · Change password · Keyboard | Settings › Two-step verification | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175807` | Profile privacy (Expand) | Profile › Privacy | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175851` | Profile privacy | Profile › Privacy | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:175895` | Profile privacy · Points & level | Profile › Privacy | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176782` | Profile - Password & Security · Change Password | Settings › Password & security › Change password | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176831` | Profile - Password & Security · Change Password · Keyboard | Settings › Password & security › Change password | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176881` | Profile - Password & Security · Reset Password | Settings › Password & security › Change password | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176924` | Profile - Password & Security · Verify Email | Settings › Password & security › Change password | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176950` | Profile - Password & Security · Verify Phone | Settings › Password & security › Change password | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176976` | Profile - Password & Security · Set New Password | Settings › Password & security › Change password | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:177030` | Profile - Password & Security · Toast · Password Changed | Settings › Password & security › Change password | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
+| x | `21061:173422` | Password & security | Settings › Password & security | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175249` | Data & storage (Expand) | Settings › Data & storage | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175293` | Data & storage | Settings › Data & storage | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175337` | Storage usage (Expand) | Settings › Data & storage | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175417` | Storage usage | Settings › Data & storage | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175498` | Devices (Expand) | Settings › Devices | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175536` | Devices | Settings › Devices | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175574` | Devices · Sign out session | Settings › Devices | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175626` | Two-step verification | Settings › Two-step verification | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175658` | Two-step verification · Turn off | Settings › Two-step verification | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175703` | Two-step verification · Change password | Settings › Two-step verification | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175754` | Two-step verification · Change password · Keyboard | Settings › Two-step verification | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175807` | Profile privacy (Expand) | Profile › Privacy | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175851` | Profile privacy | Profile › Privacy | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:175895` | Profile privacy · Points & level | Profile › Privacy | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176782` | Profile - Password & Security · Change Password | Settings › Password & security › Change password | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176831` | Profile - Password & Security · Change Password · Keyboard | Settings › Password & security › Change password | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176881` | Profile - Password & Security · Reset Password | Settings › Password & security › Change password | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176924` | Profile - Password & Security · Verify Email | Settings › Password & security › Change password | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176950` | Profile - Password & Security · Verify Phone | Settings › Password & security › Change password | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176976` | Profile - Password & Security · Set New Password | Settings › Password & security › Change password | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:177030` | Profile - Password & Security · Toast · Password Changed | Settings › Password & security › Change password | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 
 ## P4
 

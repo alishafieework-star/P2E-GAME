@@ -11,6 +11,7 @@ import 'package:mygame_p2e/app/platform/address_raster_renderer.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../support/raster_map_fixture.dart';
+import '../../support/settings_capture.dart';
 
 import 'package:mygame_p2e/app/app.dart';
 import 'package:mygame_p2e/app/router/shop_address_bridge.dart';
@@ -5575,5 +5576,31 @@ void main() {
       expect(router.state.uri.path, '/account/invite');
       expect(_scroll(tester, invite).pixels, hostOffset);
     });
+  }
+
+  // Persian review captures (docs/RTL/setting). Opt-in with
+  // --dart-define=CAPTURE_SETTINGS=true; PNGs go to build/settings-fa/.
+  if (const bool.fromEnvironment('CAPTURE_SETTINGS')) {
+    for (final (name, path) in [
+      ('security', '/account/security'),
+      ('data-storage', '/account/data-storage'),
+      ('storage-usage', '/account/storage-usage'),
+      ('devices', '/account/devices'),
+      ('two-step', '/account/two-step'),
+      ('privacy', '/account/privacy'),
+      ('change-password', '/account/change-password'),
+    ]) {
+      testWidgets('fa capture $name', (tester) async {
+        final (:router, backend: _) = await _openMenu(
+          tester,
+          'p3-capture-$name',
+          reduced: true,
+          locale: const Locale('fa'),
+        );
+        router.go(path);
+        await tester.pumpAndSettle();
+        await captureSettings(tester, 'p3-$name-fa');
+      });
+    }
   }
 }

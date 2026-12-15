@@ -5,6 +5,8 @@ import 'package:intl/intl.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:mygame_p2e/shared/widgets/page_back_app_bar.dart';
 
+import '../../../../shared/formatting/text_direction.dart';
+
 import '../../../../l10n/generated/app_localizations.dart';
 import '../../../../shared/platform/managed_cache.dart';
 import '../../../../shared/navigation/app_locations.dart';
@@ -56,6 +58,12 @@ String _sizeLabel(BuildContext context, int bytes) {
   final size = _size(context, bytes);
   return '${size.amount} ${size.unit}';
 }
+
+/// Keeps a size such as "568 MB" in one run next to the "·" separator in RTL.
+String _isolateInRtl(BuildContext context, String value) =>
+    AppLocaleProfile.of(context).usesArabicScript
+    ? isolatedServerText(value)
+    : value;
 
 class AccountStorageScreen extends ConsumerWidget {
   const AccountStorageScreen({super.key, this.overview = false});
@@ -263,7 +271,10 @@ class _Storage extends ConsumerWidget {
                 label: s.accountStorageClear(
                   inventory == null
                       ? s.homeValueUnknown
-                      : _sizeLabel(context, state.selectedBytes),
+                      : _isolateInRtl(
+                          context,
+                          _sizeLabel(context, state.selectedBytes),
+                        ),
                 ),
                 loading: state.clearing,
                 onPressed: !state.busy && state.selectedBytes > 0

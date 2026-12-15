@@ -120,7 +120,7 @@ class ListRow extends StatelessWidget {
       textAlign: TextAlign.end,
       style: text(
         ListRowTokens.valueSize,
-        ListRowTokens.valueLine,
+        persian ? ListRowTokens.valueLineFa : ListRowTokens.valueLine,
         FontWeight.w400,
         muted ? ink : roles.color('Action/Accent'),
       ),
@@ -190,6 +190,8 @@ class ListRow extends StatelessWidget {
                         ListRowTokens.labelSize,
                         menu && persian
                             ? ListRowTokens.menuLabelLineFa
+                            : persian
+                            ? ListRowTokens.labelLineFa
                             : ListRowTokens.labelLine,
                         FontWeight.w500,
                         ink,
@@ -203,7 +205,9 @@ class ListRow extends StatelessWidget {
                         key: const ValueKey('list-row-detail'),
                         style: text(
                           ListRowTokens.detailSize,
-                          ListRowTokens.detailLine,
+                          persian
+                              ? ListRowTokens.detailLineFa
+                              : ListRowTokens.detailLine,
                           FontWeight.w400,
                           muted ? ink : roles.color('On Surface/Muted'),
                         ),

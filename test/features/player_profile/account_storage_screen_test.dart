@@ -29,6 +29,9 @@ import 'package:mygame_p2e/shared/platform/device_data_usage.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/account_data_usage.dart';
 import 'package:mygame_p2e/features/player_profile/src/presentation/widgets/settings_group.dart';
 import 'package:mygame_p2e/shared/backend/profile_avatar_media.dart';
+
+import '../../support/settings_capture.dart';
+
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 
@@ -124,6 +127,7 @@ Future<GoRouter> _mount(
   bool overview = false,
   bool settings = false,
   bool settle = true,
+  Locale locale = const Locale('en'),
 }) async {
   tester.view.physicalSize = Size(
     scale == 1 ? 402 : 320,
@@ -198,7 +202,7 @@ Future<GoRouter> _mount(
           brightness: Brightness.dark,
           skin: productSkin,
         ),
-        locale: const Locale('en'),
+        locale: locale,
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         builder: (context, child) => MediaQuery(
@@ -238,6 +242,34 @@ Finder clearButton() => find.byWidgetPredicate(
 );
 
 void main() {
+  // Persian review captures (docs/RTL/setting), opt-in; fixtures are display
+  // inputs for the Figma FA frames only.
+  if (const bool.fromEnvironment('CAPTURE_SETTINGS')) {
+    for (final overview in [false, true]) {
+      testWidgets('fa capture storage overview=$overview', (tester) async {
+        await _mount(
+          tester,
+          sourceFixture(),
+          overview: overview,
+          rtl: true,
+          locale: const Locale('fa'),
+          imageRetention: _RetentionFixture(),
+          downloadRetention: _RetentionFixture(),
+          reelRetention: _RetentionFixture(),
+          cacheLimit: _LimitFixture(),
+          deviceStorage: _DeviceStorageFixture(
+            () => (appBytes: 568000000, volumeBytes: 64000000000),
+          ),
+          dataUsage: _DataUsageFixture(),
+        );
+        await captureSettings(
+          tester,
+          overview ? 'p3-data-storage-full-fa' : 'p3-storage-usage-full-fa',
+        );
+      });
+    }
+  }
+
   testWidgets(
     'selection removes sectors and renormalizes the remaining measured shares',
     (tester) async {

@@ -37,6 +37,13 @@ abstract final class ListRowTokens {
   /// Master text uses "normal" leading; Outfit resolves it to these lines.
   static const double labelLine = 20;
 
+  /// Settings rows in the FA frames use automatic Kalameh leading: label 27,
+  /// detail 20, value 24 (measured on Master frames 21061:174977 and
+  /// 20688:198163; row 59 vs EN 56).
+  static const double labelLineFa = 27;
+  static const double detailLineFa = 20;
+  static const double valueLineFa = 24;
+
   /// Menu Item FA label line (Persian/Variant/Body-Large).
   static const double menuLabelLineFa = 24;
 
