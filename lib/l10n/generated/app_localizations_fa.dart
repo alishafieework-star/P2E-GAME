@@ -822,25 +822,25 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeSectionCompetition => 'بازی‌های رقابتی';
 
   @override
-  String get homeSectionQuests => 'مأموریت و کوئست';
+  String get homeSectionQuests => 'ماموریت و چالش';
 
   @override
-  String get homeViewMore => 'بیشتر ببین';
+  String get homeViewMore => 'بیشتر';
 
   @override
-  String get homeViewAllMissions => 'همه مأموریت‌ها';
+  String get homeViewAllMissions => 'همه ماموریت‌ها';
 
   @override
-  String get homeDiscoverTitle => 'بازی‌ها را کشف کن';
+  String get homeDiscoverTitle => 'بازی‌های تازه';
 
   @override
-  String get homeSponsoredBadge => 'حمایت‌شده';
+  String get homeSponsoredBadge => 'اسپانسر';
 
   @override
-  String get homeAdBadge => 'آگهی';
+  String get homeAdBadge => 'تبلیغ';
 
   @override
-  String get homeWhyThisAd => 'چرا این آگهی؟';
+  String get homeWhyThisAd => 'چرا این تبلیغ؟';
 
   @override
   String get homeStoriesTitle => 'استوری‌ها';
@@ -849,7 +849,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeEventsTitle => 'رویدادهای زنده';
 
   @override
-  String get homeReelsTitle => 'ریل رویدادها';
+  String get homeReelsTitle => 'ویدیوهای رویداد';
 
   @override
   String get homeViewerClose => 'بستن';
@@ -870,13 +870,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeViewerMore => 'بیشتر';
 
   @override
-  String get homeViewAll => 'دیدن همه';
+  String get homeViewAll => 'همه';
 
   @override
-  String get homeStreakTitle => 'روند روزانه';
+  String get homeStreakTitle => 'ورود روزانه';
 
   @override
-  String get homeStreakDetails => 'جزئیات روند';
+  String get homeStreakDetails => 'جزئیات';
 
   @override
   String get homeStreakCoinUnit => 'سکه';
@@ -892,42 +892,42 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get homeTourAccountBody =>
-      'پروفایل، کیف، تنظیمات و مرکز تیکت از اینجا باز می‌شود.';
+      'پروفایل، کیف پول، تنظیمات و مرکز تیکت از اینجا باز می‌شوند.';
 
   @override
   String get homeTourHelpTitle => 'راهنما در هر صفحه';
 
   @override
   String get homeTourHelpBody =>
-      'اگر در صفحه‌ای گیج شدی، روی ؟ بزن تا تور کوتاه همان صفحه را ببینی.';
+      'در صفحه‌ای سردرگم شدی؟ ؟ را بزن تا یک معرفی کوتاه از همان صفحه ببینی.';
 
   @override
   String get homeTourStoriesTitle => 'استوری‌ها';
 
   @override
   String get homeTourStoriesBody =>
-      'خبر بازی‌ها و رویدادها. دو طرف را لمس کن تا داخل استوری بروی و به پهلو بکش تا استوری بعدی بیاید.';
+      'خبرهای بازی‌ها و رویدادها. برای جابه‌جایی در استوری کناره‌ها را بزن و برای بعدی به پهلو بکش.';
 
   @override
   String get homeTourEventsTitle => 'رویدادهای زنده';
 
   @override
   String get homeTourEventsBody =>
-      'تورنمنت‌ها و رویدادها خودشان عوض می‌شوند. بکش تا ورق بزنی و یکی را لمس کن تا وارد شوی.';
+      'تورنمنت‌ها و رویدادها خودکار عوض می‌شوند. برای ورق زدن بکش و برای شرکت، روی یکی بزن.';
 
   @override
-  String get homeTourSponsoredTitle => 'بازی‌های اسپانسر';
+  String get homeTourSponsoredTitle => 'بازی‌های اسپانسری';
 
   @override
   String get homeTourSponsoredBody =>
-      'استودیوها برای نمایش بازی‌شان اینجا هزینه می‌کنند. «چرا این آگهی؟» دلیل دیدنش را می‌گوید.';
+      'استودیوها برای نمایش این بازی‌ها هزینه می‌دهند. «چرا این تبلیغ؟» می‌گوید چرا آن‌ها را می‌بینی.';
 
   @override
-  String get homeTourReelsTitle => 'ریل رویدادها';
+  String get homeTourReelsTitle => 'ویدیوهای رویداد';
 
   @override
   String get homeTourReelsBody =>
-      'کلیپ کوتاه تورنمنت‌ها و رویدادها. یکی را لمس کن تا ببینی. دیدن همه فید کامل را باز می‌کند.';
+      'کلیپ‌های کوتاه از تورنمنت‌ها و رویدادها. برای تماشا روی یکی بزن؛ «همه» فهرست کامل را باز می‌کند.';
 
   @override
   String get homeTourCompetitionTitle => 'بازی‌های رقابتی';
@@ -937,11 +937,11 @@ class AppLocalizationsFa extends AppLocalizations {
       'بازی‌های رتبه‌ای. هر برد تو را در جدول همان بازی بالاتر می‌برد.';
 
   @override
-  String get homeTourStreakTitle => 'روند روزانه';
+  String get homeTourStreakTitle => 'ورود روزانه';
 
   @override
   String get homeTourStreakBody =>
-      'روزی یک بار چک‌این کن و سکه بگیر. بعد از چک‌این، دکمه تا نوبت بعدی شمارش معکوس می‌کند.';
+      'روزی یک بار سر بزن و سکه بگیر. بعد از آن، دکمه تا نوبت بعد شمارش معکوس می‌کند.';
 
   @override
   String get homePlayNow => 'بازی کن';
@@ -974,7 +974,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeQuestContinue => 'ادامه';
 
   @override
-  String get homeQuestStart => 'شروع کوئست';
+  String get homeQuestStart => 'شروع چالش';
 
   @override
   String homeQuestCompleted(String done, String total) {
@@ -986,7 +986,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String homeQuestProgress(String done, String total) {
-    return '$done از $total مرحله تکمیل شده';
+    return 'تکمیل شد $done از $total';
   }
 
   @override
@@ -1033,7 +1033,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeBalanceMasked => '••••';
 
   @override
-  String get homeBalanceHidden => 'Balance hidden';
+  String get homeBalanceHidden => 'موجودی پنهان است';
 
   @override
   String get homeProfile => 'نمایه';
@@ -1058,7 +1058,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get navHome => 'خانه';
 
   @override
-  String get navMission => 'مأموریت';
+  String get navMission => 'ماموریت';
 
   @override
   String get navGames => 'بازی‌ها';
@@ -2399,42 +2399,42 @@ class AppLocalizationsFa extends AppLocalizations {
       'ایمیل یا شماره، نام کاربری و آواتاری که می‌دهید، به‌علاوه داده بازی و دستگاه برای عادلانه ماندن بازی جمع می‌شود. داده را از تنظیمات می‌توانید دریافت یا حذف کنید.';
 
   @override
-  String get tourWalletTitle => 'کیف امتیاز';
+  String get tourWalletTitle => 'کیف پول تو';
 
   @override
   String get tourWalletBody =>
-      'امتیازی که از بازی‌ها و مأموریت‌ها می‌گیری اینجا نشان داده می‌شود. سکه‌ها امکانات بیشتری باز می‌کنند؛ برای شارژ روی + بزن.';
+      'امتیازهایی که از بازی‌ها و چالش‌ها می‌گیری اینجا نشان داده می‌شود. سکه امکانات بیشتری باز می‌کند؛ برای افزایش، + را بزن.';
 
   @override
   String get tourFeaturedTitle => 'بازی ویژه';
 
   @override
   String get tourFeaturedBody =>
-      'یک بازی دست‌چین برای شروع. روی «شروع بازی» بزن و بدون دانلود وارد شو.';
+      'یک بازی منتخب برای شروع. «بازی کن» را بزن و بدون دانلود وارد شو.';
 
   @override
-  String get tourScoreTitle => 'امتیاز روی هر بازی';
+  String get tourScoreTitle => 'امتیاز هر بازی';
 
   @override
   String get tourScoreBody =>
-      'نشان، امتیازی را که بازی می‌دهد نشان می‌دهد و ستاره، امتیاز بازیکنان دیگر است.';
+      'نشان، امتیاز هر بازی را نشان می‌دهد و ستاره، امتیازی است که بازیکنان دیگر داده‌اند.';
 
   @override
-  String get tourQuestsTitle => 'مأموریت‌ها';
+  String get tourQuestsTitle => 'ماموریت‌ها و چالش‌ها';
 
   @override
   String get tourQuestsBody =>
-      'هر گام را پیش از پایان زمان تمام کن تا علاوه بر جایزه بازی، امتیاز اضافه بگیری.';
+      'هر مرحله را قبل از تمام شدن زمان کامل کن تا امتیاز اضافه روی جایزهٔ بازی‌ات جمع شود.';
 
   @override
-  String get tourNavTitle => 'بقیه چیزها اینجاست';
+  String get tourNavTitle => 'بقیهٔ بخش‌ها اینجاست';
 
   @override
   String get tourNavBody =>
-      'مأموریت‌ها، همه بازی‌ها، دوستان و فروشگاه. نشان قرمز یعنی خبر تازه‌ای منتظر توست.';
+      'ماموریت‌ها، همهٔ بازی‌ها، دوستان و فروشگاه. نشان قرمز یعنی چیز تازه‌ای منتظرت است.';
 
   @override
-  String get tourGotIt => 'فهمیدم';
+  String get tourGotIt => 'متوجه شدم';
 
   @override
   String tourProgress(String step, String count) {

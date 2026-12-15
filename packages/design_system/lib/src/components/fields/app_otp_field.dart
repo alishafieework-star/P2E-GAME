@@ -275,6 +275,7 @@ class AppOtpField extends StatefulWidget {
     this.onCompleted,
     this.rejectionEpoch = 0,
     this.onSnapshot,
+    this.displayCharacter,
   }) : assert(length > 0);
   final String elementId, label;
   final UiRuntimeLocator? runtimeLocator;
@@ -291,6 +292,11 @@ class AppOtpField extends StatefulWidget {
   final AppOtpFeedbackTone feedbackTone;
   final ValueChanged<String>? onChanged, onCompleted;
   final ValueChanged<FieldRuntimeSnapshot>? onSnapshot;
+
+  /// How a cell shows its character (D-498): the caller supplies the display
+  /// digits of its locale. The controller value is never changed, so the
+  /// code that is sent stays ASCII. Null shows the character as typed.
+  final String Function(String character)? displayCharacter;
   @override
   State<AppOtpField> createState() => _AppOtpFieldState();
 }
@@ -491,7 +497,9 @@ class _AppOtpFieldState extends State<AppOtpField>
               ).wrap(
                 AppOtpCell(
                   spec: cellSpec,
-                  value: i < chars.length ? chars[i] : '',
+                  value: i < chars.length
+                      ? (widget.displayCharacter?.call(chars[i]) ?? chars[i])
+                      : '',
                   visualKey: ValueKey('${widget.elementId}.cell.$i'),
                   feedbackTone: widget.feedbackTone,
                 ),

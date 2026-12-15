@@ -36,6 +36,12 @@ void main() {
     await tester.pump();
 
     expect(tester.widget<TextField>(editor).controller!.text, 'P50069');
+    // D-498: the cells show Persian digits; the value stays ASCII.
+    final cells = tester
+        .widgetList<AppOtpCell>(find.byType(AppOtpCell))
+        .map((cell) => cell.value)
+        .toList();
+    expect(cells, ['P', '۵', '۰', '۰', '۶', '۹']);
     final verify = tester.widget<AppButton>(
       find.byKey(const ValueKey('auth.otp.verify')),
     );

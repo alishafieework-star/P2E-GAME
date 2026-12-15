@@ -322,6 +322,12 @@ class _AuthOtpScreenState extends ConsumerState<AuthOtpScreen> {
                           readOnly: state.verified,
                           feedbackTone: AppOtpFeedbackTone.status,
                           sourceDivider: true,
+                          // D-498: Persian digits on screen, ASCII code sent.
+                          displayCharacter: (character) => localizedDigits(
+                            character,
+                            languageCode: Localizations.localeOf(context)
+                                .languageCode,
+                          ),
                           keyboardType: keyboardFor(value) == 'number'
                               ? TextInputType.number
                               : TextInputType.text,
