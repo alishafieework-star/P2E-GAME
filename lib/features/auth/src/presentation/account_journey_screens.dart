@@ -27,6 +27,7 @@ import 'widgets/journey_layout.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/journey_figma_tokens.dart';
 
 export 'avatar_screen.dart' show AvatarScreen;
 export 'journey_support.dart' show showAuthHelp;
@@ -111,11 +112,12 @@ class NotificationsScreen extends ConsumerWidget {
             (AppIconId.pokerChip, strings.authNotifyPayment),
           ])
             JourneyItem(
+              // Figma 20433:179110: outline icons in On Surface/Base.
               icon: AssetAppIcon(
                 row.$1,
-                style: AppIconStyle.fill,
+                style: AppIconStyle.outline,
                 size: HtmlJourneyTokens.avatarLetterLarge,
-                color: HtmlJourneyTokens.splashGradientMid,
+                color: _roles(context).onSurfaceBase,
               ),
               text: row.$2,
             ),
@@ -137,7 +139,10 @@ class NotificationsScreen extends ConsumerWidget {
         AppButton(
           elementId: 'auth.notifications.page.secondary',
           label: strings.authNotifyLater,
+          // Figma: a small blue text button (Button-Small).
+          size: AppButtonSize.small,
           type: AppButtonType.text,
+          tone: AppButtonTone.accent,
           onPressed: () => answer(false),
         ),
       ],
@@ -207,28 +212,27 @@ class AllSetScreen extends ConsumerWidget {
               offerPoints: offer.points,
             ),
           JourneyItem(
+            tileColor: roles.containerEmerald,
             icon: AssetAppIcon(
-              AppIconId.check,
+              AppIconId.verified,
+              style: AppIconStyle.fill,
               size: HtmlJourneyTokens.avatarLetterLarge,
-              color: HtmlJourneyTokens.success,
+              color: roles.onContainerEmerald,
             ),
             text: journey?.email != null
                 ? strings.authAllSetEmail
                 : strings.authAllSetPhone,
           ),
           JourneyItem(
-            icon: alertsOn
-                ? AssetAppIcon(
-                    AppIconId.check,
-                    size: HtmlJourneyTokens.avatarLetterLarge,
-                    color: HtmlJourneyTokens.success,
-                  )
-                : AssetAppIcon(
-                    AppIconId.calendar,
-                    style: AppIconStyle.fill,
-                    size: HtmlJourneyTokens.avatarLetterLarge,
-                    color: roles.onSurfaceVariant,
-                  ),
+            // Figma 20433:179161: the same emerald verified tile in both states.
+            tileColor: roles.containerEmerald,
+            singleLine: true,
+            icon: AssetAppIcon(
+              AppIconId.verified,
+              style: AppIconStyle.fill,
+              size: HtmlJourneyTokens.avatarLetterLarge,
+              color: roles.onContainerEmerald,
+            ),
             text: alertsOn
                 ? strings.authAllSetAlertsOn
                 : strings.authAllSetAlertsOff,
@@ -607,11 +611,11 @@ class _Reward extends StatelessWidget {
               decoration: BoxDecoration(
                 color: roles.containerPink,
                 borderRadius: BorderRadius.circular(
-                  HtmlJourneyTokens.jlRewardIcRadius,
+                  JourneyFigmaTokens.rewardTileRadius,
                 ),
               ),
               child: SizedBox.square(
-                dimension: HtmlJourneyTokens.jlRewardIc,
+                dimension: JourneyFigmaTokens.rewardTile,
                 child: Center(
                   child: _Pop(
                     curve: HtmlJourneyTokens.spring,
@@ -716,7 +720,8 @@ class _VerifiedBadge extends StatelessWidget {
             child: AssetAppIcon(
               AppIconId.verified,
               size: HtmlJourneyTokens.avatarExtentCompact / 2,
-              color: HtmlJourneyTokens.splashGradientMid,
+              // Figma 20433:179169: a white check on the raised badge.
+              color: roles.onSurfaceEmphasis,
             ),
           ),
         ),
@@ -777,6 +782,8 @@ class _BellState extends State<_Bell> with TickerProviderStateMixin {
 
   @override
   Widget build(BuildContext context) {
+    // Reduced Motion: no rings, only the resting bell of Figma 20433:179110.
+    final still = MediaQuery.disableAnimationsOf(context);
     return SizedBox.square(
       dimension: HtmlJourneyTokens.jlCircle,
       child: AnimatedBuilder(
@@ -788,8 +795,10 @@ class _BellState extends State<_Bell> with TickerProviderStateMixin {
             clipBehavior: Clip.none,
             alignment: Alignment.center,
             children: [
-              _PulseRing(t: pulse.value),
-              _PulseRing(t: (pulse.value + 0.5) % 1),
+              if (!still) ...[
+                _PulseRing(t: pulse.value),
+                _PulseRing(t: (pulse.value + 0.5) % 1),
+              ],
               JourneyCircle(
                 child: Transform.rotate(
                   angle: angle,
@@ -797,7 +806,7 @@ class _BellState extends State<_Bell> with TickerProviderStateMixin {
                   child: AssetAppIcon(
                     AppIconId.notifications,
                     style: AppIconStyle.fill,
-                    size: HtmlJourneyTokens.avatarLetterHero - 6,
+                    size: JourneyFigmaTokens.bellIcon,
                     color: HtmlJourneyTokens.splashGradientMid,
                   ),
                 ),

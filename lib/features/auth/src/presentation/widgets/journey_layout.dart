@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 import 'package:mygame_p2e/shared/tokens/generated/auth_entry_tokens.g.dart';
 import 'package:mygame_p2e/shared/tokens/generated/html_journey_tokens.g.dart';
+import 'package:mygame_p2e/shared/tokens/journey_figma_tokens.dart';
 
 SkinRoleValues _roles(BuildContext context) =>
     SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
@@ -110,9 +111,17 @@ class JourneyItem extends StatelessWidget {
     required this.icon,
     required this.text,
     this.raised = false,
+    this.tileColor,
+    this.singleLine = false,
   });
   final Widget icon;
   final String text;
+
+  /// Figma tile fill for a status row (for example the emerald verified tile).
+  final Color? tileColor;
+
+  /// One line with an ellipsis, as in the Figma All Set rows.
+  final bool singleLine;
 
   /// Lift the tiles one level (used on sheets, whose surface is the base tone).
   final bool raised;
@@ -127,9 +136,11 @@ class JourneyItem extends StatelessWidget {
           dimension: HtmlJourneyTokens.jlItemIc,
           child: DecoratedBox(
             decoration: BoxDecoration(
-              color: raised
-                  ? roles.surfaceContainerHigh
-                  : roles.surfaceContainerBase,
+              color:
+                  tileColor ??
+                  (raised
+                      ? roles.surfaceContainerHigh
+                      : roles.surfaceContainerBase),
               borderRadius: radius,
             ),
             child: Center(child: icon),
@@ -150,6 +161,8 @@ class JourneyItem extends StatelessWidget {
               ),
               child: Text(
                 text,
+                maxLines: singleLine ? 1 : null,
+                overflow: singleLine ? TextOverflow.ellipsis : null,
                 style: _style('English/Baseline/Label-Medium').copyWith(
                   color: roles.color('On Surface/Base'),
                   fontSize: HtmlJourneyTokens.jlBody,
@@ -174,8 +187,9 @@ class JourneyItems extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-    padding: EdgeInsetsDirectional.all(
-      padding ? HtmlJourneyTokens.jlItemsPad : 0,
+    padding: EdgeInsetsDirectional.symmetric(
+      horizontal: padding ? JourneyFigmaTokens.itemsInsetH : 0,
+      vertical: padding ? JourneyFigmaTokens.itemsInsetV : 0,
     ),
     child: Column(
       mainAxisSize: MainAxisSize.min,
@@ -211,6 +225,9 @@ class JourneyPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final bottom = MediaQuery.viewPaddingOf(context).bottom;
+    // Figma: the page starts below the status bar (54px), then the header
+    // adds its own 64px.
+    final top = MediaQuery.viewPaddingOf(context).top;
     return PageScaffold(
       elementId: elementId,
       layout: PageScaffoldLayout.viewport,
@@ -221,15 +238,16 @@ class JourneyPage extends StatelessWidget {
             children: [
               Expanded(
                 child: SingleChildScrollView(
+                  padding: EdgeInsetsDirectional.only(top: top),
                   child: Column(children: [header, ?items]),
                 ),
               ),
               Padding(
                 padding: EdgeInsetsDirectional.only(
-                  start: HtmlJourneyTokens.jlCtaPad,
-                  end: HtmlJourneyTokens.jlCtaPad,
-                  top: HtmlJourneyTokens.jlCtaPad,
-                  bottom: HtmlJourneyTokens.jlCtaPad + bottom,
+                  start: JourneyFigmaTokens.ctaInset,
+                  end: JourneyFigmaTokens.ctaInset,
+                  top: JourneyFigmaTokens.ctaInset,
+                  bottom: JourneyFigmaTokens.ctaInset + bottom,
                 ),
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
