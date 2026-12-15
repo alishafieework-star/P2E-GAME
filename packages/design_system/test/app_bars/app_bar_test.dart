@@ -287,11 +287,12 @@ void main() {
         }
       }
       if (config is HomeAppBar) {
-        expect(tester.getSize(key('wallet')), const Size(212, 48));
+        // Coins Amount hugs its value (owner, 21036:81): no fixed 42px minimum.
+        expect(tester.getSize(key('wallet')), const Size(202, 48));
         expect(tester.getSize(key('points.pill')), const Size(104, 32));
-        expect(tester.getSize(key('coins.pill')), const Size(104, 32));
+        expect(tester.getSize(key('coins.pill')), const Size(94, 32));
         expect(tester.getRect(key('profile.hit')).left, 16);
-        expect(tester.getRect(key('wallet')).left, 126);
+        expect(tester.getRect(key('wallet')).left, 136);
         expect(tester.getRect(key('help.hit')).left, 338);
         expect(tester.getSize(key('avatar.surface')), const Size(32, 32));
       }

@@ -1,0 +1,16 @@
+{
+  "renderer": "flutter_svg / vector_graphics",
+  "scope": "Original Check Circle pair; decode, paint and shared renderer only; no golden or designer approval.",
+  "versions": {
+    "19431:38": {
+      "sha256": "e07af75380df3cbdff5938979500ad161a2240f0e48b6c32b36ff2d6d8f449a2",
+      "rendered": true,
+      "nonempty": true
+    },
+    "19431:44": {
+      "sha256": "7e8315e7690589f2fd77947d8a42cb4ff75833b5f838cd9c7b343222fb7b9c74",
+      "rendered": true,
+      "nonempty": true
+    }
+  }
+}

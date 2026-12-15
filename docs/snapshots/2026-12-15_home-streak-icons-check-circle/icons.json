@@ -1,0 +1,93 @@
+{
+  "concepts": [
+    {
+      "key": "icon.check_circle",
+      "id": "check_circle",
+      "dartId": "checkCircle",
+      "rawName": "Check Circle",
+      "aliases": [
+        "check_circle"
+      ],
+      "mirrorInRtl": false,
+      "styles": [
+        "fill",
+        "outline"
+      ],
+      "missingStyles": []
+    }
+  ],
+  "versions": [
+    {
+      "logicalKey": "icon.check_circle",
+      "iconId": "check_circle",
+      "dartId": "checkCircle",
+      "style": "outline",
+      "fileKey": "bhvCKliwxvkI59IYMt0MpU",
+      "nodeId": "19431:38",
+      "rawName": "Icon=Check Circle",
+      "setId": "14466:880",
+      "setName": "Outline",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "variantProperties": {
+        "Icon": "Check Circle"
+      },
+      "componentPropertyDefinitionsRef": "14466:880",
+      "description": "",
+      "documentationLinks": [],
+      "originalColors": [
+        "white"
+      ],
+      "features": [
+        "path",
+        "svg"
+      ],
+      "monochrome": true,
+      "file": "icons/outline/check_circle.svg",
+      "assetPath": "assets/icons/system/outline/check_circle.svg",
+      "sha256": "e07af75380df3cbdff5938979500ad161a2240f0e48b6c32b36ff2d6d8f449a2",
+      "extractionStatus": "exported",
+      "renderStatus": "renderer-validated",
+      "issue": null,
+      "derived": false,
+      "sourceSnapshot": "docs/snapshots/2026-12-15_home-streak-icons-check-circle"
+    },
+    {
+      "logicalKey": "icon.check_circle",
+      "iconId": "check_circle",
+      "dartId": "checkCircle",
+      "style": "fill",
+      "fileKey": "bhvCKliwxvkI59IYMt0MpU",
+      "nodeId": "19431:44",
+      "rawName": "Icon=Check Circle",
+      "setId": "14466:925",
+      "setName": "Fill",
+      "width": 24,
+      "height": 24,
+      "viewBox": "0 0 24 24",
+      "variantProperties": {
+        "Icon": "Check Circle"
+      },
+      "componentPropertyDefinitionsRef": "14466:925",
+      "description": "",
+      "documentationLinks": [],
+      "originalColors": [
+        "white"
+      ],
+      "features": [
+        "path",
+        "svg"
+      ],
+      "monochrome": true,
+      "file": "icons/fill/check_circle.svg",
+      "assetPath": "assets/icons/system/fill/check_circle.svg",
+      "sha256": "7e8315e7690589f2fd77947d8a42cb4ff75833b5f838cd9c7b343222fb7b9c74",
+      "extractionStatus": "exported",
+      "renderStatus": "renderer-validated",
+      "issue": null,
+      "derived": false,
+      "sourceSnapshot": "docs/snapshots/2026-12-15_home-streak-icons-check-circle"
+    }
+  ]
+}

@@ -131,10 +131,16 @@ void main() {
           expect(actual.padding!.resolve(states), spec.visualPadding);
           // OD-03: Filled paints the Master palette, not the legacy source twin.
           final masterFilled = spec.type == AppButtonType.filled;
+          // D-504: Tonal paints Surface Container/High (owner's V0.2 file).
+          final tonal = spec.type == AppButtonType.tonal;
           expect(
             actual.backgroundColor!.resolve(states),
             masterFilled
                 ? ButtonMasterTokens.filledFill
+                : tonal
+                ? SkinTheme.of(tester.element(find.byType(AppButton)))
+                      .valuesFor(brightness)
+                      .surfaceContainerHigh
                 : expectedPaint(raw['fills']['raw'] as List),
           );
           final text = (raw['children'] as List)

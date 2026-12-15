@@ -165,6 +165,10 @@ class AppButton extends StatefulWidget {
           tone == AppButtonTone.gradient && appearance == AppButtonType.filled;
       final primaryTonal =
           tone == AppButtonTone.primary && appearance == AppButtonType.tonal;
+      // D-504: the Tonal fill is Surface Container/High (owner's V0.2 file,
+      // Medium Fill Button Tonal EN/FA); the snapshot still has Base.
+      final sourceTonal =
+          tone == AppButtonTone.source && appearance == AppButtonType.tonal;
       return ButtonSpec.lookup(
         family: family,
         size: size,
@@ -181,7 +185,7 @@ class AppButton extends StatefulWidget {
             ? backgroundColor
             : accent
             ? roles.actionAccent
-            : quiet
+            : quiet || (sourceTonal && backgroundColor == null)
             ? roles.surfaceContainerHigh
             : backgroundColor ?? (masterFilled ? masterFill() : null),
         foregroundColor: gradientFill

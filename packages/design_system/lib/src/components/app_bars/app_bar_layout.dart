@@ -76,13 +76,12 @@ class AppBarLayout {
           spec.padding('coins').horizontal +
           spec.metric('coinsIcon', 'width') +
           2 * spec.metric('coins', 'itemSpacing') +
-          math.max(
-            spec.metric('coinsAmount', 'width'),
-            textWidth(
-              coins,
-              spec.textStyle('coinsValue', persian: persian),
-              scaler,
-            ),
+          // Hug the amount (Figma Coins Amount is HUG, 21036:81): 10 coins
+          // and 100,000 coins get different widths, as the Points pill does.
+          textWidth(
+            coins,
+            spec.textStyle('coinsValue', persian: persian),
+            scaler,
           ) +
           spec.metric('addSurface', 'width');
       ww = pw + spec.metric('wallet', 'itemSpacing') + cw;

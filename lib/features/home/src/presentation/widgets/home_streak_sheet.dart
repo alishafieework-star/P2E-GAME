@@ -171,27 +171,33 @@ class _StreakTile extends StatelessWidget {
                 color: roles.color('On Surface/Variant'),
               ),
             ),
-            SizedBox.square(
-              dimension: JourneyFigmaTokens.streakGlyph,
-              child: DecoratedBox(
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  color: done
-                      ? roles.color('Action/Accent')
-                      : roles.color('Countainer/Emerald'),
-                ),
-                child: Center(
-                  child: AssetAppIcon(
-                    done ? AppIconId.check : AppIconId.pokerChip,
-                    style: AppIconStyle.fill,
-                    size: JourneyFigmaTokens.streakGlyphInner,
-                    color: done
-                        ? roles.color('Action/OnAccent')
-                        : roles.color('Primary/Emerald'),
+            // Figma 21061:6689: a claimed day is the Check Circle (Fill)
+            // icon in Palette/Primary; other days keep the coin disc.
+            if (done)
+              AssetAppIcon(
+                AppIconId.checkCircle,
+                style: AppIconStyle.fill,
+                size: JourneyFigmaTokens.streakGlyph,
+                color: roles.color('Palette/Primary'),
+              )
+            else
+              SizedBox.square(
+                dimension: JourneyFigmaTokens.streakGlyph,
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: roles.color('Countainer/Emerald'),
+                  ),
+                  child: Center(
+                    child: AssetAppIcon(
+                      AppIconId.pokerChip,
+                      style: AppIconStyle.fill,
+                      size: JourneyFigmaTokens.streakGlyphInner,
+                      color: roles.color('Primary/Emerald'),
+                    ),
                   ),
                 ),
               ),
-            ),
             Text(
               day.rewardLabel,
               style: HomeText.rewardAmount.copyWith(
