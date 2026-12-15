@@ -11,28 +11,31 @@ import '../../support/persian_auth_home_capture.dart';
 // `--dart-define=CAPTURE_PERSIAN_AUTH_HOME=true`; PNGs go to
 // build/persian-auth-home/. Not a golden.
 void main() {
-  for (final locale in ['en', 'fa'])
-    for (final step in [
-      AuthStep.avatar,
-      AuthStep.notifications,
-      AuthStep.allSet,
-      AuthStep.welcomeBack,
-      AuthStep.username,
-    ]) {
-      testWidgets('$locale ${step.name} at the Figma size', (tester) async {
-        addTearDown(tester.view.reset);
-        await pumpAuth(tester, locale: locale);
-        final container = ProviderScope.containerOf(
-          tester.element(find.byType(AuthEntryScreen)),
-        );
-        container
-            .read(authFlowProvider.notifier)
-            .accept(AccountJourney(step, username: 'ardeshir_r'));
-        container.read(appRouterProvider).go(authStepPath(step));
-        await tester.pump();
-        await tester.pump(const Duration(milliseconds: 600));
-        expect(tester.takeException(), isNull);
-        await capturePersianAuthHome(tester, 'step-${step.name}-$locale-402');
-      });
-    }
+  for (final (locale, step) in [
+    for (final locale in ['en', 'fa'])
+      for (final step in [
+        AuthStep.avatar,
+        AuthStep.notifications,
+        AuthStep.allSet,
+        AuthStep.welcomeBack,
+        AuthStep.username,
+      ])
+        (locale, step),
+  ]) {
+    testWidgets('$locale ${step.name} at the Figma size', (tester) async {
+      addTearDown(tester.view.reset);
+      await pumpAuth(tester, locale: locale);
+      final container = ProviderScope.containerOf(
+        tester.element(find.byType(AuthEntryScreen)),
+      );
+      container
+          .read(authFlowProvider.notifier)
+          .accept(AccountJourney(step, username: 'ardeshir_r'));
+      container.read(appRouterProvider).go(authStepPath(step));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 600));
+      expect(tester.takeException(), isNull);
+      await capturePersianAuthHome(tester, 'step-${step.name}-$locale-402');
+    });
+  }
 }
