@@ -18,10 +18,18 @@ class HomeStreakDayView {
     required this.dateSuffix,
     required this.rewardLabel,
     required this.kind,
+    this.dayLabel = '',
+    this.last = false,
   });
 
   final String label, dateNumber, dateSuffix, rewardLabel;
   final HomeStreakDayKind kind;
+
+  /// "Day 3" in the language of the page (Figma Streak Details tiles).
+  final String dayLabel;
+
+  /// The final day of the streak, drawn with the gold frame.
+  final bool last;
 }
 
 class HomeStreakCard extends StatelessWidget {

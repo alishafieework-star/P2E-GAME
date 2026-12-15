@@ -6737,5 +6737,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeStreakToday => 'امروز';
 
   @override
+  String homeStreakDayNumber(String number) {
+    return 'روز $number';
+  }
+
+  @override
   String get homeStreakClaimed => 'دریافت شد';
 }

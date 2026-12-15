@@ -41,6 +41,15 @@ So 6 of the 69 frames were compared in this pass. The rest are still open.
 - English SMS code page title is "Check Your Messages"; the email title stays "Check Your Inbox" (own key).
 - Remember me: the owner decided not to build it and to remove it from Figma.
 
+## Third pass: Home tour and Streak Details
+
+- Home tour tip follows the Figma Tour-Tip: 370px wide, 12px padding, 16px radius, step dots and buttons in one row
+  (`docs/RTL/visual/sbs-tour-fa.png`). The Persian copy also fits on one row now.
+- Daily Streak details sheet is rebuilt as in Figma: seven day tiles in rows of four and three, a check or a coin, a blue
+  frame on today and a gold frame on the last day, tonal Got it button (`visual/sbs-streak-sheet-en.png`). New key
+  `homeStreakDayNumber` ("Day {number}" / «روز {number}»).
+- Not compared yet: Why This Ad, Story, Event Reel and the email variants.
+
 ## Home (English)
 
 The Home frames were compared at the top: App Bar, stories, App Bar balances and Discover games match in structure. The event

@@ -32,4 +32,19 @@ abstract final class JourneyFigmaTokens {
 
   /// Gap between the two password fields and the form inset.
   static const fieldsGap = 8.0;
+
+  /// Daily Streak details sheet `20433:182199`: day tiles in rows of four.
+  static const streakGridGap = 8.0;
+  static const streakTextGap = 4.0;
+  static const streakTileRadius = 16.0;
+  static const streakTileBorder = 2.0;
+  static const streakTilePadV = 16.0;
+  static const streakTileGap = 8.0;
+  static const streakRowGap = 12.0;
+  static const streakTitle = 20.0;
+  static const streakTitleLine = 26.0;
+  static const streakBody = 16.0;
+  static const streakBodyLine = 20.0;
+  static const streakGlyph = 24.0;
+  static const streakGlyphInner = 16.0;
 }

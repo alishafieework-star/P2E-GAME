@@ -6803,5 +6803,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeStreakToday => 'Today';
 
   @override
+  String homeStreakDayNumber(String number) {
+    return 'Day $number';
+  }
+
+  @override
   String get homeStreakClaimed => 'Claimed';
 }

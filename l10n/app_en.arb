@@ -7102,6 +7102,8 @@
   "@homeClaimFailed": {"description":"Daily Streak claim failed"},
   "homeStreakToday": "Today",
   "@homeStreakToday": {"description":"Current day of the Daily Streak"},
+  "homeStreakDayNumber": "Day {number}",
+  "@homeStreakDayNumber": {"description":"Tile label in the Daily Streak details sheet (Figma 20433:182199).","placeholders":{"number":{"type":"String"}}},
   "homeInAppPurchases": "In-app purchases",
   "@homeInAppPurchases": {"description":"Game card note for a game with purchases"},
   "homeStreakClaimed": "Claimed",

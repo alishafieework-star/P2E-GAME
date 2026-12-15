@@ -764,20 +764,31 @@ class _StreakModuleState extends ConsumerState<_StreakModule> {
   }
 
   List<HomeStreakDayView> _days(AppLocalizations strings, String language) => [
-    for (final day in widget.data.days) _dayView(strings, language, day),
+    for (final (index, day) in widget.data.days.indexed)
+      _dayView(
+        strings,
+        language,
+        day,
+        last: index == widget.data.days.length - 1,
+      ),
   ];
 
   HomeStreakDayView _dayView(
     AppLocalizations strings,
     String language,
-    HomeStreakEntry day,
-  ) {
+    HomeStreakEntry day, {
+    bool last = false,
+  }) {
     final data = widget.data;
     final isToday = day.day == data.dayNumber;
     // D-491: the server sends the day number; the date comes from its "today".
     final date = data.today.add(Duration(days: day.day - data.dayNumber));
     final profile = AppLocaleProfile.of(context);
     return HomeStreakDayView(
+      dayLabel: strings.homeStreakDayNumber(
+        formatCount(day.day, languageCode: language),
+      ),
+      last: last,
       label: isToday
           ? strings.homeStreakToday
           : formatWeekdayLabel(date, languageCode: language),

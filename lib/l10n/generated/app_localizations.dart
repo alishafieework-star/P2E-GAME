@@ -12130,6 +12130,12 @@ abstract class AppLocalizations {
   /// **'Today'**
   String get homeStreakToday;
 
+  /// Tile label in the Daily Streak details sheet (Figma 20433:182199).
+  ///
+  /// In en, this message translates to:
+  /// **'Day {number}'**
+  String homeStreakDayNumber(String number);
+
   /// Daily Streak button after today was claimed
   ///
   /// In en, this message translates to:

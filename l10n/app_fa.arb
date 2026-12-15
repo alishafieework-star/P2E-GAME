@@ -2195,6 +2195,7 @@
   "homeClaimFailed": "پاداش دریافت نشد. دوباره تلاش کنید.",
   "@homeClaimFailed": {"description":"Daily Streak claim failed"},
   "homeStreakToday": "امروز",
+  "homeStreakDayNumber": "روز {number}",
   "@homeStreakToday": {"description":"Current day of the Daily Streak"},
   "homeInAppPurchases": "پرداخت درون‌برنامه‌ای",
   "@homeInAppPurchases": {"description":"Game card note for a game with purchases"},
