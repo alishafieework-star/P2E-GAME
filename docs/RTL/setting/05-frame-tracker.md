@@ -8,8 +8,8 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 
 | Done | FA node | Frame | Section | C | L | V | M | T | R |
 |---|---|---|---|---|---|---|---|---|---|
-| x | `21061:171289` | Account Menu | Main page | ☑ | ☑ | ☑ | ☑ | ☑ | ☑ |
-| x | `21061:171351` | Account Menu (Expand) | Main page | ☑ | ☑ | ☑ | ☑ | ☑ | ☑ |
+|   | `21061:171289` | Account Menu | Main page | ☑ | ☑ | ☑ | ☐ | ☐ | ☑ |
+|   | `21061:171351` | Account Menu (Expand) | Main page | ☑ | ☑ | ☑ | ☐ | ☐ | ☑ |
 |   | `21061:171414` | Account Menu - Switch Account | Switch Account | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 |   | `21061:171506` | Profile Page | Profile | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 |   | `21061:171585` | Profile Page (Expand) | Profile | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
@@ -126,4 +126,4 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 
 ## Notes per frame
 
-- `21061:171289` Account Menu and `21061:171351` Expand (2026-12-15): six labels now follow the FA frame («مدیریت حساب بازی‌من», «دریافت بازی‌من پلاس», «پروفایل تو», «همین حالا احراز کن», «صندوقچه», «خروج»); the contact line is a phone grouped by `formatPhoneInput` (D-503) with locale digits, any other contact (email) is shown as received. Compared on the emulator (fake stack) with `visual/menu-figma-fa.png` and `visual/menu-app-fa.png`: row heights, icon column, badge pills and the bottom group match. **Open, not a menu bug:** the wallet pill shows the server currency through intl (`$۱۲٫۰۰` with the fake USD data); Figma shows compact rials «۱.۲ میلیون ریال» — needs the IRR compact format when the real wallet value arrives. The Light theme still uses the legacy menu (D-231). The live Docker backend has no `account-menu` endpoint, so all Settings comparisons run on the in-app fake stack (`APP_ENV=dev`, default backend mode, OTP `P12345`).
+- `21061:171289` Account Menu and `21061:171351` Expand (2026-12-15): six labels now follow the FA frame («مدیریت حساب بازی‌من», «دریافت بازی‌من پلاس», «پروفایل تو», «همین حالا احراز کن», «صندوقچه», «خروج»); the contact line is a phone grouped by `formatPhoneInput` (D-503) with locale digits, any other contact (email) is shown as received. Compared on the emulator (fake stack) with `visual/menu-figma-fa.png` and `visual/menu-app-fa.png`: row heights, icon column, badge pills and the bottom group match. **Open, not a menu bug:** the wallet pill shows the server currency through intl (`$۱۲٫۰۰` with the fake USD data); Figma shows compact rials «۱.۲ میلیون ریال» — needs the IRR compact format when the real wallet value arrives. Gates M (motion) and T (fa/en tests at 402 and 320@2x) stay open for P1 and are done once for the whole menu shell after the RTL page-transition mirror (D-505 item 2) lands; the frame is not ticked as done until then. The Light theme still uses the legacy menu (D-231). The live Docker backend has no `account-menu` endpoint, so all Settings comparisons run on the in-app fake stack (`APP_ENV=dev`, default backend mode, OTP `P12345`).
