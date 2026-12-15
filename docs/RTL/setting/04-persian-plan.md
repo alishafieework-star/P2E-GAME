@@ -84,6 +84,8 @@ Full regression (root, DS, viewer), 320@2× pass on all 89 frames, motion audit 
 
 Motion values already exist as tokens and `HtmlJourneyTokens` / `button_motion.json`; Persian work must not change them, only their direction. Checked per frame: sheet enter/exit and scrim (reduced motion = instant), page entrance/return (directional slide mirrors with the layout if the app transition does; navigation itself is unchanged, R19), press feedback and hover on every active control, switch/segment/slider/progress/storage-ring animations (fill and sweep start at the start side), toast in/out, confetti/pulse effects under Reduced Motion, keyboard-open scroll (`reveal_focused_field`). Evidence: a short note per frame in the tracker (R-gate) and a widget test where the motion has a testable end state.
 
+**Finding (2026-12-15, P1):** decision 2 needs no new code. Page transitions use `CupertinoPageTransitionsBuilder` (it slides with `Directionality`) and the Auth/Account `PageMotion` (`packages/design_system/lib/src/adaptive/page_motion.dart:141` negates the shift in RTL); sheets and the Account menu move vertically. Owner scope update 2026-12-15: only appearance, RTL and Persian now; animation is implemented but not tested yet; no backend connection; Settings behavior (sound, notifications, language, appearance) must work correctly inside the app, so those screens are checked for correct operation, not for server data.
+
 ## 5. Decisions needed from the owner (not guessable)
 
 1. **Language screen.** AGENTS.md says switching comes later from Settings. Should the Language screen only show the current language (fa selected) or actually switch fa/en now? Recommendation: build the real switch behind the existing locale provider, because the frame needs a working selected state and every screen is already bilingual.
@@ -99,7 +101,7 @@ Motion values already exist as tokens and `HtmlJourneyTokens` / `button_motion.j
 3. Directional layout, icon flags, Latin-only inputs aligned.
 4. Run on the emulator/test at 402×874, Dark, Persian; compare side by side with the Figma screenshot; fix until size ±0 px, colors from tokens, text wraps like Figma.
 5. Check the motion list in §4 for that frame; reduced motion.
-6. Tests: fa RTL and en LTR at 402 and 320@2×; `flutter analyze`, `dart format`, `check_architecture`, ARB parity. Then tick the six gates and the Done box in `05-frame-tracker.md`.
+6. Tests (deferred by the owner for now; run in one later pass): fa RTL and en LTR at 402 and 320@2×; `flutter analyze`, `dart format`, `check_architecture`, ARB parity. Then tick the six gates and the Done box in `05-frame-tracker.md`.
 
 A frame that cannot match because Figma contradicts itself is not ticked: it goes to `errata.md` and to you.
 
