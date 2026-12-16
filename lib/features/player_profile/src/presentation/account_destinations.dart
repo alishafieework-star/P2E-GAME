@@ -894,7 +894,7 @@ class _DestinationState extends ConsumerState<AccountDestinationScreen> {
               destination.title(s),
               style:
                   !destination.sheet &&
-                      Localizations.localeOf(context).languageCode == 'en'
+                      !AppLocaleProfile.of(context).usesArabicScript
                   ? AuthTextTokens.byName['English/Baseline/Headline-Small']
                         ?.copyWith(color: roles.color('On Surface/Emphasis'))
                   : detailText(

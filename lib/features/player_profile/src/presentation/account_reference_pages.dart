@@ -23,14 +23,14 @@ TextStyle detailText(
   FontWeight weight = FontWeight.w500,
 }) => TextStyle(
   fontFamily: BundledTypography.family(
-    persian: Localizations.localeOf(context).languageCode == 'fa',
+    persian: AppLocaleProfile.of(context).usesArabicScript,
   ),
   fontFamilyFallback: BundledTypography.persianFallback,
   fontSize: size,
   fontWeight: weight,
   color: color,
   height: _T.fieldLineHeight,
-  letterSpacing: Localizations.localeOf(context).languageCode == 'fa'
+  letterSpacing: AppLocaleProfile.of(context).usesArabicScript
       ? null
       : size * _T.detailTracking,
 );

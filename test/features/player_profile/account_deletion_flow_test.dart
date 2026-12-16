@@ -91,8 +91,9 @@ Future<ProviderContainer> _mount(
   double scale = 1,
   bool rtl = false,
   Locale? locale,
+  Size size = const Size(402, 874),
 }) async {
-  tester.view.physicalSize = const Size(402, 874);
+  tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   tester.view.padding = const FakeViewPadding(top: 54, bottom: 12);
   tester.view.viewPadding = const FakeViewPadding(top: 54, bottom: 12);
@@ -527,6 +528,27 @@ void main() {
       expect(tester.takeException(), isNull);
     },
   );
+
+  testWidgets('Persian flow stays usable at 320 2x with the keyboard open', (
+    tester,
+  ) async {
+    final g = _Gateway();
+    await _mount(
+      tester,
+      g,
+      locale: const Locale('fa'),
+      scale: 2,
+      size: const Size(320, 640),
+    );
+    await toCode(tester);
+    tester.view.viewInsets = const FakeViewPadding(bottom: 260);
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(EditableText), '۱۲۳۴۵');
+    await tester.pumpAndSettle();
+    await tapButton(tester, 'account.deletion.submit');
+    expect(find.text('کد درست نیست.'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
 
   testWidgets(
     'direct code/result links cannot bypass verification prerequisites',

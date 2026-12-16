@@ -2705,5 +2705,9 @@
   "accountIdentityFrontCameraUnavailable": "دوربین جلو در دسترس نیست. اتصال دوربین را بررسی کن و دوباره امتحان کن.",
   "accountIdentityCameraFailed": "دوربین باز نشد. دوباره امتحان کن.",
   "accountIdentityCameraPaused": "دوربین متوقف شد. هر وقت آماده بودی دوباره امتحان کن.",
-  "accountIdentityReadableTitle": "همه‌چیز خواناست؟"
+  "accountIdentityReadableTitle": "همه‌چیز خواناست؟",
+  "accountRequestFailedRetry": "این کار انجام نشد. دوباره امتحان کن.",
+  "accountInviteSavedOffline": "دعوت‌نامهٔ ذخیره‌شده‌ات را نشان می‌دهیم. برای به‌روز شدن دوباره وصل شو.",
+  "sessionLogoutRecoveryError": "آماده‌سازی جلسه انجام نشد. برای ادامه دوباره امتحان کن.",
+  "sessionLogoutRecoveryLoading": "در حال آماده‌سازی جلسه…"
 }

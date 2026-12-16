@@ -58,12 +58,13 @@ class AccountSettingsV2Body extends StatelessWidget {
     final roles = SkinTheme.of(context).valuesFor(Theme.of(context).brightness);
     final languageCode = Localizations.localeOf(context).languageCode;
     final noteStyle =
-        SettingsProfileInstanceText.inviteNote(persian: languageCode == 'fa')
-            .copyWith(
-              color: security
-                  ? roles.color('On Surface/Muted')
-                  : HtmlJourneyTokens.obGray,
-            );
+        SettingsProfileInstanceText.inviteNote(
+          persian: AppLocaleProfile.of(context).usesArabicScript,
+        ).copyWith(
+          color: security
+              ? roles.color('On Surface/Muted')
+              : HtmlJourneyTokens.obGray,
+        );
     final version = data['settingsVersion'];
     final page = security ? 'security' : 'settings';
     return Column(

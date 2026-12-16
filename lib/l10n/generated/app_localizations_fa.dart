@@ -4846,10 +4846,10 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get sessionLogoutRecoveryError =>
-      'Your session couldn\'t be prepared. Try again to continue.';
+      'آماده‌سازی جلسه انجام نشد. برای ادامه دوباره امتحان کن.';
 
   @override
-  String get sessionLogoutRecoveryLoading => 'Preparing your session…';
+  String get sessionLogoutRecoveryLoading => 'در حال آماده‌سازی جلسه…';
 
   @override
   String get accountDeletionReasonTitle => 'چرا می‌روی؟';
@@ -4905,7 +4905,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountRequestFailedRetry =>
-      'The operation could not be completed. Please try again.';
+      'این کار انجام نشد. دوباره امتحان کن.';
 
   @override
   String get accountStorageDataScope =>
@@ -5064,7 +5064,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountInviteSavedOffline =>
-      'Showing your saved invitation. Reconnect to refresh it.';
+      'دعوت‌نامهٔ ذخیره‌شده‌ات را نشان می‌دهیم. برای به‌روز شدن دوباره وصل شو.';
 
   @override
   String get accountStorageMeasuredSubtotal => 'فضای اندازه‌گیری‌شده';

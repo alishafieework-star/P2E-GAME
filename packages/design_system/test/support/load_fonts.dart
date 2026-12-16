@@ -7,8 +7,9 @@ Future<void> loadBundledFonts() async {
   final manifest =
       jsonDecode(await rootBundle.loadString('FontManifest.json')) as List;
   for (final family in manifest.cast<Map<String, dynamic>>()) {
-    if (!['Outfit', 'Kalameh', 'Vazirmatn'].contains(family['family']))
+    if (!['Outfit', 'Kalameh', 'Vazirmatn'].contains(family['family'])) {
       continue;
+    }
     final loader = FontLoader('packages/p2e_design_system/${family['family']}');
     for (final face in family['fonts'] as List) {
       loader.addFont(rootBundle.load(face['asset'] as String));

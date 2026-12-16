@@ -375,7 +375,7 @@ TextStyle _text(
   FontWeight weight = FontWeight.w500,
 ]) => TextStyle(
   fontFamily: BundledTypography.family(
-    persian: Localizations.localeOf(context).languageCode == 'fa',
+    persian: AppLocaleProfile.of(context).usesArabicScript,
   ),
   fontFamilyFallback: BundledTypography.persianFallback,
   color: color,

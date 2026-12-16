@@ -10,6 +10,7 @@ Goal: make every Settings & Menu screen Persian (`fa`, RTL) with the same single
 | `data/frames.tsv` | Raw pairing (section, FA id, EN id, name, FA height, EN height) |
 | `04-persian-plan.md` | Phased plan, rules, component placement, motion, owner decisions |
 | `05-frame-tracker.md` | 89 frames with six gates each (tick when done) |
+| `06-closeout.md` | P7 closeout: commits, checks, motion table, items for the owner |
 | `data/missing_fa_keys.txt` | The 483 ARB keys missing in `app_fa.arb` |
 | `data/generate_reports.cjs` | Regenerates 01 and 02 from `data/frames.tsv` and the EN ledgers (run `node generate_reports.cjs` inside `data`; it rewrites 01 and 02) |
 

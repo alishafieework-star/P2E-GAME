@@ -1104,10 +1104,14 @@ void main() {
       expect(find.text('Verify now'), findsOneWidget);
     },
   );
-  for (final result in ['verified', 'inReview', 'rejected']) {
-    testWidgets('Persian identity verification reaches $result', (
-      tester,
-    ) async {
+  for (final (result, compact) in [
+    ('verified', false),
+    ('inReview', false),
+    ('rejected', false),
+    ('verified', true),
+  ]) {
+    testWidgets('Persian identity verification reaches $result'
+        '${compact ? ' at 320 2x' : ''}', (tester) async {
       DevOtpApi.debugReset();
       addTearDown(DevOtpApi.debugReset);
       tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
@@ -1117,15 +1121,17 @@ void main() {
         ..permission = IdentityCameraAccess.granted;
       final account = DevOtpApi.identityForSession(token)!['id']!;
       DevIdentityVerificationApi.debugResult['+989120001111'] = result;
-      await _openMenu(
+      final (:router, backend: _) = await _openMenu(
         tester,
         account,
         reduced: true,
         identityGateway: server.gateway,
         identityCamera: camera,
         locale: const Locale('fa'),
+        size: compact ? const Size(320, 640) : const Size(402, 874),
+        textScale: compact ? 2 : 1,
       );
-      final all = result == 'verified';
+      final all = result == 'verified' && !compact;
       Future<void> shot(String name) async {
         if (all) await captureSettings(tester, 'p6-$name-fa');
       }
@@ -1135,7 +1141,17 @@ void main() {
         await tester.pumpAndSettle();
       }
 
-      await press(find.text('احراز هویت'));
+      if (compact) {
+        unawaited(
+          router.push<void>(
+            AppLocations.identityVerification,
+            extra: RouteOrigin.account,
+          ),
+        );
+        await tester.pumpAndSettle();
+      } else {
+        await press(find.text('احراز هویت'));
+      }
       expect(find.text('شروع احراز هویت'), findsOneWidget);
       await shot('intro');
       await press(find.text('شروع احراز هویت'));
@@ -1220,7 +1236,7 @@ void main() {
         }),
         findsWidgets,
       );
-      await captureSettings(tester, 'p6-result-$result-fa');
+      if (!compact) await captureSettings(tester, 'p6-result-$result-fa');
       // The capture lets the fake camera's placeholder bytes reach the real
       // image decoder; that decode error is not part of the flow under test.
       final error = tester.takeException();
@@ -5701,6 +5717,46 @@ void main() {
       expect(_scroll(tester, invite).pixels, hostOffset);
     });
   }
+
+  testWidgets('Persian Settings pages render at 320 2x without overflow', (
+    tester,
+  ) async {
+    final (:router, backend: _) = await _openMenu(
+      tester,
+      'p7-compact-fa',
+      reduced: true,
+      size: const Size(320, 640),
+      locale: const Locale('fa'),
+      textScale: 2,
+      mapRenderer: () => _MapTestRenderer(),
+    );
+    for (final path in [
+      '/account/data-storage',
+      '/account/storage-usage',
+      '/account/privacy',
+      '/account/change-password',
+      '/account/linked-accounts',
+      '/account/responsible-play',
+      '/account/take-a-break',
+      '/legal/terms',
+      '/legal/privacy',
+      '/account/addresses',
+      '/account/address-map',
+      '/account/address-manual',
+    ]) {
+      router.go(path);
+      await tester.pumpAndSettle();
+      for (final scrollable in find.byType(Scrollable).evaluate().toList()) {
+        final position =
+            (scrollable as StatefulElement).state as ScrollableState;
+        if (position.position.hasContentDimensions) {
+          position.position.jumpTo(position.position.maxScrollExtent);
+        }
+      }
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull, reason: path);
+    }
+  });
 
   // Persian review captures (docs/RTL/setting). Opt-in with
   // --dart-define=CAPTURE_SETTINGS=true; PNGs go to build/settings-fa/.
