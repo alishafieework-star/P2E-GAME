@@ -14,8 +14,11 @@ final class PlatformAndroidGameInstaller
         AndroidGameInstaller,
         AndroidControlledDownloader,
         GameDownloadStorageReader {
-  const PlatformAndroidGameInstaller({this.downloadCache});
+  const PlatformAndroidGameInstaller({this.downloadCache, this.beforeLaunch});
   final AccountDownloadCache? downloadCache;
+
+  /// Runs while MyGame is still in the foreground, before a game opens.
+  final Future<void> Function(String packageName)? beforeLaunch;
 
   static const _channel = MethodChannel(
     'ir.mci.mygame.p2e/android_game_install',
@@ -206,8 +209,10 @@ final class PlatformAndroidGameInstaller
   }
 
   @override
-  Future<void> launch(String packageName) =>
-      _channel.invokeMethod<void>('launch', {'packageName': packageName});
+  Future<void> launch(String packageName) async {
+    await beforeLaunch?.call(packageName);
+    await _channel.invokeMethod<void>('launch', {'packageName': packageName});
+  }
 }
 
 AndroidInstallFault _fault(String name) => switch (name) {

@@ -2519,5 +2519,9 @@
   "accountResponsibleHours": "{count} ساعت",
   "@accountResponsibleHours": {"placeholders":{"count":{"type":"String"}}},
   "accountResponsibleHoursMinutes": "{hours} ساعت و {minutes} دقیقه",
-  "@accountResponsibleHoursMinutes": {"placeholders":{"hours":{"type":"String"},"minutes":{"type":"String"}}}
+  "@accountResponsibleHoursMinutes": {"placeholders":{"hours":{"type":"String"},"minutes":{"type":"String"}}},
+  "responsibleNativeWatchTitle": "سقف بازی روزانه روشن است",
+  "responsibleNativeWatchBody": "وقتی به سقف امروزت برسی، بازی‌من خبرت می‌کند.",
+  "responsibleNativeReachedReminder": "وقت استراحت است؟ به اندازه‌ای که برای امروز گذاشته بودی بازی کردی.",
+  "responsibleNativeReachedLocked": "به اندازه‌ای که برای امروز گذاشته بودی بازی کردی. بازی‌ها فردا دوباره از بازی‌من باز می‌شوند."
 }

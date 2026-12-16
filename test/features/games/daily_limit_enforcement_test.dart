@@ -11,6 +11,7 @@ import 'package:mygame_p2e/l10n/generated/app_localizations.dart';
 import 'package:mygame_p2e/shared/navigation/responsible_game_launch.dart';
 import 'package:mygame_p2e/shared/platform/daily_play_limit.dart';
 import 'package:mygame_p2e/shared/platform/game_play_history.dart';
+import 'package:mygame_p2e/shared/platform/native_game_play.dart';
 import 'package:mygame_p2e/shared/platform/play_reminders.dart';
 import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:mygame_p2e/shared/widgets/confirmation_toast.dart';
@@ -350,11 +351,15 @@ void main() {
       WidgetTester tester, {
       required DailyPlayLimit? limit,
       required Duration used,
+      Duration installedGames = Duration.zero,
     }) async {
       final history = _History()..used = used;
       final container = ProviderContainer(
         overrides: [
           gamePlayHistoryProvider.overrideWithValue(history),
+          nativeGamePlayTodayProvider.overrideWithValue(
+            () async => installedGames,
+          ),
           readDailyPlayLimitProvider.overrideWithValue(() async => limit),
           sessionControllerProvider.overrideWith(_SignedIn.new),
         ],
@@ -407,6 +412,19 @@ void main() {
         used: const Duration(minutes: 29),
       );
       expect(allowed, isTrue);
+    });
+
+    testWidgets('time in installed games counts toward the lock', (
+      tester,
+    ) async {
+      final allowed = await launch(
+        tester,
+        limit: (duration: _thirty, action: DailyPlayLimitAction.lock),
+        used: const Duration(minutes: 10),
+        installedGames: const Duration(minutes: 20),
+      );
+      expect(allowed, isFalse);
+      expect(find.text('Daily limit reached'), findsOneWidget);
     });
 
     testWidgets('a remind limit never blocks starting', (tester) async {

@@ -16,6 +16,7 @@ import '../../../../shared/preferences/device_game_audio.dart';
 import '../../../../shared/platform/app_activity.dart';
 import '../../../../shared/platform/game_audio_policy.dart';
 import '../../../../shared/platform/game_play_history.dart';
+import '../../../../shared/platform/native_game_play.dart';
 import '../../../../shared/platform/daily_play_limit.dart';
 import '../../../../shared/platform/play_reminders.dart';
 import '../../../../shared/platform/play_warnings.dart';
@@ -410,7 +411,14 @@ class _Html5GameStageState extends ConsumerState<Html5GameStage>
     }
     Duration? used;
     try {
-      used = await readTodayGamePlay(_playHistory);
+      final html5 = await readTodayGamePlay(_playHistory);
+      if (!_currentLimit(generation)) return;
+      used = html5 == null
+          ? null
+          : await countedTodayPlay(
+              html5,
+              ref.read(nativeGamePlayTodayProvider),
+            );
     } on Object {
       // Unknown time cannot become a measured threshold.
     }

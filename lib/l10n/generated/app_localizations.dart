@@ -12141,6 +12141,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Claimed'**
   String get homeStreakClaimed;
+
+  /// Ongoing Android notification title while an installed game opened from MyGame is being timed
+  ///
+  /// In en, this message translates to:
+  /// **'Daily play limit is on'**
+  String get responsibleNativeWatchTitle;
+
+  /// Ongoing Android notification body while an installed game is being timed
+  ///
+  /// In en, this message translates to:
+  /// **'MyGame will let you know when you reach today’s limit.'**
+  String get responsibleNativeWatchBody;
+
+  /// Android notification body when the daily limit is reached inside an installed game, reminder mode
+  ///
+  /// In en, this message translates to:
+  /// **'Time for a break? You’ve played as long as you planned for today.'**
+  String get responsibleNativeReachedReminder;
+
+  /// Android notification body when the daily limit is reached inside an installed game, lock mode
+  ///
+  /// In en, this message translates to:
+  /// **'You’ve played as long as you planned for today. Games open again from MyGame tomorrow.'**
+  String get responsibleNativeReachedLocked;
 }
 
 class _AppLocalizationsDelegate

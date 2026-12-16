@@ -6809,4 +6809,19 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeStreakClaimed => 'Claimed';
+
+  @override
+  String get responsibleNativeWatchTitle => 'Daily play limit is on';
+
+  @override
+  String get responsibleNativeWatchBody =>
+      'MyGame will let you know when you reach today’s limit.';
+
+  @override
+  String get responsibleNativeReachedReminder =>
+      'Time for a break? You’ve played as long as you planned for today.';
+
+  @override
+  String get responsibleNativeReachedLocked =>
+      'You’ve played as long as you planned for today. Games open again from MyGame tomorrow.';
 }

@@ -6732,4 +6732,19 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get homeStreakClaimed => 'دریافت شد';
+
+  @override
+  String get responsibleNativeWatchTitle => 'سقف بازی روزانه روشن است';
+
+  @override
+  String get responsibleNativeWatchBody =>
+      'وقتی به سقف امروزت برسی، بازی‌من خبرت می‌کند.';
+
+  @override
+  String get responsibleNativeReachedReminder =>
+      'وقت استراحت است؟ به اندازه‌ای که برای امروز گذاشته بودی بازی کردی.';
+
+  @override
+  String get responsibleNativeReachedLocked =>
+      'به اندازه‌ای که برای امروز گذاشته بودی بازی کردی. بازی‌ها فردا دوباره از بازی‌من باز می‌شوند.';
 }

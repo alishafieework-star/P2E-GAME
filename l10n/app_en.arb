@@ -7107,5 +7107,13 @@
   "homeInAppPurchases": "In-app purchases",
   "@homeInAppPurchases": {"description":"Game card note for a game with purchases"},
   "homeStreakClaimed": "Claimed",
-  "@homeStreakClaimed": {"description":"Daily Streak button after today was claimed"}
+  "@homeStreakClaimed": {"description":"Daily Streak button after today was claimed"},
+  "responsibleNativeWatchTitle": "Daily play limit is on",
+  "@responsibleNativeWatchTitle": {"description": "Ongoing Android notification title while an installed game opened from MyGame is being timed"},
+  "responsibleNativeWatchBody": "MyGame will let you know when you reach today’s limit.",
+  "@responsibleNativeWatchBody": {"description": "Ongoing Android notification body while an installed game is being timed"},
+  "responsibleNativeReachedReminder": "Time for a break? You’ve played as long as you planned for today.",
+  "@responsibleNativeReachedReminder": {"description": "Android notification body when the daily limit is reached inside an installed game, reminder mode"},
+  "responsibleNativeReachedLocked": "You’ve played as long as you planned for today. Games open again from MyGame tomorrow.",
+  "@responsibleNativeReachedLocked": {"description": "Android notification body when the daily limit is reached inside an installed game, lock mode"}
 }

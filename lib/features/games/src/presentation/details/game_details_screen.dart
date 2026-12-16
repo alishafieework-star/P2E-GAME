@@ -1028,6 +1028,18 @@ Future<void> _startAndroidInstall(
           .launch(release.packageName);
       return;
     }
+    // start() opens a game that turns out to be installed already, so that
+    // path passes the same break and daily-limit gate.
+    final present = await installer.installed(release.packageName);
+    if (!context.mounted ||
+        ref.read(gamesAccountEpochProvider) != accountEpoch) {
+      return;
+    }
+    if (present != null &&
+        present.versionCode >= release.versionCode &&
+        (!await allowResponsibleGameLaunch(context) || !context.mounted)) {
+      return;
+    }
     final strings = AppLocalizations.of(context);
     await ref
         .read(androidInstallsProvider.notifier)

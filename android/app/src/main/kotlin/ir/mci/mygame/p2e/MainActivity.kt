@@ -153,6 +153,12 @@ class MainActivity : FlutterActivity() {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults)
     }
 
+    override fun onResume() {
+        super.onResume()
+        // PLATFORM(PE-023): back in MyGame, so no installed game is being timed.
+        GamePlayLimitService.stop(this)
+    }
+
     override fun onStart() {
         super.onStart()
         addressLocation?.onStart()

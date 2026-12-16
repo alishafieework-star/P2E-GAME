@@ -1,3 +1,5 @@
+import '../shared/platform/native_game_play.dart';
+import 'platform/native_game_play_adapter.dart';
 import '../shared/platform/receipt_export.dart';
 import 'platform/receipt_export_adapter.dart';
 import '../shared/platform/image_selection.dart';
@@ -163,8 +165,14 @@ void bootstrap({
         androidGameInstallerProvider.overrideWith(
           (ref) => PlatformAndroidGameInstaller(
             downloadCache: ref.watch(accountDownloadCacheProvider),
+            beforeLaunch: (package) async =>
+                ref.read(nativeGamePlayProvider)?.willLaunch(package),
           ),
         ),
+        nativeGamePlayTodayProvider.overrideWith((ref) {
+          final games = ref.watch(nativeGamePlayProvider);
+          return () async => await games?.today() ?? Duration.zero;
+        }),
         receiptExportPortProvider.overrideWithValue(
           const SystemReceiptExport(),
         ),

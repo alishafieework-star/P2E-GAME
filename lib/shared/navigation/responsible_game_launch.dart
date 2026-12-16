@@ -7,6 +7,7 @@ import '../../l10n/generated/app_localizations.dart';
 import '../platform/responsible_break.dart';
 import '../platform/daily_play_limit.dart';
 import '../platform/game_play_history.dart';
+import '../platform/native_game_play.dart';
 import '../session/session.dart';
 
 import 'package:mygame_p2e/shared/tokens/generated/account_menu.g.dart';
@@ -45,8 +46,9 @@ Future<bool> allowResponsibleGameLaunch(BuildContext context) async {
     if (limit != null &&
         limit.action == DailyPlayLimitAction.lock &&
         limit.duration > Duration.zero) {
-      final today = await readTodayGamePlay(
-        container.read(gamePlayHistoryProvider),
+      final today = await countedTodayPlay(
+        await readTodayGamePlay(container.read(gamePlayHistoryProvider)),
+        container.read(nativeGamePlayTodayProvider),
       );
       locked = today != null && today >= limit.duration;
     }

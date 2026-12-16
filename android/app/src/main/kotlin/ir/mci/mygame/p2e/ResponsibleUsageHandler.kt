@@ -19,11 +19,34 @@ internal class ResponsibleUsageHandler(private val activity: Activity) : MethodC
     override fun onMethodCall(call: MethodCall, result: MethodChannel.Result) {
         when (call.method) {
             "readWeek" -> result.success(readWeek())
+            "readToday" -> result.success(
+                NativeGameUsage.today(activity, packagesOf(call))?.milliseconds,
+            )
+            "watchLimit" -> activity.runOnUiThread {
+                result.success(watchLimit(call))
+            }
             "openSettings" -> activity.runOnUiThread {
                 result.success(openSettings())
             }
             else -> result.notImplemented()
         }
+    }
+
+    private fun packagesOf(call: MethodCall): Set<String> =
+        call.argument<List<String>>("packages").orEmpty().toSet()
+
+    // PLATFORM(PE-023): started only while MyGame is in front, before a game opens.
+    private fun watchLimit(call: MethodCall): Boolean {
+        if (activity.isFinishing || activity.isDestroyed || !hasUsageAccess()) return false
+        val other = call.argument<Number>("otherMilliseconds")?.toLong() ?: return false
+        val limit = call.argument<Number>("limitMilliseconds")?.toLong() ?: return false
+        if (limit <= 0L) return false
+        return GamePlayLimitService.start(
+            activity,
+            packagesOf(call).toList(),
+            other,
+            limit,
+        ) { key -> call.argument<String>(key).orEmpty() }
     }
 
     @Suppress("DEPRECATION")

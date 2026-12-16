@@ -10,6 +10,7 @@ import '../../shared/platform/game_play_history.dart';
 import '../../shared/session/session.dart';
 import 'game_details_store.dart';
 import 'game_play_history_store.dart';
+import 'native_game_play_adapter.dart';
 
 final accountGamePlayHistoryProvider = Provider<AccountGamePlayHistory?>((ref) {
   final scope = ref.watch(sessionScopeProvider);
@@ -213,6 +214,7 @@ final class AccountGamePlayHistory implements GamePlayHistory {
       if (!_current()) return;
       _pending.clear();
       await _store.delete(storageKey);
+      await _store.delete(NativeGamePlay.storageKey);
       if (!_current()) throw StateError('Game history account changed');
       await _legacy?.delete(storageKey);
     });
