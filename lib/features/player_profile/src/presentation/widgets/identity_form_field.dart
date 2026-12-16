@@ -87,12 +87,20 @@ class _IdentityFormFieldState extends State<IdentityFormField> {
             : TextCapitalization.words,
         // PHYSICAL: document numbers and dates are LTR digits.
         textDirection: number || date ? TextDirection.ltr : null,
+        // In RTL the digits sit at the start of the field, next to the icon.
+        textAlign:
+            (number || date) && Directionality.of(context) == TextDirection.rtl
+            ? TextAlign.end
+            : TextAlign.start,
         autocorrect: false,
         enableSuggestions: false,
         inputFormatters: [
           if (number) _IdentityDigits(),
           if (number) FilteringTextInputFormatter.digitsOnly,
           LengthLimitingTextInputFormatter(widget.limit),
+          // D-498: shown in the locale's digits; owners read it normalized.
+          if (number)
+            _LocalDigits(Localizations.localeOf(context).languageCode),
         ],
         onChanged: widget.onChanged,
         // The owner chooses the next field or sheet; the editor must not move
@@ -118,6 +126,18 @@ class _IdentityDigits extends TextInputFormatter {
     TextEditingValue oldValue,
     TextEditingValue newValue,
   ) => newValue.copyWith(text: normalizeDigits(newValue.text));
+}
+
+class _LocalDigits extends TextInputFormatter {
+  _LocalDigits(this.languageCode);
+  final String languageCode;
+  @override
+  TextEditingValue formatEditUpdate(
+    TextEditingValue oldValue,
+    TextEditingValue newValue,
+  ) => newValue.copyWith(
+    text: localizedDigits(newValue.text, languageCode: languageCode),
+  );
 }
 
 class IdentityFormFields extends StatelessWidget {

@@ -9796,11 +9796,11 @@ abstract class AppLocalizations {
   /// **'National ID'**
   String get accountIdentityNationalId;
 
-  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
+  /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy. length is already written in the locale's digits.
   ///
   /// In en, this message translates to:
   /// **'{length} digits, no dashes'**
-  String accountIdentityIdHelp(int length);
+  String accountIdentityIdHelp(String length);
 
   /// KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.
   ///
@@ -12165,6 +12165,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You’ve played as long as you planned for today. Games open again from MyGame tomorrow.'**
   String get responsibleNativeReachedLocked;
+
+  /// Title of the screen that shows the captured document photo before it is sent (Master Check front).
+  ///
+  /// In en, this message translates to:
+  /// **'Is everything readable?'**
+  String get accountIdentityReadableTitle;
 }
 
 class _AppLocalizationsDelegate

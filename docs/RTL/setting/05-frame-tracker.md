@@ -105,23 +105,23 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 
 | Done | FA node | Frame | Section | C | L | V | M | T | R |
 |---|---|---|---|---|---|---|---|---|---|
-|   | `21061:174239` | Profile - Identity verification · Intro | Profile › Identity verification | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174292` | Profile - Identity verification · Document | Profile › Identity verification | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174322` | Profile - Identity verification · Front tips | Profile › Identity verification | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174368` | Profile - Identity verification · Camera · Front | Profile › Identity verification | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174370` | Profile - Identity verification · Check front | Profile › Identity verification | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174418` | Profile - Identity verification · Camera · Back | Profile › Identity verification › Back, selfie & details | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174420` | Profile - Identity verification · Selfie tips | Profile › Identity verification › Back, selfie & details | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174479` | Profile - Identity verification · Camera · Face | Profile › Identity verification › Back, selfie & details | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174481` | Profile - Identity verification · Your name | Profile › Identity verification › Back, selfie & details | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174498` | Profile - Identity verification · ID details | Profile › Identity verification › Back, selfie & details | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174515` | Profile - Identity verification · Your name · Keyboard | Profile › Identity verification › Back, selfie & details | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174534` | Profile - Identity verification · ID details · Keyboard | Profile › Identity verification › Back, selfie & details | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174714` | Profile - Identity verification · Checking | Profile › Identity verification › Result | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174763` | Profile - Identity verification · Verified | Profile › Identity verification › Result | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174814` | Profile - Identity verification · In review | Profile › Identity verification › Result | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174863` | Profile - Identity verification · Rejected | Profile › Identity verification › Result | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176716` | Profile - Identity verification · ID details · Date of birth · Sheet | Profile › Identity verification › Date of birth | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
+| x | `21061:174239` | Profile - Identity verification · Intro | Profile › Identity verification | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174292` | Profile - Identity verification · Document | Profile › Identity verification | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174322` | Profile - Identity verification · Front tips | Profile › Identity verification | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174368` | Profile - Identity verification · Camera · Front | Profile › Identity verification | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174370` | Profile - Identity verification · Check front | Profile › Identity verification | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174418` | Profile - Identity verification · Camera · Back | Profile › Identity verification › Back, selfie & details | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174420` | Profile - Identity verification · Selfie tips | Profile › Identity verification › Back, selfie & details | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174479` | Profile - Identity verification · Camera · Face | Profile › Identity verification › Back, selfie & details | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174481` | Profile - Identity verification · Your name | Profile › Identity verification › Back, selfie & details | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174498` | Profile - Identity verification · ID details | Profile › Identity verification › Back, selfie & details | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174515` | Profile - Identity verification · Your name · Keyboard | Profile › Identity verification › Back, selfie & details | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174534` | Profile - Identity verification · ID details · Keyboard | Profile › Identity verification › Back, selfie & details | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174714` | Profile - Identity verification · Checking | Profile › Identity verification › Result | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174763` | Profile - Identity verification · Verified | Profile › Identity verification › Result | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174814` | Profile - Identity verification · In review | Profile › Identity verification › Result | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174863` | Profile - Identity verification · Rejected | Profile › Identity verification › Result | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176716` | Profile - Identity verification · ID details · Date of birth · Sheet | Profile › Identity verification › Date of birth | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 
 
 ## Notes per frame

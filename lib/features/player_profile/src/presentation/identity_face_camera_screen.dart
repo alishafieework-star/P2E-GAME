@@ -1,7 +1,10 @@
 import 'package:flutter/widgets.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
-import '../../../../shared/formatting/digits.dart';
+
+import 'package:intl/intl.dart';
+
+import '../../../../shared/formatting/address.dart';
 import '../domain/face_check_feedback.dart';
 import 'widgets/identity_face_camera_surface.dart';
 import 'widgets/identity_face_guide.dart';
@@ -49,9 +52,12 @@ class IdentityFaceCameraScreen extends StatelessWidget {
       FaceCheckQuality.accepted => IdentityFaceQualityVisual.accepted,
       null => IdentityFaceQualityVisual.neutral,
     };
-    final progress = localizedDigits(
-      '${((f?.ringFraction ?? 0) * 100).round()}%',
-      languageCode: Localizations.localeOf(context).languageCode,
+    // The locale's percent form (۶۰٪ in Persian), kept in one direction.
+    final progress = isolateLtr(
+      NumberFormat.percentPattern(
+        Localizations.localeOf(context).toLanguageTag(),
+      ).format(f?.ringFraction ?? 0).replaceAll(RegExp('[\u200e\u200f]'), ''),
+      Directionality.of(context),
     );
     return IdentityFaceCameraSurface(
       preview: preview,

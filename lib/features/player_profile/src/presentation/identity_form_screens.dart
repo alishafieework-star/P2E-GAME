@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
+import '../../../../shared/formatting/digits.dart';
 import 'widgets/identity_entry_surfaces.dart';
 import 'widgets/identity_capture_surfaces.dart';
 import 'widgets/identity_form_field.dart';
@@ -150,7 +151,12 @@ class IdentityDetailsScreen extends StatelessWidget {
                 focusNode: idFocus,
                 onChanged: (_) => onChanged(),
                 onSubmitted: busy ? null : onBirthDate,
-                support: s.accountIdentityIdHelp(idLength),
+                support: s.accountIdentityIdHelp(
+                  localizedDigits(
+                    '$idLength',
+                    languageCode: Localizations.localeOf(context).languageCode,
+                  ),
+                ),
                 error: error,
               ),
               IdentityFormField(

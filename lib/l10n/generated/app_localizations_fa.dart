@@ -5182,330 +5182,324 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountDeletionCleaning => 'در حال پاک‌سازی دستگاه';
 
   @override
-  String get accountIdentityTitle => 'Verify your identity';
+  String get accountIdentityTitle => 'احراز هویت';
 
   @override
   String get accountIdentityIntroNote =>
-      'Needed for physical cards and prizes. It takes about 3 minutes and you only do it once.';
+      'برای کارت فیزیکی و جایزه‌ها لازم است. حدود ۳ دقیقه طول می‌کشد و فقط یک بار انجامش می‌دهی.';
 
   @override
-  String get accountIdentityNeeds => 'What you\'ll need';
+  String get accountIdentityNeeds => 'چه لازم داری';
 
   @override
   String get accountIdentityRequiredDocument =>
-      'National card, birth certificate or driving licence';
+      'کارت ملی، شناسنامه یا گواهینامه';
 
   @override
-  String get accountIdentityRequiredLight => 'A bright spot without glare';
+  String get accountIdentityRequiredLight => 'جایی روشن و بدون بازتاب';
 
   @override
-  String get accountIdentityRequiredFace => 'A few seconds for a selfie video';
+  String get accountIdentityRequiredFace => 'چند ثانیه برای ویدیوی سلفی';
 
   @override
-  String get accountIdentityTrust =>
-      'Encrypted · used only to confirm it is you';
+  String get accountIdentityTrust => 'رمزگذاری‌شده · فقط برای تأیید هویت تو';
 
   @override
-  String get accountIdentityStart => 'Start verification';
+  String get accountIdentityStart => 'شروع احراز هویت';
 
   @override
-  String get accountIdentityDocumentTitle => 'Choose your document';
+  String get accountIdentityDocumentTitle => 'مدرکت را انتخاب کن';
 
   @override
   String get accountIdentityDocumentNote =>
-      'Use the original. Photocopies and screenshots are not accepted.';
+      'از اصل مدرک استفاده کن. کپی و اسکرین‌شات پذیرفته نمی‌شود.';
 
   @override
-  String get accountIdentityCountry => 'Issuing country';
+  String get accountIdentityCountry => 'کشور صادرکننده';
 
   @override
-  String get accountIdentityRecommended => 'Recommended';
+  String get accountIdentityRecommended => 'پیشنهادی';
 
   @override
-  String get accountIdentityPreparing => 'Preparing identity verification';
+  String get accountIdentityPreparing => 'در حال آماده‌سازی احراز هویت';
 
   @override
-  String get accountIdentityFrontTitle => 'Photograph the front';
+  String get accountIdentityFrontTitle => 'از روی کارت عکس بگیر';
 
   @override
   String get accountIdentityFrontNote =>
-      'We take the photo for you as soon as the card is sharp.';
+      'همین که کارت واضح شد، خودمان عکس می‌گیریم.';
 
   @override
-  String get accountIdentityFrontSurface => 'Lay it flat on a dark surface';
+  String get accountIdentityFrontSurface => 'روی سطحی تیره صاف بگذارش';
 
   @override
-  String get accountIdentityFrontGlare => 'Avoid glare and shadows';
+  String get accountIdentityFrontGlare => 'از بازتاب و سایه دوری کن';
 
   @override
-  String get accountIdentityFrontCorners => 'Keep all four corners in view';
+  String get accountIdentityFrontCorners => 'هر چهار گوشه در کادر باشد';
 
   @override
-  String get accountIdentityTakePhoto => 'Take photo';
+  String get accountIdentityTakePhoto => 'گرفتن عکس';
 
   @override
-  String get accountIdentityGallery => 'Upload from gallery';
+  String get accountIdentityGallery => 'بارگذاری از گالری';
 
   @override
-  String get accountIdentityReviewTitle => 'Reviewing your documents';
+  String get accountIdentityReviewTitle => 'در حال بررسی مدارک';
 
   @override
-  String get accountIdentityReviewNote => 'Check the photo before we send it.';
+  String get accountIdentityReviewNote => 'قبل از ارسال، عکس را بررسی کن.';
 
   @override
-  String get accountIdentityReviewCorners => 'All four corners are visible';
+  String get accountIdentityReviewCorners => 'هر چهار گوشه پیداست';
 
   @override
-  String get accountIdentityReviewSharp => 'Text and photo are sharp';
+  String get accountIdentityReviewSharp => 'متن و عکس واضح است';
 
   @override
-  String get accountIdentityReviewGlare => 'No glare on the card';
+  String get accountIdentityReviewGlare => 'روی کارت بازتاب نیست';
 
   @override
-  String get accountIdentityPhotoContinue => 'Yes, continue';
+  String get accountIdentityPhotoContinue => 'بله، ادامه';
 
   @override
-  String get accountIdentityRetake => 'Retake';
+  String get accountIdentityRetake => 'عکس دوباره';
 
   @override
-  String get accountIdentityPhotoLabel =>
-      'Captured front of your identity document';
+  String get accountIdentityPhotoLabel => 'عکس گرفته‌شده از روی مدرک هویتی';
 
   @override
-  String get accountIdentitySelfieTitle => 'Now a quick selfie video';
+  String get accountIdentitySelfieTitle => 'حالا یک ویدیوی سلفی کوتاه';
 
   @override
   String get accountIdentitySelfieNote =>
-      'Hold your phone at eye level. We will ask you to look straight ahead, then turn your head left and right.';
+      'گوشی را هم‌سطح چشم بگیر. از تو می‌خواهیم اول مستقیم نگاه کنی، بعد سرت را به چپ و راست بچرخانی.';
 
   @override
-  String get accountIdentitySelfieLight => 'Face a light, not a window';
+  String get accountIdentitySelfieLight => 'رو به نور باش، نه پنجره';
 
   @override
-  String get accountIdentitySelfieAccessories => 'Take off glasses and hat';
+  String get accountIdentitySelfieAccessories => 'عینک و کلاه را بردار';
 
   @override
-  String get accountIdentitySelfieDuration => 'About 10 seconds';
+  String get accountIdentitySelfieDuration => 'حدود ۱۰ ثانیه';
 
   @override
-  String get accountIdentityStartSelfie => 'Start selfie';
+  String get accountIdentityStartSelfie => 'شروع سلفی';
 
   @override
-  String get accountIdentityFrontCameraTitle => 'Front of your document';
+  String get accountIdentityFrontCameraTitle => 'روی مدرک';
 
   @override
-  String get accountIdentityBackCameraTitle => 'Back of your document';
+  String get accountIdentityBackCameraTitle => 'پشت مدرک';
 
   @override
-  String get accountIdentityCameraHold => 'Hold still · capturing';
+  String get accountIdentityCameraHold => 'تکان نخور · در حال ثبت';
 
   @override
   String get accountIdentityFrontCameraInstruction =>
-      'Keep the front in the frame';
+      'روی کارت را داخل کادر نگه دار';
 
   @override
   String get accountIdentityFrontCameraNote =>
-      'Keep all four corners visible and the text sharp';
+      'هر چهار گوشه پیدا و متن واضح باشد';
 
   @override
-  String get accountIdentityBackCameraInstruction => 'Now turn the card over';
+  String get accountIdentityBackCameraInstruction => 'حالا کارت را برگردان';
 
   @override
   String get accountIdentityBackCameraNote =>
-      'Keep the barcode sharp and the whole card in the frame';
+      'بارکد واضح و کل کارت داخل کادر باشد';
 
   @override
-  String get accountIdentityCameraAccessTitle => 'Camera access';
+  String get accountIdentityCameraAccessTitle => 'دسترسی به دوربین';
 
   @override
   String get accountIdentityCameraAccessNote =>
-      'Allow camera access to photograph your document and complete the face check.';
+      'برای عکس گرفتن از مدرک و تأیید چهره، اجازهٔ دسترسی به دوربین را بده.';
 
   @override
   String get accountIdentityCameraAccessDenied =>
-      'Camera access is off. Allow access to continue.';
+      'دسترسی به دوربین خاموش است. برای ادامه اجازه بده.';
 
   @override
-  String get accountIdentityCameraSettings => 'Open device settings';
+  String get accountIdentityCameraSettings => 'باز کردن تنظیمات گوشی';
 
   @override
-  String get accountIdentityCameraFlash => 'Toggle camera light';
+  String get accountIdentityCameraFlash => 'روشن و خاموش کردن چراغ دوربین';
 
   @override
-  String get accountIdentityFrontNationalCameraTitle =>
-      'Front of national card';
+  String get accountIdentityFrontNationalCameraTitle => 'روی کارت ملی';
 
   @override
-  String get accountIdentityBackNationalCameraTitle => 'Back of national card';
+  String get accountIdentityBackNationalCameraTitle => 'پشت کارت ملی';
 
   @override
-  String get accountIdentityNameTitle => 'What\'s your name?';
+  String get accountIdentityNameTitle => 'اسمت چیست؟';
 
   @override
   String get accountIdentityNameNote =>
-      'We filled this in from your card scan. Fix anything that looks wrong.';
+      'این‌ها را از اسکن کارتت پر کردیم. هر چه اشتباه است اصلاح کن.';
 
   @override
   String get accountIdentityManualNameNote =>
-      'Enter your name exactly as it appears on your document.';
+      'اسمت را دقیقاً مثل مدرکت وارد کن.';
 
   @override
-  String get accountIdentityFirstName => 'First name';
+  String get accountIdentityFirstName => 'نام';
 
   @override
-  String get accountIdentityLastName => 'Last name';
+  String get accountIdentityLastName => 'نام خانوادگی';
 
   @override
-  String get accountIdentityRequired => '(Required)';
+  String get accountIdentityRequired => '(الزامی)';
 
   @override
-  String get accountIdentityNameHelp =>
-      'Exactly as printed on your national card';
+  String get accountIdentityNameHelp => 'دقیقاً مثل کارت ملی';
 
   @override
-  String get accountIdentityDetailsTitle => 'Check your ID details';
+  String get accountIdentityDetailsTitle => 'اطلاعات هویتی را بررسی کن';
 
   @override
   String get accountIdentityDetailsNote =>
-      'Your national ID and birth date must match your card.';
+      'کد ملی و تاریخ تولدت باید با کارتت یکی باشد.';
 
   @override
-  String get accountIdentityNationalId => 'National ID';
+  String get accountIdentityNationalId => 'کد ملی';
 
   @override
-  String accountIdentityIdHelp(int length) {
-    return '$length digits, no dashes';
+  String accountIdentityIdHelp(String length) {
+    return '$length رقم، بدون خط تیره';
   }
 
   @override
-  String get accountIdentityBirthDate => 'Date of birth';
+  String get accountIdentityBirthDate => 'تاریخ تولد';
 
   @override
-  String get accountIdentityBirthNote =>
-      'Solar Hijri calendar, as on your card';
+  String get accountIdentityBirthNote => 'تقویم هجری شمسی، مثل کارتت';
 
   @override
-  String get accountIdentitySubmit => 'Submit';
+  String get accountIdentitySubmit => 'ثبت';
 
   @override
-  String get accountIdentityBirthDay => 'Day';
+  String get accountIdentityBirthDay => 'روز';
 
   @override
-  String get accountIdentityBirthMonth => 'Month';
+  String get accountIdentityBirthMonth => 'ماه';
 
   @override
-  String get accountIdentityBirthYear => 'Year';
+  String get accountIdentityBirthYear => 'سال';
 
   @override
   String get accountIdentityFormNameError =>
-      'Enter your first and last name as printed on your document.';
+      'نام و نام خانوادگی‌ات را دقیقاً مثل مدرکت وارد کن.';
 
   @override
   String get accountIdentityFormDetailsError =>
-      'Check your document number and date of birth.';
+      'شمارهٔ مدرک و تاریخ تولدت را بررسی کن.';
 
   @override
-  String get accountIdentitySolarMonth1 => 'Farvardin';
+  String get accountIdentitySolarMonth1 => 'فروردین';
 
   @override
-  String get accountIdentitySolarMonth2 => 'Ordibehesht';
+  String get accountIdentitySolarMonth2 => 'اردیبهشت';
 
   @override
-  String get accountIdentitySolarMonth3 => 'Khordad';
+  String get accountIdentitySolarMonth3 => 'خرداد';
 
   @override
-  String get accountIdentitySolarMonth4 => 'Tir';
+  String get accountIdentitySolarMonth4 => 'تیر';
 
   @override
-  String get accountIdentitySolarMonth5 => 'Mordad';
+  String get accountIdentitySolarMonth5 => 'مرداد';
 
   @override
-  String get accountIdentitySolarMonth6 => 'Shahrivar';
+  String get accountIdentitySolarMonth6 => 'شهریور';
 
   @override
-  String get accountIdentitySolarMonth7 => 'Mehr';
+  String get accountIdentitySolarMonth7 => 'مهر';
 
   @override
-  String get accountIdentitySolarMonth8 => 'Aban';
+  String get accountIdentitySolarMonth8 => 'آبان';
 
   @override
-  String get accountIdentitySolarMonth9 => 'Azar';
+  String get accountIdentitySolarMonth9 => 'آذر';
 
   @override
-  String get accountIdentitySolarMonth10 => 'Dey';
+  String get accountIdentitySolarMonth10 => 'دی';
 
   @override
-  String get accountIdentitySolarMonth11 => 'Bahman';
+  String get accountIdentitySolarMonth11 => 'بهمن';
 
   @override
-  String get accountIdentitySolarMonth12 => 'Esfand';
+  String get accountIdentitySolarMonth12 => 'اسفند';
 
   @override
-  String get accountIdentityBirthDone => 'Done';
+  String get accountIdentityBirthDone => 'انجام شد';
 
   @override
-  String get accountIdentityBirthCancel => 'Cancel';
+  String get accountIdentityBirthCancel => 'انصراف';
 
   @override
-  String get accountIdentityCheckingTitle => 'Checking your details';
+  String get accountIdentityCheckingTitle => 'در حال بررسی اطلاعات';
 
   @override
-  String get accountIdentityVerifiedTitle => 'You\'re verified';
+  String get accountIdentityVerifiedTitle => 'احراز هویت شدی';
 
   @override
-  String get accountIdentityRejectedTitle => 'We could not verify you';
+  String get accountIdentityRejectedTitle => 'نتوانستیم هویتت را تأیید کنیم';
 
   @override
-  String get accountIdentityNowUnlocked => 'Now unlocked';
+  String get accountIdentityNowUnlocked => 'حالا باز شد';
 
   @override
-  String get accountIdentityFaceTitle => 'Face check';
+  String get accountIdentityFaceTitle => 'تأیید چهره';
 
   @override
-  String get accountIdentityFaceSubtitle => 'Turn slowly';
+  String get accountIdentityFaceSubtitle => 'آرام بچرخ';
 
   @override
-  String get accountIdentityFaceCentre => 'Look straight at the camera';
+  String get accountIdentityFaceCentre => 'مستقیم به دوربین نگاه کن';
 
   @override
-  String get accountIdentityFaceLeft => 'Slowly turn your head to the left';
+  String get accountIdentityFaceLeft => 'آرام سرت را به چپ بچرخان';
 
   @override
-  String get accountIdentityFaceRight => 'Slowly turn your head to the right';
+  String get accountIdentityFaceRight => 'آرام سرت را به راست بچرخان';
 
   @override
-  String get accountIdentityFaceNote => 'Keep your face inside the oval';
+  String get accountIdentityFaceNote => 'صورتت داخل بیضی بماند';
 
   @override
-  String get accountIdentityFaceOutside => 'Move your face inside the oval';
+  String get accountIdentityFaceOutside => 'صورتت را داخل بیضی بیاور';
 
   @override
-  String get accountIdentityFaceDistance =>
-      'Adjust your distance from the camera';
+  String get accountIdentityFaceDistance => 'فاصله‌ات را با دوربین تنظیم کن';
 
   @override
-  String get accountIdentityFacePoseCentre => 'Centre';
+  String get accountIdentityFacePoseCentre => 'وسط';
 
   @override
-  String get accountIdentityFacePoseLeft => 'Left';
+  String get accountIdentityFacePoseLeft => 'چپ';
 
   @override
-  String get accountIdentityFacePoseRight => 'Right';
+  String get accountIdentityFacePoseRight => 'راست';
 
   @override
-  String get accountIdentityFaceFinishing => 'Finishing capture';
+  String get accountIdentityFaceFinishing => 'در حال پایان ثبت';
 
   @override
-  String get accountIdentityFaceSwitch => 'Switch camera';
+  String get accountIdentityFaceSwitch => 'تعویض دوربین';
 
   @override
   String accountIdentityFaceAuto(String progress) {
-    return 'Capturing automatically · $progress';
+    return 'ثبت خودکار · $progress';
   }
 
   @override
   String get accountIdentityFaceAdjustment =>
-      'Follow the guide and adjust your position';
+      'راهنما را دنبال کن و جایت را تنظیم کن';
 
   @override
   String get accountResponsibleSubtitle =>
@@ -5785,15 +5779,14 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get accountIdentityFrontCameraUnavailable =>
-      'The front camera is unavailable. Check your camera connection and try again.';
+      'دوربین جلو در دسترس نیست. اتصال دوربین را بررسی کن و دوباره امتحان کن.';
 
   @override
-  String get accountIdentityCameraFailed =>
-      'The camera could not be opened. Please try again.';
+  String get accountIdentityCameraFailed => 'دوربین باز نشد. دوباره امتحان کن.';
 
   @override
   String get accountIdentityCameraPaused =>
-      'Camera paused. Try again when you are ready.';
+      'دوربین متوقف شد. هر وقت آماده بودی دوباره امتحان کن.';
 
   @override
   String get accountResponsibleReached => 'به سقف روزانه رسیدی';
@@ -6747,4 +6740,7 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get responsibleNativeReachedLocked =>
       'به اندازه‌ای که برای امروز گذاشته بودی بازی کردی. بازی‌ها فردا دوباره از بازی‌من باز می‌شوند.';
+
+  @override
+  String get accountIdentityReadableTitle => 'همه‌چیز خواناست؟';
 }

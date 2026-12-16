@@ -1104,6 +1104,130 @@ void main() {
       expect(find.text('Verify now'), findsOneWidget);
     },
   );
+  for (final result in ['verified', 'inReview', 'rejected']) {
+    testWidgets('Persian identity verification reaches $result', (
+      tester,
+    ) async {
+      DevOtpApi.debugReset();
+      addTearDown(DevOtpApi.debugReset);
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      final token = identity_fixture.login();
+      final server = await identity_fixture.host(token);
+      final camera = _IdentityRouteCamera()
+        ..permission = IdentityCameraAccess.granted;
+      final account = DevOtpApi.identityForSession(token)!['id']!;
+      DevIdentityVerificationApi.debugResult['+989120001111'] = result;
+      await _openMenu(
+        tester,
+        account,
+        reduced: true,
+        identityGateway: server.gateway,
+        identityCamera: camera,
+        locale: const Locale('fa'),
+      );
+      final all = result == 'verified';
+      Future<void> shot(String name) async {
+        if (all) await captureSettings(tester, 'p6-$name-fa');
+      }
+
+      Future<void> press(Finder finder) async {
+        await _tap(tester, finder);
+        await tester.pumpAndSettle();
+      }
+
+      await press(find.text('احراز هویت'));
+      expect(find.text('شروع احراز هویت'), findsOneWidget);
+      await shot('intro');
+      await press(find.text('شروع احراز هویت'));
+      expect(find.text('مدرکت را انتخاب کن'), findsOneWidget);
+      await shot('document');
+      await press(_button('account.identity.document.continue'));
+      expect(find.text('از روی کارت عکس بگیر'), findsOneWidget);
+      await shot('front-tips');
+      await press(find.text('گرفتن عکس'));
+      expect(find.text('روی کارت ملی'), findsOneWidget);
+      await shot('camera-front');
+      await press(
+        find.byKey(const ValueKey('account.identity.front-camera.capture')),
+      );
+      expect(find.text('همه‌چیز خواناست؟'), findsOneWidget);
+      await shot('check-front');
+      await press(find.text('بله، ادامه'));
+      expect(find.text('پشت کارت ملی'), findsOneWidget);
+      await shot('camera-back');
+      await press(
+        find.byKey(const ValueKey('account.identity.back-camera.capture')),
+      );
+      expect(find.text('حالا یک ویدیوی سلفی کوتاه'), findsOneWidget);
+      await shot('selfie-tips');
+      await press(find.text('شروع سلفی'));
+      expect(find.text('تأیید چهره'), findsOneWidget);
+      await shot('camera-face');
+      final container = ProviderScope.containerOf(
+        tester.element(find.byType(IdentityVerificationFlow)),
+        listen: false,
+      );
+      final commands = container.read(
+        identityVerificationControllerProvider.notifier,
+      );
+      Future<void> send(
+        IdentityVerificationAction action, [
+        Map<String, Object?> values = const {},
+      ]) async {
+        expect(await commands.send(action, values), isTrue);
+        await tester.pumpAndSettle();
+      }
+
+      for (var index = 0; index < 12; index++) {
+        await send(IdentityVerificationAction.frame, identity_fixture.image);
+      }
+      await send(IdentityVerificationAction.faceClip, identity_fixture.clip);
+      expect(find.text('اسمت چیست؟'), findsOneWidget);
+      await shot('name');
+      await send(IdentityVerificationAction.name, {
+        'firstName': 'اردشیر',
+        'lastName': 'رشیدی',
+      });
+      expect(find.text('اطلاعات هویتی را بررسی کن'), findsOneWidget);
+      await shot('details');
+      await press(find.text('۱۳۷۴/۰۶/۲۱'));
+      expect(find.text('تقویم هجری شمسی، مثل کارتت'), findsOneWidget);
+      await shot('birth-sheet');
+      await press(find.text('انصراف'));
+      // Persian digits typed by the player reach the server as ASCII.
+      await tester.enterText(find.byType(EditableText).first, '۰۰۱۲۳۴۵۶۷۹');
+      await tester.pumpAndSettle();
+      expect(find.text('۰۰۱۲۳۴۵۶۷۹'), findsOneWidget);
+      await press(find.text('ثبت'));
+      expect(
+        container
+            .read(identityVerificationControllerProvider)
+            .snapshot!
+            .documentNumber,
+        '0012345679',
+      );
+      expect(find.text('در حال بررسی اطلاعات'), findsOneWidget);
+      await shot('checking');
+      for (var index = 0; index < 2; index++) {
+        await tester.pump(const Duration(milliseconds: 750));
+        await tester.pumpAndSettle();
+      }
+      expect(
+        find.text(switch (result) {
+          'verified' => 'احراز هویت شدی',
+          'rejected' => 'نتوانستیم هویتت را تأیید کنیم',
+          _ => 'در حال بررسی مدارک',
+        }),
+        findsWidgets,
+      );
+      await captureSettings(tester, 'p6-result-$result-fa');
+      // The capture lets the fake camera's placeholder bytes reach the real
+      // image decoder; that decode error is not part of the flow under test.
+      final error = tester.takeException();
+      expect(error == null || '$error'.contains('Codec failed'), isTrue);
+    });
+  }
+
   for (final capture in [
     'document preview',
     'front review',

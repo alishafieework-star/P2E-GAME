@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../l10n/generated/app_localizations.dart';
+import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/formatting/solar_birth_date.dart';
 import '../../../../shared/session/session.dart';
 import '../domain/identity_verification.dart';
@@ -42,12 +43,37 @@ class _IdentityFlowFormState extends ConsumerState<IdentityFlowForm> {
     ref.listenManual(identityFormControllerProvider, (_, state) {
       _sync(_first, state.firstName);
       _sync(_last, state.lastName);
-      _sync(_number, state.documentNumber);
+      // D-498: digits are shown in the locale's digits and read normalized.
+      _sync(_number, _digits(state.documentNumber));
       _sync(
         _birth,
-        state.birthDate == null ? '' : formatSolarBirthDate(state.birthDate!),
+        state.birthDate == null
+            ? ''
+            : _digits(formatSolarBirthDate(state.birthDate!)),
       );
     }, fireImmediately: true);
+  }
+
+  // Set from the locale once dependencies are available; until then the
+  // first sync shows ASCII and didChangeDependencies writes it again.
+  String _language = 'en';
+  String _digits(String value) =>
+      localizedDigits(value, languageCode: _language);
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final language = Localizations.localeOf(context).languageCode;
+    if (language == _language) return;
+    _language = language;
+    final state = ref.read(identityFormControllerProvider);
+    _sync(_number, _digits(state.documentNumber));
+    _sync(
+      _birth,
+      state.birthDate == null
+          ? ''
+          : _digits(formatSolarBirthDate(state.birthDate!)),
+    );
   }
 
   void _sync(TextEditingController field, String value) {

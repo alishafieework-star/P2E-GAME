@@ -5444,7 +5444,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get accountIdentityNationalId => 'National ID';
 
   @override
-  String accountIdentityIdHelp(int length) {
+  String accountIdentityIdHelp(String length) {
     return '$length digits, no dashes';
   }
 
@@ -6824,4 +6824,7 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get responsibleNativeReachedLocked =>
       'You’ve played as long as you planned for today. Games open again from MyGame tomorrow.';
+
+  @override
+  String get accountIdentityReadableTitle => 'Is everything readable?';
 }

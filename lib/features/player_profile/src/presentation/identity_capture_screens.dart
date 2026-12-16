@@ -110,7 +110,7 @@ class IdentityFrontReviewScreen extends StatelessWidget {
           IdentityCapturedPhoto(jpeg: jpeg, label: s.accountIdentityPhotoLabel),
           IdentityIntroTitle(
             stage: stage,
-            title: s.accountIdentityReviewTitle,
+            title: s.accountIdentityReadableTitle,
             note: s.accountIdentityReviewNote,
           ),
           IdentityChecklist(

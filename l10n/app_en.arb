@@ -6108,10 +6108,10 @@
   },
   "accountIdentityIdHelp": "{length} digits, no dashes",
   "@accountIdentityIdHelp": {
-    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy.",
+    "description": "KYC source form/date-wheel fixed English interface; missing scan uses delegated manual-entry copy. length is already written in the locale's digits.",
     "placeholders": {
       "length": {
-        "type": "int"
+        "type": "String"
       }
     }
   },
@@ -7115,5 +7115,7 @@
   "responsibleNativeReachedReminder": "Time for a break? You’ve played as long as you planned for today.",
   "@responsibleNativeReachedReminder": {"description": "Android notification body when the daily limit is reached inside an installed game, reminder mode"},
   "responsibleNativeReachedLocked": "You’ve played as long as you planned for today. Games open again from MyGame tomorrow.",
-  "@responsibleNativeReachedLocked": {"description": "Android notification body when the daily limit is reached inside an installed game, lock mode"}
+  "@responsibleNativeReachedLocked": {"description": "Android notification body when the daily limit is reached inside an installed game, lock mode"},
+  "accountIdentityReadableTitle": "Is everything readable?",
+  "@accountIdentityReadableTitle": {"description": "Title of the screen that shows the captured document photo before it is sent (Master Check front)."}
 }
