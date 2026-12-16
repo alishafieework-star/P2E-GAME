@@ -43,9 +43,7 @@ Per owner scope (2026-12-15) motion is implemented but not tested in this progra
 
 ## Needs the owner
 
-1. **E-172 and E-173 (medium, open):** FA Help & Support, Sign Out and Profile frames swap button roles or show
-   «انصراف» on the primary button, the same pattern as E-175. The app keeps the EN roles. If the D-508 rule
-   should apply to these too, they can be closed the same way.
+1. **E-172 and E-173:** resolved 2026-12-16 by D-509 (owner applied the D-508 rule).
 2. **Backend text:** documents, identity result rows, addresses and legal content come from the server; the dev
    fakes return English. They must arrive in Persian from the real backend (D-184).
 3. **Persian copy not in Figma** written by Claude (error, empty, offline and camera states): review wording.
