@@ -202,12 +202,24 @@ class _AccountAddressesScreenState
                         title: _kindLabel(s, address.kind),
                         address: address.address,
                         detail: s.accountAddressDetailsLine(
-                          address.plaque,
-                          address.unit,
-                          formatIranianPostalCode(
-                            address.postalCode,
+                          localizedDigits(
+                            address.plaque,
                             languageCode: Localizations.localeOf(context)
                                 .languageCode,
+                          ),
+                          localizedDigits(
+                            address.unit,
+                            languageCode: Localizations.localeOf(context)
+                                .languageCode,
+                          ),
+                          // Keeps the two digit groups in order inside RTL text.
+                          isolateLtr(
+                            formatIranianPostalCode(
+                              address.postalCode,
+                              languageCode: Localizations.localeOf(context)
+                                  .languageCode,
+                            ),
+                            Directionality.of(context),
                           ),
                         ),
                         recipient: address.recipient == null

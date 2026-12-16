@@ -4665,90 +4665,90 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountPrivacySave => 'ذخیره';
 
   @override
-  String get accountAddressDetails => 'Address details';
+  String get accountAddressDetails => 'جزئیات آدرس';
 
   @override
   String get accountAddressDetailsNote =>
-      'We filled in what we found on the map. Add the plaque, unit and postal code.';
+      'آنچه روی نقشه پیدا کردیم پر شد. پلاک، واحد و کد پستی را اضافه کن.';
 
   @override
   String get accountAddressMapUnavailable =>
-      'Map preview is unavailable right now.';
+      'پیش‌نمایش نقشه الان در دسترس نیست.';
 
   @override
-  String get accountAddressEditMap => 'Edit on map';
+  String get accountAddressEditMap => 'ویرایش روی نقشه';
 
   @override
-  String get accountAddressTitle => 'Addresses';
+  String get accountAddressTitle => 'آدرس‌ها';
 
   @override
   String get accountAddressSubtitle =>
-      'Where we send your physical card and prizes. The default one is picked first.';
+      'جایی که کارت فیزیکی و جایزه‌هایت را می‌فرستیم. آدرس پیش‌فرض اول انتخاب می‌شود.';
 
   @override
-  String get accountAddressNew => 'New address';
+  String get accountAddressNew => 'آدرس جدید';
 
   @override
   String get accountAddressManualNote =>
-      'Type the address yourself. You can drop a pin later for faster delivery.';
+      'آدرس را خودت بنویس. بعداً می‌توانی برای ارسال سریع‌تر روی نقشه پین بگذاری.';
 
   @override
-  String get accountAddressHome => 'Home';
+  String get accountAddressHome => 'خانه';
 
   @override
-  String get accountAddressWork => 'Work';
+  String get accountAddressWork => 'محل کار';
 
   @override
-  String get accountAddressOther => 'Other';
+  String get accountAddressOther => 'دیگر';
 
   @override
-  String get accountAddressDefault => 'Default';
+  String get accountAddressDefault => 'پیش‌فرض';
 
   @override
-  String get accountAddressField => 'Address';
+  String get accountAddressField => 'آدرس';
 
   @override
-  String get accountAddressHint => 'Street, alley and building';
+  String get accountAddressHint => 'خیابان، کوچه و ساختمان';
 
   @override
-  String get accountAddressRequired => '(Required)';
+  String get accountAddressRequired => '(الزامی)';
 
   @override
-  String get accountAddressPlaque => 'Plaque';
+  String get accountAddressPlaque => 'پلاک';
 
   @override
-  String get accountAddressPlaqueHint => 'No.';
+  String get accountAddressPlaqueHint => 'پلاک';
 
   @override
-  String get accountAddressUnit => 'Unit';
+  String get accountAddressUnit => 'واحد';
 
   @override
-  String get accountAddressPostal => 'Postal code';
+  String get accountAddressPostal => 'کد پستی';
 
   @override
-  String get accountAddressPostalHint => '10 digits';
+  String get accountAddressPostalHint => '۱۰ رقم';
 
   @override
-  String get accountAddressSetDefault => 'Set as default address';
+  String get accountAddressSetDefault => 'تنظیم به‌عنوان آدرس پیش‌فرض';
 
   @override
-  String get accountAddressDefaultHint => 'Used first for cards and prizes';
+  String get accountAddressDefaultHint => 'اولویت برای کارت و جایزه‌ها';
 
   @override
-  String get accountAddressSave => 'Save address';
+  String get accountAddressSave => 'ذخیرهٔ آدرس';
 
   @override
-  String get accountAddressAdd => 'Add new address';
+  String get accountAddressAdd => 'افزودن آدرس جدید';
 
   @override
-  String get accountAddressEdit => 'Edit address';
+  String get accountAddressEdit => 'ویرایش آدرس';
 
   @override
-  String get accountAddressEmpty => 'No saved addresses yet.';
+  String get accountAddressEmpty => 'هنوز آدرسی ذخیره نکرده‌ای.';
 
   @override
   String get accountAddressInvalid =>
-      'Check the required fields and enter a 10-digit postal code.';
+      'فیلدهای الزامی را بررسی کن و کد پستی ۱۰ رقمی وارد کن.';
 
   @override
   String accountAddressDetailsLine(
@@ -4756,51 +4756,51 @@ class AppLocalizationsFa extends AppLocalizations {
     String unit,
     String postalCode,
   ) {
-    return 'Plaque $plaque · Unit $unit · Postal code $postalCode';
+    return 'پلاک $plaque · واحد $unit · کد پستی $postalCode';
   }
 
   @override
-  String get accountAddressSearch => 'Search a street or place';
+  String get accountAddressSearch => 'جستجوی خیابان یا مکان';
 
   @override
-  String get accountAddressMapAdjust => 'Move the map to adjust';
+  String get accountAddressMapAdjust => 'برای تنظیم نقشه را جابه‌جا کن';
 
   @override
-  String get accountAddressRightPlace => 'Is this the right place?';
+  String get accountAddressRightPlace => 'جای درستی است؟';
 
   @override
-  String get accountAddressConfirmLocation => 'Confirm location';
+  String get accountAddressConfirmLocation => 'تأیید موقعیت';
 
   @override
-  String get accountAddressEnterManually => 'Enter address manually';
+  String get accountAddressEnterManually => 'واردکردن دستی آدرس';
 
   @override
   String get accountAddressNoMatch =>
-      'No address found for this location. Try another location or enter it manually.';
+      'برای این موقعیت آدرسی پیدا نشد. جای دیگری را امتحان کن یا آدرس را دستی وارد کن.';
 
   @override
-  String get accountAddressSearchEmpty => 'No matching places found.';
+  String get accountAddressSearchEmpty => 'مکانی با این مشخصات پیدا نشد.';
 
   @override
-  String get accountAddressZoomIn => 'Zoom in';
+  String get accountAddressZoomIn => 'بزرگ‌نمایی';
 
   @override
-  String get accountAddressZoomOut => 'Zoom out';
+  String get accountAddressZoomOut => 'کوچک‌نمایی';
 
   @override
-  String get accountAddressMyLocation => 'My location';
+  String get accountAddressMyLocation => 'موقعیت من';
 
   @override
   String get accountAddressLocationDenied =>
-      'Location permission was not granted. Choose a place on the map or enter the address manually.';
+      'اجازهٔ دسترسی به موقعیت داده نشد. جایی را روی نقشه انتخاب کن یا آدرس را دستی وارد کن.';
 
   @override
   String get accountAddressLocationDisabled =>
-      'Location services are off. Choose a place on the map or enter the address manually.';
+      'موقعیت‌یاب خاموش است. جایی را روی نقشه انتخاب کن یا آدرس را دستی وارد کن.';
 
   @override
   String get accountAddressLocationUnavailable =>
-      'Your location is unavailable. Please try again.';
+      'موقعیتت در دسترس نیست. دوباره امتحان کن.';
 
   @override
   String get shopDeliveryTitle => 'Step 1 of 2 · Delivery';
@@ -4852,36 +4852,36 @@ class AppLocalizationsFa extends AppLocalizations {
   String get sessionLogoutRecoveryLoading => 'Preparing your session…';
 
   @override
-  String get accountDeletionReasonTitle => 'Why are you leaving?';
+  String get accountDeletionReasonTitle => 'چرا می‌روی؟';
 
   @override
   String get accountDeletionReasonNote =>
-      'Your answer helps us improve. It does not stop the deletion.';
+      'پاسخت به بهتر شدن ما کمک می‌کند و جلوی حذف را نمی‌گیرد.';
 
   @override
-  String get accountDeletionPickOne => 'Pick one';
+  String get accountDeletionPickOne => 'یکی را انتخاب کن';
 
   @override
-  String get accountDeletionReasonUnused => 'I don’t use it anymore';
+  String get accountDeletionReasonUnused => 'دیگر استفاده نمی‌کنم';
 
   @override
-  String get accountDeletionReasonAnother => 'I have another account';
+  String get accountDeletionReasonAnother => 'حساب دیگری دارم';
 
   @override
-  String get accountDeletionReasonPrivacy => 'Privacy concerns';
+  String get accountDeletionReasonPrivacy => 'نگرانی حریم خصوصی';
 
   @override
-  String get accountDeletionReasonNotifications => 'Too many notifications';
+  String get accountDeletionReasonNotifications => 'اعلان‌ها زیاد است';
 
   @override
-  String get accountDeletionReasonRewards => 'Rewards are not worth it';
+  String get accountDeletionReasonRewards => 'جایزه‌ها ارزشش را ندارند';
 
   @override
-  String get accountDeletionReasonOther => 'Something else';
+  String get accountDeletionReasonOther => 'دلیل دیگر';
 
   @override
   String get accountDeletionWithdrawNote =>
-      'You can still withdraw your Rial balance before you continue.';
+      'قبل از ادامه هنوز می‌توانی موجودی ریالی‌ات را برداشت کنی.';
 
   @override
   String get accountDataStorageTitle => 'داده و فضای ذخیره‌سازی';
@@ -5105,81 +5105,81 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
-  String get accountDeletionIntroTitle => 'Delete your account?';
+  String get accountDeletionIntroTitle => 'حسابت حذف شود؟';
 
   @override
   String get accountDeletionIntroNote =>
-      'All points, coins and progress will be erased for good. We will send you a code to confirm it is you.';
+      'همهٔ امتیازها، سکه‌ها و پیشرفتت برای همیشه پاک می‌شود. برای تأیید هویت کدی برایت می‌فرستیم.';
 
   @override
-  String get accountDeletionConfirmTitle => 'Confirm it’s you';
+  String get accountDeletionConfirmTitle => 'تأیید کن خودت هستی';
 
   @override
   String get accountDeletionConfirmNote =>
-      'We will send a 6-character code. Enter it to delete your account.';
+      'یک کد ۶ رقمی می‌فرستیم. برای حذف حساب واردش کن.';
 
   @override
-  String get accountDeletionSendTo => 'Send the code to';
+  String get accountDeletionSendTo => 'ارسال کد به';
 
   @override
-  String get accountDeletionTextMessage => 'Text message';
+  String get accountDeletionTextMessage => 'پیامک';
 
   @override
-  String get accountDeletionSendCode => 'Send code';
+  String get accountDeletionSendCode => 'ارسال کد';
 
   @override
-  String get accountDeletionCodeTitle => 'Enter the code';
+  String get accountDeletionCodeTitle => 'کد را وارد کن';
 
   @override
   String accountDeletionCodeNote(String destination) {
-    return 'We sent it to $destination. Entering it deletes your account.';
+    return 'کد را به $destination فرستادیم. با واردکردنش حسابت حذف می‌شود.';
   }
 
   @override
-  String get accountDeletionWrongCode => 'That Code doesn’t match.';
+  String get accountDeletionWrongCode => 'کد درست نیست.';
 
   @override
-  String get accountDeletionDeletedTitle => 'Your account is deleted';
+  String get accountDeletionDeletedTitle => 'حسابت حذف شد';
 
   @override
   String get accountDeletionDeletedNote =>
-      'We are sorry to see you go. You can create a new account anytime.';
+      'از رفتنت ناراحتیم. هر وقت خواستی می‌توانی حساب جدید بسازی.';
 
   @override
-  String get accountDeletionBackStart => 'Back to start';
+  String get accountDeletionBackStart => 'بازگشت به شروع';
 
   @override
   String get accountDeletionUnknown =>
-      'Could not confirm the result. Retry to recover the same request.';
+      'نتیجه تأیید نشد. دوباره امتحان کن تا همان درخواست پیگیری شود.';
 
   @override
   String get accountDeletionCleanupFailed =>
-      'Your account was deleted. Device cleanup could not finish. Retry to continue.';
+      'حسابت حذف شد، ولی پاک‌سازی دستگاه تمام نشد. برای ادامه دوباره امتحان کن.';
 
   @override
   String get accountDeletionPending =>
-      'Complete or resolve pending transactions before deleting your account.';
+      'پیش از حذف حساب، تراکنش‌های در جریان را تمام یا پیگیری کن.';
 
   @override
-  String get accountDeletionAlternatePrompt => 'Prefer email?';
+  String get accountDeletionAlternatePrompt => 'ایمیل را ترجیح می‌دهی؟';
 
   @override
-  String get accountDeletionUseEmail => 'Send it by email';
+  String get accountDeletionUseEmail => 'ارسال با ایمیل';
 
   @override
-  String get accountDeletionUsePhone => 'Send it by text message';
+  String get accountDeletionUsePhone => 'ارسال با پیامک';
 
   @override
-  String get accountDeletionAlternatePhonePrompt => 'Prefer text message?';
+  String get accountDeletionAlternatePhonePrompt => 'پیامک را ترجیح می‌دهی؟';
 
   @override
-  String get accountDeletionLoading => 'Loading deletion options';
+  String get accountDeletionLoading => 'در حال بارگذاری گزینه‌های حذف';
 
   @override
-  String get accountDeletionConfirming => 'Confirming deletion';
+  String get accountDeletionConfirming => 'در حال تأیید حذف';
 
   @override
-  String get accountDeletionCleaning => 'Finishing device cleanup';
+  String get accountDeletionCleaning => 'در حال پاک‌سازی دستگاه';
 
   @override
   String get accountIdentityTitle => 'Verify your identity';

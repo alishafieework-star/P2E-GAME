@@ -1,4 +1,11 @@
+import 'dart:ui';
+
 import 'digits.dart';
+
+/// Keeps a phone number or digit groups in their own order inside
+/// right-to-left text. Left-to-right text needs no marks.
+String isolateLtr(String value, TextDirection direction) =>
+    direction == TextDirection.rtl ? '\u2066$value\u2069' : value;
 
 /// Current Iranian10-digit address contract. Storage/wire remain plain ASCII;
 /// the editable display follows the source five/five postal grouping.

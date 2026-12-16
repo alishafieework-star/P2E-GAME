@@ -65,6 +65,10 @@ class AddressInputField extends StatelessWidget {
             : TextInputAction.next,
         // PHYSICAL: plaque, unit and postal code are LTR digits.
         textDirection: multiline ? null : TextDirection.ltr,
+        // In RTL the digits sit at the start of the field, next to the icon.
+        textAlign: !multiline && Directionality.of(context) == TextDirection.rtl
+            ? TextAlign.end
+            : TextAlign.start,
         inputFormatters: [
           LengthLimitingTextInputFormatter(
             multiline

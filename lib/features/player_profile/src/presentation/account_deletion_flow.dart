@@ -8,6 +8,7 @@ import 'package:p2e_design_system/design_system.dart';
 
 import '../../../../core/time/clock.dart';
 import '../../../../l10n/generated/app_localizations.dart';
+import '../../../../shared/formatting/address.dart';
 import '../../../../shared/formatting/digits.dart';
 import '../../../../shared/navigation/push_once.dart';
 import '../../../../shared/session/session.dart';
@@ -50,6 +51,16 @@ void _back(BuildContext context, String fallback) {
     router.go(fallback);
   }
 }
+
+/// A masked phone or e-mail from the server, kept in its own order inside
+/// right-to-left text and shown with the digits of the locale.
+String _contact(BuildContext context, String value) => isolateLtr(
+  localizedDigits(
+    value,
+    languageCode: Localizations.localeOf(context).languageCode,
+  ),
+  Directionality.of(context),
+);
 
 String _error(AppLocalizations s, AccountDeletionState state) =>
     state.confirmationUncertain
@@ -234,7 +245,7 @@ class AccountDeletionConfirmPage extends ConsumerWidget {
                         label: contact.channel == AccountDeletionChannel.phone
                             ? s.accountDeletionTextMessage
                             : s.accountPasswordEmailOption,
-                        detail: contact.label,
+                        detail: _contact(context, contact.label),
                         icon: AccountSourceArtwork(
                           contact.channel == AccountDeletionChannel.phone
                               ? SettingsAccountArtwork.deletionPhone
@@ -390,7 +401,9 @@ class _CodePageState extends ConsumerState<AccountDeletionCodePage> {
               title: s.accountDeletionCodeTitle,
               subtitle: challenge == null
                   ? null
-                  : s.accountDeletionCodeNote(challenge.destination),
+                  : s.accountDeletionCodeNote(
+                      _contact(context, challenge.destination),
+                    ),
             ),
             Padding(
               padding: const EdgeInsetsDirectional.all(_M.sectionPadding),
@@ -413,6 +426,11 @@ class _CodePageState extends ConsumerState<AccountDeletionCodePage> {
                           ],
                           enabled: canEdit && !expired,
                           sourceDivider: true,
+                          displayCharacter: (character) => localizedDigits(
+                            character,
+                            languageCode: Localizations.localeOf(context)
+                                .languageCode,
+                          ),
                           feedback: wrong
                               ? FieldFeedback.error(s.accountDeletionWrongCode)
                               : const FieldFeedback.neutral(),

@@ -87,19 +87,19 @@ Gates: **C** copy in ARB (fa+en) · **L** RTL layout (directional, mirrored item
 
 | Done | FA node | Frame | Section | C | L | V | M | T | R |
 |---|---|---|---|---|---|---|---|---|---|
-|   | `21061:174554` | Profile - Addresses | Profile › Addresses | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174569` | Profile - Addresses · Pick on map | Profile › Addresses | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174595` | Profile - Addresses · Details | Profile › Addresses | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174627` | Profile - Addresses · Manual | Profile › Addresses | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174652` | Profile - Addresses · Details · Keyboard | Profile › Addresses | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:174686` | Profile - Addresses · Manual · Keyboard | Profile › Addresses | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176432` | Settings · Delete account · Reason | Settings › Delete account | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176464` | Settings · Delete account · Confirm it’s you | Settings › Delete account | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176486` | Settings · Delete account · Code · Empty | Settings › Delete account | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176512` | Settings · Delete account · Code · Filled | Settings › Delete account | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176538` | Settings · Delete account · Code · Error | Settings › Delete account | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176564` | Settings · Delete account · Deleted | Settings › Delete account | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
-|   | `21061:176588` | Settings · Delete account | Settings › Delete account | ☐ | ☐ | ☐ | ☐ | ◇ | ☐ |
+| x | `21061:174554` | Profile - Addresses | Profile › Addresses | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174569` | Profile - Addresses · Pick on map | Profile › Addresses | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174595` | Profile - Addresses · Details | Profile › Addresses | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174627` | Profile - Addresses · Manual | Profile › Addresses | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174652` | Profile - Addresses · Details · Keyboard | Profile › Addresses | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:174686` | Profile - Addresses · Manual · Keyboard | Profile › Addresses | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176432` | Settings · Delete account · Reason | Settings › Delete account | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176464` | Settings · Delete account · Confirm it’s you | Settings › Delete account | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176486` | Settings · Delete account · Code · Empty | Settings › Delete account | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176512` | Settings · Delete account · Code · Filled | Settings › Delete account | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176538` | Settings · Delete account · Code · Error | Settings › Delete account | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176564` | Settings · Delete account · Deleted | Settings › Delete account | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
+| x | `21061:176588` | Settings · Delete account | Settings › Delete account | ☑ | ☑ | ☑ | ☑ | ◇ | ☑ |
 
 ## P6
 

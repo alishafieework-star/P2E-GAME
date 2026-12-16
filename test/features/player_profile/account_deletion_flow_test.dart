@@ -11,6 +11,7 @@ import 'package:mygame_p2e/shared/session/session.dart';
 import 'package:p2e_design_system/design_system.dart';
 
 import '../../support/product_capture.dart';
+import '../../support/settings_capture.dart';
 
 class _Ready extends StartupController {
   @override
@@ -89,6 +90,7 @@ Future<ProviderContainer> _mount(
   _Gateway gateway, {
   double scale = 1,
   bool rtl = false,
+  Locale? locale,
 }) async {
   tester.view.physicalSize = const Size(402, 874);
   tester.view.devicePixelRatio = 1;
@@ -151,6 +153,7 @@ Future<ProviderContainer> _mount(
       container: c,
       child: MaterialApp.router(
         routerConfig: router,
+        locale: locale,
         theme: AppThemeFactory.build(
           brightness: Brightness.dark,
           skin: productSkin,
@@ -163,11 +166,15 @@ Future<ProviderContainer> _mount(
             disableAnimations: true,
             textScaler: TextScaler.linear(scale),
           ),
-          child: Directionality(
-            textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
-            child: RepaintBoundary(
-              key: const ValueKey('deletion.capture'),
-              child: child!,
+          child: Builder(
+            builder: (context) => Directionality(
+              textDirection: rtl
+                  ? TextDirection.rtl
+                  : Directionality.of(context),
+              child: RepaintBoundary(
+                key: const ValueKey('deletion.capture'),
+                child: child!,
+              ),
             ),
           ),
         ),
@@ -465,6 +472,58 @@ void main() {
       );
       await tester.ensureVisible(button('account.deletion.submit'));
       expect(button('account.deletion.submit').hitTestable(), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
+
+  testWidgets(
+    'Persian flow: wrong code stays, server confirmation opens Deleted',
+    (tester) async {
+      final g = _Gateway();
+      final c = await _mount(tester, g, locale: const Locale('fa'));
+      await captureSettings(tester, 'p5-delete-intro-fa');
+      await tapButton(tester, 'account.deletion.intro.primary');
+      expect(find.text('چرا می‌روی؟'), findsOneWidget);
+      await captureSettings(tester, 'p5-delete-reason-fa');
+      await tapButton(tester, 'account.deletion.reason.continue');
+      expect(find.text('تأیید کن خودت هستی'), findsOneWidget);
+      await captureSettings(tester, 'p5-delete-confirm-fa');
+      await tapButton(tester, 'account.deletion.send');
+      await captureSettings(tester, 'p5-delete-code-empty-fa');
+      await tester.enterText(find.byType(EditableText), '۱۲۳۴۵');
+      await tester.pumpAndSettle();
+      await captureSettings(tester, 'p5-delete-code-filled-fa');
+      await tapButton(tester, 'account.deletion.submit');
+      expect(g.submissions.single.code, 'P12345');
+      expect(find.text('کد درست نیست.'), findsOneWidget);
+      expect(c.read(accountDeletionCompletionProvider).confirmed, isFalse);
+      await captureSettings(tester, 'p5-delete-code-error-fa');
+
+      final root = c.read(accountDeletionCompletionProvider.notifier);
+      late AccountDeletionReceipt receipt;
+      g.finish = (challenge, operation) async {
+        root.begin(c.read(sessionScopeProvider), operation);
+        return receipt = AccountDeletionReceipt.fromJson({
+          'deleted': true,
+          'operationId': operation,
+          'challenge': challenge,
+          'userId': 'fixture_account_a',
+          'pushUnbound': true,
+          'pending': <String>[],
+          'resolved': <String>[],
+        });
+      };
+      await tester.enterText(find.byType(EditableText), '۱۲۳۴۴');
+      await tester.pumpAndSettle();
+      await tester.tap(button('account.deletion.submit'));
+      await tester.pumpAndSettle();
+      root.confirmed(receipt);
+      root.complete(receipt);
+      await tester.pumpAndSettle();
+      expect(find.text('حسابت حذف شد'), findsOneWidget);
+      await captureSettings(tester, 'p5-delete-deleted-fa');
+      await tapButton(tester, 'account.deletion.result.start');
+      expect(c.read(accountDeletionCompletionProvider).confirmed, isFalse);
       expect(tester.takeException(), isNull);
     },
   );

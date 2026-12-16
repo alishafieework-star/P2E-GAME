@@ -5581,7 +5581,7 @@ void main() {
   // Persian review captures (docs/RTL/setting). Opt-in with
   // --dart-define=CAPTURE_SETTINGS=true; PNGs go to build/settings-fa/.
   if (const bool.fromEnvironment('CAPTURE_SETTINGS')) {
-    for (final (name, path) in [
+    for (var (name, path) in [
       ('security', '/account/security'),
       ('data-storage', '/account/data-storage'),
       ('storage-usage', '/account/storage-usage'),
@@ -5594,6 +5594,10 @@ void main() {
       ('take-break', '/account/take-a-break'),
       ('legal-terms', '/legal/terms'),
       ('legal-privacy', '/legal/privacy'),
+      ('addresses', '/account/addresses'),
+      ('address-map', '/account/address-map'),
+      ('address-manual', '/account/address-manual'),
+      ('address-details', '/account/address-details'),
     ]) {
       testWidgets('fa capture $name', (tester) async {
         final (:router, backend: _) = await _openMenu(
@@ -5601,7 +5605,15 @@ void main() {
           'p3-capture-$name',
           reduced: true,
           locale: const Locale('fa'),
+          mapRenderer: () => _MapTestRenderer(),
         );
+        if (name == 'address-details') {
+          final data = await ProviderScope.containerOf(
+            tester.element(find.byType(AccountMenuScreen)),
+          ).read(accountMenuDataProvider.future);
+          final row = (data!['addressSelections'] as List).single as Map;
+          path = '$path?selection=${row['id']}';
+        }
         router.go(path);
         await tester.pumpAndSettle();
         await captureSettings(tester, 'p3-$name-fa');
